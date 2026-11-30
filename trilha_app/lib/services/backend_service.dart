@@ -954,6 +954,8 @@ class BackendService extends ChangeNotifier {
     'rankedScenes',
     'sceneLastDoneOn',
     'listEdits',
+    // Registro das cenas novas (passos recontados no servidor).
+    'sceneLog',
   };
 
   /// Separa o payload: privado vai para [_privatePath]; o público ganha

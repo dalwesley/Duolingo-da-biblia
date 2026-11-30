@@ -1,21 +1,67 @@
 'use strict';
 
 /**
- * Etapa do mês da Caravana: a meta coletiva soma as cenas de todos.
+ * Etapa do mês da Caravana: a meta coletiva soma as cenas de todos, e os
+ * passos de cada um são recontados aqui, no servidor.
  *
  * O app grava o dia de cada cena concluída em
  * `users/{uid}/private/data.missionCompletedOn` (toda versão, inclusive as
  * antigas). Aqui o servidor conta as cenas de cada mês e grava
- * `caravanScenes/{YYYY-MM}/walkers/{uid}` = { scenes }. O app soma a
- * coleção do mês (agregação), sem estimativa e sem o cliente poder inflar.
+ * `caravanScenes/{YYYY-MM}/walkers/{uid}` = { scenes, steps, days, modeSteps,
+ * modeScenes, mainMode }. O app
+ * soma a coleção do mês (agregação), sem estimativa e sem o cliente poder
+ * inflar.
+ *
+ * Passos (1.0.51+): o app grava `sceneLog` = { "slug@modo": { d, c, t, s } }
+ * (dia, acertos, total, passos que o app deu) para cada cena nova. O
+ * servidor aceita cada chave uma vez só, em `users/{uid}/server/sceneSteps`
+ * (o cliente não lê nem grava), e recalcula o teto da cena com a base do
+ * conteúdo e o multiplicador do modo: o app não consegue inflar a base, o
+ * modo nem a data. Os acertos ainda vêm do app.
  */
+
+/**
+ * Trava contra o impossível: acima disto no mesmo dia é app adulterado (em
+ * nov/2026 o máximo real foi ~12). Não é teto de jogo: a constância tem a
+ * coroa do Fiel; o pódio mede o quanto a pessoa caminhou.
+ */
+const DAILY_SCENE_CAP = 40;
+
+/** Base de passos quando a cena não está no catálogo (igual ao app). */
+const DEFAULT_BASE_STEPS = 50;
+
+/**
+ * Data aceita para uma cena nova: do dia 1 do mês anterior até amanhã
+ * (fuso adiantado de quem mora fora do Brasil). Cena feita sem internet
+ * sobe dias depois e conta no dia em que foi feita. Uma janela curta não
+ * barraria fraude (app adulterado inventa cenas com a data que quiser) e
+ * só tiraria passos de quem joga offline.
+ */
+const DAYS_AHEAD = 1;
+
+/** Dia 1 do mês anterior ao de [day]. */
+function previousMonthStart(day) {
+  const y = Number(day.slice(0, 4));
+  const m = Number(day.slice(5, 7));
+  const py = m === 1 ? y - 1 : y;
+  const pm = m === 1 ? 12 : m - 1;
+  return `${py}-${String(pm).padStart(2, '0')}-01`;
+}
+
+/** O registro do servidor esquece cenas mais velhas que isto. */
+const KEEP_DAYS = 100;
+
+/** Perguntas por cena: acima disso o registro é lixo. */
+const MAX_TOTAL = 60;
+
+const DAY_RE = /^\d{4}-\d{2}-\d{2}$/;
 
 /** Cenas por mês ("YYYY-MM" → n) de um mapa slug → "YYYY-MM-DD". */
 function scenesByMonth(completedOn) {
   const out = {};
   if (!completedOn || typeof completedOn !== 'object') return out;
   for (const day of Object.values(completedOn)) {
-    if (typeof day !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(day)) continue;
+    if (typeof day !== 'string' || !DAY_RE.test(day)) continue;
     const month = day.slice(0, 7);
     out[month] = (out[month] || 0) + 1;
   }
@@ -30,18 +76,284 @@ function changedMonths(before, after) {
   return [...months].filter((m) => (a[m] || 0) !== (b[m] || 0)).sort();
 }
 
-/** Grava as cenas de [uid] nos meses [months] (0 apaga a linha). */
-async function writeMonths(db, uid, completedOn, months, FieldValue) {
-  const counts = scenesByMonth(completedOn);
-  for (const month of months) {
-    const ref = db.doc(`caravanScenes/${month}/walkers/${uid}`);
-    const scenes = counts[month] || 0;
-    if (scenes === 0) {
-      await ref.delete();
-    } else {
-      await ref.set({ scenes, updatedAt: FieldValue.serverTimestamp() });
-    }
-  }
+/** Chaves de `sceneLog` que aparecem em [after] e não em [before]. */
+function newLogKeys(before, after) {
+  if (!after || typeof after !== 'object') return [];
+  const old = before && typeof before === 'object' ? before : {};
+  return Object.keys(after).filter((k) => !(k in old));
 }
 
-module.exports = { scenesByMonth, changedMonths, writeMonths };
+/** "YYYY-MM-DD" em Brasília (UTC−3, sem horário de verão desde 2019). */
+function brDay(ms) {
+  return new Date(ms - 3 * 3600 * 1000).toISOString().slice(0, 10);
+}
+
+/** [day] + [delta] dias. */
+function addDays(day, delta) {
+  const t = Date.parse(`${day}T12:00:00Z`) + delta * 86400 * 1000;
+  return new Date(t).toISOString().slice(0, 10);
+}
+
+/** "slug@modo" → { slug, mode } (sem @: modo nulo). */
+function parseKey(key) {
+  const at = key.lastIndexOf('@');
+  if (at <= 0) return { slug: key, mode: null };
+  return { slug: key.slice(0, at), mode: key.slice(at + 1) };
+}
+
+/**
+ * Teto de passos de uma cena: a mesma conta do app
+ * (`ProgressService.computeLessonSteps`), supondo o bônus de lâmpadas.
+ */
+function maxSceneSteps(base, multiplier, correct, total) {
+  const scaled = Math.round(base * multiplier);
+  if (!(total > 0)) return scaled;
+  const accuracy = Math.min(1, Math.max(0, correct / total));
+  let reward = scaled * accuracy;
+  if (accuracy >= 1) reward *= 1.25;
+  reward *= 1.1;
+  return Math.min(Math.max(Math.round(reward), 10), scaled * 2);
+}
+
+function isInt(v, min, max) {
+  return Number.isInteger(v) && v >= min && v <= max;
+}
+
+/**
+ * Avalia uma entrada nova de `sceneLog`. Recusada ainda entra no registro
+ * (com `s: 0` e o motivo em `x`), para não ser reavaliada com outra data.
+ */
+function judgeEntry(key, entry, { today, index, nowMs }) {
+  const e = entry && typeof entry === 'object' ? entry : {};
+  const d = typeof e.d === 'string' && DAY_RE.test(e.d) ? e.d : null;
+  const out = { d: d || today, s: 0, at: nowMs };
+  if (!d) return { ...out, x: 'date' };
+  if (d < previousMonthStart(today) || d > addDays(today, DAYS_AHEAD)) {
+    return { ...out, x: 'date' };
+  }
+  const { c, t, s } = e;
+  if (!isInt(t, 0, MAX_TOTAL) || !isInt(c, 0, t) || !isInt(s, 0, 100000)) {
+    return { ...out, x: 'shape' };
+  }
+  const { slug, mode } = parseKey(key);
+  const base = index.steps[slug] ?? DEFAULT_BASE_STEPS;
+  const multiplier = mode == null ? 1 : index.multipliers[mode] ?? 1;
+  return { ...out, s: Math.min(s, maxSceneSteps(base, multiplier, c, t)) };
+}
+
+/**
+ * Junta as entradas novas de [log] ao [record] do servidor.
+ * Devolve o registro novo (podado) e os meses que ganharam entrada.
+ */
+function acceptLog(record, log, { nowMs, index }) {
+  const today = brDay(nowMs);
+  const next = { ...(record || {}) };
+  const months = new Set();
+  if (log && typeof log === 'object') {
+    for (const key of Object.keys(log).sort()) {
+      if (key in next) continue;
+      const judged = judgeEntry(key, log[key], { today, index, nowMs });
+      next[key] = judged;
+      months.add(judged.d.slice(0, 7));
+    }
+  }
+  const oldest = addDays(today, -KEEP_DAYS);
+  for (const [key, e] of Object.entries(next)) {
+    if (!e || typeof e.d !== 'string' || e.d < oldest) delete next[key];
+  }
+  return { record: next, months: [...months].sort() };
+}
+
+/** Modos do pódio, do mais fácil ao mais difícil (ids do banco). */
+const MODES = ['semente', 'caminhada', 'profundezas'];
+
+/** Cenas sem modo (trilha sem banco por dificuldade) contam na Observação. */
+function modeOf(key) {
+  const { mode } = parseKey(key);
+  return MODES.includes(mode) ? mode : 'semente';
+}
+
+/**
+ * Modo principal do mês: o de mais cenas contadas; empate fica com o mais
+ * difícil. Nulo sem cena. Cada pessoa disputa um pódio só (o deste modo).
+ */
+function mainModeOf(modeScenes) {
+  let best = null;
+  for (const mode of MODES) {
+    const n = modeScenes[mode] || 0;
+    if (n > 0 && (best == null || n >= modeScenes[best])) best = mode;
+  }
+  return best;
+}
+
+/**
+ * Passos e dias de [month]: todas as cenas aceitas somam, até a trava de
+ * [DAILY_SCENE_CAP] por dia (por ordem de chegada). Os passos saem também por modo
+ * (pódio por modo). Dias = dias com cena, juntando o registro e
+ * `missionCompletedOn` (builds antigos não gravam o registro).
+ */
+function monthTotals(record, completedOn, month) {
+  const byDay = {};
+  for (const [key, e] of Object.entries(record || {})) {
+    if (!e || typeof e.d !== 'string' || !e.d.startsWith(month)) continue;
+    if (e.x) continue;
+    (byDay[e.d] ||= []).push({ key, at: e.at || 0, s: e.s || 0 });
+  }
+  let steps = 0;
+  const modeSteps = {};
+  const modeScenes = {};
+  const days = new Set(Object.keys(byDay));
+  for (const list of Object.values(byDay)) {
+    list.sort((a, b) => a.at - b.at || (a.key < b.key ? -1 : 1));
+    for (const e of list.slice(0, DAILY_SCENE_CAP)) {
+      const mode = modeOf(e.key);
+      steps += e.s;
+      modeSteps[mode] = (modeSteps[mode] || 0) + e.s;
+      modeScenes[mode] = (modeScenes[mode] || 0) + 1;
+    }
+  }
+  if (completedOn && typeof completedOn === 'object') {
+    for (const day of Object.values(completedOn)) {
+      if (typeof day === 'string' && DAY_RE.test(day) && day.startsWith(month)) {
+        days.add(day);
+      }
+    }
+  }
+  return {
+    steps,
+    days: days.size,
+    modeSteps,
+    modeScenes,
+    mainMode: mainModeOf(modeScenes),
+  };
+}
+
+// ---- Índice cena → base de passos ------------------------------------------
+
+const INDEX_TTL_MS = 10 * 60 * 1000;
+let indexCache = null;
+
+/** Base de cada cena (`xpReward`/`stepsReward`) dos docs de trilha. */
+function stepsFromTrails(trails) {
+  const steps = {};
+  for (const trail of trails) {
+    for (const mod of Array.isArray(trail?.modules) ? trail.modules : []) {
+      for (const m of Array.isArray(mod?.missions) ? mod.missions : []) {
+        if (!m || typeof m.slug !== 'string') continue;
+        const base = m.stepsReward ?? m.xpReward;
+        steps[m.slug] = Number.isInteger(base) ? base : DEFAULT_BASE_STEPS;
+      }
+    }
+  }
+  return steps;
+}
+
+/**
+ * Índice { steps: {slug: base}, multipliers: {modo: n} }. Fica em
+ * `content_meta/scene_steps`, refeito quando a versão do catálogo muda, e
+ * em memória por 10 min (o gatilho roda a cada save de progresso).
+ */
+async function loadIndex(db, nowMs = Date.now()) {
+  if (indexCache && nowMs - indexCache.loadedAt < INDEX_TTL_MS) {
+    return indexCache;
+  }
+  const [catalog, saved, diffs] = await Promise.all([
+    db.doc('content_meta/catalog').get(),
+    db.doc('content_meta/scene_steps').get(),
+    db.collection('content_difficulties').get(),
+  ]);
+  const version = catalog.data()?.version ?? null;
+  const multipliers = {};
+  for (const doc of diffs.docs) {
+    const d = doc.data() || {};
+    const n = d.stepsMultiplier ?? d.xpMultiplier;
+    if (typeof n === 'number' && n > 0) multipliers[doc.id] = n;
+  }
+  let steps = saved.exists ? saved.data().steps : null;
+  if (!steps || saved.data().version !== version) {
+    const trails = await db.collection('content_trails').select('modules').get();
+    steps = stepsFromTrails(trails.docs.map((d) => d.data()));
+    await db.doc('content_meta/scene_steps').set({
+      version,
+      steps,
+      builtAt: new Date(nowMs),
+    });
+  }
+  indexCache = { steps, multipliers, loadedAt: nowMs };
+  return indexCache;
+}
+
+/** Só para testes. */
+function resetIndexCache() {
+  indexCache = null;
+}
+
+// ---- Gravação ---------------------------------------------------------------
+
+/**
+ * Progresso salvo: aceita as cenas novas do `sceneLog` e regrava os meses
+ * afetados em `caravanScenes/{mês}/walkers/{uid}`.
+ */
+async function syncProgress(db, uid, before, after, FieldValue, nowMs = Date.now()) {
+  const sceneMonths = changedMonths(
+    before?.missionCompletedOn,
+    after?.missionCompletedOn,
+  );
+  const hasNewLog = newLogKeys(before?.sceneLog, after?.sceneLog).length > 0;
+  if (sceneMonths.length === 0 && !hasNewLog) return { months: [] };
+
+  const index = hasNewLog ? await loadIndex(db, nowMs) : null;
+  const recordRef = db.doc(`users/${uid}/server/sceneSteps`);
+  return db.runTransaction(async (tx) => {
+    const snap = await tx.get(recordRef);
+    let record = snap.exists ? snap.data().scenes || {} : {};
+    const months = new Set(sceneMonths);
+    if (hasNewLog) {
+      const res = acceptLog(record, after.sceneLog, { nowMs, index });
+      record = res.record;
+      for (const m of res.months) months.add(m);
+      tx.set(recordRef, { scenes: record, updatedAt: FieldValue.serverTimestamp() });
+    }
+    const counts = scenesByMonth(after?.missionCompletedOn);
+    for (const month of months) {
+      const ref = db.doc(`caravanScenes/${month}/walkers/${uid}`);
+      const scenes = counts[month] || 0;
+      const t = monthTotals(record, after?.missionCompletedOn, month);
+      if (scenes === 0 && t.steps === 0) {
+        tx.delete(ref);
+      } else {
+        tx.set(ref, {
+          scenes,
+          steps: t.steps,
+          days: t.days,
+          modeSteps: t.modeSteps,
+          modeScenes: t.modeScenes,
+          mainMode: t.mainMode,
+          updatedAt: FieldValue.serverTimestamp(),
+        });
+      }
+    }
+    return { months: [...months].sort() };
+  });
+}
+
+module.exports = {
+  DAILY_SCENE_CAP,
+  scenesByMonth,
+  changedMonths,
+  newLogKeys,
+  brDay,
+  addDays,
+  previousMonthStart,
+  parseKey,
+  maxSceneSteps,
+  judgeEntry,
+  acceptLog,
+  MODES,
+  mainModeOf,
+  monthTotals,
+  stepsFromTrails,
+  loadIndex,
+  resetIndexCache,
+  syncProgress,
+};

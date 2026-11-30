@@ -951,23 +951,24 @@ exports.liftSuspensions = functions.pubsub
 
 const caravan = require('./caravan');
 
-/** Progresso salvo: recontar as cenas do mês que mudou (meta coletiva). */
+/**
+ * Progresso salvo: recontar as cenas do mês que mudou (meta coletiva) e os
+ * passos das cenas novas do `sceneLog` (base do catálogo, trava de 40/dia).
+ */
 exports.onProgressScenes = functions.firestore
   .document('users/{uid}/private/{docId}')
   .onWrite(async (change, context) => {
     if (context.params.docId !== 'data') return;
+    // Conta apagada: account.js já remove as linhas da Caravana; recontar
+    // aqui recriaria a linha a partir do registro que ainda não sumiu.
+    if (!change.after.exists) return;
     const before = change.before.exists ? change.before.data() : {};
-    const after = change.after.exists ? change.after.data() : {};
-    const months = caravan.changedMonths(
-      before.missionCompletedOn,
-      after.missionCompletedOn,
-    );
-    if (months.length === 0) return;
-    await caravan.writeMonths(
+    const after = change.after.data();
+    await caravan.syncProgress(
       getFirestore(),
       context.params.uid,
-      after.missionCompletedOn,
-      months,
+      before,
+      after,
       FieldValue,
     );
   });

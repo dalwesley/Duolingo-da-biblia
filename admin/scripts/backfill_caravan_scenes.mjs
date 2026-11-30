@@ -78,6 +78,9 @@ if (!APPLY) {
   process.exit(0);
 }
 for (const w of writes) {
-  await w.ref.set({ scenes: w.scenes, updatedAt: FieldValue.serverTimestamp() });
+  await w.ref.set(
+    { scenes: w.scenes, updatedAt: FieldValue.serverTimestamp() },
+    { merge: true }, // não apaga os passos do servidor
+  );
 }
 console.log(`Gravadas ${writes.length} linhas.`);

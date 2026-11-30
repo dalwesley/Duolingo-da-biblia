@@ -603,6 +603,12 @@ class ProgressService extends ChangeNotifier {
   /// ou no período do propósito, e não meses antes.
   Map<String, String> sceneLastDoneOn = {};
 
+  /// Cena nova que contou no ranking ("slug@modo") → {d: dia, c: acertos,
+  /// t: total, s: passos}. O servidor reconta os passos do mês da Caravana
+  /// a partir disto (functions/caravan.js); guarda só os últimos dias.
+  Map<String, Map<String, dynamic>> sceneLog = {};
+  static const sceneLogKeepDays = 70; // cobre o mês anterior inteiro (servidor)
+
   /// Cenas terminadas por hora do dia, por ano ("2026.07" → 12). A
   /// retrospectiva usa para dizer quando a pessoa costuma caminhar.
   Map<String, int> sceneHours = {};
@@ -1580,6 +1586,7 @@ class ProgressService extends ChangeNotifier {
     completedMissions = [];
     missionCompletedOn = {};
     sceneLastDoneOn = {};
+    sceneLog = {};
     sceneHours = {};
     trailChosenAt = {};
     trailsLeftAt = {};
@@ -3471,6 +3478,11 @@ class ProgressService extends ChangeNotifier {
       // ranking mede cena nova, não repetição.
       if (ranked) {
         _gainSceneSteps(awarded);
+        final rankKey = mode == null ? slug : '$slug@$mode';
+        sceneLog = _pruneSceneLog({
+          ...sceneLog,
+          rankKey: {'d': today, 'c': correct, 't': total, 's': awarded},
+        });
       } else {
         _gainSteps(awarded);
       }
@@ -3794,6 +3806,7 @@ class ProgressService extends ChangeNotifier {
       'lifetimeQuestionsAnswered': lifetimeQuestionsAnswered,
       'missionCompletedOn': missionCompletedOn,
       'sceneLastDoneOn': sceneLastDoneOn,
+      'sceneLog': sceneLog,
       'sceneHours': sceneHours,
       'trailChosenAt': trailChosenAt,
       'trailsLeftAt': trailsLeftAt,
@@ -3868,6 +3881,30 @@ class ProgressService extends ChangeNotifier {
       // Ignora tipos inesperados (ex.: string de semana misturada no mapa).
     }
     return out;
+  }
+
+  static Map<String, Map<String, dynamic>> _asSceneLog(dynamic v) {
+    if (v is! Map) return {};
+    return {
+      for (final e in v.entries)
+        if (e.value is Map && (e.value as Map)['d'] is String)
+          e.key.toString(): Map<String, dynamic>.from(e.value as Map),
+    };
+  }
+
+  /// Tira as entradas mais velhas que [sceneLogKeepDays] (o servidor já
+  /// registrou; no doc só pesariam).
+  Map<String, Map<String, dynamic>> _pruneSceneLog(
+    Map<String, Map<String, dynamic>> log,
+  ) {
+    final cutoff = addCivilDays(
+      DateTime.now(),
+      -sceneLogKeepDays,
+    ).toIso8601String().substring(0, 10);
+    return {
+      for (final e in log.entries)
+        if ((e.value['d'] as String).compareTo(cutoff) >= 0) e.key: e.value,
+    };
   }
 
   static Map<String, String> _asStringMap(dynamic v) {
@@ -4641,6 +4678,14 @@ class ProgressService extends ChangeNotifier {
         }
         sceneLastDoneOn = merged;
       }
+      if (data.containsKey('sceneLog')) {
+        // União: a entrada que já existe aqui fica (o servidor só aceita a
+        // primeira de cada chave).
+        sceneLog = _pruneSceneLog({
+          ..._asSceneLog(data['sceneLog']),
+          ...sceneLog,
+        });
+      }
       if (data.containsKey('sceneHours')) {
         sceneHours = _mergeIntMapsMax(
           sceneHours,
@@ -5060,6 +5105,7 @@ class ProgressService extends ChangeNotifier {
   Future<void> resetProgress({int? epoch}) async {
     progressEpoch = epoch ?? DateTime.now().millisecondsSinceEpoch;
     sceneLastDoneOn = {};
+    sceneLog = {};
     steps = 0;
     streak = 0;
     bestStreak = 0;
