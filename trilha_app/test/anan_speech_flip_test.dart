@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:trilha_app/l10n/app_language.dart';
 import 'package:trilha_app/widgets/anan_speech.dart';
 
 void main() {
@@ -33,6 +34,9 @@ void main() {
   testWidgets('Anan com ajuda: selo, convite e toque', (tester) async {
     var taps = 0;
     Widget app({required bool beckon, String? caption}) => MaterialApp(
+      locale: const Locale('pt'),
+      localizationsDelegates: AppLocalizations.localizationsDelegates,
+      supportedLocales: AppLocalizations.supportedLocales,
       home: Scaffold(
         body: AnanSideSpeech(
           onAnanTap: () => taps++,
@@ -46,7 +50,7 @@ void main() {
 
     await tester.pumpWidget(app(beckon: true, caption: 'Toque em mim'));
     await tester.pump(const Duration(milliseconds: 400));
-    expect(find.text('!'), findsOneWidget);
+    expect(find.text('Ajuda'), findsOneWidget);
     expect(find.text('Toque em mim'), findsOneWidget);
 
     await tester.tap(find.bySemanticsLabel('Pedir ajuda ao Anan'));
@@ -56,6 +60,6 @@ void main() {
     await tester.pumpWidget(app(beckon: false));
     await tester.pumpAndSettle();
     expect(find.text('Toque em mim'), findsNothing);
-    expect(find.text('!'), findsOneWidget);
+    expect(find.text('Ajuda'), findsOneWidget);
   });
 }

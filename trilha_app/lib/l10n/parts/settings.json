@@ -365,6 +365,21 @@
     "en": "Replay intro",
     "es": "Ver la introducción"
   },
+  "settingsReplaySceneGuide": {
+    "pt": "Rever o guia da cena",
+    "en": "Replay the scene guide",
+    "es": "Ver la guía de la escena"
+  },
+  "settingsReplaySceneGuideSubtitle": {
+    "pt": "O Anan mostra de novo como a cena funciona",
+    "en": "Anan shows again how a scene works",
+    "es": "Anan muestra otra vez cómo funciona la escena"
+  },
+  "settingsReplaySceneGuideToast": {
+    "pt": "Na próxima cena, o Anan te guia de novo.",
+    "en": "In your next scene, Anan will guide you again.",
+    "es": "En la próxima escena, Anan te guía otra vez."
+  },
   "settingsReplayIntroSubtitle": {
     "pt": "A apresentação do começo, de novo",
     "en": "The opening walkthrough, again",
@@ -656,5 +671,32 @@
     "en": "Read the manifesto",
     "es": "Ver el manifiesto",
     "description": "Paywall: dízimo do Stway (manifesto)"
+  },
+  "settingsAutoAdvance": {
+    "pt": "Avançar sozinho",
+    "en": "Advance automatically",
+    "es": "Avanzar solo",
+    "description": "Settings: acerto segue sozinho após a contagem"
+  },
+  "settingsAutoAdvanceOn": {
+    "pt": "Após acertar, segue em {seconds} s",
+    "en": "After a right answer, moves on in {seconds} s",
+    "es": "Tras acertar, sigue en {seconds} s",
+    "placeholders": {
+      "seconds": "int"
+    }
+  },
+  "settingsAutoAdvanceSeconds": {
+    "pt": "{seconds} s",
+    "en": "{seconds} s",
+    "es": "{seconds} s",
+    "placeholders": {
+      "seconds": "int"
+    }
+  },
+  "settingsAutoAdvanceTimeLabel": {
+    "pt": "Tempo da contagem",
+    "en": "Countdown time",
+    "es": "Tiempo de la cuenta"
   }
 }

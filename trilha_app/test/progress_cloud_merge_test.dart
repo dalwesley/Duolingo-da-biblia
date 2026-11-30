@@ -43,6 +43,17 @@ void main() {
       },
     );
 
+    test('guia da cena: o check da nuvem vale e só o true sobe', () async {
+      final p = ProgressService();
+      expect(p.toCloudMap().containsKey('sceneGuideSeen'), isFalse);
+      await p.applyFromCloud({'version': 2, 'sceneGuideSeen': true});
+      expect(p.sceneGuideSeen, isTrue);
+      // Nuvem sem o campo (app antigo) não apaga o check local.
+      await p.applyFromCloud({'version': 2});
+      expect(p.sceneGuideSeen, isTrue);
+      expect(p.toCloudMap()['sceneGuideSeen'], isTrue);
+    });
+
     test('cena refeita depois de sair volta a valer', () async {
       final p = ProgressService();
       p.missionCompletedOn = {'rt-01': '2026-11-01'};

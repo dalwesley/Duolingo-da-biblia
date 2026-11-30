@@ -94,7 +94,7 @@ class _SceneStudySheet extends StatelessWidget {
           Flexible(
             child: ConstrainedBox(
               constraints: BoxConstraints(
-                maxHeight: MediaQuery.sizeOf(context).height * 0.6,
+                maxHeight: MediaQuery.sizeOf(context).height * 0.7,
               ),
               child: SingleChildScrollView(
                 child: Column(
@@ -188,16 +188,17 @@ class _SceneStudySheet extends StatelessWidget {
                         const SizedBox(height: AppSpace.sm),
                       ],
                     ],
+                    // No fim do conteúdo, não fixo: rola junto.
+                    const SizedBox(height: AppSpace.lg),
+                    CopperCta(
+                      label: l10n.lessonBackToQuestion,
+                      trailing: null,
+                      onTap: () => Navigator.pop(context),
+                    ),
                   ],
                 ),
               ),
             ),
-          ),
-          const SizedBox(height: AppSpace.lg),
-          CopperCta(
-            label: l10n.lessonBackToQuestion,
-            trailing: null,
-            onTap: () => Navigator.pop(context),
           ),
         ],
       ),

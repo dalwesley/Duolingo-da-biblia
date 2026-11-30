@@ -68,6 +68,8 @@ enum CinematicGlyph {
   bell,
   wrong,
   flag,
+  // Reportar problema (círculo com "!").
+  alert,
   refresh,
   stop,
   // Menu de opções ("…").
@@ -243,7 +245,7 @@ class CinematicGlyphResolver {
       CinematicGlyph.tears ||
       CinematicGlyph.frost => AppColors.iceSoft,
       CinematicGlyph.flame => AppColors.ember,
-      CinematicGlyph.fall || CinematicGlyph.flag => AppColors.ember,
+      CinematicGlyph.fall || CinematicGlyph.flag || CinematicGlyph.alert => AppColors.ember,
       CinematicGlyph.heart || CinematicGlyph.dove => AppColors.clay,
       CinematicGlyph.crown || CinematicGlyph.lamp => AppColors.sand,
       CinematicGlyph.gem || CinematicGlyph.gift => AppColors.medalGold,
@@ -769,6 +771,12 @@ class CinematicIcon extends StatelessWidget {
           IconData(0xe244, fontFamily: _bold),
           IconData(0xe244, fontFamily: _duo),
           IconData(0xe245, fontFamily: _duo),
+        ),
+        CinematicGlyph.alert => const (
+          // warningCircle
+          IconData(0xe4e2, fontFamily: _bold),
+          IconData(0xe4e2, fontFamily: _duo),
+          IconData(0xe4e3, fontFamily: _duo),
         ),
         CinematicGlyph.refresh => const (
           // arrowClockwise

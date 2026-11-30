@@ -582,6 +582,7 @@ class _TodayPage extends StatelessWidget {
                   insight: insight,
                   verseRef: ref,
                   art: TrailArt.ofScene(scene.trail.slug, mission.slug),
+                  facts: [for (final f in facts) f.text],
                 );
                 if (!context.mounted || ref.isEmpty) return;
                 await context.read<ProgressService>().recordSharedVerse(ref);

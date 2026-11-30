@@ -22,6 +22,7 @@ import '../services/bible_service.dart';
 import '../services/content_catalog_service.dart';
 import '../services/corner_service.dart';
 import '../services/progress_service.dart';
+import '../widgets/mode_selector.dart';
 import '../services/room_service.dart';
 import '../services/session_composer.dart';
 import '../services/sound_service.dart';
@@ -37,6 +38,7 @@ import '../utils/layout_utils.dart';
 import '../utils/palco_verse.dart';
 import '../utils/trail_progress.dart';
 import '../widgets/anan_speech.dart';
+import '../widgets/anan_guide.dart';
 import '../utils/guest_gate.dart';
 import '../widgets/postcard.dart';
 import '../widgets/act_feel.dart';
@@ -170,6 +172,32 @@ class _LessonScreenState extends State<LessonScreen>
   Set<String> _eliminated = {};
 
   _AnanCall _ananCall = _AnanCall.none;
+
+  /// Guia do Anan: entrada (palco, Estudar, Ouvir, Começar) e 1ª pergunta
+  /// (barra, palco, Anan). Uma vez por conta (users/{uid}.sceneGuideSeen).
+  bool _guideOn = false;
+  bool _guideRunning = false;
+
+  /// Guia aberto agora: camada no topo do Stack da cena (não rota), para o
+  /// toque no alvo vivo chegar no elemento de verdade.
+  _GuideRun? _guideRun;
+
+  /// O Anan da pergunta chama durante a fala dele no guia.
+  bool _guideBeckon = false;
+
+  /// Guia: cada mudança desvira a carta da entrada (volta à frente).
+  int _stageFlip = 0;
+  final _gIntroAnan = GlobalKey();
+  final _gIntroBubble = GlobalKey();
+  final _gBubble = GlobalKey();
+  final _gIntroStage = GlobalKey();
+  final _gIntroStudy = GlobalKey();
+  final _gIntroListen = GlobalKey();
+  final _gIntroStart = GlobalKey();
+  final _gBar = GlobalKey();
+  final _gBoard = GlobalKey();
+  final _gAnswers = GlobalKey();
+  final _gAnan = GlobalKey();
   Timer? _ananIdle;
   static const _ananIdleAfter = Duration(seconds: 18);
   bool _outOfLamps = false;
@@ -573,6 +601,197 @@ class _LessonScreenState extends State<LessonScreen>
     // Eco usa o título PT canônico (persistência), não o overlay.
     unawaited(freshProgress.clearEchoIfArrived(mission.title));
     if (mission.isBoss) unawaited(_openCrossing(mission));
+    _guideOn = _guideWanted(freshProgress, isBoss: mission.isBoss);
+    if (_guideOn && _phase == _Phase.intro) {
+      unawaited(_runIntroGuide());
+    }
+  }
+
+  /// Quem não tem o check do guia passa por ele — fora da Travessia, do
+  /// laboratório e da revisão. Com conta, só depois de a nuvem chegar
+  /// (o check pode estar lá, vindo de outro aparelho).
+  bool _guideWanted(ProgressService progress, {required bool isBoss}) {
+    if (isBoss || widget.practiceMode || widget.startAtInsight) return false;
+    if (progress.sceneGuideReplay) return true;
+    if (progress.sceneGuideSeen) return false;
+    return progress.canPersistCloud || GuestGate.isGuest(context);
+  }
+
+  /// Espera a tela assentar (entrada animada) antes de medir os alvos.
+  Future<bool> _guideSettle(Duration wait) async {
+    await Future<void>.delayed(wait);
+    if (!mounted || !_guideOn || _guideRunning) return false;
+    final route = ModalRoute.of(context);
+    // Outra folha por cima (Travessia, aviso): o guia não disputa.
+    return route?.isCurrent ?? false;
+  }
+
+  void _logGuide(String part, String step, int index) {
+    unawaited(
+      AnalyticsService.instance.logEvent('scene_guide_step', {
+        'mission_slug': widget.missionSlug,
+        'part': part,
+        'step': step,
+        'index': index,
+      }),
+    );
+  }
+
+  Future<void> _endGuide(String part, AnanGuideEnd end) async {
+    unawaited(
+      AnalyticsService.instance.logEvent('scene_guide_end', {
+        'mission_slug': widget.missionSlug,
+        'part': part,
+        'skipped': end == AnanGuideEnd.skipped ? 1 : 0,
+      }),
+    );
+    if (end == AnanGuideEnd.skipped || part == 'quiz') {
+      _guideOn = false;
+      if (!mounted) return;
+      await context.read<ProgressService>().markSceneGuideSeen();
+    }
+  }
+
+  Future<AnanGuideEnd> _showGuide(_GuideRun run) {
+    setState(() => _guideRun = run);
+    return run.done.future;
+  }
+
+  void _finishGuide(AnanGuideEnd end) {
+    final run = _guideRun;
+    if (run == null) return;
+    setState(() => _guideRun = null);
+    if (!run.done.isCompleted) run.done.complete(end);
+  }
+
+  /// Entrada da cena: o Anan retoma a conversa e mostra o palco.
+  Future<void> _runIntroGuide() async {
+    if (!await _guideSettle(const Duration(milliseconds: 650))) return;
+    if (!mounted || _phase != _Phase.intro) return;
+    final l10n = context.l10n;
+    final progress = context.read<ProgressService>();
+    final steps = [
+      AnanGuideStep(
+        id: 'hello',
+        target: _gIntroAnan,
+        text: l10n.lessonGuideHello,
+      ),
+      // Os da entrada são vivos: o toque faz a coisa de verdade (virar o
+      // palco, abrir Estudar, ouvir) e Começar começa.
+      AnanGuideStep(
+        id: 'stage',
+        target: _gIntroStage,
+        text: l10n.lessonGuideStage,
+        live: true,
+      ),
+      AnanGuideStep(
+        id: 'study',
+        target: _gIntroStudy,
+        text: l10n.lessonGuideStudy,
+        live: true,
+      ),
+      AnanGuideStep(
+        id: 'listen',
+        target: _gIntroListen,
+        text: l10n.lessonGuideListen,
+        live: true,
+      ),
+      AnanGuideStep(
+        id: 'start',
+        target: _gIntroStart,
+        text: l10n.lessonGuideStart,
+        live: true,
+      ),
+    ].where((s) => s.target?.currentContext != null).toList();
+    if (steps.isEmpty) return;
+    // Estudar entra no guia: o aviso solto de Strong não precisa vir depois.
+    if (steps.any((s) => s.id == 'study')) {
+      unawaited(progress.markStrongTeachOffered());
+    }
+    _guideRunning = true;
+    final end = await _showGuide(
+      _GuideRun(
+        part: 'intro',
+        steps: steps,
+        speaker: _gIntroAnan,
+        bubble: _gIntroBubble,
+        onStep: (i) {
+          _logGuide('intro', steps[i].id, i);
+          // Saiu do palco: a carta volta para a frente (Estudar e o texto
+          // moram nela).
+          if (mounted && steps[i].id != 'stage') {
+            setState(() => _stageFlip++);
+          }
+        },
+      ),
+    );
+    _guideRunning = false;
+    if (!mounted) return;
+    await _endGuide('intro', end);
+  }
+
+  /// Fala do guia sobre as respostas: muda com o gesto da pergunta.
+  String _guideAnswersText(Exercise ex) {
+    final l10n = context.l10n;
+    return switch (ex.type) {
+      ExerciseType.trueFalse => l10n.lessonGuideAnswersTrueFalse,
+      ExerciseType.order => l10n.lessonGuideAnswersOrder,
+      ExerciseType.match ||
+      ExerciseType.connect => l10n.lessonGuideAnswersPairs,
+      ExerciseType.complete ||
+      ExerciseType.tap ||
+      ExerciseType.findInText => l10n.lessonGuideAnswersWord,
+      ExerciseType.classify => l10n.lessonGuideAnswersClassify,
+      _ => l10n.lessonGuideAnswersChoice,
+    };
+  }
+
+  /// 1ª pergunta: passos e lâmpadas, o palco, as respostas e o Anan.
+  Future<void> _runQuizGuide() async {
+    if (!await _guideSettle(const Duration(milliseconds: 800))) return;
+    if (!mounted || _phase != _Phase.quiz || _questionIndex != 0) return;
+    if (_selected != null || _showFeedback) return;
+    final l10n = context.l10n;
+    final steps = [
+      AnanGuideStep(id: 'bar', target: _gBar, text: l10n.lessonGuideBar),
+      AnanGuideStep(id: 'board', target: _gBoard, text: l10n.lessonGuideBoard),
+      AnanGuideStep(
+        id: 'answers',
+        target: _gAnswers,
+        text: _guideAnswersText(_exercise),
+      ),
+      if (_ananHelps)
+        // Vivo: o toque no Anan abre a folha de ajuda de verdade.
+        AnanGuideStep(
+          id: 'anan',
+          target: _gAnan,
+          text: l10n.lessonGuideHelp,
+          live: true,
+        ),
+    ].where((s) => s.target?.currentContext != null).toList();
+    if (steps.isEmpty) return;
+    _ananIdle?.cancel();
+    _guideRunning = true;
+    final end = await _showGuide(
+      _GuideRun(
+        part: 'quiz',
+        steps: steps,
+        speaker: _gAnan,
+        bubble: _gBubble,
+        onStep: (i) {
+          _logGuide('quiz', steps[i].id, i);
+          if (!mounted) return;
+          final beckon = steps[i].id == 'anan';
+          if (beckon != _guideBeckon) setState(() => _guideBeckon = beckon);
+        },
+      ),
+    );
+    _guideRunning = false;
+    if (!mounted) return;
+    setState(() => _guideBeckon = false);
+    await _endGuide('quiz', end);
+    if (!mounted) return;
+    _armAnan();
   }
 
   /// Travessia: o primeiro passo em cada uma abre como um grande momento.
@@ -719,7 +938,7 @@ class _LessonScreenState extends State<LessonScreen>
     if (call != _ananCall) setState(() => _ananCall = call);
     if (call != _AnanCall.none) return;
     _ananIdle = Timer(_ananIdleAfter, () {
-      if (!mounted || _phase != _Phase.quiz) return;
+      if (!mounted || _phase != _Phase.quiz || _guideRunning) return;
       if (_selected != null || _showFeedback) return;
       setState(() => _ananCall = _AnanCall.stuck);
     });
@@ -729,6 +948,9 @@ class _LessonScreenState extends State<LessonScreen>
   Future<void> _openHelp(String source) async {
     final board = _board;
     if (board == null) return;
+    // Tocou no Anan durante o guia: aprendeu o gesto, o guia termina aqui
+    // (a pista vira o balão, que o guia cobria).
+    if (_guideRun?.part == 'quiz') _finishGuide(AnanGuideEnd.done);
     final from = switch (_ananCall) {
       _AnanCall.teach => 'teach',
       _AnanCall.stuck => 'nudge',
@@ -1248,6 +1470,8 @@ class _LessonScreenState extends State<LessonScreen>
   }
 
   void _startQuiz() {
+    // Começar aceso no guia: a entrada termina aqui.
+    if (_guideRun?.part == 'intro') _finishGuide(AnanGuideEnd.done);
     TtsService.instance.stop();
     if (_exercises.isEmpty) {
       unawaited(_showLoadError());
@@ -1258,7 +1482,11 @@ class _LessonScreenState extends State<LessonScreen>
     });
     _logExerciseStart();
     _armAnan();
-    unawaited(_maybeTeachStrong());
+    if (_guideOn) {
+      unawaited(_runQuizGuide());
+    } else {
+      unawaited(_maybeTeachStrong());
+    }
   }
 
   /// Uma vez: ensina Strong a partir da referência do palco.
@@ -1479,9 +1707,15 @@ class _LessonScreenState extends State<LessonScreen>
       mode: mode,
       style: appearance,
       child: PopScope(
-        canPop: !_guardExit,
+        canPop: !_guardExit && _guideRun == null,
         onPopInvokedWithResult: (didPop, _) {
-          if (!didPop) _confirmExit();
+          if (didPop) return;
+          // Voltar com o guia aberto: pula o guia, não sai da cena.
+          if (_guideRun != null) {
+            _finishGuide(AnanGuideEnd.skipped);
+            return;
+          }
+          _confirmExit();
         },
         child: AnnotatedRegion<SystemUiOverlayStyle>(
           value: appearance.systemOverlay,
@@ -1536,57 +1770,83 @@ class _LessonScreenState extends State<LessonScreen>
                         ),
                         child: Column(
                           children: [
-                            TopBar(
-                              inline: true,
-                              immersive: true,
-                              dark: true,
-                              title: switch (_phase) {
-                                _Phase.intro => modeLabel,
-                                // O tipo do gesto; o passo já está na faixa.
-                                _Phase.quiz => _exercise.taskPromptLabel,
-                                _Phase.micro => context.l10n.lessonBonus,
-                                _Phase.insight => context.l10n.commonToday,
-                                _Phase.life => context.l10n.lessonLifeEyebrow,
-                              },
-                              subtitle: switch (_phase) {
-                                _Phase.intro => _address,
-                                _Phase.quiz => null,
-                                // O pedido já está no balão do Anan.
-                                _Phase.micro => null,
-                                _Phase.insight =>
-                                  context.l10n.lessonInsightSubtitle,
-                                _Phase.life => context.l10n.lessonLifeSubtitle,
-                              },
-                              onBack: _confirmExit,
-                              leadingGlyph: CinematicGlyphResolver.forMission(
-                                mission.title,
-                                isBoss: mission.isBoss,
+                            KeyedSubtree(
+                              key: _gBar,
+                              child: TopBar(
+                                inline: true,
+                                immersive: true,
+                                dark: true,
+                                title: switch (_phase) {
+                                  _Phase.intro => modeLabel,
+                                  // O tipo do gesto; o passo já está na faixa.
+                                  _Phase.quiz => _exercise.taskPromptLabel,
+                                  _Phase.micro => context.l10n.lessonBonus,
+                                  _Phase.insight => context.l10n.commonToday,
+                                  _Phase.life => context.l10n.lessonLifeEyebrow,
+                                },
+                                subtitle: switch (_phase) {
+                                  _Phase.intro => _address,
+                                  _Phase.quiz => null,
+                                  // O pedido já está no balão do Anan.
+                                  _Phase.micro => null,
+                                  _Phase.insight =>
+                                    context.l10n.lessonInsightSubtitle,
+                                  _Phase.life =>
+                                    context.l10n.lessonLifeSubtitle,
+                                },
+                                onBack: _confirmExit,
+                                leadingGlyph: CinematicGlyphResolver.forMission(
+                                  mission.title,
+                                  isBoss: mission.isBoss,
+                                ),
+                                // No gesto, título e voltar acendem na luz
+                                // do modo (rótulo do gesto).
+                                chromeAccent: _phase == _Phase.quiz
+                                    ? _modeLight
+                                    : accent,
+                                titleColor: _phase == _Phase.quiz
+                                    ? _modeLight
+                                    : null,
+                                // O texto da cena e a dica moram no Anan.
+                                // Intro: "● ○ ○ 1 de 3" — a cena é uma
+                                // de três leituras do mesmo texto.
+                                trailing:
+                                    _phase == _Phase.intro &&
+                                        _difficultyMeta != null
+                                    ? Padding(
+                                        padding: const EdgeInsets.only(
+                                          right: 8,
+                                        ),
+                                        child: ModeSteps(
+                                          current: _difficultyMeta!.difficulty,
+                                        ),
+                                      )
+                                    : _phase == _Phase.quiz
+                                    ? Padding(
+                                        padding: const EdgeInsets.only(
+                                          right: 8,
+                                        ),
+                                        child: LampsBar(
+                                          current: _lamps,
+                                          max: _maxLamps,
+                                          accent: AppRoles.presence,
+                                          flame: AppRoles.lamp,
+                                          compact: true,
+                                          atRisk: _lamps <= 1 && !_outOfLamps,
+                                          flashOffIndex: _lampFlashOff,
+                                        ),
+                                      )
+                                    : null,
+                                // Passos da cena dentro da barra, finos.
+                                bottom: _phase == _Phase.quiz
+                                    ? _ActProgress(
+                                        total: total,
+                                        index: _questionIndex,
+                                        results: _results,
+                                        accent: _modeLight,
+                                      )
+                                    : null,
                               ),
-                              chromeAccent: accent,
-                              // O texto da cena e a dica moram no Anan.
-                              trailing: _phase == _Phase.quiz
-                                  ? Padding(
-                                      padding: const EdgeInsets.only(right: 8),
-                                      child: LampsBar(
-                                        current: _lamps,
-                                        max: _maxLamps,
-                                        accent: AppRoles.presence,
-                                        flame: AppRoles.lamp,
-                                        compact: true,
-                                        atRisk: _lamps <= 1 && !_outOfLamps,
-                                        flashOffIndex: _lampFlashOff,
-                                      ),
-                                    )
-                                  : null,
-                              // Passos da cena dentro da barra, finos.
-                              bottom: _phase == _Phase.quiz
-                                  ? _ActProgress(
-                                      total: total,
-                                      index: _questionIndex,
-                                      results: _results,
-                                      accent: _modeLight,
-                                    )
-                                  : null,
                             ),
                             const SizedBox(height: 8),
                           ],
@@ -1640,14 +1900,32 @@ class _LessonScreenState extends State<LessonScreen>
                                   onAnan: _ananHelps
                                       ? () => _openHelp('tap')
                                       : null,
-                                  ananBeckon: _ananCall != _AnanCall.none,
-                                  ananCaption: switch (_ananCall) {
-                                    _AnanCall.teach =>
-                                      context.l10n.lessonAnanTeach,
-                                    _AnanCall.stuck =>
-                                      context.l10n.lessonAnanStuck,
-                                    _AnanCall.none => null,
-                                  },
+                                  // O guia ensina o toque no Anan; ele só
+                                  // balança quando chama, sem legenda.
+                                  ananBeckon:
+                                      _guideBeckon ||
+                                      _ananCall != _AnanCall.none,
+                                  // Convite no balão: em toda pergunta até o
+                                  // primeiro toque no Anan; depois, só na
+                                  // primeira da cena, para lembrar.
+                                  ananCaption:
+                                      _ananHelps &&
+                                          (_questionIndex == 0 ||
+                                              !context
+                                                  .read<ProgressService>()
+                                                  .ananHelpFound)
+                                      ? context.l10n.lessonAnanBubbleInvite
+                                      : null,
+                                  ananKey: _questionIndex == 0 ? _gAnan : null,
+                                  bubbleKey: _questionIndex == 0
+                                      ? _gBubble
+                                      : null,
+                                  stageKey: _questionIndex == 0
+                                      ? _gBoard
+                                      : null,
+                                  answersKey: _questionIndex == 0
+                                      ? _gAnswers
+                                      : null,
                                   outOfLamps: _outOfLamps,
                                   revealCorrect:
                                       _revealNow && _isCorrect == false,
@@ -1676,6 +1954,15 @@ class _LessonScreenState extends State<LessonScreen>
                               key: const ValueKey('intro'),
                               mission: mission,
                               accent: _modeLight,
+                              guide: (
+                                anan: _gIntroAnan,
+                                bubble: _gIntroBubble,
+                                stage: _gIntroStage,
+                                study: _gIntroStudy,
+                                listen: _gIntroListen,
+                                start: _gIntroStart,
+                              ),
+                              stageFlip: _stageFlip,
                               onStart: _startQuiz,
                               onStudyRef: () {
                                 final r = (mission.hookRef ?? '').trim();
@@ -1789,6 +2076,17 @@ class _LessonScreenState extends State<LessonScreen>
                       practiceMode: widget.practiceMode,
                     ),
                   ),
+                if (_guideRun case final g?)
+                  Positioned.fill(
+                    child: AnanGuide(
+                      key: ValueKey('guide-${g.part}'),
+                      steps: g.steps,
+                      speaker: g.speaker,
+                      bubble: g.bubble,
+                      onStep: g.onStep,
+                      onEnd: _finishGuide,
+                    ),
+                  ),
               ],
             ),
           ),
@@ -1864,7 +2162,8 @@ class _ActProgress extends StatelessWidget {
 /// estudo da cena logo depois.
 enum _HelpExit { deeper }
 
-/// Texto da cena no Anan: reler, ouvir e estudar — um CTA ouro volta à pergunta.
+/// Texto da cena no Anan: reler e aprofundar — um CTA ouro volta à pergunta.
+/// Pista mora no balão; ouvir, no palco; Strong, só na entrada da cena.
 class _AnanHelpSheet extends StatelessWidget {
   final String reference;
   final String text;
@@ -1948,34 +2247,8 @@ class _AnanHelpSheet extends StatelessWidget {
                 ],
               ),
             ),
-            const SizedBox(height: AppSpace.md),
-            Row(
-              children: [
-                Expanded(
-                  child: MissionListenButton(verse: text, accent: accent),
-                ),
-                if (ref.isNotEmpty) ...[
-                  const SizedBox(width: AppSpace.sm),
-                  Expanded(
-                    child: GhostCta(
-                      label: context.l10n.lessonStudyRefCta,
-                      leading: CinematicGlyph.book,
-                      expanded: true,
-                      onTap: () async {
-                        Navigator.pop(context);
-                        await showVerseStudyFromReference(
-                          context,
-                          reference,
-                          source: 'lesson_passage',
-                        );
-                      },
-                    ),
-                  ),
-                ],
-              ],
-            ),
             if (study case final study? when SceneStudy.hasContent(study)) ...[
-              const SizedBox(height: AppSpace.sm),
+              const SizedBox(height: AppSpace.md),
               GhostCta(
                 label: context.l10n.sceneStudyCta,
                 leading: CinematicGlyph.lamp,
@@ -1983,7 +2256,7 @@ class _AnanHelpSheet extends StatelessWidget {
                 onTap: () => Navigator.pop(context, _HelpExit.deeper),
               ),
             ],
-            const SizedBox(height: AppSpace.sm),
+            const SizedBox(height: AppSpace.md),
             GhostCta(
               label: context.l10n.lessonExploreSoonCta,
               leading: CinematicGlyph.compass,
@@ -2055,11 +2328,25 @@ class _ExitSheet extends StatelessWidget {
   }
 }
 
+/// Âncoras do guia do Anan na entrada da cena.
+typedef _IntroGuideKeys = ({
+  GlobalKey anan,
+  GlobalKey bubble,
+  GlobalKey stage,
+  GlobalKey study,
+  GlobalKey listen,
+  GlobalKey start,
+});
+
 class _IntroPanel extends StatelessWidget {
   final Mission mission;
   final Color accent;
   final VoidCallback onStart;
   final VoidCallback? onStudyRef;
+  final _IntroGuideKeys? guide;
+
+  /// Guia: cada mudança desvira a carta (volta à frente).
+  final int stageFlip;
 
   const _IntroPanel({
     super.key,
@@ -2067,17 +2354,24 @@ class _IntroPanel extends StatelessWidget {
     required this.accent,
     required this.onStart,
     this.onStudyRef,
+    this.guide,
+    this.stageFlip = 0,
   });
+
+  /// Texto do palco da entrada (o mesmo que o Ouvir lê).
+  static String stageTextOf(Mission mission) {
+    final verse = (mission.hookVerse ?? '').trim();
+    if (verse.isNotEmpty) return verse;
+    final note = (mission.hookNote ?? '').trim();
+    final fallbackIntro = mission.intro.trim();
+    return note.isEmpty && fallbackIntro.isNotEmpty ? fallbackIntro : '';
+  }
 
   @override
   Widget build(BuildContext context) {
-    final verse = (mission.hookVerse ?? '').trim();
     final ref = (mission.hookRef ?? '').trim();
     final note = (mission.hookNote ?? '').trim();
-    final fallbackIntro = mission.intro.trim();
-    final stageText = verse.isNotEmpty
-        ? verse
-        : (note.isEmpty && fallbackIntro.isNotEmpty ? fallbackIntro : '');
+    final stageText = stageTextOf(mission);
     final a = Appearance.of(context);
 
     return Padding(
@@ -2087,6 +2381,8 @@ class _IntroPanel extends StatelessWidget {
         children: [
           // Abertura no mesmo cabeçalho dos gestos: o Anan apresenta a cena.
           AnanSideSpeech(
+            ananKey: guide?.anan,
+            bubbleKey: guide?.bubble,
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
@@ -2128,10 +2424,13 @@ class _IntroPanel extends StatelessWidget {
                           maxHeight: stageMaxHeight,
                         ),
                         child: SizedBox.expand(
+                          key: guide?.stage,
                           child: _WitnessPlate(
                             accent: accent,
                             reference: ref,
                             brandBack: true,
+                            studyKey: guide?.study,
+                            flipSignal: stageFlip,
                             onStudy: ref.isEmpty ? null : onStudyRef,
                             // Versículo como nos gestos: centrado, mesmo corpo.
                             child: Text(
@@ -2151,16 +2450,22 @@ class _IntroPanel extends StatelessWidget {
                   )
                 else
                   const Spacer(),
-                MissionListenButton(
-                  verse: stageText,
-                  insight: mission.centralInsight,
-                  accent: accent,
+                KeyedSubtree(
+                  key: guide?.listen,
+                  child: MissionListenButton(
+                    verse: stageText,
+                    insight: mission.centralInsight,
+                    accent: accent,
+                  ),
                 ),
                 const SizedBox(height: 10),
-                CopperCta(
-                  label: context.l10n.commonStart,
-                  onTap: onStart,
-                  trailing: null,
+                KeyedSubtree(
+                  key: guide?.start,
+                  child: CopperCta(
+                    label: context.l10n.commonStart,
+                    onTap: onStart,
+                    trailing: null,
+                  ),
                 ),
                 const SizedBox(height: AppSpace.sm),
               ],
@@ -2339,24 +2644,55 @@ class _InsightPanelState extends State<_InsightPanel> {
     final l10n = context.l10n;
     return AnanSideSpeech(
       face: CloudFace.feliz,
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
+      child: _nudgeText(
+        l10n,
+        mark: AnanSpeechBubble.mark,
+        ink: AnanSpeechBubble.ink,
+      ),
+    );
+  }
+
+  /// A fala do Anan dentro da placa "O que o texto diz".
+  Widget? _ananInFacts(BuildContext context) {
+    if (widget.text.trim().isEmpty) return null;
+    final a = Appearance.of(context);
+    return Padding(
+      padding: const EdgeInsets.symmetric(horizontal: 4),
+      child: Row(
         children: [
-          Text(
-            l10n.todayShareNudgeMark,
-            style: AppTypography.body(
-              size: 12,
-              weight: FontWeight.w800,
-              color: AnanSpeechBubble.mark,
-            ),
-          ),
-          const SizedBox(height: 4),
-          Text(
-            _shareNudge(l10n),
-            style: AppTypography.body(size: 15, color: AnanSpeechBubble.ink),
+          const CloudMascot(face: CloudFace.feliz, size: 44, react: false),
+          const SizedBox(width: 12),
+          Expanded(
+            child: _nudgeText(context.l10n, mark: a.textSecondary, ink: a.text),
           ),
         ],
       ),
+    );
+  }
+
+  Widget _nudgeText(
+    AppLocalizations l10n, {
+    required Color mark,
+    required Color ink,
+  }) {
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      mainAxisSize: MainAxisSize.min,
+      children: [
+        Text(
+          l10n.todayShareNudgeMark,
+          style: AppTypography.body(
+            size: 12,
+            weight: FontWeight.w800,
+            color: mark,
+          ),
+        ),
+        const SizedBox(height: 2),
+        Text(
+          _shareNudge(l10n),
+          style: AppTypography.body(size: 15, height: 1.3, color: ink),
+        ),
+      ],
     );
   }
 
@@ -2367,6 +2703,7 @@ class _InsightPanelState extends State<_InsightPanel> {
       insight: widget.text,
       verseRef: widget.passageRef,
       art: widget.art,
+      facts: [for (final f in widget.facts) f.text],
     );
     final ref = widget.passageRef.trim();
     if (!mounted || ref.isEmpty) return;
@@ -2458,7 +2795,7 @@ class _InsightPanelState extends State<_InsightPanel> {
     );
   }
 
-  Widget _stageCarousel({required double? stageHeight, required Widget? anan}) {
+  Widget _stageCarousel({required double? stageHeight}) {
     final postcard = _postcard;
     final stage = TodayStage(
       insight: widget.text,
@@ -2468,7 +2805,7 @@ class _InsightPanelState extends State<_InsightPanel> {
       reference: widget.passageRef,
       on: DateTime.now(),
       accent: widget.accent,
-      showCloud: anan == null,
+      showCloud: widget.text.trim().isEmpty,
       height: stageHeight,
     );
     if (postcard == null) return stage;
@@ -2501,12 +2838,12 @@ class _InsightPanelState extends State<_InsightPanel> {
 
   @override
   Widget build(BuildContext context) {
-    final anan = _ananNudge(context);
+    final anan = widget.facts.isEmpty ? _ananNudge(context) : null;
     final share = _shareButton(context);
     final stageH = widget.facts.isEmpty
         ? null
         : (MediaQuery.sizeOf(context).height * 0.38).clamp(280.0, 340.0);
-    final carousel = _stageCarousel(stageHeight: stageH, anan: anan);
+    final carousel = _stageCarousel(stageHeight: stageH);
     final cta = CopperCta(
       label: context.l10n.commonContinue,
       onTap: widget.onContinue,
@@ -2522,8 +2859,9 @@ class _InsightPanelState extends State<_InsightPanel> {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            if (anan != null) ...[anan, const SizedBox(height: AppSpace.md)],
+            const SizedBox(height: AppSpace.sm),
             Expanded(child: carousel),
+            if (anan != null) ...[const SizedBox(height: AppSpace.md), anan],
             const SizedBox(height: AppSpace.md),
             ...actions,
             const SizedBox(height: AppSpace.sm),
@@ -2544,16 +2882,14 @@ class _InsightPanelState extends State<_InsightPanel> {
                 mainAxisSize: MainAxisSize.min,
                 crossAxisAlignment: CrossAxisAlignment.stretch,
                 children: [
-                  if (anan != null) ...[
-                    anan,
-                    const SizedBox(height: AppSpace.md),
-                  ],
+                  const SizedBox(height: AppSpace.sm),
                   SizedBox(
                     height: (stageH ?? 320) + (_hasPostal ? 28 : 0),
                     child: carousel,
                   ),
                   const SizedBox(height: AppSpace.md),
                   TodayFacts(
+                    header: _ananInFacts(context),
                     facts: widget.facts,
                     passageRef: widget.passageRef,
                     passageText: widget.passageText,
@@ -2584,6 +2920,8 @@ class _WitnessPlate extends StatelessWidget {
   final Widget child;
   final bool brandBack;
   final VoidCallback? onStudy;
+  final GlobalKey? studyKey;
+  final int flipSignal;
 
   const _WitnessPlate({
     required this.accent,
@@ -2591,13 +2929,15 @@ class _WitnessPlate extends StatelessWidget {
     this.reference,
     this.brandBack = false,
     this.onStudy,
+    this.studyKey,
+    this.flipSignal = 0,
   });
 
   @override
   Widget build(BuildContext context) {
     final face = _face(context);
     if (!brandBack) return face;
-    return BrandFlipCard(accent: accent, front: face);
+    return BrandFlipCard(accent: accent, front: face, flipSignal: flipSignal);
   }
 
   Widget _face(BuildContext context) {
@@ -2626,6 +2966,7 @@ class _WitnessPlate extends StatelessWidget {
                       ),
                       const SizedBox(width: 12),
                       GestureDetector(
+                        key: studyKey,
                         onTap: onStudy,
                         behavior: HitTestBehavior.opaque,
                         child: SoftBadge(
@@ -2702,4 +3043,23 @@ class _ActWarmup extends StatelessWidget {
       ],
     );
   }
+}
+
+/// Um guia do Anan aberto na cena: a parte (entrada ou 1ª pergunta), as
+/// falas e quem fala.
+class _GuideRun {
+  final String part;
+  final List<AnanGuideStep> steps;
+  final GlobalKey speaker;
+  final GlobalKey bubble;
+  final ValueChanged<int> onStep;
+  final done = Completer<AnanGuideEnd>();
+
+  _GuideRun({
+    required this.part,
+    required this.steps,
+    required this.speaker,
+    required this.bubble,
+    required this.onStep,
+  });
 }

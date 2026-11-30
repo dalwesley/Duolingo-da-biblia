@@ -56,9 +56,12 @@ vida. Reinos só no mapa e no seletor; o modo também acende a cena. Medalhas s�
 Regras (gesto na cena):
 - Idle = poço escuro · Seleção = branco · Acerto = ouro · Erro = vermelho.
 - Sem azul/glow nos gestos da partida (glow = lobby social, não placa de resposta).
-- Cor do modo = luz do palco na cena (2026-10-21): borda e luz do palco,
-  rótulo do gesto, lacuna e segmento atual do progresso. Nunca na placa de
-  resposta (acerto continua ouro, erro vermelho). No Claro, tom escuro do modo.
+- Cor do modo = luz do palco na cena (2026-10-21; reforçada 2026-11-30):
+  borda e luz do palco, ref e botão Ouvir no palco, título e voltar da barra
+  (rótulo do gesto), lacuna e segmento atual do progresso. Na placa de
+  resposta só um friso fino no idle (contorno ~0.34); fill nunca leva a cor
+  do modo (seleção branca, acerto ouro, erro vermelho). No Claro, tom escuro
+  do modo.
 - Um CTA: `CopperCta` ouro. O Verificar fica sempre ouro (antes da escolha
   só não responde) e dá um pulinho ao armar; a Dica é tinta de legenda.
 - O enunciado é fala do Anan: Anan pequeno (feliz) à esquerda e a pergunta

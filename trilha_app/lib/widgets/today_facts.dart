@@ -19,12 +19,16 @@ class TodayFacts extends StatefulWidget {
   final String passageText;
   final Color accent;
 
+  /// Topo da placa, acima do rótulo (ex.: a fala do Anan no fim da cena).
+  final Widget? header;
+
   const TodayFacts({
     super.key,
     required this.facts,
     required this.accent,
     this.passageRef = '',
     this.passageText = '',
+    this.header,
   });
 
   @override
@@ -44,6 +48,17 @@ class _TodayFactsState extends State<TodayFacts> {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
+          if (widget.header case final header?) ...[
+            header,
+            Padding(
+              padding: const EdgeInsets.symmetric(vertical: 10, horizontal: 4),
+              child: Divider(
+                height: 1,
+                thickness: 1,
+                color: Appearance.of(context).cardBorder,
+              ),
+            ),
+          ],
           Padding(
             padding: const EdgeInsets.only(left: 4),
             child: SectionLabel(
@@ -52,7 +67,7 @@ class _TodayFactsState extends State<TodayFacts> {
               textAlign: TextAlign.start,
             ),
           ),
-          const SizedBox(height: 6),
+          const SizedBox(height: 4),
           for (var i = 0; i < facts.length; i++)
             _FactRow(
               text: facts[i].text,
@@ -122,12 +137,12 @@ class _FactRow extends StatelessWidget {
       onTap: onTap,
       borderRadius: BorderRadius.circular(10),
       child: Padding(
-        padding: const EdgeInsets.symmetric(vertical: 5, horizontal: 4),
+        padding: const EdgeInsets.symmetric(vertical: 2, horizontal: 4),
         child: Row(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             Padding(
-              padding: const EdgeInsets.only(top: 8, right: 10),
+              padding: const EdgeInsets.only(top: 7, right: 10),
               child: AnimatedContainer(
                 duration: AppMotion.standard,
                 width: 6,
@@ -143,7 +158,7 @@ class _FactRow extends StatelessWidget {
                 text,
                 style: AppTypography.body(
                   size: 15.5,
-                  height: 1.3,
+                  height: 1.25,
                   weight: active ? FontWeight.w700 : FontWeight.w500,
                   color: a.text,
                 ),

@@ -1,4 +1,7 @@
+import 'dart:math' as math;
+
 import 'package:flutter/material.dart';
+import '../services/auto_advance_prefs.dart';
 
 import '../l10n/app_language.dart';
 import '../models/question_report.dart';
@@ -76,19 +79,22 @@ class _ExerciseFeedbackDialogState extends State<ExerciseFeedbackDialog>
 
   late final AnimationController _enter;
 
-  /// Acerto avança sozinho: o botão enche e, cheio, segue.
+  /// Acerto avança sozinho: um cronômetro no canto do botão conta e, no
+  /// fim, segue. A pessoa desliga no check abaixo do botão (fica salvo).
   late final AnimationController _auto;
+
+  /// Ligado/desligado e duração vêm de [AutoAdvancePrefs] (Configurações).
+  bool? get _autoPref =>
+      AutoAdvancePrefs.instance.loaded ? AutoAdvancePrefs.instance.enabled : null;
   bool _advanced = false;
 
   /// Tocou no painel: a pessoa quer ler com calma, a contagem para de vez.
   bool _held = false;
 
-  static const _autoAdvance = Duration(milliseconds: 2200);
+  /// O painel tem contagem (acerto com vidas) — mostra o check.
+  bool get _autoApplies => widget.isCorrect && !widget.outOfLamps;
 
-  /// Acerto com o trecho aceso: tempo para ler as palavras que provaram.
-  static const _autoAdvanceWithVerse = Duration(milliseconds: 3600);
-
-  bool get _autoEnabled => widget.isCorrect && !widget.outOfLamps && !_held;
+  bool get _autoEnabled => _autoApplies && (_autoPref ?? true) && !_held;
   late final Animation<double> _scrim;
   late final Animation<double> _lift;
 
@@ -123,15 +129,14 @@ class _ExerciseFeedbackDialogState extends State<ExerciseFeedbackDialog>
     _auto =
         AnimationController(
           vsync: this,
-          duration: _spanOnCorrect ? _autoAdvanceWithVerse : _autoAdvance,
+          duration: AutoAdvancePrefs.instance.duration,
         )..addStatusListener((status) {
           if (status == AnimationStatus.completed) _advance();
         });
     _enter.addStatusListener((status) {
-      if (status == AnimationStatus.completed && mounted) {
-        if (_autoEnabled) _auto.forward();
-      }
+      if (status == AnimationStatus.completed && mounted) _maybeStartAuto();
     });
+    if (_autoPref == null) _loadAutoPref();
     _scrim = CurvedAnimation(
       parent: _enter,
       curve: const Interval(0, 0.45, curve: AppMotion.enter),
@@ -152,6 +157,32 @@ class _ExerciseFeedbackDialogState extends State<ExerciseFeedbackDialog>
     _enter.dispose();
     _auto.dispose();
     super.dispose();
+  }
+
+  Future<void> _loadAutoPref() async {
+    await AutoAdvancePrefs.instance.load();
+    if (!mounted) return;
+    _auto.duration = AutoAdvancePrefs.instance.duration;
+    setState(() {});
+    if (_enter.isCompleted) _maybeStartAuto();
+  }
+
+  void _maybeStartAuto() {
+    if (!mounted || _advanced || _autoPref == null) return;
+    if (_autoEnabled && !_auto.isAnimating) _auto.forward();
+  }
+
+  Future<void> _setAutoPref(bool on) async {
+    // Ligar de novo recomeça a contagem do zero.
+    setState(() => _held = false);
+    if (on) {
+      _auto.forward(from: 0);
+    } else {
+      _auto.stop();
+      _auto.value = 0;
+    }
+    await AutoAdvancePrefs.instance.setEnabled(on);
+    if (mounted) setState(() {});
   }
 
   void _hold() {
@@ -431,18 +462,44 @@ class _ExerciseFeedbackDialogState extends State<ExerciseFeedbackDialog>
                                   ),
                                 ],
                                 const SizedBox(height: 16),
-                                AnimatedBuilder(
-                                  animation: _auto,
-                                  builder: (context, _) => CopperCta(
-                                    label: cta,
-                                    onTap: _advance,
-                                    trailing: isCorrect || reveal
-                                        ? CinematicGlyph.forward
-                                        : CinematicGlyph.refresh,
-                                    showArrow: false,
-                                    progress: _autoEnabled ? _auto.value : null,
-                                  ),
+                                Stack(
+                                  alignment: Alignment.centerRight,
+                                  children: [
+                                    CopperCta(
+                                      label: cta,
+                                      onTap: _advance,
+                                      trailing: _autoEnabled
+                                          ? null
+                                          : isCorrect || reveal
+                                          ? CinematicGlyph.forward
+                                          : CinematicGlyph.refresh,
+                                      showArrow: false,
+                                    ),
+                                    if (_autoEnabled)
+                                      Positioned(
+                                        right: 14,
+                                        child: IgnorePointer(
+                                          child: AnimatedBuilder(
+                                            animation: _auto,
+                                            builder: (context, _) =>
+                                                _CountdownRing(
+                                                  progress: _auto.value,
+                                                  total: _auto.duration!,
+                                                ),
+                                          ),
+                                        ),
+                                      ),
+                                  ],
                                 ),
+                                if (_autoApplies && _autoPref != null) ...[
+                                  const SizedBox(height: 6),
+                                  _AutoAdvanceToggle(
+                                    value: _autoPref!,
+                                    label: l10n.feedbackAutoAdvance,
+                                    accent: AppRoles.presence,
+                                    onChanged: _setAutoPref,
+                                  ),
+                                ],
                                 if (canSkip) ...[
                                   const SizedBox(height: 8),
                                   GhostCta(
@@ -458,22 +515,47 @@ class _ExerciseFeedbackDialogState extends State<ExerciseFeedbackDialog>
                             // o visitante não é tirado dela para logar.
                             if (!GuestGate.isGuest(context))
                               Positioned(
-                                top: -4,
-                                right: -10,
-                                child: IconButton(
-                                  tooltip: l10n.feedbackReportTooltip,
-                                  onPressed: _report,
-                                  visualDensity: VisualDensity.compact,
-                                  padding: EdgeInsets.zero,
-                                  constraints: const BoxConstraints(
-                                    minWidth: 36,
-                                    minHeight: 36,
-                                  ),
-                                  icon: CinematicIcon(
-                                    glyph: CinematicGlyph.flag,
-                                    size: AppMetrics.iconMd,
-                                    accent: a.textFaint,
-                                    framed: false,
+                                top: -2,
+                                right: -6,
+                                child: Tooltip(
+                                  message: l10n.feedbackReportTooltip,
+                                  child: Material(
+                                    color: a.insetFill,
+                                    shape: StadiumBorder(
+                                      side: BorderSide(color: a.insetBorder),
+                                    ),
+                                    clipBehavior: Clip.antiAlias,
+                                    child: InkWell(
+                                      onTap: _report,
+                                      child: Padding(
+                                        padding: const EdgeInsets.fromLTRB(
+                                          10,
+                                          6,
+                                          12,
+                                          6,
+                                        ),
+                                        child: Row(
+                                          mainAxisSize: MainAxisSize.min,
+                                          children: [
+                                            CinematicIcon(
+                                              glyph: CinematicGlyph.alert,
+                                              size: 16,
+                                              accent: AppColors.ember,
+                                              framed: false,
+                                            ),
+                                            const SizedBox(width: 6),
+                                            Text(
+                                              l10n.feedbackReportLabel,
+                                              style: TextStyle(
+                                                color: a.textSecondary,
+                                                fontSize: 13,
+                                                fontWeight: FontWeight.w600,
+                                              ),
+                                            ),
+                                          ],
+                                        ),
+                                      ),
+                                    ),
                                   ),
                                 ),
                               ),
@@ -484,6 +566,133 @@ class _ExerciseFeedbackDialogState extends State<ExerciseFeedbackDialog>
                   ),
                 ),
               ),
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/// Cronômetro no canto do botão: anel que esvazia e os segundos que faltam.
+class _CountdownRing extends StatelessWidget {
+  final double progress;
+  final Duration total;
+
+  const _CountdownRing({required this.progress, required this.total});
+
+  @override
+  Widget build(BuildContext context) {
+    const ink = AppColors.inkOnAccent;
+    final left = (total.inMilliseconds * (1 - progress) / 1000).ceil();
+    return SizedBox(
+      width: 30,
+      height: 30,
+      child: CustomPaint(
+        painter: _RingPainter(remaining: 1 - progress, color: ink),
+        child: Center(
+          child: Text(
+            '$left',
+            style: AppTypography.body(
+              size: 13,
+              weight: FontWeight.w800,
+              color: ink,
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+class _RingPainter extends CustomPainter {
+  final double remaining;
+  final Color color;
+
+  _RingPainter({required this.remaining, required this.color});
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    const stroke = 2.5;
+    final rect = (Offset.zero & size).deflate(stroke / 2);
+    canvas.drawArc(
+      rect,
+      0,
+      math.pi * 2,
+      false,
+      Paint()
+        ..style = PaintingStyle.stroke
+        ..strokeWidth = stroke
+        ..color = color.withValues(alpha: 0.18),
+    );
+    canvas.drawArc(
+      rect,
+      -math.pi / 2,
+      math.pi * 2 * remaining,
+      false,
+      Paint()
+        ..style = PaintingStyle.stroke
+        ..strokeWidth = stroke
+        ..strokeCap = StrokeCap.round
+        ..color = color,
+    );
+  }
+
+  @override
+  bool shouldRepaint(_RingPainter old) =>
+      old.remaining != remaining || old.color != color;
+}
+
+/// Check abaixo do botão: liga/desliga o avanço automático (salvo).
+class _AutoAdvanceToggle extends StatelessWidget {
+  final bool value;
+  final String label;
+  final Color accent;
+  final ValueChanged<bool> onChanged;
+
+  const _AutoAdvanceToggle({
+    required this.value,
+    required this.label,
+    required this.accent,
+    required this.onChanged,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final a = Appearance.of(context);
+    return Center(
+      child: Semantics(
+        checked: value,
+        button: true,
+        label: label,
+        child: InkWell(
+          borderRadius: BorderRadius.circular(8),
+          onTap: () => onChanged(!value),
+          child: Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 6),
+            child: Row(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                SizedBox(
+                  width: 22,
+                  height: 22,
+                  child: Checkbox(
+                    value: value,
+                    onChanged: (v) => onChanged(v ?? false),
+                    activeColor: accent,
+                    side: BorderSide(color: a.textFaint, width: 1.5),
+                    materialTapTargetSize: MaterialTapTargetSize.shrinkWrap,
+                    visualDensity: VisualDensity.compact,
+                  ),
+                ),
+                const SizedBox(width: 8),
+                ExcludeSemantics(
+                  child: Text(
+                    label,
+                    style: AppTypography.body(size: 14, color: a.textSecondary),
+                  ),
+                ),
+              ],
             ),
           ),
         ),

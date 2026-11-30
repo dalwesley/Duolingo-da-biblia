@@ -16,11 +16,15 @@ class BrandFlipCard extends StatefulWidget {
   /// Resposta escolhida. Quando entra ou muda, o verso volta para a frente.
   final String? answer;
 
+  /// Cada mudança traz a carta de volta para a frente (guia do Anan).
+  final int flipSignal;
+
   const BrandFlipCard({
     super.key,
     required this.accent,
     required this.front,
     this.answer,
+    this.flipSignal = 0,
   });
 
   @override
@@ -57,6 +61,7 @@ class _BrandFlipCardState extends State<BrandFlipCard>
     super.didUpdateWidget(oldWidget);
     final picked = widget.answer;
     if (picked != null && picked != oldWidget.answer) _showFront();
+    if (widget.flipSignal != oldWidget.flipSignal) _showFront();
   }
 
   void _toggle() {

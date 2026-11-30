@@ -1,6 +1,7 @@
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
+import '../l10n/app_language.dart';
 import '../theme/app_theme.dart';
 import '../utils/appearance.dart';
 import 'cloud_mascot.dart';
@@ -50,7 +51,7 @@ class AnanSpeech extends StatelessWidget {
 /// [back] (ex.: a dica) e [onTap] deixa a pessoa virar de volta.
 ///
 /// Com [onAnanTap], o próprio Anan vira botão (ajuda da cena): leva um selo
-/// "!" em cima. [beckon] o faz balançar de tempos em tempos e [caption]
+/// "Ajuda" em cima. [beckon] o faz balançar de tempos em tempos e [caption]
 /// escreve o convite embaixo dele ("Toque em mim", "Ajuda?").
 class AnanSideSpeech extends StatefulWidget {
   final Widget child;
@@ -76,7 +77,13 @@ class AnanSideSpeech extends StatefulWidget {
     this.ananLabel,
     this.beckon = false,
     this.caption,
+    this.ananKey,
+    this.bubbleKey,
   });
+
+  /// Âncoras do guia: a nuvem e o balão ao lado dela.
+  final GlobalKey? ananKey;
+  final GlobalKey? bubbleKey;
 
   static const ananSize = 52.0;
   static const padding = EdgeInsets.fromLTRB(16, 12, 16, 14);
@@ -238,11 +245,11 @@ class _AnanSideSpeechState extends State<AnanSideSpeech>
       },
       child: Stack(
         clipBehavior: Clip.none,
+        alignment: Alignment.topCenter,
         children: [
           anan,
           Positioned(
-            top: -6,
-            right: -6,
+            top: -24,
             child: _HelpSeal(pulse: _beckon, lit: widget.beckon),
           ),
         ],
@@ -252,7 +259,7 @@ class _AnanSideSpeechState extends State<AnanSideSpeech>
     return Semantics(
       button: true,
       label: widget.ananLabel,
-      // O rótulo já diz tudo; o "!" e o convite são só para o olho.
+      // O rótulo já diz tudo; o selo e o convite são só para o olho.
       excludeSemantics: true,
       child: GestureDetector(
         behavior: HitTestBehavior.opaque,
@@ -287,22 +294,22 @@ class _AnanSideSpeechState extends State<AnanSideSpeech>
   Widget build(BuildContext context) {
     return Row(
       children: [
-        _anan(),
+        KeyedSubtree(key: widget.ananKey, child: _anan()),
         const SizedBox(width: 14),
-        Expanded(child: _bubble()),
+        Expanded(
+          child: KeyedSubtree(key: widget.bubbleKey, child: _bubble()),
+        ),
       ],
     );
   }
 }
 
-/// Selo "!" em cima do Anan: diz que ele atende ao toque. Chamando, brilha.
+/// Selo "Ajuda" em cima do Anan: diz que ele atende ao toque. Chamando, brilha.
 class _HelpSeal extends StatelessWidget {
   final Animation<double> pulse;
   final bool lit;
 
   const _HelpSeal({required this.pulse, required this.lit});
-
-  static const _size = 20.0;
 
   @override
   Widget build(BuildContext context) {
@@ -311,11 +318,9 @@ class _HelpSeal extends StatelessWidget {
       builder: (context, child) {
         final glow = lit ? 0.35 + 0.4 * math.sin(pulse.value * math.pi) : 0.0;
         return Container(
-          width: _size,
-          height: _size,
-          alignment: Alignment.center,
+          padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
           decoration: BoxDecoration(
-            shape: BoxShape.circle,
+            borderRadius: BorderRadius.circular(999),
             color: AnanSpeechBubble.fill,
             border: Border.all(color: AnanSpeechBubble.rim, width: 1.5),
             boxShadow: [
@@ -330,9 +335,10 @@ class _HelpSeal extends StatelessWidget {
         );
       },
       child: Text(
-        '!',
+        context.l10n.lessonAnanHelpSeal,
+        maxLines: 1,
         style: AppTypography.title(
-          size: 13,
+          size: 11,
           height: 1,
           exact: true,
           color: AnanSpeechBubble.mark,
@@ -384,6 +390,9 @@ enum AnanTail {
 
   /// Anan à esquerda, no meio da altura (enunciado da cena).
   left,
+
+  /// Sem ponta: o Anan que fala está em outro lugar da tela (guia).
+  none,
 }
 
 /// Balão de fala claro, com a ponta no topo, ao centro, para o Anan acima.
@@ -466,7 +475,7 @@ class AnanSpeechBubble extends StatelessWidget {
           // fora levam o azul.
           if (tail == AnanTail.top)
             const Positioned(top: -_tailHeight + _rimWidth, child: _tailPaint)
-          else
+          else if (tail == AnanTail.left)
             const Positioned(
               left: -_tailHeight + _rimWidth,
               top: 0,

@@ -38,20 +38,20 @@ class StagePlate extends StatelessWidget {
           begin: Alignment.topCenter,
           end: Alignment.bottomCenter,
           colors: [
-            Color.lerp(fill, accent, onDark ? 0.14 : 0.08)!,
-            Color.lerp(fill, accent, 0.03)!,
+            Color.lerp(fill, accent, onDark ? 0.22 : 0.10)!,
+            Color.lerp(fill, accent, onDark ? 0.06 : 0.03)!,
           ],
         ),
         border: Border.all(
-          color: accent.withValues(alpha: onDark ? 0.42 : 0.32),
-          width: 1.2,
+          color: accent.withValues(alpha: onDark ? 0.70 : 0.45),
+          width: 1.4,
         ),
         boxShadow: [
           ...AppLight.shadow(elevated: true),
           BoxShadow(
-            color: accent.withValues(alpha: onDark ? 0.16 : 0.10),
-            blurRadius: 28,
-            spreadRadius: -6,
+            color: accent.withValues(alpha: onDark ? 0.26 : 0.12),
+            blurRadius: 32,
+            spreadRadius: -4,
           ),
         ],
       );

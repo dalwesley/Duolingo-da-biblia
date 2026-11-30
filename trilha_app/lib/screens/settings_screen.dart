@@ -12,6 +12,7 @@ import '../models/difficulty.dart';
 import '../models/user_intent.dart';
 import '../services/referral_rewards_service.dart';
 import '../services/app_update_service.dart';
+import '../services/auto_advance_prefs.dart';
 import '../services/backend_service.dart';
 import '../services/bible_service.dart';
 import '../services/bible_study_service.dart';
@@ -50,7 +51,7 @@ import '../widgets/appearance_selector.dart';
 import '../widgets/language_flag.dart';
 import '../widgets/language_selector.dart';
 import '../widgets/intent_selector.dart';
-import '../widgets/mode_selector.dart';
+import '../widgets/mode_page.dart';
 import '../widgets/reminder_prompt_sheet.dart';
 import '../widgets/reset_progress_sheet.dart';
 import '../widgets/top_bar.dart';
@@ -381,12 +382,11 @@ class _SettingsScreenState extends State<SettingsScreen>
               mode.labelPt,
               glyph: DifficultyVisuals.glyphFor(mode),
               accent: DifficultyVisuals.accentFor(mode),
-              onTap: () => showModeSheet(
+              onTap: () => showModePage(
                 context,
                 trailSlug: _genesisTrailSlug,
                 trailTitle: context.l10n.settingsGenesisTitle,
                 missionSlugs: _genesisMissionSlugs,
-                tint: DifficultyVisuals.accentFor(mode),
               ),
             ),
             const AppNavDivider(),
@@ -398,6 +398,8 @@ class _SettingsScreenState extends State<SettingsScreen>
               accent: intent?.accent ?? AppRoles.areaNewTestament,
               onTap: () => showIntentSheet(context, tint: intent?.accent),
             ),
+            const AppNavDivider(),
+            _autoAdvanceSetting(a),
           ],
         ),
       ),
@@ -564,6 +566,54 @@ class _SettingsScreenState extends State<SettingsScreen>
             },
           ),
       ],
+    );
+  }
+
+  /// Acerto avança sozinho: liga/desliga e quanto dura a contagem.
+  Widget _autoAdvanceSetting(AppearanceStyle a) {
+    final prefs = AutoAdvancePrefs.instance;
+    if (!prefs.loaded) prefs.load();
+    return ListenableBuilder(
+      listenable: prefs,
+      builder: (context, _) => Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          _toggle(
+            a,
+            context.l10n.settingsAutoAdvance,
+            prefs.enabled
+                ? context.l10n.settingsAutoAdvanceOn(prefs.seconds)
+                : context.l10n.commonOff,
+            prefs.enabled,
+            (v) {
+              ActHaptics.tap();
+              prefs.setEnabled(v);
+            },
+            glyph: CinematicGlyph.forward,
+            tone: AppRoles.presence,
+          ),
+          if (prefs.enabled) ...[
+            const SizedBox(height: AppSpace.xs),
+            _SegmentTrack(
+              semanticsLabel: context.l10n.settingsAutoAdvanceTimeLabel,
+              items: [
+                for (final s in AutoAdvancePrefs.choices)
+                  (
+                    label: context.l10n.settingsAutoAdvanceSeconds(s),
+                    mark: null,
+                    selected: prefs.seconds == s,
+                    onTap: () {
+                      if (prefs.seconds == s) return;
+                      ActHaptics.tap();
+                      prefs.setSeconds(s);
+                    },
+                  ),
+              ],
+            ),
+            const SizedBox(height: AppSpace.sm),
+          ],
+        ],
+      ),
     );
   }
 
@@ -1376,6 +1426,22 @@ class _SettingsScreenState extends State<SettingsScreen>
             await Navigator.of(context).pushAndRemoveUntil(
               MaterialPageRoute<void>(builder: (_) => const OnboardingScreen()),
               (_) => false,
+            );
+          },
+        ),
+        const AppNavDivider(),
+        _navRow(
+          a,
+          context.l10n.settingsReplaySceneGuide,
+          context.l10n.settingsReplaySceneGuideSubtitle,
+          glyph: CinematicGlyph.lamp,
+          accent: AppRoles.presence,
+          onTap: () {
+            context.read<ProgressService>().requestSceneGuideReplay();
+            showAppToastFor(
+              context,
+              message: context.l10n.settingsReplaySceneGuideToast,
+              glyph: CinematicGlyph.check,
             );
           },
         ),

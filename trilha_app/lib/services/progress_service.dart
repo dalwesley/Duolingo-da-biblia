@@ -171,6 +171,7 @@ class ProgressService extends ChangeNotifier {
   static const _keyBibleBrowseOrder = 'bibleBrowseOrder';
   static const _keyLastBibleSpot = 'lastBibleSpot';
   static const _keyBibleSepia = 'bibleSepia';
+  static const _keyBibleStrongMarks = 'bibleStrongMarks';
   static const _keyMemoryScores = 'memoryScores';
   static const _keyMemoryMastered = 'memoryMastered';
 
@@ -190,6 +191,7 @@ class ProgressService extends ChangeNotifier {
   static const _keyGeloTeachSeen = 'geloTeachSeen';
   static const _keyLampsTeachSeen = 'lampsTeachSeen';
   static const _keyAnanHelpFound = 'ananHelpFound';
+  static const _keySceneGuideSeen = 'sceneGuideSeen';
 
   static const maxLamps = 5;
 
@@ -494,6 +496,10 @@ class ProgressService extends ChangeNotifier {
 
   /// Papel sépia na leitura (vale quando a página está clara).
   bool bibleSepia = false;
+
+  /// Leitor da Bíblia: palavras ligadas ao original (Strong) ficam marcadas
+  /// e abrem o estudo direto na palavra.
+  bool bibleStrongMarks = true;
 
   /// Referências compartilhadas ("Lucas 1:1"), mais recentes primeiro.
   List<String> sharedVerses = [];
@@ -862,6 +868,14 @@ class ProgressService extends ChangeNotifier {
   /// A pessoa já tocou no Anan para pedir ajuda numa cena — ele para de
   /// chamar com "Toque em mim".
   bool ananHelpFound = false;
+
+  /// Guia do Anan na cena (entrada + 1ª pergunta) já visto ou pulado.
+  /// Vive em users/{uid}: quem não tem o check passa pelo guia uma vez.
+  bool sceneGuideSeen = false;
+
+  /// "Rever o guia do Anan" em Configurações: mostra de novo na próxima cena,
+  /// sem mexer no check da nuvem (só neste aparelho, até terminar ou pular).
+  bool sceneGuideReplay = false;
 
   /// Gelo acabou de cobrir ontem neste boot — Home consome 1×.
   bool _pendingGeloTeach = false;
@@ -1262,6 +1276,7 @@ class ProgressService extends ChangeNotifier {
     geloTeachSeen = prefs.getBool(_keyGeloTeachSeen) ?? false;
     lampsTeachSeen = prefs.getBool(_keyLampsTeachSeen) ?? false;
     ananHelpFound = prefs.getBool(_keyAnanHelpFound) ?? false;
+    sceneGuideSeen = prefs.getBool(_keySceneGuideSeen) ?? false;
     nextSceneTitle = prefs.getString(_keyNextSceneTitle);
     nextSceneTease = prefs.getString(_keyNextSceneTease);
     lastInsight = prefs.getString(_keyLastInsight);
@@ -1274,6 +1289,7 @@ class ProgressService extends ChangeNotifier {
     );
     lastBibleSpot = prefs.getString(_keyLastBibleSpot);
     bibleSepia = prefs.getBool(_keyBibleSepia) ?? false;
+    bibleStrongMarks = prefs.getBool(_keyBibleStrongMarks) ?? true;
     await _debugRestoreSeasonToday(prefs);
     // Instalação nova sem preferência salva → Automático (segue o horário).
     if (_freshInstall && prefs.getString(_keyAppearanceMode) == null) {
@@ -1325,6 +1341,7 @@ class ProgressService extends ChangeNotifier {
     await prefs.setBool(_keyNotificationsPrompted, notificationsPrompted);
     await prefs.setBool(_keyCompanionInviteOffered, companionInviteOffered);
     await prefs.setBool(_keyStrongTeachOffered, strongTeachOffered);
+    await prefs.setBool(_keySceneGuideSeen, sceneGuideSeen);
     await prefs.setInt(_keyDailyGoal, settings.dailyGoal);
     await prefs.setInt(_keyStreakGoal, settings.streakGoal);
     await prefs.setInt(_keyReminderHour, settings.reminderHour);
@@ -1669,6 +1686,7 @@ class ProgressService extends ChangeNotifier {
     notificationsPrompted = false;
     companionInviteOffered = false;
     strongTeachOffered = false;
+    sceneGuideSeen = false;
     pendingOpenFirstScene = false;
     nextSceneTitle = null;
     nextSceneTease = null;
@@ -2023,6 +2041,14 @@ class ProgressService extends ChangeNotifier {
     bibleSepia = value;
     final prefs = await SharedPreferences.getInstance();
     await prefs.setBool(_keyBibleSepia, value);
+    notifyListeners();
+  }
+
+  Future<void> setBibleStrongMarks(bool value) async {
+    if (bibleStrongMarks == value) return;
+    bibleStrongMarks = value;
+    final prefs = await SharedPreferences.getInstance();
+    await prefs.setBool(_keyBibleStrongMarks, value);
     notifyListeners();
   }
 
@@ -2634,6 +2660,22 @@ class ProgressService extends ChangeNotifier {
     notifyListeners();
   }
 
+  /// Configurações: rever o guia do Anan na próxima cena.
+  void requestSceneGuideReplay() {
+    sceneGuideReplay = true;
+    notifyListeners();
+  }
+
+  /// Guia do Anan na cena: visto ou pulado. Sobe para users/{uid}.
+  Future<void> markSceneGuideSeen() async {
+    sceneGuideReplay = false;
+    if (sceneGuideSeen) return;
+    sceneGuideSeen = true;
+    await _persistSettingsLocal();
+    await _save();
+    notifyListeners();
+  }
+
   Future<void> markStrongTeachOffered() async {
     if (strongTeachOffered) return;
     strongTeachOffered = true;
@@ -2799,10 +2841,56 @@ class ProgressService extends ChangeNotifier {
     return false;
   }
 
+  /// Respostas mínimas em Observação antes de oferecer Compreensão de saída.
+  static const placementMinAnswers = 40;
+
+  /// Acerto de primeira mínimo em Observação para a oferta.
+  static const placementMinRate = 0.9;
+
+  /// Acerto de primeira em Observação, somando todos os gestos e trilhas.
+  ({int correct, int total}) get observationAnswers {
+    const prefix = 'semente.';
+    var c = 0;
+    var t = 0;
+    for (final e in answerTotal.entries) {
+      if (!e.key.startsWith(prefix)) continue;
+      t += e.value;
+      c += answerCorrect[e.key] ?? 0;
+    }
+    return (correct: c, total: t);
+  }
+
+  /// Leitor que já domina Observação: 40+ respostas com 90%+ de acerto de
+  /// primeira. Numa trilha nova, Compreensão fica liberada de saída.
+  bool get observationMastered {
+    final a = observationAnswers;
+    return a.total >= placementMinAnswers &&
+        a.correct >= a.total * placementMinRate;
+  }
+
+  /// Compreensão liberada sem ter concluído Observação: trilha ainda sem
+  /// modo escolhido (oferta na entrada) ou já gravada em Compreensão.
+  /// Nunca libera no meio de uma trilha em Observação.
+  bool _placementUnlocks(String trailSlug) {
+    final stored = trailDifficulties[trailSlug];
+    if (stored == TrailDifficulty.caminhada.id) return true;
+    return stored == null && observationMastered;
+  }
+
+  /// Compreensão liberada pela oferta, não por Observação concluída.
+  bool isPlacementOffer(String trailSlug) =>
+      !hasClearedMode(trailSlug, TrailDifficulty.semente.id) &&
+      !hasDifficultyForTrail(trailSlug) &&
+      observationMastered;
+
   /// Semente sempre liberada. Demais modos exigem ter concluído o anterior.
+  /// Exceção: Compreensão para quem domina Observação ([observationMastered]).
   bool isDifficultyUnlocked(String trailSlug, TrailDifficulty d) {
     if (CatalogAccess.openAllForTesting) return true;
     if (d == TrailDifficulty.semente) return true;
+    if (d == TrailDifficulty.caminhada && _placementUnlocks(trailSlug)) {
+      return true;
+    }
     final prev = switch (d) {
       TrailDifficulty.caminhada => TrailDifficulty.semente,
       TrailDifficulty.profundezas => TrailDifficulty.caminhada,
@@ -3625,6 +3713,8 @@ class ProgressService extends ChangeNotifier {
       'completedMissions': completedMissions,
       'missionsToday': missionsToday,
       'hasSeenOnboarding': hasSeenOnboarding,
+      // Só o true sobe: um aparelho que ainda não viu nunca apaga o check.
+      if (sceneGuideSeen) 'sceneGuideSeen': true,
       'weeklyXp': weeklySteps,
       'weeklySteps': weeklySteps,
       'weeklyScenes': weeklyScenes,
@@ -4049,6 +4139,13 @@ class ProgressService extends ChangeNotifier {
             ? merged.sublist(merged.length - maxPlayDates)
             : merged;
       }
+    }
+
+    // Guia da cena: visto em qualquer aparelho vale para todos.
+    if (data['sceneGuideSeen'] == true && !sceneGuideSeen) {
+      sceneGuideSeen = true;
+      final prefs = await SharedPreferences.getInstance();
+      await prefs.setBool(_keySceneGuideSeen, true);
     }
 
     // Onboarding: qualquer versão. False + progresso = race antiga na splash
@@ -5012,6 +5109,7 @@ class ProgressService extends ChangeNotifier {
     notificationsPrompted = false;
     companionInviteOffered = false;
     strongTeachOffered = false;
+    sceneGuideSeen = false;
     pendingOpenFirstScene = false;
     nextSceneTitle = null;
     nextSceneTease = null;

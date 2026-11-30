@@ -6,6 +6,7 @@ import 'package:flutter/rendering.dart';
 
 import '../l10n/app_language.dart';
 import '../models/trail.dart';
+import '../services/tts_service.dart';
 import '../theme/app_theme.dart';
 import '../utils/appearance.dart';
 import '../utils/layout_utils.dart';
@@ -26,6 +27,8 @@ class _ActSkin {
   static const verseSize = 24.0; // degrau da escala de versículo
   // Abaixo disso o palco encolhido ganha a lupa.
   static const zoomBelow = 21.0;
+  // Teto do palco: versículo curto cresce até aqui para ocupar a cena.
+  static const verseMax = 36.0;
   static const noteSize = 16.0;
   static const pad = EdgeInsets.fromLTRB(14, 14, 16, 14);
   static const anim = Duration(milliseconds: 180);
@@ -95,7 +98,9 @@ class _ActSkin {
         wellFg: idleInk.withValues(alpha: 0.35),
         wellBorder: idleInk.withValues(alpha: 0.2),
         text: idleInk.withValues(alpha: 0.38),
-        outline: null,
+        outline: Border.all(
+          color: accent.withValues(alpha: a.onDark ? 0.12 : 0.14),
+        ),
         hot: false,
       ),
       _OptState.idle => (
@@ -104,7 +109,12 @@ class _ActSkin {
         wellFg: idleInk.withValues(alpha: 0.85),
         wellBorder: idleInk.withValues(alpha: 0.22),
         text: idleInk,
-        outline: null,
+        // Friso fino da luz do modo: a placa convida ao toque sem
+        // competir com seleção (branco), acerto (ouro) e erro (vermelho).
+        outline: Border.all(
+          color: accent.withValues(alpha: a.onDark ? 0.34 : 0.40),
+          width: 1.2,
+        ),
         hot: false,
       ),
     };
@@ -134,9 +144,19 @@ class ExercisePanel extends StatefulWidget {
   /// Toque no Anan: abre o texto da cena (ouvir, estudar).
   final VoidCallback? onAnan;
 
-  /// O Anan chama a pessoa: balança e escreve [ananCaption] embaixo dele.
+  /// O Anan chama a pessoa: balança de tempos em tempos.
   final bool ananBeckon;
+
+  /// Convite no rodapé do balão, apontando para o Anan ("Toque em mim…").
   final String? ananCaption;
+
+  /// Âncoras do guia do Anan (o próprio Anan e o palco).
+  final GlobalKey? ananKey;
+  final GlobalKey? bubbleKey;
+  final GlobalKey? stageKey;
+
+  /// Âncora do guia: as opções de resposta embaixo do palco.
+  final GlobalKey? answersKey;
 
   /// Erro que já revela a resposta: a opção certa acende junto da errada.
   final bool revealCorrect;
@@ -165,6 +185,10 @@ class ExercisePanel extends StatefulWidget {
     this.onAnan,
     this.ananBeckon = false,
     this.ananCaption,
+    this.ananKey,
+    this.bubbleKey,
+    this.stageKey,
+    this.answersKey,
     this.revealCorrect = false,
     this.insightFallback,
     this.boardText,
@@ -387,6 +411,8 @@ class _ExercisePanelState extends State<ExercisePanel>
                   onAnan: widget.onAnan,
                   beckon: widget.ananBeckon,
                   caption: widget.ananCaption,
+                  ananKey: widget.ananKey,
+                  bubbleKey: widget.bubbleKey,
                 ),
               ),
               if (_showNote(ex)) ...[
@@ -419,7 +445,12 @@ class _ExercisePanelState extends State<ExercisePanel>
                             0.72,
                             // Palco fixo em todo gesto: o versículo é para
                             // ler e tocar, nunca uma carta que gira ao toque.
-                            SizedBox.expand(child: palco),
+                            SizedBox.expand(
+                              child: KeyedSubtree(
+                                key: widget.stageKey,
+                                child: palco,
+                              ),
+                            ),
                           ),
                         ),
                       ),
@@ -428,10 +459,13 @@ class _ExercisePanelState extends State<ExercisePanel>
                         _in(
                           0.35,
                           1,
-                          Column(
-                            mainAxisSize: MainAxisSize.min,
-                            crossAxisAlignment: CrossAxisAlignment.stretch,
-                            children: below,
+                          KeyedSubtree(
+                            key: widget.answersKey,
+                            child: Column(
+                              mainAxisSize: MainAxisSize.min,
+                              crossAxisAlignment: CrossAxisAlignment.stretch,
+                              children: below,
+                            ),
                           ),
                         ),
                       ],
@@ -449,10 +483,13 @@ class _ExercisePanelState extends State<ExercisePanel>
                   _in(
                     0.35,
                     1,
-                    Column(
-                      mainAxisSize: MainAxisSize.min,
-                      crossAxisAlignment: CrossAxisAlignment.stretch,
-                      children: below,
+                    KeyedSubtree(
+                      key: widget.answersKey,
+                      child: Column(
+                        mainAxisSize: MainAxisSize.min,
+                        crossAxisAlignment: CrossAxisAlignment.stretch,
+                        children: below,
+                      ),
                     ),
                   ),
                 ],
@@ -1003,6 +1040,8 @@ class _GestureSeal extends StatefulWidget {
   final VoidCallback? onAnan;
   final bool beckon;
   final String? caption;
+  final GlobalKey? ananKey;
+  final GlobalKey? bubbleKey;
 
   const _GestureSeal({
     required this.title,
@@ -1013,6 +1052,8 @@ class _GestureSeal extends StatefulWidget {
     this.onAnan,
     this.beckon = false,
     this.caption,
+    this.ananKey,
+    this.bubbleKey,
   });
 
   @override
@@ -1031,6 +1072,7 @@ class _GestureSealState extends State<_GestureSeal> {
     if (_tip.isEmpty) {
       _onHint = false;
       _revealed = false;
+      return;
     }
   }
 
@@ -1039,12 +1081,14 @@ class _GestureSealState extends State<_GestureSeal> {
     final cue = widget.title.trim();
     const ink = AnanSpeechBubble.ink;
     final tip = _tip;
+    final invite = widget.caption?.trim() ?? '';
     return AnanSideSpeech(
       hop: widget.picked,
       onAnanTap: widget.onAnan,
       ananLabel: context.l10n.lessonAnanHelpLabel,
       beckon: widget.beckon,
-      caption: widget.caption,
+      ananKey: widget.ananKey,
+      bubbleKey: widget.bubbleKey,
       flipped: tip.isNotEmpty && _onHint,
       back: tip.isEmpty ? null : _hintFace(tip),
       onTap: tip.isEmpty
@@ -1074,7 +1118,45 @@ class _GestureSealState extends State<_GestureSeal> {
               color: ink,
             ),
           ),
-          if (tip.isNotEmpty) _turnCue(context.l10n.exerciseHintShowHint),
+          // Com dica, a frente sempre diz que vira; o verso diz que volta.
+          // Sem dica, o convite para tocar no Anan ocupa o rodapé.
+          if (tip.isNotEmpty)
+            _turnCue(context.l10n.exerciseHintShowHint)
+          else if (invite.isNotEmpty && widget.onAnan != null)
+            _ananInvite(invite),
+        ],
+      ),
+    );
+  }
+
+  /// Rodapé da frente do balão: aponta para o Anan e diz que ele atende.
+  /// Só texto: o toque no balão continua virando pergunta ↔ dica.
+  Widget _ananInvite(String label) {
+    return Padding(
+      padding: const EdgeInsets.only(top: 10),
+      child: Row(
+        children: [
+          const CinematicIcon(
+            glyph: CinematicGlyph.back,
+            size: 14,
+            accent: AnanSpeechBubble.mark,
+            framed: false,
+            glowing: false,
+          ),
+          const SizedBox(width: 6),
+          Flexible(
+            child: Text(
+              label,
+              maxLines: 2,
+              overflow: TextOverflow.ellipsis,
+              style: AppTypography.body(
+                size: 12,
+                height: 1.2,
+                weight: FontWeight.w700,
+                color: AnanSpeechBubble.mark,
+              ),
+            ),
+          ),
         ],
       ),
     );
@@ -1181,13 +1263,16 @@ class _ContextNote extends StatelessWidget {
 class _RefLabel extends StatelessWidget {
   final String reference;
 
-  const _RefLabel({required this.reference});
+  /// Luz do modo; sem ela, o rótulo neutro de seção.
+  final Color? color;
+
+  const _RefLabel({required this.reference, this.color});
 
   @override
   Widget build(BuildContext context) {
     final ref = reference.trim();
     if (ref.isEmpty) return const SizedBox.shrink();
-    final meta = Appearance.of(context).sectionLabel;
+    final meta = color ?? Appearance.of(context).sectionLabel;
     return Center(child: SectionLabel(ref, color: meta, size: 13));
   }
 }
@@ -1240,52 +1325,70 @@ class _ManuscriptState extends State<_Manuscript> {
     style: Appearance.of(context),
   );
 
-  /// O palco mostra o trecho inteiro. Se não cabe na altura, encolhe —
+  /// O palco mostra o trecho inteiro, no maior corpo que cabe: versículo
+  /// curto cresce até [_ActSkin.verseMax] e ocupa o palco; longo encolhe —
   /// sem rolagem interna, que cortava o versículo sem indicar scroll.
   Widget _filledStage() {
-    return LayoutBuilder(
-      builder: (context, constraints) {
-        final maxW = constraints.maxWidth;
-        final maxH = constraints.maxHeight;
-        if (!maxW.isFinite || !maxH.isFinite || maxW <= 0 || maxH <= 0) {
-          return child;
-        }
-        return FittedBox(
-          fit: BoxFit.scaleDown,
-          alignment: Alignment.center,
-          child: widget.zoom.isEmpty
-              ? SizedBox(width: maxW, child: child)
-              : _ScaleProbe(
-                  limit: maxH,
-                  minScale: _ActSkin.zoomBelow / widget.verseSize,
-                  onSmall: (small) {
-                    if (mounted && small != _small) {
-                      setState(() => _small = small);
-                    }
-                  },
-                  child: SizedBox(width: maxW, child: child),
-                ),
-        );
-      },
+    return _StageFit(
+      maxScale: math.max(1, _ActSkin.verseMax / widget.verseSize),
+      minScale: _ActSkin.zoomBelow / widget.verseSize,
+      onSmall: widget.zoom.isEmpty
+          ? null
+          : (small) {
+              if (mounted && small != _small) {
+                setState(() => _small = small);
+              }
+            },
+      child: child,
     );
   }
 
-  /// Lupa no canto do palco — só quando o texto ficou pequeno.
-  Widget _withZoom(Widget plate) {
-    if (!_small || widget.zoom.isEmpty) return plate;
+  static final _stageBlank = RegExp(r'_{3,}');
+
+  /// Texto que o Ouvir lê: os trechos do palco, lacuna vira pausa (ler a
+  /// palavra que falta entregaria a resposta).
+  List<String> get _listenParts => [
+    for (final p in widget.zoom)
+      if (p.text.replaceAll(_stageBlank, '').trim().isNotEmpty)
+        p.text.replaceAll(_stageBlank, '…').trim(),
+  ];
+
+  @override
+  void dispose() {
+    // Ouvir do palco não segue para a próxima pergunta.
+    if (TtsService.instance.sequenceKey == _StageListenButton.ttsKey) {
+      TtsService.instance.stop();
+    }
+    super.dispose();
+  }
+
+  /// Cantos do palco: Ouvir à esquerda (sempre que há texto); lupa à
+  /// direita, só quando o texto ficou pequeno.
+  /// Sem moldura ([listen] false), só a lupa.
+  Widget _withCorners(Widget plate, {bool listen = true}) {
+    final parts = listen ? _listenParts : const <String>[];
+    final zoom = _small && widget.zoom.isNotEmpty;
+    if (parts.isEmpty && !zoom) return plate;
     return Stack(
       children: [
         plate,
-        PositionedDirectional(
-          top: 10,
-          end: 10,
-          child: _ZoomButton(
-            onTap: () {
-              ActHaptics.tap();
-              _showStageZoom(context, widget.zoom, widget.accent);
-            },
+        if (parts.isNotEmpty)
+          PositionedDirectional(
+            top: 10,
+            start: 10,
+            child: _StageListenButton(parts: parts, accent: accent),
           ),
-        ),
+        if (zoom)
+          PositionedDirectional(
+            top: 10,
+            end: 10,
+            child: _ZoomButton(
+              onTap: () {
+                ActHaptics.tap();
+                _showStageZoom(context, widget.zoom, widget.accent);
+              },
+            ),
+          ),
       ],
     );
   }
@@ -1330,7 +1433,7 @@ class _ManuscriptState extends State<_Manuscript> {
     final stage = _filledStage();
 
     if (framed) {
-      return _withZoom(
+      return _withCorners(
         Container(
           width: double.infinity,
           height: double.infinity,
@@ -1340,7 +1443,11 @@ class _ManuscriptState extends State<_Manuscript> {
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
               if (ref.isNotEmpty) ...[
-                _RefLabel(reference: ref),
+                // Folga dos cantos (Ouvir e lupa).
+                Padding(
+                  padding: const EdgeInsets.symmetric(horizontal: 30),
+                  child: _RefLabel(reference: ref, color: accent),
+                ),
                 const SizedBox(height: 14),
               ],
               Expanded(child: stage),
@@ -1350,9 +1457,9 @@ class _ManuscriptState extends State<_Manuscript> {
       );
     }
 
-    if (ref.isEmpty) return _withZoom(stage);
+    if (ref.isEmpty) return _withCorners(stage, listen: false);
 
-    return _withZoom(
+    return _withCorners(
       Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
@@ -1361,51 +1468,61 @@ class _ManuscriptState extends State<_Manuscript> {
           Expanded(child: stage),
         ],
       ),
+      listen: false,
     );
   }
 }
 
-/// Mede o texto do palco antes do [FittedBox] e avisa quando a escala
-/// necessária para caber em [limit] fica abaixo de [minScale].
-class _ScaleProbe extends SingleChildRenderObjectWidget {
-  final double limit;
+/// Ajusta o texto ao palco: procura a escala `s` em que o filho, diagramado
+/// na largura `maxW / s` e desenhado `s` vezes maior, ocupa até [_fill] da
+/// altura. Cresce até [maxScale]; encolhe o quanto precisar. Avisa
+/// [onSmall] quando a escala fica abaixo de [minScale] (lupa).
+///
+/// A escala é estável: se o filho só muda de estado (palavra escolhida em
+/// negrito) e ainda cabe, ela não é recalculada — o verso não pula no toque.
+class _StageFit extends SingleChildRenderObjectWidget {
+  final double maxScale;
   final double minScale;
-  final ValueChanged<bool> onSmall;
+  final ValueChanged<bool>? onSmall;
 
-  const _ScaleProbe({
-    required this.limit,
+  const _StageFit({
+    required this.maxScale,
     required this.minScale,
     required this.onSmall,
     required super.child,
   });
 
   @override
-  _RenderScaleProbe createRenderObject(BuildContext context) =>
-      _RenderScaleProbe(limit: limit, minScale: minScale, onSmall: onSmall);
+  _RenderStageFit createRenderObject(BuildContext context) =>
+      _RenderStageFit(maxScale: maxScale, minScale: minScale, onSmall: onSmall);
 
   @override
-  void updateRenderObject(BuildContext context, _RenderScaleProbe probe) {
-    probe
-      ..limit = limit
+  void updateRenderObject(BuildContext context, _RenderStageFit fit) {
+    fit
+      ..maxScale = maxScale
       ..minScale = minScale
       ..onSmall = onSmall;
   }
 }
 
-class _RenderScaleProbe extends RenderProxyBox {
-  _RenderScaleProbe({
-    required this._limit,
+class _RenderStageFit extends RenderProxyBox {
+  _RenderStageFit({
+    required this._maxScale,
     required this._minScale,
     required this.onSmall,
   });
 
-  ValueChanged<bool> onSmall;
+  /// Fração da altura que o texto pode ocupar — sobra ar no palco.
+  static const _fill = 0.9;
+
+  ValueChanged<bool>? onSmall;
   bool? _reported;
 
-  double _limit;
-  set limit(double v) {
-    if (v == _limit) return;
-    _limit = v;
+  double _maxScale;
+  set maxScale(double v) {
+    if (v == _maxScale) return;
+    _maxScale = v;
+    _scale = null;
     markNeedsLayout();
   }
 
@@ -1416,14 +1533,188 @@ class _RenderScaleProbe extends RenderProxyBox {
     markNeedsLayout();
   }
 
+  double? _scale;
+  Size? _scaledFor;
+  Offset _offset = Offset.zero;
+
+  double _heightAt(double s, double maxW) {
+    child!.layout(
+      BoxConstraints.tightFor(width: maxW / s),
+      parentUsesSize: true,
+    );
+    return child!.size.height * s;
+  }
+
+  double _search(double maxW, double limit) {
+    if (_heightAt(1, maxW) <= limit) {
+      // Cabe: cresce até onde ainda couber.
+      if (_heightAt(_maxScale, maxW) <= limit) return _maxScale;
+      var lo = 1.0, hi = _maxScale;
+      for (var i = 0; i < 10; i++) {
+        final mid = (lo + hi) / 2;
+        if (_heightAt(mid, maxW) <= limit) {
+          lo = mid;
+        } else {
+          hi = mid;
+        }
+      }
+      return lo;
+    }
+    // Não cabe: encolhe (layout mais largo, desenhado menor).
+    var lo = 0.2, hi = 1.0;
+    for (var i = 0; i < 12; i++) {
+      final mid = (lo + hi) / 2;
+      if (_heightAt(mid, maxW) <= limit) {
+        lo = mid;
+      } else {
+        hi = mid;
+      }
+    }
+    return lo;
+  }
+
   @override
   void performLayout() {
-    super.performLayout();
-    final h = size.height;
-    final small = h > 0 && _limit / h < _minScale;
-    if (small == _reported) return;
-    _reported = small;
-    WidgetsBinding.instance.addPostFrameCallback((_) => onSmall(small));
+    final c = constraints;
+    final child = this.child;
+    if (child == null ||
+        !c.hasBoundedWidth ||
+        !c.hasBoundedHeight ||
+        c.maxWidth <= 0 ||
+        c.maxHeight <= 0) {
+      if (child == null) {
+        size = c.smallest;
+      } else {
+        child.layout(c, parentUsesSize: true);
+        size = c.constrain(child.size);
+      }
+      _scale = 1;
+      _offset = Offset.zero;
+      return;
+    }
+    final box = c.biggest;
+    final limit = box.height * _fill;
+    var s = _scale;
+    if (s == null || _scaledFor != box || _heightAt(s, box.width) > limit) {
+      s = _search(box.width, limit);
+      _scale = s;
+      _scaledFor = box;
+    }
+    final h = _heightAt(s, box.width);
+    size = box;
+    _offset = Offset(0, (box.height - h) / 2);
+
+    final small = s < _minScale;
+    final cb = onSmall;
+    if (cb != null && small != _reported) {
+      _reported = small;
+      WidgetsBinding.instance.addPostFrameCallback((_) => cb(small));
+    }
+  }
+
+  Matrix4 get _transform {
+    final s = _scale ?? 1;
+    return Matrix4.translationValues(_offset.dx, _offset.dy, 0)
+      ..scaleByDouble(s, s, 1, 1);
+  }
+
+  @override
+  void paint(PaintingContext context, Offset offset) {
+    final child = this.child;
+    if (child == null) return;
+    layer = context.pushTransform(
+      needsCompositing,
+      offset,
+      _transform,
+      (context, offset) => context.paintChild(child, offset),
+      oldLayer: layer is TransformLayer ? layer as TransformLayer : null,
+    );
+  }
+
+  @override
+  bool hitTestChildren(BoxHitTestResult result, {required Offset position}) {
+    final child = this.child;
+    if (child == null) return false;
+    return result.addWithPaintTransform(
+      transform: _transform,
+      position: position,
+      hitTest: (result, position) => child.hitTest(result, position: position),
+    );
+  }
+
+  @override
+  void applyPaintTransform(RenderBox child, Matrix4 transform) {
+    transform.multiply(_transform);
+  }
+
+  @override
+  double computeMinIntrinsicHeight(double width) => 0;
+  @override
+  double computeMaxIntrinsicHeight(double width) => 0;
+
+  @override
+  Size computeDryLayout(BoxConstraints constraints) => constraints.biggest;
+}
+
+/// Ouvir no canto do palco: lê o trecho em voz PT (JFAAL); toque de novo para.
+class _StageListenButton extends StatelessWidget {
+  final List<String> parts;
+  final Color accent;
+
+  const _StageListenButton({required this.parts, required this.accent});
+
+  static const ttsKey = 'stage';
+
+  void _toggle() {
+    ActHaptics.tap();
+    final tts = TtsService.instance;
+    if (tts.isSpeaking) {
+      tts.stop();
+      return;
+    }
+    tts.speakSequence(parts, key: ttsKey);
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final a = Appearance.of(context);
+    return ListenableBuilder(
+      listenable: TtsService.instance,
+      builder: (context, _) {
+        final speaking =
+            TtsService.instance.sequenceKey == ttsKey &&
+            TtsService.instance.isSpeaking;
+        return Semantics(
+          button: true,
+          label: speaking
+              ? context.l10n.lessonListenStop
+              : context.l10n.lessonListen,
+          child: GestureDetector(
+            onTap: _toggle,
+            behavior: HitTestBehavior.opaque,
+            child: Padding(
+              padding: const EdgeInsets.all(4),
+              child: Container(
+                width: 36,
+                height: 36,
+                alignment: Alignment.center,
+                decoration: BoxDecoration(
+                  shape: BoxShape.circle,
+                  color: Color.lerp(a.stageFill, accent, 0.14),
+                  border: Border.all(color: accent.withValues(alpha: 0.45)),
+                ),
+                child: CinematicIcon(
+                  glyph: speaking ? CinematicGlyph.stop : CinematicGlyph.echo,
+                  size: 18,
+                  accent: accent,
+                  framed: false,
+                ),
+              ),
+            ),
+          ),
+        );
+      },
+    );
   }
 }
 

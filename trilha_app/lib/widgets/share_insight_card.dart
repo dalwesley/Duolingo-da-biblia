@@ -158,11 +158,13 @@ Future<void> shareInsightImage({
   required GlobalKey boundaryKey,
   required String insight,
   String? verseRef,
+  List<String> facts = const [],
+  String factsLabel = '',
 }) async {
   ActHaptics.light();
   await Future<void>.delayed(const Duration(milliseconds: 50));
   await WidgetsBinding.instance.endOfFrame;
-  final text = _insightShareText(insight, verseRef);
+  final text = _insightShareText(insight, verseRef, facts, factsLabel);
   final boundary =
       boundaryKey.currentContext?.findRenderObject() as RenderRepaintBoundary?;
   if (boundary == null) {
@@ -185,14 +187,34 @@ Future<void> shareInsightImage({
   );
 }
 
-String _insightShareText(String insight, String? verseRef) {
+/// Legenda que vai junto da imagem. Frase e referência já estão na pintura;
+/// a legenda leva o que a imagem não mostra: os fatos do texto.
+String _insightShareText(
+  String insight,
+  String? verseRef,
+  List<String> facts,
+  String factsLabel,
+) {
   final line = insight.trim();
   final ref = (verseRef ?? '').trim();
-  final buf = StringBuffer('Hoje: $line');
-  if (ref.isNotEmpty) {
-    buf.write('\n\n— $ref');
+  final lines = [
+    for (final f in facts)
+      if (f.trim().isNotEmpty) f.trim(),
+  ];
+  final buf = StringBuffer(line);
+  if (lines.isNotEmpty) {
+    final label = factsLabel.trim();
+    final head = [
+      if (label.isNotEmpty) label,
+      if (ref.isNotEmpty) '($ref)',
+    ].join(' ');
+    buf.write('\n\n');
+    if (head.isNotEmpty) buf.write('$head\n');
+    buf.write(lines.map((f) => '• $f').join('\n'));
+  } else if (ref.isNotEmpty) {
+    buf.write('\n— $ref');
   }
-  buf.write('\n\nCena curta no Stway · stway.com.br');
+  buf.write('\n\nstway.com.br');
   return buf.toString();
 }
 
@@ -203,7 +225,9 @@ Future<void> shareTodayCard(
   required String insight,
   String? verseRef,
   String? art,
+  List<String> facts = const [],
 }) async {
+  final factsLabel = context.l10n.lessonFactsLabel;
   final overlay = Overlay.maybeOf(context, rootOverlay: true);
   if (overlay == null) return;
   // Tudo que o card desenha já decodificado: a captura sai logo depois de
@@ -231,12 +255,17 @@ Future<void> shareTodayCard(
       child: SizedBox(
         width: size.width,
         height: size.height,
-        child: RepaintBoundary(
-          key: key,
-          child: ShareInsightCard(
-            insight: insight,
-            verseRef: verseRef,
-            art: art,
+        // Sem Material acima, o Text do overlay herda o estilo de erro
+        // (sublinhado amarelo) — saía na marca STWAY da imagem.
+        child: Material(
+          type: MaterialType.transparency,
+          child: RepaintBoundary(
+            key: key,
+            child: ShareInsightCard(
+              insight: insight,
+              verseRef: verseRef,
+              art: art,
+            ),
           ),
         ),
       ),
@@ -250,6 +279,8 @@ Future<void> shareTodayCard(
       boundaryKey: key,
       insight: insight,
       verseRef: verseRef,
+      facts: facts,
+      factsLabel: factsLabel,
     );
   } finally {
     entry.remove();

@@ -63,6 +63,9 @@ class TopBar extends StatelessWidget implements PreferredSizeWidget {
   /// Cor do leading/back. Padrão [AppRoles.chrome] — igual em todas as abas.
   final Color? chromeAccent;
 
+  /// Cor do título (ex.: luz do modo no gesto da cena). Só no modo [inline].
+  final Color? titleColor;
+
   /// Papel próprio da barra (ex.: leitor bíblico). Só no modo [inline].
   final TopBarSurface? surface;
 
@@ -96,6 +99,7 @@ class TopBar extends StatelessWidget implements PreferredSizeWidget {
     this.showLeading = true,
     this.showTrailingAvatar = false,
     this.chromeAccent,
+    this.titleColor,
     this.surface,
     this.onTrailingTap,
     this.trailingGlyph,
@@ -141,6 +145,7 @@ class TopBar extends StatelessWidget implements PreferredSizeWidget {
               showLeading: showLeading,
               showTrailingAvatar: showTrailingAvatar,
               chromeAccent: mark,
+              titleColor: titleColor,
               surface: surface,
               onTrailingTap: onTrailingTap,
               trailingGlyph: trailingGlyph,
@@ -254,6 +259,7 @@ class _InlineChrome extends StatelessWidget {
   final bool showLeading;
   final bool showTrailingAvatar;
   final Color chromeAccent;
+  final Color? titleColor;
   final TopBarSurface? surface;
   final VoidCallback? onTrailingTap;
   final CinematicGlyph? trailingGlyph;
@@ -278,6 +284,7 @@ class _InlineChrome extends StatelessWidget {
     required this.showLeading,
     required this.showTrailingAvatar,
     required this.chromeAccent,
+    this.titleColor,
     this.surface,
     this.onTrailingTap,
     this.trailingGlyph,
@@ -296,7 +303,11 @@ class _InlineChrome extends StatelessWidget {
       borderRadius: BorderRadius.circular(AppMetrics.cardRadius),
       child: Container(
         constraints: const BoxConstraints(minHeight: kTopBarInlineHeight),
-        padding: const EdgeInsets.symmetric(horizontal: 4, vertical: 4),
+        // Com faixa: a linha sobe um pouco e a faixa encaixa na sobra de
+        // baixo, sob o título — a barra não cresce.
+        padding: bottom == null
+            ? const EdgeInsets.symmetric(horizontal: 4, vertical: 4)
+            : const EdgeInsets.fromLTRB(4, 2, 4, 6),
         decoration: BoxDecoration(
           color: surface?.fill ?? appearance.navBarFill.withValues(alpha: 1),
           borderRadius: BorderRadius.circular(AppMetrics.cardRadius),
@@ -304,14 +315,17 @@ class _InlineChrome extends StatelessWidget {
         ),
         child: bottom == null
             ? row
-            : Column(
-                mainAxisSize: MainAxisSize.min,
-                crossAxisAlignment: CrossAxisAlignment.stretch,
+            : Stack(
+                clipBehavior: Clip.none,
                 children: [
                   row,
-                  Padding(
-                    padding: const EdgeInsets.fromLTRB(10, 6, 10, 6),
-                    child: bottom,
+                  // Começa no título (voltar 36 + 8) e vai até a borda das
+                  // lâmpadas.
+                  Positioned(
+                    left: onBack != null ? 44 : 10,
+                    right: 6,
+                    bottom: 2,
+                    child: bottom!,
                   ),
                 ],
               ),
@@ -357,6 +371,7 @@ class _InlineChrome extends StatelessWidget {
             onDark: onDark,
             onTap: onTitleTap,
             surface: surface,
+            color: titleColor,
           ),
         ),
         if (trailing != null) ...[
@@ -440,6 +455,7 @@ class _TitleBlock extends StatelessWidget {
   final bool onDark;
   final VoidCallback? onTap;
   final TopBarSurface? surface;
+  final Color? color;
 
   const _TitleBlock({
     required this.title,
@@ -448,6 +464,7 @@ class _TitleBlock extends StatelessWidget {
     required this.onDark,
     this.onTap,
     this.surface,
+    this.color,
   });
 
   @override
@@ -525,6 +542,7 @@ class _TitleBlock extends StatelessWidget {
             size: 20,
             height: 1.05,
             color:
+                color ??
                 surface?.ink ??
                 (onDark ? AppColors.textOnDark : AppColors.text),
           ),
