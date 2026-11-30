@@ -263,9 +263,9 @@ function activityCell(u) {
 
 function buildOf(u) {
   const b = Number(String(u.buildNumber || '').trim());
-  if (b) return b;
-  const m = String(u.appVersion || '').match(/\((\d+)\)/);
-  return m ? Number(m[1]) : 0;
+  const raw = b || Number(String(u.appVersion || '').match(/\((\d+)\)/)?.[1] || 0);
+  // iOS usa 1000 + build (1051 = build 51): compara tudo na mesma régua.
+  return raw >= 1000 ? raw - 1000 : raw;
 }
 
 /** Marcas que os filtros rápidos usam (uma string por linha). */
@@ -315,7 +315,7 @@ function versionCell(u, latestBuild = 0) {
   const tone = b && b <= OLD_BUILD_MAX ? ' is-old' : b && latestBuild && b < latestBuild ? ' is-outdated' : '';
   const title = tone === ' is-old'
     ? ' title="Build antigo: perde cenas emprestadas. Peça para atualizar."'
-    : tone ? ` title="Loja já tem o build ${latestBuild}"` : '';
+    : tone ? ` title="Já existe o build ${latestBuild}"` : '';
   return `<code class="us-uid${tone}"${title}>${escapeHtml(label)}</code>`;
 }
 
@@ -890,7 +890,9 @@ export async function renderUsersPage(root) {
         mods[l.uid] = mods[l.uid] || { warnings: 0 };
         mods[l.uid].warnings += 1;
       }
-      latestBuild = Number(release?.latestBuild) || 0;
+      // O app 1.0.50+ não usa mais o painel para o aviso: o build mais novo é o
+      // maior visto entre as contas (o do painel só vale se for maior).
+      latestBuild = Math.max(Number(release?.latestBuild) || 0, ...users.map(buildOf));
       // Último relato com cada campo — cobre contas sem sync recente do perfil.
       const fromReport = {};
       for (const r of reports) {

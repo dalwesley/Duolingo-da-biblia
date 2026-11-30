@@ -292,8 +292,8 @@ export async function renderDashboard(root, navigate) {
 
       ${isAdmin ? `
       <details class="ez-panel soft ez-advanced-panel">
-        <summary>Versão do app (lojas) · ${escapeHtml(r.latestVersion || '—')} build ${escapeHtml(String(r.latestBuild ?? '—'))}${r.minBuild ? ` · mínimo ${escapeHtml(String(r.minBuild))}` : ''} · catálogo v${escapeHtml(String(meta?.version ?? 0))}</summary>
-        <p class="ez-hint">Quando subir build novo, aumente <code>latestBuild</code>. Use <code>minBuild</code> só para forçar update.</p>
+        <summary>Aviso de atualização (só app até 1.0.49) · build ${escapeHtml(String(r.latestBuild ?? '—'))}${r.minBuild ? ` · mínimo ${escapeHtml(String(r.minBuild))}` : ''} · catálogo v${escapeHtml(String(meta?.version ?? 0))}</summary>
+        <p class="ez-hint">Da 1.0.50 em diante o app compara a versão instalada com a da loja e usa um texto fixo: nada aqui muda o aviso dele. Estes campos só valem para quem ainda está na 1.0.49 ou antes. Não precisa mexer a cada versão.</p>
         <p class="ez-hint">Catálogo de conteúdo: <strong>v${escapeHtml(String(meta?.version ?? 0))}</strong> · atualizado ${escapeHtml(formatDate(meta?.updatedAt))}. Sobe sozinho a cada edição; o app baixa o conteúdo de novo quando ele muda.</p>
         <form id="app-release-form" class="ez-form" style="margin-top:12px;display:grid;gap:10px;max-width:520px">
           <label><span>Ativo</span><input type="checkbox" name="enabled" ${r.enabled !== false ? 'checked' : ''} /></label>

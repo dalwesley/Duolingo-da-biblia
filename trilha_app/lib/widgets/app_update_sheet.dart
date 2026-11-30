@@ -16,8 +16,6 @@ Future<bool> showAppUpdateSheet(
   if (!status.updateAvailable) return false;
   final result = await showAppSheet<bool>(
     context,
-    isDismissible: status.kind != AppUpdateKind.force,
-    enableDrag: status.kind != AppUpdateKind.force,
     builder: (_) => _AppUpdateSheet(status: status),
   );
   return result == true;
@@ -28,69 +26,58 @@ class _AppUpdateSheet extends StatelessWidget {
 
   const _AppUpdateSheet({required this.status});
 
-  bool get _force => status.kind == AppUpdateKind.force;
-
   @override
   Widget build(BuildContext context) {
     final a = Appearance.of(context);
-    // Obrigatório = risco; opcional = aviso neutro (amarelo só no CTA).
-    final accent = _force ? AppRoles.risk : a.chrome;
+    // Aviso neutro: amarelo só no CTA.
+    final accent = a.chrome;
 
-    return PopScope(
-      canPop: !_force,
-      child: AppSheetPanel(
-        tint: _force ? accent : null,
-        child: Column(
-          mainAxisSize: MainAxisSize.min,
-          children: [
-            AppSheetHeader(
-              face: _force ? CloudFace.triste : CloudFace.feliz,
-              center: true,
+    return AppSheetPanel(
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          AppSheetHeader(
+            face: CloudFace.feliz,
+            center: true,
 
-              eyebrow: context.l10n.updateEyebrow,
-              eyebrowColor: _force ? accent : null,
-              title: _force
-                  ? context.l10n.updateForceTitle
-                  : context.l10n.updateSoftTitle,
-              subtitle: status.message,
-            ),
-            const SizedBox(height: 16),
-            _VersionLane(
-              local: status.localLabel,
-              latest: status.latestLabel,
-              accent: accent,
-            ),
-            const SizedBox(height: 20),
-            CopperCta(
-              label: context.l10n.updateNow,
-              onTap: () async {
-                final ok = await AppUpdateService.openStore(status.storeUrl);
-                if (!context.mounted) return;
-                if (!ok) {
-                  showAppToastFor(
-                    context,
-                    message: context.l10n.updateStoreOpenFailed,
-                    glyph: CinematicGlyph.wrong,
-                    tone: AppToastTone.warn,
-                  );
-                  return;
-                }
-                if (!_force) Navigator.of(context).pop(true);
-              },
-            ),
-            if (!_force) ...[
-              const SizedBox(height: 8),
-              TextCta(
-                label: context.l10n.commonNotNow,
-                color: a.textFaint,
-                onTap: () async {
-                  await AppUpdateService.snoozeSoftPrompt();
-                  if (context.mounted) Navigator.of(context).pop(false);
-                },
-              ),
-            ],
-          ],
-        ),
+            eyebrow: context.l10n.updateEyebrow,
+            title: context.l10n.updateSoftTitle,
+            subtitle: status.message,
+          ),
+          const SizedBox(height: 16),
+          _VersionLane(
+            local: status.localLabel,
+            latest: status.latestLabel,
+            accent: accent,
+          ),
+          const SizedBox(height: 20),
+          CopperCta(
+            label: context.l10n.updateNow,
+            onTap: () async {
+              final ok = await AppUpdateService.openStore(status.storeUrl);
+              if (!context.mounted) return;
+              if (!ok) {
+                showAppToastFor(
+                  context,
+                  message: context.l10n.updateStoreOpenFailed,
+                  glyph: CinematicGlyph.wrong,
+                  tone: AppToastTone.warn,
+                );
+                return;
+              }
+              Navigator.of(context).pop(true);
+            },
+          ),
+          const SizedBox(height: 8),
+          TextCta(
+            label: context.l10n.commonNotNow,
+            color: a.textFaint,
+            onTap: () async {
+              await AppUpdateService.snoozeSoftPrompt();
+              if (context.mounted) Navigator.of(context).pop(false);
+            },
+          ),
+        ],
       ),
     );
   }
