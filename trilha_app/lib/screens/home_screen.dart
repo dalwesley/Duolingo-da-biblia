@@ -1265,109 +1265,29 @@ class _CatalogUnavailable extends StatelessWidget {
   }
 }
 
-/// Skeleton exibido enquanto o catálogo de trilhas carrega — espelha o layout
-/// real da home para evitar tela preta na abertura.
-class _HomeSkeleton extends StatefulWidget {
+/// Carregando o catálogo: só o Anan, no lugar do herói. Reserva as mesmas
+/// alturas do conteúdo real para a nuvem não pular quando a home chega.
+class _HomeSkeleton extends StatelessWidget {
   const _HomeSkeleton();
 
   @override
-  State<_HomeSkeleton> createState() => _HomeSkeletonState();
-}
-
-class _HomeSkeletonState extends State<_HomeSkeleton>
-    with SingleTickerProviderStateMixin {
-  late final AnimationController _shimmer;
-
-  @override
-  void initState() {
-    super.initState();
-    _shimmer = AnimationController(
-      vsync: this,
-      duration: const Duration(milliseconds: 1300),
-    )..repeat();
-  }
-
-  @override
-  void dispose() {
-    _shimmer.dispose();
-    super.dispose();
-  }
-
-  @override
   Widget build(BuildContext context) {
-    return ListView(
-      padding: EdgeInsets.fromLTRB(
-        AppSpace.screen + contentGutterOf(MediaQuery.sizeOf(context).width),
-        MediaQuery.viewPaddingOf(context).top + AppSpace.sm,
-        AppSpace.screen + contentGutterOf(MediaQuery.sizeOf(context).width),
-        scrollPaddingBelowNav(context),
+    return Padding(
+      padding: EdgeInsets.only(
+        top: MediaQuery.viewPaddingOf(context).top +
+            AppSpace.sm +
+            HeroContinueCard.homeHeaderReserve +
+            AppSpace.lg,
       ),
-      physics: const NeverScrollableScrollPhysics(),
-      children: [
-        // Mesmas alturas do conteúdo real — sem pulo quando carrega.
-        _ShimmerBox(
-          controller: _shimmer,
-          height: HeroContinueCard.homeHeaderReserve,
-        ),
-        const SizedBox(height: AppSpace.lg),
-        SizedBox(
+      child: Align(
+        alignment: Alignment.topCenter,
+        child: SizedBox(
           height: HeroContinueCard.stageHeight(context),
-          child: Stack(
-            alignment: Alignment.center,
-            children: [
-              Positioned.fill(
-                child: _ShimmerBox(
-                  controller: _shimmer,
-                  height: HeroContinueCard.stageHeight(context),
-                  radius: AppMetrics.heroRadius,
-                ),
-              ),
-              const CloudMascot(face: CloudFace.carregando, size: 112),
-            ],
+          child: const Center(
+            child: CloudMascot(face: CloudFace.carregando, size: 112),
           ),
         ),
-        const SizedBox(height: AppSpace.section),
-        _ShimmerBox(controller: _shimmer, height: 96),
-      ],
-    );
-  }
-}
-
-class _ShimmerBox extends StatelessWidget {
-  final AnimationController controller;
-  final double height;
-  final double radius;
-
-  const _ShimmerBox({
-    required this.controller,
-    required this.height,
-    this.radius = AppMetrics.cardRadius,
-  });
-
-  @override
-  Widget build(BuildContext context) {
-    final a = Appearance.of(context);
-    final base = Color.lerp(a.cardFill, a.text, 0.03)!;
-    final highlight = Color.lerp(a.cardFill, a.text, 0.1)!;
-
-    return AnimatedBuilder(
-      animation: controller,
-      builder: (context, _) {
-        final t = controller.value;
-        return Container(
-          height: height,
-          decoration: BoxDecoration(
-            borderRadius: BorderRadius.circular(radius),
-            border: Border.all(color: a.cardBorder),
-            gradient: LinearGradient(
-              begin: Alignment(-1 + 2 * t, 0),
-              end: Alignment(1 + 2 * t, 0),
-              colors: [base, highlight, base],
-              stops: const [0.35, 0.5, 0.65],
-            ),
-          ),
-        );
-      },
+      ),
     );
   }
 }
