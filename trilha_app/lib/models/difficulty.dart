@@ -85,6 +85,16 @@ enum TrailDifficulty {
     };
   }
 
+  /// Exemplo de pergunta sobre o mesmo versículo (Gn 1:3) — mostra na
+  /// escolha de modo o que muda de uma leitura para a outra.
+  String get examplePt {
+    return switch (this) {
+      TrailDifficulty.semente => L10n.current.modeSementeExample,
+      TrailDifficulty.caminhada => L10n.current.modeCaminhadaExample,
+      TrailDifficulty.profundezas => L10n.current.modeProfundezasExample,
+    };
+  }
+
   static TrailDifficulty? fromId(String? id) {
     if (id == null) return null;
     for (final d in TrailDifficulty.values) {

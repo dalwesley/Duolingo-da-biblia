@@ -3,6 +3,7 @@ import 'dart:math' as math;
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:provider/provider.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 import '../data/curated_trails.dart';
 import '../data/entry_trails.dart';
 import '../l10n/app_language.dart';
@@ -128,6 +129,12 @@ class _CelebrationScreenState extends State<CelebrationScreen>
   bool _leaving = false;
   String? _medalLine;
   CharacterSeal? _newSeal;
+
+  /// Fala do Anan que mostra a escada dos modos a quem foi bem em
+  /// Observação (no lugar da fala comum, até [_modeHintMax] vezes).
+  String? _modeHint;
+  static const _modeHintMax = 3;
+  static const _modeHintSeenKey = 'mode_hint_seen';
 
   /// Postal revelado por esta cena (1ª vez), mostrado depois da contagem.
   Postcard? _newPostcard;
@@ -882,6 +889,8 @@ class _CelebrationScreenState extends State<CelebrationScreen>
       await progress.markTrailModeCleared(widget.trailSlug, current.id);
       if (mounted) setState(() => _trailComplete = true);
       await _sealBookOfChapterTrail(progress, trail);
+    } else if (current == TrailDifficulty.semente) {
+      await _resolveModeHint(progress);
     }
 
     // Sugere próximo modo só após concluir a trilha neste modo.
@@ -894,6 +903,30 @@ class _CelebrationScreenState extends State<CelebrationScreen>
       _currentMode = current;
       _nextMode = next;
       _nextMeta = meta;
+    });
+  }
+
+  /// Foi bem em Observação no meio da trilha: o Anan conta que há mais
+  /// duas leituras. Quem já domina Observação ouve que pode começar a
+  /// próxima trilha em Compreensão.
+  Future<void> _resolveModeHint(ProgressService progress) async {
+    if (widget.failed || widget.isBoss || _noProgress) return;
+    if (widget.total <= 0 || widget.correct * 100 < widget.total * 80) return;
+    if (_newSeal != null) return;
+    try {
+      final prefs = await SharedPreferences.getInstance();
+      final seen = prefs.getInt(_modeHintSeenKey) ?? 0;
+      if (seen >= _modeHintMax) return;
+      await prefs.setInt(_modeHintSeenKey, seen + 1);
+    } catch (_) {
+      return;
+    }
+    if (!mounted) return;
+    final l10n = context.l10n;
+    setState(() {
+      _modeHint = progress.observationMastered
+          ? l10n.mascotModeHintMastered
+          : l10n.mascotModeHint;
     });
   }
 
@@ -1172,17 +1205,19 @@ class _CelebrationScreenState extends State<CelebrationScreen>
                         streakGoal: progress.settings.streakGoal,
                         pct: pct,
                         denseStats: true,
-                        mascot:
-                            widget.failed ||
-                                compact ||
-                                (_hook?.hasEcho ?? false)
+                        // A fala dos modos vale até em tela baixa: é rara
+                        // (3 vezes) e a coluna rola se faltar espaço.
+                        mascot: widget.failed || (_hook?.hasEcho ?? false)
                             ? null
-                            : MascotMessages.celebration(
-                                isBoss: isBoss,
-                                pct: pct,
-                                perfect: widget.perfect,
-                                isReplay: widget.isReplay,
-                              ),
+                            : _modeHint ??
+                                  (compact
+                                      ? null
+                                      : MascotMessages.celebration(
+                                          isBoss: isBoss,
+                                          pct: pct,
+                                          perfect: widget.perfect,
+                                          isReplay: widget.isReplay,
+                                        )),
                       );
                       Widget titled(Widget child) => FadeTransition(
                         opacity: _titleOpacity,

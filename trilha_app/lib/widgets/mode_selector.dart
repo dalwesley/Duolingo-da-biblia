@@ -11,15 +11,14 @@ import '../theme/app_theme.dart';
 import '../utils/appearance.dart';
 import '../utils/difficulty_visuals.dart';
 import '../utils/trail_progress.dart';
-import 'act_feel.dart';
-import 'app_sheet.dart';
 import 'cinematic_icon.dart';
+import 'mode_page.dart';
 import 'ui_primitives.dart';
 
 /// Modo de estudo — uma escolha, uma regra, uma aparência.
 ///
-/// - [ModeBanner]: faixa compacta no mapa da trilha; abre [showModeSheet].
-/// - [ModeCarousel]: os três portais (sheet e primeira escolha).
+/// - [ModeBanner]: faixa compacta no mapa da trilha; abre [showModePage].
+/// - [ModeDescent] (mode_page.dart): os três modos na página de escolha.
 /// - [ModeSwitch.select]: a única regra de troca.
 
 /// Estado de um modo para a trilha atual.
@@ -176,463 +175,15 @@ class ModeSwitch {
   }
 }
 
-/// Sheet "Modo de estudo" — a mesma no mapa da trilha e em Ajustes.
-Future<void> showModeSheet(
-  BuildContext context, {
-  required String trailSlug,
-  required String trailTitle,
-  List<String> missionSlugs = const [],
-  Color? tint,
-}) {
-  ActHaptics.tap();
-  // Sem modo em foco, a sheet fica neutra — amarelo é só ação.
-  final tone = tint;
-  return showAppSheet<void>(
-    context,
-    builder: (sheetContext) => AppSheetPanel(
-      tint: tone,
-      padding: const EdgeInsets.fromLTRB(0, AppSpace.md, 0, AppSpace.lg),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        mainAxisSize: MainAxisSize.min,
-        children: [
-          Padding(
-            padding: const EdgeInsets.symmetric(horizontal: AppSpace.xl),
-            child: AppSheetHeader(
-              eyebrow: context.l10n.modeSheetEyebrow,
-              eyebrowColor: tone,
-              title: context.l10n.modeSheetTitle,
-              subtitle: trailTitle,
-            ),
-          ),
-          const SizedBox(height: AppSpace.lg),
-          ModeCarousel(
-            trailSlug: trailSlug,
-            missionSlugs: missionSlugs,
-            onCommitted: (_) => Navigator.of(sheetContext).maybePop(),
-          ),
-        ],
-      ),
-    ),
-  );
-}
-
-// ─────────────────────────────────────────────────────────────────────────
-// Carrossel de portais
-// ─────────────────────────────────────────────────────────────────────────
-
-/// Três portais, um por modo — deslize para conhecer, confirme no botão.
-///
-/// O vizinho aparece na borda (convite a deslizar); o portal em foco
-/// respira, e sua cena corre: luzes que sobem (Observação), um pulso que
-/// liga a constelação (Compreensão), ondas que descem fundo (Interpretação).
-class ModeCarousel extends StatefulWidget {
-  final String trailSlug;
-  final List<String> missionSlugs;
-  final double height;
-  final ValueChanged<TrailDifficulty>? onCommitted;
-
-  const ModeCarousel({
-    super.key,
-    required this.trailSlug,
-    this.missionSlugs = const [],
-    this.height = 372,
-    this.onCommitted,
-  });
-
-  @override
-  State<ModeCarousel> createState() => _ModeCarouselState();
-}
-
-class _ModeCarouselState extends State<ModeCarousel>
-    with TickerProviderStateMixin {
-  static const _modes = TrailDifficulty.values;
-
-  late final PageController _pages;
-  late final AnimationController _life;
-  late final AnimationController _nudge;
-  int _page = 0;
-  bool _busy = false;
-
-  @override
-  void initState() {
-    super.initState();
-    final progress = context.read<ProgressService>();
-    final statuses = ModeStatus.forTrail(progress, widget.trailSlug);
-    final i = statuses.indexWhere((s) => s.current);
-    _page = i < 0 ? 0 : i;
-    _pages = PageController(viewportFraction: 0.80, initialPage: _page);
-    _life = AnimationController(
-      vsync: this,
-      duration: const Duration(seconds: 8),
-    )..repeat();
-    _nudge = AnimationController(vsync: this, duration: AppMotion.slow);
-  }
-
-  @override
-  void dispose() {
-    _pages.dispose();
-    _life.dispose();
-    _nudge.dispose();
-    super.dispose();
-  }
-
-  double get _offset {
-    if (!_pages.hasClients || !_pages.position.haveDimensions) {
-      return _page.toDouble();
-    }
-    return _pages.page ?? _page.toDouble();
-  }
-
-  void _goTo(int i) {
-    _pages.animateToPage(i, duration: AppMotion.slow, curve: AppMotion.enter);
-  }
-
-  Future<void> _confirm(ModeStatus s) async {
-    if (_busy) return;
-    if (s.locked) {
-      ActHaptics.tap();
-      _nudge.forward(from: 0);
-      return;
-    }
-    setState(() => _busy = true);
-    final ok = await ModeSwitch.select(
-      context,
-      trailSlug: widget.trailSlug,
-      d: s.difficulty,
-      missionSlugs: widget.missionSlugs,
-    );
-    if (!mounted) return;
-    setState(() => _busy = false);
-    if (!ok) return;
-    ActHaptics.confirm();
-    widget.onCommitted?.call(s.difficulty);
-  }
-
-  String _ctaLabel(ModeStatus s, bool firstPick) {
-    final name = s.difficulty.labelPt;
-    if (s.locked) return s.lockHint;
-    final l10n = context.l10n;
-    if (firstPick) return l10n.modeCtaStart(name);
-    if (s.current) return l10n.modeCtaContinue(name);
-    if (s.cleared) return l10n.modeCtaReview(name);
-    return l10n.modeCtaStudy(name);
-  }
-
-  @override
-  Widget build(BuildContext context) {
-    final progress = context.watch<ProgressService>();
-    final statuses = ModeStatus.forTrail(
-      progress,
-      widget.trailSlug,
-      missionSlugs: widget.missionSlugs,
-    );
-    final firstPick = !progress.hasDifficultyForTrail(widget.trailSlug);
-
-    // CTA e nota seguem a página focada (onPageChanged vira na metade do
-    // arrasto, igual a offset.round()); só portais e pontos acompanham o
-    // dedo frame a frame.
-    final status = statuses[_page.clamp(0, _modes.length - 1)];
-
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.stretch,
-      mainAxisSize: MainAxisSize.min,
-      children: [
-        SizedBox(
-          height: widget.height,
-          child: AnimatedBuilder(
-            animation: Listenable.merge([_pages, _nudge]),
-            builder: (context, _) {
-              final offset = _offset;
-              final focused = offset.round().clamp(0, _modes.length - 1);
-              return PageView.builder(
-                controller: _pages,
-                itemCount: _modes.length,
-                clipBehavior: Clip.none,
-                onPageChanged: (i) {
-                  ActHaptics.tap();
-                  setState(() => _page = i);
-                },
-                itemBuilder: (context, i) {
-                  final delta = (offset - i).clamp(-1.0, 1.0);
-                  final focus = 1 - delta.abs();
-                  var shake = 0.0;
-                  if (i == focused && _nudge.isAnimating) {
-                    final t = _nudge.value;
-                    shake = math.sin(t * math.pi * 6) * 7 * (1 - t);
-                  }
-                  final scale = 1 - 0.10 * delta.abs();
-                  return GestureDetector(
-                    onTap: () =>
-                        i == focused ? _confirm(statuses[i]) : _goTo(i),
-                    child: Transform(
-                      alignment: delta > 0
-                          ? Alignment.centerRight
-                          : Alignment.centerLeft,
-                      transform: Matrix4.identity()
-                        ..setEntry(3, 2, 0.0012)
-                        ..translateByDouble(shake, 0, 0, 1)
-                        ..rotateY(delta * 0.32)
-                        ..scaleByDouble(scale, scale, 1, 1),
-                      child: Padding(
-                        padding: const EdgeInsets.symmetric(horizontal: 6),
-                        child: _ModePortal(
-                          status: statuses[i],
-                          focus: focus,
-                          parallax: delta,
-                          life: _life,
-                          alive: i == focused,
-                        ),
-                      ),
-                    ),
-                  );
-                },
-              );
-            },
-          ),
-        ),
-        const SizedBox(height: AppSpace.lg),
-        AnimatedBuilder(
-          animation: _pages,
-          builder: (context, _) =>
-              _ModeDots(offset: _offset, statuses: statuses, onTap: _goTo),
-        ),
-        const SizedBox(height: AppSpace.lg),
-        Padding(
-          padding: const EdgeInsets.symmetric(horizontal: AppSpace.xl),
-          child: status.locked
-              ? GhostCta(
-                  label: _ctaLabel(status, firstPick),
-                  leading: CinematicGlyph.lock,
-                  expanded: true,
-                  matchCopper: true,
-                  onTap: _busy ? null : () => _confirm(status),
-                )
-              : CopperCta(
-                  label: _ctaLabel(status, firstPick),
-                  busy: _busy,
-                  onTap: () => _confirm(status),
-                ),
-        ),
-        const SizedBox(height: AppSpace.md),
-        Padding(
-          padding: const EdgeInsets.symmetric(horizontal: AppSpace.xl),
-          child: Text(
-            ModeSwitch.footnote(progress, widget.trailSlug),
-            textAlign: TextAlign.center,
-            style: AppTypography.label(
-              size: 11,
-              color: Appearance.of(context).textFaint,
-              letterSpacing: 0.2,
-            ),
-          ),
-        ),
-      ],
-    );
-  }
-}
-
-/// Um portal: cena viva de fundo, emblema que respira, nome, pergunta,
-/// descrição, habilidades e progresso.
-class _ModePortal extends StatelessWidget {
-  final ModeStatus status;
-  final double focus;
-  final double parallax;
-  final Animation<double> life;
-  final bool alive;
-
-  const _ModePortal({
-    required this.status,
-    required this.focus,
-    required this.parallax,
-    required this.life,
-    required this.alive,
-  });
-
-  @override
-  Widget build(BuildContext context) {
-    // Portal = cena escura + véu noturno: tinta clara fixa em todos os looks.
-    final a = AppearanceStyle.resolve(AppearanceMode.night);
-    final page = Appearance.of(context);
-    final d = status.difficulty;
-    final accent = DifficultyVisuals.accentFor(d);
-    final onSky = DifficultyVisuals.onSky(accent);
-    final locked = status.locked;
-    final running = alive && !locked;
-    final badge = status.badge;
-
-    Widget scene(double t) => CustomPaint(
-      painter: ModeScenePainter(
-        difficulty: d,
-        color: accent,
-        t: t,
-        intensity: 0.35 + 0.65 * focus,
-        parallax: parallax,
-        locked: locked,
-      ),
-    );
-
-    return Appearance(
-      style: a,
-      mode: AppearanceMode.night,
-      child: DecoratedBox(
-        decoration: BoxDecoration(
-          borderRadius: BorderRadius.circular(AppMetrics.heroRadius),
-          border: Border.all(
-            color: onSky.withValues(alpha: locked ? 0.22 : 0.25 + 0.55 * focus),
-            width: 1.4,
-          ),
-          boxShadow: [
-            BoxShadow(
-              color: accent.withValues(alpha: locked ? 0.06 : 0.30 * focus),
-              blurRadius: 34,
-              spreadRadius: -6,
-              offset: const Offset(0, 14),
-            ),
-          ],
-        ),
-        child: ClipRRect(
-          borderRadius: BorderRadius.circular(AppMetrics.heroRadius - 1),
-          child: Stack(
-            fit: StackFit.expand,
-            children: [
-              ArtLift(
-                page: page,
-                child: Stack(
-                  fit: StackFit.expand,
-                  children: [
-                    RepaintBoundary(
-                      child: running
-                          ? AnimatedBuilder(
-                              animation: life,
-                              builder: (context, _) => scene(life.value),
-                            )
-                          : scene(0),
-                    ),
-                    // Véu inferior: texto sempre legível sobre a cena.
-                    DecoratedBox(
-                      decoration: BoxDecoration(
-                        gradient: LinearGradient(
-                          begin: Alignment.topCenter,
-                          end: Alignment.bottomCenter,
-                          stops: const [0.35, 1],
-                          colors: [
-                            AppColors.night.withValues(alpha: 0),
-                            AppColors.night.withValues(alpha: 0.88),
-                          ],
-                        ),
-                      ),
-                    ),
-                  ],
-                ),
-              ),
-              Padding(
-                padding: const EdgeInsets.fromLTRB(20, 18, 20, 20),
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Row(
-                      children: [
-                        Text(
-                          context.l10n.modeOrdinal(d.ordinalPt),
-                          style: AppTypography.label(
-                            size: 11,
-                            letterSpacing: 2.2,
-                            color: onSky.withValues(alpha: locked ? 0.5 : 0.9),
-                          ),
-                        ),
-                        const Spacer(),
-                        if (badge != null)
-                          _GlassPill(
-                            text: badge,
-                            accent: accent,
-                            solid: status.current,
-                            glyph: locked
-                                ? CinematicGlyph.lock
-                                : status.cleared
-                                ? CinematicGlyph.check
-                                : null,
-                          ),
-                      ],
-                    ),
-                    Expanded(
-                      child: Center(
-                        child: Transform.translate(
-                          offset: Offset(parallax * -24, 0),
-                          child: _Halo(
-                            difficulty: d,
-                            accent: accent,
-                            locked: locked,
-                            life: running ? life : null,
-                          ),
-                        ),
-                      ),
-                    ),
-                    Text(
-                      d.labelPt,
-                      style: AppTypography.display(
-                        size: 28,
-                        height: 1.05,
-                        color: locked ? a.textFaint : a.text,
-                      ),
-                    ),
-                    const SizedBox(height: 4),
-                    Text(
-                      d.taglinePt,
-                      style: AppTypography.body(
-                        size: 14,
-                        weight: FontWeight.w800,
-                        color: locked ? a.textFaint : onSky,
-                      ),
-                    ),
-                    const SizedBox(height: 6),
-                    Text(
-                      d.blurbPt,
-                      maxLines: 2,
-                      overflow: TextOverflow.ellipsis,
-                      style: AppTypography.body(
-                        size: 13,
-                        height: 1.35,
-                        color: locked ? a.textFaint : a.textSecondary,
-                      ),
-                    ),
-                    const SizedBox(height: 12),
-                    Wrap(
-                      spacing: 6,
-                      runSpacing: 6,
-                      children: [
-                        for (final skill in d.skillsPt)
-                          _SkillChip(text: skill, accent: accent, dim: locked),
-                      ],
-                    ),
-                    if (status.progressLine != null) ...[
-                      const SizedBox(height: 14),
-                      _PortalProgress(status: status, accent: accent),
-                    ],
-                  ],
-                ),
-              ),
-            ],
-          ),
-        ),
-      ),
-    );
-  }
-}
-
-/// Emblema com auréola que respira (ou cadeado, se bloqueado).
+/// Emblema do modo com auréola (faixa do mapa).
 class _Halo extends StatelessWidget {
   final TrailDifficulty difficulty;
   final Color accent;
-  final bool locked;
-  final Animation<double>? life;
   final double size;
 
   const _Halo({
     required this.difficulty,
     required this.accent,
-    this.locked = false,
-    this.life,
     this.size = 112,
   });
 
@@ -640,111 +191,52 @@ class _Halo extends StatelessWidget {
   Widget build(BuildContext context) {
     final onSky = DifficultyVisuals.onSky(accent);
     final core = size * 0.66;
-
-    Widget frame(double breathe) {
-      return SizedBox(
-        width: size,
-        height: size,
-        child: Stack(
-          alignment: Alignment.center,
-          children: [
-            Transform.scale(
-              scale: 1 + 0.07 * breathe,
-              child: Container(
-                width: size * 0.94,
-                height: size * 0.94,
-                decoration: BoxDecoration(
-                  shape: BoxShape.circle,
-                  gradient: RadialGradient(
-                    colors: [
-                      accent.withValues(alpha: locked ? 0.08 : 0.36),
-                      accent.withValues(alpha: 0),
-                    ],
-                  ),
-                ),
+    return SizedBox(
+      width: size,
+      height: size,
+      child: Stack(
+        alignment: Alignment.center,
+        children: [
+          Container(
+            width: size * 0.94,
+            height: size * 0.94,
+            decoration: BoxDecoration(
+              shape: BoxShape.circle,
+              gradient: RadialGradient(
+                colors: [
+                  accent.withValues(alpha: 0.36),
+                  accent.withValues(alpha: 0),
+                ],
               ),
             ),
-            Container(
-              width: core,
-              height: core,
-              decoration: BoxDecoration(
-                shape: BoxShape.circle,
-                color: AppColors.night.withValues(alpha: 0.42),
-                border: Border.all(
-                  color: onSky.withValues(
-                    alpha: locked ? 0.25 : 0.55 + 0.3 * breathe,
-                  ),
-                  width: 1.6,
+          ),
+          Container(
+            width: core,
+            height: core,
+            decoration: BoxDecoration(
+              shape: BoxShape.circle,
+              color: AppColors.night.withValues(alpha: 0.42),
+              border: Border.all(
+                color: onSky.withValues(alpha: 0.7),
+                width: 1.6,
+              ),
+              boxShadow: [
+                BoxShadow(
+                  color: accent.withValues(alpha: 0.33),
+                  blurRadius: size * 0.22,
                 ),
-                boxShadow: locked
-                    ? null
-                    : [
-                        BoxShadow(
-                          color: accent.withValues(
-                            alpha: 0.22 + 0.22 * breathe,
-                          ),
-                          blurRadius: size * 0.22,
-                        ),
-                      ],
-              ),
-              alignment: Alignment.center,
-              child: CinematicIcon(
-                glyph: locked
-                    ? CinematicGlyph.lock
-                    : DifficultyVisuals.glyphFor(difficulty),
-                size: core * (locked ? 0.36 : 0.46),
-                accent: locked ? Appearance.of(context).textFaint : onSky,
-                framed: false,
-                glowing: !locked,
-              ),
+              ],
             ),
-          ],
-        ),
-      );
-    }
-
-    final l = life;
-    if (l == null) return frame(0);
-    return AnimatedBuilder(
-      animation: l,
-      builder: (context, _) =>
-          frame(0.5 + 0.5 * math.sin(l.value * math.pi * 2 * 2)),
-    );
-  }
-}
-
-class _SkillChip extends StatelessWidget {
-  final String text;
-  final Color accent;
-  final bool dim;
-
-  const _SkillChip({
-    required this.text,
-    required this.accent,
-    required this.dim,
-  });
-
-  @override
-  Widget build(BuildContext context) {
-    final a = Appearance.of(context);
-    final onSky = DifficultyVisuals.onSky(accent);
-    return Container(
-      padding: const EdgeInsets.symmetric(horizontal: 9, vertical: 4),
-      decoration: BoxDecoration(
-        color: AppRoles.chrome.withValues(alpha: dim ? 0.04 : 0.08),
-        borderRadius: BorderRadius.circular(AppRadii.pill),
-        border: Border.all(
-          color: onSky.withValues(alpha: dim ? 0.15 : 0.35),
-          width: 1,
-        ),
-      ),
-      child: Text(
-        text,
-        style: AppTypography.label(
-          size: 11,
-          letterSpacing: 0.2,
-          color: dim ? a.textFaint : a.text,
-        ),
+            alignment: Alignment.center,
+            child: CinematicIcon(
+              glyph: DifficultyVisuals.glyphFor(difficulty),
+              size: core * 0.46,
+              accent: onSky,
+              framed: false,
+              glowing: true,
+            ),
+          ),
+        ],
       ),
     );
   }
@@ -754,13 +246,11 @@ class _GlassPill extends StatelessWidget {
   final String text;
   final Color accent;
   final bool solid;
-  final CinematicGlyph? glyph;
 
   const _GlassPill({
     required this.text,
     required this.accent,
     required this.solid,
-    this.glyph,
   });
 
   @override
@@ -779,15 +269,6 @@ class _GlassPill extends StatelessWidget {
       child: Row(
         mainAxisSize: MainAxisSize.min,
         children: [
-          if (glyph != null) ...[
-            CinematicIcon(
-              glyph: glyph!,
-              size: AppMetrics.chipIcon,
-              accent: ink,
-              framed: false,
-            ),
-            const SizedBox(width: 4),
-          ],
           Text(
             text,
             style: AppTypography.label(
@@ -798,101 +279,6 @@ class _GlassPill extends StatelessWidget {
           ),
         ],
       ),
-    );
-  }
-}
-
-/// Barra de progresso que enche ao aparecer + linha de contexto.
-class _PortalProgress extends StatelessWidget {
-  final ModeStatus status;
-  final Color accent;
-
-  const _PortalProgress({required this.status, required this.accent});
-
-  @override
-  Widget build(BuildContext context) {
-    final prev = status.difficulty.previous;
-    final fill = status.locked && prev != null
-        ? DifficultyVisuals.accentFor(prev)
-        : accent;
-    final text = status.progressLine;
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.start,
-      mainAxisSize: MainAxisSize.min,
-      children: [
-        TweenAnimationBuilder<double>(
-          tween: Tween(begin: 0, end: status.fraction),
-          duration: AppMotion.scene,
-          curve: AppMotion.enter,
-          builder: (context, v, _) =>
-              AppProgressBar(value: v, color: fill, height: 6),
-        ),
-        if (text != null) ...[
-          const SizedBox(height: 6),
-          Text(
-            text,
-            maxLines: 2,
-            overflow: TextOverflow.ellipsis,
-            style: AppTypography.label(
-              size: 11,
-              letterSpacing: 0.2,
-              color: Appearance.of(context).textSecondary,
-            ),
-          ),
-        ],
-      ],
-    );
-  }
-}
-
-/// Indicador: três pílulas que se esticam e tomam a cor do modo em foco.
-class _ModeDots extends StatelessWidget {
-  final double offset;
-  final List<ModeStatus> statuses;
-  final ValueChanged<int> onTap;
-
-  const _ModeDots({
-    required this.offset,
-    required this.statuses,
-    required this.onTap,
-  });
-
-  @override
-  Widget build(BuildContext context) {
-    return Row(
-      mainAxisAlignment: MainAxisAlignment.center,
-      children: [
-        for (var i = 0; i < statuses.length; i++)
-          GestureDetector(
-            onTap: () => onTap(i),
-            behavior: HitTestBehavior.opaque,
-            child: Padding(
-              padding: const EdgeInsets.symmetric(horizontal: 4, vertical: 8),
-              child: Builder(
-                builder: (context) {
-                  final focus = (1 - (offset - i).abs()).clamp(0.0, 1.0);
-                  final accent = DifficultyVisuals.accentFor(
-                    statuses[i].difficulty,
-                  );
-                  return Container(
-                    width: 8 + 22 * focus,
-                    height: 8,
-                    decoration: BoxDecoration(
-                      borderRadius: BorderRadius.circular(AppRadii.pill),
-                      color: Color.lerp(
-                        Appearance.of(context).textFaint.withValues(
-                          alpha: statuses[i].locked ? 0.35 : 0.7,
-                        ),
-                        accent,
-                        focus,
-                      ),
-                    ),
-                  );
-                },
-              ),
-            ),
-          ),
-      ],
     );
   }
 }
@@ -953,12 +339,11 @@ class _ModeBannerState extends State<ModeBanner> {
         onTapDown: (_) => setState(() => _down = true),
         onTapCancel: () => setState(() => _down = false),
         onTapUp: (_) => setState(() => _down = false),
-        onTap: () => showModeSheet(
+        onTap: () => showModePage(
           context,
           trailSlug: widget.trailSlug,
           trailTitle: widget.trailTitle,
           missionSlugs: widget.missionSlugs,
-          tint: accent,
         ),
         child: AnimatedScale(
           scale: _down ? 0.98 : 1,
@@ -1106,6 +491,64 @@ class _BannerProgress extends StatelessWidget {
           ),
         ],
       ],
+    );
+  }
+}
+
+/// Os três modos em linha, o atual aceso, com "1 de 3" ao lado — mostra
+/// na intro da cena que esta é uma de três leituras do mesmo texto.
+class ModeSteps extends StatelessWidget {
+  final TrailDifficulty current;
+
+  const ModeSteps({super.key, required this.current});
+
+  @override
+  Widget build(BuildContext context) {
+    final a = Appearance.of(context);
+    final l10n = context.l10n;
+    final n = current.index + 1;
+    const count = 3;
+    return Semantics(
+      label: l10n.modeStepsSemantics(current.labelPt, n, count),
+      excludeSemantics: true,
+      child: Row(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          for (final d in TrailDifficulty.values) ...[
+            if (d.index > 0) const SizedBox(width: 4),
+            _stepDot(d),
+          ],
+          const SizedBox(width: 6),
+          Text(
+            l10n.modeStepsOf(n, count),
+            style: AppTypography.label(
+              size: 11,
+              letterSpacing: 0.4,
+              color: a.textSecondary,
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+
+  Widget _stepDot(TrailDifficulty d) {
+    final accent = DifficultyVisuals.accentFor(d);
+    final on = d == current;
+    return Container(
+      width: on ? 9 : 7,
+      height: on ? 9 : 7,
+      decoration: BoxDecoration(
+        shape: BoxShape.circle,
+        color: on ? accent : Colors.transparent,
+        border: Border.all(
+          color: on ? accent : AppRoles.chrome.withValues(alpha: 0.35),
+          width: 1.2,
+        ),
+        boxShadow: on
+            ? [BoxShadow(color: accent.withValues(alpha: 0.5), blurRadius: 4)]
+            : null,
+      ),
     );
   }
 }

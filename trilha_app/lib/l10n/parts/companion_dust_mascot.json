@@ -176,7 +176,6 @@
       "name": "String"
     }
   },
-
   "dustDayEnding": {
     "pt": "O dia está acabando",
     "en": "The day is ending",
@@ -433,7 +432,6 @@
     "en": "Yesterday was empty. Do today's scene so you don't lose the streak.",
     "es": "Ayer quedó vacío. Haz la escena hoy para no perder la racha."
   },
-
   "mascotKickerPerfect": {
     "pt": "Cena limpa",
     "en": "Clean scene",
@@ -544,5 +542,17 @@
     "pt": "Cena feita. Reforce o que faltou — a memória agradece.",
     "en": "Scene done. Reinforce what was missing — memory thanks you.",
     "es": "Escena hecha. Refuerza lo que faltó — la memoria agradece."
+  },
+  "mascotModeHint": {
+    "pt": "Foi tranquilo? Esta é a Observação, a primeira leitura. Depois vêm Compreensão e Interpretação.",
+    "en": "Felt easy? This is Observation, the first reading. Understanding and Interpretation come next.",
+    "es": "¿Fue sencillo? Esta es la Observación, la primera lectura. Después vienen Comprensión e Interpretación.",
+    "description": "Anan no fim da cena em Observação com 80%+ (até 3 vezes)"
+  },
+  "mascotModeHintMastered": {
+    "pt": "Você está lendo com atenção. Na próxima trilha, já pode começar em Compreensão.",
+    "en": "You're reading closely. On your next trail, you can start in Understanding.",
+    "es": "Estás leyendo con atención. En la próxima ruta, ya puedes empezar en Comprensión.",
+    "description": "Anan no fim da cena para quem já domina Observação (40+ respostas, 90%+)"
   }
 }

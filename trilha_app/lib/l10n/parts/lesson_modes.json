@@ -316,5 +316,72 @@
     "pt": "Trocar",
     "en": "Change",
     "es": "Cambiar"
+  },
+  "modeBadgeRecommended": {
+    "pt": "Recomendado para você",
+    "en": "Recommended for you",
+    "es": "Recomendado para ti",
+    "description": "Selo no portal de Compreensão quando o leitor domina Observação"
+  },
+  "modePlacementLine": {
+    "pt": "Você acertou {pct}% de primeira em Observação. Nesta trilha, já pode começar em Compreensão.",
+    "en": "You got {pct}% right on the first try in Observation. On this trail, you can start in Understanding.",
+    "es": "Acertaste {pct}% a la primera en Observación. En esta ruta, ya puedes empezar en Comprensión.",
+    "placeholders": {
+      "pct": "int"
+    },
+    "description": "Linha da tela de escolha de modo na oferta de Compreensão (40+ respostas, 90%+)"
+  },
+  "modeStepsOf": {
+    "pt": "{n} de {count}",
+    "en": "{n} of {count}",
+    "es": "{n} de {count}",
+    "placeholders": {
+      "n": "int",
+      "count": "int"
+    },
+    "description": "Ao lado dos 3 pontos de modo na intro da cena"
+  },
+  "modeStepsSemantics": {
+    "pt": "{name}: leitura {n} de {count}",
+    "en": "{name}: reading {n} of {count}",
+    "es": "{name}: lectura {n} de {count}",
+    "placeholders": {
+      "name": "String",
+      "n": "int",
+      "count": "int"
+    }
+  },
+  "modeExampleLabel": {
+    "pt": "Exemplo · Gn 1:3",
+    "en": "Example · Gen 1:3",
+    "es": "Ejemplo · Gn 1:3",
+    "description": "Rótulo do exemplo de pergunta na escolha de modo"
+  },
+  "modeSementeExample": {
+    "pt": "O que Deus disse no primeiro dia?",
+    "en": "What did God say on the first day?",
+    "es": "¿Qué dijo Dios el primer día?"
+  },
+  "modeCaminhadaExample": {
+    "pt": "Por que a luz vem antes do sol, que só aparece no quarto dia?",
+    "en": "Why does light come before the sun, which only appears on the fourth day?",
+    "es": "¿Por qué la luz viene antes del sol, que solo aparece el cuarto día?"
+  },
+  "modeProfundezasExample": {
+    "pt": "O que a luz antes do sol revela sobre quem sustenta a criação?",
+    "en": "What does light before the sun reveal about who sustains creation?",
+    "es": "¿Qué revela la luz antes del sol sobre quién sostiene la creación?"
+  },
+  "modeDescentSemantics": {
+    "pt": "{name}, modo {ordinal}. {tagline}. {status}",
+    "en": "{name}, mode {ordinal}. {tagline}. {status}",
+    "es": "{name}, modo {ordinal}. {tagline}. {status}",
+    "placeholders": {
+      "name": "String",
+      "ordinal": "String",
+      "tagline": "String",
+      "status": "String"
+    }
   }
 }

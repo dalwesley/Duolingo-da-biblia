@@ -149,6 +149,12 @@ class AnalyticsService {
     'difficulty': difficulty,
   });
 
+  /// Oferta de começar em Compreensão: `shown`, `accepted` ou `declined`.
+  Future<void> logModePlacement({
+    required String trailSlug,
+    required String outcome,
+  }) => _log('mode_placement', {'trail_slug': trailSlug, 'outcome': outcome});
+
   Future<void> logQuestionAnswered({
     required String missionSlug,
     required int questionIndex,
