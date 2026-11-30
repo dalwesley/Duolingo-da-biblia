@@ -36,6 +36,32 @@ class MissionListenButton extends StatelessWidget {
     return parts.join('. ');
   }
 
+  /// Toca ou para a leitura (o botão e o guia do Anan usam o mesmo).
+  static void toggle(AppLocalizations l10n, {String? verse, String? insight}) {
+    if (TtsService.instance.isSpeaking) {
+      TtsService.instance.stop();
+      return;
+    }
+    // Versículo do palco (JFAAL) em voz PT; insight na língua do app —
+    // cada parte com a sua voz.
+    final passage = SessionComposer.clipEntranceVerse(
+      (verse ?? '').trim(),
+      maxWords: 80,
+    );
+    final hoje = (insight ?? '').trim();
+    TtsService.instance.speakSequence(
+      [
+        if (passage.isNotEmpty) passage,
+        if (hoje.isNotEmpty) l10n.seasonTodayInsight(hoje),
+      ],
+      languages: [
+        if (passage.isNotEmpty) 'pt',
+        if (hoje.isNotEmpty) l10n.localeName,
+      ],
+      key: 'mission',
+    );
+  }
+
   bool _hasText(AppLocalizations l10n) =>
       script(verse: verse, insight: insight, l10n: l10n).isNotEmpty;
 
@@ -53,30 +79,7 @@ class MissionListenButton extends StatelessWidget {
               : context.l10n.lessonListen,
           leading: speaking ? CinematicGlyph.stop : CinematicGlyph.echo,
           expanded: true,
-          onTap: () {
-            if (speaking) {
-              TtsService.instance.stop();
-            } else {
-              // Versículo do palco (JFAAL) em voz PT; insight na língua do
-              // app — cada parte com a sua voz.
-              final passage = SessionComposer.clipEntranceVerse(
-                (verse ?? '').trim(),
-                maxWords: 80,
-              );
-              final hoje = (insight ?? '').trim();
-              TtsService.instance.speakSequence(
-                [
-                  if (passage.isNotEmpty) passage,
-                  if (hoje.isNotEmpty) l10n.seasonTodayInsight(hoje),
-                ],
-                languages: [
-                  if (passage.isNotEmpty) 'pt',
-                  if (hoje.isNotEmpty) l10n.localeName,
-                ],
-                key: 'mission',
-              );
-            }
-          },
+          onTap: () => toggle(l10n, verse: verse, insight: insight),
         );
       },
     );

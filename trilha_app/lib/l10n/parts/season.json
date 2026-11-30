@@ -297,5 +297,57 @@
     "placeholders": {
       "total": "int"
     }
+  },
+  "seasonCandleHope": {
+    "pt": "Esperança",
+    "en": "Hope",
+    "es": "Esperanza"
+  },
+  "seasonCandlePeace": {
+    "pt": "Paz",
+    "en": "Peace",
+    "es": "Paz"
+  },
+  "seasonCandleJoy": {
+    "pt": "Alegria",
+    "en": "Joy",
+    "es": "Alegría"
+  },
+  "seasonCandleLove": {
+    "pt": "Amor",
+    "en": "Love",
+    "es": "Amor"
+  },
+  "seasonWeekCandle": {
+    "pt": "Semana {week} · {candle}",
+    "en": "Week {week} · {candle}",
+    "es": "Semana {week} · {candle}",
+    "placeholders": {
+      "week": "int",
+      "candle": "String"
+    }
+  },
+  "seasonDayMissed": {
+    "pt": "Ainda dá para caminhar",
+    "en": "You can still walk it",
+    "es": "Aún puedes caminarlo"
+  },
+  "seasonChristCandle": {
+    "pt": "Caminhe os {total} dias e acenda a vela do Natal.",
+    "en": "Walk all {total} days and light the Christmas candle.",
+    "es": "Camina los {total} días y enciende la vela de Navidad.",
+    "placeholders": {
+      "total": "int"
+    }
+  },
+  "seasonChristCandleLit": {
+    "pt": "A vela do Natal está acesa.",
+    "en": "The Christmas candle is lit.",
+    "es": "La vela de Navidad está encendida."
+  },
+  "seasonHowItWorks": {
+    "pt": "Como funciona",
+    "en": "How it works",
+    "es": "Cómo funciona"
   }
 }

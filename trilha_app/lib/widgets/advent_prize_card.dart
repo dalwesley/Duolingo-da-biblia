@@ -72,13 +72,22 @@ Future<void> _celebrate(BuildContext context, String campaignId) async {
 class AdventPrizeCard extends StatefulWidget {
   final SeasonWalkCampaign campaign;
 
-  const AdventPrizeCard({super.key, required this.campaign});
+  /// Dentro de outro card (topo da temporada): sem moldura própria.
+  final bool embedded;
+
+  const AdventPrizeCard({
+    super.key,
+    required this.campaign,
+    this.embedded = false,
+  });
 
   @override
   State<AdventPrizeCard> createState() => _AdventPrizeCardState();
 }
 
 class _AdventPrizeCardState extends State<AdventPrizeCard> {
+  bool _rulesOpen = false;
+
   @override
   void initState() {
     super.initState();
@@ -174,18 +183,26 @@ class _AdventPrizeCardState extends State<AdventPrizeCard> {
       );
     }
 
-    final notes = <String>[
-      if (!service.canEarn)
-        l10n.adventPrizeNeedsLogin
-      else if (!open && !state.completed)
-        l10n.adventPrizeClosed
-      else if (!state.completed)
-        l10n.adventPrizeStepADay(day(cfg.deadline), cfg.maxPerDay),
+    // Alertas que pedem ação ficam à vista; as regras dobram em
+    // "Como funciona" (o card virava um bloco de texto).
+    final alerts = <String>[
+      if (!service.canEarn) l10n.adventPrizeNeedsLogin,
       if (service.canEarn &&
           open &&
           !state.completed &&
           localDone > state.confirmed)
         l10n.adventPrizeUnconfirmed,
+      if (state.completed &&
+          state.tier == AdventTier.solo &&
+          state.reachable != AdventTier.solo &&
+          open)
+        l10n.adventPrizeWaitingOthers,
+    ];
+    final rules = <String>[
+      if (service.canEarn && !open && !state.completed)
+        l10n.adventPrizeClosed
+      else if (service.canEarn && !state.completed)
+        l10n.adventPrizeStepADay(day(cfg.deadline), cfg.maxPerDay),
       if (service.canEarn && beforeRoster)
         l10n.adventPrizeRosterBefore(day(cfg.rosterAt))
       else if (service.canEarn && state.months == 0 && open)
@@ -194,98 +211,155 @@ class _AdventPrizeCardState extends State<AdventPrizeCard> {
           AdventTier.pair => l10n.adventPrizeRosterPair,
           _ => l10n.adventPrizeRosterSolo,
         },
-      if (state.completed &&
-          state.tier == AdventTier.solo &&
-          state.reachable != AdventTier.solo &&
-          open)
-        l10n.adventPrizeWaitingOthers,
     ];
 
     final expires = sub.plusExpiresAt;
-    return GlassCard(
-      tint: accent,
-      glow: 0.4,
-      padding: AppMetrics.cardPadding,
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: [
-          Row(
-            children: [
-              CinematicIcon(
-                glyph: CinematicGlyph.gift,
-                size: AppMetrics.iconSm,
-                accent: accent,
-                framed: false,
+    final content = Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        Row(
+          children: [
+            CinematicIcon(
+              glyph: CinematicGlyph.gift,
+              size: AppMetrics.iconSm,
+              accent: accent,
+              framed: false,
+            ),
+            const SizedBox(width: 8),
+            Expanded(
+              child: SectionLabel(
+                l10n.adventPrizeKicker,
+                size: 10,
+                color: accentInk,
               ),
-              const SizedBox(width: 8),
-              Expanded(
-                child: SectionLabel(
-                  l10n.adventPrizeKicker,
-                  size: 10,
-                  color: accentInk,
-                ),
+            ),
+          ],
+        ),
+        const SizedBox(height: 6),
+        Text(
+          l10n.adventPrizePromise(total, cfg.maxMonths),
+          style: AppTypography.title(size: 16, color: a.text),
+        ),
+        const SizedBox(height: 12),
+        AppProgressBar(
+          value: total == 0 ? 0 : (state.confirmed / total).clamp(0.0, 1.0),
+          color: accent,
+        ),
+        const SizedBox(height: 6),
+        Text(
+          l10n.adventPrizeConfirmed(state.confirmed, total),
+          style: AppTypography.body(
+            size: 12,
+            weight: FontWeight.w700,
+            color: accentInk,
+          ),
+        ),
+        if (state.months > 0) ...[
+          const SizedBox(height: 10),
+          Text(
+            l10n.adventPrizeEarnedTitle(state.months),
+            style: AppTypography.body(
+              size: 14,
+              weight: FontWeight.w700,
+              color: a.text,
+            ),
+          ),
+          if (sub.plusWillRenew)
+            Text(
+              l10n.adventPrizeKept,
+              style: AppTypography.body(size: 12, color: a.textSecondary),
+            )
+          else if (sub.isPeregrinoPlus && expires != null)
+            Text(
+              l10n.adventPrizePlusUntil(
+                DateFormat.yMMMMd(locale).format(expires.toLocal()),
               ),
-            ],
-          ),
-          const SizedBox(height: 6),
+              style: AppTypography.body(size: 12, color: a.textSecondary),
+            ),
+        ],
+        for (final note in alerts) ...[
+          const SizedBox(height: 8),
           Text(
-            l10n.adventPrizePromise(total, cfg.maxMonths),
-            style: AppTypography.title(size: 16, color: a.text),
-          ),
-          const SizedBox(height: 6),
-          tierRow(AdventTier.solo, l10n.adventPrizeTierSolo),
-          tierRow(AdventTier.pair, l10n.adventPrizeTierPair),
-          tierRow(AdventTier.group, l10n.adventPrizeTierGroup(cfg.groupMin)),
-          const SizedBox(height: 14),
-          AppProgressBar(
-            value: total == 0 ? 0 : (state.confirmed / total).clamp(0.0, 1.0),
-            color: accent,
-          ),
-          const SizedBox(height: 6),
-          Text(
-            l10n.adventPrizeConfirmed(state.confirmed, total),
+            note,
             style: AppTypography.body(
               size: 12,
+              height: 1.4,
               weight: FontWeight.w700,
               color: accentInk,
             ),
           ),
-          if (state.months > 0) ...[
-            const SizedBox(height: 10),
-            Text(
-              l10n.adventPrizeEarnedTitle(state.months),
-              style: AppTypography.body(
-                size: 14,
-                weight: FontWeight.w700,
-                color: a.text,
-              ),
-            ),
-            if (sub.plusWillRenew)
-              Text(
-                l10n.adventPrizeKept,
-                style: AppTypography.body(size: 12, color: a.textSecondary),
-              )
-            else if (sub.isPeregrinoPlus && expires != null)
-              Text(
-                l10n.adventPrizePlusUntil(
-                  DateFormat.yMMMMd(locale).format(expires.toLocal()),
-                ),
-                style: AppTypography.body(size: 12, color: a.textSecondary),
-              ),
-          ],
-          for (final note in notes) ...[
-            const SizedBox(height: 8),
-            Text(
-              note,
-              style: AppTypography.body(
-                size: 12,
-                height: 1.4,
-                color: a.textSecondary,
-              ),
-            ),
-          ],
         ],
-      ),
+        ...[
+          const SizedBox(height: 6),
+          InkWell(
+            borderRadius: BorderRadius.circular(8),
+            onTap: () => setState(() => _rulesOpen = !_rulesOpen),
+            child: Padding(
+              padding: const EdgeInsets.symmetric(vertical: 6),
+              child: Row(
+                children: [
+                  Text(
+                    l10n.seasonHowItWorks,
+                    style: AppTypography.body(
+                      size: 12,
+                      weight: FontWeight.w700,
+                      color: a.textSecondary,
+                    ),
+                  ),
+                  const SizedBox(width: 4),
+                  AnimatedRotation(
+                    turns: _rulesOpen ? 0.5 : 0,
+                    duration: AppMotion.quick,
+                    child: Icon(
+                      Icons.expand_more_rounded,
+                      size: 18,
+                      color: a.textSecondary,
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          ),
+          AnimatedSize(
+            duration: AppMotion.quick,
+            curve: Curves.easeOutCubic,
+            alignment: Alignment.topCenter,
+            child: !_rulesOpen
+                ? const SizedBox(width: double.infinity)
+                : Column(
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
+                    children: [
+                      tierRow(AdventTier.solo, l10n.adventPrizeTierSolo),
+                      tierRow(AdventTier.pair, l10n.adventPrizeTierPair),
+                      tierRow(
+                        AdventTier.group,
+                        l10n.adventPrizeTierGroup(cfg.groupMin),
+                      ),
+                      const SizedBox(height: 6),
+                      for (final note in rules)
+                        Padding(
+                          padding: const EdgeInsets.only(top: 4, bottom: 4),
+                          child: Text(
+                            note,
+                            style: AppTypography.body(
+                              size: 12,
+                              height: 1.4,
+                              color: a.textSecondary,
+                            ),
+                          ),
+                        ),
+                    ],
+                  ),
+          ),
+        ],
+      ],
+    );
+    if (widget.embedded) return content;
+    return GlassCard(
+      tint: accent,
+      glow: 0.4,
+      padding: AppMetrics.cardPadding,
+      child: content,
     );
   }
 }
