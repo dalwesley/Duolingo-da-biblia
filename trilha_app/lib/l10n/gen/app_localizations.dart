@@ -808,6 +808,18 @@ abstract class AppLocalizations {
   /// **'Parar'**
   String get bibleReaderStop;
 
+  /// No description provided for @bibleReaderStrongMarks.
+  ///
+  /// In pt, this message translates to:
+  /// **'Palavras do original'**
+  String get bibleReaderStrongMarks;
+
+  /// No description provided for @bibleReaderStrongMarksBody.
+  ///
+  /// In pt, this message translates to:
+  /// **'Marca as palavras ligadas ao hebraico e ao grego. Toque numa para estudar.'**
+  String get bibleReaderStrongMarksBody;
+
   /// No description provided for @bibleReaderSubtitle.
   ///
   /// In pt, this message translates to:
@@ -4834,6 +4846,12 @@ abstract class AppLocalizations {
   /// **'Resposta'**
   String get feedbackAnswer;
 
+  /// No description provided for @feedbackAutoAdvance.
+  ///
+  /// In pt, this message translates to:
+  /// **'Avançar sozinho'**
+  String get feedbackAutoAdvance;
+
   /// No description provided for @feedbackCheer1.
   ///
   /// In pt, this message translates to:
@@ -4899,6 +4917,12 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Ler o texto da cena'**
   String get feedbackReadPassage;
+
+  /// No description provided for @feedbackReportLabel.
+  ///
+  /// In pt, this message translates to:
+  /// **'Reportar'**
+  String get feedbackReportLabel;
 
   /// No description provided for @feedbackReportSent.
   ///
@@ -7425,11 +7449,29 @@ abstract class AppLocalizations {
   /// **'Termos de uso'**
   String get legalTerms;
 
+  /// Rodapé do balão do Anan na pergunta, com seta para ele
+  ///
+  /// In pt, this message translates to:
+  /// **'Toque em mim: tenho ajuda e muito mais'**
+  String get lessonAnanBubbleInvite;
+
   /// Leitor de tela: o Anan da pergunta é um botão
   ///
   /// In pt, this message translates to:
   /// **'Pedir ajuda ao Anan'**
   String get lessonAnanHelpLabel;
+
+  /// Selo acima do Anan na pergunta: ele atende ao toque
+  ///
+  /// In pt, this message translates to:
+  /// **'Ajuda'**
+  String get lessonAnanHelpSeal;
+
+  /// Folha do Anan: primeiro item, vira o balão para a pista
+  ///
+  /// In pt, this message translates to:
+  /// **'Ver a pista'**
+  String get lessonAnanHintCta;
 
   /// Legenda sob o Anan depois de um erro ou de um tempo parado
   ///
@@ -7496,6 +7538,90 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'O que o texto diz'**
   String get lessonFactsLabel;
+
+  /// Guia da cena, 1ª pergunta: as opções de resposta (múltipla escolha e demais)
+  ///
+  /// In pt, this message translates to:
+  /// **'Aqui você responde. Nesta, escolha uma das opções e toque em Verificar.'**
+  String get lessonGuideAnswersChoice;
+
+  /// Guia da cena, 1ª pergunta: as opções de resposta (classificar)
+  ///
+  /// In pt, this message translates to:
+  /// **'Aqui você responde. Nesta, coloque cada item no grupo certo e toque em Verificar.'**
+  String get lessonGuideAnswersClassify;
+
+  /// Guia da cena, 1ª pergunta: as opções de resposta (organizar na ordem)
+  ///
+  /// In pt, this message translates to:
+  /// **'Aqui você responde. Nesta, arraste os itens até ficarem na ordem certa e toque em Verificar.'**
+  String get lessonGuideAnswersOrder;
+
+  /// Guia da cena, 1ª pergunta: as opções de resposta (pares / ponte)
+  ///
+  /// In pt, this message translates to:
+  /// **'Aqui você responde. Nesta, ligue cada item ao seu par e toque em Verificar.'**
+  String get lessonGuideAnswersPairs;
+
+  /// Guia da cena, 1ª pergunta: as opções de resposta (verdadeiro ou falso)
+  ///
+  /// In pt, this message translates to:
+  /// **'Aqui você responde. Nesta, a frase é Verdadeira ou Falsa? Escolha e toque em Verificar.'**
+  String get lessonGuideAnswersTrueFalse;
+
+  /// Guia da cena, 1ª pergunta: as opções de resposta (palavra / completar)
+  ///
+  /// In pt, this message translates to:
+  /// **'Aqui você responde. Nesta, escolha a palavra certa e toque em Verificar.'**
+  String get lessonGuideAnswersWord;
+
+  /// Guia da cena, 1ª pergunta: barra com passos e lâmpadas
+  ///
+  /// In pt, this message translates to:
+  /// **'Aqui em cima ficam seus passos na cena e suas lâmpadas. Cada erro apaga uma.'**
+  String get lessonGuideBar;
+
+  /// Guia da cena, 1ª pergunta: o palco
+  ///
+  /// In pt, this message translates to:
+  /// **'O palco continua aqui. A resposta está sempre no texto: leia com calma antes de escolher.'**
+  String get lessonGuideBoard;
+
+  /// Guia da cena, fala 1: o Anan aceso na entrada
+  ///
+  /// In pt, this message translates to:
+  /// **'Lembra de mim? Agora vou te mostrar como a cena funciona.'**
+  String get lessonGuideHello;
+
+  /// Guia da cena, 1ª pergunta: o Anan, última fala
+  ///
+  /// In pt, this message translates to:
+  /// **'Se travar, me dê um toque. Tenho uma pista e outras opções. E pista não apaga lâmpada.'**
+  String get lessonGuideHelp;
+
+  /// Guia da cena: Ouvir o texto
+  ///
+  /// In pt, this message translates to:
+  /// **'Prefere ouvir? Toque aqui e o trecho é lido para você.'**
+  String get lessonGuideListen;
+
+  /// Guia da cena: o palco do versículo
+  ///
+  /// In pt, this message translates to:
+  /// **'Este é o palco: o trecho da Bíblia desta cena. As perguntas saem daqui. Toque nele e ele vira.'**
+  String get lessonGuideStage;
+
+  /// Guia da cena: o botão Começar, última fala da entrada
+  ///
+  /// In pt, this message translates to:
+  /// **'Quando estiver pronto, toque em Começar. Lá dentro eu te mostro o resto.'**
+  String get lessonGuideStart;
+
+  /// Guia da cena: o chip Estudar do palco
+  ///
+  /// In pt, this message translates to:
+  /// **'Em Estudar você vê as palavras deste versículo no original, sem sair da cena.'**
+  String get lessonGuideStudy;
 
   /// No description provided for @lessonInsightSubtitle.
   ///
@@ -7910,6 +8036,18 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Mais uma cena'**
   String get mascotKickerScene;
+
+  /// Anan no fim da cena em Observação com 80%+ (até 3 vezes)
+  ///
+  /// In pt, this message translates to:
+  /// **'Foi tranquilo? Esta é a Observação, a primeira leitura. Depois vêm Compreensão e Interpretação.'**
+  String get mascotModeHint;
+
+  /// Anan no fim da cena para quem já domina Observação (40+ respostas, 90%+)
+  ///
+  /// In pt, this message translates to:
+  /// **'Você está lendo com atenção. Na próxima trilha, já pode começar em Compreensão.'**
+  String get mascotModeHintMastered;
 
   /// No description provided for @mascotPerfect.
   ///
@@ -8751,6 +8889,12 @@ abstract class AppLocalizations {
   /// **'Bloqueada'**
   String get modeBadgeLocked;
 
+  /// Selo no portal de Compreensão quando o leitor domina Observação
+  ///
+  /// In pt, this message translates to:
+  /// **'Recomendado para você'**
+  String get modeBadgeRecommended;
+
   /// No description provided for @modeBadgeReview.
   ///
   /// In pt, this message translates to:
@@ -8774,6 +8918,12 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Ligue os fatos: causas, contexto e o fio da narrativa.'**
   String get modeCaminhadaBlurb;
+
+  /// No description provided for @modeCaminhadaExample.
+  ///
+  /// In pt, this message translates to:
+  /// **'Por que a luz vem antes do sol, que só aparece no quarto dia?'**
+  String get modeCaminhadaExample;
 
   /// Nome do 2º modo (id interno caminhada)
   ///
@@ -8865,6 +9015,23 @@ abstract class AppLocalizations {
   /// **'{name} atual'**
   String modeCurrent(String name);
 
+  /// No description provided for @modeDescentSemantics.
+  ///
+  /// In pt, this message translates to:
+  /// **'{name}, modo {ordinal}. {tagline}. {status}'**
+  String modeDescentSemantics(
+    String name,
+    String ordinal,
+    String tagline,
+    String status,
+  );
+
+  /// Rótulo do exemplo de pergunta na escolha de modo
+  ///
+  /// In pt, this message translates to:
+  /// **'Exemplo · Gn 1:3'**
+  String get modeExampleLabel;
+
   /// No description provided for @modeLockHint.
   ///
   /// In pt, this message translates to:
@@ -8907,6 +9074,12 @@ abstract class AppLocalizations {
   /// **'Antes de partir'**
   String get modePickerTopBar;
 
+  /// Linha da tela de escolha de modo na oferta de Compreensão (40+ respostas, 90%+)
+  ///
+  /// In pt, this message translates to:
+  /// **'Você acertou {pct}% de primeira em Observação. Nesta trilha, já pode começar em Compreensão.'**
+  String modePlacementLine(int pct);
+
   /// No description provided for @modePrevAlmostDone.
   ///
   /// In pt, this message translates to:
@@ -8918,6 +9091,12 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Busque o sentido: o que o texto revela de Deus e para você.'**
   String get modeProfundezasBlurb;
+
+  /// No description provided for @modeProfundezasExample.
+  ///
+  /// In pt, this message translates to:
+  /// **'O que a luz antes do sol revela sobre quem sustenta a criação?'**
+  String get modeProfundezasExample;
 
   /// Nome do 3º modo (id interno profundezas)
   ///
@@ -8973,6 +9152,12 @@ abstract class AppLocalizations {
   /// **'Repare nas palavras, nos fatos e na ordem em que acontecem.'**
   String get modeSementeBlurb;
 
+  /// No description provided for @modeSementeExample.
+  ///
+  /// In pt, this message translates to:
+  /// **'O que Deus disse no primeiro dia?'**
+  String get modeSementeExample;
+
   /// Nome do 1º modo (id interno semente)
   ///
   /// In pt, this message translates to:
@@ -9026,6 +9211,18 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Comece pela primeira cena'**
   String get modeStartFirstScene;
+
+  /// Ao lado dos 3 pontos de modo na intro da cena
+  ///
+  /// In pt, this message translates to:
+  /// **'{n} de {count}'**
+  String modeStepsOf(int n, int count);
+
+  /// No description provided for @modeStepsSemantics.
+  ///
+  /// In pt, this message translates to:
+  /// **'{name}: leitura {n} de {count}'**
+  String modeStepsSemantics(String name, int n, int count);
 
   /// No description provided for @modeSwitch.
   ///
@@ -10746,13 +10943,13 @@ abstract class AppLocalizations {
   /// No description provided for @onboardingAnanWayBody.
   ///
   /// In pt, this message translates to:
-  /// **'ST vem de step, que significa passo, e WAY significa caminho.\n\nE toda caminhada começa com um simples passo.'**
+  /// **'Step é passo. Way é caminho.\n\n“Lâmpada para os meus pés é a tua palavra, e luz para o meu caminho.” — Salmo 119:105\n\nAqui você percorre a Bíblia assim: um passo por dia.'**
   String get onboardingAnanWayBody;
 
   /// No description provided for @onboardingAnanWayTitle.
   ///
   /// In pt, this message translates to:
-  /// **'O nome Stway tem tudo a ver com essa caminhada.'**
+  /// **'Stway junta duas palavras: step e way.'**
   String get onboardingAnanWayTitle;
 
   /// No description provided for @onboardingAppearanceBody.
@@ -15486,7 +15683,7 @@ abstract class AppLocalizations {
   /// No description provided for @reportTitle.
   ///
   /// In pt, this message translates to:
-  /// **'Relatar problema'**
+  /// **'Reportar'**
   String get reportTitle;
 
   /// No description provided for @resetAwareness.
@@ -16185,6 +16382,30 @@ abstract class AppLocalizations {
   /// **'Selos'**
   String get sealsTitle;
 
+  /// No description provided for @seasonCandleHope.
+  ///
+  /// In pt, this message translates to:
+  /// **'Esperança'**
+  String get seasonCandleHope;
+
+  /// No description provided for @seasonCandleJoy.
+  ///
+  /// In pt, this message translates to:
+  /// **'Alegria'**
+  String get seasonCandleJoy;
+
+  /// No description provided for @seasonCandleLove.
+  ///
+  /// In pt, this message translates to:
+  /// **'Amor'**
+  String get seasonCandleLove;
+
+  /// No description provided for @seasonCandlePeace.
+  ///
+  /// In pt, this message translates to:
+  /// **'Paz'**
+  String get seasonCandlePeace;
+
   /// No description provided for @seasonCardJoined.
   ///
   /// In pt, this message translates to:
@@ -16203,11 +16424,29 @@ abstract class AppLocalizations {
   /// **'{count} peregrinos caminhando'**
   String seasonCardWalking(int count);
 
+  /// No description provided for @seasonChristCandle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Caminhe os {total} dias e acenda a vela do Natal.'**
+  String seasonChristCandle(int total);
+
+  /// No description provided for @seasonChristCandleLit.
+  ///
+  /// In pt, this message translates to:
+  /// **'A vela do Natal está acesa.'**
+  String get seasonChristCandleLit;
+
   /// No description provided for @seasonDayLine.
   ///
   /// In pt, this message translates to:
   /// **'Dia {day} · {title}'**
   String seasonDayLine(int day, String title);
+
+  /// No description provided for @seasonDayMissed.
+  ///
+  /// In pt, this message translates to:
+  /// **'Ainda dá para caminhar'**
+  String get seasonDayMissed;
 
   /// No description provided for @seasonDayOf.
   ///
@@ -16238,6 +16477,12 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Presente de lançamento'**
   String get seasonGiftTag;
+
+  /// No description provided for @seasonHowItWorks.
+  ///
+  /// In pt, this message translates to:
+  /// **'Como funciona'**
+  String get seasonHowItWorks;
 
   /// No description provided for @seasonOpensIn.
   ///
@@ -16617,6 +16862,12 @@ abstract class AppLocalizations {
   /// **'Semana {week}'**
   String seasonWeek(int week);
 
+  /// No description provided for @seasonWeekCandle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Semana {week} · {candle}'**
+  String seasonWeekCandle(int week, String candle);
+
   /// No description provided for @seasonWeekInsightsHeader.
   ///
   /// In pt, this message translates to:
@@ -16730,6 +16981,30 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Aparência'**
   String get settingsAppearanceTitle;
+
+  /// Settings: acerto segue sozinho após a contagem
+  ///
+  /// In pt, this message translates to:
+  /// **'Avançar sozinho'**
+  String get settingsAutoAdvance;
+
+  /// No description provided for @settingsAutoAdvanceOn.
+  ///
+  /// In pt, this message translates to:
+  /// **'Após acertar, segue em {seconds} s'**
+  String settingsAutoAdvanceOn(int seconds);
+
+  /// No description provided for @settingsAutoAdvanceSeconds.
+  ///
+  /// In pt, this message translates to:
+  /// **'{seconds} s'**
+  String settingsAutoAdvanceSeconds(int seconds);
+
+  /// No description provided for @settingsAutoAdvanceTimeLabel.
+  ///
+  /// In pt, this message translates to:
+  /// **'Tempo da contagem'**
+  String get settingsAutoAdvanceTimeLabel;
 
   /// No description provided for @settingsBackupInvalid.
   ///
@@ -17060,6 +17335,24 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'A apresentação do começo, de novo'**
   String get settingsReplayIntroSubtitle;
+
+  /// No description provided for @settingsReplaySceneGuide.
+  ///
+  /// In pt, this message translates to:
+  /// **'Rever o guia da cena'**
+  String get settingsReplaySceneGuide;
+
+  /// No description provided for @settingsReplaySceneGuideSubtitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'O Anan mostra de novo como a cena funciona'**
+  String get settingsReplaySceneGuideSubtitle;
+
+  /// No description provided for @settingsReplaySceneGuideToast.
+  ///
+  /// In pt, this message translates to:
+  /// **'Na próxima cena, o Anan te guia de novo.'**
+  String get settingsReplaySceneGuideToast;
 
   /// No description provided for @settingsReportProblem.
   ///
@@ -18675,12 +18968,6 @@ abstract class AppLocalizations {
   /// **'Voz {number}'**
   String ttsVoiceNumbered(int number);
 
-  /// No description provided for @updateCheckDisabled.
-  ///
-  /// In pt, this message translates to:
-  /// **'Checagem desligada.'**
-  String get updateCheckDisabled;
-
   /// No description provided for @updateCheckFailed.
   ///
   /// In pt, this message translates to:
@@ -18690,7 +18977,7 @@ abstract class AppLocalizations {
   /// No description provided for @updateDefaultMessage.
   ///
   /// In pt, this message translates to:
-  /// **'Uma nova versão do Stway está pronta, com melhorias e correções.'**
+  /// **'Tem versão nova do STWAY esperando por você, com novidades e correções. Atualize para ver tudo o que chegou.'**
   String get updateDefaultMessage;
 
   /// No description provided for @updateEyebrow.
@@ -18699,29 +18986,11 @@ abstract class AppLocalizations {
   /// **'Atualização'**
   String get updateEyebrow;
 
-  /// No description provided for @updateFirebaseUnavailable.
-  ///
-  /// In pt, this message translates to:
-  /// **'Firebase indisponível.'**
-  String get updateFirebaseUnavailable;
-
-  /// No description provided for @updateForceTitle.
-  ///
-  /// In pt, this message translates to:
-  /// **'Esta versão precisa atualizar'**
-  String get updateForceTitle;
-
   /// No description provided for @updateInStore.
   ///
   /// In pt, this message translates to:
   /// **'Na loja'**
   String get updateInStore;
-
-  /// No description provided for @updateNoneInCloud.
-  ///
-  /// In pt, this message translates to:
-  /// **'Nenhuma versão publicada na nuvem.'**
-  String get updateNoneInCloud;
 
   /// No description provided for @updateNow.
   ///
@@ -18750,7 +19019,7 @@ abstract class AppLocalizations {
   /// No description provided for @verseStudyAttribution.
   ///
   /// In pt, this message translates to:
-  /// **'Léxico e texto etiquetado: STEPBible / Tyndale House Cambridge (CC BY 4.0). Referências cruzadas: openbible.info (CC BY). Definições traduzidas automaticamente para português.'**
+  /// **'Léxico e texto etiquetado: STEPBible / Tyndale House Cambridge (CC BY 4.0). Tradução do léxico: A soma da Palavra (somadapalavra.com.br), CC BY 4.0. Referências cruzadas: openbible.info (CC BY).'**
   String get verseStudyAttribution;
 
   /// No description provided for @verseStudyCopied.
@@ -19329,53 +19598,119 @@ abstract class AppLocalizations {
   /// **'Cena anterior'**
   String get weeklyReviewTodayPrev;
 
-  /// No description provided for @whatsNew150Advent.
+  /// No description provided for @whatsNew150AdventBody.
   ///
   /// In pt, this message translates to:
-  /// **'O Advento agora termina em Belém: na véspera de Natal, a cena é \"A pequena Belém\" (Mq 5:2).'**
-  String get whatsNew150Advent;
+  /// **'Na véspera de Natal, a última cena é \"A pequena Belém\" (Mq 5:2).'**
+  String get whatsNew150AdventBody;
 
-  /// No description provided for @whatsNew150Bible.
+  /// No description provided for @whatsNew150AdventTitle.
   ///
   /// In pt, this message translates to:
-  /// **'Aba Bíblia refeita: planos de leitura novos, busca no topo e comparar o versículo em outras traduções.'**
-  String get whatsNew150Bible;
+  /// **'O Advento termina em Belém'**
+  String get whatsNew150AdventTitle;
 
-  /// No description provided for @whatsNew150Book.
+  /// No description provided for @whatsNew150BibleBody.
   ///
   /// In pt, this message translates to:
-  /// **'Terminou um livro da Bíblia? Ele ganha um selo com festa, a data na aba Bíblia e um lugar no seu Perfil.'**
-  String get whatsNew150Book;
+  /// **'Planos de leitura novos, busca no topo e o mesmo versículo em outras traduções, lado a lado. E agora também em inglês e espanhol.'**
+  String get whatsNew150BibleBody;
 
-  /// No description provided for @whatsNew150Caravan.
+  /// No description provided for @whatsNew150BibleTitle.
   ///
   /// In pt, this message translates to:
-  /// **'Caravana com meta do mês: cada cena conta para o grupo todo, e quem chega junto ganha um postal.'**
-  String get whatsNew150Caravan;
+  /// **'Bíblia de cara nova'**
+  String get whatsNew150BibleTitle;
 
-  /// No description provided for @whatsNew150Profile.
+  /// No description provided for @whatsNew150BookBody.
   ///
   /// In pt, this message translates to:
-  /// **'Perfil: veja como a caravana te vê e escolha o que aparece. Novas seções Meu estudo e Na Palavra mostram seu acerto e os livros que você concluiu.'**
-  String get whatsNew150Profile;
+  /// **'Fechou um livro da Bíblia? Ganha selo, a data fica marcada na sua Bíblia e o livro ganha lugar de honra no seu Perfil.'**
+  String get whatsNew150BookBody;
 
-  /// No description provided for @whatsNew150Year.
+  /// No description provided for @whatsNew150BookTitle.
   ///
   /// In pt, this message translates to:
-  /// **'De 28/12 a 31/01, sua retrospectiva do ano abre sozinha: livros, marcos, a caminhada junto e o seu perfil do ano.'**
-  String get whatsNew150Year;
+  /// **'Livro terminado vira festa'**
+  String get whatsNew150BookTitle;
 
-  /// No description provided for @whatsNew151Family.
+  /// No description provided for @whatsNew150CaravanBody.
   ///
   /// In pt, this message translates to:
-  /// **'Peregrino+ para a casa toda: planos Casal e Família (até 4 pessoas), cada uma com a própria conta. E o Pioneiro agora é vitalício: paga uma vez, vale para sempre.'**
-  String get whatsNew151Family;
+  /// **'Cada cena sua empurra o grupo todo. Chegou junto, ganha postal.'**
+  String get whatsNew150CaravanBody;
 
-  /// No description provided for @whatsNew151Steady.
+  /// No description provided for @whatsNew150CaravanTitle.
   ///
   /// In pt, this message translates to:
-  /// **'Mais firme no caminho: a leitura em voz alta não trava, os lembretes chegam na hora certa e as missões do dia viram à meia-noite.'**
-  String get whatsNew151Steady;
+  /// **'A Caravana inteira, uma meta só'**
+  String get whatsNew150CaravanTitle;
+
+  /// No description provided for @whatsNew150FamilyBody.
+  ///
+  /// In pt, this message translates to:
+  /// **'Planos Casal e Família, até 4 pessoas, cada uma com sua conta. E o Pioneiro agora é para sempre: paga uma vez, vale a vida toda. Só 200 vagas.'**
+  String get whatsNew150FamilyBody;
+
+  /// No description provided for @whatsNew150FamilyTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Peregrino+ pra casa toda'**
+  String get whatsNew150FamilyTitle;
+
+  /// No description provided for @whatsNew150GiftBody.
+  ///
+  /// In pt, this message translates to:
+  /// **'Deu um passe de trilha? Agora você fica sabendo quando alguém resgata.'**
+  String get whatsNew150GiftBody;
+
+  /// No description provided for @whatsNew150GiftTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Seu presente chegou lá'**
+  String get whatsNew150GiftTitle;
+
+  /// No description provided for @whatsNew150ProfileBody.
+  ///
+  /// In pt, this message translates to:
+  /// **'Espie seu perfil pelos olhos dos outros e escolha, com um toque, o que aparece. Suas notas e favoritos continuam só seus.'**
+  String get whatsNew150ProfileBody;
+
+  /// No description provided for @whatsNew150ProfileTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Veja como a caravana te vê'**
+  String get whatsNew150ProfileTitle;
+
+  /// No description provided for @whatsNew150VoiceBody.
+  ///
+  /// In pt, this message translates to:
+  /// **'Na leitura em voz alta, ajuste a voz e o ritmo do jeito que você gosta.'**
+  String get whatsNew150VoiceBody;
+
+  /// No description provided for @whatsNew150VoiceTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Escolha a voz que lê pra você'**
+  String get whatsNew150VoiceTitle;
+
+  /// No description provided for @whatsNew150YearBody.
+  ///
+  /// In pt, this message translates to:
+  /// **'De 28/12 a 31/01, sua retrospectiva abre sozinha: cada livro, cada marco, cada passo dado junto. No Peregrino+, vira até vídeo.'**
+  String get whatsNew150YearBody;
+
+  /// No description provided for @whatsNew150YearTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Seu ano, contado em postais'**
+  String get whatsNew150YearTitle;
+
+  /// No description provided for @whatsNewAnanLine.
+  ///
+  /// In pt, this message translates to:
+  /// **'Preparei umas surpresas pra você. Vem ver:'**
+  String get whatsNewAnanLine;
 
   /// No description provided for @whatsNewEyebrow.
   ///
@@ -19386,7 +19721,7 @@ abstract class AppLocalizations {
   /// No description provided for @whatsNewTitle.
   ///
   /// In pt, this message translates to:
-  /// **'O caminho ganhou coisas novas'**
+  /// **'Olha o que chegou no caminho!'**
   String get whatsNewTitle;
 
   /// No description provided for @widgetBackToTrail.

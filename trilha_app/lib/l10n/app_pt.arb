@@ -348,6 +348,8 @@
   "bibleReaderReadTag": "lido",
   "bibleReaderSettings": "Ajustes de leitura",
   "bibleReaderStop": "Parar",
+  "bibleReaderStrongMarks": "Palavras do original",
+  "bibleReaderStrongMarksBody": "Marca as palavras ligadas ao hebraico e ao grego. Toque numa para estudar.",
   "bibleReaderSubtitle": "Capítulo {chapter} · {translation}",
   "@bibleReaderSubtitle": {
     "placeholders": {
@@ -2036,6 +2038,7 @@
   "familyWalkPrivate": "Semana guardada",
   "feedbackAlmost": "Quase",
   "feedbackAnswer": "Resposta",
+  "feedbackAutoAdvance": "Avançar sozinho",
   "feedbackCheer1": "Isso.",
   "feedbackCheer2": "Acertou.",
   "feedbackCheer3": "Muito bem.",
@@ -2058,6 +2061,7 @@
   "feedbackNotYet": "Ainda não",
   "feedbackOutOfLamps": "Sem lâmpadas",
   "feedbackReadPassage": "Ler o texto da cena",
+  "feedbackReportLabel": "Reportar",
   "feedbackReportSent": "Relato enviado. Obrigado.",
   "feedbackReportTooltip": "Relatar problema nesta pergunta",
   "feedbackRequeueHint": "Tente de novo ou deixe para o fim da cena.",
@@ -3206,9 +3210,21 @@
   "leagueWalkedToday": "Caminhou hoje",
   "legalPrivacy": "Privacidade",
   "legalTerms": "Termos de uso",
+  "lessonAnanBubbleInvite": "Toque em mim: tenho ajuda e muito mais",
+  "@lessonAnanBubbleInvite": {
+    "description": "Rodapé do balão do Anan na pergunta, com seta para ele"
+  },
   "lessonAnanHelpLabel": "Pedir ajuda ao Anan",
   "@lessonAnanHelpLabel": {
     "description": "Leitor de tela: o Anan da pergunta é um botão"
+  },
+  "lessonAnanHelpSeal": "Ajuda",
+  "@lessonAnanHelpSeal": {
+    "description": "Selo acima do Anan na pergunta: ele atende ao toque"
+  },
+  "lessonAnanHintCta": "Ver a pista",
+  "@lessonAnanHintCta": {
+    "description": "Folha do Anan: primeiro item, vira o balão para a pista"
   },
   "lessonAnanStuck": "Ajuda?",
   "@lessonAnanStuck": {
@@ -3243,6 +3259,62 @@
   "lessonExitTitle": "Sair da cena?",
   "lessonExploreSoonCta": "Onde e quando isso aconteceu?",
   "lessonFactsLabel": "O que o texto diz",
+  "lessonGuideAnswersChoice": "Aqui você responde. Nesta, escolha uma das opções e toque em Verificar.",
+  "@lessonGuideAnswersChoice": {
+    "description": "Guia da cena, 1ª pergunta: as opções de resposta (múltipla escolha e demais)"
+  },
+  "lessonGuideAnswersClassify": "Aqui você responde. Nesta, coloque cada item no grupo certo e toque em Verificar.",
+  "@lessonGuideAnswersClassify": {
+    "description": "Guia da cena, 1ª pergunta: as opções de resposta (classificar)"
+  },
+  "lessonGuideAnswersOrder": "Aqui você responde. Nesta, arraste os itens até ficarem na ordem certa e toque em Verificar.",
+  "@lessonGuideAnswersOrder": {
+    "description": "Guia da cena, 1ª pergunta: as opções de resposta (organizar na ordem)"
+  },
+  "lessonGuideAnswersPairs": "Aqui você responde. Nesta, ligue cada item ao seu par e toque em Verificar.",
+  "@lessonGuideAnswersPairs": {
+    "description": "Guia da cena, 1ª pergunta: as opções de resposta (pares / ponte)"
+  },
+  "lessonGuideAnswersTrueFalse": "Aqui você responde. Nesta, a frase é Verdadeira ou Falsa? Escolha e toque em Verificar.",
+  "@lessonGuideAnswersTrueFalse": {
+    "description": "Guia da cena, 1ª pergunta: as opções de resposta (verdadeiro ou falso)"
+  },
+  "lessonGuideAnswersWord": "Aqui você responde. Nesta, escolha a palavra certa e toque em Verificar.",
+  "@lessonGuideAnswersWord": {
+    "description": "Guia da cena, 1ª pergunta: as opções de resposta (palavra / completar)"
+  },
+  "lessonGuideBar": "Aqui em cima ficam seus passos na cena e suas lâmpadas. Cada erro apaga uma.",
+  "@lessonGuideBar": {
+    "description": "Guia da cena, 1ª pergunta: barra com passos e lâmpadas"
+  },
+  "lessonGuideBoard": "O palco continua aqui. A resposta está sempre no texto: leia com calma antes de escolher.",
+  "@lessonGuideBoard": {
+    "description": "Guia da cena, 1ª pergunta: o palco"
+  },
+  "lessonGuideHello": "Lembra de mim? Agora vou te mostrar como a cena funciona.",
+  "@lessonGuideHello": {
+    "description": "Guia da cena, fala 1: o Anan aceso na entrada"
+  },
+  "lessonGuideHelp": "Se travar, me dê um toque. Tenho uma pista e outras opções. E pista não apaga lâmpada.",
+  "@lessonGuideHelp": {
+    "description": "Guia da cena, 1ª pergunta: o Anan, última fala"
+  },
+  "lessonGuideListen": "Prefere ouvir? Toque aqui e o trecho é lido para você.",
+  "@lessonGuideListen": {
+    "description": "Guia da cena: Ouvir o texto"
+  },
+  "lessonGuideStage": "Este é o palco: o trecho da Bíblia desta cena. As perguntas saem daqui. Toque nele e ele vira.",
+  "@lessonGuideStage": {
+    "description": "Guia da cena: o palco do versículo"
+  },
+  "lessonGuideStart": "Quando estiver pronto, toque em Começar. Lá dentro eu te mostro o resto.",
+  "@lessonGuideStart": {
+    "description": "Guia da cena: o botão Começar, última fala da entrada"
+  },
+  "lessonGuideStudy": "Em Estudar você vê as palavras deste versículo no original, sem sair da cena.",
+  "@lessonGuideStudy": {
+    "description": "Guia da cena: o chip Estudar do palco"
+  },
   "lessonInsightSubtitle": "O que ficou",
   "lessonIntroBossPulse": "{count, plural, =1{Travessia · 1 pergunta} other{Travessia · {count} perguntas}}",
   "@lessonIntroBossPulse": {
@@ -3394,6 +3466,14 @@
   "mascotKickerPerfect": "Cena limpa",
   "mascotKickerReplay": "Revisão",
   "mascotKickerScene": "Mais uma cena",
+  "mascotModeHint": "Foi tranquilo? Esta é a Observação, a primeira leitura. Depois vêm Compreensão e Interpretação.",
+  "@mascotModeHint": {
+    "description": "Anan no fim da cena em Observação com 80%+ (até 3 vezes)"
+  },
+  "mascotModeHintMastered": "Você está lendo com atenção. Na próxima trilha, já pode começar em Compreensão.",
+  "@mascotModeHintMastered": {
+    "description": "Anan no fim da cena para quem já domina Observação (40+ respostas, 90%+)"
+  },
   "mascotPerfect": "Nenhuma lâmpada perdida. Isso fica.",
   "mascotReinforce": "Cena feita. Reforce o que faltou — a memória agradece.",
   "mascotReplay": "Voltar ao texto fortalece o que já caminhou.",
@@ -3795,6 +3875,10 @@
   "modeBadgeHere": "Você está aqui",
   "modeBadgeInProgress": "Em andamento",
   "modeBadgeLocked": "Bloqueada",
+  "modeBadgeRecommended": "Recomendado para você",
+  "@modeBadgeRecommended": {
+    "description": "Selo no portal de Compreensão quando o leitor domina Observação"
+  },
   "modeBadgeReview": "Revisão",
   "modeBannerHint": "Toque para trocar de modo",
   "modeBannerSemantics": "Modo de estudo: {name}. {tagline}.",
@@ -3809,6 +3893,7 @@
     }
   },
   "modeCaminhadaBlurb": "Ligue os fatos: causas, contexto e o fio da narrativa.",
+  "modeCaminhadaExample": "Por que a luz vem antes do sol, que só aparece no quarto dia?",
   "modeCaminhadaLabel": "Compreensão",
   "@modeCaminhadaLabel": {
     "description": "Nome do 2º modo (id interno caminhada)"
@@ -3873,6 +3958,27 @@
       }
     }
   },
+  "modeDescentSemantics": "{name}, modo {ordinal}. {tagline}. {status}",
+  "@modeDescentSemantics": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "ordinal": {
+        "type": "String"
+      },
+      "tagline": {
+        "type": "String"
+      },
+      "status": {
+        "type": "String"
+      }
+    }
+  },
+  "modeExampleLabel": "Exemplo · Gn 1:3",
+  "@modeExampleLabel": {
+    "description": "Rótulo do exemplo de pergunta na escolha de modo"
+  },
   "modeLockHint": "Conclua {name} para liberar",
   "@modeLockHint": {
     "placeholders": {
@@ -3919,6 +4025,15 @@
   },
   "modePickerTitle": "Como você quer\nestudar?",
   "modePickerTopBar": "Antes de partir",
+  "modePlacementLine": "Você acertou {pct}% de primeira em Observação. Nesta trilha, já pode começar em Compreensão.",
+  "@modePlacementLine": {
+    "description": "Linha da tela de escolha de modo na oferta de Compreensão (40+ respostas, 90%+)",
+    "placeholders": {
+      "pct": {
+        "type": "int"
+      }
+    }
+  },
   "modePrevAlmostDone": "{name} quase concluída",
   "@modePrevAlmostDone": {
     "placeholders": {
@@ -3928,6 +4043,7 @@
     }
   },
   "modeProfundezasBlurb": "Busque o sentido: o que o texto revela de Deus e para você.",
+  "modeProfundezasExample": "O que a luz antes do sol revela sobre quem sustenta a criação?",
   "modeProfundezasLabel": "Interpretação",
   "@modeProfundezasLabel": {
     "description": "Nome do 3º modo (id interno profundezas)"
@@ -3960,6 +4076,7 @@
     }
   },
   "modeSementeBlurb": "Repare nas palavras, nos fatos e na ordem em que acontecem.",
+  "modeSementeExample": "O que Deus disse no primeiro dia?",
   "modeSementeLabel": "Observação",
   "@modeSementeLabel": {
     "description": "Nome do 1º modo (id interno semente)"
@@ -3979,6 +4096,32 @@
   "modeSheetEyebrow": "Modo de estudo",
   "modeSheetTitle": "Como você quer estudar?",
   "modeStartFirstScene": "Comece pela primeira cena",
+  "modeStepsOf": "{n} de {count}",
+  "@modeStepsOf": {
+    "description": "Ao lado dos 3 pontos de modo na intro da cena",
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "modeStepsSemantics": "{name}: leitura {n} de {count}",
+  "@modeStepsSemantics": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "n": {
+        "type": "int"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "modeSwitch": "Trocar",
   "moderationAlsoBlock": "Bloquear também",
   "moderationBlock": "Bloquear",
@@ -4602,8 +4745,8 @@
   "onboardingAnanLater": "Começar jornada",
   "onboardingAnanSetupNow": "Ajustar jornada",
   "onboardingAnanSetupQuestion": "O que deseja fazer agora?",
-  "onboardingAnanWayBody": "ST vem de step, que significa passo, e WAY significa caminho.\n\nE toda caminhada começa com um simples passo.",
-  "onboardingAnanWayTitle": "O nome Stway tem tudo a ver com essa caminhada.",
+  "onboardingAnanWayBody": "Step é passo. Way é caminho.\n\n“Lâmpada para os meus pés é a tua palavra, e luz para o meu caminho.” — Salmo 119:105\n\nAqui você percorre a Bíblia assim: um passo por dia.",
+  "onboardingAnanWayTitle": "Stway junta duas palavras: step e way.",
   "onboardingAppearanceBody": "Ela vale para o app inteiro.\nDá para trocar depois nos Ajustes.",
   "onboardingAppearanceSemantics": "Aparência {theme}",
   "@onboardingAppearanceSemantics": {
@@ -7055,7 +7198,7 @@
   "reportSendError": "Não foi possível enviar. Tente de novo.",
   "reportSending": "Enviando…",
   "reportSignInRequired": "Entre com Google para enviar o relato.",
-  "reportTitle": "Relatar problema",
+  "reportTitle": "Reportar",
   "resetAwareness": "Estou ciente de que vou perder o progresso",
   "resetBody": "Todos os passos, a sequência e o progresso serão apagados. A introdução volta a aparecer. Não dá para desfazer.",
   "resetConfirm": "Confirmar",
@@ -7394,6 +7537,10 @@
     }
   },
   "sealsTitle": "Selos",
+  "seasonCandleHope": "Esperança",
+  "seasonCandleJoy": "Alegria",
+  "seasonCandleLove": "Amor",
+  "seasonCandlePeace": "Paz",
   "seasonCardJoined": "{count} peregrinos já entraram",
   "@seasonCardJoined": {
     "placeholders": {
@@ -7418,6 +7565,15 @@
       }
     }
   },
+  "seasonChristCandle": "Caminhe os {total} dias e acenda a vela do Natal.",
+  "@seasonChristCandle": {
+    "placeholders": {
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "seasonChristCandleLit": "A vela do Natal está acesa.",
   "seasonDayLine": "Dia {day} · {title}",
   "@seasonDayLine": {
     "placeholders": {
@@ -7429,6 +7585,7 @@
       }
     }
   },
+  "seasonDayMissed": "Ainda dá para caminhar",
   "seasonDayOf": "Dia {day} de {total}",
   "@seasonDayOf": {
     "placeholders": {
@@ -7467,6 +7624,7 @@
   "@seasonGiftTag": {
     "description": "Selo da estação aberta a todos (Advento 2026), sem Plus"
   },
+  "seasonHowItWorks": "Como funciona",
   "seasonOpensIn": "{days, plural, =0{Abre hoje} =1{Abre amanhã} other{Abre em {days} dias}}",
   "@seasonOpensIn": {
     "placeholders": {
@@ -7565,6 +7723,17 @@
       }
     }
   },
+  "seasonWeekCandle": "Semana {week} · {candle}",
+  "@seasonWeekCandle": {
+    "placeholders": {
+      "week": {
+        "type": "int"
+      },
+      "candle": {
+        "type": "String"
+      }
+    }
+  },
   "seasonWeekInsightsHeader": "Os 7 “Hoje:” desta semana",
   "seasonWeekReview": "Revisão da semana",
   "seasonWeekReviewTitle": "Revisão da semana {week}",
@@ -7612,6 +7781,27 @@
   "settingsAboutTitle": "Sobre o Stway",
   "settingsAccount": "Conta",
   "settingsAppearanceTitle": "Aparência",
+  "settingsAutoAdvance": "Avançar sozinho",
+  "@settingsAutoAdvance": {
+    "description": "Settings: acerto segue sozinho após a contagem"
+  },
+  "settingsAutoAdvanceOn": "Após acertar, segue em {seconds} s",
+  "@settingsAutoAdvanceOn": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsAutoAdvanceSeconds": "{seconds} s",
+  "@settingsAutoAdvanceSeconds": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsAutoAdvanceTimeLabel": "Tempo da contagem",
   "settingsBackupInvalid": "Backup inválido.",
   "settingsBackupSheetBody": "Exporte o progresso como texto, ou copie um backup e toque em restaurar.",
   "settingsBackupSubject": "Backup Stway",
@@ -7719,6 +7909,9 @@
   "settingsRemindersTitle": "Lembretes",
   "settingsReplayIntro": "Rever introdução",
   "settingsReplayIntroSubtitle": "A apresentação do começo, de novo",
+  "settingsReplaySceneGuide": "Rever o guia da cena",
+  "settingsReplaySceneGuideSubtitle": "O Anan mostra de novo como a cena funciona",
+  "settingsReplaySceneGuideToast": "Na próxima cena, o Anan te guia de novo.",
   "settingsReportProblem": "Relatar um problema",
   "settingsReportProblemSubtitle": "Algo não funcionou? Conte para nós",
   "settingsRestoreFromClipboard": "Restaurar da área de transferência",
@@ -8495,19 +8688,15 @@
       }
     }
   },
-  "updateCheckDisabled": "Checagem desligada.",
   "updateCheckFailed": "Não foi possível verificar agora.",
-  "updateDefaultMessage": "Uma nova versão do Stway está pronta, com melhorias e correções.",
+  "updateDefaultMessage": "Tem versão nova do STWAY esperando por você, com novidades e correções. Atualize para ver tudo o que chegou.",
   "updateEyebrow": "Atualização",
-  "updateFirebaseUnavailable": "Firebase indisponível.",
-  "updateForceTitle": "Esta versão precisa atualizar",
   "updateInStore": "Na loja",
-  "updateNoneInCloud": "Nenhuma versão publicada na nuvem.",
   "updateNow": "Atualizar agora",
   "updateSoftTitle": "Nova versão disponível",
   "updateStoreOpenFailed": "Não foi possível abrir a loja. Tente de novo.",
   "vaultSeeAll": "Ver coleção completa",
-  "verseStudyAttribution": "Léxico e texto etiquetado: STEPBible / Tyndale House Cambridge (CC BY 4.0). Referências cruzadas: openbible.info (CC BY). Definições traduzidas automaticamente para português.",
+  "verseStudyAttribution": "Léxico e texto etiquetado: STEPBible / Tyndale House Cambridge (CC BY 4.0). Tradução do léxico: A soma da Palavra (somadapalavra.com.br), CC BY 4.0. Referências cruzadas: openbible.info (CC BY).",
   "verseStudyCopied": "Copiado",
   "verseStudyCrossRefs": "Referências cruzadas",
   "verseStudyDefinition": "Definição",
@@ -8827,16 +9016,27 @@
     }
   },
   "weeklyReviewTodayPrev": "Cena anterior",
-  "whatsNew150Advent": "O Advento agora termina em Belém: na véspera de Natal, a cena é \"A pequena Belém\" (Mq 5:2).",
-  "whatsNew150Bible": "Aba Bíblia refeita: planos de leitura novos, busca no topo e comparar o versículo em outras traduções.",
-  "whatsNew150Book": "Terminou um livro da Bíblia? Ele ganha um selo com festa, a data na aba Bíblia e um lugar no seu Perfil.",
-  "whatsNew150Caravan": "Caravana com meta do mês: cada cena conta para o grupo todo, e quem chega junto ganha um postal.",
-  "whatsNew150Profile": "Perfil: veja como a caravana te vê e escolha o que aparece. Novas seções Meu estudo e Na Palavra mostram seu acerto e os livros que você concluiu.",
-  "whatsNew150Year": "De 28/12 a 31/01, sua retrospectiva do ano abre sozinha: livros, marcos, a caminhada junto e o seu perfil do ano.",
-  "whatsNew151Family": "Peregrino+ para a casa toda: planos Casal e Família (até 4 pessoas), cada uma com a própria conta. E o Pioneiro agora é vitalício: paga uma vez, vale para sempre.",
-  "whatsNew151Steady": "Mais firme no caminho: a leitura em voz alta não trava, os lembretes chegam na hora certa e as missões do dia viram à meia-noite.",
+  "whatsNew150AdventBody": "Na véspera de Natal, a última cena é \"A pequena Belém\" (Mq 5:2).",
+  "whatsNew150AdventTitle": "O Advento termina em Belém",
+  "whatsNew150BibleBody": "Planos de leitura novos, busca no topo e o mesmo versículo em outras traduções, lado a lado. E agora também em inglês e espanhol.",
+  "whatsNew150BibleTitle": "Bíblia de cara nova",
+  "whatsNew150BookBody": "Fechou um livro da Bíblia? Ganha selo, a data fica marcada na sua Bíblia e o livro ganha lugar de honra no seu Perfil.",
+  "whatsNew150BookTitle": "Livro terminado vira festa",
+  "whatsNew150CaravanBody": "Cada cena sua empurra o grupo todo. Chegou junto, ganha postal.",
+  "whatsNew150CaravanTitle": "A Caravana inteira, uma meta só",
+  "whatsNew150FamilyBody": "Planos Casal e Família, até 4 pessoas, cada uma com sua conta. E o Pioneiro agora é para sempre: paga uma vez, vale a vida toda. Só 200 vagas.",
+  "whatsNew150FamilyTitle": "Peregrino+ pra casa toda",
+  "whatsNew150GiftBody": "Deu um passe de trilha? Agora você fica sabendo quando alguém resgata.",
+  "whatsNew150GiftTitle": "Seu presente chegou lá",
+  "whatsNew150ProfileBody": "Espie seu perfil pelos olhos dos outros e escolha, com um toque, o que aparece. Suas notas e favoritos continuam só seus.",
+  "whatsNew150ProfileTitle": "Veja como a caravana te vê",
+  "whatsNew150VoiceBody": "Na leitura em voz alta, ajuste a voz e o ritmo do jeito que você gosta.",
+  "whatsNew150VoiceTitle": "Escolha a voz que lê pra você",
+  "whatsNew150YearBody": "De 28/12 a 31/01, sua retrospectiva abre sozinha: cada livro, cada marco, cada passo dado junto. No Peregrino+, vira até vídeo.",
+  "whatsNew150YearTitle": "Seu ano, contado em postais",
+  "whatsNewAnanLine": "Preparei umas surpresas pra você. Vem ver:",
   "whatsNewEyebrow": "Novidades",
-  "whatsNewTitle": "O caminho ganhou coisas novas",
+  "whatsNewTitle": "Olha o que chegou no caminho!",
   "widgetBackToTrail": "Volte para a trilha",
   "widgetGoalDone": "Meta concluída",
   "widgetKeepStreak": "Mantenha sua sequência",

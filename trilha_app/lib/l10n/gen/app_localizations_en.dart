@@ -475,6 +475,13 @@ class AppLocalizationsEn extends AppLocalizations {
   String get bibleReaderStop => 'Stop';
 
   @override
+  String get bibleReaderStrongMarks => 'Original-language words';
+
+  @override
+  String get bibleReaderStrongMarksBody =>
+      'Marks the words linked to the Hebrew and Greek. Tap one to study it.';
+
+  @override
   String bibleReaderSubtitle(int chapter, String translation) {
     return 'Chapter $chapter · $translation';
   }
@@ -3099,6 +3106,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get feedbackAnswer => 'Answer';
 
   @override
+  String get feedbackAutoAdvance => 'Advance automatically';
+
+  @override
   String get feedbackCheer1 => 'That\'s it.';
 
   @override
@@ -3132,6 +3142,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get feedbackReadPassage => 'Read the scene text';
+
+  @override
+  String get feedbackReportLabel => 'Report';
 
   @override
   String get feedbackReportSent => 'Report sent. Thank you.';
@@ -4746,7 +4759,16 @@ class AppLocalizationsEn extends AppLocalizations {
   String get legalTerms => 'Terms of use';
 
   @override
+  String get lessonAnanBubbleInvite => 'Tap me: I have help and much more';
+
+  @override
   String get lessonAnanHelpLabel => 'Ask Anan for help';
+
+  @override
+  String get lessonAnanHelpSeal => 'Help';
+
+  @override
+  String get lessonAnanHintCta => 'See the hint';
 
   @override
   String get lessonAnanStuck => 'Help?';
@@ -4782,6 +4804,62 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get lessonFactsLabel => 'What the text says';
+
+  @override
+  String get lessonGuideAnswersChoice =>
+      'Answer here. In this one, pick one of the options and tap Check.';
+
+  @override
+  String get lessonGuideAnswersClassify =>
+      'Answer here. In this one, put each item in the right group and tap Check.';
+
+  @override
+  String get lessonGuideAnswersOrder =>
+      'Answer here. In this one, drag the items into the right order and tap Check.';
+
+  @override
+  String get lessonGuideAnswersPairs =>
+      'Answer here. In this one, link each item to its pair and tap Check.';
+
+  @override
+  String get lessonGuideAnswersTrueFalse =>
+      'Answer here. In this one, is the statement True or False? Pick one and tap Check.';
+
+  @override
+  String get lessonGuideAnswersWord =>
+      'Answer here. In this one, pick the right word and tap Check.';
+
+  @override
+  String get lessonGuideBar =>
+      'Up here are your steps in the scene and your lamps. Each mistake puts one out.';
+
+  @override
+  String get lessonGuideBoard =>
+      'The stage stays here. The answer is always in the text: read calmly before you choose.';
+
+  @override
+  String get lessonGuideHello =>
+      'Remember me? Now I\'ll show you how a scene works.';
+
+  @override
+  String get lessonGuideHelp =>
+      'If you get stuck, give me a tap. I have a hint and other options. And a hint doesn\'t cost a lamp.';
+
+  @override
+  String get lessonGuideListen =>
+      'Rather listen? Tap here and the passage is read to you.';
+
+  @override
+  String get lessonGuideStage =>
+      'This is the stage: the Bible passage for this scene. The questions come from here. Tap it and it flips.';
+
+  @override
+  String get lessonGuideStart =>
+      'When you\'re ready, tap Start. Inside, I\'ll show you the rest.';
+
+  @override
+  String get lessonGuideStudy =>
+      'In Study you see the words of this verse in the original, without leaving the scene.';
 
   @override
   String get lessonInsightSubtitle => 'What stayed with you';
@@ -5029,6 +5107,14 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get mascotKickerScene => 'One more scene';
+
+  @override
+  String get mascotModeHint =>
+      'Felt easy? This is Observation, the first reading. Understanding and Interpretation come next.';
+
+  @override
+  String get mascotModeHintMastered =>
+      'You\'re reading closely. On your next trail, you can start in Understanding.';
 
   @override
   String get mascotPerfect => 'No lamps lost. That stays.';
@@ -5630,6 +5716,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get modeBadgeLocked => 'Locked';
 
   @override
+  String get modeBadgeRecommended => 'Recommended for you';
+
+  @override
   String get modeBadgeReview => 'Review';
 
   @override
@@ -5643,6 +5732,10 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get modeCaminhadaBlurb =>
       'Connect the facts: causes, context, and the thread of the story.';
+
+  @override
+  String get modeCaminhadaExample =>
+      'Why does light come before the sun, which only appears on the fourth day?';
 
   @override
   String get modeCaminhadaLabel => 'Understanding';
@@ -5702,6 +5795,19 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
+  String modeDescentSemantics(
+    String name,
+    String ordinal,
+    String tagline,
+    String status,
+  ) {
+    return '$name, mode $ordinal. $tagline. $status';
+  }
+
+  @override
+  String get modeExampleLabel => 'Example · Gen 1:3';
+
+  @override
   String modeLockHint(String name) {
     return 'Finish $name to unlock';
   }
@@ -5733,6 +5839,11 @@ class AppLocalizationsEn extends AppLocalizations {
   String get modePickerTopBar => 'Before you set out';
 
   @override
+  String modePlacementLine(int pct) {
+    return 'You got $pct% right on the first try in Observation. On this trail, you can start in Understanding.';
+  }
+
+  @override
   String modePrevAlmostDone(String name) {
     return '$name almost complete';
   }
@@ -5740,6 +5851,10 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get modeProfundezasBlurb =>
       'Look for the meaning: what the text reveals about God and for you.';
+
+  @override
+  String get modeProfundezasExample =>
+      'What does light before the sun reveal about who sustains creation?';
 
   @override
   String get modeProfundezasLabel => 'Interpretation';
@@ -5781,6 +5896,9 @@ class AppLocalizationsEn extends AppLocalizations {
       'Notice the words, the facts, and the order they happen in.';
 
   @override
+  String get modeSementeExample => 'What did God say on the first day?';
+
+  @override
   String get modeSementeLabel => 'Observation';
 
   @override
@@ -5808,6 +5926,16 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get modeStartFirstScene => 'Start with the first scene';
+
+  @override
+  String modeStepsOf(int n, int count) {
+    return '$n of $count';
+  }
+
+  @override
+  String modeStepsSemantics(String name, int n, int count) {
+    return '$name: reading $n of $count';
+  }
 
   @override
   String get modeSwitch => 'Change';
@@ -6868,11 +6996,10 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get onboardingAnanWayBody =>
-      'ST comes from step, and WAY means way.\n\nAnd every journey begins with a single step.';
+      'One step at a time, along the way.\n\n“Your word is a lamp to my feet and a light to my path.” — Psalm 119:105\n\nThat\'s how you walk through the Bible here: one step a day.';
 
   @override
-  String get onboardingAnanWayTitle =>
-      'The name Stway is all about this journey.';
+  String get onboardingAnanWayTitle => 'Stway joins two words: step and way.';
 
   @override
   String get onboardingAppearanceBody =>
@@ -10108,7 +10235,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get reportSignInRequired => 'Sign in with Google to send the report.';
 
   @override
-  String get reportTitle => 'Report a problem';
+  String get reportTitle => 'Report';
 
   @override
   String get resetAwareness => 'I understand I\'ll lose my progress';
@@ -10564,6 +10691,18 @@ class AppLocalizationsEn extends AppLocalizations {
   String get sealsTitle => 'Seals';
 
   @override
+  String get seasonCandleHope => 'Hope';
+
+  @override
+  String get seasonCandleJoy => 'Joy';
+
+  @override
+  String get seasonCandleLove => 'Love';
+
+  @override
+  String get seasonCandlePeace => 'Peace';
+
+  @override
   String seasonCardJoined(int count) {
     return '$count pilgrims already joined';
   }
@@ -10579,9 +10718,20 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
+  String seasonChristCandle(int total) {
+    return 'Walk all $total days and light the Christmas candle.';
+  }
+
+  @override
+  String get seasonChristCandleLit => 'The Christmas candle is lit.';
+
+  @override
   String seasonDayLine(int day, String title) {
     return 'Day $day · $title';
   }
+
+  @override
+  String get seasonDayMissed => 'You can still walk it';
 
   @override
   String seasonDayOf(String day, int total) {
@@ -10603,6 +10753,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get seasonGiftTag => 'Launch gift';
+
+  @override
+  String get seasonHowItWorks => 'How it works';
 
   @override
   String seasonOpensIn(int days) {
@@ -10831,6 +10984,11 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
+  String seasonWeekCandle(int week, String candle) {
+    return 'Week $week · $candle';
+  }
+
+  @override
   String get seasonWeekInsightsHeader => 'This week\'s 7 “Today:” lines';
 
   @override
@@ -10902,6 +11060,22 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get settingsAppearanceTitle => 'Appearance';
+
+  @override
+  String get settingsAutoAdvance => 'Advance automatically';
+
+  @override
+  String settingsAutoAdvanceOn(int seconds) {
+    return 'After a right answer, moves on in $seconds s';
+  }
+
+  @override
+  String settingsAutoAdvanceSeconds(int seconds) {
+    return '$seconds s';
+  }
+
+  @override
+  String get settingsAutoAdvanceTimeLabel => 'Countdown time';
 
   @override
   String get settingsBackupInvalid => 'Invalid backup.';
@@ -11101,6 +11275,17 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get settingsReplayIntroSubtitle => 'The opening walkthrough, again';
+
+  @override
+  String get settingsReplaySceneGuide => 'Replay the scene guide';
+
+  @override
+  String get settingsReplaySceneGuideSubtitle =>
+      'Anan shows again how a scene works';
+
+  @override
+  String get settingsReplaySceneGuideToast =>
+      'In your next scene, Anan will guide you again.';
 
   @override
   String get settingsReportProblem => 'Report a problem';
@@ -12171,29 +12356,17 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get updateCheckDisabled => 'Update check is off.';
-
-  @override
   String get updateCheckFailed => 'Couldn\'t check right now.';
 
   @override
   String get updateDefaultMessage =>
-      'A new version of Stway is ready, with improvements and fixes.';
+      'A new version of STWAY is waiting for you, with new features and fixes. Update to see everything that arrived.';
 
   @override
   String get updateEyebrow => 'Update';
 
   @override
-  String get updateFirebaseUnavailable => 'Firebase unavailable.';
-
-  @override
-  String get updateForceTitle => 'This version needs an update';
-
-  @override
   String get updateInStore => 'In the store';
-
-  @override
-  String get updateNoneInCloud => 'No version published in the cloud.';
 
   @override
   String get updateNow => 'Update now';
@@ -12209,7 +12382,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get verseStudyAttribution =>
-      'Lexicon and tagged text: STEPBible / Tyndale House Cambridge (CC BY 4.0). Cross-references: openbible.info (CC BY). Definitions machine-translated into Portuguese.';
+      'Lexicon and tagged text: STEPBible / Tyndale House Cambridge (CC BY 4.0). Portuguese lexicon translation: A soma da Palavra (somadapalavra.com.br), CC BY 4.0. Cross-references: openbible.info (CC BY).';
 
   @override
   String get verseStudyCopied => 'Copied';
@@ -12609,42 +12782,77 @@ class AppLocalizationsEn extends AppLocalizations {
   String get weeklyReviewTodayPrev => 'Previous scene';
 
   @override
-  String get whatsNew150Advent =>
-      'Advent now ends in Bethlehem: on Christmas Eve, the scene is Micah\'s promise about the small town the King comes from (Mic 5:2).';
+  String get whatsNew150AdventBody =>
+      'On Christmas Eve, the last scene is Micah\'s promise about the little town the King comes from (Mic 5:2).';
 
   @override
-  String get whatsNew150Bible =>
-      'The Bible tab is new: fresh reading plans, search at the top and verse compare across translations. The Bible now also comes in English (BSB).';
+  String get whatsNew150AdventTitle => 'Advent ends in Bethlehem';
 
   @override
-  String get whatsNew150Book =>
-      'Finished a book of the Bible? It earns a seal with a celebration, the date on the Bible tab and a place on your Profile.';
+  String get whatsNew150BibleBody =>
+      'Read the whole Bible in English (BSB), with fresh reading plans, search at the top and the same verse in other translations, side by side.';
 
   @override
-  String get whatsNew150Caravan =>
-      'The Caravan has a monthly goal: every scene counts for everyone, and reaching it together earns a postcard.';
+  String get whatsNew150BibleTitle => 'The Bible, now in English';
 
   @override
-  String get whatsNew150Profile =>
-      'Profile: see how your caravan sees you and choose what shows. New sections, My study and In the Word, show your accuracy and the books you\'ve finished.';
+  String get whatsNew150BookBody =>
+      'Closed out a book of the Bible? You get a seal, the date is marked in your Bible and the book takes a place of honor on your Profile.';
 
   @override
-  String get whatsNew150Year =>
-      'From Dec 28 to Jan 31, your year in review opens by itself: books, milestones, walking together and your profile of the year.';
+  String get whatsNew150BookTitle => 'A finished book is a celebration';
 
   @override
-  String get whatsNew151Family =>
-      'Peregrino+ for the whole home: Couple and Family plans (up to 4 people), each with their own account. And Pioneer is now lifetime: pay once, keep it for good.';
+  String get whatsNew150CaravanBody =>
+      'Every scene you play pushes everyone forward. Get there together and earn a postcard.';
 
   @override
-  String get whatsNew151Steady =>
-      'Steadier on the path: reading aloud no longer stalls, reminders arrive on time and daily quests turn over at midnight.';
+  String get whatsNew150CaravanTitle => 'The whole Caravan, one goal';
+
+  @override
+  String get whatsNew150FamilyBody =>
+      'Couple and Family plans, up to 4 people, each with their own account. And Pioneer is now forever: pay once, keep it for life. Only 200 spots.';
+
+  @override
+  String get whatsNew150FamilyTitle => 'Peregrino+ for the whole home';
+
+  @override
+  String get whatsNew150GiftBody =>
+      'Gave a trail pass? Now you find out when someone redeems it.';
+
+  @override
+  String get whatsNew150GiftTitle => 'Your gift made it';
+
+  @override
+  String get whatsNew150ProfileBody =>
+      'Peek at your profile through other eyes and choose, with one tap, what shows. Your notes and favorites stay yours alone.';
+
+  @override
+  String get whatsNew150ProfileTitle => 'See how your caravan sees you';
+
+  @override
+  String get whatsNew150VoiceBody =>
+      'When reading aloud, set the voice and the pace just the way you like.';
+
+  @override
+  String get whatsNew150VoiceTitle => 'Pick the voice that reads to you';
+
+  @override
+  String get whatsNew150YearBody =>
+      'From Dec 28 to Jan 31, your year in review opens by itself: every book, every milestone, every step taken together. With Peregrino+, it even becomes a video.';
+
+  @override
+  String get whatsNew150YearTitle => 'Your year, told in postcards';
+
+  @override
+  String get whatsNewAnanLine =>
+      'I got some surprises ready for you. Come see:';
 
   @override
   String get whatsNewEyebrow => 'What\'s new';
 
   @override
-  String get whatsNewTitle => 'The path has something new';
+  String get whatsNewTitle => 'Look what just arrived on the path!';
 
   @override
   String get widgetBackToTrail => 'Back to the trail';
