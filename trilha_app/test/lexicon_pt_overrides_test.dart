@@ -22,6 +22,20 @@ void main() {
     expect(overlayLexiconGloss('G3138', 'Marca'), 'Marcos');
   });
 
+  test('spring is a water source, not the season', () {
+    for (final id in ['H4002', 'H4599', 'H5033']) {
+      expect(overlayLexiconGloss(id, 'primavera'), 'fonte');
+    }
+  });
+
+  test('son has a full definition', () {
+    expect(overlayLexiconGloss('H1121', 'filho'), 'filho');
+    expect(
+      overlayLexiconDefinition('H1121', ': criança/filho'),
+      contains('Descendente'),
+    );
+  });
+
   test('unlisted strongs pass through', () {
     expect(overlayLexiconGloss('H0125', 'avermelhado'), 'avermelhado');
     expect(

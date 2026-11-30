@@ -37,6 +37,28 @@ const lexiconPtOverrides = <String, LexiconPtOverride>{
         'Hamom = "fontes quentes"\n'
         'Cidade em Naftali atribuída aos levitas; também chamada Hamate e Hamote-Dor.',
   ),
+  // "spring" = fonte d'água; o tradutor automático pôs a estação do ano.
+  'H4002': LexiconPtOverride(
+    gloss: 'fonte',
+    definition: 'Fonte, nascente de água.',
+  ),
+  'H4599': LexiconPtOverride(
+    gloss: 'fonte',
+    definition: 'Fonte, nascente de água.',
+  ),
+  'H5033': LexiconPtOverride(
+    gloss: 'fonte',
+    definition: 'Fonte, nascente (do mar ou da terra).',
+  ),
+  // A tradução do STEP para H1121A traz só ": criança/filho".
+  'H1121': LexiconPtOverride(
+    gloss: 'filho',
+    definition:
+        '1. Filho, criança.\n'
+        '2. Descendente; no plural, filhos, povo (os filhos de Israel).\n'
+        '3. Membro de um grupo ou classe (filhos dos profetas, filho da morte).\n'
+        '4. Idade: "filho de cem anos" = com cem anos.',
+  ),
   'H0347': LexiconPtOverride(gloss: 'Jó'),
   'H3876': LexiconPtOverride(gloss: 'Ló'),
   'G3091': LexiconPtOverride(gloss: 'Ló'),
@@ -132,9 +154,9 @@ const lexiconPtOverrides = <String, LexiconPtOverride>{
         '3. Borda ou margem (de vaso, mar, rio).',
   ),
   'H1961': LexiconPtOverride(
-    gloss: 'ser, acontecer',
+    gloss: 'ser, acontecer, haver',
     definition:
-        '1. Ser, estar, acontecer, tornar-se.\n'
+        '1. Ser, estar, acontecer, haver, tornar-se.\n'
         '2. Na narrativa, wayhi ("e aconteceu") muitas vezes não aparece na tradução: a frase começa no sujeito.',
   ),
 };

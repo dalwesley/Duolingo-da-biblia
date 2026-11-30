@@ -12,15 +12,17 @@ Uso:
 from __future__ import annotations
 
 import html
+import os
 import re
 import sqlite3
 import sys
 import urllib.request
+from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "assets" / "data" / "bible_study.sqlite"
-CACHE = Path("/tmp/trilha_bible_study_src")
+CACHE = Path(os.environ.get("TRILHA_STUDY_SRC", "/tmp/trilha_bible_study_src"))
 
 STEP = "https://raw.githubusercontent.com/STEPBible/STEPBible-Data/master"
 OPENBIBLE = (
@@ -136,8 +138,51 @@ def extract_greek_surface_translit(col: str) -> tuple[str, str]:
     return col.strip(), ""
 
 
-def parse_lexicon(path: Path, lang: str) -> list[tuple]:
-    rows: dict[str, tuple] = {}
+def ext_strong(raw: str) -> str | None:
+    """H430G / H0430G=… → H0430G (mantém a letra de desambiguação)."""
+    m = re.match(r"^([HG])0*(\d{1,5})([A-Z]?)", raw.strip().upper())
+    if not m:
+        return None
+    return f"{m.group(1)}{int(m.group(2)):04d}{m.group(3)}"
+
+
+def count_extended_usage(paths: dict[str, Path]) -> Counter:
+    """Quantas vezes cada Strong estendido (H0430G, H1121G…) aparece no texto.
+
+    É o que decide o homônimo do verbete: o sentido que o texto mais usa.
+    Escolher pela letra (G/A/B) ou pela ordem do arquivo errava ~600
+    verbetes (Jesus→Josué, olho→primavera, coração→Leb, cidade→excitação).
+    """
+    use: Counter = Counter()
+    for k in ("tahot1", "tahot2", "tahot3", "tahot4"):
+        with paths[k].open(encoding="utf-8", errors="replace") as f:
+            for line in f:
+                if not TAG_RE.match(line):
+                    continue
+                cols = line.split("\t")
+                if len(cols) < 5:
+                    continue
+                for x in re.findall(r"\{([^}]*)\}", cols[4]):
+                    n = ext_strong(x)
+                    if n:
+                        use[n] += 1
+    for k in ("tagnt1", "tagnt2"):
+        with paths[k].open(encoding="utf-8", errors="replace") as f:
+            for line in f:
+                if not TAG_RE.match(line):
+                    continue
+                cols = line.split("\t")
+                if len(cols) < 4:
+                    continue
+                n = ext_strong(cols[3].split("=")[0])
+                if n:
+                    use[n] += 1
+    return use
+
+
+def lexicon_entries(path: Path) -> dict[str, list[list[str]]]:
+    """Todas as linhas do TBESH/TBESG agrupadas pelo Strong base."""
+    out: dict[str, list[list[str]]] = {}
     with path.open(encoding="utf-8", errors="replace") as f:
         for line in f:
             if not line or line[0] not in "HG":
@@ -145,37 +190,50 @@ def parse_lexicon(path: Path, lang: str) -> list[tuple]:
             parts = line.rstrip("\n").split("\t")
             if len(parts) < 7:
                 continue
-            e_strong = parts[0].strip()
-            # Preferir entrada "principal" (dStrong termina com = ou =\t).
-            d_field = parts[1] if len(parts) > 1 else ""
-            lemma = parts[3].strip() if len(parts) > 3 else ""
-            translit = parts[4].strip() if len(parts) > 4 else ""
-            morph = parts[5].strip() if len(parts) > 5 else ""
-            gloss = parts[6].strip() if len(parts) > 6 else ""
-            definition = strip_html(parts[7]) if len(parts) > 7 else ""
-            if len(definition) > 600:
-                definition = definition[:597] + "…"
+            key = base_strong(parts[0]) or normalize_strong(parts[0])
+            if key:
+                out.setdefault(key, []).append(parts)
+    return out
 
-            key = base_strong(e_strong) or normalize_strong(e_strong)
-            if not key:
-                continue
-            # Sentido G (geral) ou A (primeiro homônimo). Nunca "Part of"/"Name of"
-            # e nunca o último homônimo (B) — isso virava חסד="vergonha" e
-            # אלהים="Gibeate". Em empate, a primeira entrada vence.
-            score = _lexicon_score(e_strong, d_field)
-            prev = rows.get(key)
-            if prev is None or score > prev[0]:
-                rows[key] = (
-                    score,
-                    key,
-                    lang,
-                    lemma.split(",")[0].strip(),
-                    translit.split(",")[0].strip(),
-                    morph,
-                    gloss.split("/")[0].strip()[:80],
-                    definition,
-                )
-    return [v[1:] for v in rows.values()]
+
+def pick_entry(entries: list[list[str]], usage: Counter | None) -> list[str]:
+    """Homônimo principal: mais usado no texto; empate → _lexicon_score; depois ordem."""
+
+    def used(p: list[str]) -> int:
+        if not usage:
+            return 0
+        return usage.get(ext_strong(p[1].split("=")[0]) or "", 0)
+
+    return max(
+        entries,
+        key=lambda p: (used(p), _lexicon_score(p[0], p[1]), -entries.index(p)),
+    )
+
+
+def entry_row(key: str, lang: str, parts: list[str]) -> tuple:
+    lemma = parts[3].strip() if len(parts) > 3 else ""
+    translit = parts[4].strip() if len(parts) > 4 else ""
+    morph = parts[5].strip() if len(parts) > 5 else ""
+    gloss = parts[6].strip() if len(parts) > 6 else ""
+    definition = strip_html(parts[7]) if len(parts) > 7 else ""
+    if len(definition) > 600:
+        definition = definition[:597] + "…"
+    return (
+        key,
+        lang,
+        lemma.split(",")[0].strip(),
+        translit.split(",")[0].strip(),
+        morph,
+        gloss.split("/")[0].strip()[:80],
+        definition,
+    )
+
+
+def parse_lexicon(path: Path, lang: str, usage: Counter | None = None) -> list[tuple]:
+    return [
+        entry_row(key, lang, pick_entry(entries, usage))
+        for key, entries in lexicon_entries(path).items()
+    ]
 
 
 def _lexicon_score(e_strong: str, d_field: str) -> int:
@@ -474,8 +532,9 @@ def main() -> None:
     )
 
     print("2) Léxico…")
-    he = parse_lexicon(paths["tbesh"], "H")
-    gr = parse_lexicon(paths["tbesg"], "G")
+    usage = count_extended_usage(paths)
+    he = parse_lexicon(paths["tbesh"], "H", usage)
+    gr = parse_lexicon(paths["tbesg"], "G", usage)
     cur.executemany(
         "INSERT OR REPLACE INTO lexicon VALUES (?,?,?,?,?,?,?)", he + gr
     )

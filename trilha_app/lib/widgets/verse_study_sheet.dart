@@ -33,6 +33,9 @@ Future<void> showVerseStudySheet(
   required String text,
   required String source,
   void Function(int bookIndex, int chapter, int verse)? onOpenRef,
+
+  /// Palavra do original já selecionada (toque numa palavra no leitor).
+  int? initialTokenPos,
 }) {
   unawaited(
     AnalyticsService.instance.logEvent('verse_study_open', {
@@ -50,8 +53,37 @@ Future<void> showVerseStudySheet(
       text: text,
       source: source,
       onOpenRef: onOpenRef,
+      initialTokenPos: initialTokenPos,
     ),
   );
+}
+
+/// Palavras da tradução ligadas a um token do original (interlinear
+/// reverso). Mesma ligação que a folha de estudo usa; o leitor da Bíblia
+/// marca essas palavras.
+///
+/// [definitions] (Strong → definição) ajuda a achar a palavra quando a TB
+/// usa outro sinônimo ("trevas" para o gloss "escuridão").
+List<VerseWordLink> verseStudyLinks(
+  String text,
+  List<StudyToken> tokens, {
+  Map<String, String> definitions = const {},
+}) {
+  return linkVerseToTokens(text, [
+    for (final t in tokens)
+      if (!isPunctuationStrong(t.strong))
+        TokenNeedle(
+          t.pos,
+          buildTokenStudyView(
+            strong: t.strong,
+            morph: t.morph,
+            tokenGloss: t.gloss,
+            definition: definitions[t.strong] ?? '',
+            verseText: text,
+            hebrew: _isHebrew(t, null),
+          ).needles,
+        ),
+  ]);
 }
 
 /// Abre o estudo Strong a partir de uma referência textual ("Êxodo 16:4").
@@ -204,6 +236,7 @@ class _VerseStudySheet extends StatefulWidget {
   /// De onde o estudo foi aberto (analytics).
   final String source;
   final void Function(int bookIndex, int chapter, int verse)? onOpenRef;
+  final int? initialTokenPos;
 
   const _VerseStudySheet({
     required this.bookIndex,
@@ -213,6 +246,7 @@ class _VerseStudySheet extends StatefulWidget {
     required this.text,
     required this.source,
     this.onOpenRef,
+    this.initialTokenPos,
   });
 
   @override
@@ -269,7 +303,15 @@ class _VerseStudySheetState extends State<_VerseStudySheet> {
       widget.verse,
     );
     final books = await BibleService.instance.books();
-    final preferred = _firstContentToken(study.tokens);
+    _defs = await BibleStudyService.instance.definitionsFor([
+      for (final t in study.tokens) t.strong,
+    ]);
+    final wanted = widget.initialTokenPos;
+    final preferred =
+        (wanted == null
+            ? null
+            : study.tokens.where((t) => t.pos == wanted).firstOrNull) ??
+        _firstContentToken(study.tokens);
     if (preferred != null) {
       _selected = preferred;
       _loadingStrong = true;
@@ -645,13 +687,12 @@ class _VerseStudySheetState extends State<_VerseStudySheet> {
     );
   }
 
-  List<VerseWordLink> _verseLinks(List<StudyToken> tokens) {
-    return linkVerseToTokens(widget.text, [
-      for (final t in tokens)
-        if (!isPunctuationStrong(t.strong))
-          TokenNeedle(t.pos, _viewFor(t, null).needles),
-    ]);
-  }
+  /// Definições dos tokens do versículo: a ligação usa as mesmas que o
+  /// leitor, então as palavras marcadas lá e aqui são as mesmas.
+  Map<String, String> _defs = const {};
+
+  List<VerseWordLink> _verseLinks(List<StudyToken> tokens) =>
+      verseStudyLinks(widget.text, tokens, definitions: _defs);
 
   Widget _tabBody(
     VerseStudy study,
@@ -865,17 +906,38 @@ class _VerseQuoteState extends State<_VerseQuote> {
       return TextSpan(text: widget.text, style: base);
     }
 
+    final posByWord = <int?>[
+      for (final m in words)
+        linkByStart[m.start]?.tokenPos ??
+            _tokenPosForWord(m.group(0)!, m.start),
+    ];
+    // Palavras sem token próprio ("Que haja", "e houve", "a terra") vêm de
+    // prefixos/modos do original: herdam o token da palavra vizinha (a
+    // seguinte primeiro) quando só há espaço ou aspas entre elas.
+    bool glued(int i, int j) => !RegExp(
+      r'[.,;:!?()\[\]—–-]',
+    ).hasMatch(widget.text.substring(words[i].end, words[j].start));
+    final filled = [...posByWord];
+    for (var i = 0; i < words.length; i++) {
+      if (filled[i] != null) continue;
+      if (i + 1 < words.length && posByWord[i + 1] != null && glued(i, i + 1)) {
+        filled[i] = posByWord[i + 1];
+      } else if (i > 0 && posByWord[i - 1] != null && glued(i - 1, i)) {
+        filled[i] = posByWord[i - 1];
+      }
+    }
+
     final children = <InlineSpan>[];
     var cursor = 0;
-    for (final m in words) {
+    for (var wi = 0; wi < words.length; wi++) {
+      final m = words[wi];
       if (m.start > cursor) {
         children.add(
           TextSpan(text: widget.text.substring(cursor, m.start), style: base),
         );
       }
       final word = m.group(0)!;
-      final link = linkByStart[m.start];
-      final pos = link?.tokenPos ?? _tokenPosForWord(word, m.start);
+      final pos = filled[wi];
       final on = pos != null && pos == widget.selectedPos;
       final canTap = pos != null;
       TapGestureRecognizer? tap;
@@ -893,9 +955,14 @@ class _VerseQuoteState extends State<_VerseQuote> {
             backgroundColor: on
                 ? widget.accent.withValues(alpha: 0.22)
                 : Colors.transparent,
-            decoration: on ? TextDecoration.underline : TextDecoration.none,
-            decorationColor: widget.accent.withValues(alpha: 0.85),
-            decorationThickness: 1.6,
+            // Toda palavra ligada ao original leva o pontilhado: o leitor vê
+            // o que dá para tocar. A escolhida fica cheia e sublinhada.
+            decoration: canTap ? TextDecoration.underline : TextDecoration.none,
+            decorationStyle: on
+                ? TextDecorationStyle.solid
+                : TextDecorationStyle.dotted,
+            decorationColor: widget.accent.withValues(alpha: on ? 0.85 : 0.5),
+            decorationThickness: on ? 1.6 : 1.2,
           ),
         ),
       );
@@ -1313,14 +1380,15 @@ class _WordPaneState extends State<_WordPane> {
     final lemma = (entry?.lemma.isNotEmpty == true)
         ? entry!.lemma
         : token.surface;
-    final translit = view.isAffix
+    // Em destaque fica a palavra como está NESTE versículo (יְהִי), não o
+    // lema (הָיָה): o rótulo "Neste versículo" fica logo acima. O lema
+    // aparece embaixo, no cartão próprio, quando é diferente.
+    final translit = token.translit.isNotEmpty
         ? token.translit
-        : ((entry?.translit.isNotEmpty == true)
-              ? entry!.translit
-              : token.translit);
+        : (entry?.translit ?? '');
     final gloss = verseWord ?? view.gloss;
     final chips = morphologyChips(token.morph.isNotEmpty ? token.morph : null);
-    final headline = view.isAffix ? token.surface : lemma;
+    final headline = token.surface.isNotEmpty ? token.surface : lemma;
     final sameForm = _normScript(lemma) == _normScript(token.surface);
     final senses = rankDefinitionSenses(
       definitionSenses(entry?.definition ?? ''),
@@ -1596,13 +1664,12 @@ class _WordPaneState extends State<_WordPane> {
         ],
         if (!sameForm && entry != null && !view.isAffix) ...[
           const SizedBox(height: 14),
-          _FormVsLemma(
+          _ScriptCell(
+            eyebrow: context.l10n.verseStudyLemma,
+            script: entry.lemma,
+            translit: entry.translit,
             hebrew: hebrew,
             accent: accent,
-            form: token.surface,
-            formTranslit: token.translit,
-            lemma: entry.lemma,
-            lemmaTranslit: entry.translit,
           ),
         ],
         if (widget.loading) ...[
@@ -1988,59 +2055,6 @@ class _MorphChip extends StatelessWidget {
         borderRadius: BorderRadius.circular(AppRadii.sm),
         child: chip,
       ),
-    );
-  }
-}
-
-class _FormVsLemma extends StatelessWidget {
-  final bool hebrew;
-  final Color accent;
-  final String form;
-  final String formTranslit;
-  final String lemma;
-  final String lemmaTranslit;
-
-  const _FormVsLemma({
-    required this.hebrew,
-    required this.accent,
-    required this.form,
-    required this.formTranslit,
-    required this.lemma,
-    required this.lemmaTranslit,
-  });
-
-  @override
-  Widget build(BuildContext context) {
-    return Row(
-      children: [
-        Expanded(
-          child: _ScriptCell(
-            eyebrow: context.l10n.verseStudyThisForm,
-            script: form,
-            translit: formTranslit,
-            hebrew: hebrew,
-            accent: accent,
-          ),
-        ),
-        Padding(
-          padding: const EdgeInsets.symmetric(horizontal: 8),
-          child: CinematicIcon(
-            glyph: CinematicGlyph.forward,
-            size: 16,
-            accent: accent.withValues(alpha: 0.7),
-            framed: false,
-          ),
-        ),
-        Expanded(
-          child: _ScriptCell(
-            eyebrow: context.l10n.verseStudyLemma,
-            script: lemma,
-            translit: lemmaTranslit,
-            hebrew: hebrew,
-            accent: accent,
-          ),
-        ),
-      ],
     );
   }
 }

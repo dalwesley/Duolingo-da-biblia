@@ -63,6 +63,13 @@ List<String> glossNeedles(String gloss) {
   final parts = gloss
       .split(RegExp(r'[,;/·]| e '))
       .map((s) => s.replaceAll(RegExp(r'[\[\]\(\).:]'), '').trim())
+      // "para dar" (tradução literal de "to give") → "dar".
+      .map(
+        (s) => s.replaceFirst(
+          RegExp(r'^para (?=\S+(?:ar|er|ir|or|ôr)$)', caseSensitive: false),
+          '',
+        ),
+      )
       .where((s) => s.isNotEmpty)
       .toList();
   final out = <String>[];
@@ -325,8 +332,13 @@ List<VerseWordLink> linkVerseToTokens(String verse, List<TokenNeedle> tokens) {
   final usedStart = <int>{};
   final out = <VerseWordLink>[];
   for (final c in cands) {
-    if (!usedToken.add(c.tokenPos)) continue;
-    if (!usedStart.add(c.start)) continue;
+    // Checa os dois antes de marcar: um token que perdeu a palavra para outro
+    // não pode ficar "gasto" (Gn 1:3: o 2º wayhi ficava sem o "houve").
+    if (usedToken.contains(c.tokenPos) || usedStart.contains(c.start)) {
+      continue;
+    }
+    usedToken.add(c.tokenPos);
+    usedStart.add(c.start);
     out.add(VerseWordLink(c.start, c.end, c.tokenPos));
   }
   out.sort((a, b) => a.start.compareTo(b.start));
@@ -369,6 +381,16 @@ bool wordMatchesNeedle(String word, String needle) {
       w.length > 3 &&
       n.substring(0, n.length - 3) == w.substring(0, w.length - 2)) {
     return true;
+  }
+  // Gênero: eterno/eterna, santos/santas.
+  if (w.length >= 4 && w.length == n.length) {
+    final cut = w.endsWith('s') && n.endsWith('s') ? 2 : 1;
+    final a = w.substring(w.length - cut, w.length - cut + 1);
+    final b = n.substring(n.length - cut, n.length - cut + 1);
+    if ({a, b}.containsAll(const {'o', 'a'}) &&
+        w.substring(0, w.length - cut) == n.substring(0, n.length - cut)) {
+      return true;
+    }
   }
   // Irregulars of the Portuguese Bible (disse/dizer, fez/fazer…).
   final vw = _verbFamily(w);
@@ -437,6 +459,7 @@ const _irregularVerbForms = <String, String>{
   'demos': 'dar', 'dado': 'dar',
   // haver / estar
   'haver': 'hav', 'havia': 'hav', 'houve': 'hav', 'houveram': 'hav',
+  'haja': 'hav', 'hajam': 'hav', 'houver': 'hav', 'houvesse': 'hav',
   'estar': 'est', 'estive': 'est', 'esteve': 'est', 'estavam': 'est',
   'esteja': 'est',
   // saber / poder / querer / trazer
@@ -502,6 +525,28 @@ bool _regularVerbMatch(String a, String b) {
     return false;
   }
   final root = inf.substring(0, inf.length - 2);
+  // Raiz de 2 letras (amar, orar, usar) só com desinência inconfundível:
+  // "amou" sim, "ama"/"amo" não (colidem com outras palavras).
+  if (root.length == 2) {
+    const strong = {
+      'ou',
+      'aram',
+      'ava',
+      'avam',
+      'asse',
+      'assem',
+      'ado',
+      'ada',
+      'ados',
+      'adas',
+      'ando',
+      'amos',
+      'arei',
+      'ara',
+      'ei',
+    };
+    return form.startsWith(root) && strong.contains(form.substring(2));
+  }
   if (root.length < 3) return false;
   if (form.startsWith(root) &&
       _looksLikeVerbEnding(form.substring(root.length))) {

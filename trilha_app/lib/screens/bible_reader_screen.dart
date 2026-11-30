@@ -1,5 +1,7 @@
 import 'dart:async';
 
+import 'package:flutter/gestures.dart';
+
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:provider/provider.dart';
@@ -29,6 +31,8 @@ import '../widgets/ui_primitives.dart';
 import '../widgets/tts_voice_settings.dart';
 import '../widgets/verse_compare_sheet.dart';
 import '../widgets/verse_study_sheet.dart';
+import '../services/bible_study_service.dart';
+import '../utils/strong_text.dart';
 import '../services/subscription_service.dart';
 import 'support_screen.dart';
 
@@ -770,6 +774,68 @@ class _ChapterPageState extends State<_ChapterPage> {
   List<String>? _wordsFor;
   int _words = 0;
 
+  /// Palavras ligadas ao original, por versículo (vazio = desligado ou
+  /// tradução que não é em português — a ligação usa glosses em PT).
+  Map<int, List<VerseWordLink>> _links = const {};
+  String? _linksFor;
+
+  void _syncStrongLinks(bool enabled) {
+    final want = enabled
+        ? '${widget.bookIndex}:${widget.chapter}:${_verses.length}'
+        : null;
+    if (want == _linksFor) return;
+    _linksFor = want;
+    if (want == null) {
+      if (_links.isNotEmpty) {
+        WidgetsBinding.instance.addPostFrameCallback((_) {
+          if (mounted) setState(() => _links = const {});
+        });
+      }
+      return;
+    }
+    final verses = _verses;
+    unawaited(() async {
+      try {
+        final byVerse = await BibleStudyService.instance.chapterTokens(
+          widget.bookIndex,
+          widget.chapter,
+        );
+        final defs = await BibleStudyService.instance.definitionsFor({
+          for (final ts in byVerse.values)
+            for (final t in ts) t.strong,
+        });
+        final out = <int, List<VerseWordLink>>{};
+        for (var i = 0; i < verses.length; i++) {
+          final tokens = byVerse[i + 1];
+          if (tokens == null || tokens.isEmpty) continue;
+          final links = verseStudyLinks(verses[i], tokens, definitions: defs);
+          if (links.isNotEmpty) out[i + 1] = links;
+        }
+        if (!mounted || _linksFor != want) return;
+        setState(() => _links = out);
+      } catch (_) {
+        // Banco de estudo indisponível: lê sem marcas.
+      }
+    }());
+  }
+
+  void _studyWord(int verse, int tokenPos) {
+    ActHaptics.tap();
+    unawaited(
+      showVerseStudySheet(
+        context,
+        bookIndex: widget.bookIndex,
+        bookName: _book.name,
+        chapter: widget.chapter,
+        verse: verse,
+        text: _verses[verse - 1],
+        source: 'bible_word',
+        onOpenRef: widget.onOpenRef,
+        initialTokenPos: tokenPos,
+      ),
+    );
+  }
+
   /// Selinho no versículo: o postal da cena, "Você esteve aqui".
   void _openPostcard(Postcard card) {
     ActHaptics.tap();
@@ -809,6 +875,7 @@ class _ChapterPageState extends State<_ChapterPage> {
       _verseKeys[i],
       postcard?.card.slug,
       pin,
+      _links[number],
     );
     final hit = _blocks[i];
     if (hit != null && hit.$1 == sig) return hit.$2;
@@ -828,6 +895,8 @@ class _ChapterPageState extends State<_ChapterPage> {
           ? null
           : () => _openPostcard(postcard.card),
       onTap: () => _openVerse(number),
+      links: _links[number] ?? const [],
+      onWordTap: (pos) => _studyWord(number, pos),
     );
     _blocks[i] = (sig, block);
     return block;
@@ -837,6 +906,15 @@ class _ChapterPageState extends State<_ChapterPage> {
   Widget build(BuildContext context) {
     final reading = widget.reading;
     final verses = _verses;
+    final strongMarks = context.select((ProgressService p) {
+      if (!p.bibleStrongMarks) return false;
+      final id = BibleService.effectiveId(
+        p.settings.bibleTranslationId,
+        context.l10n.localeName,
+      );
+      return BibleService.byId(id).language == 'pt';
+    });
+    _syncStrongLinks(strongMarks);
     // Capítulo da leitura do grupo vale só se lido nesta semana: o lido
     // de antes volta a pedir "Concluir capítulo".
     final group = context.select((RoomService r) => r.currentReading);
@@ -986,6 +1064,10 @@ class _VerseBlock extends StatelessWidget {
   final VoidCallback? onPostcardTap;
   final VoidCallback onTap;
 
+  /// Palavras ligadas ao original (Strong): marcadas e tocáveis.
+  final List<VerseWordLink> links;
+  final ValueChanged<int>? onWordTap;
+
   const _VerseBlock({
     super.key,
     required this.number,
@@ -1000,6 +1082,8 @@ class _VerseBlock extends StatelessWidget {
     this.pin = false,
     this.onPostcardTap,
     required this.onTap,
+    this.links = const [],
+    this.onWordTap,
   });
 
   @override
@@ -1061,6 +1145,111 @@ class _VerseBlock extends StatelessWidget {
     bool motion,
     ({int start, int end})? range,
   ) {
+    return _VerseText(
+      number: number,
+      text: text,
+      reading: reading,
+      speaking: speaking,
+      postcard: postcard,
+      pin: pin,
+      onPostcardTap: onPostcardTap,
+      range: range,
+      links: links,
+      onWordTap: onWordTap,
+    );
+  }
+}
+
+/// Texto do versículo. Guarda os reconhecedores de toque das palavras
+/// ligadas ao original (precisam ser descartados).
+class _VerseText extends StatefulWidget {
+  final int number;
+  final String text;
+  final BibleReadingStyle reading;
+  final bool speaking;
+  final Postcard? postcard;
+  final bool pin;
+  final VoidCallback? onPostcardTap;
+  final ({int start, int end})? range;
+  final List<VerseWordLink> links;
+  final ValueChanged<int>? onWordTap;
+
+  const _VerseText({
+    required this.number,
+    required this.text,
+    required this.reading,
+    required this.speaking,
+    required this.postcard,
+    required this.pin,
+    required this.onPostcardTap,
+    required this.range,
+    required this.links,
+    required this.onWordTap,
+  });
+
+  @override
+  State<_VerseText> createState() => _VerseTextState();
+}
+
+class _VerseTextState extends State<_VerseText> {
+  final _taps = <TapGestureRecognizer>[];
+
+  void _clearTaps() {
+    for (final r in _taps) {
+      r.dispose();
+    }
+    _taps.clear();
+  }
+
+  @override
+  void dispose() {
+    _clearTaps();
+    super.dispose();
+  }
+
+  /// Texto com as palavras do original marcadas: cor do leitor e um
+  /// pontilhado discreto. Toque abre o estudo já nessa palavra.
+  List<InlineSpan> _linked(TextStyle base) {
+    final reading = widget.reading;
+    final text = widget.text;
+    final tap = widget.onWordTap!;
+    final marked = base.copyWith(
+      color: reading.verseNumber,
+      decoration: TextDecoration.underline,
+      decorationStyle: TextDecorationStyle.dotted,
+      decorationColor: reading.verseNumber.withValues(alpha: 0.55),
+      decorationThickness: 1.2,
+    );
+    final out = <InlineSpan>[];
+    var cursor = 0;
+    for (final l in widget.links) {
+      if (l.start < cursor || l.end > text.length) continue;
+      if (l.start > cursor) {
+        out.add(TextSpan(text: text.substring(cursor, l.start), style: base));
+      }
+      final r = TapGestureRecognizer()..onTap = () => tap(l.tokenPos);
+      _taps.add(r);
+      out.add(
+        TextSpan(
+          text: text.substring(l.start, l.end),
+          style: marked,
+          recognizer: r,
+        ),
+      );
+      cursor = l.end;
+    }
+    if (cursor < text.length) {
+      out.add(TextSpan(text: text.substring(cursor), style: base));
+    }
+    return out;
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    _clearTaps();
+    final reading = widget.reading;
+    final text = widget.text;
+    final postcard = widget.postcard;
     final base = postcard == null
         ? reading.verseStyle
         : reading.verseStyle.copyWith(
@@ -1068,38 +1257,47 @@ class _VerseBlock extends StatelessWidget {
             decorationColor: AppRoles.reward.withValues(alpha: 0.7),
             decorationThickness: 1.4,
           );
-    final r = range;
+    final r = widget.range;
     final valid = r != null && r.start >= 0 && r.end <= text.length;
+    // Lendo em voz alta, a marca da palavra falada manda; sem postal por
+    // cima (o sublinhado dele já ocupa o lugar).
+    final linked =
+        !valid &&
+        postcard == null &&
+        widget.links.isNotEmpty &&
+        widget.onWordTap != null;
     return Text.rich(
       TextSpan(
         children: [
-          if (pin && postcard != null)
+          if (widget.pin && postcard != null)
             WidgetSpan(
               alignment: PlaceholderAlignment.middle,
               child: Semantics(
                 button: true,
                 label: context.l10n.postcardYouWereHere,
                 child: GestureDetector(
-                  onTap: onPostcardTap,
+                  onTap: widget.onPostcardTap,
                   child: Padding(
                     padding: const EdgeInsets.only(right: 8),
                     child: Transform.rotate(
                       angle: -0.06,
-                      child: PostcardPin(postcard: postcard!),
+                      child: PostcardPin(postcard: postcard),
                     ),
                   ),
                 ),
               ),
             ),
           TextSpan(
-            text: '$number  ',
+            text: '${widget.number}  ',
             style: reading.numberStyle.copyWith(
               fontSize: 12,
               height: 1,
-              color: speaking ? reading.ink : reading.verseNumber,
+              color: widget.speaking ? reading.ink : reading.verseNumber,
             ),
           ),
-          if (!valid)
+          if (linked)
+            ..._linked(base)
+          else if (!valid)
             TextSpan(text: text, style: base)
           else ...[
             TextSpan(text: text.substring(0, r.start), style: base),
@@ -2156,6 +2354,51 @@ Future<void> _showReadingSettings(BuildContext context) {
                       ],
                     ],
                   ),
+                  // Marcas do Strong: a ligação usa glosses em português.
+                  if (active.language == 'pt') ...[
+                    const SizedBox(height: AppSpace.xl),
+                    Row(
+                      children: [
+                        Expanded(
+                          child: Column(
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            children: [
+                              SectionLabel(
+                                context.l10n.bibleReaderStrongMarks,
+                                color: a.sectionLabel,
+                              ),
+                              const SizedBox(height: 4),
+                              Text(
+                                context.l10n.bibleReaderStrongMarksBody,
+                                style: AppTypography.body(
+                                  size: 12,
+                                  height: 1.35,
+                                  color: a.textFaint,
+                                ),
+                              ),
+                            ],
+                          ),
+                        ),
+                        const SizedBox(width: AppSpace.md),
+                        Switch.adaptive(
+                          value: progress.bibleStrongMarks,
+                          onChanged: (v) {
+                            ActHaptics.tap();
+                            unawaited(progress.setBibleStrongMarks(v));
+                          },
+                          activeThumbColor: AppRoles.selected,
+                          activeTrackColor: AppRoles.success,
+                          inactiveThumbColor: a.textSecondary,
+                          inactiveTrackColor: a.insetFill,
+                          trackOutlineColor: WidgetStateProperty.resolveWith(
+                            (states) => states.contains(WidgetState.selected)
+                                ? AppRoles.success
+                                : a.cardBorder,
+                          ),
+                        ),
+                      ],
+                    ),
+                  ],
                   const SizedBox(height: AppSpace.xl),
                   SectionLabel(
                     context.l10n.bibleReaderVersion,

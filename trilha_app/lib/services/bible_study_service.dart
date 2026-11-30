@@ -8,6 +8,7 @@ import 'package:sqflite/sqflite.dart';
 import '../l10n/l10n_global.dart';
 import '../utils/lexicon_pt_overrides.dart';
 import '../utils/morphology.dart';
+import '../utils/translit.dart';
 
 class StudyToken {
   final int pos;
@@ -164,8 +165,17 @@ class BibleStudyService {
 
   Future<Database> _open() async {
     final dir = await getDatabasesPath();
-    final path = p.join(dir, 'bible_study_v2.sqlite');
+    // Trocar o nome quando o asset muda: o arquivo extraído não é
+    // regravado se já existe. v3 = homônimo pelo uso no texto (antes
+    // Jesus→Josué, olho→primavera, coração→Leb).
+    final path = p.join(dir, 'bible_study_v3.sqlite');
     final file = File(path);
+    for (final old in const ['bible_study.sqlite', 'bible_study_v2.sqlite']) {
+      final stale = File(p.join(dir, old));
+      try {
+        if (await stale.exists()) await stale.delete();
+      } catch (_) {}
+    }
     if (!await file.exists() || await file.length() < 1000000) {
       final data = await rootBundle.load(assetPath);
       final compressed = TransferableTypedData.fromList([
@@ -176,6 +186,50 @@ class BibleStudyService {
       await Isolate.run(() => _inflateTo(compressed, path));
     }
     return openDatabase(path, readOnly: true);
+  }
+
+  /// Tokens do capítulo inteiro, por versículo (leitor marca as palavras).
+  Future<Map<int, List<StudyToken>>> chapterTokens(
+    int bookIndex,
+    int chapter,
+  ) async {
+    final db = await _database();
+    final rows = await db.query(
+      'tokens',
+      where: 'book = ? AND chapter = ?',
+      whereArgs: [bookIndex, chapter],
+      orderBy: 'verse ASC, pos ASC',
+    );
+    final out = <int, List<StudyToken>>{};
+    for (final r in rows) {
+      out.putIfAbsent(r['verse'] as int, () => []).add(_tokenFrom(r));
+    }
+    return out;
+  }
+
+  /// Definições (já com as correções do app) para ligar palavras ao texto.
+  Future<Map<String, String>> definitionsFor(Iterable<String> ids) async {
+    final keys = {for (final id in ids) _normalizeStrong(id)}.toList();
+    if (keys.isEmpty) return const {};
+    final db = await _database();
+    final out = <String, String>{};
+    for (var i = 0; i < keys.length; i += 400) {
+      final chunk = keys.sublist(i, (i + 400).clamp(0, keys.length));
+      final rows = await db.query(
+        'lexicon',
+        columns: ['id', 'definition'],
+        where: 'id IN (${List.filled(chunk.length, '?').join(',')})',
+        whereArgs: chunk,
+      );
+      for (final r in rows) {
+        final id = r['id'] as String;
+        out[id] = overlayLexiconDefinition(
+          id,
+          (r['definition'] as String?) ?? '',
+        );
+      }
+    }
+    return out;
   }
 
   Future<VerseStudy> studyVerse(int bookIndex, int chapter, int verse) async {
@@ -234,7 +288,7 @@ class BibleStudyService {
       id: r['id'] as String,
       lang: (r['lang'] as String?) ?? key[0],
       lemma: (r['lemma'] as String?) ?? '',
-      translit: (r['translit'] as String?) ?? '',
+      translit: readableTranslit((r['translit'] as String?) ?? ''),
       morph: (r['morph'] as String?) ?? '',
       gloss: overlayLexiconGloss(key, gloss),
       definition: overlayLexiconDefinition(key, definition),
@@ -459,7 +513,7 @@ class BibleStudyService {
     return StudyToken(
       pos: r['pos'] as int,
       surface: (r['surface'] as String?) ?? '',
-      translit: (r['translit'] as String?) ?? '',
+      translit: readableTranslit((r['translit'] as String?) ?? ''),
       gloss: overlayLexiconGloss(key, (r['gloss'] as String?) ?? ''),
       strong: strong,
       morph: morph ?? '',

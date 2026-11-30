@@ -125,4 +125,41 @@ void main() {
     );
     expect(ranked.first, 'linguagem, fala');
   });
+
+  test('Gn 1:3 liga haja e houve aos dois wayhi', () {
+    const verse = 'Disse Deus: "Que haja luz"; e houve luz.';
+    const be = ['ser', 'acontecer', 'haver', 'haja'];
+    final links = linkVerseToTokens(verse, const [
+      TokenNeedle(1, ['dizer', 'Disse']),
+      TokenNeedle(2, ['Deus', 'elohim']),
+      TokenNeedle(3, be),
+      TokenNeedle(4, ['luz']),
+      TokenNeedle(5, be),
+      TokenNeedle(6, ['luz']),
+    ]);
+    final byWord = {
+      for (final l in links) verse.substring(l.start, l.end): l.tokenPos,
+    };
+    expect(byWord['haja'], 3);
+    expect(byWord['houve'], 5);
+    expect(links.map((l) => l.tokenPos).toList(), [1, 2, 3, 4, 5, 6]);
+  });
+
+  test('short -ar verbs only match distinctive endings', () {
+    expect(wordMatchesNeedle('amou', 'amar'), isTrue);
+    expect(wordMatchesNeedle('amaram', 'amar'), isTrue);
+    expect(wordMatchesNeedle('ama', 'amar'), isFalse);
+  });
+
+  test('gender variants match', () {
+    expect(wordMatchesNeedle('eterna', 'eterno'), isTrue);
+    expect(wordMatchesNeedle('santas', 'santos'), isTrue);
+    expect(wordMatchesNeedle('ela', 'elo'), isFalse);
+  });
+
+  test('"para dar" gloss links "deu"', () {
+    expect(glossNeedles('para dar'), contains('dar'));
+    expect(wordMatchesNeedle('deu', 'dar'), isTrue);
+    expect(glossNeedles('para que'), isNot(contains('que')));
+  });
 }
