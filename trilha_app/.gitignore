@@ -60,6 +60,8 @@ assets/data/bible_study.sqlite
 # Tradução do léxico (cache + venv local)
 .venv-translate/
 scripts/.lexicon_pt_cache.json
+scripts/.lexicon_fix_todo.json
+scripts/.lexicon_defs_todo.json
 .venv-l10n/
 tool/.content_overlay_cache.json
 tool/.question_overlay_cache.json
@@ -67,3 +69,6 @@ tool/question_overlay_partials/
 tool/partials/
 tool/argos_tmp/
 tool/logs/
+
+# Scaffold macOS criado por flutter run; o app não tem alvo macOS
+macos/
