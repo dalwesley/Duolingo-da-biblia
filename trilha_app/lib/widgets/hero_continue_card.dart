@@ -471,12 +471,18 @@ class _HeroContinueCardState extends State<HeroContinueCard>
                                     ),
                                   ),
                                   const SizedBox(width: 6),
-                                  SectionLabel(
-                                    widget.trailTitle,
-                                    size: 10,
-                                    color: mood == HeroCardMood.dusty
-                                        ? a.textSecondary
-                                        : a.text,
+                                  // Título longo + papel (ex.: "Gênesis ·
+                                  // Capítulo a capítulo · Secundária")
+                                  // estourava a largura do chip.
+                                  Flexible(
+                                    child: SectionLabel(
+                                      widget.trailTitle,
+                                      size: 10,
+                                      maxLines: 1,
+                                      color: mood == HeroCardMood.dusty
+                                          ? a.textSecondary
+                                          : a.text,
+                                    ),
                                   ),
                                 ],
                               ),

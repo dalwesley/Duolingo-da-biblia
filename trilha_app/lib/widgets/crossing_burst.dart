@@ -891,12 +891,17 @@ class HoldToConfirmCta extends StatefulWidget {
   final CinematicGlyph leading;
   final Duration holdFor;
 
+  /// Quanto o botão já encheu (0–1), a cada frame: deixa a tela em volta
+  /// reagir ao segurar (ex.: o fogo da Fornalha cresce).
+  final ValueChanged<double>? onProgress;
+
   const HoldToConfirmCta({
     super.key,
     required this.label,
     required this.onConfirm,
     this.leading = CinematicGlyph.flag,
     this.holdFor = const Duration(milliseconds: 1400),
+    this.onProgress,
   });
 
   @override
@@ -918,6 +923,7 @@ class _HoldToConfirmCtaState extends State<HoldToConfirmCta>
   void initState() {
     super.initState();
     _fill = AnimationController(vsync: this, duration: widget.holdFor)
+      ..addListener(() => widget.onProgress?.call(_fill.value))
       ..addStatusListener((s) {
         if (s == AnimationStatus.completed) _confirm();
       });

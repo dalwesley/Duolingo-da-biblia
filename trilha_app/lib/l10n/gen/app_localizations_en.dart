@@ -3172,6 +3172,377 @@ class AppLocalizationsEn extends AppLocalizations {
   String get feedbackTryAgain => 'Try again.';
 
   @override
+  String get fornalhaAct2FirstDay => 'Light your first day';
+
+  @override
+  String fornalhaAct2Line(String ref, int count) {
+    return '$ref · $count questions, one shot each';
+  }
+
+  @override
+  String fornalhaAct2LineNoRef(int count) {
+    return '$count questions, one shot each';
+  }
+
+  @override
+  String fornalhaAct2Lit(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count days lit. Turn it up?',
+      one: '1 day lit. Turn it up?',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get fornalhaAct2Saturday => 'Saturday: the last ember before Sunday';
+
+  @override
+  String fornalhaAct2Sunday(int heat) {
+    return 'Heated to $heat×. Up for it?';
+  }
+
+  @override
+  String get fornalhaAct2SundayCold => 'The hottest of the week. Up for it?';
+
+  @override
+  String get fornalhaBack => 'Back to home';
+
+  @override
+  String fornalhaBonus(int bonus) {
+    return '+$bonus steps from the heat';
+  }
+
+  @override
+  String get fornalhaCardBody => 'The same questions for everyone today.';
+
+  @override
+  String get fornalhaCardCta => 'Enter the Furnace on STWAY';
+
+  @override
+  String get fornalhaCardFirst => 'No one has stepped in yet. Be the first.';
+
+  @override
+  String get fornalhaCardKicker => 'Furnace · one shot a day';
+
+  @override
+  String fornalhaCardNext(String time) {
+    return 'The next one lights in $time';
+  }
+
+  @override
+  String fornalhaCardPlayers(int count) {
+    return '$count people already went in today';
+  }
+
+  @override
+  String fornalhaCardRule(int total) {
+    return '7 days of trial · $total questions · 1 shot · closes at midnight';
+  }
+
+  @override
+  String fornalhaCardTeaser(String ref) {
+    return 'Today: $ref. The same questions for everyone.';
+  }
+
+  @override
+  String get fornalhaCardTitle => 'Today\'s Furnace';
+
+  @override
+  String fornalhaDayLine(String ref) {
+    return '$ref · get 2 of 3';
+  }
+
+  @override
+  String get fornalhaDoneLit => 'Day lit';
+
+  @override
+  String fornalhaDoneMarks(int score, int total) {
+    return '$score of $total right.';
+  }
+
+  @override
+  String fornalhaDoneNext(String time) {
+    return 'The next furnace opens in $time';
+  }
+
+  @override
+  String get fornalhaDoneOut => 'It didn\'t light today';
+
+  @override
+  String fornalhaDoneSteps(int steps) {
+    return '+$steps steps';
+  }
+
+  @override
+  String get fornalhaEshHello =>
+      'I\'m Esh, the fire that walked with the people in the desert. Here there are no lamps and no second tries.';
+
+  @override
+  String get fornalhaFriendsTitle => 'Your people in the furnace';
+
+  @override
+  String fornalhaFriendsWaiting(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count of your people have not stepped in today',
+      one: '1 of your people has not stepped in today',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get fornalhaHeatHint => 'Get 2 of 3 right to light the day.';
+
+  @override
+  String get fornalhaHoldEnter => 'Hold to step into the furnace';
+
+  @override
+  String fornalhaHotBody(int heat) {
+    return 'You arrived at $heat×. Get 5 of 7 right to light the 7th degree. Each degree is worth 10 bonus steps.';
+  }
+
+  @override
+  String get fornalhaHotKicker => 'Sunday · the hottest furnace';
+
+  @override
+  String fornalhaHotSundays(int count, int total) {
+    return '$count of $total Sundays in a row at 7×';
+  }
+
+  @override
+  String get fornalhaHotTitle => 'Sunday Furnace';
+
+  @override
+  String get fornalhaIntroBody =>
+      'A passage and the same questions for everyone today. One shot per question, no lamps. Each right answer is worth 10 steps; 2 of 3 light today in your Sunday furnace.';
+
+  @override
+  String get fornalhaIntroHeadline => 'Can you take the heat?';
+
+  @override
+  String get fornalhaIntroHeadlineHot => 'Can you take the hottest one?';
+
+  @override
+  String get fornalhaIntroLead =>
+      'A new passage every day, the same questions for everyone.';
+
+  @override
+  String get fornalhaIntroLeadHot =>
+      'On Sunday the furnace burns hottest: 7 questions, the same for everyone.';
+
+  @override
+  String get fornalhaIntroShort =>
+      '3 questions a day. Get 2 right and the day lights up.';
+
+  @override
+  String get fornalhaIntroTitle => 'Read before you step in';
+
+  @override
+  String get fornalhaLightSunday => 'Light Sunday';
+
+  @override
+  String get fornalhaLightToday => 'Light today';
+
+  @override
+  String get fornalhaMedalBody =>
+      '7 Sundays in a row with the furnace at 7×. \"There was no smell of fire on them.\" (Daniel 3:27)';
+
+  @override
+  String get fornalhaMedalTitle => 'No smell of smoke';
+
+  @override
+  String get fornalhaNewBadge => 'New';
+
+  @override
+  String get fornalhaNewKicker => 'The Furnace is lit';
+
+  @override
+  String get fornalhaNotifyBody =>
+      'One reminder a day, together with your scene reminder.';
+
+  @override
+  String get fornalhaNotifyCta => 'Remind me';
+
+  @override
+  String get fornalhaNotifyDone => 'Deal. We will let you know.';
+
+  @override
+  String get fornalhaNotifyTitle => 'Want to know when the next one lights up?';
+
+  @override
+  String get fornalhaPending =>
+      'No connection right now: your result goes up as soon as it can.';
+
+  @override
+  String fornalhaPlayers(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count people faced the furnace today',
+      one: '1 person faced the furnace today',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get fornalhaResultGood =>
+      'You made it out of the furnace. Another one tomorrow.';
+
+  @override
+  String get fornalhaResultLow =>
+      'The furnace ran hot today. Reread the passage and come back tomorrow.';
+
+  @override
+  String get fornalhaResultPerfect => 'You walked out of the furnace unburned.';
+
+  @override
+  String fornalhaRowMarks(int score, int total) {
+    return '$score right out of $total';
+  }
+
+  @override
+  String get fornalhaRowTomorrow => 'Another one lights tomorrow';
+
+  @override
+  String fornalhaScore(int score, int total) {
+    return '$score of $total';
+  }
+
+  @override
+  String get fornalhaSeeResult => 'See result';
+
+  @override
+  String get fornalhaShare => 'Share result';
+
+  @override
+  String get fornalhaShareBragGood => 'I passed the furnace test.';
+
+  @override
+  String get fornalhaShareBragLow => 'Today\'s fire got me.';
+
+  @override
+  String get fornalhaShareBragPerfect => 'Came out without the smell of smoke.';
+
+  @override
+  String get fornalhaShareCloses => '⏳ Closes at midnight';
+
+  @override
+  String get fornalhaShareDareGood => 'I dare you to beat me.';
+
+  @override
+  String get fornalhaShareDareLow => 'Let\'s see you do better.';
+
+  @override
+  String get fornalhaShareDarePerfect => 'I dare you to match it.';
+
+  @override
+  String get fornalhaShareDays => '📅 7 days of trial';
+
+  @override
+  String fornalhaShareHeader(String date) {
+    return '🔥 FURNACE · $date';
+  }
+
+  @override
+  String get fornalhaShareHeat => 'Can you take the heat?';
+
+  @override
+  String get fornalhaShareOneShot => '🎯 1 shot';
+
+  @override
+  String fornalhaShareQuestions(int total) {
+    return '❓ $total questions';
+  }
+
+  @override
+  String get fornalhaShareWeek =>
+      'On Sunday it gets 7× hotter and is worth more points.';
+
+  @override
+  String get fornalhaShareWeekHot =>
+      'It\'s Sunday: 7× hotter and worth more points.';
+
+  @override
+  String get fornalhaStakeDayCaption => 'and your day lights up';
+
+  @override
+  String get fornalhaStakeDayDetail => 'Get 2 of the 3 questions right.';
+
+  @override
+  String get fornalhaStakeDayValue => '2 of 3';
+
+  @override
+  String fornalhaStakeGoal(int goal, int count) {
+    return 'Get $goal of $count right to light the day';
+  }
+
+  @override
+  String get fornalhaStakePerRight => '+10 steps per right answer';
+
+  @override
+  String get fornalhaStakeStepsCaption => 'steps per right answer';
+
+  @override
+  String get fornalhaStakeStepsDetail => 'Into your total and the Caravan.';
+
+  @override
+  String get fornalhaStakeStepsValue => '+10';
+
+  @override
+  String get fornalhaStakeSundayCaption => 'your whole week lit';
+
+  @override
+  String get fornalhaStakeSundayDetail => 'Sunday is worth up to +70 steps.';
+
+  @override
+  String get fornalhaStakeSundayValue => '7×';
+
+  @override
+  String get fornalhaStakesLabel => 'What\'s at stake';
+
+  @override
+  String get fornalhaStart => 'Step into the furnace';
+
+  @override
+  String fornalhaStoryKicker(String date) {
+    return 'FURNACE · $date';
+  }
+
+  @override
+  String fornalhaStoryKickerHot(String date) {
+    return '7× HOTTER · $date';
+  }
+
+  @override
+  String get fornalhaSundayLabel => 'Every day you light heats up Sunday';
+
+  @override
+  String get fornalhaSundayLabelHot => 'The heat your week brought';
+
+  @override
+  String get fornalhaSundayLine =>
+      '7 questions. Get 5 right to light the 7th degree.';
+
+  @override
+  String get fornalhaTitle => 'Furnace';
+
+  @override
+  String get fornalhaUnavailableBody =>
+      'Today\'s couldn\'t load. Check your connection and try again.';
+
+  @override
+  String get fornalhaUnavailableTitle => 'The Furnace is still heating up';
+
+  @override
+  String get fornalhaWeekDemoLabel => 'Your week in the furnace';
+
+  @override
+  String get fornalhaYou => 'You';
+
+  @override
   String get groupCallEmpty => 'No one from the caravan to invite right now.';
 
   @override
@@ -6709,6 +7080,13 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get notifFavoritesTitle => 'Your favorites';
+
+  @override
+  String get notifFornalhaBody =>
+      'The same questions for everyone. Each right answer heats your Sunday.';
+
+  @override
+  String get notifFornalhaTitle => 'Today\'s Furnace is lit';
 
   @override
   String get notifGoalDoneBody => 'Goal done. The streak continues tomorrow.';

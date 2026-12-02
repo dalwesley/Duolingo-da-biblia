@@ -3171,6 +3171,376 @@ class AppLocalizationsPt extends AppLocalizations {
   String get feedbackTryAgain => 'Tente de novo.';
 
   @override
+  String get fornalhaAct2FirstDay => 'Acenda o primeiro dia';
+
+  @override
+  String fornalhaAct2Line(String ref, int count) {
+    return '$ref · $count perguntas, uma chance cada';
+  }
+
+  @override
+  String fornalhaAct2LineNoRef(int count) {
+    return '$count perguntas, uma chance cada';
+  }
+
+  @override
+  String fornalhaAct2Lit(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count dias acesos. Vamos aumentar?',
+      one: '1 dia aceso. Vamos aumentar?',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get fornalhaAct2Saturday => 'Sábado: a última brasa antes do domingo';
+
+  @override
+  String fornalhaAct2Sunday(int heat) {
+    return 'Aquecida a $heat×. Encara?';
+  }
+
+  @override
+  String get fornalhaAct2SundayCold => 'A mais quente da semana. Encara?';
+
+  @override
+  String get fornalhaBack => 'Voltar ao início';
+
+  @override
+  String fornalhaBonus(int bonus) {
+    return '+$bonus passos da temperatura';
+  }
+
+  @override
+  String get fornalhaCardBody => 'As mesmas perguntas para todo mundo hoje.';
+
+  @override
+  String get fornalhaCardCta => 'Entre na Fornalha no STWAY';
+
+  @override
+  String get fornalhaCardFirst => 'Ninguém entrou ainda. Seja o primeiro.';
+
+  @override
+  String get fornalhaCardKicker => 'Fornalha · uma chance por dia';
+
+  @override
+  String fornalhaCardNext(String time) {
+    return 'A próxima acende em $time';
+  }
+
+  @override
+  String fornalhaCardPlayers(int count) {
+    return '$count pessoas já entraram hoje';
+  }
+
+  @override
+  String fornalhaCardRule(int total) {
+    return '7 dias de prova · $total perguntas · 1 chance · fecha à meia-noite';
+  }
+
+  @override
+  String fornalhaCardTeaser(String ref) {
+    return 'Hoje: $ref. As mesmas perguntas para todo mundo.';
+  }
+
+  @override
+  String get fornalhaCardTitle => 'Fornalha de hoje';
+
+  @override
+  String fornalhaDayLine(String ref) {
+    return '$ref · acerte 2 de 3';
+  }
+
+  @override
+  String get fornalhaDoneLit => 'Dia aceso';
+
+  @override
+  String fornalhaDoneMarks(int score, int total) {
+    return '$score de $total acertos.';
+  }
+
+  @override
+  String fornalhaDoneNext(String time) {
+    return 'A próxima fornalha abre em $time';
+  }
+
+  @override
+  String get fornalhaDoneOut => 'Hoje não acendeu';
+
+  @override
+  String fornalhaDoneSteps(int steps) {
+    return '+$steps passos';
+  }
+
+  @override
+  String get fornalhaEshHello =>
+      'Sou o Esh, o fogo que caminhava com o povo no deserto. Aqui não tem lâmpada nem segunda chance.';
+
+  @override
+  String get fornalhaFriendsTitle => 'Sua gente na fornalha';
+
+  @override
+  String fornalhaFriendsWaiting(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count pessoas da sua gente ainda não entraram hoje',
+      one: '1 pessoa da sua gente ainda não entrou hoje',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get fornalhaHeatHint => 'Acerte 2 de 3 para acender o dia.';
+
+  @override
+  String get fornalhaHoldEnter => 'Segure para entrar na fornalha';
+
+  @override
+  String fornalhaHotBody(int heat) {
+    return 'Você chegou com $heat×. Acerte 5 de 7 para acender o 7º grau. Cada grau vale 10 passos de bônus.';
+  }
+
+  @override
+  String get fornalhaHotKicker => 'Domingo · a fornalha mais quente';
+
+  @override
+  String fornalhaHotSundays(int count, int total) {
+    return '$count de $total domingos seguidos a 7×';
+  }
+
+  @override
+  String get fornalhaHotTitle => 'Fornalha de domingo';
+
+  @override
+  String get fornalhaIntroBody =>
+      'Um trecho e perguntas iguais para todo mundo hoje. Uma tentativa por pergunta, sem lâmpadas. Cada acerto vale 10 passos; 2 de 3 acendem o dia na sua fornalha de domingo.';
+
+  @override
+  String get fornalhaIntroHeadline => 'Você aguenta o calor?';
+
+  @override
+  String get fornalhaIntroHeadlineHot => 'Aguenta a mais quente?';
+
+  @override
+  String get fornalhaIntroLead =>
+      'Todo dia, um trecho novo e as mesmas perguntas para todo mundo.';
+
+  @override
+  String get fornalhaIntroLeadHot =>
+      'Domingo a fornalha queima mais: 7 perguntas, as mesmas para todo mundo.';
+
+  @override
+  String get fornalhaIntroShort =>
+      '3 perguntas por dia. Acerte 2 e o dia acende.';
+
+  @override
+  String get fornalhaIntroTitle => 'Leia antes de entrar';
+
+  @override
+  String get fornalhaLightSunday => 'Acender o domingo';
+
+  @override
+  String get fornalhaLightToday => 'Acender hoje';
+
+  @override
+  String get fornalhaMedalBody =>
+      '7 domingos seguidos com a fornalha a 7×. \"Nem cheiro de fogo havia neles.\" (Daniel 3:27)';
+
+  @override
+  String get fornalhaMedalTitle => 'Sem cheiro de fumaça';
+
+  @override
+  String get fornalhaNewBadge => 'Novo';
+
+  @override
+  String get fornalhaNewKicker => 'A Fornalha acendeu';
+
+  @override
+  String get fornalhaNotifyBody =>
+      'Um aviso por dia, junto do lembrete da sua cena.';
+
+  @override
+  String get fornalhaNotifyCta => 'Me avisar';
+
+  @override
+  String get fornalhaNotifyDone => 'Combinado. A gente te avisa.';
+
+  @override
+  String get fornalhaNotifyTitle => 'Quer saber quando a próxima acender?';
+
+  @override
+  String get fornalhaPending =>
+      'Sem internet agora: o resultado sobe assim que der.';
+
+  @override
+  String fornalhaPlayers(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count pessoas encararam a fornalha hoje',
+      one: '1 pessoa encarou a fornalha hoje',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get fornalhaResultGood => 'Você saiu da fornalha. Amanhã tem outra.';
+
+  @override
+  String get fornalhaResultLow =>
+      'A fornalha esquentou hoje. Releia o trecho e volte amanhã.';
+
+  @override
+  String get fornalhaResultPerfect =>
+      'Saiu da fornalha sem nenhuma queimadura.';
+
+  @override
+  String fornalhaRowMarks(int score, int total) {
+    return '$score acertos de $total';
+  }
+
+  @override
+  String get fornalhaRowTomorrow => 'Outra acende amanhã';
+
+  @override
+  String fornalhaScore(int score, int total) {
+    return '$score de $total';
+  }
+
+  @override
+  String get fornalhaSeeResult => 'Ver resultado';
+
+  @override
+  String get fornalhaShare => 'Compartilhar resultado';
+
+  @override
+  String get fornalhaShareBragGood => 'Passei no teste da fornalha.';
+
+  @override
+  String get fornalhaShareBragLow => 'O fogo de hoje me pegou.';
+
+  @override
+  String get fornalhaShareBragPerfect => 'Saí sem cheiro de fumaça.';
+
+  @override
+  String get fornalhaShareCloses => '⏳ Fecha à meia-noite';
+
+  @override
+  String get fornalhaShareDareGood => 'Duvido você passar de mim.';
+
+  @override
+  String get fornalhaShareDareLow => 'Quero ver você fazer melhor.';
+
+  @override
+  String get fornalhaShareDarePerfect => 'Duvido você fazer igual.';
+
+  @override
+  String get fornalhaShareDays => '📅 7 dias de prova';
+
+  @override
+  String fornalhaShareHeader(String date) {
+    return '🔥 FORNALHA · $date';
+  }
+
+  @override
+  String get fornalhaShareHeat => 'E você, aguenta o calor?';
+
+  @override
+  String get fornalhaShareOneShot => '🎯 1 chance';
+
+  @override
+  String fornalhaShareQuestions(int total) {
+    return '❓ $total perguntas';
+  }
+
+  @override
+  String get fornalhaShareWeek =>
+      'Domingo ela fica 7× mais quente e vale mais pontos.';
+
+  @override
+  String get fornalhaShareWeekHot =>
+      'Hoje é domingo: 7× mais quente e vale mais pontos.';
+
+  @override
+  String get fornalhaStakeDayCaption => 'e o seu dia acende';
+
+  @override
+  String get fornalhaStakeDayDetail => 'Acerte 2 das 3 perguntas.';
+
+  @override
+  String get fornalhaStakeDayValue => '2 de 3';
+
+  @override
+  String fornalhaStakeGoal(int goal, int count) {
+    return 'Acerte $goal de $count e acenda o dia';
+  }
+
+  @override
+  String get fornalhaStakePerRight => '+10 passos por acerto';
+
+  @override
+  String get fornalhaStakeStepsCaption => 'passos por acerto';
+
+  @override
+  String get fornalhaStakeStepsDetail => 'No seu total e na Caravana.';
+
+  @override
+  String get fornalhaStakeStepsValue => '+10';
+
+  @override
+  String get fornalhaStakeSundayCaption => 'a semana inteira acesa';
+
+  @override
+  String get fornalhaStakeSundayDetail => 'Domingo vale até +70 passos.';
+
+  @override
+  String get fornalhaStakeSundayValue => '7×';
+
+  @override
+  String get fornalhaStakesLabel => 'O que está em jogo';
+
+  @override
+  String get fornalhaStart => 'Entrar na fornalha';
+
+  @override
+  String fornalhaStoryKicker(String date) {
+    return 'FORNALHA · $date';
+  }
+
+  @override
+  String fornalhaStoryKickerHot(String date) {
+    return '7× MAIS QUENTE · $date';
+  }
+
+  @override
+  String get fornalhaSundayLabel => 'Cada dia aceso esquenta o domingo';
+
+  @override
+  String get fornalhaSundayLabelHot => 'O calor que a semana trouxe';
+
+  @override
+  String get fornalhaSundayLine => '7 perguntas. Acerte 5 e acenda o 7º grau.';
+
+  @override
+  String get fornalhaTitle => 'Fornalha';
+
+  @override
+  String get fornalhaUnavailableBody =>
+      'Não deu para carregar a de hoje. Confira a internet e tente de novo.';
+
+  @override
+  String get fornalhaUnavailableTitle => 'A Fornalha ainda está acendendo';
+
+  @override
+  String get fornalhaWeekDemoLabel => 'Sua semana na fornalha';
+
+  @override
+  String get fornalhaYou => 'Você';
+
+  @override
   String get groupCallEmpty => 'Ninguém da caravana para chamar agora.';
 
   @override
@@ -6733,6 +7103,13 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get notifFavoritesTitle => 'Seus favoritos';
+
+  @override
+  String get notifFornalhaBody =>
+      'As mesmas perguntas para todo mundo. Cada acerto esquenta seu domingo.';
+
+  @override
+  String get notifFornalhaTitle => 'A Fornalha de hoje está acesa';
 
   @override
   String get notifGoalDoneBody => 'Meta feita. A sequência continua amanhã.';

@@ -956,6 +956,7 @@ class BackendService extends ChangeNotifier {
     'listEdits',
     // Registro das cenas novas (passos recontados no servidor).
     'sceneLog',
+    'lastFornalhaDay',
   };
 
   /// Separa o payload: privado vai para [_privatePath]; o público ganha

@@ -6,6 +6,7 @@ import 'package:provider/provider.dart';
 import '../data/curated_trails.dart';
 import '../data/season_walk_catalog.dart';
 import '../data/trail_repository.dart';
+import '../services/fornalha_service.dart';
 import '../services/league_service.dart';
 import '../services/plus_log.dart';
 import '../services/progress_service.dart';
@@ -24,6 +25,8 @@ import '../utils/liturgical_calendar.dart';
 import '../utils/home_support.dart';
 import '../utils/plus_offers.dart';
 import '../utils/season_walk_debug.dart';
+import '../widgets/fornalha_intro.dart';
+import '../widgets/fornalha_sheet.dart';
 import '../widgets/store_rating_sheet.dart';
 import '../widgets/juntos_invite_sheet.dart';
 import '../widgets/whats_new_sheet.dart';
@@ -578,6 +581,11 @@ class _PlusLabScreenState extends State<PlusLabScreen> {
                           context.watch<RemoteConfigService>().challengeEnabled,
                           RemoteConfigService.instance.debugSetChallengeEnabled,
                         ),
+                        toggle(
+                          'Fornalha aberta (simulado)',
+                          context.watch<RemoteConfigService>().fornalhaEnabled,
+                          RemoteConfigService.instance.debugSetFornalhaEnabled,
+                        ),
                       ]),
                       section('Casal e Família', [
                         line(
@@ -891,6 +899,24 @@ class _PlusLabScreenState extends State<PlusLabScreen> {
                         button(
                           'Mostrar a folha do baú',
                           () => showDailyChestSheet(context),
+                        ),
+                        toggle(
+                          'Fornalha: simular domingo (só visual)',
+                          FornalhaService.debugForceHot,
+                          (v) =>
+                              setState(() => FornalhaService.debugForceHot = v),
+                        ),
+                        button('Rearmar a folha da Fornalha', () async {
+                          await resetFornalhaOffer();
+                          _toast('Fornalha volta a abrir sozinha hoje');
+                        }),
+                        button(
+                          'Mostrar a folha da Fornalha',
+                          () => showFornalhaSheet(context),
+                        ),
+                        button(
+                          'Mostrar o Ato 1 da Fornalha (primeira vez)',
+                          () => showFornalhaIntro(context),
                         ),
                       ]),
                       section('Abrir telas', [

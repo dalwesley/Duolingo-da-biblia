@@ -1,4 +1,5 @@
 import 'dart:async';
+import 'package:firebase_auth/firebase_auth.dart';
 import 'package:firebase_messaging/firebase_messaging.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
@@ -19,7 +20,9 @@ import '../models/room_plan.dart';
 import '../utils/dust_copy.dart';
 import '../utils/quiet_error.dart';
 import 'analytics_service.dart';
+import 'fornalha_service.dart';
 import 'progress_service.dart';
+import 'remote_config_service.dart';
 
 /// Isolado de background — precisa ser top-level e registrado antes do runApp.
 @pragma('vm:entry-point')
@@ -37,6 +40,7 @@ enum ReminderAction {
   league,
   weeklyReview,
   readingPlan,
+  fornalha,
 }
 
 extension ReminderActionX on ReminderAction {
@@ -627,6 +631,22 @@ class NotificationService {
       );
     }
 
+    // Fornalha do dia ainda não feita (só com conta; a entrega pede login).
+    // Entra entre os ganchos do dia, sem push próprio: um aviso a mais por
+    // dia faria a pessoa desligar tudo.
+    if (RemoteConfigService.instance.fornalhaEnabled &&
+        FirebaseAuth.instance.currentUser != null &&
+        progress.lastFornalhaDay != FornalhaService.dayKey()) {
+      hooks.add(
+        _ReminderCopy(
+          title: l.notifFornalhaTitle,
+          body: l.notifFornalhaBody,
+          action: ReminderAction.fornalha,
+          priority: 95,
+        ),
+      );
+    }
+
     if (mistakes > 0) {
       hooks.add(
         _ReminderCopy(
@@ -844,14 +864,8 @@ class NotificationService {
   /// Mesmo relógio local, [days] dias depois. Somar `Duration(days: 1)`
   /// soma 24 h e, na virada do horário de verão (EUA, Europa), o lembrete
   /// cairia uma hora antes ou depois — e o diário repetiria na hora errada.
-  static tz.TZDateTime _plusDays(tz.TZDateTime t, int days) => tz.TZDateTime(
-    tz.local,
-    t.year,
-    t.month,
-    t.day + days,
-    t.hour,
-    t.minute,
-  );
+  static tz.TZDateTime _plusDays(tz.TZDateTime t, int days) =>
+      tz.TZDateTime(tz.local, t.year, t.month, t.day + days, t.hour, t.minute);
 
   tz.TZDateTime _nextSlot(int hour, int minute) {
     final now = tz.TZDateTime.now(tz.local);

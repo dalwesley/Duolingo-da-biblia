@@ -2070,6 +2070,289 @@
   "feedbackSeeText": "Veja no texto",
   "feedbackSkipToEnd": "Pular e tentar no fim",
   "feedbackTryAgain": "Tente de novo.",
+  "fornalhaAct2FirstDay": "Acenda o primeiro dia",
+  "fornalhaAct2Line": "{ref} · {count} perguntas, uma chance cada",
+  "@fornalhaAct2Line": {
+    "placeholders": {
+      "ref": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "fornalhaAct2LineNoRef": "{count} perguntas, uma chance cada",
+  "@fornalhaAct2LineNoRef": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "fornalhaAct2Lit": "{count, plural, =1{1 dia aceso. Vamos aumentar?} other{{count} dias acesos. Vamos aumentar?}}",
+  "@fornalhaAct2Lit": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "fornalhaAct2Saturday": "Sábado: a última brasa antes do domingo",
+  "fornalhaAct2Sunday": "Aquecida a {heat}×. Encara?",
+  "@fornalhaAct2Sunday": {
+    "placeholders": {
+      "heat": {
+        "type": "int"
+      }
+    }
+  },
+  "fornalhaAct2SundayCold": "A mais quente da semana. Encara?",
+  "fornalhaBack": "Voltar ao início",
+  "fornalhaBonus": "+{bonus} passos da temperatura",
+  "@fornalhaBonus": {
+    "placeholders": {
+      "bonus": {
+        "type": "int"
+      }
+    }
+  },
+  "fornalhaCardBody": "As mesmas perguntas para todo mundo hoje.",
+  "fornalhaCardCta": "Entre na Fornalha no STWAY",
+  "fornalhaCardFirst": "Ninguém entrou ainda. Seja o primeiro.",
+  "fornalhaCardKicker": "Fornalha · uma chance por dia",
+  "fornalhaCardNext": "A próxima acende em {time}",
+  "@fornalhaCardNext": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "fornalhaCardPlayers": "{count} pessoas já entraram hoje",
+  "@fornalhaCardPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "fornalhaCardRule": "7 dias de prova · {total} perguntas · 1 chance · fecha à meia-noite",
+  "@fornalhaCardRule": {
+    "placeholders": {
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "fornalhaCardTeaser": "Hoje: {ref}. As mesmas perguntas para todo mundo.",
+  "@fornalhaCardTeaser": {
+    "placeholders": {
+      "ref": {
+        "type": "String"
+      }
+    }
+  },
+  "fornalhaCardTitle": "Fornalha de hoje",
+  "fornalhaDayLine": "{ref} · acerte 2 de 3",
+  "@fornalhaDayLine": {
+    "placeholders": {
+      "ref": {
+        "type": "String"
+      }
+    }
+  },
+  "fornalhaDoneLit": "Dia aceso",
+  "fornalhaDoneMarks": "{score} de {total} acertos.",
+  "@fornalhaDoneMarks": {
+    "placeholders": {
+      "score": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "fornalhaDoneNext": "A próxima fornalha abre em {time}",
+  "@fornalhaDoneNext": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "fornalhaDoneOut": "Hoje não acendeu",
+  "fornalhaDoneSteps": "+{steps} passos",
+  "@fornalhaDoneSteps": {
+    "placeholders": {
+      "steps": {
+        "type": "int"
+      }
+    }
+  },
+  "fornalhaEshHello": "Sou o Esh, o fogo que caminhava com o povo no deserto. Aqui não tem lâmpada nem segunda chance.",
+  "fornalhaFriendsTitle": "Sua gente na fornalha",
+  "fornalhaFriendsWaiting": "{count, plural, =1{1 pessoa da sua gente ainda não entrou hoje} other{{count} pessoas da sua gente ainda não entraram hoje}}",
+  "@fornalhaFriendsWaiting": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "fornalhaHeatHint": "Acerte 2 de 3 para acender o dia.",
+  "fornalhaHoldEnter": "Segure para entrar na fornalha",
+  "fornalhaHotBody": "Você chegou com {heat}×. Acerte 5 de 7 para acender o 7º grau. Cada grau vale 10 passos de bônus.",
+  "@fornalhaHotBody": {
+    "placeholders": {
+      "heat": {
+        "type": "int"
+      }
+    }
+  },
+  "fornalhaHotKicker": "Domingo · a fornalha mais quente",
+  "fornalhaHotSundays": "{count} de {total} domingos seguidos a 7×",
+  "@fornalhaHotSundays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "fornalhaHotTitle": "Fornalha de domingo",
+  "fornalhaIntroBody": "Um trecho e perguntas iguais para todo mundo hoje. Uma tentativa por pergunta, sem lâmpadas. Cada acerto vale 10 passos; 2 de 3 acendem o dia na sua fornalha de domingo.",
+  "fornalhaIntroHeadline": "Você aguenta o calor?",
+  "fornalhaIntroHeadlineHot": "Aguenta a mais quente?",
+  "fornalhaIntroLead": "Todo dia, um trecho novo e as mesmas perguntas para todo mundo.",
+  "fornalhaIntroLeadHot": "Domingo a fornalha queima mais: 7 perguntas, as mesmas para todo mundo.",
+  "fornalhaIntroShort": "3 perguntas por dia. Acerte 2 e o dia acende.",
+  "fornalhaIntroTitle": "Leia antes de entrar",
+  "fornalhaLightSunday": "Acender o domingo",
+  "fornalhaLightToday": "Acender hoje",
+  "fornalhaMedalBody": "7 domingos seguidos com a fornalha a 7×. \"Nem cheiro de fogo havia neles.\" (Daniel 3:27)",
+  "fornalhaMedalTitle": "Sem cheiro de fumaça",
+  "fornalhaNewBadge": "Novo",
+  "fornalhaNewKicker": "A Fornalha acendeu",
+  "fornalhaNotifyBody": "Um aviso por dia, junto do lembrete da sua cena.",
+  "fornalhaNotifyCta": "Me avisar",
+  "fornalhaNotifyDone": "Combinado. A gente te avisa.",
+  "fornalhaNotifyTitle": "Quer saber quando a próxima acender?",
+  "fornalhaPending": "Sem internet agora: o resultado sobe assim que der.",
+  "fornalhaPlayers": "{count, plural, =1{1 pessoa encarou a fornalha hoje} other{{count} pessoas encararam a fornalha hoje}}",
+  "@fornalhaPlayers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "fornalhaResultGood": "Você saiu da fornalha. Amanhã tem outra.",
+  "fornalhaResultLow": "A fornalha esquentou hoje. Releia o trecho e volte amanhã.",
+  "fornalhaResultPerfect": "Saiu da fornalha sem nenhuma queimadura.",
+  "fornalhaRowMarks": "{score} acertos de {total}",
+  "@fornalhaRowMarks": {
+    "placeholders": {
+      "score": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "fornalhaRowTomorrow": "Outra acende amanhã",
+  "fornalhaScore": "{score} de {total}",
+  "@fornalhaScore": {
+    "placeholders": {
+      "score": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "fornalhaSeeResult": "Ver resultado",
+  "fornalhaShare": "Compartilhar resultado",
+  "fornalhaShareBragGood": "Passei no teste da fornalha.",
+  "fornalhaShareBragLow": "O fogo de hoje me pegou.",
+  "fornalhaShareBragPerfect": "Saí sem cheiro de fumaça.",
+  "fornalhaShareCloses": "⏳ Fecha à meia-noite",
+  "fornalhaShareDareGood": "Duvido você passar de mim.",
+  "fornalhaShareDareLow": "Quero ver você fazer melhor.",
+  "fornalhaShareDarePerfect": "Duvido você fazer igual.",
+  "fornalhaShareDays": "📅 7 dias de prova",
+  "fornalhaShareHeader": "🔥 FORNALHA · {date}",
+  "@fornalhaShareHeader": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "fornalhaShareHeat": "E você, aguenta o calor?",
+  "fornalhaShareOneShot": "🎯 1 chance",
+  "fornalhaShareQuestions": "❓ {total} perguntas",
+  "@fornalhaShareQuestions": {
+    "placeholders": {
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "fornalhaShareWeek": "Domingo ela fica 7× mais quente e vale mais pontos.",
+  "fornalhaShareWeekHot": "Hoje é domingo: 7× mais quente e vale mais pontos.",
+  "fornalhaStakeDayCaption": "e o seu dia acende",
+  "fornalhaStakeDayDetail": "Acerte 2 das 3 perguntas.",
+  "fornalhaStakeDayValue": "2 de 3",
+  "fornalhaStakeGoal": "Acerte {goal} de {count} e acenda o dia",
+  "@fornalhaStakeGoal": {
+    "placeholders": {
+      "goal": {
+        "type": "int"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "fornalhaStakePerRight": "+10 passos por acerto",
+  "fornalhaStakeStepsCaption": "passos por acerto",
+  "fornalhaStakeStepsDetail": "No seu total e na Caravana.",
+  "fornalhaStakeStepsValue": "+10",
+  "fornalhaStakeSundayCaption": "a semana inteira acesa",
+  "fornalhaStakeSundayDetail": "Domingo vale até +70 passos.",
+  "fornalhaStakeSundayValue": "7×",
+  "fornalhaStakesLabel": "O que está em jogo",
+  "fornalhaStart": "Entrar na fornalha",
+  "fornalhaStoryKicker": "FORNALHA · {date}",
+  "@fornalhaStoryKicker": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "fornalhaStoryKickerHot": "7× MAIS QUENTE · {date}",
+  "@fornalhaStoryKickerHot": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "fornalhaSundayLabel": "Cada dia aceso esquenta o domingo",
+  "fornalhaSundayLabelHot": "O calor que a semana trouxe",
+  "fornalhaSundayLine": "7 perguntas. Acerte 5 e acenda o 7º grau.",
+  "fornalhaTitle": "Fornalha",
+  "fornalhaUnavailableBody": "Não deu para carregar a de hoje. Confira a internet e tente de novo.",
+  "fornalhaUnavailableTitle": "A Fornalha ainda está acendendo",
+  "fornalhaWeekDemoLabel": "Sua semana na fornalha",
+  "fornalhaYou": "Você",
   "groupCallEmpty": "Ninguém da caravana para chamar agora.",
   "groupCallFull": "Este grupo já tem {count} pessoas.",
   "@groupCallFull": {
@@ -4512,6 +4795,8 @@
     }
   },
   "notifFavoritesTitle": "Seus favoritos",
+  "notifFornalhaBody": "As mesmas perguntas para todo mundo. Cada acerto esquenta seu domingo.",
+  "notifFornalhaTitle": "A Fornalha de hoje está acesa",
   "notifGoalDoneBody": "Meta feita. A sequência continua amanhã.",
   "notifGoalLeftBody": "{left, plural, =1{Falta 1 cena} other{Faltam {left} cenas}} para fechar a meta de hoje.",
   "@notifGoalLeftBody": {

@@ -144,6 +144,9 @@ class ExercisePanel extends StatefulWidget {
   /// Toque no Anan: abre o texto da cena (ouvir, estudar).
   final VoidCallback? onAnan;
 
+  /// Quem faz a pergunta no lugar do Anan (ex.: o Esh na Fornalha).
+  final Widget? speaker;
+
   /// O Anan chama a pessoa: balança de tempos em tempos.
   final bool ananBeckon;
 
@@ -183,6 +186,7 @@ class ExercisePanel extends StatefulWidget {
     this.eliminatedIds = const {},
     this.outOfLamps = false,
     this.onAnan,
+    this.speaker,
     this.ananBeckon = false,
     this.ananCaption,
     this.ananKey,
@@ -413,6 +417,7 @@ class _ExercisePanelState extends State<ExercisePanel>
                   caption: widget.ananCaption,
                   ananKey: widget.ananKey,
                   bubbleKey: widget.bubbleKey,
+                  speaker: widget.speaker,
                 ),
               ),
               if (_showNote(ex)) ...[
@@ -1042,6 +1047,7 @@ class _GestureSeal extends StatefulWidget {
   final String? caption;
   final GlobalKey? ananKey;
   final GlobalKey? bubbleKey;
+  final Widget? speaker;
 
   const _GestureSeal({
     required this.title,
@@ -1054,6 +1060,7 @@ class _GestureSeal extends StatefulWidget {
     this.caption,
     this.ananKey,
     this.bubbleKey,
+    this.speaker,
   });
 
   @override
@@ -1084,6 +1091,7 @@ class _GestureSealState extends State<_GestureSeal> {
     final invite = widget.caption?.trim() ?? '';
     return AnanSideSpeech(
       hop: widget.picked,
+      mascot: widget.speaker,
       onAnanTap: widget.onAnan,
       ananLabel: context.l10n.lessonAnanHelpLabel,
       beckon: widget.beckon,

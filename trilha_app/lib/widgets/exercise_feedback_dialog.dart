@@ -49,6 +49,13 @@ class ExerciseFeedbackDialog extends StatefulWidget {
   /// 2º erro: o aluno escolhe tentar de novo ou pular para o fim da cena.
   final bool willRequeue;
 
+  /// Outro mascote no lugar do Anan (o Esh na Fornalha).
+  final Widget? mascot;
+
+  /// Tom de outro lugar (a brasa da Fornalha): painel em carvão, contorno,
+  /// versículo e check no fogo. Nulo = o painel de sempre.
+  final Color? tone;
+
   const ExerciseFeedbackDialog({
     super.key,
     required this.exercise,
@@ -67,6 +74,8 @@ class ExerciseFeedbackDialog extends StatefulWidget {
     this.combo = 0,
     this.revealAnswer = false,
     this.willRequeue = false,
+    this.mascot,
+    this.tone,
   });
 
   @override
@@ -75,6 +84,9 @@ class ExerciseFeedbackDialog extends StatefulWidget {
 
 class _ExerciseFeedbackDialogState extends State<ExerciseFeedbackDialog>
     with TickerProviderStateMixin {
+  /// Carvão do painel quando há [ExerciseFeedbackDialog.tone].
+  static const _coal = Color(0xFF140A06);
+
   String? _verseText;
 
   late final AnimationController _enter;
@@ -290,13 +302,18 @@ class _ExerciseFeedbackDialogState extends State<ExerciseFeedbackDialog>
     final outOfLamps = widget.outOfLamps;
     final a = Appearance.of(context);
     final l10n = context.l10n;
-    final feedback = _holdsAnswer
+    final rawFeedback = _holdsAnswer
         ? (widget.willRequeue
               ? l10n.feedbackRequeueHint
               : exercise.textHint ?? l10n.feedbackRereadHint)
         : _compactFeedback(
             exercise.feedbackFor(widget.selected, correct: isCorrect),
           );
+    // Erro que já revela a resposta não tem nova tentativa: sem porquê
+    // próprio no banco, o balão fica só com o título.
+    final feedback = _reveal && rawFeedback == l10n.feedbackTryAgain
+        ? ''
+        : rawFeedback;
     final cheers = [
       l10n.feedbackCheer1,
       l10n.feedbackCheer2,
@@ -332,6 +349,8 @@ class _ExerciseFeedbackDialogState extends State<ExerciseFeedbackDialog>
     final verse = (_verseText ?? '').trim();
     final ref = (exercise.reference ?? '').trim();
     final showVerse = _needsEvidence && verse.isNotEmpty;
+    final tone = widget.tone;
+    final presence = tone ?? AppRoles.presence;
 
     return AnimatedBuilder(
       animation: _enter,
@@ -380,6 +399,10 @@ class _ExerciseFeedbackDialogState extends State<ExerciseFeedbackDialog>
                       child: GlassCard(
                         radius: AppMetrics.heroRadius,
                         elevated: true,
+                        color: tone == null
+                            ? null
+                            : Color.lerp(_coal, tone, 0.08),
+                        borderColor: tone?.withValues(alpha: 0.45),
                         padding: const EdgeInsets.fromLTRB(16, 8, 16, 20),
                         child: Stack(
                           children: [
@@ -393,14 +416,17 @@ class _ExerciseFeedbackDialogState extends State<ExerciseFeedbackDialog>
                                     width: 96,
                                     height: 96,
                                     child: _VerdictMark(
-                                      face: face,
                                       enter: _enter,
+                                      child:
+                                          widget.mascot ??
+                                          CloudMascot(face: face, size: 96),
                                     ),
                                   ),
                                 ),
                                 const SizedBox(height: AppSpace.sm),
                                 // O veredito e o porquê saem da boca do Anan.
                                 AnanSpeechBubble(
+                                  rimColor: tone,
                                   padding: const EdgeInsets.fromLTRB(
                                     20,
                                     16,
@@ -455,9 +481,9 @@ class _ExerciseFeedbackDialogState extends State<ExerciseFeedbackDialog>
                                   EvidenceVerse(
                                     reference: ref,
                                     verse: verse,
-                                    accent: AppRoles.presence,
+                                    accent: presence,
                                     highlight: _span,
-                                    highlightColor: AppRoles.presence,
+                                    highlightColor: presence,
                                     verseSize: 19,
                                   ),
                                 ],
@@ -496,7 +522,7 @@ class _ExerciseFeedbackDialogState extends State<ExerciseFeedbackDialog>
                                   _AutoAdvanceToggle(
                                     value: _autoPref!,
                                     label: l10n.feedbackAutoAdvance,
-                                    accent: AppRoles.presence,
+                                    accent: presence,
                                     onChanged: _setAutoPref,
                                   ),
                                 ],
@@ -702,10 +728,10 @@ class _AutoAdvanceToggle extends StatelessWidget {
 }
 
 class _VerdictMark extends StatelessWidget {
-  final CloudFace face;
+  final Widget child;
   final Animation<double> enter;
 
-  const _VerdictMark({required this.face, required this.enter});
+  const _VerdictMark({required this.child, required this.enter});
 
   @override
   Widget build(BuildContext context) {
@@ -720,7 +746,7 @@ class _VerdictMark extends StatelessWidget {
           child: child,
         );
       },
-      child: CloudMascot(face: face, size: 96),
+      child: child,
     );
   }
 }

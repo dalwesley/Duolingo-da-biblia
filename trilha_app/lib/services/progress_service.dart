@@ -822,6 +822,10 @@ class ProgressService extends ChangeNotifier {
 
   String? lastMissionCompletedDate;
   String? lastBibleReadDate;
+
+  /// Último dia (Brasília, YYYY-MM-DD) em que a Fornalha pagou passos.
+  String? lastFornalhaDay;
+  static const fornalhaStepsPerCorrect = 10;
   bool bibleBeforeMission = false;
 
   /// Testou o app antes do lançamento. Vem de `users/{uid}.desbravador`,
@@ -1700,6 +1704,7 @@ class ProgressService extends ChangeNotifier {
     lastInsight = null;
     lastEchoQuestion = null;
     lastBibleReadDate = null;
+    lastFornalhaDay = null;
     bibleBeforeMission = false;
     desbravador = false;
     lifetimeQuestionsCorrect = 0;
@@ -1881,7 +1886,10 @@ class ProgressService extends ChangeNotifier {
 
   /// Passos de estudo (cena nova concluída): somam no total, no mês e na
   /// semana — só eles contam no ranking da Caravana.
-  void _gainSceneSteps(int amount) {
+  ///
+  /// [scene] false: passos de ranking que não são cena (Fornalha) — somam
+  /// no mês e na semana sem contar cena.
+  void _gainSceneSteps(int amount, {bool scene = true}) {
     _ensureWeeklyWeek();
     _ensureMonthlyMonth();
     final today = _todayKey();
@@ -1892,7 +1900,7 @@ class ProgressService extends ChangeNotifier {
     steps += amount;
     monthlySteps += amount;
     weeklySteps += amount;
-    weeklyScenes += 1;
+    if (scene) weeklyScenes += 1;
   }
 
   /// Passos de participação (missões, baús, bônus sociais, replay): somam
@@ -1968,6 +1976,30 @@ class ProgressService extends ChangeNotifier {
     await _save();
     notifyListeners();
     return true;
+  }
+
+  /// Fornalha do dia terminada: conta como dia caminhado (sequência), sem
+  /// passos e sem cena. Devolve `true` quando foi ela que marcou o dia.
+  /// Dá [fornalhaStepsPerCorrect] por acerto: passos totais e ranking da
+  /// Caravana (o servidor soma os mesmos em functions/fornalha.js). Uma vez
+  /// por dia da Fornalha ([day]); devolve os passos dados. Domingo:
+  /// [bonus] da temperatura da semana (10 por grau), igual ao servidor.
+  Future<int> recordFornalhaDay(
+    String day,
+    int correct, {
+    int bonus = 0,
+  }) async {
+    if (lastFornalhaDay != null && day.compareTo(lastFornalhaDay!) <= 0) {
+      return 0;
+    }
+    lastFornalhaDay = day;
+    final steps =
+        correct.clamp(0, 7) * fornalhaStepsPerCorrect + bonus.clamp(0, 70);
+    _recordSession();
+    if (steps > 0) _gainSceneSteps(steps, scene: false);
+    await _save();
+    notifyListeners();
+    return steps;
   }
 
   /// Registra a leitura de um capítulo da Bíblia (missão diária "Palavra viva").
@@ -3833,6 +3865,7 @@ class ProgressService extends ChangeNotifier {
       'lastMissionSlug': lastMissionSlug,
       'lastMissionCompletedDate': lastMissionCompletedDate,
       'lastBibleReadDate': lastBibleReadDate,
+      'lastFornalhaDay': lastFornalhaDay,
       'bibleBeforeMission': bibleBeforeMission,
       'daysAsCaravanLeader': daysAsCaravanLeader,
       'lastLeaderRankDay': lastLeaderRankDay,
@@ -4832,6 +4865,13 @@ class ProgressService extends ChangeNotifier {
           }
         }
       }
+      if (data.containsKey('lastFornalhaDay')) {
+        final d = data['lastFornalhaDay'] as String?;
+        final local = lastFornalhaDay;
+        if (d != null && (local == null || d.compareTo(local) > 0)) {
+          lastFornalhaDay = d;
+        }
+      }
       if (data.containsKey('lastBibleReadDate')) {
         final d = data['lastBibleReadDate'] as String?;
         if (d != null && d.isNotEmpty) {
@@ -5162,6 +5202,7 @@ class ProgressService extends ChangeNotifier {
     lastInsight = null;
     lastEchoQuestion = null;
     lastBibleReadDate = null;
+    lastFornalhaDay = null;
     bibleBeforeMission = false;
     questProgressMap = {};
     questClaimed = [];
@@ -5244,6 +5285,7 @@ class ProgressService extends ChangeNotifier {
     lastMissionSlug = null;
     lastMissionCompletedDate = null;
     lastBibleReadDate = null;
+    lastFornalhaDay = null;
     bibleBeforeMission = false;
     clearedTrailModes = {};
     seasonWalkDays = {};

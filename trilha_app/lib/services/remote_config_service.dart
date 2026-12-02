@@ -21,6 +21,7 @@ class RemoteConfigService extends ChangeNotifier {
   static const _keyGroupsEnabled = 'groups_enabled';
   static const _keyCompanionEnabled = 'companion_enabled';
   static const _keyChallengeEnabled = 'challenge_enabled';
+  static const _keyFornalhaEnabled = 'fornalha_enabled';
   static const _keyYearReviewFrom = 'year_review_from';
 
   static const _defaults = <String, Object>{
@@ -34,6 +35,8 @@ class RemoteConfigService extends ChangeNotifier {
     _keyGroupsEnabled: true,
     _keyCompanionEnabled: true,
     _keyChallengeEnabled: true,
+    // Liga no painel do Remote Config quando a função estiver no ar.
+    _keyFornalhaEnabled: false,
     _keyYearReviewFrom: '',
   };
 
@@ -96,7 +99,8 @@ class RemoteConfigService extends ChangeNotifier {
         '$_keyPioneerReserved=${_int(_keyPioneerReserved)} '
         '$_keyGroupsEnabled=${_bool(_keyGroupsEnabled)} '
         '$_keyCompanionEnabled=${_bool(_keyCompanionEnabled)} '
-        '$_keyChallengeEnabled=${_bool(_keyChallengeEnabled)}',
+        '$_keyChallengeEnabled=${_bool(_keyChallengeEnabled)} '
+        '$_keyFornalhaEnabled=${_bool(_keyFornalhaEnabled)}',
   );
 
   int _int(String key) => _rc?.getInt(key) ?? (_defaults[key] as int);
@@ -151,6 +155,19 @@ class RemoteConfigService extends ChangeNotifier {
   void debugSetChallengeEnabled(bool value) {
     if (!kDebugMode) return;
     debugChallengeEnabled = value;
+    notifyListeners();
+  }
+
+  /// Fornalha (3 perguntas por dia, 7 no domingo; iguais para todos). Desligada: o card
+  /// some da Home. [debugFornalhaEnabled] força no laboratório.
+  bool get fornalhaEnabled =>
+      (kDebugMode && debugFornalhaEnabled) || _bool(_keyFornalhaEnabled);
+
+  bool debugFornalhaEnabled = false;
+
+  void debugSetFornalhaEnabled(bool value) {
+    if (!kDebugMode) return;
+    debugFornalhaEnabled = value;
     notifyListeners();
   }
 

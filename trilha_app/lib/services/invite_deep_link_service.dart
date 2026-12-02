@@ -26,6 +26,13 @@ class InviteDeepLinkService extends ChangeNotifier {
   /// Convite para o Casal ou a Família de alguém (functions/family.js).
   static const familyHost = 'familia';
 
+  /// `stway://fornalha` — abre a Fornalha do dia.
+  static const fornalhaHost = 'fornalha';
+
+  /// Página do link compartilhado da Fornalha (abre o app ou a loja).
+  /// Hosting: `site/abrir/fornalha/` → stway-app.web.app.
+  static const fornalhaHttpsUrl = 'https://stway-app.web.app/abrir/fornalha';
+
   final _appLinks = AppLinks();
   StreamSubscription<Uri>? _sub;
 
@@ -37,6 +44,7 @@ class InviteDeepLinkService extends ChangeNotifier {
   bool _wantJuntosTab = false;
   bool _wantCompanhiaTab = false;
   bool _wantGruposTab = false;
+  bool _wantFornalha = false;
 
   String? get pendingCompanionCode => _pendingCompanionCode;
   String? get pendingRoomCode => _pendingRoomCode;
@@ -336,6 +344,13 @@ $juntosHttpsUrl
     if (host == 'hoje' || host == 'home' || pathFirst == 'hoje') {
       return;
     }
+    // Link da Fornalha compartilhado (site/abrir/fornalha). Antes do convite
+    // de companhia: "FORNALHA" passaria por código.
+    if (host == fornalhaHost || pathFirst == fornalhaHost) {
+      _wantFornalha = true;
+      notifyListeners();
+      return;
+    }
     final code = extractCompanionCode(uri.toString());
     if (code == null) return;
     offerCompanionCode(code);
@@ -358,6 +373,13 @@ $juntosHttpsUrl
     _wantJuntosTab = true;
     _wantCompanhiaTab = true;
     notifyListeners();
+  }
+
+  /// MainShell consome o pedido de abrir a Fornalha.
+  bool takeWantFornalha() {
+    if (!_wantFornalha) return false;
+    _wantFornalha = false;
+    return true;
   }
 
   /// MainShell consome o pedido de abrir a aba Juntos.

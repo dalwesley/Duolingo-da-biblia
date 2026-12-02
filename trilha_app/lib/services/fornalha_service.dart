@@ -1,0 +1,514 @@
+import 'dart:async';
+import 'dart:convert';
+
+import 'package:cloud_firestore/cloud_firestore.dart';
+import 'package:cloud_functions/cloud_functions.dart';
+import 'package:flutter/foundation.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+
+import '../models/difficulty.dart';
+
+/// Trecho mostrado antes das perguntas.
+class FornalhaPassage {
+  const FornalhaPassage({required this.ref, required this.text});
+
+  final String ref;
+  final String text;
+}
+
+/// A Fornalha de um dia: o mesmo trecho e as mesmas 5 perguntas para todos
+/// (gravado por `functions/fornalha.js`).
+class FornalhaDay {
+  const FornalhaDay({
+    required this.day,
+    required this.trail,
+    required this.section,
+    required this.passageRef,
+    required this.passages,
+    required this.questions,
+    required this.players,
+    this.sunday = false,
+  });
+
+  final String day;
+  final String trail;
+  final String section;
+  final String passageRef;
+  final List<FornalhaPassage> passages;
+  final List<BankQuestion> questions;
+  final int players;
+
+  /// Domingo: 7 perguntas de Compreensão e Interpretação; o bônus é a
+  /// temperatura que a pessoa trouxe da semana.
+  final bool sunday;
+
+  /// Visual da fornalha mais quente (fogo azul-branco).
+  bool get hot => sunday;
+
+  static FornalhaDay? fromDoc(String day, Map<String, dynamic>? d) {
+    if (d == null) return null;
+    final rawQs = d['questions'];
+    if (rawQs is! List) return null;
+    final questions = <BankQuestion>[];
+    for (final q in rawQs) {
+      if (q is! Map || q['id'] is! String) continue;
+      try {
+        questions.add(
+          BankQuestion.fromJson({
+            ...Map<String, dynamic>.from(q),
+            'trail': d['trail'],
+            'section': d['section'],
+          }),
+        );
+      } catch (_) {
+        // Pergunta que o app não entende: o dia segue com as outras.
+      }
+    }
+    if (questions.isEmpty) return null;
+    final passages = <FornalhaPassage>[
+      for (final p in (d['passages'] as List? ?? const []))
+        if (p is Map && p['ref'] is String)
+          FornalhaPassage(
+            ref: p['ref'] as String,
+            text: (p['text'] as String?) ?? '',
+          ),
+    ];
+    return FornalhaDay(
+      day: day,
+      trail: (d['trail'] as String?) ?? '',
+      section: (d['section'] as String?) ?? '',
+      passageRef: (d['passageRef'] as String?) ?? '',
+      passages: passages,
+      questions: questions,
+      players: (d['players'] as num?)?.toInt() ?? 0,
+      sunday: d['sunday'] == true || FornalhaService.debugForceHot,
+    );
+  }
+}
+
+/// Resultado de uma pessoa num dia. [grid]: "10110" (1 = acerto).
+class FornalhaResult {
+  const FornalhaResult({
+    required this.score,
+    required this.grid,
+    required this.total,
+    this.name = '',
+    this.photoUrl,
+    this.submitted = true,
+    this.heat = 0,
+    this.bonus = 0,
+    this.hotSundays = 0,
+    this.medal = false,
+  });
+
+  final int score;
+  final String grid;
+  final int total;
+  final String name;
+  final String? photoUrl;
+
+  /// `false`: corrigido no aparelho, entrega ao servidor ainda pendente.
+  final bool submitted;
+
+  /// Domingo: temperatura trazida (0–7) e os passos de bônus dela.
+  final int heat;
+  final int bonus;
+
+  /// Domingos seguidos chegando a 7× (medalha em [FornalhaWeek.medalSundays]).
+  final int hotSundays;
+  final bool medal;
+
+  /// 🔥 acerto, ⬛ erro (o compartilhamento não entrega a resposta).
+  String get emojiGrid =>
+      grid.split('').map((c) => c == '1' ? '🔥' : '⬛').join();
+
+  static FornalhaResult? fromMap(Map<String, dynamic>? d) {
+    if (d == null || d['grid'] is! String) return null;
+    final grid = d['grid'] as String;
+    return FornalhaResult(
+      score: (d['score'] as num?)?.toInt() ?? '1'.allMatches(grid).length,
+      grid: grid,
+      total: (d['total'] as num?)?.toInt() ?? grid.length,
+      name: (d['name'] as String?) ?? '',
+      photoUrl: d['photoUrl'] as String?,
+      submitted: d['submitted'] as bool? ?? true,
+      heat: (d['heat'] as num?)?.toInt() ?? 0,
+      bonus: (d['bonus'] as num?)?.toInt() ?? 0,
+      hotSundays: (d['hotSundays'] as num?)?.toInt() ?? 0,
+      medal: d['medal'] == true,
+    );
+  }
+}
+
+/// Lê a Fornalha do dia, guarda o resultado no aparelho e entrega ao
+/// servidor (que corrige de novo e grava uma vez por dia).
+class FornalhaService {
+  FornalhaService._();
+  static final FornalhaService instance = FornalhaService._();
+
+  static const _prefsPrefix = 'fornalha.local.';
+
+  /// Respostas já dadas no meio do jogo (sair e voltar não recomeça).
+  static const _partialPrefix = 'fornalha.partial.';
+
+  /// Laboratório: mostra o dia como domingo (só visual; as perguntas e a
+  /// correção seguem o dia de verdade).
+  static bool debugForceHot = false;
+
+  /// Resultados já vistos nesta sessão (linha da Home lê sem esperar).
+  final Map<String, FornalhaResult> _known = {};
+
+  /// Dias passados sem resultado (não muda mais): não lê de novo.
+  final Set<String> _missed = {};
+
+  /// Conta dona dos caches acima: trocou de conta, eles zeram.
+  String? _owner;
+
+  /// Tudo do aparelho é por conta: outra conta no mesmo aparelho não vê
+  /// (nem entrega) o resultado da anterior.
+  void _scope(String? uid) {
+    if (_owner == uid) return;
+    _owner = uid;
+    _known.clear();
+    _missed.clear();
+  }
+
+  String _localKey(String day, String? uid) =>
+      '$_prefsPrefix${uid ?? 'anon'}.$day';
+
+  String _partialKey(String day, String? uid) =>
+      '$_partialPrefix${uid ?? 'anon'}.$day';
+
+  /// Resultado do dia já conhecido nesta sessão, sem ler disco nem rede.
+  FornalhaResult? knownResult(String day, String? uid) {
+    _scope(uid);
+    return _known[day];
+  }
+
+  /// Dia da Fornalha: o de Brasília (UTC−3), igual ao servidor.
+  static String dayKey([DateTime? now]) {
+    final utc = (now ?? DateTime.now()).toUtc();
+    return utc
+        .subtract(const Duration(hours: 3))
+        .toIso8601String()
+        .substring(0, 10);
+  }
+
+  FirebaseFirestore get _db => FirebaseFirestore.instance;
+
+  Future<FornalhaDay?> loadDay(String day) async {
+    try {
+      final snap = await _db.doc('fornalha/$day').get();
+      return FornalhaDay.fromDoc(day, snap.data());
+    } catch (e) {
+      debugPrint('fornalha: dia $day não carregou: $e');
+      return null;
+    }
+  }
+
+  /// Resultado do aparelho (pendente ou já entregue) ou, sem ele, o do
+  /// servidor (outro aparelho).
+  Future<FornalhaResult?> myResult(String day, String? uid) async {
+    _scope(uid);
+    final local = await _readLocal(day, uid);
+    if (local != null) return _known[day] = local;
+    if (uid == null) return null;
+    try {
+      final snap = await _db.doc('fornalha/$day/players/$uid').get();
+      final r = FornalhaResult.fromMap(snap.data());
+      if (r != null) _known[day] = r;
+      return r;
+    } catch (_) {
+      return null;
+    }
+  }
+
+  /// Graus da semana de [day]: de segunda até hoje (resultados do aparelho
+  /// ou do servidor). Hoje ainda não jogado e dias que vêm ficam pendentes.
+  Future<FornalhaWeek> weekOf(String day, String? uid) async {
+    _scope(uid);
+    final monday = FornalhaWeek.mondayOf(day);
+    final results = <FornalhaResult?>[];
+    for (var i = 0; i < 7; i++) {
+      final d = FornalhaWeek.addDays(monday, i);
+      if (d.compareTo(day) > 0) break;
+      final r = _missed.contains(d) ? null : await myResult(d, uid);
+      // Dia de antes de ontem sem resultado não muda mais (ontem ainda
+      // pode chegar: entrega pendente até o fim do dia seguinte).
+      if (r == null && d.compareTo(FornalhaWeek.addDays(day, -1)) < 0) {
+        _missed.add(d);
+      }
+      results.add(r);
+    }
+    return FornalhaWeek.from(day, results);
+  }
+
+  /// Placar do dia de [uids] (companhia, grupo, desafio). Lotes de 10.
+  Future<Map<String, FornalhaResult>> resultsOf(
+    String day,
+    Iterable<String> uids,
+  ) async {
+    final ids = uids.toSet().toList();
+    final out = <String, FornalhaResult>{};
+    for (var i = 0; i < ids.length; i += 10) {
+      final chunk = ids.sublist(i, (i + 10).clamp(0, ids.length));
+      try {
+        final snap = await _db
+            .collection('fornalha/$day/players')
+            .where(FieldPath.documentId, whereIn: chunk)
+            .get();
+        for (final d in snap.docs) {
+          final r = FornalhaResult.fromMap(d.data());
+          if (r != null) out[d.id] = r;
+        }
+      } catch (e) {
+        debugPrint('fornalha: placar não carregou: $e');
+      }
+    }
+    return out;
+  }
+
+  /// Guarda o resultado corrigido no aparelho e tenta entregar.
+  /// [answers]: id da pergunta → resposta no formato do app.
+  Future<FornalhaResult> finish({
+    required String day,
+    required String? uid,
+    required Map<String, String> answers,
+    required String grid,
+  }) async {
+    _scope(uid);
+    final local = FornalhaResult(
+      score: '1'.allMatches(grid).length,
+      grid: grid,
+      total: grid.length,
+      submitted: false,
+    );
+    await _writeLocal(day, uid, local, answers);
+    await clearPartial(day, uid);
+    return await _submit(day, uid, answers) ?? local;
+  }
+
+  /// Guarda cada resposta assim que é dada: sair no meio e voltar continua
+  /// dali, com as respostas já dadas valendo (não dá para refazer).
+  Future<void> savePartial(
+    String day,
+    String? uid,
+    Map<String, String> answers,
+    String grid,
+  ) async {
+    try {
+      final prefs = await SharedPreferences.getInstance();
+      await prefs.setString(
+        _partialKey(day, uid),
+        jsonEncode({'answers': answers, 'grid': grid}),
+      );
+    } catch (e) {
+      debugPrint('fornalha: parcial não salvou: $e');
+    }
+  }
+
+  /// Respostas já dadas hoje (jogo interrompido) ou null.
+  Future<({Map<String, String> answers, String grid})?> readPartial(
+    String day,
+    String? uid,
+  ) async {
+    try {
+      final prefs = await SharedPreferences.getInstance();
+      final raw = prefs.getString(_partialKey(day, uid));
+      if (raw == null) return null;
+      final map = Map<String, dynamic>.from(jsonDecode(raw) as Map);
+      final grid = map['grid'];
+      if (grid is! String || grid.isEmpty) return null;
+      return (
+        answers: Map<String, String>.from((map['answers'] as Map?) ?? const {}),
+        grid: grid,
+      );
+    } catch (_) {
+      return null;
+    }
+  }
+
+  Future<void> clearPartial(String day, String? uid) async {
+    try {
+      final prefs = await SharedPreferences.getInstance();
+      await prefs.remove(_partialKey(day, uid));
+    } catch (_) {}
+  }
+
+  /// Entrega pendente (sem internet na hora): tenta de novo.
+  Future<FornalhaResult?> retryPending(String day, String? uid) async {
+    _scope(uid);
+    final prefs = await SharedPreferences.getInstance();
+    final raw = prefs.getString(_localKey(day, uid));
+    if (raw == null) return null;
+    final map = Map<String, dynamic>.from(jsonDecode(raw) as Map);
+    if (map['submitted'] == true) return FornalhaResult.fromMap(map);
+    final answers = Map<String, String>.from(
+      (map['answers'] as Map?) ?? const {},
+    );
+    return _submit(day, uid, answers);
+  }
+
+  /// Entregas que ficaram no aparelho (hoje e ontem — o servidor ainda
+  /// aceita ontem): a Home tenta ao abrir, sem esperar a tela da Fornalha.
+  /// `true` se alguma entrou agora. Uma tentativa por vez.
+  Future<bool> flushPending(String? uid) {
+    if (uid == null) return Future.value(false);
+    return _flushing ??= _flush(uid).whenComplete(() => _flushing = null);
+  }
+
+  Future<bool>? _flushing;
+
+  Future<bool> _flush(String uid) async {
+    _scope(uid);
+    final today = dayKey();
+    var sent = false;
+    for (final day in [FornalhaWeek.addDays(today, -1), today]) {
+      final local = await _readLocal(day, uid);
+      if (local == null || local.submitted) continue;
+      final r = await retryPending(day, uid);
+      if (r != null && r.submitted) sent = true;
+    }
+    return sent;
+  }
+
+  Future<FornalhaResult?> _submit(
+    String day,
+    String? uid,
+    Map<String, String> answers,
+  ) async {
+    try {
+      final res = await FirebaseFunctions.instanceFor(region: 'us-central1')
+          .httpsCallable('fornalhaSubmit')
+          .call<Map<String, dynamic>>({'day': day, 'answers': answers});
+      final data = Map<String, dynamic>.from(res.data);
+      // O servidor manda: a primeira entrega do dia vale.
+      final server = FornalhaResult(
+        score: (data['score'] as num?)?.toInt() ?? 0,
+        grid: (data['grid'] as String?) ?? '',
+        total: ((data['grid'] as String?) ?? '').length,
+        heat: (data['heat'] as num?)?.toInt() ?? 0,
+        bonus: (data['bonus'] as num?)?.toInt() ?? 0,
+        hotSundays: (data['hotSundays'] as num?)?.toInt() ?? 0,
+        medal: data['medal'] == true,
+      );
+      if (server.grid.isNotEmpty) await _writeLocal(day, uid, server, answers);
+      return server;
+    } on FirebaseFunctionsException catch (e) {
+      debugPrint('fornalha: entrega recusada ${e.code} ${e.details}');
+      // Dia fechado: não adianta tentar de novo.
+      if (e.code == 'failed-precondition') await _markSubmitted(day, uid);
+      return null;
+    } catch (e) {
+      debugPrint('fornalha: entrega pendente: $e');
+      return null;
+    }
+  }
+
+  Future<FornalhaResult?> _readLocal(String day, String? uid) async {
+    try {
+      final prefs = await SharedPreferences.getInstance();
+      final raw = prefs.getString(_localKey(day, uid));
+      if (raw == null) return null;
+      return FornalhaResult.fromMap(
+        Map<String, dynamic>.from(jsonDecode(raw) as Map),
+      );
+    } catch (_) {
+      return null;
+    }
+  }
+
+  Future<void> _writeLocal(
+    String day,
+    String? uid,
+    FornalhaResult r,
+    Map<String, String> answers,
+  ) async {
+    _known[day] = r;
+    final prefs = await SharedPreferences.getInstance();
+    await prefs.setString(
+      _localKey(day, uid),
+      jsonEncode({
+        'score': r.score,
+        'grid': r.grid,
+        'total': r.total,
+        'submitted': r.submitted,
+        // Domingo: temperatura, bônus e medalha voltam ao reabrir.
+        'heat': r.heat,
+        'bonus': r.bonus,
+        'hotSundays': r.hotSundays,
+        'medal': r.medal,
+        'answers': answers,
+      }),
+    );
+  }
+
+  Future<void> _markSubmitted(String day, String? uid) async {
+    final prefs = await SharedPreferences.getInstance();
+    final key = _localKey(day, uid);
+    final raw = prefs.getString(key);
+    if (raw == null) return;
+    final map = Map<String, dynamic>.from(jsonDecode(raw) as Map);
+    map['submitted'] = true;
+    await prefs.setString(key, jsonEncode(map));
+    final r = FornalhaResult.fromMap(map);
+    if (r != null) _known[day] = r;
+  }
+}
+
+/// Semana da Fornalha (segunda a domingo, Brasília). Mesma conta do
+/// servidor (functions/fornalha.js heatOf): dia com 2 de 3 acende 1 grau;
+/// domingo com 5 de 7 acende o 7º.
+class FornalhaWeek {
+  const FornalhaWeek({required this.day, required this.days});
+
+  static const maxHeat = 7;
+  static const heatBonus = 10;
+  static const sundayMin = 5;
+  static const medalSundays = 7;
+
+  final String day;
+
+  /// Segunda a domingo: aceso, apagado (jogou mal ou faltou) ou `null`
+  /// (hoje ainda não jogado, ou dia que vem).
+  final List<bool?> days;
+
+  int get heat => days.where((d) => d == true).length.clamp(0, maxHeat);
+  bool get isSunday => weekdayOf(day) == 6;
+  int get bonus => heat * heatBonus;
+
+  /// [results]: de segunda até hoje (null = não jogou).
+  static FornalhaWeek from(String day, List<FornalhaResult?> results) {
+    final today = weekdayOf(day);
+    return FornalhaWeek(
+      day: day,
+      days: [
+        for (var i = 0; i < 7; i++)
+          i > today || i >= results.length
+              ? null
+              : results[i] == null
+              ? (i == today ? null : false)
+              : i == 6
+              ? results[i]!.score >= sundayMin
+              : dayLit(results[i]!.grid),
+      ],
+    );
+  }
+
+  /// O dia acendeu? Dois terços certos (2 de 3).
+  static bool dayLit(String grid) {
+    if (grid.isEmpty) return false;
+    final right = '1'.allMatches(grid).length;
+    return right * 3 >= grid.length * 2;
+  }
+
+  /// 0 = segunda … 6 = domingo.
+  static int weekdayOf(String day) =>
+      DateTime.parse('${day}T12:00:00Z').weekday - 1;
+
+  static String mondayOf(String day) => addDays(day, -weekdayOf(day));
+
+  static String addDays(String day, int delta) => DateTime.parse(
+    '${day}T12:00:00Z',
+  ).add(Duration(days: delta)).toIso8601String().substring(0, 10);
+}

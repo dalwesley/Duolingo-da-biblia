@@ -23,6 +23,7 @@ import '../services/medal_engagement_service.dart';
 import '../services/notification_service.dart';
 import '../services/progress_service.dart';
 import '../services/remote_config_service.dart';
+import 'fornalha_screen.dart';
 import '../services/room_service.dart';
 import '../services/subscription_service.dart';
 import '../services/tts_service.dart';
@@ -289,6 +290,7 @@ class _MainShellState extends State<MainShell> with WidgetsBindingObserver {
       }
       unawaited(_maybePromptAppUpdate());
       _openJuntosIfInvitePending();
+      _openFornalhaIfPending();
       unawaited(_redeemWebPurchaseIfPending());
       unawaited(_joinFamilyIfPending());
       MedalEngagementService.instance.scheduleCheck(context);
@@ -313,6 +315,7 @@ class _MainShellState extends State<MainShell> with WidgetsBindingObserver {
   void _onInviteDeepLink() {
     if (!mounted) return;
     _openJuntosIfInvitePending();
+    _openFornalhaIfPending();
     unawaited(_redeemWebPurchaseIfPending());
     unawaited(_redeemTrailGiftIfPending());
     unawaited(_joinFamilyIfPending());
@@ -398,6 +401,17 @@ class _MainShellState extends State<MainShell> with WidgetsBindingObserver {
       glyph: ok ? CinematicGlyph.gift : CinematicGlyph.lamp,
       tone: ok ? AppToastTone.accent : AppToastTone.warn,
     );
+  }
+
+  /// Link da Fornalha: abre a do dia (com a Fornalha ligada; senão fica na
+  /// Home, sem erro).
+  void _openFornalhaIfPending() {
+    if (!InviteDeepLinkService.instance.takeWantFornalha()) return;
+    if (!RemoteConfigService.instance.fornalhaEnabled) return;
+    setState(() => _index = 0);
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (mounted) openFornalha(context);
+    });
   }
 
   void _openJuntosIfInvitePending() {
@@ -678,6 +692,13 @@ class _MainShellState extends State<MainShell> with WidgetsBindingObserver {
         Navigator.of(context).push(
           MaterialPageRoute(builder: (_) => const BibleReadingPlanScreen()),
         );
+      case ReminderAction.fornalha:
+        setState(() => _index = 0);
+        if (RemoteConfigService.instance.fornalhaEnabled) {
+          WidgetsBinding.instance.addPostFrameCallback((_) {
+            if (mounted) openFornalha(context);
+          });
+        }
     }
   }
 

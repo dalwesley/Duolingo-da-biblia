@@ -19,12 +19,20 @@ class AnanSpeech extends StatelessWidget {
   final EdgeInsetsGeometry padding;
   final double ananSize;
 
+  /// Outro falante no lugar do Anan (ex.: o Esh na Fornalha).
+  final Widget? mascot;
+
+  /// Contorno do balão no tom do falante (ver [AnanSpeechBubble.rimColor]).
+  final Color? rimColor;
+
   const AnanSpeech({
     super.key,
     required this.face,
     required this.child,
     this.padding = AnanSpeechBubble.defaultPadding,
     this.ananSize = 88,
+    this.mascot,
+    this.rimColor,
   });
 
   @override
@@ -34,10 +42,10 @@ class AnanSpeech extends StatelessWidget {
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
         Center(
-          child: CloudMascot(face: face, size: ananSize),
+          child: mascot ?? CloudMascot(face: face, size: ananSize),
         ),
         const SizedBox(height: AppSpace.sm),
-        AnanSpeechBubble(padding: padding, child: child),
+        AnanSpeechBubble(padding: padding, rimColor: rimColor, child: child),
       ],
     );
   }
@@ -65,6 +73,10 @@ class AnanSideSpeech extends StatefulWidget {
   final bool beckon;
   final String? caption;
 
+  /// Outro falante no lugar da nuvem (ex.: o Esh na Fornalha), no mesmo
+  /// tamanho ([ananSize]).
+  final Widget? mascot;
+
   const AnanSideSpeech({
     super.key,
     required this.child,
@@ -79,6 +91,7 @@ class AnanSideSpeech extends StatefulWidget {
     this.caption,
     this.ananKey,
     this.bubbleKey,
+    this.mascot,
   });
 
   /// Âncoras do guia: a nuvem e o balão ao lado dela.
@@ -226,11 +239,13 @@ class _AnanSideSpeechState extends State<AnanSideSpeech>
           child: Transform.scale(scale: 1 + 0.06 * t, child: child),
         );
       },
-      child: CloudMascot(
-        face: widget.face,
-        size: AnanSideSpeech.ananSize,
-        react: false,
-      ),
+      child:
+          widget.mascot ??
+          CloudMascot(
+            face: widget.face,
+            size: AnanSideSpeech.ananSize,
+            react: false,
+          ),
     );
     final tap = widget.onAnanTap;
     if (tap == null) return anan;
@@ -403,12 +418,17 @@ class AnanSpeechBubble extends StatelessWidget {
   final double maxWidth;
   final AnanTail tail;
 
+  /// Contorno de outro mascote (ex.: a brasa do Esh na Fornalha). Nulo =
+  /// o azul do Anan.
+  final Color? rimColor;
+
   const AnanSpeechBubble({
     super.key,
     required this.child,
     this.padding = defaultPadding,
     this.maxWidth = double.infinity,
     this.tail = AnanTail.top,
+    this.rimColor,
   });
 
   static const defaultPadding = EdgeInsets.fromLTRB(22, 20, 22, 22);
@@ -443,6 +463,18 @@ class AnanSpeechBubble extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final light = AppearanceStyle.resolve(AppearanceMode.morning);
+    final rim = rimColor ?? AnanSpeechBubble.rim;
+    final tailPaint = rimColor == null
+        ? _tailPaint
+        : CustomPaint(
+            size: const Size(_tailWidth, _tailHeight + _rimWidth),
+            painter: _TailPainter(
+              fill: fill,
+              rim: rim,
+              rimWidth: _rimWidth,
+              tipHeight: _tailHeight,
+            ),
+          );
     return ConstrainedBox(
       constraints: BoxConstraints(maxWidth: maxWidth),
       child: Stack(
@@ -474,14 +506,14 @@ class AnanSpeechBubble extends StatelessWidget {
           // A base da ponta cobre o contorno do balão; só os dois lados de
           // fora levam o azul.
           if (tail == AnanTail.top)
-            const Positioned(top: -_tailHeight + _rimWidth, child: _tailPaint)
+            Positioned(top: -_tailHeight + _rimWidth, child: tailPaint)
           else if (tail == AnanTail.left)
-            const Positioned(
+            Positioned(
               left: -_tailHeight + _rimWidth,
               top: 0,
               bottom: 0,
               child: Center(
-                child: RotatedBox(quarterTurns: 3, child: _tailPaint),
+                child: RotatedBox(quarterTurns: 3, child: tailPaint),
               ),
             ),
         ],

@@ -7,6 +7,9 @@ import '../data/season_walk_catalog.dart';
 import '../l10n/app_language.dart';
 import '../models/season_walk.dart';
 import '../models/trail.dart';
+import '../widgets/fornalha_sheet.dart';
+import '../services/fornalha_service.dart';
+import '../utils/guest_gate.dart';
 import '../widgets/act_feel.dart';
 import '../services/analytics_service.dart';
 import '../services/backend_service.dart';
@@ -91,6 +94,14 @@ class _HomeScreenState extends State<HomeScreen>
   bool _firstSceneChecked = false;
   bool _geloTeachChecked = false;
   bool _chestOfferPending = false;
+  bool _fornalhaOfferPending = false;
+  String? _fornalhaWarmDay;
+  DateTime? _fornalhaFlushAt;
+  static const _fornalhaFlushEvery = Duration(minutes: 2);
+
+  /// Uma folha automática por visita à Home: o baú, se veio, segura a
+  /// Fornalha para a próxima.
+  bool _autoSheetShown = false;
   bool _retryingCatalog = false;
   bool _offlineDialogShown = false;
 
@@ -414,9 +425,68 @@ class _HomeScreenState extends State<HomeScreen>
         return;
       }
       if (await takeDailyChestOffer() && mounted) {
+        _autoSheetShown = true;
         await showDailyChestSheet(context);
       }
       _chestOfferPending = false;
+    });
+  }
+
+  /// Lê o resultado de hoje uma vez por dia (aparelho ou servidor) para a
+  /// linha de "Mais para hoje" saber se a Fornalha já foi feita.
+  /// Entrega que ficou no aparelho (sem internet na hora) é tentada de novo
+  /// a cada volta à Home, no máximo a cada [_fornalhaFlushEvery] — sem
+  /// esperar o dia seguinte nem a pessoa abrir a Fornalha.
+  void _warmFornalha() {
+    final backend = context.read<BackendService>();
+    if (!backend.isActive || GuestGate.isGuest(context)) return;
+    final service = FornalhaService.instance;
+    final now = DateTime.now();
+    final last = _fornalhaFlushAt;
+    if (last == null || now.difference(last) >= _fornalhaFlushEvery) {
+      _fornalhaFlushAt = now;
+      service.flushPending(backend.uid).then((sent) {
+        if (sent && mounted) setState(() {});
+      });
+    }
+    final day = FornalhaService.dayKey();
+    if (_fornalhaWarmDay == day) return;
+    _fornalhaWarmDay = day;
+    service.myResult(day, backend.uid).then((r) {
+      if (r != null && mounted) setState(() {});
+    });
+  }
+
+  /// A Fornalha chega sozinha numa folha 1×/dia, enquanto não foi feita,
+  /// sem disputar a tela com outra folha; depois espera em "Mais para hoje".
+  void _maybeOfferFornalha(ProgressService progress, {required bool on}) {
+    if (!on) return;
+    _warmFornalha();
+    if (_fornalhaOfferPending || _autoSheetShown) return;
+    if (_chestOfferPending) return;
+    if (progress.shouldShowComeback || !progress.notificationsPrompted) return;
+    if (progress.postSceneQuiet) return;
+    final backend = context.read<BackendService>();
+    if (!backend.isActive || GuestGate.isGuest(context)) return;
+    final day = FornalhaService.dayKey();
+    if (FornalhaService.instance.knownResult(day, backend.uid) != null) {
+      return;
+    }
+    _fornalhaOfferPending = true;
+    WidgetsBinding.instance.addPostFrameCallback((_) async {
+      try {
+        final route = mounted ? ModalRoute.of(context) : null;
+        if (route == null || !route.isCurrent || _autoSheetShown) return;
+        final done = await FornalhaService.instance.myResult(day, backend.uid);
+        if (done != null || !mounted || _autoSheetShown) return;
+        if (!(ModalRoute.of(context)?.isCurrent ?? false)) return;
+        if (!await takeFornalhaOffer() || !mounted) return;
+        _autoSheetShown = true;
+        await showFornalhaSheet(context);
+        if (mounted) setState(() {});
+      } finally {
+        _fornalhaOfferPending = false;
+      }
     });
   }
 
@@ -544,9 +614,19 @@ class _HomeScreenState extends State<HomeScreen>
     required bool goalMet,
     required List<Trail> trails,
     required String? missionSlug,
+    bool fornalhaOn = false,
   }) {
     final l10n = context.l10n;
     final a = Appearance.of(context);
+    final backend = context.read<BackendService>();
+    final fornalha =
+        fornalhaOn && backend.isActive && !GuestGate.isGuest(context);
+    final fornalhaDone = fornalha
+        ? FornalhaService.instance.knownResult(
+            FornalhaService.dayKey(),
+            backend.uid,
+          )
+        : null;
     final juntos = JuntosInbox.pending(context);
     final mistakes = progress.mistakeQuestionIds.length;
     // Linhas com medida: cada uma mostra quanto falta, não só um rótulo.
@@ -576,6 +656,33 @@ class _HomeScreenState extends State<HomeScreen>
         reviewScenes > 0 && !seasonReviewPending && !progress.isReviewDoneToday;
     // Caminhada sazonal tem card próprio abaixo da missão — não entra aqui.
     final tiles = [
+      // Fornalha do dia: acesa (sobe) até entrar; depois mostra o placar.
+      if (fornalha)
+        _MoreTile(
+          glyph: CinematicGlyph.flame,
+          title: l10n.fornalhaCardTitle,
+          // Feita: a grade do dia vira gomos desenhados (acerto aceso,
+          // erro apagado) e a legenda aponta para amanhã.
+          caption: fornalhaDone == null
+              ? l10n.fornalhaCardBody
+              : l10n.fornalhaRowTomorrow,
+          // Brasa, não o amarelo de ação: a linha fala a cor da Fornalha.
+          color: AppColors.ember,
+          hot: fornalhaDone == null,
+          badge: fornalhaDone == null
+              ? null
+              : '${fornalhaDone.score}/${fornalhaDone.total}',
+          marks: fornalhaDone == null
+              ? null
+              : [for (final c in fornalhaDone.grid.split('')) c == '1'],
+          marksLabel: fornalhaDone == null
+              ? null
+              : l10n.fornalhaRowMarks(fornalhaDone.score, fornalhaDone.total),
+          onTap: () async {
+            await showFornalhaSheet(context);
+            if (mounted) setState(() {});
+          },
+        ),
       if (weeklyReview)
         _MoreTile(
           glyph: CinematicGlyph.scroll,
@@ -788,6 +895,10 @@ class _HomeScreenState extends State<HomeScreen>
     final challengeOn = listen
         ? context.select((RemoteConfigService r) => r.challengeEnabled)
         : context.read<RemoteConfigService>().challengeEnabled;
+    final fornalhaOn = listen
+        ? context.select((RemoteConfigService r) => r.fornalhaEnabled)
+        : context.read<RemoteConfigService>().fornalhaEnabled;
+    if (listen) _maybeOfferFornalha(progress, on: fornalhaOn);
     final cornerFace = !challengeOn
         ? null
         : listen
@@ -918,6 +1029,7 @@ class _HomeScreenState extends State<HomeScreen>
                             goalMet: goalMet,
                             trails: trails,
                             missionSlug: current?.slug,
+                            fornalhaOn: fornalhaOn,
                           );
                           if (tiles.isEmpty) return const SizedBox.shrink();
                           return Padding(
@@ -1274,7 +1386,8 @@ class _HomeSkeleton extends StatelessWidget {
   Widget build(BuildContext context) {
     return Padding(
       padding: EdgeInsets.only(
-        top: MediaQuery.viewPaddingOf(context).top +
+        top:
+            MediaQuery.viewPaddingOf(context).top +
             AppSpace.sm +
             HeroContinueCard.homeHeaderReserve +
             AppSpace.lg,
@@ -1309,6 +1422,12 @@ class _MoreTile {
   /// > 1 divide a barra em gomos (tarefas contáveis); 0 = barra contínua.
   final int segments;
 
+  /// Gomos por item (true aceso, false apagado), ex.: a grade da Fornalha.
+  final List<bool>? marks;
+
+  /// Leitura da grade para o leitor de tela.
+  final String? marksLabel;
+
   const _MoreTile({
     required this.glyph,
     required this.title,
@@ -1319,6 +1438,8 @@ class _MoreTile {
     this.badge,
     this.meter,
     this.segments = 0,
+    this.marks,
+    this.marksLabel,
   });
 }
 
@@ -1472,7 +1593,10 @@ class _MoreTileRowState extends State<_MoreTileRow> {
       label: [
         tile.title,
         tile.caption,
-        if (tile.badge != null) tile.badge!,
+        if (tile.marksLabel != null)
+          tile.marksLabel!
+        else if (tile.badge != null)
+          tile.badge!,
       ].join(', '),
       excludeSemantics: true,
       child: GestureDetector(
@@ -1531,7 +1655,10 @@ class _MoreTileRowState extends State<_MoreTileRow> {
                         color: tile.hot ? tone : a.textSecondary,
                       ),
                     ),
-                    if (tile.meter != null) ...[
+                    if (tile.marks case final marks? when marks.isNotEmpty) ...[
+                      const SizedBox(height: AppSpace.sm),
+                      _MoreTileMarks(marks: marks, color: tone),
+                    ] else if (tile.meter != null) ...[
                       const SizedBox(height: AppSpace.sm),
                       _MoreTileMeter(
                         value: tile.meter!,
@@ -1594,6 +1721,57 @@ class _MoreTileMeter extends StatelessWidget {
               decoration: BoxDecoration(
                 color: i < filled ? color : a.progressTrack,
                 borderRadius: BorderRadius.circular(AppRadii.pill),
+              ),
+            ),
+          ),
+        ],
+      ],
+    );
+  }
+}
+
+/// Grade por item (ex.: Fornalha feita): gomos do tamanho da medida, o
+/// acerto aceso com um brilho curto, o erro só o trilho.
+class _MoreTileMarks extends StatelessWidget {
+  final List<bool> marks;
+  final Color color;
+
+  const _MoreTileMarks({required this.marks, required this.color});
+
+  static const _height = 6.0;
+
+  @override
+  Widget build(BuildContext context) {
+    final a = Appearance.of(context);
+    return Row(
+      children: [
+        for (var i = 0; i < marks.length; i++) ...[
+          if (i > 0) const SizedBox(width: 4),
+          Expanded(
+            child: Container(
+              height: _height,
+              decoration: BoxDecoration(
+                color: marks[i] ? null : a.progressTrack,
+                // Aceso: brasa funda embaixo, chama viva em cima.
+                gradient: marks[i]
+                    ? LinearGradient(
+                        begin: Alignment.bottomCenter,
+                        end: Alignment.topCenter,
+                        colors: [
+                          Color.lerp(color, AppColors.emberDeep, 0.5)!,
+                          color,
+                        ],
+                      )
+                    : null,
+                borderRadius: BorderRadius.circular(AppRadii.pill),
+                boxShadow: marks[i]
+                    ? [
+                        BoxShadow(
+                          color: color.withValues(alpha: 0.45),
+                          blurRadius: 6,
+                        ),
+                      ]
+                    : null,
               ),
             ),
           ),

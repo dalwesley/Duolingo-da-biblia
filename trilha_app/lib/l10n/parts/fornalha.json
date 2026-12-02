@@ -1,0 +1,575 @@
+{
+  "fornalhaTitle": {
+    "pt": "Fornalha",
+    "en": "Furnace",
+    "es": "Horno"
+  },
+  "fornalhaIntroTitle": {
+    "pt": "Leia antes de entrar",
+    "en": "Read before you step in",
+    "es": "Lee antes de entrar"
+  },
+  "fornalhaIntroBody": {
+    "pt": "Um trecho e perguntas iguais para todo mundo hoje. Uma tentativa por pergunta, sem lâmpadas. Cada acerto vale 10 passos; 2 de 3 acendem o dia na sua fornalha de domingo.",
+    "en": "A passage and the same questions for everyone today. One shot per question, no lamps. Each right answer is worth 10 steps; 2 of 3 light today in your Sunday furnace.",
+    "es": "Un pasaje y las mismas preguntas para todos hoy. Una oportunidad por pregunta, sin lámparas. Cada acierto vale 10 pasos; 2 de 3 encienden el día en tu horno del domingo."
+  },
+  "fornalhaStart": {
+    "pt": "Entrar na fornalha",
+    "en": "Step into the furnace",
+    "es": "Entrar al horno"
+  },
+  "fornalhaScore": {
+    "pt": "{score} de {total}",
+    "en": "{score} of {total}",
+    "es": "{score} de {total}",
+    "placeholders": {
+      "score": "int",
+      "total": "int"
+    }
+  },
+  "fornalhaResultPerfect": {
+    "pt": "Saiu da fornalha sem nenhuma queimadura.",
+    "en": "You walked out of the furnace unburned.",
+    "es": "Saliste del horno sin una quemadura."
+  },
+  "fornalhaResultGood": {
+    "pt": "Você saiu da fornalha. Amanhã tem outra.",
+    "en": "You made it out of the furnace. Another one tomorrow.",
+    "es": "Saliste del horno. Mañana hay otro."
+  },
+  "fornalhaResultLow": {
+    "pt": "A fornalha esquentou hoje. Releia o trecho e volte amanhã.",
+    "en": "The furnace ran hot today. Reread the passage and come back tomorrow.",
+    "es": "El horno quemó hoy. Relee el pasaje y vuelve mañana."
+  },
+  "fornalhaPending": {
+    "pt": "Sem internet agora: o resultado sobe assim que der.",
+    "en": "No connection right now: your result goes up as soon as it can.",
+    "es": "Sin internet ahora: el resultado sube en cuanto se pueda."
+  },
+  "fornalhaPlayers": {
+    "pt": "{count, plural, =1{1 pessoa encarou a fornalha hoje} other{{count} pessoas encararam a fornalha hoje}}",
+    "en": "{count, plural, =1{1 person faced the furnace today} other{{count} people faced the furnace today}}",
+    "es": "{count, plural, =1{1 persona enfrentó el horno hoy} other{{count} personas enfrentaron el horno hoy}}",
+    "placeholders": {
+      "count": "int"
+    }
+  },
+  "fornalhaShare": {
+    "pt": "Compartilhar resultado",
+    "en": "Share result",
+    "es": "Compartir resultado"
+  },
+  "fornalhaShareHeader": {
+    "pt": "🔥 FORNALHA · {date}",
+    "en": "🔥 FURNACE · {date}",
+    "es": "🔥 HORNO · {date}",
+    "placeholders": {
+      "date": "String"
+    }
+  },
+  "fornalhaShareBragPerfect": {
+    "pt": "Saí sem cheiro de fumaça.",
+    "en": "Came out without the smell of smoke.",
+    "es": "Salí sin olor a humo."
+  },
+  "fornalhaShareBragGood": {
+    "pt": "Passei no teste da fornalha.",
+    "en": "I passed the furnace test.",
+    "es": "Pasé la prueba del horno."
+  },
+  "fornalhaShareBragLow": {
+    "pt": "O fogo de hoje me pegou.",
+    "en": "Today's fire got me.",
+    "es": "El fuego de hoy me atrapó."
+  },
+  "fornalhaShareDarePerfect": {
+    "pt": "Duvido você fazer igual.",
+    "en": "I dare you to match it.",
+    "es": "Te reto a hacer lo mismo."
+  },
+  "fornalhaShareDareGood": {
+    "pt": "Duvido você passar de mim.",
+    "en": "I dare you to beat me.",
+    "es": "Te reto a superarme."
+  },
+  "fornalhaShareDareLow": {
+    "pt": "Quero ver você fazer melhor.",
+    "en": "Let's see you do better.",
+    "es": "Quiero verte hacerlo mejor."
+  },
+  "fornalhaShareHeat": {
+    "pt": "E você, aguenta o calor?",
+    "en": "Can you take the heat?",
+    "es": "¿Y tú, aguantas el calor?"
+  },
+  "fornalhaShareDays": {
+    "pt": "📅 7 dias de prova",
+    "en": "📅 7 days of trial",
+    "es": "📅 7 días de prueba"
+  },
+  "fornalhaShareQuestions": {
+    "pt": "❓ {total} perguntas",
+    "en": "❓ {total} questions",
+    "es": "❓ {total} preguntas",
+    "placeholders": {
+      "total": "int"
+    }
+  },
+  "fornalhaShareOneShot": {
+    "pt": "🎯 1 chance",
+    "en": "🎯 1 shot",
+    "es": "🎯 1 oportunidad"
+  },
+  "fornalhaShareCloses": {
+    "pt": "⏳ Fecha à meia-noite",
+    "en": "⏳ Closes at midnight",
+    "es": "⏳ Cierra a medianoche"
+  },
+  "fornalhaShareWeek": {
+    "pt": "Domingo ela fica 7× mais quente e vale mais pontos.",
+    "en": "On Sunday it gets 7× hotter and is worth more points.",
+    "es": "El domingo se pone 7× más caliente y vale más puntos."
+  },
+  "fornalhaShareWeekHot": {
+    "pt": "Hoje é domingo: 7× mais quente e vale mais pontos.",
+    "en": "It's Sunday: 7× hotter and worth more points.",
+    "es": "Hoy es domingo: 7× más caliente y vale más puntos."
+  },
+  "fornalhaStoryKicker": {
+    "pt": "FORNALHA · {date}",
+    "en": "FURNACE · {date}",
+    "es": "HORNO · {date}",
+    "placeholders": {
+      "date": "String"
+    }
+  },
+  "fornalhaStoryKickerHot": {
+    "pt": "7× MAIS QUENTE · {date}",
+    "en": "7× HOTTER · {date}",
+    "es": "7× MÁS CALIENTE · {date}",
+    "placeholders": {
+      "date": "String"
+    }
+  },
+  "fornalhaCardRule": {
+    "pt": "7 dias de prova · {total} perguntas · 1 chance · fecha à meia-noite",
+    "en": "7 days of trial · {total} questions · 1 shot · closes at midnight",
+    "es": "7 días de prueba · {total} preguntas · 1 oportunidad · cierra a medianoche",
+    "placeholders": {
+      "total": "int"
+    }
+  },
+  "fornalhaCardPlayers": {
+    "pt": "{count} pessoas já entraram hoje",
+    "en": "{count} people already went in today",
+    "es": "{count} personas ya entraron hoy",
+    "placeholders": {
+      "count": "int"
+    }
+  },
+  "fornalhaCardCta": {
+    "pt": "Entre na Fornalha no STWAY",
+    "en": "Enter the Furnace on STWAY",
+    "es": "Entra al Horno en STWAY"
+  },
+  "fornalhaBack": {
+    "pt": "Voltar ao início",
+    "en": "Back to home",
+    "es": "Volver al inicio"
+  },
+  "fornalhaUnavailableTitle": {
+    "pt": "A Fornalha ainda está acendendo",
+    "en": "The Furnace is still heating up",
+    "es": "El Horno todavía se está encendiendo"
+  },
+  "fornalhaUnavailableBody": {
+    "pt": "Não deu para carregar a de hoje. Confira a internet e tente de novo.",
+    "en": "Today's couldn't load. Check your connection and try again.",
+    "es": "No se pudo cargar el de hoy. Revisa tu conexión e inténtalo de nuevo."
+  },
+  "fornalhaCardTitle": {
+    "pt": "Fornalha de hoje",
+    "en": "Today's Furnace",
+    "es": "Horno de hoy"
+  },
+  "fornalhaCardBody": {
+    "pt": "As mesmas perguntas para todo mundo hoje.",
+    "en": "The same questions for everyone today.",
+    "es": "Las mismas preguntas para todos hoy."
+  },
+  "fornalhaRowTomorrow": {
+    "pt": "Outra acende amanhã",
+    "en": "Another one lights tomorrow",
+    "es": "Otro se enciende mañana"
+  },
+  "fornalhaRowMarks": {
+    "pt": "{score} acertos de {total}",
+    "en": "{score} right out of {total}",
+    "es": "{score} aciertos de {total}",
+    "placeholders": {
+      "score": "int",
+      "total": "int"
+    }
+  },
+  "fornalhaCardKicker": {
+    "pt": "Fornalha · uma chance por dia",
+    "en": "Furnace · one shot a day",
+    "es": "Horno · una oportunidad al día"
+  },
+  "fornalhaCardTeaser": {
+    "pt": "Hoje: {ref}. As mesmas perguntas para todo mundo.",
+    "en": "Today: {ref}. The same questions for everyone.",
+    "es": "Hoy: {ref}. Las mismas preguntas para todos.",
+    "placeholders": {
+      "ref": "String"
+    }
+  },
+  "fornalhaCardNext": {
+    "pt": "A próxima acende em {time}",
+    "en": "The next one lights in {time}",
+    "es": "El próximo se enciende en {time}",
+    "placeholders": {
+      "time": "String"
+    }
+  },
+  "fornalhaCardFirst": {
+    "pt": "Ninguém entrou ainda. Seja o primeiro.",
+    "en": "No one has stepped in yet. Be the first.",
+    "es": "Nadie entró todavía. Sé el primero."
+  },
+  "fornalhaSeeResult": {
+    "pt": "Ver resultado",
+    "en": "See result",
+    "es": "Ver resultado"
+  },
+  "fornalhaNewBadge": {
+    "pt": "Novo",
+    "en": "New",
+    "es": "Nuevo"
+  },
+  "fornalhaNewKicker": {
+    "pt": "A Fornalha acendeu",
+    "en": "The Furnace is lit",
+    "es": "El Horno se encendió"
+  },
+  "fornalhaHotKicker": {
+    "pt": "Domingo · a fornalha mais quente",
+    "en": "Sunday · the hottest furnace",
+    "es": "Domingo · el horno más caliente"
+  },
+  "fornalhaHotTitle": {
+    "pt": "Fornalha de domingo",
+    "en": "Sunday Furnace",
+    "es": "Horno del domingo"
+  },
+  "fornalhaHotBody": {
+    "pt": "Você chegou com {heat}×. Acerte 5 de 7 para acender o 7º grau. Cada grau vale 10 passos de bônus.",
+    "en": "You arrived at {heat}×. Get 5 of 7 right to light the 7th degree. Each degree is worth 10 bonus steps.",
+    "es": "Llegaste con {heat}×. Acierta 5 de 7 para encender el 7.º grado. Cada grado vale 10 pasos de bono.",
+    "placeholders": {
+      "heat": "int"
+    }
+  },
+  "fornalhaNotifyTitle": {
+    "pt": "Quer saber quando a próxima acender?",
+    "en": "Want to know when the next one lights up?",
+    "es": "¿Quieres saber cuándo se enciende el próximo?"
+  },
+  "fornalhaNotifyBody": {
+    "pt": "Um aviso por dia, junto do lembrete da sua cena.",
+    "en": "One reminder a day, together with your scene reminder.",
+    "es": "Un aviso al día, junto con el recordatorio de tu escena."
+  },
+  "fornalhaNotifyCta": {
+    "pt": "Me avisar",
+    "en": "Remind me",
+    "es": "Avísame"
+  },
+  "fornalhaNotifyDone": {
+    "pt": "Combinado. A gente te avisa.",
+    "en": "Deal. We will let you know.",
+    "es": "Hecho. Te avisamos."
+  },
+  "fornalhaFriendsTitle": {
+    "pt": "Sua gente na fornalha",
+    "en": "Your people in the furnace",
+    "es": "Tu gente en el horno"
+  },
+  "fornalhaFriendsWaiting": {
+    "pt": "{count, plural, =1{1 pessoa da sua gente ainda não entrou hoje} other{{count} pessoas da sua gente ainda não entraram hoje}}",
+    "en": "{count, plural, =1{1 of your people has not stepped in today} other{{count} of your people have not stepped in today}}",
+    "es": "{count, plural, =1{1 persona de tu gente aún no entró hoy} other{{count} personas de tu gente aún no entraron hoy}}",
+    "placeholders": {
+      "count": "int"
+    }
+  },
+  "fornalhaYou": {
+    "pt": "Você",
+    "en": "You",
+    "es": "Tú"
+  },
+  "notifFornalhaTitle": {
+    "pt": "A Fornalha de hoje está acesa",
+    "en": "Today's Furnace is lit",
+    "es": "El Horno de hoy está encendido"
+  },
+  "notifFornalhaBody": {
+    "pt": "As mesmas perguntas para todo mundo. Cada acerto esquenta seu domingo.",
+    "en": "The same questions for everyone. Each right answer heats your Sunday.",
+    "es": "Las mismas preguntas para todos. Cada acierto calienta tu domingo."
+  },
+  "fornalhaBonus": {
+    "pt": "+{bonus} passos da temperatura",
+    "en": "+{bonus} steps from the heat",
+    "es": "+{bonus} pasos de la temperatura",
+    "placeholders": {
+      "bonus": "int"
+    }
+  },
+  "fornalhaMedalTitle": {
+    "pt": "Sem cheiro de fumaça",
+    "en": "No smell of smoke",
+    "es": "Sin olor a humo"
+  },
+  "fornalhaMedalBody": {
+    "pt": "7 domingos seguidos com a fornalha a 7×. \"Nem cheiro de fogo havia neles.\" (Daniel 3:27)",
+    "en": "7 Sundays in a row with the furnace at 7×. \"There was no smell of fire on them.\" (Daniel 3:27)",
+    "es": "7 domingos seguidos con el horno a 7×. \"Ni olor de fuego tenían.\" (Daniel 3:27)"
+  },
+  "fornalhaHotSundays": {
+    "pt": "{count} de {total} domingos seguidos a 7×",
+    "en": "{count} of {total} Sundays in a row at 7×",
+    "es": "{count} de {total} domingos seguidos a 7×",
+    "placeholders": {
+      "count": "int",
+      "total": "int"
+    }
+  },
+  "fornalhaHeatHint": {
+    "pt": "Acerte 2 de 3 para acender o dia.",
+    "en": "Get 2 of 3 right to light the day.",
+    "es": "Acierta 2 de 3 para encender el día."
+  },
+  "fornalhaLightToday": {
+    "pt": "Acender hoje",
+    "en": "Light today",
+    "es": "Encender hoy"
+  },
+  "fornalhaLightSunday": {
+    "pt": "Acender o domingo",
+    "en": "Light Sunday",
+    "es": "Encender el domingo"
+  },
+  "fornalhaIntroShort": {
+    "pt": "3 perguntas por dia. Acerte 2 e o dia acende.",
+    "en": "3 questions a day. Get 2 right and the day lights up.",
+    "es": "3 preguntas al día. Acierta 2 y el día se enciende."
+  },
+  "fornalhaDayLine": {
+    "pt": "{ref} · acerte 2 de 3",
+    "en": "{ref} · get 2 of 3",
+    "es": "{ref} · acierta 2 de 3",
+    "placeholders": {
+      "ref": "String"
+    }
+  },
+  "fornalhaSundayLine": {
+    "pt": "7 perguntas. Acerte 5 e acenda o 7º grau.",
+    "en": "7 questions. Get 5 right to light the 7th degree.",
+    "es": "7 preguntas. Acierta 5 y enciende el 7.º grado."
+  },
+  "fornalhaSundayLabel": {
+    "pt": "Cada dia aceso esquenta o domingo",
+    "en": "Every day you light heats up Sunday",
+    "es": "Cada día encendido calienta el domingo"
+  },
+  "fornalhaSundayLabelHot": {
+    "pt": "O calor que a semana trouxe",
+    "en": "The heat your week brought",
+    "es": "El calor que trajo la semana"
+  },
+  "fornalhaIntroHeadline": {
+    "pt": "Você aguenta o calor?",
+    "en": "Can you take the heat?",
+    "es": "¿Aguantas el calor?"
+  },
+  "fornalhaIntroHeadlineHot": {
+    "pt": "Aguenta a mais quente?",
+    "en": "Can you take the hottest one?",
+    "es": "¿Aguantas el más caliente?"
+  },
+  "fornalhaIntroLead": {
+    "pt": "Todo dia, um trecho novo e as mesmas perguntas para todo mundo.",
+    "en": "A new passage every day, the same questions for everyone.",
+    "es": "Cada día, un pasaje nuevo y las mismas preguntas para todos."
+  },
+  "fornalhaIntroLeadHot": {
+    "pt": "Domingo a fornalha queima mais: 7 perguntas, as mesmas para todo mundo.",
+    "en": "On Sunday the furnace burns hottest: 7 questions, the same for everyone.",
+    "es": "El domingo el horno arde más: 7 preguntas, las mismas para todos."
+  },
+  "fornalhaStakesLabel": {
+    "pt": "O que está em jogo",
+    "en": "What's at stake",
+    "es": "Lo que está en juego"
+  },
+  "fornalhaWeekDemoLabel": {
+    "pt": "Sua semana na fornalha",
+    "en": "Your week in the furnace",
+    "es": "Tu semana en el horno"
+  },
+  "fornalhaHoldEnter": {
+    "pt": "Segure para entrar na fornalha",
+    "en": "Hold to step into the furnace",
+    "es": "Mantén para entrar al horno"
+  },
+  "fornalhaStakeStepsValue": {
+    "pt": "+10",
+    "en": "+10",
+    "es": "+10"
+  },
+  "fornalhaStakeStepsCaption": {
+    "pt": "passos por acerto",
+    "en": "steps per right answer",
+    "es": "pasos por acierto"
+  },
+  "fornalhaStakeDayValue": {
+    "pt": "2 de 3",
+    "en": "2 of 3",
+    "es": "2 de 3"
+  },
+  "fornalhaStakeDayCaption": {
+    "pt": "e o seu dia acende",
+    "en": "and your day lights up",
+    "es": "y tu día se enciende"
+  },
+  "fornalhaStakeSundayValue": {
+    "pt": "7×",
+    "en": "7×",
+    "es": "7×"
+  },
+  "fornalhaStakeSundayCaption": {
+    "pt": "a semana inteira acesa",
+    "en": "your whole week lit",
+    "es": "toda tu semana encendida"
+  },
+  "fornalhaAct2FirstDay": {
+    "pt": "Acenda o primeiro dia",
+    "en": "Light your first day",
+    "es": "Enciende tu primer día"
+  },
+  "fornalhaAct2Lit": {
+    "pt": "{count, plural, =1{1 dia aceso. Vamos aumentar?} other{{count} dias acesos. Vamos aumentar?}}",
+    "en": "{count, plural, =1{1 day lit. Turn it up?} other{{count} days lit. Turn it up?}}",
+    "es": "{count, plural, =1{1 día encendido. ¿Lo subimos?} other{{count} días encendidos. ¿Lo subimos?}}",
+    "placeholders": {
+      "count": "int"
+    }
+  },
+  "fornalhaAct2Saturday": {
+    "pt": "Sábado: a última brasa antes do domingo",
+    "en": "Saturday: the last ember before Sunday",
+    "es": "Sábado: la última brasa antes del domingo"
+  },
+  "fornalhaAct2Sunday": {
+    "pt": "Aquecida a {heat}×. Encara?",
+    "en": "Heated to {heat}×. Up for it?",
+    "es": "Calentado a {heat}×. ¿Te animas?",
+    "placeholders": {
+      "heat": "int"
+    }
+  },
+  "fornalhaAct2SundayCold": {
+    "pt": "A mais quente da semana. Encara?",
+    "en": "The hottest of the week. Up for it?",
+    "es": "El más caliente de la semana. ¿Te animas?"
+  },
+  "fornalhaAct2Line": {
+    "pt": "{ref} · {count} perguntas, uma chance cada",
+    "en": "{ref} · {count} questions, one shot each",
+    "es": "{ref} · {count} preguntas, una oportunidad cada una",
+    "placeholders": {
+      "ref": "String",
+      "count": "int"
+    }
+  },
+  "fornalhaAct2LineNoRef": {
+    "pt": "{count} perguntas, uma chance cada",
+    "en": "{count} questions, one shot each",
+    "es": "{count} preguntas, una oportunidad cada una",
+    "placeholders": {
+      "count": "int"
+    }
+  },
+  "fornalhaStakeStepsDetail": {
+    "pt": "No seu total e na Caravana.",
+    "en": "Into your total and the Caravan.",
+    "es": "En tu total y en la Caravana."
+  },
+  "fornalhaStakeDayDetail": {
+    "pt": "Acerte 2 das 3 perguntas.",
+    "en": "Get 2 of the 3 questions right.",
+    "es": "Acierta 2 de las 3 preguntas."
+  },
+  "fornalhaStakeSundayDetail": {
+    "pt": "Domingo vale até +70 passos.",
+    "en": "Sunday is worth up to +70 steps.",
+    "es": "El domingo vale hasta +70 pasos."
+  },
+  "fornalhaEshHello": {
+    "pt": "Sou o Esh, o fogo que caminhava com o povo no deserto. Aqui não tem lâmpada nem segunda chance.",
+    "en": "I'm Esh, the fire that walked with the people in the desert. Here there are no lamps and no second tries.",
+    "es": "Soy Esh, el fuego que caminaba con el pueblo en el desierto. Aquí no hay lámparas ni segunda oportunidad."
+  },
+  "fornalhaStakeGoal": {
+    "pt": "Acerte {goal} de {count} e acenda o dia",
+    "en": "Get {goal} of {count} right to light the day",
+    "es": "Acierta {goal} de {count} y enciende el día",
+    "placeholders": {
+      "goal": "int",
+      "count": "int"
+    }
+  },
+  "fornalhaStakePerRight": {
+    "pt": "+10 passos por acerto",
+    "en": "+10 steps per right answer",
+    "es": "+10 pasos por acierto"
+  },
+  "fornalhaDoneLit": {
+    "pt": "Dia aceso",
+    "en": "Day lit",
+    "es": "Día encendido"
+  },
+  "fornalhaDoneOut": {
+    "pt": "Hoje não acendeu",
+    "en": "It didn't light today",
+    "es": "Hoy no se encendió"
+  },
+  "fornalhaDoneMarks": {
+    "pt": "{score} de {total} acertos.",
+    "en": "{score} of {total} right.",
+    "es": "{score} de {total} aciertos.",
+    "placeholders": {
+      "score": "int",
+      "total": "int"
+    }
+  },
+  "fornalhaDoneSteps": {
+    "pt": "+{steps} passos",
+    "en": "+{steps} steps",
+    "es": "+{steps} pasos",
+    "placeholders": {
+      "steps": "int"
+    }
+  },
+  "fornalhaDoneNext": {
+    "pt": "A próxima fornalha abre em {time}",
+    "en": "The next furnace opens in {time}",
+    "es": "El próximo horno abre en {time}",
+    "placeholders": {
+      "time": "String"
+    }
+  }
+}

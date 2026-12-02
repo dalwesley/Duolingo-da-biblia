@@ -4972,6 +4972,588 @@ abstract class AppLocalizations {
   /// **'Tente de novo.'**
   String get feedbackTryAgain;
 
+  /// No description provided for @fornalhaAct2FirstDay.
+  ///
+  /// In pt, this message translates to:
+  /// **'Acenda o primeiro dia'**
+  String get fornalhaAct2FirstDay;
+
+  /// No description provided for @fornalhaAct2Line.
+  ///
+  /// In pt, this message translates to:
+  /// **'{ref} · {count} perguntas, uma chance cada'**
+  String fornalhaAct2Line(String ref, int count);
+
+  /// No description provided for @fornalhaAct2LineNoRef.
+  ///
+  /// In pt, this message translates to:
+  /// **'{count} perguntas, uma chance cada'**
+  String fornalhaAct2LineNoRef(int count);
+
+  /// No description provided for @fornalhaAct2Lit.
+  ///
+  /// In pt, this message translates to:
+  /// **'{count, plural, =1{1 dia aceso. Vamos aumentar?} other{{count} dias acesos. Vamos aumentar?}}'**
+  String fornalhaAct2Lit(int count);
+
+  /// No description provided for @fornalhaAct2Saturday.
+  ///
+  /// In pt, this message translates to:
+  /// **'Sábado: a última brasa antes do domingo'**
+  String get fornalhaAct2Saturday;
+
+  /// No description provided for @fornalhaAct2Sunday.
+  ///
+  /// In pt, this message translates to:
+  /// **'Aquecida a {heat}×. Encara?'**
+  String fornalhaAct2Sunday(int heat);
+
+  /// No description provided for @fornalhaAct2SundayCold.
+  ///
+  /// In pt, this message translates to:
+  /// **'A mais quente da semana. Encara?'**
+  String get fornalhaAct2SundayCold;
+
+  /// No description provided for @fornalhaBack.
+  ///
+  /// In pt, this message translates to:
+  /// **'Voltar ao início'**
+  String get fornalhaBack;
+
+  /// No description provided for @fornalhaBonus.
+  ///
+  /// In pt, this message translates to:
+  /// **'+{bonus} passos da temperatura'**
+  String fornalhaBonus(int bonus);
+
+  /// No description provided for @fornalhaCardBody.
+  ///
+  /// In pt, this message translates to:
+  /// **'As mesmas perguntas para todo mundo hoje.'**
+  String get fornalhaCardBody;
+
+  /// No description provided for @fornalhaCardCta.
+  ///
+  /// In pt, this message translates to:
+  /// **'Entre na Fornalha no STWAY'**
+  String get fornalhaCardCta;
+
+  /// No description provided for @fornalhaCardFirst.
+  ///
+  /// In pt, this message translates to:
+  /// **'Ninguém entrou ainda. Seja o primeiro.'**
+  String get fornalhaCardFirst;
+
+  /// No description provided for @fornalhaCardKicker.
+  ///
+  /// In pt, this message translates to:
+  /// **'Fornalha · uma chance por dia'**
+  String get fornalhaCardKicker;
+
+  /// No description provided for @fornalhaCardNext.
+  ///
+  /// In pt, this message translates to:
+  /// **'A próxima acende em {time}'**
+  String fornalhaCardNext(String time);
+
+  /// No description provided for @fornalhaCardPlayers.
+  ///
+  /// In pt, this message translates to:
+  /// **'{count} pessoas já entraram hoje'**
+  String fornalhaCardPlayers(int count);
+
+  /// No description provided for @fornalhaCardRule.
+  ///
+  /// In pt, this message translates to:
+  /// **'7 dias de prova · {total} perguntas · 1 chance · fecha à meia-noite'**
+  String fornalhaCardRule(int total);
+
+  /// No description provided for @fornalhaCardTeaser.
+  ///
+  /// In pt, this message translates to:
+  /// **'Hoje: {ref}. As mesmas perguntas para todo mundo.'**
+  String fornalhaCardTeaser(String ref);
+
+  /// No description provided for @fornalhaCardTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Fornalha de hoje'**
+  String get fornalhaCardTitle;
+
+  /// No description provided for @fornalhaDayLine.
+  ///
+  /// In pt, this message translates to:
+  /// **'{ref} · acerte 2 de 3'**
+  String fornalhaDayLine(String ref);
+
+  /// No description provided for @fornalhaDoneLit.
+  ///
+  /// In pt, this message translates to:
+  /// **'Dia aceso'**
+  String get fornalhaDoneLit;
+
+  /// No description provided for @fornalhaDoneMarks.
+  ///
+  /// In pt, this message translates to:
+  /// **'{score} de {total} acertos.'**
+  String fornalhaDoneMarks(int score, int total);
+
+  /// No description provided for @fornalhaDoneNext.
+  ///
+  /// In pt, this message translates to:
+  /// **'A próxima fornalha abre em {time}'**
+  String fornalhaDoneNext(String time);
+
+  /// No description provided for @fornalhaDoneOut.
+  ///
+  /// In pt, this message translates to:
+  /// **'Hoje não acendeu'**
+  String get fornalhaDoneOut;
+
+  /// No description provided for @fornalhaDoneSteps.
+  ///
+  /// In pt, this message translates to:
+  /// **'+{steps} passos'**
+  String fornalhaDoneSteps(int steps);
+
+  /// No description provided for @fornalhaEshHello.
+  ///
+  /// In pt, this message translates to:
+  /// **'Sou o Esh, o fogo que caminhava com o povo no deserto. Aqui não tem lâmpada nem segunda chance.'**
+  String get fornalhaEshHello;
+
+  /// No description provided for @fornalhaFriendsTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Sua gente na fornalha'**
+  String get fornalhaFriendsTitle;
+
+  /// No description provided for @fornalhaFriendsWaiting.
+  ///
+  /// In pt, this message translates to:
+  /// **'{count, plural, =1{1 pessoa da sua gente ainda não entrou hoje} other{{count} pessoas da sua gente ainda não entraram hoje}}'**
+  String fornalhaFriendsWaiting(int count);
+
+  /// No description provided for @fornalhaHeatHint.
+  ///
+  /// In pt, this message translates to:
+  /// **'Acerte 2 de 3 para acender o dia.'**
+  String get fornalhaHeatHint;
+
+  /// No description provided for @fornalhaHoldEnter.
+  ///
+  /// In pt, this message translates to:
+  /// **'Segure para entrar na fornalha'**
+  String get fornalhaHoldEnter;
+
+  /// No description provided for @fornalhaHotBody.
+  ///
+  /// In pt, this message translates to:
+  /// **'Você chegou com {heat}×. Acerte 5 de 7 para acender o 7º grau. Cada grau vale 10 passos de bônus.'**
+  String fornalhaHotBody(int heat);
+
+  /// No description provided for @fornalhaHotKicker.
+  ///
+  /// In pt, this message translates to:
+  /// **'Domingo · a fornalha mais quente'**
+  String get fornalhaHotKicker;
+
+  /// No description provided for @fornalhaHotSundays.
+  ///
+  /// In pt, this message translates to:
+  /// **'{count} de {total} domingos seguidos a 7×'**
+  String fornalhaHotSundays(int count, int total);
+
+  /// No description provided for @fornalhaHotTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Fornalha de domingo'**
+  String get fornalhaHotTitle;
+
+  /// No description provided for @fornalhaIntroBody.
+  ///
+  /// In pt, this message translates to:
+  /// **'Um trecho e perguntas iguais para todo mundo hoje. Uma tentativa por pergunta, sem lâmpadas. Cada acerto vale 10 passos; 2 de 3 acendem o dia na sua fornalha de domingo.'**
+  String get fornalhaIntroBody;
+
+  /// No description provided for @fornalhaIntroHeadline.
+  ///
+  /// In pt, this message translates to:
+  /// **'Você aguenta o calor?'**
+  String get fornalhaIntroHeadline;
+
+  /// No description provided for @fornalhaIntroHeadlineHot.
+  ///
+  /// In pt, this message translates to:
+  /// **'Aguenta a mais quente?'**
+  String get fornalhaIntroHeadlineHot;
+
+  /// No description provided for @fornalhaIntroLead.
+  ///
+  /// In pt, this message translates to:
+  /// **'Todo dia, um trecho novo e as mesmas perguntas para todo mundo.'**
+  String get fornalhaIntroLead;
+
+  /// No description provided for @fornalhaIntroLeadHot.
+  ///
+  /// In pt, this message translates to:
+  /// **'Domingo a fornalha queima mais: 7 perguntas, as mesmas para todo mundo.'**
+  String get fornalhaIntroLeadHot;
+
+  /// No description provided for @fornalhaIntroShort.
+  ///
+  /// In pt, this message translates to:
+  /// **'3 perguntas por dia. Acerte 2 e o dia acende.'**
+  String get fornalhaIntroShort;
+
+  /// No description provided for @fornalhaIntroTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Leia antes de entrar'**
+  String get fornalhaIntroTitle;
+
+  /// No description provided for @fornalhaLightSunday.
+  ///
+  /// In pt, this message translates to:
+  /// **'Acender o domingo'**
+  String get fornalhaLightSunday;
+
+  /// No description provided for @fornalhaLightToday.
+  ///
+  /// In pt, this message translates to:
+  /// **'Acender hoje'**
+  String get fornalhaLightToday;
+
+  /// No description provided for @fornalhaMedalBody.
+  ///
+  /// In pt, this message translates to:
+  /// **'7 domingos seguidos com a fornalha a 7×. \"Nem cheiro de fogo havia neles.\" (Daniel 3:27)'**
+  String get fornalhaMedalBody;
+
+  /// No description provided for @fornalhaMedalTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Sem cheiro de fumaça'**
+  String get fornalhaMedalTitle;
+
+  /// No description provided for @fornalhaNewBadge.
+  ///
+  /// In pt, this message translates to:
+  /// **'Novo'**
+  String get fornalhaNewBadge;
+
+  /// No description provided for @fornalhaNewKicker.
+  ///
+  /// In pt, this message translates to:
+  /// **'A Fornalha acendeu'**
+  String get fornalhaNewKicker;
+
+  /// No description provided for @fornalhaNotifyBody.
+  ///
+  /// In pt, this message translates to:
+  /// **'Um aviso por dia, junto do lembrete da sua cena.'**
+  String get fornalhaNotifyBody;
+
+  /// No description provided for @fornalhaNotifyCta.
+  ///
+  /// In pt, this message translates to:
+  /// **'Me avisar'**
+  String get fornalhaNotifyCta;
+
+  /// No description provided for @fornalhaNotifyDone.
+  ///
+  /// In pt, this message translates to:
+  /// **'Combinado. A gente te avisa.'**
+  String get fornalhaNotifyDone;
+
+  /// No description provided for @fornalhaNotifyTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Quer saber quando a próxima acender?'**
+  String get fornalhaNotifyTitle;
+
+  /// No description provided for @fornalhaPending.
+  ///
+  /// In pt, this message translates to:
+  /// **'Sem internet agora: o resultado sobe assim que der.'**
+  String get fornalhaPending;
+
+  /// No description provided for @fornalhaPlayers.
+  ///
+  /// In pt, this message translates to:
+  /// **'{count, plural, =1{1 pessoa encarou a fornalha hoje} other{{count} pessoas encararam a fornalha hoje}}'**
+  String fornalhaPlayers(int count);
+
+  /// No description provided for @fornalhaResultGood.
+  ///
+  /// In pt, this message translates to:
+  /// **'Você saiu da fornalha. Amanhã tem outra.'**
+  String get fornalhaResultGood;
+
+  /// No description provided for @fornalhaResultLow.
+  ///
+  /// In pt, this message translates to:
+  /// **'A fornalha esquentou hoje. Releia o trecho e volte amanhã.'**
+  String get fornalhaResultLow;
+
+  /// No description provided for @fornalhaResultPerfect.
+  ///
+  /// In pt, this message translates to:
+  /// **'Saiu da fornalha sem nenhuma queimadura.'**
+  String get fornalhaResultPerfect;
+
+  /// No description provided for @fornalhaRowMarks.
+  ///
+  /// In pt, this message translates to:
+  /// **'{score} acertos de {total}'**
+  String fornalhaRowMarks(int score, int total);
+
+  /// No description provided for @fornalhaRowTomorrow.
+  ///
+  /// In pt, this message translates to:
+  /// **'Outra acende amanhã'**
+  String get fornalhaRowTomorrow;
+
+  /// No description provided for @fornalhaScore.
+  ///
+  /// In pt, this message translates to:
+  /// **'{score} de {total}'**
+  String fornalhaScore(int score, int total);
+
+  /// No description provided for @fornalhaSeeResult.
+  ///
+  /// In pt, this message translates to:
+  /// **'Ver resultado'**
+  String get fornalhaSeeResult;
+
+  /// No description provided for @fornalhaShare.
+  ///
+  /// In pt, this message translates to:
+  /// **'Compartilhar resultado'**
+  String get fornalhaShare;
+
+  /// No description provided for @fornalhaShareBragGood.
+  ///
+  /// In pt, this message translates to:
+  /// **'Passei no teste da fornalha.'**
+  String get fornalhaShareBragGood;
+
+  /// No description provided for @fornalhaShareBragLow.
+  ///
+  /// In pt, this message translates to:
+  /// **'O fogo de hoje me pegou.'**
+  String get fornalhaShareBragLow;
+
+  /// No description provided for @fornalhaShareBragPerfect.
+  ///
+  /// In pt, this message translates to:
+  /// **'Saí sem cheiro de fumaça.'**
+  String get fornalhaShareBragPerfect;
+
+  /// No description provided for @fornalhaShareCloses.
+  ///
+  /// In pt, this message translates to:
+  /// **'⏳ Fecha à meia-noite'**
+  String get fornalhaShareCloses;
+
+  /// No description provided for @fornalhaShareDareGood.
+  ///
+  /// In pt, this message translates to:
+  /// **'Duvido você passar de mim.'**
+  String get fornalhaShareDareGood;
+
+  /// No description provided for @fornalhaShareDareLow.
+  ///
+  /// In pt, this message translates to:
+  /// **'Quero ver você fazer melhor.'**
+  String get fornalhaShareDareLow;
+
+  /// No description provided for @fornalhaShareDarePerfect.
+  ///
+  /// In pt, this message translates to:
+  /// **'Duvido você fazer igual.'**
+  String get fornalhaShareDarePerfect;
+
+  /// No description provided for @fornalhaShareDays.
+  ///
+  /// In pt, this message translates to:
+  /// **'📅 7 dias de prova'**
+  String get fornalhaShareDays;
+
+  /// No description provided for @fornalhaShareHeader.
+  ///
+  /// In pt, this message translates to:
+  /// **'🔥 FORNALHA · {date}'**
+  String fornalhaShareHeader(String date);
+
+  /// No description provided for @fornalhaShareHeat.
+  ///
+  /// In pt, this message translates to:
+  /// **'E você, aguenta o calor?'**
+  String get fornalhaShareHeat;
+
+  /// No description provided for @fornalhaShareOneShot.
+  ///
+  /// In pt, this message translates to:
+  /// **'🎯 1 chance'**
+  String get fornalhaShareOneShot;
+
+  /// No description provided for @fornalhaShareQuestions.
+  ///
+  /// In pt, this message translates to:
+  /// **'❓ {total} perguntas'**
+  String fornalhaShareQuestions(int total);
+
+  /// No description provided for @fornalhaShareWeek.
+  ///
+  /// In pt, this message translates to:
+  /// **'Domingo ela fica 7× mais quente e vale mais pontos.'**
+  String get fornalhaShareWeek;
+
+  /// No description provided for @fornalhaShareWeekHot.
+  ///
+  /// In pt, this message translates to:
+  /// **'Hoje é domingo: 7× mais quente e vale mais pontos.'**
+  String get fornalhaShareWeekHot;
+
+  /// No description provided for @fornalhaStakeDayCaption.
+  ///
+  /// In pt, this message translates to:
+  /// **'e o seu dia acende'**
+  String get fornalhaStakeDayCaption;
+
+  /// No description provided for @fornalhaStakeDayDetail.
+  ///
+  /// In pt, this message translates to:
+  /// **'Acerte 2 das 3 perguntas.'**
+  String get fornalhaStakeDayDetail;
+
+  /// No description provided for @fornalhaStakeDayValue.
+  ///
+  /// In pt, this message translates to:
+  /// **'2 de 3'**
+  String get fornalhaStakeDayValue;
+
+  /// No description provided for @fornalhaStakeGoal.
+  ///
+  /// In pt, this message translates to:
+  /// **'Acerte {goal} de {count} e acenda o dia'**
+  String fornalhaStakeGoal(int goal, int count);
+
+  /// No description provided for @fornalhaStakePerRight.
+  ///
+  /// In pt, this message translates to:
+  /// **'+10 passos por acerto'**
+  String get fornalhaStakePerRight;
+
+  /// No description provided for @fornalhaStakeStepsCaption.
+  ///
+  /// In pt, this message translates to:
+  /// **'passos por acerto'**
+  String get fornalhaStakeStepsCaption;
+
+  /// No description provided for @fornalhaStakeStepsDetail.
+  ///
+  /// In pt, this message translates to:
+  /// **'No seu total e na Caravana.'**
+  String get fornalhaStakeStepsDetail;
+
+  /// No description provided for @fornalhaStakeStepsValue.
+  ///
+  /// In pt, this message translates to:
+  /// **'+10'**
+  String get fornalhaStakeStepsValue;
+
+  /// No description provided for @fornalhaStakeSundayCaption.
+  ///
+  /// In pt, this message translates to:
+  /// **'a semana inteira acesa'**
+  String get fornalhaStakeSundayCaption;
+
+  /// No description provided for @fornalhaStakeSundayDetail.
+  ///
+  /// In pt, this message translates to:
+  /// **'Domingo vale até +70 passos.'**
+  String get fornalhaStakeSundayDetail;
+
+  /// No description provided for @fornalhaStakeSundayValue.
+  ///
+  /// In pt, this message translates to:
+  /// **'7×'**
+  String get fornalhaStakeSundayValue;
+
+  /// No description provided for @fornalhaStakesLabel.
+  ///
+  /// In pt, this message translates to:
+  /// **'O que está em jogo'**
+  String get fornalhaStakesLabel;
+
+  /// No description provided for @fornalhaStart.
+  ///
+  /// In pt, this message translates to:
+  /// **'Entrar na fornalha'**
+  String get fornalhaStart;
+
+  /// No description provided for @fornalhaStoryKicker.
+  ///
+  /// In pt, this message translates to:
+  /// **'FORNALHA · {date}'**
+  String fornalhaStoryKicker(String date);
+
+  /// No description provided for @fornalhaStoryKickerHot.
+  ///
+  /// In pt, this message translates to:
+  /// **'7× MAIS QUENTE · {date}'**
+  String fornalhaStoryKickerHot(String date);
+
+  /// No description provided for @fornalhaSundayLabel.
+  ///
+  /// In pt, this message translates to:
+  /// **'Cada dia aceso esquenta o domingo'**
+  String get fornalhaSundayLabel;
+
+  /// No description provided for @fornalhaSundayLabelHot.
+  ///
+  /// In pt, this message translates to:
+  /// **'O calor que a semana trouxe'**
+  String get fornalhaSundayLabelHot;
+
+  /// No description provided for @fornalhaSundayLine.
+  ///
+  /// In pt, this message translates to:
+  /// **'7 perguntas. Acerte 5 e acenda o 7º grau.'**
+  String get fornalhaSundayLine;
+
+  /// No description provided for @fornalhaTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Fornalha'**
+  String get fornalhaTitle;
+
+  /// No description provided for @fornalhaUnavailableBody.
+  ///
+  /// In pt, this message translates to:
+  /// **'Não deu para carregar a de hoje. Confira a internet e tente de novo.'**
+  String get fornalhaUnavailableBody;
+
+  /// No description provided for @fornalhaUnavailableTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'A Fornalha ainda está acendendo'**
+  String get fornalhaUnavailableTitle;
+
+  /// No description provided for @fornalhaWeekDemoLabel.
+  ///
+  /// In pt, this message translates to:
+  /// **'Sua semana na fornalha'**
+  String get fornalhaWeekDemoLabel;
+
+  /// No description provided for @fornalhaYou.
+  ///
+  /// In pt, this message translates to:
+  /// **'Você'**
+  String get fornalhaYou;
+
   /// No description provided for @groupCallEmpty.
   ///
   /// In pt, this message translates to:
@@ -10585,6 +11167,18 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Seus favoritos'**
   String get notifFavoritesTitle;
+
+  /// No description provided for @notifFornalhaBody.
+  ///
+  /// In pt, this message translates to:
+  /// **'As mesmas perguntas para todo mundo. Cada acerto esquenta seu domingo.'**
+  String get notifFornalhaBody;
+
+  /// No description provided for @notifFornalhaTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'A Fornalha de hoje está acesa'**
+  String get notifFornalhaTitle;
 
   /// No description provided for @notifGoalDoneBody.
   ///
