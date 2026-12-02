@@ -206,9 +206,18 @@ class FornalhaService {
     }
   }
 
+  /// Algum resultado do servidor (entrega ou leitura) trouxe a medalha
+  /// "Sem cheiro de fumaça". A Home passa para o progresso.
+  bool medalSeen = false;
+
   /// Resultado do aparelho (pendente ou já entregue) ou, sem ele, o do
-  /// servidor (outro aparelho).
-  Future<FornalhaResult?> myResult(String day, String? uid) async {
+  /// servidor (outro aparelho). Com [throwOnError], falha de leitura sobe
+  /// em vez de virar "não jogou" (a folha automática não abre por engano).
+  Future<FornalhaResult?> myResult(
+    String day,
+    String? uid, {
+    bool throwOnError = false,
+  }) async {
     _scope(uid);
     final local = await _readLocal(day, uid);
     if (local != null) return _known[day] = local;
@@ -216,9 +225,13 @@ class FornalhaService {
     try {
       final snap = await _db.doc('fornalha/$day/players/$uid').get();
       final r = FornalhaResult.fromMap(snap.data());
-      if (r != null) _known[day] = r;
+      if (r != null) {
+        _known[day] = r;
+        if (r.medal) medalSeen = true;
+      }
       return r;
     } catch (_) {
+      if (throwOnError) rethrow;
       return null;
     }
   }
@@ -392,6 +405,7 @@ class FornalhaService {
         hotSundays: (data['hotSundays'] as num?)?.toInt() ?? 0,
         medal: data['medal'] == true,
       );
+      if (server.medal) medalSeen = true;
       if (server.grid.isNotEmpty) await _writeLocal(day, uid, server, answers);
       return server;
     } on FirebaseFunctionsException catch (e) {

@@ -96,6 +96,7 @@ class _HomeScreenState extends State<HomeScreen>
   bool _chestOfferPending = false;
   bool _fornalhaOfferPending = false;
   String? _fornalhaWarmDay;
+  String? _fornalhaOfferDay;
   DateTime? _fornalhaFlushAt;
   static const _fornalhaFlushEvery = Duration(minutes: 2);
 
@@ -415,12 +416,17 @@ class _HomeScreenState extends State<HomeScreen>
   /// a tela com outra folha; depois espera em "Mais para hoje".
   void _maybeOfferChest(ProgressService progress) {
     if (_chestOfferPending || !progress.dailyChestAvailable) return;
+    if (_fornalhaOfferPending || _autoSheetShown) return;
     if (progress.shouldShowComeback || !progress.notificationsPrompted) return;
     if (progress.postSceneQuiet) return;
     _chestOfferPending = true;
     WidgetsBinding.instance.addPostFrameCallback((_) async {
       final route = mounted ? ModalRoute.of(context) : null;
       if (route == null || !route.isCurrent) {
+        _chestOfferPending = false;
+        return;
+      }
+      if (_autoSheetShown) {
         _chestOfferPending = false;
         return;
       }
@@ -446,6 +452,7 @@ class _HomeScreenState extends State<HomeScreen>
     if (last == null || now.difference(last) >= _fornalhaFlushEvery) {
       _fornalhaFlushAt = now;
       service.flushPending(backend.uid).then((sent) {
+        _syncFornalhaMedal();
         if (sent && mounted) setState(() {});
       });
     }
@@ -453,8 +460,17 @@ class _HomeScreenState extends State<HomeScreen>
     if (_fornalhaWarmDay == day) return;
     _fornalhaWarmDay = day;
     service.myResult(day, backend.uid).then((r) {
+      _syncFornalhaMedal();
       if (r != null && mounted) setState(() {});
     });
+  }
+
+  /// Medalha que veio do servidor (entrega atrasada, outro aparelho) entra
+  /// no progresso e no Cofre.
+  void _syncFornalhaMedal() {
+    if (!mounted || !FornalhaService.instance.medalSeen) return;
+    final progress = context.read<ProgressService>();
+    if (!progress.fornalhaMedal) progress.markFornalhaMedal();
   }
 
   /// A Fornalha chega sozinha numa folha 1×/dia, enquanto não foi feita,
@@ -464,6 +480,9 @@ class _HomeScreenState extends State<HomeScreen>
     _warmFornalha();
     if (_fornalhaOfferPending || _autoSheetShown) return;
     if (_chestOfferPending) return;
+    final today = FornalhaService.dayKey();
+    // Um teste por dia: sem isso, cada build relia o servidor.
+    if (_fornalhaOfferDay == today) return;
     if (progress.shouldShowComeback || !progress.notificationsPrompted) return;
     if (progress.postSceneQuiet) return;
     final backend = context.read<BackendService>();
@@ -477,10 +496,22 @@ class _HomeScreenState extends State<HomeScreen>
       try {
         final route = mounted ? ModalRoute.of(context) : null;
         if (route == null || !route.isCurrent || _autoSheetShown) return;
-        final done = await FornalhaService.instance.myResult(day, backend.uid);
+        final FornalhaResult? done;
+        try {
+          done = await FornalhaService.instance.myResult(
+            day,
+            backend.uid,
+            throwOnError: true,
+          );
+        } catch (_) {
+          // Sem saber se já jogou: não oferece (tenta na próxima visita).
+          return;
+        }
+        _fornalhaOfferDay = day;
         if (done != null || !mounted || _autoSheetShown) return;
+        if (_chestOfferPending) return;
         if (!(ModalRoute.of(context)?.isCurrent ?? false)) return;
-        if (!await takeFornalhaOffer() || !mounted) return;
+        if (!await takeFornalhaOffer(backend.uid) || !mounted) return;
         _autoSheetShown = true;
         await showFornalhaSheet(context);
         if (mounted) setState(() {});

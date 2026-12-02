@@ -93,12 +93,13 @@ Future<void> _markIntroSeen() async {
   } catch (_) {}
 }
 
-/// A folha chega sozinha uma vez por dia (dia de Brasília, igual à Fornalha).
-Future<bool> takeFornalhaOffer() async {
+/// A folha chega sozinha uma vez por dia (dia de Brasília, igual à Fornalha)
+/// para cada conta do aparelho.
+Future<bool> takeFornalhaOffer(String? uid) async {
   final prefs = await SharedPreferences.getInstance();
-  final today = FornalhaService.dayKey();
-  if (prefs.getString(_prefsOfferedDay) == today) return false;
-  await prefs.setString(_prefsOfferedDay, today);
+  final mark = '${uid ?? 'anon'}|${FornalhaService.dayKey()}';
+  if (prefs.getString(_prefsOfferedDay) == mark) return false;
+  await prefs.setString(_prefsOfferedDay, mark);
   return true;
 }
 

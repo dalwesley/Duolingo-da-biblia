@@ -829,7 +829,8 @@ class ProgressService extends ChangeNotifier {
   bool bibleBeforeMission = false;
 
   /// Medalha "Sem cheiro de fumaça": 7 domingos seguidos a 7× na Fornalha.
-  /// Quem decide é o servidor (functions/fornalha.js); só vira true.
+  /// Vem do resultado do servidor (functions/fornalha.js); só vira true.
+  /// Mora no perfil como as outras medalhas (cosmética, sem prêmio).
   bool fornalhaMedal = false;
 
   /// Testou o app antes do lançamento. Vem de `users/{uid}.desbravador`,
@@ -1989,6 +1990,13 @@ class ProgressService extends ChangeNotifier {
   /// Caravana (o servidor soma os mesmos em functions/fornalha.js). Uma vez
   /// por dia da Fornalha ([day]); devolve os passos dados. Domingo:
   /// [bonus] da temperatura da semana (10 por grau), igual ao servidor.
+  Future<void> markFornalhaMedal() async {
+    if (fornalhaMedal) return;
+    fornalhaMedal = true;
+    await _save();
+    notifyListeners();
+  }
+
   Future<int> recordFornalhaDay(
     String day,
     int correct, {

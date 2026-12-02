@@ -977,10 +977,11 @@ exports.onProgressScenes = functions.firestore
 
 const fornalha = require('./fornalha');
 
-/** Grava a Fornalha de hoje e de amanhã (se faltar). Brasília. */
+/** Grava a Fornalha de hoje e de amanhã (se faltar). Brasília. Roda de hora
+ * em hora: se amanhã não montou, tenta de novo antes da virada do dia. */
 exports.fornalhaTick = functions
   .runWith({ timeoutSeconds: 300, memory: '512MB' })
-  .pubsub.schedule('10 0 * * *')
+  .pubsub.schedule('10 * * * *')
   .timeZone('America/Sao_Paulo')
   .onRun(async () => {
     const created = await fornalha.ensureDays(getFirestore(), FieldValue, Date.now(), logger);
