@@ -558,6 +558,15 @@ class PilgrimMedalCatalog {
       glyph: CinematicGlyph.notebook,
       family: PilgrimMedalFamily.discovery,
     ),
+    PilgrimMedalDef(
+      id: 'discovery:fornalha_fire',
+      vaultId: discoveryVaultId,
+      title: L10n.current.medalFornalhaFireTitle,
+      hint: L10n.current.medalFornalhaFireHint,
+      glyph: CinematicGlyph.flame,
+      family: PilgrimMedalFamily.discovery,
+      tier: PilgrimMedalTier.mirra,
+    ),
   ];
 
   static PilgrimMedalDef adventWeekMedal(int year) => PilgrimMedalDef(

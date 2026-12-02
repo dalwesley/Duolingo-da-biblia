@@ -8775,6 +8775,18 @@ abstract class AppLocalizations {
   /// **'Passos nítidos'**
   String get medalFormationPerfect3Title;
 
+  /// No description provided for @medalFornalhaFireHint.
+  ///
+  /// In pt, this message translates to:
+  /// **'Chegou a 7× na Fornalha por 7 domingos seguidos (Dn 3:27)'**
+  String get medalFornalhaFireHint;
+
+  /// No description provided for @medalFornalhaFireTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Sem cheiro de fumaça'**
+  String get medalFornalhaFireTitle;
+
   /// No description provided for @medalFounderHint.
   ///
   /// In pt, this message translates to:

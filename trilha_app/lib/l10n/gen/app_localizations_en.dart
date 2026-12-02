@@ -5569,6 +5569,13 @@ class AppLocalizationsEn extends AppLocalizations {
   String get medalFormationPerfect3Title => 'Clear steps';
 
   @override
+  String get medalFornalhaFireHint =>
+      'Reached 7× in the Furnace for 7 Sundays in a row (Dn 3:27)';
+
+  @override
+  String get medalFornalhaFireTitle => 'No smell of smoke';
+
+  @override
   String get medalFounderHint => 'Tested Stway before launch';
 
   @override

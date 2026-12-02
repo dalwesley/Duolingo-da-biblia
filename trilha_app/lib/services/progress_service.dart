@@ -828,6 +828,10 @@ class ProgressService extends ChangeNotifier {
   static const fornalhaStepsPerCorrect = 10;
   bool bibleBeforeMission = false;
 
+  /// Medalha "Sem cheiro de fumaça": 7 domingos seguidos a 7× na Fornalha.
+  /// Quem decide é o servidor (functions/fornalha.js); só vira true.
+  bool fornalhaMedal = false;
+
   /// Testou o app antes do lançamento. Vem de `users/{uid}.desbravador`,
   /// que só o servidor grava: o app lê e guarda, nunca envia.
   bool desbravador = false;
@@ -1706,6 +1710,7 @@ class ProgressService extends ChangeNotifier {
     lastBibleReadDate = null;
     lastFornalhaDay = null;
     bibleBeforeMission = false;
+    fornalhaMedal = false;
     desbravador = false;
     lifetimeQuestionsCorrect = 0;
     lifetimeQuestionsAnswered = 0;
@@ -1988,7 +1993,13 @@ class ProgressService extends ChangeNotifier {
     String day,
     int correct, {
     int bonus = 0,
+    bool medal = false,
   }) async {
+    if (medal && !fornalhaMedal) {
+      fornalhaMedal = true;
+      await _save();
+      notifyListeners();
+    }
     if (lastFornalhaDay != null && day.compareTo(lastFornalhaDay!) <= 0) {
       return 0;
     }
@@ -3867,6 +3878,7 @@ class ProgressService extends ChangeNotifier {
       'lastBibleReadDate': lastBibleReadDate,
       'lastFornalhaDay': lastFornalhaDay,
       'bibleBeforeMission': bibleBeforeMission,
+      'fornalhaMedal': fornalhaMedal,
       'daysAsCaravanLeader': daysAsCaravanLeader,
       'lastLeaderRankDay': lastLeaderRankDay,
       'settings': {
@@ -4884,6 +4896,9 @@ class ProgressService extends ChangeNotifier {
       if (data['bibleBeforeMission'] == true) {
         bibleBeforeMission = true;
       }
+      if (data['fornalhaMedal'] == true) {
+        fornalhaMedal = true;
+      }
       if (data.containsKey('daysAsCaravanLeader')) {
         final cloud = (data['daysAsCaravanLeader'] as num?)?.toInt() ?? 0;
         if (cloud > daysAsCaravanLeader) {
@@ -5204,6 +5219,7 @@ class ProgressService extends ChangeNotifier {
     lastBibleReadDate = null;
     lastFornalhaDay = null;
     bibleBeforeMission = false;
+    fornalhaMedal = false;
     questProgressMap = {};
     questClaimed = [];
     weeklyProgressMap = {};
@@ -5287,6 +5303,7 @@ class ProgressService extends ChangeNotifier {
     lastBibleReadDate = null;
     lastFornalhaDay = null;
     bibleBeforeMission = false;
+    fornalhaMedal = false;
     clearedTrailModes = {};
     seasonWalkDays = {};
     joinedWalks = [];

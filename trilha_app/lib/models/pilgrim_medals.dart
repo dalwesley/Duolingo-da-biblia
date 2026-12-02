@@ -590,6 +590,7 @@ class PilgrimMedals {
     'discovery:accuracy_elite' => _hasAccuracyElite(profile),
     'discovery:trail_flawless' => _hasFlawlessTrail(profile, catalog),
     'discovery:reflection_deep' => ctx.reflectionCount >= 40,
+    'discovery:fornalha_fire' => ctx.fornalhaMedal,
     'discovery:advent_week' => _hasSeasonStreak(ctx, minDays: 7),
     _ => false,
   };

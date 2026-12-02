@@ -298,6 +298,9 @@ class PilgrimMedalEvalContext {
   final String? lastBibleReadDate;
   final bool bibleBeforeMission;
 
+  /// 7 domingos seguidos a 7× na Fornalha (o servidor decide).
+  final bool fornalhaMedal;
+
   /// Testou o app antes do lançamento (`users/{uid}.desbravador`, marcado
   /// só pelo servidor).
   final bool desbravador;
@@ -310,6 +313,7 @@ class PilgrimMedalEvalContext {
     this.lastMissionCompletedAtMs,
     this.lastBibleReadDate,
     this.bibleBeforeMission = false,
+    this.fornalhaMedal = false,
     this.desbravador = false,
     this.now,
   });
@@ -339,6 +343,7 @@ class PilgrimMedalEvalContext {
       firstOpenDate: progress.firstOpenDate,
       lastBibleReadDate: progress.lastBibleReadDate,
       bibleBeforeMission: progress.bibleBeforeMission,
+      fornalhaMedal: progress.fornalhaMedal,
       desbravador: progress.desbravador,
       now: now,
     );

@@ -264,6 +264,7 @@ class _FornalhaScreenState extends State<FornalhaScreen>
       _day,
       result.score,
       bonus: bonus,
+      medal: result.medal,
     );
     AnalyticsService.instance.logEvent('fornalha_done', {
       'day': _day,
