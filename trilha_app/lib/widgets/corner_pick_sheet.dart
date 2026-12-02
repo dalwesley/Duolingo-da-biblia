@@ -15,6 +15,7 @@ import '../utils/appearance.dart';
 import 'app_sheet.dart';
 import 'cinematic_icon.dart';
 import 'corner_burst.dart';
+import 'juntos_chrome.dart';
 import 'ui_primitives.dart';
 import 'user_avatar.dart';
 
@@ -23,13 +24,34 @@ const _maxPeople = 40;
 
 /// Escolher quem desafiar — a caravana inteira, quem está na mesma cena
 /// primeiro (com o botão), os outros com o motivo de não dar ainda.
+/// Abas: Cenas (mesmo modo, cada um na sua cena, até domingo) e Fornalha
+/// (a de amanhã, para qualquer pessoa).
 Future<void> showCornerPickSheet(
   BuildContext context, {
   required List<LeagueEntry> people,
+  CornerKind initialKind = CornerKind.scenes,
 }) {
   return showAppSheet<void>(
     context,
-    builder: (ctx) => _CornerPickSheet(people: people),
+    builder: (ctx) => _CornerPickSheet(people: people, initialKind: initialKind),
+  );
+}
+
+/// "Pedir revanche": a folha só com essa pessoa, no mesmo tipo.
+Future<void> askCornerRevenge(BuildContext context, CornerChallenge lost) {
+  final uid = context.read<BackendService>().uid ?? '';
+  final peer = lost.peerId(uid);
+  return showCornerPickSheet(
+    context,
+    initialKind: lost.kind,
+    people: [
+      LeagueEntry(
+        uid: peer,
+        name: lost.peerName(uid),
+        steps: 0,
+        photoUrl: lost.peerPhoto(uid),
+      ),
+    ],
   );
 }
 
@@ -43,8 +65,9 @@ class _Candidate {
 
 class _CornerPickSheet extends StatefulWidget {
   final List<LeagueEntry> people;
+  final CornerKind initialKind;
 
-  const _CornerPickSheet({required this.people});
+  const _CornerPickSheet({required this.people, required this.initialKind});
 
   @override
   State<_CornerPickSheet> createState() => _CornerPickSheetState();
@@ -53,11 +76,21 @@ class _CornerPickSheet extends StatefulWidget {
 class _CornerPickSheetState extends State<_CornerPickSheet> {
   List<_Candidate>? _candidates;
   bool _sending = false;
+  late CornerKind _kind = widget.initialKind;
 
   @override
   void initState() {
     super.initState();
     _load();
+  }
+
+  /// Fornalha: qualquer pessoa da lista (a Fornalha é a mesma para todos).
+  List<_Candidate> get _fornalhaCandidates {
+    final people = [
+      for (final p in widget.people.take(_maxPeople))
+        if (p.uid != null && p.uid!.isNotEmpty) p,
+    ]..sort((a, b) => a.name.toLowerCase().compareTo(b.name.toLowerCase()));
+    return [for (final p in people) _Candidate(p, null, null)];
   }
 
   Future<void> _load() async {
@@ -133,28 +166,40 @@ class _CornerPickSheetState extends State<_CornerPickSheet> {
   Future<void> _challenge(_Candidate c) async {
     final proposal = c.proposal;
     final uid = c.entry.uid;
-    if (proposal == null || uid == null || _sending) return;
+    final fornalha = _kind == CornerKind.fornalha;
+    if ((proposal == null && !fornalha) || uid == null || _sending) return;
     setState(() => _sending = true);
     final corners = context.read<CornerService>();
     final progress = context.read<ProgressService>();
     final navigator = Navigator.of(context);
     final host = navigator.overlay?.context;
+    final revenge = corners.isRevengeOn(uid);
     navigator.pop();
     if (host == null || !host.mounted) return;
+    final title = fornalha
+        ? CornerCopy.fornalhaTomorrow
+        : proposal!.missionTitle;
     await showCornerBurst(
       host,
       peerName: c.entry.name,
       peerPhoto: c.entry.photoUrl,
       caption: CornerCopy.burstSent,
-      kicker: proposal.missionTitle,
+      kicker: revenge ? CornerCopy.revengeTitle(title) : title,
     );
-    final created = await corners.propose(
-      opponentId: uid,
-      opponentName: c.entry.name,
-      myName: progress.publicUserName,
-      proposal: proposal,
-      opponentPhotoUrl: c.entry.photoUrl,
-    );
+    final created = fornalha
+        ? await corners.proposeFornalha(
+            opponentId: uid,
+            opponentName: c.entry.name,
+            myName: progress.publicUserName,
+            opponentPhotoUrl: c.entry.photoUrl,
+          )
+        : await corners.propose(
+            opponentId: uid,
+            opponentName: c.entry.name,
+            myName: progress.publicUserName,
+            proposal: proposal!,
+            opponentPhotoUrl: c.entry.photoUrl,
+          );
     if (created == null && host.mounted) {
       await showAppToastFor(
         host,
@@ -168,11 +213,15 @@ class _CornerPickSheetState extends State<_CornerPickSheet> {
   @override
   Widget build(BuildContext context) {
     final moderation = context.watch<ModerationService>();
+    final corners = context.watch<CornerService>();
     final maxH = MediaQuery.sizeOf(context).height * 0.72;
+    final fornalha = _kind == CornerKind.fornalha;
+    final source = fornalha ? _fornalhaCandidates : _candidates;
     final candidates = [
-      for (final c in _candidates ?? const <_Candidate>[])
+      for (final c in source ?? const <_Candidate>[])
         if (!moderation.isBlocked(c.entry.uid)) c,
     ];
+    final busy = corners.isBusy(kind: _kind);
 
     return AppSheetPanel(
       child: ConstrainedBox(
@@ -184,11 +233,45 @@ class _CornerPickSheetState extends State<_CornerPickSheet> {
             // Carregando, o Anan do spinner basta — sem o segundo no cabeçalho.
             AppSheetHeader(
               title: CornerCopy.pickTitle,
-              subtitle: CornerCopy.pickSubtitle,
-              cloud: _candidates != null,
+              subtitle: fornalha
+                  ? CornerCopy.fornalhaInvite
+                  : CornerCopy.pickSubtitle,
+              cloud: source != null,
             ),
             const SizedBox(height: AppSpace.md),
-            if (_candidates == null)
+            AppSegmentedTabs(
+              index: fornalha ? 1 : 0,
+              onChanged: (i) => setState(
+                () => _kind = i == 1 ? CornerKind.fornalha : CornerKind.scenes,
+              ),
+              items: [
+                (
+                  label: CornerCopy.kindScenes,
+                  glyph: CinematicGlyph.path,
+                  mark: null,
+                  alert: false,
+                ),
+                (
+                  label: CornerCopy.kindFornalha,
+                  glyph: CinematicGlyph.flame,
+                  mark: null,
+                  alert: false,
+                ),
+              ],
+            ),
+            const SizedBox(height: AppSpace.md),
+            if (busy) ...[
+              Text(
+                fornalha ? CornerCopy.fornalhaBusy : CornerCopy.busyWeek,
+                textAlign: TextAlign.center,
+                style: AppTypography.body(
+                  size: 12,
+                  color: Appearance.of(context).textSecondary,
+                ),
+              ),
+              const SizedBox(height: AppSpace.sm),
+            ],
+            if (source == null)
               const Padding(
                 padding: EdgeInsets.symmetric(vertical: AppSpace.xl),
                 child: AppSpinner(),
@@ -204,7 +287,9 @@ class _CornerPickSheetState extends State<_CornerPickSheet> {
                     for (final c in candidates)
                       _PickRow(
                         candidate: c,
-                        enabled: !_sending,
+                        fornalha: fornalha,
+                        revenge: corners.isRevengeOn(c.entry.uid ?? ''),
+                        enabled: !_sending && !busy,
                         onChallenge: () => _challenge(c),
                       ),
                   ],
@@ -219,11 +304,15 @@ class _CornerPickSheetState extends State<_CornerPickSheet> {
 
 class _PickRow extends StatelessWidget {
   final _Candidate candidate;
+  final bool fornalha;
+  final bool revenge;
   final bool enabled;
   final VoidCallback onChallenge;
 
   const _PickRow({
     required this.candidate,
+    required this.fornalha,
+    required this.revenge,
     required this.enabled,
     required this.onChallenge,
   });
@@ -233,10 +322,13 @@ class _PickRow extends StatelessWidget {
     final a = Appearance.of(context);
     final person = candidate.entry;
     final proposal = candidate.proposal;
-    final ready = proposal != null;
-    final sub = ready
+    final ready = fornalha || proposal != null;
+    final base = fornalha
+        ? CornerCopy.fornalhaTomorrow
+        : proposal != null
         ? CornerCopy.inviteTitle(proposal.missionTitle)
         : candidate.reason ?? CornerCopy.noCorner;
+    final sub = ready && revenge ? CornerCopy.revengeTitle(base) : base;
 
     return Opacity(
       opacity: ready ? 1 : 0.6,

@@ -271,7 +271,7 @@ class _StatusCard extends StatelessWidget {
                           peerName: challenge.peerName(myUid),
                           peerPhoto: challenge.peerPhoto(myUid),
                           caption: CornerCopy.burstAccepted,
-                          kicker: challenge.missionTitleOf(myUid),
+                          kicker: challenge.titleFor(myUid),
                         );
                         await onAccept();
                       },

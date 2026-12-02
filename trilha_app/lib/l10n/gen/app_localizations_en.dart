@@ -1750,6 +1750,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get cornerArrivedMark => 'Arrived';
 
   @override
+  String get cornerAskRevenge => 'Ask for a rematch';
+
+  @override
   String cornerBoardEmptyBody(int count) {
     return 'Pick someone from the caravan in the same mode and invite them to the challenge. Each of you does the next scene of your own trail; whoever arrives by Sunday gets +$count steps.';
   }
@@ -1823,6 +1826,39 @@ class AppLocalizationsEn extends AppLocalizations {
   String get cornerDifferentMode => 'You\'re not in the same mode.';
 
   @override
+  String get cornerFornalhaBusy =>
+      'You already have a Furnace challenge waiting.';
+
+  @override
+  String get cornerFornalhaInvite =>
+      'Tomorrow\'s Furnace: most right answers wins';
+
+  @override
+  String get cornerFornalhaPlay => 'Enter the Furnace';
+
+  @override
+  String cornerFornalhaScore(int mine, int theirs) {
+    return 'You $mine × $theirs';
+  }
+
+  @override
+  String cornerFornalhaTheyWon(String name) {
+    return '$name won in the Furnace';
+  }
+
+  @override
+  String get cornerFornalhaTie => 'Furnace tie';
+
+  @override
+  String get cornerFornalhaToday => 'Today\'s Furnace';
+
+  @override
+  String get cornerFornalhaTomorrow => 'Tomorrow\'s Furnace';
+
+  @override
+  String get cornerFornalhaYouWon => 'You won in the Furnace';
+
+  @override
   String get cornerHoldAccept => 'Hold to accept';
 
   @override
@@ -1846,6 +1882,12 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get cornerKicker => 'Challenge';
+
+  @override
+  String get cornerKindFornalha => 'Furnace';
+
+  @override
+  String get cornerKindScenes => 'Scenes';
 
   @override
   String get cornerLeftMark => 'Left';
@@ -1937,6 +1979,14 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String cornerResultWon(String name, int count) {
     return 'With $name · +$count steps';
+  }
+
+  @override
+  String get cornerRevenge => 'Rematch';
+
+  @override
+  String cornerRevengeTitle(String title) {
+    return 'Rematch: $title';
   }
 
   @override

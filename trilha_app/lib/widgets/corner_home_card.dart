@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
 import '../models/corner_challenge.dart';
+import '../screens/fornalha_screen.dart';
 import '../services/backend_service.dart';
 import '../services/corner_service.dart';
 import '../services/league_service.dart';
@@ -55,10 +56,20 @@ class CornerHomeCard extends StatelessWidget {
     final waiting =
         challenge.status == CornerStatus.pending &&
         challenge.iAmChallenger(uid);
+    final fornalha = challenge.isFornalha;
+    // Fornalha: joga no dia combinado (o card abre a Fornalha direto).
+    final canPlayFornalha =
+        fornalha &&
+        challenge.status == CornerStatus.active &&
+        challenge.isFornalhaToday &&
+        !challenge.iDone(uid) &&
+        !challenge.iLeft(uid);
     final canWalk =
-        challenge.opensFor(uid, challenge.missionSlugOf(uid)) && onWalk != null;
+        canPlayFornalha ||
+        (challenge.opensFor(uid, challenge.missionSlugOf(uid)) &&
+            onWalk != null);
     final settled =
-        challenge.isClosed || (!challenge.isThisWeek && !incoming && !waiting);
+        challenge.isClosed || (!challenge.isCurrent && !incoming && !waiting);
     final live = challenge.status == CornerStatus.active;
 
     final myName = progress.publicUserName;
@@ -79,10 +90,20 @@ class CornerHomeCard extends StatelessWidget {
 
     final hasCta = incoming || canWalk;
     final acceptBlocked =
-        incoming && context.watch<CornerService>().isBusy(except: challenge.id);
+        incoming &&
+        context.watch<CornerService>().isBusy(
+          except: challenge.id,
+          kind: challenge.kind,
+        );
     final canWithdraw = !settled && challenge.canWithdraw(uid);
 
-    void primary() => onWalk?.call();
+    void primary() {
+      if (canPlayFornalha) {
+        openFornalha(context);
+        return;
+      }
+      onWalk?.call();
+    }
 
     Future<void> accept() async {
       final corners = context.read<CornerService>();
@@ -91,7 +112,7 @@ class CornerHomeCard extends StatelessWidget {
         peerName: theirName,
         peerPhoto: challenge.peerPhoto(uid),
         caption: CornerCopy.burstAccepted,
-        kicker: challenge.missionTitleOf(uid),
+        kicker: challenge.titleFor(uid),
       );
       if (await corners.accept(challenge.id) && context.mounted) {
         onSettled?.call();
@@ -124,7 +145,7 @@ class CornerHomeCard extends StatelessWidget {
         if (acceptBlocked) ...[
           const SizedBox(height: 6),
           Text(
-            CornerCopy.busyAccept,
+            fornalha ? CornerCopy.fornalhaBusy : CornerCopy.busyAccept,
             textAlign: TextAlign.center,
             style: AppTypography.body(size: 12, color: a.textSecondary),
           ),
@@ -132,8 +153,8 @@ class CornerHomeCard extends StatelessWidget {
       ] else if (canWalk) ...[
         SizedBox(height: inside ? AppSpace.lg : AppSpace.md),
         CopperCta(
-          label: CornerCopy.walk,
-          leading: CinematicGlyph.path,
+          label: canPlayFornalha ? CornerCopy.fornalhaPlay : CornerCopy.walk,
+          leading: canPlayFornalha ? CinematicGlyph.flame : CinematicGlyph.path,
           trailing: null,
           dense: true,
           onTap: primary,
@@ -212,16 +233,16 @@ class CornerHomeCard extends StatelessWidget {
             meLeft: meLeft,
             themLeft: themLeft,
             showStatus: live || settled,
-            meDays: live || settled
+            meDays: (live || settled) && !fornalha
                 ? challenge.myWalkDays(uid, progress.playDates)
                 : null,
-            themDays: live || settled
+            themDays: (live || settled) && !fornalha
                 ? challenge.daysOf(challenge.peerId(uid)).length
                 : null,
           ),
           const SizedBox(height: AppSpace.lg),
           Text(
-            challenge.missionTitleOf(uid),
+            challenge.titleFor(uid),
             maxLines: 2,
             overflow: TextOverflow.ellipsis,
             style: AppTypography.display(size: 24, color: a.text),
@@ -239,7 +260,7 @@ class CornerHomeCard extends StatelessWidget {
               ),
             ),
           ],
-          if (!settled) ...[
+          if (!settled && !fornalha) ...[
             const SizedBox(height: AppSpace.md),
             _WeekFuse(daysLeft: days, label: when),
           ],

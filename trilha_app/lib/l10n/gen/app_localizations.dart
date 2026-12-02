@@ -2746,6 +2746,12 @@ abstract class AppLocalizations {
   /// **'Chegou'**
   String get cornerArrivedMark;
 
+  /// No description provided for @cornerAskRevenge.
+  ///
+  /// In pt, this message translates to:
+  /// **'Pedir revanche'**
+  String get cornerAskRevenge;
+
   /// No description provided for @cornerBoardEmptyBody.
   ///
   /// In pt, this message translates to:
@@ -2860,6 +2866,60 @@ abstract class AppLocalizations {
   /// **'Vocês não estão no mesmo modo.'**
   String get cornerDifferentMode;
 
+  /// No description provided for @cornerFornalhaBusy.
+  ///
+  /// In pt, this message translates to:
+  /// **'Você já tem um desafio na Fornalha esperando.'**
+  String get cornerFornalhaBusy;
+
+  /// No description provided for @cornerFornalhaInvite.
+  ///
+  /// In pt, this message translates to:
+  /// **'Fornalha de amanhã: quem acerta mais'**
+  String get cornerFornalhaInvite;
+
+  /// No description provided for @cornerFornalhaPlay.
+  ///
+  /// In pt, this message translates to:
+  /// **'Entrar na Fornalha'**
+  String get cornerFornalhaPlay;
+
+  /// No description provided for @cornerFornalhaScore.
+  ///
+  /// In pt, this message translates to:
+  /// **'Você {mine} × {theirs}'**
+  String cornerFornalhaScore(int mine, int theirs);
+
+  /// No description provided for @cornerFornalhaTheyWon.
+  ///
+  /// In pt, this message translates to:
+  /// **'{name} venceu na Fornalha'**
+  String cornerFornalhaTheyWon(String name);
+
+  /// No description provided for @cornerFornalhaTie.
+  ///
+  /// In pt, this message translates to:
+  /// **'Empate na Fornalha'**
+  String get cornerFornalhaTie;
+
+  /// No description provided for @cornerFornalhaToday.
+  ///
+  /// In pt, this message translates to:
+  /// **'Fornalha de hoje'**
+  String get cornerFornalhaToday;
+
+  /// No description provided for @cornerFornalhaTomorrow.
+  ///
+  /// In pt, this message translates to:
+  /// **'Fornalha de amanhã'**
+  String get cornerFornalhaTomorrow;
+
+  /// No description provided for @cornerFornalhaYouWon.
+  ///
+  /// In pt, this message translates to:
+  /// **'Você venceu na Fornalha'**
+  String get cornerFornalhaYouWon;
+
   /// No description provided for @cornerHoldAccept.
   ///
   /// In pt, this message translates to:
@@ -2901,6 +2961,18 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Desafio'**
   String get cornerKicker;
+
+  /// No description provided for @cornerKindFornalha.
+  ///
+  /// In pt, this message translates to:
+  /// **'Fornalha'**
+  String get cornerKindFornalha;
+
+  /// No description provided for @cornerKindScenes.
+  ///
+  /// In pt, this message translates to:
+  /// **'Cenas'**
+  String get cornerKindScenes;
 
   /// No description provided for @cornerLeftMark.
   ///
@@ -3027,6 +3099,18 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Com {name} · +{count} passos'**
   String cornerResultWon(String name, int count);
+
+  /// No description provided for @cornerRevenge.
+  ///
+  /// In pt, this message translates to:
+  /// **'Revanche'**
+  String get cornerRevenge;
+
+  /// No description provided for @cornerRevengeTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Revanche: {title}'**
+  String cornerRevengeTitle(String title);
 
   /// No description provided for @cornerSameStretch.
   ///

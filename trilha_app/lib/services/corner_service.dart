@@ -7,6 +7,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import '../models/corner_challenge.dart';
 import 'analytics_service.dart';
 import 'backend_service.dart';
+import 'fornalha_service.dart';
 import 'moderation_service.dart';
 import 'progress_service.dart';
 
@@ -74,6 +75,7 @@ class CornerService extends ChangeNotifier {
       // Convite cancelado ou travessia de que eu saí liberam convidar de novo.
       if (c.isCancelled && c.isWithdrawn) continue;
       if (_uid != null && c.iLeft(_uid!)) continue;
+      if (c.isFornalha) continue;
       if (c.involves(uid) && (c.isOpen || c.bothDone || c.isThisWeek)) {
         return c;
       }
@@ -92,14 +94,22 @@ class CornerService extends ChangeNotifier {
     return null;
   }
 
-  /// Limite: 1 travessia por pessoa. [except] ignora o próprio convite ao aceitar.
-  bool isBusy({String? except}) {
+  /// Limite: 1 desafio de cenas por semana e 1 da Fornalha aberto por vez.
+  /// [except] ignora o próprio convite ao aceitar.
+  bool isBusy({String? except, CornerKind kind = CornerKind.scenes}) {
     final uid = _uid;
     if (uid == null) return false;
     for (final c in mine) {
-      if (c.id != except && c.occupies(uid)) return true;
+      if (c.id != except && c.occupies(uid, kind)) return true;
     }
     return false;
+  }
+
+  /// O último desafio fechado com [peerId] foi uma derrota minha.
+  bool isRevengeOn(String peerId) {
+    final uid = _uid;
+    if (uid == null) return false;
+    return cornerIsRevenge(mine, uid, peerId);
   }
 
   Future<void> refresh() async {
@@ -145,7 +155,7 @@ class CornerService extends ChangeNotifier {
     final accepted = [
       for (final c in mine)
         if (c.iAmChallenger(uid) &&
-            c.isThisWeek &&
+            c.isCurrent &&
             c.status == CornerStatus.active)
           c,
     ];
@@ -165,12 +175,44 @@ class CornerService extends ChangeNotifier {
     );
   }
 
+  /// Desafio na Fornalha de amanhã (Brasília). A Fornalha é a mesma para
+  /// todos: não depende de modo nem de trilha.
+  Future<CornerChallenge?> proposeFornalha({
+    required String opponentId,
+    required String opponentName,
+    required String myName,
+    String? opponentPhotoUrl,
+  }) {
+    final day = cornerNextDay(cornerBrDay());
+    // Docs de clientes antigos leem os campos da cena: vão com o nome da
+    // Fornalha e sem cena (não abrem nada).
+    final title = CornerCopy.fornalhaTomorrow;
+    final scene = CornerScene(
+      trailSlug: '',
+      trailTitle: CornerCopy.kindFornalha,
+      missionSlug: '',
+      missionTitle: title,
+      moduleTitle: CornerCopy.kindFornalha,
+    );
+    return propose(
+      opponentId: opponentId,
+      opponentName: opponentName,
+      myName: myName,
+      proposal: CornerProposal(mode: '', mine: scene, theirs: scene),
+      opponentPhotoUrl: opponentPhotoUrl,
+      kind: CornerKind.fornalha,
+      fornalhaDay: day,
+    );
+  }
+
   Future<CornerChallenge?> propose({
     required String opponentId,
     required String opponentName,
     required String myName,
     required CornerProposal proposal,
     String? opponentPhotoUrl,
+    CornerKind kind = CornerKind.scenes,
+    String? fornalhaDay,
   }) async {
     lastError = null;
     final uid = _uid;
@@ -184,14 +226,18 @@ class CornerService extends ChangeNotifier {
       notifyListeners();
       return null;
     }
-    if (isBusy()) {
-      lastError = CornerCopy.busyWeek;
+    if (isBusy(kind: kind)) {
+      lastError = kind == CornerKind.fornalha
+          ? CornerCopy.fornalhaBusy
+          : CornerCopy.busyWeek;
       notifyListeners();
       return null;
     }
     try {
       final ref = FirebaseFirestore.instance.collection('corners').doc();
       final weekStart = cornerWeekStart();
+      final pairKey = cornerPairKey(uid, opponentId);
+      final revenge = isRevengeOn(opponentId);
       await ref
           .set({
             'challengerId': uid,
@@ -214,6 +260,10 @@ class CornerService extends ChangeNotifier {
             'opponentModuleTitle': proposal.theirs.moduleTitle,
             'weekStart': weekStart,
             'status': CornerStatus.pending.name,
+            'kind': kind.name,
+            'fornalhaDay': ?fornalhaDay,
+            'pairKey': pairKey,
+            'revenge': revenge,
             'createdAt': FieldValue.serverTimestamp(),
           })
           .timeout(_writeWait, onTimeout: () {});
@@ -238,6 +288,10 @@ class CornerService extends ChangeNotifier {
         status: CornerStatus.pending,
         challengerPhotoUrl: backend.userPhotoUrl,
         opponentPhotoUrl: opponentPhotoUrl,
+        kind: kind,
+        fornalhaDay: fornalhaDay,
+        pairKey: pairKey,
+        revenge: revenge,
       );
       mine = [...mine, created];
       notifyListeners();
@@ -246,6 +300,8 @@ class CornerService extends ChangeNotifier {
           'trail_slug': proposal.trailSlug,
           'mission_slug': proposal.missionSlug,
           'mode': proposal.mode,
+          'kind': kind.name,
+          'revenge': revenge ? 1 : 0,
           'same_trail': proposal.mine.trailSlug == proposal.theirs.trailSlug
               ? 1
               : 0,
@@ -261,18 +317,34 @@ class CornerService extends ChangeNotifier {
   }
 
   Future<bool> accept(String id) async {
-    if (isBusy(except: id)) {
+    final kind = mine.where((c) => c.id == id).firstOrNull?.kind ??
+        CornerKind.scenes;
+    if (isBusy(except: id, kind: kind)) {
       lastError = CornerCopy.busyAccept;
       notifyListeners();
       return false;
     }
     // Quem aceita grava o próprio retrato — o outro lado passa a vê-lo.
-    return _setStatus(
+    final ok = await _setStatus(
       id,
       status: CornerStatus.active,
       event: 'corner_accept',
       extra: {'opponentPhotoUrl': ?backend.userPhotoUrl},
     );
+    // Fornalha do dia já jogada antes de aceitar: o placar entra agora.
+    final c = mine.where((c) => c.id == id).firstOrNull;
+    final day = c?.fornalhaDay;
+    if (ok && c != null && c.isFornalha && day != null) {
+      final played = await FornalhaService.instance.myResult(day, _uid);
+      if (played != null) {
+        await reportFornalha(
+          day: day,
+          correct: played.score,
+          total: played.total,
+        );
+      }
+    }
+    return ok;
   }
 
   Future<bool> decline(String id) async {
@@ -459,6 +531,86 @@ class CornerService extends ChangeNotifier {
     }
   }
 
+  /// Fornalha do dia [day] entregue: grava os acertos no desafio da
+  /// Fornalha combinado para esse dia (se houver). Fecha quando o outro já
+  /// jogou ou saiu.
+  Future<CornerChallenge?> reportFornalha({
+    required String day,
+    required int correct,
+    required int total,
+  }) async {
+    final uid = _uid;
+    if (!backend.isActive || uid == null) return null;
+    // Quem convidou pode jogar antes do aceite: o placar já fica gravado.
+    bool fits(CornerChallenge c) =>
+        c.isFornalha &&
+        c.fornalhaDay == day &&
+        (c.status == CornerStatus.active ||
+            (c.status == CornerStatus.pending && c.iAmChallenger(uid))) &&
+        !c.iDone(uid) &&
+        !c.iLeft(uid);
+    var match = mine.where(fits).firstOrNull;
+    if (match == null) {
+      await refresh();
+      match = mine.where(fits).firstOrNull;
+    }
+    if (match == null) return null;
+    final iAmChallenger = match.iAmChallenger(uid);
+    final now = DateTime.now().toIso8601String();
+    final theyAlready = match.theyDone(uid) || match.theyLeft(uid);
+    final nextStatus = match.status == CornerStatus.pending
+        ? CornerStatus.pending
+        : theyAlready
+        ? CornerStatus.settled
+        : CornerStatus.active;
+    try {
+      await FirebaseFirestore.instance
+          .doc('corners/${match.id}')
+          .set({
+            'updatedAt': FieldValue.serverTimestamp(),
+            'status': nextStatus.name,
+            if (iAmChallenger) ...{
+              'challengerDoneAt': now,
+              'challengerCorrect': correct,
+              'challengerTotal': total,
+            } else ...{
+              'opponentDoneAt': now,
+              'opponentCorrect': correct,
+              'opponentTotal': total,
+            },
+          }, SetOptions(merge: true))
+          .timeout(_writeWait, onTimeout: () {});
+      final updated = iAmChallenger
+          ? match.copyWith(
+              status: nextStatus,
+              challengerDoneAt: now,
+              challengerCorrect: correct,
+              challengerTotal: total,
+            )
+          : match.copyWith(
+              status: nextStatus,
+              opponentDoneAt: now,
+              opponentCorrect: correct,
+              opponentTotal: total,
+            );
+      mine = [
+        for (final c in mine)
+          if (c.id == match.id) updated else c,
+      ];
+      notifyListeners();
+      unawaited(
+        AnalyticsService.instance.logEvent('corner_fornalha_done', {
+          'correct': correct,
+          'settled': theyAlready ? 1 : 0,
+        }),
+      );
+      return updated;
+    } catch (e) {
+      debugPrint('CornerService.reportFornalha: $e');
+      return null;
+    }
+  }
+
   /// Grava os dias caminhados nesta semana em cada desafio ainda aberto — o
   /// outro lado vê os traços do meu fio acenderem até a bandeira.
   Future<void> _reportWalkDays(ProgressService progress, String uid) async {
@@ -467,7 +619,8 @@ class CornerService extends ChangeNotifier {
     var changed = false;
     final next = <CornerChallenge>[];
     for (final c in mine) {
-      final open = c.isThisWeek && !c.isClosed && !c.iLeft(uid);
+      final open =
+          !c.isFornalha && c.isThisWeek && !c.isClosed && !c.iLeft(uid);
       if (!open || listEquals(c.daysOf(uid), days)) {
         next.add(c);
         continue;
@@ -529,6 +682,10 @@ class CornerService extends ChangeNotifier {
       opponentPhotoUrl: d['opponentPhotoUrl'] as String?,
       challengerDays: _asDays(d['challengerDays']),
       opponentDays: _asDays(d['opponentDays']),
+      kind: CornerKind.of(d['kind'] as String?),
+      fornalhaDay: d['fornalhaDay'] as String?,
+      pairKey: d['pairKey'] as String?,
+      revenge: d['revenge'] == true,
     );
   }
 

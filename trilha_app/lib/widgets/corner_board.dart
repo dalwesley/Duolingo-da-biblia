@@ -12,6 +12,7 @@ import '../utils/appearance.dart';
 import 'cinematic_icon.dart';
 import 'cloud_mascot.dart';
 import 'corner_home_card.dart';
+import 'corner_pick_sheet.dart';
 import 'immersive_background.dart';
 import 'profile_section.dart';
 import 'ui_primitives.dart';
@@ -40,10 +41,17 @@ class DesafioEntry extends StatelessWidget {
         challenge.status == CornerStatus.pending &&
         challenge.iAmChallenger(uid);
     final settled =
-        challenge.isClosed || (!challenge.isThisWeek && !incoming && !waiting);
+        challenge.isClosed || (!challenge.isCurrent && !incoming && !waiting);
     final live = challenge.status == CornerStatus.active;
-    final days = LeagueService.daysLeft();
-    final when = days <= 1 ? CornerCopy.closesToday : CornerCopy.daysLeft(days);
+    final fornalha = challenge.isFornalha;
+    final days = fornalha
+        ? (challenge.isFornalhaToday ? 1 : 2)
+        : LeagueService.daysLeft();
+    final when = fornalha
+        ? challenge.titleFor(uid)
+        : days <= 1
+        ? CornerCopy.closesToday
+        : CornerCopy.daysLeft(days);
 
     final meDone = live || settled ? challenge.iDone(uid) : false;
     final themDone = live || settled ? challenge.theyDone(uid) : false;
@@ -95,10 +103,10 @@ class DesafioEntry extends StatelessWidget {
               meLeft: challenge.iLeft(uid),
               themLeft: challenge.theyLeft(uid),
               showStatus: live || settled,
-              meDays: live || settled
+              meDays: (live || settled) && !fornalha
                   ? challenge.myWalkDays(uid, progress.playDates)
                   : null,
-              themDays: live || settled
+              themDays: (live || settled) && !fornalha
                   ? challenge.daysOf(challenge.peerId(uid)).length
                   : null,
             ),
@@ -419,8 +427,35 @@ class _ClosedList extends StatelessWidget {
 
   const _ClosedList({required this.results, required this.uid});
 
+  /// Ids dos resultados que levam o botão de revanche.
+  static Set<String> revengeIds(
+    List<CornerResult> results,
+    Iterable<CornerChallenge> mine,
+    String uid,
+  ) {
+    final seen = <String>{};
+    final ids = <String>{};
+    // [results] vem do mais novo para o mais velho.
+    for (final r in results) {
+      final peer = r.challenge.peerId(uid);
+      if (!seen.add(peer)) continue;
+      if (!r.canAskRevenge(uid)) continue;
+      final busy = mine.any(
+        (c) =>
+            c.involves(peer) &&
+            c.kind == r.challenge.kind &&
+            c.isOpen &&
+            !c.iLeft(uid),
+      );
+      if (!busy) ids.add(r.challenge.id);
+    }
+    return ids;
+  }
+
   @override
   Widget build(BuildContext context) {
+    final mine = context.watch<CornerService>().mine;
+    final revenge = revengeIds(results, mine, uid);
     return ProfilePanel(
       accent: AppRoles.reward,
       padding: EdgeInsets.zero,
@@ -428,7 +463,11 @@ class _ClosedList extends StatelessWidget {
         children: [
           for (var i = 0; i < results.length; i++) ...[
             if (i > 0) const ListDivider(indent: ListDivider.iconIndent),
-            _ClosedRow(result: results[i], uid: uid),
+            _ClosedRow(
+              result: results[i],
+              uid: uid,
+              revenge: revenge.contains(results[i].challenge.id),
+            ),
           ],
         ],
       ),
@@ -440,7 +479,15 @@ class _ClosedRow extends StatelessWidget {
   final CornerResult result;
   final String uid;
 
-  const _ClosedRow({required this.result, required this.uid});
+  /// Mostra "Pedir revanche" (derrota mais recente com essa pessoa, sem
+  /// outro desafio do mesmo tipo aberto com ela).
+  final bool revenge;
+
+  const _ClosedRow({
+    required this.result,
+    required this.uid,
+    this.revenge = false,
+  });
 
   @override
   Widget build(BuildContext context) {
@@ -473,7 +520,7 @@ class _ClosedRow extends StatelessWidget {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Text(
-                  result.challenge.missionTitleOf(uid),
+                  result.challenge.titleFor(uid),
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis,
                   style: AppTypography.title(size: 14, color: a.text),
@@ -489,7 +536,19 @@ class _ClosedRow extends StatelessWidget {
             ),
           ),
           const SizedBox(width: AppSpace.sm),
-          SoftBadge(text: result.badge, accent: tone),
+          Column(
+            crossAxisAlignment: CrossAxisAlignment.end,
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              SoftBadge(text: result.badge, accent: tone),
+              if (revenge)
+                TextCta(
+                  label: CornerCopy.askRevenge,
+                  color: AppRoles.action,
+                  onTap: () => askCornerRevenge(context, result.challenge),
+                ),
+            ],
+          ),
         ],
       ),
     );

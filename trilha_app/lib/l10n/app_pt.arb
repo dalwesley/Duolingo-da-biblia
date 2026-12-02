@@ -1190,6 +1190,7 @@
   },
   "cornerActionFailed": "Não foi possível concluir. Tente de novo.",
   "cornerArrivedMark": "Chegou",
+  "cornerAskRevenge": "Pedir revanche",
   "cornerBoardEmptyBody": "Escolha alguém da caravana no mesmo modo e chame para o desafio. Cada um faz a próxima cena da sua trilha; quem chega até domingo ganha +{count} passos.",
   "@cornerBoardEmptyBody": {
     "placeholders": {
@@ -1237,6 +1238,32 @@
     }
   },
   "cornerDifferentMode": "Vocês não estão no mesmo modo.",
+  "cornerFornalhaBusy": "Você já tem um desafio na Fornalha esperando.",
+  "cornerFornalhaInvite": "Fornalha de amanhã: quem acerta mais",
+  "cornerFornalhaPlay": "Entrar na Fornalha",
+  "cornerFornalhaScore": "Você {mine} × {theirs}",
+  "@cornerFornalhaScore": {
+    "placeholders": {
+      "mine": {
+        "type": "int"
+      },
+      "theirs": {
+        "type": "int"
+      }
+    }
+  },
+  "cornerFornalhaTheyWon": "{name} venceu na Fornalha",
+  "@cornerFornalhaTheyWon": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "cornerFornalhaTie": "Empate na Fornalha",
+  "cornerFornalhaToday": "Fornalha de hoje",
+  "cornerFornalhaTomorrow": "Fornalha de amanhã",
+  "cornerFornalhaYouWon": "Você venceu na Fornalha",
   "cornerHoldAccept": "Segure para aceitar",
   "cornerHoldInvite": "Segure para chamar",
   "cornerIncomingFrom": "{name} te chamou para um desafio.",
@@ -1258,6 +1285,8 @@
     }
   },
   "cornerKicker": "Desafio",
+  "cornerKindFornalha": "Fornalha",
+  "cornerKindScenes": "Cenas",
   "cornerLeftMark": "Saiu",
   "cornerNeedsCloud": "Entre com Google para chamar alguém.",
   "cornerNoCorner": "Nenhuma trilha em andamento para o desafio.",
@@ -1335,6 +1364,15 @@
       },
       "count": {
         "type": "int"
+      }
+    }
+  },
+  "cornerRevenge": "Revanche",
+  "cornerRevengeTitle": "Revanche: {title}",
+  "@cornerRevengeTitle": {
+    "placeholders": {
+      "title": {
+        "type": "String"
       }
     }
   },

@@ -648,7 +648,7 @@ class _MainShellState extends State<MainShell> with WidgetsBindingObserver {
         peerName: reveal.peerName(uid),
         peerPhoto: reveal.peerPhoto(uid),
         caption: CornerCopy.acceptedBy(reveal.peerName(uid)),
-        kicker: reveal.missionTitle,
+        kicker: reveal.titleFor(reveal.challengerId),
       );
     });
   }

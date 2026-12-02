@@ -7,6 +7,7 @@ import 'package:provider/provider.dart';
 
 import '../l10n/app_language.dart';
 import '../models/exercise.dart';
+import '../services/corner_service.dart';
 import '../services/analytics_service.dart';
 import '../services/backend_service.dart';
 import '../services/companion_service.dart';
@@ -266,6 +267,16 @@ class _FornalhaScreenState extends State<FornalhaScreen>
       bonus: bonus,
       medal: result.medal,
     );
+    // Desafio na Fornalha deste dia: grava os acertos (o outro vê o placar).
+    if (mounted) {
+      unawaited(
+        context.read<CornerService>().reportFornalha(
+          day: _day,
+          correct: result.score,
+          total: result.total,
+        ),
+      );
+    }
     AnalyticsService.instance.logEvent('fornalha_done', {
       'day': _day,
       'score': result.score,

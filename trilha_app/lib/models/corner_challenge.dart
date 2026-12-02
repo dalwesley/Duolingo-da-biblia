@@ -17,6 +17,37 @@ String cornerWeekStart([DateTime? now]) {
   return monday.toIso8601String().substring(0, 10);
 }
 
+/// Dia da Fornalha (Brasília, UTC−3), igual a `FornalhaService.dayKey`.
+String cornerBrDay([DateTime? now]) => (now ?? DateTime.now())
+    .toUtc()
+    .subtract(const Duration(hours: 3))
+    .toIso8601String()
+    .substring(0, 10);
+
+/// Dia seguinte a [day] (`YYYY-MM-DD`).
+String cornerNextDay(String day) {
+  final d = DateTime.utc(
+    int.parse(day.substring(0, 4)),
+    int.parse(day.substring(5, 7)),
+    int.parse(day.substring(8, 10)),
+  ).add(const Duration(days: 1));
+  return d.toIso8601String().substring(0, 10);
+}
+
+/// Par de pessoas, na mesma ordem para os dois lados (histórico do par).
+String cornerPairKey(String a, String b) =>
+    a.compareTo(b) <= 0 ? '${a}_$b' : '${b}_$a';
+
+/// Tipo do Desafio. Cenas: cada um faz a própria próxima cena até domingo.
+/// Fornalha: os dois jogam a Fornalha de amanhã; quem acerta mais vence.
+enum CornerKind {
+  scenes,
+  fornalha;
+
+  static CornerKind of(String? raw) =>
+      raw == CornerKind.fornalha.name ? CornerKind.fornalha : CornerKind.scenes;
+}
+
 /// Quem chega (faz a cena combinada até domingo) ganha isto na jornada —
 /// soma no total, não no ranking da Caravana.
 const cornerArrivalBonusSteps = 10;
@@ -87,6 +118,24 @@ class CornerCopy {
       _l.cornerTheyArrived(_who(name));
 
   // Bloqueios e erros.
+  // Fornalha e revanche.
+  static String get kindScenes => _l.cornerKindScenes;
+  static String get kindFornalha => _l.cornerKindFornalha;
+  static String get fornalhaInvite => _l.cornerFornalhaInvite;
+  static String get fornalhaBusy => _l.cornerFornalhaBusy;
+  static String get fornalhaPlay => _l.cornerFornalhaPlay;
+  static String get fornalhaTomorrow => _l.cornerFornalhaTomorrow;
+  static String get fornalhaToday => _l.cornerFornalhaToday;
+  static String get fornalhaTie => _l.cornerFornalhaTie;
+  static String get fornalhaYouWon => _l.cornerFornalhaYouWon;
+  static String fornalhaTheyWon(String name) =>
+      _l.cornerFornalhaTheyWon(_who(name));
+  static String fornalhaScore(int mine, int theirs) =>
+      _l.cornerFornalhaScore(mine, theirs);
+  static String get revenge => _l.cornerRevenge;
+  static String get askRevenge => _l.cornerAskRevenge;
+  static String revengeTitle(String title) => _l.cornerRevengeTitle(title);
+
   static String get needsCloud => _l.cornerNeedsCloud;
   static String get busyWeek => _l.cornerBusyWeek;
   static String get busyAccept => _l.cornerBusyAccept;
@@ -482,6 +531,18 @@ class CornerChallenge {
   final List<int> challengerDays;
   final List<int> opponentDays;
 
+  /// Cenas (docs antigos) ou Fornalha.
+  final CornerKind kind;
+
+  /// Fornalha: o dia que os dois jogam (`YYYY-MM-DD`, Brasília).
+  final String? fornalhaDay;
+
+  /// [cornerPairKey] dos dois: histórico do par.
+  final String? pairKey;
+
+  /// Quem chamou tinha perdido o último desafio com essa pessoa.
+  final bool revenge;
+
   const CornerChallenge({
     required this.id,
     required this.challengerId,
@@ -512,6 +573,10 @@ class CornerChallenge {
     this.opponentPhotoUrl,
     this.challengerDays = const [],
     this.opponentDays = const [],
+    this.kind = CornerKind.scenes,
+    this.fornalhaDay,
+    this.pairKey,
+    this.revenge = false,
   });
 
   CornerChallenge copyWith({
@@ -557,7 +622,41 @@ class CornerChallenge {
       opponentPhotoUrl: opponentPhotoUrl ?? this.opponentPhotoUrl,
       challengerDays: challengerDays ?? this.challengerDays,
       opponentDays: opponentDays ?? this.opponentDays,
+      kind: kind,
+      fornalhaDay: fornalhaDay,
+      pairKey: pairKey,
+      revenge: revenge,
     );
+  }
+
+  bool get isFornalha => kind == CornerKind.fornalha;
+
+  /// Data para ordenar o histórico.
+  String get sortDay => isFornalha ? (fornalhaDay ?? weekStart) : weekStart;
+
+  /// Ainda valendo: a semana do desafio de cenas, ou até o fim do dia da
+  /// Fornalha combinada.
+  bool get isCurrent {
+    if (!isFornalha) return isThisWeek;
+    final day = fornalhaDay;
+    if (day == null || day.isEmpty) return false;
+    return cornerBrDay().compareTo(day) <= 0;
+  }
+
+  /// Fornalha: hoje é o dia combinado (dá para jogar valendo).
+  bool get isFornalhaToday => isFornalha && fornalhaDay == cornerBrDay();
+
+  int? correctOf(String uid) =>
+      uid == challengerId ? challengerCorrect : opponentCorrect;
+
+  /// Título do card: a cena de cada um, ou a Fornalha do dia.
+  String titleFor(String uid) {
+    final base = isFornalha
+        ? (isFornalhaToday
+              ? CornerCopy.fornalhaToday
+              : CornerCopy.fornalhaTomorrow)
+        : missionTitleOf(uid);
+    return revenge ? CornerCopy.revengeTitle(base) : base;
   }
 
   static String _or(String? value, String fallback) =>
@@ -599,12 +698,13 @@ class CornerChallenge {
   bool theyLeft(String uid) => isWithdrawn && withdrawnBy != uid;
 
   bool get isOpen =>
-      isThisWeek &&
+      isCurrent &&
       (status == CornerStatus.pending || status == CornerStatus.active);
 
   /// A minha cena desta semana — abre mesmo fora da ordem da trilha.
   bool opensFor(String uid, String missionSlug) {
-    return status == CornerStatus.active &&
+    return !isFornalha &&
+        status == CornerStatus.active &&
         isThisWeek &&
         missionSlugOf(uid) == missionSlug &&
         !iDone(uid) &&
@@ -672,8 +772,8 @@ class CornerChallenge {
   bool get isClosed {
     if (status == CornerStatus.settled) return true;
     if (status == CornerStatus.declined) return true;
-    if (status == CornerStatus.pending) return false;
-    if (!isThisWeek) return true;
+    if (status == CornerStatus.pending) return !isCurrent && isFornalha;
+    if (!isCurrent) return true;
     bool resolved(String id, String? at) => _done(at) || withdrawnBy == id;
     return resolved(challengerId, challengerDoneAt) &&
         resolved(opponentId, opponentDoneAt);
@@ -684,6 +784,14 @@ class CornerChallenge {
     if (!isClosed || isCancelled) return null;
     final me = iDone(uid);
     final them = theyDone(uid);
+    // Fornalha: os dois jogaram, vence quem acertou mais; igual = empate.
+    if (isFornalha && me && them) {
+      final mine = correctOf(uid) ?? 0;
+      final theirs = correctOf(peerId(uid)) ?? 0;
+      if (mine > theirs) return CornerOutcome.onlyMe;
+      if (theirs > mine) return CornerOutcome.onlyThem;
+      return CornerOutcome.together;
+    }
     if (me && them) return CornerOutcome.together;
     if (me) return CornerOutcome.onlyMe;
     if (them) return CornerOutcome.onlyThem;
@@ -693,15 +801,18 @@ class CornerChallenge {
   /// Ainda dá para sair: convite meu aberto, ou desafio rolando e eu não
   /// cheguei nem saí.
   bool canWithdraw(String uid) {
-    if (!isThisWeek || isClosed) return false;
+    if (!isCurrent || isClosed) return false;
     if (status == CornerStatus.pending) return iAmChallenger(uid);
     return status == CornerStatus.active && !iDone(uid) && !iLeft(uid);
   }
 
   /// Ocupa a vaga da semana: desafio aberto em que eu não saí, ou convite
   /// meu esperando aceite. Convite recebido e não aceito não ocupa.
-  bool occupies(String uid) {
-    if (!isThisWeek || isClosed || iLeft(uid)) return false;
+  /// Cenas e Fornalha têm vagas separadas: 1 de cenas por semana e
+  /// 1 Fornalha aberta por vez.
+  bool occupies(String uid, [CornerKind slot = CornerKind.scenes]) {
+    if (kind != slot) return false;
+    if (!isCurrent || isClosed || iLeft(uid)) return false;
     if (status == CornerStatus.active) return true;
     return status == CornerStatus.pending && iAmChallenger(uid);
   }
@@ -712,6 +823,20 @@ class CornerChallenge {
       return CornerCopy.waitingOn(peerName(uid));
     }
     if (isCancelled) return CornerCopy.cancelled;
+    if (isFornalha) {
+      switch (outcome(uid)) {
+        case CornerOutcome.together:
+          if (bothDone) return CornerCopy.fornalhaTie;
+        case CornerOutcome.onlyMe:
+          return CornerCopy.fornalhaYouWon;
+        case CornerOutcome.onlyThem:
+          return CornerCopy.fornalhaTheyWon(peerName(uid));
+        case CornerOutcome.none:
+          return CornerCopy.noneHeadline;
+        case null:
+          return titleFor(uid);
+      }
+    }
     switch (outcome(uid)) {
       case CornerOutcome.together:
         return CornerCopy.togetherHeadline;
@@ -729,7 +854,7 @@ class CornerChallenge {
   String subline(String uid) {
     if (status == CornerStatus.pending) {
       if (iAmOpponent(uid)) return CornerCopy.incomingFrom(peerName(uid));
-      return CornerCopy.deadline;
+      return isFornalha ? titleFor(uid) : CornerCopy.deadline;
     }
     if (isCancelled) {
       if (iLeft(uid)) return CornerCopy.youLeft;
@@ -738,6 +863,12 @@ class CornerChallenge {
           : CornerCopy.theyLeftClosed(peerName(uid));
     }
     final result = outcome(uid);
+    if (result != null && isFornalha && bothDone) {
+      return CornerCopy.fornalhaScore(
+        correctOf(uid) ?? 0,
+        correctOf(peerId(uid)) ?? 0,
+      );
+    }
     if (result != null) {
       if (result == CornerOutcome.together) return CornerCopy.togetherLine;
       if (iLeft(uid)) return CornerCopy.youLeft;
@@ -818,9 +949,22 @@ class CornerResult {
     };
   }
 
+  /// Perdeu e pode pedir revanche (mesmo tipo, mesma pessoa).
+  bool canAskRevenge(String uid) =>
+      mark == CornerResultMark.lost &&
+      !challenge.iLeft(uid) &&
+      challenge.peerId(uid).isNotEmpty;
+
   String caption(String uid) {
     final c = challenge;
     final name = c.peerName(uid);
+    if (c.isFornalha) {
+      final when = c.fornalhaDay == null ? '' : weekLabel(c.fornalhaDay!);
+      final rest = c.bothDone
+          ? '${CornerCopy.kindFornalha} · ${CornerCopy.fornalhaScore(c.correctOf(uid) ?? 0, c.correctOf(c.peerId(uid)) ?? 0)}'
+          : c.headline(uid);
+      return when.isEmpty ? rest : '$when · $rest';
+    }
     final rest = switch (mark) {
       CornerResultMark.won => CornerCopy.resultWon(name),
       CornerResultMark.together => CornerCopy.resultTogether(name),
@@ -885,7 +1029,7 @@ class CornerScoreboard {
       if (result != null) closed.add(result);
     }
     closed.sort((a, b) {
-      final byWeek = b.challenge.weekStart.compareTo(a.challenge.weekStart);
+      final byWeek = b.challenge.sortDay.compareTo(a.challenge.sortDay);
       if (byWeek != 0) return byWeek;
       return b.challenge.id.compareTo(a.challenge.id);
     });
@@ -922,7 +1066,7 @@ class CornerHomePick {
     CornerChallenge? active;
     CornerChallenge? outgoing;
     for (final c in mine) {
-      if (!c.isThisWeek || c.isClosed || c.iLeft(uid)) continue;
+      if (!c.isCurrent || c.isClosed || c.iLeft(uid)) continue;
       if (c.status == CornerStatus.pending && c.iAmOpponent(uid)) {
         incoming ??= c;
       } else if (c.status == CornerStatus.active) {
@@ -934,4 +1078,18 @@ class CornerHomePick {
     // O desafio valendo vem antes: com ele, convites novos nem podem ser aceitos.
     return active ?? incoming ?? outgoing;
   }
+}
+
+/// Revanche: o último desafio fechado com [peerId] foi uma derrota minha.
+bool cornerIsRevenge(Iterable<CornerChallenge> mine, String uid, String peerId) {
+  CornerResult? last;
+  for (final c in mine) {
+    if (!c.involves(peerId)) continue;
+    final r = CornerResult.settle(c, uid);
+    if (r == null) continue;
+    if (last == null || c.sortDay.compareTo(last.challenge.sortDay) > 0) {
+      last = r;
+    }
+  }
+  return last?.mark == CornerResultMark.lost;
 }

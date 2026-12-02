@@ -1750,6 +1750,9 @@ class AppLocalizationsEs extends AppLocalizations {
   String get cornerArrivedMark => 'Llegó';
 
   @override
+  String get cornerAskRevenge => 'Pedir revancha';
+
+  @override
   String cornerBoardEmptyBody(int count) {
     return 'Elige a alguien de la caravana en el mismo modo e invítalo al desafío. Cada uno hace la próxima escena de su ruta; quien llegue hasta el domingo gana +$count pasos.';
   }
@@ -1823,6 +1826,38 @@ class AppLocalizationsEs extends AppLocalizations {
   String get cornerDifferentMode => 'No están en el mismo modo.';
 
   @override
+  String get cornerFornalhaBusy =>
+      'Ya tienes un desafío en el Horno esperando.';
+
+  @override
+  String get cornerFornalhaInvite => 'Horno de mañana: gana quien acierte más';
+
+  @override
+  String get cornerFornalhaPlay => 'Entrar al Horno';
+
+  @override
+  String cornerFornalhaScore(int mine, int theirs) {
+    return 'Tú $mine × $theirs';
+  }
+
+  @override
+  String cornerFornalhaTheyWon(String name) {
+    return '$name ganó en el Horno';
+  }
+
+  @override
+  String get cornerFornalhaTie => 'Empate en el Horno';
+
+  @override
+  String get cornerFornalhaToday => 'Horno de hoy';
+
+  @override
+  String get cornerFornalhaTomorrow => 'Horno de mañana';
+
+  @override
+  String get cornerFornalhaYouWon => 'Ganaste en el Horno';
+
+  @override
   String get cornerHoldAccept => 'Mantén pulsado para aceptar';
 
   @override
@@ -1846,6 +1881,12 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get cornerKicker => 'Desafío';
+
+  @override
+  String get cornerKindFornalha => 'Horno';
+
+  @override
+  String get cornerKindScenes => 'Escenas';
 
   @override
   String get cornerLeftMark => 'Salió';
@@ -1938,6 +1979,14 @@ class AppLocalizationsEs extends AppLocalizations {
   @override
   String cornerResultWon(String name, int count) {
     return 'Con $name · +$count pasos';
+  }
+
+  @override
+  String get cornerRevenge => 'Revancha';
+
+  @override
+  String cornerRevengeTitle(String title) {
+    return 'Revancha: $title';
   }
 
   @override

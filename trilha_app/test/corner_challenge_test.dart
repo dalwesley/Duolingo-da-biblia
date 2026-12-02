@@ -438,6 +438,78 @@ void main() {
       );
     });
   });
+  group('Desafio na Fornalha', () {
+    const me = 'me';
+    final today = cornerBrDay();
+    final tomorrow = cornerNextDay(today);
+
+    CornerChallenge duel({
+      String? day,
+      CornerStatus status = CornerStatus.active,
+      int? mine,
+      int? theirs,
+    }) => _challenge(
+      kind: CornerKind.fornalha,
+      fornalhaDay: day ?? today,
+      status: status,
+      opponentDoneAt: mine == null ? null : 'a',
+      opponentCorrect: mine,
+      challengerDoneAt: theirs == null ? null : 'b',
+      challengerCorrect: theirs,
+    );
+
+    test('next day crosses the month', () {
+      expect(cornerNextDay('2026-12-31'), '2027-01-01');
+      expect(cornerNextDay('2027-02-28'), '2027-03-01');
+    });
+
+    test('more right answers wins, same score is a tie', () {
+      expect(duel(mine: 3, theirs: 2).outcome(me), CornerOutcome.onlyMe);
+      expect(duel(mine: 1, theirs: 2).outcome(me), CornerOutcome.onlyThem);
+      expect(duel(mine: 2, theirs: 2).outcome(me), CornerOutcome.together);
+    });
+
+    test('open until the agreed day ends', () {
+      expect(duel(day: tomorrow).isOpen, isTrue);
+      expect(duel(mine: 3).isClosed, isFalse);
+      expect(
+        duel(day: '2020-01-01', mine: 3).outcome(me),
+        CornerOutcome.onlyMe,
+      );
+    });
+
+    test('expired invite closes without a result', () {
+      final c = duel(day: '2020-01-01', status: CornerStatus.pending);
+      expect(c.isClosed, isTrue);
+      expect(CornerResult.settle(c, me), isNull);
+    });
+
+    test('scenes and Fornalha use separate slots', () {
+      final c = duel(day: tomorrow);
+      expect(c.occupies(me, CornerKind.fornalha), isTrue);
+      expect(c.occupies(me), isFalse);
+      final scenes = _challenge();
+      expect(scenes.occupies(me), isTrue);
+      expect(scenes.occupies(me, CornerKind.fornalha), isFalse);
+    });
+
+    test('Fornalha never opens a scene', () {
+      expect(duel().opensFor(me, 'gen-02'), isFalse);
+    });
+
+    test('revanche after losing the last challenge with that person', () {
+      final lost = duel(day: '2020-01-01', mine: 1, theirs: 3);
+      final won = duel(day: '2020-01-02', mine: 3, theirs: 1);
+      expect(cornerIsRevenge([lost], me, 'nat'), isTrue);
+      expect(cornerIsRevenge([lost, won], me, 'nat'), isFalse);
+      expect(cornerIsRevenge([lost], me, 'other'), isFalse);
+      expect(CornerResult.settle(lost, me)!.canAskRevenge(me), isTrue);
+    });
+
+    test('pair key is the same from both sides', () {
+      expect(cornerPairKey('a', 'b'), cornerPairKey('b', 'a'));
+    });
+  });
 }
 
 Trail _trail({String slug = 'genesis-1-11', String title = 'Gênesis 1–11'}) =>
@@ -485,6 +557,8 @@ CornerChallenge _challenge({
   String? withdrawnBy,
   String? opponentMissionSlug,
   String? opponentMissionTitle,
+  CornerKind kind = CornerKind.scenes,
+  String? fornalhaDay,
 }) {
   return CornerChallenge(
     id: id,
@@ -508,5 +582,7 @@ CornerChallenge _challenge({
     opponentCorrect: opponentCorrect,
     opponentTotal: opponentTotal,
     withdrawnBy: withdrawnBy,
+    kind: kind,
+    fornalhaDay: fornalhaDay,
   );
 }
