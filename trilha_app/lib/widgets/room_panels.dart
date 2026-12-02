@@ -2059,8 +2059,7 @@ class _PickGroup extends StatelessWidget {
     final count = context.l10n.trailsRealmTrailCount(trails.length);
     final names = [
       for (final t in trails)
-        if (t.localizedTitle.toLowerCase() != title.toLowerCase())
-          t.localizedTitle,
+        if (t.shortTitle.toLowerCase() != title.toLowerCase()) t.shortTitle,
     ];
     final subtitle = names.isEmpty ? count : '$count · ${names.join(' · ')}';
     return Column(

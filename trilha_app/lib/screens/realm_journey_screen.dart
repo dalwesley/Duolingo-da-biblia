@@ -384,7 +384,7 @@ void openJourneyItem(BuildContext context, JourneyPathItem item) {
   final abbrev = _bibleAbbrevForTrail(trail.slug);
   final bookIntro = abbrev == null
       ? null
-      : BibleBookIntros.of(abbrev, bookName: trail.localizedTitle);
+      : BibleBookIntros.of(abbrev, bookName: trail.shortTitle);
   showPathPreviewSheet(
     context,
     title: trail.localizedTitle,

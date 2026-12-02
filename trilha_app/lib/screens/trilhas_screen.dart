@@ -1585,6 +1585,14 @@ class _OpenTrailsList extends StatelessWidget {
     final p = TrailProgress.getLiveProgress(trail, completed);
     final plusTag =
         !plusOpen && TrailProgress.nextSceneNeedsPlus(trail, completed);
+    // Coleção na frente: separa "Gênesis 1–11" (Panorama) de "Gênesis"
+    // (Antigo Testamento). Some quando repete o nome ("Conhecer a Deus").
+    final title = trail.shortTitle;
+    final label = trail.journey.label;
+    final collection = label.toLowerCase() == title.toLowerCase()
+        ? null
+        : label;
+    final scenes = context.l10n.trailsScenesOf(p.done, p.total);
     return Semantics(
       button: true,
       label: plusTag ? context.l10n.paywallTitle : null,
@@ -1614,7 +1622,7 @@ class _OpenTrailsList extends StatelessWidget {
                       children: [
                         Flexible(
                           child: Text(
-                            trail.localizedTitle,
+                            title,
                             maxLines: 1,
                             overflow: TextOverflow.ellipsis,
                             style: AppTypography.title(size: 14, color: a.text),
@@ -1639,7 +1647,9 @@ class _OpenTrailsList extends StatelessWidget {
                     ),
                     const SizedBox(height: 2),
                     Text(
-                      context.l10n.trailsScenesOf(p.done, p.total),
+                      collection == null ? scenes : '$collection · $scenes',
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
                       style: AppTypography.body(
                         size: 12,
                         color: a.textSecondary,

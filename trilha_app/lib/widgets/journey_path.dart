@@ -213,7 +213,7 @@ class _TrailStation extends StatelessWidget {
     }
 
     return JourneyStationCard(
-      title: item.trail.localizedTitle,
+      title: item.trail.shortTitle,
       eyebrow: context.l10n.trailsTrailNumber(roman),
       watermark: roman,
       glyph: visuals.glyph,

@@ -249,6 +249,16 @@ class Trail {
   String get localizedTitle =>
       ContentOverlay.instance.trailField(slug, 'title') ?? title;
 
+  /// Título sem o "· capítulo a capítulo" das trilhas `<livro>-cap`. O sufixo
+  /// mora no dado para separar "Gênesis" de "Gênesis 1–11" em listas mistas;
+  /// onde só há livros (caminho do AT/NT, grupos da Bíblia), basta o nome.
+  String get shortTitle {
+    final t = localizedTitle;
+    if (!slug.endsWith('-cap')) return t;
+    final cut = t.indexOf(' · ');
+    return cut > 0 ? t.substring(0, cut) : t;
+  }
+
   /// Card da aba Trilhas onde esta trilha mora.
   TrailJourney get journey => TrailJourney.forTrail(
     realmId: realmId,
