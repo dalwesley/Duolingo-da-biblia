@@ -1,0 +1,280 @@
+'use strict';
+
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const F = require('./fornalha');
+
+const q = (id, type, difficulty, extra = {}) => ({
+  id,
+  type,
+  difficulty,
+  correctOptionId: 'a',
+  correctAnswer: 'a',
+  ...extra,
+});
+
+test('isRegularSection drops Travessia sections', () => {
+  assert.equal(F.isRegularSection('amc-01-por-tres-transgressoes'), true);
+  assert.equal(F.isRegularSection('amc-boss-1'), false);
+  assert.equal(F.isRegularSection('zacarias-03-desafio-zacarias'), false);
+  assert.equal(F.isRegularSection(''), false);
+});
+
+test('poolFromQuestions keeps sections with 5+ questions and 3+ types', () => {
+  const rows = [];
+  for (const t of ['choice', 'true_false', 'order', 'complete', 'connect']) {
+    rows.push({ trail: 'amos-cap', section: 'amc-01', difficulty: 'semente', type: t });
+  }
+  // Só 2 tipos: fora.
+  for (let i = 0; i < 6; i++) {
+    rows.push({ trail: 'amos-cap', section: 'amc-02', difficulty: 'semente', type: i % 2 ? 'choice' : 'order' });
+  }
+  // Interpretação não conta.
+  for (const t of ['choice', 'true_false', 'order', 'complete', 'connect']) {
+    rows.push({ trail: 'amos-cap', section: 'amc-03', difficulty: 'profundezas', type: t });
+  }
+  assert.deepEqual(F.poolFromQuestions(rows), ['amos-cap|amc-01']);
+});
+
+test('orderPool is stable and avoids the same trail twice in a row', () => {
+  const keys = ['a|1', 'a|2', 'a|3', 'b|1', 'b|2', 'c|1'];
+  const order = F.orderPool(keys);
+  assert.deepEqual(F.orderPool([...keys].reverse()), order);
+  assert.equal(order.length, keys.length);
+  for (let i = 1; i < 4; i++) {
+    assert.notEqual(order[i].split('|')[0], order[i - 1].split('|')[0]);
+  }
+});
+
+test('nextSection skips used keys and restarts at the end', () => {
+  assert.deepEqual(F.nextSection(['x', 'y'], ['x']), { key: 'y', reset: false });
+  assert.deepEqual(F.nextSection(['x', 'y'], ['x', 'y']), { key: 'x', reset: true });
+  assert.deepEqual(F.nextSection([], []), { key: null, reset: true });
+});
+
+test('planFor: weekday 3 questions alternating, Sunday 7', () => {
+  // 2026-12-07 é segunda.
+  assert.equal(F.weekdayOf('2026-12-07'), 0);
+  assert.equal(F.weekdayOf('2026-12-13'), 6);
+  assert.equal(F.mondayOf('2026-12-10'), '2026-12-07');
+  assert.deepEqual(F.planFor('2026-12-07'), [['semente', 2], ['profundezas', 1]]);
+  assert.deepEqual(F.planFor('2026-12-08'), [['semente', 1], ['profundezas', 2]]);
+  assert.deepEqual(F.planFor('2026-12-13'), [['caminhada', 3], ['profundezas', 4]]);
+});
+
+test('pickQuestions follows the plan, mixes types, stable per day', () => {
+  const qs = [
+    q('1', 'choice', 'caminhada'),
+    q('2', 'choice', 'semente'),
+    q('2b', 'order', 'semente'),
+    q('4', 'true_false', 'semente'),
+    q('8', 'choice', 'profundezas'),
+    q('9', 'connect', 'profundezas'),
+    q('10', 'complete', 'profundezas'),
+  ];
+  const a = F.pickQuestions(qs, '2026-12-07');
+  assert.deepEqual(a.map((x) => x.difficulty), ['semente', 'semente', 'profundezas']);
+  assert.equal(new Set(a.map((x) => x.type)).size, 3);
+  assert.deepEqual(F.pickQuestions([...qs].reverse(), '2026-12-07').map((x) => x.id), a.map((x) => x.id));
+  const b = F.pickQuestions(qs, '2026-12-08');
+  assert.deepEqual(b.map((x) => x.difficulty), ['semente', 'profundezas', 'profundezas']);
+  // Faltou Interpretação: Observação completa.
+  const noInterp = qs.filter((x) => x.difficulty !== 'profundezas');
+  assert.equal(F.pickQuestions(noInterp, '2026-12-08').length, 3);
+});
+
+test('heatOf: 1 degree per day with 2 of 3, Sunday 5 of 7 lights the 7th', () => {
+  const all = ['111', '111', '111', '111', '111', '111'];
+  assert.deepEqual(F.heatOf(all, 7), { heat: 7, days: [true, true, true, true, true, true, true] });
+  assert.equal(F.heatOf(all, 4).heat, 6);
+  // 2 de 3 acende; 1 de 3 não.
+  assert.equal(F.heatOf(['110', '101', '011', '100', '000', '111'], 5).heat, 5);
+  // Dia perdido só perde o grau dele.
+  assert.equal(F.heatOf(['111', null, '111', '111', '111', '111'], 6).heat, 6);
+  assert.equal(F.heatOf([null, null, null, null, null, null], 7).heat, 1);
+  // Antes do domingo: só a semana.
+  assert.equal(F.heatOf(['111', '110']).heat, 2);
+  // Dia antigo de 5 perguntas: dois terços (4 de 5).
+  assert.equal(F.dayLit('11110'), true);
+  assert.equal(F.dayLit('11100'), false);
+});
+
+test('grade compares option ids and order lists', () => {
+  const questions = [
+    q('a1', 'choice', 'semente', { correctOptionId: 'b', correctAnswer: 'b' }),
+    q('a2', 'true_false', 'semente', { correctOptionId: 'false', correctAnswer: 'Falso' }),
+    q('a3', 'order', 'caminhada', { correctOrder: ['c', 'a', 'b'], correctAnswer: 'c,a,b' }),
+    q('a4', 'order', 'caminhada', { correctAnswer: 'a,b,c' }),
+    q('a5', 'complete', 'caminhada', { correctOptionId: 'a', correctAnswer: 'c' }),
+  ];
+  const r = F.grade(questions, {
+    a1: 'b',
+    a2: 'true',
+    a3: ['c', 'a', 'b'],
+    a4: 'a, b, c',
+  });
+  assert.equal(r.grid, '10110');
+  assert.equal(r.score, 3);
+  assert.equal(r.correct.a3, 'c,a,b');
+  assert.equal(r.correct.a2, 'false');
+  assert.equal(r.correct.a5, 'c');
+});
+
+// ---- Firestore falso ----------------------------------------------------------
+
+function fakeDb(seed = {}) {
+  const docs = new Map(Object.entries(seed));
+  const snap = (path) => ({ exists: docs.has(path), id: path.split('/').pop(), data: () => docs.get(path) });
+  const doc = (path) => ({
+    path,
+    get: async () => snap(path),
+    set: async (data) => docs.set(path, data),
+  });
+  const list = (path, filters = []) => async () => ({
+    docs: [...docs.keys()]
+      .filter((p) => p.startsWith(`${path}/`) && !p.slice(path.length + 1).includes('/'))
+      .filter((p) => filters.every(([f, v]) => docs.get(p)[f] === v))
+      .map(snap),
+  });
+  const collection = (path) => {
+    const query = (filters) => ({
+      get: list(path, filters),
+      where: (f, _op, v) => query([...filters, [f, v]]),
+      select: () => query(filters),
+    });
+    return query([]);
+  };
+  const inc = (n) => ({ __inc: n });
+  const apply = (cur, patch) => {
+    const out = { ...(cur || {}) };
+    for (const [k, v] of Object.entries(patch)) {
+      if (v && v.__inc !== undefined) out[k] = (out[k] || 0) + v.__inc;
+      else out[k] = v;
+    }
+    return out;
+  };
+  return {
+    docs,
+    doc,
+    collection,
+    FieldValue: { serverTimestamp: () => 'ts', increment: inc },
+    runTransaction: async (fn) =>
+      fn({
+        get: (ref) => ref.get(),
+        set: (ref, data) => docs.set(ref.path, data),
+        update: (ref, patch) => docs.set(ref.path, apply(docs.get(ref.path), patch)),
+        delete: (ref) => docs.delete(ref.path),
+      }),
+  };
+}
+
+const NOW = Date.parse('2026-12-02T18:00:00Z');
+
+function seedBank() {
+  const seed = {
+    'users/u1': { name: 'Ana' },
+    'content_mission_studies/amc-01': {
+      passageRef: 'Amós 1:3–8',
+      passages: [{ ref: 'Amós 1:3–8', text: 'Assim diz o Senhor' }],
+    },
+  };
+  const types = ['choice', 'true_false', 'order', 'complete', 'connect', 'find_in_text'];
+  for (const [i, t] of types.entries()) {
+    for (const d of ['semente', 'caminhada', 'profundezas']) {
+      seed[`content_bank_questions/amc-01-${d}-${i}`] = {
+        trail: 'amos-cap', section: 'amc-01', difficulty: d, type: t,
+        correctOptionId: 'a', correctAnswer: 'a', prompt: `p${i}`, learningObjective: 'x',
+      };
+    }
+  }
+  return seed;
+}
+
+test('ensureDays writes today and tomorrow once, then submit grades once', async () => {
+  const db = fakeDb(seedBank());
+  const created = await F.ensureDays(db, db.FieldValue, NOW);
+  assert.deepEqual(created, ['2026-12-02', '2026-12-03']);
+  const day = db.docs.get('fornalha/2026-12-02');
+  // Quarta: 2 Observação + 1 Interpretação.
+  assert.deepEqual(day.questions.map((x) => x.difficulty), ['semente', 'semente', 'profundezas']);
+  assert.equal(day.sunday, false);
+  assert.equal(day.passageRef, 'Amós 1:3–8');
+  assert.equal(day.questions[0].learningObjective, undefined);
+  assert.deepEqual(await F.ensureDays(db, db.FieldValue, NOW), []);
+
+  const answers = {};
+  day.questions.forEach((x, i) => { answers[x.id] = i === 1 ? 'b' : 'a'; });
+  const r = await F.submit({ db, FieldValue: db.FieldValue, nowMs: NOW }, 'u1', { day: '2026-12-02', answers });
+  assert.deepEqual([r.already, r.score, r.grid, r.bonus], [false, 2, '101', 0]);
+  const player = db.docs.get('fornalha/2026-12-02/players/u1');
+  assert.deepEqual([player.score, player.name], [2, 'Ana']);
+  assert.equal(db.docs.get('fornalha/2026-12-02').players, 1);
+  // 2 acertos = 20 passos no ranking do mês (registro do servidor).
+  assert.equal(r.steps, 20);
+  assert.equal(db.docs.get('users/u1/server/sceneSteps').scenes['fornalha:2026-12-02'].s, 20);
+  const row = db.docs.get('caravanScenes/2026-12/walkers/u1');
+  assert.deepEqual([row.scenes, row.steps, row.days], [0, 20, 0]);
+
+  // Segunda entrega: devolve a primeira, não regrava.
+  const all = {};
+  day.questions.forEach((x) => { all[x.id] = 'a'; });
+  const again = await F.submit({ db, FieldValue: db.FieldValue, nowMs: NOW }, 'u1', { day: '2026-12-02', answers: all });
+  assert.deepEqual([again.already, again.score], [true, 2]);
+  assert.equal(db.docs.get('fornalha/2026-12-02').players, 1);
+});
+
+test('submit refuses a closed day', async () => {
+  const db = fakeDb(seedBank());
+  await assert.rejects(
+    F.submit({ db, FieldValue: db.FieldValue, nowMs: NOW }, 'u1', { day: '2026-11-30', answers: {} }),
+    (e) => e.reason === 'day_closed',
+  );
+});
+
+test('Sunday: 7 questions, bonus by the week heat, 7 hot Sundays give the medal', async () => {
+  const sunday = '2026-12-13';
+  const seed = seedBank();
+  // Semana toda certa (7×), e o domingo anterior também 7× com 6 seguidos.
+  for (let i = 0; i < 6; i++) {
+    seed[`fornalha/${F.addDays('2026-12-07', i)}/players/u1`] = { grid: '111', score: 3 };
+  }
+  seed['fornalha/2026-12-06/players/u1'] = { grid: '1111111', heat: 7, hotSundays: 6 };
+  const db = fakeDb(seed);
+  const now = Date.parse(`${sunday}T18:00:00Z`);
+  await F.ensureDays(db, db.FieldValue, now);
+  const day = db.docs.get(`fornalha/${sunday}`);
+  assert.equal(day.sunday, true);
+  assert.deepEqual(
+    day.questions.map((x) => x.difficulty),
+    ['caminhada', 'caminhada', 'caminhada', 'profundezas', 'profundezas', 'profundezas', 'profundezas'],
+  );
+  const answers = {};
+  day.questions.forEach((x, i) => { answers[x.id] = i === 0 ? 'b' : 'a'; });
+  const r = await F.submit({ db, FieldValue: db.FieldValue, nowMs: now }, 'u1', { day: sunday, answers });
+  // 6 acertos (60) + 7× (70).
+  assert.deepEqual([r.score, r.heat, r.bonus, r.steps, r.days], [6, 7, 70, 130, '1111111']);
+  assert.deepEqual([r.hotSundays, r.medal], [7, true]);
+  const player = db.docs.get(`fornalha/${sunday}/players/u1`);
+  assert.deepEqual([player.heat, player.hotSundays, player.medal], [7, 7, true]);
+});
+
+test('Sunday with a missed day and few right: lower heat, hot Sundays reset', async () => {
+  const sunday = '2026-12-13';
+  const seed = seedBank();
+  // Faltou segunda; terça a sábado 2 de 3 ou mais.
+  for (let i = 1; i < 6; i++) {
+    seed[`fornalha/${F.addDays('2026-12-07', i)}/players/u2`] = { grid: '110', score: 2 };
+  }
+  seed['fornalha/2026-12-06/players/u2'] = { grid: '1111111', heat: 7, hotSundays: 3 };
+  seed['users/u2'] = { name: 'Bia' };
+  const db = fakeDb(seed);
+  const now = Date.parse(`${sunday}T18:00:00Z`);
+  await F.ensureDays(db, db.FieldValue, now);
+  const day = db.docs.get(`fornalha/${sunday}`);
+  const answers = {};
+  day.questions.forEach((x, i) => { answers[x.id] = i < 4 ? 'a' : 'b'; });
+  const r = await F.submit({ db, FieldValue: db.FieldValue, nowMs: now }, 'u2', { day: sunday, answers });
+  // 5 dias acesos, domingo 4 de 7 não acende: 5× = 50 + 40 dos acertos.
+  assert.deepEqual([r.score, r.heat, r.bonus, r.steps, r.days], [4, 5, 50, 90, '0111110']);
+  assert.deepEqual([r.hotSundays, r.medal], [0, false]);
+});

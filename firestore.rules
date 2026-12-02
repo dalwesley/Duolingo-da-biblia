@@ -90,7 +90,7 @@ service cloud.firestore {
         'weeklyReviewsDone', 'memoryScores', 'bibleBookmarks', 'bibleNotes',
         'sharedVerses', 'lifeChallengesDone', 'settings', 'bibleReadingPlan',
         'companionCodes', 'activeRoomCode', 'claimedReferralRewards',
-        'firstOpenAtMs', 'listEdits', 'sceneLog'
+        'firstOpenAtMs', 'listEdits', 'sceneLog', 'lastFornalhaDay'
       ];
     }
 
@@ -320,6 +320,17 @@ service cloud.firestore {
     // Etapa do mês da Caravana: cenas de cada um no mês, contadas pelo
     // servidor (functions/caravan.js). Todos leem para somar; ninguém grava.
     match /caravanScenes/{month}/walkers/{uid} {
+      allow read: if isSignedIn();
+      allow write: if false;
+    }
+
+    // Fornalha do dia (functions/fornalha.js): o servidor grava o dia e
+    // corrige a entrega (fornalhaSubmit). O app só lê.
+    match /fornalha/{day} {
+      allow read: if isSignedIn();
+      allow write: if false;
+    }
+    match /fornalha/{day}/players/{uid} {
       allow read: if isSignedIn();
       allow write: if false;
     }

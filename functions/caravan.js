@@ -151,7 +151,7 @@ function acceptLog(record, log, { nowMs, index }) {
   const months = new Set();
   if (log && typeof log === 'object') {
     for (const key of Object.keys(log).sort()) {
-      if (key in next) continue;
+      if (key in next || isFornalhaKey(key)) continue;
       const judged = judgeEntry(key, log[key], { today, index, nowMs });
       next[key] = judged;
       months.add(judged.d.slice(0, 7));
@@ -194,9 +194,14 @@ function mainModeOf(modeScenes) {
  */
 function monthTotals(record, completedOn, month) {
   const byDay = {};
+  const fornalha = [];
   for (const [key, e] of Object.entries(record || {})) {
     if (!e || typeof e.d !== 'string' || !e.d.startsWith(month)) continue;
     if (e.x) continue;
+    if (isFornalhaKey(key)) {
+      fornalha.push(e);
+      continue;
+    }
     (byDay[e.d] ||= []).push({ key, at: e.at || 0, s: e.s || 0 });
   }
   let steps = 0;
@@ -212,6 +217,14 @@ function monthTotals(record, completedOn, month) {
       modeScenes[mode] = (modeScenes[mode] || 0) + 1;
     }
   }
+  const mainMode = mainModeOf(modeScenes);
+  // Fornalha: soma no total e no pódio da pessoa (o modo principal). Não é
+  // cena e não conta dia para o Fiel (só dias com cena).
+  for (const e of fornalha) {
+    const s = e.s || 0;
+    steps += s;
+    if (mainMode) modeSteps[mainMode] = (modeSteps[mainMode] || 0) + s;
+  }
   if (completedOn && typeof completedOn === 'object') {
     for (const day of Object.values(completedOn)) {
       if (typeof day === 'string' && DAY_RE.test(day) && day.startsWith(month)) {
@@ -219,13 +232,33 @@ function monthTotals(record, completedOn, month) {
       }
     }
   }
-  return {
-    steps,
-    days: days.size,
-    modeSteps,
-    modeScenes,
-    mainMode: mainModeOf(modeScenes),
-  };
+  return { steps, days: days.size, modeSteps, modeScenes, mainMode };
+}
+
+/** Entrada da Fornalha no registro: "fornalha:YYYY-MM-DD". */
+const FORNALHA_PREFIX = 'fornalha:';
+function isFornalhaKey(key) {
+  return typeof key === 'string' && key.startsWith(FORNALHA_PREFIX);
+}
+
+/** Linha do mês na Caravana (dentro de uma transação). */
+function writeMonthRow(tx, db, uid, month, record, completedOn, FieldValue) {
+  const ref = db.doc(`caravanScenes/${month}/walkers/${uid}`);
+  const scenes = scenesByMonth(completedOn)[month] || 0;
+  const t = monthTotals(record, completedOn, month);
+  if (scenes === 0 && t.steps === 0) {
+    tx.delete(ref);
+    return;
+  }
+  tx.set(ref, {
+    scenes,
+    steps: t.steps,
+    days: t.days,
+    modeSteps: t.modeSteps,
+    modeScenes: t.modeScenes,
+    mainMode: t.mainMode,
+    updatedAt: FieldValue.serverTimestamp(),
+  });
 }
 
 // ---- Índice cena → base de passos ------------------------------------------
@@ -314,24 +347,8 @@ async function syncProgress(db, uid, before, after, FieldValue, nowMs = Date.now
       for (const m of res.months) months.add(m);
       tx.set(recordRef, { scenes: record, updatedAt: FieldValue.serverTimestamp() });
     }
-    const counts = scenesByMonth(after?.missionCompletedOn);
     for (const month of months) {
-      const ref = db.doc(`caravanScenes/${month}/walkers/${uid}`);
-      const scenes = counts[month] || 0;
-      const t = monthTotals(record, after?.missionCompletedOn, month);
-      if (scenes === 0 && t.steps === 0) {
-        tx.delete(ref);
-      } else {
-        tx.set(ref, {
-          scenes,
-          steps: t.steps,
-          days: t.days,
-          modeSteps: t.modeSteps,
-          modeScenes: t.modeScenes,
-          mainMode: t.mainMode,
-          updatedAt: FieldValue.serverTimestamp(),
-        });
-      }
+      writeMonthRow(tx, db, uid, month, record, after?.missionCompletedOn, FieldValue);
     }
     return { months: [...months].sort() };
   });
@@ -352,6 +369,9 @@ module.exports = {
   MODES,
   mainModeOf,
   monthTotals,
+  FORNALHA_PREFIX,
+  isFornalhaKey,
+  writeMonthRow,
   stepsFromTrails,
   loadIndex,
   resetIndexCache,

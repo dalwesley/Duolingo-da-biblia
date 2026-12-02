@@ -239,3 +239,21 @@ test('syncProgress records server steps with the daily cap', async () => {
   assert.deepEqual(row2.modeSteps, { profundezas: 441 });
   assert.equal(row2.mainMode, 'profundezas');
 });
+
+test('Fornalha steps join the total and the main-mode podium, not scenes', () => {
+  const record = {
+    'a@caminhada': { d: '2026-12-01', s: 100, at: 1 },
+    'fornalha:2026-12-01': { d: '2026-12-01', s: 50, at: 2 },
+    'fornalha:2026-12-03': { d: '2026-12-03', s: 30, at: 3 },
+  };
+  const t = C.monthTotals(record, {}, '2026-12');
+  assert.equal(t.steps, 180);
+  assert.deepEqual(t.modeSteps, { caminhada: 180 });
+  assert.deepEqual(t.modeScenes, { caminhada: 1 });
+  assert.equal(t.days, 1); // Fiel: só dias com cena
+});
+
+test('acceptLog ignores fornalha keys sent by the app', () => {
+  const res = C.acceptLog({}, { 'fornalha:2026-12-02': { d: '2026-12-02', c: 5, t: 5, s: 999 } }, { nowMs: NOW, index: INDEX });
+  assert.deepEqual(res.record, {});
+});

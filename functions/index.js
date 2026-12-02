@@ -972,3 +972,37 @@ exports.onProgressScenes = functions.firestore
       FieldValue,
     );
   });
+
+// ---- Fornalha: perguntas do dia (3; 7 no domingo), iguais para todos (ver fornalha.js) -----
+
+const fornalha = require('./fornalha');
+
+/** Grava a Fornalha de hoje e de amanhã (se faltar). Brasília. */
+exports.fornalhaTick = functions
+  .runWith({ timeoutSeconds: 300, memory: '512MB' })
+  .pubsub.schedule('10 0 * * *')
+  .timeZone('America/Sao_Paulo')
+  .onRun(async () => {
+    const created = await fornalha.ensureDays(getFirestore(), FieldValue, Date.now(), logger);
+    if (created.length) logger.info('fornalha: dias gravados', { created });
+  });
+
+/** Entrega da Fornalha: corrige no servidor e grava uma vez por dia. */
+exports.fornalhaSubmit = functions.https.onCall(async (data, context) => {
+  if (!context.auth) {
+    throw new functions.https.HttpsError('unauthenticated', 'Entre na sua conta.', { reason: 'needs_account' });
+  }
+  try {
+    return await fornalha.submit(
+      { db: getFirestore(), FieldValue },
+      context.auth.uid,
+      data || {},
+    );
+  } catch (e) {
+    if (e instanceof fornalha.FornalhaError) {
+      throw new functions.https.HttpsError(e.code, e.message, { reason: e.reason });
+    }
+    logger.error('fornalha: falha na entrega', e);
+    throw new functions.https.HttpsError('internal', 'Não deu para entregar agora.');
+  }
+});
