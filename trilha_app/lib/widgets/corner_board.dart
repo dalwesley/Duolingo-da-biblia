@@ -6,6 +6,7 @@ import '../models/corner_challenge.dart';
 import '../services/backend_service.dart';
 import '../services/corner_service.dart';
 import '../services/league_service.dart';
+import '../screens/fornalha_screen.dart';
 import '../services/progress_service.dart';
 import '../theme/app_theme.dart';
 import '../utils/appearance.dart';
@@ -13,6 +14,7 @@ import 'cinematic_icon.dart';
 import 'cloud_mascot.dart';
 import 'corner_home_card.dart';
 import 'corner_pick_sheet.dart';
+import 'ember_field.dart';
 import 'immersive_background.dart';
 import 'profile_section.dart';
 import 'ui_primitives.dart';
@@ -22,7 +24,10 @@ import 'ui_primitives.dart';
 class DesafioEntry extends StatelessWidget {
   final VoidCallback onTap;
 
-  const DesafioEntry({super.key, required this.onTap});
+  /// Abre a cena do desafio direto da Home (botão "Jogar agora").
+  final ValueChanged<String>? onOpenMission;
+
+  const DesafioEntry({super.key, required this.onTap, this.onOpenMission});
 
   @override
   Widget build(BuildContext context) {
@@ -57,22 +62,83 @@ class DesafioEntry extends StatelessWidget {
     final themDone = live || settled ? challenge.theyDone(uid) : false;
     final pending = incoming || waiting;
 
+    // Cada lado tem a sua luz: eu no ouro (mesmo tom dos meus traços), o
+    // outro no tom frio do cromo. Fornalha: as duas ardem.
+    final myTone = fornalha ? cornerFornalhaEmber : AppRoles.reward;
+    final theirTone = fornalha ? cornerFornalhaEmber : a.chrome;
+    final stageTone = fornalha ? cornerFornalhaEmber : (live ? myTone : null);
+    final leftTone = incoming ? theirTone : myTone;
+    final rightTone = incoming ? myTone : theirTone;
+    final title = challenge.baseTitleFor(uid);
+
+    // A vez é minha enquanto vale e eu não joguei nem saí.
+    final myTurn = live && !challenge.iDone(uid) && !challenge.iLeft(uid);
+    final canPlayFornalha = fornalha && myTurn && challenge.isFornalhaToday;
+    final mySlug = challenge.missionSlugOf(uid);
+    final canWalk =
+        !fornalha &&
+        myTurn &&
+        onOpenMission != null &&
+        challenge.opensFor(uid, mySlug);
+    // Botão só no momento quente: o outro já jogou, a semana fecha hoje ou
+    // é o dia da Fornalha. No resto, o "Sua vez" sob o retrato basta e o
+    // amarelo fica com a cena do dia.
+    final hot = challenge.theyDone(uid) || days <= 1 || canPlayFornalha;
+    final showCta = hot && (canPlayFornalha || canWalk);
+
+    // Linha de pressão: só quando um lado andou (ou o desafio fechou).
+    final pressure =
+        !pending &&
+            (settled ||
+                challenge.iDone(uid) ||
+                challenge.theyDone(uid) ||
+                challenge.theyLeft(uid))
+        ? challenge.subline(uid)
+        : null;
+    final theyAhead = myTurn && challenge.theyDone(uid);
+
+    // Confronto contra esta pessoa: vitórias × derrotas nos que fecharam.
+    final peer = challenge.peerId(uid);
+    var wins = 0;
+    var losses = 0;
+    for (final r in CornerScoreboard.of(corners.mine, uid).closed) {
+      if (r.challenge.id == challenge.id || r.challenge.peerId(uid) != peer) {
+        continue;
+      }
+      if (r.mark == CornerResultMark.won) wins++;
+      if (r.mark == CornerResultMark.lost || r.mark == CornerResultMark.left) {
+        losses++;
+      }
+    }
+    final rivalry = wins + losses > 0 ? CornerCopy.rivalry(wins, losses) : null;
+
     return Semantics(
       button: true,
       label: context.l10n.cornerChallengeWith(CornerCopy.firstName(them)),
-      excludeSemantics: true,
+      excludeSemantics: !showCta,
       child: GlassCard(
-        glow: live ? 0.7 : null,
+        // Palco discreto: brilho baixo para não disputar com o hero de cima;
+        // a vida está atrás dos retratos, não na borda.
+        glow: fornalha ? 0.8 : (live ? 0.55 : 0.3),
+        tint: stageTone,
+        backdrop: fornalha && !settled
+            ? const EmberField(color: cornerFornalhaEmber, count: 14)
+            : null,
         onTap: onTap,
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             CardHeader(
               label: CornerCopy.kicker,
+              accent: stageTone,
               trailing: Row(
                 mainAxisSize: MainAxisSize.min,
                 children: [
-                  if (!settled) ...[
+                  if (challenge.revenge) ...[
+                    _RevengeSeal(tone: myTone, fornalha: fornalha),
+                    const SizedBox(width: AppSpace.sm),
+                  ],
+                  if (!settled && !fornalha) ...[
                     SoftBadge(
                       text: when,
                       accent: days <= 1 ? AppRoles.risk : a.chrome,
@@ -83,38 +149,309 @@ class DesafioEntry extends StatelessWidget {
                 ],
               ),
             ),
+            if (title.trim().isNotEmpty || rivalry != null) ...[
+              const SizedBox(height: AppSpace.sm),
+              Padding(
+                padding: const EdgeInsets.only(left: 13),
+                child: Row(
+                  children: [
+                    Expanded(
+                      child: Text(
+                        title,
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                        style: AppTypography.display(size: 20, color: a.text)
+                            .copyWith(
+                              shadows: fornalha
+                                  ? [
+                                      Shadow(
+                                        color: cornerFornalhaEmber.withValues(
+                                          alpha: 0.6,
+                                        ),
+                                        blurRadius: 14,
+                                      ),
+                                    ]
+                                  : null,
+                            ),
+                      ),
+                    ),
+                    if (rivalry != null) ...[
+                      const SizedBox(width: AppSpace.sm),
+                      Text(
+                        rivalry,
+                        style: AppTypography.label(
+                          size: 11,
+                          letterSpacing: 0.3,
+                          weight: FontWeight.w800,
+                          color: wins > losses
+                              ? AppRoles.success
+                              : wins < losses
+                              ? AppRoles.risk
+                              : a.textSecondary,
+                        ),
+                      ),
+                    ],
+                  ],
+                ),
+              ),
+            ],
             const SizedBox(height: AppSpace.lg),
-            CornerPairRow(
-              myName: progress.publicUserName,
-              theirName: them,
-              myPhoto: backend.userPhotoUrl,
-              theirPhoto: challenge.peerPhoto(uid),
-              mySeed: uid,
-              portrait: progress.settings.portraitStyle,
-              incoming: incoming,
-              awaitingAccept: pending,
-              awaitLabel: incoming
-                  ? CornerCopy.incomingFrom(them)
-                  : waiting
-                  ? CornerCopy.waitingOn(them)
-                  : null,
-              meDone: meDone,
-              themDone: themDone,
-              meLeft: challenge.iLeft(uid),
-              themLeft: challenge.theyLeft(uid),
-              showStatus: live || settled,
-              meDays: (live || settled) && !fornalha
-                  ? challenge.myWalkDays(uid, progress.playDates)
-                  : null,
-              themDays: (live || settled) && !fornalha
-                  ? challenge.daysOf(challenge.peerId(uid)).length
-                  : null,
+            // A luz mora atrás dos retratos (pinta além da fileira; a borda
+            // do card recorta).
+            CustomPaint(
+              painter: _DuelLightPainter(
+                left: leftTone,
+                right: rightTone,
+                leftLit: incoming ? themDone : meDone,
+                rightLit: incoming ? meDone : themDone,
+                muted: pending || settled,
+                onDark: a.onDark,
+              ),
+              child: CornerPairRow(
+                myName: progress.publicUserName,
+                theirName: them,
+                myPhoto: backend.userPhotoUrl,
+                theirPhoto: challenge.peerPhoto(uid),
+                mySeed: uid,
+                portrait: progress.settings.portraitStyle,
+                incoming: incoming,
+                awaitingAccept: pending,
+                awaitLabel: incoming
+                    ? CornerCopy.incomingFrom(them)
+                    : waiting
+                    ? CornerCopy.waitingOn(them)
+                    : null,
+                meDone: meDone,
+                themDone: themDone,
+                meLeft: challenge.iLeft(uid),
+                themLeft: challenge.theyLeft(uid),
+                showStatus: live || settled,
+                open: live,
+                meDays: (live || settled) && !fornalha
+                    ? challenge.myWalkDays(uid, progress.playDates)
+                    : null,
+                themDays: (live || settled) && !fornalha
+                    ? challenge.daysOf(challenge.peerId(uid)).length
+                    : null,
+              ),
             ),
+            if (pressure != null && pressure.trim().isNotEmpty) ...[
+              const SizedBox(height: AppSpace.md),
+              _PressureLine(
+                text: pressure,
+                tone: theyAhead
+                    ? myTone
+                    : challenge.iDone(uid)
+                    ? AppRoles.success
+                    : a.textSecondary,
+                glyph: theyAhead
+                    ? (fornalha ? CinematicGlyph.flame : CinematicGlyph.bolt)
+                    : challenge.iDone(uid)
+                    ? CinematicGlyph.check
+                    : null,
+              ),
+            ],
+            if (showCta) ...[
+              const SizedBox(height: AppSpace.md),
+              CopperCta(
+                label: canPlayFornalha
+                    ? CornerCopy.fornalhaPlay
+                    : CornerCopy.playNow,
+                leading: canPlayFornalha
+                    ? CinematicGlyph.flame
+                    : CinematicGlyph.path,
+                trailing: null,
+                dense: true,
+                onTap: () {
+                  if (canPlayFornalha) {
+                    openFornalha(context);
+                  } else {
+                    onOpenMission?.call(mySlug);
+                  }
+                },
+              ),
+            ],
           ],
         ),
       ),
     );
   }
+}
+
+/// Uma linha sob os dois: quem já jogou, quem falta, o placar da Fornalha.
+class _PressureLine extends StatelessWidget {
+  final String text;
+  final Color tone;
+  final CinematicGlyph? glyph;
+
+  const _PressureLine({required this.text, required this.tone, this.glyph});
+
+  @override
+  Widget build(BuildContext context) {
+    return Row(
+      mainAxisAlignment: MainAxisAlignment.center,
+      children: [
+        if (glyph != null) ...[
+          CinematicIcon(glyph: glyph!, size: 14, accent: tone, framed: false),
+          const SizedBox(width: 6),
+        ],
+        Flexible(
+          child: Text(
+            text,
+            maxLines: 2,
+            overflow: TextOverflow.ellipsis,
+            textAlign: TextAlign.center,
+            style: AppTypography.body(
+              size: 13,
+              height: 1.3,
+              weight: FontWeight.w700,
+              color: tone,
+            ),
+          ),
+        ),
+      ],
+    );
+  }
+}
+
+/// Selo de revanche no cabeçalho: curto, no tom de quem pediu.
+class _RevengeSeal extends StatelessWidget {
+  final Color tone;
+  final bool fornalha;
+
+  const _RevengeSeal({required this.tone, required this.fornalha});
+
+  @override
+  Widget build(BuildContext context) {
+    return Container(
+      padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
+      decoration: BoxDecoration(
+        borderRadius: BorderRadius.circular(AppRadii.pill),
+        color: tone.withValues(alpha: 0.14),
+        border: Border.all(color: tone.withValues(alpha: 0.55)),
+      ),
+      child: Row(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          CinematicIcon(
+            glyph: fornalha ? CinematicGlyph.flame : CinematicGlyph.sword,
+            size: 12,
+            accent: tone,
+            framed: false,
+          ),
+          const SizedBox(width: 4),
+          Text(
+            CornerCopy.revenge.toUpperCase(),
+            style: AppTypography.label(
+              size: 10,
+              letterSpacing: 0.8,
+              weight: FontWeight.w800,
+              color: tone,
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+/// Luz do duelo: uma poça atrás de cada retrato (cada um no seu tom), uma
+/// coluna fina de luz na bandeira e o chão em que os dois caminham.
+/// Estático: o único movimento do card é a bandeira respirando.
+class _DuelLightPainter extends CustomPainter {
+  final Color left;
+  final Color right;
+  final bool leftLit;
+  final bool rightLit;
+  final bool muted;
+  final bool onDark;
+
+  const _DuelLightPainter({
+    required this.left,
+    required this.right,
+    required this.leftLit,
+    required this.rightLit,
+    required this.muted,
+    required this.onDark,
+  });
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final w = size.width;
+    final k = (muted ? 0.55 : 1.0) * (onDark ? 1.0 : 0.7);
+    // Centro dos retratos: topo da fileira + meio retrato; metade do _Walker.
+    const y = AppMetrics.avatarLg;
+    const inset = 42.0;
+
+    void pool(Offset c, Color tone, bool lit) {
+      final r = 110.0;
+      final rect = Rect.fromCircle(center: c, radius: r);
+      canvas.drawCircle(
+        c,
+        r,
+        Paint()
+          ..shader = RadialGradient(
+            colors: [
+              tone.withValues(alpha: (lit ? 0.34 : 0.22) * k),
+              tone.withValues(alpha: 0.06 * k),
+              Colors.transparent,
+            ],
+            stops: const [0, 0.5, 1],
+          ).createShader(rect),
+      );
+    }
+
+    const lc = Offset(inset, y);
+    final rc = Offset(w - inset, y);
+    pool(lc, leftLit ? AppRoles.success : left, leftLit);
+    pool(rc, rightLit ? AppRoles.success : right, rightLit);
+
+    // Chão: faixa que acende sob os dois e some nas pontas.
+    final floorY = y + 30;
+    final floor = Rect.fromLTWH(-40, floorY - 18, w + 80, 36);
+    canvas.drawRect(
+      floor,
+      Paint()
+        ..shader = LinearGradient(
+          colors: [
+            left.withValues(alpha: 0.0),
+            left.withValues(alpha: 0.10 * k),
+            Colors.white.withValues(alpha: 0.05 * k),
+            right.withValues(alpha: 0.10 * k),
+            right.withValues(alpha: 0.0),
+          ],
+          stops: const [0, 0.22, 0.5, 0.78, 1],
+        ).createShader(floor),
+    );
+
+    // Coluna da bandeira: luz que desce do alto até o meio do fio.
+    final col = Rect.fromLTWH(w / 2 - 36, y - 160, 72, 184);
+    canvas.drawRect(
+      col,
+      Paint()
+        ..shader = LinearGradient(
+          begin: Alignment.topCenter,
+          end: Alignment.bottomCenter,
+          colors: [
+            Colors.transparent,
+            Colors.white.withValues(alpha: 0.05 * k),
+            Colors.white.withValues(alpha: 0.10 * k),
+            Colors.transparent,
+          ],
+          stops: const [0, 0.45, 0.85, 1],
+        ).createShader(col)
+        ..maskFilter = const MaskFilter.blur(BlurStyle.normal, 18),
+    );
+  }
+
+  @override
+  bool shouldRepaint(covariant _DuelLightPainter old) =>
+      old.left != left ||
+      old.right != right ||
+      old.leftLit != leftLit ||
+      old.rightLit != rightLit ||
+      old.muted != muted ||
+      old.onDark != onDark;
 }
 
 /// O que está valendo, o placar e cada desafio que já fechou.
@@ -231,7 +568,7 @@ class _ClosedArchive extends StatefulWidget {
   /// Dentro do card do desafio: sem painel próprio.
   final bool embedded;
 
-  /// Cor do cabeçalho "Seu placar" (vermelho no card da Fornalha).
+  /// Cor do cabeçalho "Seus desafios" (vermelho no card da Fornalha).
   final Color accent;
 
   const _ClosedArchive({
@@ -299,9 +636,6 @@ class _ClosedArchiveState extends State<_ClosedArchive> {
   Widget build(BuildContext context) {
     final a = Appearance.of(context);
     final visible = _visible;
-    final challengeLabel = widget.results.length == 1
-        ? CornerCopy.tallyChallenge
-        : CornerCopy.tallyChallenges;
 
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -314,14 +648,6 @@ class _ClosedArchiveState extends State<_ClosedArchive> {
               const SizedBox(height: AppSpace.md),
               Row(
                 children: [
-                  _FilterCell(
-                    value: widget.results.length,
-                    label: challengeLabel,
-                    tone: a.text,
-                    selected: _filter == _ArchiveFilter.all,
-                    onTap: () => _tap(_ArchiveFilter.all),
-                  ),
-                  _FilterDot(a: a),
                   _FilterCell(
                     value: _wonCount,
                     label: CornerCopy.tallyWon,
@@ -365,7 +691,7 @@ class _ClosedArchiveState extends State<_ClosedArchive> {
   }
 }
 
-/// Cabeçalho do placar: "Seu placar" centralizado, com fios dos lados —
+/// Cabeçalho do placar: "Seus desafios" centralizado, com fios dos lados —
 /// o retrato já está no card, aqui basta dizer de quem é.
 class _ScoreOwner extends StatelessWidget {
   final Color accent;

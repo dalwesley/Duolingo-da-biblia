@@ -200,6 +200,7 @@ class _MeScreenState extends State<MeScreen> {
       ),
     );
 
+    final today = DateTime.now().toIso8601String().substring(0, 10);
     final body = <Widget>[
       if (hero)
         ProfileHero(
@@ -234,14 +235,22 @@ class _MeScreenState extends State<MeScreen> {
               profile?.lifetimeQuestionsAnswered ??
               progress.lifetimeQuestionsAnswered,
           rank: _overallRank,
-          // Mesmo que a caravana vê no topo: posição, dias no topo e acerto.
-          coverAction: PrivacyEye(
-            sections: const {
-              CaravanProfileSection.ranking,
-              CaravanProfileSection.daysAsLeader,
-              CaravanProfileSection.accuracy,
-            },
-            label: context.l10n.profileNumbersPrivacyLabel,
+          // Como a caravana te vê: a prévia com um olho por seção.
+          coverAction: _CaravanPreviewButton(
+            onTap: () => showCaravanSelfPreviewSheet(
+              context,
+              rank: _overallRank,
+              entry: LeagueEntry(
+                uid: backend.uid,
+                name: progress.publicUserName,
+                steps: progress.steps,
+                isUser: true,
+                portraitStyle: progress.settings.portraitStyle,
+                lastWalkDate: progress.lastPlayedDate,
+                lastSeenDate: today,
+                photoUrl: backend.userPhotoUrl,
+              ),
+            ),
           ),
           coverScene: _coverScene(progress),
           onChangeCover: () => showProfileCoverPicker(
@@ -344,7 +353,6 @@ class _MeScreenState extends State<MeScreen> {
       ],
     ];
 
-    final today = DateTime.now().toIso8601String().substring(0, 10);
     if (_caravanLoading) {
       body.addAll([const SizedBox(height: AppSpace.xl), const AppSpinner()]);
     } else if (profile != null) {
@@ -376,74 +384,52 @@ class _MeScreenState extends State<MeScreen> {
             collectionsFirst: true,
             showOwnerPrivacyBanner: false,
             onStartWalking: _backToTrail,
+            // Na Palavra entrou no card Escrituras (12/2026).
+            scripturesFooter: const _NaPalavraLine(),
           ),
         ),
+      ]);
+    } else {
+      // Sem o perfil da caravana (offline): Na Palavra sozinha.
+      body.addAll([
+        const SizedBox(height: AppSpace.section),
+        pad(const _NaPalavraLine(standalone: true)),
       ]);
     }
 
     body.addAll([
       const SizedBox(height: AppSpace.section),
-      // O que a caravana vê: a vitrine de verdade, com um olho por seção.
-      // Cobre o que o perfil próprio não mostra (ranking, acerto, última
-      // cena, Escrituras, trilha em destaque).
-      pad(
-        ProfileSection(
-          accent: AppRoles.presence,
-          glyph: CinematicGlyph.people,
-          title: context.l10n.caravanPreviewTitle,
-          caption: context.l10n.caravanPreviewCardCaption,
-          trailing: ListChevron(color: Appearance.of(context).textSecondary),
-          onTap: () => showCaravanSelfPreviewSheet(
-            context,
-            rank: _overallRank,
-            entry: LeagueEntry(
-              uid: backend.uid,
-              name: progress.publicUserName,
-              steps: progress.steps,
-              isUser: true,
-              portraitStyle: progress.settings.portraitStyle,
-              lastWalkDate: progress.lastPlayedDate,
-              lastSeenDate: today,
-              photoUrl: backend.userPhotoUrl,
-            ),
-          ),
-        ),
-      ),
-      const SizedBox(height: AppSpace.section),
       // Meu estudo: evolução, acerto e erros (todos); gesto e reforço (Plus).
       pad(ProfileAccuracyCard(plusOpen: plusOpen)),
-      const SizedBox(height: AppSpace.section),
-      // Na Palavra numa linha; favoritos, anotações e compartilhados abrem
-      // numa folha.
-      pad(const _NaPalavraLine()),
       const SizedBox(height: AppSpace.section),
       // "Sua assinatura libera alguém": o passe do mês de quem assina (no
       // teste grátis, só o aviso). Antes só aparecia no fim do mapa de uma
       // trilha do Peregrino+ — ninguém achava.
-      if (sub.isPeregrinoPlus) ...[
-        pad(TrailGiftMonthCard(canGive: sub.canShareTrailGift)),
-        const SizedBox(height: AppSpace.section),
-      ],
-      // Passe de trilha recebido por link: quem instalou depois cola a
-      // mensagem ou digita o código.
-      pad(
-        ProfileSection(
-          accent: AppRoles.reward,
-          glyph: CinematicGlyph.gift,
-          title: context.l10n.trailGiftProfileTitle,
-          caption: context.l10n.trailGiftProfileCaption,
-          trailing: CinematicIcon(
-            glyph: CinematicGlyph.chevron,
-            size: 14,
-            accent: Appearance.of(context).textSecondary,
-            framed: false,
+      // Assinante já tem todas as trilhas: no lugar de "Recebeu um passe?"
+      // fica o passe para conceder.
+      if (sub.isPeregrinoPlus)
+        pad(TrailGiftMonthCard(canGive: sub.canShareTrailGift))
+      else
+        // Passe de trilha recebido por link: quem instalou depois cola a
+        // mensagem ou digita o código.
+        pad(
+          ProfileSection(
+            accent: AppRoles.reward,
+            glyph: CinematicGlyph.gift,
+            title: context.l10n.trailGiftProfileTitle,
+            caption: context.l10n.trailGiftProfileCaption,
+            trailing: CinematicIcon(
+              glyph: CinematicGlyph.chevron,
+              size: 14,
+              accent: Appearance.of(context).textSecondary,
+              framed: false,
+            ),
+            onTap: () {
+              ActHaptics.tap();
+              enterTrailGiftCode(context);
+            },
           ),
-          onTap: () {
-            ActHaptics.tap();
-            enterTrailGiftCode(context);
-          },
         ),
-      ),
     ]);
 
     // Só no próprio perfil os cards mostram o olho de privacidade.
@@ -527,23 +513,105 @@ class _MeScreenState extends State<MeScreen> {
   }
 }
 
-/// Na Palavra: quatro números da relação com o texto (capítulos lidos,
-/// livros concluídos, favoritos, anotações); o toque abre a folha.
+/// Na Palavra no pé de Escrituras: guardados, anotações e enviados, cada
+/// linha abre a sua folha. Fora de Escrituras ([standalone]), o card antigo.
 class _NaPalavraLine extends StatelessWidget {
-  const _NaPalavraLine();
+  /// Card inteiro, fora de Escrituras (quando o perfil da caravana falta).
+  final bool standalone;
+
+  const _NaPalavraLine({this.standalone = false});
 
   @override
   Widget build(BuildContext context) {
     final progress = context.watch<ProgressService>();
-    return NaPalavraCard(
-      chapters: progress.readBibleChapters.length,
-      books: progress.booksFinishedOn.length,
-      favorites: progress.parseBookmarks().length,
-      notes: progress.parseNotes().length,
-      onTap: () {
-        ActHaptics.tap();
-        showAppSheet<void>(context, builder: (_) => const _NaPalavraSheet());
-      },
+    void open() {
+      ActHaptics.tap();
+      showAppSheet<void>(context, builder: (_) => const _NaPalavraSheet());
+    }
+
+    if (standalone) {
+      return NaPalavraCard(
+        chapters: progress.readBibleChapters.length,
+        books: progress.booksFinishedOn.length,
+        favorites: progress.parseBookmarks().length,
+        notes: progress.parseNotes().length,
+        onTap: open,
+      );
+    }
+    // No card: as três listas; cada linha abre a sua folha. Capítulos e
+    // livros já estão no topo de Escrituras.
+    void openList(String title, Widget list) {
+      ActHaptics.tap();
+      showAppSheet<void>(
+        context,
+        builder: (_) => _WordListSheet(title: title, child: list),
+      );
+    }
+
+    final l10n = context.l10n;
+    final lists = [
+      (
+        l10n.profileSavedVerses,
+        progress.parseBookmarks().length,
+        const _FavoritesSection(embedded: true, listOnly: true),
+      ),
+      // Anotações sem nenhuma não tem estado vazio: a linha some.
+      if (progress.parseNotes().isNotEmpty)
+        (
+          l10n.profileNotes,
+          progress.parseNotes().length,
+          const _NotesSection(listOnly: true),
+        ),
+      (
+        l10n.profileSharedVerses,
+        progress.sharedVerses.length,
+        const _SharedVersesSection(embedded: true, listOnly: true),
+      ),
+    ];
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        const SizedBox(height: AppSpace.sm),
+        for (final (i, (label, count, list)) in lists.indexed) ...[
+          if (i > 0) const RelicHairline(),
+          _FoldHeader(
+            label: label,
+            count: count,
+            open: false,
+            onTap: () => openList(label, list),
+          ),
+        ],
+      ],
+    );
+  }
+}
+
+/// Folha de uma lista de Na Palavra (guardados, anotações ou enviados).
+class _WordListSheet extends StatelessWidget {
+  final String title;
+  final Widget child;
+
+  const _WordListSheet({required this.title, required this.child});
+
+  @override
+  Widget build(BuildContext context) {
+    return AppSheetPanel(
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          AppSheetHeader(center: true, title: title),
+          const SizedBox(height: AppSpace.md),
+          Flexible(
+            child: ConstrainedBox(
+              constraints: BoxConstraints(
+                maxHeight: MediaQuery.sizeOf(context).height * 0.65,
+              ),
+              child: SingleChildScrollView(child: child),
+            ),
+          ),
+        ],
+      ),
     );
   }
 }
@@ -625,7 +693,10 @@ class _NaPalavraBlock extends StatelessWidget {
 class _FavoritesSection extends StatefulWidget {
   final bool embedded;
 
-  const _FavoritesSection({this.embedded = false});
+  /// Só a lista, já aberta (folha aberta pela linha do card).
+  final bool listOnly;
+
+  const _FavoritesSection({this.embedded = false, this.listOnly = false});
 
   @override
   State<_FavoritesSection> createState() => _FavoritesSectionState();
@@ -635,7 +706,7 @@ class _FavoritesSectionState extends State<_FavoritesSection> {
   Map<String, String> _namesByAbbrev = const {};
   Map<String, String> _verseByKey = const {};
   String? _loadedKeys;
-  bool _open = false;
+  late bool _open = widget.listOnly;
 
   static String _key(({String abbrev, int chapter, int verse}) b) =>
       '${b.abbrev}:${b.chapter}:${b.verse}';
@@ -690,7 +761,9 @@ class _FavoritesSectionState extends State<_FavoritesSection> {
     final content = Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        if (all.isEmpty)
+        if (widget.listOnly)
+          const SizedBox.shrink()
+        else if (all.isEmpty)
           CardHeader(label: context.l10n.profileSavedVerses)
         else
           _FoldHeader(
@@ -741,7 +814,10 @@ class _FavoritesSectionState extends State<_FavoritesSection> {
 
 /// Anotações por tema — filtro pela cor (ex.: só as promessas).
 class _NotesSection extends StatefulWidget {
-  const _NotesSection();
+  /// Só a lista, já aberta (folha aberta pela linha do card).
+  final bool listOnly;
+
+  const _NotesSection({this.listOnly = false});
 
   @override
   State<_NotesSection> createState() => _NotesSectionState();
@@ -749,7 +825,7 @@ class _NotesSection extends StatefulWidget {
 
 class _NotesSectionState extends State<_NotesSection> {
   Map<String, String> _namesByAbbrev = const {};
-  bool _open = false;
+  late bool _open = widget.listOnly;
   bool _namesRequested = false;
   BibleNoteTag? _filter;
 
@@ -784,12 +860,13 @@ class _NotesSectionState extends State<_NotesSection> {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        _FoldHeader(
-          label: context.l10n.profileNotes,
-          count: all.length,
-          open: _open,
-          onTap: () => setState(() => _open = !_open),
-        ),
+        if (!widget.listOnly)
+          _FoldHeader(
+            label: context.l10n.profileNotes,
+            count: all.length,
+            open: _open,
+            onTap: () => setState(() => _open = !_open),
+          ),
         _FoldBody(
           open: _open,
           child: Column(
@@ -935,7 +1012,10 @@ class _NoteRow extends StatelessWidget {
 class _SharedVersesSection extends StatefulWidget {
   final bool embedded;
 
-  const _SharedVersesSection({this.embedded = false});
+  /// Só a lista, já aberta (folha aberta pela linha do card).
+  final bool listOnly;
+
+  const _SharedVersesSection({this.embedded = false, this.listOnly = false});
 
   @override
   State<_SharedVersesSection> createState() => _SharedVersesSectionState();
@@ -944,7 +1024,7 @@ class _SharedVersesSection extends StatefulWidget {
 class _SharedVersesSectionState extends State<_SharedVersesSection> {
   Map<String, String> _texts = const {};
   String? _loaded;
-  bool _open = false;
+  late bool _open = widget.listOnly;
 
   void _schedule(List<String> refs) {
     final stamp = refs.join('|');
@@ -974,7 +1054,9 @@ class _SharedVersesSectionState extends State<_SharedVersesSection> {
     final content = Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        if (all.isEmpty)
+        if (widget.listOnly)
+          const SizedBox.shrink()
+        else if (all.isEmpty)
           CardHeader(label: context.l10n.profileSharedVerses)
         else
           _FoldHeader(
@@ -1157,6 +1239,52 @@ class _WordRow extends StatelessWidget {
                 const SizedBox(width: AppSpace.sm),
                 ListChevron(color: a.textFaint),
               ],
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/// Canto da capa: engrenagem que abre "Como a caravana te vê".
+class _CaravanPreviewButton extends StatelessWidget {
+  final VoidCallback onTap;
+
+  const _CaravanPreviewButton({required this.onTap});
+
+  @override
+  Widget build(BuildContext context) {
+    return Semantics(
+      button: true,
+      label: context.l10n.caravanPreviewTitle,
+      excludeSemantics: true,
+      child: GestureDetector(
+        behavior: HitTestBehavior.opaque,
+        onTap: () {
+          ActHaptics.tap();
+          onTap();
+        },
+        // Alvo de 44dp, círculo de 30 como o resto do canto da capa.
+        child: SizedBox(
+          width: 44,
+          height: 44,
+          child: Center(
+            child: Container(
+              width: 30,
+              height: 30,
+              decoration: BoxDecoration(
+                shape: BoxShape.circle,
+                color: AppRoles.presence.withValues(alpha: 0.12),
+                border: Border.all(
+                  color: AppRoles.presence.withValues(alpha: 0.55),
+                ),
+              ),
+              child: const Icon(
+                Icons.settings_outlined,
+                size: AppMetrics.iconSm,
+                color: AppRoles.presence,
+              ),
             ),
           ),
         ),

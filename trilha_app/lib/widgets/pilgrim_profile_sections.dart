@@ -333,6 +333,9 @@ class PilgrimProfileDetailSections extends StatelessWidget {
   /// esmaecidas, para o olho de cada card poder reabrir.
   final bool veilHidden;
 
+  /// Fim do card Escrituras: favoritos e anotações ("Na Palavra").
+  final Widget? scripturesFooter;
+
   const PilgrimProfileDetailSections({
     super.key,
     required this.profile,
@@ -348,6 +351,7 @@ class PilgrimProfileDetailSections extends StatelessWidget {
     this.onStartWalking,
     this.visitorPostcards,
     this.veilHidden = false,
+    this.scripturesFooter,
   });
 
   bool _visible(CaravanProfileSection section) =>
@@ -551,7 +555,8 @@ class PilgrimProfileDetailSections extends StatelessWidget {
     );
   }
 
-  Widget _escriturasPanel() => PilgrimScripturesCard(profile: profile);
+  Widget _escriturasPanel() =>
+      PilgrimScripturesCard(profile: profile, footer: scripturesFooter);
 }
 
 /// Escrituras: capítulos lidos, os dois Testamentos em barra e os livros
@@ -560,7 +565,10 @@ class PilgrimProfileDetailSections extends StatelessWidget {
 class PilgrimScripturesCard extends StatefulWidget {
   final CaravanPilgrimProfile profile;
 
-  const PilgrimScripturesCard({super.key, required this.profile});
+  /// Linha de favoritos e anotações, no pé do card.
+  final Widget? footer;
+
+  const PilgrimScripturesCard({super.key, required this.profile, this.footer});
 
   @override
   State<PilgrimScripturesCard> createState() => _PilgrimScripturesCardState();
@@ -607,14 +615,17 @@ class _PilgrimScripturesCardState extends State<PilgrimScripturesCard> {
       caption: caption,
       trailing: PrivacyEye(
         sections: const {CaravanProfileSection.bible},
+        alsoToggles: const {CaravanProfileSection.word},
         label: l10n.pilgrimScriptures,
       ),
-      child: books.isEmpty
+      child: books.isEmpty && widget.footer == null
           ? null
           : Column(
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
-                if (p.otChaptersTotal > 0 && p.ntChaptersTotal > 0) ...[
+                if (books.isNotEmpty &&
+                    p.otChaptersTotal > 0 &&
+                    p.ntChaptersTotal > 0) ...[
                   Row(
                     children: [
                       Expanded(
@@ -650,6 +661,13 @@ class _PilgrimScripturesCardState extends State<PilgrimScripturesCard> {
                       onTap: () => setState(() => _open = !_open),
                     ),
                   ),
+                ],
+                if (widget.footer case final footer?) ...[
+                  if (books.isNotEmpty) ...[
+                    const SizedBox(height: AppSpace.sm),
+                    RelicHairline(accent: AppRoles.navBible),
+                  ],
+                  footer,
                 ],
               ],
             ),
@@ -1725,6 +1743,100 @@ class PilgrimOwnerPrivacyBanner extends StatelessWidget {
 /// Na Palavra: capítulos, livros, favoritos e anotações em quatro números.
 /// No perfil próprio abre a folha com o conteúdo; na caravana só os números
 /// (o texto das notas nunca sai do aparelho).
+/// Pé do card Escrituras na caravana: guardados e anotações de quem é
+/// visitado (capítulos e livros já estão no card). O olho é o de
+/// Escrituras: o toque liga ou desliga os dois.
+class ScripturesWordRow extends StatelessWidget {
+  final int favorites;
+  final int notes;
+
+  const ScripturesWordRow({
+    super.key,
+    required this.favorites,
+    required this.notes,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = context.l10n;
+    return Padding(
+      padding: const EdgeInsets.only(top: AppSpace.md),
+      child: _WordStatTiles([
+        (CinematicGlyph.bookmark, favorites, l10n.profileSavedVerses),
+        (CinematicGlyph.pencil, notes, l10n.wordStatNotes),
+      ]),
+    );
+  }
+}
+
+class _WordStatTiles extends StatelessWidget {
+  final List<(CinematicGlyph, int, String)> stats;
+
+  const _WordStatTiles(this.stats);
+
+  @override
+  Widget build(BuildContext context) {
+    const accent = AppRoles.navBible;
+    final a = Appearance.of(context);
+    return Row(
+      children: [
+        for (final (i, (glyph, value, label)) in stats.indexed) ...[
+          if (i > 0) const SizedBox(width: AppSpace.sm),
+          Expanded(
+            child: Container(
+              padding: const EdgeInsets.symmetric(vertical: AppSpace.sm),
+              decoration: BoxDecoration(
+                borderRadius: BorderRadius.circular(AppRadii.md),
+                color: a.insetFill,
+                border: Border.all(
+                  color: accent.withValues(alpha: value > 0 ? 0.35 : 0.12),
+                ),
+              ),
+              child: Column(
+                children: [
+                  CinematicIcon(
+                    glyph: glyph,
+                    size: 18,
+                    accent: value > 0 ? a.ink(accent) : a.textFaint,
+                    framed: false,
+                  ),
+                  const SizedBox(height: 4),
+                  Text(
+                    '$value',
+                    style:
+                        AppTypography.title(
+                          size: 20,
+                          weight: FontWeight.w900,
+                          height: 1,
+                          color: value > 0 ? a.text : a.textFaint,
+                        ).copyWith(
+                          fontFeatures: const [FontFeature.liningFigures()],
+                        ),
+                  ),
+                  const SizedBox(height: 3),
+                  FittedBox(
+                    fit: BoxFit.scaleDown,
+                    child: Text(
+                      label.toUpperCase(),
+                      maxLines: 1,
+                      style: AppTypography.label(
+                        size: 9,
+                        letterSpacing: 0.8,
+                        weight: FontWeight.w900,
+                        color: a.textSecondary,
+                      ),
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          ),
+        ],
+      ],
+    );
+  }
+}
+
 class NaPalavraCard extends StatelessWidget {
   final int chapters;
   final int books;
@@ -1744,12 +1856,6 @@ class NaPalavraCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final l10n = context.l10n;
-    final stats = [
-      (CinematicGlyph.book, chapters, l10n.wordStatChapters),
-      (CinematicGlyph.library, books, l10n.wordStatBooks),
-      (CinematicGlyph.bookmark, favorites, l10n.wordStatFavorites),
-      (CinematicGlyph.pencil, notes, l10n.wordStatNotes),
-    ];
     const accent = AppRoles.navBible;
     final a = Appearance.of(context);
     return ProfileSection(
@@ -1773,62 +1879,12 @@ class NaPalavraCard extends StatelessWidget {
         ],
       ),
       onTap: onTap,
-      child: Row(
-        children: [
-          for (final (i, (glyph, value, label)) in stats.indexed) ...[
-            if (i > 0) const SizedBox(width: AppSpace.sm),
-            Expanded(
-              child: Container(
-                padding: const EdgeInsets.symmetric(vertical: AppSpace.sm),
-                decoration: BoxDecoration(
-                  borderRadius: BorderRadius.circular(AppRadii.md),
-                  color: a.insetFill,
-                  border: Border.all(
-                    color: accent.withValues(alpha: value > 0 ? 0.35 : 0.12),
-                  ),
-                ),
-                child: Column(
-                  children: [
-                    CinematicIcon(
-                      glyph: glyph,
-                      size: 18,
-                      accent: value > 0 ? a.ink(accent) : a.textFaint,
-                      framed: false,
-                    ),
-                    const SizedBox(height: 4),
-                    Text(
-                      '$value',
-                      style:
-                          AppTypography.title(
-                            size: 20,
-                            weight: FontWeight.w900,
-                            height: 1,
-                            color: value > 0 ? a.text : a.textFaint,
-                          ).copyWith(
-                            fontFeatures: const [FontFeature.liningFigures()],
-                          ),
-                    ),
-                    const SizedBox(height: 3),
-                    FittedBox(
-                      fit: BoxFit.scaleDown,
-                      child: Text(
-                        label.toUpperCase(),
-                        maxLines: 1,
-                        style: AppTypography.label(
-                          size: 9,
-                          letterSpacing: 0.8,
-                          weight: FontWeight.w900,
-                          color: a.textSecondary,
-                        ),
-                      ),
-                    ),
-                  ],
-                ),
-              ),
-            ),
-          ],
-        ],
-      ),
+      child: _WordStatTiles([
+        (CinematicGlyph.book, chapters, l10n.wordStatChapters),
+        (CinematicGlyph.library, books, l10n.wordStatBooks),
+        (CinematicGlyph.bookmark, favorites, l10n.profileSavedVerses),
+        (CinematicGlyph.pencil, notes, l10n.wordStatNotes),
+      ]),
     );
   }
 }

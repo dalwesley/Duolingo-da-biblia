@@ -227,24 +227,24 @@
     "es": "Alguien"
   },
   "inviteRoomShareText": {
-    "pt": "Entre no Stway com o código {code}.\n\nAinda não tem o app? Baixe: {installUrl}",
-    "en": "Join me on Stway with the code {code}.\n\nDon't have the app yet? Download it: {installUrl}",
-    "es": "Entra en Stway con el código {code}.\n\n¿Aún no tienes la app? Descárgala: {installUrl}",
+    "pt": "Sem pesquisar: Jonas foi engolido por uma baleia?\n\nSe disse sim… errou. Foi um \"grande peixe\". 😏 (Jonas 1:17)\n\nÉ isso o Stway: você lê a cena e o quiz te pega no detalhe.\n\nVem comigo? Meu código: {code}\n{installUrl}",
+    "en": "No googling: was Jonah swallowed by a whale?\n\nIf you said yes… wrong. It was a \"great fish\". 😏 (Jonah 1:17)\n\nThat's Stway: you read the scene, and the quiz catches you on the detail.\n\nCome with me? My code: {code}\n{installUrl}",
+    "es": "Sin buscar: ¿a Jonás se lo tragó una ballena?\n\nSi dijiste que sí… fallaste. Fue un \"gran pez\". 😏 (Jonás 1:17)\n\nEso es Stway: lees la escena y el quiz te atrapa en el detalle.\n\n¿Vienes conmigo? Mi código: {code}\n{installUrl}",
     "placeholders": {
       "code": "String",
       "installUrl": "String"
-    }
+    },
+    "description": "Share text sent from the user's own phone: first person, Bible gotcha hook first, no sender name."
   },
   "inviteCompanionShareText": {
-    "pt": "{name} te chamou pra caminhar junto no Stway.\nSem disputa — só presença.\n\nToque para aceitar (já tem o app):\n{link}\n\nAinda não tem o Stway? Baixe e toque no link de novo:\n{installUrl}",
-    "en": "{name} invited you to walk together on Stway.\nNo competition — just showing up.\n\nTap to accept (if you have the app):\n{link}\n\nDon't have Stway yet? Download it and tap the link again:\n{installUrl}",
-    "es": "{name} te invitó a caminar juntos en Stway.\nSin competir, solo presencia.\n\nToca para aceptar (si ya tienes la app):\n{link}\n\n¿Aún no tienes Stway? Descárgalo y toca el enlace otra vez:\n{installUrl}",
+    "pt": "Sem pesquisar: quem disse \"aonde quer que tu fores, eu irei\"?\n\nSe pensou num casal… errou. Foi Rute pra sogra, Noemi. 😏 (Rute 1:16)\n\nNo Stway você lê a cena e o quiz te pega nesses detalhes.\n\nQuer caminhar comigo? Sem ranking: um só anima o outro a não parar. 🤝\n\nJá tem o app? Aceita aqui: {link}\nAinda não tem? Baixa e toca no link de novo: {installUrl}",
+    "en": "No googling: who said \"where you go, I will go\"?\n\nIf you thought of a couple… wrong. It was Ruth to her mother-in-law, Naomi. 😏 (Ruth 1:16)\n\nOn Stway you read the scene, and the quiz catches you on details like that.\n\nWant to walk with me? No leaderboard: we just keep each other going. 🤝\n\nHave the app? Accept here: {link}\nNot yet? Download it and tap the link again: {installUrl}",
+    "es": "Sin buscar: ¿quién dijo \"a dondequiera que tú vayas, iré yo\"?\n\nSi pensaste en una pareja… fallaste. Fue Rut a su suegra, Noemí. 😏 (Rut 1:16)\n\nEn Stway lees la escena y el quiz te atrapa en esos detalles.\n\n¿Caminas conmigo? Sin ranking: solo nos animamos a no parar. 🤝\n\n¿Ya tienes la app? Acepta aquí: {link}\n¿Aún no? Descárgala y toca el enlace otra vez: {installUrl}",
     "placeholders": {
-      "name": "String",
       "link": "String",
       "installUrl": "String"
     },
-    "description": "Share text sent to a friend."
+    "description": "Share text sent from the user's own phone: first person, Bible gotcha hook first, no sender name."
   },
   "inviteCodeCopied": {
     "pt": "Código copiado",

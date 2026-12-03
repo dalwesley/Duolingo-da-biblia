@@ -535,21 +535,6 @@ class _WeeksTrendState extends State<_WeeksTrend>
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
           Row(
-            children: [
-              SectionLabel(l10n.profileLastThreeMonths),
-              const Spacer(),
-              Text(
-                l10n.profileDaysPerWeek,
-                style: AppTypography.body(
-                  size: 12,
-                  weight: FontWeight.w700,
-                  color: a.textSecondary,
-                ),
-              ),
-            ],
-          ),
-          const SizedBox(height: AppSpace.md),
-          Row(
             crossAxisAlignment: CrossAxisAlignment.end,
             children: [
               for (var g = 0; g < spans.length; g++) ...[

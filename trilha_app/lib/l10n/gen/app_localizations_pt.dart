@@ -856,6 +856,17 @@ class AppLocalizationsPt extends AppLocalizations {
   }
 
   @override
+  String caravanHiddenRanks(int count, int from, int to) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count peregrinos ($fromº ao $toº)',
+      one: '1 peregrino ($fromº)',
+    );
+    return '$_temp0';
+  }
+
+  @override
   String get caravanLeading => 'Você vai na frente da caravana';
 
   @override
@@ -1743,7 +1754,7 @@ class AppLocalizationsPt extends AppLocalizations {
   String get cornerActionFailed => 'Não foi possível concluir. Tente de novo.';
 
   @override
-  String get cornerArrivedMark => 'Chegou';
+  String get cornerArrivedMark => 'Já jogou';
 
   @override
   String get cornerAskRevenge => 'Pedir revanche';
@@ -1817,6 +1828,9 @@ class AppLocalizationsPt extends AppLocalizations {
   String cornerDeclinedBy(String name) {
     return '$name não aceitou desta vez.';
   }
+
+  @override
+  String get cornerDidNotPlay => 'Não jogou';
 
   @override
   String get cornerDifferentMode => 'Vocês não estão no mesmo modo.';
@@ -1904,7 +1918,7 @@ class AppLocalizationsPt extends AppLocalizations {
   String get cornerNoneLine => 'O desafio fechou no domingo.';
 
   @override
-  String get cornerOnTheWay => 'A caminho';
+  String get cornerOnTheWay => 'Falta jogar';
 
   @override
   String get cornerOtherPerson => 'A outra pessoa';
@@ -1931,6 +1945,9 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get cornerPickTitle => 'Quem você vai desafiar?';
+
+  @override
+  String get cornerPlayNow => 'Jogar agora';
 
   @override
   String cornerRecordArrived(int count) {
@@ -1996,12 +2013,17 @@ class AppLocalizationsPt extends AppLocalizations {
   }
 
   @override
+  String cornerRivalry(int mine, int theirs) {
+    return 'Confronto $mine × $theirs';
+  }
+
+  @override
   String cornerSameStretch(int count) {
     return 'Cada um na sua próxima cena até domingo. +$count passos para cada um que chegar.';
   }
 
   @override
-  String get cornerScoreMine => 'Seu placar';
+  String get cornerScoreMine => 'Seus desafios';
 
   @override
   String get cornerSendFailed =>
@@ -2054,7 +2076,7 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String cornerTheyAhead(String name) {
-    return '$name já chegou. Falta você.';
+    return '$name já jogou. Falta você.';
   }
 
   @override
@@ -2080,7 +2102,7 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String cornerWaitingArrival(String name) {
-    return 'Você chegou · esperando $name.';
+    return 'Você jogou · esperando $name.';
   }
 
   @override
@@ -2129,6 +2151,9 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get cornerYouLeft => 'Você saiu do desafio.';
+
+  @override
+  String get cornerYourTurn => 'Sua vez';
 
   @override
   String get crossingChip => 'Travessia';
@@ -3024,8 +3049,8 @@ class AppLocalizationsPt extends AppLocalizations {
   String get familyInvite => 'Convidar pelo link';
 
   @override
-  String familyInviteMessage(String name, String link) {
-    return '$name chamou você para o Peregrino+ da família no Stway. Toque para entrar: $link';
+  String familyInviteMessage(String link) {
+    return 'Sem pesquisar: quem era o irmão mais velho, Moisés ou Arão?\n\nSe disse Moisés… errou. Arão era 3 anos mais velho. 😏 (Êxodo 7:7)\n\nColoquei você no meu plano família do Stway 🎁 Todas as trilhas liberadas, sem você pagar nada.\n\nToca aqui pra entrar: $link';
   }
 
   @override
@@ -4406,8 +4431,8 @@ class AppLocalizationsPt extends AppLocalizations {
   String get inviteCodeHint => 'Código';
 
   @override
-  String inviteCompanionShareText(String name, String link, String installUrl) {
-    return '$name te chamou pra caminhar junto no Stway.\nSem disputa — só presença.\n\nToque para aceitar (já tem o app):\n$link\n\nAinda não tem o Stway? Baixe e toque no link de novo:\n$installUrl';
+  String inviteCompanionShareText(String link, String installUrl) {
+    return 'Sem pesquisar: quem disse \"aonde quer que tu fores, eu irei\"?\n\nSe pensou num casal… errou. Foi Rute pra sogra, Noemi. 😏 (Rute 1:16)\n\nNo Stway você lê a cena e o quiz te pega nesses detalhes.\n\nQuer caminhar comigo? Sem ranking: um só anima o outro a não parar. 🤝\n\nJá tem o app? Aceita aqui: $link\nAinda não tem? Baixa e toca no link de novo: $installUrl';
   }
 
   @override
@@ -4441,7 +4466,7 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String inviteRoomShareText(String code, String installUrl) {
-    return 'Entre no Stway com o código $code.\n\nAinda não tem o app? Baixe: $installUrl';
+    return 'Sem pesquisar: Jonas foi engolido por uma baleia?\n\nSe disse sim… errou. Foi um \"grande peixe\". 😏 (Jonas 1:17)\n\nÉ isso o Stway: você lê a cena e o quiz te pega no detalhe.\n\nVem comigo? Meu código: $code\n$installUrl';
   }
 
   @override
@@ -4595,11 +4620,11 @@ class AppLocalizationsPt extends AppLocalizations {
   }
 
   @override
-  String get juntosCaravanShareSubject => 'Venha pra caravana no Stway';
+  String get juntosCaravanShareSubject => 'Te desafio no Stway';
 
   @override
-  String juntosCaravanShareText(String name, String url) {
-    return '$name te chama pra caravana no Stway — aprenda a Bíblia em cenas curtas e caminhe junto no ranking.\n\nBaixe: $url';
+  String juntosCaravanShareText(String url) {
+    return 'Sem pesquisar: quem cortou o cabelo de Sansão?\n\nSe respondeu Dalila… errou. 😏 (Juízes 16:19)\n\nÉ isso o Stway: você lê a cena e o quiz te pega no detalhe que você nunca reparou.\n\nTe desafio: uma semana caminhando comigo, todo dia. Topa?\n$url';
   }
 
   @override
@@ -4923,7 +4948,7 @@ class AppLocalizationsPt extends AppLocalizations {
     String code,
     String storeUrl,
   ) {
-    return 'Entra no grupo \"$name\" no Stway.\nToque ou aponte a câmera:\n$url\n\nCódigo: $code\n\nA lista mostra quem caminhou nesta semana.\n\nAinda não tem o app? Baixe: $storeUrl';
+    return 'Sem pesquisar: qual fruta Eva comeu?\n\nSe respondeu maçã… a Bíblia não diz. 😏 (Gênesis 3:6)\n\nÉ isso o Stway: você lê a cena e o quiz te pega no detalhe.\n\nBora pro nosso grupo \"$name\"? A gente vê quem não deixa a semana passar em branco 👀\n$url\n(ou com o código $code)\n\nAinda não tem o app? $storeUrl';
   }
 
   @override
@@ -12525,7 +12550,7 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String trailGiftShareOpenText(String link, String code) {
-    return 'Te dei uma trilha do Peregrino+ no Stway 🎁 Você escolhe qual, e ela fica sua, inteira. Abre pelo link: $link\n\nAinda não tem o app? Instale, entre e toque em “Recebeu um passe de trilha?” no Perfil. Código: $code';
+    return 'Sem pesquisar: o que os magos deram a Jesus?\n\nOuro, incenso e mirra. Acertou? 😏 (Mateus 2:11)\n\nAgora é minha vez: te dei uma trilha do Stway, você escolhe qual 🎁 E ela fica sua, inteira.\n\nAbre aqui: $link\nAinda não tem o app? Instala, entra e toca em “Recebeu um passe de trilha?” no Perfil. Código: $code';
   }
 
   @override
@@ -12533,7 +12558,7 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String trailGiftShareText(String trail, String link, String code) {
-    return 'Liberei pra você a trilha $trail no Stway 🎁 É sua, inteira. Abre pelo link: $link\n\nAinda não tem o app? Instale, entre e toque em “Recebeu um passe de trilha?” no Perfil. Código: $code';
+    return 'Sem pesquisar: o que os magos deram a Jesus?\n\nOuro, incenso e mirra. Acertou? 😏 (Mateus 2:11)\n\nAgora é minha vez: te dei de presente a trilha $trail no Stway 🎁 Inteira, é sua.\n\nAbre aqui: $link\nAinda não tem o app? Instala, entra e toca em “Recebeu um passe de trilha?” no Perfil. Código: $code';
   }
 
   @override
@@ -13094,13 +13119,12 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String walkTogetherShareText(
-    String name,
     String title,
     String pitch,
     String start,
     String url,
   ) {
-    return '$name te chama para a estação $title no Stway.\n\n$pitch\nComeça em $start.\n\nVem junto nesta espera?\n\nAinda não tem o app?\n$url';
+    return 'Sem pesquisar: quantos magos visitaram Jesus?\n\nSe respondeu três… a Bíblia não diz. 😏 (Mateus 2:1)\n\nVem comigo no $title do Stway? Você lê a cena e o quiz te pega no detalhe.\n$pitch\nComeça em $start.\n\n$url';
   }
 
   @override

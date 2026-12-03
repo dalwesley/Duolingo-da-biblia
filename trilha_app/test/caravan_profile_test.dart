@@ -24,17 +24,32 @@ void main() {
 
     test('shouldShow hides from others when off', () {
       final prefs = const CaravanProfilePrefs().copyWithSection(
-        CaravanProfileSection.accuracy,
+        CaravanProfileSection.bible,
         false,
       );
       expect(
-        prefs.shouldShow(CaravanProfileSection.accuracy, isOwner: false),
+        prefs.shouldShow(CaravanProfileSection.bible, isOwner: false),
         isFalse,
       );
       expect(
-        prefs.shouldShow(CaravanProfileSection.accuracy, isOwner: true),
+        prefs.shouldShow(CaravanProfileSection.bible, isOwner: true),
         isTrue,
       );
+    });
+
+    test('cover numbers are always shown, even if hidden before', () {
+      final prefs = CaravanProfilePrefs.fromMap({
+        'ranking': false,
+        'daysAsLeader': false,
+        'accuracy': false,
+      });
+      for (final s in [
+        CaravanProfileSection.ranking,
+        CaravanProfileSection.daysAsLeader,
+        CaravanProfileSection.accuracy,
+      ]) {
+        expect(prefs.shouldShow(s, isOwner: false), isTrue, reason: s.name);
+      }
     });
   });
 

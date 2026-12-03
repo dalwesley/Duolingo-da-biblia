@@ -97,6 +97,9 @@ class LeagueScreen extends StatefulWidget {
   /// Sobe a cada toque em Juntos no menu. A aba volta para Caravana.
   final int caravanaVisit;
 
+  /// Sobe a cada toque no Desafio da Home: abre Companhia → Desafio.
+  final int desafioVisit;
+
   final VoidCallback? onOpenOwnProfile;
 
   /// Abre uma missão (desafio do canto) e volta para a missão de hoje
@@ -109,6 +112,7 @@ class LeagueScreen extends StatefulWidget {
     this.topBar,
     this.active = true,
     this.caravanaVisit = 0,
+    this.desafioVisit = 0,
     this.onOpenOwnProfile,
     this.onOpenMission,
     this.onGoToday,
@@ -184,6 +188,7 @@ class _LeagueScreenState extends State<LeagueScreen>
     super.initState();
     _enter = AnimationController(vsync: this, duration: AppMotion.scene)
       ..forward();
+    if (widget.desafioVisit > 0) _showDesafio();
     InviteDeepLinkService.instance.addListener(_onPendingInvite);
     WidgetsBinding.instance.addPostFrameCallback((_) {
       _settle().then((_) => _afterSettle());
@@ -197,12 +202,19 @@ class _LeagueScreenState extends State<LeagueScreen>
     if (widget.caravanaVisit != oldWidget.caravanaVisit) {
       _tab = _tabCaravana;
     }
+    if (widget.desafioVisit != oldWidget.desafioVisit) _showDesafio();
     if (widget.active && !oldWidget.active) {
       _consumePendingInvite();
       // Recarrega ranking ao abrir a aba — evita lista vazia se o 1º fetch
       // rodou antes do backend estar pronto ou falhou em silêncio.
       _settle().then((_) => _afterSettle());
     }
+  }
+
+  /// Companhia na metade do Desafio (veio da Home).
+  void _showDesafio() {
+    _tab = _tabCompanhia;
+    _companhiaPane = 1;
   }
 
   bool _pitchOpen = false;
@@ -830,14 +842,8 @@ class _LeagueScreenState extends State<LeagueScreen>
         : LeagueService.caravanWindow(
             me: me,
             top: _withoutBlocked(w.top),
-            above: _withoutBlocked(w.above),
             below: _withoutBlocked(w.below),
             ahead: w.ahead,
-            total: w.total,
-            reach: LeagueService.reachSteps(
-              monthSteps: progress.currentMonthSteps,
-              monthScenes: progress.currentMonthScenes,
-            ),
           );
     final peers = math.max(0, (w?.total ?? 0) - 1);
     final overallCompetitive = LeagueService.fieldIsCompetitive(peers);
@@ -876,6 +882,7 @@ class _LeagueScreenState extends State<LeagueScreen>
             myRank: userRank,
             total: w?.total ?? rows.length,
             online: _withoutBlocked(w?.online ?? const []),
+            nextAbove: _withoutBlocked(w?.above ?? const []).firstOrNull,
             me: me,
             onOpenOwnProfile: widget.onOpenOwnProfile,
             onSeeAll:
@@ -1222,9 +1229,8 @@ class _LeagueScreenState extends State<LeagueScreen>
   }
 
   Future<void> _shareCaravanInvite(BuildContext context) async {
-    final name = context.read<ProgressService>().realUserName;
     final l10n = context.l10n;
-    final who = name.isEmpty ? l10n.juntosSomeone : name;
+    // Sai do celular de quem convida: texto em 1ª pessoa, sem nome.
     // Link pessoal: quem entra por ele conta como convite seu (1 mês de
     // Peregrino+ se assinar). Sem rede na 1ª vez, vai o link da loja.
     final uid = context.read<BackendService>().uid;
@@ -1234,7 +1240,7 @@ class _LeagueScreenState extends State<LeagueScreen>
     final url = link ?? AppUpdateService.androidStoreUrl;
     await SharePlus.instance.share(
       ShareParams(
-        text: l10n.juntosCaravanShareText(who, url),
+        text: l10n.juntosCaravanShareText(url),
         subject: l10n.juntosCaravanShareSubject,
       ),
     );
@@ -3877,6 +3883,9 @@ class _LeaderboardBoard extends StatelessWidget {
   final LeagueEntry me;
   final VoidCallback? onOpenOwnProfile;
 
+  /// Quem está logo acima de você, mesmo escondido pelo `···`.
+  final LeagueEntry? nextAbove;
+
   /// Abre a Caravana inteira; `null` quando o cartão já mostra todos.
   final VoidCallback? onSeeAll;
 
@@ -3886,6 +3895,7 @@ class _LeaderboardBoard extends StatelessWidget {
     required this.total,
     required this.online,
     required this.me,
+    this.nextAbove,
     this.onOpenOwnProfile,
     this.onSeeAll,
   });
@@ -3898,7 +3908,14 @@ class _LeaderboardBoard extends StatelessWidget {
         if (r.entry != null) r.entry!,
     ];
     final upToday = LeagueService.placesUpToday(people);
-    final next = LeagueService.nextToPass(rows);
+    final next =
+        LeagueService.nextToPass(rows) ??
+        (nextAbove != null && myRank > 1
+            ? (
+                who: nextAbove!,
+                steps: math.max(1, nextAbove!.steps - me.steps + 1),
+              )
+            : null);
     final onlineNow = [
       if (me.isOnlineToday) (entry: me, rank: myRank),
       for (final p in online)
@@ -3969,13 +3986,24 @@ class _LeaderboardBoard extends StatelessWidget {
       ),
     );
 
+    // O `···` entre o topo e você diz quantos ficaram de fora (e quais
+    // posições) e abre a caravana toda.
     final children = <Widget>[header];
     var person = 0;
     for (var i = 0; i < rows.length; i++) {
       final r = rows[i];
       final entry = r.entry;
       if (entry == null) {
-        children.add(const _WindowGap());
+        final from = i > 0 ? rows[i - 1].rank + 1 : 1;
+        final to = i + 1 < rows.length ? rows[i + 1].rank - 1 : total;
+        children.add(
+          _WindowGap(
+            hidden: math.max(0, to - from + 1),
+            from: from,
+            to: to,
+            onTap: onSeeAll,
+          ),
+        );
         continue;
       }
       final nextRow = i + 1 < rows.length ? rows[i + 1].entry : null;
@@ -4018,22 +4046,49 @@ class _LeaderboardBoard extends StatelessWidget {
   }
 }
 
-/// `···` entre o pódio e o seu trecho.
+/// Quem ficou de fora entre o topo e você: quantos e quais posições. Toque abre a caravana toda.
 class _WindowGap extends StatelessWidget {
-  const _WindowGap();
+  final int hidden;
+  final int from;
+  final int to;
+  final VoidCallback? onTap;
+
+  const _WindowGap({
+    required this.hidden,
+    required this.from,
+    required this.to,
+    this.onTap,
+  });
 
   @override
   Widget build(BuildContext context) {
     final a = Appearance.of(context);
-    return Padding(
-      padding: const EdgeInsets.symmetric(vertical: 2),
-      child: Center(
-        child: Text(
-          '···',
-          style: AppTypography.title(
-            size: 18,
-            weight: FontWeight.w900,
-            color: a.textFaint,
+    final line = Expanded(
+      child: Container(height: 1, color: a.textFaint.withValues(alpha: 0.25)),
+    );
+    return Material(
+      color: Colors.transparent,
+      child: InkWell(
+        onTap: onTap,
+        borderRadius: BorderRadius.circular(AppRadii.pill),
+        child: Padding(
+          padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
+          child: Row(
+            children: [
+              line,
+              Padding(
+                padding: const EdgeInsets.symmetric(horizontal: 10),
+                child: Text(
+                  context.l10n.caravanHiddenRanks(hidden, from, to),
+                  style: AppTypography.label(
+                    size: 11,
+                    letterSpacing: 0,
+                    color: a.textFaint,
+                  ),
+                ),
+              ),
+              line,
+            ],
           ),
         ),
       ),

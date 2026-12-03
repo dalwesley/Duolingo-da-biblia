@@ -40,7 +40,9 @@ class InstallReferrerService {
       return (invite: null, passe: null);
     }
     final invite = InviteDeepLinkService.cleanInviteLinkCode(params['stway_i']);
-    final passe = InviteDeepLinkService.findTrailGiftCode(params['stway_passe']);
+    final passe = InviteDeepLinkService.findTrailGiftCode(
+      params['stway_passe'],
+    );
     return (invite: invite, passe: passe);
   }
 

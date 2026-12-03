@@ -618,6 +618,20 @@
       }
     }
   },
+  "caravanHiddenRanks": "{count, plural, =1{1 peregrino ({from}º)} other{{count} peregrinos ({from}º ao {to}º)}}",
+  "@caravanHiddenRanks": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "from": {
+        "type": "int"
+      },
+      "to": {
+        "type": "int"
+      }
+    }
+  },
   "caravanLeading": "Você vai na frente da caravana",
   "caravanNextToPass": "{steps, plural, =1{1 passo até {name}} other{{steps} passos até {name}}}",
   "@caravanNextToPass": {
@@ -1179,7 +1193,7 @@
     }
   },
   "cornerActionFailed": "Não foi possível concluir. Tente de novo.",
-  "cornerArrivedMark": "Chegou",
+  "cornerArrivedMark": "Já jogou",
   "cornerAskRevenge": "Pedir revanche",
   "cornerBoardEmptyBody": "Escolha alguém da caravana no mesmo modo e chame para o desafio. Cada um faz a próxima cena da sua trilha; quem chega até domingo ganha +{count} passos.",
   "@cornerBoardEmptyBody": {
@@ -1227,6 +1241,7 @@
       }
     }
   },
+  "cornerDidNotPlay": "Não jogou",
   "cornerDifferentMode": "Vocês não estão no mesmo modo.",
   "cornerFornalhaBusy": "Você já tem um desafio na Fornalha esperando.",
   "cornerFornalhaInvite": "Fornalha de amanhã: quem acerta mais",
@@ -1283,7 +1298,7 @@
   "cornerNoCorner": "Nenhuma trilha em andamento para o desafio.",
   "cornerNoneHeadline": "Ninguém chegou desta vez",
   "cornerNoneLine": "O desafio fechou no domingo.",
-  "cornerOnTheWay": "A caminho",
+  "cornerOnTheWay": "Falta jogar",
   "cornerOtherPerson": "A outra pessoa",
   "cornerOtherPersonLower": "a outra pessoa",
   "cornerPickBlockedOpen": "Você já tem um desafio aberto. Termine ou saia dele para chamar outra pessoa.",
@@ -1292,6 +1307,7 @@
   "cornerPickSearching": "Vendo a cena…",
   "cornerPickSubtitle": "Só dá para desafiar quem está no mesmo modo que você. Cada um faz a sua próxima cena.",
   "cornerPickTitle": "Quem você vai desafiar?",
+  "cornerPlayNow": "Jogar agora",
   "cornerRecordArrived": "{count, plural, =1{1 completa} other{{count} completas}}",
   "@cornerRecordArrived": {
     "placeholders": {
@@ -1369,6 +1385,17 @@
       }
     }
   },
+  "cornerRivalry": "Confronto {mine} × {theirs}",
+  "@cornerRivalry": {
+    "placeholders": {
+      "mine": {
+        "type": "int"
+      },
+      "theirs": {
+        "type": "int"
+      }
+    }
+  },
   "cornerSameStretch": "Cada um na sua próxima cena até domingo. +{count} passos para cada um que chegar.",
   "@cornerSameStretch": {
     "placeholders": {
@@ -1377,7 +1404,7 @@
       }
     }
   },
-  "cornerScoreMine": "Seu placar",
+  "cornerScoreMine": "Seus desafios",
   "cornerSendFailed": "Não foi possível enviar o convite. Tente de novo.",
   "cornerSomeone": "Alguém",
   "cornerStripIdle": "Nenhum nesta semana",
@@ -1416,7 +1443,7 @@
   "cornerTallyLost": "Perdeu",
   "cornerTallyTogether": "Juntos",
   "cornerTallyWon": "Ganhou",
-  "cornerTheyAhead": "{name} já chegou. Falta você.",
+  "cornerTheyAhead": "{name} já jogou. Falta você.",
   "@cornerTheyAhead": {
     "placeholders": {
       "name": {
@@ -1450,7 +1477,7 @@
   },
   "cornerTogether": "Chegaram juntos",
   "cornerTogetherLine": "Os dois fizeram a cena a tempo.",
-  "cornerWaitingArrival": "Você chegou · esperando {name}.",
+  "cornerWaitingArrival": "Você jogou · esperando {name}.",
   "@cornerWaitingArrival": {
     "placeholders": {
       "name": {
@@ -1502,6 +1529,7 @@
   "cornerWithdrawTitle": "Sair do desafio?",
   "cornerYouArrived": "Você chegou",
   "cornerYouLeft": "Você saiu do desafio.",
+  "cornerYourTurn": "Sua vez",
   "crossingChip": "Travessia",
   "@crossingChip": {
     "description": "Selo da cena-chefe (boss) na celebração"
@@ -1962,12 +1990,10 @@
   "familyErrorOther": "Você já está em outro plano de família. Saia dele no Perfil antes.",
   "familyErrorOwn": "Este é o seu próprio plano.",
   "familyInvite": "Convidar pelo link",
-  "familyInviteMessage": "{name} chamou você para o Peregrino+ da família no Stway. Toque para entrar: {link}",
+  "familyInviteMessage": "Sem pesquisar: quem era o irmão mais velho, Moisés ou Arão?\n\nSe disse Moisés… errou. Arão era 3 anos mais velho. 😏 (Êxodo 7:7)\n\nColoquei você no meu plano família do Stway 🎁 Todas as trilhas liberadas, sem você pagar nada.\n\nToca aqui pra entrar: {link}",
   "@familyInviteMessage": {
+    "description": "Share text sent from the user's own phone: first person, Bible gotcha hook first, no sender name.",
     "placeholders": {
-      "name": {
-        "type": "String"
-      },
       "link": {
         "type": "String"
       }
@@ -2958,13 +2984,10 @@
   "inviteCardInstallHint": "Já tem o app? Toque no link do convite.\nAinda não? Baixe o Stway e toque de novo.",
   "inviteCodeCopied": "Código copiado",
   "inviteCodeHint": "Código",
-  "inviteCompanionShareText": "{name} te chamou pra caminhar junto no Stway.\nSem disputa — só presença.\n\nToque para aceitar (já tem o app):\n{link}\n\nAinda não tem o Stway? Baixe e toque no link de novo:\n{installUrl}",
+  "inviteCompanionShareText": "Sem pesquisar: quem disse \"aonde quer que tu fores, eu irei\"?\n\nSe pensou num casal… errou. Foi Rute pra sogra, Noemi. 😏 (Rute 1:16)\n\nNo Stway você lê a cena e o quiz te pega nesses detalhes.\n\nQuer caminhar comigo? Sem ranking: um só anima o outro a não parar. 🤝\n\nJá tem o app? Aceita aqui: {link}\nAinda não tem? Baixa e toca no link de novo: {installUrl}",
   "@inviteCompanionShareText": {
-    "description": "Share text sent to a friend.",
+    "description": "Share text sent from the user's own phone: first person, Bible gotcha hook first, no sender name.",
     "placeholders": {
-      "name": {
-        "type": "String"
-      },
       "link": {
         "type": "String"
       },
@@ -2988,8 +3011,9 @@
   },
   "invitePreparing": "Preparando…",
   "inviteReadyTitle": "Seu convite está pronto",
-  "inviteRoomShareText": "Entre no Stway com o código {code}.\n\nAinda não tem o app? Baixe: {installUrl}",
+  "inviteRoomShareText": "Sem pesquisar: Jonas foi engolido por uma baleia?\n\nSe disse sim… errou. Foi um \"grande peixe\". 😏 (Jonas 1:17)\n\nÉ isso o Stway: você lê a cena e o quiz te pega no detalhe.\n\nVem comigo? Meu código: {code}\n{installUrl}",
   "@inviteRoomShareText": {
+    "description": "Share text sent from the user's own phone: first person, Bible gotcha hook first, no sender name.",
     "placeholders": {
       "code": {
         "type": "String"
@@ -3086,14 +3110,11 @@
       }
     }
   },
-  "juntosCaravanShareSubject": "Venha pra caravana no Stway",
-  "juntosCaravanShareText": "{name} te chama pra caravana no Stway — aprenda a Bíblia em cenas curtas e caminhe junto no ranking.\n\nBaixe: {url}",
+  "juntosCaravanShareSubject": "Te desafio no Stway",
+  "juntosCaravanShareText": "Sem pesquisar: quem cortou o cabelo de Sansão?\n\nSe respondeu Dalila… errou. 😏 (Juízes 16:19)\n\nÉ isso o Stway: você lê a cena e o quiz te pega no detalhe que você nunca reparou.\n\nTe desafio: uma semana caminhando comigo, todo dia. Topa?\n{url}",
   "@juntosCaravanShareText": {
-    "description": "Share text a friend sends; casual friend voice.",
+    "description": "Share text the user sends from their own phone; first person, casual friend voice. No sender name (the recipient already sees who sent it).",
     "placeholders": {
-      "name": {
-        "type": "String"
-      },
       "url": {
         "type": "String"
       }
@@ -3314,9 +3335,9 @@
   },
   "juntosRoomJoinedGeneric": "Você entrou no grupo.",
   "juntosRoomOptions": "Opções do grupo",
-  "juntosRoomShareText": "Entra no grupo \"{name}\" no Stway.\nToque ou aponte a câmera:\n{url}\n\nCódigo: {code}\n\nA lista mostra quem caminhou nesta semana.\n\nAinda não tem o app? Baixe: {storeUrl}",
+  "juntosRoomShareText": "Sem pesquisar: qual fruta Eva comeu?\n\nSe respondeu maçã… a Bíblia não diz. 😏 (Gênesis 3:6)\n\nÉ isso o Stway: você lê a cena e o quiz te pega no detalhe.\n\nBora pro nosso grupo \"{name}\"? A gente vê quem não deixa a semana passar em branco 👀\n{url}\n(ou com o código {code})\n\nAinda não tem o app? {storeUrl}",
   "@juntosRoomShareText": {
-    "description": "Share text a friend sends; casual friend voice.",
+    "description": "Share text sent from the user's own phone: first person, Bible gotcha hook first, no sender name.",
     "placeholders": {
       "name": {
         "type": "String"
@@ -8715,7 +8736,7 @@
   },
   "trailGiftSendFailed": "Não foi possível criar o passe. Tente de novo.",
   "trailGiftShareCta": "Compartilhar o passe",
-  "trailGiftShareOpenText": "Te dei uma trilha do Peregrino+ no Stway 🎁 Você escolhe qual, e ela fica sua, inteira. Abre pelo link: {link}\n\nAinda não tem o app? Instale, entre e toque em “Recebeu um passe de trilha?” no Perfil. Código: {code}",
+  "trailGiftShareOpenText": "Sem pesquisar: o que os magos deram a Jesus?\n\nOuro, incenso e mirra. Acertou? 😏 (Mateus 2:11)\n\nAgora é minha vez: te dei uma trilha do Stway, você escolhe qual 🎁 E ela fica sua, inteira.\n\nAbre aqui: {link}\nAinda não tem o app? Instala, entra e toca em “Recebeu um passe de trilha?” no Perfil. Código: {code}",
   "@trailGiftShareOpenText": {
     "placeholders": {
       "link": {
@@ -8727,7 +8748,7 @@
     }
   },
   "trailGiftShareSubject": "Uma trilha do Stway para você",
-  "trailGiftShareText": "Liberei pra você a trilha {trail} no Stway 🎁 É sua, inteira. Abre pelo link: {link}\n\nAinda não tem o app? Instale, entre e toque em “Recebeu um passe de trilha?” no Perfil. Código: {code}",
+  "trailGiftShareText": "Sem pesquisar: o que os magos deram a Jesus?\n\nOuro, incenso e mirra. Acertou? 😏 (Mateus 2:11)\n\nAgora é minha vez: te dei de presente a trilha {trail} no Stway 🎁 Inteira, é sua.\n\nAbre aqui: {link}\nAinda não tem o app? Instala, entra e toca em “Recebeu um passe de trilha?” no Perfil. Código: {code}",
   "@trailGiftShareText": {
     "placeholders": {
       "trail": {
@@ -9197,12 +9218,10 @@
       }
     }
   },
-  "walkTogetherShareText": "{name} te chama para a estação {title} no Stway.\n\n{pitch}\nComeça em {start}.\n\nVem junto nesta espera?\n\nAinda não tem o app?\n{url}",
+  "walkTogetherShareText": "Sem pesquisar: quantos magos visitaram Jesus?\n\nSe respondeu três… a Bíblia não diz. 😏 (Mateus 2:1)\n\nVem comigo no {title} do Stway? Você lê a cena e o quiz te pega no detalhe.\n{pitch}\nComeça em {start}.\n\n{url}",
   "@walkTogetherShareText": {
+    "description": "Share text sent from the user's own phone: first person, Bible gotcha hook first, no sender name. Magi hook fits Advent only; other seasons need their own.",
     "placeholders": {
-      "name": {
-        "type": "String"
-      },
       "title": {
         "type": "String"
       },

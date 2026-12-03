@@ -113,7 +113,7 @@ class _InviteQrSheetState extends State<_InviteQrSheet> {
           context.l10n.inviteRoomShareText(widget.code, _installUrl);
     }
     final text = context.l10n
-        .inviteCompanionShareText(_name, _inviteLink, _installUrl)
+        .inviteCompanionShareText(_inviteLink, _installUrl)
         .trim();
     return widget.trailGift
         ? '$text\n\n${context.l10n.inviteTrailGiftShareLine}'

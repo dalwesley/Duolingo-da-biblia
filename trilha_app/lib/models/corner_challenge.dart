@@ -81,6 +81,11 @@ class CornerCopy {
   static String daysLeft(int days) => _l.cornerDaysLeft(days);
   static String get arrivedMark => _l.cornerArrivedMark;
   static String get onTheWay => _l.cornerOnTheWay;
+  static String get yourTurn => _l.cornerYourTurn;
+  static String get playNow => _l.cornerPlayNow;
+  static String rivalry(int mine, int theirs) =>
+      _l.cornerRivalry(mine, theirs);
+  static String get didNotPlay => _l.cornerDidNotPlay;
   static String get leftMark => _l.cornerLeftMark;
 
   // Animação.

@@ -53,19 +53,18 @@
     "es": "Alguien"
   },
   "juntosCaravanShareText": {
-    "pt": "{name} te chama pra caravana no Stway — aprenda a Bíblia em cenas curtas e caminhe junto no ranking.\n\nBaixe: {url}",
-    "en": "{name} is inviting you to the caravan on Stway — learn the Bible in short scenes and walk together on the leaderboard.\n\nGet it: {url}",
-    "es": "{name} te invita a la caravana en Stway — aprende la Biblia en escenas cortas y camina junto en el ranking.\n\nDescárgala: {url}",
+    "pt": "Sem pesquisar: quem cortou o cabelo de Sansão?\n\nSe respondeu Dalila… errou. 😏 (Juízes 16:19)\n\nÉ isso o Stway: você lê a cena e o quiz te pega no detalhe que você nunca reparou.\n\nTe desafio: uma semana caminhando comigo, todo dia. Topa?\n{url}",
+    "en": "No googling: who cut Samson's hair?\n\nIf you said Delilah… wrong. 😏 (Judges 16:19)\n\nThat's Stway: you read the scene, and the quiz catches you on the detail you never noticed.\n\nI challenge you: one week walking with me, every day. You in?\n{url}",
+    "es": "Sin buscar: ¿quién le cortó el pelo a Sansón?\n\nSi dijiste Dalila… fallaste. 😏 (Jueces 16:19)\n\nEso es Stway: lees la escena y el quiz te atrapa en el detalle que nunca habías notado.\n\nTe desafío: una semana caminando conmigo, todos los días. ¿Te animas?\n{url}",
     "placeholders": {
-      "name": "String",
       "url": "String"
     },
-    "description": "Share text a friend sends; casual friend voice."
+    "description": "Share text the user sends from their own phone; first person, casual friend voice. No sender name (the recipient already sees who sent it)."
   },
   "juntosCaravanShareSubject": {
-    "pt": "Venha pra caravana no Stway",
-    "en": "Join the caravan on Stway",
-    "es": "Ven a la caravana en Stway"
+    "pt": "Te desafio no Stway",
+    "en": "I challenge you on Stway",
+    "es": "Te desafío en Stway"
   },
   "juntosCreateInviteError": {
     "pt": "Não foi possível criar o convite. Tente de novo.",
@@ -111,16 +110,16 @@
     "es": "Salir"
   },
   "juntosRoomShareText": {
-    "pt": "Entra no grupo \"{name}\" no Stway.\nToque ou aponte a câmera:\n{url}\n\nCódigo: {code}\n\nA lista mostra quem caminhou nesta semana.\n\nAinda não tem o app? Baixe: {storeUrl}",
-    "en": "Join the group \"{name}\" on Stway.\nTap or point your camera:\n{url}\n\nCode: {code}\n\nThe list shows who walked this week.\n\nDon't have the app yet? Get it: {storeUrl}",
-    "es": "Únete al grupo \"{name}\" en Stway.\nToca o apunta la cámara:\n{url}\n\nCódigo: {code}\n\nLa lista muestra quién caminó esta semana.\n\n¿Aún no tienes la app? Descárgala: {storeUrl}",
+    "pt": "Sem pesquisar: qual fruta Eva comeu?\n\nSe respondeu maçã… a Bíblia não diz. 😏 (Gênesis 3:6)\n\nÉ isso o Stway: você lê a cena e o quiz te pega no detalhe.\n\nBora pro nosso grupo \"{name}\"? A gente vê quem não deixa a semana passar em branco 👀\n{url}\n(ou com o código {code})\n\nAinda não tem o app? {storeUrl}",
+    "en": "No googling: what fruit did Eve eat?\n\nIf you said an apple… the Bible doesn't say. 😏 (Genesis 3:6)\n\nThat's Stway: you read the scene, and the quiz catches you on the detail.\n\nJoin our group \"{name}\"? We'll see who doesn't let the week slip by 👀\n{url}\n(or use the code {code})\n\nDon't have the app yet? {storeUrl}",
+    "es": "Sin buscar: ¿qué fruta comió Eva?\n\nSi dijiste manzana… la Biblia no lo dice. 😏 (Génesis 3:6)\n\nEso es Stway: lees la escena y el quiz te atrapa en el detalle.\n\n¿Te unes a nuestro grupo \"{name}\"? Vamos a ver quién no deja pasar la semana en blanco 👀\n{url}\n(o con el código {code})\n\n¿Aún no tienes la app? {storeUrl}",
     "placeholders": {
       "name": "String",
       "url": "String",
       "code": "String",
       "storeUrl": "String"
     },
-    "description": "Share text a friend sends; casual friend voice."
+    "description": "Share text sent from the user's own phone: first person, Bible gotcha hook first, no sender name."
   },
   "juntosRoomGoalTitle": {
     "pt": "Meta de passos do grupo",

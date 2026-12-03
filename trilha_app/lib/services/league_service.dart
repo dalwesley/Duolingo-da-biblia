@@ -609,74 +609,30 @@ class LeagueService extends ChangeNotifier {
     return shown;
   }
 
-  /// Caravana até este tamanho aparece inteira no cartão.
-  static const windowShowAll = 8;
+  /// Quantos do topo e quantos abaixo de você aparecem no cartão.
+  static const windowSide = 10;
 
-  /// Pódio sempre visível acima do trecho.
-  static const windowPodium = 3;
-
-  /// Vizinhos acima: "alcançáveis" em até tantas cenas.
-  static const reachScenes = 3;
-
-  /// Passos por cena quando ainda não há média própria no mês.
-  static const fallbackSceneSteps = 60;
-
-  /// Passos que [reachScenes] cenas rendem para quem tem [monthSteps] em
-  /// [monthScenes] cenas no mês.
-  static int reachSteps({required int monthSteps, required int monthScenes}) {
-    final perScene = monthScenes > 0 && monthSteps > 0
-        ? (monthSteps / monthScenes).round()
-        : fallbackSceneSteps;
-    return reachScenes * perScene.clamp(20, 200);
-  }
-
-  /// O trecho do cartão: pódio, `···` (linha `null`) e você com os vizinhos
-  /// — sempre umas 8 linhas, com 10 ou 10 mil pessoas. Puro, testável.
+  /// O cartão: os [windowSide] primeiros, `···` (linha `null`) se houver
+  /// gente entre eles e você, você, e os [windowSide] logo abaixo de você.
+  /// Puro, testável.
   ///
-  /// [top] vem do 1º para baixo, [above]/[below] do mais perto para o mais
-  /// longe; nenhuma lista traz [me]. [ahead] = quantos têm mais passos que
-  /// [me]; [total] conta [me].
+  /// [top] vem do 1º para baixo e [below] do mais perto para o mais longe;
+  /// nenhuma traz [me]. [ahead] = quantos têm mais passos que [me].
   static List<({LeagueEntry? entry, int rank})> caravanWindow({
     required LeagueEntry me,
     required List<LeagueEntry> top,
-    required List<LeagueEntry> above,
     required List<LeagueEntry> below,
     required int ahead,
-    required int total,
-    required int reach,
   }) {
     final myRank = ahead + 1;
-    // Caravana pequena ou eu perto do topo: uma lista só, sem buraco.
-    if (total <= windowShowAll || myRank <= windowShowAll - 1) {
-      final sorted = [...top, me]..sort(_compareEntries);
-      final upTo = total <= windowShowAll
-          ? sorted.length
-          : math.max(windowPodium + 2, sorted.indexOf(me) + 2);
-      return [
-        for (var i = 0; i < math.min(upTo, sorted.length); i++)
-          (entry: sorted[i], rank: i + 1),
-      ];
-    }
-
-    // Acima: só quem dá para alcançar (no máximo 2); o mais perto sempre.
-    final reachable = [
-      for (final p in above.take(2))
-        if (p.steps - me.steps <= reach) p,
+    final shownTop = math.min(windowSide, math.min(ahead, top.length));
+    return [
+      for (var i = 0; i < shownTop; i++) (entry: top[i], rank: i + 1),
+      if (myRank - 1 > shownTop) (entry: null, rank: 0),
+      (entry: me, rank: myRank),
+      for (var j = 0; j < math.min(windowSide, below.length); j++)
+        (entry: below[j], rank: myRank + 1 + j),
     ];
-    final shownAbove = reachable.isEmpty ? above.take(1).toList() : reachable;
-    final rows = <({LeagueEntry? entry, int rank})>[
-      for (var i = 0; i < math.min(windowPodium, top.length); i++)
-        (entry: top[i], rank: i + 1),
-    ];
-    final firstAboveRank = myRank - shownAbove.length;
-    if (firstAboveRank > windowPodium + 1) rows.add((entry: null, rank: 0));
-    for (var i = shownAbove.length - 1; i >= 0; i--) {
-      final rank = myRank - 1 - i;
-      if (rank > windowPodium) rows.add((entry: shownAbove[i], rank: rank));
-    }
-    rows.add((entry: me, rank: myRank));
-    if (below.isNotEmpty) rows.add((entry: below.first, rank: myRank + 1));
-    return rows;
   }
 
   /// Quem passar primeiro: o vizinho logo acima em [rows] e quantos passos

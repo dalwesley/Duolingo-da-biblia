@@ -54,6 +54,15 @@ extension CaravanProfileSectionX on CaravanProfileSection {
     };
   }
 
+  /// Números da capa (posição, dias no topo, acerto): sempre à mostra,
+  /// sem olho (12/2026). Quem tinha escondido volta a mostrar.
+  bool get mandatory => switch (this) {
+    CaravanProfileSection.ranking ||
+    CaravanProfileSection.daysAsLeader ||
+    CaravanProfileSection.accuracy => true,
+    _ => false,
+  };
+
   /// Seções que nascem escondidas (eram privadas antes do olho).
   bool get optIn => switch (this) {
     CaravanProfileSection.study ||
@@ -72,7 +81,7 @@ class CaravanProfilePrefs {
     : visibility = visibility ?? const {};
 
   bool isVisible(CaravanProfileSection section) =>
-      visibility[section] ?? !section.optIn;
+      section.mandatory || (visibility[section] ?? !section.optIn);
 
   CaravanProfilePrefs copyWithSection(
     CaravanProfileSection section,

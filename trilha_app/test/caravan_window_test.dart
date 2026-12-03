@@ -15,66 +15,40 @@ List<String> _names(List<({LeagueEntry? entry, int rank})> rows) => [
 
 void main() {
   group('caravanWindow', () {
-    test('small caravan shows everyone in order', () {
+    test('near the top: one list, no gap', () {
       final rows = LeagueService.caravanWindow(
         me: _meAt(300),
         top: [_p('a', 900), _p('b', 500), _p('c', 100)],
-        above: const [],
-        below: const [],
+        below: [_p('c', 100)],
         ahead: 2,
-        total: 4,
-        reach: 180,
       );
       expect(_names(rows), ['1:a', '2:b', '3:me', '4:c']);
     });
 
-    test('near the top: one list, no gap, one below me', () {
-      final top = [for (var i = 0; i < 8; i++) _p('p$i', 1000 - i * 100)];
-      final rows = LeagueService.caravanWindow(
-        me: _meAt(650),
-        top: top,
-        above: const [],
-        below: const [],
-        ahead: 4,
-        total: 500,
-        reach: 180,
-      );
-      expect(_names(rows), ['1:p0', '2:p1', '3:p2', '4:p3', '5:me', '6:p4']);
-    });
-
-    test('far down: podium, gap, reachable neighbours, me, one below', () {
+    test('far down: top ten, gap, me, ten below', () {
       final rows = LeagueService.caravanWindow(
         me: _meAt(300),
-        top: [_p('a', 5000), _p('b', 4000), _p('c', 3000), _p('d', 2900)],
-        above: [_p('n1', 320), _p('n2', 420), _p('n3', 900)],
-        below: [_p('s1', 290), _p('s2', 10)],
+        top: [for (var i = 0; i < 10; i++) _p('t$i', 9000 - i * 100)],
+        below: [for (var i = 0; i < 12; i++) _p('d$i', 290 - i * 10)],
         ahead: 47,
-        total: 1000,
-        reach: 180,
       );
       expect(_names(rows), [
-        '1:a',
-        '2:b',
-        '3:c',
+        for (var i = 0; i < 10; i++) '${i + 1}:t$i',
         '···',
-        '46:n2',
-        '47:n1',
         '48:me',
-        '49:s1',
+        for (var i = 0; i < 10; i++) '${49 + i}:d$i',
       ]);
     });
 
-    test('nobody within reach still shows the nearest above', () {
+    test('right after the top ten: no gap', () {
       final rows = LeagueService.caravanWindow(
-        me: _meAt(100),
-        top: [_p('a', 5000), _p('b', 4000), _p('c', 3000)],
-        above: [_p('n1', 900), _p('n2', 1200)],
+        me: _meAt(10),
+        top: [for (var i = 0; i < 10; i++) _p('t$i', 900 - i)],
         below: const [],
-        ahead: 20,
-        total: 21,
-        reach: 180,
+        ahead: 10,
       );
-      expect(_names(rows), ['1:a', '2:b', '3:c', '···', '20:n1', '21:me']);
+      expect(_names(rows).contains('···'), isFalse);
+      expect(_names(rows).last, '11:me');
     });
   });
 
@@ -82,25 +56,13 @@ void main() {
     final rows = LeagueService.caravanWindow(
       me: _meAt(300),
       top: [_p('a', 323)],
-      above: const [],
       below: const [],
       ahead: 1,
-      total: 2,
-      reach: 180,
     );
     final next = LeagueService.nextToPass(rows)!;
     expect(next.who.name, 'a');
     expect(next.steps, 24);
-    expect(
-      LeagueService.nextToPass([(entry: _meAt(9), rank: 1)]),
-      isNull,
-    );
-  });
-
-  test('reachSteps uses own average, clamped', () {
-    expect(LeagueService.reachSteps(monthSteps: 600, monthScenes: 10), 180);
-    expect(LeagueService.reachSteps(monthSteps: 0, monthScenes: 0), 180);
-    expect(LeagueService.reachSteps(monthSteps: 5000, monthScenes: 2), 600);
+    expect(LeagueService.nextToPass([(entry: _meAt(9), rank: 1)]), isNull);
   });
 
   test('goal scales with last month and reveals by milestones', () {

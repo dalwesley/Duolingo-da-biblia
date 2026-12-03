@@ -77,11 +77,11 @@ class CloudPlayer {
 /// O trecho da Caravana do mês que o cartão precisa (ver
 /// [BackendService.fetchCaravanWindow]). Listas sem o próprio usuário.
 class CaravanWindow {
-  /// Quantos do topo vêm numa leitura — cobre a Caravana pequena inteira.
-  static const topFetch = 8;
+  /// Quantos do topo vêm numa leitura (os primeiros do cartão).
+  static const topFetch = LeagueService.windowSide;
 
-  /// Vizinhos buscados de cada lado (o cartão escolhe quantos mostrar).
-  static const neighborFetch = 3;
+  /// Vizinhos buscados de cada lado (o cartão mostra todos).
+  static const neighborFetch = LeagueService.windowSide;
 
   /// Quem passou por aqui hoje (para os rostos do cartão).
   static const onlineFetch = 12;
@@ -2764,25 +2764,24 @@ class BackendService extends ChangeNotifier {
         (results[3] as QuerySnapshot<Map<String, dynamic>>).docs,
       );
 
-      var above = const <CloudPlayer>[];
-      var below = const <CloudPlayer>[];
-      // Fora do topo baixado: busca os vizinhos pelos passos.
-      if (ahead >= CaravanWindow.topFetch - 1) {
-        final near = await Future.wait([
-          players
-              .where('xp', isGreaterThan: mySteps)
-              .orderBy('xp')
-              .limit(CaravanWindow.neighborFetch)
-              .get(),
-          players
-              .where('xp', isLessThanOrEqualTo: mySteps)
-              .orderBy('xp', descending: true)
-              .limit(CaravanWindow.neighborFetch + 1)
-              .get(),
-        ]);
-        above = _mapCloudPlayers(near[0].docs);
-        below = _mapCloudPlayers(near[1].docs);
-      }
+      // Logo abaixo de mim (empate em passos fica abaixo, como na conta
+      // de [ahead]) e quem está logo acima (para "N passos até X").
+      final near = await Future.wait([
+        players
+            .where('xp', isGreaterThan: mySteps)
+            .orderBy('xp')
+            .limit(1)
+            .get(),
+        players
+            .where('xp', isLessThanOrEqualTo: mySteps)
+            .orderBy('xp', descending: true)
+            .limit(CaravanWindow.neighborFetch + 1)
+            .get(),
+      ]);
+      final above = _mapCloudPlayers(near[0].docs);
+      final below = _mapCloudPlayers(
+        near[1].docs,
+      ).take(CaravanWindow.neighborFetch).toList();
       // O selo + só de quem aparece no cartão (e de mim).
       final plus = await _plusAmong([
         ...top.take(CaravanWindow.topFetch).map((p) => p.uid),

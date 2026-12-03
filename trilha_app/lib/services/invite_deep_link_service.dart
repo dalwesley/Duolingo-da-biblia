@@ -106,7 +106,8 @@ class InviteDeepLinkService extends ChangeNotifier {
     } else if (uri.scheme == 'https' || uri.scheme == 'http') {
       final i = segs.indexWhere((s) => s.toLowerCase() == inviteLinkHost);
       if (i >= 0) {
-        candidate = _query(uri, 'c') ?? (i + 1 < segs.length ? segs[i + 1] : null);
+        candidate =
+            _query(uri, 'c') ?? (i + 1 < segs.length ? segs[i + 1] : null);
       }
     }
     return cleanInviteLinkCode(candidate);

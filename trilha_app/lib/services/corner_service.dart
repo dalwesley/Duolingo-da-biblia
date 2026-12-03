@@ -317,8 +317,8 @@ class CornerService extends ChangeNotifier {
   }
 
   Future<bool> accept(String id) async {
-    final kind = mine.where((c) => c.id == id).firstOrNull?.kind ??
-        CornerKind.scenes;
+    final kind =
+        mine.where((c) => c.id == id).firstOrNull?.kind ?? CornerKind.scenes;
     if (isBusy(except: id, kind: kind)) {
       lastError = CornerCopy.busyAccept;
       notifyListeners();

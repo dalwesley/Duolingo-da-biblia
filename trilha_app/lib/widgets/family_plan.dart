@@ -754,7 +754,6 @@ class _FamilyPlanCardState extends State<FamilyPlanCard> {
 
   Future<void> _share(BuildContext context, FamilyPlan plan) async {
     final l10n = context.l10n;
-    final name = context.read<ProgressService>().publicUserName;
     final link = InviteDeepLinkService.familyHttpsUrl(plan.inviteCode);
     unawaited(
       AnalyticsService.instance.logEvent('family_invite', {
@@ -762,7 +761,7 @@ class _FamilyPlanCardState extends State<FamilyPlanCard> {
       }),
     );
     await SharePlus.instance.share(
-      ShareParams(text: l10n.familyInviteMessage(name, link)),
+      ShareParams(text: l10n.familyInviteMessage(link)),
     );
   }
 

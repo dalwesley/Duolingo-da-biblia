@@ -96,8 +96,9 @@ class _ExerciseFeedbackDialogState extends State<ExerciseFeedbackDialog>
   late final AnimationController _auto;
 
   /// Ligado/desligado e duração vêm de [AutoAdvancePrefs] (Configurações).
-  bool? get _autoPref =>
-      AutoAdvancePrefs.instance.loaded ? AutoAdvancePrefs.instance.enabled : null;
+  bool? get _autoPref => AutoAdvancePrefs.instance.loaded
+      ? AutoAdvancePrefs.instance.enabled
+      : null;
   bool _advanced = false;
 
   /// Tocou no painel: a pessoa quer ler com calma, a contagem para de vez.

@@ -28,9 +28,9 @@ import 'profile_privacy.dart';
 import 'profile_section.dart';
 import 'ui_primitives.dart';
 
-/// Perfil · "Meu estudo": o olhar de leitor em quatro camadas — o acerto
+/// Perfil · "Meu estudo": o olhar de leitor em três camadas — o acerto
 /// de primeira num anel, as três profundidades (Observação → Compreensão →
-/// Interpretação) como colunas, as últimas semanas e o mapa dos gestos
+/// Interpretação) como colunas e o mapa dos gestos
 /// (Peregrino+, [plusOpen]). Erros explicados são de todos.
 class ProfileAccuracyCard extends StatelessWidget {
   final bool plusOpen;
@@ -76,7 +76,6 @@ class ProfileAccuracyCard extends StatelessWidget {
     final lifeT = v == null
         ? progress!.lifetimeQuestionsAnswered
         : visitorAnswered;
-    final weeksEmpty = !weekTotal.values.any((n) => n > 0);
     final overall = lifeT > 0
         ? Accuracy(lifeC, lifeT)
         : Accuracy(
@@ -128,12 +127,6 @@ class ProfileAccuracyCard extends StatelessWidget {
             _Label(l10n.studyDepthTitle),
             const SizedBox(height: AppSpace.sm),
             _DepthPillars(byMode: stats.byMode),
-            if (v == null || !weeksEmpty) ...[
-              const SizedBox(height: AppSpace.lg),
-              _Label(l10n.studyWeeksTitle),
-              const SizedBox(height: AppSpace.sm),
-              _WeeksBars(correct: weekCorrect, total: weekTotal),
-            ],
             const SizedBox(height: AppSpace.lg),
             _Label(l10n.studyGesturesTitle),
             if (v == null && plusOpen && stats.byGesture.isNotEmpty) ...[
@@ -503,105 +496,6 @@ class _DepthPillars extends StatelessWidget {
                         ),
                       ],
                     ),
-                  );
-                },
-              ),
-            ),
-          ],
-        ],
-      ),
-    );
-  }
-}
-
-/// Acerto das últimas 8 semanas (todas as profundidades), a atual acesa.
-class _WeeksBars extends StatelessWidget {
-  final Map<String, int> correct;
-  final Map<String, int> total;
-
-  const _WeeksBars({required this.correct, required this.total});
-
-  static const weeks = 8;
-
-  @override
-  Widget build(BuildContext context) {
-    final a = Appearance.of(context);
-    final now = DateTime.now();
-    final keys = [
-      for (var i = weeks - 1; i >= 0; i--)
-        ReadingGrowth.weekKey(now.subtract(Duration(days: 7 * i))),
-    ];
-    final c = <String, int>{}, t = <String, int>{};
-    for (final e in total.entries) {
-      final w = e.key.split('.').first;
-      t[w] = (t[w] ?? 0) + e.value;
-      c[w] = (c[w] ?? 0) + (correct[e.key] ?? 0);
-    }
-    if (keys.every((w) => (t[w] ?? 0) == 0)) {
-      return Row(
-        children: [
-          CinematicIcon(
-            glyph: CinematicGlyph.seed,
-            size: 13,
-            accent: a.textSecondary,
-            framed: false,
-          ),
-          const SizedBox(width: 6),
-          Expanded(
-            child: Text(
-              context.l10n.studyWeeksEmpty,
-              style: AppTypography.body(size: 12, color: a.textSecondary),
-            ),
-          ),
-        ],
-      );
-    }
-    const h = 52.0;
-    return SizedBox(
-      height: h + 16,
-      child: Row(
-        crossAxisAlignment: CrossAxisAlignment.end,
-        children: [
-          for (final (i, w) in keys.indexed) ...[
-            if (i > 0) const SizedBox(width: 6),
-            Expanded(
-              child: Builder(
-                builder: (context) {
-                  final tot = t[w] ?? 0;
-                  final pct = tot == 0 ? 0 : ((c[w] ?? 0) * 100 / tot).round();
-                  final current = i == keys.length - 1;
-                  final tone = _tierColor(pct, a);
-                  return Column(
-                    mainAxisAlignment: MainAxisAlignment.end,
-                    children: [
-                      if (tot > 0)
-                        Text(
-                          '$pct',
-                          style: AppTypography.label(
-                            size: 9,
-                            weight: FontWeight.w900,
-                            color: current ? a.text : a.textFaint,
-                          ),
-                        ),
-                      const SizedBox(height: 2),
-                      Container(
-                        height: tot == 0 ? 4 : math.max(6, h * pct / 100),
-                        decoration: BoxDecoration(
-                          borderRadius: BorderRadius.circular(3),
-                          color: tot == 0
-                              ? a.progressTrack
-                              : tone.withValues(alpha: current ? 1 : 0.55),
-                          boxShadow: current && tot > 0
-                              ? [
-                                  BoxShadow(
-                                    color: tone.withValues(alpha: 0.5),
-                                    blurRadius: 8,
-                                  ),
-                                ]
-                              : null,
-                        ),
-                      ),
-                    ],
                   );
                 },
               ),

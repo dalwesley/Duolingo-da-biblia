@@ -63,14 +63,38 @@
     }
   },
   "cornerArrivedMark": {
-    "pt": "Chegou",
-    "en": "Arrived",
-    "es": "Llegó"
+    "pt": "Já jogou",
+    "en": "Played",
+    "es": "Ya jugó"
   },
   "cornerOnTheWay": {
-    "pt": "A caminho",
-    "en": "On the way",
-    "es": "En camino"
+    "pt": "Falta jogar",
+    "en": "Yet to play",
+    "es": "Falta jugar"
+  },
+  "cornerPlayNow": {
+    "pt": "Jogar agora",
+    "en": "Play now",
+    "es": "Jugar ahora"
+  },
+  "cornerRivalry": {
+    "pt": "Confronto {mine} × {theirs}",
+    "en": "Head-to-head {mine} × {theirs}",
+    "es": "Duelo {mine} × {theirs}",
+    "placeholders": {
+      "mine": "int",
+      "theirs": "int"
+    }
+  },
+  "cornerYourTurn": {
+    "pt": "Sua vez",
+    "en": "Your move",
+    "es": "Tu turno"
+  },
+  "cornerDidNotPlay": {
+    "pt": "Não jogou",
+    "en": "Didn't play",
+    "es": "No jugó"
   },
   "cornerLeftMark": {
     "pt": "Saiu",
@@ -239,17 +263,17 @@
     }
   },
   "cornerWaitingArrival": {
-    "pt": "Você chegou · esperando {name}.",
-    "en": "You arrived · waiting for {name}.",
-    "es": "Llegaste · esperando a {name}.",
+    "pt": "Você jogou · esperando {name}.",
+    "en": "You played · waiting for {name}.",
+    "es": "Jugaste · esperando a {name}.",
     "placeholders": {
       "name": "String"
     }
   },
   "cornerTheyAhead": {
-    "pt": "{name} já chegou. Falta você.",
-    "en": "{name} already arrived. You're next.",
-    "es": "{name} ya llegó. Faltas tú.",
+    "pt": "{name} já jogou. Falta você.",
+    "en": "{name} already played. Your move.",
+    "es": "{name} ya jugó. Te toca.",
     "placeholders": {
       "name": "String"
     }
@@ -584,9 +608,9 @@
     }
   },
   "cornerScoreMine": {
-    "pt": "Seu placar",
-    "en": "Your record",
-    "es": "Tu marcador"
+    "pt": "Seus desafios",
+    "en": "Your challenges",
+    "es": "Tus desafíos"
   },
   "cornerPickBlockedOpen": {
     "pt": "Você já tem um desafio aberto. Termine ou saia dele para chamar outra pessoa.",

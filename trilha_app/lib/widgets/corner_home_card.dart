@@ -192,6 +192,13 @@ class CornerHomeCard extends StatelessWidget {
       ],
     ];
 
+    // Revanche vira selo, não prefixo — sob as espadas, entre os nomes.
+    final revengeBadge = SoftBadge(
+      text: CornerCopy.revenge,
+      glyph: fornalha ? CinematicGlyph.flame : CinematicGlyph.sword,
+      accent: fornalha ? cornerFornalhaEmber : AppRoles.reward,
+    );
+
     // Aba Desafio: sair é botão no pé do card, não solto embaixo.
     final withdrawInCard = actionsBelow && !incoming && canWithdraw;
 
@@ -220,6 +227,7 @@ class CornerHomeCard extends StatelessWidget {
               ),
             ),
           CornerPairRow(
+            centerBelow: challenge.revenge ? revengeBadge : null,
             myName: myName,
             theirName: theirName,
             myPhoto: backend.userPhotoUrl,
@@ -234,6 +242,7 @@ class CornerHomeCard extends StatelessWidget {
             meLeft: meLeft,
             themLeft: themLeft,
             showStatus: live || settled,
+            open: live,
             meDays: (live || settled) && !fornalha
                 ? challenge.myWalkDays(uid, progress.playDates)
                 : null,
@@ -241,18 +250,13 @@ class CornerHomeCard extends StatelessWidget {
                 ? challenge.daysOf(challenge.peerId(uid)).length
                 : null,
           ),
-          const SizedBox(height: AppSpace.lg),
-          // Centralizado sob os dois retratos; revanche vira selo, não prefixo.
-          if (challenge.revenge) ...[
-            Center(
-              child: SoftBadge(
-                text: CornerCopy.revenge,
-                glyph: fornalha ? CinematicGlyph.flame : CinematicGlyph.flag,
-                accent: fornalha ? cornerFornalhaEmber : AppRoles.reward,
-              ),
-            ),
+          // Revanche fora do meio só no convite (lá o meio é a ampulheta).
+          if (challenge.revenge && (incoming || waiting)) ...[
+            const SizedBox(height: AppSpace.md),
+            Center(child: revengeBadge),
             const SizedBox(height: AppSpace.sm),
-          ],
+          ] else
+            const SizedBox(height: AppSpace.sm),
           Text(
             challenge.baseTitleFor(uid),
             maxLines: 2,
@@ -365,7 +369,7 @@ class _WeekFuse extends StatelessWidget {
   }
 }
 
-/// Os dois lado a lado; fio e bandeira só depois de aceito.
+/// Os dois lado a lado; fio e espadas só depois de aceito.
 /// Também no retângulo do Desafio na Home ([DesafioEntry]).
 class CornerPairRow extends StatelessWidget {
   final String myName;
@@ -382,6 +386,13 @@ class CornerPairRow extends StatelessWidget {
   final bool meLeft;
   final bool themLeft;
   final bool showStatus;
+
+  /// Desafio valendo: quem ainda não jogou vê "Sua vez" / "Falta jogar".
+  /// Fechado: "Não jogou".
+  final bool open;
+
+  /// Sob as espadas, entre os dois nomes (ex.: selo de revanche).
+  final Widget? centerBelow;
 
   /// Dias caminhados na semana do desafio — com eles o fio vira 7 traços por
   /// lado, acesos do retrato até a bandeira. Sem eles, o fio de sempre.
@@ -404,6 +415,8 @@ class CornerPairRow extends StatelessWidget {
     required this.meLeft,
     required this.themLeft,
     required this.showStatus,
+    this.open = true,
+    this.centerBelow,
     this.meDays,
     this.themDays,
   });
@@ -423,14 +436,6 @@ class CornerPairRow extends StatelessWidget {
     final leftDays = incoming ? themDays : meDays;
     final rightDays = incoming ? meDays : themDays;
 
-    final bond = leftDone && rightDone
-        ? BondState.both
-        : leftDone
-        ? BondState.left
-        : rightDone
-        ? BondState.right
-        : BondState.none;
-
     // Pendente: quem convidou fica sempre à esquerda do layout; some o
     // fio só do lado de quem ainda não aceitou (direita).
     final pendingEnds = awaitingAccept ? (BondEnd.dashed, BondEnd.gone) : null;
@@ -446,48 +451,63 @@ class CornerPairRow extends StatelessWidget {
           done: leftDone,
           left: leftLeft,
           showStatus: showStatus,
+          isMe: !incoming,
+          open: open,
         ),
         Expanded(
-          child: SizedBox(
-            height: awaitingAccept ? 96 : 68,
-            child: Stack(
-              alignment: awaitingAccept
-                  ? Alignment.topCenter
-                  : Alignment.center,
-              children: [
-                Positioned(
-                  left: 0,
-                  right: 0,
-                  top: awaitingAccept ? 16 : 0,
-                  bottom: awaitingAccept ? null : 0,
-                  height: awaitingAccept ? 14 : null,
-                  child: Center(
-                    child:
-                        pendingEnds == null &&
-                            leftDays != null &&
-                            rightDays != null
-                        ? _RaceThread(
-                            left: leftDone ? _raceDays : leftDays,
-                            right: rightDone ? _raceDays : rightDays,
-                            leftDone: leftDone,
-                            rightDone: rightDone,
-                          )
-                        : pendingEnds != null
-                        ? BondThread(
-                            state: BondState.idle,
-                            left: pendingEnds.$1,
-                            right: pendingEnds.$2,
-                            color: Appearance.of(context).chrome,
-                          )
-                        : BondThread(state: bond, color: AppRoles.success),
-                  ),
+          child: Column(
+            children: [
+              SizedBox(
+                // Sem convite pendente: 60 = altura do retrato, o marco fica
+                // na linha dos olhos.
+                height: awaitingAccept ? 96 : AppMetrics.avatarLg * 2,
+                child: Stack(
+                  alignment: awaitingAccept
+                      ? Alignment.topCenter
+                      : Alignment.center,
+                  children: [
+                    Positioned(
+                      left: 0,
+                      right: 0,
+                      top: awaitingAccept ? 16 : 0,
+                      bottom: awaitingAccept ? null : 0,
+                      height: awaitingAccept ? 14 : null,
+                      child: Center(
+                        child:
+                            pendingEnds == null &&
+                                leftDays != null &&
+                                rightDays != null
+                            ? _RaceThread(
+                                left: leftDone ? _raceDays : leftDays,
+                                right: rightDone ? _raceDays : rightDays,
+                                leftDone: leftDone,
+                                rightDone: rightDone,
+                              )
+                            : pendingEnds != null
+                            ? BondThread(
+                                state: BondState.idle,
+                                left: pendingEnds.$1,
+                                right: pendingEnds.$2,
+                                color: Appearance.of(context).chrome,
+                              )
+                            : _ClashBeams(
+                                leftLit: leftDone,
+                                rightLit: rightDone,
+                              ),
+                      ),
+                    ),
+                    if (awaitingAccept)
+                      _WaitingMark(label: awaitLabel)
+                    else
+                      RaceMark(lit: leftDone && rightDone),
+                  ],
                 ),
-                if (awaitingAccept)
-                  _WaitingMark(label: awaitLabel)
-                else
-                  RaceMark(lit: leftDone && rightDone),
+              ),
+              if (!awaitingAccept && centerBelow != null) ...[
+                const SizedBox(height: AppSpace.sm),
+                FittedBox(fit: BoxFit.scaleDown, child: centerBelow),
               ],
-            ),
+            ],
           ),
         ),
         _Walker(
@@ -498,6 +518,8 @@ class CornerPairRow extends StatelessWidget {
           done: rightDone,
           left: rightLeft,
           showStatus: showStatus,
+          isMe: incoming,
+          open: open,
         ),
       ],
     );
@@ -505,6 +527,92 @@ class CornerPairRow extends StatelessWidget {
 }
 
 const _raceDays = 7;
+
+/// No lugar do fio: dois feixes que saem de cada retrato e afinam até as
+/// espadas — fracos na pessoa, fortes no choque. Quem já jogou acende o seu.
+class _ClashBeams extends StatelessWidget {
+  final bool leftLit;
+  final bool rightLit;
+
+  const _ClashBeams({required this.leftLit, required this.rightLit});
+
+  @override
+  Widget build(BuildContext context) {
+    final idle = Appearance.of(context).textFaint;
+    return CustomPaint(
+      size: const Size(double.infinity, 14),
+      painter: _ClashBeamPainter(
+        left: leftLit ? AppRoles.success : idle,
+        right: rightLit ? AppRoles.success : idle,
+        leftLit: leftLit,
+        rightLit: rightLit,
+      ),
+    );
+  }
+}
+
+class _ClashBeamPainter extends CustomPainter {
+  final Color left;
+  final Color right;
+  final bool leftLit;
+  final bool rightLit;
+
+  const _ClashBeamPainter({
+    required this.left,
+    required this.right,
+    required this.leftLit,
+    required this.rightLit,
+  });
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final y = size.height / 2;
+    // As espadas (46) ocupam o meio; cada feixe para a 6 da borda delas.
+    final reach = (size.width - 46) / 2 - 6;
+    if (reach <= 8) return;
+
+    void beam(Color tone, bool lit, bool fromRight) {
+      final x0 = fromRight ? size.width : 0.0;
+      final x1 = fromRight ? size.width - reach : reach;
+      final rect = Rect.fromPoints(Offset(x0, y - 4), Offset(x1, y + 4));
+      final shader = LinearGradient(
+        begin: fromRight ? Alignment.centerRight : Alignment.centerLeft,
+        end: fromRight ? Alignment.centerLeft : Alignment.centerRight,
+        colors: [
+          tone.withValues(alpha: 0),
+          tone.withValues(alpha: lit ? 0.95 : 0.45),
+        ],
+      ).createShader(rect);
+      // Cunha: grossa no choque, ponta fina no retrato.
+      final dir = fromRight ? -1.0 : 1.0;
+      final h = lit ? 2.2 : 1.4;
+      final wedge = Path()
+        ..moveTo(x0, y)
+        ..lineTo(x1 - dir * 2, y - h)
+        ..quadraticBezierTo(x1 + dir * 1.5, y, x1 - dir * 2, y + h)
+        ..close();
+      if (lit) {
+        canvas.drawPath(
+          wedge,
+          Paint()
+            ..shader = shader
+            ..maskFilter = const MaskFilter.blur(BlurStyle.normal, 4),
+        );
+      }
+      canvas.drawPath(wedge, Paint()..shader = shader);
+    }
+
+    beam(left, leftLit, false);
+    beam(right, rightLit, true);
+  }
+
+  @override
+  bool shouldRepaint(covariant _ClashBeamPainter old) =>
+      old.left != left ||
+      old.right != right ||
+      old.leftLit != leftLit ||
+      old.rightLit != rightLit;
+}
 
 /// Fio da corrida: um traço por dia da semana de cada lado, aceso do retrato
 /// até a bandeira conforme a pessoa caminhou. Quem chegou acende o lado todo.
@@ -741,6 +849,8 @@ class _Walker extends StatelessWidget {
   final bool done;
   final bool left;
   final bool showStatus;
+  final bool isMe;
+  final bool open;
 
   const _Walker({
     required this.name,
@@ -750,12 +860,15 @@ class _Walker extends StatelessWidget {
     required this.done,
     required this.left,
     required this.showStatus,
+    required this.isMe,
+    required this.open,
   });
 
   @override
   Widget build(BuildContext context) {
     final a = Appearance.of(context);
     final first = CornerCopy.firstName(name);
+    final myTurn = open && isMe && !done && !left;
     return SizedBox(
       width: 84,
       child: Column(
@@ -786,20 +899,28 @@ class _Walker extends StatelessWidget {
             ),
           ),
           if (showStatus) ...[
-            const SizedBox(height: 2),
-            Text(
-              done
-                  ? CornerCopy.arrivedMark
-                  : left
-                  ? CornerCopy.leftMark
-                  : CornerCopy.onTheWay,
-              style: AppTypography.label(
-                size: 10,
-                letterSpacing: 0.3,
-                weight: FontWeight.w700,
-                color: done ? AppRoles.success : a.textFaint,
+            const SizedBox(height: 3),
+            if (myTurn)
+              // A única chamada do card: a sua vez, no amarelo da ação.
+              _YourTurnChip()
+            else
+              Text(
+                done
+                    ? CornerCopy.arrivedMark
+                    : left
+                    ? CornerCopy.leftMark
+                    : open
+                    ? CornerCopy.onTheWay
+                    : CornerCopy.didNotPlay,
+                maxLines: 1,
+                overflow: TextOverflow.ellipsis,
+                style: AppTypography.label(
+                  size: 10,
+                  letterSpacing: 0.3,
+                  weight: FontWeight.w700,
+                  color: done ? AppRoles.success : a.textFaint,
+                ),
               ),
-            ),
           ],
         ],
       ),
@@ -807,8 +928,76 @@ class _Walker extends StatelessWidget {
   }
 }
 
+/// "Sua vez" sob o seu retrato: pílula amarela que respira devagar.
+class _YourTurnChip extends StatefulWidget {
+  @override
+  State<_YourTurnChip> createState() => _YourTurnChipState();
+}
+
+class _YourTurnChipState extends State<_YourTurnChip>
+    with SingleTickerProviderStateMixin {
+  late final AnimationController _beat = AnimationController(
+    vsync: this,
+    duration: const Duration(milliseconds: 1400),
+  );
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    if (MediaQuery.disableAnimationsOf(context)) {
+      _beat.stop();
+    } else if (!_beat.isAnimating) {
+      _beat.repeat(reverse: true);
+    }
+  }
+
+  @override
+  void dispose() {
+    _beat.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    const tone = AppRoles.reward;
+    return RepaintBoundary(
+      child: AnimatedBuilder(
+        animation: _beat,
+        builder: (context, child) {
+          final t = AppMotion.move.transform(_beat.value);
+          return Container(
+            padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
+            decoration: BoxDecoration(
+              borderRadius: BorderRadius.circular(AppRadii.pill),
+              color: tone.withValues(alpha: 0.16 + 0.08 * t),
+              border: Border.all(color: tone.withValues(alpha: 0.5 + 0.4 * t)),
+              boxShadow: [
+                BoxShadow(
+                  color: tone.withValues(alpha: 0.12 + 0.2 * t),
+                  blurRadius: 10,
+                ),
+              ],
+            ),
+            child: child,
+          );
+        },
+        child: Text(
+          CornerCopy.yourTurn,
+          maxLines: 1,
+          style: AppTypography.label(
+            size: 10,
+            letterSpacing: 0.4,
+            weight: FontWeight.w800,
+            color: tone,
+          ),
+        ),
+      ),
+    );
+  }
+}
+
 /// Marco no meio do fio — respira sempre; acende inteiro no [litTone]
-/// quando os dois chegam. Sem [glyph], a bandeira de chegada do Desafio.
+/// quando os dois chegam. Sem [glyph], as espadas cruzadas do Desafio.
 class RaceMark extends StatefulWidget {
   final bool lit;
   final Color litTone;
@@ -902,7 +1091,7 @@ class _RaceMarkState extends State<RaceMark>
                   ),
                   child: widget.glyph == null
                       ? CustomPaint(
-                          painter: _FinishFlagPainter(
+                          painter: _CrossedSwordsPainter(
                             wave: _pulse.value,
                             color: tone,
                           ),
@@ -925,44 +1114,55 @@ class _RaceMarkState extends State<RaceMark>
   }
 }
 
-class _FinishFlagPainter extends CustomPainter {
+/// Duas espadas cruzadas — o duelo no meio do fio. Com [wave] as lâminas
+/// se aproximam e afastam um grau, como quem mede o golpe.
+class _CrossedSwordsPainter extends CustomPainter {
   final double wave;
   final Color color;
 
-  const _FinishFlagPainter({required this.wave, required this.color});
+  const _CrossedSwordsPainter({required this.wave, required this.color});
 
   @override
   void paint(Canvas canvas, Size size) {
-    final w = size.width;
-    final h = size.height;
-    final base = Offset(w * 0.38, h * 0.76);
-    final top = Offset(w * 0.38, h * 0.24);
-    canvas.drawLine(
-      base,
-      top,
-      Paint()
-        ..color = color
-        ..strokeWidth = 2
-        ..strokeCap = StrokeCap.round,
+    final c = Offset(size.width / 2, size.height / 2);
+    final len = size.width * 0.56;
+    final swing = (wave - 0.5) * 0.06;
+    _sword(canvas, c, len, -math.pi / 4 - swing);
+    _sword(canvas, c, len, math.pi / 4 + swing);
+  }
+
+  /// Uma espada pelo centro [c], girada [angle] a partir da vertical,
+  /// ponta para cima.
+  void _sword(Canvas canvas, Offset c, double len, double angle) {
+    canvas.save();
+    canvas.translate(c.dx, c.dy);
+    canvas.rotate(angle);
+    final half = len / 2;
+    final blade = Paint()..color = color;
+    final stroke = Paint()
+      ..color = color
+      ..strokeWidth = 2
+      ..strokeCap = StrokeCap.round;
+    // Lâmina: estreita, ponta afiada.
+    final guardY = half * 0.42;
+    canvas.drawPath(
+      Path()
+        ..moveTo(0, -half)
+        ..lineTo(1.6, -half + 3.5)
+        ..lineTo(1.6, guardY)
+        ..lineTo(-1.6, guardY)
+        ..lineTo(-1.6, -half + 3.5)
+        ..close(),
+      blade,
     );
-    final fw = w * 0.3;
-    final fh = h * 0.2;
-    final bend = (wave - 0.5) * 2.4;
-    final cloth = Path()
-      ..moveTo(top.dx, top.dy)
-      ..quadraticBezierTo(top.dx + fw / 2, top.dy - bend, top.dx + fw, top.dy)
-      ..lineTo(top.dx + fw, top.dy + fh)
-      ..quadraticBezierTo(
-        top.dx + fw / 2,
-        top.dy + fh - bend,
-        top.dx,
-        top.dy + fh,
-      )
-      ..close();
-    canvas.drawPath(cloth, Paint()..color = color);
+    // Guarda, cabo e pomo.
+    canvas.drawLine(Offset(-4.5, guardY), Offset(4.5, guardY), stroke);
+    canvas.drawLine(Offset(0, guardY), Offset(0, half - 2), stroke);
+    canvas.drawCircle(Offset(0, half - 1), 1.8, blade);
+    canvas.restore();
   }
 
   @override
-  bool shouldRepaint(covariant _FinishFlagPainter old) =>
+  bool shouldRepaint(covariant _CrossedSwordsPainter old) =>
       old.wave != wave || old.color != color;
 }

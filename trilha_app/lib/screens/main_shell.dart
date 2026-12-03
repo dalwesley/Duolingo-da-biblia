@@ -83,6 +83,7 @@ class _MainShellState extends State<MainShell> with WidgetsBindingObserver {
 
   /// Cada toque em Juntos no menu pede a aba Caravana de novo.
   int _caravanaVisit = 0;
+  int _desafioVisit = 0;
 
   /// Abas já montadas. A aberta monta na hora; as demais entram uma por vez
   /// depois que a Home assenta — a 1ª abertura não constrói as cinco juntas.
@@ -903,6 +904,10 @@ class _MainShellState extends State<MainShell> with WidgetsBindingObserver {
                 onOpenProfile: _openProfile,
                 onOpenBible: () => setState(() => _index = 2),
                 onOpenLeague: () => setState(() => _index = 3),
+                onOpenDesafio: () => setState(() {
+                  _desafioVisit++;
+                  _index = 3;
+                }),
               ),
             ),
             _lazyTab(
@@ -931,6 +936,7 @@ class _MainShellState extends State<MainShell> with WidgetsBindingObserver {
                 topBar: tabBar(3),
                 active: _index == 3,
                 caravanaVisit: _caravanaVisit,
+                desafioVisit: _desafioVisit,
                 onOpenOwnProfile: _openProfile,
                 onOpenMission: _openMission,
                 onGoToday: () => setState(() => _index = 0),

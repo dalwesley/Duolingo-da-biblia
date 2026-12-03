@@ -229,6 +229,10 @@ class AppRoles {
   /// da lanterna, que segue no azul de presença.
   static const lamp = Color(0xFFFFB547);
 
+  /// Desafio (duelo entre duas pessoas): o cedro da aba Juntos, onde o
+  /// Desafio mora — longe da brasa da Fornalha, mesmo quando o duelo é nela.
+  static const duel = navTogether;
+
   /// Tom de cada aba da nav inferior — só acende na aba ativa; as inativas
   /// ficam em [AppearanceStyle.iconMuted]. Nenhum tom é azul — azul é o
   /// fundo do app, e uma aba azul parece apagada.

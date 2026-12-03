@@ -34,7 +34,16 @@ class PrivacyEye extends StatelessWidget {
   /// Nome do que o card mostra, para o aviso ("Constância aparece…").
   final String label;
 
-  const PrivacyEye({super.key, required this.sections, required this.label});
+  /// Seguem o toque mas não decidem se o olho está aberto (Na Palavra
+  /// dentro de Escrituras: nasce escondida, o olho mostra Escrituras).
+  final Set<CaravanProfileSection> alsoToggles;
+
+  const PrivacyEye({
+    super.key,
+    required this.sections,
+    required this.label,
+    this.alsoToggles = const {},
+  });
 
   @override
   Widget build(BuildContext context) {
@@ -49,7 +58,7 @@ class PrivacyEye extends StatelessWidget {
       ActHaptics.tap();
       final next = !visible;
       var updated = prefs;
-      for (final s in sections) {
+      for (final s in {...sections, ...alsoToggles}) {
         updated = updated.copyWithSection(s, next);
       }
       progress.updateCaravanProfilePrefs(updated);

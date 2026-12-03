@@ -15,6 +15,7 @@ import '../services/analytics_service.dart';
 import '../services/backend_service.dart';
 import '../services/companion_service.dart';
 import '../services/content_catalog_service.dart';
+import '../models/corner_challenge.dart';
 import '../services/corner_service.dart';
 import '../services/league_service.dart';
 import '../services/progress_service.dart';
@@ -30,9 +31,7 @@ import '../utils/trail_progress.dart';
 import '../utils/tomorrow_hook.dart';
 import '../models/daily_quest.dart';
 import '../widgets/app_sheet.dart';
-import '../widgets/corner_board.dart';
 import '../widgets/season_walk_feature_card.dart';
-import '../widgets/corner_home_card.dart';
 import '../widgets/juntos_inbox.dart';
 import '../widgets/cinematic_icon.dart';
 import '../widgets/cloud_mascot.dart';
@@ -67,6 +66,9 @@ class HomeScreen extends StatefulWidget {
   final void Function(String missionSlug) onOpenMission;
   final VoidCallback onOpenTrilhas;
   final VoidCallback? onOpenLeague;
+
+  /// Juntos → Companhia → Desafio (linha do Desafio em "Mais para hoje").
+  final VoidCallback? onOpenDesafio;
   final VoidCallback? onOpenProfile;
   final VoidCallback? onOpenBible;
 
@@ -76,6 +78,7 @@ class HomeScreen extends StatefulWidget {
     required this.onOpenMission,
     required this.onOpenTrilhas,
     this.onOpenLeague,
+    this.onOpenDesafio,
     this.onOpenProfile,
     this.onOpenBible,
   });
@@ -621,22 +624,6 @@ class _HomeScreenState extends State<HomeScreen>
     );
   }
 
-  void _openDesafioFace() {
-    final corner = context.read<CornerService>().face;
-    if (corner == null) return;
-    final uid = context.read<BackendService>().uid ?? '';
-    _openCardSheet(
-      CornerHomeCard(
-        challenge: corner,
-        onWalk: () {
-          Navigator.of(context).pop();
-          widget.onOpenMission(corner.missionSlugOf(uid));
-        },
-        onSettled: () => Navigator.of(context).pop(),
-      ),
-    );
-  }
-
   /// Cartões compactos de "Mais para hoje" — cada um abre o card completo
   /// numa folha (ou leva direto ao destino).
   List<_MoreTile> _moreToday(
@@ -646,6 +633,7 @@ class _HomeScreenState extends State<HomeScreen>
     required List<Trail> trails,
     required String? missionSlug,
     bool fornalhaOn = false,
+    CornerChallenge? corner,
   }) {
     final l10n = context.l10n;
     final a = Appearance.of(context);
@@ -685,8 +673,11 @@ class _HomeScreenState extends State<HomeScreen>
     );
     final weeklyReview =
         reviewScenes > 0 && !seasonReviewPending && !progress.isReviewDoneToday;
+    final desafio = corner == null ? null : _desafioTile(context, corner);
     // Caminhada sazonal tem card próprio abaixo da missão — não entra aqui.
     final tiles = [
+      // Desafio: só aqui na Home (o card completo abre em folha).
+      ?desafio,
       // Fornalha do dia: acesa (sobe) até entrar; depois mostra o placar.
       if (fornalha)
         _MoreTile(
@@ -773,17 +764,63 @@ class _HomeScreenState extends State<HomeScreen>
             context,
           ).push(MaterialPageRoute(builder: (_) => const PracticeScreen())),
         ),
-      // Estação do calendário cristão: sempre presente, abre a leitura dela.
-      _MoreTile(
-        glyph: CinematicGlyph.calendar,
-        title: liturgy.title,
-        caption: l10n.homeLiturgyReadCaption(liturgy.focusRef),
-        color: LiturgicalCalendar.accentOf(liturgy.season),
-        onTap: () => _openBible(liturgy.focusRef),
-      ),
+      // Estação do calendário cristão: abre a leitura dela. Com a caminhada
+      // da estação aberta, o card da Estação acima já cobre — não repete.
+      if (!campaign.contains(now))
+        _MoreTile(
+          glyph: CinematicGlyph.calendar,
+          title: liturgy.title,
+          caption: l10n.homeLiturgyReadCaption(liturgy.focusRef),
+          color: LiturgicalCalendar.accentOf(liturgy.season),
+          onTap: () => _openBible(liturgy.focusRef),
+        ),
     ];
     // O que pede atenção sobe; o resto mantém a ordem acima.
     return [...tiles.where((t) => t.hot), ...tiles.where((t) => !t.hot)];
+  }
+
+  /// Linha do Desafio em "Mais para hoje": com quem, e de quem é a vez.
+  /// Sobe (acesa) quando pede algo de mim: convite chegando ou minha vez.
+  _MoreTile? _desafioTile(BuildContext context, CornerChallenge c) {
+    final uid = context.read<BackendService>().uid ?? '';
+    if (uid.isEmpty) return null;
+    final them = c.peerName(uid);
+    final first = CornerCopy.firstName(them);
+    final incoming = c.status == CornerStatus.pending && c.iAmOpponent(uid);
+    final waiting = c.status == CornerStatus.pending && c.iAmChallenger(uid);
+    final live = c.status == CornerStatus.active;
+    final myTurn = live && !c.iDone(uid) && !c.iLeft(uid);
+    final days = LeagueService.daysLeft();
+    final when = c.isFornalha
+        ? c.baseTitleFor(uid)
+        : days <= 1
+        ? CornerCopy.closesToday
+        : CornerCopy.daysLeft(days);
+    final caption = incoming
+        ? CornerCopy.incomingFrom(them)
+        : waiting
+        ? CornerCopy.waitingOn(them)
+        : myTurn && c.theyDone(uid)
+        ? c.subline(uid)
+        : myTurn
+        ? '${CornerCopy.yourTurn} · $when'
+        : c.subline(uid);
+    final hot = incoming || myTurn;
+    // Cor própria do duelo, mesmo na Fornalha: a linha da Fornalha do dia
+    // fica logo abaixo e as duas não podem se confundir.
+    const tone = AppRoles.duel;
+    return _MoreTile(
+      glyph: CinematicGlyph.sword,
+      title: context.l10n.cornerChallengeWith(first.isEmpty ? them : first),
+      caption: caption,
+      color: tone,
+      hot: hot,
+      badge: c.revenge ? CornerCopy.revenge : null,
+      onTap: () {
+        ActHaptics.tap();
+        widget.onOpenDesafio?.call();
+      },
+    );
   }
 
   Future<void> _openCardSheet(Widget card) {
@@ -1028,18 +1065,6 @@ class _HomeScreenState extends State<HomeScreen>
                       // dia da caminhada quando ela está aberta.
                       const SizedBox(height: AppSpace.section),
                       _reveal(2, SeasonWalkFeatureCard(trails: trails)),
-                      if (cornerFace != null) ...[
-                        const SizedBox(height: AppSpace.section),
-                        _reveal(
-                          2,
-                          DesafioEntry(
-                            onTap: () {
-                              ActHaptics.tap();
-                              _openDesafioFace();
-                            },
-                          ),
-                        ),
-                      ],
                       // Uma coisa só abaixo da missão: o reparo da sequência, se houver.
                       if (progress.showStreakRepairOffer) ...[
                         const SizedBox(height: AppSpace.section),
@@ -1061,6 +1086,7 @@ class _HomeScreenState extends State<HomeScreen>
                             trails: trails,
                             missionSlug: current?.slug,
                             fornalhaOn: fornalhaOn,
+                            corner: cornerFace,
                           );
                           if (tiles.isEmpty) return const SizedBox.shrink();
                           return Padding(

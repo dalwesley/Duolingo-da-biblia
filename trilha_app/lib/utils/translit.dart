@@ -16,9 +16,7 @@ String readableTranslit(String raw) {
   var s = raw.trim();
   if (s.isEmpty) return s;
   final stepStyle =
-      s.contains('.') ||
-      s.contains("'") ||
-      RegExp(r'[a-z][A-Z]').hasMatch(s);
+      s.contains('.') || s.contains("'") || RegExp(r'[a-z][A-Z]').hasMatch(s);
   if (!stepStyle) return s;
 
   // Maqaf / prefixo ligado: "vay.hi-" → "vay.hi".

@@ -263,16 +263,16 @@
     "es": "Abrir el calendario"
   },
   "walkTogetherShareText": {
-    "pt": "{name} te chama para a estação {title} no Stway.\n\n{pitch}\nComeça em {start}.\n\nVem junto nesta espera?\n\nAinda não tem o app?\n{url}",
-    "en": "{name} is inviting you to the {title} season on Stway.\n\n{pitch}\nStarts {start}.\n\nCome along?\n\nDon't have the app yet?\n{url}",
-    "es": "{name} te invita a la estación {title} en Stway.\n\n{pitch}\nEmpieza el {start}.\n\n¿Vienes?\n\n¿Aún no tienes la app?\n{url}",
+    "pt": "Sem pesquisar: quantos magos visitaram Jesus?\n\nSe respondeu três… a Bíblia não diz. 😏 (Mateus 2:1)\n\nVem comigo no {title} do Stway? Você lê a cena e o quiz te pega no detalhe.\n{pitch}\nComeça em {start}.\n\n{url}",
+    "en": "No googling: how many Magi visited Jesus?\n\nIf you said three… the Bible doesn't say. 😏 (Matthew 2:1)\n\nJoin me for {title} on Stway? You read the scene, and the quiz catches you on the detail.\n{pitch}\nStarts {start}.\n\n{url}",
+    "es": "Sin buscar: ¿cuántos magos visitaron a Jesús?\n\nSi dijiste tres… la Biblia no lo dice. 😏 (Mateo 2:1)\n\n¿Vienes conmigo a {title} en Stway? Lees la escena y el quiz te atrapa en el detalle.\n{pitch}\nEmpieza el {start}.\n\n{url}",
     "placeholders": {
-      "name": "String",
       "title": "String",
       "pitch": "String",
       "start": "String",
       "url": "String"
-    }
+    },
+    "description": "Share text sent from the user's own phone: first person, Bible gotcha hook first, no sender name. Magi hook fits Advent only; other seasons need their own."
   },
   "walkTogetherShareSubject": {
     "pt": "{title} · Stway",

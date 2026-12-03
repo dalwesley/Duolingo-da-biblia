@@ -87,13 +87,13 @@
     "es": "Invitar con el enlace"
   },
   "familyInviteMessage": {
-    "pt": "{name} chamou você para o Peregrino+ da família no Stway. Toque para entrar: {link}",
-    "en": "{name} invited you to the family Peregrino+ on Stway. Tap to join: {link}",
-    "es": "{name} te invitó al Peregrino+ familiar en Stway. Toca para entrar: {link}",
+    "pt": "Sem pesquisar: quem era o irmão mais velho, Moisés ou Arão?\n\nSe disse Moisés… errou. Arão era 3 anos mais velho. 😏 (Êxodo 7:7)\n\nColoquei você no meu plano família do Stway 🎁 Todas as trilhas liberadas, sem você pagar nada.\n\nToca aqui pra entrar: {link}",
+    "en": "No googling: who was the older brother, Moses or Aaron?\n\nIf you said Moses… wrong. Aaron was 3 years older. 😏 (Exodus 7:7)\n\nI added you to my Stway family plan 🎁 Every trail unlocked, and you pay nothing.\n\nTap here to join: {link}",
+    "es": "Sin buscar: ¿quién era el hermano mayor, Moisés o Aarón?\n\nSi dijiste Moisés… fallaste. Aarón tenía 3 años más. 😏 (Éxodo 7:7)\n\nTe agregué a mi plan familiar de Stway 🎁 Todas las rutas desbloqueadas, sin que pagues nada.\n\nToca aquí para entrar: {link}",
     "placeholders": {
-      "name": "String",
       "link": "String"
-    }
+    },
+    "description": "Share text sent from the user's own phone: first person, Bible gotcha hook first, no sender name."
   },
   "familyNewLink": {
     "pt": "Gerar link novo",

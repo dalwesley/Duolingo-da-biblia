@@ -210,5 +210,15 @@
     "pt": "Quem caminha junto chega mais longe.",
     "en": "Those who walk together go farther.",
     "es": "Quien camina acompañado llega más lejos."
+  },
+  "caravanHiddenRanks": {
+    "pt": "{count, plural, =1{1 peregrino ({from}º)} other{{count} peregrinos ({from}º ao {to}º)}}",
+    "en": "{count, plural, =1{1 pilgrim (#{from})} other{{count} pilgrims (#{from}–#{to})}}",
+    "es": "{count, plural, =1{1 peregrino ({from}º)} other{{count} peregrinos ({from}º al {to}º)}}",
+    "placeholders": {
+      "count": "int",
+      "from": "int",
+      "to": "int"
+    }
   }
 }

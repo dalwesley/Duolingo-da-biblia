@@ -456,17 +456,7 @@ class _VisitorProfileMirror extends StatelessWidget {
                   bestStreak: profile.bestStreak,
                 )
               : null,
-          // Prévia: o olho dos números do topo, como no perfil próprio.
-          coverAction: editable
-              ? PrivacyEye(
-                  sections: const {
-                    CaravanProfileSection.ranking,
-                    CaravanProfileSection.daysAsLeader,
-                    CaravanProfileSection.accuracy,
-                  },
-                  label: l10n.profileNumbersPrivacyLabel,
-                )
-              : profile.uid != null && walkDate != null
+          coverAction: !editable && profile.uid != null && walkDate != null
               ? RecognizeHeartButton(
                   toUid: profile.uid,
                   kind: RecognitionKind.walk,
@@ -506,6 +496,17 @@ class _VisitorProfileMirror extends StatelessWidget {
             includeStreakMilestones: false,
             suppressEmptyState: identityVisible || editable,
             veilHidden: editable,
+            // Na Palavra no pé de Escrituras (segue o olho dela).
+            scripturesFooter:
+                showWord && (extras.bookmarkCount > 0 || extras.noteCount > 0)
+                ? _veil(
+                    CaravanProfileSection.word,
+                    ScripturesWordRow(
+                      favorites: extras.bookmarkCount,
+                      notes: extras.noteCount,
+                    ),
+                  )
+                : null,
             visitorPostcards: scenes.isEmpty
                 ? null
                 : PilgrimPostcardStrip(
@@ -523,18 +524,6 @@ class _VisitorProfileMirror extends StatelessWidget {
               visitor: extras,
               visitorCorrect: profile.lifetimeQuestionsCorrect,
               visitorAnswered: profile.lifetimeQuestionsAnswered,
-            ),
-          ),
-        ],
-        if (showWord) ...[
-          const SizedBox(height: AppSpace.section),
-          _veil(
-            CaravanProfileSection.word,
-            NaPalavraCard(
-              chapters: profile.bibleChaptersRead,
-              books: profile.completeBibleBooks.length,
-              favorites: extras.bookmarkCount,
-              notes: extras.noteCount,
             ),
           ),
         ],

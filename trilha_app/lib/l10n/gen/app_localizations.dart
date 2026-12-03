@@ -1360,6 +1360,12 @@ abstract class AppLocalizations {
   /// **'{count, plural, =1{1 passou hoje} other{{count} passaram hoje}}'**
   String caravanHereToday(int count);
 
+  /// No description provided for @caravanHiddenRanks.
+  ///
+  /// In pt, this message translates to:
+  /// **'{count, plural, =1{1 peregrino ({from}º)} other{{count} peregrinos ({from}º ao {to}º)}}'**
+  String caravanHiddenRanks(int count, int from, int to);
+
   /// No description provided for @caravanLeading.
   ///
   /// In pt, this message translates to:
@@ -2743,7 +2749,7 @@ abstract class AppLocalizations {
   /// No description provided for @cornerArrivedMark.
   ///
   /// In pt, this message translates to:
-  /// **'Chegou'**
+  /// **'Já jogou'**
   String get cornerArrivedMark;
 
   /// No description provided for @cornerAskRevenge.
@@ -2859,6 +2865,12 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'{name} não aceitou desta vez.'**
   String cornerDeclinedBy(String name);
+
+  /// No description provided for @cornerDidNotPlay.
+  ///
+  /// In pt, this message translates to:
+  /// **'Não jogou'**
+  String get cornerDidNotPlay;
 
   /// No description provided for @cornerDifferentMode.
   ///
@@ -3013,7 +3025,7 @@ abstract class AppLocalizations {
   /// No description provided for @cornerOnTheWay.
   ///
   /// In pt, this message translates to:
-  /// **'A caminho'**
+  /// **'Falta jogar'**
   String get cornerOnTheWay;
 
   /// No description provided for @cornerOtherPerson.
@@ -3063,6 +3075,12 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Quem você vai desafiar?'**
   String get cornerPickTitle;
+
+  /// No description provided for @cornerPlayNow.
+  ///
+  /// In pt, this message translates to:
+  /// **'Jogar agora'**
+  String get cornerPlayNow;
 
   /// No description provided for @cornerRecordArrived.
   ///
@@ -3130,6 +3148,12 @@ abstract class AppLocalizations {
   /// **'Revanche: {title}'**
   String cornerRevengeTitle(String title);
 
+  /// No description provided for @cornerRivalry.
+  ///
+  /// In pt, this message translates to:
+  /// **'Confronto {mine} × {theirs}'**
+  String cornerRivalry(int mine, int theirs);
+
   /// No description provided for @cornerSameStretch.
   ///
   /// In pt, this message translates to:
@@ -3139,7 +3163,7 @@ abstract class AppLocalizations {
   /// No description provided for @cornerScoreMine.
   ///
   /// In pt, this message translates to:
-  /// **'Seu placar'**
+  /// **'Seus desafios'**
   String get cornerScoreMine;
 
   /// No description provided for @cornerSendFailed.
@@ -3205,7 +3229,7 @@ abstract class AppLocalizations {
   /// No description provided for @cornerTheyAhead.
   ///
   /// In pt, this message translates to:
-  /// **'{name} já chegou. Falta você.'**
+  /// **'{name} já jogou. Falta você.'**
   String cornerTheyAhead(String name);
 
   /// No description provided for @cornerTheyArrived.
@@ -3241,7 +3265,7 @@ abstract class AppLocalizations {
   /// No description provided for @cornerWaitingArrival.
   ///
   /// In pt, this message translates to:
-  /// **'Você chegou · esperando {name}.'**
+  /// **'Você jogou · esperando {name}.'**
   String cornerWaitingArrival(String name);
 
   /// No description provided for @cornerWaitingOn.
@@ -3321,6 +3345,12 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Você saiu do desafio.'**
   String get cornerYouLeft;
+
+  /// No description provided for @cornerYourTurn.
+  ///
+  /// In pt, this message translates to:
+  /// **'Sua vez'**
+  String get cornerYourTurn;
 
   /// Selo da cena-chefe (boss) na celebração
   ///
@@ -4744,11 +4774,11 @@ abstract class AppLocalizations {
   /// **'Convidar pelo link'**
   String get familyInvite;
 
-  /// No description provided for @familyInviteMessage.
+  /// Share text sent from the user's own phone: first person, Bible gotcha hook first, no sender name.
   ///
   /// In pt, this message translates to:
-  /// **'{name} chamou você para o Peregrino+ da família no Stway. Toque para entrar: {link}'**
-  String familyInviteMessage(String name, String link);
+  /// **'Sem pesquisar: quem era o irmão mais velho, Moisés ou Arão?\n\nSe disse Moisés… errou. Arão era 3 anos mais velho. 😏 (Êxodo 7:7)\n\nColoquei você no meu plano família do Stway 🎁 Todas as trilhas liberadas, sem você pagar nada.\n\nToca aqui pra entrar: {link}'**
+  String familyInviteMessage(String link);
 
   /// No description provided for @familyInviteShort.
   ///
@@ -6892,11 +6922,11 @@ abstract class AppLocalizations {
   /// **'Código'**
   String get inviteCodeHint;
 
-  /// Share text sent to a friend.
+  /// Share text sent from the user's own phone: first person, Bible gotcha hook first, no sender name.
   ///
   /// In pt, this message translates to:
-  /// **'{name} te chamou pra caminhar junto no Stway.\nSem disputa — só presença.\n\nToque para aceitar (já tem o app):\n{link}\n\nAinda não tem o Stway? Baixe e toque no link de novo:\n{installUrl}'**
-  String inviteCompanionShareText(String name, String link, String installUrl);
+  /// **'Sem pesquisar: quem disse \"aonde quer que tu fores, eu irei\"?\n\nSe pensou num casal… errou. Foi Rute pra sogra, Noemi. 😏 (Rute 1:16)\n\nNo Stway você lê a cena e o quiz te pega nesses detalhes.\n\nQuer caminhar comigo? Sem ranking: um só anima o outro a não parar. 🤝\n\nJá tem o app? Aceita aqui: {link}\nAinda não tem? Baixa e toca no link de novo: {installUrl}'**
+  String inviteCompanionShareText(String link, String installUrl);
 
   /// No description provided for @inviteCreateFailed.
   ///
@@ -6946,10 +6976,10 @@ abstract class AppLocalizations {
   /// **'Seu convite está pronto'**
   String get inviteReadyTitle;
 
-  /// No description provided for @inviteRoomShareText.
+  /// Share text sent from the user's own phone: first person, Bible gotcha hook first, no sender name.
   ///
   /// In pt, this message translates to:
-  /// **'Entre no Stway com o código {code}.\n\nAinda não tem o app? Baixe: {installUrl}'**
+  /// **'Sem pesquisar: Jonas foi engolido por uma baleia?\n\nSe disse sim… errou. Foi um \"grande peixe\". 😏 (Jonas 1:17)\n\nÉ isso o Stway: você lê a cena e o quiz te pega no detalhe.\n\nVem comigo? Meu código: {code}\n{installUrl}'**
   String inviteRoomShareText(String code, String installUrl);
 
   /// No description provided for @inviteScanHint.
@@ -7183,14 +7213,14 @@ abstract class AppLocalizations {
   /// No description provided for @juntosCaravanShareSubject.
   ///
   /// In pt, this message translates to:
-  /// **'Venha pra caravana no Stway'**
+  /// **'Te desafio no Stway'**
   String get juntosCaravanShareSubject;
 
-  /// Share text a friend sends; casual friend voice.
+  /// Share text the user sends from their own phone; first person, casual friend voice. No sender name (the recipient already sees who sent it).
   ///
   /// In pt, this message translates to:
-  /// **'{name} te chama pra caravana no Stway — aprenda a Bíblia em cenas curtas e caminhe junto no ranking.\n\nBaixe: {url}'**
-  String juntosCaravanShareText(String name, String url);
+  /// **'Sem pesquisar: quem cortou o cabelo de Sansão?\n\nSe respondeu Dalila… errou. 😏 (Juízes 16:19)\n\nÉ isso o Stway: você lê a cena e o quiz te pega no detalhe que você nunca reparou.\n\nTe desafio: uma semana caminhando comigo, todo dia. Topa?\n{url}'**
+  String juntosCaravanShareText(String url);
 
   /// No description provided for @juntosCaravanSignInLive.
   ///
@@ -7702,10 +7732,10 @@ abstract class AppLocalizations {
   /// **'Opções do grupo'**
   String get juntosRoomOptions;
 
-  /// Share text a friend sends; casual friend voice.
+  /// Share text sent from the user's own phone: first person, Bible gotcha hook first, no sender name.
   ///
   /// In pt, this message translates to:
-  /// **'Entra no grupo \"{name}\" no Stway.\nToque ou aponte a câmera:\n{url}\n\nCódigo: {code}\n\nA lista mostra quem caminhou nesta semana.\n\nAinda não tem o app? Baixe: {storeUrl}'**
+  /// **'Sem pesquisar: qual fruta Eva comeu?\n\nSe respondeu maçã… a Bíblia não diz. 😏 (Gênesis 3:6)\n\nÉ isso o Stway: você lê a cena e o quiz te pega no detalhe.\n\nBora pro nosso grupo \"{name}\"? A gente vê quem não deixa a semana passar em branco 👀\n{url}\n(ou com o código {code})\n\nAinda não tem o app? {storeUrl}'**
   String juntosRoomShareText(
     String name,
     String url,
@@ -19259,7 +19289,7 @@ abstract class AppLocalizations {
   /// No description provided for @trailGiftShareOpenText.
   ///
   /// In pt, this message translates to:
-  /// **'Te dei uma trilha do Peregrino+ no Stway 🎁 Você escolhe qual, e ela fica sua, inteira. Abre pelo link: {link}\n\nAinda não tem o app? Instale, entre e toque em “Recebeu um passe de trilha?” no Perfil. Código: {code}'**
+  /// **'Sem pesquisar: o que os magos deram a Jesus?\n\nOuro, incenso e mirra. Acertou? 😏 (Mateus 2:11)\n\nAgora é minha vez: te dei uma trilha do Stway, você escolhe qual 🎁 E ela fica sua, inteira.\n\nAbre aqui: {link}\nAinda não tem o app? Instala, entra e toca em “Recebeu um passe de trilha?” no Perfil. Código: {code}'**
   String trailGiftShareOpenText(String link, String code);
 
   /// No description provided for @trailGiftShareSubject.
@@ -19271,7 +19301,7 @@ abstract class AppLocalizations {
   /// No description provided for @trailGiftShareText.
   ///
   /// In pt, this message translates to:
-  /// **'Liberei pra você a trilha {trail} no Stway 🎁 É sua, inteira. Abre pelo link: {link}\n\nAinda não tem o app? Instale, entre e toque em “Recebeu um passe de trilha?” no Perfil. Código: {code}'**
+  /// **'Sem pesquisar: o que os magos deram a Jesus?\n\nOuro, incenso e mirra. Acertou? 😏 (Mateus 2:11)\n\nAgora é minha vez: te dei de presente a trilha {trail} no Stway 🎁 Inteira, é sua.\n\nAbre aqui: {link}\nAinda não tem o app? Instala, entra e toca em “Recebeu um passe de trilha?” no Perfil. Código: {code}'**
   String trailGiftShareText(String trail, String link, String code);
 
   /// No description provided for @trailGiftSheetBody.
@@ -20120,12 +20150,11 @@ abstract class AppLocalizations {
   /// **'{title} · Stway'**
   String walkTogetherShareSubject(String title);
 
-  /// No description provided for @walkTogetherShareText.
+  /// Share text sent from the user's own phone: first person, Bible gotcha hook first, no sender name. Magi hook fits Advent only; other seasons need their own.
   ///
   /// In pt, this message translates to:
-  /// **'{name} te chama para a estação {title} no Stway.\n\n{pitch}\nComeça em {start}.\n\nVem junto nesta espera?\n\nAinda não tem o app?\n{url}'**
+  /// **'Sem pesquisar: quantos magos visitaram Jesus?\n\nSe respondeu três… a Bíblia não diz. 😏 (Mateus 2:1)\n\nVem comigo no {title} do Stway? Você lê a cena e o quiz te pega no detalhe.\n{pitch}\nComeça em {start}.\n\n{url}'**
   String walkTogetherShareText(
-    String name,
     String title,
     String pitch,
     String start,

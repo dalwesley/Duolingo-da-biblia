@@ -369,7 +369,6 @@ Future<void> shareSeasonWalkInvite(
   SeasonWalkCampaign campaign,
 ) async {
   final l10n = context.l10n;
-  final name = context.read<ProgressService>().realUserName;
   final start = DateFormat.MMMMd(
     Localizations.localeOf(context).toLanguageTag(),
   ).format(campaign.start);
@@ -381,7 +380,6 @@ Future<void> shareSeasonWalkInvite(
   final prize = AdventPrizeService.instance.configFor(campaign.id);
   final pitch = l10n.walkTogetherPitch(campaign.length);
   final text = l10n.walkTogetherShareText(
-    name.isEmpty ? l10n.juntosSomeone : name,
     campaign.title,
     prize != null && prize.isOpen(DateTime.now())
         ? '$pitch\n${l10n.adventPrizeShareLine(campaign.length, prize.maxMonths)}'
