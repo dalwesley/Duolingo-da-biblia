@@ -1,6 +1,6 @@
 # Roadmap STWAY — hábito de ler e estudar a Bíblia
 
-**Atualizado:** 28 set/2026 · app **1.0.29+29** · banco local + Firebase **8.370** · validador verde · palco TB · seed `1787584947461`.
+**Atualizado:** 3 dez/2026 · loja Android **1.0.50 (build 51)** · próxima build **1.0.51** (pronta no código, sem commit) · iOS fora da loja (congelado até a troca de conta) · banco **V3** em 152 trilhas + 66 trilhas capítulo a capítulo · palco JFAAL.
 
 **Norte:** missões diárias em português para **criar hábito de ler e estudar a Bíblia** — sessões curtas + estudo offline quando o versículo pede.
 Não somos YouVersion (ler), nem Hallow (orar), nem Ascend/Bible Way (jogo com pet/heróis sem estudo), nem Bibliando (missão sem os 6 gestos), nem Bíblia Fácil (oração+quiz), nem trivia vazia.
@@ -10,21 +10,29 @@ Não somos YouVersion (ler), nem Hallow (orar), nem Ascend/Bible Way (jogo com p
 
 **Posicionamento vs mercado:** [`docs/PITCH_NOS_VS_ELES.md`](docs/PITCH_NOS_VS_ELES.md) · [`docs/PRODUTO.md`](docs/PRODUTO.md) · canvas `stway-concorrencia-direta-indireta`
 
-### Estado (28 set) — o que o app *é* vs o que ainda falta
+### Estado (3 dez) — o que o app *é* vs o que ainda falta
 
 | Camada | Situação |
 |--------|----------|
-| **Shell** | Pronto — sessão **6 atos** (boss **8**), 6 gestos, insight, micro-verso opcional |
-| **Conteúdo** | 8.370 atos V2 na nuvem; Gn 1–11 / 12–50 editorial; Êxodo/Sermão pack; resto gerado |
-| **Hábito / social** | Sequência (gelo + teach 1×), quests, Companhia → Caravana → Grupos, **Desafio** sob Companhia, retrato, widget iOS/Android · simplificação UX Fases 0–4 ([`docs/PLANO_SIMPLIFICACAO.md`](docs/PLANO_SIMPLIFICACAO.md)) |
-| **Medalhas** | **v3.2** no app — faísca + cofres; sazonal Advento + proximidade no mapa ([`docs/MEDALHAS_CALIBRATION.md`](docs/MEDALHAS_CALIBRATION.md)) |
-| **Strong / TTS** | Strong na missão e na Bíblia; TTS na aba Bíblia **e** na entrada da missão (passagem + insight) |
-| **IAP** | (26 nov) Peregrino+ com chave Android desde a 1.0.39; iOS sem chave, tudo aberto. Mensal R$ 9,90, anual R$ 89,90, Pioneiro vitalício R$ 149,90 (200 vagas), Casal/Família, bolsa pastoral (1.0.50). Falta configurar loja e RevenueCat. Plano: [`MONETIZATION.md`](MONETIZATION.md) |
-| **`lifeChallenge`** | 1 campo `dailyChallenge` no study `sm-08-pacificadores` — o app **não lê** |
-| **Caminhada** | Só Advento/Quaresma. Sem temporada genérica de 40 dias no outono. |
-| **Trilhas por dor** | `ansiedade` e `recomeco` (5 missões cada, banco emprestado) em Vida Cristã → cânon |
-| **Selos** | 6 personagens (fato + verso); perfil, mapa, celebração — sem loja |
-| **Prova** | Protocolo D7 pronto; planilha [`docs/D7_TESTERS.csv`](docs/D7_TESTERS.csv) **vazia** |
+| **Shell** | Pronto — cena com 6 atos (Travessia 8), 6 gestos, guia do Anan, avanço automático no acerto, modos Observação / Compreensão / Interpretação |
+| **Conteúdo** | Banco **V3** publicado em 152 trilhas (revisão editorial de 138 trilhas em 27/11) + 66 trilhas capítulo a capítulo. EN/ES das perguntas na V3 só em 17 trilhas; o resto mostra texto V2, e as capítulo a capítulo não têm tradução |
+| **Bíblia** | JFAAL (palco e leitura pt), TB 1917, BSB (en), BES (es); léxico, hebraico/grego e referências com crédito. Risco aberto: licença da JFAAL (texto parece a ARA) |
+| **Hábito / social** | Sequência, baú, Fornalha diária (quiz do servidor, Esh), Companhia, Caravana com pódio do mês por cena e modo, Desafio (Cenas e Fornalha, Revanche), Grupos grátis até ~10/02/2027, widget, postais e retrospectiva do ano (28/12–31/01) |
+| **Medalhas** | v3.2 — faísca + cofres, sazonal Advento, medalha rara da Fornalha |
+| **IAP** | Android: Peregrino+ mensal R$ 9,90 / anual R$ 89,90, Pioneiro vitalício R$ 149,90 (200 vagas, alerta por e-mail a partir de 180), Casal/Família, bolsa pastoral. iOS sem chave. Plano: [`MONETIZATION.md`](MONETIZATION.md) |
+| **Convite** | Passe de trilha, link pessoal `stway.com.br/i/CODIGO` com Install Referrer no Android (1.0.51), indicação dá 1 mês de Plus |
+| **Moderação** | Painel com aviso, troca de nome, suspensão e inativação; na 1.0.51 o app mostra avisos e respeita a troca de nome |
+| **Operação** | Alertas por e-mail (webhook, Fornalha, Pioneiro, erro de function); minBuild 51 obriga a 1.0.49 a atualizar |
+| **`lifeChallenge`** | Player pronto, sem conteúdo |
+
+### Próximos passos (dez/2026)
+
+1. Commit + build **1.0.51** (Desafio Fornalha, retrospectiva que fecha 15 dias depois de aberta, avisos de moderação, link pessoal, Install Referrer) e teste de instalação real no Android
+2. Conferir o fechamento do pódio de dezembro da Caravana (2/jan, 00:05)
+3. Conteúdo: EN/ES das perguntas V3 nas trilhas restantes e das Travessias; títulos sem acento
+4. Decisões: licença da JFAAL; gabarito da Fornalha (checar no servidor antes de prêmio real); fim dos grupos grátis (manter o grupo de quem já é dono, avisar lista de espera, plano Líder/Igreja); preço do Família e checkout web
+5. Textos do servidor (notificações, liga) no idioma de cada pessoa
+6. iOS (congelado): troca de conta, chave APNs, chave RevenueCat, reenvio
 
 ## Critério de pronto para crescer
 
@@ -37,9 +45,9 @@ Não somos YouVersion (ler), nem Hallow (orar), nem Ascend/Bible Way (jogo com p
 
 | Elo | Estado |
 |-----|--------|
-| **Gênesis 1–11 / 12–50** | **V2 editorial + fill** — 270 + 432 perguntas, validador ok |
-| **Êxodo / Sermão** | Packs V2 congelados (palco TB) + gerador verso-primeiro |
-| **Catálogo completo (84 trilhas)** | **8.370** no disco + Firebase (seed 24 ago), validador verde |
+| **Gênesis 1–11 / 12–50** | V3 publicado (Gênesis 1–11 foi o piloto da V3) |
+| **Êxodo / Sermão** | V3 publicado, palco JFAAL |
+| **Catálogo completo** | V3 em 152 trilhas + 66 capítulo a capítulo (Firestore `content_trails`) |
 | Atos | **10 missões** (2 módulos) + studies + banco 3 níveis |
 | Cartas de Paulo (entrada) | panorama 3 passos + studies enriquecidos |
 | Apocalipse | **8 missões** (2 módulos) + studies + banco 3 níveis |
@@ -98,7 +106,7 @@ Mapa real (fonte: `trails.json` / Firebase):
 
 ## Agora — provar o loop (1–4 semanas)
 
-Foco: **usuários reais no arco Criação (Gênesis V2) e Sermão**. Banco **V2 já na nuvem** — falta prova D7.
+Foco: **usuários reais no arco Criação e no Sermão**. Banco **V3 na nuvem** — falta prova D7 com dado.
 
 - [x] **Motor V2:** validador pedagógico + pipeline (`npm run pipeline:v2`) — purge clones, Gênesis 1–11 + 12–50 reescritos
 - [x] Sessão **6 atos** (8 boss) — pools do banco batem com o app
@@ -189,9 +197,11 @@ Ver `MONETIZATION.md`. Não travar gelo, lâmpada ou Strong. (26 nov: a chave An
 - [x] Chave Android do RevenueCat (1.0.39). [ ] Chave iOS (espera a conta da Apple)
 - [x] Pioneiro vitalício (R$ 149,90, 200 vagas), Casal / Família 3 / Família 4 e bolsa pastoral no código (1.0.50, 25 nov)
 - [x] Webhook: mensal + Pioneiro não desliga mais o Plus (26 nov)
-- [ ] Configurar produtos na loja e ofertas no RevenueCat (padrão, `familia`, `apoio`); proteger o vitalício da 1.0.49 (targeting por versão ou `minBuild` 51). Checklist em `MONETIZATION.md` › Fase 0 e `app-review-notes-iap.md` (fora do repositório)
+- [x] Proteger o vitalício da 1.0.49: `minBuild` 51 (3 dez)
+- [ ] Configurar ofertas no RevenueCat (padrão, `familia`, `apoio`). Checklist em `MONETIZATION.md` › Fase 0 e `app-review-notes-iap.md` (fora do repositório)
 - [ ] Sandbox ponta a ponta, incluindo mensal + Pioneiro na mesma conta
-- [ ] Pioneiro: alerta perto de 200 vagas; site lendo `stats/pioneer`
+- [x] Pioneiro: alerta por e-mail a partir de 180 vagas e acima de 200 (3 dez)
+- [ ] Site lendo `stats/pioneer` (hoje `PIONEER_ON_SALE` fixo)
 - [ ] Site: checkout web (vazio) e meta description que diz "Assine pelo site"; campos de pastor/igreja no formulário
 - [ ] Plano Igreja piloto (1–3 líderes): contrato + Pix ([`docs/ACORDO_IGREJA_PILOTO.md`](docs/ACORDO_IGREJA_PILOTO.md)) · billing Stripe/Pix na web depois
 - [ ] Radar (após Igreja): **playlist da sala** (missões do catálogo na ordem da semana) → depois trilha privada MCQ, fora de `content_trails`; **não** UGC aberto
@@ -229,24 +239,14 @@ Não começar por aqui. Schema de steps (contexto, curiosidade, match…) + admi
 
 ---
 
-## Inventário de conteúdo (alvo)
+## Inventário de conteúdo
 
-| Trilha | Hoje (aprox.) | Alvo próximo |
-|--------|---------------|--------------|
-| Gênesis 1–11 | 14 missões | manter qualidade |
-| Gênesis 12–50 | 23 missões | manter / densificar se D7 pedir |
-| Êxodo | 12 · unlock após Gen 12–50 | aprofundar onde abandono aparecer |
-| Evangelhos | 12 densificados | manter |
-| **Sermão do Monte** | **31 · studies 25/25** | prova D7 / testers nas 6 cenas |
-| Cartas de Paulo (entrada) | 3 + studies | manter como ponte |
-| Epístolas (livros) | scaffold ~3–6/livro | densificar se abandono |
-| **Atos** | **10 (2 módulos)** | manter / polir via Relatos |
-| **Apocalipse** | **8 (2 módulos)** | manter / polir via Relatos |
+V3 publicado em 152 trilhas (livros, temas e entradas por dor) + 66 trilhas capítulo a capítulo. Contagem por trilha: painel admin ou `admin/v3/`. Lacunas: EN/ES V3 só em 17 trilhas; Travessias sem EN/ES; títulos sem acento.
 
 ### Ordem de execução (resumo)
 
-1. ~~**Seed Firebase**~~ — **feito** 24 ago 2026 (**8.370** atos V2 · `catalog.version` `1787584947461`)
-2. **Prova** — 10–20 testers + D7 no Sermão e 1 volta no caminho Criação→NT ← **estamos aqui**
+1. ~~**Seed Firebase**~~ — **feito** (V2 em 24 ago; V3 em 152 trilhas em nov/2026)
+2. **Prova** — D7 com usuários reais no Sermão e no caminho Criação→NT ← **estamos aqui** (app na loja Android desde a 1.0.39)
 3. **Prática** — `lifeChallenge` leve + check-in + follow-up (ligar o campo que já está no study)
 4. **Motor** — steps configuráveis só se D7 / conclusão pedirem
 
