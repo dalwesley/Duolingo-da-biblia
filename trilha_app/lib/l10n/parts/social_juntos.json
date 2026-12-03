@@ -797,5 +797,13 @@
     "pt": "Este grupo foi encerrado pelo líder.",
     "en": "This group was closed by the leader.",
     "es": "Este grupo fue cerrado por el líder."
+  },
+  "inviteLinkJoined": {
+    "pt": "Você entrou pelo convite de {name}",
+    "en": "You joined through {name}'s invite",
+    "es": "Entraste por la invitación de {name}",
+    "placeholders": {
+      "name": "String"
+    }
   }
 }

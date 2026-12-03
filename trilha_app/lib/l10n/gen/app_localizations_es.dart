@@ -177,6 +177,10 @@ class AppLocalizationsEs extends AppLocalizations {
   String get appReportTitle => 'Reportar un problema';
 
   @override
+  String get authAccountDisabled =>
+      'Esta cuenta está suspendida o inactiva. Si crees que es un error, habla con el equipo en stway.com.br.';
+
+  @override
   String get authAccountExists =>
       'Ya existe una cuenta con este correo usando otro método de acceso.';
 
@@ -913,11 +917,6 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get caravanWholeTitle => 'La caravana del mes';
-
-  @override
-  String caravanYouRank(int rank, int total) {
-    return 'Estás en el $rank.º de $total';
-  }
 
   @override
   String get categoryApocalipseBlurb =>
@@ -1833,6 +1832,10 @@ class AppLocalizationsEs extends AppLocalizations {
   String get cornerFornalhaInvite => 'Horno de mañana: gana quien acierte más';
 
   @override
+  String get cornerFornalhaNeedsUpdate =>
+      'Necesita actualizar la app para el Horno';
+
+  @override
   String get cornerFornalhaPlay => 'Entrar al Horno';
 
   @override
@@ -1914,10 +1917,17 @@ class AppLocalizationsEs extends AppLocalizations {
   String get cornerOtherPersonLower => 'la otra persona';
 
   @override
+  String get cornerPickBlockedOpen =>
+      'Ya tienes un desafío abierto. Termínalo o sal de él para invitar a otra persona.';
+
+  @override
   String get cornerPickCta => 'Desafiar';
 
   @override
   String get cornerPickEmpty => 'Nadie en la caravana aún.';
+
+  @override
+  String get cornerPickSearching => 'Viendo su escena…';
 
   @override
   String get cornerPickSubtitle =>
@@ -1993,6 +2003,9 @@ class AppLocalizationsEs extends AppLocalizations {
   String cornerSameStretch(int count) {
     return 'Cada uno en su próxima escena hasta el domingo. +$count pasos para cada uno que llegue.';
   }
+
+  @override
+  String get cornerScoreMine => 'Tu marcador';
 
   @override
   String get cornerSendFailed =>
@@ -3274,7 +3287,7 @@ class AppLocalizationsEs extends AppLocalizations {
   }
 
   @override
-  String get fornalhaCardBody => 'Las mismas preguntas para todos hoy.';
+  String get fornalhaCardBody => 'Desafío universal';
 
   @override
   String get fornalhaCardCta => 'Entra al Horno en STWAY';
@@ -4426,6 +4439,11 @@ class AppLocalizationsEs extends AppLocalizations {
   @override
   String get inviteLinkHint =>
       'El enlace abre la app y acepta sin escribir el código';
+
+  @override
+  String inviteLinkJoined(String name) {
+    return 'Entraste por la invitación de $name';
+  }
 
   @override
   String get invitePreparing => 'Preparando…';
@@ -7152,6 +7170,20 @@ class AppLocalizationsEs extends AppLocalizations {
   String get nextStepWeakTrueFalse => 'Practicar verificar afirmaciones';
 
   @override
+  String get noticeOk => 'Entendido';
+
+  @override
+  String noticeRenameBody(String name) {
+    return 'Tu nombre ahora es $name, porque el anterior no seguía las reglas de la comunidad. Así te ven la Caravana, los grupos y la compañía.';
+  }
+
+  @override
+  String get noticeRenameTitle => 'Cambiamos tu nombre';
+
+  @override
+  String get noticeWarningTitle => 'Aviso del equipo STWAY';
+
+  @override
   String get notifChannelDesc =>
       'Meta diaria, escenas, práctica, memorización y favoritos';
 
@@ -7895,10 +7927,10 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get paywallPerkYearReviewBody =>
-      'El resumen completo: la Biblia que encendiste, tus hitos, tu perfil del año y el video para compartir.';
+      'El resumen del año es para todos. Con Peregrino+, se convierte en un video para compartir.';
 
   @override
-  String get paywallPerkYearReviewTitle => 'Tu año entero';
+  String get paywallPerkYearReviewTitle => 'Tu año en video';
 
   @override
   String get paywallPerksHeader => 'Lo que incluye Peregrino+';
@@ -13578,10 +13610,6 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get yearReviewLatest => 'La más reciente';
-
-  @override
-  String get yearReviewLocked =>
-      'El resto de tu resumen del año está en Peregrino+';
 
   @override
   String get yearReviewMapEyebrow => 'Tu Biblia encendida';

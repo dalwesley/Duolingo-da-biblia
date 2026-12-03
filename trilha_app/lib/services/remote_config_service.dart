@@ -193,8 +193,13 @@ class RemoteConfigService extends ChangeNotifier {
   bool get yearReviewOpen => yearReviewOpenAt(DateTime.now());
 
   /// Mesma janela num dia dado (a Home usa o relógio do Laboratório).
-  bool yearReviewOpenAt(DateTime day) =>
-      yearReviewOpenOn(day, _string(_keyYearReviewFrom));
+  /// Com [openedOn] (1ª abertura da pessoa), fecha [yearReviewDaysAfterOpen]
+  /// dias depois dela.
+  bool yearReviewOpenAt(DateTime day, {DateTime? openedOn}) =>
+      yearReviewOpenOn(day, _string(_keyYearReviewFrom), openedOn: openedOn);
+
+  /// Dias que a retrospectiva fica aberta depois que a pessoa a abriu.
+  static const yearReviewDaysAfterOpen = 15;
 
   /// Ano que a retrospectiva mostra em [now]: em janeiro, ainda o ano que
   /// acabou.
@@ -203,8 +208,13 @@ class RemoteConfigService extends ChangeNotifier {
 
   /// Janela: de [rawFrom] (só vale se for do próprio ano da retrospectiva;
   /// senão 28/12) até 31/01 do ano seguinte. Assim abre sozinha todo fim de
-  /// ano, sem mexer no painel.
-  static bool yearReviewOpenOn(DateTime now, String rawFrom) {
+  /// ano, sem mexer no painel. Depois que a pessoa abre ([openedOn]), fecha
+  /// [yearReviewDaysAfterOpen] dias depois desse dia (nunca depois de 31/01).
+  static bool yearReviewOpenOn(
+    DateTime now,
+    String rawFrom, {
+    DateTime? openedOn,
+  }) {
     final raw = rawFrom.trim();
     if (raw.toLowerCase() == 'off') return false;
     final today = DateTime(now.year, now.month, now.day);
@@ -213,7 +223,19 @@ class RemoteConfigService extends ChangeNotifier {
     final from = parsed != null && parsed.year == year
         ? DateTime(parsed.year, parsed.month, parsed.day)
         : DateTime(year, 12, 28);
-    return !today.isBefore(from) && !today.isAfter(DateTime(year + 1, 1, 31));
+    // 31/01 continua sendo o teto: aberta no fim de janeiro, fecha antes.
+    final lastDay = DateTime(year + 1, 1, 31);
+    final afterOpen = openedOn == null
+        ? null
+        : DateTime(
+            openedOn.year,
+            openedOn.month,
+            openedOn.day + yearReviewDaysAfterOpen,
+          );
+    final end = afterOpen != null && afterOpen.isBefore(lastDay)
+        ? afterOpen
+        : lastDay;
+    return !today.isBefore(from) && !today.isAfter(end);
   }
 
   DateTime? _date(String key) {

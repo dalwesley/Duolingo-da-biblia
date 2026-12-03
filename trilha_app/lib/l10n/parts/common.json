@@ -195,6 +195,34 @@
     "en": "Too many attempts. Wait a moment and try again.",
     "es": "Demasiados intentos. Espera un poco e inténtalo de nuevo."
   },
+  "authAccountDisabled": {
+    "pt": "Esta conta está suspensa ou inativa. Se acha que é um engano, fale com a equipe pelo site stway.com.br.",
+    "en": "This account is suspended or inactive. If you think this is a mistake, contact the team at stway.com.br.",
+    "es": "Esta cuenta está suspendida o inactiva. Si crees que es un error, habla con el equipo en stway.com.br."
+  },
+  "noticeWarningTitle": {
+    "pt": "Aviso da equipe STWAY",
+    "en": "Notice from the STWAY team",
+    "es": "Aviso del equipo STWAY"
+  },
+  "noticeRenameTitle": {
+    "pt": "Trocamos o seu nome",
+    "en": "We changed your name",
+    "es": "Cambiamos tu nombre"
+  },
+  "noticeRenameBody": {
+    "pt": "Seu nome agora é {name}, porque o anterior não seguia as regras da comunidade. É assim que a Caravana, os grupos e a companhia veem você.",
+    "en": "Your name is now {name}, because the previous one broke the community rules. This is how the Caravan, groups and companions see you.",
+    "es": "Tu nombre ahora es {name}, porque el anterior no seguía las reglas de la comunidad. Así te ven la Caravana, los grupos y la compañía.",
+    "placeholders": {
+      "name": "String"
+    }
+  },
+  "noticeOk": {
+    "pt": "Entendi",
+    "en": "Got it",
+    "es": "Entendido"
+  },
   "authAccountExists": {
     "pt": "Já existe uma conta com este e-mail usando outro método de login.",
     "en": "An account already exists with this email using another sign-in method.",

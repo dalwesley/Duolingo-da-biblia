@@ -322,6 +322,12 @@ abstract class AppLocalizations {
   /// **'Relatar um problema'**
   String get appReportTitle;
 
+  /// No description provided for @authAccountDisabled.
+  ///
+  /// In pt, this message translates to:
+  /// **'Esta conta está suspensa ou inativa. Se acha que é um engano, fale com a equipe pelo site stway.com.br.'**
+  String get authAccountDisabled;
+
   /// No description provided for @authAccountExists.
   ///
   /// In pt, this message translates to:
@@ -1449,12 +1455,6 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'A caravana do mês'**
   String get caravanWholeTitle;
-
-  /// No description provided for @caravanYouRank.
-  ///
-  /// In pt, this message translates to:
-  /// **'Você está em {rank}º de {total}'**
-  String caravanYouRank(int rank, int total);
 
   /// No description provided for @categoryApocalipseBlurb.
   ///
@@ -2878,6 +2878,12 @@ abstract class AppLocalizations {
   /// **'Fornalha de amanhã: quem acerta mais'**
   String get cornerFornalhaInvite;
 
+  /// No description provided for @cornerFornalhaNeedsUpdate.
+  ///
+  /// In pt, this message translates to:
+  /// **'Precisa atualizar o app para a Fornalha'**
+  String get cornerFornalhaNeedsUpdate;
+
   /// No description provided for @cornerFornalhaPlay.
   ///
   /// In pt, this message translates to:
@@ -3022,6 +3028,12 @@ abstract class AppLocalizations {
   /// **'a outra pessoa'**
   String get cornerOtherPersonLower;
 
+  /// No description provided for @cornerPickBlockedOpen.
+  ///
+  /// In pt, this message translates to:
+  /// **'Você já tem um desafio aberto. Termine ou saia dele para chamar outra pessoa.'**
+  String get cornerPickBlockedOpen;
+
   /// No description provided for @cornerPickCta.
   ///
   /// In pt, this message translates to:
@@ -3033,6 +3045,12 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Ninguém na caravana ainda.'**
   String get cornerPickEmpty;
+
+  /// No description provided for @cornerPickSearching.
+  ///
+  /// In pt, this message translates to:
+  /// **'Vendo a cena…'**
+  String get cornerPickSearching;
 
   /// No description provided for @cornerPickSubtitle.
   ///
@@ -3117,6 +3135,12 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Cada um na sua próxima cena até domingo. +{count} passos para cada um que chegar.'**
   String cornerSameStretch(int count);
+
+  /// No description provided for @cornerScoreMine.
+  ///
+  /// In pt, this message translates to:
+  /// **'Seu placar'**
+  String get cornerScoreMine;
 
   /// No description provided for @cornerSendFailed.
   ///
@@ -5113,7 +5137,7 @@ abstract class AppLocalizations {
   /// No description provided for @fornalhaCardBody.
   ///
   /// In pt, this message translates to:
-  /// **'As mesmas perguntas para todo mundo hoje.'**
+  /// **'Desafio universal'**
   String get fornalhaCardBody;
 
   /// No description provided for @fornalhaCardCta.
@@ -6903,6 +6927,12 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'O link abre o app e aceita sem digitar o código'**
   String get inviteLinkHint;
+
+  /// No description provided for @inviteLinkJoined.
+  ///
+  /// In pt, this message translates to:
+  /// **'Você entrou pelo convite de {name}'**
+  String inviteLinkJoined(String name);
 
   /// No description provided for @invitePreparing.
   ///
@@ -11228,6 +11258,30 @@ abstract class AppLocalizations {
   /// **'Treinar conferir afirmações'**
   String get nextStepWeakTrueFalse;
 
+  /// No description provided for @noticeOk.
+  ///
+  /// In pt, this message translates to:
+  /// **'Entendi'**
+  String get noticeOk;
+
+  /// No description provided for @noticeRenameBody.
+  ///
+  /// In pt, this message translates to:
+  /// **'Seu nome agora é {name}, porque o anterior não seguia as regras da comunidade. É assim que a Caravana, os grupos e a companhia veem você.'**
+  String noticeRenameBody(String name);
+
+  /// No description provided for @noticeRenameTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Trocamos o seu nome'**
+  String get noticeRenameTitle;
+
+  /// No description provided for @noticeWarningTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Aviso da equipe STWAY'**
+  String get noticeWarningTitle;
+
   /// No description provided for @notifChannelDesc.
   ///
   /// In pt, this message translates to:
@@ -12305,13 +12359,13 @@ abstract class AppLocalizations {
   /// Benefício Plus, texto
   ///
   /// In pt, this message translates to:
-  /// **'A retrospectiva completa: a Bíblia que você acendeu, seus marcos, seu perfil do ano e o vídeo para compartilhar.'**
+  /// **'A retrospectiva é de todos. No Peregrino+, ela vira um vídeo para compartilhar.'**
   String get paywallPerkYearReviewBody;
 
   /// Benefício Plus: retrospectiva do ano
   ///
   /// In pt, this message translates to:
-  /// **'Seu ano inteiro'**
+  /// **'Seu ano em vídeo'**
   String get paywallPerkYearReviewTitle;
 
   /// No description provided for @paywallPerksHeader.
@@ -20713,12 +20767,6 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'O mais recente'**
   String get yearReviewLatest;
-
-  /// Retrospectiva do ano (docs/postais.md)
-  ///
-  /// In pt, this message translates to:
-  /// **'O resto da sua retrospectiva está no Peregrino+'**
-  String get yearReviewLocked;
 
   /// Retrospectiva do ano (docs/postais.md)
   ///

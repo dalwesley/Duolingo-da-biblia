@@ -31,6 +31,7 @@ import '../services/content_catalog_service.dart';
 import 'act_feel.dart';
 import 'app_sheet.dart';
 import 'cinematic_icon.dart';
+import 'people_search_field.dart';
 import 'cloud_mascot.dart';
 import 'hero_card_atmosphere.dart';
 import 'immersive_background.dart';
@@ -2677,49 +2678,13 @@ class _RoomCallSheetState extends State<_RoomCallSheet> {
               subtitle: context.l10n.groupCallSubtitle,
             ),
             const SizedBox(height: AppSpace.md),
-            TextField(
+            PeopleSearchField(
               controller: _search,
-              textInputAction: TextInputAction.search,
-              textCapitalization: TextCapitalization.words,
-              style: AppTypography.body(size: 14, color: a.text),
+              searching: _searching,
               onChanged: (v) {
                 if (v.trim().isNotEmpty) _loadRoster();
                 setState(() {});
               },
-              decoration: InputDecoration(
-                isDense: true,
-                hintText: context.l10n.groupCallSearchHint,
-                prefixIcon: Padding(
-                  padding: const EdgeInsets.symmetric(horizontal: 10),
-                  child: CinematicIcon(
-                    glyph: CinematicGlyph.search,
-                    size: AppMetrics.iconSm,
-                    accent: a.textFaint,
-                    framed: false,
-                  ),
-                ),
-                prefixIconConstraints: const BoxConstraints(minWidth: 40),
-                suffixIcon: _searching && query.isNotEmpty
-                    ? const Padding(
-                        padding: EdgeInsets.all(12),
-                        child: SizedBox.square(
-                          dimension: 16,
-                          child: CircularProgressIndicator(strokeWidth: 2),
-                        ),
-                      )
-                    : query.isNotEmpty
-                    ? IconButton(
-                        tooltip: context.l10n.commonClose,
-                        onPressed: () => setState(_search.clear),
-                        icon: CinematicIcon(
-                          glyph: CinematicGlyph.close,
-                          size: AppMetrics.iconSm,
-                          accent: a.textFaint,
-                          framed: false,
-                        ),
-                      )
-                    : null,
-              ),
             ),
             const SizedBox(height: AppSpace.sm),
             if (people.isEmpty && query.isNotEmpty)

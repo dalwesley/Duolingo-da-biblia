@@ -698,6 +698,17 @@ class ProgressService extends ChangeNotifier {
   /// postal da meta coletiva daquele mês.
   Map<String, String> caravanPostcards = {};
 
+  /// Retrospectiva: ano ("2026") → dia (YYYY-MM-DD) em que a pessoa abriu a
+  /// retrospectiva daquele ano pela 1ª vez. Ela fecha 15 dias depois
+  /// ([RemoteConfigService.yearReviewOpenOn]).
+  Map<String, String> yearReviewOpenedOn = {};
+
+  /// Dia em que a retrospectiva de [year] foi aberta pela 1ª vez, se foi.
+  DateTime? yearReviewOpenedAt(int year) {
+    final raw = yearReviewOpenedOn['$year'];
+    return raw == null ? null : DateTime.tryParse(raw);
+  }
+
   /// Livros concluídos: abreviação ("rt") → dia (YYYY-MM-DD) em que fechou.
   /// Conta ler todos os capítulos no leitor ou terminar a trilha capítulo a
   /// capítulo do livro, o que vier primeiro. Dia vazio = concluído antes do
@@ -1256,6 +1267,17 @@ class ProgressService extends ChangeNotifier {
     return missionCompletedOn.values.where((d) => d.startsWith(prefix)).length;
   }
 
+  /// Marca a 1ª abertura da retrospectiva de [year] em [day] (uma vez).
+  Future<void> markYearReviewOpened(int year, DateTime day) async {
+    if (yearReviewOpenedOn.containsKey('$year')) return;
+    yearReviewOpenedOn = {
+      ...yearReviewOpenedOn,
+      '$year': day.toIso8601String().substring(0, 10),
+    };
+    await _save();
+    notifyListeners();
+  }
+
   /// Guarda o postal da Caravana do mês [month] (uma vez).
   Future<void> saveCaravanPostcard(String month) async {
     if (caravanPostcards.containsKey(month)) return;
@@ -1603,6 +1625,7 @@ class ProgressService extends ChangeNotifier {
     trailChoicesSeedV = 0;
     postcardsOn = {};
     caravanPostcards = {};
+    yearReviewOpenedOn = {};
     booksFinishedOn = {};
     postcardRefs = {};
     giftedTrails = {};
@@ -3867,6 +3890,7 @@ class ProgressService extends ChangeNotifier {
       'trailChoicesSeedV': trailChoicesSeedV,
       'postcardsOn': postcardsOn,
       'caravanPostcards': caravanPostcards,
+      'yearReviewOpenedOn': yearReviewOpenedOn,
       'booksFinishedOn': booksFinishedOn,
       'postcardRefs': postcardRefs,
       'giftedTrails': giftedTrails,
@@ -4762,6 +4786,17 @@ class ProgressService extends ChangeNotifier {
           ...caravanPostcards,
         };
       }
+      if (data.containsKey('yearReviewOpenedOn')) {
+        // Fica a 1ª abertura conhecida (a mais antiga entre os aparelhos).
+        final merged = Map<String, String>.from(yearReviewOpenedOn);
+        for (final e in _asStringMap(data['yearReviewOpenedOn']).entries) {
+          final cur = merged[e.key];
+          if (cur == null || e.value.compareTo(cur) < 0) {
+            merged[e.key] = e.value;
+          }
+        }
+        yearReviewOpenedOn = merged;
+      }
       if (data.containsKey('booksFinishedOn')) {
         // Fica a data conhecida mais antiga (vazia só se não houver outra).
         final merged = Map<String, String>.from(booksFinishedOn);
@@ -5182,6 +5217,7 @@ class ProgressService extends ChangeNotifier {
     trailChoicesSeedV = 0;
     postcardsOn = {};
     caravanPostcards = {};
+    yearReviewOpenedOn = {};
     booksFinishedOn = {};
     postcardRefs = {};
     answerCorrect = {};

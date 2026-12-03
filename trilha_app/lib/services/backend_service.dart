@@ -867,6 +867,7 @@ class BackendService extends ChangeNotifier {
       'admin-restricted-operation' => L10n.current.authEnableProviders,
       'network-request-failed' => L10n.current.authNoInternet,
       'too-many-requests' => L10n.current.authTooManyRequests,
+      'user-disabled' => L10n.current.authAccountDisabled,
       'account-exists-with-different-credential' =>
         L10n.current.authAccountExists,
       'invalid-credential' => L10n.current.authInvalidCredential,
@@ -957,6 +958,7 @@ class BackendService extends ChangeNotifier {
     // Registro das cenas novas (passos recontados no servidor).
     'sceneLog',
     'lastFornalhaDay',
+    'yearReviewOpenedOn',
   };
 
   /// Separa o payload: privado vai para [_privatePath]; o público ganha
@@ -2801,6 +2803,29 @@ class BackendService extends ChangeNotifier {
       debugPrint('Trecho da Caravana falhou: $e');
       return null;
     }
+  }
+
+  /// Posição na Caravana do mês para cada total de passos em [steps]
+  /// (quantos têm mais + 1, a mesma conta da linha "você"). Uma contagem
+  /// por valor distinto; quem falhar fica de fora do mapa.
+  Future<Map<int, int>> fetchCaravanRanks(Iterable<int> steps) async {
+    if (!isActive) return const {};
+    final month = LeagueService.monthKey();
+    final players = _db.collection('monthlyLeagues/$month/players');
+    final out = <int, int>{};
+    await Future.wait([
+      for (final s in steps.toSet())
+        players
+            .where('xp', isGreaterThan: s)
+            .count()
+            .get()
+            .then((r) => out[s] = (r.count ?? 0) + 1)
+            .catchError((Object e) {
+              debugPrint('Posição na Caravana falhou: $e');
+              return 0;
+            }),
+    ]);
+    return out;
   }
 
   /// Todos da Caravana do mês atual e do anterior, para filtrar por nome

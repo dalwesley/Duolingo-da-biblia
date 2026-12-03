@@ -123,6 +123,7 @@ class CornerCopy {
   static String get kindFornalha => _l.cornerKindFornalha;
   static String get fornalhaInvite => _l.cornerFornalhaInvite;
   static String get fornalhaBusy => _l.cornerFornalhaBusy;
+  static String get fornalhaNeedsUpdate => _l.cornerFornalhaNeedsUpdate;
   static String get fornalhaPlay => _l.cornerFornalhaPlay;
   static String get fornalhaTomorrow => _l.cornerFornalhaTomorrow;
   static String get fornalhaToday => _l.cornerFornalhaToday;
@@ -138,6 +139,8 @@ class CornerCopy {
 
   static String get needsCloud => _l.cornerNeedsCloud;
   static String get busyWeek => _l.cornerBusyWeek;
+  static String get pickBlockedOpen => _l.cornerPickBlockedOpen;
+  static String get scoreMine => _l.cornerScoreMine;
   static String get busyAccept => _l.cornerBusyAccept;
   static String get sendFailed => _l.cornerSendFailed;
   static String get actionFailed => _l.cornerActionFailed;
@@ -220,6 +223,7 @@ class CornerCopy {
   static String get pickTitle => _l.cornerPickTitle;
   static String get pickSubtitle => _l.cornerPickSubtitle;
   static String get pickEmpty => _l.cornerPickEmpty;
+  static String get searching => _l.cornerPickSearching;
   static String get pickCta => _l.cornerPickCta;
   static String get boardIdle => _l.cornerBoardIdle;
   static String get stripIdle => _l.cornerStripIdle;
@@ -651,13 +655,16 @@ class CornerChallenge {
 
   /// Título do card: a cena de cada um, ou a Fornalha do dia.
   String titleFor(String uid) {
-    final base = isFornalha
-        ? (isFornalhaToday
-              ? CornerCopy.fornalhaToday
-              : CornerCopy.fornalhaTomorrow)
-        : missionTitleOf(uid);
+    final base = baseTitleFor(uid);
     return revenge ? CornerCopy.revengeTitle(base) : base;
   }
+
+  /// Título sem o prefixo de revanche — o card mostra a revanche num selo.
+  String baseTitleFor(String uid) => isFornalha
+      ? (isFornalhaToday
+            ? CornerCopy.fornalhaToday
+            : CornerCopy.fornalhaTomorrow)
+      : missionTitleOf(uid);
 
   static String _or(String? value, String fallback) =>
       value == null || value.isEmpty ? fallback : value;
@@ -1081,7 +1088,11 @@ class CornerHomePick {
 }
 
 /// Revanche: o último desafio fechado com [peerId] foi uma derrota minha.
-bool cornerIsRevenge(Iterable<CornerChallenge> mine, String uid, String peerId) {
+bool cornerIsRevenge(
+  Iterable<CornerChallenge> mine,
+  String uid,
+  String peerId,
+) {
   CornerResult? last;
   for (final c in mine) {
     if (!c.involves(peerId)) continue;

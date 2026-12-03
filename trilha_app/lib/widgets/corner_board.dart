@@ -180,10 +180,20 @@ class CornerBoard extends StatelessWidget {
               challenge: board.open[i],
               onWalk: () => onOpenMission(board.open[i].missionSlugOf(uid)),
               actionsBelow: true,
+              // O placar mora no primeiro card aberto.
+              footer: i == 0 && board.closed.isNotEmpty
+                  ? _ClosedArchive(
+                      results: board.closed,
+                      uid: uid,
+                      embedded: true,
+                      accent: board.open[i].isFornalha
+                          ? cornerFornalhaEmber
+                          : AppRoles.reward,
+                    )
+                  : null,
             ),
           ],
-        if (board.closed.isNotEmpty) ...[
-          SizedBox(height: board.open.isEmpty ? 0 : AppSpace.xl),
+        if (board.closed.isNotEmpty && board.open.isEmpty) ...[
           _ClosedArchive(results: board.closed, uid: uid),
         ],
       ],
@@ -218,7 +228,18 @@ class _ClosedArchive extends StatefulWidget {
   final List<CornerResult> results;
   final String uid;
 
-  const _ClosedArchive({required this.results, required this.uid});
+  /// Dentro do card do desafio: sem painel próprio.
+  final bool embedded;
+
+  /// Cor do cabeçalho "Seu placar" (vermelho no card da Fornalha).
+  final Color accent;
+
+  const _ClosedArchive({
+    required this.results,
+    required this.uid,
+    this.embedded = false,
+    this.accent = AppRoles.reward,
+  });
 
   @override
   State<_ClosedArchive> createState() => _ClosedArchiveState();
@@ -262,6 +283,14 @@ class _ClosedArchiveState extends State<_ClosedArchive> {
     };
   }
 
+  Widget _maybePanel(Widget child) => widget.embedded
+      ? child
+      : ProfilePanel(
+          accent: AppRoles.reward,
+          padding: AppMetrics.cardPadding,
+          child: child,
+        );
+
   void _tap(_ArchiveFilter next) {
     setState(() => _filter = _filter == next ? null : next);
   }
@@ -277,33 +306,42 @@ class _ClosedArchiveState extends State<_ClosedArchive> {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        ProfilePanel(
-          accent: AppRoles.reward,
-          padding: AppMetrics.cardPadding,
-          child: Row(
+        _maybePanel(
+          Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
-              _FilterCell(
-                value: widget.results.length,
-                label: challengeLabel,
-                tone: a.text,
-                selected: _filter == _ArchiveFilter.all,
-                onTap: () => _tap(_ArchiveFilter.all),
-              ),
-              _FilterDot(a: a),
-              _FilterCell(
-                value: _wonCount,
-                label: CornerCopy.tallyWon,
-                tone: AppRoles.success,
-                selected: _filter == _ArchiveFilter.won,
-                onTap: _wonCount == 0 ? null : () => _tap(_ArchiveFilter.won),
-              ),
-              _FilterDot(a: a),
-              _FilterCell(
-                value: _lostCount,
-                label: CornerCopy.tallyLost,
-                tone: AppRoles.risk,
-                selected: _filter == _ArchiveFilter.lost,
-                onTap: _lostCount == 0 ? null : () => _tap(_ArchiveFilter.lost),
+              _ScoreOwner(accent: widget.accent),
+              const SizedBox(height: AppSpace.md),
+              Row(
+                children: [
+                  _FilterCell(
+                    value: widget.results.length,
+                    label: challengeLabel,
+                    tone: a.text,
+                    selected: _filter == _ArchiveFilter.all,
+                    onTap: () => _tap(_ArchiveFilter.all),
+                  ),
+                  _FilterDot(a: a),
+                  _FilterCell(
+                    value: _wonCount,
+                    label: CornerCopy.tallyWon,
+                    tone: AppRoles.success,
+                    selected: _filter == _ArchiveFilter.won,
+                    onTap: _wonCount == 0
+                        ? null
+                        : () => _tap(_ArchiveFilter.won),
+                  ),
+                  _FilterDot(a: a),
+                  _FilterCell(
+                    value: _lostCount,
+                    label: CornerCopy.tallyLost,
+                    tone: AppRoles.risk,
+                    selected: _filter == _ArchiveFilter.lost,
+                    onTap: _lostCount == 0
+                        ? null
+                        : () => _tap(_ArchiveFilter.lost),
+                  ),
+                ],
               ),
             ],
           ),
@@ -322,6 +360,44 @@ class _ClosedArchiveState extends State<_ClosedArchive> {
           else
             _ClosedList(results: visible, uid: widget.uid),
         ],
+      ],
+    );
+  }
+}
+
+/// Cabeçalho do placar: "Seu placar" centralizado, com fios dos lados —
+/// o retrato já está no card, aqui basta dizer de quem é.
+class _ScoreOwner extends StatelessWidget {
+  final Color accent;
+
+  const _ScoreOwner({required this.accent});
+
+  @override
+  Widget build(BuildContext context) {
+    // Fios que acendem perto do rótulo e somem nas pontas.
+    Widget rule(bool toRight) => Expanded(
+      child: Container(
+        height: 1,
+        decoration: BoxDecoration(
+          gradient: LinearGradient(
+            begin: toRight ? Alignment.centerLeft : Alignment.centerRight,
+            end: toRight ? Alignment.centerRight : Alignment.centerLeft,
+            colors: [accent.withValues(alpha: 0.7), Colors.transparent],
+          ),
+        ),
+      ),
+    );
+    return Row(
+      children: [
+        rule(false),
+        Padding(
+          padding: const EdgeInsets.symmetric(horizontal: AppSpace.md),
+          child: Text(
+            CornerCopy.scoreMine.toUpperCase(),
+            style: AppTypography.label(size: 11, color: accent),
+          ),
+        ),
+        rule(true),
       ],
     );
   }
@@ -385,7 +461,8 @@ class _FilterCell extends StatelessWidget {
                 children: [
                   Text(
                     '$value',
-                    style: AppTypography.display(
+                    // Nunito: a serifa do display desenha 1 e 0 como I e O.
+                    style: AppTypography.title(
                       size: 24,
                       weight: FontWeight.w900,
                       color: ink,

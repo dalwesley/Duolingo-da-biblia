@@ -2,11 +2,13 @@ import 'dart:async';
 
 import 'package:app_links/app_links.dart';
 import 'package:flutter/foundation.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 
 /// Deep links: `stway://companhia/CODIGO` · `stway://sala/CODIGO` · `stway://juntos`
 /// · `stway://redeem_web_purchase?…` (Peregrino+ comprado no site)
 /// · `stway://passe/CODIGO` (passe de trilha do Peregrino+)
 /// · `stway://familia/CODIGO` (convite do Casal/Família do Peregrino+)
+/// · `stway://i/CODIGO` (link pessoal de convite: stway.com.br/i/CODIGO)
 /// Link https do grupo (câmera / WhatsApp): [roomHttpsUrl]
 class InviteDeepLinkService extends ChangeNotifier {
   InviteDeepLinkService._();
@@ -26,6 +28,12 @@ class InviteDeepLinkService extends ChangeNotifier {
   /// Convite para o Casal ou a Família de alguém (functions/family.js).
   static const familyHost = 'familia';
 
+  /// Link pessoal de convite (functions/invite_link.js): 7 letras.
+  static const inviteLinkHost = 'i';
+  static const inviteLinkBase = 'https://stway.com.br/i';
+  static String inviteLinkUrl(String code) =>
+      '$inviteLinkBase/${code.trim().toUpperCase()}';
+
   /// `stway://fornalha` — abre a Fornalha do dia.
   static const fornalhaHost = 'fornalha';
 
@@ -41,6 +49,7 @@ class InviteDeepLinkService extends ChangeNotifier {
   String? _pendingWebPurchaseLink;
   String? _pendingTrailGiftCode;
   String? _pendingFamilyCode;
+  String? _pendingInviteLinkCode;
   bool _wantJuntosTab = false;
   bool _wantCompanhiaTab = false;
   bool _wantGruposTab = false;
@@ -50,6 +59,63 @@ class InviteDeepLinkService extends ChangeNotifier {
   String? get pendingRoomCode => _pendingRoomCode;
   String? get pendingTrailGiftCode => _pendingTrailGiftCode;
   String? get pendingFamilyCode => _pendingFamilyCode;
+
+  /// Link pessoal de convite à espera do login. Fica no disco: quem chega
+  /// pelo link pode levar dias para criar a conta.
+  String? get pendingInviteLinkCode => _pendingInviteLinkCode;
+  static const _prefsInviteLink = 'invite_link.pending';
+
+  Future<void> _loadPendingInviteLink() async {
+    try {
+      final prefs = await SharedPreferences.getInstance();
+      _pendingInviteLinkCode ??= prefs.getString(_prefsInviteLink);
+    } catch (_) {}
+  }
+
+  /// Guarda o código do link (deep link ou Install Referrer).
+  void holdInviteLinkCode(String code) {
+    _pendingInviteLinkCode = code;
+    unawaited(
+      SharedPreferences.getInstance().then(
+        (p) => p.setString(_prefsInviteLink, code),
+      ),
+    );
+    notifyListeners();
+  }
+
+  /// O resgate terminou (atribuído ou recusado de vez): esquece o código.
+  void clearInviteLinkCode() {
+    _pendingInviteLinkCode = null;
+    unawaited(
+      SharedPreferences.getInstance().then((p) => p.remove(_prefsInviteLink)),
+    );
+  }
+
+  /// Código do link pessoal: `stway://i/CODIGO`, `https://stway.com.br/i/CODIGO`
+  /// ou `https://…/abrir/i?c=CODIGO`. Só o alfabeto do link (sem 0/O/1/I).
+  static String? extractInviteLinkCode(String? raw) {
+    if (raw == null || raw.trim().isEmpty) return null;
+    final uri = Uri.tryParse(raw.trim());
+    if (uri == null) return null;
+    final segs = _segments(uri);
+    String? candidate;
+    if (uri.scheme == scheme) {
+      if (uri.host.toLowerCase() == inviteLinkHost) {
+        candidate = segs.isNotEmpty ? segs.first : _query(uri, 'c');
+      }
+    } else if (uri.scheme == 'https' || uri.scheme == 'http') {
+      final i = segs.indexWhere((s) => s.toLowerCase() == inviteLinkHost);
+      if (i >= 0) {
+        candidate = _query(uri, 'c') ?? (i + 1 < segs.length ? segs[i + 1] : null);
+      }
+    }
+    return cleanInviteLinkCode(candidate);
+  }
+
+  static String? cleanInviteLinkCode(String? raw) {
+    final code = raw?.trim().toUpperCase() ?? '';
+    return RegExp(r'^[A-HJ-NP-Z2-9]{7}$').hasMatch(code) ? code : null;
+  }
 
   /// Convite de família aberto sem conta: espera o login.
   void holdFamilyCode(String code) {
@@ -280,6 +346,7 @@ $juntosHttpsUrl
   }
 
   Future<void> init() async {
+    await _loadPendingInviteLink();
     try {
       final initial = await _appLinks.getInitialLink();
       if (initial != null) _ingestUri(initial);
@@ -306,6 +373,13 @@ $juntosHttpsUrl
     if (uri.scheme == scheme && uri.host.toLowerCase() == webPurchaseHost) {
       _pendingWebPurchaseLink = uri.toString();
       notifyListeners();
+      return;
+    }
+    // Link pessoal antes dos outros: 7 letras passariam por código de
+    // companhia.
+    final inviteCode = extractInviteLinkCode(uri.toString());
+    if (inviteCode != null) {
+      holdInviteLinkCode(inviteCode);
       return;
     }
     // Família antes de tudo: o código de 6 letras também passaria por

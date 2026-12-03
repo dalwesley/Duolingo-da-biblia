@@ -51,6 +51,8 @@
                 <!-- Passe de trilha: stway://passe/CODIGO -->
                 <data android:scheme="stway" android:host="passe"/>
                 <data android:scheme="stway" android:host="familia"/>
+                <!-- Link pessoal de convite: stway://i/CODIGO -->
+                <data android:scheme="stway" android:host="i"/>
                 <!-- Botão "Abrir no Stway" do site: stway://hoje -->
                 <data android:scheme="stway" android:host="hoje"/>
             </intent-filter>

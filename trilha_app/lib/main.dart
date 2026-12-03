@@ -19,6 +19,7 @@ import 'services/corner_service.dart';
 import 'services/league_service.dart';
 import 'services/home_widget_service.dart';
 import 'services/invite_deep_link_service.dart';
+import 'services/install_referrer_service.dart';
 import 'services/family_service.dart';
 import 'services/moderation_service.dart';
 import 'services/notification_service.dart';
@@ -49,7 +50,13 @@ void main() {
   unawaited(SoundService.instance.init());
   unawaited(NotificationService.instance.init());
   unawaited(HomeWidgetService.init());
-  unawaited(InviteDeepLinkService.instance.init());
+  // Depois dos links: o código que veio pela Play Store (Install Referrer)
+  // não passa por cima de um link aberto agora.
+  unawaited(
+    InviteDeepLinkService.instance.init().then(
+      (_) => InstallReferrerService.readOnce(),
+    ),
+  );
   unawaited(ContentCatalogService.instance.ensureLoaded());
   unawaited(SeasonWalkRoutes.instance.loadCache());
   unawaited(ContentOverlay.instance.ensureLoaded());

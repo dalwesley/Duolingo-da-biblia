@@ -20,6 +20,7 @@ import '../models/study_room.dart';
 import '../models/companion_invite.dart';
 import '../models/walk_companion.dart';
 import '../services/backend_service.dart';
+import '../services/invite_link_service.dart';
 import '../services/subscription_service.dart';
 import '../services/medal_engagement_service.dart';
 import '../services/moderation_service.dart';
@@ -1156,6 +1157,11 @@ class _LeagueScreenState extends State<LeagueScreen>
 
   /// Desafio sob Companhia — mesmo padrão da Amizade: stage → cards → CTA.
   List<Widget> _desafioPane(BuildContext context, {bool pickInStage = false}) {
+    // Qualquer desafio aberto (convite enviado ou em andamento, de cenas ou
+    // da Fornalha) trava o "Escolher": um desafio por vez.
+    final corners = context.watch<CornerService>();
+    final hasOpen =
+        corners.isBusy() || corners.isBusy(kind: CornerKind.fornalha);
     return [
       CornerBoard(
         showEmpty: false,
@@ -1169,8 +1175,19 @@ class _LeagueScreenState extends State<LeagueScreen>
           label: CornerCopy.boardPickCta,
           leading: CinematicGlyph.flag,
           trailing: null,
-          onTap: () => _openCornerPick(context),
+          onTap: hasOpen ? null : () => _openCornerPick(context),
         ),
+        if (hasOpen) ...[
+          const SizedBox(height: AppSpace.sm),
+          Text(
+            CornerCopy.pickBlockedOpen,
+            textAlign: TextAlign.center,
+            style: AppTypography.body(
+              size: 12,
+              color: Appearance.of(context).textSecondary,
+            ),
+          ),
+        ],
       ],
     ];
   }
@@ -1193,17 +1210,31 @@ class _LeagueScreenState extends State<LeagueScreen>
       );
       return;
     }
-    showCornerPickSheet(context, people: _caravanPeople(backend.uid));
+    showCornerPickSheet(
+      context,
+      people: _caravanPeople(backend.uid),
+      // Buscar pelo nome alcança a Caravana inteira, não só a lista inicial.
+      loadRoster: () async => _withoutBlocked([
+        for (final p in await backend.fetchCaravanRoster())
+          if (p.uid != backend.uid) _entryOf(p),
+      ]),
+    );
   }
 
   Future<void> _shareCaravanInvite(BuildContext context) async {
     final name = context.read<ProgressService>().realUserName;
     final l10n = context.l10n;
     final who = name.isEmpty ? l10n.juntosSomeone : name;
-    final store = AppUpdateService.androidStoreUrl;
+    // Link pessoal: quem entra por ele conta como convite seu (1 mês de
+    // Peregrino+ se assinar). Sem rede na 1ª vez, vai o link da loja.
+    final uid = context.read<BackendService>().uid;
+    final link = uid == null
+        ? null
+        : await InviteLinkService.instance.myLink(uid);
+    final url = link ?? AppUpdateService.androidStoreUrl;
     await SharePlus.instance.share(
       ShareParams(
-        text: l10n.juntosCaravanShareText(who, store),
+        text: l10n.juntosCaravanShareText(who, url),
         subject: l10n.juntosCaravanShareSubject,
       ),
     );
@@ -3861,7 +3892,6 @@ class _LeaderboardBoard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final a = Appearance.of(context);
     final l10n = context.l10n;
     final people = [
       for (final r in rows)
@@ -3888,14 +3918,6 @@ class _LeaderboardBoard extends StatelessWidget {
       padding: const EdgeInsets.fromLTRB(10, 0, 4, 6),
       child: Row(
         children: [
-          Expanded(
-            child: Text(
-              l10n.caravanYouRank(myRank, total),
-              maxLines: 1,
-              overflow: TextOverflow.ellipsis,
-              style: AppTypography.title(size: 14, color: a.text),
-            ),
-          ),
           if (onlineNow.isNotEmpty)
             Semantics(
               button: true,
@@ -4164,15 +4186,50 @@ void _showCaravanOnlineSheet(
   );
 }
 
-class _CaravanOnlineSheet extends StatelessWidget {
+class _CaravanOnlineSheet extends StatefulWidget {
   final List<({LeagueEntry entry, int rank})> people;
   final VoidCallback? onOpenOwnProfile;
 
   const _CaravanOnlineSheet({required this.people, this.onOpenOwnProfile});
 
   @override
+  State<_CaravanOnlineSheet> createState() => _CaravanOnlineSheetState();
+}
+
+class _CaravanOnlineSheetState extends State<_CaravanOnlineSheet> {
+  /// Posição de quem não está no trecho do cartão, por total de passos.
+  Map<int, int> _ranks = const {};
+
+  @override
+  void initState() {
+    super.initState();
+    final missing = [
+      for (final p in widget.people)
+        if (p.rank <= 0) p.entry.steps,
+    ];
+    if (missing.isEmpty) return;
+    context.read<BackendService>().fetchCaravanRanks(missing).then((r) {
+      if (mounted && r.isNotEmpty) setState(() => _ranks = r);
+    });
+  }
+
+  @override
   Widget build(BuildContext context) {
     final maxH = MediaQuery.sizeOf(context).height * 0.72;
+    final onOpenOwnProfile = widget.onOpenOwnProfile;
+    // Mesma ordem da Caravana: mais passos no mês primeiro. Quem está fora
+    // do trecho do cartão ganha a posição assim que a contagem chega.
+    final people =
+        [
+          for (final p in widget.people)
+            p.rank > 0 ? p : (entry: p.entry, rank: _ranks[p.entry.steps] ?? 0),
+        ]..sort((x, y) {
+          final bySteps = y.entry.steps.compareTo(x.entry.steps);
+          if (bySteps != 0) return bySteps;
+          final rx = x.rank > 0 ? x.rank : 1 << 30;
+          final ry = y.rank > 0 ? y.rank : 1 << 30;
+          return rx.compareTo(ry);
+        });
     final count = people.length;
     final subtitle = context.l10n.juntosCaravanPilgrimsCount(count);
 
@@ -4246,10 +4303,10 @@ class _OnlineSheetRow extends StatelessWidget {
           decoration: _youRowDecoration(entry.isUser, a),
           child: Row(
             children: [
-              if (rank > 0) ...[
-                _RankMark(rank: rank),
-                const SizedBox(width: 10),
-              ],
+              rank > 0
+                  ? _RankMark(rank: rank)
+                  : const SizedBox(width: 28, height: 28),
+              const SizedBox(width: 10),
               UserAvatar(
                 name: entry.name,
                 radius: AppMetrics.avatarMd,

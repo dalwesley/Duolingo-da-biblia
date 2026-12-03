@@ -14,6 +14,8 @@ import '../models/walk_companion.dart';
 import '../services/referral_rewards_service.dart';
 import '../services/app_update_service.dart';
 import '../services/backend_service.dart';
+import '../services/moderation_notice_service.dart';
+import '../services/invite_link_service.dart';
 import '../services/companion_service.dart';
 import '../services/corner_service.dart';
 import '../services/home_widget_service.dart';
@@ -310,6 +312,13 @@ class _MainShellState extends State<MainShell> with WidgetsBindingObserver {
     // Passe aberto antes do login (ou na partida a frio) espera a conta.
     unawaited(_redeemTrailGiftIfPending());
     unawaited(_joinFamilyIfPending());
+    unawaited(_claimInviteLinkIfPending());
+    // Aviso da equipe ou nome trocado pela moderação (uma vez por sessão).
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (mounted) {
+        unawaited(ModerationNoticeService.instance.showPending(context));
+      }
+    });
   }
 
   void _onInviteDeepLink() {
@@ -319,6 +328,34 @@ class _MainShellState extends State<MainShell> with WidgetsBindingObserver {
     unawaited(_redeemWebPurchaseIfPending());
     unawaited(_redeemTrailGiftIfPending());
     unawaited(_joinFamilyIfPending());
+    unawaited(_claimInviteLinkIfPending());
+  }
+
+  bool _inviteLinkClaiming = false;
+
+  /// Link pessoal de convite (deep link ou Install Referrer). Sem conta, o
+  /// código fica no disco e o resgate roda depois do login, sem aviso.
+  Future<void> _claimInviteLinkIfPending() async {
+    final links = InviteDeepLinkService.instance;
+    final code = links.pendingInviteLinkCode;
+    if (code == null || _inviteLinkClaiming) return;
+    final backend = context.read<BackendService>();
+    if (!backend.isActive || GuestGate.isGuest(context)) return;
+    _inviteLinkClaiming = true;
+    try {
+      final (result, name) = await InviteLinkService.instance.claim(code);
+      if (result == InviteLinkClaim.retryLater) return;
+      links.clearInviteLinkCode();
+      if (result == InviteLinkClaim.attributed && name.isNotEmpty && mounted) {
+        await showAppToastFor(
+          context,
+          message: context.l10n.inviteLinkJoined(name),
+          glyph: CinematicGlyph.people,
+        );
+      }
+    } finally {
+      _inviteLinkClaiming = false;
+    }
   }
 
   /// Já avisou que o convite de família espera o login (uma vez por sessão).

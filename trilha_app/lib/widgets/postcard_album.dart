@@ -140,7 +140,10 @@ class _PostcardAlbumState extends State<PostcardAlbum> {
           ...progress.postcardsOn,
         }.values.where((d) => d.startsWith('$year-')).length;
         final review =
-            RemoteConfigService.instance.yearReviewOpen &&
+            RemoteConfigService.instance.yearReviewOpenAt(
+              DateTime.now(),
+              openedOn: progress.yearReviewOpenedAt(year),
+            ) &&
             inYear >= YearReview.minPostcards;
         // Marcos da Caravana: o do mês a caminho (se a pessoa caminhou) e
         // os guardados, mais recente primeiro.

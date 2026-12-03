@@ -94,22 +94,14 @@ void main() {
     expect(find.text('Compartilhar'), findsOneWidget);
   });
 
-  testWidgets('sem Plus: o convite não tem botão de compartilhar', (
+  testWidgets('sem Plus: a retrospectiva inteira, com o livro no card', (
     tester,
   ) async {
-    await pump(tester, plus: false);
-    await settle(tester);
-    await tester.tapAt(const Offset(300, 320));
-    await settle(tester);
-    expect(find.text('Compartilhar'), findsNothing);
-  });
-
-  testWidgets('sem Plus: o card não mostra o livro do Plus', (tester) async {
     await pump(tester, plus: false);
     await walkAll(tester);
     expect(tester.takeException(), isNull);
     expect(find.text('Compartilhar meu ano'), findsOneWidget);
-    expect(find.textContaining('O livro onde você mais esteve'), findsNothing);
+    expect(find.textContaining('O livro onde você mais esteve'), findsWidgets);
   });
 
   testWidgets('vídeo do ano: todos os quadros desenham sem estourar', (

@@ -22,6 +22,20 @@ void main() {
     expect(open('2027-12-28', '2026-12-20'), isTrue);
   });
 
+  test('fecha 15 dias depois da 1ª abertura', () {
+    bool openAfter(String day, String opened) =>
+        RemoteConfigService.yearReviewOpenOn(
+          DateTime.parse(day),
+          '',
+          openedOn: DateTime.parse(opened),
+        );
+    expect(openAfter('2027-01-12', '2026-12-28'), isTrue);
+    expect(openAfter('2027-01-13', '2026-12-28'), isFalse);
+    // Aberta no fim de janeiro: 31/01 continua sendo o último dia.
+    expect(openAfter('2027-01-31', '2027-01-30'), isTrue);
+    expect(openAfter('2027-02-01', '2027-01-30'), isFalse);
+  });
+
   test('off fecha', () {
     expect(open('2026-12-29', 'off'), isFalse);
   });

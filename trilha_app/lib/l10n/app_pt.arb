@@ -120,6 +120,7 @@
   "appReportIntro": "Conte o que aconteceu. A versão do app e o aparelho vão junto, para a gente conseguir reproduzir.",
   "appReportSent": "Relato enviado. Obrigado.",
   "appReportTitle": "Relatar um problema",
+  "authAccountDisabled": "Esta conta está suspensa ou inativa. Se acha que é um engano, fale com a equipe pelo site stway.com.br.",
   "authAccountExists": "Já existe uma conta com este e-mail usando outro método de login.",
   "authEnableProviders": "Ative os provedores no Firebase Console: Authentication → Sign-in method → Anonymous e/ou Google.",
   "authFirebaseNotReady": "Firebase ainda não está pronto.",
@@ -664,17 +665,6 @@
   },
   "caravanWholeEnd": "Fim da caravana",
   "caravanWholeTitle": "A caravana do mês",
-  "caravanYouRank": "Você está em {rank}º de {total}",
-  "@caravanYouRank": {
-    "placeholders": {
-      "rank": {
-        "type": "int"
-      },
-      "total": {
-        "type": "int"
-      }
-    }
-  },
   "categoryApocalipseBlurb": "O livro de Apocalipse, escrito por João Evangelista.",
   "categoryApocalipseTitle": "Apocalipse ou Revelação",
   "categoryConhecerADeusBlurb": "Deus vem antes de tudo: o Criador, o nome EU SOU, a santidade, o pastor e o Verbo feito carne. Cinco cenas para se aproximar dele.",
@@ -1240,6 +1230,7 @@
   "cornerDifferentMode": "Vocês não estão no mesmo modo.",
   "cornerFornalhaBusy": "Você já tem um desafio na Fornalha esperando.",
   "cornerFornalhaInvite": "Fornalha de amanhã: quem acerta mais",
+  "cornerFornalhaNeedsUpdate": "Precisa atualizar o app para a Fornalha",
   "cornerFornalhaPlay": "Entrar na Fornalha",
   "cornerFornalhaScore": "Você {mine} × {theirs}",
   "@cornerFornalhaScore": {
@@ -1295,8 +1286,10 @@
   "cornerOnTheWay": "A caminho",
   "cornerOtherPerson": "A outra pessoa",
   "cornerOtherPersonLower": "a outra pessoa",
+  "cornerPickBlockedOpen": "Você já tem um desafio aberto. Termine ou saia dele para chamar outra pessoa.",
   "cornerPickCta": "Desafiar",
   "cornerPickEmpty": "Ninguém na caravana ainda.",
+  "cornerPickSearching": "Vendo a cena…",
   "cornerPickSubtitle": "Só dá para desafiar quem está no mesmo modo que você. Cada um faz a sua próxima cena.",
   "cornerPickTitle": "Quem você vai desafiar?",
   "cornerRecordArrived": "{count, plural, =1{1 completa} other{{count} completas}}",
@@ -1384,6 +1377,7 @@
       }
     }
   },
+  "cornerScoreMine": "Seu placar",
   "cornerSendFailed": "Não foi possível enviar o convite. Tente de novo.",
   "cornerSomeone": "Alguém",
   "cornerStripIdle": "Nenhum nesta semana",
@@ -2155,7 +2149,7 @@
       }
     }
   },
-  "fornalhaCardBody": "As mesmas perguntas para todo mundo hoje.",
+  "fornalhaCardBody": "Desafio universal",
   "fornalhaCardCta": "Entre na Fornalha no STWAY",
   "fornalhaCardFirst": "Ninguém entrou ainda. Seja o primeiro.",
   "fornalhaCardKicker": "Fornalha · uma chance por dia",
@@ -2984,6 +2978,14 @@
   "inviteHaveCodeTitle": "Tenho um código",
   "inviteJoinCta": "Entrar",
   "inviteLinkHint": "O link abre o app e aceita sem digitar o código",
+  "inviteLinkJoined": "Você entrou pelo convite de {name}",
+  "@inviteLinkJoined": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "invitePreparing": "Preparando…",
   "inviteReadyTitle": "Seu convite está pronto",
   "inviteRoomShareText": "Entre no Stway com o código {code}.\n\nAinda não tem o app? Baixe: {installUrl}",
@@ -4822,6 +4824,17 @@
   "nextStepWeakTap": "Treinar a palavra exata",
   "nextStepWeakText": "Treinar achar a resposta no texto",
   "nextStepWeakTrueFalse": "Treinar conferir afirmações",
+  "noticeOk": "Entendi",
+  "noticeRenameBody": "Seu nome agora é {name}, porque o anterior não seguia as regras da comunidade. É assim que a Caravana, os grupos e a companhia veem você.",
+  "@noticeRenameBody": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "noticeRenameTitle": "Trocamos o seu nome",
+  "noticeWarningTitle": "Aviso da equipe STWAY",
   "notifChannelDesc": "Meta diária, cenas, prática, memorização e favoritos",
   "notifChannelName": "Lembretes Stway",
   "notifContinueTitle": "Continue de onde parou",
@@ -5340,11 +5353,11 @@
   "paywallPerkSeasonTitle": "Trilhas da estação",
   "paywallPerkThemesBody": "Sermão do Monte, A Promessa, Oração, Família, História da Igreja e outras rotas — inteiras desde a 1ª cena.",
   "paywallPerkThemesTitle": "Trilhas por tema",
-  "paywallPerkYearReviewBody": "A retrospectiva completa: a Bíblia que você acendeu, seus marcos, seu perfil do ano e o vídeo para compartilhar.",
+  "paywallPerkYearReviewBody": "A retrospectiva é de todos. No Peregrino+, ela vira um vídeo para compartilhar.",
   "@paywallPerkYearReviewBody": {
     "description": "Benefício Plus, texto"
   },
-  "paywallPerkYearReviewTitle": "Seu ano inteiro",
+  "paywallPerkYearReviewTitle": "Seu ano em vídeo",
   "@paywallPerkYearReviewTitle": {
     "description": "Benefício Plus: retrospectiva do ano"
   },
@@ -9607,10 +9620,6 @@
   },
   "yearReviewLatest": "O mais recente",
   "@yearReviewLatest": {
-    "description": "Retrospectiva do ano (docs/postais.md)"
-  },
-  "yearReviewLocked": "O resto da sua retrospectiva está no Peregrino+",
-  "@yearReviewLocked": {
     "description": "Retrospectiva do ano (docs/postais.md)"
   },
   "yearReviewMapEyebrow": "Sua Bíblia acesa",

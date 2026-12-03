@@ -1,13 +1,4 @@
 {
-  "caravanYouRank": {
-    "pt": "Você está em {rank}º de {total}",
-    "en": "You're #{rank} of {total}",
-    "es": "Estás en el {rank}.º de {total}",
-    "placeholders": {
-      "rank": "int",
-      "total": "int"
-    }
-  },
   "caravanNextToPass": {
     "pt": "{steps, plural, =1{1 passo até {name}} other{{steps} passos até {name}}}",
     "en": "{steps, plural, =1{1 step to {name}} other{{steps} steps to {name}}}",

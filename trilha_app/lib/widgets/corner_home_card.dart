@@ -16,6 +16,7 @@ import 'cinematic_icon.dart';
 import 'corner_withdraw.dart';
 import 'corner_burst.dart';
 import 'crossing_burst.dart';
+import 'ember_field.dart';
 import 'immersive_background.dart';
 import 'juntos_chrome.dart';
 import 'ui_primitives.dart';
@@ -37,12 +38,16 @@ class CornerHomeCard extends StatelessWidget {
   /// Grupo e na Companhia. Na folha da Home ficam dentro.
   final bool actionsBelow;
 
+  /// Rodapé dentro do card, antes de sair (aba Desafio: o placar).
+  final Widget? footer;
+
   const CornerHomeCard({
     super.key,
     required this.challenge,
     this.onWalk,
     this.onSettled,
     this.actionsBelow = false,
+    this.footer,
   });
 
   @override
@@ -175,33 +180,29 @@ class CornerHomeCard extends StatelessWidget {
             onTap: decline,
           ),
         ],
-      ] else if (canWithdraw) ...[
-        if (inside) ...[
-          SizedBox(height: hasCta ? AppSpace.xs : AppSpace.md),
-          Center(
-            child: TextCta(
-              label: CornerCopy.withdraw,
-              danger: true,
-              onTap: withdraw,
-            ),
-          ),
-        ] else ...[
-          SizedBox(height: hasCta ? AppSpace.sm : AppSpace.md),
-          GhostCta(
+      ] else if (canWithdraw && inside) ...[
+        SizedBox(height: hasCta ? AppSpace.xs : AppSpace.md),
+        Center(
+          child: TextCta(
             label: CornerCopy.withdraw,
-            leading: CinematicGlyph.close,
             danger: true,
-            expanded: true,
             onTap: withdraw,
           ),
-        ],
+        ),
       ],
     ];
 
+    // Aba Desafio: sair é botão no pé do card, não solto embaixo.
+    final withdrawInCard = actionsBelow && !incoming && canWithdraw;
+
     final card = GlassCard(
-      glow: live ? 0.7 : null,
+      // Fornalha: o card inteiro arde (borda, brilho e brasas subindo).
+      // Cena: o palco de sempre.
+      glow: fornalha ? 1.0 : (live ? 0.7 : null),
+      tint: fornalha ? cornerFornalhaEmber : null,
+      backdrop: fornalha ? const EmberField(color: cornerFornalhaEmber) : null,
       child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
+        crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
           if (incoming)
             Align(
@@ -241,11 +242,32 @@ class CornerHomeCard extends StatelessWidget {
                 : null,
           ),
           const SizedBox(height: AppSpace.lg),
+          // Centralizado sob os dois retratos; revanche vira selo, não prefixo.
+          if (challenge.revenge) ...[
+            Center(
+              child: SoftBadge(
+                text: CornerCopy.revenge,
+                glyph: fornalha ? CinematicGlyph.flame : CinematicGlyph.flag,
+                accent: fornalha ? cornerFornalhaEmber : AppRoles.reward,
+              ),
+            ),
+            const SizedBox(height: AppSpace.sm),
+          ],
           Text(
-            challenge.titleFor(uid),
+            challenge.baseTitleFor(uid),
             maxLines: 2,
             overflow: TextOverflow.ellipsis,
-            style: AppTypography.display(size: 24, color: a.text),
+            textAlign: TextAlign.center,
+            style: AppTypography.display(size: 24, color: a.text).copyWith(
+              shadows: fornalha
+                  ? [
+                      Shadow(
+                        color: cornerFornalhaEmber.withValues(alpha: 0.7),
+                        blurRadius: 18,
+                      ),
+                    ]
+                  : null,
+            ),
           ),
           if (!(incoming || waiting)) ...[
             const SizedBox(height: 4),
@@ -253,6 +275,7 @@ class CornerHomeCard extends StatelessWidget {
               whisper,
               maxLines: 2,
               overflow: TextOverflow.ellipsis,
+              textAlign: TextAlign.center,
               style: AppTypography.body(
                 size: 13,
                 height: 1.35,
@@ -264,7 +287,18 @@ class CornerHomeCard extends StatelessWidget {
             const SizedBox(height: AppSpace.md),
             _WeekFuse(daysLeft: days, label: when),
           ],
+          if (footer != null) ...[const SizedBox(height: AppSpace.xl), footer!],
           if (!actionsBelow) ...actions(inside: true),
+          if (withdrawInCard) ...[
+            const SizedBox(height: AppSpace.xl),
+            GhostCta(
+              label: CornerCopy.withdraw,
+              leading: CinematicGlyph.close,
+              danger: true,
+              expanded: true,
+              onTap: withdraw,
+            ),
+          ],
         ],
       ),
     );
@@ -277,6 +311,9 @@ class CornerHomeCard extends StatelessWidget {
     );
   }
 }
+
+/// Vermelho da Fornalha nos cards de desafio (mesma brasa do Esh).
+const cornerFornalhaEmber = Color(0xFFFF5A1F);
 
 /// Pavio da semana: um traço por dia, os que restam acesos.
 class _WeekFuse extends StatelessWidget {

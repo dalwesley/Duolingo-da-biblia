@@ -100,10 +100,14 @@ class _YearReviewHomeCardState extends State<YearReviewHomeCard> {
     final progress = context.watch<ProgressService>();
     final today = SeasonWalkDebug.today();
     final forced = kDebugMode && YearReviewHomeCard.forceShow.value;
-    if (!forced && !RemoteConfigService.instance.yearReviewOpenAt(today)) {
+    final year = RemoteConfigService.reviewYearFor(today);
+    if (!forced &&
+        !RemoteConfigService.instance.yearReviewOpenAt(
+          today,
+          openedOn: progress.yearReviewOpenedAt(year),
+        )) {
       return const SizedBox.shrink();
     }
-    final year = RemoteConfigService.reviewYearFor(today);
     final s = YearReviewHomeCard.summary(progress, widget.trails, year);
     if (!forced && s.count < YearReview.minPostcards) {
       return const SizedBox.shrink();

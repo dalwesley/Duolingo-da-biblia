@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'dart:io';
 import 'dart:ui' as ui;
 
@@ -28,11 +29,11 @@ import '../widgets/cloud_mascot.dart';
 import '../widgets/confetti_overlay.dart';
 import '../widgets/postcard.dart';
 import '../utils/layout_utils.dart';
+import '../utils/season_walk_debug.dart';
 import '../widgets/reveal_stage.dart';
 import '../widgets/stway_brand.dart';
 import '../widgets/year_review_video.dart';
 import '../widgets/ui_primitives.dart';
-import 'paywall_screen.dart';
 
 /// Abre a retrospectiva de [year] (padrão: o ano corrente). Sem o mínimo de
 /// postais, não abre — a não ser com [force] (laboratório).
@@ -58,6 +59,10 @@ Future<void> openYearReview(
   );
   if (!context.mounted) return;
   if (!force && !review.worthShowing) return;
+  // Conta os 15 dias a partir da 1ª abertura (o Laboratório não marca).
+  if (!force) {
+    unawaited(progress.markYearReviewOpened(y, SeasonWalkDebug.today()));
+  }
   await Navigator.of(context, rootNavigator: true).push<void>(
     MaterialPageRoute(
       fullscreenDialog: true,
@@ -306,29 +311,26 @@ class _YearReviewScreenState extends State<YearReviewScreen>
     }
   }
 
-  List<_Page> _pages(bool plus) {
+  /// A retrospectiva é de todos; só o vídeo do ano é do Peregrino+.
+  List<_Page> _pages() {
     final r = _r;
     const gold = AppRoles.reward;
     const blue = AppRoles.presence;
     return [
       _Page('cover', gold, _cover),
-      if (!plus)
-        _Page('', gold, _locked)
-      else ...[
-        if (r.postcards.isNotEmpty) _Page('collection', blue, _collection),
-        if (r.hasMap) _Page('map', gold, _map),
-        if (r.daysWalked >= 3) _Page('days', blue, _days),
-        if (r.topBook != null) _Page('book', gold, _book),
-        if (r.hasFeats || r.chapters > 0) _Page('feats', blue, _feats),
-        if (r.growth != null)
-          _Page('growth', gold, _growth)
-        else if (r.bestMode != null)
-          _Page('mode', gold, _mode),
-        if (r.phrase != null) _Page('phrase', blue, _phrase),
-        if (r.hasTogether) _Page('together', gold, _together),
-        if (r.standing != null) _Page('caravan', blue, _standing),
-        _Page('persona', gold, _persona, climax: true),
-      ],
+      if (r.postcards.isNotEmpty) _Page('collection', blue, _collection),
+      if (r.hasMap) _Page('map', gold, _map),
+      if (r.daysWalked >= 3) _Page('days', blue, _days),
+      if (r.topBook != null) _Page('book', gold, _book),
+      if (r.hasFeats || r.chapters > 0) _Page('feats', blue, _feats),
+      if (r.growth != null)
+        _Page('growth', gold, _growth)
+      else if (r.bestMode != null)
+        _Page('mode', gold, _mode),
+      if (r.phrase != null) _Page('phrase', blue, _phrase),
+      if (r.hasTogether) _Page('together', gold, _together),
+      if (r.standing != null) _Page('caravan', blue, _standing),
+      _Page('persona', gold, _persona, climax: true),
       _Page('end', gold, _end),
       _Page('card', gold, _shareSlide, last: true),
     ];
@@ -336,8 +338,7 @@ class _YearReviewScreenState extends State<YearReviewScreen>
 
   @override
   Widget build(BuildContext context) {
-    final plus = context.select((SubscriptionService s) => s.plusFeaturesOpen);
-    final pages = _pages(plus);
+    final pages = _pages();
     final index = _index.clamp(0, pages.length - 1);
     final page = pages[index];
     WidgetsBinding.instance.addPostFrameCallback((_) => _measureFocus());
@@ -994,40 +995,6 @@ class _YearReviewScreenState extends State<YearReviewScreen>
     );
   }
 
-  Widget _locked(BuildContext context) {
-    final l10n = context.l10n;
-    return RevealCentered(
-      scroll: true,
-      children: [
-        _hero(
-          ImageFiltered(
-            imageFilter: ui.ImageFilter.blur(sigmaX: 8, sigmaY: 8),
-            child: _Fan(
-              cards: _r.postcards.reversed.take(3).toList(),
-              width: 150,
-            ),
-          ),
-          curve: Curves.easeOutBack,
-        ),
-        const SizedBox(height: AppSpace.xl),
-        _rise(0.2, _Headline(l10n.yearReviewLocked, size: 28)),
-        const SizedBox(height: AppSpace.xl),
-        _rise(
-          0.3,
-          CopperCta(
-            label: l10n.plusLockedSheetCta,
-            leading: CinematicGlyph.plus,
-            onTap: () => Navigator.of(context).push(
-              MaterialPageRoute<void>(
-                builder: (_) => const PaywallScreen(source: 'year_review'),
-              ),
-            ),
-          ),
-        ),
-      ],
-    );
-  }
-
   Widget _end(BuildContext context) {
     final l10n = context.l10n;
     return RevealCentered(
@@ -1072,7 +1039,7 @@ class _YearReviewScreenState extends State<YearReviewScreen>
               child: FittedBox(
                 child: RepaintBoundary(
                   key: _cardKey,
-                  child: _YearCard(review: _r, plus: plus),
+                  child: _YearCard(review: _r),
                 ),
               ),
             ),
@@ -1774,9 +1741,7 @@ class _YearCard extends StatelessWidget {
   final YearReview review;
 
   /// Com Plus o card leva também o livro mais visitado (slide do Plus).
-  final bool plus;
-
-  const _YearCard({required this.review, required this.plus});
+  const _YearCard({required this.review});
 
   @override
   Widget build(BuildContext context) {
@@ -1880,7 +1845,7 @@ class _YearCard extends StatelessWidget {
                 ),
             ],
           ),
-          if (plus && r.topBook != null) ...[
+          if (r.topBook != null) ...[
             const SizedBox(height: 12),
             Text(
               '${l10n.yearReviewBookEyebrow}: ${r.topBook}',

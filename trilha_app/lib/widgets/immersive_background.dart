@@ -149,6 +149,10 @@ class GlassCard extends StatelessWidget {
   /// (duelo, dupla, passaporte). Sobe o tom quando o card pede ação.
   final double? glow;
 
+  /// Só no palco ([glow]): camada viva atrás do conteúdo, recortada pela
+  /// borda do card (ex.: brasas da Fornalha).
+  final Widget? backdrop;
+
   const GlassCard({
     super.key,
     required this.child,
@@ -161,6 +165,7 @@ class GlassCard extends StatelessWidget {
     this.tint,
     this.borderColor,
     this.glow,
+    this.backdrop,
   });
 
   @override
@@ -290,6 +295,7 @@ class GlassCard extends StatelessWidget {
               top: 0,
               child: CardFilament(color: tone),
             ),
+            if (backdrop != null) Positioned.fill(child: backdrop!),
             Padding(padding: padding, child: child),
           ],
         ),
