@@ -30,7 +30,7 @@ const TOMBSTONES = 'deletedAccounts';
 const MONTH_MS = 30 * 24 * 3600 * 1000;
 const YEAR_MS = 365 * 24 * 3600 * 1000;
 const YEARLY_CAP = 12;
-const VIA = new Set(['companhia', 'grupo', 'passe']);
+const VIA = new Set(['companhia', 'grupo', 'passe', 'link']);
 
 const attributionRef = (db, uid) => db.doc(`users/${uid}/server/referral`);
 const summaryRef = (db, uid) => db.doc(`referralRewards/${uid}`);

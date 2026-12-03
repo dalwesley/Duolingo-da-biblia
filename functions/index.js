@@ -8,6 +8,7 @@ const functions = require('firebase-functions/v1');
 const { logger } = require('firebase-functions');
 const { defineSecret } = require('firebase-functions/params');
 const { isAllowed } = require('./content_filter');
+const cornerPush = require('./corner_push');
 
 /**
  * Token FCM do peregrino: `users/{uid}/private/data` (app novo) ou
@@ -385,6 +386,56 @@ exports.onCompanionInvite = functions.firestore
   });
 
 /**
+ * Convite de Desafio (Esquina): avisa quem foi chamado quando o convite
+ * nasce. Bloqueado não gera push. Texto no idioma do app da pessoa.
+ */
+exports.onCornerInvite = functions.firestore
+  .document('corners/{id}')
+  .onCreate(async (snap, context) => {
+    const corner = snap.data() || {};
+    if (corner.status !== 'pending') return;
+    const toId = String(corner.opponentId || '').trim();
+    const fromId = String(corner.challengerId || '').trim();
+    if (!toId || !fromId || toId === fromId) return;
+
+    const db = getFirestore();
+    const blocked = await db.doc(`users/${toId}/blocks/${fromId}`).get();
+    if (blocked.exists) {
+      logger.info('convite de desafio de bloqueado, sem push', { toId });
+      return;
+    }
+    const priv = await db.doc(`users/${toId}/private/data`).get();
+    const token = await fcmTokenOf(db, toId);
+    if (!token || typeof token !== 'string') {
+      logger.info('convite de desafio sem token FCM', { toId });
+      return;
+    }
+    const { title, body } = cornerPush.inviteCopy(
+      corner,
+      cornerPush.langOf(priv.data()),
+    );
+    try {
+      await getMessaging().send({
+        token,
+        notification: { title, body },
+        data: { action: 'home', type: 'desafio-convite' },
+        android: {
+          priority: 'high',
+          notification: { channelId: 'trilha_habits', sound: 'default' },
+        },
+        apns: { payload: { aps: { sound: 'default' } } },
+      });
+      logger.info('push de convite de desafio enviado', {
+        toId,
+        id: context.params.id,
+        kind: corner.kind || 'scenes',
+      });
+    } catch (err) {
+      logger.error('falha no push de convite de desafio', err);
+    }
+  });
+
+/**
  * Convite de grupo dentro do app. Só avisa quando o status vira pending
  * (convite novo ou reenvio depois de uma recusa).
  */
@@ -628,6 +679,17 @@ exports.revenueCatWebhook = functions
         pioneer: out.pioneer,
         skipped: out.skipped,
       });
+      if (out.pioneerAlert === 'over') {
+        logger.error('pioneiro: vagas acima do limite', {
+          count: out.pioneerCount,
+          cap: revenueCat.PIONEER_CAP,
+        });
+      } else if (out.pioneerAlert === 'near') {
+        logger.warn('pioneiro: vagas acabando', {
+          count: out.pioneerCount,
+          cap: revenueCat.PIONEER_CAP,
+        });
+      }
       res.status(200).json({ ok: true });
     } catch (err) {
       logger.error('revenuecat: falha ao gravar', err);
@@ -792,6 +854,90 @@ async function notifyTrailGiftRedeemed(db, gift, code) {
   }
 }
 
+// ---- Link pessoal de convite (ver invite_link.js) ---------------------------
+
+const inviteLink = require('./invite_link');
+
+function inviteLinkHttpsError(e) {
+  if (e instanceof inviteLink.InviteLinkError) {
+    return new functions.https.HttpsError(e.code, e.message);
+  }
+  logger.error('link de convite: falhou', { error: e.message });
+  return new functions.https.HttpsError('internal', 'Falhou. Tente de novo.');
+}
+
+/** O app pede o próprio link: { code }. */
+exports.inviteLinkCode = functions.https.onCall(async (_data, context) => {
+  if (!context.auth) {
+    throw new functions.https.HttpsError('unauthenticated', 'Entre na sua conta.');
+  }
+  try {
+    return { code: await inviteLink.codeFor(getFirestore(), context.auth.uid) };
+  } catch (e) {
+    throw inviteLinkHttpsError(e);
+  }
+});
+
+/**
+ * Quem chegou por um link resgata o código (deep link, colado ou Install
+ * Referrer). Atribui a indicação e avisa quem convidou.
+ */
+exports.claimInviteLink = functions.https.onCall(async (data, context) => {
+  if (!context.auth) {
+    throw new functions.https.HttpsError('unauthenticated', 'Entre na sua conta.');
+  }
+  const db = getFirestore();
+  let out;
+  try {
+    out = await inviteLink.claim(
+      { db, auth: getAuth(), attribute: referral.attribute },
+      context.auth.uid,
+      data?.code,
+    );
+  } catch (e) {
+    throw inviteLinkHttpsError(e);
+  }
+  if (out.attributed) {
+    logger.info('indicação: link atribuído', { invitee: context.auth.uid, inviter: out.inviterUid });
+    await notifyInviteLinkJoined(db, out.inviterUid, context.auth.uid);
+  }
+  return { attributed: out.attributed, inviterName: out.inviterName || '', reason: out.reason || null };
+});
+
+/** Avisa quem convidou que alguém entrou pelo link. Falha só loga. */
+async function notifyInviteLinkJoined(db, inviterUid, inviteeUid) {
+  try {
+    const blocked = await db.doc(`users/${inviterUid}/blocks/${inviteeUid}`).get();
+    if (blocked.exists) return;
+    const token = await fcmTokenOf(db, inviterUid);
+    if (!token || typeof token !== 'string') return;
+    const [invitee, priv] = await Promise.all([
+      db.doc(`users/${inviteeUid}`).get(),
+      db.doc(`users/${inviterUid}/private/data`).get(),
+    ]);
+    const lang = cornerPush.langOf(priv.data());
+    const fallback = { pt: 'Alguém', en: 'Someone', es: 'Alguien' }[lang];
+    const name = String(invitee.get('userName') || '').trim().split(/\s+/)[0] || fallback;
+    const copy = {
+      pt: [`${name} entrou pelo seu convite`, 'Se assinar o Peregrino+, você ganha 1 mês.'],
+      en: [`${name} joined through your invite`, 'If they subscribe to Peregrino+, you get 1 month.'],
+      es: [`${name} entró por tu invitación`, 'Si se suscribe a Peregrino+, ganas 1 mes.'],
+    }[lang];
+    await getMessaging().send({
+      token,
+      notification: { title: copy[0], body: copy[1] },
+      data: { action: 'home', type: 'convite-link' },
+      android: {
+        priority: 'high',
+        notification: { channelId: 'trilha_habits', sound: 'default' },
+      },
+      apns: { payload: { aps: { sound: 'default' } } },
+    });
+  } catch (err) {
+    logger.error('falha no push de link de convite', err);
+  }
+}
+
 /** Mês guardado de quem ficou sem Plus (fim do mês dado ou da assinatura). */
 exports.releaseReferralMonths = functions
   .runWith({ secrets: [revenueCatSecretKey] })
@@ -934,6 +1080,26 @@ exports.moderateUser = functions
       }
       logger.error('moderação: falhou', { error: e.message, action: data?.action });
       throw new functions.https.HttpsError('internal', e.message || 'Falhou.');
+    }
+  });
+
+/**
+ * Nome trocado pela moderação: o app antigo regrava o nome de antes no
+ * backup; aqui o nome neutro volta para perfil, placares, grupos e
+ * companhias. Só lê `moderation/{uid}` quando `userName` mudou.
+ */
+exports.onUserNameLock = functions.firestore
+  .document('users/{uid}')
+  .onUpdate(async (change, context) => {
+    try {
+      await moderation.enforceNameLock(
+        { db: getFirestore(), logger },
+        context.params.uid,
+        change.before.data(),
+        change.after.data(),
+      );
+    } catch (e) {
+      logger.error('moderação: trava de nome falhou', { error: e.message });
     }
   });
 

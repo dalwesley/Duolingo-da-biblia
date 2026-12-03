@@ -8,6 +8,7 @@ const M = require('./moderation');
 function fakeDb(seed = {}) {
   const docs = new Map(Object.entries(seed));
   const log = [];
+  const added = [];
   const ref = (path) => ({
     path,
     id: path.split('/').pop(),
@@ -27,6 +28,7 @@ function fakeDb(seed = {}) {
     doc: (id) => ref(`${path}/${id}`),
     async add(data) {
       if (path === 'moderation_log') log.push(data);
+      else added.push({ path, data });
       return ref(`${path}/x${log.length}`);
     },
     async listDocuments() {
@@ -43,6 +45,7 @@ function fakeDb(seed = {}) {
   return {
     docs,
     log,
+    added,
     doc: ref,
     collection: col,
     async getAll(...refs) {
@@ -262,4 +265,30 @@ test('Plus para o grupo inteiro: cada membro atual, com o código no motivo', as
   const off = await M.moderate(d, admin, { action: 'roomPlusOff', code: 'ABC123', reason: 'fim do piloto' });
   assert.equal(off.done, 2);
   assert.equal(db.docs.get('users/m2').plusActive, false);
+});
+
+test('aviso e troca de nome viram aviso no app da pessoa', async () => {
+  const db = fakeDb({ ...seed, 'users/abcd123': { userName: 'Ofensivo' } });
+  await M.moderate(deps(db, fakeAuth()), admin, { uid: 'abcd123', action: 'warn', message: 'Troque seu nome, por favor.', reason: 'nome' });
+  await M.moderate(deps(db, fakeAuth()), admin, { uid: 'abcd123', action: 'rename', reason: 'nome ofensivo' });
+  const notices = db.added.filter((a) => a.path === 'users/abcd123/notices');
+  assert.equal(notices.length, 2);
+  assert.equal(notices[0].data.kind, 'warning');
+  assert.equal(notices[0].data.message, 'Troque seu nome, por favor.');
+  assert.equal(notices[1].data.kind, 'rename');
+  assert.equal(notices[1].data.name, 'Peregrino ABCD');
+});
+
+test('nome travado: app que regrava o nome antigo leva o neutro de volta', async () => {
+  const db = fakeDb({
+    'moderation/abcd123': { nameLocked: 'Peregrino ABCD' },
+    'users/abcd123': { userName: 'Ofensivo' },
+  });
+  const deps2 = { db, logger };
+  const again = await M.enforceNameLock(deps2, 'abcd123', { userName: 'Peregrino ABCD' }, { userName: 'Ofensivo' });
+  assert.equal(again, true);
+  assert.equal(db.docs.get('users/abcd123').userName, 'Peregrino ABCD');
+  assert.equal(await M.enforceNameLock(deps2, 'abcd123', { userName: 'x' }, { userName: 'Peregrino ABCD' }), false);
+  assert.equal(await M.enforceNameLock(deps2, 'abcd123', { userName: 'Ofensivo' }, { userName: 'Ofensivo' }), false);
+  assert.equal(await M.enforceNameLock(deps2, 'zzz', { userName: 'a' }, { userName: 'b' }), false);
 });

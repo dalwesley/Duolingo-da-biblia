@@ -87,6 +87,43 @@ async function renameInCompanions(db, uid, name) {
   return hosted.size + guested.size;
 }
 
+/** Nome neutro no perfil, placares, grupos e companhias. */
+async function applyName(db, uid, name) {
+  await db.doc(`users/${uid}`).set({ userName: name }, { merge: true });
+  return {
+    rankings: await updateExisting(db, await rankingRefs(db, uid), { name }),
+    rooms: await updateExisting(db, await roomMemberRefs(db, uid), { name }),
+    companions: await renameInCompanions(db, uid, name),
+  };
+}
+
+/**
+ * Aviso que a própria pessoa lê no app (`users/{uid}/notices`): aviso da
+ * equipe ou nome trocado. O app marca `seenAt` ao mostrar.
+ */
+async function addNotice(db, uid, notice) {
+  await db.collection(`users/${uid}/notices`).add({
+    ...notice,
+    createdAt: FieldValue.serverTimestamp(),
+  });
+}
+
+/**
+ * Nome travado pela moderação: o app (até a 1.0.50) regrava o nome antigo
+ * no backup. Quando `userName` muda para outro nome, o servidor põe o nome
+ * neutro de volta em tudo. Devolve true se reaplicou.
+ */
+async function enforceNameLock({ db, logger }, uid, before, after) {
+  const name = typeof after?.userName === 'string' ? after.userName : null;
+  if (!name || name === before?.userName) return false;
+  const state = await db.doc(`${STATE}/${uid}`).get();
+  const lock = state.exists ? state.get('nameLocked') : null;
+  if (typeof lock !== 'string' || !lock || name === lock) return false;
+  await applyName(db, uid, lock);
+  logger?.info?.('moderação: nome travado reaplicado', { uid });
+  return true;
+}
+
 /** Uids únicos e curtos. O que não serve é ignorado. */
 function uniqueUids(raw) {
   const uids = [];
@@ -213,17 +250,16 @@ async function moderate(deps, caller, input) {
         details.pushError = 'sem token de push';
       }
       await stateRef.set({ warnings: FieldValue.increment(1) }, { merge: true });
+      await addNotice(db, uid, { kind: 'warning', message });
       break;
     }
 
     case 'rename': {
       const name = neutralName(uid);
       details.name = name;
-      await db.doc(`users/${uid}`).set({ userName: name }, { merge: true });
-      details.rankings = await updateExisting(db, await rankingRefs(db, uid), { name });
-      details.rooms = await updateExisting(db, await roomMemberRefs(db, uid), { name });
-      details.companions = await renameInCompanions(db, uid, name);
+      Object.assign(details, await applyName(db, uid, name));
       await stateRef.set({ nameLocked: name }, { merge: true });
+      await addNotice(db, uid, { kind: 'rename', name });
       break;
     }
 
@@ -528,4 +564,11 @@ function serialize(obj) {
   );
 }
 
-module.exports = { moderate, liftExpired, expireManualPlus, ModerationError, neutralName };
+module.exports = {
+  moderate,
+  liftExpired,
+  expireManualPlus,
+  enforceNameLock,
+  ModerationError,
+  neutralName,
+};

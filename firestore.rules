@@ -90,7 +90,8 @@ service cloud.firestore {
         'weeklyReviewsDone', 'memoryScores', 'bibleBookmarks', 'bibleNotes',
         'sharedVerses', 'lifeChallengesDone', 'settings', 'bibleReadingPlan',
         'companionCodes', 'activeRoomCode', 'claimedReferralRewards',
-        'firstOpenAtMs', 'listEdits', 'sceneLog', 'lastFornalhaDay'
+        'firstOpenAtMs', 'listEdits', 'sceneLog', 'lastFornalhaDay',
+        'yearReviewOpenedOn'
       ];
     }
 
@@ -941,6 +942,17 @@ service cloud.firestore {
     // Bolsa pastoral (painel): só o servidor.
     match /pastorGrants/{uid} {
       allow read, write: if false;
+    }
+
+    // Avisos da moderação para a própria pessoa (functions/moderation.js).
+    // Só o servidor cria; a pessoa lê e marca que viu.
+    match /users/{uid}/notices/{id} {
+      allow read: if isSignedIn() && request.auth.uid == uid;
+      allow update: if isSignedIn()
+        && request.auth.uid == uid
+        && request.resource.data.diff(resource.data).affectedKeys()
+            .hasOnly(['seenAt']);
+      allow create, delete: if false;
     }
 
     match /users/{uid}/blocks/{blockedUid} {

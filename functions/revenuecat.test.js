@@ -603,3 +603,12 @@ test('consulta da conta pula vitalício, apoio e transferência', async () => {
   assert.equal(await RC.withAccountLookup(s3, tr, rc), s3);
   assert.equal(asked, 0);
 });
+
+test('pioneerCapAlert: near from 180, over above 200', () => {
+  const { pioneerCapAlert } = require('./revenuecat');
+  assert.equal(pioneerCapAlert(null), null);
+  assert.equal(pioneerCapAlert(179), null);
+  assert.equal(pioneerCapAlert(180), 'near');
+  assert.equal(pioneerCapAlert(200), 'near');
+  assert.equal(pioneerCapAlert(201), 'over');
+});

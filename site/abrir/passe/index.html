@@ -148,6 +148,7 @@
     <a class="btn primary" id="open" href="stway://hoje">Abrir no Stway</a>
     <a
       class="btn secondary"
+      id="play"
       href="https://play.google.com/store/apps/details?id=com.trilha.trilha_app&amp;pcampaignid=web_share"
     >Baixar para Android</a>
     <button type="button" class="soon" data-ios-waitlist>Baixar para iOS</button>
@@ -178,6 +179,11 @@
       if (code.length < 4) return;
       var deep = 'stway://passe/' + code;
       document.getElementById('open').href = deep;
+      // Android: a Play Store entrega o código ao app depois de instalar
+      // (Install Referrer), sem precisar abrir o link de novo.
+      document.getElementById('play').href =
+        'https://play.google.com/store/apps/details?id=com.trilha.trilha_app&referrer=' +
+        encodeURIComponent('stway_passe=' + code);
       document.getElementById('code').textContent = code;
       var copy = document.getElementById('copy');
       var label = document.getElementById('copy-label');

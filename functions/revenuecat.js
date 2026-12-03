@@ -353,9 +353,9 @@ async function claimPioneerSlot(db, slot) {
   const tombRef = db.doc(`${TOMBSTONES}/${slot.uid}`);
   const statRef = db.doc('stats/pioneer');
   const sourceRefs = (slot.from || []).map((uid) => db.doc(`users/${uid}`));
-  await db.runTransaction(async (tx) => {
+  return db.runTransaction(async (tx) => {
     const tomb = await tx.get(tombRef);
-    if (tomb.exists) return;
+    if (tomb.exists) return null;
     const user = await tx.get(userRef);
     const sources = [];
     for (const ref of sourceRefs) sources.push(await tx.get(ref));
@@ -366,7 +366,7 @@ async function claimPioneerSlot(db, slot) {
       count: stat.get('count'),
       inheritOnly: slot.inheritOnly === true,
     });
-    if (decision.action === 'skip') return;
+    if (decision.action === 'skip') return null;
     tx.set(userRef, { pioneerCounted: true }, { merge: true });
     if (decision.action === 'increment') {
       tx.set(
@@ -378,8 +378,21 @@ async function claimPioneerSlot(db, slot) {
         },
         { merge: true },
       );
+      return decision.count;
     }
+    return null;
   });
+}
+
+/**
+ * Aviso das vagas do Pioneiro: o servidor não consegue recusar uma compra
+ * da loja, então avisa perto do fim e grita se passar do limite.
+ */
+function pioneerCapAlert(count, cap = PIONEER_CAP) {
+  if (typeof count !== 'number') return null;
+  if (count > cap) return 'over';
+  if (count >= cap - 20) return 'near';
+  return null;
 }
 
 /**
@@ -484,10 +497,12 @@ async function applyEvent(db, event, { rc = null, allowSandbox = false } = {}) {
       await writePlusState(db, extra.uid, extra.fields, event, { mustExist: true });
     }
   }
-  if (slot) await claimPioneerSlot(db, slot);
+  const pioneerCount = slot ? await claimPioneerSlot(db, slot) : null;
   return {
     uid: (state && state.uid) || slot.uid,
     pioneer: Boolean(slot),
+    pioneerCount,
+    pioneerAlert: pioneerCapAlert(pioneerCount),
     skipped,
   };
 }
@@ -500,6 +515,7 @@ module.exports = {
   plusStateFromEvent,
   pioneerSlotFromEvent,
   pioneerClaimDecision,
+  pioneerCapAlert,
   authorized,
   ENTITLEMENT_ID,
   PIONEER_PRODUCT_ID,

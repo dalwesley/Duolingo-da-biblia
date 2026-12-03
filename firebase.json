@@ -43,6 +43,10 @@
       "trailingSlash": false,
       "rewrites": [
         {
+          "source": "/i/**",
+          "destination": "/abrir/i/index.html"
+        },
+        {
           "source": "/api/form",
           "function": {
             "functionId": "submitSiteForm",
