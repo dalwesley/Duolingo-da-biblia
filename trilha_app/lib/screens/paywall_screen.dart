@@ -11,6 +11,7 @@ import '../utils/guest_gate.dart';
 import '../l10n/app_language.dart';
 import '../services/referral_rewards_service.dart';
 import '../services/plus_log.dart';
+import '../models/trail.dart';
 import '../services/analytics_service.dart';
 import '../services/family_service.dart';
 import '../services/subscription_service.dart';
@@ -31,6 +32,7 @@ import '../widgets/stway_brand.dart';
 import '../widgets/tilt_star_sky.dart';
 import '../widgets/trail_gift.dart';
 import '../widgets/ui_primitives.dart';
+import 'trail_map_screen.dart';
 
 /// Paywall do Peregrino+. Abre por Ajustes, pelos recursos bloqueados e
 /// pelas ofertas (no máx. 1 por semana, fora da cena) — nunca no meio de uma
@@ -44,7 +46,12 @@ class PaywallScreen extends StatefulWidget {
   /// De onde o paywall foi aberto (analytics), ex.: `settings`.
   final String source;
 
-  const PaywallScreen({super.key, this.source = 'settings'});
+  /// Fim da trilha de entrada: o caminho grátis (capítulo a capítulo)
+  /// fica no rodapé, abaixo da assinatura. Escolher troca o paywall pelo
+  /// mapa dessa trilha.
+  final Trail? freeTrail;
+
+  const PaywallScreen({super.key, this.source = 'settings', this.freeTrail});
 
   @override
   State<PaywallScreen> createState() => _PaywallScreenState();
@@ -209,7 +216,10 @@ class _PaywallScreenState extends State<PaywallScreen> {
         AppSpace.screen,
         top + 56,
         AppSpace.screen,
-        (footer ? _footerReserve : AppSpace.xl) + bottom,
+        (footer
+                ? _footerReserve + (widget.freeTrail != null ? 44 : 0)
+                : AppSpace.xl) +
+            bottom,
       ),
       children: [
         reveal(
@@ -437,6 +447,25 @@ class _PaywallScreenState extends State<PaywallScreen> {
                           '${l10n.paywallCancelAnytime}'
                     : l10n.paywallLifetimeNote(
                         selected.storeProduct.priceString,
+                      ),
+                alt: widget.freeTrail == null
+                    ? null
+                    : TextCta(
+                        label: l10n.entryForkFree(
+                          widget.freeTrail!.localizedTitle,
+                        ),
+                        onTap: () {
+                          AnalyticsService.instance.logEvent(
+                            'paywall_free_path',
+                            {'source': widget.source},
+                          );
+                          Navigator.of(context).pushReplacement(
+                            MaterialPageRoute<void>(
+                              builder: (_) =>
+                                  TrailMapScreen(slug: widget.freeTrail!.slug),
+                            ),
+                          );
+                        },
                       ),
               ),
             ),
@@ -1014,9 +1043,22 @@ class _PerkList extends StatelessWidget {
                     ),
                     const SizedBox(width: AppSpace.md),
                     Expanded(
-                      child: Text(
-                        perks[i].title(l10n),
-                        style: AppTypography.title(size: 15, color: a.text),
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          Text(
+                            perks[i].title(l10n),
+                            style: AppTypography.title(size: 15, color: a.text),
+                          ),
+                          const SizedBox(height: 2),
+                          Text(
+                            perks[i].body(l10n),
+                            style: AppTypography.body(
+                              size: 13,
+                              color: a.textSecondary,
+                            ),
+                          ),
+                        ],
                       ),
                     ),
                   ],
@@ -1126,12 +1168,16 @@ class _Footer extends StatelessWidget {
   final Widget cta;
   final String? note;
 
+  /// Saída sem assinar (caminho grátis), abaixo da nota do preço.
+  final Widget? alt;
+
   const _Footer({
     required this.fade,
     required this.bottomInset,
     required this.error,
     required this.cta,
     required this.note,
+    this.alt,
   });
 
   @override
@@ -1187,6 +1233,7 @@ class _Footer extends StatelessWidget {
                   ),
                 ),
               ],
+              if (alt != null) Center(child: alt!),
             ],
           ),
         ),

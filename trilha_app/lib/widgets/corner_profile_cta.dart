@@ -7,6 +7,7 @@ import '../models/trail.dart';
 import '../services/backend_service.dart';
 import '../services/corner_service.dart';
 import '../services/progress_service.dart';
+import '../services/subscription_service.dart';
 import '../theme/app_theme.dart';
 import '../utils/appearance.dart';
 import 'cinematic_icon.dart';
@@ -59,6 +60,8 @@ class CornerProfileCta extends StatelessWidget {
             theirCompleted: profile.completedMissions,
             theirClearedModes: profile.clearedTrailModes,
             theirTrailModes: profile.trailModes,
+            myPlus: context.watch<SubscriptionService>().plusFeaturesOpen,
+            theirPlus: profile.pilgrim,
           );
 
     String? blocked;
@@ -77,6 +80,8 @@ class CornerProfileCta extends StatelessWidget {
                   theirCompleted: profile.completedMissions,
                   theirClearedModes: profile.clearedTrailModes,
                   theirTrailModes: profile.trailModes,
+                  myPlus: context.watch<SubscriptionService>().plusFeaturesOpen,
+                  theirPlus: profile.pilgrim,
                 ) ??
                 CornerCopy.noCorner;
     }

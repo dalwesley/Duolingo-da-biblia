@@ -916,6 +916,7 @@ class BackendService extends ChangeNotifier {
   /// Campos que nunca ficam em `users/{uid}` (lido por qualquer peregrino).
   static const privateKeys = {
     'email',
+    'sceneExits',
     'fcmToken',
     'fcmTokenUpdatedAt',
     'authProvider',

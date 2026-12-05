@@ -3,6 +3,7 @@ import 'package:intl/intl.dart';
 import '../l10n/app_language.dart';
 import '../l10n/l10n_global.dart';
 import '../services/progress_service.dart';
+import '../utils/plus_access.dart';
 import '../utils/trail_progress.dart';
 import 'difficulty.dart';
 import 'trail.dart';
@@ -83,8 +84,7 @@ class CornerCopy {
   static String get onTheWay => _l.cornerOnTheWay;
   static String get yourTurn => _l.cornerYourTurn;
   static String get playNow => _l.cornerPlayNow;
-  static String rivalry(int mine, int theirs) =>
-      _l.cornerRivalry(mine, theirs);
+  static String rivalry(int mine, int theirs) => _l.cornerRivalry(mine, theirs);
   static String get didNotPlay => _l.cornerDidNotPlay;
   static String get leftMark => _l.cornerLeftMark;
 
@@ -330,9 +330,21 @@ class CornerMatch {
     required List<String> theirCompleted,
     required Map<String, List<String>> theirClearedModes,
     Map<String, String> theirTrailModes = const {},
+    bool myPlus = true,
+    bool theirPlus = true,
   }) {
-    final mine = _walkingTrail(catalog, myCompleted, myClearedModes);
-    final theirs = _walkingTrail(catalog, theirCompleted, theirClearedModes);
+    final mine = _walkingTrail(
+      catalog,
+      myCompleted,
+      myClearedModes,
+      canOpen: (t) => myPlus || !PlusAccess.trailIsPlus(t),
+    );
+    final theirs = _walkingTrail(
+      catalog,
+      theirCompleted,
+      theirClearedModes,
+      canOpen: (t) => theirPlus || !PlusAccess.trailInPlus(t),
+    );
     if (mine == null || theirs == null) return null;
 
     final myMode = modeOf(mine.slug, myTrailModes, myClearedModes);
@@ -391,6 +403,8 @@ class CornerMatch {
     required List<String> theirCompleted,
     required Map<String, List<String>> theirClearedModes,
     Map<String, String> theirTrailModes = const {},
+    bool myPlus = true,
+    bool theirPlus = true,
   }) {
     if (propose(
           catalog: catalog,
@@ -400,25 +414,41 @@ class CornerMatch {
           theirCompleted: theirCompleted,
           theirClearedModes: theirClearedModes,
           theirTrailModes: theirTrailModes,
+          myPlus: myPlus,
+          theirPlus: theirPlus,
         ) !=
         null) {
       return null;
     }
-    final mine = _walkingTrail(catalog, myCompleted, myClearedModes);
-    final theirs = _walkingTrail(catalog, theirCompleted, theirClearedModes);
+    final mine = _walkingTrail(
+      catalog,
+      myCompleted,
+      myClearedModes,
+      canOpen: (t) => myPlus || !PlusAccess.trailIsPlus(t),
+    );
+    final theirs = _walkingTrail(
+      catalog,
+      theirCompleted,
+      theirClearedModes,
+      canOpen: (t) => theirPlus || !PlusAccess.trailInPlus(t),
+    );
     if (mine == null || theirs == null) return CornerCopy.noCorner;
     return CornerCopy.differentMode;
   }
 
   /// Trilha já começada e ainda aberta. Se ninguém começou, cai na ativa da Home.
+  /// [canOpen]: sem o Peregrino+, trilha do Plus (Panorama, temas) fica de
+  /// fora — a cena do desafio tem de ser uma que a pessoa consegue abrir.
   static Trail? _walkingTrail(
     List<Trail> catalog,
     List<String> completed,
-    Map<String, List<String>> cleared,
-  ) {
+    Map<String, List<String>> cleared, {
+    required bool Function(Trail) canOpen,
+  }) {
     Trail? started;
     for (final trail in catalog) {
       if (trail.comingSoon || trail.missionSlugs.isEmpty) continue;
+      if (!canOpen(trail)) continue;
       if (!TrailProgress.isTrailUnlocked(
         trail,
         catalog,
@@ -438,12 +468,22 @@ class CornerMatch {
       started ??= trail;
     }
     if (started != null) return started;
-    final fallback = TrailProgress.findActiveTrail(
+    // A ativa da Home; se ela pede o Plus que a pessoa não tem, a ativa
+    // do grátis (a mesma que a Home dela mostra).
+    var fallback = TrailProgress.findActiveTrail(
       catalog,
       completed,
       clearedTrailModes: cleared,
     );
-    if (fallback == null) return null;
+    if (fallback != null && !canOpen(fallback)) {
+      fallback = TrailProgress.findActiveTrail(
+        catalog,
+        completed,
+        clearedTrailModes: cleared,
+        plusOpen: false,
+      );
+    }
+    if (fallback == null || !canOpen(fallback)) return null;
     if (TrailProgress.isTrailCompleted(
       fallback,
       completed,
@@ -462,7 +502,12 @@ class CornerMatch {
     Map<String, String> myTrailModes = const {},
   }) {
     final mine =
-        _walkingTrail(catalog, myCompleted, myClearedModes) ??
+        _walkingTrail(
+          catalog,
+          myCompleted,
+          myClearedModes,
+          canOpen: (_) => true,
+        ) ??
         catalog.where((t) => t.missionSlugs.isNotEmpty).firstOrNull;
     if (mine == null) {
       final l = L10n.current;

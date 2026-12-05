@@ -48,6 +48,7 @@ import '../widgets/confetti_overlay.dart';
 import '../widgets/immersive_background.dart';
 import '../widgets/invite_qr_sheet.dart';
 import '../widgets/mascot_bubble.dart';
+import '../widgets/anan_speech.dart';
 import '../widgets/postcard.dart';
 import '../widgets/relic_panel.dart';
 import '../widgets/reminder_prompt_sheet.dart';
@@ -61,7 +62,6 @@ import '../services/subscription_service.dart';
 import 'lesson_screen.dart';
 import 'paywall_screen.dart';
 import 'trail_map_screen.dart';
-import '../widgets/one_trail_sheet.dart';
 import 'support_screen.dart';
 import '../services/advent_prize_service.dart';
 import '../utils/quiet_error.dart';
@@ -93,6 +93,11 @@ class CelebrationScreen extends StatefulWidget {
   /// O que a pessoa viu no texto (frases de acerto) e o que ficou para rever.
   final List<SceneTakeaway> takeaways;
 
+  /// Cena do Advento (temporada): sem "Próxima cena" de outra trilha — sem
+  /// Plus, a trilha da cena não passa na vaga e o amanhã caía na trilha
+  /// ativa (Ansiedade). A saída volta para a tela da temporada.
+  final bool fromSeasonWalk;
+
   const CelebrationScreen({
     super.key,
     required this.missionSlug,
@@ -109,6 +114,7 @@ class CelebrationScreen extends StatefulWidget {
     this.postcardRef,
     this.choosesTrail = false,
     this.takeaways = const [],
+    this.fromSeasonWalk = false,
   });
 
   @override
@@ -349,21 +355,15 @@ class _CelebrationScreenState extends State<CelebrationScreen>
           plusOpen: false,
         );
     if (freeTrail == null) return _forkNone;
-    final choice = await showEntryForkSheet(
-      context,
-      plusTrail: plusTrail,
-      freeTrail: freeTrail,
-    );
-    if (!mounted) return _forkNavigated;
-    if (choice == null) return _forkDismissed;
+    // Direto no paywall: assinar segue em [plusTrail]; o caminho grátis
+    // (capítulo a capítulo) fica no rodapé do próprio paywall.
     _entryForkShown = true;
     _leaving = true;
     unawaited(
       Navigator.of(context).pushReplacement(
         MaterialPageRoute<void>(
-          builder: (_) => choice == EntryForkChoice.plus
-              ? const PaywallScreen(source: 'entry_fork')
-              : TrailMapScreen(slug: freeTrail.slug),
+          builder: (_) =>
+              PaywallScreen(source: 'entry_fork', freeTrail: freeTrail),
         ),
       ),
     );
@@ -376,6 +376,17 @@ class _CelebrationScreenState extends State<CelebrationScreen>
 
   Future<void> _leaveCelebration({required bool toTrailMap}) async {
     if (_leaving) return;
+    if (widget.fromSeasonWalk) {
+      _leaving = true;
+      try {
+        await _offerRetentionPrompts();
+      } catch (e, st) {
+        quietError(e, st, 'scene:retention-prompts');
+      }
+      if (!mounted) return;
+      Navigator.of(context).pop();
+      return;
+    }
     final toMap = toTrailMap && !(_isGuest && !widget.failed);
     final fork = await _offerEntryFork();
     if (fork == _forkNavigated) return;
@@ -451,12 +462,32 @@ class _CelebrationScreenState extends State<CelebrationScreen>
           missionSlug: widget.missionSlug,
           skipTrailLock: true,
           plusGateDone: true,
+          fromSeasonWalk: widget.fromSeasonWalk,
         ),
       ),
     );
   }
 
+  /// Dia 0: depois da 1ª cena concluída, uma vez só, o Peregrino+ aparece
+  /// (fechável). Quem já é Plus não vê.
+  Future<void> _offerFirstScenePlus() async {
+    if (widget.failed || widget.isReplay) return;
+    if (context.read<SubscriptionService>().hasPlus) return;
+    final prefs = await SharedPreferences.getInstance();
+    const key = 'plus_first_scene_offer_shown';
+    if (prefs.getBool(key) ?? false) return;
+    await prefs.setBool(key, true);
+    if (!mounted) return;
+    await Navigator.of(context).push(
+      MaterialPageRoute(
+        builder: (_) => const PaywallScreen(source: 'first_scene'),
+      ),
+    );
+  }
+
   Future<void> _offerRetentionPrompts() async {
+    await _offerFirstScenePlus();
+    if (!mounted) return;
     if (_noProgress) return;
     final progress = context.read<ProgressService>();
     final companions = context.read<CompanionService>();
@@ -747,6 +778,10 @@ class _CelebrationScreenState extends State<CelebrationScreen>
 
   Future<void> _resolveTomorrowHook(ProgressService progress) async {
     if (_hookResolved && _hook != null) return;
+    if (widget.fromSeasonWalk) {
+      if (mounted) setState(() => _hookResolved = true);
+      return;
+    }
     final plusOpen = context.read<SubscriptionService>().plusFeaturesOpen;
     try {
       final catalog = await TrailRepository().getTrails();
@@ -1095,6 +1130,7 @@ class _CelebrationScreenState extends State<CelebrationScreen>
       return const _TomorrowBeatSkeleton();
     }
     return MascotBubble(
+      showFace: false,
       message: MascotMessages.celebration(
         isBoss: isBoss,
         pct: pct,
@@ -1237,33 +1273,40 @@ class _CelebrationScreenState extends State<CelebrationScreen>
                         else
                           for (final block in hero.blocks(context))
                             titled(block),
-                        FadeTransition(
-                          opacity: _bodyOpacity,
-                          child: SlideTransition(
-                            position: _bodySlide,
-                            child: GlassCard(
-                              color: _CelebrationPlate.fill,
-                              tint: AppRoles.presence,
-                              elevated: true,
-                              padding: EdgeInsets.fromLTRB(
-                                (_hook?.hasEcho ?? false) ? 22 : 20,
-                                (_hook?.hasEcho ?? false)
-                                    ? (compact ? 22 : 28)
-                                    : (compact ? 16 : 20),
-                                (_hook?.hasEcho ?? false) ? 22 : 20,
-                                (_hook?.hasEcho ?? false)
-                                    ? (compact ? 20 : 24)
-                                    : (compact ? 14 : 18),
-                              ),
-                              child: _centerBeat(
-                                compact: compact,
-                                progress: progress,
-                                isBoss: isBoss,
-                                pct: pct,
+                        // Sem Amanhã, a fala do Anan já está sob a nuvem:
+                        // nada de segundo cartão de texto. Em tela baixa a
+                        // nuvem não fala, então o cartão fica.
+                        if (widget.failed ||
+                            _hook != null ||
+                            !_hookResolved ||
+                            compact)
+                          FadeTransition(
+                            opacity: _bodyOpacity,
+                            child: SlideTransition(
+                              position: _bodySlide,
+                              child: GlassCard(
+                                color: _CelebrationPlate.fill,
+                                tint: AppRoles.presence,
+                                elevated: true,
+                                padding: EdgeInsets.fromLTRB(
+                                  (_hook?.hasEcho ?? false) ? 22 : 20,
+                                  (_hook?.hasEcho ?? false)
+                                      ? (compact ? 22 : 28)
+                                      : (compact ? 16 : 20),
+                                  (_hook?.hasEcho ?? false) ? 22 : 20,
+                                  (_hook?.hasEcho ?? false)
+                                      ? (compact ? 20 : 24)
+                                      : (compact ? 14 : 18),
+                                ),
+                                child: _centerBeat(
+                                  compact: compact,
+                                  progress: progress,
+                                  isBoss: isBoss,
+                                  pct: pct,
+                                ),
                               ),
                             ),
                           ),
-                        ),
                       ];
                       const pad = EdgeInsets.fromLTRB(24, 8, 24, 12);
                       // Itens espalhados por igual: o mesmo vão entre nuvem,
@@ -1378,7 +1421,9 @@ class _CelebrationScreenState extends State<CelebrationScreen>
                                       ] else ...[
                                         // "Te vejo amanhã" mora no cartão.
                                         CopperCta(
-                                          label: !_hookResolved || _hook != null
+                                          label: widget.fromSeasonWalk
+                                              ? context.l10n.commonContinue
+                                              : !_hookResolved || _hook != null
                                               ? context.l10n.celebrationBackHome
                                               : (EntryTrails.continuesTo
                                                         .containsKey(
@@ -1524,6 +1569,8 @@ class _HeroBeat extends StatelessWidget {
     // medalha saem: a cara já diz o resultado.
     final successCloud = glyph != CinematicGlyph.lamp;
     final showKicker = !successCloud && !perfect && kicker.trim().isNotEmpty;
+    final hasLine = (insight ?? '').trim().isNotEmpty;
+    final hasSpeech = (mascot ?? '').trim().isNotEmpty;
     return [
       Column(
         mainAxisSize: MainAxisSize.min,
@@ -1563,6 +1610,59 @@ class _HeroBeat extends StatelessWidget {
                     ),
                   ),
           ),
+          // Um cartão só, preso à nuvem: a linha da cena como título e,
+          // embaixo, a fala do Anan.
+          if (hasLine || hasSpeech) ...[
+            SizedBox(height: compact ? 8 : 12),
+            AnanSpeechBubble(
+              padding: EdgeInsets.fromLTRB(
+                18,
+                compact ? 12 : 16,
+                18,
+                compact ? 12 : 16,
+              ),
+              child: Column(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  if (hasLine)
+                    Text(
+                      insight!.trim(),
+                      textAlign: TextAlign.center,
+                      maxLines: 3,
+                      overflow: TextOverflow.ellipsis,
+                      style: AppTypography.display(
+                        size: compact ? 18 : 21,
+                        height: 1.2,
+                        weight: FontWeight.w900,
+                        color: AnanSpeechBubble.ink,
+                      ),
+                    ),
+                  if (hasLine && hasSpeech) ...[
+                    const SizedBox(height: 10),
+                    Container(
+                      height: 1,
+                      width: 48,
+                      color: AnanSpeechBubble.line.withValues(alpha: .35),
+                    ),
+                    const SizedBox(height: 10),
+                  ],
+                  if (hasSpeech)
+                    Text(
+                      mascot!.trim(),
+                      textAlign: TextAlign.center,
+                      style: AppTypography.body(
+                        size: hasLine ? 14 : 15,
+                        weight: hasLine ? FontWeight.w600 : FontWeight.w700,
+                        height: 1.4,
+                        color: hasLine
+                            ? AnanSpeechBubble.muted
+                            : AnanSpeechBubble.ink,
+                      ),
+                    ),
+                ],
+              ),
+            ),
+          ],
           if (showKicker) ...[
             SizedBox(height: compact ? 6 : 12),
             SectionLabel(kicker),
@@ -1577,21 +1677,6 @@ class _HeroBeat extends StatelessWidget {
                 height: 1.12,
                 weight: FontWeight.w900,
                 color: a.text,
-              ),
-            ),
-          ],
-          if ((insight ?? '').trim().isNotEmpty) ...[
-            const SizedBox(height: 8),
-            Text(
-              insight!.trim(),
-              textAlign: TextAlign.center,
-              maxLines: 2,
-              overflow: TextOverflow.ellipsis,
-              style: AppTypography.body(
-                size: 14,
-                weight: FontWeight.w700,
-                height: 1.35,
-                color: a.textSecondary,
               ),
             ),
           ],
@@ -1657,8 +1742,6 @@ class _HeroBeat extends StatelessWidget {
         },
       ),
       if (streakUp) _StreakIgnite(streak: streak, goal: streakGoal),
-      if ((mascot ?? '').trim().isNotEmpty)
-        MascotBubble(message: mascot!.trim()),
     ];
   }
 

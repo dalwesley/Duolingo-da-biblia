@@ -60,42 +60,42 @@ Future<OneTrailChoice?> showOneTrailSheet(
   );
 }
 
-/// Para onde segue quem terminou a trilha do motivo.
-enum EntryForkChoice { plus, free }
+/// Escolha na folha do Panorama que virou Peregrino+.
+enum PanoramaMoveChoice { free, plus }
 
-/// Fim da trilha do motivo, sem o Peregrino+: o destino dela ([plusTrail])
-/// é do Plus. Oferece o Plus ou seguir de graça por [freeTrail].
-Future<EntryForkChoice?> showEntryForkSheet(
+/// Quem estava no meio de [plusTrail] (Panorama) sem o Peregrino+: o
+/// progresso fica guardado; de graça, segue por [freeTrail] (capítulo a
+/// capítulo). O caminho grátis vem primeiro.
+Future<PanoramaMoveChoice?> showPanoramaMoveSheet(
   BuildContext context, {
   required Trail plusTrail,
   required Trail freeTrail,
 }) {
   final l10n = context.l10n;
-  return showAppSheet<EntryForkChoice>(
+  return showAppSheet<PanoramaMoveChoice>(
     context,
     builder: (sheet) => PathPreviewSheet(
-      title: l10n.entryForkTitle,
-      description: l10n.entryForkBody(
+      title: l10n.panoramaMoveTitle,
+      description: l10n.panoramaMoveBody(
         plusTrail.localizedTitle,
         freeTrail.localizedTitle,
       ),
-      art: TrailArt.of(plusTrail.slug),
-      eyebrow: l10n.entryForkEyebrow,
-      glyph: CinematicGlyph.path,
+      art: TrailArt.of(freeTrail.slug) ?? TrailArt.of(plusTrail.slug),
+      eyebrow: l10n.panoramaMoveEyebrow,
+      glyph: CinematicGlyph.book,
       footer: Column(
         mainAxisSize: MainAxisSize.min,
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
           CopperCta(
-            label: l10n.entryForkPlus(plusTrail.localizedTitle),
-            leading: CinematicGlyph.plus,
+            label: l10n.panoramaMoveFree(freeTrail.localizedTitle),
             expanded: true,
-            onTap: () => Navigator.of(sheet).pop(EntryForkChoice.plus),
+            onTap: () => Navigator.of(sheet).pop(PanoramaMoveChoice.free),
           ),
           Center(
             child: TextCta(
-              label: l10n.entryForkFree(freeTrail.localizedTitle),
-              onTap: () => Navigator.of(sheet).pop(EntryForkChoice.free),
+              label: l10n.panoramaMovePlus(plusTrail.localizedTitle),
+              onTap: () => Navigator.of(sheet).pop(PanoramaMoveChoice.plus),
             ),
           ),
         ],

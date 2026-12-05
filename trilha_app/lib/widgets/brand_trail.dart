@@ -379,6 +379,10 @@ class BrandTrail {
     );
   }
 
+  /// Linha central do caminho na tela, da base ao horizonte, para quem
+  /// precisa andar por ela (a luz do prólogo do onboarding).
+  static Path trailPath(Rect frame) => _trailPath(frame);
+
   static Path _trailPath(Rect rect) {
     final pts = [for (final p in _trace) at(rect, p)];
     final path = Path()..moveTo(pts.first.dx, pts.first.dy);

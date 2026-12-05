@@ -836,7 +836,7 @@ class ProgressService extends ChangeNotifier {
 
   /// Último dia (Brasília, YYYY-MM-DD) em que a Fornalha pagou passos.
   String? lastFornalhaDay;
-  static const fornalhaStepsPerCorrect = 10;
+  static const fornalhaStepsPerCorrect = 15;
   bool bibleBeforeMission = false;
 
   /// Medalha "Sem cheiro de fumaça": 7 domingos seguidos a 7× na Fornalha.

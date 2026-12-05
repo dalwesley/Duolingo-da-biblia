@@ -9,6 +9,7 @@ import '../l10n/app_language.dart';
 import '../screens/fornalha_screen.dart';
 import '../services/backend_service.dart';
 import '../services/fornalha_service.dart';
+import '../services/progress_service.dart';
 import '../theme/app_theme.dart';
 import '../utils/appearance.dart';
 import 'act_feel.dart';
@@ -331,8 +332,8 @@ class _FornalhaPanelState extends State<_FornalhaPanel>
         : l10n.fornalhaAct2Line(ref, count);
     final stake = done
         ? (r.bonus > 0
-              ? '${l10n.fornalhaDoneSteps(r.score * 10)} · ${l10n.fornalhaBonus(r.bonus)}'
-              : l10n.fornalhaDoneSteps(r.score * 10))
+              ? '${l10n.fornalhaDoneSteps(r.score * ProgressService.fornalhaStepsPerCorrect)} · ${l10n.fornalhaBonus(r.bonus)}'
+              : l10n.fornalhaDoneSteps(r.score * ProgressService.fornalhaStepsPerCorrect))
         : l10n.fornalhaStakeGoal(goal, count);
     final stakeDetail = done ? null : l10n.fornalhaStakePerRight;
     // Esh no canto do fogo: desafia antes; depois, alegre se acendeu o dia

@@ -15,8 +15,13 @@ class EntryTrails {
   };
 
   /// Quando o destino de [continuesTo] é do Peregrino+, o caminho grátis
-  /// oferecido junto (o texto do Sermão vive em Mateus).
-  static const freeContinuesTo = {'dor-ansia-05': 'mateus'};
+  /// oferecido junto: o mesmo livro capítulo a capítulo (o texto do Sermão
+  /// vive em Mateus). Todos os destinos acima são Plus (Panorama ou tema).
+  static const freeContinuesTo = {
+    'dor-ansia-05': 'mateus-cap',
+    'entrada-deus-05': 'mateus-cap',
+    'entrada-biblia-07': 'genesis-cap',
+  };
 
   /// Todas as trilhas de entrada: grátis inteiras ([PlusAccess]) e sem
   /// pré-requisito de outra área ([TrailProgress]).

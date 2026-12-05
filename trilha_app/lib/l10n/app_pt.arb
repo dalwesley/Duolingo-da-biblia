@@ -1729,18 +1729,6 @@
   "dustUiNoFreeze1": "Sequência em risco · caminhe agora",
   "dustUiNoFreeze2": "Sem gelo · uma cena protege",
   "dustUiNoFreeze3": "A sequência espera · uma cena alcança",
-  "entryForkBody": "O caminho continua em {plusTrail}, no Peregrino+. Ou siga de graça por {freeTrail}.",
-  "@entryForkBody": {
-    "placeholders": {
-      "plusTrail": {
-        "type": "String"
-      },
-      "freeTrail": {
-        "type": "String"
-      }
-    }
-  },
-  "entryForkEyebrow": "Próximo passo",
   "entryForkFree": "Seguir de graça por {trail}",
   "@entryForkFree": {
     "placeholders": {
@@ -1749,15 +1737,6 @@
       }
     }
   },
-  "entryForkPlus": "Seguir em {trail} com o Peregrino+",
-  "@entryForkPlus": {
-    "placeholders": {
-      "trail": {
-        "type": "String"
-      }
-    }
-  },
-  "entryForkTitle": "Para onde seguir agora?",
   "entryMissionDorAnsia01CentralInsight": "O tesouro puxa o coração",
   "entryMissionDorAnsia01HookNote": "O cuidado do Pai é o argumento contra a ansiedade — não a ausência de necessidade.",
   "entryMissionDorAnsia01Intro": "Onde está o tesouro, está o coração. Jesus une Mamom e o amanhã.",
@@ -2282,7 +2261,7 @@
     }
   },
   "fornalhaHotTitle": "Fornalha de domingo",
-  "fornalhaIntroBody": "Um trecho e perguntas iguais para todo mundo hoje. Uma tentativa por pergunta, sem lâmpadas. Cada acerto vale 10 passos; 2 de 3 acendem o dia na sua fornalha de domingo.",
+  "fornalhaIntroBody": "Um trecho e perguntas iguais para todo mundo hoje. Uma tentativa por pergunta, sem lâmpadas. Cada acerto vale 15 passos; 2 de 3 acendem o dia na sua fornalha de domingo.",
   "fornalhaIntroHeadline": "Você aguenta o calor?",
   "fornalhaIntroHeadlineHot": "Aguenta a mais quente?",
   "fornalhaIntroLead": "Todo dia, um trecho novo e as mesmas perguntas para todo mundo.",
@@ -2378,7 +2357,7 @@
       }
     }
   },
-  "fornalhaStakePerRight": "+10 passos por acerto",
+  "fornalhaStakePerRight": "+15 passos por acerto",
   "fornalhaStakeStepsCaption": "passos por acerto",
   "fornalhaStakeStepsDetail": "No seu total e na Caravana.",
   "fornalhaStakeStepsValue": "+10",
@@ -3111,7 +3090,7 @@
     }
   },
   "juntosCaravanShareSubject": "Te desafio no Stway",
-  "juntosCaravanShareText": "Sem pesquisar: quem cortou o cabelo de Sansão?\n\nSe respondeu Dalila… errou. 😏 (Juízes 16:19)\n\nÉ isso o Stway: você lê a cena e o quiz te pega no detalhe que você nunca reparou.\n\nTe desafio: uma semana caminhando comigo, todo dia. Topa?\n{url}",
+  "juntosCaravanShareText": "Sem pesquisar: quantos animais de cada espécie Noé levou na arca?\n\nSe respondeu um casal… errou. Dos animais puros foram sete casais. 😏 (Gênesis 7:2)\n\nÉ isso o Stway: você lê a cena e o quiz te pega no detalhe que você nunca reparou.\n\nTe desafio: uma semana caminhando comigo, todo dia. Topa?\n{url}",
   "@juntosCaravanShareText": {
     "description": "Share text the user sends from their own phone; first person, casual friend voice. No sender name (the recipient already sees who sent it).",
     "placeholders": {
@@ -3589,8 +3568,19 @@
     "description": "Duração estimada da cena"
   },
   "lessonExitAnyway": "Sair mesmo assim",
-  "lessonExitBody": "Você está na pergunta {act} de {total}. Saindo agora, os passos desta cena não contam.",
+  "lessonExitBody": "Você está na pergunta {act} de {total}. Ao voltar, a cena continua daqui. Os passos só contam quando você terminar.",
   "@lessonExitBody": {
+    "placeholders": {
+      "act": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "lessonExitBodyFresh": "Você está na pergunta {act} de {total}. Se sair agora, começa de novo na próxima vez.",
+  "@lessonExitBodyFresh": {
     "placeholders": {
       "act": {
         "type": "int"
@@ -3705,6 +3695,17 @@
   "@lessonQuestionProgress": {
     "placeholders": {
       "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "lessonResumeToast": "Continuando da pergunta {act} de {total}.",
+  "@lessonResumeToast": {
+    "placeholders": {
+      "act": {
         "type": "int"
       },
       "total": {
@@ -5099,24 +5100,7 @@
   "offlineDownloading": "Baixando…",
   "offlineNoInternet": "Sem internet no momento. Ligue o Wi‑Fi ou os dados e tente de novo.",
   "offlineTitle": "As cenas ainda não chegaram",
-  "onboardingAnanHelloBody": "Meu nome quer dizer “nuvem”. Como a nuvem que guiou o povo de Deus no deserto, vou caminhar com você pelas trilhas do Stway.",
-  "onboardingAnanHelloTitle": "Olá! Eu sou o Anan.",
-  "onboardingAnanLater": "Começar jornada",
-  "onboardingAnanSetupNow": "Ajustar jornada",
-  "onboardingAnanSetupQuestion": "O que deseja fazer agora?",
-  "onboardingAnanWayBody": "Step é passo. Way é caminho.\n\n“Lâmpada para os meus pés é a tua palavra, e luz para o meu caminho.” — Salmo 119:105\n\nAqui você percorre a Bíblia assim: um passo por dia.",
-  "onboardingAnanWayTitle": "Stway junta duas palavras: step e way.",
-  "onboardingAppearanceBody": "Ela vale para o app inteiro.\nDá para trocar depois nos Ajustes.",
-  "onboardingAppearanceSemantics": "Aparência {theme}",
-  "@onboardingAppearanceSemantics": {
-    "placeholders": {
-      "theme": {
-        "type": "String"
-      }
-    }
-  },
-  "onboardingAppearanceTitle": "Escolha a aparência.",
-  "onboardingCommitmentLabel": "Meu compromisso",
+  "onboardingDarkVerse": "No princípio… havia trevas sobre a face do abismo.",
   "onboardingDayOneOf": "Hoje  ·  dia 1 de {goal}",
   "@onboardingDayOneOf": {
     "placeholders": {
@@ -5125,69 +5109,95 @@
       }
     }
   },
-  "onboardingDefaultPromise": "a primeira cena\njá está no caminho.",
-  "onboardingEveryDay": "Todo dia.",
+  "onboardingDemoAnswer": "princípio",
+  "onboardingDemoAnswerConfused": "entendimento",
+  "onboardingDemoAnswerFar": "correu",
+  "onboardingDemoAnswerPeace": "descanso",
+  "onboardingDemoKicker": "Experimente",
+  "onboardingDemoOthers": "Deus|terra",
+  "onboardingDemoOthersConfused": "abriu|Escrituras",
+  "onboardingDemoOthersFar": "viu|abraçou",
+  "onboardingDemoOthersPeace": "cansados|sobrecarregados",
+  "onboardingDemoQuestion": "Quando Deus criou os céus e a terra?",
+  "onboardingDemoQuestionConfused": "O que Jesus abriu nos discípulos?",
+  "onboardingDemoQuestionFar": "O que o pai fez quando viu o filho?",
+  "onboardingDemoQuestionPeace": "O que Jesus promete a quem está cansado?",
+  "onboardingDemoRef": "Gênesis 1:1",
+  "onboardingDemoRefConfused": "Lucas 24:45",
+  "onboardingDemoRefFar": "Lucas 15:20",
+  "onboardingDemoRefPeace": "Mateus 11:28",
+  "onboardingDemoRight": "Isso! Você leu procurando, e o texto ficou. Cada cena é assim: 3 minutos.",
+  "onboardingDemoRightConfused": "Isso! Entender é presente dEle, e ler procurando abre caminho. É assim em cada cena.",
+  "onboardingDemoRightFar": "Isso. O pai não esperou o filho chegar: correu. É Ele quem vem ao seu encontro.",
+  "onboardingDemoRightPeace": "Isso. Descanso é promessa dEle, não prêmio para quem aguenta. Cada cena é um respiro de 3 minutos.",
+  "onboardingDemoVerse": "No princípio, criou Deus os céus e a terra.",
+  "onboardingDemoVerseConfused": "Então lhes abriu o entendimento para compreenderem as Escrituras.",
+  "onboardingDemoVerseFar": "Vinha ele ainda longe, quando o pai o viu e, cheio de compaixão, correu e o abraçou.",
+  "onboardingDemoVersePeace": "Venham a mim, todos os que estão cansados e sobrecarregados, e eu darei descanso a vocês.",
+  "onboardingDemoWrong": "Quase! Leia de novo com calma.",
   "onboardingFirstSceneMeta": "Leia · responda · entenda  ·  ~3 min",
   "onboardingFirstSceneTitle": "Quem criou o mundo?",
   "onboardingFiveLamps": "5 lâmpadas",
-  "onboardingHabitBody": "Conhecer a Deus não pede uma maratona.\nPede que você volte, todo dia.",
   "onboardingHaveAccount": "Já tenho conta",
   "@onboardingHaveAccount": {
     "description": "Link no 1º passo do onboarding para quem reinstalou entrar direto"
   },
-  "onboardingHoldToCommit": "Segure para firmar",
   "onboardingHolding": "Firmando…",
   "onboardingIntentHabitCaption": "todo dia",
-  "onboardingIntentHabitPromise": "a sequência\ncomeça hoje.",
   "onboardingIntentHabitTitle": "Criar uma sequência",
   "onboardingIntentKnowCaption": "de perto",
-  "onboardingIntentKnowPromise": "conhecer a Deus\ncomeça com uma cena.",
   "onboardingIntentKnowTitle": "Conhecer a Deus",
   "onboardingIntentPeaceCaption": "um respiro",
-  "onboardingIntentPeacePromise": "a paz do dia\ncomeça aqui.",
   "onboardingIntentPeaceTitle": "Paz no dia",
-  "onboardingIntentQuestion": "O que te traz aqui?",
   "onboardingIntentUnderstandCaption": "de verdade",
-  "onboardingIntentUnderstandPromise": "entender a Bíblia\ncomeça pelo começo.",
   "onboardingIntentUnderstandTitle": "Entender a Bíblia",
-  "onboardingKickerAppearance": "III   ·   Aparência",
-  "onboardingKickerGoal": "I   ·   A meta",
-  "onboardingKickerIntent": "II   ·   Seu motivo",
-  "onboardingKickerJourney": "V   ·   A jornada",
-  "onboardingKickerTomorrow": "IV   ·   Amanhã",
-  "onboardingMinutes": "Minutos",
+  "onboardingLetThereBeLight": "E disse Deus: Haja luz.",
+  "onboardingLightAnan": "Eu sou o Anan, a nuvem que guiou o povo no deserto. Vou te guiar nesse caminho.",
+  "onboardingLightLine": "Todo caminho começa de onde você está.",
+  "onboardingLightRef": "Salmo 119:105",
+  "onboardingLightVerse": "Lâmpada para os meus pés é a tua palavra, e luz para o meu caminho.",
   "onboardingNameHint": "seu nome",
-  "onboardingNamePrompt": "Como te chamamos",
   "onboardingOpening": "Abrindo…",
-  "onboardingPaceCaption": "{scenes, plural, =1{1 cena por dia · ~{minutes} min} other{{scenes} cenas por dia · ~{minutes} min}}",
-  "@onboardingPaceCaption": {
+  "onboardingPainConfused": "Leio, mas não entendo",
+  "onboardingPainConfusedDetail": "Como a Bíblia se organiza e como ler cada parte. Depois, Gênesis com outros olhos.",
+  "onboardingPainFar": "Me afastei de Deus",
+  "onboardingPainFarDetail": "Quem Deus é, pelo que Ele mesmo revela. Depois, Jesus nos Evangelhos. O caminho de volta começa aqui.",
+  "onboardingPainHint": "Me conta o que mais pesa. Eu começo daí com você.",
+  "onboardingPainOpens": "Você começa pela trilha {trail}",
+  "@onboardingPainOpens": {
     "placeholders": {
-      "scenes": {
-        "type": "int"
-      },
-      "minutes": {
-        "type": "int"
+      "trail": {
+        "type": "String"
       }
     }
   },
-  "onboardingRemindAtLabel": "Te lembramos às",
+  "onboardingPainPeace": "A ansiedade tira minha paz",
+  "onboardingPainPeaceDetail": "Palavra para os dias de ansiedade: cenas curtas para entregar a Ele o que pesa. Depois, o Sermão do Monte.",
+  "onboardingPainQuestion": "E você, onde está hoje?",
+  "onboardingPainStops": "Começo a Bíblia e paro no meio",
+  "onboardingPainStopsDetail": "Da Criação a Babel, em cenas de 3 minutos. Um passo por dia, sem maratona.",
+  "onboardingPathCommit": "Segure para firmar 7 dias",
+  "onboardingPathPace": "1 cena por dia · ~3 min",
+  "onboardingPathTitle": "Seu caminho",
+  "onboardingPathWhen": "Quando você caminha?",
   "onboardingReminderMorning": "Um lembrete de manhã",
   "onboardingReminderNight": "Um lembrete à noite",
   "onboardingReminderNoon": "Um lembrete ao meio-dia",
-  "onboardingStreakDays": "{count} dias de sequência",
-  "@onboardingStreakDays": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "onboardingStreakMonth": "Um mês inteiro",
-  "onboardingStreakTwoWeeks": "Duas semanas de sequência",
-  "onboardingStreakWeek": "Uma semana de sequência",
-  "onboardingTomorrowBody": "O hábito nasce quando você volta.\nFirme com você mesmo um começo.",
-  "onboardingTomorrowWord": "Amanhã",
-  "onboardingYourPace": "Seu ritmo",
+  "onboardingTouchHold": "Toque e segure",
+  "onboardingTurnAnan": "Vem, eu te mostro como funciona.",
+  "onboardingTurnConfused": "Aqui você lê respondendo, e cada erro vem explicado.",
+  "onboardingTurnCta": "Experimentar agora",
+  "onboardingTurnFar": "Aqui você volta a conhecer quem Ele é, uma cena por dia.",
+  "onboardingTurnPeace": "Aqui tem uma trilha feita para os dias de ansiedade.",
+  "onboardingTurnStops": "Aqui é uma cena de 3 minutos por dia, e amanhã outra.",
+  "onboardingTurnTitleConfused": "Não entender não é falta de fé.",
+  "onboardingTurnTitleFar": "Ele não saiu do lugar.",
+  "onboardingTurnTitlePeace": "Ansiedade não é falta de fé.",
+  "onboardingTurnTitleStops": "Parar não é falta de fé.",
+  "onboardingTurnWhyConfused": "A Bíblia é uma biblioteca de 66 livros, e ninguém te mostrou por onde entrar.",
+  "onboardingTurnWhyFar": "Na parábola, o pai vê o filho ainda de longe e corre ao encontro dele (Lucas 15:20).",
+  "onboardingTurnWhyPeace": "A própria Palavra manda lançar sobre Ele toda a ansiedade (1 Pedro 5:7).",
+  "onboardingTurnWhyStops": "Plano de um ano é maratona.\nE ninguém corre maratona no primeiro dia.\nFé se constrói passo a passo.",
   "oneTrailBody": "Você está caminhando em {walking}. Para começar {target}, termine {walking} ou saia dela.",
   "@oneTrailBody": {
     "placeholders": {
@@ -5218,6 +5228,35 @@
   },
   "oneTrailPlusLine": "No Peregrino+, você caminha em várias trilhas ao mesmo tempo, sem perder o que já fez.",
   "oneTrailTitle": "Você já está em uma trilha",
+  "panoramaMoveBody": "{plusTrail} agora faz parte do Panorama, no Peregrino+. Seu progresso e seus passos ficam guardados. De graça, você segue a Bíblia inteira capítulo a capítulo, por {freeTrail}.",
+  "@panoramaMoveBody": {
+    "placeholders": {
+      "plusTrail": {
+        "type": "String"
+      },
+      "freeTrail": {
+        "type": "String"
+      }
+    }
+  },
+  "panoramaMoveEyebrow": "Panorama no Peregrino+",
+  "panoramaMoveFree": "Seguir por {trail}",
+  "@panoramaMoveFree": {
+    "placeholders": {
+      "trail": {
+        "type": "String"
+      }
+    }
+  },
+  "panoramaMovePlus": "Continuar {trail} com o Peregrino+",
+  "@panoramaMovePlus": {
+    "placeholders": {
+      "trail": {
+        "type": "String"
+      }
+    }
+  },
+  "panoramaMoveTitle": "Sua leitura segue de graça",
   "paywallAlreadyPlus": "Você já é Peregrino+",
   "paywallAppleEula": "Termos da Apple (EULA)",
   "paywallAutoRenew": "Renova automaticamente pelo mesmo preço até você cancelar. Cancele quando quiser na App Store ou no Google Play, até 24 horas antes da renovação.",
@@ -5315,7 +5354,7 @@
     }
   },
   "paywallFounderTitle": "Vitalício de lançamento",
-  "paywallFreeForever": "A Bíblia, livro a livro, e as portas de entrada continuam grátis — uma trilha por vez. Sempre.",
+  "paywallFreeForever": "A Bíblia inteira, capítulo a capítulo, e as portas de entrada continuam grátis — uma trilha por vez. Sempre.",
   "paywallHeadline": "Mantenha seu ritmo",
   "paywallHeroBody": "Todas as trilhas abertas, no seu ritmo. E seu apoio mantém o Stway grátis para quem não pode pagar.",
   "paywallHeroTitle": "Caminhe sem limites",
@@ -5351,11 +5390,21 @@
     }
   },
   "paywallPerkBadgeBody": "Um selo exclusivo no seu perfil e na Caravana.",
-  "paywallPerkBadgeTitle": "Selo de Peregrino",
+  "paywallPerkBadgeTitle": "Selo de Peregrino no perfil",
   "paywallPerkGiftBody": "Todo mês, 1 trilha do Peregrino+ inteira de presente para quem você escolher. Quem recebe não paga nada.",
-  "paywallPerkGiftTitle": "Sua assinatura libera alguém",
-  "paywallPerkManyTrailsBody": "No grátis é uma trilha por vez. No Peregrino+, você anda em quantas quiser, cada uma no seu ritmo.",
-  "paywallPerkManyTrailsTitle": "Várias trilhas ao mesmo tempo",
+  "paywallPerkGiftTitle": "Uma trilha de presente por mês",
+  "paywallPerkGroupsBody": "Como líder, você põe o grupo para estudar qualquer trilha de tema ou estação.",
+  "@paywallPerkGroupsBody": {
+    "description": "Benefício Plus, texto"
+  },
+  "paywallPerkGroupsTitle": "Grupos com todas as trilhas",
+  "@paywallPerkGroupsTitle": {
+    "description": "Benefício Plus: líder escolhe trilha Plus para o grupo"
+  },
+  "paywallPerkManyTrailsBody": "No grátis é uma trilha por vez. No Peregrino+, você abre quantas quiser, cada uma no seu ritmo.",
+  "paywallPerkManyTrailsTitle": "Trilhas ilimitadas",
+  "paywallPerkPanoramaBody": "Os pontos altos de cada livro, guiados cena a cena. A Bíblia capítulo a capítulo continua grátis.",
+  "paywallPerkPanoramaTitle": "Panorama da Bíblia",
   "paywallPerkPlansBody": "Os Evangelhos em 30 dias, o Novo Testamento em 90 e outros caminhos.",
   "paywallPerkPlansTitle": "Planos de leitura",
   "paywallPerkPostcardsBody": "Compartilhe a revelação do postal em vídeo, pronta para o status e os stories.",
@@ -5367,13 +5416,13 @@
     "description": "Benefício Plus: vídeo do postal"
   },
   "paywallPerkRecognitionBody": "Veja quem reconheceu a sua jornada e as suas medalhas.",
-  "paywallPerkRecognitionTitle": "Reconhecimento",
+  "paywallPerkRecognitionTitle": "Quem reconheceu sua jornada",
   "paywallPerkReinforceBody": "Você vê onde tropeça. Depois, um treino na medida para você.",
-  "paywallPerkReinforceTitle": "O que você mais erra",
+  "paywallPerkReinforceTitle": "Treino do que você mais erra",
   "paywallPerkSeasonBody": "O Advento, o Natal, a Páscoa e as próximas estações quando chegarem: uma cena por dia e a revisão de cada semana.",
-  "paywallPerkSeasonTitle": "Trilhas da estação",
-  "paywallPerkThemesBody": "Sermão do Monte, A Promessa, Oração, Família, História da Igreja e outras rotas — inteiras desde a 1ª cena.",
-  "paywallPerkThemesTitle": "Trilhas por tema",
+  "paywallPerkSeasonTitle": "Estações completas",
+  "paywallPerkThemesBody": "Vida Cristã, Teologia, Oração, Família, História da Igreja e mais, inteiras desde a 1ª cena.",
+  "paywallPerkThemesTitle": "Todas as trilhas de tema",
   "paywallPerkYearReviewBody": "A retrospectiva é de todos. No Peregrino+, ela vira um vídeo para compartilhar.",
   "@paywallPerkYearReviewBody": {
     "description": "Benefício Plus, texto"
@@ -6665,11 +6714,11 @@
   "plusBillingHomeAction": "Ver meu plano",
   "plusBillingHomeBody": "A loja não conseguiu cobrar. Atualize o pagamento para não perder o acesso quando o plano vencer.",
   "plusBillingHomeTitle": "Problema no pagamento do Peregrino+",
-  "plusEndedHomeBody": "Suas revisões, planos guiados e as trilhas da estação estão esperando. A Bíblia e as cenas continuam grátis, como sempre.",
+  "plusEndedHomeBody": "Suas revisões, planos guiados, o Panorama e as trilhas da estação estão esperando. A Bíblia inteira, capítulo a capítulo, continua grátis, como sempre.",
   "plusEndedHomeTitle": "Seu Peregrino+ acabou",
   "plusGraceHomeBody": "Você ainda tem alguns dias de acesso enquanto a loja confirma. Abra para conferir seu plano.",
   "plusGraceHomeTitle": "Seu Peregrino+ venceu há pouco",
-  "plusLockedSheetBody": "Esta trilha faz parte do Peregrino+. A Bíblia, livro a livro, e as portas de entrada continuam grátis — uma trilha por vez.",
+  "plusLockedSheetBody": "Esta trilha faz parte do Peregrino+. A Bíblia inteira, capítulo a capítulo, e as portas de entrada continuam grátis — uma trilha por vez.",
   "plusLockedSheetCta": "Conhecer o Peregrino+",
   "plusNoticeContinue": "Continuar com o Peregrino+",
   "plusNoticeEndedBody": "O lançamento terminou em {date}. Obrigado por caminhar com a gente desde o começo.",

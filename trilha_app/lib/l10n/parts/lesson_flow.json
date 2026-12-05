@@ -105,7 +105,9 @@
   "lessonQuestionProgress": {"pt": "Pergunta {current} de {total}", "en": "Question {current} of {total}", "es": "Pregunta {current} de {total}", "placeholders": {"current": "int", "total": "int"}},
   "lessonBackToQuestion": {"pt": "Voltar à pergunta", "en": "Back to question", "es": "Volver a la pregunta"},
   "lessonExitTitle": {"pt": "Sair da cena?", "en": "Leave the scene?", "es": "¿Salir de la escena?"},
-  "lessonExitBody": {"pt": "Você está na pergunta {act} de {total}. Saindo agora, os passos desta cena não contam.", "en": "You're on question {act} of {total}. If you leave now, this scene's steps won't count.", "es": "Estás en la pregunta {act} de {total}. Si sales ahora, los pasos de esta escena no cuentan.", "placeholders": {"act": "int", "total": "int"}},
+  "lessonExitBody": {"pt": "Você está na pergunta {act} de {total}. Ao voltar, a cena continua daqui. Os passos só contam quando você terminar.", "en": "You're on question {act} of {total}. When you come back, the scene picks up from here. Steps count only when you finish.", "es": "Estás en la pregunta {act} de {total}. Al volver, la escena sigue desde aquí. Los pasos cuentan solo cuando termines.", "placeholders": {"act": "int", "total": "int"}},
+  "lessonResumeToast": {"pt": "Continuando da pergunta {act} de {total}.", "en": "Picking up from question {act} of {total}.", "es": "Seguimos desde la pregunta {act} de {total}.", "placeholders": {"act": "int", "total": "int"}},
+  "lessonExitBodyFresh": {"pt": "Você está na pergunta {act} de {total}. Se sair agora, começa de novo na próxima vez.", "en": "You're on question {act} of {total}. If you leave now, you'll start over next time.", "es": "Estás en la pregunta {act} de {total}. Si sales ahora, empiezas de nuevo la próxima vez.", "placeholders": {"act": "int", "total": "int"}},
   "lessonExitAnyway": {"pt": "Sair mesmo assim", "en": "Leave anyway", "es": "Salir de todos modos"},
   "lessonIntroBossPulse": {
     "pt": "{count, plural, =1{Travessia · 1 pergunta} other{Travessia · {count} perguntas}}",

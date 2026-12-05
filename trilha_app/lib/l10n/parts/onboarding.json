@@ -1,9 +1,4 @@
 {
-  "onboardingHoldToCommit": {
-    "pt": "Segure para firmar",
-    "en": "Hold to commit",
-    "es": "Mantén pulsado para fijar"
-  },
   "onboardingHolding": {
     "pt": "Firmando…",
     "en": "Committing…",
@@ -13,60 +8,6 @@
     "pt": "Abrindo…",
     "en": "Opening…",
     "es": "Abriendo…"
-  },
-  "onboardingKickerGoal": {
-    "pt": "I   ·   A meta",
-    "en": "I   ·   The goal",
-    "es": "I   ·   La meta"
-  },
-  "onboardingKickerIntent": {
-    "pt": "II   ·   Seu motivo",
-    "en": "II   ·   Your reason",
-    "es": "II   ·   Tu motivo"
-  },
-  "onboardingKickerAppearance": {
-    "pt": "III   ·   Aparência",
-    "en": "III   ·   Appearance",
-    "es": "III   ·   Apariencia"
-  },
-  "onboardingKickerTomorrow": {
-    "pt": "IV   ·   Amanhã",
-    "en": "IV   ·   Tomorrow",
-    "es": "IV   ·   Mañana"
-  },
-  "onboardingKickerJourney": {
-    "pt": "V   ·   A jornada",
-    "en": "V   ·   The journey",
-    "es": "V   ·   La jornada"
-  },
-  "onboardingMinutes": {
-    "pt": "Minutos",
-    "en": "Minutes",
-    "es": "Minutos"
-  },
-  "onboardingEveryDay": {
-    "pt": "Todo dia.",
-    "en": "Every day.",
-    "es": "Todos los días."
-  },
-  "onboardingHabitBody": {
-    "pt": "Conhecer a Deus não pede uma maratona.\nPede que você volte, todo dia.",
-    "en": "Knowing God doesn't ask for a marathon.\nIt asks that you come back, every day.",
-    "es": "Conocer a Dios no pide una maratón.\nPide que vuelvas, todos los días."
-  },
-  "onboardingYourPace": {
-    "pt": "Seu ritmo",
-    "en": "Your pace",
-    "es": "Tu ritmo"
-  },
-  "onboardingPaceCaption": {
-    "pt": "{scenes, plural, =1{1 cena por dia · ~{minutes} min} other{{scenes} cenas por dia · ~{minutes} min}}",
-    "en": "{scenes, plural, =1{1 scene a day · ~{minutes} min} other{{scenes} scenes a day · ~{minutes} min}}",
-    "es": "{scenes, plural, =1{1 escena al día · ~{minutes} min} other{{scenes} escenas al día · ~{minutes} min}}",
-    "placeholders": {
-      "scenes": "int",
-      "minutes": "int"
-    }
   },
   "onboardingIntentKnowTitle": {
     "pt": "Conhecer a Deus",
@@ -78,11 +19,6 @@
     "en": "up close",
     "es": "de cerca"
   },
-  "onboardingIntentKnowPromise": {
-    "pt": "conhecer a Deus\ncomeça com uma cena.",
-    "en": "knowing God\nstarts with one scene.",
-    "es": "conocer a Dios\nempieza con una escena."
-  },
   "onboardingIntentHabitTitle": {
     "pt": "Criar uma sequência",
     "en": "Build a streak",
@@ -92,11 +28,6 @@
     "pt": "todo dia",
     "en": "every day",
     "es": "todos los días"
-  },
-  "onboardingIntentHabitPromise": {
-    "pt": "a sequência\ncomeça hoje.",
-    "en": "the streak\nstarts today.",
-    "es": "la racha\nempieza hoy."
   },
   "onboardingIntentUnderstandTitle": {
     "pt": "Entender a Bíblia",
@@ -108,11 +39,6 @@
     "en": "for real",
     "es": "de verdad"
   },
-  "onboardingIntentUnderstandPromise": {
-    "pt": "entender a Bíblia\ncomeça pelo começo.",
-    "en": "understanding the Bible\nstarts at the beginning.",
-    "es": "entender la Biblia\nempieza por el principio."
-  },
   "onboardingIntentPeaceTitle": {
     "pt": "Paz no dia",
     "en": "Peace in your day",
@@ -122,21 +48,6 @@
     "pt": "um respiro",
     "en": "a breath",
     "es": "un respiro"
-  },
-  "onboardingIntentPeacePromise": {
-    "pt": "a paz do dia\ncomeça aqui.",
-    "en": "the peace of the day\nstarts here.",
-    "es": "la paz del día\nempieza aquí."
-  },
-  "onboardingDefaultPromise": {
-    "pt": "a primeira cena\njá está no caminho.",
-    "en": "the first scene\nis already on the path.",
-    "es": "la primera escena\nya está en el camino."
-  },
-  "onboardingIntentQuestion": {
-    "pt": "O que te traz aqui?",
-    "en": "What brings you here?",
-    "es": "¿Qué te trae aquí?"
   },
   "intentKnowBlurb": {
     "pt": "Aproxime-se: quem Ele é, e o que isso muda em você.",
@@ -246,45 +157,6 @@
     "en": "Tap to choose",
     "es": "Toca para elegir"
   },
-
-  "onboardingAppearanceTitle": {
-    "pt": "Escolha a aparência.",
-    "en": "Choose your appearance.",
-    "es": "Elige la apariencia."
-  },
-  "onboardingAppearanceBody": {
-    "pt": "Ela vale para o app inteiro.\nDá para trocar depois nos Ajustes.",
-    "en": "It applies to the whole app.\nYou can change it later in Settings.",
-    "es": "Vale para toda la app.\nPuedes cambiarla después en Ajustes."
-  },
-  "onboardingAppearanceSemantics": {
-    "pt": "Aparência {theme}",
-    "en": "Appearance {theme}",
-    "es": "Apariencia {theme}",
-    "placeholders": {
-      "theme": "String"
-    }
-  },
-  "onboardingTomorrowWord": {
-    "pt": "Amanhã",
-    "en": "Tomorrow",
-    "es": "Mañana"
-  },
-  "onboardingTomorrowBody": {
-    "pt": "O hábito nasce quando você volta.\nFirme com você mesmo um começo.",
-    "en": "The habit is born when you come back.\nCommit with yourself to a start.",
-    "es": "El hábito nace cuando vuelves.\nFija contigo mismo un comienzo."
-  },
-  "onboardingCommitmentLabel": {
-    "pt": "Meu compromisso",
-    "en": "My commitment",
-    "es": "Mi compromiso"
-  },
-  "onboardingRemindAtLabel": {
-    "pt": "Te lembramos às",
-    "en": "We'll remind you at",
-    "es": "Te recordamos a las"
-  },
   "onboardingReminderMorning": {
     "pt": "Um lembrete de manhã",
     "en": "A morning reminder",
@@ -299,34 +171,6 @@
     "pt": "Um lembrete à noite",
     "en": "An evening reminder",
     "es": "Un recordatorio por la noche"
-  },
-  "onboardingStreakWeek": {
-    "pt": "Uma semana de sequência",
-    "en": "One week of streak",
-    "es": "Una semana de racha"
-  },
-  "onboardingStreakTwoWeeks": {
-    "pt": "Duas semanas de sequência",
-    "en": "Two weeks of streak",
-    "es": "Dos semanas de racha"
-  },
-  "onboardingStreakMonth": {
-    "pt": "Um mês inteiro",
-    "en": "A full month",
-    "es": "Un mes entero"
-  },
-  "onboardingStreakDays": {
-    "pt": "{count} dias de sequência",
-    "en": "{count} days of streak",
-    "es": "{count} días de racha",
-    "placeholders": {
-      "count": "int"
-    }
-  },
-  "onboardingNamePrompt": {
-    "pt": "Como te chamamos",
-    "en": "What should we call you",
-    "es": "Cómo te llamamos"
   },
   "onboardingNameHint": {
     "pt": "seu nome",
@@ -356,45 +200,321 @@
     "en": "Read · answer · understand  ·  ~3 min",
     "es": "Lee · responde · entiende  ·  ~3 min"
   },
-  "onboardingAnanHelloBody": {
-    "pt": "Meu nome quer dizer “nuvem”. Como a nuvem que guiou o povo de Deus no deserto, vou caminhar com você pelas trilhas do Stway.",
-    "en": "My name means “cloud”. Like the cloud that guided God’s people through the desert, I’ll walk with you along the Stway trails.",
-    "es": "Mi nombre significa “nube”. Como la nube que guió al pueblo de Dios por el desierto, caminaré contigo por los senderos de Stway."
-  },
-  "onboardingAnanHelloTitle": {
-    "pt": "Olá! Eu sou o Anan.",
-    "en": "Hi! I'm Anan.",
-    "es": "¡Hola! Soy Anan."
-  },
-  "onboardingAnanLater": {
-    "pt": "Começar jornada",
-    "en": "Start my journey",
-    "es": "Empezar jornada"
-  },
-  "onboardingAnanSetupNow": {
-    "pt": "Ajustar jornada",
-    "en": "Set up my journey",
-    "es": "Ajustar jornada"
-  },
   "onboardingHaveAccount": {
     "pt": "Já tenho conta",
     "en": "I already have an account",
     "es": "Ya tengo cuenta",
     "description": "Link no 1º passo do onboarding para quem reinstalou entrar direto"
   },
-  "onboardingAnanSetupQuestion": {
-    "pt": "O que deseja fazer agora?",
-    "en": "What would you like to do now?",
-    "es": "¿Qué deseas hacer ahora?"
+  "onboardingPainQuestion": {
+    "pt": "E você, onde está hoje?",
+    "en": "So where are you today?",
+    "es": "¿Y tú, dónde estás hoy?"
   },
-  "onboardingAnanWayBody": {
-    "pt": "Step é passo. Way é caminho.\n\n“Lâmpada para os meus pés é a tua palavra, e luz para o meu caminho.” — Salmo 119:105\n\nAqui você percorre a Bíblia assim: um passo por dia.",
-    "en": "One step at a time, along the way.\n\n“Your word is a lamp to my feet and a light to my path.” — Psalm 119:105\n\nThat's how you walk through the Bible here: one step a day.",
-    "es": "Step es paso. Way es camino.\n\n“Lámpara es a mis pies tu palabra, y lumbrera a mi camino.” — Salmo 119:105\n\nAquí recorres la Biblia así: un paso por día."
+  "onboardingPainHint": {
+    "pt": "Me conta o que mais pesa. Eu começo daí com você.",
+    "en": "Tell me what weighs most. I'll start from there with you.",
+    "es": "Cuéntame qué pesa más. Empiezo desde ahí contigo."
   },
-  "onboardingAnanWayTitle": {
-    "pt": "Stway junta duas palavras: step e way.",
-    "en": "Stway joins two words: step and way.",
-    "es": "Stway junta dos palabras: step y way."
+  "onboardingPainStops": {
+    "pt": "Começo a Bíblia e paro no meio",
+    "en": "I start the Bible and stop halfway",
+    "es": "Empiezo la Biblia y la dejo a medias"
+  },
+  "onboardingPainConfused": {
+    "pt": "Leio, mas não entendo",
+    "en": "I read it, but I don't understand",
+    "es": "Leo, pero no entiendo"
+  },
+  "onboardingPainFar": {
+    "pt": "Me afastei de Deus",
+    "en": "I've drifted away from God",
+    "es": "Me alejé de Dios"
+  },
+  "onboardingPainPeace": {
+    "pt": "A ansiedade tira minha paz",
+    "en": "Anxiety takes my peace away",
+    "es": "La ansiedad me quita la paz"
+  },
+  "onboardingTurnStops": {
+    "pt": "Aqui é uma cena de 3 minutos por dia, e amanhã outra.",
+    "en": "Here it's one 3-minute scene a day, and another tomorrow.",
+    "es": "Aquí es una escena de 3 minutos al día, y mañana otra."
+  },
+  "onboardingTurnConfused": {
+    "pt": "Aqui você lê respondendo, e cada erro vem explicado.",
+    "en": "Here you read by answering, and every mistake comes explained.",
+    "es": "Aquí lees respondiendo, y cada error viene explicado."
+  },
+  "onboardingTurnFar": {
+    "pt": "Aqui você volta a conhecer quem Ele é, uma cena por dia.",
+    "en": "Here you get to know who He is again, one scene a day.",
+    "es": "Aquí vuelves a conocer quién es Él, una escena al día."
+  },
+  "onboardingTurnPeace": {
+    "pt": "Aqui tem uma trilha feita para os dias de ansiedade.",
+    "en": "Here there's a trail made for anxious days.",
+    "es": "Aquí hay una ruta hecha para los días de ansiedad."
+  },
+  "onboardingTurnAnan": {
+    "pt": "Vem, eu te mostro como funciona.",
+    "en": "Come, I'll show you how it works.",
+    "es": "Ven, te muestro cómo funciona."
+  },
+  "onboardingTurnCta": {
+    "pt": "Experimentar agora",
+    "en": "Try it now",
+    "es": "Probar ahora"
+  },
+  "onboardingDemoKicker": {
+    "pt": "Experimente",
+    "en": "Try it",
+    "es": "Pruébalo"
+  },
+  "onboardingDemoQuestion": {
+    "pt": "Quando Deus criou os céus e a terra?",
+    "en": "When did God create the heavens and the earth?",
+    "es": "¿Cuándo creó Dios los cielos y la tierra?"
+  },
+  "onboardingDemoVerse": {
+    "pt": "No princípio, criou Deus os céus e a terra.",
+    "en": "In the beginning God created the heavens and the earth.",
+    "es": "En el principio creó Dios los cielos y la tierra."
+  },
+  "onboardingDemoAnswer": {
+    "pt": "princípio",
+    "en": "beginning",
+    "es": "principio"
+  },
+  "onboardingDemoRef": {
+    "pt": "Gênesis 1:1",
+    "en": "Genesis 1:1",
+    "es": "Génesis 1:1"
+  },
+  "onboardingDemoWrong": {
+    "pt": "Quase! Leia de novo com calma.",
+    "en": "Almost! Read it again slowly.",
+    "es": "¡Casi! Léelo otra vez con calma."
+  },
+  "onboardingDemoRight": {
+    "pt": "Isso! Você leu procurando, e o texto ficou. Cada cena é assim: 3 minutos.",
+    "en": "That's it! You read looking for something, and the text stuck. Every scene is like this: 3 minutes.",
+    "es": "¡Eso! Leíste buscando, y el texto se quedó. Cada escena es así: 3 minutos."
+  },
+  "onboardingPathTitle": {
+    "pt": "Seu caminho",
+    "en": "Your path",
+    "es": "Tu camino"
+  },
+  "onboardingPathPace": {
+    "pt": "1 cena por dia · ~3 min",
+    "en": "1 scene a day · ~3 min",
+    "es": "1 escena al día · ~3 min"
+  },
+  "onboardingPathWhen": {
+    "pt": "Quando você caminha?",
+    "en": "When do you walk?",
+    "es": "¿Cuándo caminas?"
+  },
+  "onboardingPathCommit": {
+    "pt": "Segure para firmar 7 dias",
+    "en": "Hold to commit to 7 days",
+    "es": "Mantén pulsado para fijar 7 días"
+  },
+  "onboardingPainStopsDetail": {
+    "pt": "Da Criação a Babel, em cenas de 3 minutos. Um passo por dia, sem maratona.",
+    "en": "From Creation to Babel, in 3-minute scenes. One step a day, no marathon.",
+    "es": "De la Creación a Babel, en escenas de 3 minutos. Un paso al día, sin maratón."
+  },
+  "onboardingPainConfusedDetail": {
+    "pt": "Como a Bíblia se organiza e como ler cada parte. Depois, Gênesis com outros olhos.",
+    "en": "How the Bible is put together and how to read each part. Then Genesis with new eyes.",
+    "es": "Cómo se organiza la Biblia y cómo leer cada parte. Después, Génesis con otros ojos."
+  },
+  "onboardingPainFarDetail": {
+    "pt": "Quem Deus é, pelo que Ele mesmo revela. Depois, Jesus nos Evangelhos. O caminho de volta começa aqui.",
+    "en": "Who God is, through what He Himself reveals. Then Jesus in the Gospels. The way back starts here.",
+    "es": "Quién es Dios, por lo que Él mismo revela. Después, Jesús en los Evangelios. El camino de vuelta empieza aquí."
+  },
+  "onboardingPainPeaceDetail": {
+    "pt": "Palavra para os dias de ansiedade: cenas curtas para entregar a Ele o que pesa. Depois, o Sermão do Monte.",
+    "en": "The Word for anxious days: short scenes to hand Him what weighs on you. Then the Sermon on the Mount.",
+    "es": "Palabra para los días de ansiedad: escenas cortas para entregarle lo que pesa. Después, el Sermón del Monte."
+  },
+  "onboardingDarkVerse": {
+    "pt": "No princípio… havia trevas sobre a face do abismo.",
+    "en": "In the beginning… darkness was over the surface of the deep.",
+    "es": "En el principio… las tinieblas estaban sobre la faz del abismo."
+  },
+  "onboardingLetThereBeLight": {
+    "pt": "E disse Deus: Haja luz.",
+    "en": "And God said, “Let there be light.”",
+    "es": "Y dijo Dios: Sea la luz."
+  },
+  "onboardingTouchHold": {
+    "pt": "Toque e segure",
+    "en": "Touch and hold",
+    "es": "Toca y mantén"
+  },
+  "onboardingLightVerse": {
+    "pt": "Lâmpada para os meus pés é a tua palavra, e luz para o meu caminho.",
+    "en": "Your word is a lamp to my feet and a light to my path.",
+    "es": "Lámpara es a mis pies tu palabra, y luz para mi camino."
+  },
+  "onboardingLightRef": {
+    "pt": "Salmo 119:105",
+    "en": "Psalm 119:105",
+    "es": "Salmo 119:105"
+  },
+  "onboardingLightLine": {
+    "pt": "Todo caminho começa de onde você está.",
+    "en": "Every path starts where you are.",
+    "es": "Todo camino empieza donde estás."
+  },
+  "onboardingLightAnan": {
+    "pt": "Eu sou o Anan, a nuvem que guiou o povo no deserto. Vou te guiar nesse caminho.",
+    "en": "I'm Anan, the cloud that guided the people in the desert. I'll guide you along this path.",
+    "es": "Soy Anan, la nube que guió al pueblo en el desierto. Te voy a guiar en este camino."
+  },
+  "onboardingTurnTitleStops": {
+    "pt": "Parar não é falta de fé.",
+    "en": "Stopping isn't a lack of faith.",
+    "es": "Dejarlo no es falta de fe."
+  },
+  "onboardingTurnTitleConfused": {
+    "pt": "Não entender não é falta de fé.",
+    "en": "Not understanding isn't a lack of faith.",
+    "es": "No entender no es falta de fe."
+  },
+  "onboardingTurnTitleFar": {
+    "pt": "Ele não saiu do lugar.",
+    "en": "He never moved.",
+    "es": "Él no se movió de su lugar."
+  },
+  "onboardingTurnTitlePeace": {
+    "pt": "Ansiedade não é falta de fé.",
+    "en": "Anxiety isn't a lack of faith.",
+    "es": "La ansiedad no es falta de fe."
+  },
+  "onboardingTurnWhyStops": {
+    "pt": "Plano de um ano é maratona.\nE ninguém corre maratona no primeiro dia.\nFé se constrói passo a passo.",
+    "en": "A one-year plan is a marathon.\nAnd nobody runs a marathon on day one.\nFaith is built step by step.",
+    "es": "Un plan de un año es un maratón.\nY nadie corre un maratón el primer día.\nLa fe se construye paso a paso."
+  },
+  "onboardingTurnWhyConfused": {
+    "pt": "A Bíblia é uma biblioteca de 66 livros, e ninguém te mostrou por onde entrar.",
+    "en": "The Bible is a library of 66 books, and nobody showed you where to walk in.",
+    "es": "La Biblia es una biblioteca de 66 libros, y nadie te mostró por dónde entrar."
+  },
+  "onboardingTurnWhyFar": {
+    "pt": "Na parábola, o pai vê o filho ainda de longe e corre ao encontro dele (Lucas 15:20).",
+    "en": "In the parable, the father sees his son still far off and runs to meet him (Luke 15:20).",
+    "es": "En la parábola, el padre ve al hijo todavía lejos y corre a su encuentro (Lucas 15:20)."
+  },
+  "onboardingTurnWhyPeace": {
+    "pt": "A própria Palavra manda lançar sobre Ele toda a ansiedade (1 Pedro 5:7).",
+    "en": "The Word itself tells you to cast all your anxiety on Him (1 Peter 5:7).",
+    "es": "La propia Palabra manda echar sobre Él toda ansiedad (1 Pedro 5:7)."
+  },
+  "onboardingPainOpens": {
+    "pt": "Você começa pela trilha {trail}",
+    "en": "You start with the {trail} trail",
+    "es": "Empiezas por la ruta {trail}",
+    "placeholders": {"trail": "String"}
+  },
+  "onboardingDemoQuestionConfused": {
+    "pt": "O que Jesus abriu nos discípulos?",
+    "en": "What did Jesus open in the disciples?",
+    "es": "¿Qué les abrió Jesús a los discípulos?"
+  },
+  "onboardingDemoVerseConfused": {
+    "pt": "Então lhes abriu o entendimento para compreenderem as Escrituras.",
+    "en": "Then he opened their minds to understand the Scriptures.",
+    "es": "Entonces les abrió el entendimiento para que comprendieran las Escrituras."
+  },
+  "onboardingDemoAnswerConfused": {
+    "pt": "entendimento",
+    "en": "minds",
+    "es": "entendimiento"
+  },
+  "onboardingDemoRefConfused": {
+    "pt": "Lucas 24:45",
+    "en": "Luke 24:45",
+    "es": "Lucas 24:45"
+  },
+  "onboardingDemoRightConfused": {
+    "pt": "Isso! Entender é presente dEle, e ler procurando abre caminho. É assim em cada cena.",
+    "en": "That's it! Understanding is His gift, and reading to find something opens the way. Every scene is like this.",
+    "es": "¡Eso! Entender es un regalo de Él, y leer buscando abre camino. Así es cada escena."
+  },
+  "onboardingDemoQuestionFar": {
+    "pt": "O que o pai fez quando viu o filho?",
+    "en": "What did the father do when he saw his son?",
+    "es": "¿Qué hizo el padre cuando vio al hijo?"
+  },
+  "onboardingDemoVerseFar": {
+    "pt": "Vinha ele ainda longe, quando o pai o viu e, cheio de compaixão, correu e o abraçou.",
+    "en": "While he was still far off, his father saw him, was filled with compassion, ran and embraced him.",
+    "es": "Cuando aún estaba lejos, su padre lo vio, se llenó de compasión, corrió y lo abrazó."
+  },
+  "onboardingDemoAnswerFar": {
+    "pt": "correu",
+    "en": "ran",
+    "es": "corrió"
+  },
+  "onboardingDemoRefFar": {
+    "pt": "Lucas 15:20",
+    "en": "Luke 15:20",
+    "es": "Lucas 15:20"
+  },
+  "onboardingDemoRightFar": {
+    "pt": "Isso. O pai não esperou o filho chegar: correu. É Ele quem vem ao seu encontro.",
+    "en": "Yes. The father didn't wait for his son to arrive: he ran. He is the one who comes to meet you.",
+    "es": "Eso. El padre no esperó a que el hijo llegara: corrió. Es Él quien sale a tu encuentro."
+  },
+  "onboardingDemoQuestionPeace": {
+    "pt": "O que Jesus promete a quem está cansado?",
+    "en": "What does Jesus promise the weary?",
+    "es": "¿Qué promete Jesús a los cansados?"
+  },
+  "onboardingDemoVersePeace": {
+    "pt": "Venham a mim, todos os que estão cansados e sobrecarregados, e eu darei descanso a vocês.",
+    "en": "Come to me, all who are weary and burdened, and I will give you rest.",
+    "es": "Vengan a mí todos los que están cansados y agobiados, y yo les daré descanso."
+  },
+  "onboardingDemoAnswerPeace": {
+    "pt": "descanso",
+    "en": "rest",
+    "es": "descanso"
+  },
+  "onboardingDemoRefPeace": {
+    "pt": "Mateus 11:28",
+    "en": "Matthew 11:28",
+    "es": "Mateo 11:28"
+  },
+  "onboardingDemoRightPeace": {
+    "pt": "Isso. Descanso é promessa dEle, não prêmio para quem aguenta. Cada cena é um respiro de 3 minutos.",
+    "en": "Yes. Rest is His promise, not a prize for those who hold out. Every scene is a 3-minute breath.",
+    "es": "Eso. El descanso es promesa de Él, no premio para quien aguanta. Cada escena es un respiro de 3 minutos."
+  },
+  "onboardingDemoOthers": {
+    "pt": "Deus|terra",
+    "en": "God|earth",
+    "es": "Dios|tierra"
+  },
+  "onboardingDemoOthersConfused": {
+    "pt": "abriu|Escrituras",
+    "en": "opened|Scriptures",
+    "es": "abrió|Escrituras"
+  },
+  "onboardingDemoOthersFar": {
+    "pt": "viu|abraçou",
+    "en": "saw|embraced",
+    "es": "vio|abrazó"
+  },
+  "onboardingDemoOthersPeace": {
+    "pt": "cansados|sobrecarregados",
+    "en": "weary|burdened",
+    "es": "cansados|agobiados"
   }
 }

@@ -949,8 +949,14 @@ class _PathCardState extends State<_PathCard> {
             : ink.textSecondary,
       ),
     );
-    final footer = Text(
-      progressLabel,
+    final cleared =
+        !card.locked &&
+        card.trailCount > 0 &&
+        card.completedCount >= card.trailCount;
+    final footerText = Text(
+      cleared
+          ? '${context.l10n.trailsCleared} · $progressLabel'
+          : progressLabel,
       maxLines: 1,
       overflow: TextOverflow.ellipsis,
       style: AppTypography.body(
@@ -959,6 +965,28 @@ class _PathCardState extends State<_PathCard> {
         color: card.locked ? ink.textSecondary : ink.text,
       ),
     );
+    // Porta toda caminhada: selo de check na cor do reino antes do rótulo.
+    final footer = cleared
+        ? Row(
+            children: [
+              Container(
+                width: 20,
+                height: 20,
+                decoration: BoxDecoration(
+                  color: visuals.accent,
+                  shape: BoxShape.circle,
+                ),
+                child: const Icon(
+                  Icons.check_rounded,
+                  size: 14,
+                  color: Colors.white,
+                ),
+              ),
+              const SizedBox(width: AppSpace.xs),
+              Flexible(child: footerText),
+            ],
+          )
+        : footerText;
     final bar = card.locked
         ? null
         : AppProgressBar(
@@ -976,6 +1004,7 @@ class _PathCardState extends State<_PathCard> {
           context.l10n.paywallTitle
         else if (subtitle.isNotEmpty)
           subtitle,
+        if (cleared) context.l10n.trailsCleared,
         progressLabel,
       ].join('. '),
       excludeSemantics: true,

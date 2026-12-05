@@ -174,6 +174,7 @@ Future<void> _openDay(
         missionSlug: day.missionSlug,
         skipTrailLock: true,
         plusGateDone: true,
+        fromSeasonWalk: true,
       ),
     ),
   );

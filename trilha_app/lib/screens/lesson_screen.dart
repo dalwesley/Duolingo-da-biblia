@@ -47,6 +47,7 @@ import '../widgets/free_slot_gate.dart';
 import '../widgets/cinematic_icon.dart';
 import '../widgets/cloud_mascot.dart';
 import '../services/advent_prize_service.dart';
+import '../services/scene_checkpoint_service.dart';
 import '../widgets/scene_study_panel.dart';
 import '../widgets/exercise_feedback_dialog.dart';
 import '../widgets/today_facts.dart';
@@ -101,6 +102,10 @@ class LessonScreen extends StatefulWidget {
   /// Laboratório: mostra o slide do postal mesmo em prática (só UI).
   final bool previewPostal;
 
+  /// Cena aberta pelo Advento (ou outra temporada): a celebração volta
+  /// para a temporada e não oferece a próxima cena de outra trilha.
+  final bool fromSeasonWalk;
+
   const LessonScreen({
     super.key,
     required this.missionSlug,
@@ -112,6 +117,7 @@ class LessonScreen extends StatefulWidget {
     this.plusGateDone = false,
     this.startAtInsight = false,
     this.previewPostal = false,
+    this.fromSeasonWalk = false,
   });
 
   @override
@@ -214,6 +220,39 @@ class _LessonScreenState extends State<LessonScreen>
 
   late final AnimationController _impactFlash;
   bool _impactPositive = true;
+
+  /// Dificuldade com que a cena foi montada — o ponto de parada só vale
+  /// para a mesma (trocar o modo recomeça a cena).
+  String _checkpointDifficulty = '';
+
+  /// Cena comum (não prática, laboratório nem lista pronta): guarda o
+  /// ponto de parada e volta nele.
+  bool get _resumable =>
+      !widget.practiceMode &&
+      widget.questionIdsOverride == null &&
+      widget.missionOverride == null &&
+      !widget.startAtInsight;
+
+  void _saveCheckpoint() {
+    if (!_resumable || _exercises.isEmpty || _questionIndex <= 0) return;
+    unawaited(
+      SceneCheckpointService.instance.save(
+        SceneCheckpoint(
+          missionSlug: widget.missionSlug,
+          difficulty: _checkpointDifficulty,
+          pickedIds: _pickedIds,
+          exerciseIds: _exercises.map((e) => e.id).toList(),
+          index: _questionIndex,
+          results: Map.of(_results),
+          requeued: Set.of(_requeuedSlots),
+          lamps: _lamps,
+          mistake: _mistakeInSession,
+          reviewInserted: _reviewInserted,
+          savedAtMs: DateTime.now().millisecondsSinceEpoch,
+        ),
+      ),
+    );
+  }
 
   @override
   void initState() {
@@ -523,6 +562,14 @@ class _LessonScreenState extends State<LessonScreen>
       if (!mounted) return;
     }
     final freshProgress = context.read<ProgressService>();
+    final diffNow = (bankTrail == null || bankTrail.isEmpty)
+        ? ''
+        : (freshProgress.difficultyForTrail(bankTrail) ?? '');
+    final saved = _resumable
+        ? await SceneCheckpointService.instance.load(widget.missionSlug)
+        : null;
+    if (!mounted) return;
+    final resume = saved != null && saved.difficulty == diffNow ? saved : null;
     final slugs = trailForMode?.missionSlugs ?? const <String>[];
     var sceneIndex = slugs.indexOf(mission.slug);
     if (sceneIndex < 0) sceneIndex = slugs.indexOf(widget.missionSlug);
@@ -534,7 +581,11 @@ class _LessonScreenState extends State<LessonScreen>
       usesBank: usesBank,
       progress: freshProgress,
       practiceMode: widget.practiceMode,
-      questionIdsOverride: widget.questionIdsOverride ?? curatedIds,
+      questionIdsOverride:
+          widget.questionIdsOverride ??
+          (resume != null && resume.pickedIds.isNotEmpty
+              ? resume.pickedIds
+              : curatedIds),
       sceneIndex: sceneIndex,
     );
 
@@ -545,6 +596,26 @@ class _LessonScreenState extends State<LessonScreen>
       if (!mounted) return;
       Navigator.of(context).pop();
       return;
+    }
+
+    // Volta na pergunta onde parou: mesmas perguntas, na mesma ordem.
+    // Faltou alguma (banco mudou, revisão extra) → recomeça do início.
+    List<Exercise>? restored;
+    if (resume != null) {
+      final byId = {for (final e in plan.acts) e.id: e};
+      final list = <Exercise>[];
+      for (final id in resume.exerciseIds) {
+        final e = byId[id];
+        if (e == null) {
+          list.clear();
+          break;
+        }
+        list.add(e);
+      }
+      if (list.isNotEmpty && resume.index < list.length) restored = list;
+    }
+    if (saved != null && restored == null) {
+      unawaited(SceneCheckpointService.instance.clear(widget.missionSlug));
     }
 
     final hooks = await _resolveHooks(mission, acts: plan.acts);
@@ -560,7 +631,8 @@ class _LessonScreenState extends State<LessonScreen>
       _trailSlug = trailSlug;
       _address = address;
       _pickedIds = plan.bankQuestionIds;
-      _exercises = List<Exercise>.from(plan.acts);
+      _exercises = restored ?? List<Exercise>.from(plan.acts);
+      _checkpointDifficulty = diffNow;
       _closingInsight = plan.insight;
       _celebrationForced = false;
       _mistakeInSession = false;
@@ -571,6 +643,18 @@ class _LessonScreenState extends State<LessonScreen>
           .length
           .clamp(1, 99);
       _lamps = _lampCount;
+      if (restored != null && resume != null) {
+        _questionIndex = resume.index;
+        _results
+          ..clear()
+          ..addAll(resume.results);
+        _requeuedSlots
+          ..clear()
+          ..addAll(resume.requeued);
+        _mistakeInSession = resume.mistake;
+        _reviewInserted = resume.reviewInserted;
+        _lamps = resume.lamps.clamp(1, _lampCount);
+      }
       // Lab: vai direto à placa Hoje quando há frase; senão cai na intro.
       _phase = widget.startAtInsight && plan.insight.trim().isNotEmpty
           ? _Phase.insight
@@ -601,7 +685,28 @@ class _LessonScreenState extends State<LessonScreen>
     // Eco usa o título PT canônico (persistência), não o overlay.
     unawaited(freshProgress.clearEchoIfArrived(mission.title));
     if (mission.isBoss) unawaited(_openCrossing(mission));
-    _guideOn = _guideWanted(freshProgress, isBoss: mission.isBoss);
+    _guideOn =
+        restored == null && _guideWanted(freshProgress, isBoss: mission.isBoss);
+    if (restored != null) {
+      unawaited(
+        AnalyticsService.instance.logEvent('lesson_resume', {
+          'mission': widget.missionSlug,
+          'index': _questionIndex,
+        }),
+      );
+      unawaited(
+        showAppToastFor(
+          context,
+          message: context.l10n.lessonResumeToast(
+            _questionIndex + 1,
+            _itemCount,
+          ),
+          glyph: CinematicGlyph.lamp,
+          // Voltar à cena é boa notícia: Anan alegre, não o triste da lâmpada.
+          face: CloudFace.feliz,
+        ),
+      );
+    }
     if (_guideOn && _phase == _Phase.intro) {
       unawaited(_runIntroGuide());
     }
@@ -1095,6 +1200,8 @@ class _LessonScreenState extends State<LessonScreen>
       }
       _showFeedback = false;
     });
+    // Erro e lâmpada já contam: um fechamento forçado não devolve a lâmpada.
+    if (!correct) _saveCheckpoint();
     if (_lampFlashOff != null) {
       Future.delayed(const Duration(milliseconds: 520), () {
         if (!mounted) return;
@@ -1202,6 +1309,9 @@ class _LessonScreenState extends State<LessonScreen>
 
   void _goToCelebration({required bool forced}) {
     if (_mission == null) return;
+    if (_resumable) {
+      unawaited(SceneCheckpointService.instance.clear(widget.missionSlug));
+    }
     // Atos → (micro) → insight → (prática IRL) → saída.
     if (!forced &&
         _phase != _Phase.micro &&
@@ -1356,6 +1466,7 @@ class _LessonScreenState extends State<LessonScreen>
           sceneTitle: _mission!.title,
           postcardRef: widget.practiceMode ? null : postcardRef,
           choosesTrail: _choosesTrail,
+          fromSeasonWalk: widget.fromSeasonWalk,
           takeaways: SceneTakeaway.fromSession(
             exercises: _exercises,
             results: _results,
@@ -1595,6 +1706,7 @@ class _LessonScreenState extends State<LessonScreen>
       });
       _logExerciseStart();
       _armAnan();
+      _saveCheckpoint();
     } else if (_mistakeInSession &&
         !_reviewInserted &&
         _requeuedSlots.isEmpty) {
@@ -1663,10 +1775,21 @@ class _LessonScreenState extends State<LessonScreen>
     final total = _itemCount.clamp(1, 999);
     final leave = await showAppSheet<bool>(
       context,
-      builder: (context) =>
-          _ExitSheet(act: (_questionIndex + 1).clamp(1, total), total: total),
+      builder: (context) => _ExitSheet(
+        act: (_questionIndex + 1).clamp(1, total),
+        total: total,
+        resumable: _resumable,
+      ),
     );
     if (leave != true || !mounted) return;
+    _saveCheckpoint();
+    unawaited(
+      SceneCheckpointService.instance.recordExit(
+        widget.missionSlug,
+        act: _questionIndex + 1,
+        total: total,
+      ),
+    );
     unawaited(
       AnalyticsService.instance.logEvent('lesson_abandon', {
         'mission': widget.missionSlug,
@@ -2288,7 +2411,14 @@ class _ExitSheet extends StatelessWidget {
   final int act;
   final int total;
 
-  const _ExitSheet({required this.act, required this.total});
+  /// Cena comum guarda o ponto; prática e listas prontas recomeçam.
+  final bool resumable;
+
+  const _ExitSheet({
+    required this.act,
+    required this.total,
+    required this.resumable,
+  });
 
   @override
   Widget build(BuildContext context) {
@@ -2307,7 +2437,9 @@ class _ExitSheet extends StatelessWidget {
             center: true,
 
             title: context.l10n.lessonExitTitle,
-            subtitle: context.l10n.lessonExitBody(act, total),
+            subtitle: resumable
+                ? context.l10n.lessonExitBody(act, total)
+                : context.l10n.lessonExitBodyFresh(act, total),
           ),
           const SizedBox(height: 20),
           CopperCta(

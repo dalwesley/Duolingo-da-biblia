@@ -55,20 +55,20 @@ void main() {
     expect(r.submitted, isTrue);
   });
 
-  test('Fornalha dá 10 passos por acerto, uma vez por dia', () async {
+  test('Fornalha dá 15 passos por acerto, uma vez por dia', () async {
     TestWidgetsFlutterBinding.ensureInitialized();
     SharedPreferences.setMockInitialValues({});
     final p = ProgressService();
     final before = p.steps;
-    expect(await p.recordFornalhaDay('2026-12-02', 4), 40);
-    expect(p.steps, before + 40);
-    expect(p.monthlySteps, 40);
+    expect(await p.recordFornalhaDay('2026-12-02', 4), 60);
+    expect(p.steps, before + 60);
+    expect(p.monthlySteps, 60);
     expect(p.weeklyScenes, 0);
     expect(await p.recordFornalhaDay('2026-12-02', 5), 0);
-    expect(p.steps, before + 40);
-    expect(await p.recordFornalhaDay('2026-12-03', 5), 50);
+    expect(p.steps, before + 60);
+    expect(await p.recordFornalhaDay('2026-12-03', 5), 75);
     // Domingo: acertos + bônus da temperatura, igual ao servidor.
-    expect(await p.recordFornalhaDay('2026-12-06', 6, bonus: 70), 130);
+    expect(await p.recordFornalhaDay('2026-12-06', 6, bonus: 70), 160);
   });
 
   test('graus da semana iguais ao servidor', () {

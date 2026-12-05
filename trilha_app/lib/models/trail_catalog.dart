@@ -785,12 +785,14 @@ class TrailJourney {
 
   static const _freeThemes = {'pazNoDia', 'conhecerADeus', 'entenderABiblia'};
 
-  /// Bíblia (AT/NT) e os motivos do onboarding são grátis. Demais Temas,
-  /// Vida Cristã e Teologia pedem Peregrino+. Card do painel: o que ele disser.
+  /// Bíblia capítulo a capítulo (AT/NT) e os motivos do onboarding são
+  /// grátis. Panorama (pontos altos guiados), demais Temas, Vida Cristã e
+  /// Teologia pedem Peregrino+. Card do painel: o que ele disser.
   bool get requiresPlus {
     final c = card;
     if (c != null) return c.plus;
     if (_freeThemes.contains(name)) return false;
+    if (name == panorama.name) return true;
     return shelf != TrailShelf.biblia;
   }
 

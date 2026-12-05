@@ -2386,25 +2386,9 @@ class AppLocalizationsPt extends AppLocalizations {
   String get dustUiNoFreeze3 => 'A sequência espera · uma cena alcança';
 
   @override
-  String entryForkBody(String plusTrail, String freeTrail) {
-    return 'O caminho continua em $plusTrail, no Peregrino+. Ou siga de graça por $freeTrail.';
-  }
-
-  @override
-  String get entryForkEyebrow => 'Próximo passo';
-
-  @override
   String entryForkFree(String trail) {
     return 'Seguir de graça por $trail';
   }
-
-  @override
-  String entryForkPlus(String trail) {
-    return 'Seguir em $trail com o Peregrino+';
-  }
-
-  @override
-  String get entryForkTitle => 'Para onde seguir agora?';
 
   @override
   String get entryMissionDorAnsia01CentralInsight => 'O tesouro puxa o coração';
@@ -3403,7 +3387,7 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get fornalhaIntroBody =>
-      'Um trecho e perguntas iguais para todo mundo hoje. Uma tentativa por pergunta, sem lâmpadas. Cada acerto vale 10 passos; 2 de 3 acendem o dia na sua fornalha de domingo.';
+      'Um trecho e perguntas iguais para todo mundo hoje. Uma tentativa por pergunta, sem lâmpadas. Cada acerto vale 15 passos; 2 de 3 acendem o dia na sua fornalha de domingo.';
 
   @override
   String get fornalhaIntroHeadline => 'Você aguenta o calor?';
@@ -3566,7 +3550,7 @@ class AppLocalizationsPt extends AppLocalizations {
   }
 
   @override
-  String get fornalhaStakePerRight => '+10 passos por acerto';
+  String get fornalhaStakePerRight => '+15 passos por acerto';
 
   @override
   String get fornalhaStakeStepsCaption => 'passos por acerto';
@@ -4624,7 +4608,7 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String juntosCaravanShareText(String url) {
-    return 'Sem pesquisar: quem cortou o cabelo de Sansão?\n\nSe respondeu Dalila… errou. 😏 (Juízes 16:19)\n\nÉ isso o Stway: você lê a cena e o quiz te pega no detalhe que você nunca reparou.\n\nTe desafio: uma semana caminhando comigo, todo dia. Topa?\n$url';
+    return 'Sem pesquisar: quantos animais de cada espécie Noé levou na arca?\n\nSe respondeu um casal… errou. Dos animais puros foram sete casais. 😏 (Gênesis 7:2)\n\nÉ isso o Stway: você lê a cena e o quiz te pega no detalhe que você nunca reparou.\n\nTe desafio: uma semana caminhando comigo, todo dia. Topa?\n$url';
   }
 
   @override
@@ -5257,7 +5241,12 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String lessonExitBody(int act, int total) {
-    return 'Você está na pergunta $act de $total. Saindo agora, os passos desta cena não contam.';
+    return 'Você está na pergunta $act de $total. Ao voltar, a cena continua daqui. Os passos só contam quando você terminar.';
+  }
+
+  @override
+  String lessonExitBodyFresh(int act, int total) {
+    return 'Você está na pergunta $act de $total. Se sair agora, começa de novo na próxima vez.';
   }
 
   @override
@@ -5390,6 +5379,11 @@ class AppLocalizationsPt extends AppLocalizations {
   @override
   String lessonQuestionProgress(int current, int total) {
     return 'Pergunta $current de $total';
+  }
+
+  @override
+  String lessonResumeToast(int act, int total) {
+    return 'Continuando da pergunta $act de $total.';
   }
 
   @override
@@ -7493,42 +7487,8 @@ class AppLocalizationsPt extends AppLocalizations {
   String get offlineTitle => 'As cenas ainda não chegaram';
 
   @override
-  String get onboardingAnanHelloBody =>
-      'Meu nome quer dizer “nuvem”. Como a nuvem que guiou o povo de Deus no deserto, vou caminhar com você pelas trilhas do Stway.';
-
-  @override
-  String get onboardingAnanHelloTitle => 'Olá! Eu sou o Anan.';
-
-  @override
-  String get onboardingAnanLater => 'Começar jornada';
-
-  @override
-  String get onboardingAnanSetupNow => 'Ajustar jornada';
-
-  @override
-  String get onboardingAnanSetupQuestion => 'O que deseja fazer agora?';
-
-  @override
-  String get onboardingAnanWayBody =>
-      'Step é passo. Way é caminho.\n\n“Lâmpada para os meus pés é a tua palavra, e luz para o meu caminho.” — Salmo 119:105\n\nAqui você percorre a Bíblia assim: um passo por dia.';
-
-  @override
-  String get onboardingAnanWayTitle => 'Stway junta duas palavras: step e way.';
-
-  @override
-  String get onboardingAppearanceBody =>
-      'Ela vale para o app inteiro.\nDá para trocar depois nos Ajustes.';
-
-  @override
-  String onboardingAppearanceSemantics(String theme) {
-    return 'Aparência $theme';
-  }
-
-  @override
-  String get onboardingAppearanceTitle => 'Escolha a aparência.';
-
-  @override
-  String get onboardingCommitmentLabel => 'Meu compromisso';
+  String get onboardingDarkVerse =>
+      'No princípio… havia trevas sobre a face do abismo.';
 
   @override
   String onboardingDayOneOf(int goal) {
@@ -7536,10 +7496,92 @@ class AppLocalizationsPt extends AppLocalizations {
   }
 
   @override
-  String get onboardingDefaultPromise => 'a primeira cena\njá está no caminho.';
+  String get onboardingDemoAnswer => 'princípio';
 
   @override
-  String get onboardingEveryDay => 'Todo dia.';
+  String get onboardingDemoAnswerConfused => 'entendimento';
+
+  @override
+  String get onboardingDemoAnswerFar => 'correu';
+
+  @override
+  String get onboardingDemoAnswerPeace => 'descanso';
+
+  @override
+  String get onboardingDemoKicker => 'Experimente';
+
+  @override
+  String get onboardingDemoOthers => 'Deus|terra';
+
+  @override
+  String get onboardingDemoOthersConfused => 'abriu|Escrituras';
+
+  @override
+  String get onboardingDemoOthersFar => 'viu|abraçou';
+
+  @override
+  String get onboardingDemoOthersPeace => 'cansados|sobrecarregados';
+
+  @override
+  String get onboardingDemoQuestion => 'Quando Deus criou os céus e a terra?';
+
+  @override
+  String get onboardingDemoQuestionConfused =>
+      'O que Jesus abriu nos discípulos?';
+
+  @override
+  String get onboardingDemoQuestionFar => 'O que o pai fez quando viu o filho?';
+
+  @override
+  String get onboardingDemoQuestionPeace =>
+      'O que Jesus promete a quem está cansado?';
+
+  @override
+  String get onboardingDemoRef => 'Gênesis 1:1';
+
+  @override
+  String get onboardingDemoRefConfused => 'Lucas 24:45';
+
+  @override
+  String get onboardingDemoRefFar => 'Lucas 15:20';
+
+  @override
+  String get onboardingDemoRefPeace => 'Mateus 11:28';
+
+  @override
+  String get onboardingDemoRight =>
+      'Isso! Você leu procurando, e o texto ficou. Cada cena é assim: 3 minutos.';
+
+  @override
+  String get onboardingDemoRightConfused =>
+      'Isso! Entender é presente dEle, e ler procurando abre caminho. É assim em cada cena.';
+
+  @override
+  String get onboardingDemoRightFar =>
+      'Isso. O pai não esperou o filho chegar: correu. É Ele quem vem ao seu encontro.';
+
+  @override
+  String get onboardingDemoRightPeace =>
+      'Isso. Descanso é promessa dEle, não prêmio para quem aguenta. Cada cena é um respiro de 3 minutos.';
+
+  @override
+  String get onboardingDemoVerse =>
+      'No princípio, criou Deus os céus e a terra.';
+
+  @override
+  String get onboardingDemoVerseConfused =>
+      'Então lhes abriu o entendimento para compreenderem as Escrituras.';
+
+  @override
+  String get onboardingDemoVerseFar =>
+      'Vinha ele ainda longe, quando o pai o viu e, cheio de compaixão, correu e o abraçou.';
+
+  @override
+  String get onboardingDemoVersePeace =>
+      'Venham a mim, todos os que estão cansados e sobrecarregados, e eu darei descanso a vocês.';
+
+  @override
+  String get onboardingDemoWrong => 'Quase! Leia de novo com calma.';
 
   @override
   String get onboardingFirstSceneMeta => 'Leia · responda · entenda  ·  ~3 min';
@@ -7551,14 +7593,7 @@ class AppLocalizationsPt extends AppLocalizations {
   String get onboardingFiveLamps => '5 lâmpadas';
 
   @override
-  String get onboardingHabitBody =>
-      'Conhecer a Deus não pede uma maratona.\nPede que você volte, todo dia.';
-
-  @override
   String get onboardingHaveAccount => 'Já tenho conta';
-
-  @override
-  String get onboardingHoldToCommit => 'Segure para firmar';
 
   @override
   String get onboardingHolding => 'Firmando…';
@@ -7567,17 +7602,10 @@ class AppLocalizationsPt extends AppLocalizations {
   String get onboardingIntentHabitCaption => 'todo dia';
 
   @override
-  String get onboardingIntentHabitPromise => 'a sequência\ncomeça hoje.';
-
-  @override
   String get onboardingIntentHabitTitle => 'Criar uma sequência';
 
   @override
   String get onboardingIntentKnowCaption => 'de perto';
-
-  @override
-  String get onboardingIntentKnowPromise =>
-      'conhecer a Deus\ncomeça com uma cena.';
 
   @override
   String get onboardingIntentKnowTitle => 'Conhecer a Deus';
@@ -7586,64 +7614,88 @@ class AppLocalizationsPt extends AppLocalizations {
   String get onboardingIntentPeaceCaption => 'um respiro';
 
   @override
-  String get onboardingIntentPeacePromise => 'a paz do dia\ncomeça aqui.';
-
-  @override
   String get onboardingIntentPeaceTitle => 'Paz no dia';
-
-  @override
-  String get onboardingIntentQuestion => 'O que te traz aqui?';
 
   @override
   String get onboardingIntentUnderstandCaption => 'de verdade';
 
   @override
-  String get onboardingIntentUnderstandPromise =>
-      'entender a Bíblia\ncomeça pelo começo.';
-
-  @override
   String get onboardingIntentUnderstandTitle => 'Entender a Bíblia';
 
   @override
-  String get onboardingKickerAppearance => 'III   ·   Aparência';
+  String get onboardingLetThereBeLight => 'E disse Deus: Haja luz.';
 
   @override
-  String get onboardingKickerGoal => 'I   ·   A meta';
+  String get onboardingLightAnan =>
+      'Eu sou o Anan, a nuvem que guiou o povo no deserto. Vou te guiar nesse caminho.';
 
   @override
-  String get onboardingKickerIntent => 'II   ·   Seu motivo';
+  String get onboardingLightLine => 'Todo caminho começa de onde você está.';
 
   @override
-  String get onboardingKickerJourney => 'V   ·   A jornada';
+  String get onboardingLightRef => 'Salmo 119:105';
 
   @override
-  String get onboardingKickerTomorrow => 'IV   ·   Amanhã';
-
-  @override
-  String get onboardingMinutes => 'Minutos';
+  String get onboardingLightVerse =>
+      'Lâmpada para os meus pés é a tua palavra, e luz para o meu caminho.';
 
   @override
   String get onboardingNameHint => 'seu nome';
 
   @override
-  String get onboardingNamePrompt => 'Como te chamamos';
-
-  @override
   String get onboardingOpening => 'Abrindo…';
 
   @override
-  String onboardingPaceCaption(int scenes, int minutes) {
-    String _temp0 = intl.Intl.pluralLogic(
-      scenes,
-      locale: localeName,
-      other: '$scenes cenas por dia · ~$minutes min',
-      one: '1 cena por dia · ~$minutes min',
-    );
-    return '$_temp0';
+  String get onboardingPainConfused => 'Leio, mas não entendo';
+
+  @override
+  String get onboardingPainConfusedDetail =>
+      'Como a Bíblia se organiza e como ler cada parte. Depois, Gênesis com outros olhos.';
+
+  @override
+  String get onboardingPainFar => 'Me afastei de Deus';
+
+  @override
+  String get onboardingPainFarDetail =>
+      'Quem Deus é, pelo que Ele mesmo revela. Depois, Jesus nos Evangelhos. O caminho de volta começa aqui.';
+
+  @override
+  String get onboardingPainHint =>
+      'Me conta o que mais pesa. Eu começo daí com você.';
+
+  @override
+  String onboardingPainOpens(String trail) {
+    return 'Você começa pela trilha $trail';
   }
 
   @override
-  String get onboardingRemindAtLabel => 'Te lembramos às';
+  String get onboardingPainPeace => 'A ansiedade tira minha paz';
+
+  @override
+  String get onboardingPainPeaceDetail =>
+      'Palavra para os dias de ansiedade: cenas curtas para entregar a Ele o que pesa. Depois, o Sermão do Monte.';
+
+  @override
+  String get onboardingPainQuestion => 'E você, onde está hoje?';
+
+  @override
+  String get onboardingPainStops => 'Começo a Bíblia e paro no meio';
+
+  @override
+  String get onboardingPainStopsDetail =>
+      'Da Criação a Babel, em cenas de 3 minutos. Um passo por dia, sem maratona.';
+
+  @override
+  String get onboardingPathCommit => 'Segure para firmar 7 dias';
+
+  @override
+  String get onboardingPathPace => '1 cena por dia · ~3 min';
+
+  @override
+  String get onboardingPathTitle => 'Seu caminho';
+
+  @override
+  String get onboardingPathWhen => 'Quando você caminha?';
 
   @override
   String get onboardingReminderMorning => 'Um lembrete de manhã';
@@ -7655,28 +7707,57 @@ class AppLocalizationsPt extends AppLocalizations {
   String get onboardingReminderNoon => 'Um lembrete ao meio-dia';
 
   @override
-  String onboardingStreakDays(int count) {
-    return '$count dias de sequência';
-  }
+  String get onboardingTouchHold => 'Toque e segure';
 
   @override
-  String get onboardingStreakMonth => 'Um mês inteiro';
+  String get onboardingTurnAnan => 'Vem, eu te mostro como funciona.';
 
   @override
-  String get onboardingStreakTwoWeeks => 'Duas semanas de sequência';
+  String get onboardingTurnConfused =>
+      'Aqui você lê respondendo, e cada erro vem explicado.';
 
   @override
-  String get onboardingStreakWeek => 'Uma semana de sequência';
+  String get onboardingTurnCta => 'Experimentar agora';
 
   @override
-  String get onboardingTomorrowBody =>
-      'O hábito nasce quando você volta.\nFirme com você mesmo um começo.';
+  String get onboardingTurnFar =>
+      'Aqui você volta a conhecer quem Ele é, uma cena por dia.';
 
   @override
-  String get onboardingTomorrowWord => 'Amanhã';
+  String get onboardingTurnPeace =>
+      'Aqui tem uma trilha feita para os dias de ansiedade.';
 
   @override
-  String get onboardingYourPace => 'Seu ritmo';
+  String get onboardingTurnStops =>
+      'Aqui é uma cena de 3 minutos por dia, e amanhã outra.';
+
+  @override
+  String get onboardingTurnTitleConfused => 'Não entender não é falta de fé.';
+
+  @override
+  String get onboardingTurnTitleFar => 'Ele não saiu do lugar.';
+
+  @override
+  String get onboardingTurnTitlePeace => 'Ansiedade não é falta de fé.';
+
+  @override
+  String get onboardingTurnTitleStops => 'Parar não é falta de fé.';
+
+  @override
+  String get onboardingTurnWhyConfused =>
+      'A Bíblia é uma biblioteca de 66 livros, e ninguém te mostrou por onde entrar.';
+
+  @override
+  String get onboardingTurnWhyFar =>
+      'Na parábola, o pai vê o filho ainda de longe e corre ao encontro dele (Lucas 15:20).';
+
+  @override
+  String get onboardingTurnWhyPeace =>
+      'A própria Palavra manda lançar sobre Ele toda a ansiedade (1 Pedro 5:7).';
+
+  @override
+  String get onboardingTurnWhyStops =>
+      'Plano de um ano é maratona.\nE ninguém corre maratona no primeiro dia.\nFé se constrói passo a passo.';
 
   @override
   String oneTrailBody(String walking, String target) {
@@ -7702,6 +7783,27 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get oneTrailTitle => 'Você já está em uma trilha';
+
+  @override
+  String panoramaMoveBody(String plusTrail, String freeTrail) {
+    return '$plusTrail agora faz parte do Panorama, no Peregrino+. Seu progresso e seus passos ficam guardados. De graça, você segue a Bíblia inteira capítulo a capítulo, por $freeTrail.';
+  }
+
+  @override
+  String get panoramaMoveEyebrow => 'Panorama no Peregrino+';
+
+  @override
+  String panoramaMoveFree(String trail) {
+    return 'Seguir por $trail';
+  }
+
+  @override
+  String panoramaMovePlus(String trail) {
+    return 'Continuar $trail com o Peregrino+';
+  }
+
+  @override
+  String get panoramaMoveTitle => 'Sua leitura segue de graça';
 
   @override
   String get paywallAlreadyPlus => 'Você já é Peregrino+';
@@ -7818,7 +7920,7 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get paywallFreeForever =>
-      'A Bíblia, livro a livro, e as portas de entrada continuam grátis — uma trilha por vez. Sempre.';
+      'A Bíblia inteira, capítulo a capítulo, e as portas de entrada continuam grátis — uma trilha por vez. Sempre.';
 
   @override
   String get paywallHeadline => 'Mantenha seu ritmo';
@@ -7873,21 +7975,35 @@ class AppLocalizationsPt extends AppLocalizations {
       'Um selo exclusivo no seu perfil e na Caravana.';
 
   @override
-  String get paywallPerkBadgeTitle => 'Selo de Peregrino';
+  String get paywallPerkBadgeTitle => 'Selo de Peregrino no perfil';
 
   @override
   String get paywallPerkGiftBody =>
       'Todo mês, 1 trilha do Peregrino+ inteira de presente para quem você escolher. Quem recebe não paga nada.';
 
   @override
-  String get paywallPerkGiftTitle => 'Sua assinatura libera alguém';
+  String get paywallPerkGiftTitle => 'Uma trilha de presente por mês';
+
+  @override
+  String get paywallPerkGroupsBody =>
+      'Como líder, você põe o grupo para estudar qualquer trilha de tema ou estação.';
+
+  @override
+  String get paywallPerkGroupsTitle => 'Grupos com todas as trilhas';
 
   @override
   String get paywallPerkManyTrailsBody =>
-      'No grátis é uma trilha por vez. No Peregrino+, você anda em quantas quiser, cada uma no seu ritmo.';
+      'No grátis é uma trilha por vez. No Peregrino+, você abre quantas quiser, cada uma no seu ritmo.';
 
   @override
-  String get paywallPerkManyTrailsTitle => 'Várias trilhas ao mesmo tempo';
+  String get paywallPerkManyTrailsTitle => 'Trilhas ilimitadas';
+
+  @override
+  String get paywallPerkPanoramaBody =>
+      'Os pontos altos de cada livro, guiados cena a cena. A Bíblia capítulo a capítulo continua grátis.';
+
+  @override
+  String get paywallPerkPanoramaTitle => 'Panorama da Bíblia';
 
   @override
   String get paywallPerkPlansBody =>
@@ -7908,28 +8024,28 @@ class AppLocalizationsPt extends AppLocalizations {
       'Veja quem reconheceu a sua jornada e as suas medalhas.';
 
   @override
-  String get paywallPerkRecognitionTitle => 'Reconhecimento';
+  String get paywallPerkRecognitionTitle => 'Quem reconheceu sua jornada';
 
   @override
   String get paywallPerkReinforceBody =>
       'Você vê onde tropeça. Depois, um treino na medida para você.';
 
   @override
-  String get paywallPerkReinforceTitle => 'O que você mais erra';
+  String get paywallPerkReinforceTitle => 'Treino do que você mais erra';
 
   @override
   String get paywallPerkSeasonBody =>
       'O Advento, o Natal, a Páscoa e as próximas estações quando chegarem: uma cena por dia e a revisão de cada semana.';
 
   @override
-  String get paywallPerkSeasonTitle => 'Trilhas da estação';
+  String get paywallPerkSeasonTitle => 'Estações completas';
 
   @override
   String get paywallPerkThemesBody =>
-      'Sermão do Monte, A Promessa, Oração, Família, História da Igreja e outras rotas — inteiras desde a 1ª cena.';
+      'Vida Cristã, Teologia, Oração, Família, História da Igreja e mais, inteiras desde a 1ª cena.';
 
   @override
-  String get paywallPerkThemesTitle => 'Trilhas por tema';
+  String get paywallPerkThemesTitle => 'Todas as trilhas de tema';
 
   @override
   String get paywallPerkYearReviewBody =>
@@ -9413,7 +9529,7 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get plusEndedHomeBody =>
-      'Suas revisões, planos guiados e as trilhas da estação estão esperando. A Bíblia e as cenas continuam grátis, como sempre.';
+      'Suas revisões, planos guiados, o Panorama e as trilhas da estação estão esperando. A Bíblia inteira, capítulo a capítulo, continua grátis, como sempre.';
 
   @override
   String get plusEndedHomeTitle => 'Seu Peregrino+ acabou';
@@ -9427,7 +9543,7 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get plusLockedSheetBody =>
-      'Esta trilha faz parte do Peregrino+. A Bíblia, livro a livro, e as portas de entrada continuam grátis — uma trilha por vez.';
+      'Esta trilha faz parte do Peregrino+. A Bíblia inteira, capítulo a capítulo, e as portas de entrada continuam grátis — uma trilha por vez.';
 
   @override
   String get plusLockedSheetCta => 'Conhecer o Peregrino+';

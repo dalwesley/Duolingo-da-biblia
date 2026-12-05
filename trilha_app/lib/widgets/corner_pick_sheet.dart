@@ -13,6 +13,7 @@ import '../services/corner_service.dart';
 import '../services/league_service.dart';
 import '../services/moderation_service.dart';
 import '../services/progress_service.dart';
+import '../services/subscription_service.dart';
 import '../theme/app_theme.dart';
 import '../utils/answer_phrase.dart';
 import '../utils/appearance.dart';
@@ -280,6 +281,7 @@ class _CornerPickSheetState extends State<_CornerPickSheet> {
     if (uid == null || uid.isEmpty) {
       return _Candidate(person, null, CornerCopy.noCorner);
     }
+    final myPlus = context.read<SubscriptionService>().plusFeaturesOpen;
     try {
       final result = await backend.fetchPilgrimProfile(uid);
       if (!result.hasDocument) {
@@ -307,6 +309,8 @@ class _CornerPickSheetState extends State<_CornerPickSheet> {
         theirCompleted: profile.completedMissions,
         theirClearedModes: profile.clearedTrailModes,
         theirTrailModes: profile.trailModes,
+        myPlus: myPlus,
+        theirPlus: profile.pilgrim,
       );
       if (proposal != null) return _Candidate(person, proposal, null);
       final reason = CornerMatch.blockReason(
@@ -317,6 +321,8 @@ class _CornerPickSheetState extends State<_CornerPickSheet> {
         theirCompleted: profile.completedMissions,
         theirClearedModes: profile.clearedTrailModes,
         theirTrailModes: profile.trailModes,
+        myPlus: myPlus,
+        theirPlus: profile.pilgrim,
       );
       return _Candidate(person, null, reason ?? CornerCopy.noCorner);
     } catch (e) {

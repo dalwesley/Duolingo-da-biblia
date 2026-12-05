@@ -36,7 +36,7 @@ class ModerationNoticeService {
       final snap = await FirebaseFirestore.instance
           .collection('users/$uid/notices')
           .orderBy('createdAt')
-          .limitToLast(10)
+          .limitToLast(50)
           .get();
       _checkedFor = uid;
       final pending = snap.docs.where((d) => d.data()['seenAt'] == null);
@@ -47,6 +47,10 @@ class ModerationNoticeService {
         if (kind == 'rename') {
           final name = (data['name'] as String?)?.trim() ?? '';
           if (name.isEmpty) continue;
+          // Marca visto antes de trocar: se a gravação falhar, a troca não
+          // se repete na próxima abertura por cima de um nome novo.
+          await doc.reference.update({'seenAt': FieldValue.serverTimestamp()});
+          if (!context.mounted) return;
           await context.read<ProgressService>().setUserName(name);
           if (!context.mounted) return;
           await _show(
@@ -62,10 +66,8 @@ class ModerationNoticeService {
             title: context.l10n.noticeWarningTitle,
             body: message,
           );
-        } else {
-          continue;
+          await doc.reference.update({'seenAt': FieldValue.serverTimestamp()});
         }
-        await doc.reference.update({'seenAt': FieldValue.serverTimestamp()});
       }
     } catch (e) {
       debugPrint('ModerationNoticeService: $e');

@@ -25,7 +25,8 @@ void main() {
     final j = trail(collection: 'panorama').journey;
     expect(j, TrailJourney.panorama);
     expect(j.shelf, TrailShelf.biblia);
-    expect(j.requiresPlus, isFalse);
+    // Panorama é Peregrino+ desde 1.0.51; a Bíblia grátis é o capítulo a capítulo.
+    expect(j.requiresPlus, isTrue);
   });
 
   test('o Panorama aparece na linha da Bíblia, depois de AT e NT', () {

@@ -40,46 +40,54 @@
     }
   },
   "paywallPerkManyTrailsTitle": {
-    "pt": "Várias trilhas ao mesmo tempo",
-    "en": "Several trails at once",
-    "es": "Varias rutas a la vez"
+    "pt": "Trilhas ilimitadas",
+    "en": "Unlimited trails",
+    "es": "Rutas ilimitadas"
   },
   "paywallPerkManyTrailsBody": {
-    "pt": "No grátis é uma trilha por vez. No Peregrino+, você anda em quantas quiser, cada uma no seu ritmo.",
-    "en": "Free is one trail at a time. With Pilgrim+, walk as many as you like, each at its own pace.",
-    "es": "En el gratis es una ruta a la vez. Con Peregrino+, caminas en cuantas quieras, cada una a su ritmo."
-  },
-  "entryForkEyebrow": {
-    "pt": "Próximo passo",
-    "en": "Next step",
-    "es": "Próximo paso"
-  },
-  "entryForkTitle": {
-    "pt": "Para onde seguir agora?",
-    "en": "Where to next?",
-    "es": "¿Hacia dónde seguir ahora?"
-  },
-  "entryForkBody": {
-    "pt": "O caminho continua em {plusTrail}, no Peregrino+. Ou siga de graça por {freeTrail}.",
-    "en": "The path continues in {plusTrail}, with Pilgrim+. Or keep going for free through {freeTrail}.",
-    "es": "El camino sigue en {plusTrail}, con Peregrino+. O sigue gratis por {freeTrail}.",
-    "placeholders": {
-      "plusTrail": "String",
-      "freeTrail": "String"
-    }
-  },
-  "entryForkPlus": {
-    "pt": "Seguir em {trail} com o Peregrino+",
-    "en": "Continue in {trail} with Pilgrim+",
-    "es": "Seguir en {trail} con Peregrino+",
-    "placeholders": {
-      "trail": "String"
-    }
+    "pt": "No grátis é uma trilha por vez. No Peregrino+, você abre quantas quiser, cada uma no seu ritmo.",
+    "en": "Free is one trail at a time. With Pilgrim+, open as many as you like, each at its own pace.",
+    "es": "En el gratis es una ruta a la vez. Con Peregrino+, abres cuantas quieras, cada una a su ritmo."
   },
   "entryForkFree": {
     "pt": "Seguir de graça por {trail}",
     "en": "Continue for free through {trail}",
     "es": "Seguir gratis por {trail}",
+    "placeholders": {
+      "trail": "String"
+    }
+  },
+  "panoramaMoveEyebrow": {
+    "pt": "Panorama no Peregrino+",
+    "en": "Panorama in Pilgrim+",
+    "es": "Panorama en Peregrino+"
+  },
+  "panoramaMoveTitle": {
+    "pt": "Sua leitura segue de graça",
+    "en": "Your reading goes on for free",
+    "es": "Tu lectura sigue gratis"
+  },
+  "panoramaMoveBody": {
+    "pt": "{plusTrail} agora faz parte do Panorama, no Peregrino+. Seu progresso e seus passos ficam guardados. De graça, você segue a Bíblia inteira capítulo a capítulo, por {freeTrail}.",
+    "en": "{plusTrail} is now part of the Panorama, with Pilgrim+. Your progress and steps stay saved. For free, you go on through the whole Bible chapter by chapter, with {freeTrail}.",
+    "es": "{plusTrail} ahora es parte del Panorama, en Peregrino+. Tu progreso y tus pasos quedan guardados. Gratis, sigues toda la Biblia capítulo a capítulo, por {freeTrail}.",
+    "placeholders": {
+      "plusTrail": "String",
+      "freeTrail": "String"
+    }
+  },
+  "panoramaMoveFree": {
+    "pt": "Seguir por {trail}",
+    "en": "Go on with {trail}",
+    "es": "Seguir por {trail}",
+    "placeholders": {
+      "trail": "String"
+    }
+  },
+  "panoramaMovePlus": {
+    "pt": "Continuar {trail} com o Peregrino+",
+    "en": "Keep going in {trail} with Pilgrim+",
+    "es": "Continuar {trail} con Peregrino+",
     "placeholders": {
       "trail": "String"
     }

@@ -12,14 +12,16 @@ import 'ui_primitives.dart';
 /// Os benefícios do Peregrino+ — fonte única de ícone, título e frase.
 /// Toda tela que lista o Plus usa [PlusPerkCard]; nada de lista própria.
 enum PlusPerk {
+  panorama,
   manyTrails,
   themeTrails,
-  postcards,
-  yearReview,
-  giftTrail,
   season,
   readingPlans,
   reinforce,
+  groups,
+  giftTrail,
+  postcards,
+  yearReview,
   badge,
   recognition;
 
@@ -35,6 +37,9 @@ enum PlusPerk {
   static bool _now(PlusPerk p) => switch (p) {
     PlusPerk.season => seasonIsPlus,
     PlusPerk.yearReview => yearReviewIsOpen,
+    // Grupos desligados no Remote Config: a aba diz "em breve", então o
+    // Plus não vende.
+    PlusPerk.groups => RemoteConfigService.instance.groupsEnabled,
     _ => true,
   };
 
@@ -52,16 +57,18 @@ enum PlusPerk {
 
   /// Os que abrem as listas curtas (ofertas, aviso, perfil).
   static const highlights = [
+    PlusPerk.panorama,
     PlusPerk.manyTrails,
     PlusPerk.themeTrails,
-    PlusPerk.postcards,
-    PlusPerk.yearReview,
-    PlusPerk.giftTrail,
     PlusPerk.season,
     PlusPerk.readingPlans,
+    PlusPerk.reinforce,
+    PlusPerk.groups,
+    PlusPerk.giftTrail,
   ];
 
   CinematicGlyph get glyph => switch (this) {
+    PlusPerk.panorama => CinematicGlyph.scroll,
     PlusPerk.manyTrails => CinematicGlyph.compass,
     PlusPerk.themeTrails => CinematicGlyph.path,
     PlusPerk.season => CinematicGlyph.calendar,
@@ -72,9 +79,11 @@ enum PlusPerk {
     PlusPerk.postcards => CinematicGlyph.share,
     PlusPerk.yearReview => CinematicGlyph.star,
     PlusPerk.giftTrail => CinematicGlyph.people,
+    PlusPerk.groups => CinematicGlyph.home,
   };
 
   String title(AppLocalizations l10n) => switch (this) {
+    PlusPerk.panorama => l10n.paywallPerkPanoramaTitle,
     PlusPerk.manyTrails => l10n.paywallPerkManyTrailsTitle,
     PlusPerk.themeTrails => l10n.paywallPerkThemesTitle,
     PlusPerk.season => l10n.paywallPerkSeasonTitle,
@@ -85,9 +94,11 @@ enum PlusPerk {
     PlusPerk.postcards => l10n.paywallPerkPostcardsTitle,
     PlusPerk.yearReview => l10n.paywallPerkYearReviewTitle,
     PlusPerk.giftTrail => l10n.paywallPerkGiftTitle,
+    PlusPerk.groups => l10n.paywallPerkGroupsTitle,
   };
 
   String body(AppLocalizations l10n) => switch (this) {
+    PlusPerk.panorama => l10n.paywallPerkPanoramaBody,
     PlusPerk.manyTrails => l10n.paywallPerkManyTrailsBody,
     PlusPerk.themeTrails => l10n.paywallPerkThemesBody,
     PlusPerk.season => l10n.paywallPerkSeasonBody,
@@ -98,6 +109,7 @@ enum PlusPerk {
     PlusPerk.postcards => l10n.paywallPerkPostcardsBody,
     PlusPerk.yearReview => l10n.paywallPerkYearReviewBody,
     PlusPerk.giftTrail => l10n.paywallPerkGiftBody,
+    PlusPerk.groups => l10n.paywallPerkGroupsBody,
   };
 }
 

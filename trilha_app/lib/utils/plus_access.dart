@@ -35,8 +35,8 @@ class PlusAccess {
   static Set<String> giftedTrails = const {};
 
   /// A trilha faz parte do Peregrino+ (sem olhar os passes recebidos).
-  /// O card da Bíblia (Antigo e Novo Testamento, todos os livros) é grátis.
-  /// Os temas, Vida Cristã e Teologia são Peregrino+. As cenas do
+  /// A Bíblia capítulo a capítulo (Antigo e Novo Testamento, todos os
+  /// livros) é grátis. Panorama, temas, Vida Cristã e Teologia são Peregrino+. As cenas do
   /// Sermão continuam grátis pela trilha de Mateus. As trilhas de entrada
   /// (motivo do onboarding e dores) são a porta do app: grátis inteiras.
   static bool trailInPlus(Trail trail) =>

@@ -31,7 +31,7 @@ void main() {
     );
   });
 
-  test('free bible shelf is the two testaments plus Panorama', () {
+  test('bible shelf: free testaments plus the Plus Panorama', () {
     // Panorama (pontos altos de cada livro) é coleção da Bíblia desde 1.0.47.
     expect(TrailJourney.forShelf(TrailShelf.biblia), [
       TrailJourney.antigoTestamento,
@@ -40,7 +40,7 @@ void main() {
     ]);
     expect(TrailJourney.antigoTestamento.requiresPlus, isFalse);
     expect(TrailJourney.novoTestamento.requiresPlus, isFalse);
-    expect(TrailJourney.panorama.requiresPlus, isFalse);
+    expect(TrailJourney.panorama.requiresPlus, isTrue);
   });
 
   test('themes and the other plus shelves keep their card order', () {

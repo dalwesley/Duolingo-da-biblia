@@ -2,6 +2,7 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 import '../data/trail_repository.dart';
 import '../data/season_walk_catalog.dart';
 import '../l10n/app_language.dart';
@@ -13,6 +14,9 @@ import '../utils/guest_gate.dart';
 import '../widgets/act_feel.dart';
 import '../services/analytics_service.dart';
 import '../services/backend_service.dart';
+import 'trail_map_screen.dart';
+import '../widgets/one_trail_sheet.dart';
+import '../utils/panorama_move.dart';
 import '../services/companion_service.dart';
 import '../services/content_catalog_service.dart';
 import '../models/corner_challenge.dart';
@@ -96,6 +100,8 @@ class _HomeScreenState extends State<HomeScreen>
   bool _plusOfferChecked = false;
   bool _firstSceneChecked = false;
   bool _geloTeachChecked = false;
+  bool _panoramaMoveChecked = false;
+  bool _panoramaMovePending = false;
   bool _chestOfferPending = false;
   bool _fornalhaOfferPending = false;
   String? _fornalhaWarmDay;
@@ -415,11 +421,103 @@ class _HomeScreenState extends State<HomeScreen>
     });
   }
 
+  /// Panorama virou Peregrino+: quem estava no meio de uma trilha dele e
+  /// não tem o Plus (nunca teve ou perdeu — fim do teste, assinatura
+  /// vencida) recebe o aviso uma vez por trilha, com o cap do mesmo livro.
+  /// Liga ao acesso, não à versão: quem assina e depois sai também vê.
+  void _maybeShowPanoramaMove(ProgressService progress, List<Trail> trails) {
+    if (_panoramaMoveChecked || _autoSheetShown) return;
+    if (progress.shouldShowComeback || progress.postSceneQuiet) return;
+    final sub = context.read<SubscriptionService>();
+    // Sem resposta da loja (nem cache), o Plus pode estar só carregando.
+    if (sub.plusFeaturesOpen || !sub.storeAnswered) return;
+    final uid = context.read<BackendService>().uid;
+    if (uid == null || GuestGate.isGuest(context)) return;
+    _panoramaMoveChecked = true;
+    // Segura baú e Fornalha enquanto lê o aparelho: sem isto as duas
+    // folhas automáticas podiam abrir uma por cima da outra.
+    _panoramaMovePending = true;
+    final principal = TrailProgress.freePrincipal(
+      TrailProgress.myTrails(
+        trails,
+        progress.completedMissions,
+        chosenAt: progress.trailChosenAt,
+        seeded: progress.trailChoicesSeeded,
+        clearedTrailModes: progress.clearedTrailModes,
+        trailModes: progress.activeTrailModes,
+        pinnedModes: progress.pinnedTrailDifficulties,
+        completedOn: progress.missionCompletedOn,
+        borrowed: progress.borrowedMissions,
+      ),
+    );
+    final openPrincipal =
+        principal != null &&
+            !TrailProgress.isTrailCompleted(
+              principal,
+              progress.completedMissions,
+              clearedTrailModes: progress.clearedTrailModes,
+            )
+        ? principal
+        : null;
+    WidgetsBinding.instance.addPostFrameCallback((_) async {
+      try {
+        await _showPanoramaMove(progress, trails, uid, openPrincipal);
+      } finally {
+        _panoramaMovePending = false;
+        // Baú e Fornalha esperaram: nova chance sem aguardar outro build.
+        if (mounted) setState(() {});
+      }
+    });
+  }
+
+  Future<void> _showPanoramaMove(
+    ProgressService progress,
+    List<Trail> trails,
+    String uid,
+    Trail? principal,
+  ) async {
+    final prefs = await SharedPreferences.getInstance();
+    final key = 'panorama_move_noticed_$uid';
+    final noticed = (prefs.getStringList(key) ?? const <String>[]).toSet();
+    final moves = PanoramaMove.pending(
+      trails: trails,
+      completed: progress.completedMissions,
+      clearedTrailModes: progress.clearedTrailModes,
+      noticed: noticed,
+      borrowed: progress.borrowedMissions,
+      principal: principal,
+    );
+    if (moves.isEmpty || !mounted || _autoSheetShown) return;
+    if (!(ModalRoute.of(context)?.isCurrent ?? false)) return;
+    // Uma folha só: a 1ª trilha; as outras ficam avisadas junto.
+    await prefs.setStringList(key, [
+      ...noticed,
+      for (final m in moves) m.from.slug,
+    ]);
+    if (!mounted) return;
+    _autoSheetShown = true;
+    final move = moves.first;
+    final choice = await showPanoramaMoveSheet(
+      context,
+      plusTrail: move.from,
+      freeTrail: move.to,
+    );
+    if (!mounted || choice == null) return;
+    await Navigator.of(context).push(
+      MaterialPageRoute<void>(
+        builder: (_) => choice == PanoramaMoveChoice.plus
+            ? const PaywallScreen(source: 'panorama_move')
+            : TrailMapScreen(slug: move.to.slug),
+      ),
+    );
+  }
+
   /// O baú do dia chega sozinho (1×/dia) quando fica pronto, sem disputar
   /// a tela com outra folha; depois espera em "Mais para hoje".
   void _maybeOfferChest(ProgressService progress) {
     if (_chestOfferPending || !progress.dailyChestAvailable) return;
     if (_fornalhaOfferPending || _autoSheetShown) return;
+    if (_panoramaMovePending) return;
     if (progress.shouldShowComeback || !progress.notificationsPrompted) return;
     if (progress.postSceneQuiet) return;
     _chestOfferPending = true;
@@ -482,7 +580,7 @@ class _HomeScreenState extends State<HomeScreen>
     if (!on) return;
     _warmFornalha();
     if (_fornalhaOfferPending || _autoSheetShown) return;
-    if (_chestOfferPending) return;
+    if (_chestOfferPending || _panoramaMovePending) return;
     final today = FornalhaService.dayKey();
     // Um teste por dia: sem isso, cada build relia o servidor.
     if (_fornalhaOfferDay == today) return;
@@ -954,6 +1052,7 @@ class _HomeScreenState extends State<HomeScreen>
       _maybePromptReminders(progress);
       _maybeOfferPlus(progress);
       _maybeTeachGelo(progress);
+      _maybeShowPanoramaMove(progress, trails);
       _maybeOfferChest(progress);
     }
 

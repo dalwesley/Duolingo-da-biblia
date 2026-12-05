@@ -408,6 +408,9 @@ enum AnanTail {
 
   /// Sem ponta: o Anan que fala está em outro lugar da tela (guia).
   none,
+
+  /// Anan abaixo, ao centro: o balão fica por cima dele.
+  bottom,
 }
 
 /// Balão de fala claro, com a ponta no topo, ao centro, para o Anan acima.
@@ -507,6 +510,11 @@ class AnanSpeechBubble extends StatelessWidget {
           // fora levam o azul.
           if (tail == AnanTail.top)
             Positioned(top: -_tailHeight + _rimWidth, child: tailPaint)
+          else if (tail == AnanTail.bottom)
+            Positioned(
+              bottom: -_tailHeight + _rimWidth,
+              child: RotatedBox(quarterTurns: 2, child: tailPaint),
+            )
           else if (tail == AnanTail.left)
             Positioned(
               left: -_tailHeight + _rimWidth,

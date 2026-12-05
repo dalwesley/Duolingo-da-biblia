@@ -292,9 +292,12 @@ void main() {
         memoryMasteredCount: 3,
       );
 
+      // Fora do Advento e da Quaresma: senão a medalha da estação é a
+      // mais próxima (1 dia) e o teste passa a depender da data.
       final proximity = PilgrimMedals.nearestLocked(
         profile: profile,
         catalog: const [],
+        ctx: PilgrimMedalEvalContext(now: DateTime(2026, 6, 15)),
       );
       expect(proximity?.nextLevel.id, 'track:word:chapters_25');
       expect(proximity?.remaining, 3);

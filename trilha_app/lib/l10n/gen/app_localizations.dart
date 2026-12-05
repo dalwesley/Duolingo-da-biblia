@@ -3634,35 +3634,11 @@ abstract class AppLocalizations {
   /// **'A sequência espera · uma cena alcança'**
   String get dustUiNoFreeze3;
 
-  /// No description provided for @entryForkBody.
-  ///
-  /// In pt, this message translates to:
-  /// **'O caminho continua em {plusTrail}, no Peregrino+. Ou siga de graça por {freeTrail}.'**
-  String entryForkBody(String plusTrail, String freeTrail);
-
-  /// No description provided for @entryForkEyebrow.
-  ///
-  /// In pt, this message translates to:
-  /// **'Próximo passo'**
-  String get entryForkEyebrow;
-
   /// No description provided for @entryForkFree.
   ///
   /// In pt, this message translates to:
   /// **'Seguir de graça por {trail}'**
   String entryForkFree(String trail);
-
-  /// No description provided for @entryForkPlus.
-  ///
-  /// In pt, this message translates to:
-  /// **'Seguir em {trail} com o Peregrino+'**
-  String entryForkPlus(String trail);
-
-  /// No description provided for @entryForkTitle.
-  ///
-  /// In pt, this message translates to:
-  /// **'Para onde seguir agora?'**
-  String get entryForkTitle;
 
   /// No description provided for @entryMissionDorAnsia01CentralInsight.
   ///
@@ -5311,7 +5287,7 @@ abstract class AppLocalizations {
   /// No description provided for @fornalhaIntroBody.
   ///
   /// In pt, this message translates to:
-  /// **'Um trecho e perguntas iguais para todo mundo hoje. Uma tentativa por pergunta, sem lâmpadas. Cada acerto vale 10 passos; 2 de 3 acendem o dia na sua fornalha de domingo.'**
+  /// **'Um trecho e perguntas iguais para todo mundo hoje. Uma tentativa por pergunta, sem lâmpadas. Cada acerto vale 15 passos; 2 de 3 acendem o dia na sua fornalha de domingo.'**
   String get fornalhaIntroBody;
 
   /// No description provided for @fornalhaIntroHeadline.
@@ -5581,7 +5557,7 @@ abstract class AppLocalizations {
   /// No description provided for @fornalhaStakePerRight.
   ///
   /// In pt, this message translates to:
-  /// **'+10 passos por acerto'**
+  /// **'+15 passos por acerto'**
   String get fornalhaStakePerRight;
 
   /// No description provided for @fornalhaStakeStepsCaption.
@@ -7219,7 +7195,7 @@ abstract class AppLocalizations {
   /// Share text the user sends from their own phone; first person, casual friend voice. No sender name (the recipient already sees who sent it).
   ///
   /// In pt, this message translates to:
-  /// **'Sem pesquisar: quem cortou o cabelo de Sansão?\n\nSe respondeu Dalila… errou. 😏 (Juízes 16:19)\n\nÉ isso o Stway: você lê a cena e o quiz te pega no detalhe que você nunca reparou.\n\nTe desafio: uma semana caminhando comigo, todo dia. Topa?\n{url}'**
+  /// **'Sem pesquisar: quantos animais de cada espécie Noé levou na arca?\n\nSe respondeu um casal… errou. Dos animais puros foram sete casais. 😏 (Gênesis 7:2)\n\nÉ isso o Stway: você lê a cena e o quiz te pega no detalhe que você nunca reparou.\n\nTe desafio: uma semana caminhando comigo, todo dia. Topa?\n{url}'**
   String juntosCaravanShareText(String url);
 
   /// No description provided for @juntosCaravanSignInLive.
@@ -8244,8 +8220,14 @@ abstract class AppLocalizations {
   /// No description provided for @lessonExitBody.
   ///
   /// In pt, this message translates to:
-  /// **'Você está na pergunta {act} de {total}. Saindo agora, os passos desta cena não contam.'**
+  /// **'Você está na pergunta {act} de {total}. Ao voltar, a cena continua daqui. Os passos só contam quando você terminar.'**
   String lessonExitBody(int act, int total);
+
+  /// No description provided for @lessonExitBodyFresh.
+  ///
+  /// In pt, this message translates to:
+  /// **'Você está na pergunta {act} de {total}. Se sair agora, começa de novo na próxima vez.'**
+  String lessonExitBodyFresh(int act, int total);
 
   /// No description provided for @lessonExitTitle.
   ///
@@ -8438,6 +8420,12 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Pergunta {current} de {total}'**
   String lessonQuestionProgress(int current, int total);
+
+  /// No description provided for @lessonResumeToast.
+  ///
+  /// In pt, this message translates to:
+  /// **'Continuando da pergunta {act} de {total}.'**
+  String lessonResumeToast(int act, int total);
 
   /// No description provided for @lessonStrongTeachBody.
   ///
@@ -11684,71 +11672,11 @@ abstract class AppLocalizations {
   /// **'As cenas ainda não chegaram'**
   String get offlineTitle;
 
-  /// No description provided for @onboardingAnanHelloBody.
+  /// No description provided for @onboardingDarkVerse.
   ///
   /// In pt, this message translates to:
-  /// **'Meu nome quer dizer “nuvem”. Como a nuvem que guiou o povo de Deus no deserto, vou caminhar com você pelas trilhas do Stway.'**
-  String get onboardingAnanHelloBody;
-
-  /// No description provided for @onboardingAnanHelloTitle.
-  ///
-  /// In pt, this message translates to:
-  /// **'Olá! Eu sou o Anan.'**
-  String get onboardingAnanHelloTitle;
-
-  /// No description provided for @onboardingAnanLater.
-  ///
-  /// In pt, this message translates to:
-  /// **'Começar jornada'**
-  String get onboardingAnanLater;
-
-  /// No description provided for @onboardingAnanSetupNow.
-  ///
-  /// In pt, this message translates to:
-  /// **'Ajustar jornada'**
-  String get onboardingAnanSetupNow;
-
-  /// No description provided for @onboardingAnanSetupQuestion.
-  ///
-  /// In pt, this message translates to:
-  /// **'O que deseja fazer agora?'**
-  String get onboardingAnanSetupQuestion;
-
-  /// No description provided for @onboardingAnanWayBody.
-  ///
-  /// In pt, this message translates to:
-  /// **'Step é passo. Way é caminho.\n\n“Lâmpada para os meus pés é a tua palavra, e luz para o meu caminho.” — Salmo 119:105\n\nAqui você percorre a Bíblia assim: um passo por dia.'**
-  String get onboardingAnanWayBody;
-
-  /// No description provided for @onboardingAnanWayTitle.
-  ///
-  /// In pt, this message translates to:
-  /// **'Stway junta duas palavras: step e way.'**
-  String get onboardingAnanWayTitle;
-
-  /// No description provided for @onboardingAppearanceBody.
-  ///
-  /// In pt, this message translates to:
-  /// **'Ela vale para o app inteiro.\nDá para trocar depois nos Ajustes.'**
-  String get onboardingAppearanceBody;
-
-  /// No description provided for @onboardingAppearanceSemantics.
-  ///
-  /// In pt, this message translates to:
-  /// **'Aparência {theme}'**
-  String onboardingAppearanceSemantics(String theme);
-
-  /// No description provided for @onboardingAppearanceTitle.
-  ///
-  /// In pt, this message translates to:
-  /// **'Escolha a aparência.'**
-  String get onboardingAppearanceTitle;
-
-  /// No description provided for @onboardingCommitmentLabel.
-  ///
-  /// In pt, this message translates to:
-  /// **'Meu compromisso'**
-  String get onboardingCommitmentLabel;
+  /// **'No princípio… havia trevas sobre a face do abismo.'**
+  String get onboardingDarkVerse;
 
   /// No description provided for @onboardingDayOneOf.
   ///
@@ -11756,17 +11684,161 @@ abstract class AppLocalizations {
   /// **'Hoje  ·  dia 1 de {goal}'**
   String onboardingDayOneOf(int goal);
 
-  /// No description provided for @onboardingDefaultPromise.
+  /// No description provided for @onboardingDemoAnswer.
   ///
   /// In pt, this message translates to:
-  /// **'a primeira cena\njá está no caminho.'**
-  String get onboardingDefaultPromise;
+  /// **'princípio'**
+  String get onboardingDemoAnswer;
 
-  /// No description provided for @onboardingEveryDay.
+  /// No description provided for @onboardingDemoAnswerConfused.
   ///
   /// In pt, this message translates to:
-  /// **'Todo dia.'**
-  String get onboardingEveryDay;
+  /// **'entendimento'**
+  String get onboardingDemoAnswerConfused;
+
+  /// No description provided for @onboardingDemoAnswerFar.
+  ///
+  /// In pt, this message translates to:
+  /// **'correu'**
+  String get onboardingDemoAnswerFar;
+
+  /// No description provided for @onboardingDemoAnswerPeace.
+  ///
+  /// In pt, this message translates to:
+  /// **'descanso'**
+  String get onboardingDemoAnswerPeace;
+
+  /// No description provided for @onboardingDemoKicker.
+  ///
+  /// In pt, this message translates to:
+  /// **'Experimente'**
+  String get onboardingDemoKicker;
+
+  /// No description provided for @onboardingDemoOthers.
+  ///
+  /// In pt, this message translates to:
+  /// **'Deus|terra'**
+  String get onboardingDemoOthers;
+
+  /// No description provided for @onboardingDemoOthersConfused.
+  ///
+  /// In pt, this message translates to:
+  /// **'abriu|Escrituras'**
+  String get onboardingDemoOthersConfused;
+
+  /// No description provided for @onboardingDemoOthersFar.
+  ///
+  /// In pt, this message translates to:
+  /// **'viu|abraçou'**
+  String get onboardingDemoOthersFar;
+
+  /// No description provided for @onboardingDemoOthersPeace.
+  ///
+  /// In pt, this message translates to:
+  /// **'cansados|sobrecarregados'**
+  String get onboardingDemoOthersPeace;
+
+  /// No description provided for @onboardingDemoQuestion.
+  ///
+  /// In pt, this message translates to:
+  /// **'Quando Deus criou os céus e a terra?'**
+  String get onboardingDemoQuestion;
+
+  /// No description provided for @onboardingDemoQuestionConfused.
+  ///
+  /// In pt, this message translates to:
+  /// **'O que Jesus abriu nos discípulos?'**
+  String get onboardingDemoQuestionConfused;
+
+  /// No description provided for @onboardingDemoQuestionFar.
+  ///
+  /// In pt, this message translates to:
+  /// **'O que o pai fez quando viu o filho?'**
+  String get onboardingDemoQuestionFar;
+
+  /// No description provided for @onboardingDemoQuestionPeace.
+  ///
+  /// In pt, this message translates to:
+  /// **'O que Jesus promete a quem está cansado?'**
+  String get onboardingDemoQuestionPeace;
+
+  /// No description provided for @onboardingDemoRef.
+  ///
+  /// In pt, this message translates to:
+  /// **'Gênesis 1:1'**
+  String get onboardingDemoRef;
+
+  /// No description provided for @onboardingDemoRefConfused.
+  ///
+  /// In pt, this message translates to:
+  /// **'Lucas 24:45'**
+  String get onboardingDemoRefConfused;
+
+  /// No description provided for @onboardingDemoRefFar.
+  ///
+  /// In pt, this message translates to:
+  /// **'Lucas 15:20'**
+  String get onboardingDemoRefFar;
+
+  /// No description provided for @onboardingDemoRefPeace.
+  ///
+  /// In pt, this message translates to:
+  /// **'Mateus 11:28'**
+  String get onboardingDemoRefPeace;
+
+  /// No description provided for @onboardingDemoRight.
+  ///
+  /// In pt, this message translates to:
+  /// **'Isso! Você leu procurando, e o texto ficou. Cada cena é assim: 3 minutos.'**
+  String get onboardingDemoRight;
+
+  /// No description provided for @onboardingDemoRightConfused.
+  ///
+  /// In pt, this message translates to:
+  /// **'Isso! Entender é presente dEle, e ler procurando abre caminho. É assim em cada cena.'**
+  String get onboardingDemoRightConfused;
+
+  /// No description provided for @onboardingDemoRightFar.
+  ///
+  /// In pt, this message translates to:
+  /// **'Isso. O pai não esperou o filho chegar: correu. É Ele quem vem ao seu encontro.'**
+  String get onboardingDemoRightFar;
+
+  /// No description provided for @onboardingDemoRightPeace.
+  ///
+  /// In pt, this message translates to:
+  /// **'Isso. Descanso é promessa dEle, não prêmio para quem aguenta. Cada cena é um respiro de 3 minutos.'**
+  String get onboardingDemoRightPeace;
+
+  /// No description provided for @onboardingDemoVerse.
+  ///
+  /// In pt, this message translates to:
+  /// **'No princípio, criou Deus os céus e a terra.'**
+  String get onboardingDemoVerse;
+
+  /// No description provided for @onboardingDemoVerseConfused.
+  ///
+  /// In pt, this message translates to:
+  /// **'Então lhes abriu o entendimento para compreenderem as Escrituras.'**
+  String get onboardingDemoVerseConfused;
+
+  /// No description provided for @onboardingDemoVerseFar.
+  ///
+  /// In pt, this message translates to:
+  /// **'Vinha ele ainda longe, quando o pai o viu e, cheio de compaixão, correu e o abraçou.'**
+  String get onboardingDemoVerseFar;
+
+  /// No description provided for @onboardingDemoVersePeace.
+  ///
+  /// In pt, this message translates to:
+  /// **'Venham a mim, todos os que estão cansados e sobrecarregados, e eu darei descanso a vocês.'**
+  String get onboardingDemoVersePeace;
+
+  /// No description provided for @onboardingDemoWrong.
+  ///
+  /// In pt, this message translates to:
+  /// **'Quase! Leia de novo com calma.'**
+  String get onboardingDemoWrong;
 
   /// No description provided for @onboardingFirstSceneMeta.
   ///
@@ -11786,23 +11858,11 @@ abstract class AppLocalizations {
   /// **'5 lâmpadas'**
   String get onboardingFiveLamps;
 
-  /// No description provided for @onboardingHabitBody.
-  ///
-  /// In pt, this message translates to:
-  /// **'Conhecer a Deus não pede uma maratona.\nPede que você volte, todo dia.'**
-  String get onboardingHabitBody;
-
   /// Link no 1º passo do onboarding para quem reinstalou entrar direto
   ///
   /// In pt, this message translates to:
   /// **'Já tenho conta'**
   String get onboardingHaveAccount;
-
-  /// No description provided for @onboardingHoldToCommit.
-  ///
-  /// In pt, this message translates to:
-  /// **'Segure para firmar'**
-  String get onboardingHoldToCommit;
 
   /// No description provided for @onboardingHolding.
   ///
@@ -11816,12 +11876,6 @@ abstract class AppLocalizations {
   /// **'todo dia'**
   String get onboardingIntentHabitCaption;
 
-  /// No description provided for @onboardingIntentHabitPromise.
-  ///
-  /// In pt, this message translates to:
-  /// **'a sequência\ncomeça hoje.'**
-  String get onboardingIntentHabitPromise;
-
   /// No description provided for @onboardingIntentHabitTitle.
   ///
   /// In pt, this message translates to:
@@ -11833,12 +11887,6 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'de perto'**
   String get onboardingIntentKnowCaption;
-
-  /// No description provided for @onboardingIntentKnowPromise.
-  ///
-  /// In pt, this message translates to:
-  /// **'conhecer a Deus\ncomeça com uma cena.'**
-  String get onboardingIntentKnowPromise;
 
   /// No description provided for @onboardingIntentKnowTitle.
   ///
@@ -11852,23 +11900,11 @@ abstract class AppLocalizations {
   /// **'um respiro'**
   String get onboardingIntentPeaceCaption;
 
-  /// No description provided for @onboardingIntentPeacePromise.
-  ///
-  /// In pt, this message translates to:
-  /// **'a paz do dia\ncomeça aqui.'**
-  String get onboardingIntentPeacePromise;
-
   /// No description provided for @onboardingIntentPeaceTitle.
   ///
   /// In pt, this message translates to:
   /// **'Paz no dia'**
   String get onboardingIntentPeaceTitle;
-
-  /// No description provided for @onboardingIntentQuestion.
-  ///
-  /// In pt, this message translates to:
-  /// **'O que te traz aqui?'**
-  String get onboardingIntentQuestion;
 
   /// No description provided for @onboardingIntentUnderstandCaption.
   ///
@@ -11876,53 +11912,41 @@ abstract class AppLocalizations {
   /// **'de verdade'**
   String get onboardingIntentUnderstandCaption;
 
-  /// No description provided for @onboardingIntentUnderstandPromise.
-  ///
-  /// In pt, this message translates to:
-  /// **'entender a Bíblia\ncomeça pelo começo.'**
-  String get onboardingIntentUnderstandPromise;
-
   /// No description provided for @onboardingIntentUnderstandTitle.
   ///
   /// In pt, this message translates to:
   /// **'Entender a Bíblia'**
   String get onboardingIntentUnderstandTitle;
 
-  /// No description provided for @onboardingKickerAppearance.
+  /// No description provided for @onboardingLetThereBeLight.
   ///
   /// In pt, this message translates to:
-  /// **'III   ·   Aparência'**
-  String get onboardingKickerAppearance;
+  /// **'E disse Deus: Haja luz.'**
+  String get onboardingLetThereBeLight;
 
-  /// No description provided for @onboardingKickerGoal.
+  /// No description provided for @onboardingLightAnan.
   ///
   /// In pt, this message translates to:
-  /// **'I   ·   A meta'**
-  String get onboardingKickerGoal;
+  /// **'Eu sou o Anan, a nuvem que guiou o povo no deserto. Vou te guiar nesse caminho.'**
+  String get onboardingLightAnan;
 
-  /// No description provided for @onboardingKickerIntent.
+  /// No description provided for @onboardingLightLine.
   ///
   /// In pt, this message translates to:
-  /// **'II   ·   Seu motivo'**
-  String get onboardingKickerIntent;
+  /// **'Todo caminho começa de onde você está.'**
+  String get onboardingLightLine;
 
-  /// No description provided for @onboardingKickerJourney.
+  /// No description provided for @onboardingLightRef.
   ///
   /// In pt, this message translates to:
-  /// **'V   ·   A jornada'**
-  String get onboardingKickerJourney;
+  /// **'Salmo 119:105'**
+  String get onboardingLightRef;
 
-  /// No description provided for @onboardingKickerTomorrow.
+  /// No description provided for @onboardingLightVerse.
   ///
   /// In pt, this message translates to:
-  /// **'IV   ·   Amanhã'**
-  String get onboardingKickerTomorrow;
-
-  /// No description provided for @onboardingMinutes.
-  ///
-  /// In pt, this message translates to:
-  /// **'Minutos'**
-  String get onboardingMinutes;
+  /// **'Lâmpada para os meus pés é a tua palavra, e luz para o meu caminho.'**
+  String get onboardingLightVerse;
 
   /// No description provided for @onboardingNameHint.
   ///
@@ -11930,29 +11954,101 @@ abstract class AppLocalizations {
   /// **'seu nome'**
   String get onboardingNameHint;
 
-  /// No description provided for @onboardingNamePrompt.
-  ///
-  /// In pt, this message translates to:
-  /// **'Como te chamamos'**
-  String get onboardingNamePrompt;
-
   /// No description provided for @onboardingOpening.
   ///
   /// In pt, this message translates to:
   /// **'Abrindo…'**
   String get onboardingOpening;
 
-  /// No description provided for @onboardingPaceCaption.
+  /// No description provided for @onboardingPainConfused.
   ///
   /// In pt, this message translates to:
-  /// **'{scenes, plural, =1{1 cena por dia · ~{minutes} min} other{{scenes} cenas por dia · ~{minutes} min}}'**
-  String onboardingPaceCaption(int scenes, int minutes);
+  /// **'Leio, mas não entendo'**
+  String get onboardingPainConfused;
 
-  /// No description provided for @onboardingRemindAtLabel.
+  /// No description provided for @onboardingPainConfusedDetail.
   ///
   /// In pt, this message translates to:
-  /// **'Te lembramos às'**
-  String get onboardingRemindAtLabel;
+  /// **'Como a Bíblia se organiza e como ler cada parte. Depois, Gênesis com outros olhos.'**
+  String get onboardingPainConfusedDetail;
+
+  /// No description provided for @onboardingPainFar.
+  ///
+  /// In pt, this message translates to:
+  /// **'Me afastei de Deus'**
+  String get onboardingPainFar;
+
+  /// No description provided for @onboardingPainFarDetail.
+  ///
+  /// In pt, this message translates to:
+  /// **'Quem Deus é, pelo que Ele mesmo revela. Depois, Jesus nos Evangelhos. O caminho de volta começa aqui.'**
+  String get onboardingPainFarDetail;
+
+  /// No description provided for @onboardingPainHint.
+  ///
+  /// In pt, this message translates to:
+  /// **'Me conta o que mais pesa. Eu começo daí com você.'**
+  String get onboardingPainHint;
+
+  /// No description provided for @onboardingPainOpens.
+  ///
+  /// In pt, this message translates to:
+  /// **'Você começa pela trilha {trail}'**
+  String onboardingPainOpens(String trail);
+
+  /// No description provided for @onboardingPainPeace.
+  ///
+  /// In pt, this message translates to:
+  /// **'A ansiedade tira minha paz'**
+  String get onboardingPainPeace;
+
+  /// No description provided for @onboardingPainPeaceDetail.
+  ///
+  /// In pt, this message translates to:
+  /// **'Palavra para os dias de ansiedade: cenas curtas para entregar a Ele o que pesa. Depois, o Sermão do Monte.'**
+  String get onboardingPainPeaceDetail;
+
+  /// No description provided for @onboardingPainQuestion.
+  ///
+  /// In pt, this message translates to:
+  /// **'E você, onde está hoje?'**
+  String get onboardingPainQuestion;
+
+  /// No description provided for @onboardingPainStops.
+  ///
+  /// In pt, this message translates to:
+  /// **'Começo a Bíblia e paro no meio'**
+  String get onboardingPainStops;
+
+  /// No description provided for @onboardingPainStopsDetail.
+  ///
+  /// In pt, this message translates to:
+  /// **'Da Criação a Babel, em cenas de 3 minutos. Um passo por dia, sem maratona.'**
+  String get onboardingPainStopsDetail;
+
+  /// No description provided for @onboardingPathCommit.
+  ///
+  /// In pt, this message translates to:
+  /// **'Segure para firmar 7 dias'**
+  String get onboardingPathCommit;
+
+  /// No description provided for @onboardingPathPace.
+  ///
+  /// In pt, this message translates to:
+  /// **'1 cena por dia · ~3 min'**
+  String get onboardingPathPace;
+
+  /// No description provided for @onboardingPathTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Seu caminho'**
+  String get onboardingPathTitle;
+
+  /// No description provided for @onboardingPathWhen.
+  ///
+  /// In pt, this message translates to:
+  /// **'Quando você caminha?'**
+  String get onboardingPathWhen;
 
   /// No description provided for @onboardingReminderMorning.
   ///
@@ -11972,47 +12068,95 @@ abstract class AppLocalizations {
   /// **'Um lembrete ao meio-dia'**
   String get onboardingReminderNoon;
 
-  /// No description provided for @onboardingStreakDays.
+  /// No description provided for @onboardingTouchHold.
   ///
   /// In pt, this message translates to:
-  /// **'{count} dias de sequência'**
-  String onboardingStreakDays(int count);
+  /// **'Toque e segure'**
+  String get onboardingTouchHold;
 
-  /// No description provided for @onboardingStreakMonth.
+  /// No description provided for @onboardingTurnAnan.
   ///
   /// In pt, this message translates to:
-  /// **'Um mês inteiro'**
-  String get onboardingStreakMonth;
+  /// **'Vem, eu te mostro como funciona.'**
+  String get onboardingTurnAnan;
 
-  /// No description provided for @onboardingStreakTwoWeeks.
+  /// No description provided for @onboardingTurnConfused.
   ///
   /// In pt, this message translates to:
-  /// **'Duas semanas de sequência'**
-  String get onboardingStreakTwoWeeks;
+  /// **'Aqui você lê respondendo, e cada erro vem explicado.'**
+  String get onboardingTurnConfused;
 
-  /// No description provided for @onboardingStreakWeek.
+  /// No description provided for @onboardingTurnCta.
   ///
   /// In pt, this message translates to:
-  /// **'Uma semana de sequência'**
-  String get onboardingStreakWeek;
+  /// **'Experimentar agora'**
+  String get onboardingTurnCta;
 
-  /// No description provided for @onboardingTomorrowBody.
+  /// No description provided for @onboardingTurnFar.
   ///
   /// In pt, this message translates to:
-  /// **'O hábito nasce quando você volta.\nFirme com você mesmo um começo.'**
-  String get onboardingTomorrowBody;
+  /// **'Aqui você volta a conhecer quem Ele é, uma cena por dia.'**
+  String get onboardingTurnFar;
 
-  /// No description provided for @onboardingTomorrowWord.
+  /// No description provided for @onboardingTurnPeace.
   ///
   /// In pt, this message translates to:
-  /// **'Amanhã'**
-  String get onboardingTomorrowWord;
+  /// **'Aqui tem uma trilha feita para os dias de ansiedade.'**
+  String get onboardingTurnPeace;
 
-  /// No description provided for @onboardingYourPace.
+  /// No description provided for @onboardingTurnStops.
   ///
   /// In pt, this message translates to:
-  /// **'Seu ritmo'**
-  String get onboardingYourPace;
+  /// **'Aqui é uma cena de 3 minutos por dia, e amanhã outra.'**
+  String get onboardingTurnStops;
+
+  /// No description provided for @onboardingTurnTitleConfused.
+  ///
+  /// In pt, this message translates to:
+  /// **'Não entender não é falta de fé.'**
+  String get onboardingTurnTitleConfused;
+
+  /// No description provided for @onboardingTurnTitleFar.
+  ///
+  /// In pt, this message translates to:
+  /// **'Ele não saiu do lugar.'**
+  String get onboardingTurnTitleFar;
+
+  /// No description provided for @onboardingTurnTitlePeace.
+  ///
+  /// In pt, this message translates to:
+  /// **'Ansiedade não é falta de fé.'**
+  String get onboardingTurnTitlePeace;
+
+  /// No description provided for @onboardingTurnTitleStops.
+  ///
+  /// In pt, this message translates to:
+  /// **'Parar não é falta de fé.'**
+  String get onboardingTurnTitleStops;
+
+  /// No description provided for @onboardingTurnWhyConfused.
+  ///
+  /// In pt, this message translates to:
+  /// **'A Bíblia é uma biblioteca de 66 livros, e ninguém te mostrou por onde entrar.'**
+  String get onboardingTurnWhyConfused;
+
+  /// No description provided for @onboardingTurnWhyFar.
+  ///
+  /// In pt, this message translates to:
+  /// **'Na parábola, o pai vê o filho ainda de longe e corre ao encontro dele (Lucas 15:20).'**
+  String get onboardingTurnWhyFar;
+
+  /// No description provided for @onboardingTurnWhyPeace.
+  ///
+  /// In pt, this message translates to:
+  /// **'A própria Palavra manda lançar sobre Ele toda a ansiedade (1 Pedro 5:7).'**
+  String get onboardingTurnWhyPeace;
+
+  /// No description provided for @onboardingTurnWhyStops.
+  ///
+  /// In pt, this message translates to:
+  /// **'Plano de um ano é maratona.\nE ninguém corre maratona no primeiro dia.\nFé se constrói passo a passo.'**
+  String get onboardingTurnWhyStops;
 
   /// No description provided for @oneTrailBody.
   ///
@@ -12049,6 +12193,36 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Você já está em uma trilha'**
   String get oneTrailTitle;
+
+  /// No description provided for @panoramaMoveBody.
+  ///
+  /// In pt, this message translates to:
+  /// **'{plusTrail} agora faz parte do Panorama, no Peregrino+. Seu progresso e seus passos ficam guardados. De graça, você segue a Bíblia inteira capítulo a capítulo, por {freeTrail}.'**
+  String panoramaMoveBody(String plusTrail, String freeTrail);
+
+  /// No description provided for @panoramaMoveEyebrow.
+  ///
+  /// In pt, this message translates to:
+  /// **'Panorama no Peregrino+'**
+  String get panoramaMoveEyebrow;
+
+  /// No description provided for @panoramaMoveFree.
+  ///
+  /// In pt, this message translates to:
+  /// **'Seguir por {trail}'**
+  String panoramaMoveFree(String trail);
+
+  /// No description provided for @panoramaMovePlus.
+  ///
+  /// In pt, this message translates to:
+  /// **'Continuar {trail} com o Peregrino+'**
+  String panoramaMovePlus(String trail);
+
+  /// No description provided for @panoramaMoveTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Sua leitura segue de graça'**
+  String get panoramaMoveTitle;
 
   /// No description provided for @paywallAlreadyPlus.
   ///
@@ -12197,7 +12371,7 @@ abstract class AppLocalizations {
   /// No description provided for @paywallFreeForever.
   ///
   /// In pt, this message translates to:
-  /// **'A Bíblia, livro a livro, e as portas de entrada continuam grátis — uma trilha por vez. Sempre.'**
+  /// **'A Bíblia inteira, capítulo a capítulo, e as portas de entrada continuam grátis — uma trilha por vez. Sempre.'**
   String get paywallFreeForever;
 
   /// No description provided for @paywallHeadline.
@@ -12287,7 +12461,7 @@ abstract class AppLocalizations {
   /// No description provided for @paywallPerkBadgeTitle.
   ///
   /// In pt, this message translates to:
-  /// **'Selo de Peregrino'**
+  /// **'Selo de Peregrino no perfil'**
   String get paywallPerkBadgeTitle;
 
   /// No description provided for @paywallPerkGiftBody.
@@ -12299,20 +12473,44 @@ abstract class AppLocalizations {
   /// No description provided for @paywallPerkGiftTitle.
   ///
   /// In pt, this message translates to:
-  /// **'Sua assinatura libera alguém'**
+  /// **'Uma trilha de presente por mês'**
   String get paywallPerkGiftTitle;
+
+  /// Benefício Plus, texto
+  ///
+  /// In pt, this message translates to:
+  /// **'Como líder, você põe o grupo para estudar qualquer trilha de tema ou estação.'**
+  String get paywallPerkGroupsBody;
+
+  /// Benefício Plus: líder escolhe trilha Plus para o grupo
+  ///
+  /// In pt, this message translates to:
+  /// **'Grupos com todas as trilhas'**
+  String get paywallPerkGroupsTitle;
 
   /// No description provided for @paywallPerkManyTrailsBody.
   ///
   /// In pt, this message translates to:
-  /// **'No grátis é uma trilha por vez. No Peregrino+, você anda em quantas quiser, cada uma no seu ritmo.'**
+  /// **'No grátis é uma trilha por vez. No Peregrino+, você abre quantas quiser, cada uma no seu ritmo.'**
   String get paywallPerkManyTrailsBody;
 
   /// No description provided for @paywallPerkManyTrailsTitle.
   ///
   /// In pt, this message translates to:
-  /// **'Várias trilhas ao mesmo tempo'**
+  /// **'Trilhas ilimitadas'**
   String get paywallPerkManyTrailsTitle;
+
+  /// No description provided for @paywallPerkPanoramaBody.
+  ///
+  /// In pt, this message translates to:
+  /// **'Os pontos altos de cada livro, guiados cena a cena. A Bíblia capítulo a capítulo continua grátis.'**
+  String get paywallPerkPanoramaBody;
+
+  /// No description provided for @paywallPerkPanoramaTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Panorama da Bíblia'**
+  String get paywallPerkPanoramaTitle;
 
   /// No description provided for @paywallPerkPlansBody.
   ///
@@ -12347,7 +12545,7 @@ abstract class AppLocalizations {
   /// No description provided for @paywallPerkRecognitionTitle.
   ///
   /// In pt, this message translates to:
-  /// **'Reconhecimento'**
+  /// **'Quem reconheceu sua jornada'**
   String get paywallPerkRecognitionTitle;
 
   /// No description provided for @paywallPerkReinforceBody.
@@ -12359,7 +12557,7 @@ abstract class AppLocalizations {
   /// No description provided for @paywallPerkReinforceTitle.
   ///
   /// In pt, this message translates to:
-  /// **'O que você mais erra'**
+  /// **'Treino do que você mais erra'**
   String get paywallPerkReinforceTitle;
 
   /// No description provided for @paywallPerkSeasonBody.
@@ -12371,19 +12569,19 @@ abstract class AppLocalizations {
   /// No description provided for @paywallPerkSeasonTitle.
   ///
   /// In pt, this message translates to:
-  /// **'Trilhas da estação'**
+  /// **'Estações completas'**
   String get paywallPerkSeasonTitle;
 
   /// No description provided for @paywallPerkThemesBody.
   ///
   /// In pt, this message translates to:
-  /// **'Sermão do Monte, A Promessa, Oração, Família, História da Igreja e outras rotas — inteiras desde a 1ª cena.'**
+  /// **'Vida Cristã, Teologia, Oração, Família, História da Igreja e mais, inteiras desde a 1ª cena.'**
   String get paywallPerkThemesBody;
 
   /// No description provided for @paywallPerkThemesTitle.
   ///
   /// In pt, this message translates to:
-  /// **'Trilhas por tema'**
+  /// **'Todas as trilhas de tema'**
   String get paywallPerkThemesTitle;
 
   /// Benefício Plus, texto
@@ -14423,7 +14621,7 @@ abstract class AppLocalizations {
   /// No description provided for @plusEndedHomeBody.
   ///
   /// In pt, this message translates to:
-  /// **'Suas revisões, planos guiados e as trilhas da estação estão esperando. A Bíblia e as cenas continuam grátis, como sempre.'**
+  /// **'Suas revisões, planos guiados, o Panorama e as trilhas da estação estão esperando. A Bíblia inteira, capítulo a capítulo, continua grátis, como sempre.'**
   String get plusEndedHomeBody;
 
   /// No description provided for @plusEndedHomeTitle.
@@ -14447,7 +14645,7 @@ abstract class AppLocalizations {
   /// No description provided for @plusLockedSheetBody.
   ///
   /// In pt, this message translates to:
-  /// **'Esta trilha faz parte do Peregrino+. A Bíblia, livro a livro, e as portas de entrada continuam grátis — uma trilha por vez.'**
+  /// **'Esta trilha faz parte do Peregrino+. A Bíblia inteira, capítulo a capítulo, e as portas de entrada continuam grátis — uma trilha por vez.'**
   String get plusLockedSheetBody;
 
   /// No description provided for @plusLockedSheetCta.
