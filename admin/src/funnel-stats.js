@@ -21,6 +21,37 @@ export const WINDOWS = [
 // webhook, functions/revenuecat.js).
 const PIONEER_PRODUCTS = ['plus_pioneer_lifetime', 'plus_founder_annual'];
 
+/** Planos de loja → rótulo e valor mensal aproximado (R$; null = sem preço cadastrado). */
+export const PLANS = {
+  monthly: { label: 'Mensal', mrr: 9.9 },
+  annual: { label: 'Anual', mrr: 89.9 / 12 },
+  lifetime: { label: 'Vitalício (Pioneiro)', mrr: 0 },
+  founder: { label: 'Anual fundador', mrr: null },
+  casal: { label: 'Casal', mrr: null },
+  familia: { label: 'Família', mrr: null },
+  other: { label: 'Outro', mrr: null },
+};
+
+function planOf(product) {
+  const id = product.split(':')[0];
+  if (id === 'plus_monthly') return 'monthly';
+  if (id === 'plus_annual') return 'annual';
+  if (id === 'plus_pioneer_lifetime') return 'lifetime';
+  if (id === 'plus_founder_annual') return 'founder';
+  if (id === 'plus_casal_annual') return 'casal';
+  if (id.startsWith('plus_familia')) return 'familia';
+  return 'other';
+}
+
+const MODE_LABEL = { semente: 'Observação', caminhada: 'Compreensão', profundezas: 'Interpretação' };
+
+function topMode(map) {
+  const count = {};
+  for (const v of Object.values(map || {})) count[v] = (count[v] || 0) + 1;
+  const best = Object.entries(count).sort((a, b) => b[1] - a[1])[0];
+  return best ? MODE_LABEL[best[0]] || best[0] : '(sem escolha)';
+}
+
 export function dayKey(raw) {
   if (raw == null || raw === '') return '';
   if (typeof raw?.toDate === 'function') return localKey(raw.toDate());
@@ -74,6 +105,25 @@ export function summarize(u) {
     trial: plus && u.plusInTrial === true,
     paid: plus && u.plusInTrial !== true && u.plusSource === 'revenuecat',
     pioneer: plus && PIONEER_PRODUCTS.includes(product.split(':')[0]),
+    manual: plus && u.plusSource !== 'revenuecat',
+    plan: plus && u.plusSource === 'revenuecat' ? planOf(product) : '',
+    name: String(u.displayName || u.name || ''),
+    platform: String(u.platform || '') || '?',
+    lang: String(u.settings?.language || '') || 'device',
+    build: Number(u.buildNumber) || 0,
+    push: u.settings?.notifications !== false,
+    dailyGoal: Number(u.settings?.dailyGoal) || 1,
+    streak: Number(u.streak) || 0,
+    lastSeen: dayKey(u.lastSeenDate) || plays[plays.length - 1] || '',
+    mode: topMode(u.trailDifficulties),
+    froze: (u.frozenDates || []).length > 0,
+    repaired: (u.repairedDates || []).length > 0,
+    advent: (u.joinedWalks || []).length > 0,
+    reads: (u.readBibleChapters || []).length > 0,
+    comeback: !!u.lastComebackShownDate,
+    quests: (u.questClaimed || []).length > 0 || (u.weeklyClaimed || []).length > 0,
+    chest: !!u.dailyChestOpenedDay,
+    league: Number(u.leagueTier) > 0,
   };
 }
 
@@ -109,8 +159,14 @@ function activeWithin(list, today, days) {
  * @param opts.includeTesters inclui desbravadores (testers de antes do lançamento)
  * @param opts.since só contas com 1º acesso a partir deste dia ('' = todas)
  */
-export function computeFunnel(users, { today, includeTesters = false, since = '' } = {}) {
-  const all = users.map(summarize).filter((s) => s.firstOpen);
+export function computeFunnel(users, opts = {}) {
+  const { today, includeTesters = false, since = '' } = opts;
+  const priv = opts.priv?.people || null;
+  const all = users.map(summarize).filter((s) => s.firstOpen).map((s) => {
+    const p = priv?.[s.id];
+    if (!p) return { ...s, push: null, dailyGoal: null, lang: null, companion: null, auth: '' };
+    return { ...s, push: p.push, dailyGoal: p.dailyGoal, lang: p.lang, companion: p.companion, auth: p.auth, reminderHour: p.reminderHour, readingPlan: p.readingPlan };
+  });
   const people = all.filter((s) => (includeTesters || !s.tester) && (!since || s.firstOpen >= since));
   const started = people.filter((s) => s.firstLesson);
   const committed = started.filter((s) => s.scenes >= 7);
@@ -152,6 +208,8 @@ export function computeFunnel(users, { today, includeTesters = false, since = ''
   const entryTrails = [...trailMap.entries()]
     .map(([trail, list]) => ({
       trail,
+      title: opts.trailTitles?.[trail] || '',
+      plus: list.filter((s) => s.trial || s.paid).length,
       n: list.length,
       returned: list.filter((s) => s.plays.length >= 2).length,
       w2: retention(list, WINDOWS[1], today),
@@ -170,7 +228,134 @@ export function computeFunnel(users, { today, includeTesters = false, since = ''
     });
   }
 
+  // ---- extras ----
+  const retRow = (label, list) => ({
+    label,
+    n: list.length,
+    returned: list.filter((x) => x.plays.length >= 2).length,
+    w2: retention(list, WINDOWS[1], today),
+    d30: retention(list, WINDOWS[2], today),
+    plus: list.filter((x) => x.trial || x.paid).length,
+  });
+  const splitBy = (fn, labelOf = (k) => k) => {
+    const m = new Map();
+    for (const x of started) {
+      const k = fn(x);
+      if (!m.has(k)) m.set(k, []);
+      m.get(k).push(x);
+    }
+    return [...m.entries()].map(([k, list]) => retRow(labelOf(k), list)).sort((a, b) => b.n - a.n);
+  };
+
+  // 1. Conta → 1ª cena: quanto demora e quantos travaram.
+  const noScene = people.filter((x) => !x.firstLesson);
+  const gaps = started.map((x) => Math.max(0, daysBetween(x.firstOpen, x.firstLesson)));
+  const activation = {
+    sameDay: gaps.filter((g) => g === 0).length,
+    week: gaps.filter((g) => g >= 1 && g <= 7).length,
+    later: gaps.filter((g) => g > 7).length,
+    stuck: noScene.length,
+    stuckRecent: noScene.filter((x) => daysBetween(x.firstOpen, today) <= 7).length,
+  };
+
+  // 2/3. Planos e origem do Plus.
+  const planCount = {};
+  for (const x of people) if (x.paid) planCount[x.plan] = (planCount[x.plan] || 0) + 1;
+  const plans = Object.entries(planCount).map(([k, n]) => ({ key: k, label: PLANS[k].label, n, mrr: PLANS[k].mrr == null ? null : PLANS[k].mrr * n }))
+    .sort((a, b) => b.n - a.n);
+  const mrr = plans.reduce((t, p) => t + (p.mrr || 0), 0);
+  const unpriced = plans.filter((p) => p.mrr == null).reduce((t, p) => t + p.n, 0);
+
+  // 4. Sumindo: fizeram 7+ cenas e não aparecem há 7+ dias.
+  const fading = committed
+    .map((x) => ({ ...x, away: x.lastSeen ? daysBetween(x.lastSeen, today) : 999 }))
+    .filter((x) => x.away >= 7)
+    .sort((a, b) => a.away - b.away);
+
+  // 6. Social (precisa da lista do servidor).
+  let social = null;
+  if (opts.social) {
+    const S = opts.social;
+    const pair = new Set(priv ? started.filter((x) => x.companion).map((x) => x.id) : S.pair);
+    const group = new Set(S.group);
+    const duel = new Set(S.duel);
+    const invited = new Set(S.invited);
+    social = [
+      retRow('Sozinho (sem Companhia, grupo ou Desafio)', started.filter((x) => !pair.has(x.id) && !group.has(x.id) && !duel.has(x.id))),
+      retRow('Com Companhia', started.filter((x) => pair.has(x.id))),
+      retRow('Em grupo', started.filter((x) => group.has(x.id))),
+      retRow('Já jogou Desafio', started.filter((x) => duel.has(x.id))),
+      ...(S.invitedOk ? [
+        retRow('Entrou por convite', started.filter((x) => invited.has(x.id))),
+        retRow('Entrou sozinho', started.filter((x) => !invited.has(x.id))),
+      ] : []),
+    ];
+  }
+
+  // 7. Hábito.
+  const known = started.filter((x) => x.push != null);
+  const hourBand = (h) => (h == null ? 'Sem lembrete' : h < 9 ? 'Lembrete de manhã cedo (até 8h)' : h < 12 ? 'Lembrete de manhã (9–11h)' : h < 18 ? 'Lembrete à tarde' : 'Lembrete à noite');
+  const habit = priv ? [
+    retRow('Push ligado', known.filter((x) => x.push)),
+    retRow('Push desligado', known.filter((x) => !x.push)),
+    ...[1, 2, 3].map((g) => retRow(`Meta ${g === 3 ? '3+' : g} cena(s)/dia`, known.filter((x) => (g === 3 ? x.dailyGoal >= 3 : x.dailyGoal === g)))),
+    ...['Lembrete de manhã cedo (até 8h)', 'Lembrete de manhã (9–11h)', 'Lembrete à tarde', 'Lembrete à noite'].map((b) => retRow(b, known.filter((x) => x.push && hourBand(x.reminderHour) === b))),
+    retRow('Login Google', known.filter((x) => x.auth === 'google')),
+    retRow('Login Apple', known.filter((x) => x.auth === 'apple')),
+  ].filter((r) => r.n) : null;
+  const streaks = [
+    { label: '0', n: people.filter((x) => x.streak === 0).length },
+    { label: '1–2', n: people.filter((x) => x.streak >= 1 && x.streak <= 2).length },
+    { label: '3–6', n: people.filter((x) => x.streak >= 3 && x.streak <= 6).length },
+    { label: '7–29', n: people.filter((x) => x.streak >= 7 && x.streak <= 29).length },
+    { label: '30+', n: people.filter((x) => x.streak >= 30).length },
+  ];
+
+  // 3. Recursos: retenção de quem usou vs quem não usou.
+  const FEATURES = [
+    ['froze', 'Sequência congelada (proteção usada)'],
+    ['repaired', 'Sequência reparada'],
+    ['advent', 'Entrou no Advento'],
+    ['reads', 'Leu a Bíblia no app'],
+    ['comeback', 'Viu o bônus de volta'],
+    ['quests', 'Resgatou missão do dia ou meta da semana'],
+    ['chest', 'Abriu o baú diário'],
+    ['league', 'Subiu de liga'],
+  ];
+  const features = FEATURES.map(([k, label]) => {
+    const yes = retRow(label, started.filter((x) => x[k]));
+    const no = retRow('', started.filter((x) => !x[k]));
+    return { label, yes, no };
+  }).filter((f) => f.yes.n);
+
+  // Que número de cenas prevê Plus?
+  const thresholds = [1, 3, 5, 7, 10, 20].map((t) => {
+    const list = started.filter((x) => x.scenes >= t);
+    return { t, n: list.length, plus: list.filter((x) => x.trial || x.paid).length, d30: retention(list, WINDOWS[2], today) };
+  });
+
+  // 5. Recortes.
+  const LANG = { pt: 'Português', en: 'Inglês', es: 'Espanhol', device: 'Idioma do aparelho' };
+  const slices = {
+    platform: splitBy((x) => (x.platform === '?' ? 'sem registro' : x.platform)),
+    lang: priv ? splitBy((x) => x.lang || 'sem registro', (k) => LANG[k] || k) : null,
+    mode: splitBy((x) => x.mode),
+    build: splitBy((x) => (x.build ? String(x.build) : 'sem registro')).sort((a, b) => (Number(b.label) || -1) - (Number(a.label) || -1)),
+  };
+
   return {
+    activation,
+    features,
+    plans,
+    mrr,
+    unpriced,
+    manualPlus: people.filter((x) => x.manual).length,
+    fading,
+    social,
+    habit,
+    streaks,
+    thresholds,
+    slices,
     total: all.length,
     testersHidden: includeTesters ? 0 : all.filter((s) => s.tester).length,
     steps,

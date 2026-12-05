@@ -6,6 +6,8 @@ import { renderImportPage } from './import-page.js';
 import { renderReportsPage } from './reports-page.js';
 import { renderStudiesPage } from './studies-page.js';
 import { renderUsersPage } from './users-page.js';
+import { renderRevenuePage } from './revenue-page.js';
+import { renderLearningPage } from './learning-page.js';
 import { renderFlagsPage } from './flags-page.js';
 import { renderContentPage } from './content-page.js';
 import { renderTrailEditor, renderTrailsList } from './trails-page.js';
@@ -45,8 +47,10 @@ const NAV = [
   { route: 'dashboard', label: 'Hoje', icon: '🏠', hint: 'Pendências e lançamento' },
   { route: 'funnel', label: 'Funil', icon: '📈', hint: 'Retenção e assinantes' },
   { route: 'content', label: 'Explorar', icon: '🧭', hint: 'Trilhas, cenas, estudos e perguntas' },
+  { route: 'learning', label: 'Aprendizado', icon: '🎯', hint: 'Acerto, abandono e relatos' },
   { route: 'reports', label: 'Relatos', icon: '⚑', hint: 'Denúncias, erros e sugestões' },
   { route: 'users', label: 'Suporte', icon: '👤', hint: 'Conta, Plus e passes' },
+  { route: 'revenue', label: 'Assinaturas', icon: '💳', hint: 'Plus e webhook RevenueCat' },
   { route: 'flags', label: 'Flags', icon: '🚩', hint: 'Remote Config do app' },
   { route: 'import', label: 'Importar', icon: '↕️', hint: 'Backup em lote' },
 ];
@@ -227,6 +231,8 @@ async function renderPage() {
   if (route === 'reports') return renderReportsPage(page);
   if (route === 'import') return renderImportPage(page);
   if (route === 'users') return renderUsersPage(page);
+  if (route === 'revenue') return renderRevenuePage(page);
+  if (route === 'learning') return renderLearningPage(page);
   if (route === 'flags') return renderFlagsPage(page);
   if (route === 'content') return renderContentPage(page, navigate);
   page.innerHTML = `<div class="card"><p>Rota desconhecida.</p></div>`;

@@ -4,7 +4,6 @@
  */
 import { getFunctions, httpsCallable } from 'firebase/functions';
 import { app } from './firebase.js';
-import { loadRemoteConfig, rcValue } from './remote-config.js';
 import {
   COL,
   countWhere,
@@ -56,45 +55,6 @@ function dmy(iso) {
   return new Date(iso).toLocaleDateString('pt-BR', { day: '2-digit', month: '2-digit' });
 }
 
-/**
- * Saúde do webhook RevenueCat. O carimbo (`ops/revenuecat`) só existe depois
- * do deploy que o grava; até lá, sem entregas registradas.
- */
-function webhookCard(ops) {
-  if (!ops) {
-    return card('Webhook RevenueCat', '<p class="db-lead">Não consegui ler (a função <code>moderateUser</code> precisa do deploy novo).</p>');
-  }
-  const w = ops.webhook || {};
-  const p = ops.plus || {};
-  const okMs = w.lastOkAt ? Date.parse(w.lastOkAt) : 0;
-  const newer = (iso) => iso && Date.parse(iso) > okMs;
-  let tone = 'ok';
-  let verdict = 'Entregando normalmente.';
-  if (newer(w.lastUnauthorizedAt)) {
-    tone = 'bad';
-    verdict = 'Última entrega recusada: o Authorization header do RevenueCat não bate com o segredo.';
-  } else if (newer(w.lastErrorAt)) {
-    tone = 'bad';
-    verdict = `Última entrega falhou ao gravar: ${escapeHtml(w.lastError || 'erro')}.`;
-  } else if (!w.received) {
-    tone = p.total ? 'warn' : '';
-    verdict = 'Nenhuma entrega registrada ainda. Use "Send test event" no RevenueCat para conferir.';
-  } else if (p.viaWebhook && Date.now() - okMs > 35 * DAY_MS) {
-    tone = 'warn';
-    verdict = 'Mais de 35 dias sem evento com assinantes ativos: renovações deveriam ter chegado.';
-  }
-  const body = `
-    <p class="db-lead">${verdict}</p>
-    <ul class="db-list">
-      <li><span>Última entrega aceita</span><strong>${escapeHtml(ago(w.lastOkAt))}${w.lastType ? ` · ${escapeHtml(w.lastType)}` : ''}${w.lastEnv ? ` <small>${escapeHtml(w.lastEnv.toLowerCase())}</small>` : ''}</strong></li>
-      <li><span>Último evento de produção</span><strong>${escapeHtml(ago(w.lastProductionAt))}</strong></li>
-      <li><span>Entregas registradas</span><strong>${w.received || 0}</strong></li>
-      <li><span>Plus ativos</span><strong>${p.total || 0}${p.trial ? ` · ${p.trial} em teste` : ''}</strong></li>
-      ${p.manual ? `<li><span>Ligados à mão (sem RevenueCat)</span><strong>${p.manual}</strong></li>` : ''}
-    </ul>`;
-  return card('Webhook RevenueCat', body, { tone });
-}
-
 /** Advento: quem caminha, provas, dupla/grupo e meses entregues. */
 function adventCard(adv) {
   if (!adv) {
@@ -143,6 +103,7 @@ function adventCard(adv) {
         <h3>Advento <small class="db-sub">${escapeHtml(c.id)}</small></h3>
         <span class="db-sub">${joined} na caminhada · ${proving} com prova · ${done} concluíram · ${months} mês(es) entregue(s)</span>
       </header>
+      <p class="db-why">Evento de dezembro: quem completa as cenas do Advento ganha meses de Plus.</p>
       <p class="db-lead">${status} Prêmio: sozinho ${c.months.solo}, Companhia ${c.months.pair}, grupo de ${c.groupMin}+ ${c.months.group} mês(es).</p>
       ${people.length
         ? `<div class="table-wrap"><table class="data-table">
@@ -162,9 +123,10 @@ async function safe(promise, fallback = null) {
   }
 }
 
-function card(title, body, { tone = '', action = '', span = false } = {}) {
+function card(title, body, { tone = '', action = '', span = false, why = '' } = {}) {
   return `<section class="db-card ${tone} ${span ? 'span-2' : ''}">
     <header><h3>${title}</h3>${action}</header>
+    ${why ? `<p class="db-why">${why}</p>` : ''}
     ${body}
   </section>`;
 }
@@ -174,17 +136,14 @@ export async function renderDashboard(root, navigate) {
   const isAdmin = getRole() === 'admin';
 
   const callData = (input) => moderateUser(input).then((r) => r.data);
-  const [meta, release, reportCounts, editedQ, editedS, deletes, pioneer, rc, trashAll, ops, adv] = await Promise.all([
+  const [meta, release, reportCounts, editedQ, editedS, deletes, trashAll, adv] = await Promise.all([
     safe(getCatalogMeta()),
     safe(getAppRelease()),
     Promise.all(REPORT_QUEUES.map((r) => safe(countWhere(r.col, 'status', 'open'), null))),
     safe(listPanelEdits(COL.bank), []),
     safe(listPanelEdits(COL.studies), []),
     safe(getDocById(COL.meta, PANEL_DELETES_DOC)),
-    safe(getDocById(COL.stats, 'pioneer')),
-    safe(loadRemoteConfig(), null),
     safe(listTrash(), []),
-    isAdmin ? safe(callData({ action: 'ops' })) : null,
     isAdmin ? safe(callData({ action: 'advent' })) : null,
   ]);
 
@@ -222,22 +181,6 @@ export async function renderDashboard(root, navigate) {
        </ul>`
     : '<p class="db-lead">Nada pendente: o Firestore bate com os arquivos locais.</p>';
 
-  const cap = Number(pioneer?.cap) || 200;
-  const count = Number(pioneer?.count) || 0;
-  const reserved = rc ? Number(rc.pioneer_reserved?.asNumber?.() || 0) : 0;
-  const taken = Math.min(cap, count + reserved);
-  const pioneerBody = pioneer
-    ? `<div class="db-meter" role="img" aria-label="${taken} de ${cap} vagas">
-         <span style="width:${Math.round((taken / cap) * 100)}%"></span>
-       </div>
-       <ul class="db-list">
-         <li><span>Compras contadas</span><strong>${count}</strong></li>
-         <li><span>Reservadas (Remote Config)</span><strong>${rc ? reserved : '—'}</strong></li>
-         <li><span>Vagas restantes</span><strong>${Math.max(0, cap - taken)} de ${cap}</strong></li>
-         <li><span>Até</span><strong>${escapeHtml(rc ? rcValue(rc, { key: 'pioneer_until', kind: 'date' }).text : '—')}</strong></li>
-       </ul>`
-    : '<p class="db-lead">Sem compras do Pioneiro ainda (<code>stats/pioneer</code> não existe).</p>';
-
   // Lixeira: some sozinha depois de TRASH_DAYS (limpa ao abrir o Hoje).
   const expired = await safe(purgeExpiredTrash(trashAll), 0);
   const trash = (trashAll || []).filter((x) => x.daysLeft > 0);
@@ -273,10 +216,12 @@ export async function renderDashboard(root, navigate) {
         ${card('Relatos abertos', reportsBody, {
           tone: openReports ? 'warn' : '',
           action: `<button type="button" class="btn btn-ghost btn-sm" data-route="reports">${openReports} abertos →</button>`,
+          why: 'Denúncias, erros e sugestões mandados pelo app que ninguém respondeu.',
         })}
-        ${card('Edições do painel', pendingBody, { tone: pendingTotal ? 'warn' : 'ok' })}
-        ${card('Pioneiro', pioneerBody)}
-        ${isAdmin ? webhookCard(ops) : ''}
+        ${card('Edições do painel', pendingBody, {
+          tone: pendingTotal ? 'warn' : 'ok',
+          why: 'Perguntas mudadas aqui no painel e ainda não copiadas para os arquivos locais.',
+        })}
       </div>
 
       ${isAdmin ? adventCard(adv) : ''}
@@ -306,7 +251,10 @@ export async function renderDashboard(root, navigate) {
           <button type="submit" class="btn btn-primary">Salvar versão</button>
         </form>
       </details>` : ''}
-      ${card(`Lixeira <small class="db-sub">${trash.length}</small>`, trashBody, { tone: trash.length ? 'warn wide' : 'wide' })}
+      ${card(`Lixeira <small class="db-sub">${trash.length}</small>`, trashBody, {
+        tone: trash.length ? 'warn wide' : 'wide',
+        why: 'Perguntas excluídas. Dá para restaurar até sumirem de vez.',
+      })}
     </div>`;
 
   root.querySelectorAll('[data-route]').forEach((a) => {
