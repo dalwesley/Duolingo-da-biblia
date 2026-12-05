@@ -679,9 +679,9 @@
     "description": "Settings: acerto segue sozinho após a contagem"
   },
   "settingsAutoAdvanceOn": {
-    "pt": "Após acertar, segue em {seconds} s",
-    "en": "After a right answer, moves on in {seconds} s",
-    "es": "Tras acertar, sigue en {seconds} s",
+    "pt": "Nas cenas, ao acertar, a próxima pergunta abre sozinha em {seconds} s.",
+    "en": "In scenes, after a right answer, the next question opens on its own in {seconds} s.",
+    "es": "En las escenas, al acertar, la siguiente pregunta se abre sola en {seconds} s.",
     "placeholders": {
       "seconds": "int"
     }
@@ -698,5 +698,22 @@
     "pt": "Tempo da contagem",
     "en": "Countdown time",
     "es": "Tiempo de la cuenta"
+  },
+  "settingsStudyTitle": {
+    "pt": "Como você estuda",
+    "en": "How you study",
+    "es": "Cómo estudias",
+    "description": "Settings: card with mode, intent and auto advance"
+  },
+  "settingsStudySubtitle": {
+    "pt": "O modo das cenas e o seu motivo.",
+    "en": "Your scene mode and your reason.",
+    "es": "El modo de las escenas y tu motivo."
+  },
+  "settingsAutoAdvancePreview": {
+    "pt": "ASSIM FICA DEPOIS DE UM ACERTO",
+    "en": "THIS IS HOW IT LOOKS AFTER A RIGHT ANSWER",
+    "es": "ASÍ QUEDA DESPUÉS DE UN ACIERTO",
+    "description": "Settings: label over the live preview of the Continue button"
   }
 }

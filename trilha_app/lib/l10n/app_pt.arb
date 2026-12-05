@@ -8193,13 +8193,17 @@
   "@settingsAutoAdvance": {
     "description": "Settings: acerto segue sozinho após a contagem"
   },
-  "settingsAutoAdvanceOn": "Após acertar, segue em {seconds} s",
+  "settingsAutoAdvanceOn": "Nas cenas, ao acertar, a próxima pergunta abre sozinha em {seconds} s.",
   "@settingsAutoAdvanceOn": {
     "placeholders": {
       "seconds": {
         "type": "int"
       }
     }
+  },
+  "settingsAutoAdvancePreview": "ASSIM FICA DEPOIS DE UM ACERTO",
+  "@settingsAutoAdvancePreview": {
+    "description": "Settings: label over the live preview of the Continue button"
   },
   "settingsAutoAdvanceSeconds": "{seconds} s",
   "@settingsAutoAdvanceSeconds": {
@@ -8374,6 +8378,11 @@
         "type": "String"
       }
     }
+  },
+  "settingsStudySubtitle": "O modo das cenas e o seu motivo.",
+  "settingsStudyTitle": "Como você estuda",
+  "@settingsStudyTitle": {
+    "description": "Settings: card with mode, intent and auto advance"
   },
   "settingsSubscriptionActive": "Assinatura ativa",
   "settingsSubtitle": "Conta, aparência e lembretes",

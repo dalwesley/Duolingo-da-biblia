@@ -11674,8 +11674,12 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String settingsAutoAdvanceOn(int seconds) {
-    return 'After a right answer, moves on in $seconds s';
+    return 'In scenes, after a right answer, the next question opens on its own in $seconds s.';
   }
+
+  @override
+  String get settingsAutoAdvancePreview =>
+      'THIS IS HOW IT LOOKS AFTER A RIGHT ANSWER';
 
   @override
   String settingsAutoAdvanceSeconds(int seconds) {
@@ -11980,6 +11984,12 @@ class AppLocalizationsEn extends AppLocalizations {
   String settingsStudyAttribution(String attribution) {
     return 'Study (Strong\'s) — $attribution';
   }
+
+  @override
+  String get settingsStudySubtitle => 'Your scene mode and your reason.';
+
+  @override
+  String get settingsStudyTitle => 'How you study';
 
   @override
   String get settingsSubscriptionActive => 'Subscription active';

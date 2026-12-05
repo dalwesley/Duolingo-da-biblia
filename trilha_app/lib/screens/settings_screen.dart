@@ -12,7 +12,6 @@ import '../models/difficulty.dart';
 import '../models/user_intent.dart';
 import '../services/referral_rewards_service.dart';
 import '../services/app_update_service.dart';
-import '../services/auto_advance_prefs.dart';
 import '../services/backend_service.dart';
 import '../services/bible_service.dart';
 import '../services/bible_study_service.dart';
@@ -375,7 +374,21 @@ class _SettingsScreenState extends State<SettingsScreen>
             _fieldHint(a, context.l10n.settingsStreakGoalHint),
             const SizedBox(height: AppSpace.md),
             _streakGoalPicker(progress),
-            const AppNavDivider(),
+          ],
+        ),
+      ),
+
+      // Como você estuda — modo, motivo e o passo dentro da cena.
+      const SizedBox(height: AppSpace.md),
+      _reveal(
+        3,
+        _groupedCard(
+          a,
+          accent: AppRoles.presence,
+          glyph: CinematicGlyph.path,
+          title: context.l10n.settingsStudyTitle,
+          subtitle: context.l10n.settingsStudySubtitle,
+          children: [
             _navRow(
               a,
               context.l10n.modeSheetEyebrow,
@@ -398,8 +411,6 @@ class _SettingsScreenState extends State<SettingsScreen>
               accent: intent?.accent ?? AppRoles.areaNewTestament,
               onTap: () => showIntentSheet(context, tint: intent?.accent),
             ),
-            const AppNavDivider(),
-            _autoAdvanceSetting(a),
           ],
         ),
       ),
@@ -407,7 +418,7 @@ class _SettingsScreenState extends State<SettingsScreen>
       // Neste aparelho — o que se vê e o que se ouve.
       const SizedBox(height: AppSpace.xl),
       _reveal(
-        3,
+        4,
         KeyedSubtree(
           key: _sectionKeys[_SettingsSection.aparencia],
           child: _appearanceCard(progress, a),
@@ -549,71 +560,49 @@ class _SettingsScreenState extends State<SettingsScreen>
 
   Widget _streakGoalPicker(ProgressService progress) {
     final current = progress.settings.streakGoal;
-    return _SegmentTrack(
-      semanticsLabel: context.l10n.settingsStreakGoalLabel,
-      items: [
-        for (final days in _streakGoals)
-          (
-            label: context.l10n.settingsDays(days),
-            mark: null,
-            selected: current == days,
-            onTap: () {
-              if (current == days) return;
-              ActHaptics.tap();
-              progress.updateSettings(
-                progress.settings.copyWith(streakGoal: days),
-              );
-            },
-          ),
-      ],
-    );
-  }
-
-  /// Acerto avança sozinho: liga/desliga e quanto dura a contagem.
-  Widget _autoAdvanceSetting(AppearanceStyle a) {
-    final prefs = AutoAdvancePrefs.instance;
-    if (!prefs.loaded) prefs.load();
-    return ListenableBuilder(
-      listenable: prefs,
-      builder: (context, _) => Column(
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: [
-          _toggle(
-            a,
-            context.l10n.settingsAutoAdvance,
-            prefs.enabled
-                ? context.l10n.settingsAutoAdvanceOn(prefs.seconds)
-                : context.l10n.commonOff,
-            prefs.enabled,
-            (v) {
-              ActHaptics.tap();
-              prefs.setEnabled(v);
-            },
-            glyph: CinematicGlyph.forward,
-            tone: AppRoles.presence,
-          ),
-          if (prefs.enabled) ...[
-            const SizedBox(height: AppSpace.xs),
-            _SegmentTrack(
-              semanticsLabel: context.l10n.settingsAutoAdvanceTimeLabel,
-              items: [
-                for (final s in AutoAdvancePrefs.choices)
-                  (
-                    label: context.l10n.settingsAutoAdvanceSeconds(s),
-                    mark: null,
-                    selected: prefs.seconds == s,
-                    onTap: () {
-                      if (prefs.seconds == s) return;
-                      ActHaptics.tap();
-                      prefs.setSeconds(s);
-                    },
+    return Column(
+      children: [
+        Semantics(
+          container: true,
+          label: context.l10n.settingsStreakGoalLabel,
+          child: Row(
+            children: [
+              for (var i = 0; i < _streakGoals.length; i++) ...[
+                if (i > 0) const SizedBox(width: AppSpace.sm),
+                Expanded(
+                  child: Semantics(
+                    button: true,
+                    selected: current == _streakGoals[i],
+                    inMutuallyExclusiveGroup: true,
+                    child: AppSelectChip(
+                      label: context.l10n.settingsDays(_streakGoals[i]),
+                      selected: current == _streakGoals[i],
+                      fill: true,
+                      padding: const EdgeInsets.symmetric(
+                        horizontal: 6,
+                        vertical: 12,
+                      ),
+                      borderRadius: const BorderRadius.all(
+                        Radius.circular(AppRadii.md),
+                      ),
+                      fontSize: 13,
+                      fontWeight: FontWeight.w700,
+                      onTap: () {
+                        final days = _streakGoals[i];
+                        if (current == days) return;
+                        ActHaptics.tap();
+                        progress.updateSettings(
+                          progress.settings.copyWith(streakGoal: days),
+                        );
+                      },
+                    ),
                   ),
+                ),
               ],
-            ),
-            const SizedBox(height: AppSpace.sm),
-          ],
-        ],
-      ),
+            ],
+          ),
+        ),
+      ],
     );
   }
 
@@ -1957,111 +1946,71 @@ class _RhythmPath extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final a = Appearance.of(context);
     final goal = progress.settings.dailyGoal;
-    final selectedIndex = _options.indexWhere((o) => o.steps == goal);
-
-    final litIndex = selectedIndex < 0 ? 0 : selectedIndex;
-
+    final current = _options.where((o) => o.steps == goal).firstOrNull;
+    final a = Appearance.of(context);
+    // Altura igual nos três cartões; stretch precisa de altura limitada.
+    final row = IntrinsicHeight(
+      child: Row(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          for (var i = 0; i < _options.length; i++) ...[
+            if (i > 0) const SizedBox(width: AppSpace.sm),
+            Expanded(
+              child: _RhythmTile(
+                steps: _options[i].steps,
+                pace: _paceLabel(context.l10n, _options[i].steps),
+                time: _options[i].time,
+                selected: goal == _options[i].steps,
+                onTap: () {
+                  if (goal == _options[i].steps) return;
+                  ActHaptics.tap();
+                  progress.updateSettings(
+                    progress.settings.copyWith(dailyGoal: _options[i].steps),
+                  );
+                },
+              ),
+            ),
+          ],
+        ],
+      ),
+    );
     return Column(
       children: [
-        SizedBox(
-          height: 44,
-          child: LayoutBuilder(
-            builder: (context, constraints) {
-              final w = constraints.maxWidth;
-              final start = w / 6;
-              final span = w * 2 / 3;
-              return Stack(
-                alignment: Alignment.center,
-                children: [
-                  Positioned(
-                    left: start,
-                    width: span,
-                    child: Container(
-                      height: 2,
-                      decoration: BoxDecoration(
-                        borderRadius: BorderRadius.circular(AppRadii.pill),
-                        color: a.progressTrack,
-                      ),
-                    ),
-                  ),
-                  Positioned(
-                    left: start,
-                    width: span * (litIndex / (_options.length - 1)),
-                    child: Container(
-                      height: 2,
-                      decoration: BoxDecoration(
-                        borderRadius: BorderRadius.circular(AppRadii.pill),
-                        color: a.selected.withValues(alpha: 0.9),
-                      ),
-                    ),
-                  ),
-                  Row(
-                    children: [
-                      for (final option in _options)
-                        Expanded(
-                          child: Center(
-                            child: _RhythmNode(
-                              steps: option.steps,
-                              selected: goal == option.steps,
-                              onTap: () {
-                                ActHaptics.tap();
-                                progress.updateSettings(
-                                  progress.settings.copyWith(
-                                    dailyGoal: option.steps,
-                                  ),
-                                );
-                              },
-                            ),
-                          ),
-                        ),
-                    ],
-                  ),
-                ],
-              );
-            },
+        row,
+        const SizedBox(height: 10),
+        AnimatedSwitcher(
+          duration: AppMotion.standard,
+          child: Text(
+            current == null
+                ? ''
+                : '${_paceLabel(context.l10n, current.steps)} · ${current.time}',
+            key: ValueKey(current?.steps),
+            style: AppTypography.body(
+              size: 13,
+              weight: FontWeight.w600,
+              color: a.textSecondary,
+            ),
           ),
-        ),
-        const SizedBox(height: 12),
-        Row(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            for (final option in _options)
-              Expanded(
-                // O nó acima já anuncia a escolha ao leitor de tela.
-                child: ExcludeSemantics(
-                  child: GestureDetector(
-                    onTap: () {
-                      ActHaptics.tap();
-                      progress.updateSettings(
-                        progress.settings.copyWith(dailyGoal: option.steps),
-                      );
-                    },
-                    behavior: HitTestBehavior.opaque,
-                    child: _RhythmCaption(
-                      steps: option.steps,
-                      pace: _paceLabel(context.l10n, option.steps),
-                      time: option.time,
-                      selected: goal == option.steps,
-                    ),
-                  ),
-                ),
-              ),
-          ],
         ),
       ],
     );
   }
 }
 
-class _RhythmNode extends StatelessWidget {
+/// Um ritmo: chamas acesas = intensidade, número grande, ritmo e tempo.
+/// Escolhido ganha o tom da sequência, borda acesa e leve brilho.
+class _RhythmTile extends StatelessWidget {
   final int steps;
+  final String pace;
+  final String time;
   final bool selected;
   final VoidCallback onTap;
 
-  const _RhythmNode({
+  const _RhythmTile({
     required this.steps,
+    required this.pace,
+    required this.time,
     required this.selected,
     required this.onTap,
   });
@@ -2069,108 +2018,84 @@ class _RhythmNode extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final a = Appearance.of(context);
+    // Mesma pele do [AppSelectChip] (seleção = contorno claro); a chama é
+    // o tom da sequência, acesa só no escolhido.
+    final chrome = a.selected;
     return Semantics(
       button: true,
       selected: selected,
       inMutuallyExclusiveGroup: true,
-      label: context.l10n.settingsScenesPerDay(steps),
+      label: '${context.l10n.settingsScenesPerDay(steps)}, $pace, $time',
       excludeSemantics: true,
       child: GestureDetector(
         onTap: onTap,
         behavior: HitTestBehavior.opaque,
-        // Alvo de toque ≥ 44 mesmo com o nó pequeno.
-        child: SizedBox(width: 52, height: 44, child: Center(child: _dot(a))),
-      ),
-    );
-  }
-
-  Widget _dot(AppearanceStyle a) {
-    return AnimatedContainer(
-      duration: AppMotion.standard,
-      curve: AppMotion.enter,
-      width: selected ? 40 : 32,
-      height: selected ? 40 : 32,
-      alignment: Alignment.center,
-      decoration: BoxDecoration(
-        shape: BoxShape.circle,
-        color: selected ? a.selected : a.cardFill,
-        border: Border.all(
-          color: selected ? a.selected : a.cardBorder,
-          width: selected ? 2 : 1.4,
-        ),
-        boxShadow: selected
-            ? [
-                BoxShadow(
-                  color: Colors.black.withValues(alpha: 0.28),
-                  blurRadius: 10,
-                  offset: const Offset(0, 3),
-                ),
-              ]
-            : null,
-      ),
-      child: Text(
-        '$steps',
-        style: AppTypography.title(
-          size: selected ? 18 : 14,
-          weight: FontWeight.w900,
-          color: selected ? a.onSelected : a.text,
-        ),
-      ),
-    );
-  }
-}
-
-class _RhythmCaption extends StatelessWidget {
-  final int steps;
-  final String pace;
-  final String time;
-  final bool selected;
-
-  const _RhythmCaption({
-    required this.steps,
-    required this.pace,
-    required this.time,
-    required this.selected,
-  });
-
-  @override
-  Widget build(BuildContext context) {
-    final a = Appearance.of(context);
-    final label = context.l10n.settingsScenes(steps);
-    return Column(
-      children: [
-        Text(
-          label,
-          textAlign: TextAlign.center,
-          maxLines: 1,
-          overflow: TextOverflow.ellipsis,
-          style: AppTypography.title(
-            size: 12,
-            color: selected ? a.selected : a.textSecondary,
-          ),
-        ),
-        const SizedBox(height: 2),
-        Text(
-          '$pace · $time',
-          textAlign: TextAlign.center,
-          maxLines: 1,
-          overflow: TextOverflow.ellipsis,
-          style: AppTypography.body(
-            size: 11,
-            color: selected ? a.textSecondary : a.textFaint,
-          ),
-        ),
-        const SizedBox(height: 8),
-        AnimatedContainer(
+        child: AnimatedContainer(
           duration: AppMotion.standard,
-          height: 2,
-          width: selected ? 28 : 0,
+          curve: AppMotion.enter,
+          padding: const EdgeInsets.symmetric(
+            horizontal: AppSpace.sm,
+            vertical: 14,
+          ),
           decoration: BoxDecoration(
-            color: a.selected,
-            borderRadius: BorderRadius.circular(AppRadii.pill),
+            borderRadius: BorderRadius.circular(AppRadii.md),
+            color: selected
+                ? AppMetrics.accentFill(color: chrome, alpha: 0.12)
+                : a.cardFillSoft,
+            border: Border.all(
+              color: selected
+                  ? AppMetrics.accentBorder(color: chrome, alpha: 0.7)
+                  : a.cardBorder,
+            ),
+          ),
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              SizedBox(
+                height: 18,
+                child: Row(
+                  mainAxisAlignment: MainAxisAlignment.center,
+                  children: [
+                    for (var i = 0; i < steps; i++)
+                      Padding(
+                        padding: const EdgeInsets.symmetric(horizontal: 1),
+                        child: CinematicIcon(
+                          glyph: CinematicGlyph.flame,
+                          size: 16,
+                          accent: selected ? AppRoles.streak : a.textFaint,
+                          glowing: selected,
+                          framed: false,
+                        ),
+                      ),
+                  ],
+                ),
+              ),
+              const SizedBox(height: 6),
+              Text(
+                '$steps',
+                style: AppTypography.title(
+                  size: 24,
+                  weight: FontWeight.w900,
+                  color: selected ? chrome : a.text,
+                ),
+              ),
+              Text(
+                context.l10n
+                    .settingsScenes(steps)
+                    .replaceFirst('$steps', '')
+                    .trim(),
+                maxLines: 1,
+                overflow: TextOverflow.ellipsis,
+                style: AppTypography.body(
+                  size: 12,
+                  weight: FontWeight.w600,
+                  color: a.textSecondary,
+                ),
+              ),
+            ],
           ),
         ),
-      ],
+      ),
     );
   }
 }

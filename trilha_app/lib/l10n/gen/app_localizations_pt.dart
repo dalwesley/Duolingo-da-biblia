@@ -11691,8 +11691,11 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String settingsAutoAdvanceOn(int seconds) {
-    return 'Após acertar, segue em $seconds s';
+    return 'Nas cenas, ao acertar, a próxima pergunta abre sozinha em $seconds s.';
   }
+
+  @override
+  String get settingsAutoAdvancePreview => 'ASSIM FICA DEPOIS DE UM ACERTO';
 
   @override
   String settingsAutoAdvanceSeconds(int seconds) {
@@ -12000,6 +12003,12 @@ class AppLocalizationsPt extends AppLocalizations {
   String settingsStudyAttribution(String attribution) {
     return 'Estudo (Strong) — $attribution';
   }
+
+  @override
+  String get settingsStudySubtitle => 'O modo das cenas e o seu motivo.';
+
+  @override
+  String get settingsStudyTitle => 'Como você estuda';
 
   @override
   String get settingsSubscriptionActive => 'Assinatura ativa';

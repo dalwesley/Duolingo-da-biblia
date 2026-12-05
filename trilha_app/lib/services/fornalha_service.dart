@@ -474,7 +474,11 @@ class FornalhaService {
 /// servidor (functions/fornalha.js heatOf): dia com 2 de 3 acende 1 grau;
 /// domingo com 5 de 7 acende o 7º.
 class FornalhaWeek {
-  const FornalhaWeek({required this.day, required this.days});
+  const FornalhaWeek({
+    required this.day,
+    required this.days,
+    this.played = const [],
+  });
 
   static const maxHeat = 7;
   static const heatBonus = 10;
@@ -486,6 +490,10 @@ class FornalhaWeek {
   /// Segunda a domingo: aceso, apagado (jogou mal ou faltou) ou `null`
   /// (hoje ainda não jogado, ou dia que vem).
   final List<bool?> days;
+
+  /// Segunda a domingo: entrou na fornalha nesse dia (acendendo ou não).
+  /// Separa "jogou e apagou" de "faltou" na tira da semana.
+  final List<bool> played;
 
   int get heat => days.where((d) => d == true).length.clamp(0, maxHeat);
   bool get isSunday => weekdayOf(day) == 6;
@@ -505,6 +513,9 @@ class FornalhaWeek {
               : i == 6
               ? results[i]!.score >= sundayMin
               : dayLit(results[i]!.grid),
+      ],
+      played: [
+        for (var i = 0; i < 7; i++) i < results.length && results[i] != null,
       ],
     );
   }

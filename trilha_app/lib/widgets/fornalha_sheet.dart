@@ -543,6 +543,7 @@ class _FornalhaPanelState extends State<_FornalhaPanel>
                         const SizedBox(height: 8),
                         _Thermometer(
                           days: week?.days ?? List<bool?>.filled(7, null),
+                          played: week?.played ?? const [],
                           monday: FornalhaWeek.mondayOf(_day),
                           today: FornalhaWeek.weekdayOf(_day),
                           accent: accent,
@@ -730,6 +731,7 @@ class _SealedEmbers extends StatelessWidget {
 class _Thermometer extends StatelessWidget {
   const _Thermometer({
     required this.days,
+    this.played = const [],
     required this.monday,
     required this.today,
     required this.accent,
@@ -741,6 +743,10 @@ class _Thermometer extends StatelessWidget {
   final Animation<double>? pulse;
 
   final List<bool?> days;
+
+  /// Entrou nesse dia: apagado mas jogado fica marcado (brasa fria),
+  /// diferente de dia que faltou.
+  final List<bool> played;
   final String monday;
   final int today;
   final Color accent;
@@ -770,7 +776,7 @@ class _Thermometer extends StatelessWidget {
         final b = (math.sin(p.value * math.pi * 2 * 6) + 1) / 2;
         return DecoratedBox(
           decoration: BoxDecoration(
-            borderRadius: BorderRadius.circular(7),
+            borderRadius: BorderRadius.circular(8),
             boxShadow: [
               BoxShadow(
                 color: const Color(
@@ -791,17 +797,20 @@ class _Thermometer extends StatelessWidget {
     final state = i < days.length ? days[i] : null;
     final lit = state == true;
     final out = state == false;
+    // Jogou e não acendeu: brasa fria, marcada (não some como falta).
+    final tried = out && i < played.length && played[i];
+    final missed = out && !tried;
     final isToday = i == today && state == null;
     final sunday = i == 6;
     final name = letter
         .format(DateTime.parse('${FornalhaWeek.addDays(monday, i)}T12:00:00Z'))
         .toUpperCase();
+    const ember = Color(0xFFFF7A2F);
     return AnimatedContainer(
       duration: AppMotion.quick,
-      height: 26,
-      alignment: Alignment.center,
+      height: 30,
       decoration: BoxDecoration(
-        borderRadius: BorderRadius.circular(7),
+        borderRadius: BorderRadius.circular(8),
         gradient: lit
             ? LinearGradient(
                 begin: Alignment.bottomCenter,
@@ -810,34 +819,67 @@ class _Thermometer extends StatelessWidget {
                     ? const [Color(0xFF5B8CFF), Color(0xFFF2F8FF)]
                     : const [Color(0xFFFF5A1F), AppRoles.lamp],
               )
+            : tried
+            ? const LinearGradient(
+                begin: Alignment.bottomCenter,
+                end: Alignment.topCenter,
+                colors: [Color(0xFF8A3A12), Color(0xFF3A1E12)],
+              )
             : null,
-        color: lit
+        color: lit || tried
             ? null
-            : out
-            ? const Color(0xFF2A2522)
-            : ink.text.withValues(alpha: 0.08),
+            : isToday
+            ? accent.withValues(alpha: 0.16)
+            : missed
+            ? const Color(0xFF1E1A18)
+            : ink.text.withValues(alpha: 0.12),
         border: Border.all(
           color: isToday
-              ? accent.withValues(alpha: 0.9)
+              ? accent
+              : tried
+              ? ember.withValues(alpha: 0.7)
               : sunday && !lit && !out
               // O domingo é o prêmio da semana: azul antes de acender.
-              ? const Color(0xFF5B8CFF).withValues(alpha: 0.55)
-              : ink.text.withValues(alpha: lit ? 0 : 0.14),
-          width: isToday ? 1.4 : 1,
+              ? const Color(0xFF5B8CFF).withValues(alpha: 0.7)
+              : ink.text.withValues(alpha: lit ? 0 : (missed ? 0.1 : 0.24)),
+          width: isToday ? 1.6 : 1,
         ),
         boxShadow: lit
-            ? [BoxShadow(color: accent.withValues(alpha: 0.45), blurRadius: 8)]
+            ? [BoxShadow(color: accent.withValues(alpha: 0.5), blurRadius: 10)]
+            : isToday
+            ? [BoxShadow(color: accent.withValues(alpha: 0.3), blurRadius: 6)]
             : null,
       ),
-      child: Text(
-        name,
-        style: AppTypography.body(
-          size: 11,
-          weight: FontWeight.w800,
-          color: lit
-              ? const Color(0xFF2A1105)
-              : ink.text.withValues(alpha: out ? 0.35 : 0.6),
-        ),
+      child: Stack(
+        alignment: Alignment.center,
+        children: [
+          Text(
+            name,
+            style: AppTypography.body(
+              size: 12,
+              weight: FontWeight.w800,
+              color: lit
+                  ? const Color(0xFF2A1105)
+                  : tried
+                  ? const Color(0xFFFFD2A8)
+                  : isToday
+                  ? accent
+                  : ink.text.withValues(alpha: missed ? 0.3 : 0.75),
+            ),
+          ),
+          if (tried)
+            Positioned(
+              bottom: 3,
+              child: Container(
+                width: 4,
+                height: 4,
+                decoration: const BoxDecoration(
+                  color: ember,
+                  shape: BoxShape.circle,
+                ),
+              ),
+            ),
+        ],
       ),
     );
   }

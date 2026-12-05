@@ -17963,8 +17963,14 @@ abstract class AppLocalizations {
   /// No description provided for @settingsAutoAdvanceOn.
   ///
   /// In pt, this message translates to:
-  /// **'Após acertar, segue em {seconds} s'**
+  /// **'Nas cenas, ao acertar, a próxima pergunta abre sozinha em {seconds} s.'**
   String settingsAutoAdvanceOn(int seconds);
+
+  /// Settings: label over the live preview of the Continue button
+  ///
+  /// In pt, this message translates to:
+  /// **'ASSIM FICA DEPOIS DE UM ACERTO'**
+  String get settingsAutoAdvancePreview;
 
   /// No description provided for @settingsAutoAdvanceSeconds.
   ///
@@ -18445,6 +18451,18 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Estudo (Strong) — {attribution}'**
   String settingsStudyAttribution(String attribution);
+
+  /// No description provided for @settingsStudySubtitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'O modo das cenas e o seu motivo.'**
+  String get settingsStudySubtitle;
+
+  /// Settings: card with mode, intent and auto advance
+  ///
+  /// In pt, this message translates to:
+  /// **'Como você estuda'**
+  String get settingsStudyTitle;
 
   /// No description provided for @settingsSubscriptionActive.
   ///

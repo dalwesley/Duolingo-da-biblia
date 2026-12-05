@@ -957,24 +957,26 @@ class _WeekDemoState extends State<_WeekDemo>
                       : const [Color(0xFFFF5A1F), AppRoles.lamp],
                 )
               : null,
-          color: on ? null : ink.text.withValues(alpha: 0.08),
+          color: on ? null : ink.text.withValues(alpha: 0.12),
           border: Border.all(
             color: on
                 ? Colors.transparent
-                : ink.text.withValues(alpha: sunday ? 0.3 : 0.14),
+                : sunday
+                ? const Color(0xFF5B8CFF).withValues(alpha: 0.7)
+                : ink.text.withValues(alpha: 0.24),
           ),
           boxShadow: on
-              ? [BoxShadow(color: glow.withValues(alpha: 0.5), blurRadius: 10)]
+              ? [BoxShadow(color: glow.withValues(alpha: 0.6), blurRadius: 12)]
               : null,
         ),
         child: Text(
           name,
           style: AppTypography.body(
-            size: 11,
+            size: 12,
             weight: FontWeight.w800,
             color: on
                 ? const Color(0xFF2A1105)
-                : ink.text.withValues(alpha: 0.6),
+                : ink.text.withValues(alpha: 0.75),
           ),
         ),
       ),

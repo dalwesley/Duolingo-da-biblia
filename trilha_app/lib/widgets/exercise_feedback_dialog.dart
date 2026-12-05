@@ -17,6 +17,7 @@ import 'evidence_verse.dart';
 import 'immersive_background.dart';
 import 'question_report_sheet.dart';
 import 'anan_speech.dart';
+import 'auto_advance_sheet.dart';
 import 'ui_primitives.dart';
 
 /// Veredito do ato — painel na base, mesmo para acerto e erro.
@@ -186,11 +187,23 @@ class _ExerciseFeedbackDialogState extends State<ExerciseFeedbackDialog>
   }
 
   Future<void> _setAutoPref(bool on) async {
-    // Ligar de novo recomeça a contagem do zero.
-    setState(() => _held = false);
     if (on) {
+      // Ligar abre a folha (tempo + prévia); a contagem só começa, do zero
+      // e com o tempo escolhido, quando a folha fecha.
+      _auto.stop();
+      _auto.value = 0;
+      await AutoAdvancePrefs.instance.setEnabled(true);
+      if (!mounted) return;
+      setState(() => _held = true);
+      await showAutoAdvanceSheet(context);
+      if (!mounted || _advanced) return;
+      _auto.duration = AutoAdvancePrefs.instance.duration;
+      setState(() => _held = false);
       _auto.forward(from: 0);
-    } else {
+      return;
+    }
+    setState(() => _held = false);
+    {
       _auto.stop();
       _auto.value = 0;
     }
@@ -509,7 +522,7 @@ class _ExerciseFeedbackDialogState extends State<ExerciseFeedbackDialog>
                                           child: AnimatedBuilder(
                                             animation: _auto,
                                             builder: (context, _) =>
-                                                _CountdownRing(
+                                                AutoAdvanceRing(
                                                   progress: _auto.value,
                                                   total: _auto.duration!,
                                                 ),
@@ -602,11 +615,16 @@ class _ExerciseFeedbackDialogState extends State<ExerciseFeedbackDialog>
 }
 
 /// Cronômetro no canto do botão: anel que esvazia e os segundos que faltam.
-class _CountdownRing extends StatelessWidget {
+/// Público: a prévia dos ajustes usa o mesmo anel.
+class AutoAdvanceRing extends StatelessWidget {
   final double progress;
   final Duration total;
 
-  const _CountdownRing({required this.progress, required this.total});
+  const AutoAdvanceRing({
+    super.key,
+    required this.progress,
+    required this.total,
+  });
 
   @override
   Widget build(BuildContext context) {
