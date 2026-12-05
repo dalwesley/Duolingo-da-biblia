@@ -189,6 +189,9 @@ async function moderate(deps, caller, input) {
     return { emails: await emailsFor(auth, uids) };
   }
   if (action === 'ops') return insights.opsStatus(db);
+  if (action === 'funnelSocial') return insights.funnelSocial(db);
+  if (action === 'funnelPrivate') return insights.funnelPrivate(db);
+  if (action === 'engagement') return insights.engagement(db);
   if (action === 'advent') {
     return insights.adventStatus(db, String(input?.campaign || 'advento-2026'));
   }

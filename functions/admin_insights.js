@@ -388,4 +388,134 @@ async function timeline(db, auth, uid) {
   return { events };
 }
 
-module.exports = { recordWebhook, opsStatus, adventStatus, timeline, OPS_REF };
+
+/**
+ * Recortes sociais do Funil: quem está em Companhia (sala de 2), em grupo
+ * (sala de 3+), já jogou Desafio, ou entrou por convite. Só uids.
+ */
+async function funnelSocial(db) {
+  const [members, corners, refs] = await Promise.all([
+    db.collectionGroup('members').select().get(),
+    db.collection('corners').select('participantIds').get(),
+    db.collectionGroup('server').where('inviterUid', '!=', null).select('inviterUid').get().catch(() => null),
+  ]);
+  const rooms = new Map();
+  for (const d of members.docs) {
+    const room = d.ref.parent.parent;
+    if (!room || room.parent.id !== 'rooms') continue;
+    if (!rooms.has(room.id)) rooms.set(room.id, []);
+    rooms.get(room.id).push(d.id);
+  }
+  const pair = new Set();
+  const group = new Set();
+  for (const list of rooms.values()) {
+    for (const uid of list) (list.length >= 3 ? group : list.length === 2 ? pair : null)?.add(uid);
+  }
+  const duel = new Set();
+  for (const d of corners.docs) for (const uid of d.get('participantIds') || []) duel.add(uid);
+  const invited = [];
+  for (const d of refs?.docs || []) {
+    if (d.id === 'referral' && d.ref.parent.parent) invited.push(d.ref.parent.parent.id);
+  }
+  return { pair: [...pair], group: [...group], duel: [...duel], invited, invitedOk: !!refs };
+}
+
+/**
+ * Dados privados que o Funil e a página Conteúdo usam, resumidos: o painel
+ * não lê `users/{uid}/private/data` (só o dono lê). Nada pessoal sai daqui:
+ * só ajustes, contadores de acerto e dias das cenas.
+ */
+async function funnelPrivate(db) {
+  const snap = await db.collectionGroup('private')
+    .select('settings', 'answerCorrect', 'answerTotal', 'trailAnswerCorrect', 'trailAnswerTotal',
+      'domainAnswerCorrect', 'domainAnswerTotal', 'missionCompletedOn', 'companionCodes', 'authProvider', 'bibleReadingPlan', 'sceneExits')
+    .get();
+  const people = {};
+  const sum = (into, from) => {
+    for (const [k, v] of Object.entries(from || {})) into[k] = (into[k] || 0) + (Number(v) || 0);
+  };
+  const byType = { correct: {}, total: {} };
+  const byTrail = { correct: {}, total: {} };
+  const byDomain = { correct: {}, total: {} };
+  // Saída no meio da cena, já somada (sem uid): { cena: { people, times, acts } }.
+  const exits = {};
+  for (const d of snap.docs) {
+    if (d.id !== 'data' || d.ref.parent.parent?.parent?.id !== 'users') continue;
+    const uid = d.ref.parent.parent.id;
+    const st = d.get('settings') || {};
+    const done = Object.values(d.get('missionCompletedOn') || {}).filter((x) => typeof x === 'string');
+    const total = Object.values(d.get('answerTotal') || {}).reduce((a, b) => a + (Number(b) || 0), 0);
+    const correct = Object.values(d.get('answerCorrect') || {}).reduce((a, b) => a + (Number(b) || 0), 0);
+    people[uid] = {
+      push: st.notifications !== false,
+      dailyGoal: Number(st.dailyGoal) || 1,
+      lang: String(st.language || 'device'),
+      reminderHour: st.reminderHour == null ? null : Number(st.reminderHour),
+      streakGoal: Number(st.streakGoal) || 0,
+      intent: String(st.intent || ''),
+      companion: (d.get('companionCodes') || []).length > 0,
+      auth: String(d.get('authProvider') || ''),
+      readingPlan: d.get('bibleReadingPlan')?.active === true,
+      sceneDays: done.sort(),
+      acc: total ? correct / total : null,
+    };
+    sum(byType.correct, d.get('answerCorrect'));
+    sum(byType.total, d.get('answerTotal'));
+    sum(byTrail.correct, d.get('trailAnswerCorrect'));
+    sum(byTrail.total, d.get('trailAnswerTotal'));
+    sum(byDomain.correct, d.get('domainAnswerCorrect'));
+    sum(byDomain.total, d.get('domainAnswerTotal'));
+    for (const [k, v] of Object.entries(d.get('sceneExits') || {})) {
+      exits[k] ??= { people: 0, times: 0, acts: [] };
+      exits[k].people += 1;
+      exits[k].times += Number(v?.n) || 1;
+      if (v?.total) exits[k].acts.push(`${v.act}/${v.total}`);
+    }
+  }
+  return { people, byType, byTrail, byDomain, exits };
+}
+
+/** Engajamento social: Desafio, Fornalha, passes de trilha, convites. */
+async function engagement(db) {
+  const [corners, gifts, links, refs, days] = await Promise.all([
+    db.collection('corners').select('status', 'revenge', 'weekStart', 'forfeit').get(),
+    db.collection('trailGifts').select('month', 'redeemedAt', 'redeemedBy').get(),
+    db.collection('inviteLinks').select('uid').get(),
+    db.collectionGroup('server').where('inviterUid', '!=', null).select('inviterUid', 'rewardedAt').get().catch(() => null),
+    db.collection('fornalha').orderBy('day', 'desc').limit(14).select('day').get(),
+  ]);
+  const duel = { total: corners.size, byStatus: {}, revenge: 0, forfeit: 0, byWeek: {} };
+  for (const d of corners.docs) {
+    const st = String(d.get('status') || '?');
+    duel.byStatus[st] = (duel.byStatus[st] || 0) + 1;
+    if (d.get('revenge')) duel.revenge += 1;
+    if (d.get('forfeit') === true) duel.forfeit += 1;
+    const w = String(d.get('weekStart') || '');
+    if (w) duel.byWeek[w] = (duel.byWeek[w] || 0) + 1;
+  }
+  const gift = { total: gifts.size, redeemed: 0, byMonth: {} };
+  for (const d of gifts.docs) {
+    const m = String(d.get('month') || '?');
+    gift.byMonth[m] ??= { sent: 0, redeemed: 0 };
+    gift.byMonth[m].sent += 1;
+    if (d.get('redeemedAt') || d.get('redeemedBy')) {
+      gift.redeemed += 1;
+      gift.byMonth[m].redeemed += 1;
+    }
+  }
+  const invited = (refs?.docs || []).filter((d) => d.id === 'referral');
+  const invite = {
+    links: links.size,
+    inviters: new Set(invited.map((d) => d.get('inviterUid'))).size,
+    joined: invited.length,
+    rewarded: invited.filter((d) => d.get('rewardedAt')).length,
+    ok: !!refs,
+  };
+  const furnace = await Promise.all(days.docs.map(async (d) => {
+    const c = await d.ref.collection('players').count().get();
+    return { day: d.get('day') || d.id, players: c.data().count };
+  }));
+  return { duel, gift, invite, furnace };
+}
+
+module.exports = { recordWebhook, opsStatus, funnelSocial, funnelPrivate, engagement, adventStatus, timeline, OPS_REF };

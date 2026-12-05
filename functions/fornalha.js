@@ -39,7 +39,7 @@ const SUNDAY_MIN = 5;
 const MEDAL_SUNDAYS = 7;
 
 /** Passos por acerto: total e ranking da Caravana (igual ao app). */
-const STEPS_PER_CORRECT = 10;
+const STEPS_PER_CORRECT = 15;
 
 const caravan = require('./caravan');
 

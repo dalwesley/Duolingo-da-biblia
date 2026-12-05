@@ -210,10 +210,10 @@ test('ensureDays writes today and tomorrow once, then submit grades once', async
   assert.deepEqual([player.score, player.name], [2, 'Ana']);
   assert.equal(db.docs.get('fornalha/2026-12-02').players, 1);
   // 2 acertos = 20 passos no ranking do mês (registro do servidor).
-  assert.equal(r.steps, 20);
-  assert.equal(db.docs.get('users/u1/server/sceneSteps').scenes['fornalha:2026-12-02'].s, 20);
+  assert.equal(r.steps, 30);
+  assert.equal(db.docs.get('users/u1/server/sceneSteps').scenes['fornalha:2026-12-02'].s, 30);
   const row = db.docs.get('caravanScenes/2026-12/walkers/u1');
-  assert.deepEqual([row.scenes, row.steps, row.days], [0, 20, 0]);
+  assert.deepEqual([row.scenes, row.steps, row.days], [0, 30, 0]);
 
   // Segunda entrega: devolve a primeira, não regrava.
   const all = {};
@@ -252,7 +252,7 @@ test('Sunday: 7 questions, bonus by the week heat, 7 hot Sundays give the medal'
   day.questions.forEach((x, i) => { answers[x.id] = i === 0 ? 'b' : 'a'; });
   const r = await F.submit({ db, FieldValue: db.FieldValue, nowMs: now }, 'u1', { day: sunday, answers });
   // 6 acertos (60) + 7× (70).
-  assert.deepEqual([r.score, r.heat, r.bonus, r.steps, r.days], [6, 7, 70, 130, '1111111']);
+  assert.deepEqual([r.score, r.heat, r.bonus, r.steps, r.days], [6, 7, 70, 160, '1111111']);
   assert.deepEqual([r.hotSundays, r.medal], [7, true]);
   const player = db.docs.get(`fornalha/${sunday}/players/u1`);
   assert.deepEqual([player.heat, player.hotSundays, player.medal], [7, 7, true]);
@@ -275,6 +275,6 @@ test('Sunday with a missed day and few right: lower heat, hot Sundays reset', as
   day.questions.forEach((x, i) => { answers[x.id] = i < 4 ? 'a' : 'b'; });
   const r = await F.submit({ db, FieldValue: db.FieldValue, nowMs: now }, 'u2', { day: sunday, answers });
   // 5 dias acesos, domingo 4 de 7 não acende: 5× = 50 + 40 dos acertos.
-  assert.deepEqual([r.score, r.heat, r.bonus, r.steps, r.days], [4, 5, 50, 90, '0111110']);
+  assert.deepEqual([r.score, r.heat, r.bonus, r.steps, r.days], [4, 5, 50, 110, '0111110']);
   assert.deepEqual([r.hotSundays, r.medal], [0, false]);
 });
