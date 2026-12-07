@@ -298,7 +298,18 @@ class Exercise {
   }
 
   /// Cue exibido no topo (nunca o beat pedagógico, nunca o verbo repetido).
+  /// Ponte com nota de contexto (Observação): o segundo trecho não é
+  /// Escritura, é um rótulo ("Contexto") com texto nosso.
+  bool get bridgesContext {
+    final b = passageB;
+    if (passageA == null || b == null) return false;
+    return !RegExp(r'\d+\s*:\s*\d+|\s\d+$').hasMatch(b.ref.trim());
+  }
+
   String get displayCue {
+    if (bridgesContext && passageA!.ref.trim().isNotEmpty) {
+      return L10n.current.exerciseBridgeContextCue(passageA!.ref.trim());
+    }
     final candidates = <String>[
       if ((cue ?? '').trim().isNotEmpty) (cue ?? '').trim(),
       if (prompt.trim().isNotEmpty) prompt.trim(),

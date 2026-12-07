@@ -1,5 +1,6 @@
 import '../l10n/l10n_global.dart';
 import '../services/invite_deep_link_service.dart';
+import 'steps_rules.g.dart';
 
 /// Um companheiro de caminhada (accountability 1:1, não ranking).
 class WalkCompanion {
@@ -49,7 +50,7 @@ class WalkCompanion {
   static const milestones = [3, 7, 14, 30, 60, 100];
 
   /// Os dois ganham na jornada só se a dupla fechar os 7 dias (seg–dom).
-  static const weekTogetherBonusSteps = 50;
+  static const weekTogetherBonusSteps = StepsRules.bonusesCompanionWeek;
 
   const WalkCompanion({
     required this.code,

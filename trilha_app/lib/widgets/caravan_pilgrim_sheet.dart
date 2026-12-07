@@ -15,6 +15,7 @@ import '../theme/app_theme.dart';
 import 'act_feel.dart';
 import 'app_sheet.dart';
 import 'cinematic_icon.dart';
+import '../utils/app_glyphs.dart';
 import 'corner_profile_cta.dart';
 import 'pilgrim_profile_cover.dart';
 import 'profile_hero.dart' show ProfileHero;
@@ -356,8 +357,8 @@ class _VisitorProfileMirror extends StatelessWidget {
         ),
       if (showRanking)
         PilgrimStat(
-          glyph: CinematicGlyph.sneaker,
-          tone: AppRoles.lamp,
+          glyph: AppGlyphs.steps,
+          tone: AppGlyphs.stepsColor,
           value: profile.steps,
           label: l10n.pilgrimStatSteps,
         ),
@@ -555,7 +556,7 @@ class _SelfPreviewControls extends StatelessWidget {
             children: [
               const CinematicIcon(
                 glyph: CinematicGlyph.people,
-                size: 16,
+                size: AppMetrics.iconSm,
                 accent: AppRoles.presence,
                 framed: false,
               ),

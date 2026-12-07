@@ -91,16 +91,16 @@ class _AtmospherePainter extends CustomPainter {
   void paint(Canvas canvas, Size size) {
     final night = Color.lerp(
       AppColors.night,
-      const Color(0xFF0C1020),
+      const Color(0xFF10131C),
       (1 - state.voidDepth).clamp(0.0, 1.0),
     )!;
     canvas.drawRect(Offset.zero & size, Paint()..color = night);
 
     final skyTop = Color.lerp(
-      const Color(0xFF0A1010),
+      const Color(0xFF0B0F0F),
       Color.lerp(
-        const Color(0xFF1A3040),
-        const Color(0xFF2A4A50),
+        const Color(0xFF232F37),
+        const Color(0xFF334447),
         state.light * 0.5,
       )!,
       (state.light * 0.4 + state.spirit * 0.15).clamp(0.0, 1.0),
@@ -111,7 +111,7 @@ class _AtmospherePainter extends CustomPainter {
         ..shader = LinearGradient(
           begin: Alignment.topCenter,
           end: Alignment.bottomCenter,
-          colors: [skyTop, night, const Color(0xFF030208)],
+          colors: [skyTop, night, const Color(0xFF040307)],
           stops: const [0.0, 0.42, 1.0],
         ).createShader(Offset.zero & size),
     );
@@ -124,18 +124,18 @@ class _AtmospherePainter extends CustomPainter {
     if (horizon > 0.04) {
       final bandTop = size.height * (0.58 - state.land * 0.04);
       final waterColor = Color.lerp(
-        const Color(0xFF0E1C30),
-        const Color(0xFF163A58),
+        const Color(0xFF161D28),
+        const Color(0xFF253949),
         state.waters,
       )!;
       final landTint = Color.lerp(
         waterColor,
-        const Color(0xFF1A2E22),
+        const Color(0xFF1F2923),
         state.land * 0.7,
       )!;
       final lifeTint = Color.lerp(
         landTint,
-        const Color(0xFF1E3A2A),
+        const Color(0xFF24342B),
         (state.plants * 0.5 + state.fish * 0.2).clamp(0.0, 1.0),
       )!;
 

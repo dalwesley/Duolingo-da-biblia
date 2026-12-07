@@ -145,14 +145,8 @@ class _TrailSuggestionSheetState extends State<_TrailSuggestionSheet> {
                     ],
                   ),
                 ),
-                IconButton(
+                AppCloseButton(
                   onPressed: () => Navigator.of(context).pop(false),
-                  icon: CinematicIcon(
-                    glyph: CinematicGlyph.close,
-                    size: AppMetrics.iconMd,
-                    accent: a.textFaint,
-                    framed: false,
-                  ),
                 ),
               ],
             ),

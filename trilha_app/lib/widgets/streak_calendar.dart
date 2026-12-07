@@ -13,6 +13,7 @@ import '../utils/spiritual_growth.dart';
 import 'act_feel.dart';
 import 'cinematic_icon.dart';
 import 'profile_privacy.dart';
+import 'ui_primitives.dart';
 
 /// Sequência em calendário de chamas: o número grande com a chama viva, a
 /// meta em barra e o mês em grade — cada dia caminhado é uma chama, dias
@@ -225,7 +226,7 @@ class _StreakFlameCalendarState extends State<StreakFlameCalendar> {
           children: [
             CinematicIcon(
               glyph: CinematicGlyph.trophy,
-              size: 16,
+              size: AppMetrics.iconSm,
               accent: AppRoles.reward,
               framed: false,
             ),
@@ -518,35 +519,12 @@ class _GoalBar extends StatelessWidget {
     return Row(
       children: [
         Expanded(
-          child: Container(
-            height: 8,
-            decoration: BoxDecoration(
-              borderRadius: BorderRadius.circular(5),
-              color: a.progressTrack,
-            ),
-            alignment: Alignment.centerLeft,
-            child: TweenAnimationBuilder<double>(
-              tween: Tween(begin: 0, end: ratio),
-              duration: const Duration(milliseconds: 900),
-              curve: Curves.easeOutCubic,
-              builder: (context, t, _) => FractionallySizedBox(
-                widthFactor: math.max(t, ratio > 0 ? 0.04 : 0),
-                child: Container(
-                  decoration: BoxDecoration(
-                    borderRadius: BorderRadius.circular(5),
-                    gradient: LinearGradient(
-                      colors: [hot.withValues(alpha: 0.7), hot],
-                    ),
-                    boxShadow: [
-                      BoxShadow(
-                        color: hot.withValues(alpha: 0.5),
-                        blurRadius: 8,
-                      ),
-                    ],
-                  ),
-                ),
-              ),
-            ),
+          child: TweenAnimationBuilder<double>(
+            tween: Tween(begin: 0, end: ratio),
+            duration: const Duration(milliseconds: 900),
+            curve: Curves.easeOutCubic,
+            builder: (context, t, _) =>
+                AppProgressBar(value: t, color: hot, height: 8),
           ),
         ),
         const SizedBox(width: AppSpace.sm),
@@ -604,7 +582,7 @@ class _NavButton extends StatelessWidget {
         alignment: Alignment.center,
         child: CinematicIcon(
           glyph: glyph,
-          size: 14,
+          size: AppMetrics.chipIcon,
           accent: enabled ? a.text : a.textFaint.withValues(alpha: 0.4),
           framed: false,
         ),

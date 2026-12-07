@@ -3,105 +3,29 @@
   "lessonPlusGrantedBy": {"pt": "{name} liberou esta cena do Peregrino+ para você.", "en": "{name} unlocked this Peregrino+ scene for you.", "es": "{name} te liberó esta escena de Peregrino+.", "placeholders": {"name": "String"}},
   "lessonLoadError": {"pt": "Não foi possível carregar as perguntas desta cena. Tente de novo.", "en": "Couldn't load this scene's questions. Try again.", "es": "No se pudieron cargar las preguntas de esta escena. Inténtalo de nuevo."},
   "lessonDuration": {"pt": "~3 min", "en": "~3 min", "es": "~3 min", "description": "Duração estimada da cena"},
-  "lessonLampsLeft": {
-    "pt": "{count, plural, =0{As lâmpadas acabaram — cada erro apaga uma.} =1{Resta 1 lâmpada — cada erro apaga uma.} other{Restam {count} lâmpadas — cada erro apaga uma.}}",
-    "en": "{count, plural, =0{No lamps left — each mistake puts one out.} =1{1 lamp left — each mistake puts one out.} other{{count} lamps left — each mistake puts one out.}}",
-    "es": "{count, plural, =0{Se acabaron las lámparas — cada error apaga una.} =1{Queda 1 lámpara — cada error apaga una.} other{Quedan {count} lámparas — cada error apaga una.}}",
-    "placeholders": {"count": "int"},
-    "description": "Lâmpada = vida dentro da cena"
-  },
+  "lessonLampsLeft": {"pt": "{count, plural, =0{As lâmpadas acabaram — cada erro apaga uma.} =1{Resta 1 lâmpada — cada erro apaga uma.} other{Restam {count} lâmpadas — cada erro apaga uma.}}", "en": "{count, plural, =0{No lamps left — each mistake puts one out.} =1{1 lamp left — each mistake puts one out.} other{{count} lamps left — each mistake puts one out.}}", "es": "{count, plural, =0{Se acabaron las lámparas — cada error apaga una.} =1{Queda 1 lámpara — cada error apaga una.} other{Quedan {count} lámparas — cada error apaga una.}}", "placeholders": {"count": "int"}, "description": "Lâmpada = vida dentro da cena"},
   "lessonVerseFallback": {"pt": "Versículo", "en": "Verse", "es": "Versículo", "description": "Referência quando o versículo não tem referência"},
   "lessonBonus": {"pt": "Bônus", "en": "Bonus", "es": "Bonus"},
   "lessonBoss": {"pt": "Travessia", "en": "Crossing", "es": "Travesía", "description": "Cena de revisão de etapa (boss)"},
   "lessonPractice": {"pt": "Treino", "en": "Practice", "es": "Práctica"},
   "lessonInsightSubtitle": {"pt": "O que ficou", "en": "What stayed with you", "es": "Lo que quedó"},
-  "todayShareInsight": {
-    "pt": "Compartilhar esta frase",
-    "en": "Share this line",
-    "es": "Compartir esta frase",
-    "description": "CTA na placa Hoje: imagem da frase do dia"
-  },
-  "todaySharePostcard": {
-    "pt": "Compartilhar postal",
-    "en": "Share postcard",
-    "es": "Compartir postal",
-    "description": "CTA no slide do postal na placa Hoje; abre imagem (grátis) ou vídeo (Plus)"
-  },
-  "todayPostcardSlideHint": {
-    "pt": "Seu postal",
-    "en": "Your postcard",
-    "es": "Tu postal",
-    "description": "Rótulo do segundo slide do carrossel Hoje"
-  },
-  "todayShareNudgeMark": {
-    "pt": "Palavra",
-    "en": "Word",
-    "es": "Palabra",
-    "description": "Rótulo do Anan acima do convite para compartilhar"
-  },
-  "todayShareNudgeA": {
-    "pt": "Alguém perto de você precisa ouvir isso.",
-    "en": "Someone near you needs to hear this.",
-    "es": "Alguien cerca de ti necesita oír esto.",
-    "description": "Convite do Anan para compartilhar a frase (variante)"
-  },
-  "todayShareNudgeB": {
-    "pt": "Compartilhe a Palavra. Ela muda vidas.",
-    "en": "Share the Word. It changes lives.",
-    "es": "Comparte la Palabra. Cambia vidas.",
-    "description": "Convite do Anan para compartilhar a frase (variante)"
-  },
-  "todayShareNudgeC": {
-    "pt": "Leve essa frase a alguém hoje.",
-    "en": "Take this line to someone today.",
-    "es": "Lleva esta frase a alguien hoy.",
-    "description": "Convite do Anan para compartilhar a frase (variante)"
-  },
-  "lessonLifeEyebrow": {
-    "pt": "Prática de hoje",
-    "en": "Today's practice",
-    "es": "Práctica de hoy",
-    "description": "Fase IRL após o insight (dailyChallenge)"
-  },
-  "lessonLifeDone": {
-    "pt": "Marquei",
-    "en": "Done",
-    "es": "Hecho",
-    "description": "Check-in da prática IRL"
-  },
-  "lessonLifeLater": {
-    "pt": "Depois",
-    "en": "Later",
-    "es": "Después"
-  },
-  "lessonLifeSubtitle": {
-    "pt": "Viva o texto fora do app",
-    "en": "Live the text outside the app",
-    "es": "Vive el texto fuera de la app"
-  },
+  "todayShareInsight": {"pt": "Compartilhar esta frase", "en": "Share this line", "es": "Compartir esta frase", "description": "CTA na placa Hoje: imagem da frase do dia"},
+  "todaySharePostcard": {"pt": "Compartilhar postal", "en": "Share postcard", "es": "Compartir postal", "description": "CTA no slide do postal na placa Hoje; abre imagem (grátis) ou vídeo (Plus)"},
+  "todayPostcardSlideHint": {"pt": "Seu postal", "en": "Your postcard", "es": "Tu postal", "description": "Rótulo do segundo slide do carrossel Hoje"},
+  "todayShareNudgeMark": {"pt": "Palavra", "en": "Word", "es": "Palabra", "description": "Rótulo do Anan acima do convite para compartilhar"},
+  "todayShareNudgeA": {"pt": "Alguém perto de você precisa ouvir isso.", "en": "Someone near you needs to hear this.", "es": "Alguien cerca de ti necesita oír esto.", "description": "Convite do Anan para compartilhar a frase (variante)"},
+  "todayShareNudgeB": {"pt": "Compartilhe a Palavra. Ela muda vidas.", "en": "Share the Word. It changes lives.", "es": "Comparte la Palabra. Cambia vidas.", "description": "Convite do Anan para compartilhar a frase (variante)"},
+  "todayShareNudgeC": {"pt": "Leve essa frase a alguém hoje.", "en": "Take this line to someone today.", "es": "Lleva esta frase a alguien hoy.", "description": "Convite do Anan para compartilhar a frase (variante)"},
+  "lessonLifeEyebrow": {"pt": "Prática de hoje", "en": "Today's practice", "es": "Práctica de hoy", "description": "Fase IRL após o insight (dailyChallenge)"},
+  "lessonLifeDone": {"pt": "Marquei", "en": "Done", "es": "Hecho", "description": "Check-in da prática IRL"},
+  "lessonLifeLater": {"pt": "Depois", "en": "Later", "es": "Después"},
+  "lessonLifeSubtitle": {"pt": "Viva o texto fora do app", "en": "Live the text outside the app", "es": "Vive el texto fuera de la app"},
   "lessonFactsLabel": {"pt": "O que o texto diz", "en": "What the text says", "es": "Lo que dice el texto"},
   "lessonPassageTitle": {"pt": "Texto da cena", "en": "Scene text", "es": "Texto de la escena"},
-  "lessonStudyRefCta": {
-    "pt": "Estudar",
-    "en": "Study",
-    "es": "Estudiar",
-    "description": "Chip na referência do palco → Strong"
-  },
-  "lessonStrongTeachTitle": {
-    "pt": "Toque na referência",
-    "en": "Tap the reference",
-    "es": "Toca la referencia"
-  },
-  "lessonStrongTeachBody": {
-    "pt": "Abra Estudar no versículo do palco. Você vê a palavra no original — sem sair da cena.",
-    "en": "Open Study on the stage verse. You see the word in the original — without leaving the scene.",
-    "es": "Abre Estudiar en el versículo del escenario. Ves la palabra en el original — sin salir de la escena."
-  },
-  "lessonStrongTeachCta": {
-    "pt": "Abrir Estudar",
-    "en": "Open Study",
-    "es": "Abrir Estudiar"
-  },
+  "lessonStudyRefCta": {"pt": "Estudar", "en": "Study", "es": "Estudiar", "description": "Chip na referência do palco → Strong"},
+  "lessonStrongTeachTitle": {"pt": "Toque na referência", "en": "Tap the reference", "es": "Toca la referencia"},
+  "lessonStrongTeachBody": {"pt": "Abra Estudar no versículo do palco. Você vê a palavra no original — sem sair da cena.", "en": "Open Study on the stage verse. You see the word in the original — without leaving the scene.", "es": "Abre Estudiar en el versículo del escenario. Ves la palabra en el original — sin salir de la escena."},
+  "lessonStrongTeachCta": {"pt": "Abrir Estudar", "en": "Open Study", "es": "Abrir Estudiar"},
   "lessonQuestionProgress": {"pt": "Pergunta {current} de {total}", "en": "Question {current} of {total}", "es": "Pregunta {current} de {total}", "placeholders": {"current": "int", "total": "int"}},
   "lessonBackToQuestion": {"pt": "Voltar à pergunta", "en": "Back to question", "es": "Volver a la pregunta"},
   "lessonExitTitle": {"pt": "Sair da cena?", "en": "Leave the scene?", "es": "¿Salir de la escena?"},
@@ -109,24 +33,19 @@
   "lessonResumeToast": {"pt": "Continuando da pergunta {act} de {total}.", "en": "Picking up from question {act} of {total}.", "es": "Seguimos desde la pregunta {act} de {total}.", "placeholders": {"act": "int", "total": "int"}},
   "lessonExitBodyFresh": {"pt": "Você está na pergunta {act} de {total}. Se sair agora, começa de novo na próxima vez.", "en": "You're on question {act} of {total}. If you leave now, you'll start over next time.", "es": "Estás en la pregunta {act} de {total}. Si sales ahora, empiezas de nuevo la próxima vez.", "placeholders": {"act": "int", "total": "int"}},
   "lessonExitAnyway": {"pt": "Sair mesmo assim", "en": "Leave anyway", "es": "Salir de todos modos"},
-  "lessonIntroBossPulse": {
-    "pt": "{count, plural, =1{Travessia · 1 pergunta} other{Travessia · {count} perguntas}}",
-    "en": "{count, plural, =1{Crossing · 1 question} other{Crossing · {count} questions}}",
-    "es": "{count, plural, =1{Travesía · 1 pregunta} other{Travesía · {count} preguntas}}",
-    "placeholders": {"count": "int"}
-  },
+  "lessonIntroBossPulse": {"pt": "{count, plural, =1{Travessia · 1 pergunta} other{Travessia · {count} perguntas}}", "en": "{count, plural, =1{Crossing · 1 question} other{Crossing · {count} questions}}", "es": "{count, plural, =1{Travesía · 1 pregunta} other{Travesía · {count} preguntas}}", "placeholders": {"count": "int"}},
   "lessonListen": {"pt": "Ouvir o texto", "en": "Listen to the text", "es": "Escuchar el texto"},
   "lessonListenStop": {"pt": "Parar", "en": "Stop", "es": "Detener"},
-
   "exerciseTrue": {"pt": "Verdadeiro", "en": "True", "es": "Verdadero"},
   "exerciseFalse": {"pt": "Falso", "en": "False", "es": "Falso"},
   "exerciseTrueMark": {"pt": "V", "en": "T", "es": "V", "description": "Inicial de Verdadeiro no botão"},
   "exerciseFalseMark": {"pt": "F", "en": "F", "es": "F", "description": "Inicial de Falso no botão"},
   "exerciseNoteLabel": {"pt": "Contexto", "en": "Context", "es": "Contexto"},
+  "exerciseBridgeLink": {"pt": "O que liga os dois", "en": "What links the two", "es": "Lo que une a los dos"},
+  "exerciseBridgeContextCue": {"pt": "Diante disso, o que {ref} mostra?", "en": "Given this, what does {ref} show?", "es": "Ante esto, ¿qué muestra {ref}?", "placeholders": {"ref": "String"}},
   "exerciseHint": {"pt": "Dica", "en": "Hint", "es": "Pista"},
   "exerciseHintShowQuestion": {"pt": "Toque para ver a pergunta", "en": "Tap to see the question", "es": "Toca para ver la pregunta"},
   "exerciseHintShowHint": {"pt": "Toque para ver a dica", "en": "Tap to see the hint", "es": "Toca para ver la pista"},
-  "exerciseZoomStage": {"pt": "Ampliar texto", "en": "Enlarge text", "es": "Ampliar texto"},
   "exerciseZoomStage": {"pt": "Ampliar texto", "en": "Enlarge text", "es": "Ampliar texto"},
   "exerciseZoomSmaller": {"pt": "Diminuir letra", "en": "Smaller text", "es": "Letra más pequeña"},
   "exerciseZoomLarger": {"pt": "Aumentar letra", "en": "Larger text", "es": "Letra más grande"},
@@ -168,12 +87,7 @@
   "exerciseLabelQuestion": {"pt": "Pergunta", "en": "Question", "es": "Pregunta"},
   "exerciseCueOrder": {"pt": "Monte a sequência.", "en": "Build the sequence.", "es": "Arma la secuencia."},
   "exerciseCueMatch": {"pt": "Ligue cada par.", "en": "Link each pair.", "es": "Une cada par."},
-  "exerciseCueTap": {
-    "pt": "Toque o trecho que responde.",
-    "en": "Tap the passage that answers.",
-    "es": "Toca el pasaje que responde."
-  },
-
+  "exerciseCueTap": {"pt": "Toque o trecho que responde.", "en": "Tap the passage that answers.", "es": "Toca el pasaje que responde."},
   "feedbackFollow": {"pt": "Seguir.", "en": "Go on.", "es": "Sigue."},
   "feedbackTryAgain": {"pt": "Tente de novo.", "en": "Try again.", "es": "Inténtalo de nuevo."},
   "feedbackCheer1": {"pt": "Isso.", "en": "That's it.", "es": "Eso es."},
@@ -196,7 +110,6 @@
   "feedbackCorrect": {"pt": "Acertou", "en": "Correct", "es": "Acertaste"},
   "feedbackSeeRightWord": {"pt": "Veja a palavra certa", "en": "See the right word", "es": "Mira la palabra correcta"},
   "feedbackCorrection": {"pt": "{expected}, não {got}", "en": "{expected}, not {got}", "es": "{expected}, no {got}", "placeholders": {"expected": "String", "got": "String"}, "description": "Palavra certa, não a escolhida"},
-
   "reportTitle": {"pt": "Reportar", "en": "Report", "es": "Reportar"},
   "feedbackReportLabel": {"pt": "Reportar", "en": "Report", "es": "Reportar"},
   "reportIntro": {"pt": "Ajude a melhorar a trilha — erro teológico, interpretação, resposta ou texto.", "en": "Help improve the trail — theological error, interpretation, answer, or text.", "es": "Ayuda a mejorar la ruta — error teológico, interpretación, respuesta o texto."},
@@ -231,5 +144,24 @@
   "lessonGuideAnswersWord": {"pt": "Aqui você responde. Nesta, escolha a palavra certa e toque em Verificar.", "en": "Answer here. In this one, pick the right word and tap Check.", "es": "Aquí respondes. En esta, elige la palabra correcta y toca Comprobar.", "description": "Guia da cena, 1ª pergunta: as opções de resposta (palavra / completar)"},
   "lessonGuideAnswersClassify": {"pt": "Aqui você responde. Nesta, coloque cada item no grupo certo e toque em Verificar.", "en": "Answer here. In this one, put each item in the right group and tap Check.", "es": "Aquí respondes. En esta, pon cada elemento en el grupo correcto y toca Comprobar.", "description": "Guia da cena, 1ª pergunta: as opções de resposta (classificar)"},
   "lessonGuideAnswersChoice": {"pt": "Aqui você responde. Nesta, escolha uma das opções e toque em Verificar.", "en": "Answer here. In this one, pick one of the options and tap Check.", "es": "Aquí respondes. En esta, elige una de las opciones y toca Comprobar.", "description": "Guia da cena, 1ª pergunta: as opções de resposta (múltipla escolha e demais)"},
-  "lessonGuideHelp": {"pt": "Se travar, me dê um toque. Tenho uma pista e outras opções. E pista não apaga lâmpada.", "en": "If you get stuck, give me a tap. I have a hint and other options. And a hint doesn't cost a lamp.", "es": "Si te trabas, dame un toque. Tengo una pista y otras opciones. Y la pista no apaga lámpara.", "description": "Guia da cena, 1ª pergunta: o Anan, última fala"}
+  "lessonGuideHelp": {"pt": "Se travar, me dê um toque. Tenho uma pista e outras opções. E pista não apaga lâmpada.", "en": "If you get stuck, give me a tap. I have a hint and other options. And a hint doesn't cost a lamp.", "es": "Si te trabas, dame un toque. Tengo una pista y otras opciones. Y la pista no apaga lámpara.", "description": "Guia da cena, 1ª pergunta: o Anan, última fala"},
+  "lessonRateExtra": {"pt": "Cena extra · vale {pct}% dos passos", "en": "Extra scene · worth {pct}% of the steps", "es": "Escena extra · vale {pct}% de los pasos", "placeholders": {"pct": "int"}, "description": "Entrada da cena depois da meta do dia: quanto ela paga"},
+  "lessonRateReplay": {"pt": "Cena refeita · vale {pct}% dos passos", "en": "Replayed scene · worth {pct}% of the steps", "es": "Escena repetida · vale {pct}% de los pasos", "placeholders": {"pct": "int"}, "description": "Entrada da cena já feita neste modo: quanto ela paga"},
+  "lessonBonusValue": {"pt": "Bônus · valendo {steps} passos", "en": "Bonus · worth {steps} steps", "es": "Bonus · vale {steps} pasos", "placeholders": {"steps": "int"}},
+  "lessonStepsSceneTotal": {"pt": "{steps} passos na cena", "en": "{steps} steps in scene", "es": "{steps} pasos en la escena", "placeholders": {"steps": "int"}, "description": "Selo de passos do acerto: total da cena até aqui, pequeno ao lado"},
+  "lessonBonusMultiplierHint": {"pt": "Bônus ×{n}", "en": "Bonus ×{n}", "es": "Bonus ×{n}", "placeholders": {"n": "int"}, "description": "Card de acerto de primeira: o multiplicador da bônus subiu"},
+  "bonusIntroTitle": {"pt": "Pergunta bônus!", "en": "Bonus question!", "es": "¡Pregunta bonus!"},
+  "bonusIntroFirstTry": {"pt": "{n, plural, =1{1 acerto de primeira} other{{n} acertos de primeira}}", "en": "{n, plural, =1{1 first-try right} other{{n} first-try rights}}", "es": "{n, plural, =1{1 acierto a la primera} other{{n} aciertos a la primera}}", "placeholders": {"n": "int"}},
+  "bonusIntroStake": {"pt": "Valendo {steps} passos", "en": "Worth {steps} steps", "es": "Vale {steps} pasos", "placeholders": {"steps": "int"}, "description": "Selo da tela da bônus: quanto a pergunta vale cheia"},
+  "bonusIntroMath": {"pt": "{base} passos × {n}", "en": "{base} steps × {n}", "es": "{base} pasos × {n}", "placeholders": {"base": "int", "n": "int"}, "description": "Conta da bônus: base por acerto de primeira vezes acertos"},
+  "bonusIntroRight": {"pt": "Acertou +{steps}", "en": "Right +{steps}", "es": "Aciertas +{steps}", "placeholders": {"steps": "int"}},
+  "bonusIntroWrong": {"pt": "Errou +{steps}", "en": "Wrong +{steps}", "es": "Fallas +{steps}", "placeholders": {"steps": "int"}},
+  "bonusIntroPerfect": {"pt": "Cena perfeita! Tudo de primeira.", "en": "Perfect scene! All on the first try.", "es": "¡Escena perfecta! Todo a la primera."},
+  "bonusIntroTapToStart": {"pt": "Toque para começar", "en": "Tap to start", "es": "Toca para empezar"},
+  "bonusIntroRule": {"pt": "Acertou vale tudo. Errou, metade.", "en": "Right: you get it all. Wrong: half.", "es": "Aciertas: vale todo. Fallas: la mitad."},
+  "lessonStepsSoFar": {"pt": "+{steps} passos", "en": "+{steps} steps", "es": "+{steps} pasos", "placeholders": {"steps": "int"}},
+  "lessonPaceGoalMet": {"pt": "Meta cumprida! Amanhã suas cenas voltam a valer 100%.", "en": "Goal met! Tomorrow your scenes are back to 100%.", "es": "¡Meta cumplida! Mañana tus escenas vuelven a valer 100%."},
+  "lessonPaceReduced": {"pt": "Passou da meta: esta cena valeu {pct}%. Amanhã voltam a valer 100%.", "en": "Past your goal: this scene was worth {pct}%. Tomorrow they are back to 100%.", "es": "Pasaste la meta: esta escena valió {pct}%. Mañana vuelven a valer 100%.", "placeholders": {"pct": "int"}},
+  "bonusStepsUnit": {"pt": "passos", "en": "steps", "es": "pasos"},
+  "bonusEarnedLabel": {"pt": "Bônus da cena", "en": "Scene bonus", "es": "Bono de la escena"}
 }

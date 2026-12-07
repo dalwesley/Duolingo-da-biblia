@@ -82,6 +82,23 @@ enum PlusPerk {
     PlusPerk.groups => CinematicGlyph.home,
   };
 
+  /// Cor própria de cada benefício, para a lista não virar um bloco só
+  /// de dourado.
+  Color get accent => switch (this) {
+    PlusPerk.panorama => AppColors.accentBright,
+    PlusPerk.manyTrails => AppColors.glow,
+    PlusPerk.themeTrails => AppColors.sprout,
+    PlusPerk.season => AppColors.cedar,
+    PlusPerk.readingPlans => AppColors.orchid,
+    PlusPerk.reinforce => AppColors.coral,
+    PlusPerk.badge => AppColors.medalGold,
+    PlusPerk.recognition => AppColors.heart,
+    PlusPerk.postcards => AppColors.iceSoft,
+    PlusPerk.yearReview => AppColors.accentBright,
+    PlusPerk.giftTrail => AppColors.clay,
+    PlusPerk.groups => AppColors.medalDiamond,
+  };
+
   String title(AppLocalizations l10n) => switch (this) {
     PlusPerk.panorama => l10n.paywallPerkPanoramaTitle,
     PlusPerk.manyTrails => l10n.paywallPerkManyTrailsTitle,
@@ -217,11 +234,7 @@ class _PerkRow extends StatelessWidget {
           ? CrossAxisAlignment.start
           : CrossAxisAlignment.center,
       children: [
-        CinematicIcon(
-          glyph: perk.glyph,
-          size: iconSize,
-          accent: AppRoles.reward,
-        ),
+        PlusPerkIcon(perk: perk, size: iconSize),
         const SizedBox(width: AppSpace.md),
         Expanded(
           child: Column(
@@ -251,4 +264,17 @@ class _PerkRow extends StatelessWidget {
       ],
     );
   }
+}
+
+/// Ícone de benefício: o mesmo poço dos itens de Ajustes, na cor do
+/// benefício.
+class PlusPerkIcon extends StatelessWidget {
+  final PlusPerk perk;
+  final double size;
+
+  const PlusPerkIcon({super.key, required this.perk, required this.size});
+
+  @override
+  Widget build(BuildContext context) =>
+      CinematicIcon(glyph: perk.glyph, size: size, accent: perk.accent);
 }

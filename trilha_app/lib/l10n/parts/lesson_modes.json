@@ -332,26 +332,6 @@
     },
     "description": "Linha da tela de escolha de modo na oferta de Compreensão (40+ respostas, 90%+)"
   },
-  "modeStepsOf": {
-    "pt": "{n} de {count}",
-    "en": "{n} of {count}",
-    "es": "{n} de {count}",
-    "placeholders": {
-      "n": "int",
-      "count": "int"
-    },
-    "description": "Ao lado dos 3 pontos de modo na intro da cena"
-  },
-  "modeStepsSemantics": {
-    "pt": "{name}: leitura {n} de {count}",
-    "en": "{name}: reading {n} of {count}",
-    "es": "{name}: lectura {n} de {count}",
-    "placeholders": {
-      "name": "String",
-      "n": "int",
-      "count": "int"
-    }
-  },
   "modeExampleLabel": {
     "pt": "Exemplo · Gn 1:3",
     "en": "Example · Gen 1:3",
@@ -382,6 +362,106 @@
       "ordinal": "String",
       "tagline": "String",
       "status": "String"
+    }
+  },
+  "modeRuleShort": {
+    "pt": "Conclua um modo para liberar o próximo",
+    "en": "Finish a mode to unlock the next",
+    "es": "Completa un modo para desbloquear el siguiente"
+  },
+  "modeSementeShort": {
+    "pt": "Palavras, fatos e a ordem deles",
+    "en": "Words, facts and their order",
+    "es": "Palabras, hechos y su orden"
+  },
+  "modeCaminhadaShort": {
+    "pt": "Causas, contexto e o fio da história",
+    "en": "Causes, context and the story's thread",
+    "es": "Causas, contexto y el hilo de la historia"
+  },
+  "modeProfundezasShort": {
+    "pt": "O que revela de Deus e para você",
+    "en": "What it reveals of God and for you",
+    "es": "Lo que revela de Dios y para ti"
+  },
+  "layerSheetEyebrow": {
+    "pt": "Leituras desta cena",
+    "en": "Readings of this scene",
+    "es": "Lecturas de esta escena"
+  },
+  "layerWorthSteps": {
+    "pt": "até {steps} passos",
+    "en": "up to {steps} steps",
+    "es": "hasta {steps} pasos",
+    "placeholders": {"steps": "int"},
+    "description": "Folha de modos da cena: teto de passos da cena naquele modo"
+  },
+  "layerReplaySteps": {
+    "pt": "até {steps} passos",
+    "en": "up to {steps} steps",
+    "es": "hasta {steps} pasos",
+    "placeholders": {"steps": "int"},
+    "description": "Folha de modos: camada já feita, quanto rende refazer (35%); ícone de refazer ao lado indica a releitura"
+  },
+  "layerEarnedSteps": {
+    "pt": "Você ganhou {steps} passos nesta leitura.",
+    "en": "You earned {steps} steps in this reading.",
+    "es": "Ganaste {steps} pasos en esta lectura.",
+    "placeholders": {"steps": "int"}
+  },
+  "layerDone": {
+    "pt": "Lida",
+    "en": "Read",
+    "es": "Leída"
+  },
+  "layerOpen": {
+    "pt": "Aberta",
+    "en": "Open",
+    "es": "Abierta"
+  },
+  "layerLockedAfter": {
+    "pt": "Abre depois de {name}",
+    "en": "Opens after {name}",
+    "es": "Se abre después de {name}",
+    "placeholders": {
+      "name": "String"
+    }
+  },
+  "layerDescend": {
+    "pt": "Continuar em {name}",
+    "en": "Continue in {name}",
+    "es": "Continuar en {name}",
+    "placeholders": {
+      "name": "String"
+    }
+  },
+  "layerReplay": {
+    "pt": "Continuar em {name}",
+    "en": "Continue in {name}",
+    "es": "Continuar en {name}",
+    "placeholders": {
+      "name": "String"
+    }
+  },
+  "layerCount": {
+    "pt": "{done} de 3 leituras",
+    "en": "{done} of 3 readings",
+    "es": "{done} de 3 lecturas",
+    "placeholders": {
+      "done": "int"
+    }
+  },
+  "layerDeeperCta": {
+    "pt": "Ir mais a fundo",
+    "en": "Go further",
+    "es": "Ir más a fondo"
+  },
+  "layerDeeperHint": {
+    "pt": "A mesma cena, agora em {name}",
+    "en": "The same scene, now in {name}",
+    "es": "La misma escena, ahora en {name}",
+    "placeholders": {
+      "name": "String"
     }
   }
 }

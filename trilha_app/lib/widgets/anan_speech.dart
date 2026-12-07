@@ -335,7 +335,7 @@ class _HelpSeal extends StatelessWidget {
         return Container(
           padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
           decoration: BoxDecoration(
-            borderRadius: BorderRadius.circular(999),
+            borderRadius: BorderRadius.circular(AppRadii.pill),
             color: AnanSpeechBubble.fill,
             border: Border.all(color: AnanSpeechBubble.rim, width: 1.5),
             boxShadow: [
@@ -437,7 +437,8 @@ class AnanSpeechBubble extends StatelessWidget {
   static const defaultPadding = EdgeInsets.fromLTRB(22, 20, 22, 22);
 
   /// Papel do balão e as tintas sobre ele.
-  static const fill = Color(0xFFFFFFFF); // o branco do corpo do Anan
+  // Marfim: o branco puro ofuscava no céu escuro.
+  static const fill = Color(0xFFFFF8EC);
   static const ink = AppColors.text;
   static const muted = AppColors.textMuted;
   static const line = Color(0xFF7E96AE);

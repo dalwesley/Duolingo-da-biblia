@@ -1,9 +1,11 @@
 import 'package:flutter/material.dart';
 import '../data/trail_art.dart';
 import '../l10n/app_language.dart';
+import '../models/difficulty.dart';
 import '../models/trail.dart';
 import '../theme/app_theme.dart';
 import '../utils/appearance.dart';
+import '../utils/difficulty_visuals.dart';
 import '../utils/genesis_theme.dart';
 import '../utils/trail_progress.dart';
 import 'cinematic_icon.dart';
@@ -45,6 +47,13 @@ class TrailMapPath extends StatelessWidget {
   /// `null` = nenhuma pintura velada.
   final bool Function(String slug)? revealed;
 
+  /// Leituras (camadas) já feitas em cada cena — mostra "●●○" no cartão.
+  /// `null` = trilha sem camadas.
+  final List<String> Function(String slug)? layersFor;
+
+  /// Toque numa cena já feita (com camadas): abre a folha das leituras.
+  final void Function(String slug, String title, String eyebrow)? onDoneTap;
+
   const TrailMapPath({
     super.key,
     required this.missions,
@@ -62,6 +71,8 @@ class TrailMapPath extends StatelessWidget {
     this.onPlusTap,
     this.onLockedTap,
     this.revealed,
+    this.layersFor,
+    this.onDoneTap,
   });
 
   bool _completed(String slug) => completedMissions.contains(slug);
@@ -107,14 +118,23 @@ class TrailMapPath extends StatelessWidget {
     final completed = _completed(mission.slug);
     final unlocked = _unlocked(mission.slug);
     final current = unlocked && !completed;
+    final layers = layersFor?.call(mission.slug);
     final needsPlus = !completed && (plusLocked?.call(mission.slug) ?? false);
     final state = completed
         ? JourneyNodeState.completed
         : (current ? JourneyNodeState.current : JourneyNodeState.locked);
     final index = startGlobalIndex + i + 1;
     final roman = journeyRomanNumeral(index);
+    // Cor do modo mais fundo já lido (verde, coral, orquídea); sem
+    // camadas, a cor da trilha.
+    final modeTone = layers == null || layers.isEmpty
+        ? accent
+        : DifficultyVisuals.accentFor(
+            TrailDifficulty.fromId(layers.last) ?? TrailDifficulty.semente,
+          );
+    // Ícone e borda seguem o modo; a Travessia mantém a coroa amarela.
     final chrome = (current || completed)
-        ? (mission.isBoss ? AppRoles.reward : accent)
+        ? (mission.isBoss ? AppRoles.reward : modeTone)
         : null;
     final eyebrow = mission.isBoss
         ? context.l10n.trailMapCrossing
@@ -141,22 +161,29 @@ class TrailMapPath extends StatelessWidget {
         accent: accent,
         glow: glow,
         chrome: chrome,
+        // Barra no tom do modo, nunca o amarelo da Travessia.
+        meterColor: modeTone,
         // Fechada pela ordem e também paga: o toque é a compra, como o
         // status ("Só no Peregrino+") já diz.
         onTap: !unlocked && !(needsPlus && onPlusTap != null)
             ? (onLockedTap == null ? null : () => onLockedTap!(mission.slug))
             : needsPlus && onPlusTap != null
             ? () => onPlusTap!(mission.slug)
+            : completed && onDoneTap != null
+            ? () => onDoneTap!(mission.slug, mission.localizedTitle, eyebrow)
             : () => onMissionTap?.call(mission.slug),
         plusLocked: needsPlus,
         showMeter: true,
-        currentSubtitle: modeLabel == null
+        currentSubtitle: modeLabel == null || layers != null
             ? null
             : context.l10n.modeNamed(modeLabel!),
         done: completed ? 1 : 0,
         total: 1,
         statusLine: completed
-            ? context.l10n.trailsCleared
+            ? (layers == null
+                  ? context.l10n.trailsCleared
+                  : '${_dots(layers.length)}   '
+                        '${context.l10n.layerCount(layers.length)}')
             : needsPlus
             ? context.l10n.plusNoticeLockedHeader
             : (unlocked
@@ -168,4 +195,7 @@ class TrailMapPath extends StatelessWidget {
       ),
     );
   }
+
+  static String _dots(int n) =>
+      List.generate(3, (i) => i < n ? '●' : '○').join();
 }

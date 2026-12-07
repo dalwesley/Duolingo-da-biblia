@@ -10,6 +10,7 @@ import 'act_feel.dart';
 import 'app_sheet.dart';
 import 'cloud_mascot.dart';
 import 'cinematic_icon.dart';
+import '../utils/app_glyphs.dart';
 import 'pilgrim_profile_sections.dart';
 import 'postcard.dart';
 import 'ui_primitives.dart';
@@ -302,7 +303,7 @@ class PilgrimProfileTop extends StatelessWidget {
                                         text: pioneer
                                             ? l10n.pioneerBadge
                                             : l10n.pilgrimBadge,
-                                        glyph: CinematicGlyph.plus,
+                                        glyph: AppGlyphs.plus,
                                         accent: AppRoles.reward,
                                       ),
                                     if (supporter)
@@ -439,7 +440,7 @@ class _CoverButton extends StatelessWidget {
             children: [
               const CinematicIcon(
                 glyph: CinematicGlyph.pencil,
-                size: 14,
+                size: AppMetrics.chipIcon,
                 accent: Colors.white,
                 framed: false,
               ),
@@ -507,7 +508,7 @@ class _RankChip extends StatelessWidget {
         mainAxisSize: MainAxisSize.min,
         children: [
           CinematicIcon(
-            glyph: rank == 1 ? CinematicGlyph.crown : CinematicGlyph.podium,
+            glyph: rank == 1 ? AppGlyphs.travessia : CinematicGlyph.podium,
             size: 15,
             accent: ink,
             framed: false,
@@ -839,7 +840,7 @@ class _StatCell extends StatelessWidget {
             alignment: Alignment.center,
             child: CinematicIcon(
               glyph: stat.glyph,
-              size: 20,
+              size: AppMetrics.iconMd,
               accent: tone,
               framed: false,
             ),

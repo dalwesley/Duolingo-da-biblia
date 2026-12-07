@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:trilha_app/theme/app_colors.dart';
 import 'package:trilha_app/utils/appearance.dart';
 import 'package:trilha_app/utils/day_phase.dart';
 
@@ -63,9 +64,9 @@ void main() {
     expect(morning.onDark, isFalse);
     expect(afternoon.onDark, isTrue);
     expect(night.onDark, isTrue);
-    expect(morning.cardFill, const Color(0xFFF3F7FB));
-    expect(afternoon.cardFill, const Color(0xFF1E5287));
-    expect(night.cardFill, const Color(0xFF12243C));
+    expect(morning.cardFill, AppColors.cardMorning);
+    expect(afternoon.cardFill, AppColors.cardAfternoon);
+    expect(night.cardFill, AppColors.cardNight);
     expect(morning.text, const Color(0xFF0E1620));
     expect(morning.cardFill.computeLuminance(), greaterThan(0.7));
     expect(
@@ -74,11 +75,11 @@ void main() {
     );
     expect(
       DayPhaseHelper.backgroundGradient(DayPhase.morning).colors.first,
-      const Color(0xFFC5DFF5),
+      const Color(0xFFD3DEE7),
     );
     expect(
       DayPhaseHelper.backgroundGradient(DayPhase.afternoon).colors.first,
-      const Color(0xFF1A4E90),
+      const Color(0xFF3C526E),
     );
   });
 }

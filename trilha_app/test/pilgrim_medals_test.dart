@@ -22,7 +22,6 @@ Trail _trail(String slug, List<String> slugs) => Trail(
             title: s,
             intro: '',
             type: 'lesson',
-            stepsReward: 50,
             questions: const [],
           ),
       ],

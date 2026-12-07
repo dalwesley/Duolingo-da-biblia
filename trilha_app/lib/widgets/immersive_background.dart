@@ -186,17 +186,14 @@ class GlassCard extends StatelessWidget {
             ? tint!.withValues(alpha: 0.45)
             : style.cardBorder);
 
+    final lit = CardTopLightScope.on(context);
     final content = Container(
-      padding: padding,
+      padding: lit ? EdgeInsets.zero : padding,
       decoration: BoxDecoration(
         borderRadius: BorderRadius.circular(radius),
-        // Fill iluminado pela luz principal (véu de cima-esquerda).
-        gradient: LinearGradient(
-          begin: AppLight.keyFrom,
-          end: AppLight.keyTo,
-          colors: [Color.lerp(fill, Colors.white, 0.1)!, fill],
-          stops: const [0, 0.45],
-        ),
+        // Matte: flat fill, same tone as the bars. A white sheen made tall
+        // cards (the gradient spans the whole height) read grey.
+        color: fill,
         border: Border.all(
           color: edge,
           width: accent || tint != null || borderColor != null
@@ -209,7 +206,19 @@ class GlassCard extends StatelessWidget {
           tint: tint ?? borderColor,
         ),
       ),
-      child: child,
+      child: lit
+          ? ClipRRect(
+              borderRadius: BorderRadius.circular(
+                radius - AppMetrics.cardBorderWidth,
+              ),
+              child: Stack(
+                children: [
+                  ...CardTopLightScope.layers(style.place),
+                  Padding(padding: padding, child: child),
+                ],
+              ),
+            )
+          : child,
     );
 
     return _tappable(content);
@@ -331,4 +340,49 @@ class CardFilament extends StatelessWidget {
       ),
     );
   }
+}
+
+/// Liga, para os cards abaixo dela, a luz no topo na tinta do lugar:
+/// filete de ponta a ponta e um véu que vaza para dentro. Usada nas abas
+/// Bíblia, Juntos e Ajustes.
+class CardTopLightScope extends InheritedWidget {
+  const CardTopLightScope({super.key, required super.child});
+
+  static bool on(BuildContext context) =>
+      context.dependOnInheritedWidgetOfExactType<CardTopLightScope>() != null;
+
+  /// Camadas para um [Stack] já recortado pela borda do card.
+  static List<Widget> layers(Color tone) => [
+    Positioned(
+      left: 0,
+      right: 0,
+      top: 0,
+      height: 70,
+      child: IgnorePointer(
+        child: DecoratedBox(
+          decoration: BoxDecoration(
+            gradient: LinearGradient(
+              begin: Alignment.topCenter,
+              end: Alignment.bottomCenter,
+              colors: [
+                tone.withValues(alpha: 0.10),
+                tone.withValues(alpha: 0.03),
+                Colors.transparent,
+              ],
+              stops: const [0.0, 0.4, 1.0],
+            ),
+          ),
+        ),
+      ),
+    ),
+    Positioned(
+      left: 0,
+      right: 0,
+      top: 0,
+      child: IgnorePointer(child: CardFilament(color: tone)),
+    ),
+  ];
+
+  @override
+  bool updateShouldNotify(CardTopLightScope oldWidget) => false;
 }

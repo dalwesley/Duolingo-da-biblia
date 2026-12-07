@@ -9,7 +9,6 @@ Mission _m(String slug) => Mission(
   title: slug,
   intro: '',
   type: 'lesson',
-  stepsReward: 10,
   questions: const [],
 );
 

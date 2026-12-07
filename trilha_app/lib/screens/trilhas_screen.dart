@@ -20,6 +20,7 @@ import '../widgets/anan_speech.dart';
 import '../widgets/app_sheet.dart';
 import '../widgets/author_suggestion_sheet.dart';
 import '../widgets/cinematic_icon.dart';
+import '../widgets/icon_well.dart';
 import '../widgets/cloud_mascot.dart';
 import '../widgets/coming_soon_trails_card.dart';
 import '../widgets/home_brand_backdrop.dart';
@@ -37,6 +38,7 @@ import 'paywall_screen.dart';
 import 'realm_journey_screen.dart';
 import 'trail_map_screen.dart';
 import 'support_screen.dart';
+import '../utils/app_glyphs.dart';
 
 /// Seleção de trilhas — linhas por grupo, um card por caminho.
 class TrilhasScreen extends StatefulWidget {
@@ -920,7 +922,7 @@ class _PathCardState extends State<_PathCard> {
                 maxLines: 2,
                 overflow: TextOverflow.ellipsis,
                 style: AppTypography.display(
-                  size: 24,
+                  size: card.detailed ? 24 : 21,
                   color: ink.text,
                   height: 1.05,
                 ),
@@ -930,7 +932,7 @@ class _PathCardState extends State<_PathCard> {
               const SizedBox(width: AppSpace.xs),
               const CinematicIcon(
                 glyph: CinematicGlyph.plus,
-                size: 24,
+                size: AppMetrics.iconLg,
                 framed: false,
               ),
             ],
@@ -969,17 +971,14 @@ class _PathCardState extends State<_PathCard> {
     final footer = cleared
         ? Row(
             children: [
-              Container(
-                width: 20,
-                height: 20,
-                decoration: BoxDecoration(
-                  color: visuals.accent,
-                  shape: BoxShape.circle,
-                ),
-                child: const Icon(
-                  Icons.check_rounded,
-                  size: 14,
-                  color: Colors.white,
+              IconWell(
+                size: 20,
+                accent: visuals.accent,
+                child: const CinematicIcon(
+                  glyph: AppGlyphs.check,
+                  size: AppMetrics.chipIcon,
+                  accent: Colors.white,
+                  framed: false,
                 ),
               ),
               const SizedBox(width: AppSpace.xs),
@@ -1027,7 +1026,14 @@ class _PathCardState extends State<_PathCard> {
             locked: card.locked,
             featured: card.featured,
             animate: card.animate,
-            padding: const EdgeInsets.all(AppSpace.lg),
+            padding: card.detailed
+                ? const EdgeInsets.all(AppSpace.lg)
+                : const EdgeInsets.fromLTRB(
+                    AppSpace.md,
+                    AppSpace.md,
+                    AppSpace.md,
+                    AppSpace.md,
+                  ),
             child: card.detailed
                 // Dentro da porta: a descrição corre por baixo, na largura toda.
                 ? Column(
@@ -1069,10 +1075,11 @@ class _PathCardState extends State<_PathCard> {
                       ),
                     ],
                   )
+                // Na aba: compacto, uma linha de descrição e a seta à direita.
                 : Row(
                     children: [
                       icon,
-                      const SizedBox(width: AppSpace.lg),
+                      const SizedBox(width: AppSpace.md),
                       Expanded(
                         child: Column(
                           crossAxisAlignment: CrossAxisAlignment.start,
@@ -1082,14 +1089,30 @@ class _PathCardState extends State<_PathCard> {
                             const SizedBox(height: 2),
                             footer,
                             if (subtitle.isNotEmpty) ...[
-                              const SizedBox(height: AppSpace.sm),
-                              description(2),
-                            ],
-                            if (bar != null) ...[
-                              const SizedBox(height: AppSpace.sm),
-                              bar,
+                              const SizedBox(height: AppSpace.xs),
+                              description(1),
                             ],
                           ],
+                        ),
+                      ),
+                      const SizedBox(width: AppSpace.sm),
+                      Container(
+                        width: 36,
+                        height: 36,
+                        decoration: BoxDecoration(
+                          shape: BoxShape.circle,
+                          color: Colors.black.withValues(alpha: 0.35),
+                          border: Border.all(
+                            color: ink.text.withValues(alpha: 0.25),
+                          ),
+                        ),
+                        child: CinematicIcon(
+                          glyph: card.locked
+                              ? AppGlyphs.lock
+                              : AppGlyphs.forward,
+                          size: 18,
+                          accent: card.locked ? ink.textSecondary : ink.text,
+                          framed: false,
                         ),
                       ),
                     ],
@@ -1384,8 +1407,9 @@ class _NowPlayingStripState extends State<_NowPlayingStrip>
   @override
   Widget build(BuildContext context) {
     final a = Appearance.of(context);
-    final visuals = TrailVisuals.forTrail(widget.trail);
-    final accent = visuals.accent;
+    // Cartão "continuar" tem identidade própria (caminho, azul-luz): não
+    // repete glifo/cor do cartão de jornada logo abaixo (ex.: Bíblia).
+    const accent = AppColors.glow;
     final many = widget.openCount > 1;
     final label = many
         ? context.l10n.trailsOpenTitle
@@ -1435,6 +1459,37 @@ class _NowPlayingStripState extends State<_NowPlayingStrip>
               ),
               child: Stack(
                 children: [
+                  // Paisagem da trilha à direita, véu da esquerda para o texto.
+                  Positioned.fill(
+                    child: IgnorePointer(
+                      child: Image.asset(
+                        'assets/art/journey_${widget.trail.journey.name}.jpg',
+                        fit: BoxFit.cover,
+                        alignment: Alignment.centerRight,
+                        cacheWidth:
+                            (MediaQuery.sizeOf(context).width *
+                                    MediaQuery.devicePixelRatioOf(context))
+                                .round(),
+                        errorBuilder: (_, _, _) => const SizedBox.shrink(),
+                      ),
+                    ),
+                  ),
+                  Positioned.fill(
+                    child: IgnorePointer(
+                      child: DecoratedBox(
+                        decoration: BoxDecoration(
+                          gradient: LinearGradient(
+                            colors: [
+                              a.cardFill.withValues(alpha: 0.97),
+                              a.cardFill.withValues(alpha: 0.88),
+                              a.cardFill.withValues(alpha: 0.25),
+                            ],
+                            stops: const [0.0, 0.5, 1.0],
+                          ),
+                        ),
+                      ),
+                    ),
+                  ),
                   // Halo do glifo — luz da trilha vazando pelo canto.
                   Positioned(
                     left: -40,
@@ -1460,7 +1515,7 @@ class _NowPlayingStripState extends State<_NowPlayingStrip>
                     child: Row(
                       children: [
                         CinematicIcon(
-                          glyph: visuals.glyph,
+                          glyph: CinematicGlyph.path,
                           size: AppMetrics.iconHero,
                           accent: accent,
                           glowing: true,
@@ -1523,7 +1578,7 @@ class _NowPlayingStripState extends State<_NowPlayingStrip>
                                   child: DecoratedBox(
                                     decoration: BoxDecoration(
                                       shape: BoxShape.circle,
-                                      color: AppRoles.action,
+                                      color: accent,
                                     ),
                                   ),
                                 ),
@@ -1534,9 +1589,7 @@ class _NowPlayingStripState extends State<_NowPlayingStrip>
                                       shape: BoxShape.circle,
                                       boxShadow: [
                                         BoxShadow(
-                                          color: AppRoles.action.withValues(
-                                            alpha: 0.46,
-                                          ),
+                                          color: accent.withValues(alpha: 0.46),
                                           blurRadius: 18,
                                           spreadRadius: 2,
                                         ),
@@ -1552,7 +1605,7 @@ class _NowPlayingStripState extends State<_NowPlayingStrip>
                                   child: CinematicIcon(
                                     glyph: CinematicGlyph.forward,
                                     size: AppMetrics.iconMd,
-                                    accent: AppRoles.onAction,
+                                    accent: AppColors.primaryDark,
                                     framed: false,
                                   ),
                                 ),

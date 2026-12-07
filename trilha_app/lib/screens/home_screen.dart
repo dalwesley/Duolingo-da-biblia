@@ -26,6 +26,7 @@ import '../services/progress_service.dart';
 import '../services/remote_config_service.dart';
 import '../services/subscription_service.dart';
 import '../theme/app_theme.dart';
+import '../utils/app_glyphs.dart';
 import '../utils/appearance.dart';
 import '../utils/layout_utils.dart';
 import '../utils/plus_offers.dart';
@@ -908,7 +909,7 @@ class _HomeScreenState extends State<HomeScreen>
     // fica logo abaixo e as duas não podem se confundir.
     const tone = AppRoles.duel;
     return _MoreTile(
-      glyph: CinematicGlyph.sword,
+      glyph: AppGlyphs.desafio,
       title: context.l10n.cornerChallengeWith(first.isEmpty ? them : first),
       caption: caption,
       color: tone,

@@ -94,4 +94,20 @@ class BibleCanonicalGroups {
     }
     return null;
   }
+
+  /// Siglas do cânon na ordem (as mesmas dos JSON da Bíblia).
+  static const abbrevs = [
+    'gn', 'êx', 'lv', 'nm', 'dt', 'js', 'jz', 'rt', '1sm', '2sm', '1rs', //
+    '2rs', '1cr', '2cr', 'ed', 'ne', 'et', 'jó', 'sl', 'pv', 'ec', 'ct', //
+    'is', 'jr', 'lm', 'ez', 'dn', 'os', 'jl', 'am', 'ob', 'jn', 'mq', 'na', //
+    'hc', 'sf', 'ag', 'zc', 'ml', 'mt', 'mc', 'lc', 'jo', 'at', 'rm', '1co', //
+    '2co', 'gl', 'ef', 'fp', 'cl', '1ts', '2ts', '1tm', '2tm', 'tt', 'fm', //
+    'hb', 'tg', '1pe', '2pe', '1jo', '2jo', '3jo', 'jd', 'ap',
+  ];
+
+  /// Cor do gênero pela sigla; null se a sigla não for do cânon.
+  static Color? toneOfAbbrev(String abbrev) {
+    final i = abbrevs.indexOf(abbrev.toLowerCase());
+    return i < 0 ? null : toneOf(i);
+  }
 }

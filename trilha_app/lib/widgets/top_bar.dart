@@ -76,12 +76,19 @@ class TopBar extends StatelessWidget implements PreferredSizeWidget {
   /// Slot livre à direita (ex.: lâmpadas no treino). Ganha de [onTrailingTap].
   final Widget? trailing;
 
+  /// Widget no lugar do título (ex.: os passos da cena no gesto). O título
+  /// segue como rótulo de acessibilidade.
+  final Widget? center;
+
   /// Toque no título (ex.: trocar livro no leitor). Mostra um chevron.
   final VoidCallback? onTitleTap;
 
   /// Faixa dentro da barra, sob a linha do título (ex.: passos da cena).
   /// Só no modo [inline].
   final Widget? bottom;
+
+  /// [bottom] em linha própria, de borda a borda da barra (a barra cresce).
+  final bool bottomFull;
 
   const TopBar({
     super.key,
@@ -100,12 +107,14 @@ class TopBar extends StatelessWidget implements PreferredSizeWidget {
     this.showTrailingAvatar = false,
     this.chromeAccent,
     this.titleColor,
+    this.center,
     this.surface,
     this.onTrailingTap,
     this.trailingGlyph,
     this.trailing,
     this.onTitleTap,
     this.bottom,
+    this.bottomFull = false,
   });
 
   @override
@@ -146,12 +155,14 @@ class TopBar extends StatelessWidget implements PreferredSizeWidget {
               showTrailingAvatar: showTrailingAvatar,
               chromeAccent: mark,
               titleColor: titleColor,
+              center: center,
               surface: surface,
               onTrailingTap: onTrailingTap,
               trailingGlyph: trailingGlyph,
               trailing: trailing,
               onTitleTap: onTitleTap,
               bottom: bottom,
+              bottomFull: bottomFull,
             )
           : AppBar(
               primary: true,
@@ -264,8 +275,15 @@ class _InlineChrome extends StatelessWidget {
   final VoidCallback? onTrailingTap;
   final CinematicGlyph? trailingGlyph;
   final Widget? trailing;
+
+  /// Widget no lugar do título (ex.: os passos da cena no gesto). O título
+  /// segue como rótulo de acessibilidade.
+  final Widget? center;
   final VoidCallback? onTitleTap;
   final Widget? bottom;
+
+  /// [bottom] em linha própria, de borda a borda da barra (a barra cresce).
+  final bool bottomFull;
 
   const _InlineChrome({
     required this.appearance,
@@ -285,12 +303,14 @@ class _InlineChrome extends StatelessWidget {
     required this.showTrailingAvatar,
     required this.chromeAccent,
     this.titleColor,
+    this.center,
     this.surface,
     this.onTrailingTap,
     this.trailingGlyph,
     this.trailing,
     this.onTitleTap,
     this.bottom,
+    this.bottomFull = false,
   });
 
   @override
@@ -315,6 +335,19 @@ class _InlineChrome extends StatelessWidget {
         ),
         child: bottom == null
             ? row
+            : bottomFull
+            ? Column(
+                mainAxisSize: MainAxisSize.min,
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  row,
+                  const SizedBox(height: 6),
+                  Padding(
+                    padding: const EdgeInsets.symmetric(horizontal: 8),
+                    child: bottom!,
+                  ),
+                ],
+              )
             : Stack(
                 clipBehavior: Clip.none,
                 children: [
@@ -364,15 +397,17 @@ class _InlineChrome extends StatelessWidget {
           const SizedBox(width: 10),
         ],
         Expanded(
-          child: _TitleBlock(
-            title: title,
-            subtitle: subtitle,
-            personalGreeting: personalGreeting,
-            onDark: onDark,
-            onTap: onTitleTap,
-            surface: surface,
-            color: titleColor,
-          ),
+          child: center != null
+              ? Semantics(label: title, child: center)
+              : _TitleBlock(
+                  title: title,
+                  subtitle: subtitle,
+                  personalGreeting: personalGreeting,
+                  onDark: onDark,
+                  onTap: onTitleTap,
+                  surface: surface,
+                  color: titleColor,
+                ),
         ),
         if (trailing != null) ...[
           const SizedBox(width: 8),
@@ -436,7 +471,7 @@ class _MenuMark extends StatelessWidget {
       return IconWell(
         size: size,
         accent: accent,
-        child: Icon(icon, size: size * 0.48, color: accent),
+        child: Icon(icon, size: size * 0.48, color: Colors.white),
       );
     }
     return CinematicIcon(

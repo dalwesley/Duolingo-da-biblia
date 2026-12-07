@@ -85,12 +85,10 @@ class MainBottomNav extends StatelessWidget {
             constraints: const BoxConstraints(minHeight: 72),
             padding: const EdgeInsets.symmetric(vertical: 8),
             decoration: BoxDecoration(
-              color: style.navBarFill,
+              color: style.navBarFill.withValues(alpha: 1),
               borderRadius: BorderRadius.circular(AppMetrics.cardRadius),
-              border: Border.all(
-                color: style.navBarBorder,
-                width: AppMetrics.cardBorderWidth,
-              ),
+              // Same border as the TopBar: thin line, same fill.
+              border: Border.all(color: style.navBarBorder),
               boxShadow: AppMetrics.cardShadow(elevated: true),
             ),
             child: Row(
@@ -136,8 +134,8 @@ class MainBottomNav extends StatelessWidget {
                                     begin: Alignment.topCenter,
                                     end: Alignment.bottomCenter,
                                     colors: [
-                                      tone.withValues(alpha: active ? 0.32 : 0),
-                                      tone.withValues(alpha: active ? 0.12 : 0),
+                                      tone.withValues(alpha: active ? 0.19 : 0),
+                                      tone.withValues(alpha: active ? 0.07 : 0),
                                     ],
                                   ),
                                   borderRadius: BorderRadius.circular(

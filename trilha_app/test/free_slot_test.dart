@@ -28,7 +28,6 @@ Trail _trail(
             title: '$slug $n',
             intro: '',
             type: 'lesson',
-            stepsReward: 50,
             questions: [],
           ),
       ],

@@ -147,7 +147,6 @@ class _PromiseMapSheet extends StatelessWidget {
       title: l10n.promiseTrailMapReviewTitle(title),
       intro: l10n.promiseTrailMapReviewIntro,
       type: 'lesson',
-      stepsReward: 30,
       questions: const [],
     );
     await navigator.push(

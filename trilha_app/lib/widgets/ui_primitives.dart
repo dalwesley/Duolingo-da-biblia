@@ -60,7 +60,7 @@ class AppMetrics {
   static const avatarHero = 52.0;
 
   /// Espessura de borda dos painéis.
-  static const cardBorderWidth = 1.75;
+  static const cardBorderWidth = 2.5;
 
   /// Borda de destaque — amarelo do CTA por padrão (nunca ≤0.5: vira “dourado”).
   static Color accentBorder({double alpha = 0.85, Color? color}) =>
@@ -81,8 +81,14 @@ class AppMetrics {
     bool hardLip = false,
   }) => AppLight.shadow(elevated: elevated);
 
+  /// Lábio duro claro das placas secundárias — mesmo das placas de
+  /// resposta da cena; o lábio preto sumia sobre a página escura.
+  static List<BoxShadow> plateLip(AppearanceStyle a, Color fill) =>
+      accentGlow(color: Color.alphaBlend(a.text.withValues(alpha: 0.35), fill));
+
   /// Brilho do CTA ouro — o mesmo do botão do site
   /// (`0 12px 34px rgba(247,187,1,.26)`).
+  /// Jogo fosco: o "brilho" vira degrau sólido no tom escuro do botão.
   static List<BoxShadow> accentGlow({
     double blur = 34,
     double alpha = 0.26,
@@ -90,9 +96,11 @@ class AppMetrics {
     Color? color,
   }) => [
     BoxShadow(
-      color: (color ?? AppColors.accent).withValues(alpha: alpha),
-      blurRadius: blur,
-      offset: offset,
+      color: color == null
+          ? AppColors.accentDark
+          : Color.lerp(color, Colors.black, 0.35)!,
+      offset: const Offset(0, 4),
+      blurRadius: 0,
     ),
   ];
 }
@@ -160,11 +168,11 @@ class CopperCta extends StatefulWidget {
 
   /// Texto do botão: Nunito 700, espaçamento leve — como no site.
   static TextStyle labelStyle({double size = 16, Color? color}) =>
-      AppTypography.body(
+      AppTypography.title(
         size: size,
-        weight: FontWeight.w700,
+        weight: FontWeight.w800,
         color: color ?? AppColors.inkOnAccent,
-      ).copyWith(letterSpacing: 0.32, height: 1.1);
+      ).copyWith(letterSpacing: 0, height: 1.1);
 
   @override
   State<CopperCta> createState() => _CopperCtaState();
@@ -211,9 +219,9 @@ class _CopperCtaState extends State<CopperCta> {
     final child = AnimatedOpacity(
       duration: AppMotion.quick,
       opacity: 1,
-      child: AnimatedScale(
-        scale: _down ? 0.98 : 1,
-        duration: AppMotion.quick,
+      child: AnimatedSlide(
+        offset: Offset(0, _down && glow != null ? 0.06 : 0),
+        duration: const Duration(milliseconds: 60),
         child: Container(
           width: w.expanded ? double.infinity : null,
           constraints: BoxConstraints(
@@ -233,7 +241,7 @@ class _CopperCtaState extends State<CopperCta> {
                 : _fillGradient(w.progress!.clamp(0.0, 1.0)),
             border: off ? Border.all(color: a.insetBorder) : null,
             borderRadius: BorderRadius.circular(AppRadii.md),
-            boxShadow: glow,
+            boxShadow: _down ? null : glow,
           ),
           child: w.expanded && w.subtitle == null && w.leadingMark == null
               ? CtaEdgeRow(
@@ -503,7 +511,8 @@ class OutlineCta extends StatelessWidget {
               ? ink.withValues(alpha: enabled ? 0.14 : 0.08)
               : a.text.withValues(alpha: 0.04),
           borderRadius: BorderRadius.circular(AppRadii.md),
-          border: Border.all(color: border),
+          border: Border.all(color: border, width: 2),
+          boxShadow: enabled ? AppMetrics.plateLip(a, a.stageFill) : null,
         ),
         child: expanded
             ? CtaEdgeRow(
@@ -572,7 +581,11 @@ class GhostCta extends StatelessWidget {
   final Color? foreground;
   final Color? borderColor;
 
+  /// Hard bottom lip in this color, like [CopperCta]'s edge.
+  final Color? lipColor;
+
   const GhostCta({
+    this.lipColor,
     super.key,
     required this.label,
     this.onTap,
@@ -624,7 +637,12 @@ class GhostCta extends StatelessWidget {
           decoration: BoxDecoration(
             color: fill ?? (danger ? dangerFill : a.cardFillSoft),
             borderRadius: BorderRadius.circular(AppRadii.md),
-            border: Border.all(color: border),
+            border: Border.all(color: border, width: 2),
+            boxShadow: onTap == null
+                ? null
+                : (lipColor == null
+                      ? AppMetrics.plateLip(a, a.stageFill)
+                      : AppMetrics.accentGlow(color: lipColor)),
           ),
           child: CtaEdgeRow(
             lead: leading == null
@@ -673,36 +691,57 @@ class AppProgressBar extends StatelessWidget {
     final track = trackColor ?? a.progressTrack;
     final t = value.clamp(0.0, 1.0);
 
+    // Padrão da etapa da Caravana: trilho liso, preenchimento cheio e um
+    // ponto de luz onde o progresso está.
+    final knob = height + 6;
     return SizedBox(
-      height: height,
+      height: knob,
       width: double.infinity,
-      child: ClipRRect(
-        borderRadius: BorderRadius.circular(AppRadii.pill),
-        child: LayoutBuilder(
-          builder: (context, constraints) {
-            final fillWidth = constraints.maxWidth * t;
-            return Stack(
-              fit: StackFit.expand,
-              children: [
-                ColoredBox(color: track),
-                if (fillWidth > 0)
-                  Align(
-                    alignment: Alignment.centerLeft,
-                    child: SizedBox(
-                      width: fillWidth,
-                      height: height,
-                      child: DecoratedBox(
-                        decoration: BoxDecoration(
-                          borderRadius: BorderRadius.circular(AppRadii.pill),
-                          color: fill,
+      child: LayoutBuilder(
+        builder: (context, constraints) {
+          final w = constraints.maxWidth;
+          final fillWidth = w * t;
+          return Stack(
+            clipBehavior: Clip.none,
+            alignment: Alignment.centerLeft,
+            children: [
+              Container(
+                height: height,
+                decoration: BoxDecoration(
+                  color: track,
+                  borderRadius: BorderRadius.circular(AppRadii.pill),
+                ),
+              ),
+              if (fillWidth > 0)
+                Container(
+                  width: fillWidth,
+                  height: height,
+                  decoration: BoxDecoration(
+                    color: fill,
+                    borderRadius: BorderRadius.circular(AppRadii.pill),
+                  ),
+                ),
+              if (t > 0 && t < 1)
+                Positioned(
+                  left: (fillWidth - knob / 2).clamp(0.0, w - knob),
+                  child: Container(
+                    width: knob,
+                    height: knob,
+                    decoration: BoxDecoration(
+                      shape: BoxShape.circle,
+                      color: fill,
+                      boxShadow: [
+                        BoxShadow(
+                          color: fill.withValues(alpha: 0.7),
+                          blurRadius: 8,
                         ),
-                      ),
+                      ],
                     ),
                   ),
-              ],
-            );
-          },
-        ),
+                ),
+            ],
+          );
+        },
       ),
     );
   }
@@ -944,13 +983,16 @@ class SoftBadge extends StatelessWidget {
             ),
             const SizedBox(width: 4),
           ],
-          Text(
-            text,
-            style: AppTypography.body(
-              size: 12,
-              weight: FontWeight.w800,
-              color: ink,
-              height: 1,
+          Flexible(
+            child: Text(
+              text,
+              overflow: TextOverflow.ellipsis,
+              style: AppTypography.body(
+                size: 12,
+                weight: FontWeight.w800,
+                color: ink,
+                height: 1,
+              ),
             ),
           ),
         ],
@@ -1403,6 +1445,74 @@ class AppSpinner extends StatelessWidget {
       width: 18,
       height: 18,
       child: CircularProgressIndicator(color: color, strokeWidth: 2),
+    );
+  }
+}
+
+/// Close / dismiss button — the only one. Same glyph, size and colour on
+/// every sheet and screen. [onLight] for ivory plates, [onImage] for photos
+/// and dark atmospheres (white glyph on a soft disc).
+class AppCloseButton extends StatelessWidget {
+  final VoidCallback? onPressed;
+  final bool onImage;
+  final Color? color;
+  final String? tooltip;
+
+  const AppCloseButton({
+    super.key,
+    this.onPressed,
+    this.onImage = false,
+    this.color,
+    this.tooltip,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final a = Appearance.of(context);
+    final ink = color ?? (onImage ? Colors.white : a.textSecondary);
+    return IconButton(
+      tooltip: tooltip ?? MaterialLocalizations.of(context).closeButtonTooltip,
+      onPressed: onPressed ?? () => Navigator.of(context).maybePop(),
+      style: onImage
+          ? IconButton.styleFrom(
+              backgroundColor: Colors.black.withValues(alpha: 0.32),
+              fixedSize: const Size(40, 40),
+            )
+          : null,
+      icon: CinematicIcon(
+        glyph: CinematicGlyph.close,
+        size: AppMetrics.iconMd,
+        accent: ink,
+        framed: false,
+      ),
+    );
+  }
+}
+
+/// Steps reward — the only way to show "+N passos". Always glyph + number,
+/// in the reward colour. [label] overrides the text (already localised).
+class StepsReward extends StatelessWidget {
+  final int steps;
+  final String? label;
+  final bool solid;
+  final bool signed;
+
+  const StepsReward({
+    super.key,
+    required this.steps,
+    this.label,
+    this.solid = true,
+    this.signed = true,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final sign = signed && steps > 0 ? '+' : '';
+    return SoftBadge(
+      text: label ?? '$sign$steps',
+      glyph: CinematicGlyph.sneaker,
+      accent: AppRoles.reward,
+      solid: solid,
     );
   }
 }

@@ -26,6 +26,7 @@ import '../services/remote_config_service.dart';
 import '../services/sound_service.dart';
 import '../services/room_service.dart';
 import '../theme/app_theme.dart';
+import '../utils/difficulty_visuals.dart';
 import '../utils/store_rating_pace.dart';
 import '../utils/appearance.dart';
 import '../utils/day_phase.dart';
@@ -42,8 +43,8 @@ import '../models/corner_challenge.dart';
 import '../widgets/act_feel.dart';
 import '../widgets/companion_invite_prompt_sheet.dart';
 import '../widgets/cinematic_icon.dart';
+import '../utils/app_glyphs.dart';
 import '../widgets/cloud_mascot.dart';
-import '../widgets/commit_strip.dart';
 import '../widgets/confetti_overlay.dart';
 import '../widgets/immersive_background.dart';
 import '../widgets/invite_qr_sheet.dart';
@@ -132,8 +133,15 @@ class _CelebrationScreenState extends State<CelebrationScreen>
   bool _streakUp = false;
   bool _trailComplete = false;
   int _awardedSteps = 0;
+
+  /// Desconto da meta do dia no card de passos ("Além da meta · 50%").
+  String? _stepsLabel;
   bool _leaving = false;
   String? _medalLine;
+
+  /// Ritmo: a meta do dia fechou agora, ou a cena valeu menos por já ter
+  /// passado dela ("amanhã voltam a valer 100%").
+  String? _paceLine;
   CharacterSeal? _newSeal;
 
   /// Fala do Anan que mostra a escada dos modos a quem foi bem em
@@ -449,6 +457,7 @@ class _CelebrationScreenState extends State<CelebrationScreen>
   }
 
   /// Replay e tentativa sem lâmpadas: não gravam progresso da cena.
+  bool _paidAsReplay = false;
   bool get _noProgress => widget.isReplay || widget.failed;
 
   /// Mesma cena que acabou de passar pelas travas: nem progresso nem Plus
@@ -463,6 +472,37 @@ class _CelebrationScreenState extends State<CelebrationScreen>
           skipTrailLock: true,
           plusGateDone: true,
           fromSeasonWalk: widget.fromSeasonWalk,
+        ),
+      ),
+    );
+  }
+
+  /// Próxima leitura desta cena, aberta e ainda não feita — o convite
+  /// "Descer mais fundo". Só em trilha com camadas e cena bem-sucedida.
+  TrailDifficulty? _deeperLayer(ProgressService progress) {
+    if (widget.failed || !trailUsesDifficultyBank(widget.trailSlug)) {
+      return null;
+    }
+    return progress.nextSceneLayer(widget.trailSlug, widget.missionSlug);
+  }
+
+  /// A mesma cena, uma camada abaixo: só esta cena muda de leitura.
+  void _descend(TrailDifficulty d) {
+    if (_leaving) return;
+    _leaving = true;
+    ActHaptics.tap();
+    final progress = context.read<ProgressService>();
+    final trailMode = progress.difficultyForTrail(widget.trailSlug);
+    progress.pickSceneLayer(
+      widget.missionSlug,
+      d.id == trailMode ? null : d.id,
+    );
+    Navigator.of(context).pushReplacement(
+      MaterialPageRoute(
+        builder: (_) => LessonScreen(
+          missionSlug: widget.missionSlug,
+          skipTrailLock: true,
+          plusGateDone: true,
         ),
       ),
     );
@@ -568,9 +608,24 @@ class _CelebrationScreenState extends State<CelebrationScreen>
             widget.missionSlug,
             progress.completedMissions,
           );
-      _awardedSteps = _noProgress
-          ? (widget.steps * 0.35).round().clamp(5, widget.steps)
-          : widget.steps;
+      final sceneMode = progress.difficultyForScene(
+        widget.trailSlug,
+        widget.missionSlug,
+      );
+      _awardedSteps = progress.sceneAward(
+        widget.missionSlug,
+        widget.steps,
+        isReplay: _noProgress,
+        mode: sceneMode,
+      );
+      // Camada nova (outro modo) paga cheio: não é "Refeita · 35%".
+      _paidAsReplay =
+          widget.isReplay &&
+          progress.paysReplayRate(
+            widget.missionSlug,
+            isReplay: true,
+            mode: sceneMode,
+          );
       final postcardRef = widget.postcardRef;
       if (!widget.failed &&
           !_noProgress &&
@@ -617,15 +672,36 @@ class _CelebrationScreenState extends State<CelebrationScreen>
             total: widget.total,
             alsoComplete: {...CuratedTrails.linkedScenes(widget.missionSlug)},
             mode: trailUsesDifficultyBank(widget.trailSlug)
-                ? progress.difficultyForTrail(widget.trailSlug) ??
+                ? progress.difficultyForScene(
+                        widget.trailSlug,
+                        widget.missionSlug,
+                      ) ??
                       TrailDifficulty.semente.id
                 : null,
+            layerDone: !widget.failed,
             postcardRef: _newPostcard == null ? null : widget.postcardRef,
             chooseTrail: widget.choosesTrail ? widget.trailSlug : null,
           )
           .then((awarded) async {
             if (mounted && awarded > 0) {
               setState(() => _awardedSteps = awarded);
+            }
+            if (mounted && !_noProgress) {
+              final factor = progress.lastSceneGoalFactor;
+              final l10n = context.l10n;
+              if (factor < 1) {
+                setState(
+                  () => _stepsLabel = l10n.celebrationStatStepsPace(
+                    (factor * 100).round(),
+                  ),
+                );
+              }
+              final line = factor < 1
+                  ? null
+                  : progress.goalJustReached
+                  ? l10n.lessonPaceGoalMet
+                  : null;
+              if (line != null) setState(() => _paceLine = line);
             }
             if (mounted &&
                 !walkedBefore &&
@@ -1073,7 +1149,7 @@ class _CelebrationScreenState extends State<CelebrationScreen>
     if (widget.failed) return CinematicGlyph.lamp;
     final seal = _newSeal;
     if (seal != null) return seal.glyph;
-    if (widget.perfect) return CinematicGlyph.crown;
+    if (widget.perfect) return AppGlyphs.travessia;
     if (widget.isBoss) return CinematicGlyph.podium;
     return CinematicGlyph.check;
   }
@@ -1232,9 +1308,13 @@ class _CelebrationScreenState extends State<CelebrationScreen>
                         kicker: _kicker,
                         headline: _headline,
                         insight: (_hook?.hasEcho ?? false) ? null : _todayLine,
-                        medalLine: _medalLine,
+                        medalLine: _medalLine ?? _paceLine,
                         count: _countProgress,
                         awardedSteps: _awardedSteps,
+                        // Cena refeita paga 35%: o card diz, não esconde.
+                        stepsLabel: _paidAsReplay && !widget.failed
+                            ? context.l10n.celebrationStatStepsReplay
+                            : _stepsLabel,
                         streak: progress.streak,
                         streakFrom: _streakUp ? _streakBefore : null,
                         streakUp: _streakUp,
@@ -1453,6 +1533,22 @@ class _CelebrationScreenState extends State<CelebrationScreen>
                                           ),
                                         ],
                                       ],
+                                      if (_deeperLayer(progress)
+                                          case final deeper?) ...[
+                                        const SizedBox(height: 4),
+                                        TextCta(
+                                          label:
+                                              '${context.l10n.layerDeeperCta} · '
+                                              '${context.l10n.layerDeeperHint(deeper.labelPt)}',
+                                          leading: DifficultyVisuals.glyphFor(
+                                            deeper,
+                                          ),
+                                          color: DifficultyVisuals.accentFor(
+                                            deeper,
+                                          ),
+                                          onTap: () => _descend(deeper),
+                                        ),
+                                      ],
                                       if ((_trailComplete ||
                                               (_hook?.trailJustCompleted ??
                                                   false)) &&
@@ -1523,6 +1619,9 @@ class _HeroBeat extends StatelessWidget {
   final String? medalLine;
   final Animation<double> count;
   final int awardedSteps;
+
+  /// Rótulo do card de passos quando houve desconto (ex.: cena refeita).
+  final String? stepsLabel;
   final int streak;
 
   /// Sequência de ontem — quando subiu hoje, o número parte dela.
@@ -1556,6 +1655,7 @@ class _HeroBeat extends StatelessWidget {
     this.insight,
     this.medalLine,
     this.mascot,
+    this.stepsLabel,
   });
 
   /// Os blocos do herói, sem respiro entre eles: a tela de celebração os
@@ -1707,10 +1807,10 @@ class _HeroBeat extends StatelessWidget {
             children: [
               Expanded(
                 child: _StatCard(
-                  glyph: CinematicGlyph.path,
+                  glyph: AppGlyphs.steps,
                   value: '+$stepsShown',
-                  label: context.l10n.celebrationStatSteps,
-                  color: AppRoles.reward,
+                  label: stepsLabel ?? context.l10n.celebrationStatSteps,
+                  color: AppGlyphs.stepsColor,
                   dense: denseStats || compact,
                   claimScale: claimScale,
                 ),
@@ -1983,20 +2083,6 @@ class _TomorrowBeat extends StatelessWidget {
             ),
           ),
         ],
-        SizedBox(height: compact ? 10 : 16),
-        Text(
-          hook.promiseLine(reminderHour: reminderHour),
-          textAlign: TextAlign.center,
-          style: AppTypography.body(
-            size: 14,
-            weight: FontWeight.w800,
-            color: _CelebrationPlate.ink,
-          ),
-        ),
-        if (CommitStrip.visible(streak: streak, goal: goal)) ...[
-          SizedBox(height: compact ? 12 : 18),
-          CommitStrip(streak: streak, goal: goal),
-        ],
       ],
     );
   }
@@ -2046,20 +2132,6 @@ class _EchoBeat extends StatelessWidget {
             color: _CelebrationPlate.ink,
           ),
         ),
-        const SizedBox(height: 22),
-        Text(
-          hook.promiseLine(reminderHour: reminderHour),
-          textAlign: TextAlign.center,
-          style: AppTypography.body(
-            size: 16,
-            weight: FontWeight.w800,
-            color: _CelebrationPlate.ink,
-          ),
-        ),
-        if (CommitStrip.visible(streak: streak, goal: goal)) ...[
-          const SizedBox(height: 20),
-          CommitStrip(streak: streak, goal: goal),
-        ],
       ],
     );
   }

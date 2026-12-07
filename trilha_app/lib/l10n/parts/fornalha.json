@@ -10,9 +10,12 @@
     "es": "Lee antes de entrar"
   },
   "fornalhaIntroBody": {
-    "pt": "Um trecho e perguntas iguais para todo mundo hoje. Uma tentativa por pergunta, sem lâmpadas. Cada acerto vale 15 passos; 2 de 3 acendem o dia na sua fornalha de domingo.",
-    "en": "A passage and the same questions for everyone today. One shot per question, no lamps. Each right answer is worth 15 steps; 2 of 3 light today in your Sunday furnace.",
-    "es": "Un pasaje y las mismas preguntas para todos hoy. Una oportunidad por pregunta, sin lámparas. Cada acierto vale 15 pasos; 2 de 3 encienden el día en tu horno del domingo."
+    "pt": "As mesmas perguntas para todo mundo hoje. Uma chance por pergunta, sem lâmpadas. Cada acerto vale {steps} passos. Acerte 2 de 3 e o dia acende: seu multiplicador sobe 1×. Domingo vale dobro.",
+    "en": "The same questions for everyone today. One shot per question, no lamps. Each right answer is worth {steps} steps. Get 2 of 3 and the day lights up: your multiplier goes up 1×. Sunday counts double.",
+    "es": "Las mismas preguntas para todos hoy. Una oportunidad por pregunta, sin lámparas. Cada acierto vale {steps} pasos. Acierta 2 de 3 y el día se enciende: tu multiplicador sube 1×. El domingo vale doble.",
+    "placeholders": {
+      "steps": "int"
+    }
   },
   "fornalhaStart": {
     "pt": "Entrar na fornalha",
@@ -265,9 +268,9 @@
     "es": "Horno del domingo"
   },
   "fornalhaHotBody": {
-    "pt": "Você chegou com {heat}×. Acerte 5 de 7 para acender o 7º grau. Cada grau vale 10 passos de bônus.",
-    "en": "You arrived at {heat}×. Get 5 of 7 right to light the 7th degree. Each degree is worth 10 bonus steps.",
-    "es": "Llegaste con {heat}×. Acierta 5 de 7 para encender el 7.º grado. Cada grado vale 10 pasos de bono.",
+    "pt": "Você chegou com {heat}×. São 6 perguntas a 20 passos; acerte 4 e suba mais 1×. Depois vem a pergunta de fogo: vale 20 × o seu multiplicador. Errou? Leva metade.",
+    "en": "You arrived at {heat}×. 6 questions at 20 steps; get 4 right to go up 1× more. Then comes the fire question: worth 20 × your multiplier. Missed it? You keep half.",
+    "es": "Llegaste con {heat}×. Son 6 preguntas a 20 pasos; acierta 4 y sube 1× más. Después viene la pregunta de fuego: vale 20 × tu multiplicador. ¿Fallaste? Te llevas la mitad.",
     "placeholders": {
       "heat": "int"
     }
@@ -316,14 +319,14 @@
     "es": "El Horno de hoy está encendido"
   },
   "notifFornalhaBody": {
-    "pt": "As mesmas perguntas para todo mundo. Cada acerto esquenta seu domingo.",
-    "en": "The same questions for everyone. Each right answer heats your Sunday.",
-    "es": "Las mismas preguntas para todos. Cada acierto calienta tu domingo."
+    "pt": "As mesmas perguntas para todo mundo. Cada dia aceso sobe seu multiplicador.",
+    "en": "The same questions for everyone. Every day you light raises your multiplier.",
+    "es": "Las mismas preguntas para todos. Cada día encendido sube tu multiplicador."
   },
   "fornalhaBonus": {
-    "pt": "+{bonus} passos da temperatura",
-    "en": "+{bonus} steps from the heat",
-    "es": "+{bonus} pasos de la temperatura",
+    "pt": "🔥 Pergunta de fogo: +{bonus} passos",
+    "en": "🔥 Fire question: +{bonus} steps",
+    "es": "🔥 Pregunta de fuego: +{bonus} pasos",
     "placeholders": {
       "bonus": "int"
     }
@@ -363,9 +366,9 @@
     "es": "Encender el domingo"
   },
   "fornalhaIntroShort": {
-    "pt": "3 perguntas por dia. Acerte 2 e o dia acende.",
-    "en": "3 questions a day. Get 2 right and the day lights up.",
-    "es": "3 preguntas al día. Acierta 2 y el día se enciende."
+    "pt": "3 perguntas por dia. Acerte 2 e o dia acende: +1×.",
+    "en": "3 questions a day. Get 2 right and the day lights up: +1×.",
+    "es": "3 preguntas al día. Acierta 2 y el día se enciende: +1×."
   },
   "fornalhaDayLine": {
     "pt": "{ref} · acerte 2 de 3",
@@ -376,19 +379,19 @@
     }
   },
   "fornalhaSundayLine": {
-    "pt": "7 perguntas. Acerte 5 e acenda o 7º grau.",
-    "en": "7 questions. Get 5 right to light the 7th degree.",
-    "es": "7 preguntas. Acierta 5 y enciende el 7.º grado."
+    "pt": "6 perguntas e a pergunta de fogo. Domingo vale dobro.",
+    "en": "6 questions and the fire question. Sunday counts double.",
+    "es": "6 preguntas y la pregunta de fuego. El domingo vale doble."
   },
   "fornalhaSundayLabel": {
-    "pt": "Cada dia aceso esquenta o domingo",
-    "en": "Every day you light heats up Sunday",
-    "es": "Cada día encendido calienta el domingo"
+    "pt": "Cada dia aceso: +1×. Domingo vale dobro.",
+    "en": "Each lit day: +1×. Sunday counts double.",
+    "es": "Cada día encendido: +1×. El domingo vale doble."
   },
   "fornalhaSundayLabelHot": {
-    "pt": "O calor que a semana trouxe",
-    "en": "The heat your week brought",
-    "es": "El calor que trajo la semana"
+    "pt": "Seu multiplicador da semana",
+    "en": "Your multiplier this week",
+    "es": "Tu multiplicador de la semana"
   },
   "fornalhaIntroHeadline": {
     "pt": "Você aguenta o calor?",
@@ -406,9 +409,9 @@
     "es": "Cada día, un pasaje nuevo y las mismas preguntas para todos."
   },
   "fornalhaIntroLeadHot": {
-    "pt": "Domingo a fornalha queima mais: 7 perguntas, as mesmas para todo mundo.",
-    "en": "On Sunday the furnace burns hottest: 7 questions, the same for everyone.",
-    "es": "El domingo el horno arde más: 7 preguntas, las mismas para todos."
+    "pt": "Domingo vale dobro: 6 perguntas e a pergunta de fogo, as mesmas para todo mundo.",
+    "en": "Sunday counts double: 6 questions and the fire question, the same for everyone.",
+    "es": "El domingo vale doble: 6 preguntas y la pregunta de fuego, las mismas para todos."
   },
   "fornalhaStakesLabel": {
     "pt": "O que está em jogo",
@@ -451,9 +454,9 @@
     "es": "7×"
   },
   "fornalhaStakeSundayCaption": {
-    "pt": "a semana inteira acesa",
-    "en": "your whole week lit",
-    "es": "toda tu semana encendida"
+    "pt": "multiplicador máximo da semana",
+    "en": "top multiplier of the week",
+    "es": "multiplicador máximo de la semana"
   },
   "fornalhaAct2FirstDay": {
     "pt": "Acenda o primeiro dia",
@@ -461,9 +464,9 @@
     "es": "Enciende tu primer día"
   },
   "fornalhaAct2Lit": {
-    "pt": "{count, plural, =1{1 dia aceso. Vamos aumentar?} other{{count} dias acesos. Vamos aumentar?}}",
-    "en": "{count, plural, =1{1 day lit. Turn it up?} other{{count} days lit. Turn it up?}}",
-    "es": "{count, plural, =1{1 día encendido. ¿Lo subimos?} other{{count} días encendidos. ¿Lo subimos?}}",
+    "pt": "Você está em {count}×. Vamos aumentar?",
+    "en": "You're at {count}×. Turn it up?",
+    "es": "Estás en {count}×. ¿Lo subimos?",
     "placeholders": {
       "count": "int"
     }
@@ -504,19 +507,22 @@
     }
   },
   "fornalhaStakeStepsDetail": {
-    "pt": "No seu total e na Caravana.",
-    "en": "Into your total and the Caravan.",
-    "es": "En tu total y en la Caravana."
+    "pt": "No seu total e na Caravana. Domingo vale dobro.",
+    "en": "Into your total and the Caravan. Sunday counts double.",
+    "es": "En tu total y en la Caravana. El domingo vale doble."
   },
   "fornalhaStakeDayDetail": {
-    "pt": "Acerte 2 das 3 perguntas.",
-    "en": "Get 2 of the 3 questions right.",
-    "es": "Acierta 2 de las 3 preguntas."
+    "pt": "Acerte 2 das 3 perguntas: +1×. Errou as 3: −1×.",
+    "en": "Get 2 of the 3 right: +1×. Miss all 3: −1×.",
+    "es": "Acierta 2 de las 3: +1×. Fallas las 3: −1×."
   },
   "fornalhaStakeSundayDetail": {
-    "pt": "Domingo vale até +70 passos.",
-    "en": "Sunday is worth up to +70 steps.",
-    "es": "El domingo vale hasta +70 pasos."
+    "pt": "Domingo, a pergunta de fogo vale {fire} × o seu multiplicador.",
+    "en": "On Sunday the fire question is worth {fire} × your multiplier.",
+    "es": "El domingo, la pregunta de fuego vale {fire} × tu multiplicador.",
+    "placeholders": {
+      "fire": "int"
+    }
   },
   "fornalhaEshHello": {
     "pt": "Sou o Esh, o fogo que caminhava com o povo no deserto. Aqui não tem lâmpada nem segunda chance.",
@@ -533,9 +539,12 @@
     }
   },
   "fornalhaStakePerRight": {
-    "pt": "+15 passos por acerto",
-    "en": "+15 steps per right answer",
-    "es": "+15 pasos por acierto"
+    "pt": "+{steps} passos por acerto",
+    "en": "+{steps} steps per right answer",
+    "es": "+{steps} pasos por acierto",
+    "placeholders": {
+      "steps": "int"
+    }
   },
   "fornalhaDoneLit": {
     "pt": "Dia aceso",
@@ -571,5 +580,51 @@
     "placeholders": {
       "time": "String"
     }
+  },
+  "fornalhaStakePerRightHot": {
+    "pt": "+{steps} passos por acerto · fogo vale {fire} × multiplicador",
+    "en": "+{steps} steps per right answer · fire is worth {fire} × multiplier",
+    "es": "+{steps} pasos por acierto · el fuego vale {fire} × multiplicador",
+    "placeholders": {
+      "steps": "int",
+      "fire": "int"
+    }
+  },
+  "fornalhaCardTest": {
+    "pt": "Teste seu conhecimento.\n{count} perguntas. Uma chance.",
+    "en": "Test what you know.\n{count} questions. One shot.",
+    "es": "Pon a prueba lo que sabes.\n{count} preguntas. Una oportunidad.",
+    "placeholders": {
+      "count": "int"
+    }
+  },
+  "fornalhaCardTestHot": {
+    "pt": "Teste seu conhecimento.\n6 perguntas e a pergunta de fogo. Uma chance.",
+    "en": "Test what you know.\n6 questions and the fire question. One shot.",
+    "es": "Pon a prueba lo que sabes.\n6 preguntas y la pregunta de fuego. Una oportunidad."
+  },
+  "fornalhaFireKicker": {
+    "pt": "PERGUNTA DE FOGO",
+    "en": "FIRE QUESTION",
+    "es": "PREGUNTA DE FUEGO"
+  },
+  "fornalhaFireValue": {
+    "pt": "Valendo {x}× · {steps} passos",
+    "en": "Worth {x}× · {steps} steps",
+    "es": "Vale {x}× · {steps} pasos",
+    "placeholders": {
+      "x": "int",
+      "steps": "int"
+    }
+  },
+  "fornalhaFireHalf": {
+    "pt": "Errou? Leva metade.",
+    "en": "Miss it? You keep half.",
+    "es": "¿Fallas? Te llevas la mitad."
+  },
+  "fornalhaStakeStepsValueHot": {
+    "pt": "+20",
+    "en": "+20",
+    "es": "+20"
   }
 }

@@ -144,11 +144,7 @@ class _QuestRow extends StatelessWidget {
                   framed: false,
                 )
               else
-                CountBadge(
-                  '+${q.stepsReward}',
-                  filled: true,
-                  color: AppRoles.reward,
-                ),
+                StepsReward(steps: q.stepsReward),
             ],
           ),
         ),

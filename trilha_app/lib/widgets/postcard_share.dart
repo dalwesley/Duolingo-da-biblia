@@ -324,7 +324,7 @@ class _Chip extends StatelessWidget {
   Widget build(BuildContext context) => DecoratedBox(
     decoration: BoxDecoration(
       color: const Color(0x33000000),
-      borderRadius: BorderRadius.circular(99),
+      borderRadius: BorderRadius.circular(AppRadii.pill),
       border: Border.all(color: AppRoles.reward.withValues(alpha: 0.6)),
     ),
     child: Padding(
@@ -628,14 +628,11 @@ Future<void> sharePostcardFlow(BuildContext context, Postcard postcard) async {
                       style: AppTypography.title(size: 17, color: ink),
                     ),
                     const SizedBox(height: AppSpace.md),
-                    ClipRRect(
-                      borderRadius: BorderRadius.circular(4),
-                      child: LinearProgressIndicator(
-                        value: value,
-                        minHeight: 6,
-                        color: AppRoles.reward,
-                        backgroundColor: ink.withValues(alpha: 0.15),
-                      ),
+                    AppProgressBar(
+                      value: value,
+                      height: 6,
+                      color: AppRoles.reward,
+                      trackColor: ink.withValues(alpha: 0.15),
                     ),
                   ],
                 ),

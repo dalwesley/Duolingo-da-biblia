@@ -1,3 +1,4 @@
+import '../utils/app_glyphs.dart';
 import 'dart:async';
 import 'dart:math';
 
@@ -196,6 +197,20 @@ class _FornalhaScreenState extends State<FornalhaScreen>
 
   Exercise get _exercise => _exercises[_index];
 
+  /// Domingo: a 7ª pergunta é a de fogo (vale 20 × o multiplicador).
+  bool get _isFireQuestion =>
+      (_fornalha?.sunday ?? false) &&
+      _exercises.length > FornalhaWeek.sundayPlain &&
+      _index == FornalhaWeek.sundayPlain;
+
+  /// Multiplicador na hora da pergunta de fogo: o da semana mais o domingo.
+  int get _fireHeat =>
+      ((_week?.heatBeforeSunday ?? 0) +
+              FornalhaWeek.dayDelta(
+                FornalhaWeek.sundayPlainGrid(_grid.toString()),
+              ))
+          .clamp(0, FornalhaWeek.maxHeat);
+
   Future<void> _select(String optionId) async {
     if (_busy || _selected != null) return;
     _busy = true;
@@ -251,30 +266,29 @@ class _FornalhaScreenState extends State<FornalhaScreen>
       grid: _grid.toString(),
     );
     if (!mounted) return;
-    // Domingo: o bônus que o servidor deu; sem internet, a conta do aparelho.
-    final bonus = !(_fornalha?.sunday ?? false)
-        ? 0
-        : result.submitted
-        ? result.bonus
-        // Sem internet: graus da semana + o 7º se o domingo teve 5 de 7.
-        : ((_week?.heat ?? 0) +
-                      (result.score >= FornalhaWeek.sundayMin ? 1 : 0))
-                  .clamp(0, FornalhaWeek.maxHeat) *
-              FornalhaWeek.heatBonus;
+    // Os passos que o servidor deu; sem internet, a mesma conta no aparelho.
+    final steps = result.daySteps(
+      sunday: _fornalha?.sunday ?? false,
+      heatBeforeSunday: _week?.heatBeforeSunday ?? 0,
+    );
     await context.read<ProgressService>().recordFornalhaDay(
       _day,
-      result.score,
-      bonus: bonus,
+      steps,
       medal: result.medal,
     );
     // Desafio na Fornalha deste dia: grava os acertos (o outro vê o placar).
     if (mounted) {
+      final corners = context.read<CornerService>();
+      final progress = context.read<ProgressService>();
+      // O outro já jogou: o resultado sai agora e o prêmio também.
       unawaited(
-        context.read<CornerService>().reportFornalha(
-          day: _day,
-          correct: result.score,
-          total: result.total,
-        ),
+        corners
+            .reportFornalha(
+              day: _day,
+              correct: result.score,
+              total: result.total,
+            )
+            .then((_) => corners.claimFornalhaResults(progress)),
       );
     }
     AnalyticsService.instance.logEvent('fornalha_done', {
@@ -458,23 +472,33 @@ class _FornalhaScreenState extends State<FornalhaScreen>
       ),
       _Phase.quiz => Padding(
         padding: const EdgeInsets.symmetric(horizontal: AppSpace.screen),
-        child: ExercisePanel(
-          key: ValueKey('${_exercise.id}-$_index'),
-          exercise: _exercise,
-          selected: _selected,
-          isCorrect: _isCorrect,
-          showFeedback: _showFeedback,
-          onSelect: _select,
-          accent: _accent,
-          speaker: _esh(),
-          index: _index,
-          total: _exercises.length,
-          revealCorrect: _isCorrect == false,
-          // O verso da própria pergunta (o trecho do dia pode não cobrir
-          // um versículo vizinho que ela cita).
-          boardText:
-              _exercise.passageText ?? _fornalha?.passages.firstOrNull?.text,
-          boardRef: _exercise.reference ?? _fornalha?.passages.firstOrNull?.ref,
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            if (_isFireQuestion) _FireBanner(heat: _fireHeat, accent: _accent),
+            Expanded(
+              child: ExercisePanel(
+                key: ValueKey('${_exercise.id}-$_index'),
+                exercise: _exercise,
+                selected: _selected,
+                isCorrect: _isCorrect,
+                showFeedback: _showFeedback,
+                onSelect: _select,
+                accent: _accent,
+                speaker: _esh(),
+                index: _index,
+                total: _exercises.length,
+                revealCorrect: _isCorrect == false,
+                // O verso da própria pergunta (o trecho do dia pode não cobrir
+                // um versículo vizinho que ela cita).
+                boardText:
+                    _exercise.passageText ??
+                    _fornalha?.passages.firstOrNull?.text,
+                boardRef:
+                    _exercise.reference ?? _fornalha?.passages.firstOrNull?.ref,
+              ),
+            ),
+          ],
         ),
       ),
       _Phase.result => _Result(
@@ -484,11 +508,64 @@ class _FornalhaScreenState extends State<FornalhaScreen>
         accent: _accent,
         result: _result!,
         sunday: _fornalha?.sunday ?? FornalhaWeek.weekdayOf(_day) == 6,
+        heatBeforeSunday: _week?.heatBeforeSunday ?? 0,
         players: _fornalha?.players ?? 0,
         onShare: () => _share(_result!),
         onDone: () => Navigator.pop(context),
       ),
     };
+  }
+}
+
+/// Domingo: faixa da pergunta de fogo, com o quanto ela vale agora.
+class _FireBanner extends StatelessWidget {
+  const _FireBanner({required this.heat, required this.accent});
+
+  final int heat;
+  final Color accent;
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = context.l10n;
+    final steps = FornalhaWeek.fireSteps(heat, right: true);
+    return Padding(
+      padding: const EdgeInsets.only(top: AppSpace.sm, bottom: AppSpace.sm),
+      child: GlassCard(
+        tint: AppGlyphs.fornalhaHotColor,
+        glow: 0.7,
+        padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
+        child: Row(
+          children: [
+            const CinematicIcon(
+              glyph: CinematicGlyph.flame,
+              size: 26,
+              accent: AppGlyphs.fornalhaHotColor,
+            ),
+            const SizedBox(width: AppSpace.md),
+            Expanded(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    l10n.fornalhaFireKicker,
+                    style: AppTypography.label(color: accent),
+                  ),
+                  const SizedBox(height: 2),
+                  Text(
+                    l10n.fornalhaFireValue(heat < 1 ? 1 : heat, steps),
+                    style: AppTypography.title(size: 16),
+                  ),
+                  Text(
+                    l10n.fornalhaFireHalf,
+                    style: AppTypography.body(size: 12, color: _ash),
+                  ),
+                ],
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
   }
 }
 
@@ -538,7 +615,7 @@ class _Intro extends StatelessWidget {
               ),
               const SizedBox(height: AppSpace.sm),
               Text(
-                l10n.fornalhaIntroBody,
+                l10n.fornalhaIntroBody(FornalhaWeek.stepsPerCorrect),
                 textAlign: TextAlign.center,
                 style: AppTypography.body(
                   size: 14,
@@ -551,7 +628,7 @@ class _Intro extends StatelessWidget {
         if (fornalha.hot) ...[
           const SizedBox(height: AppSpace.md),
           GlassCard(
-            tint: const Color(0xFF6E9BFF),
+            tint: AppGlyphs.fornalhaHotColor,
             glow: 0.6,
             child: Row(
               crossAxisAlignment: CrossAxisAlignment.start,
@@ -559,7 +636,7 @@ class _Intro extends StatelessWidget {
                 const CinematicIcon(
                   glyph: CinematicGlyph.flame,
                   size: 28,
-                  accent: Color(0xFF6E9BFF),
+                  accent: AppGlyphs.fornalhaHotColor,
                 ),
                 const SizedBox(width: AppSpace.md),
                 Expanded(
@@ -611,6 +688,7 @@ class _Result extends StatelessWidget {
     required this.accent,
     required this.result,
     required this.sunday,
+    required this.heatBeforeSunday,
     required this.players,
     required this.onShare,
     required this.onDone,
@@ -622,8 +700,11 @@ class _Result extends StatelessWidget {
   final Color accent;
   final FornalhaResult result;
 
-  /// Domingo: o grau acende com [FornalhaWeek.sundayMin] acertos.
+  /// Domingo: acende com [FornalhaWeek.sundayMin] das 6 comuns.
   final bool sunday;
+
+  /// Domingo sem resposta do servidor: o multiplicador trazido da semana.
+  final int heatBeforeSunday;
   final int players;
   final VoidCallback onShare;
   final VoidCallback onDone;
@@ -633,11 +714,15 @@ class _Result extends StatelessWidget {
     final l10n = context.l10n;
     final r = result;
     final perfect = r.score == r.total;
-    // "Saiu da fornalha" só quando o dia acendeu o grau — mesma regra do
-    // servidor: 2 de 3 na semana, 5 de 7 no domingo.
+    // "Saiu da fornalha" só quando o dia acendeu — mesma regra do
+    // servidor: 2 de 3 na semana, 4 das 6 comuns no domingo.
     final good = sunday
-        ? r.score >= FornalhaWeek.sundayMin
+        ? FornalhaWeek.dayLit(FornalhaWeek.sundayPlainGrid(r.grid))
         : FornalhaWeek.dayLit(r.grid);
+    final steps = r.daySteps(
+      sunday: sunday,
+      heatBeforeSunday: heatBeforeSunday,
+    );
     final verdict = perfect
         ? l10n.fornalhaResultPerfect
         : good
@@ -711,12 +796,18 @@ class _Result extends StatelessWidget {
                   textAlign: TextAlign.center,
                   style: AppTypography.body(size: 13, color: _ash),
                 ),
-              if (r.bonus > 0) ...[
-                const SizedBox(height: AppSpace.sm),
+              const SizedBox(height: AppSpace.sm),
+              Text(
+                l10n.fornalhaDoneSteps(steps),
+                textAlign: TextAlign.center,
+                style: AppTypography.title(size: 17, color: AppRoles.lamp),
+              ),
+              if (sunday && r.bonus > 0) ...[
+                const SizedBox(height: 4),
                 Text(
                   l10n.fornalhaBonus(r.bonus),
                   textAlign: TextAlign.center,
-                  style: AppTypography.title(size: 15, color: AppRoles.lamp),
+                  style: AppTypography.body(size: 13, color: _ash),
                 ),
               ],
               if (r.medal || r.hotSundays > 0) ...[

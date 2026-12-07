@@ -62,6 +62,7 @@ import 'paywall_screen.dart';
 import 'onboarding_screen.dart';
 import 'plus_lab_screen.dart';
 import 'support_screen.dart';
+import '../utils/app_glyphs.dart';
 
 const _genesisTrailSlug = 'genesis-1-11';
 
@@ -89,7 +90,7 @@ void openSettings(BuildContext context) {
                   dark: appearance.onDark,
                   title: context.l10n.settingsTitle,
                   subtitle: context.l10n.settingsSubtitle,
-                  leadingGlyph: CinematicGlyph.tune,
+                  leadingGlyph: AppGlyphs.settings,
                   chromeAccent: appearance.chrome,
                   onBack: () => Navigator.pop(ctx),
                 ),
@@ -322,6 +323,10 @@ class _SettingsScreenState extends State<SettingsScreen>
   Widget _tabs() {
     return AppSegmentedTabs(
       index: _tab,
+      // Igual Juntos/Bíblia: tinta do lugar, ativa com nome, outras no ícone.
+      accent: Appearance.of(context).place,
+      fill: Appearance.of(context).cardFill,
+      compact: true,
       onChanged: (i) {
         if (i == _tab) return;
         ActHaptics.tap();
@@ -338,13 +343,13 @@ class _SettingsScreenState extends State<SettingsScreen>
         ),
         (
           label: context.l10n.settingsTabPreferences,
-          glyph: CinematicGlyph.tune,
+          glyph: AppGlyphs.settings,
           mark: null,
           alert: false,
         ),
         (
           label: context.l10n.settingsTabAbout,
-          glyph: CinematicGlyph.path,
+          glyph: CinematicGlyph.notebook,
           mark: null,
           alert: false,
         ),
@@ -809,7 +814,7 @@ class _SettingsScreenState extends State<SettingsScreen>
           ],
           // Sem loja configurada e sem promoção de lançamento, sem faixa.
           if (sub.showsPlus) ...[
-            const SizedBox(height: AppSpace.lg),
+            const _SettingsDivider(),
             _PlusStrip(
               paid: sub.isPeregrinoPlus,
               // Visitante já tem o botão de entrar: um botão só no cartão.
@@ -1080,6 +1085,7 @@ class _SettingsScreenState extends State<SettingsScreen>
       child: ProfileSection(
         accent: accent,
         glyph: glyph,
+        // Luz no topo na tinta da aba, como os cards da Bíblia.
         title: title,
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -1205,9 +1211,9 @@ class _SettingsScreenState extends State<SettingsScreen>
             a,
             context.l10n.settingsDeleteAccount,
             context.l10n.settingsDeleteAccountSubtitle,
-            glyph: CinematicGlyph.close,
-            accent: AppRoles.risk,
-            labelColor: AppRoles.risk,
+            glyph: AppGlyphs.danger,
+            accent: AppGlyphs.dangerColor,
+            labelColor: AppGlyphs.dangerColor,
             onTap: backend.isGoogleBusy
                 ? null
                 : () => _confirmDeleteAccount(backend),
@@ -1382,7 +1388,7 @@ class _SettingsScreenState extends State<SettingsScreen>
     return _groupedCard(
       a,
       accent: AppRoles.navTrails,
-      glyph: CinematicGlyph.path,
+      glyph: CinematicGlyph.notebook,
       title: context.l10n.settingsAboutTitle,
       subtitle: context.l10n.settingsAboutSubtitle,
       children: [
@@ -1479,7 +1485,7 @@ class _SettingsScreenState extends State<SettingsScreen>
             a,
             'Laboratório Peregrino+',
             'Só em desenvolvimento',
-            glyph: CinematicGlyph.tune,
+            glyph: AppGlyphs.settings,
             accent: AppColors.slate,
             onTap: () => Navigator.of(context).push(
               MaterialPageRoute<void>(builder: (_) => const PlusLabScreen()),
@@ -1650,15 +1656,10 @@ class _PlusStrip extends StatelessWidget {
       child: InkWell(
         onTap: onTap,
         borderRadius: BorderRadius.circular(AppRadii.md),
-        child: Ink(
-          padding: const EdgeInsets.fromLTRB(12, 12, 12, 12),
-          decoration: BoxDecoration(
-            borderRadius: BorderRadius.circular(AppRadii.md),
-            color: AppMetrics.accentFill(alpha: paid ? 0.14 : 0.08),
-            border: Border.all(
-              color: AppMetrics.accentBorder(alpha: paid ? 0.7 : 0.45),
-            ),
-          ),
+        // Sem caixa própria: a faixa vive solta no cartão da conta,
+        // separada só por um fio — nada de cartão dentro de cartão.
+        child: Padding(
+          padding: const EdgeInsets.symmetric(vertical: AppSpace.xs),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
@@ -1703,7 +1704,7 @@ class _PlusStrip extends StatelessWidget {
                       text: l10n.settingsPlusFreeBadge,
                       accent: AppRoles.reward,
                     )
-                  else
+                  else if (!offer)
                     ListChevron(color: a.textFaint),
                 ],
               ),
@@ -1936,6 +1937,8 @@ class _RhythmPath extends StatelessWidget {
     (steps: 1, time: '~3 min'),
     (steps: 2, time: '~6 min'),
     (steps: 3, time: '~9 min'),
+    (steps: 4, time: '~12 min'),
+    (steps: 5, time: '~15 min'),
   ];
 
   static String _paceLabel(AppLocalizations l10n, int steps) => switch (steps) {
@@ -2061,7 +2064,7 @@ class _RhythmTile extends StatelessWidget {
                         padding: const EdgeInsets.symmetric(horizontal: 1),
                         child: CinematicIcon(
                           glyph: CinematicGlyph.flame,
-                          size: 16,
+                          size: AppMetrics.iconSm,
                           accent: selected ? AppRoles.streak : a.textFaint,
                           glowing: selected,
                           framed: false,

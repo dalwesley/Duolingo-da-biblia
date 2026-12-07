@@ -7,7 +7,9 @@ import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
 import 'package:provider/provider.dart';
 
+import '../data/bible_canonical_groups.dart';
 import '../data/trail_repository.dart';
+import 'book_seal.dart';
 import '../data/entry_trails.dart';
 import '../l10n/app_language.dart';
 import '../l10n/l10n_global.dart';
@@ -23,6 +25,7 @@ import '../services/progress_service.dart';
 import '../theme/app_theme.dart';
 import '../utils/appearance.dart';
 import 'cinematic_icon.dart';
+import '../utils/app_glyphs.dart';
 import 'character_seals_strip.dart';
 import 'living_seed_card.dart';
 import 'near_rewards_card.dart';
@@ -727,29 +730,22 @@ class _BibleBookRow extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final a = Appearance.of(context);
-    final tone = book.complete ? AppRoles.reward : a.ink(AppRoles.navBible);
+    // Cor do gênero do livro, como na lista da aba Bíblia.
+    final hue =
+        BibleCanonicalGroups.toneOfAbbrev(book.abbrev) ?? AppRoles.navBible;
+    final tone = book.complete
+        ? AppRoles.reward
+        : (a.onDark ? hue : a.ink(hue));
     return Padding(
       padding: const EdgeInsets.only(top: 10),
       child: Row(
         children: [
-          Container(
-            width: 34,
-            height: 26,
-            alignment: Alignment.center,
-            decoration: BoxDecoration(
-              borderRadius: BorderRadius.circular(AppRadii.sm),
-              color: tone.withValues(alpha: 0.14),
-              border: Border.all(color: tone.withValues(alpha: 0.45)),
-            ),
-            child: Text(
-              book.abbrev.toUpperCase(),
-              maxLines: 1,
-              style: AppTypography.label(
-                size: 10,
-                weight: FontWeight.w900,
-                color: tone,
-              ),
-            ),
+          BookSeal(
+            abbrev: book.abbrev,
+            tone: hue,
+            lit: book.read > 0,
+            width: 38,
+            height: 28,
           ),
           const SizedBox(width: 10),
           Expanded(
@@ -1097,7 +1093,7 @@ class PilgrimLeadershipMonument extends StatelessWidget {
   Widget build(BuildContext context) {
     return ProfileSection(
       accent: AppRoles.reward,
-      glyph: CinematicGlyph.crown,
+      glyph: AppGlyphs.travessia,
       title: context.l10n.profileDaysOnTop(days),
       caption: context.l10n.pilgrimLedOverall,
     );
@@ -1872,7 +1868,7 @@ class NaPalavraCard extends StatelessWidget {
           if (onTap != null)
             CinematicIcon(
               glyph: CinematicGlyph.chevron,
-              size: 14,
+              size: AppMetrics.chipIcon,
               accent: a.textSecondary,
               framed: false,
             ),

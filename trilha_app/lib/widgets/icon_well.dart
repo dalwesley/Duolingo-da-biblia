@@ -21,6 +21,17 @@ class IconWell extends StatelessWidget {
     this.onDark,
   });
 
+  /// Tons pastel (lavanda, menta…) apagam o glifo branco: o selo desce a
+  /// luz e sobe a saturação até um tom vivo.
+  static Color vivid(Color c) {
+    final hsl = HSLColor.fromColor(c);
+    if (hsl.saturation < 0.08) return c; // cinza fica cinza
+    return hsl
+        .withLightness(hsl.lightness.clamp(0.32, 0.52))
+        .withSaturation(hsl.saturation.clamp(0.6, 1.0))
+        .toColor();
+  }
+
   static double borderWidth(double size) => (size * 0.025).clamp(0.8, 1.2);
 
   static BoxDecoration decoration({
@@ -29,16 +40,14 @@ class IconWell extends StatelessWidget {
     bool glowing = false,
     bool onDark = true,
   }) {
-    final base = accent ?? AppColors.accent;
-    final tone = onDark
-        ? AppColors.glyphInk(base)
-        : AppColors.glyphInkOnLight(base);
-
+    // Selo sólido na cor do glifo, borda um tom mais clara, glifo branco
+    // (padrão dos passos do Juntos).
+    final base = vivid(accent ?? AppColors.accent);
     return BoxDecoration(
       shape: BoxShape.circle,
-      color: tone.withValues(alpha: glowing ? 0.24 : 0.15),
+      color: base,
       border: Border.all(
-        color: tone.withValues(alpha: glowing ? 0.4 : 0.22),
+        color: Color.lerp(base, Colors.white, 0.35)!,
         width: borderWidth(size),
       ),
     );

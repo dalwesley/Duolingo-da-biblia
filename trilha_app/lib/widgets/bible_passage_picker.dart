@@ -6,6 +6,7 @@ import '../l10n/app_language.dart';
 import '../services/bible_service.dart';
 import '../services/progress_service.dart';
 import '../theme/app_theme.dart';
+import 'book_seal.dart';
 import '../utils/appearance.dart';
 import 'act_feel.dart';
 import 'app_sheet.dart';
@@ -304,12 +305,26 @@ class BibleBookList extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
           if (title != null)
-            Padding(
+            Container(
+              margin: const EdgeInsets.only(top: AppSpace.sm),
+              // Faixa na cor do gênero: cada seção vira uma região do mapa.
+              decoration: BoxDecoration(
+                gradient: LinearGradient(
+                  colors: [
+                    (indices.isEmpty
+                            ? (accent ?? a.place)
+                            : BibleCanonicalGroups.toneOf(indices.first) ??
+                                  a.place)
+                        .withValues(alpha: a.onDark ? 0.22 : 0.16),
+                    Colors.transparent,
+                  ],
+                ),
+              ),
               padding: const EdgeInsets.fromLTRB(
                 AppSpace.lg,
+                AppSpace.md,
                 AppSpace.lg,
-                AppSpace.lg,
-                AppSpace.sm,
+                AppSpace.md,
               ),
               // Barra na cor do gênero; o subtítulo vem na mesma linha do
               // título ("Pentateuco  A Lei") para a lista ficar curta.
@@ -317,7 +332,7 @@ class BibleBookList extends StatelessWidget {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   Container(
-                    width: 3,
+                    width: 4,
                     height: 18,
                     margin: const EdgeInsets.only(top: 2),
                     decoration: BoxDecoration(
@@ -349,6 +364,22 @@ class BibleBookList extends StatelessWidget {
                       ),
                       style: AppTypography.title(size: 16, color: a.text),
                     ),
+                  ),
+                  _GenreMedal(
+                    done: [
+                      for (final i in indices)
+                        if (progress.booksFinishedOn.containsKey(
+                              books[i].abbrev.toLowerCase(),
+                            ) ||
+                            (books[i].chapters.isNotEmpty &&
+                                progress.readChaptersInBook(books[i].abbrev) >=
+                                    books[i].chapters.length))
+                          i,
+                    ].length,
+                    total: indices.length,
+                    tone: indices.isEmpty
+                        ? (accent ?? a.place)
+                        : BibleCanonicalGroups.toneOf(indices.first) ?? a.place,
                   ),
                 ],
               ),
@@ -471,8 +502,6 @@ class _BookRow extends StatelessWidget {
         : context.l10n.bibleReadOf(read, total);
     final abbrev = book.short.toUpperCase();
     final hue = tone ?? a.place;
-    // No escuro o tom vai puro (ink clareia e lava a cor); no papel, ink.
-    final ink = a.onDark ? hue : a.ink(hue);
 
     return Semantics(
       button: true,
@@ -497,27 +526,13 @@ class _BookRow extends StatelessWidget {
               children: [
                 // Sigla em selo suave na cor do gênero: a lista vira um mapa
                 // de cores (lei, história, poesia, profetas, evangelhos…).
-                Container(
+                // Sigla em selo na cor do gênero: a lista vira um mapa de
+                // cores (lei, história, poesia, profetas, evangelhos…).
+                BookSeal(
+                  abbrev: abbrev,
+                  tone: hue,
+                  lit: read > 0 || done,
                   width: BibleBookList._abbrevWidth,
-                  height: 30,
-                  alignment: Alignment.center,
-                  decoration: BoxDecoration(
-                    color: hue.withValues(alpha: a.onDark ? 0.3 : 0.22),
-                    borderRadius: BorderRadius.circular(10),
-                    border: Border.all(
-                      color: hue.withValues(alpha: a.onDark ? 0.85 : 0.7),
-                    ),
-                  ),
-                  child: Text(
-                    abbrev,
-                    maxLines: 1,
-                    overflow: TextOverflow.clip,
-                    style: AppTypography.label(
-                      size: abbrev.length > 3 ? 10 : 11,
-                      letterSpacing: 0.4,
-                      color: ink,
-                    ),
-                  ),
                 ),
                 const SizedBox(width: AppSpace.sm),
                 Expanded(
@@ -578,7 +593,7 @@ class _BookRow extends StatelessWidget {
                             ? 0
                             : read / total,
                         height: 3,
-                        color: sealed ? AppRoles.reward : ink,
+                        color: sealed ? AppRoles.reward : hue,
                       ),
                     ],
                   ),
@@ -587,6 +602,56 @@ class _BookRow extends StatelessWidget {
             ),
           ),
         ),
+      ),
+    );
+  }
+}
+
+/// Medalha do gênero: livros concluídos / total. Completo vira ouro.
+class _GenreMedal extends StatelessWidget {
+  final int done;
+  final int total;
+  final Color tone;
+
+  const _GenreMedal({
+    required this.done,
+    required this.total,
+    required this.tone,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final a = Appearance.of(context);
+    final full = total > 0 && done >= total;
+    final c = full ? AppRoles.reward : tone;
+    return Container(
+      padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
+      decoration: BoxDecoration(
+        color: c.withValues(alpha: full ? 0.9 : (a.onDark ? 0.16 : 0.12)),
+        borderRadius: BorderRadius.circular(AppRadii.pill),
+        border: Border.all(color: c.withValues(alpha: 0.6)),
+        boxShadow: full
+            ? [BoxShadow(color: c.withValues(alpha: 0.5), blurRadius: 10)]
+            : null,
+      ),
+      child: Row(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          CinematicIcon(
+            glyph: CinematicGlyph.star,
+            size: 12,
+            accent: full ? const Color(0xFF1E1A14) : c,
+            framed: false,
+          ),
+          const SizedBox(width: 4),
+          Text(
+            '$done/$total',
+            style: AppTypography.label(
+              size: 11,
+              color: full ? const Color(0xFF1E1A14) : (a.onDark ? c : a.ink(c)),
+            ),
+          ),
+        ],
       ),
     );
   }

@@ -220,5 +220,23 @@
       "from": "int",
       "to": "int"
     }
+  },
+  "caravanGoalHeadlineShort": {
+    "pt": "Meta Coletiva: Postal de {month}",
+    "en": "Group Goal: {month} Postcard",
+    "es": "Meta Colectiva: Postal de {month}",
+    "placeholders": {
+      "month": "String"
+    }
+  },
+  "caravanGoalProgress": {
+    "pt": "Avanço total: {done} / {goal} cenas · {mine, plural, =0{nenhuma sua ainda} =1{1 é sua} other{{mine} são suas}}",
+    "en": "Total progress: {done} / {goal} scenes · {mine, plural, =0{none of yours yet} =1{1 is yours} other{{mine} are yours}}",
+    "es": "Avance total: {done} / {goal} escenas · {mine, plural, =0{ninguna tuya aún} =1{1 es tuya} other{{mine} son tuyas}}",
+    "placeholders": {
+      "done": "int",
+      "goal": "int",
+      "mine": "int"
+    }
   }
 }

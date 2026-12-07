@@ -1003,7 +1003,7 @@ class _PlanEditorState extends State<_PlanEditor> {
                             child: Center(
                               child: CinematicIcon(
                                 glyph: CinematicGlyph.pencil,
-                                size: 16,
+                                size: AppMetrics.iconSm,
                                 accent: a.textSecondary,
                                 framed: false,
                               ),
@@ -1624,7 +1624,7 @@ class _Pill extends StatelessWidget {
           alignment: Alignment.center,
           decoration: BoxDecoration(
             color: on ? a.place.withValues(alpha: 0.25) : Colors.transparent,
-            borderRadius: BorderRadius.circular(99),
+            borderRadius: BorderRadius.circular(AppRadii.pill),
             border: Border.all(
               color: on ? a.place : a.cardBorder,
               width: on ? 1.5 : 1,
@@ -1690,7 +1690,7 @@ class _DateTile extends StatelessWidget {
               if (onTap != null)
                 CinematicIcon(
                   glyph: CinematicGlyph.calendar,
-                  size: 16,
+                  size: AppMetrics.iconSm,
                   accent: a.textSecondary,
                   framed: false,
                 ),
@@ -1904,7 +1904,7 @@ class _DayRow extends StatelessWidget {
             else
               CinematicIcon(
                 glyph: CinematicGlyph.pencil,
-                size: 14,
+                size: AppMetrics.chipIcon,
                 accent: a.textSecondary,
                 framed: false,
               ),

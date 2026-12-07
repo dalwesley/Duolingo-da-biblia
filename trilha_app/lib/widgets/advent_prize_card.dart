@@ -16,6 +16,7 @@ import 'cinematic_icon.dart';
 import 'cloud_mascot.dart';
 import 'immersive_background.dart';
 import 'ui_primitives.dart';
+import '../utils/app_glyphs.dart';
 
 /// Celebra uma vez cada subida de prêmio do Advento (1, 2 ou 3 meses).
 /// Chamado pela tela do Advento e pelo shell ao voltar de uma cena.
@@ -154,11 +155,21 @@ class _AdventPrizeCardState extends State<AdventPrizeCard> {
         padding: const EdgeInsets.only(top: 6),
         child: Row(
           children: [
-            Icon(
-              got ? Icons.check_circle_rounded : Icons.circle_outlined,
-              size: 16,
-              color: color,
-            ),
+            got
+                ? CinematicIcon(
+                    glyph: AppGlyphs.check,
+                    size: AppMetrics.iconSm,
+                    accent: color,
+                    framed: false,
+                  )
+                : Container(
+                    width: AppMetrics.iconSm,
+                    height: AppMetrics.iconSm,
+                    decoration: BoxDecoration(
+                      shape: BoxShape.circle,
+                      border: Border.all(color: color, width: 1.5),
+                    ),
+                  ),
             const SizedBox(width: 8),
             Expanded(
               child: Text(
@@ -292,7 +303,7 @@ class _AdventPrizeCardState extends State<AdventPrizeCard> {
         ...[
           const SizedBox(height: 6),
           InkWell(
-            borderRadius: BorderRadius.circular(8),
+            borderRadius: BorderRadius.circular(AppRadii.xs),
             onTap: () => setState(() => _rulesOpen = !_rulesOpen),
             child: Padding(
               padding: const EdgeInsets.symmetric(vertical: 6),
@@ -308,12 +319,13 @@ class _AdventPrizeCardState extends State<AdventPrizeCard> {
                   ),
                   const SizedBox(width: 4),
                   AnimatedRotation(
-                    turns: _rulesOpen ? 0.5 : 0,
+                    turns: _rulesOpen ? 0.75 : 0.25,
                     duration: AppMotion.quick,
-                    child: Icon(
-                      Icons.expand_more_rounded,
-                      size: 18,
-                      color: a.textSecondary,
+                    child: CinematicIcon(
+                      glyph: AppGlyphs.expand,
+                      size: AppMetrics.iconSm,
+                      accent: a.textSecondary,
+                      framed: false,
                     ),
                   ),
                 ],

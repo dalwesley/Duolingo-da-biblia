@@ -7,6 +7,7 @@ import '../utils/plus_access.dart';
 import '../utils/trail_progress.dart';
 import 'difficulty.dart';
 import 'trail.dart';
+import 'steps_rules.g.dart';
 
 String cornerWeekStart([DateTime? now]) {
   final d = now ?? DateTime.now();
@@ -51,7 +52,22 @@ enum CornerKind {
 
 /// Quem chega (faz a cena combinada até domingo) ganha isto na jornada —
 /// soma no total, não no ranking da Caravana.
-const cornerArrivalBonusSteps = 10;
+const cornerArrivalBonusSteps = StepsRules.cornerArrivalBonus;
+
+/// Desafio da Fornalha vale aposta, só na jornada (o ranking da Caravana
+/// fica com os passos por acerto inteiros):
+/// - venceu: dobra os passos de acerto do dia;
+/// - perdeu: devolve metade deles;
+/// - empate: [cornerFornalhaTieSteps] para cada;
+/// - o outro não jogou: [cornerFornalhaWalkoverSteps] (W.O.).
+const cornerFornalhaTieSteps = StepsRules.cornerFornalhaTie;
+
+/// Passos por acerto da Fornalha (o servidor usa o mesmo em
+/// functions/fornalha.js). Fonte de [ProgressService.fornalhaStepsPerCorrect].
+const cornerFornalhaStepsPerCorrect = StepsRules.fornalhaStepsPerCorrect;
+
+/// Venceu por W.O. na Fornalha (o outro não jogou o dia).
+const cornerFornalhaWalkoverSteps = StepsRules.cornerFornalhaWalkover;
 
 /// Textos do Desafio — duas pessoas no mesmo modo, cada uma na sua cena,
 /// até domingo.
@@ -77,6 +93,8 @@ class CornerCopy {
   static String get kicker => _l.cornerKicker;
   static String get incomingTitle => _l.cornerIncomingTitle;
   static String get reward => _l.commonPlusSteps(cornerArrivalBonusSteps);
+  static String plusSteps(int count) => _l.commonPlusSteps(count);
+  static String minusSteps(int count) => _l.cornerMinusSteps(count);
   static String get deadline => _l.cornerDeadline;
   static String get closesToday => _l.cornerClosesToday;
   static String daysLeft(int days) => _l.cornerDaysLeft(days);
@@ -855,6 +873,22 @@ class CornerChallenge {
     return CornerOutcome.none;
   }
 
+  /// Aposta da Fornalha para [uid] depois de fechado: passos a somar (ou
+  /// tirar, se negativo) na jornada. `null` enquanto não fechou, se não é
+  /// Fornalha ou se eu não joguei (perder por W.O. não desconta).
+  /// [stepsPerCorrect] = passos por acerto da Fornalha.
+  int? fornalhaStake(String uid, {required int stepsPerCorrect}) {
+    if (!isFornalha || isCancelled || !isClosed || !iDone(uid)) return null;
+    if (!theyDone(uid)) return cornerFornalhaWalkoverSteps;
+    final daySteps = (correctOf(uid) ?? 0) * stepsPerCorrect;
+    return switch (outcome(uid)) {
+      CornerOutcome.onlyMe => daySteps,
+      CornerOutcome.together => cornerFornalhaTieSteps,
+      CornerOutcome.onlyThem => -(daySteps ~/ 2),
+      _ => null,
+    };
+  }
+
   /// Ainda dá para sair: convite meu aberto, ou desafio rolando e eu não
   /// cheguei nem saí.
   bool canWithdraw(String uid) {
@@ -1017,8 +1051,16 @@ class CornerResult {
     final name = c.peerName(uid);
     if (c.isFornalha) {
       final when = c.fornalhaDay == null ? '' : weekLabel(c.fornalhaDay!);
+      // O que a aposta deu: ganho ou desconto na linha.
+      final stake = c.fornalhaStake(
+        uid,
+        stepsPerCorrect: cornerFornalhaStepsPerCorrect,
+      );
+      final prize = stake == null || stake == 0
+          ? ''
+          : ' · ${stake > 0 ? CornerCopy.plusSteps(stake) : CornerCopy.minusSteps(-stake)}';
       final rest = c.bothDone
-          ? '${CornerCopy.kindFornalha} · ${CornerCopy.fornalhaScore(c.correctOf(uid) ?? 0, c.correctOf(c.peerId(uid)) ?? 0)}'
+          ? '${CornerCopy.kindFornalha} · ${CornerCopy.fornalhaScore(c.correctOf(uid) ?? 0, c.correctOf(c.peerId(uid)) ?? 0)}$prize'
           : c.headline(uid);
       return when.isEmpty ? rest : '$when · $rest';
     }

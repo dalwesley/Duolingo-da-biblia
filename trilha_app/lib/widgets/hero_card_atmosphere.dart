@@ -318,7 +318,7 @@ class _GrainSheet {
         final x = rng.nextDouble() * size.width;
         final y = rng.nextDouble() * size.height;
         paint.color =
-            (rng.nextBool() ? const Color(0xFFE8D4B0) : const Color(0xFF2A1C10))
+            (rng.nextBool() ? const Color(0xFFDBD0BD) : const Color(0xFF241C16))
                 .withValues(alpha: 0.035 + rng.nextDouble() * 0.08);
         rec.drawRect(
           Rect.fromLTWH(x, y, 1.1 + rng.nextDouble() * 1.6, 1.0),
@@ -408,7 +408,7 @@ class _AtmospherePainter extends CustomPainter {
             AppColors.iceSoft.withValues(alpha: 0.22 + breathe * 0.04),
             AppColors.ice.withValues(alpha: 0.18),
             AppColors.iceDeep.withValues(alpha: 0.62),
-            const Color(0xFF061018).withValues(alpha: 0.72),
+            const Color(0xFF0A1014).withValues(alpha: 0.72),
           ],
           stops: const [0.0, 0.28, 0.62, 1.0],
         ).createShader(Offset.zero & size),
@@ -690,9 +690,9 @@ class _AtmospherePainter extends CustomPainter {
           begin: Alignment.topLeft,
           end: Alignment.bottomRight,
           colors: [
-            const Color(0xFF5A3820).withValues(alpha: 0.22 * flicker),
-            const Color(0xFF241610).withValues(alpha: 0.12),
-            const Color(0xFF0A0604).withValues(alpha: 0.26),
+            const Color(0xFF4D3A2D).withValues(alpha: 0.22 * flicker),
+            const Color(0xFF201814).withValues(alpha: 0.12),
+            const Color(0xFF090605).withValues(alpha: 0.26),
           ],
           stops: const [0.0, 0.42, 1.0],
         ).createShader(Offset.zero & size),
@@ -718,8 +718,8 @@ class _AtmospherePainter extends CustomPainter {
         Paint()
           ..shader = RadialGradient(
             colors: [
-              const Color(0xFF8A6840).withValues(alpha: 0.4 * strength),
-              const Color(0xFF4A3018).withValues(alpha: 0.16 * strength),
+              const Color(0xFF796751).withValues(alpha: 0.4 * strength),
+              const Color(0xFF3F3023).withValues(alpha: 0.16 * strength),
               Colors.transparent,
             ],
           ).createShader(Rect.fromCircle(center: Offset(cx, cy), radius: r)),
@@ -739,8 +739,8 @@ class _AtmospherePainter extends CustomPainter {
               end: Alignment.bottomCenter,
               colors: [
                 Colors.transparent,
-                const Color(0xFF8A6840).withValues(alpha: 0.16),
-                const Color(0xFF3A2410).withValues(alpha: 0.36),
+                const Color(0xFF796751).withValues(alpha: 0.16),
+                const Color(0xFF312419).withValues(alpha: 0.36),
               ],
             ).createShader(
               Rect.fromLTWH(
@@ -761,7 +761,7 @@ class _AtmospherePainter extends CustomPainter {
           radius: 1.08,
           colors: [
             Colors.transparent,
-            const Color(0xFF140C06).withValues(alpha: 0.3),
+            const Color(0xFF110C09).withValues(alpha: 0.3),
             Colors.black.withValues(alpha: 0.58),
           ],
           stops: const [0.2, 0.6, 1.0],
@@ -793,8 +793,8 @@ class _AtmospherePainter extends CustomPainter {
           1.0;
       final alpha = (0.04 + 0.1 * math.sin(cycle * math.pi)).clamp(0.0, 0.14);
       final dust = Color.lerp(
-        const Color(0xFFA88858),
-        const Color(0xFFE0C898),
+        const Color(0xFF96846A),
+        const Color(0xFFD0C3A8),
         s.kind / 3,
       )!;
       final pos = Offset(x * size.width, y * size.height);
@@ -847,12 +847,12 @@ class _AtmospherePainter extends CustomPainter {
 
   void _drawWearCracks(Canvas canvas, Size size, double breathe) {
     final crack = Paint()
-      ..color = const Color(0xFF1A1008).withValues(alpha: 0.4 + breathe * 0.08)
+      ..color = const Color(0xFF16100C).withValues(alpha: 0.4 + breathe * 0.08)
       ..strokeWidth = 1.25
       ..style = PaintingStyle.stroke
       ..strokeCap = StrokeCap.round;
     final soft = Paint()
-      ..color = const Color(0xFF6B4A28).withValues(alpha: 0.18)
+      ..color = const Color(0xFF5C4A37).withValues(alpha: 0.18)
       ..strokeWidth = 2.4
       ..style = PaintingStyle.stroke
       ..strokeCap = StrokeCap.round;
@@ -896,14 +896,14 @@ class _AtmospherePainter extends CustomPainter {
     const ringCount = 4;
 
     final glow = Paint()
-      ..color = const Color(0xFFE8E0D0).withValues(alpha: alpha * 0.12)
+      ..color = const Color(0xFFE3DED5).withValues(alpha: alpha * 0.12)
       ..strokeWidth = 2.2
       ..style = PaintingStyle.stroke
       ..strokeCap = StrokeCap.round
       ..isAntiAlias = true;
 
     final silk = Paint()
-      ..color = const Color(0xFFE4DCC8).withValues(alpha: alpha)
+      ..color = const Color(0xFFDED9CE).withValues(alpha: alpha)
       ..strokeWidth = 0.7
       ..style = PaintingStyle.stroke
       ..strokeCap = StrokeCap.round
@@ -911,7 +911,7 @@ class _AtmospherePainter extends CustomPainter {
       ..isAntiAlias = true;
 
     final silkSoft = Paint()
-      ..color = const Color(0xFFD4CCB8).withValues(alpha: alpha * 0.65)
+      ..color = const Color(0xFFCEC9BE).withValues(alpha: alpha * 0.65)
       ..strokeWidth = 0.55
       ..style = PaintingStyle.stroke
       ..strokeCap = StrokeCap.round
@@ -949,7 +949,7 @@ class _AtmospherePainter extends CustomPainter {
         sweep,
         false,
         Paint()
-          ..color = const Color(0xFFE8E0D0).withValues(alpha: alpha * 0.1)
+          ..color = const Color(0xFFE3DED5).withValues(alpha: alpha * 0.1)
           ..strokeWidth = 2.0
           ..style = PaintingStyle.stroke
           ..strokeCap = StrokeCap.round
@@ -979,16 +979,16 @@ class _AtmospherePainter extends CustomPainter {
     final spider = Offset(anchor.dx + sway, anchor.dy + size.height * drop);
 
     final thread = Paint()
-      ..color = const Color(0xFFE4DCC8).withValues(alpha: 0.32)
+      ..color = const Color(0xFFDED9CE).withValues(alpha: 0.32)
       ..strokeWidth = 0.7
       ..style = PaintingStyle.stroke
       ..isAntiAlias = true;
     canvas.drawLine(anchor, spider, thread);
 
     final body = Paint()
-      ..color = const Color(0xFF1A140E).withValues(alpha: 0.85);
+      ..color = const Color(0xFF171411).withValues(alpha: 0.85);
     final bodySoft = Paint()
-      ..color = const Color(0xFF3A2E20).withValues(alpha: 0.8);
+      ..color = const Color(0xFF342E26).withValues(alpha: 0.8);
     canvas.drawOval(
       Rect.fromCenter(center: spider.translate(0, 1.6), width: 5.5, height: 7),
       body,
@@ -996,7 +996,7 @@ class _AtmospherePainter extends CustomPainter {
     canvas.drawCircle(spider.translate(0, -2.0), 2.4, bodySoft);
 
     final legPaint = Paint()
-      ..color = const Color(0xFF120E08).withValues(alpha: 0.75)
+      ..color = const Color(0xFF100E0A).withValues(alpha: 0.75)
       ..strokeWidth = 0.8
       ..style = PaintingStyle.stroke
       ..strokeCap = StrokeCap.round;
@@ -1085,8 +1085,8 @@ class HeroTapBurstPainter extends CustomPainter {
           Paint()
             ..shader = RadialGradient(
               colors: [
-                const Color(0xFFFFE0A0).withValues(alpha: 0.2 * fade),
-                const Color(0xFFD4AE62).withValues(alpha: 0.08 * fade),
+                const Color(0xFFEAD9B5).withValues(alpha: 0.2 * fade),
+                const Color(0xFFBAA57C).withValues(alpha: 0.08 * fade),
                 Colors.transparent,
               ],
               stops: const [0.0, 0.6, 1.0],
@@ -1106,8 +1106,8 @@ class HeroTapBurstPainter extends CustomPainter {
             r,
             Paint()
               ..color = Color.lerp(
-                const Color(0xFFA88858),
-                const Color(0xFFE8D4B0),
+                const Color(0xFF96846A),
+                const Color(0xFFDBD0BD),
                 rng.nextDouble(),
               )!.withValues(alpha: 0.55 * fade),
           );

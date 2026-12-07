@@ -7,33 +7,33 @@ enum DayPhase { morning, afternoon, evening, night }
 /// Cores de céu por horário — só usadas por [DayPhaseHelper].
 class _PhaseSky {
   static const morning = [
-    Color(0xFFC5DFF5),
-    Color(0xFF8EBFEE),
-    Color(0xFF5AA0E0),
-    Color(0xFF3A7EC4),
+    Color(0xFFD3DEE7),
+    Color(0xFFAABED2),
+    Color(0xFF819EB9),
+    Color(0xFF627F9C),
   ];
   static const afternoon = [
-    Color(0xFF1A4E90),
-    Color(0xFF2E74C0),
-    Color(0xFF1E5890),
-    Color(0xFF123050),
+    Color(0xFF2E405A),
+    Color(0xFF3E5675),
+    Color(0xFF293B52),
+    Color(0xFF151E2B),
   ];
   static const evening = [
-    Color(0xFF0E1A2C),
-    Color(0xFF163058),
-    Color(0xFF1E4070),
-    Color(0xFF121E34),
+    Color(0xFF171C23),
+    Color(0xFF293445),
+    Color(0xFF364458),
+    Color(0xFF1C212A),
   ];
   static const night = [
     AppColors.night,
     AppColors.nightMid,
-    Color(0xFF1A3458),
-    Color(0xFF102030),
+    Color(0xFF1C2638),
+    Color(0xFF111723),
   ];
 
-  static const morningScaffold = Color(0xFF6AABDE);
-  static const afternoonScaffold = Color(0xFF1E5890);
-  static const eveningScaffold = Color(0xFF162844);
+  static const morningScaffold = Color(0xFF8CA7BC);
+  static const afternoonScaffold = Color(0xFF293B52);
+  static const eveningScaffold = Color(0xFF232B37);
 }
 
 class DayPhaseHelper {

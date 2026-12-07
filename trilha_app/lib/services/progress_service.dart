@@ -4,6 +4,7 @@ import 'package:flutter/foundation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import '../l10n/app_language.dart';
 import '../l10n/l10n_global.dart';
+import '../models/scene_score.dart';
 import '../models/pilgrim_chest.dart';
 import '../models/pilgrim_medals.dart';
 import '../models/bible_note.dart';
@@ -27,6 +28,7 @@ import '../utils/quiet_error.dart';
 import 'bible_reading_plan_service.dart';
 import 'bible_service.dart';
 import 'remote_config_service.dart';
+import '../models/steps_rules.g.dart';
 
 class AppSettings {
   final bool sound;
@@ -202,7 +204,7 @@ class ProgressService extends ChangeNotifier {
 
   static int questionCountForMission({required bool isBoss}) =>
       isBoss ? bossQuestionCount : normalQuestionCount;
-  static const comebackBonusSteps = 15;
+  static const comebackBonusSteps = StepsRules.bonusesComeback;
 
   /// Dias de caminhada guardados: cobre as 12 semanas da lamparina e uma
   /// Quaresma inteira.
@@ -285,6 +287,14 @@ class ProgressService extends ChangeNotifier {
 
   /// Modos (dificuldades) em que a trilha já foi concluída por completo.
   Map<String, List<String>> clearedTrailModes = {};
+
+  /// Camadas (modos) em que cada cena já foi concluída: slug → ids. Cada
+  /// cena guarda as suas; trocar o modo da trilha não apaga nada.
+  Map<String, List<String>> sceneLayers = {};
+
+  /// Camada escolhida na folha da cena (só esta sessão): slug → modo. Vale
+  /// só para aquela cena; o modo da trilha não muda.
+  Map<String, String> _sceneLayerPicks = {};
 
   /// Dias da Caminhada concluídos: `{ campaignId: ['YYYY-MM-DD', ...] }`.
   Map<String, List<String>> seasonWalkDays = {};
@@ -836,7 +846,11 @@ class ProgressService extends ChangeNotifier {
 
   /// Último dia (Brasília, YYYY-MM-DD) em que a Fornalha pagou passos.
   String? lastFornalhaDay;
-  static const fornalhaStepsPerCorrect = 15;
+  static const fornalhaStepsPerCorrect = cornerFornalhaStepsPerCorrect;
+
+  /// Teto de passos de um dia da Fornalha: domingo com tudo certo a 7×
+  /// (6 × 20 + 20 × 7).
+  static const fornalhaMaxDaySteps = 260;
   bool bibleBeforeMission = false;
 
   /// Medalha "Sem cheiro de fumaça": 7 domingos seguidos a 7× na Fornalha.
@@ -1658,6 +1672,8 @@ class ProgressService extends ChangeNotifier {
     _sessionTrailDifficulties = {};
     _sessionReplayMissionSlugs = {};
     clearedTrailModes = {};
+    sceneLayers = {};
+    _sceneLayerPicks = {};
     seasonWalkDays = {};
     joinedWalks = [];
     usedQuestionIds = [];
@@ -1996,12 +2012,19 @@ class ProgressService extends ChangeNotifier {
     return true;
   }
 
-  /// +10 na jornada ao fechar a cena do desafio. 1× por desafio.
-  Future<bool> claimCornerArrivalBonus(String cornerId) async {
+  /// [cornerArrivalBonusSteps] na jornada ao fechar a cena do desafio (ou
+  /// [amount], a aposta da Fornalha: negativo tira). 1× por desafio. O total
+  /// nunca fica abaixo de zero; o ranking da Caravana não muda.
+  Future<bool> claimCornerArrivalBonus(String cornerId, {int? amount}) async {
     final id = cornerId.trim();
     if (id.isEmpty || claimedCornerRewards.contains(id)) return false;
     claimedCornerRewards = [...claimedCornerRewards, id];
-    _gainSteps(cornerArrivalBonusSteps);
+    final delta = amount ?? cornerArrivalBonusSteps;
+    if (delta >= 0) {
+      _gainSteps(delta);
+    } else {
+      steps = (steps + delta).clamp(0, steps);
+    }
     await _save();
     notifyListeners();
     return true;
@@ -2009,10 +2032,9 @@ class ProgressService extends ChangeNotifier {
 
   /// Fornalha do dia terminada: conta como dia caminhado (sequência), sem
   /// passos e sem cena. Devolve `true` quando foi ela que marcou o dia.
-  /// Dá [fornalhaStepsPerCorrect] por acerto: passos totais e ranking da
-  /// Caravana (o servidor soma os mesmos em functions/fornalha.js). Uma vez
-  /// por dia da Fornalha ([day]); devolve os passos dados. Domingo:
-  /// [bonus] da temperatura da semana (10 por grau), igual ao servidor.
+  /// Passos de um dia da Fornalha ([daySteps], a conta do servidor em
+  /// functions/fornalha.js): total e ranking da Caravana. Uma vez por dia
+  /// ([day]); devolve os passos dados.
   Future<void> markFornalhaMedal() async {
     if (fornalhaMedal) return;
     fornalhaMedal = true;
@@ -2022,8 +2044,7 @@ class ProgressService extends ChangeNotifier {
 
   Future<int> recordFornalhaDay(
     String day,
-    int correct, {
-    int bonus = 0,
+    int daySteps, {
     bool medal = false,
   }) async {
     if (medal && !fornalhaMedal) {
@@ -2035,8 +2056,7 @@ class ProgressService extends ChangeNotifier {
       return 0;
     }
     lastFornalhaDay = day;
-    final steps =
-        correct.clamp(0, 7) * fornalhaStepsPerCorrect + bonus.clamp(0, 70);
+    final steps = daySteps.clamp(0, fornalhaMaxDaySteps);
     _recordSession();
     if (steps > 0) _gainSceneSteps(steps, scene: false);
     await _save();
@@ -3006,15 +3026,130 @@ class ProgressService extends ChangeNotifier {
       };
     }
     if (prev != null && prev != difficultyId && missionSlugs.isNotEmpty) {
-      final drop = missionSlugs.toSet();
-      completedMissions = [
-        for (final s in completedMissions)
-          if (!drop.contains(s)) s,
-      ];
+      _swapTrailLayer(prev, difficultyId, missionSlugs);
     }
     await _save();
     notifyListeners();
   }
+
+  /// Troca a camada visível da trilha sem perder nada: guarda as cenas
+  /// feitas em [from] nas camadas de cada cena e traz de volta as que já
+  /// foram feitas em [to].
+  void _swapTrailLayer(String from, String to, List<String> missionSlugs) {
+    for (final s in missionSlugs) {
+      if (completedMissions.contains(s)) _addSceneLayer(s, from);
+    }
+    final scope = missionSlugs.toSet();
+    completedMissions = [
+      for (final s in completedMissions)
+        if (!scope.contains(s)) s,
+      for (final s in missionSlugs)
+        if ((sceneLayers[s] ?? const []).contains(to)) s,
+    ];
+  }
+
+  void _addSceneLayer(String missionSlug, String modeId) {
+    final have = sceneLayers[missionSlug] ?? const <String>[];
+    if (have.contains(modeId)) return;
+    sceneLayers = {
+      ...sceneLayers,
+      missionSlug: [...have, modeId],
+    };
+  }
+
+  /// Camadas já concluídas nesta cena, na ordem dos modos.
+  /// Quanto a cena ainda pode render em [modeId], pela mesma regra de
+  /// `completeMission`: camada já feita rende 35% (mín. 5) e não entra no
+  /// ritmo; camada nova vale cheia × o fator da meta do dia.
+  int sceneWorth(
+    String trailSlug,
+    String missionSlug,
+    String modeId, {
+    bool travessia = false,
+  }) {
+    final full = SceneScore.maxSteps(
+      travessia ? SceneScore.travessiaQuestions : SceneScore.sceneQuestions,
+      modeId,
+    );
+    if (layersForScene(trailSlug, missionSlug).contains(modeId)) {
+      return SceneScore.replay(full);
+    }
+    final factor = SceneScore.goalFactor(
+      _paidScenesToday() + 1,
+      settings.dailyGoal,
+    );
+    return factor < 1 ? (full * factor).round().clamp(1, full) : full;
+  }
+
+  /// Cenas que pagaram cheio hoje (cena nova ou camada nova). Só elas
+  /// gastam a meta do dia: refeita já rende 35% e não pode empurrar a
+  /// próxima cena nova para "além da meta".
+  int _paidScenesToday() {
+    final today = _todayKey();
+    return sceneLog.values.where((e) => e['d'] == today).length;
+  }
+
+  /// Passos que a cena já rendeu em [modeId] (registro do ranking), ou null.
+  int? sceneEarned(String missionSlug, String modeId) {
+    final e = sceneLog['$missionSlug@$modeId'] ?? sceneLog[missionSlug];
+    final v = e?['s'];
+    return v is num ? v.round() : null;
+  }
+
+  List<String> layersForScene(String trailSlug, String missionSlug) {
+    final have = <String>{
+      ...?sceneLayers[missionSlug],
+      ...clearedModesFor(trailSlug),
+      if (completedMissions.contains(missionSlug))
+        canonicalDifficultyId(trailSlug),
+    };
+    return [
+      for (final d in TrailDifficulty.values)
+        if (have.contains(d.id)) d.id,
+    ];
+  }
+
+  /// A camada abre na cena quando a anterior foi feita nela (ou o modo já
+  /// está aberto na trilha inteira).
+  bool isSceneLayerOpen(
+    String trailSlug,
+    String missionSlug,
+    TrailDifficulty d,
+  ) {
+    if (isDifficultyUnlocked(trailSlug, d)) return true;
+    final prev = d.previous;
+    return prev != null &&
+        layersForScene(trailSlug, missionSlug).contains(prev.id);
+  }
+
+  /// Próxima camada aberta e ainda não feita nesta cena.
+  TrailDifficulty? nextSceneLayer(String trailSlug, String missionSlug) {
+    final done = layersForScene(trailSlug, missionSlug);
+    for (final d in TrailDifficulty.values) {
+      if (done.contains(d.id)) continue;
+      return isSceneLayerOpen(trailSlug, missionSlug, d) ? d : null;
+    }
+    return null;
+  }
+
+  /// Folha da cena: joga esta cena numa camada (null = a da trilha).
+  void pickSceneLayer(String missionSlug, String? modeId) {
+    if (modeId == null) {
+      if (_sceneLayerPicks.remove(missionSlug) == null) return;
+      _sceneLayerPicks = {..._sceneLayerPicks};
+    } else {
+      _sceneLayerPicks = {..._sceneLayerPicks, missionSlug: modeId};
+    }
+    notifyListeners();
+  }
+
+  /// Camada escolhida na folha para esta cena, se houver.
+  String? sceneLayerPick(String missionSlug) => _sceneLayerPicks[missionSlug];
+
+  /// Modo desta cena: a camada escolhida na folha, senão o da trilha.
+  String? difficultyForScene(String trailSlug, String? missionSlug) =>
+      (missionSlug == null ? null : _sceneLayerPicks[missionSlug]) ??
+      difficultyForTrail(trailSlug);
 
   /// Abandona a trilha: zera cenas, modos, baús, postais, celebrações de
   /// medalha/selo desta trilha e o modo gravado. Passos e sequência do app
@@ -3036,6 +3171,10 @@ class ProgressService extends ChangeNotifier {
       for (final s in completedMissions)
         if (!drop.contains(s)) s,
     ];
+    sceneLayers = {
+      for (final e in sceneLayers.entries)
+        if (!drop.contains(e.key)) e.key: e.value,
+    };
     missionCompletedOn = {
       for (final e in missionCompletedOn.entries)
         if (!drop.contains(e.key)) e.key: e.value,
@@ -3427,22 +3566,43 @@ class ProgressService extends ChangeNotifier {
     if (changed) await _save();
   }
 
-  /// Calcula passos da lição: base × precisão × bônus de cena limpa.
-  ///
-  /// Cena limpa = 100% de acertos (+25%) e nenhuma lâmpada apagada (+10%).
-  static int computeLessonSteps({
-    required int baseSteps,
-    required int correct,
-    required int total,
-    required int lampsLeft,
-    required int maxLamps,
+  /// Fator da meta na última cena concluída (1, 0,5 ou 0,1): a festa avisa
+  /// quando a cena valeu menos por já ter passado da meta do dia.
+  double lastSceneGoalFactor = 1;
+
+  /// Mesma regra de [completeMission]: a cena paga só 35% quando é
+  /// refeita e não é uma camada nova escolhida na folha. A lição usa isso
+  /// para mostrar os passos já com o desconto desde a primeira pergunta.
+  bool paysReplayRate(String slug, {required bool isReplay, String? mode}) {
+    if (!isReplay) return false;
+    final deeperLayer =
+        mode != null &&
+        _sceneLayerPicks[slug] == mode &&
+        !rankedScenes.contains('$slug@$mode');
+    return !deeperLayer;
+  }
+
+  /// Fração que a cena vai pagar agora, pela regra de [completeMission]:
+  /// refeita 35%; senão o fator da meta do dia (1, 0,5 ou 0,1).
+  double sceneRate(String slug, {required bool isReplay, String? mode}) {
+    if (paysReplayRate(slug, isReplay: isReplay, mode: mode)) {
+      return StepsRules.replayFactor;
+    }
+    return SceneScore.goalFactor(_paidScenesToday() + 1, settings.dailyGoal);
+  }
+
+  /// Passos que [completeMission] vai dar por [steps] cheios.
+  int sceneAward(
+    String slug,
+    int steps, {
+    required bool isReplay,
+    String? mode,
   }) {
-    if (total <= 0) return baseSteps;
-    final accuracy = correct / total;
-    var reward = baseSteps * accuracy;
-    if (accuracy >= 1) reward *= 1.25; // cena limpa: tudo certo
-    if (lampsLeft >= maxLamps) reward *= 1.1; // cena limpa: sem apagar
-    return reward.round().clamp(10, baseSteps * 2);
+    if (paysReplayRate(slug, isReplay: isReplay, mode: mode)) {
+      return SceneScore.replay(steps);
+    }
+    final f = SceneScore.goalFactor(_paidScenesToday() + 1, settings.dailyGoal);
+    return f < 1 ? (steps * f).round().clamp(1, steps) : steps;
   }
 
   /// Retorna os passos efetivamente concedidos (já com fator de replay).
@@ -3460,8 +3620,28 @@ class ProgressService extends ChangeNotifier {
     String? mode,
     String? postcardRef,
     String? chooseTrail,
+    bool layerDone = false,
   }) async {
     var awarded = 0;
+    // A camada conta mesmo em replay: reler a cena mais fundo é progresso.
+    if (layerDone && mode != null) {
+      _addSceneLayer(slug, mode);
+      for (final s in alsoComplete) {
+        _addSceneLayer(s, mode);
+      }
+    }
+    final picked = _sceneLayerPicks[slug];
+    // Camada nova escolhida na folha (ou no "Descer mais fundo"): é cena
+    // nova para passos e Caravana. A chave slug@modo paga uma vez só —
+    // aqui e no servidor (caravan.js) —, então reler não vira farm.
+    final deeperLayer =
+        layerDone &&
+        mode != null &&
+        picked == mode &&
+        !rankedScenes.contains('$slug@$mode');
+    if (picked != null) {
+      _sceneLayerPicks = {..._sceneLayerPicks}..remove(slug);
+    }
     // 1ª cena pela própria trilha (ou reserva na abertura): Minhas trilhas.
     if (!isReplay && chooseTrail != null && chooseTrail.isNotEmpty) {
       trailsLeftAt = {...trailsLeftAt}..remove(chooseTrail);
@@ -3545,9 +3725,25 @@ class ProgressService extends ChangeNotifier {
         }
       }
 
-      awarded = isReplay
-          ? (rewardSteps * 0.35).round().clamp(5, rewardSteps)
+      if (deeperLayer && !ranked) {
+        rankedScenes = [...rankedScenes, '$slug@$mode'];
+        ranked = true;
+      }
+      awarded = isReplay && !deeperLayer
+          ? SceneScore.replay(rewardSteps)
           : rewardSteps;
+      // Ritmo: até a meta do dia a cena vale tudo; até o dobro, metade;
+      // depois, 10%. Voltar amanhã vale mais que maratonar hoje.
+      if (!isReplay || deeperLayer) {
+        final position = _paidScenesToday() + 1;
+        final factor = SceneScore.goalFactor(position, settings.dailyGoal);
+        if (factor < 1) {
+          awarded = (awarded * factor).round().clamp(1, awarded);
+          lastSceneGoalFactor = factor;
+        } else {
+          lastSceneGoalFactor = 1;
+        }
+      }
       // Replay e cena refeita num modo já pago rendem só na jornada — o
       // ranking mede cena nova, não repetição.
       if (ranked) {
@@ -3573,8 +3769,9 @@ class ProgressService extends ChangeNotifier {
 
       goalJustReached = !wasGoalMet && missionsToday >= settings.dailyGoal;
 
-      // Revisões não avançam quests — evita farm por replay.
-      if (!isReplay) {
+      // Revisões não avançam quests — evita farm por replay. Camada nova
+      // de uma cena conta como cena nova.
+      if (!isReplay || deeperLayer) {
         await _bumpQuest('mission');
         if (total > 0 && correct / total >= 0.8) await _bumpQuest('accuracy');
         if (total > 0 && correct >= total) await _bumpQuest('perfect');
@@ -3723,6 +3920,20 @@ class ProgressService extends ChangeNotifier {
     notifyListeners();
   }
 
+  /// Preenche [firstOpenDate] vazio com o dia (local) de [createdAt] ou hoje.
+  /// Devolve true se mudou.
+  bool ensureFirstOpenDate(DateTime? createdAt) {
+    if (firstOpenDate != null && firstOpenDate!.isNotEmpty) return false;
+    final at = (createdAt ?? DateTime.now()).toLocal();
+    firstOpenDate = at.toIso8601String().substring(0, 10);
+    firstOpenAtMs ??= at.millisecondsSinceEpoch;
+    SharedPreferences.getInstance().then((prefs) {
+      prefs.setString(_keyFirstOpenDate, firstOpenDate!);
+      prefs.setInt(_keyFirstOpenAtMs, firstOpenAtMs!);
+    });
+    return true;
+  }
+
   /// Garante coorte D0 (primeiro open) e devolve métricas para `retention_pulse`.
   Future<
     ({int daysSinceFirstOpen, int? daysSinceFirstLesson, String? cohortTrail})
@@ -3863,6 +4074,7 @@ class ProgressService extends ChangeNotifier {
       'trailDifficulties': trailDifficulties,
       'pinnedTrailDifficulties': pinnedTrailDifficulties,
       'clearedTrailModes': clearedTrailModes,
+      'sceneLayers': sceneLayers,
       'seasonWalkDays': seasonWalkDays,
       'joinedWalks': joinedWalks,
       'missionReflections': missionReflections,
@@ -4634,6 +4846,14 @@ class ProgressService extends ChangeNotifier {
           ..._asStringMap(data['pinnedTrailDifficulties']),
         };
       }
+      if (data.containsKey('sceneLayers')) {
+        final cloud = _asStringListMap(data['sceneLayers']);
+        final merged = Map<String, List<String>>.from(sceneLayers);
+        for (final e in cloud.entries) {
+          merged[e.key] = _unionStringLists(merged[e.key] ?? const [], e.value);
+        }
+        sceneLayers = merged;
+      }
       if (data.containsKey('clearedTrailModes')) {
         final cloudModes = _asStringListMap(data['clearedTrailModes']);
         if (clearedTrailModes.isEmpty) {
@@ -5355,5 +5575,7 @@ class ProgressService extends ChangeNotifier {
     pinnedTrailDifficulties = {};
     _sessionTrailDifficulties = {};
     _sessionReplayMissionSlugs = {};
+    sceneLayers = {};
+    _sceneLayerPicks = {};
   }
 }

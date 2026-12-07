@@ -24,7 +24,6 @@ Trail _trail(String realmId, {String categoryId = 'pentateuco'}) => Trail(
           title: 'M1',
           intro: '',
           type: 'lesson',
-          stepsReward: 50,
           questions: [],
         ),
         Mission(
@@ -32,7 +31,6 @@ Trail _trail(String realmId, {String categoryId = 'pentateuco'}) => Trail(
           title: 'M2',
           intro: '',
           type: 'lesson',
-          stepsReward: 50,
           questions: [],
         ),
       ],
@@ -46,7 +44,6 @@ Trail _trail(String realmId, {String categoryId = 'pentateuco'}) => Trail(
           title: 'M3',
           intro: '',
           type: 'lesson',
-          stepsReward: 50,
           questions: [],
         ),
       ],

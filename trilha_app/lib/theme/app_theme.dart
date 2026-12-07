@@ -90,17 +90,16 @@ class AppTypography {
     return _cache[key] = make();
   }
 
-  /// Serifa de filme: o olho pequeno da Cormorant pede ~12% a mais para
-  /// ocupar o mesmo espaço visual do degrau pedido.
-  static const _serifOptical = 1.12;
+  /// Experimento "jogo fosco": títulos em Exo 2 (HUD), um pouco menores
+  /// que a serifa para caber no mesmo espaço.
+  static const _hudOptical = 0.94;
 
-  /// Cormorant só tem até Bold (700): pesos maiores caem nele, sem baixar
-  /// variante da rede.
-  static FontWeight _serifWeight(FontWeight w) => w.value >= 700
-      ? FontWeight.w700
-      : (w.value >= 600 ? FontWeight.w600 : FontWeight.w500);
+  /// Exo 2 embutido: SemiBold, Bold, ExtraBold, Black.
+  static FontWeight _hudWeight(FontWeight w) => w.value >= 800
+      ? FontWeight.w900
+      : (w.value >= 700 ? FontWeight.w800 : FontWeight.w700);
 
-  /// Títulos de tela, palco e números grandes — a voz do filme (serifa).
+  /// Títulos de tela, palco e números grandes — voz de HUD.
   static TextStyle display({
     double size = 28,
     FontWeight weight = FontWeight.w800,
@@ -114,13 +113,13 @@ class AppTypography {
         : AppTypeScale.snap(size, AppTypeScale.display);
     return _cached(
       (#display, fontSize, weight, color, height, fontStyle),
-      () => GoogleFonts.cormorantGaramond(
-        fontSize: fontSize * _serifOptical,
-        fontWeight: _serifWeight(weight),
+      () => GoogleFonts.exo2(
+        fontSize: fontSize * _hudOptical,
+        fontWeight: _hudWeight(weight),
         color: color,
         height: height,
         fontStyle: fontStyle,
-        letterSpacing: 0,
+        letterSpacing: -0.2,
         decoration: TextDecoration.none,
       ),
     );
@@ -185,7 +184,7 @@ class AppTypography {
     final fontSize = exact ? size : AppTypeScale.snap(size, AppTypeScale.title);
     return _cached(
       (#title, fontSize, weight, color, height),
-      () => GoogleFonts.nunito(
+      () => GoogleFonts.exo2(
         fontSize: fontSize,
         fontWeight: weight,
         color: color,
@@ -226,7 +225,7 @@ class AppTypography {
     final fontSize = exact ? size : AppTypeScale.snap(size, AppTypeScale.label);
     return _cached(
       (#label, fontSize, weight, color, letterSpacing),
-      () => GoogleFonts.nunito(
+      () => GoogleFonts.exo2(
         fontSize: fontSize,
         fontWeight: weight,
         color: color,
@@ -244,11 +243,11 @@ class AppTypography {
     final fontSize = exact ? size : AppTypeScale.snap(size, AppTypeScale.cta);
     return _cached(
       (#cta, fontSize, color),
-      () => GoogleFonts.nunito(
+      () => GoogleFonts.exo2(
         fontSize: fontSize,
-        fontWeight: FontWeight.w800,
+        fontWeight: FontWeight.w900,
         color: color,
-        letterSpacing: 0.4,
+        letterSpacing: 0.6,
         decoration: TextDecoration.none,
       ),
     );
@@ -259,11 +258,11 @@ class AppTypography {
 class AppRadii {
   /// Traços finos: alça de sheet, barras de 2–4px, divisórias.
   static const hair = 2.0;
-  static const xs = 6.0;
-  static const sm = 10.0;
-  static const md = 14.0;
-  static const lg = 16.0;
-  static const xl = 20.0;
+  static const xs = 8.0;
+  static const sm = 12.0;
+  static const md = 16.0;
+  static const lg = 20.0;
+  static const xl = 24.0;
   static const pill = 999.0;
 
   /// Painel de sheet e diálogo.
@@ -325,7 +324,7 @@ class AppTheme {
         scrim: AppColors.scrim,
       ),
       scaffoldBackgroundColor: light
-          ? const Color(0xFF6AABDE)
+          ? const Color(0xFF8CA7BC)
           : AppColors.night,
       cardColor: card,
       dividerColor: hairline,
@@ -447,13 +446,8 @@ class AppTheme {
     );
   }
 
-  static List<BoxShadow> glow(Color color, {double blur = 12}) => [
-    BoxShadow(
-      color: Colors.black.withValues(alpha: 0.28),
-      blurRadius: blur.clamp(6, 14),
-      offset: const Offset(0, 4),
-    ),
-  ];
+  static List<BoxShadow> glow(Color color, {double blur = 12}) =>
+      AppLight.shadow();
 
   /// Sombra neutra — preferir [AppMetrics.cardShadow] quando houver accent/elevação.
   static List<BoxShadow> cardShadow({bool elevated = false}) =>

@@ -19,7 +19,6 @@ Mission _m({
     subtitle: subtitle,
     intro: intro,
     type: 'lesson',
-    stepsReward: 50,
     questions: const [],
     hookNote: hookNote,
     hookVerse: hookVerse,

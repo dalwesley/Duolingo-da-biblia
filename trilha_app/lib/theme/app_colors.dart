@@ -27,8 +27,8 @@ class AppColors {
   static const primaryDark = Color(0xFF060C16);
 
   /// CTA / conquista — âmbar do “A” no wordmark (#F4A80C), chapado.
-  static const accent = Color(0xFFF4A80C);
-  static const accentDark = Color(0xFFC48408);
+  static const accent = Color(0xFFE9A53A);
+  static const accentDark = Color(0xFFA8721F);
   static const accentSoft = Color(0xFFD4B06A);
 
   /// Variante mais clara do accent — nunca como ouro sólido de UI.
@@ -36,7 +36,7 @@ class AppColors {
   static const inkOnAccent = Color(0xFF140E00);
 
   /// Azul da nuvem e da borda acesa da logo — presença, acerto, vida.
-  static const glow = Color(0xFF51AEF0);
+  static const glow = Color(0xFF6FA8CF);
 
   /// Alias legado — preferir [glow].
   static const teal = glow;
@@ -45,7 +45,7 @@ class AppColors {
   static const streak = accent;
 
   /// Observação — mint frio, vizinho do glow (não disputa o ouro).
-  static const sprout = Color(0xFF7DCF8A);
+  static const sprout = Color(0xFF8CBF8F);
   static const inkOnSprout = Color(0xFF0A160C);
 
   /// Versões escuras dos modos — só sobre placa clara (marfim da cena),
@@ -55,19 +55,19 @@ class AppColors {
   static const orchidDeep = Color(0xFF3D4A9E);
 
   /// Compreensão — coral soft, único quente de modo (abaixo do ouro).
-  static const coral = Color(0xFFE8895C);
+  static const coral = Color(0xFFD98F6B);
   static const coralBright = Color(0xFFE0B098);
   static const inkOnCoral = Color(0xFF1A0A04);
 
   /// Interpretação — lilac-azul da família navy (não magenta).
-  static const orchid = Color(0xFF8B9CFF);
+  static const orchid = Color(0xFF9AA3E0);
   static const orchidBright = Color(0xFFA8B4FF);
   static const inkOnOrchid = Color(0xFF0C0E1C);
   static const ice = Color(0xFF4E96DE);
   static const iceSoft = Color(0xFF9EC4EA);
   static const iceDeep = Color(0xFF102840);
 
-  static const error = Color(0xFFFF4F63);
+  static const error = Color(0xFFE0606A);
 
   /// Curtida — vermelho chapado do coração. Não é [error] (resposta errada).
   static const heart = Color(0xFFE23B4A);
@@ -132,20 +132,20 @@ class AppColors {
   }
 
   // HUD — camadas do ícone: void, papel escuro, papel médio.
-  static const night = Color(0xFF081018);
-  static const nightMid = Color(0xFF102038);
-  static const nightLight = Color(0xFF182848);
-  static const nightElevated = Color(0xFF1C3454);
+  static const night = Color(0xFF0E131E);
+  static const nightMid = Color(0xFF161D2B);
+  static const nightLight = Color(0xFF1F2838);
+  static const nightElevated = Color(0xFF253044);
   static const sheet = nightMid;
 
   /// Papel por aparência (Appearance.cardFill). Família da logo:
   /// caminho claro, azul do meio, vale.
-  static const cardMorning = Color(0xFFF3F7FB);
-  static const cardMorningSoft = Color(0xFFFFFFFF);
-  static const cardAfternoon = Color(0xFF1E5287);
-  static const cardAfternoonSoft = Color(0xFF28619C);
-  static const cardNight = Color(0xFF12243C);
-  static const cardNightSoft = Color(0xFF182E4A);
+  static const cardMorning = Color(0xFFECEAE4);
+  static const cardMorningSoft = Color(0xFFF5F3EE);
+  static const cardAfternoon = Color(0xFF1E2A3B);
+  static const cardAfternoonSoft = Color(0xFF263447);
+  static const cardNight = Color(0xFF171E2B);
+  static const cardNightSoft = Color(0xFF1E2636);
 
   static const surface = Color(0xFFE8ECF2);
   static const card = Colors.white;

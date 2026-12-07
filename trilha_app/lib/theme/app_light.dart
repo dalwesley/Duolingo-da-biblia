@@ -21,7 +21,7 @@ class AppLight {
     begin: keyFrom,
     end: keyTo,
     colors: [
-      Colors.white.withValues(alpha: 0.075 * strength),
+      Colors.white.withValues(alpha: 0.0 * strength),
       Colors.white.withValues(alpha: 0.0),
     ],
     stops: const [0, 0.42],
@@ -56,18 +56,17 @@ class AppLight {
     stops: [0, 0.62, 1],
   );
 
-  /// Sombra macia: ambiente largo + contato curto. Sem "lábio" duro.
+  /// Jogo fosco: degrau sólido embaixo (sem blur de vidro) + contato curto.
   static List<BoxShadow> shadow({bool elevated = false}) => [
     BoxShadow(
-      color: Colors.black.withValues(alpha: elevated ? 0.34 : 0.24),
-      blurRadius: elevated ? 32 : 22,
-      spreadRadius: -4,
-      offset: Offset(0, elevated ? 16 : 10),
+      color: Colors.black.withValues(alpha: elevated ? 0.38 : 0.30),
+      offset: Offset(0, elevated ? 6 : 4),
+      blurRadius: 0,
     ),
     BoxShadow(
-      color: Colors.black.withValues(alpha: elevated ? 0.22 : 0.16),
-      blurRadius: elevated ? 8 : 6,
-      offset: Offset(0, elevated ? 3 : 2),
+      color: Colors.black.withValues(alpha: 0.14),
+      blurRadius: elevated ? 10 : 6,
+      offset: Offset(0, elevated ? 8 : 6),
     ),
   ];
 
@@ -79,6 +78,10 @@ class AppLight {
       offset: Offset(0, depth),
       blurRadius: 0,
     ),
-    ...shadow(),
+    BoxShadow(
+      color: Colors.black.withValues(alpha: 0.14),
+      blurRadius: 6,
+      offset: Offset(0, depth + 2),
+    ),
   ];
 }

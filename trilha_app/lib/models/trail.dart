@@ -57,7 +57,6 @@ class Mission {
   final String subtitle;
   final String intro;
   final String type;
-  final int stepsReward;
   final List<Question> questions;
 
   /// Learning Engine v2 — preservado no modelo para admin/legado;
@@ -86,7 +85,6 @@ class Mission {
     this.subtitle = '',
     required this.intro,
     required this.type,
-    required this.stepsReward,
     required this.questions,
     this.exercises = const [],
     this.objective,
@@ -139,8 +137,6 @@ class Mission {
       subtitle: json['subtitle'] as String? ?? '',
       intro: json['intro'] as String? ?? '',
       type: json['type'] as String? ?? 'lesson',
-      stepsReward:
-          (json['stepsReward'] as int?) ?? (json['xpReward'] as int?) ?? 50,
       questions: (json['questions'] as List? ?? [])
           .map((e) => Question.fromJson(e as Map<String, dynamic>))
           .toList(),

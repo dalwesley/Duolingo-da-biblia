@@ -31,6 +31,7 @@ import '../widgets/plus_perks.dart';
 import '../widgets/stway_brand.dart';
 import '../widgets/tilt_star_sky.dart';
 import '../widgets/trail_gift.dart';
+import '../utils/app_glyphs.dart';
 import '../widgets/ui_primitives.dart';
 import 'trail_map_screen.dart';
 
@@ -403,7 +404,7 @@ class _PaywallScreenState extends State<PaywallScreen> {
           Positioned(
             top: top + AppSpace.sm,
             left: AppSpace.screen,
-            child: const _CloseButton(),
+            child: const AppCloseButton(onImage: true),
           ),
           if (footer)
             Positioned(
@@ -532,41 +533,6 @@ class _RevealState extends State<_Reveal> with SingleTickerProviderStateMixin {
     ),
     child: widget.child,
   );
-}
-
-/// Fechar discreto no canto: a tela é do conteúdo, não da barra.
-class _CloseButton extends StatelessWidget {
-  const _CloseButton();
-
-  @override
-  Widget build(BuildContext context) {
-    final a = Appearance.of(context);
-    return Semantics(
-      button: true,
-      label: MaterialLocalizations.of(context).closeButtonLabel,
-      excludeSemantics: true,
-      child: Material(
-        color: a.cardFill.withValues(alpha: 0.55),
-        shape: CircleBorder(side: BorderSide(color: a.insetBorder)),
-        clipBehavior: Clip.antiAlias,
-        child: InkWell(
-          onTap: () => Navigator.maybePop(context),
-          child: SizedBox(
-            width: 40,
-            height: 40,
-            child: Center(
-              child: CinematicIcon(
-                glyph: CinematicGlyph.close,
-                size: 16,
-                accent: a.textSecondary,
-                framed: false,
-              ),
-            ),
-          ),
-        ),
-      ),
-    );
-  }
 }
 
 /// Tinta da noite do palco (fundo do rodapé e do véu do topo).
@@ -1036,11 +1002,7 @@ class _PerkList extends StatelessWidget {
                 padding: const EdgeInsets.symmetric(vertical: 10),
                 child: Row(
                   children: [
-                    CinematicIcon(
-                      glyph: perks[i].glyph,
-                      size: AppMetrics.iconLg,
-                      accent: AppRoles.reward,
-                    ),
+                    PlusPerkIcon(perk: perks[i], size: AppMetrics.iconLg),
                     const SizedBox(width: AppSpace.md),
                     Expanded(
                       child: Column(
@@ -1092,7 +1054,7 @@ class _PerkList extends StatelessWidget {
                         curve: AppMotion.enter,
                         child: const CinematicIcon(
                           glyph: CinematicGlyph.chevron,
-                          size: 14,
+                          size: AppMetrics.chipIcon,
                           accent: AppRoles.reward,
                           framed: false,
                         ),
@@ -1302,7 +1264,7 @@ class _TitheRow extends StatelessWidget {
                 const SizedBox(width: AppSpace.sm),
                 const CinematicIcon(
                   glyph: CinematicGlyph.chevron,
-                  size: 14,
+                  size: AppMetrics.chipIcon,
                   accent: AppRoles.reward,
                   framed: false,
                 ),
@@ -1500,9 +1462,7 @@ class _PlanTile extends StatelessWidget {
                                       text: founder
                                           ? badge.toUpperCase()
                                           : badge,
-                                      glyph: founder
-                                          ? CinematicGlyph.crown
-                                          : null,
+                                      glyph: founder ? AppGlyphs.plus : null,
                                       accent: AppRoles.reward,
                                       solid: selected || founder,
                                     ),

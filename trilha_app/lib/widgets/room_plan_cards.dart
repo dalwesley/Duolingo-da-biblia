@@ -345,7 +345,7 @@ class RoomPlanCard extends StatelessWidget {
           children: [
             const CinematicIcon(
               glyph: CinematicGlyph.chain,
-              size: 16,
+              size: AppMetrics.iconSm,
               accent: AppRoles.reward,
               framed: false,
             ),
@@ -446,7 +446,8 @@ class RoomPlanCard extends StatelessWidget {
                 style: AppTypography.title(size: 15, color: a.text),
               ),
             ),
-            if (!done) _Tag(text: l10n.planCatchUpTag),
+            if (!done)
+              SoftBadge(text: l10n.planCatchUpTag, accent: a.textSecondary),
           ],
         ),
         const SizedBox(height: AppSpace.md),
@@ -1015,7 +1016,12 @@ class _StatusLine extends StatelessWidget {
   Widget build(BuildContext context) {
     return Row(
       children: [
-        CinematicIcon(glyph: glyph, size: 16, accent: color, framed: false),
+        CinematicIcon(
+          glyph: glyph,
+          size: AppMetrics.iconSm,
+          accent: color,
+          framed: false,
+        ),
         const SizedBox(width: 6),
         Expanded(
           child: Text(
@@ -1028,28 +1034,6 @@ class _StatusLine extends StatelessWidget {
           ),
         ),
       ],
-    );
-  }
-}
-
-class _Tag extends StatelessWidget {
-  final String text;
-
-  const _Tag({required this.text});
-
-  @override
-  Widget build(BuildContext context) {
-    final a = Appearance.of(context);
-    return Container(
-      padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
-      decoration: BoxDecoration(
-        borderRadius: BorderRadius.circular(99),
-        border: Border.all(color: a.textSecondary),
-      ),
-      child: Text(
-        text,
-        style: AppTypography.label(size: 11, color: a.textSecondary),
-      ),
     );
   }
 }
@@ -1176,7 +1160,7 @@ class RoomPlanAnswersCard extends StatelessWidget {
               children: [
                 CinematicIcon(
                   glyph: CinematicGlyph.lock,
-                  size: 14,
+                  size: AppMetrics.chipIcon,
                   accent: a.textSecondary,
                   framed: false,
                 ),
@@ -1411,7 +1395,7 @@ class RoomPlanInviteCard extends StatelessWidget {
           ),
           CinematicIcon(
             glyph: CinematicGlyph.chevron,
-            size: 14,
+            size: AppMetrics.chipIcon,
             accent: a.textSecondary,
             framed: false,
           ),

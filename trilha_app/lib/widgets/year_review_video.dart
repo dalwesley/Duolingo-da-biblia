@@ -76,14 +76,11 @@ Future<void> shareYearVideo(BuildContext context, YearReview review) async {
                       style: AppTypography.title(size: 17, color: ink),
                     ),
                     const SizedBox(height: AppSpace.md),
-                    ClipRRect(
-                      borderRadius: BorderRadius.circular(4),
-                      child: LinearProgressIndicator(
-                        value: value,
-                        minHeight: 6,
-                        color: AppRoles.reward,
-                        backgroundColor: ink.withValues(alpha: 0.15),
-                      ),
+                    AppProgressBar(
+                      value: value,
+                      height: 6,
+                      color: AppRoles.reward,
+                      trackColor: ink.withValues(alpha: 0.15),
                     ),
                   ],
                 ),

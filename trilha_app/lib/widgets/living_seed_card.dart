@@ -211,7 +211,7 @@ class LivingSeedCard extends StatelessWidget {
                       ),
                     ),
                     const SizedBox(height: AppSpace.sm),
-                    _StagePill(text: growth.title, accent: ink),
+                    SoftBadge(text: growth.title, accent: ink, textColor: ink),
                   ],
                 ),
               ),
@@ -316,36 +316,6 @@ class _StageOrbState extends State<_StageOrb>
           accent: accent,
           size: 64,
           lit: widget.lit,
-        ),
-      ),
-    );
-  }
-}
-
-class _StagePill extends StatelessWidget {
-  final String text;
-  final Color accent;
-
-  const _StagePill({required this.text, required this.accent});
-
-  @override
-  Widget build(BuildContext context) {
-    return Container(
-      padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 5),
-      decoration: BoxDecoration(
-        borderRadius: BorderRadius.circular(AppRadii.pill),
-        color: accent.withValues(alpha: 0.16),
-        border: Border.all(color: accent.withValues(alpha: 0.55)),
-      ),
-      child: Text(
-        text,
-        maxLines: 1,
-        overflow: TextOverflow.ellipsis,
-        style: AppTypography.title(
-          size: 14,
-          weight: FontWeight.w900,
-          color: accent,
-          height: 1.1,
         ),
       ),
     );

@@ -43,15 +43,16 @@ class StagePlate extends StatelessWidget {
           ],
         ),
         border: Border.all(
-          color: accent.withValues(alpha: onDark ? 0.70 : 0.45),
-          width: 1.4,
+          color: accent.withValues(alpha: onDark ? 0.85 : 0.55),
+          width: 2,
         ),
         boxShadow: [
-          ...AppLight.shadow(elevated: true),
+          // Same hard lip as the yellow CTA (AppMetrics.accentGlow), in the
+          // mode's darker tone.
           BoxShadow(
-            color: accent.withValues(alpha: onDark ? 0.26 : 0.12),
-            blurRadius: 32,
-            spreadRadius: -4,
+            color: Color.lerp(accent, Colors.black, 0.35)!,
+            offset: const Offset(0, 4),
+            blurRadius: 0,
           ),
         ],
       );

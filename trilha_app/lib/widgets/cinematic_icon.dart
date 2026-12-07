@@ -63,6 +63,8 @@ enum CinematicGlyph {
   forward,
   chevron,
   close,
+  // Generic "add" (+). Not the Peregrino+ mark.
+  add,
   bookmark,
   gift,
   bell,
@@ -287,7 +289,8 @@ class CinematicGlyphResolver {
       CinematicGlyph.people => AppColors.clay,
       CinematicGlyph.home => AppColors.accent,
       CinematicGlyph.back ||
-      CinematicGlyph.chevron => accent ?? AppColors.accent,
+      CinematicGlyph.chevron ||
+      CinematicGlyph.add => accent ?? AppColors.accent,
       CinematicGlyph.stop => AppColors.ember,
       CinematicGlyph.bookmarked => AppColors.accent,
       CinematicGlyph.glasses => AppColors.accent,
@@ -373,7 +376,8 @@ class CinematicIcon extends StatelessWidget {
     final ink = onDark
         ? AppColors.glyphInk(color)
         : AppColors.glyphInkOnLight(color);
-    final child = _glyph(ink);
+    // Dentro do selo sólido o glifo é sempre branco.
+    final child = _glyph(framed ? Colors.white : ink);
 
     if (!framed) {
       return SizedBox(
@@ -425,6 +429,7 @@ class CinematicIcon extends StatelessWidget {
     CinematicGlyph.forward,
     CinematicGlyph.chevron,
     CinematicGlyph.close,
+    CinematicGlyph.add,
   };
 
   static const _bold = 'PhosphorBold';
@@ -745,6 +750,12 @@ class CinematicIcon extends StatelessWidget {
           IconData(0xe4f6, fontFamily: _bold),
           IconData(0xe4f6, fontFamily: _duo),
           IconData(0xe4f7, fontFamily: _duo),
+        ),
+        CinematicGlyph.add => const (
+          // plus
+          IconData(0xe3d4, fontFamily: _bold),
+          IconData(0xe3d4, fontFamily: _duo),
+          IconData(0xe3d5, fontFamily: _duo),
         ),
         CinematicGlyph.bookmark => const (
           // bookmarkSimple

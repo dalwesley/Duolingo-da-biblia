@@ -124,6 +124,7 @@ class HomePlayerHeader extends StatelessWidget {
                                     size: 12,
                                     weight: FontWeight.w600,
                                     color: a.textSecondary,
+                                    height: 1.0,
                                   ),
                                 ),
                                 if (noName)
@@ -136,7 +137,7 @@ class HomePlayerHeader extends StatelessWidget {
                                     style: AppTypography.display(
                                       size: 18,
                                       color: a.text,
-                                      height: 1.1,
+                                      height: 1.0,
                                     ),
                                   ),
                               ],

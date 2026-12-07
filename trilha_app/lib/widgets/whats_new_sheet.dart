@@ -144,15 +144,9 @@ class _WhatsNewScreen extends StatelessWidget {
           children: [
             Align(
               alignment: Alignment.centerRight,
-              child: IconButton(
-                tooltip: l10n.commonContinue,
+              child: AppCloseButton(
                 onPressed: () => Navigator.of(context).pop(),
-                icon: CinematicIcon(
-                  glyph: CinematicGlyph.close,
-                  size: AppMetrics.iconLg,
-                  accent: a.textSecondary,
-                  framed: false,
-                ),
+                tooltip: l10n.commonContinue,
               ),
             ),
             AnanSpeech(

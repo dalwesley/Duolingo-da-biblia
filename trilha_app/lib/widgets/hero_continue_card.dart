@@ -5,6 +5,7 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import '../cinematic/cinematic_resolver.dart';
 import '../data/trail_art.dart';
+import '../models/difficulty.dart';
 import '../models/trail.dart';
 import '../services/progress_service.dart';
 import '../theme/app_theme.dart';
@@ -208,6 +209,13 @@ class _HeroContinueCardState extends State<HeroContinueCard>
         lastPlayedDate: p.lastPlayedDate,
         streakRiskCountdown: p.streakRiskCountdown,
         streak: p.streak,
+        worth: p.sceneWorth(
+          widget.trailSlug,
+          mission.slug,
+          p.difficultyForScene(widget.trailSlug, mission.slug) ??
+              TrailDifficulty.semente.id,
+          travessia: mission.isBoss,
+        ),
       ),
     );
     final hasFreeze = progress.hasFreeze;
@@ -610,22 +618,28 @@ class _HeroContinueCardState extends State<HeroContinueCard>
                               _CtaBar(label: ctaLabel, mood: mood),
                             const SizedBox(height: 10),
                             Center(
-                              child: Text(
-                                locked
-                                    ? l10n.homeHeroPlusLine
-                                    : resting
-                                    ? l10n.homeHeroExtraSteps(
-                                        mission.stepsReward,
-                                      )
-                                    : mood == HeroCardMood.dusty
-                                    ? l10n.homeHeroProtect
-                                    : l10n.homeHeroMinutes,
-                                style: AppTypography.body(
-                                  size: 13,
-                                  weight: FontWeight.w700,
-                                  color: footerColor.withValues(alpha: 0.78),
-                                ),
-                              ),
+                              child: !locked && resting
+                                  ? StepsReward(
+                                      steps: progress.worth,
+                                      label: l10n.homeHeroExtraSteps(
+                                        progress.worth,
+                                      ),
+                                      solid: false,
+                                    )
+                                  : Text(
+                                      locked
+                                          ? l10n.homeHeroPlusLine
+                                          : mood == HeroCardMood.dusty
+                                          ? l10n.homeHeroProtect
+                                          : l10n.homeHeroMinutes,
+                                      style: AppTypography.body(
+                                        size: 13,
+                                        weight: FontWeight.w700,
+                                        color: footerColor.withValues(
+                                          alpha: 0.78,
+                                        ),
+                                      ),
+                                    ),
                             ),
                           ],
                         ),

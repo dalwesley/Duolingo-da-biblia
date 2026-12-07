@@ -32,6 +32,7 @@ import '../widgets/anan_speech.dart';
 import '../widgets/ui_primitives.dart';
 import 'login_screen.dart';
 import 'main_shell.dart';
+import '../utils/app_glyphs.dart';
 
 /// Onboarding STWAY: da dor à primeira cena.
 ///
@@ -1414,10 +1415,17 @@ class _FirstMissionHero extends StatelessWidget {
                       spacing: 8,
                       runSpacing: 6,
                       children: [
-                        _HeroChip(glyph: visuals.glyph, label: trailTitle),
-                        _HeroChip(
-                          glyph: CinematicGlyph.lamp,
-                          label: l10n.onboardingFiveLamps,
+                        SoftBadge(
+                          text: trailTitle,
+                          glyph: visuals.glyph,
+                          accent: AppRoles.chrome,
+                          textColor: a.text,
+                        ),
+                        SoftBadge(
+                          text: l10n.onboardingFiveLamps,
+                          glyph: AppGlyphs.lamp,
+                          accent: AppRoles.chrome,
+                          textColor: a.text,
                         ),
                       ],
                     ),
@@ -1449,24 +1457,6 @@ class _FirstMissionHero extends StatelessWidget {
           ),
         ),
       ),
-    );
-  }
-}
-
-class _HeroChip extends StatelessWidget {
-  final CinematicGlyph glyph;
-  final String label;
-
-  const _HeroChip({required this.glyph, required this.label});
-
-  @override
-  Widget build(BuildContext context) {
-    final a = Appearance.of(context);
-    return SoftBadge(
-      text: label,
-      glyph: glyph,
-      accent: AppRoles.chrome,
-      textColor: a.text,
     );
   }
 }

@@ -1,3 +1,4 @@
+import '../data/question_bank.dart';
 /// Trilhas que usam banco de perguntas com 3 níveis de dificuldade.
 const difficultyBankTrails = {
   'genesis-1-11',
@@ -91,5 +92,9 @@ const difficultyBankTrails = {
 
 bool trailUsesDifficultyBank(String? trailSlug) {
   if (trailSlug == null || trailSlug.isEmpty) return false;
-  return difficultyBankTrails.contains(trailSlug);
+  // Trilhas novas (ex.: as "-cap") só existem no banco publicado: sem
+  // esta consulta o mapa mostrava camadas, mas a cena concluída não
+  // gravava o modo (sceneLayers vazio, sempre "1 de 3").
+  return difficultyBankTrails.contains(trailSlug) ||
+      QuestionBank.instance.hasBankForTrail(trailSlug);
 }

@@ -214,15 +214,9 @@ class _ComingSoonScreenState extends State<ComingSoonScreen> {
                 children: [
                   Align(
                     alignment: Alignment.centerRight,
-                    child: IconButton(
+                    child: AppCloseButton(
                       tooltip: l10n.commonBack,
                       onPressed: () => Navigator.of(context).pop(),
-                      icon: CinematicIcon(
-                        glyph: CinematicGlyph.close,
-                        size: AppMetrics.iconLg,
-                        accent: a.textSecondary,
-                        framed: false,
-                      ),
                     ),
                   ),
                   // O recado de abertura é a fala do Anan.

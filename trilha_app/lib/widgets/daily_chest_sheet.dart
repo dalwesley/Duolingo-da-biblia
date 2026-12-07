@@ -819,15 +819,10 @@ class _DailyChestRevealScreenState extends State<DailyChestRevealScreen>
               Positioned(
                 top: MediaQuery.paddingOf(context).top + AppSpace.sm,
                 right: AppSpace.sm,
-                child: IconButton(
+                child: AppCloseButton(
                   tooltip: context.l10n.commonClose,
                   onPressed: () => Navigator.of(context).pop(),
-                  icon: const CinematicIcon(
-                    glyph: CinematicGlyph.close,
-                    size: AppMetrics.iconLg,
-                    accent: AppColors.textMutedDark,
-                    framed: false,
-                  ),
+                  color: AppColors.textMutedDark,
                 ),
               ),
           ],

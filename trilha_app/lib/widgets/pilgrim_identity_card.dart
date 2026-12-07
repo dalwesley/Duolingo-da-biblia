@@ -7,6 +7,7 @@ import '../l10n/app_language.dart';
 import '../models/recognition.dart';
 import '../theme/app_theme.dart';
 import '../utils/appearance.dart';
+import 'pilgrim_profile_cover.dart' show PilgrimStat;
 import 'pilgrim_profile_sections.dart';
 import 'recognition_actions.dart';
 import 'relic_panel.dart';
@@ -14,6 +15,7 @@ import 'streak_week.dart';
 import 'ui_primitives.dart';
 import 'user_avatar.dart';
 import 'cinematic_icon.dart';
+import '../utils/app_glyphs.dart';
 
 /// Cartão de identidade do perfil — o mesmo no perfil e na vitrine da caravana.
 class PilgrimIdentityCard extends StatelessWidget {
@@ -115,23 +117,23 @@ class PilgrimIdentityCard extends StatelessWidget {
     // Pódio acende em metal; fora dele, a luz é a da presença.
     final tone = podium ? pilgrimRankAccent(rank) : AppRoles.presence;
 
-    final stats = <_StatData>[
+    final stats = <PilgrimStat>[
       if (showSteps)
-        _StatData(
+        PilgrimStat(
           value: steps,
           label: l10n.pilgrimStatSteps,
-          glyph: CinematicGlyph.sneaker,
-          tone: AppRoles.lamp,
+          glyph: AppGlyphs.steps,
+          tone: AppGlyphs.stepsColor,
         ),
       if (showMissions)
-        _StatData(
+        PilgrimStat(
           value: missions,
           label: l10n.pilgrimStatScenes,
           glyph: CinematicGlyph.scroll,
           tone: AppRoles.navTrails,
         ),
       if (_showPrecision)
-        _StatData(
+        PilgrimStat(
           value: accuracyPercent!,
           suffix: '%',
           label: l10n.pilgrimAccuracyTitle,
@@ -199,7 +201,7 @@ class PilgrimIdentityCard extends StatelessWidget {
                     if (pioneer || pilgrim)
                       SoftBadge(
                         text: pioneer ? l10n.pioneerBadge : l10n.pilgrimBadge,
-                        glyph: CinematicGlyph.plus,
+                        glyph: AppGlyphs.plus,
                         accent: AppRoles.reward,
                       ),
                     if (supporter)
@@ -219,7 +221,7 @@ class PilgrimIdentityCard extends StatelessWidget {
                     tone: podium ? tone : a.chrome,
                     glyph: podium
                         ? (rank == 1
-                              ? CinematicGlyph.crown
+                              ? AppGlyphs.travessia
                               : CinematicGlyph.podium)
                         : null,
                   ),
@@ -461,8 +463,8 @@ class _RankMedal extends StatelessWidget {
         children: [
           if (rank == 1) ...[
             CinematicIcon(
-              glyph: CinematicGlyph.crown,
-              size: 16,
+              glyph: AppGlyphs.travessia,
+              size: AppMetrics.iconSm,
               accent: ink,
               framed: false,
             ),
@@ -535,27 +537,9 @@ class _EpithetRibbon extends StatelessWidget {
   }
 }
 
-class _StatData {
-  final int value;
-  final String suffix;
-  final String label;
-  final String? caption;
-  final CinematicGlyph glyph;
-  final Color tone;
-
-  const _StatData({
-    required this.value,
-    required this.label,
-    required this.glyph,
-    required this.tone,
-    this.suffix = '',
-    this.caption,
-  });
-}
-
 /// Número em ficha colorida, subindo do zero quando o perfil abre.
 class _StatTile extends StatelessWidget {
-  final _StatData data;
+  final PilgrimStat data;
   final int order;
 
   const _StatTile({required this.data, required this.order});

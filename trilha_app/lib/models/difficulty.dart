@@ -85,6 +85,15 @@ enum TrailDifficulty {
     };
   }
 
+  /// Descrição curtíssima (uma linha) para os cartões da escolha de modo.
+  String get shortPt {
+    return switch (this) {
+      TrailDifficulty.semente => L10n.current.modeSementeShort,
+      TrailDifficulty.caminhada => L10n.current.modeCaminhadaShort,
+      TrailDifficulty.profundezas => L10n.current.modeProfundezasShort,
+    };
+  }
+
   /// Exemplo de pergunta sobre o mesmo versículo (Gn 1:3) — mostra na
   /// escolha de modo o que muda de uma leitura para a outra.
   String get examplePt {
@@ -113,6 +122,9 @@ class DifficultyMeta {
   String get label => customLabel ?? difficulty.labelPt;
   final String subtitle;
   final String description;
+
+  /// Legado: os passos usam [SceneScore.modeMultiplier]
+  /// (functions/steps_rules.json). Só lido do JSON antigo.
   final double stepsMultiplier;
   final String accent;
   final String icon;

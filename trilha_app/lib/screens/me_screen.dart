@@ -22,6 +22,8 @@ import '../widgets/act_feel.dart';
 import '../widgets/app_sheet.dart';
 import '../widgets/bible_note_tag.dart';
 import '../widgets/cinematic_icon.dart';
+import '../widgets/fold_header.dart';
+import '../widgets/home_brand_backdrop.dart';
 import '../widgets/immersive_background.dart';
 import '../widgets/milestone_chests.dart';
 import '../widgets/pilgrim_identity_card.dart';
@@ -41,6 +43,7 @@ import '../widgets/ui_primitives.dart';
 import 'bible_screen.dart';
 import 'paywall_screen.dart';
 import 'settings_screen.dart';
+import '../utils/app_glyphs.dart';
 
 /// Abre o perfil completo do usuário (avatar na home ou card na caravana).
 void openMeProfile(BuildContext context) {
@@ -57,6 +60,14 @@ void openMeProfile(BuildContext context) {
           body: ImmersiveBackground(
             appearance: appearance,
             frameChild: false,
+            // Mesma trilha STWAY velada das abas do shell.
+            background: Stack(
+              fit: StackFit.expand,
+              children: [
+                AmbientAtmosphere(phase: appearance.phase),
+                HomeBrandBackdrop(style: appearance),
+              ],
+            ),
             child: MeScreen(onBack: () => Navigator.pop(ctx)),
           ),
         ),
@@ -420,7 +431,7 @@ class _MeScreenState extends State<MeScreen> {
             caption: context.l10n.trailGiftProfileCaption,
             trailing: CinematicIcon(
               glyph: CinematicGlyph.chevron,
-              size: 14,
+              size: AppMetrics.chipIcon,
               accent: Appearance.of(context).textSecondary,
               framed: false,
             ),
@@ -574,11 +585,11 @@ class _NaPalavraLine extends StatelessWidget {
         const SizedBox(height: AppSpace.sm),
         for (final (i, (label, count, list)) in lists.indexed) ...[
           if (i > 0) const RelicHairline(),
-          _FoldHeader(
-            label: label,
+          FoldHeader(
+            title: label,
             count: count,
-            open: false,
-            onTap: () => openList(label, list),
+            expanded: false,
+            onToggle: () => openList(label, list),
           ),
         ],
       ],
@@ -766,11 +777,11 @@ class _FavoritesSectionState extends State<_FavoritesSection> {
         else if (all.isEmpty)
           CardHeader(label: context.l10n.profileSavedVerses)
         else
-          _FoldHeader(
-            label: context.l10n.profileSavedVerses,
+          FoldHeader(
+            title: context.l10n.profileSavedVerses,
             count: all.length,
-            open: _open,
-            onTap: () => setState(() => _open = !_open),
+            expanded: _open,
+            onToggle: () => setState(() => _open = !_open),
           ),
         if (shown.isEmpty) ...[
           const SizedBox(height: AppSpace.md),
@@ -861,11 +872,11 @@ class _NotesSectionState extends State<_NotesSection> {
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         if (!widget.listOnly)
-          _FoldHeader(
-            label: context.l10n.profileNotes,
+          FoldHeader(
+            title: context.l10n.profileNotes,
             count: all.length,
-            open: _open,
-            onTap: () => setState(() => _open = !_open),
+            expanded: _open,
+            onToggle: () => setState(() => _open = !_open),
           ),
         _FoldBody(
           open: _open,
@@ -1059,11 +1070,11 @@ class _SharedVersesSectionState extends State<_SharedVersesSection> {
         else if (all.isEmpty)
           CardHeader(label: context.l10n.profileSharedVerses)
         else
-          _FoldHeader(
-            label: context.l10n.profileSharedVerses,
+          FoldHeader(
+            title: context.l10n.profileSharedVerses,
             count: all.length,
-            open: _open,
-            onTap: () => setState(() => _open = !_open),
+            expanded: _open,
+            onToggle: () => setState(() => _open = !_open),
           ),
         if (refs.isEmpty)
           Padding(
@@ -1096,62 +1107,6 @@ class _SharedVersesSectionState extends State<_SharedVersesSection> {
     if (widget.embedded) return content;
 
     return RelicPanel(child: content);
-  }
-}
-
-/// Título da lista: toque abre ou fecha. Fechado, só o nome e a contagem.
-class _FoldHeader extends StatelessWidget {
-  final String label;
-  final int count;
-  final bool open;
-  final VoidCallback onTap;
-
-  const _FoldHeader({
-    required this.label,
-    required this.count,
-    required this.open,
-    required this.onTap,
-  });
-
-  @override
-  Widget build(BuildContext context) {
-    final a = Appearance.of(context);
-    final still = MediaQuery.disableAnimationsOf(context);
-    return Semantics(
-      button: true,
-      expanded: open,
-      label: label,
-      excludeSemantics: true,
-      child: Material(
-        color: Colors.transparent,
-        child: InkWell(
-          onTap: () {
-            ActHaptics.tap();
-            onTap();
-          },
-          borderRadius: BorderRadius.circular(AppRadii.sm),
-          child: ConstrainedBox(
-            constraints: const BoxConstraints(minHeight: 44),
-            child: CardHeader(
-              label: label,
-              trailing: Row(
-                mainAxisSize: MainAxisSize.min,
-                children: [
-                  CountBadge('$count', filled: false, color: AppRoles.presence),
-                  const SizedBox(width: AppSpace.sm),
-                  AnimatedRotation(
-                    turns: open ? 0.25 : 0,
-                    duration: still ? Duration.zero : AppMotion.quick,
-                    curve: AppMotion.enter,
-                    child: ListChevron(color: a.textSecondary),
-                  ),
-                ],
-              ),
-            ),
-          ),
-        ),
-      ),
-    );
   }
 }
 
@@ -1280,10 +1235,11 @@ class _CaravanPreviewButton extends StatelessWidget {
                   color: AppRoles.presence.withValues(alpha: 0.55),
                 ),
               ),
-              child: const Icon(
-                Icons.settings_outlined,
+              child: const CinematicIcon(
+                glyph: AppGlyphs.settings,
                 size: AppMetrics.iconSm,
-                color: AppRoles.presence,
+                accent: AppRoles.presence,
+                framed: false,
               ),
             ),
           ),

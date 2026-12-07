@@ -3,7 +3,7 @@ import 'dart:math' as math;
 import 'package:flutter/material.dart';
 
 import '../theme/app_theme.dart';
-import 'cinematic_icon.dart';
+import 'ui_primitives.dart';
 
 // Peças do palco das revelações (semana do grupo, retrospectiva do ano):
 // fundo escuro com raios girando em volta do destaque, barras de etapa,
@@ -165,15 +165,9 @@ class RevealTopBar extends StatelessWidget {
               ],
             ),
           ),
-          IconButton(
+          AppCloseButton(
             onPressed: onClose,
-            tooltip: MaterialLocalizations.of(context).closeButtonTooltip,
-            icon: CinematicIcon(
-              glyph: CinematicGlyph.close,
-              size: 30,
-              accent: ink.withValues(alpha: 0.85),
-              glowing: false,
-            ),
+            color: ink.withValues(alpha: 0.85),
           ),
         ],
       ),

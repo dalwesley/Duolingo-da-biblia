@@ -7,6 +7,7 @@ import 'package:flutter/foundation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../models/difficulty.dart';
+import '../models/steps_rules.g.dart';
 
 /// Trecho mostrado antes das perguntas.
 class FornalhaPassage {
@@ -95,6 +96,7 @@ class FornalhaResult {
     this.name = '',
     this.photoUrl,
     this.submitted = true,
+    this.steps = 0,
     this.heat = 0,
     this.bonus = 0,
     this.hotSundays = 0,
@@ -110,13 +112,30 @@ class FornalhaResult {
   /// `false`: corrigido no aparelho, entrega ao servidor ainda pendente.
   final bool submitted;
 
-  /// Domingo: temperatura trazida (0–7) e os passos de bônus dela.
+  /// Passos do dia que o servidor deu (0 = ainda não sabemos: conta local).
+  final int steps;
+
+  /// Domingo: multiplicador da semana (0–7×) e os passos da pergunta de fogo.
   final int heat;
   final int bonus;
 
   /// Domingos seguidos chegando a 7× (medalha em [FornalhaWeek.medalSundays]).
   final int hotSundays;
   final bool medal;
+
+  /// Passos do dia: os do servidor; sem eles (entrega pendente), a mesma
+  /// conta no aparelho. Domingo: [heatBeforeSunday] = multiplicador que a
+  /// pessoa trouxe de segunda a sábado.
+  int daySteps({required bool sunday, int heatBeforeSunday = 0}) {
+    if (steps > 0) return steps;
+    if (!sunday) return FornalhaWeek.dayStepsOf(grid, sunday: false);
+    final now = heat > 0
+        ? heat
+        : (heatBeforeSunday +
+                  FornalhaWeek.dayDelta(FornalhaWeek.sundayPlainGrid(grid)))
+              .clamp(0, FornalhaWeek.maxHeat);
+    return FornalhaWeek.dayStepsOf(grid, sunday: true, heat: now);
+  }
 
   /// 🔥 acerto, ⬛ erro (o compartilhamento não entrega a resposta).
   String get emojiGrid =>
@@ -132,6 +151,7 @@ class FornalhaResult {
       name: (d['name'] as String?) ?? '',
       photoUrl: d['photoUrl'] as String?,
       submitted: d['submitted'] as bool? ?? true,
+      steps: (d['steps'] as num?)?.toInt() ?? 0,
       heat: (d['heat'] as num?)?.toInt() ?? 0,
       bonus: (d['bonus'] as num?)?.toInt() ?? 0,
       hotSundays: (d['hotSundays'] as num?)?.toInt() ?? 0,
@@ -400,6 +420,7 @@ class FornalhaService {
         score: (data['score'] as num?)?.toInt() ?? 0,
         grid: (data['grid'] as String?) ?? '',
         total: ((data['grid'] as String?) ?? '').length,
+        steps: (data['steps'] as num?)?.toInt() ?? 0,
         heat: (data['heat'] as num?)?.toInt() ?? 0,
         bonus: (data['bonus'] as num?)?.toInt() ?? 0,
         hotSundays: (data['hotSundays'] as num?)?.toInt() ?? 0,
@@ -447,7 +468,8 @@ class FornalhaService {
         'grid': r.grid,
         'total': r.total,
         'submitted': r.submitted,
-        // Domingo: temperatura, bônus e medalha voltam ao reabrir.
+        'steps': r.steps,
+        // Domingo: multiplicador, fogo e medalha voltam ao reabrir.
         'heat': r.heat,
         'bonus': r.bonus,
         'hotSundays': r.hotSundays,
@@ -471,19 +493,31 @@ class FornalhaService {
 }
 
 /// Semana da Fornalha (segunda a domingo, Brasília). Mesma conta do
-/// servidor (functions/fornalha.js heatOf): dia com 2 de 3 acende 1 grau;
-/// domingo com 5 de 7 acende o 7º.
+/// servidor (functions/fornalha.js heatOf): o multiplicador começa em 0× na
+/// segunda; 2 de 3 acende o dia (+1×), 0 de 3 apaga (−1×, nunca abaixo de
+/// 0×), 1 de 3 não muda. Domingo vale dobro: 6 perguntas (4 acendem) e a
+/// pergunta de fogo, que vale 20 × o multiplicador (errou: metade).
 class FornalhaWeek {
   const FornalhaWeek({
     required this.day,
     required this.days,
     this.played = const [],
+    this.grids = const [],
   });
 
   static const maxHeat = 7;
-  static const heatBonus = 10;
-  static const sundayMin = 5;
   static const medalSundays = 7;
+
+  /// Passos por acerto: segunda a sábado e domingo (dobro).
+  static const stepsPerCorrect = StepsRules.fornalhaStepsPerCorrect;
+  static const sundayStepsPerCorrect = StepsRules.fornalhaSundayStepsPerCorrect;
+
+  /// Pergunta de fogo: passos por 1× do multiplicador.
+  static const fireStepsPerX = StepsRules.fornalhaFireStepsPerX;
+
+  /// Domingo: perguntas comuns antes da de fogo; acertos que acendem.
+  static const sundayPlain = 6;
+  static const sundayMin = 4;
 
   final String day;
 
@@ -495,9 +529,16 @@ class FornalhaWeek {
   /// Separa "jogou e apagou" de "faltou" na tira da semana.
   final List<bool> played;
 
-  int get heat => days.where((d) => d == true).length.clamp(0, maxHeat);
+  /// Segunda até hoje: a grade de cada dia (null = não jogou).
+  final List<String?> grids;
+
+  /// Multiplicador da semana até agora (com o domingo, se já jogado).
+  int get heat => heatOf(grids);
+
+  /// Multiplicador que a pessoa leva para o domingo (segunda a sábado).
+  int get heatBeforeSunday => heatOf(grids.take(6).toList());
+
   bool get isSunday => weekdayOf(day) == 6;
-  int get bonus => heat * heatBonus;
 
   /// [results]: de segunda até hoje (null = não jogou).
   static FornalhaWeek from(String day, List<FornalhaResult?> results) {
@@ -511,20 +552,65 @@ class FornalhaWeek {
               : results[i] == null
               ? (i == today ? null : false)
               : i == 6
-              ? results[i]!.score >= sundayMin
+              ? dayLit(sundayPlainGrid(results[i]!.grid))
               : dayLit(results[i]!.grid),
       ],
       played: [
         for (var i = 0; i < 7; i++) i < results.length && results[i] != null,
       ],
+      grids: [for (final r in results.take(7)) r?.grid],
     );
   }
 
-  /// O dia acendeu? Dois terços certos (2 de 3).
+  /// O dia acendeu? Dois terços certos (2 de 3; domingo, 4 de 6).
   static bool dayLit(String grid) {
     if (grid.isEmpty) return false;
     final right = '1'.allMatches(grid).length;
     return right * 3 >= grid.length * 2;
+  }
+
+  /// O dia apagou? Jogou e não acertou nenhuma.
+  static bool dayOut(String grid) => grid.isNotEmpty && !grid.contains('1');
+
+  /// +1 acendeu, −1 apagou, 0 o resto.
+  static int dayDelta(String? grid) {
+    if (grid == null) return 0;
+    if (dayLit(grid)) return 1;
+    if (dayOut(grid)) return -1;
+    return 0;
+  }
+
+  /// Domingo: a pergunta de fogo (a 7ª) não conta para acender.
+  static String sundayPlainGrid(String grid) =>
+      grid.length > sundayPlain ? grid.substring(0, sundayPlain) : grid;
+
+  /// Multiplicador a partir das grades de segunda em diante (o 7º item é o
+  /// domingo; dele só as perguntas comuns contam).
+  static int heatOf(List<String?> grids) {
+    var heat = 0;
+    for (var i = 0; i < grids.length && i < 7; i++) {
+      final g = grids[i];
+      final delta = dayDelta(g == null || i < 6 ? g : sundayPlainGrid(g));
+      heat = (heat + delta).clamp(0, maxHeat);
+    }
+    return heat;
+  }
+
+  /// Pergunta de fogo: 20 × multiplicador (mín. 20); errou, metade.
+  static int fireSteps(int heat, {required bool right}) {
+    final full = fireStepsPerX * (heat < 1 ? 1 : heat);
+    return right ? full : full ~/ 2;
+  }
+
+  /// Passos do dia pela grade. Domingo: [heat] = o multiplicador já com o
+  /// próprio domingo (o que a pergunta de fogo multiplica).
+  static int dayStepsOf(String grid, {required bool sunday, int heat = 0}) {
+    if (!sunday) return '1'.allMatches(grid).length * stepsPerCorrect;
+    final plain = '1'.allMatches(sundayPlainGrid(grid)).length;
+    final fire = grid.length > sundayPlain
+        ? fireSteps(heat, right: grid[sundayPlain] == '1')
+        : 0;
+    return plain * sundayStepsPerCorrect + fire;
   }
 
   /// 0 = segunda … 6 = domingo.

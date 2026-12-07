@@ -305,11 +305,7 @@ class _VerseCompareSheetState extends State<_VerseCompareSheet> {
                         ),
                       ],
                       const Spacer(),
-                      headerIcon(
-                        CinematicGlyph.close,
-                        MaterialLocalizations.of(context).closeButtonTooltip,
-                        () => Navigator.pop(context),
-                      ),
+                      AppCloseButton(onPressed: () => Navigator.pop(context)),
                     ],
                   ),
                 ),
@@ -667,7 +663,7 @@ class _OriginalBlock extends StatelessWidget {
                         const SizedBox(width: 6),
                         CinematicIcon(
                           glyph: CinematicGlyph.forward,
-                          size: 14,
+                          size: AppMetrics.chipIcon,
                           accent: tone,
                           framed: false,
                         ),

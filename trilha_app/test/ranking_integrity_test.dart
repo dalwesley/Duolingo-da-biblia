@@ -23,7 +23,6 @@ Mission _mission(String slug, String type) => Mission(
   title: slug,
   intro: '',
   type: type,
-  stepsReward: 50,
   questions: const [],
 );
 
@@ -46,6 +45,8 @@ void main() {
   group('Ranking: cena paga uma vez por modo', () {
     test('trocar de modo e voltar não paga de novo no mês', () async {
       final p = ProgressService();
+      // Meta 5: as três cenas do dia valem inteiras.
+      p.settings = p.settings.copyWith(dailyGoal: 5);
       await p.completeMission('cena-1', 50, mode: 'semente');
       expect(p.currentMonthSteps, 50);
 
@@ -60,6 +61,17 @@ void main() {
       expect(p.currentMonthSteps, 125, reason: 'modo já pago não conta');
       expect(p.steps - journeyBefore, 50, reason: 'a jornada continua somando');
       expect(p.currentWeekScenes, 2);
+    });
+  });
+
+  group('Ritmo: meta do dia', () {
+    test('até a meta vale tudo, até o dobro metade, depois 10%', () async {
+      final p = ProgressService();
+      p.settings = p.settings.copyWith(dailyGoal: 1);
+      expect(await p.completeMission('r-1', 100, mode: 'semente'), 100);
+      expect(await p.completeMission('r-2', 100, mode: 'semente'), 50);
+      expect(p.lastSceneGoalFactor, 0.5);
+      expect(await p.completeMission('r-3', 100, mode: 'semente'), 10);
     });
   });
 

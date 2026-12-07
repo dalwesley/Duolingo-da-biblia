@@ -18,6 +18,7 @@ import '../widgets/immersive_background.dart';
 import '../widgets/relic_panel.dart';
 import '../widgets/top_bar.dart';
 import '../widgets/ui_primitives.dart';
+import '../models/steps_rules.g.dart';
 
 /// Memorização — flashcards com SRS leve (favoritos + catálogo).
 class MemoryScreen extends StatefulWidget {
@@ -169,7 +170,10 @@ class _MemoryScreenState extends State<MemoryScreen>
     }
 
     if (_index + 1 >= _deck.length) {
-      await progress.claimMemoryDeckSteps(8 + (_known * 4));
+      await progress.claimMemoryDeckSteps(
+        StepsRules.bonusesMemoryDeckBase +
+            _known * StepsRules.bonusesMemoryDeckPerKnown,
+      );
       if (!mounted) return;
       setState(() => _finished = true);
       return;

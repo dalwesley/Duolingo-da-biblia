@@ -658,7 +658,12 @@ class _MainShellState extends State<MainShell> with WidgetsBindingObserver {
       _lastResumeHydrateAt = DateTime.now();
 
       unawaited(_syncCompanionAndCelebrateReferral(progress));
-      unawaited(context.read<CornerService>().refresh());
+      final cornerSvc = context.read<CornerService>();
+      unawaited(
+        cornerSvc.refresh().then(
+          (_) => cornerSvc.claimFornalhaResults(progress),
+        ),
+      );
       rooms.ensureInviteListener();
       context.read<CompanionService>().ensureInviteListener();
 
@@ -920,33 +925,39 @@ class _MainShellState extends State<MainShell> with WidgetsBindingObserver {
             ),
             _lazyTab(
               2,
-              () => BibleScreen(
-                topBarBuilder: (search) => _tabTopBar(
-                  index: 2,
-                  userName: userName,
-                  photoUrl: photoUrl,
-                  appearance: appearance,
-                  trailing: search,
+              () => CardTopLightScope(
+                child: BibleScreen(
+                  topBarBuilder: (search) => _tabTopBar(
+                    index: 2,
+                    userName: userName,
+                    photoUrl: photoUrl,
+                    appearance: appearance,
+                    trailing: search,
+                  ),
                 ),
               ),
             ),
             _lazyTab(
               3,
-              () => LeagueScreen(
-                topBar: tabBar(3),
-                active: _index == 3,
-                caravanaVisit: _caravanaVisit,
-                desafioVisit: _desafioVisit,
-                onOpenOwnProfile: _openProfile,
-                onOpenMission: _openMission,
-                onGoToday: () => setState(() => _index = 0),
+              () => CardTopLightScope(
+                child: LeagueScreen(
+                  topBar: tabBar(3),
+                  active: _index == 3,
+                  caravanaVisit: _caravanaVisit,
+                  desafioVisit: _desafioVisit,
+                  onOpenOwnProfile: _openProfile,
+                  onOpenMission: _openMission,
+                  onGoToday: () => setState(() => _index = 0),
+                ),
               ),
             ),
             _lazyTab(
               4,
-              () => SettingsScreen(
-                topBar: tabBar(4),
-                onOpenProfile: _openProfile,
+              () => CardTopLightScope(
+                child: SettingsScreen(
+                  topBar: tabBar(4),
+                  onOpenProfile: _openProfile,
+                ),
               ),
             ),
           ],

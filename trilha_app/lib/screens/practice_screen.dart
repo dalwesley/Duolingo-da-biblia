@@ -75,7 +75,6 @@ class _PracticeScreenState extends State<PracticeScreen> {
           title: context.l10n.practiceTitle,
           intro: context.l10n.practiceIntro,
           type: 'lesson',
-          stepsReward: 30,
           questions: questions,
         );
       }

@@ -42,11 +42,11 @@ import '../widgets/path_preview_sheet.dart';
 import '../widgets/plus_locked_sheet.dart';
 import '../widgets/promise_map.dart';
 import '../widgets/mode_emblem.dart';
-import '../widgets/mode_selector.dart';
 import '../widgets/free_slot_gate.dart';
 import '../widgets/reset_progress_sheet.dart';
 import '../widgets/top_bar.dart';
 import '../widgets/trail_gift.dart';
+import '../widgets/scene_layer_sheet.dart';
 import '../widgets/trail_map_path.dart';
 import '../widgets/ui_primitives.dart';
 import 'difficulty_picker_screen.dart';
@@ -316,22 +316,9 @@ class _TrailMapScreenState extends State<TrailMapScreen> {
 
     // Cabeçalhos antes dos módulos (virtualizados com ListView.builder).
     final headers = <Widget>[
-      if (_fromBank)
-        Padding(
-          padding: const EdgeInsets.fromLTRB(
-            AppSpace.screen,
-            AppSpace.md,
-            AppSpace.screen,
-            AppSpace.sm,
-          ),
-          child: ModeBanner(
-            trailSlug: widget.slug,
-            trailTitle: trail.localizedTitle,
-            missionSlugs: allSlugs,
-            caption: modeBanner,
-          ),
-        )
-      else if (modeBanner != null)
+      // Trilha com camadas: a leitura se escolhe em cada cena (folha da
+      // cena); o modo padrão fica em Ajustes.
+      if (!_fromBank && modeBanner != null)
         Padding(
           padding: const EdgeInsets.fromLTRB(
             AppSpace.screen,
@@ -515,6 +502,22 @@ class _TrailMapScreenState extends State<TrailMapScreen> {
                               currentKey: _currentKey,
                               currentSlug: currentSlug,
                               revealed: progress.sceneRevealed,
+                              layersFor: _fromBank
+                                  ? (slug) => progress.layersForScene(
+                                      trail.slug,
+                                      slug,
+                                    )
+                                  : null,
+                              onDoneTap: _fromBank
+                                  ? (slug, title, eyebrow) =>
+                                        showSceneLayerSheet(
+                                          context,
+                                          trailSlug: trail.slug,
+                                          missionSlug: slug,
+                                          sceneTitle: title,
+                                          eyebrow: eyebrow,
+                                        )
+                                  : null,
                               plusLocked: plusOpen
                                   ? null
                                   : (slug) => PlusAccess.missionNeedsPlus(

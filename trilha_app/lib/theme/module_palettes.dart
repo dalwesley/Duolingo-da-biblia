@@ -14,68 +14,68 @@ class ModulePalettes {
   ModulePalettes._();
 
   static const creation = ModuleSwatch(
-    nodeTop: Color(0xFF5A8AB0),
-    nodeBottom: Color(0xFF0E2438),
+    nodeTop: Color(0xFF6D889D),
+    nodeBottom: Color(0xFF17242F),
   );
 
   static const garden = ModuleSwatch(
-    nodeTop: Color(0xFF4AB8A8),
-    nodeBottom: Color(0xFF0E3840),
+    nodeTop: Color(0xFF639F96),
+    nodeBottom: Color(0xFF193035),
   );
 
   static const afterEden = ModuleSwatch(
-    nodeTop: Color(0xFF8A9AB0),
-    nodeBottom: Color(0xFF243040),
+    nodeTop: Color(0xFF939BA7),
+    nodeBottom: Color(0xFF2A313A),
   );
 
   static const abraham = ModuleSwatch(
-    nodeTop: Color(0xFF6A9AB8),
-    nodeBottom: Color(0xFF1A3040),
+    nodeTop: Color(0xFF7C96A6),
+    nodeBottom: Color(0xFF232F37),
   );
 
   static const isaacJacob = ModuleSwatch(
-    nodeTop: Color(0xFF5AB8A8),
-    nodeBottom: Color(0xFF0E3840),
+    nodeTop: Color(0xFF6FA39A),
+    nodeBottom: Color(0xFF193035),
   );
 
   static const joseph = ModuleSwatch(
-    nodeTop: Color(0xFF8A9AB8),
-    nodeBottom: Color(0xFF182030),
+    nodeTop: Color(0xFF949DAE),
+    nodeBottom: Color(0xFF1D222B),
   );
 
   static const oppression = ModuleSwatch(
-    nodeTop: Color(0xFF6A8098),
-    nodeBottom: Color(0xFF182030),
+    nodeTop: Color(0xFF74808E),
+    nodeBottom: Color(0xFF1D222B),
   );
 
   static const liberation = ModuleSwatch(
-    nodeTop: Color(0xFF4A98B8),
-    nodeBottom: Color(0xFF0E3040),
+    nodeTop: Color(0xFF638E9F),
+    nodeBottom: Color(0xFF192C35),
   );
 
   static const beginning = ModuleSwatch(
-    nodeTop: Color(0xFFFFAB91),
-    nodeBottom: Color(0xFF8B3A2A),
+    nodeTop: Color(0xFFE6B8AA),
+    nodeBottom: Color(0xFF754940),
   );
 
   static const teaching = ModuleSwatch(
-    nodeTop: Color(0xFFE8C4A8),
-    nodeBottom: Color(0xFF5C3A2A),
+    nodeTop: Color(0xFFDAC6B6),
+    nodeBottom: Color(0xFF513E35),
   );
 
   static const cross = ModuleSwatch(
     nodeTop: AppColors.accent,
-    nodeBottom: Color(0xFF5C2A1A),
+    nodeBottom: Color(0xFF4D3229),
   );
 
   static const church = ModuleSwatch(
     nodeTop: AppColors.accent,
-    nodeBottom: Color(0xFF8B6914),
+    nodeBottom: Color(0xFF705E2F),
   );
 
   static const hope = ModuleSwatch(
     nodeTop: AppColors.ember,
-    nodeBottom: Color(0xFF6B2E1A),
+    nodeBottom: Color(0xFF59372C),
   );
 
   static const atFallback = ModuleSwatch(

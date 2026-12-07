@@ -76,7 +76,6 @@ void main() {
       subtitle: 'O pastor guia — inclusive no vale.',
       intro: '',
       type: 'lesson',
-      stepsReward: 60,
       questions: [],
       hookNote: 'O pastor guia — inclusive no vale.',
     );

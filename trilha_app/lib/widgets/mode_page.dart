@@ -12,6 +12,7 @@ import '../utils/difficulty_visuals.dart';
 import '../utils/layout_utils.dart';
 import 'act_feel.dart';
 import 'anan_speech.dart';
+import 'choice_portal.dart';
 import 'cinematic_icon.dart';
 import 'cloud_mascot.dart';
 import 'immersive_background.dart';
@@ -91,16 +92,12 @@ class _ModePage extends StatelessWidget {
         ],
         Text(
           l10n.modeSheetTitle,
-          style: AppTypography.display(size: 24, height: 1.1, color: a.text),
+          style: AppTypography.display(size: 21, height: 1.1, color: a.text),
         ),
-        const SizedBox(height: 6),
+        const SizedBox(height: 4),
         Text(
-          l10n.modeRuleFootnote,
-          style: AppTypography.body(
-            size: 13,
-            height: 1.4,
-            color: a.textSecondary,
-          ),
+          l10n.modeRuleShort,
+          style: AppTypography.body(size: 13, color: a.textSecondary),
         ),
       ],
     );
@@ -128,33 +125,33 @@ class _ModePage extends StatelessWidget {
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
+                          // Rótulo pequeno + trilha: o título grande é a
+                          // pergunta logo abaixo, sem dois títulos brigando.
                           Text(
-                            l10n.modeSheetEyebrow,
-                            style: AppTypography.title(size: 22, color: a.text),
+                            l10n.modeSheetEyebrow.toUpperCase(),
+                            style: AppTypography.label(
+                              size: 11,
+                              letterSpacing: 1.6,
+                              color: a.textSecondary,
+                            ),
                           ),
                           if (trailTitle.isNotEmpty) ...[
-                            const SizedBox(height: 2),
+                            const SizedBox(height: 4),
                             Text(
                               trailTitle,
+                              maxLines: 1,
+                              overflow: TextOverflow.ellipsis,
                               style: AppTypography.body(
-                                size: 14,
-                                color: a.textSecondary,
+                                size: 15,
+                                weight: FontWeight.w700,
+                                color: a.text,
                               ),
                             ),
                           ],
                         ],
                       ),
                     ),
-                    IconButton(
-                      tooltip: l10n.commonClose,
-                      onPressed: () => Navigator.of(context).maybePop(),
-                      icon: CinematicIcon(
-                        glyph: CinematicGlyph.close,
-                        size: AppMetrics.iconLg,
-                        accent: a.textSecondary,
-                        framed: false,
-                      ),
-                    ),
+                    AppCloseButton(tooltip: l10n.commonClose),
                   ],
                 ),
               ),
@@ -501,9 +498,10 @@ class _Stratum extends StatelessWidget {
     final l10n = context.l10n;
     final d = status.difficulty;
     final accent = DifficultyVisuals.accentFor(d);
+    // Bloqueada: o cadeado no trilho e o botão já dizem; selo seria eco.
     final badge = recommended
         ? l10n.modeBadgeRecommended
-        : quiet
+        : quiet || status.locked
         ? null
         : status.badge;
 
@@ -554,7 +552,7 @@ class _Stratum extends StatelessWidget {
         d.labelPt,
         d.ordinalPt,
         d.taglinePt,
-        badge ?? '',
+        badge ?? (status.locked ? status.lockHint : ''),
       ),
       child: GestureDetector(
         behavior: HitTestBehavior.opaque,
@@ -595,7 +593,7 @@ class _RailLine extends StatelessWidget {
         curve: AppMotion.enter,
         width: lit ? 3 : 2,
         decoration: BoxDecoration(
-          borderRadius: BorderRadius.circular(2),
+          borderRadius: BorderRadius.circular(AppRadii.hair),
           color: lit
               ? color.withValues(alpha: 0.85)
               : AppRoles.chrome.withValues(alpha: 0.16),
@@ -720,22 +718,11 @@ class _StratumCard extends StatelessWidget {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              if (selected) ...[
-                Text(
-                  l10n.modeOrdinal(d.ordinalPt).toUpperCase(),
-                  style: AppTypography.label(
-                    size: 10,
-                    letterSpacing: 2,
-                    color: onSky.withValues(alpha: locked ? 0.45 : 0.85),
-                  ),
-                ),
-                const SizedBox(height: 4),
-              ],
               AnimatedDefaultTextStyle(
                 duration: AppMotion.standard,
                 curve: AppMotion.enter,
                 style: AppTypography.display(
-                  size: selected ? 26 : 19,
+                  size: selected ? 22 : 19,
                   height: 1.05,
                   color: locked && !selected ? a.textSecondary : a.text,
                 ),
@@ -752,12 +739,49 @@ class _StratumCard extends StatelessWidget {
                       : onSky.withValues(alpha: selected ? 1 : 0.8),
                 ),
               ),
+              const SizedBox(height: 3),
+              Text(
+                d.shortPt,
+                maxLines: 1,
+                overflow: TextOverflow.ellipsis,
+                style: AppTypography.body(
+                  size: 12.5,
+                  color: locked ? a.textFaint : a.textSecondary,
+                ),
+              ),
+              // Fechado e em andamento: o progresso aparece sem abrir.
+              if (!selected &&
+                  !locked &&
+                  !status.cleared &&
+                  status.done > 0 &&
+                  status.total > 0) ...[
+                const SizedBox(height: AppSpace.sm),
+                Row(
+                  children: [
+                    Expanded(
+                      child: AppProgressBar(
+                        value: status.fraction,
+                        color: accent,
+                        height: 4,
+                      ),
+                    ),
+                    const SizedBox(width: AppSpace.sm),
+                    Text(
+                      l10n.modeScenesProgress(status.done, status.total),
+                      style: AppTypography.label(
+                        size: 11,
+                        color: a.textSecondary,
+                      ),
+                    ),
+                  ],
+                ),
+              ],
             ],
           ),
         ),
         if (badge != null) ...[
           const SizedBox(width: AppSpace.sm),
-          _Badge(
+          ChoicePill(
             text: badge!,
             accent: accent,
             solid: badgeSolid,
@@ -775,16 +799,10 @@ class _StratumCard extends StatelessWidget {
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
         const SizedBox(height: AppSpace.sm),
-        Text(
-          d.blurbPt,
-          style: AppTypography.body(
-            size: 13.5,
-            height: 1.4,
-            color: locked ? a.textSecondary : a.text,
-          ),
+        Opacity(
+          opacity: locked ? 0.6 : 1,
+          child: _Example(difficulty: d, accent: accent),
         ),
-        const SizedBox(height: AppSpace.md),
-        _Example(difficulty: d, accent: accent),
         if (status.progressLine != null) ...[
           const SizedBox(height: AppSpace.md),
           TweenAnimationBuilder<double>(
@@ -930,18 +948,20 @@ class _Example extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final a = Appearance.of(context);
+    // Sem caixa própria: a pergunta corre no cartão, separada só por um fio.
     return Container(
-      padding: const EdgeInsets.fromLTRB(14, 12, 14, 14),
+      padding: const EdgeInsets.only(top: AppSpace.sm),
       decoration: BoxDecoration(
-        color: AppRoles.chrome.withValues(alpha: 0.06),
-        borderRadius: BorderRadius.circular(AppRadii.lg),
-        border: Border(left: BorderSide(color: accent, width: 3)),
+        border: Border(
+          top: BorderSide(color: AppRoles.chrome.withValues(alpha: 0.12)),
+        ),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           Text(
             context.l10n.modeExampleLabel.toUpperCase(),
+            maxLines: 1,
             style: AppTypography.label(
               size: 10,
               letterSpacing: 1.6,
@@ -951,58 +971,7 @@ class _Example extends StatelessWidget {
           const SizedBox(height: 6),
           Text(
             difficulty.examplePt,
-            style: AppTypography.display(size: 17, height: 1.3, color: a.text),
-          ),
-        ],
-      ),
-    );
-  }
-}
-
-class _Badge extends StatelessWidget {
-  final String text;
-  final Color accent;
-  final bool solid;
-  final CinematicGlyph? glyph;
-
-  const _Badge({
-    required this.text,
-    required this.accent,
-    required this.solid,
-    this.glyph,
-  });
-
-  @override
-  Widget build(BuildContext context) {
-    final ink = solid ? AppColors.night : Appearance.of(context).text;
-    return Container(
-      padding: const EdgeInsets.symmetric(horizontal: 9, vertical: 4),
-      decoration: BoxDecoration(
-        color: solid ? accent : AppRoles.chrome.withValues(alpha: 0.10),
-        borderRadius: BorderRadius.circular(AppRadii.pill),
-        border: solid
-            ? null
-            : Border.all(color: AppRoles.chrome.withValues(alpha: 0.22)),
-      ),
-      child: Row(
-        mainAxisSize: MainAxisSize.min,
-        children: [
-          if (glyph != null) ...[
-            CinematicIcon(
-              glyph: glyph!,
-              size: AppMetrics.chipIcon,
-              accent: ink,
-              framed: false,
-            ),
-            const SizedBox(width: 4),
-          ],
-          Text(
-            text,
-            style: AppTypography.label(
-              size: 10,
-              letterSpacing: 0.4,
-              color: ink,
-            ),
+            style: AppTypography.display(size: 15, height: 1.3, color: a.text),
           ),
         ],
       ),

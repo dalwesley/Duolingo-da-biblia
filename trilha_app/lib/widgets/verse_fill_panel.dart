@@ -10,7 +10,6 @@ import 'anan_speech.dart';
 import 'brand_flip_card.dart';
 import 'cinematic_icon.dart';
 import 'cloud_mascot.dart';
-import 'immersive_background.dart';
 import 'stage_plate.dart';
 import 'ui_primitives.dart';
 
@@ -21,12 +20,18 @@ class VerseFillPanel extends StatefulWidget {
   final Color accent;
   final ValueChanged<bool> onDone; // true = acertou
 
+  /// Passos que a bônus paga: [rightSteps] ao acertar, [missSteps] ao errar.
+  final int rightSteps;
+  final int missSteps;
+
   const VerseFillPanel({
     super.key,
     required this.reference,
     required this.verseText,
     required this.accent,
     required this.onDone,
+    this.rightSteps = 0,
+    this.missSteps = 0,
   });
 
   @override
@@ -404,6 +409,8 @@ class _VerseFillPanelState extends State<VerseFillPanel>
                         curve: const Interval(0.25, 1, curve: AppMotion.enter),
                       ),
                       child: _RevealBanner(
+                        rightSteps: widget.rightSteps,
+                        missSteps: widget.missSteps,
                         correct: _correct,
                         accent: accent,
                         corrections: [
@@ -842,8 +849,12 @@ class _RevealBanner extends StatelessWidget {
   final Color accent;
   final VoidCallback onContinue;
   final List<({String got, String expected})> corrections;
+  final int rightSteps;
+  final int missSteps;
 
   const _RevealBanner({
+    required this.rightSteps,
+    required this.missSteps,
     required this.correct,
     required this.accent,
     required this.onContinue,
@@ -852,59 +863,26 @@ class _RevealBanner extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final a = Appearance.of(context);
-
     return Column(
       children: [
         SizedBox(
           width: double.infinity,
-          child: GlassCard(
-            padding: const EdgeInsets.symmetric(
-              horizontal: AppSpace.lg,
-              vertical: AppSpace.md,
-            ),
-            child: Row(
-              children: [
-                CloudMascot(
-                  face: correct ? CloudFace.sucesso : CloudFace.erro,
-                  size: 48,
-                ),
-                const SizedBox(width: 12),
-                Expanded(
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      Text(
-                        correct
-                            ? context.l10n.feedbackCorrect
-                            : context.l10n.feedbackAlmost,
-                        style: AppTypography.title(size: 18, color: a.text),
-                      ),
-                      const SizedBox(height: 2),
-                      Text(
-                        correct
-                            ? context.l10n.commonPlusSteps(2)
-                            : corrections.isEmpty
-                            ? context.l10n.feedbackSeeRightWord
-                            : corrections
-                                  .map(
-                                    (c) => context.l10n.feedbackCorrection(
-                                      c.expected,
-                                      c.got,
-                                    ),
-                                  )
-                                  .join(' · '),
-                        style: AppTypography.body(
-                          size: 13,
-                          weight: FontWeight.w700,
-                          color: a.textSecondary,
-                        ),
-                      ),
-                    ],
-                  ),
-                ),
-              ],
-            ),
+          child: _BonusCard(
+            correct: correct,
+            steps: correct ? rightSteps : missSteps,
+            note: correct
+                ? context.l10n.bonusEarnedLabel
+                : corrections.isEmpty
+                ? context.l10n.feedbackSeeRightWord
+                : corrections
+                      .map(
+                        (c) =>
+                            context.l10n.feedbackCorrection(c.expected, c.got),
+                      )
+                      .join(' · '),
+            title: correct
+                ? context.l10n.feedbackCorrect
+                : context.l10n.feedbackAlmost,
           ),
         ),
         const SizedBox(height: 12),
@@ -914,6 +892,131 @@ class _RevealBanner extends StatelessWidget {
           trailing: CinematicGlyph.forward,
         ),
       ],
+    );
+  }
+}
+
+/// Card do fim da bônus: o card inteiro é a recompensa. Anan e o veredito
+/// à esquerda; à direita, o número grande contando até os passos ganhos.
+class _BonusCard extends StatelessWidget {
+  final bool correct;
+  final int steps;
+  final String title;
+  final String note;
+
+  const _BonusCard({
+    required this.correct,
+    required this.steps,
+    required this.title,
+    required this.note,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final a = Appearance.of(context);
+    const gold = AppRoles.reward;
+    return Container(
+      padding: const EdgeInsets.fromLTRB(
+        AppSpace.lg,
+        AppSpace.md,
+        AppSpace.lg,
+        AppSpace.md,
+      ),
+      decoration: BoxDecoration(
+        borderRadius: BorderRadius.circular(24),
+        gradient: LinearGradient(
+          begin: Alignment.centerLeft,
+          end: Alignment.centerRight,
+          colors: [
+            a.cardFill,
+            Color.lerp(a.cardFill, gold, correct ? 0.28 : 0.12)!,
+          ],
+        ),
+        border: Border.all(
+          color: gold.withValues(alpha: correct ? 0.75 : 0.35),
+          width: 2,
+        ),
+        boxShadow: [
+          if (correct)
+            BoxShadow(
+              color: gold.withValues(alpha: 0.35),
+              blurRadius: 22,
+              spreadRadius: -4,
+            ),
+        ],
+      ),
+      child: Row(
+        children: [
+          CloudMascot(
+            face: correct ? CloudFace.sucesso : CloudFace.erro,
+            size: 52,
+          ),
+          const SizedBox(width: 12),
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                Text(
+                  title,
+                  style: AppTypography.title(size: 20, color: a.text),
+                ),
+                const SizedBox(height: 2),
+                Text(
+                  note,
+                  maxLines: 3,
+                  overflow: TextOverflow.ellipsis,
+                  style: AppTypography.body(
+                    size: 13,
+                    weight: FontWeight.w700,
+                    color: a.textSecondary,
+                  ),
+                ),
+              ],
+            ),
+          ),
+          if (steps > 0) ...[
+            const SizedBox(width: 12),
+            TweenAnimationBuilder<double>(
+              tween: Tween(begin: 0, end: steps.toDouble()),
+              duration: AppMotion.of(
+                context,
+                const Duration(milliseconds: 700),
+              ),
+              curve: Curves.easeOutCubic,
+              builder: (context, v, _) => Column(
+                crossAxisAlignment: CrossAxisAlignment.end,
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  Text(
+                    '+${v.round()}',
+                    style: AppTypography.display(size: 40, color: gold),
+                  ),
+                  Row(
+                    mainAxisSize: MainAxisSize.min,
+                    children: [
+                      const CinematicIcon(
+                        glyph: CinematicGlyph.sneaker,
+                        size: 16,
+                        accent: gold,
+                      ),
+                      const SizedBox(width: 4),
+                      Text(
+                        context.l10n.bonusStepsUnit,
+                        style: AppTypography.body(
+                          size: 13,
+                          weight: FontWeight.w800,
+                          color: gold,
+                        ),
+                      ),
+                    ],
+                  ),
+                ],
+              ),
+            ),
+          ],
+        ],
+      ),
     );
   }
 }

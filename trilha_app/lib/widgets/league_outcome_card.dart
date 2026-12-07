@@ -10,6 +10,7 @@ import '../utils/appearance.dart';
 import 'act_feel.dart';
 import 'app_sheet.dart';
 import 'cinematic_icon.dart';
+import '../utils/app_glyphs.dart';
 import 'cloud_mascot.dart';
 import 'confetti_overlay.dart';
 import 'ui_primitives.dart';
@@ -225,6 +226,7 @@ class _BonusChip extends StatelessWidget {
   Widget build(BuildContext context) {
     return SoftBadge(
       text: context.l10n.commonPlusSteps(steps),
+      glyph: AppGlyphs.steps,
       accent: AppRoles.onReward,
       textColor: AppRoles.onReward,
     );

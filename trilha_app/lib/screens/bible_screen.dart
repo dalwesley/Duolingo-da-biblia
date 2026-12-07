@@ -17,6 +17,7 @@ import '../theme/app_theme.dart';
 import '../utils/appearance.dart';
 import '../utils/layout_utils.dart';
 import '../utils/liturgical_calendar.dart';
+import '../widgets/fold_header.dart';
 import '../widgets/act_feel.dart';
 import '../widgets/app_nav_row.dart';
 import '../widgets/app_sheet.dart';
@@ -26,7 +27,9 @@ import '../widgets/cinematic_icon.dart';
 import '../widgets/immersive_background.dart';
 import '../widgets/juntos_chrome.dart';
 import '../widgets/profile_section.dart';
-import '../widgets/relic_panel.dart';
+import '../widgets/juntos_stage.dart' show profileCoverSceneOf;
+import '../widgets/pilgrim_profile_cover.dart' show SceneLookup;
+import '../widgets/postcard.dart' show SceneArtImage;
 import '../widgets/shell_tab_scope.dart';
 import '../widgets/top_bar.dart';
 import '../widgets/ui_primitives.dart';
@@ -443,8 +446,8 @@ class _BibleLibrary extends StatelessWidget {
         final library = <Widget>[
           AppSegmentedTabs(
             index: pane,
-            accent: AppRoles.presence,
-            fill: a.cardFill,
+            accent: a.place,
+            fill: Color.lerp(a.cardFill, a.place, 0.12),
             onChanged: (i) {
               if (i == pane) return;
               ActHaptics.tap();
@@ -615,18 +618,42 @@ class _BibleLibrary extends StatelessWidget {
         borderRadius: BorderRadius.circular(AppMetrics.cardRadius),
         child: GlassCard(
           padding: EdgeInsets.zero,
+          // AT quente, NT frio: o card inteiro leva o tom do testamento.
+          tint: hue,
+          // Fundo neutro (noite); o tom do testamento fica na borda,
+          // nos títulos e na estante.
+          color: look.cardFill,
+          borderColor: hue.withValues(alpha: 0.3),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
-              _FoldHeader(
-                title: nt
-                    ? context.l10n.bibleNewTestament
-                    : context.l10n.bibleOldTestament,
-                accent: accent,
-                count: count,
-                whisper: context.l10n.bibleShelfChapters(read, chapters),
-                expanded: open,
-                onToggle: () => onToggleSection(id),
+              Builder(
+                builder: (context) {
+                  final title = nt
+                      ? context.l10n.bibleNewTestament
+                      : context.l10n.bibleOldTestament;
+                  return FoldHeader(
+                    title: title,
+                    accent: accent,
+                    count: count,
+                    whisper: context.l10n.bibleShelfChapters(read, chapters),
+                    expanded: open,
+                    onToggle: () => onToggleSection(id),
+                    semanticsLabel: context.l10n.bibleSectionBooksSemantics(
+                      title,
+                      count,
+                    ),
+                    semanticsHint: open
+                        ? context.l10n.bibleTapToClose
+                        : context.l10n.bibleTapToOpen,
+                    padding: const EdgeInsets.fromLTRB(
+                      AppSpace.lg,
+                      AppSpace.md,
+                      AppSpace.lg,
+                      AppSpace.sm,
+                    ),
+                  );
+                },
               ),
               // Estante do testamento: fica visível mesmo fechado.
               _BibleShelf(books: books, start: start, end: end),
@@ -715,92 +742,6 @@ class _BibleLibrary extends StatelessWidget {
       for (final l in letters)
         ..._group('letra:$l', l, byLetter[l]!, first: l == letters.first),
     ];
-  }
-}
-
-/// Cabeçalho de testamento — fecha o bloco inteiro, sem rolar livro a livro.
-class _FoldHeader extends StatelessWidget {
-  final String title;
-  final Color accent;
-  final int count;
-  final String? whisper;
-  final bool expanded;
-  final VoidCallback onToggle;
-
-  const _FoldHeader({
-    required this.title,
-    required this.accent,
-    required this.count,
-    this.whisper,
-    required this.expanded,
-    required this.onToggle,
-  });
-
-  @override
-  Widget build(BuildContext context) {
-    final a = Appearance.of(context);
-    final motion = MediaQuery.disableAnimationsOf(context);
-    return Semantics(
-      button: true,
-      expanded: expanded,
-      label: context.l10n.bibleSectionBooksSemantics(title, count),
-      hint: expanded
-          ? context.l10n.bibleTapToClose
-          : context.l10n.bibleTapToOpen,
-      excludeSemantics: true,
-      child: Material(
-        color: Colors.transparent,
-        child: InkWell(
-          onTap: onToggle,
-          child: Padding(
-            padding: const EdgeInsets.fromLTRB(
-              AppSpace.lg,
-              AppSpace.md,
-              AppSpace.lg,
-              AppSpace.sm,
-            ),
-            // Contagem colada ao título; selo e seta centrados no bloco.
-            child: Row(
-              children: [
-                Expanded(
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      RelicChapter(
-                        title: title,
-                        accent: accent,
-                        divided: false,
-                      ),
-                      if (whisper != null)
-                        Padding(
-                          padding: const EdgeInsets.only(left: 13),
-                          child: Text(
-                            whisper!,
-                            style: AppTypography.body(
-                              size: 12,
-                              height: 1.2,
-                              color: a.textSecondary,
-                            ),
-                          ),
-                        ),
-                    ],
-                  ),
-                ),
-                CountBadge('$count', color: accent, filled: false),
-                AnimatedRotation(
-                  turns: expanded ? 0.25 : 0,
-                  duration: motion
-                      ? Duration.zero
-                      : const Duration(milliseconds: 220),
-                  curve: AppMotion.enter,
-                  child: ListChevron(color: a.textFaint),
-                ),
-              ],
-            ),
-          ),
-        ),
-      ),
-    );
   }
 }
 
@@ -893,19 +834,70 @@ class _ContinueHero extends StatelessWidget {
         : book.chapters[chapter - 1];
     final opening = verses.isEmpty ? '' : verses.first.trim();
 
-    // Lâmpada acesa: o card inteiro é o convite — sem botão dentro.
-    const tone = AppRoles.lamp;
+    // O card leva a cor do gênero do livro em leitura (Evangelhos, Lei…).
+    // Cor do lugar (roxo da Bíblia), como no palco.
+    final tone = a.place;
+    final group = BibleCanonicalGroups.ofBook(bookIndex);
+    final base = ProfilePanel.baseOf(a);
     return GlassCard(
       radius: AppMetrics.heroRadius,
-      glow: 1,
+      glow: 0,
       tint: tone,
-      color: Color.lerp(a.cardFill, tone, a.onDark ? 0.2 : 0.14),
+      color: base,
+      borderColor: tone.withValues(alpha: 0.7),
       onTap: () => onOpenReference(reference),
+      // Pintura de paisagem no topo, que a noite do card cobre de baixo.
+      backdrop: Stack(
+        children: [
+          // A mesma pintura do palco do Juntos: a cena de capa do peregrino.
+          Positioned.fill(
+            child: FutureBuilder<SceneLookup>(
+              future: SceneLookup.load(),
+              builder: (context, snap) {
+                final slug = profileCoverSceneOf(
+                  context.read<ProgressService>(),
+                );
+                final art = slug == null ? null : snap.data?.artOf(slug);
+                return AnimatedOpacity(
+                  opacity: art == null ? 0 : 1,
+                  duration: const Duration(milliseconds: 420),
+                  child: art == null
+                      ? const SizedBox.shrink()
+                      : SceneArtImage(
+                          art,
+                          veiled: false,
+                          alignment: const Alignment(0.3, -0.6),
+                        ),
+                );
+              },
+            ),
+          ),
+          // A noite sobe de baixo e cobre a pintura atrás do texto.
+          Positioned.fill(
+            child: DecoratedBox(
+              decoration: BoxDecoration(
+                gradient: LinearGradient(
+                  begin: Alignment.topCenter,
+                  end: Alignment.bottomCenter,
+                  colors: [
+                    base.withValues(alpha: 0),
+                    base.withValues(alpha: 0),
+                    base.withValues(alpha: 0.75),
+                    base.withValues(alpha: 0.95),
+                  ],
+                  stops: const [0, 0.38, 0.7, 1],
+                ),
+              ),
+            ),
+          ),
+        ],
+      ),
       child: Stack(
         children: [
           Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
+              const SizedBox(height: 84),
               CardHeader(
                 label: fresh
                     ? context.l10n.bibleHeroStartHere
@@ -924,12 +916,36 @@ class _ContinueHero extends StatelessWidget {
                   Expanded(
                     child: Text(
                       reference,
-                      style: AppTypography.display(size: 24, color: a.text),
+                      style: AppTypography.display(size: 34, color: a.text),
                     ),
                   ),
-                  const ListChevron(color: tone, size: 22),
+                  Container(
+                    width: 40,
+                    height: 40,
+                    decoration: BoxDecoration(
+                      shape: BoxShape.circle,
+                      color: tone.withValues(alpha: 0.18),
+                      border: Border.all(color: tone.withValues(alpha: 0.7)),
+                    ),
+                    alignment: Alignment.center,
+                    child: CinematicIcon(
+                      glyph: CinematicGlyph.chevron,
+                      size: 18,
+                      accent: Colors.white,
+                      framed: false,
+                    ),
+                  ),
                 ],
               ),
+              if (group != null)
+                Text(
+                  group.title.toUpperCase(),
+                  style: AppTypography.label(
+                    size: 10,
+                    letterSpacing: 1.2,
+                    color: a.onDark ? tone : a.ink(tone),
+                  ),
+                ),
               if (fresh) ...[
                 const SizedBox(height: 4),
                 Text(
@@ -952,9 +968,13 @@ class _ContinueHero extends StatelessWidget {
                   ),
                 ),
               ],
-              if (!fresh && read > 0) ...[
+              ...[
                 const SizedBox(height: AppSpace.md),
-                AppProgressBar(value: read / total, height: 4, color: tone),
+                AppProgressBar(
+                  value: fresh ? 0 : read / total,
+                  height: 4,
+                  color: tone,
+                ),
               ],
             ],
           ),
@@ -1015,7 +1035,7 @@ class _BibleShelf extends StatelessWidget {
               height: height,
               alignment: Alignment.bottomCenter,
               decoration: BoxDecoration(
-                color: tone.withValues(alpha: a.onDark ? 0.42 : 0.36),
+                color: tone.withValues(alpha: a.onDark ? 0.55 : 0.45),
                 borderRadius: const BorderRadius.vertical(
                   top: Radius.circular(2),
                 ),
@@ -1092,9 +1112,11 @@ class _OrderChips extends StatelessWidget {
     final a = Appearance.of(context);
     return AppSegmentedTabs(
       index: index,
-      accent: AppRoles.presence,
+      accent: Appearance.of(context).place,
       // Na arte da trilha o poço translúcido deixa a onda atravessar o texto.
       fill: a.cardFill,
+      // Igual ao Juntos: a ativa cresce com o nome, as outras no ícone.
+      compact: true,
       onChanged: (i) {
         if (i == index) return;
         ActHaptics.tap();

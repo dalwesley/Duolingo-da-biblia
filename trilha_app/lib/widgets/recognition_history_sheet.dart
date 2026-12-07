@@ -12,6 +12,7 @@ import '../services/moderation_service.dart';
 import '../services/recognition_service.dart';
 import '../services/subscription_service.dart';
 import '../theme/app_theme.dart';
+import '../utils/app_glyphs.dart';
 import '../utils/appearance.dart';
 import 'app_sheet.dart';
 import 'cinematic_icon.dart';
@@ -164,7 +165,7 @@ class _LockedWho extends StatelessWidget {
         CopperCta(
           label: l10n.weeklyReviewSeePlus,
           dense: true,
-          leading: CinematicGlyph.plus,
+          leading: AppGlyphs.plus,
           trailing: null,
           onTap: () {
             final nav = Navigator.of(context);

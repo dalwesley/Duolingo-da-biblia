@@ -51,22 +51,17 @@ class PeopleSearchField extends StatelessWidget {
                 padding: EdgeInsets.all(12),
                 child: SizedBox.square(
                   dimension: 16,
-                  child: CircularProgressIndicator(strokeWidth: 2),
+                  child: AppSpinner(inline: true),
                 ),
               )
             : hasText
-            ? IconButton(
+            ? AppCloseButton(
                 tooltip: context.l10n.commonClose,
+                color: a.textFaint,
                 onPressed: () {
                   controller.clear();
                   onChanged('');
                 },
-                icon: CinematicIcon(
-                  glyph: CinematicGlyph.close,
-                  size: AppMetrics.iconSm,
-                  accent: a.textFaint,
-                  framed: false,
-                ),
               )
             : null,
       ),

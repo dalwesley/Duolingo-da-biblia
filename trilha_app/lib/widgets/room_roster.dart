@@ -1,3 +1,4 @@
+import '../utils/app_glyphs.dart';
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
 
@@ -481,7 +482,7 @@ class _InviteRow extends StatelessWidget {
                     ),
                     child: Center(
                       child: CinematicIcon(
-                        glyph: CinematicGlyph.plus,
+                        glyph: AppGlyphs.add,
                         size: AppMetrics.iconSm,
                         accent: a.place,
                         framed: false,

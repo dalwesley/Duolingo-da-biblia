@@ -327,14 +327,14 @@
     "es": "Esta semana"
   },
   "juntosCaravanMonthTitle": {
-    "pt": "Quem mais caminhou neste mês?",
-    "en": "Who walked the most this month?",
-    "es": "¿Quién caminó más este mes?"
+    "pt": "Quem lidera o mês?",
+    "en": "Who leads the month?",
+    "es": "¿Quién lidera el mes?"
   },
   "juntosCaravanMonthBody": {
-    "pt": "Cada cena nova soma passos. Todo dia 1 começa do zero.",
-    "en": "Every new scene adds steps. It starts over on the 1st.",
-    "es": "Cada escena nueva suma pasos. El día 1 empieza de cero."
+    "pt": "Cada cena soma. Dia 1 zera tudo.",
+    "en": "Every scene counts. Day 1 resets it all.",
+    "es": "Cada escena suma. El día 1 reinicia todo."
   },
   "juntosCaravanMonthCloses": {
     "pt": "Fecha em",
@@ -342,14 +342,18 @@
     "es": "Cierra en"
   },
   "juntosCompanionExplainerTitle": {
-    "pt": "Quem caminha ao seu lado?",
-    "en": "Who walks beside you?",
-    "es": "¿Quién camina a tu lado?"
+    "pt": "Quem caminha com você?",
+    "en": "Who walks with you?",
+    "es": "¿Quién camina contigo?"
   },
   "juntosCompanionExplainerBody": {
-    "pt": "Uma companhia de estudo. No dia em que os dois caminham, o fio acende e a sequência cresce.",
-    "en": "A study companion. On days you both walk, the thread lights up and the streak grows.",
-    "es": "Una compañía de estudio. El día en que los dos caminan, el hilo se enciende y la racha crece."
+    "pt": "7 dias juntos: +{week} passos para os dois. Quem você chamar te dá +{invite}.",
+    "en": "7 days together: +{week} steps each. Whoever you invite gives you +{invite}.",
+    "es": "7 días juntos: +{week} pasos para los dos. Quien invites te da +{invite}.",
+    "placeholders": {
+      "week": "int",
+      "invite": "int"
+    }
   },
   "juntosChallengeExplainerTitle": {
     "pt": "Quem chega até domingo?",
@@ -373,11 +377,6 @@
     "pt": "Chegar até\ndomingo",
     "en": "Get there\nby Sunday",
     "es": "Llegar antes\ndel domingo"
-  },
-  "juntosChallengeStep3": {
-    "pt": "+10 passos\nna chegada",
-    "en": "+10 steps\non arrival",
-    "es": "+10 pasos\nal llegar"
   },
   "juntosRoomsOfflineTitle": {
     "pt": "Entre para criar o grupo",
@@ -538,14 +537,17 @@
     "es": "Los dos\nestudian"
   },
   "juntosCompanionStep2": {
-    "pt": "O dia conta\njuntos",
-    "en": "The day counts\ntogether",
-    "es": "El día cuenta\njuntos"
+    "pt": "Um falta,\nos dois perdem",
+    "en": "One misses,\nboth lose",
+    "es": "Uno falla,\npierden los dos"
   },
   "juntosCompanionStep3": {
-    "pt": "Se um atrasa,\no outro acena",
-    "en": "If one falls behind,\nthe other waves",
-    "es": "Si uno se atrasa,\nel otro saluda"
+    "pt": "+{count} passos\nna semana juntos",
+    "en": "+{count} steps\nfor a week together",
+    "es": "+{count} pasos\nen la semana juntos",
+    "placeholders": {
+      "count": "int"
+    }
   },
   "juntosCompanionFallback": {
     "pt": "Companheiro",
@@ -804,5 +806,132 @@
     "placeholders": {
       "name": "String"
     }
+  },
+  "juntosWeekBonusLeft": {
+    "pt": "{count, plural, =1{Falta 1 dia juntos: +{steps} passos no domingo} other{Faltam {count} dias juntos: +{steps} passos no domingo}}",
+    "en": "{count, plural, =1{1 more day together: +{steps} steps on Sunday} other{{count} more days together: +{steps} steps on Sunday}}",
+    "es": "{count, plural, =1{Falta 1 día juntos: +{steps} pasos el domingo} other{Faltan {count} días juntos: +{steps} pasos el domingo}}",
+    "placeholders": {
+      "count": "int",
+      "steps": "int"
+    }
+  },
+  "juntosWeekBonusBroken": {
+    "pt": "Esta semana não fecha mais. Na segunda recomeça: 7 dias juntos valem +{steps} passos.",
+    "en": "This week can't close anymore. Monday starts again: 7 days together earn +{steps} steps.",
+    "es": "Esta semana ya no cierra. El lunes empieza de nuevo: 7 días juntos valen +{steps} pasos.",
+    "placeholders": {
+      "steps": "int"
+    }
+  },
+  "juntosWeekBonusDone": {
+    "pt": "Semana fechada juntos: +{steps} passos na jornada.",
+    "en": "Week closed together: +{steps} steps on the journey.",
+    "es": "Semana cerrada juntos: +{steps} pasos en el camino.",
+    "placeholders": {
+      "steps": "int"
+    }
+  },
+  "juntosInviteReferralHint": {
+    "pt": "Quando a pessoa terminar a primeira cena, você ganha +{steps} passos.",
+    "en": "When they finish their first scene, you earn +{steps} steps.",
+    "es": "Cuando la persona termine su primera escena, ganas +{steps} pasos.",
+    "placeholders": {
+      "steps": "int"
+    }
+  },
+  "juntosChallengePickTitle": {
+    "pt": "Quem você encara?",
+    "en": "Who will you take on?",
+    "es": "¿A quién enfrentas?"
+  },
+  "juntosChallengePickBody": {
+    "pt": "Um contra um. Escolha a arena.",
+    "en": "One on one. Pick the arena.",
+    "es": "Uno contra uno. Elige la arena."
+  },
+  "juntosChallengeCtaScenes": {
+    "pt": "Desafiar nas Cenas",
+    "en": "Challenge in Scenes",
+    "es": "Desafiar en Escenas"
+  },
+  "juntosChallengeCtaFornalha": {
+    "pt": "Desafiar na Fornalha",
+    "en": "Challenge in the Furnace",
+    "es": "Desafiar en el Horno"
+  },
+  "cornerFornalhaStakeRule": {
+    "pt": "Aposta: quem acertar mais dobra os passos do dia. Quem perder devolve metade. Empate, +{tie} cada. Não jogou, perde por W.O.",
+    "en": "Bet: most right answers doubles the day's steps. The loser gives back half. Tie, +{tie} each. Skip it and you lose by walkover.",
+    "es": "Apuesta: quien acierte más duplica los pasos del día. Quien pierda devuelve la mitad. Empate, +{tie} cada uno. Si no juegas, pierdes por W.O.",
+    "placeholders": {
+      "tie": "int"
+    }
+  },
+  "cornerMinusSteps": {
+    "pt": "−{count} passos",
+    "en": "−{count} steps",
+    "es": "−{count} pasos",
+    "placeholders": {
+      "count": "int"
+    }
+  },
+  "juntosChallengeScenesCardBody": {
+    "pt": "Próxima cena até domingo. Chegou, +{steps} passos.",
+    "en": "Next scene by Sunday. Make it, +{steps} steps.",
+    "es": "Próxima escena hasta el domingo. Llegaste, +{steps} pasos.",
+    "placeholders": {
+      "steps": "int"
+    }
+  },
+  "juntosChallengeFornalhaCardBody": {
+    "pt": "Fornalha de amanhã. Quem acerta mais dobra o dia. Quem perde, perde metade. Empate, +{tie}.",
+    "en": "Tomorrow's Furnace. Most right doubles the day. The loser loses half. Tie, +{tie}.",
+    "es": "Horno de mañana. Quien acierta más duplica el día. Quien pierde, pierde la mitad. Empate, +{tie}.",
+    "placeholders": {
+      "tie": "int"
+    }
+  },
+  "juntosChallengeStepOne": {
+    "pt": "Um contra\num",
+    "en": "One\non one",
+    "es": "Uno contra\nuno"
+  },
+  "juntosChallengeStepTwo": {
+    "pt": "Um desafio\npor vez",
+    "en": "One challenge\nat a time",
+    "es": "Un desafío\na la vez"
+  },
+  "juntosChallengeStepThree": {
+    "pt": "Quem vence\nganha passos",
+    "en": "The winner\nearns steps",
+    "es": "Quien gana\nsuma pasos"
+  },
+  "juntosCompanionYourTurn": {
+    "pt": "{name} já estudou. Falta você.",
+    "en": "{name} already studied. You're missing.",
+    "es": "{name} ya estudió. Faltas tú.",
+    "placeholders": {
+      "name": "String"
+    }
+  },
+  "juntosCompanionYourTurnCta": {
+    "pt": "Estudar agora",
+    "en": "Study now",
+    "es": "Estudiar ahora"
+  },
+  "juntosRoomTodayCount": {
+    "pt": "{done} de {total} estudaram hoje",
+    "en": "{done} of {total} studied today",
+    "es": "{done} de {total} estudiaron hoy",
+    "placeholders": {
+      "done": "int",
+      "total": "int"
+    }
+  },
+  "juntosRoomTodayMissingYou": {
+    "pt": "Falta você",
+    "en": "You're missing",
+    "es": "Faltas tú"
   }
 }

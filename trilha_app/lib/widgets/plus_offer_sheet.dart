@@ -15,7 +15,9 @@ import 'app_sheet.dart';
 import 'cloud_mascot.dart';
 import 'confetti_overlay.dart';
 import 'plus_perks.dart';
+import 'cinematic_icon.dart';
 import 'ui_primitives.dart';
+import '../utils/app_glyphs.dart';
 
 const _prefsShown = 'plusOffersShown';
 const _prefsLastWeek = 'plusOfferLastWeek';
@@ -203,10 +205,11 @@ class _SceneMarks extends StatelessWidget {
                   color: AppRoles.reward,
                 ),
                 alignment: Alignment.center,
-                child: const Icon(
-                  Icons.check_rounded,
-                  size: 16,
-                  color: AppRoles.onReward,
+                child: const CinematicIcon(
+                  glyph: AppGlyphs.check,
+                  size: AppMetrics.iconSm,
+                  accent: AppRoles.onReward,
+                  framed: false,
                 ),
               ),
             ),

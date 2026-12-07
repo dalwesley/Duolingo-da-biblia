@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../theme/app_theme.dart';
 import '../utils/appearance.dart';
 import 'cinematic_icon.dart';
+import 'immersive_background.dart';
 import 'ui_primitives.dart';
 
 /// Linguagem única dos quadros do Perfil: painel noturno de veludo, moldura
@@ -96,6 +97,10 @@ class ProfilePanel extends StatelessWidget {
   /// brilha no escuro. Os outros painéis seguem o céu do app.
   final bool night;
 
+  /// Fundo liso no cinza da barra (cardFill) e contorno na tinta do lugar,
+  /// sem véu nem brilho de canto — o card fala a língua das barras.
+  final bool flat;
+
   const ProfilePanel({
     super.key,
     required this.accent,
@@ -105,9 +110,10 @@ class ProfilePanel extends StatelessWidget {
     this.onTap,
     this.lit = false,
     this.night = false,
+    this.flat = false,
   });
 
-  static const nightBase = Color(0xFF0A0F1E);
+  static const nightBase = Color(0xFF0C111C);
 
   /// Cor de fundo do painel em cada céu (o pé dos degradês de pintura).
   static Color baseOf(AppearanceStyle style) {
@@ -129,40 +135,46 @@ class ProfilePanel extends StatelessWidget {
     // da tarde mais fundo; manhã = papel claro com um véu da cor.
     final Color base;
     final Color top;
-    if (!dark) {
+    if (flat) {
+      base = style.cardFill;
+      top = base;
+    } else if (!dark) {
       // Papel claro como o dos cards de Explorar, com um véu leve da cor.
       base = Color.lerp(style.cardFill, Colors.white, 0.45)!;
       top = Color.lerp(base, accent, lit ? 0.12 : 0.08)!;
     } else if (style.look == AppearanceLook.night) {
       base = nightBase;
-      top = Color.lerp(accent, nightBase, lit ? 0.78 : 0.84)!;
+      top = Color.lerp(accent, nightBase, lit ? 0.84 : 0.89)!;
     } else {
       base = Color.lerp(style.cardFill, nightBase, 0.5)!;
-      top = Color.lerp(accent, base, lit ? 0.8 : 0.86)!;
+      top = Color.lerp(accent, base, lit ? 0.85 : 0.9)!;
     }
-    final glow = dark ? (lit ? 0.32 : 0.22) : (lit ? 0.2 : 0.14);
+    final glow = dark ? (lit ? 0.22 : 0.14) : (lit ? 0.2 : 0.14);
     final edgeHi = dark
-        ? Color.lerp(accent, Colors.white, 0.35)!.withValues(alpha: 0.85)
+        ? Color.lerp(accent, Colors.white, 0.15)!.withValues(alpha: 0.75)
         : accent.withValues(alpha: 0.9);
 
     final panel = Container(
       decoration: BoxDecoration(
         borderRadius: BorderRadius.circular(AppRadii.lg),
         // Moldura: a luz da seção bate em cima e some embaixo.
-        gradient: LinearGradient(
-          begin: Alignment.topLeft,
-          end: Alignment.bottomRight,
-          colors: [
-            edgeHi,
-            accent.withValues(alpha: lit ? 0.5 : (dark ? 0.30 : 0.4)),
-            accent.withValues(alpha: lit ? 0.24 : (dark ? 0.12 : 0.2)),
-          ],
-          stops: const [0, 0.45, 1],
-        ),
+        color: flat ? style.place.withValues(alpha: 0.55) : null,
+        gradient: flat
+            ? null
+            : LinearGradient(
+                begin: Alignment.topLeft,
+                end: Alignment.bottomRight,
+                colors: [
+                  edgeHi,
+                  accent.withValues(alpha: lit ? 0.5 : (dark ? 0.30 : 0.4)),
+                  accent.withValues(alpha: lit ? 0.24 : (dark ? 0.12 : 0.2)),
+                ],
+                stops: const [0, 0.45, 1],
+              ),
         boxShadow: [
           BoxShadow(
             color: dark
-                ? accent.withValues(alpha: lit ? 0.3 : 0.16)
+                ? Colors.black.withValues(alpha: lit ? 0.38 : 0.3)
                 : Color.lerp(
                     accent,
                     Colors.black,
@@ -190,24 +202,27 @@ class ProfilePanel extends StatelessWidget {
               ),
             ),
             // Brilho no canto do ícone.
-            Positioned.fill(
-              child: IgnorePointer(
-                child: DecoratedBox(
-                  decoration: BoxDecoration(
-                    gradient: RadialGradient(
-                      center: const Alignment(-0.95, -1.05),
-                      radius: 1.0,
-                      colors: [
-                        accent.withValues(alpha: glow),
-                        accent.withValues(alpha: 0.06),
-                        accent.withValues(alpha: 0),
-                      ],
-                      stops: const [0, 0.45, 1],
+            if (!flat)
+              Positioned.fill(
+                child: IgnorePointer(
+                  child: DecoratedBox(
+                    decoration: BoxDecoration(
+                      gradient: RadialGradient(
+                        center: const Alignment(-0.95, -1.05),
+                        radius: 1.0,
+                        colors: [
+                          accent.withValues(alpha: glow),
+                          accent.withValues(alpha: 0.06),
+                          accent.withValues(alpha: 0),
+                        ],
+                        stops: const [0, 0.45, 1],
+                      ),
                     ),
                   ),
                 ),
               ),
-            ),
+            if (CardTopLightScope.on(context))
+              ...CardTopLightScope.layers(outer.place),
             ...backdrop,
             Padding(padding: padding, child: child),
           ],
@@ -249,41 +264,12 @@ class ProfileSectionHeader extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final a = Appearance.of(context);
-    // Glifo: um pouco de luz na noite, um pouco de tinta no papel claro.
-    final ink = a.onDark
-        ? Color.lerp(accent, Colors.white, 0.15)!
-        : a.ink(accent);
     final caption = this.caption;
     final trailing = this.trailing;
     return Row(
       children: [
-        Container(
-          width: 34,
-          height: 34,
-          decoration: BoxDecoration(
-            shape: BoxShape.circle,
-            gradient: RadialGradient(
-              colors: [
-                accent.withValues(alpha: a.onDark ? 0.32 : 0.22),
-                accent.withValues(alpha: a.onDark ? 0.12 : 0.08),
-              ],
-            ),
-            border: Border.all(color: accent.withValues(alpha: 0.55)),
-            boxShadow: [
-              BoxShadow(
-                color: accent.withValues(alpha: a.onDark ? 0.3 : 0.18),
-                blurRadius: 10,
-              ),
-            ],
-          ),
-          alignment: Alignment.center,
-          child: CinematicIcon(
-            glyph: glyph,
-            size: 17,
-            accent: ink,
-            framed: false,
-          ),
-        ),
+        // Ícone no selo sólido do app (mesmo da barra do topo).
+        CinematicIcon(glyph: glyph, size: 36, accent: accent, glowing: false),
         const SizedBox(width: AppSpace.sm + 2),
         Expanded(
           child: Column(

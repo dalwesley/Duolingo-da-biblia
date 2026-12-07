@@ -30,6 +30,10 @@ class JourneyStationCard extends StatelessWidget {
   /// Acento do chrome quando difere do [accent] (ex.: modo selado).
   final Color? chrome;
 
+  /// Cor da barra de progresso quando não deve seguir o [chrome]
+  /// (ex.: Travessia: coroa amarela, barra na cor da trilha).
+  final Color? meterColor;
+
   /// Glifo da trilha / cena — identidade à esquerda.
   final CinematicGlyph? glyph;
 
@@ -64,6 +68,7 @@ class JourneyStationCard extends StatelessWidget {
     this.total = 0,
     this.semanticsLabel,
     this.chrome,
+    this.meterColor,
     this.glyph,
     this.art,
     this.artVeiled = false,
@@ -255,7 +260,7 @@ class JourneyStationCard extends StatelessWidget {
               const SizedBox(height: 2),
               AppProgressBar(
                 value: done / total,
-                color: ink,
+                color: meterColor ?? ink,
                 trackColor: a.progressTrack,
                 height: 6,
               ),

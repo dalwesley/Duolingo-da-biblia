@@ -253,7 +253,7 @@ class _OpenPill extends StatelessWidget {
         const SizedBox(width: 6),
         const CinematicIcon(
           glyph: CinematicGlyph.forward,
-          size: 16,
+          size: AppMetrics.iconSm,
           accent: AppColors.night,
           framed: false,
         ),

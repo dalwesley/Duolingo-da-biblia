@@ -877,7 +877,8 @@ class SessionComposer {
 
     if (usesBank && trailSlug != null) {
       final diffId =
-          progress.difficultyForTrail(trailSlug) ?? TrailDifficulty.semente.id;
+          progress.difficultyForScene(trailSlug, missionSlug) ??
+          TrailDifficulty.semente.id;
       difficulty = TrailDifficulty.fromId(diffId) ?? TrailDifficulty.semente;
       meta = await QuestionBank.instance.metaFor(difficulty);
     }

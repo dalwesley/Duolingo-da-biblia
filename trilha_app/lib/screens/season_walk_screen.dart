@@ -1055,7 +1055,6 @@ class _SeasonWalkReviewScreenState extends State<SeasonWalkReviewScreen> {
       title: context.l10n.seasonReviewMissionTitle,
       intro: context.l10n.seasonReviewMissionIntro,
       type: 'lesson',
-      stepsReward: 30,
       questions: const [],
       centralInsight: _days.map((d) => d.insight).take(3).join(' · '),
     );

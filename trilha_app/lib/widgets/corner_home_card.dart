@@ -3,6 +3,7 @@ import 'dart:math' as math;
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
+import '../l10n/app_language.dart';
 import '../models/corner_challenge.dart';
 import '../screens/fornalha_screen.dart';
 import '../services/backend_service.dart';
@@ -11,6 +12,7 @@ import '../services/league_service.dart';
 import '../services/moderation_service.dart';
 import '../services/progress_service.dart';
 import '../theme/app_theme.dart';
+import '../utils/app_glyphs.dart';
 import '../utils/appearance.dart';
 import 'cinematic_icon.dart';
 import 'corner_withdraw.dart';
@@ -141,6 +143,20 @@ class CornerHomeCard extends StatelessWidget {
     /// arranjo do Grupo (amarelo, depois os de saída).
     List<Widget> actions({required bool inside}) => [
       if (incoming) ...[
+        if (fornalha) ...[
+          const SizedBox(height: AppSpace.md),
+          // A aposta antes de aceitar: quem recebe sabe o que arrisca.
+          Text(
+            context.l10n.cornerFornalhaStakeRule(cornerFornalhaTieSteps),
+            textAlign: TextAlign.center,
+            style: AppTypography.body(
+              size: 12,
+              height: 1.35,
+              weight: FontWeight.w700,
+              color: AppRoles.reward,
+            ),
+          ),
+        ],
         const SizedBox(height: AppSpace.lg),
         HoldToConfirmCta(
           label: CornerCopy.holdAccept,
@@ -175,7 +191,7 @@ class CornerHomeCard extends StatelessWidget {
           const SizedBox(height: AppSpace.sm),
           GhostCta(
             label: CornerCopy.decline,
-            leading: CinematicGlyph.close,
+            leading: AppGlyphs.close,
             expanded: true,
             onTap: decline,
           ),
@@ -195,7 +211,7 @@ class CornerHomeCard extends StatelessWidget {
     // Revanche vira selo, não prefixo — sob as espadas, entre os nomes.
     final revengeBadge = SoftBadge(
       text: CornerCopy.revenge,
-      glyph: fornalha ? CinematicGlyph.flame : CinematicGlyph.sword,
+      glyph: fornalha ? AppGlyphs.fornalha : AppGlyphs.desafio,
       accent: fornalha ? cornerFornalhaEmber : AppRoles.reward,
     );
 
@@ -297,7 +313,7 @@ class CornerHomeCard extends StatelessWidget {
             const SizedBox(height: AppSpace.xl),
             GhostCta(
               label: CornerCopy.withdraw,
-              leading: CinematicGlyph.close,
+              leading: AppGlyphs.close,
               danger: true,
               expanded: true,
               onTap: withdraw,

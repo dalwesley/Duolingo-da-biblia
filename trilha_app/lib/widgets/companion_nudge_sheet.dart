@@ -11,6 +11,7 @@ import '../screens/paywall_screen.dart';
 import '../services/companion_service.dart';
 import '../services/subscription_service.dart';
 import '../theme/app_theme.dart';
+import '../utils/app_glyphs.dart';
 import '../utils/appearance.dart';
 import '../utils/content_filter.dart';
 import 'act_feel.dart';
@@ -463,7 +464,7 @@ class _NudgeWriteChip extends StatelessWidget {
             child: IgnorePointer(
               child: Center(
                 child: CinematicIcon(
-                  glyph: CinematicGlyph.close,
+                  glyph: AppGlyphs.close,
                   size: AppMetrics.iconSm,
                   accent: Appearance.of(context).textSecondary,
                   framed: false,
@@ -487,7 +488,7 @@ class _NudgeWriteChip extends StatelessWidget {
           child: IgnorePointer(
             child: Center(
               child: CinematicIcon(
-                glyph: CinematicGlyph.plus,
+                glyph: AppGlyphs.plus,
                 size: 22,
                 accent: AppRoles.reward,
                 framed: false,

@@ -238,16 +238,10 @@ class _PostcardAlbumState extends State<PostcardAlbum> {
                       ),
                       const SizedBox(height: 6),
                       // Álbum enchendo: quanto da trilha já virou postal.
-                      ClipRRect(
-                        borderRadius: BorderRadius.circular(2),
-                        child: LinearProgressIndicator(
-                          value: total == 0 ? 0 : got / total,
-                          minHeight: 3,
-                          backgroundColor: a.progressTrack,
-                          valueColor: const AlwaysStoppedAnimation(
-                            AppRoles.reward,
-                          ),
-                        ),
+                      AppProgressBar(
+                        value: total == 0 ? 0 : got / total,
+                        height: 3,
+                        color: AppRoles.reward,
                       ),
                     ],
                   );

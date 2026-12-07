@@ -200,9 +200,9 @@ class _ChestOpenSheet extends StatelessWidget {
             subtitle: milestone.subtitle,
           ),
           const SizedBox(height: 18),
-          SoftBadge(
-            text: context.l10n.commonPlusSteps(milestone.stepsReward),
-            solid: true,
+          StepsReward(
+            steps: milestone.stepsReward,
+            label: context.l10n.commonPlusSteps(milestone.stepsReward),
           ),
           const SizedBox(height: AppSpace.screen),
           CopperCta(
@@ -344,13 +344,9 @@ class WeeklyQuestRow extends StatelessWidget {
                       color: AppRoles.reward,
                     ),
                   )
-                : Text(
-                    '+${quest.stepsReward}',
-                    style: AppTypography.label(
-                      size: 11,
-                      letterSpacing: 0.8,
-                      color: AppRoles.reward,
-                    ),
+                : FittedBox(
+                    fit: BoxFit.scaleDown,
+                    child: StepsReward(steps: quest.stepsReward, solid: false),
                   ),
           ),
         ),

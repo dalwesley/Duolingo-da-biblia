@@ -24,6 +24,9 @@ class SeasonCountdown extends StatefulWidget {
   final bool blink;
   final Color? accent;
   final String? label;
+
+  /// Esconde a linha "Abre em" / [label] (o título do cartão já diz).
+  final bool showLabel;
   final VoidCallback? onDone;
 
   const SeasonCountdown({
@@ -37,6 +40,7 @@ class SeasonCountdown extends StatefulWidget {
     this.blink = false,
     this.accent,
     this.label,
+    this.showLabel = true,
     this.onDone,
   });
 
@@ -234,15 +238,17 @@ class _SeasonCountdownState extends State<SeasonCountdown>
             : CrossAxisAlignment.start,
         mainAxisSize: MainAxisSize.min,
         children: [
-          Text(
-            widget.label ?? l10n.walkCountdownLabel,
-            style: AppTypography.body(
-              size: large ? 12 : 11,
-              weight: FontWeight.w600,
-              color: widget.muted,
+          if (widget.showLabel) ...[
+            Text(
+              widget.label ?? l10n.walkCountdownLabel,
+              style: AppTypography.body(
+                size: large ? 12 : 11,
+                weight: FontWeight.w600,
+                color: widget.muted,
+              ),
             ),
-          ),
-          SizedBox(height: large ? 8 : 2),
+            SizedBox(height: large ? 8 : 2),
+          ],
           // Compacto: FittedBox evita overflow com muitos dias (ex.: Advento
           // do ano que vem). Large já usa Expanded por unidade.
           large

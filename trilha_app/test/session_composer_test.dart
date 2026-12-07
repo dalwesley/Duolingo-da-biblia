@@ -220,7 +220,6 @@ void main() {
         title: 'Tesouros e ansiedade',
         intro: 'Onde está o tesouro, está o coração.',
         type: 'lesson',
-        stepsReward: 60,
         questions: [],
         hookRef: 'Mateus 6:25–34',
         hookVerse: 'Não andeis ansiosos pela vossa vida.',
@@ -258,7 +257,6 @@ void main() {
         intro:
             'Gênesis 1 abre com uma declaração poderosa: Deus é o Criador de tudo. Antes de qualquer coisa existir, Deus já era. Vamos começar por aqui.',
         type: 'lesson',
-        stepsReward: 50,
         questions: [],
       );
       final entrance = SessionComposer.resolveEntrance(
@@ -282,7 +280,6 @@ void main() {
         intro:
             'Gênesis 1 abre com uma declaração poderosa: Deus é o Criador de tudo. Antes de qualquer coisa existir, Deus já era. Vamos começar por aqui.',
         type: 'lesson',
-        stepsReward: 50,
         questions: [],
       );
       final entrance = SessionComposer.resolveEntrance(
@@ -312,7 +309,6 @@ void main() {
         intro:
             'Hora de provar o que aprendeu sobre a Criação. Respire fundo — você consegue!',
         type: 'boss',
-        stepsReward: 100,
         questions: [],
         centralInsight: 'Deus é o centro, não eu',
       );
@@ -1128,7 +1124,6 @@ void main() {
         title: 'Demo',
         intro: 'oi',
         type: 'lesson',
-        stepsReward: 10,
         questions: [
           Question(
             question: 'P1',
@@ -1170,7 +1165,6 @@ void main() {
         title: 'Vazio',
         intro: '',
         type: 'lesson',
-        stepsReward: 10,
         questions: [],
       );
 
@@ -1194,7 +1188,6 @@ void main() {
         title: 'Imagem',
         intro: '',
         type: 'lesson',
-        stepsReward: 50,
         questions: [],
         centralInsight: 'Do banco / missão Firestore',
         exercises: [

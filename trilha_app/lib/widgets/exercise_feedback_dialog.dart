@@ -1,6 +1,7 @@
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import '../services/auto_advance_prefs.dart';
 
 import '../l10n/app_language.dart';
@@ -44,6 +45,15 @@ class ExerciseFeedbackDialog extends StatefulWidget {
   /// Acertos seguidos — a partir de 2 aparece no título.
   final int combo;
 
+  /// Passos que este acerto rendeu (aparecem no lugar do ×combo).
+  final int stepsSoFar;
+
+  /// Passos da cena até aqui, já com este acerto (aparecem pequenos no selo).
+  final int sceneSteps;
+
+  /// Acerto de primeira: o ×N da bônus depois dele (null = não mostra).
+  final int? bonusMultiplier;
+
   /// Erro que revela a resposta certa e o trecho que a prova.
   final bool revealAnswer;
 
@@ -73,6 +83,9 @@ class ExerciseFeedbackDialog extends StatefulWidget {
     this.difficulty,
     this.practiceMode = false,
     this.combo = 0,
+    this.stepsSoFar = 0,
+    this.sceneSteps = 0,
+    this.bonusMultiplier,
     this.revealAnswer = false,
     this.willRequeue = false,
     this.mascot,
@@ -341,7 +354,7 @@ class _ExerciseFeedbackDialogState extends State<ExerciseFeedbackDialog>
     final title = outOfLamps
         ? l10n.feedbackOutOfLamps
         : isCorrect
-        ? (combo >= 2 ? '$cheer  ×$combo' : cheer)
+        ? cheer
         : reveal
         ? l10n.feedbackSeeText
         : widget.willRequeue
@@ -474,6 +487,32 @@ class _ExerciseFeedbackDialogState extends State<ExerciseFeedbackDialog>
                                     ],
                                   ),
                                 ),
+                                // Passos ficam fora do balão: o Anan só explica.
+                                if (isCorrect &&
+                                    !outOfLamps &&
+                                    widget.stepsSoFar > 0) ...[
+                                  const SizedBox(height: 14),
+                                  Center(
+                                    child: StepsBurst(
+                                      steps: widget.stepsSoFar,
+                                      big: combo >= 3,
+                                    ),
+                                  ),
+                                  const SizedBox(height: 10),
+                                  BonusRow(
+                                    bonus: switch (widget.bonusMultiplier) {
+                                      final m? => l10n
+                                          .lessonBonusMultiplierHint(m),
+                                      null => null,
+                                    },
+                                    sceneTotal:
+                                        widget.sceneSteps > widget.stepsSoFar
+                                        ? l10n.lessonStepsSceneTotal(
+                                            widget.sceneSteps,
+                                          )
+                                        : null,
+                                  ),
+                                ],
                                 if (_holdsAnswer &&
                                     widget.onReadPassage != null) ...[
                                   const SizedBox(height: 4),
@@ -807,6 +846,255 @@ class _AnswerReveal extends StatelessWidget {
               ),
             ),
           ],
+        ),
+      ),
+    );
+  }
+}
+
+/// Selo dourado dos passos ganhos: pula, conta de 0 até N e solta um
+/// brilho. Amarelo = recompensa.
+class StepsBurst extends StatefulWidget {
+  const StepsBurst({super.key, required this.steps, this.big = false});
+
+  final int steps;
+  final bool big;
+
+  @override
+  State<StepsBurst> createState() => StepsBurstState();
+}
+
+class StepsBurstState extends State<StepsBurst>
+    with SingleTickerProviderStateMixin {
+  late final AnimationController _c = AnimationController(
+    vsync: this,
+    duration: const Duration(milliseconds: 1100),
+  );
+
+  @override
+  void initState() {
+    super.initState();
+    Future.delayed(const Duration(milliseconds: 220), () {
+      if (!mounted) return;
+      if (MediaQuery.of(context).disableAnimations) {
+        _c.value = 1;
+      } else {
+        _c.forward();
+        HapticFeedback.lightImpact();
+      }
+    });
+  }
+
+  @override
+  void dispose() {
+    _c.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = context.l10n;
+    final pop = CurvedAnimation(
+      parent: _c,
+      curve: const Interval(0, 0.45, curve: Curves.elasticOut),
+    );
+    final count = CurvedAnimation(
+      parent: _c,
+      curve: const Interval(0.05, 0.6, curve: Curves.easeOutCubic),
+    );
+    final shine = CurvedAnimation(
+      parent: _c,
+      curve: const Interval(0.45, 1, curve: Curves.easeInOut),
+    );
+    final size = widget.big ? 30.0 : 26.0;
+    return AnimatedBuilder(
+      animation: _c,
+      builder: (context, _) {
+        final n = (widget.steps * count.value).round();
+        final glow = math.sin(shine.value * math.pi);
+        return Transform.scale(
+          scale: 0.4 + 0.6 * pop.value,
+          child: Opacity(
+            opacity: (_c.value * 4).clamp(0.0, 1.0),
+            child: Container(
+              padding: const EdgeInsets.fromLTRB(16, 8, 20, 8),
+              decoration: BoxDecoration(
+                borderRadius: BorderRadius.circular(999),
+                gradient: const LinearGradient(
+                  colors: [Color(0xFFFFD66B), AppRoles.reward],
+                  begin: Alignment.topCenter,
+                  end: Alignment.bottomCenter,
+                ),
+                boxShadow: [
+                  BoxShadow(
+                    color: AppRoles.reward.withValues(
+                      alpha: 0.35 + 0.35 * glow,
+                    ),
+                    blurRadius: 10 + 14 * glow,
+                    spreadRadius: 1 + 2 * glow,
+                  ),
+                ],
+              ),
+              child: Row(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  Transform.rotate(
+                    angle: (1 - pop.value) * -0.6,
+                    child: Icon(
+                      Icons.auto_awesome,
+                      size: size * 0.8,
+                      color: AppRoles.onReward,
+                    ),
+                  ),
+                  const SizedBox(width: 8),
+                  Text(
+                    l10n.lessonStepsSoFar(n),
+                    style:
+                        AppTypography.display(
+                          size: size,
+                          height: 1.05,
+                          color: AppRoles.onReward,
+                        ).copyWith(
+                          fontFeatures: const [FontFeature.tabularFigures()],
+                        ),
+                  ),
+                ],
+              ),
+            ),
+          ),
+        );
+      },
+    );
+  }
+}
+
+/// Bônus de sequência e total da cena, comemorados abaixo do selo.
+class BonusRow extends StatelessWidget {
+  const BonusRow({super.key, this.bonus, this.sceneTotal});
+
+  final String? bonus;
+  final String? sceneTotal;
+
+  static const _gold = Color(0xFFF2B544);
+
+  @override
+  Widget build(BuildContext context) {
+    if (bonus == null && sceneTotal == null) return const SizedBox.shrink();
+    return TweenAnimationBuilder<double>(
+      tween: Tween(begin: 0, end: 1),
+      duration: const Duration(milliseconds: 520),
+      curve: Curves.easeOutBack,
+      builder: (context, t, child) => Opacity(
+        opacity: t.clamp(0.0, 1.0),
+        child: Transform.scale(scale: 0.7 + 0.3 * t, child: child),
+      ),
+      child: Wrap(
+        alignment: WrapAlignment.center,
+        crossAxisAlignment: WrapCrossAlignment.center,
+        spacing: 8,
+        runSpacing: 6,
+        children: [
+          if (bonus case final b?)
+            Container(
+              padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 6),
+              decoration: BoxDecoration(
+                color: const Color(0xFF3A2C12),
+                borderRadius: BorderRadius.circular(999),
+                border: Border.all(color: _gold, width: 1.5),
+                boxShadow: [
+                  BoxShadow(
+                    color: _gold.withValues(alpha: 0.35),
+                    blurRadius: 14,
+                  ),
+                ],
+              ),
+              child: Row(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  const Text('🔥', style: TextStyle(fontSize: 16)),
+                  const SizedBox(width: 6),
+                  Text(
+                    b,
+                    style: AppTypography.display(size: 17, color: _gold),
+                  ),
+                ],
+              ),
+            ),
+          if (sceneTotal case final t?)
+            Container(
+              padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
+              decoration: BoxDecoration(
+                color: const Color(0xFF262C3A),
+                borderRadius: BorderRadius.circular(999),
+              ),
+              child: Text(
+                t,
+                style: AppTypography.display(
+                  size: 15,
+                  color: Colors.white.withValues(alpha: 0.85),
+                ),
+              ),
+            ),
+        ],
+      ),
+    );
+  }
+}
+
+/// Placar do acerto no meio da tela: passos ganhos, bônus e total da cena.
+/// Ocupa o lugar do brilho de impacto antes do painel abrir.
+class StepsImpact extends StatelessWidget {
+  const StepsImpact({
+    super.key,
+    required this.steps,
+    this.bonus,
+    this.sceneTotal,
+    this.big = false,
+  });
+
+  final int steps;
+  final String? bonus;
+  final String? sceneTotal;
+  final bool big;
+
+  @override
+  Widget build(BuildContext context) {
+    return IgnorePointer(
+      child: TweenAnimationBuilder<double>(
+        tween: Tween(begin: 0, end: 1),
+        duration: const Duration(milliseconds: 220),
+        builder: (context, t, child) => ColoredBox(
+          color: Colors.black.withValues(alpha: 0.72 * t),
+          child: child,
+        ),
+        child: Align(
+          alignment: const Alignment(0, -0.1),
+          child: Container(
+            margin: const EdgeInsets.symmetric(horizontal: 32),
+            padding: const EdgeInsets.fromLTRB(24, 24, 24, 20),
+            decoration: BoxDecoration(
+              color: const Color(0xFF151A26),
+              borderRadius: BorderRadius.circular(28),
+              border: Border.all(
+                color: AppRoles.reward.withValues(alpha: 0.55),
+                width: 1.5,
+              ),
+              boxShadow: [
+                BoxShadow(
+                  color: AppRoles.reward.withValues(alpha: 0.25),
+                  blurRadius: 32,
+                ),
+              ],
+            ),
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                StepsBurst(steps: steps, big: true),
+                const SizedBox(height: 14),
+                BonusRow(bonus: bonus, sceneTotal: sceneTotal),
+              ],
+            ),
+          ),
         ),
       ),
     );

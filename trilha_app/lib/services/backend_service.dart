@@ -1395,6 +1395,22 @@ class BackendService extends ChangeNotifier {
     ProgressService progress, {
     LeagueService? league,
   }) async {
+    final result = await _hydrateProgress(progress, league: league);
+    if (result != hydrateFailed) {
+      // Conta nova saía com firstOpenDate nulo na nuvem (a coorte do
+      // aparelho se perdia no login). Usa o dia em que a conta nasceu.
+      final created = currentUser?.metadata.creationTime;
+      if (progress.ensureFirstOpenDate(created) && progress.canPersistCloud) {
+        scheduleSave(progress, LeagueService.weekKey(), league: league);
+      }
+    }
+    return result;
+  }
+
+  Future<String> _hydrateProgress(
+    ProgressService progress, {
+    LeagueService? league,
+  }) async {
     if (!isActive) {
       progress.markCloudNotReady();
       return hydrateFailed;

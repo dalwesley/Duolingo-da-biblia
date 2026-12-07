@@ -25,6 +25,7 @@ import '../theme/app_theme.dart';
 import '../widgets/act_feel.dart';
 import '../widgets/anan_speech.dart';
 import '../widgets/cinematic_icon.dart';
+import '../utils/app_glyphs.dart';
 import '../widgets/cloud_mascot.dart';
 import '../widgets/confetti_overlay.dart';
 import '../widgets/postcard.dart';
@@ -687,7 +688,7 @@ class _YearReviewScreenState extends State<YearReviewScreen>
         ),
       if (r.perfectScenes > 0)
         (
-          CinematicGlyph.crown,
+          AppGlyphs.travessia,
           r.perfectScenes,
           l10n.yearReviewPerfectWord(r.perfectScenes),
         ),
@@ -1064,7 +1065,7 @@ class _YearReviewScreenState extends State<YearReviewScreen>
               const SizedBox(height: AppSpace.sm),
               GhostCta(
                 label: l10n.yearReviewVideoCta,
-                leading: plus ? CinematicGlyph.spark : CinematicGlyph.plus,
+                leading: plus ? CinematicGlyph.spark : AppGlyphs.plus,
                 expanded: true,
                 onTap: _sharing ? null : () => shareYearVideo(context, _r),
               ),

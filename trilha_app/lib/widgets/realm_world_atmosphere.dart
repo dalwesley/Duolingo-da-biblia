@@ -184,36 +184,36 @@ class _RealmWorldPainter extends CustomPainter {
   _Sky _sky() {
     return switch (realm) {
       TrailRealm.antigoTestamento => const _Sky(
-        zenith: Color(0xFF0A1220),
-        mid: Color(0xFF1A2A3C),
-        fire: Color(0xFFC47A28),
-        earth: Color(0xFF0E0A08),
-        star: Color(0xFFFFE08A),
+        zenith: Color(0xFF0F131B),
+        mid: Color(0xFF222A34),
+        fire: Color(0xFFA1784B),
+        earth: Color(0xFF0D0A09),
+        star: Color(0xFFE5D4A4),
         sun: AppColors.accent,
       ),
       TrailRealm.novoTestamento => const _Sky(
-        zenith: Color(0xFF140818),
-        mid: Color(0xFF3A1A28),
-        fire: Color(0xFFFF8A6A),
-        earth: Color(0xFF12080C),
-        star: Color(0xFFFFC4B0),
-        sun: Color(0xFFFF9468),
+        zenith: Color(0xFF120C14),
+        mid: Color(0xFF332129),
+        fire: Color(0xFFDD9D8C),
+        earth: Color(0xFF100A0C),
+        star: Color(0xFFEDCDC2),
+        sun: Color(0xFFDDA28A),
       ),
       TrailRealm.vidaCrista => const _Sky(
-        zenith: Color(0xFF061418),
-        mid: Color(0xFF0E2E34),
-        fire: Color(0xFF2EE6C5),
-        earth: Color(0xFF07120E),
-        star: Color(0xFFB8EAF8),
-        sun: Color(0xFF3DCFBE),
+        zenith: Color(0xFF0A1214),
+        mid: Color(0xFF17282B),
+        fire: Color(0xFF57BDAA),
+        earth: Color(0xFF09100D),
+        star: Color(0xFFC6E2EA),
+        sun: Color(0xFF5EAEA5),
       ),
       TrailRealm.teologia => const _Sky(
-        zenith: Color(0xFF0A1018),
-        mid: Color(0xFF1A2838),
-        fire: Color(0xFF7EB0D8),
-        earth: Color(0xFF080C12),
-        star: Color(0xFFC8D4E0),
-        sun: Color(0xFF7EB0D8),
+        zenith: Color(0xFF0D1015),
+        mid: Color(0xFF212831),
+        fire: Color(0xFF92AEC4),
+        earth: Color(0xFF0A0C10),
+        star: Color(0xFFCDD4DB),
+        sun: Color(0xFF92AEC4),
       ),
     };
   }
@@ -223,7 +223,7 @@ class _RealmWorldPainter extends CustomPainter {
     final sky = _sky();
     final rect = Offset.zero & size;
     final sat = locked ? 0.45 : 1.0;
-    Color c(Color x) => Color.lerp(const Color(0xFF1A1E24), x, sat)!;
+    Color c(Color x) => Color.lerp(const Color(0xFF1C1E22), x, sat)!;
 
     if (moving) {
       _paintMotes(canvas, size, sky, c);

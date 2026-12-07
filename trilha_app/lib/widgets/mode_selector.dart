@@ -11,6 +11,7 @@ import '../theme/app_theme.dart';
 import '../utils/appearance.dart';
 import '../utils/difficulty_visuals.dart';
 import '../utils/trail_progress.dart';
+import 'choice_portal.dart';
 import 'cinematic_icon.dart';
 import 'mode_page.dart';
 import 'ui_primitives.dart';
@@ -242,47 +243,6 @@ class _Halo extends StatelessWidget {
   }
 }
 
-class _GlassPill extends StatelessWidget {
-  final String text;
-  final Color accent;
-  final bool solid;
-
-  const _GlassPill({
-    required this.text,
-    required this.accent,
-    required this.solid,
-  });
-
-  @override
-  Widget build(BuildContext context) {
-    // Pílula cheia na cor do modo (tinta escura) ou vidro neutro (chrome).
-    final ink = solid ? AppColors.night : Appearance.of(context).text;
-    return Container(
-      padding: const EdgeInsets.symmetric(horizontal: 9, vertical: 4),
-      decoration: BoxDecoration(
-        color: solid ? accent : AppRoles.chrome.withValues(alpha: 0.10),
-        borderRadius: BorderRadius.circular(AppRadii.pill),
-        border: solid
-            ? null
-            : Border.all(color: AppRoles.chrome.withValues(alpha: 0.22)),
-      ),
-      child: Row(
-        mainAxisSize: MainAxisSize.min,
-        children: [
-          Text(
-            text,
-            style: AppTypography.label(
-              size: 10,
-              letterSpacing: 0.4,
-              color: ink,
-            ),
-          ),
-        ],
-      ),
-    );
-  }
-}
-
 /// Faixa compacta do modo no mapa da trilha — sem cena animada.
 class ModeBanner extends StatefulWidget {
   final String trailSlug;
@@ -435,7 +395,7 @@ class _ModeBannerState extends State<ModeBanner> {
                       children: [
                         _ModeLadder(statuses: statuses),
                         const SizedBox(height: 8),
-                        _GlassPill(
+                        ChoicePill(
                           text: context.l10n.modeSwitch,
                           accent: accent,
                           solid: false,
@@ -491,64 +451,6 @@ class _BannerProgress extends StatelessWidget {
           ),
         ],
       ],
-    );
-  }
-}
-
-/// Os três modos em linha, o atual aceso, com "1 de 3" ao lado — mostra
-/// na intro da cena que esta é uma de três leituras do mesmo texto.
-class ModeSteps extends StatelessWidget {
-  final TrailDifficulty current;
-
-  const ModeSteps({super.key, required this.current});
-
-  @override
-  Widget build(BuildContext context) {
-    final a = Appearance.of(context);
-    final l10n = context.l10n;
-    final n = current.index + 1;
-    const count = 3;
-    return Semantics(
-      label: l10n.modeStepsSemantics(current.labelPt, n, count),
-      excludeSemantics: true,
-      child: Row(
-        mainAxisSize: MainAxisSize.min,
-        children: [
-          for (final d in TrailDifficulty.values) ...[
-            if (d.index > 0) const SizedBox(width: 4),
-            _stepDot(d),
-          ],
-          const SizedBox(width: 6),
-          Text(
-            l10n.modeStepsOf(n, count),
-            style: AppTypography.label(
-              size: 11,
-              letterSpacing: 0.4,
-              color: a.textSecondary,
-            ),
-          ),
-        ],
-      ),
-    );
-  }
-
-  Widget _stepDot(TrailDifficulty d) {
-    final accent = DifficultyVisuals.accentFor(d);
-    final on = d == current;
-    return Container(
-      width: on ? 9 : 7,
-      height: on ? 9 : 7,
-      decoration: BoxDecoration(
-        shape: BoxShape.circle,
-        color: on ? accent : Colors.transparent,
-        border: Border.all(
-          color: on ? accent : AppRoles.chrome.withValues(alpha: 0.35),
-          width: 1.2,
-        ),
-        boxShadow: on
-            ? [BoxShadow(color: accent.withValues(alpha: 0.5), blurRadius: 4)]
-            : null,
-      ),
     );
   }
 }

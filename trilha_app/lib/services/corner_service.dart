@@ -611,6 +611,27 @@ class CornerService extends ChangeNotifier {
     }
   }
 
+  /// Desafios da Fornalha fechados: aplica a aposta na jornada (vitória
+  /// dobra, derrota devolve metade, empate e W.O. somam fixo). 1× por
+  /// desafio (a lista de prêmios do progresso guarda o id). Devolve o saldo
+  /// aplicado agora.
+  Future<int> claimFornalhaResults(ProgressService progress) async {
+    final uid = _uid;
+    if (uid == null) return 0;
+    var granted = 0;
+    for (final c in mine) {
+      final amount = c.fornalhaStake(
+        uid,
+        stepsPerCorrect: ProgressService.fornalhaStepsPerCorrect,
+      );
+      if (amount == null || amount == 0) continue;
+      if (await progress.claimCornerArrivalBonus(c.id, amount: amount)) {
+        granted += amount;
+      }
+    }
+    return granted;
+  }
+
   /// Grava os dias caminhados nesta semana em cada desafio ainda aberto — o
   /// outro lado vê os traços do meu fio acenderem até a bandeira.
   Future<void> _reportWalkDays(ProgressService progress, String uid) async {

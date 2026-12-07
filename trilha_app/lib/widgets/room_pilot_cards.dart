@@ -8,6 +8,7 @@ import '../models/study_room.dart';
 import '../services/bible_service.dart';
 import '../services/league_service.dart';
 import '../theme/app_theme.dart';
+import '../utils/app_glyphs.dart';
 import '../utils/appearance.dart';
 import 'app_sheet.dart';
 import 'cinematic_icon.dart';
@@ -96,21 +97,18 @@ class RoomReadingCard extends StatelessWidget {
           // Fonte do título (não a display): numeral antigo virava "ı".
           Text(r.label, style: AppTypography.title(size: 22, color: a.text)),
           const SizedBox(height: AppSpace.sm),
-          ClipRRect(
-            borderRadius: BorderRadius.circular(99),
-            child: LinearProgressIndicator(
-              value: (done / r.chapters).clamp(0.0, 1.0),
-              minHeight: 6,
-              backgroundColor: a.cardBorder,
-              color: AppRoles.presence,
-            ),
+          AppProgressBar(
+            value: (done / r.chapters).clamp(0.0, 1.0),
+            height: 6,
+            trackColor: a.cardBorder,
+            color: AppRoles.presence,
           ),
           const SizedBox(height: AppSpace.md),
           Row(
             children: [
               CinematicIcon(
                 glyph: complete ? CinematicGlyph.check : CinematicGlyph.book,
-                size: 14,
+                size: AppMetrics.chipIcon,
                 accent: complete ? AppRoles.presence : a.textSecondary,
                 framed: false,
               ),
@@ -129,7 +127,7 @@ class RoomReadingCard extends StatelessWidget {
               ),
               CinematicIcon(
                 glyph: CinematicGlyph.chevron,
-                size: 14,
+                size: AppMetrics.chipIcon,
                 accent: a.textSecondary,
                 framed: false,
               ),
@@ -332,10 +330,11 @@ class _ReadingPickerState extends State<_ReadingPicker> {
                       ),
                     ),
                     child: _useStudy
-                        ? Icon(
-                            Icons.check_rounded,
+                        ? CinematicIcon(
+                            glyph: AppGlyphs.check,
                             size: 18,
-                            color: a.onDark ? Colors.black : Colors.white,
+                            accent: a.onDark ? Colors.black : Colors.white,
+                            framed: false,
                           )
                         : null,
                   ),

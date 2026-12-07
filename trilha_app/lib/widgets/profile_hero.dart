@@ -12,6 +12,7 @@ import '../utils/layout_utils.dart';
 import '../utils/appearance.dart';
 import 'act_feel.dart';
 import 'cinematic_icon.dart';
+import '../utils/app_glyphs.dart';
 import 'pilgrim_profile_cover.dart';
 import 'profile_privacy.dart';
 import 'profile_section.dart';
@@ -156,8 +157,8 @@ class ProfileHero extends StatelessWidget {
                   // Sequência fica só no card de baixo (sem repetir aqui).
                   stats: [
                     PilgrimStat(
-                      glyph: CinematicGlyph.sneaker,
-                      tone: AppRoles.lamp,
+                      glyph: AppGlyphs.steps,
+                      tone: AppGlyphs.stepsColor,
                       value: steps,
                       label: l10n.pilgrimStatSteps,
                     ),

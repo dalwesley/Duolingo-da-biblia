@@ -884,12 +884,14 @@ class ChoicePill extends StatelessWidget {
   final String text;
   final Color accent;
   final bool solid;
+  final CinematicGlyph? glyph;
 
   const ChoicePill({
     super.key,
     required this.text,
     required this.accent,
     required this.solid,
+    this.glyph,
   });
 
   @override
@@ -904,9 +906,27 @@ class ChoicePill extends StatelessWidget {
             ? null
             : Border.all(color: AppRoles.chrome.withValues(alpha: 0.22)),
       ),
-      child: Text(
-        text,
-        style: AppTypography.label(size: 10, letterSpacing: 0.4, color: ink),
+      child: Row(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          if (glyph != null) ...[
+            CinematicIcon(
+              glyph: glyph!,
+              size: AppMetrics.chipIcon,
+              accent: ink,
+              framed: false,
+            ),
+            const SizedBox(width: 4),
+          ],
+          Text(
+            text,
+            style: AppTypography.label(
+              size: 10,
+              letterSpacing: 0.4,
+              color: ink,
+            ),
+          ),
+        ],
       ),
     );
   }

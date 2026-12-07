@@ -17,6 +17,7 @@ import '../services/league_service.dart';
 import '../services/progress_service.dart';
 import '../services/subscription_service.dart';
 import '../theme/app_theme.dart';
+import '../utils/app_glyphs.dart';
 import '../utils/appearance.dart';
 import '../utils/guest_gate.dart';
 import 'app_sheet.dart';
@@ -633,9 +634,9 @@ class _FamilyPlanCardState extends State<FamilyPlanCard> {
               children: [
                 CinematicIcon(
                   glyph: missing.isEmpty
-                      ? CinematicGlyph.crown
-                      : CinematicGlyph.sneaker,
-                  size: 14,
+                      ? AppGlyphs.travessia
+                      : AppGlyphs.steps,
+                  size: AppMetrics.chipIcon,
                   accent: missing.isEmpty ? AppRoles.reward : a.textSecondary,
                   framed: false,
                 ),
@@ -907,7 +908,7 @@ class _FamilyStat extends StatelessWidget {
               if (glyph != null && lit) ...[
                 CinematicIcon(
                   glyph: glyph!,
-                  size: 14,
+                  size: AppMetrics.chipIcon,
                   accent: tone,
                   framed: false,
                 ),
@@ -955,8 +956,8 @@ class _EmptySeat extends StatelessWidget {
     ),
     alignment: Alignment.center,
     child: CinematicIcon(
-      glyph: CinematicGlyph.plus,
-      size: 16,
+      glyph: AppGlyphs.add,
+      size: AppMetrics.iconSm,
       accent: ink,
       framed: false,
     ),

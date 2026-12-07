@@ -356,7 +356,6 @@ Mission _mission(
   title: title,
   intro: '',
   type: 'lesson',
-  stepsReward: 50,
   questions: const [],
   centralInsight: insight,
   hookRef: hookRef,

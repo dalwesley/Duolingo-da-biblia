@@ -37,7 +37,6 @@ void main() {
               title: 'Cena',
               intro: '',
               type: 'lesson',
-              stepsReward: 50,
               questions: const [],
             ),
           ],

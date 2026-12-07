@@ -9,7 +9,6 @@ import '../l10n/app_language.dart';
 import '../screens/fornalha_screen.dart';
 import '../services/backend_service.dart';
 import '../services/fornalha_service.dart';
-import '../services/progress_service.dart';
 import '../theme/app_theme.dart';
 import '../utils/appearance.dart';
 import 'act_feel.dart';
@@ -308,34 +307,51 @@ class _FornalhaPanelState extends State<_FornalhaPanel>
     final ink = AppearanceStyle.resolve(AppearanceMode.night);
     final r = _result;
     final done = r != null;
-    final ref = _today?.passageRef.trim() ?? '';
     final hot = _today?.hot ?? false;
     final week = _week;
     // Domingo feito: a temperatura que valeu é a do resultado (servidor).
     final heat = done && hot ? r.heat : (week?.heat ?? 0);
     final accent = hot ? _hotAccent : AppRoles.lamp;
-    final count = _today?.questions.length ?? (hot ? 7 : 3);
-    final goal = hot ? 5 : 2;
+    // Domingo: 6 comuns (4 acendem) e a pergunta de fogo por último.
+    final count = hot
+        ? FornalhaWeek.sundayPlain
+        : (_today?.questions.length ?? 3);
+    final goal = hot ? FornalhaWeek.sundayMin : 2;
 
     final kicker = hot ? l10n.fornalhaHotKicker : l10n.fornalhaCardKicker;
-    // Mesma regra do termômetro (2/3 da grade): dias antigos tinham 5.
-    final lit = done && FornalhaWeek.dayLit(r.grid);
+    // Mesma regra do servidor (2/3 da grade; domingo, das 6 comuns).
+    final lit =
+        done &&
+        FornalhaWeek.dayLit(
+          hot ? FornalhaWeek.sundayPlainGrid(r.grid) : r.grid,
+        );
     final title = done
         ? (lit ? l10n.fornalhaDoneLit : l10n.fornalhaDoneOut)
         : _challengeTitle(l10n, hot: hot);
-    // Uma linha só: o trecho de hoje (ou o placar e quando volta).
+    // O convite (sem o trecho: quem lê é a pergunta), ou o placar e quando
+    // volta.
     final body = done
         ? '${l10n.fornalhaDoneMarks(r.score, r.total)}\n'
               '${l10n.fornalhaDoneNext(_untilNext())}'
-        : ref.isEmpty
-        ? l10n.fornalhaAct2LineNoRef(count)
-        : l10n.fornalhaAct2Line(ref, count);
+        : hot
+        ? l10n.fornalhaCardTestHot
+        : l10n.fornalhaCardTest(count);
     final stake = done
-        ? (r.bonus > 0
-              ? '${l10n.fornalhaDoneSteps(r.score * ProgressService.fornalhaStepsPerCorrect)} · ${l10n.fornalhaBonus(r.bonus)}'
-              : l10n.fornalhaDoneSteps(r.score * ProgressService.fornalhaStepsPerCorrect))
+        ? l10n.fornalhaDoneSteps(
+            r.daySteps(
+              sunday: hot,
+              heatBeforeSunday: week?.heatBeforeSunday ?? 0,
+            ),
+          )
         : l10n.fornalhaStakeGoal(goal, count);
-    final stakeDetail = done ? null : l10n.fornalhaStakePerRight;
+    final stakeDetail = done
+        ? null
+        : hot
+        ? l10n.fornalhaStakePerRightHot(
+            FornalhaWeek.sundayStepsPerCorrect,
+            FornalhaWeek.fireStepsPerX,
+          )
+        : l10n.fornalhaStakePerRight(FornalhaWeek.stepsPerCorrect);
     // Esh no canto do fogo: desafia antes; depois, alegre se acendeu o dia
     // (2 de 3; domingo 5 de 7), triste se não.
     final eshFace = !done
@@ -588,14 +604,7 @@ class _FornalhaLoading extends StatelessWidget {
       child: const SizedBox(
         height: 320,
         child: Center(
-          child: SizedBox(
-            width: 22,
-            height: 22,
-            child: CircularProgressIndicator(
-              strokeWidth: 2,
-              color: Color(0xFFFF7A2F),
-            ),
-          ),
+          child: AppSpinner(inline: true, color: Color(0xFFFF7A2F)),
         ),
       ),
     );

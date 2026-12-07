@@ -55,23 +55,30 @@ void main() {
     expect(r.submitted, isTrue);
   });
 
-  test('Fornalha dá 15 passos por acerto, uma vez por dia', () async {
+  test('Fornalha dá os passos do dia uma vez por dia', () async {
     TestWidgetsFlutterBinding.ensureInitialized();
     SharedPreferences.setMockInitialValues({});
     final p = ProgressService();
     final before = p.steps;
-    expect(await p.recordFornalhaDay('2026-12-02', 4), 60);
-    expect(p.steps, before + 60);
-    expect(p.monthlySteps, 60);
+    expect(await p.recordFornalhaDay('2026-12-02', 20), 20);
+    expect(p.steps, before + 20);
+    expect(p.monthlySteps, 20);
     expect(p.weeklyScenes, 0);
-    expect(await p.recordFornalhaDay('2026-12-02', 5), 0);
-    expect(p.steps, before + 60);
-    expect(await p.recordFornalhaDay('2026-12-03', 5), 75);
-    // Domingo: acertos + bônus da temperatura, igual ao servidor.
-    expect(await p.recordFornalhaDay('2026-12-06', 6, bonus: 70), 160);
+    expect(await p.recordFornalhaDay('2026-12-02', 30), 0);
+    expect(p.steps, before + 20);
+    // Teto: domingo perfeito a 7×.
+    expect(await p.recordFornalhaDay('2026-12-06', 9999), 260);
   });
 
-  test('graus da semana iguais ao servidor', () {
+  test('passos do dia iguais ao servidor', () {
+    expect(FornalhaWeek.dayStepsOf('101', sunday: false), 20);
+    expect(FornalhaWeek.dayStepsOf('1111111', sunday: true, heat: 7), 260);
+    expect(FornalhaWeek.dayStepsOf('1111110', sunday: true, heat: 3), 150);
+    expect(FornalhaWeek.fireSteps(0, right: true), 20);
+    expect(FornalhaWeek.fireSteps(5, right: false), 50);
+  });
+
+  test('multiplicador da semana igual ao servidor', () {
     expect(FornalhaWeek.weekdayOf('2026-12-07'), 0);
     expect(FornalhaWeek.weekdayOf('2026-12-13'), 6);
     expect(FornalhaWeek.mondayOf('2026-12-10'), '2026-12-07');
@@ -83,17 +90,19 @@ void main() {
       grid: grid,
       total: grid.length,
     );
-    // Quinta, ainda sem jogar: seg acesa, ter apagada (1 de 3), qua faltou.
+    // Quinta, ainda sem jogar: seg acesa, ter 1 de 3 (não muda), qua faltou.
     final w = FornalhaWeek.from('2026-12-10', [res('111'), res('100'), null]);
     expect(w.days, [true, false, false, null, null, null, null]);
     expect(w.heat, 1);
-    // Domingo com 5 de 7 acende o 7º.
+    // 0 de 3 apaga um; nunca abaixo de 0×.
+    expect(FornalhaWeek.heatOf(['111', '000', '000']), 0);
+    // Domingo com 4 de 6 acende o 7º (a de fogo não conta).
     final sunday = FornalhaWeek.from('2026-12-13', [
       for (var i = 0; i < 6; i++) res('110'),
-      res('1111100'),
+      res('1111000'),
     ]);
+    expect(sunday.heatBeforeSunday, 6);
     expect(sunday.heat, 7);
-    expect(sunday.bonus, 70);
   });
 
   test('domingo vem do doc da Fornalha', () {

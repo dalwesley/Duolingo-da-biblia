@@ -137,20 +137,6 @@ class StreakWeek extends StatelessWidget {
                           ),
                   ),
                 ),
-              // Sem altura fixa: com a fonte do sistema maior, 14px cortava
-              // o "hoje" ao meio.
-              if (isToday) ...[
-                const SizedBox(height: 2),
-                Text(
-                  context.l10n.profileTodayLower,
-                  maxLines: 1,
-                  style: AppTypography.label(
-                    size: 10,
-                    letterSpacing: 0.2,
-                    color: AppRoles.presence.withValues(alpha: 0.9),
-                  ),
-                ),
-              ],
             ],
           ),
         );

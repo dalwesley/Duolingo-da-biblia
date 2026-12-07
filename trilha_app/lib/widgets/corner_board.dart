@@ -9,6 +9,7 @@ import '../services/league_service.dart';
 import '../screens/fornalha_screen.dart';
 import '../services/progress_service.dart';
 import '../theme/app_theme.dart';
+import '../utils/app_glyphs.dart';
 import '../utils/appearance.dart';
 import 'cinematic_icon.dart';
 import 'cloud_mascot.dart';
@@ -292,7 +293,12 @@ class _PressureLine extends StatelessWidget {
       mainAxisAlignment: MainAxisAlignment.center,
       children: [
         if (glyph != null) ...[
-          CinematicIcon(glyph: glyph!, size: 14, accent: tone, framed: false),
+          CinematicIcon(
+            glyph: glyph!,
+            size: AppMetrics.chipIcon,
+            accent: tone,
+            framed: false,
+          ),
           const SizedBox(width: 6),
         ],
         Flexible(
@@ -334,7 +340,7 @@ class _RevengeSeal extends StatelessWidget {
         mainAxisSize: MainAxisSize.min,
         children: [
           CinematicIcon(
-            glyph: fornalha ? CinematicGlyph.flame : CinematicGlyph.sword,
+            glyph: fornalha ? AppGlyphs.fornalha : AppGlyphs.desafio,
             size: 12,
             accent: tone,
             framed: false,

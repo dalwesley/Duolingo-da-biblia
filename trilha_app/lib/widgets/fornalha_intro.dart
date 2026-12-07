@@ -9,6 +9,7 @@ import '../services/fornalha_service.dart';
 import '../theme/app_theme.dart';
 import '../utils/appearance.dart';
 import 'cinematic_icon.dart';
+import '../utils/app_glyphs.dart';
 import 'crossing_burst.dart';
 import 'esh_mascot.dart';
 import 'fire_takeover.dart';
@@ -223,7 +224,7 @@ class _FornalhaIntroScreenState extends State<FornalhaIntroScreen>
                       alignment: Alignment.centerRight,
                       child: Padding(
                         padding: const EdgeInsets.fromLTRB(0, 8, 12, 0),
-                        child: _CloseButton(ink: ink),
+                        child: AppCloseButton(color: ink.textSecondary),
                       ),
                     ),
                     Expanded(
@@ -336,11 +337,13 @@ class _FornalhaIntroScreenState extends State<FornalhaIntroScreen>
                                     _rise(
                                       4,
                                       _StakeRow(
-                                        glyph: CinematicGlyph.spark,
-                                        value: l10n.fornalhaStakeStepsValue,
+                                        glyph: AppGlyphs.steps,
+                                        value: hot
+                                            ? l10n.fornalhaStakeStepsValueHot
+                                            : l10n.fornalhaStakeStepsValue,
                                         title: l10n.fornalhaStakeStepsCaption,
                                         detail: l10n.fornalhaStakeStepsDetail,
-                                        accent: AppRoles.lamp,
+                                        accent: AppGlyphs.stepsColor,
                                         ink: ink,
                                       ),
                                     ),
@@ -363,7 +366,9 @@ class _FornalhaIntroScreenState extends State<FornalhaIntroScreen>
                                         glyph: CinematicGlyph.star,
                                         value: l10n.fornalhaStakeSundayValue,
                                         title: l10n.fornalhaStakeSundayCaption,
-                                        detail: l10n.fornalhaStakeSundayDetail,
+                                        detail: l10n.fornalhaStakeSundayDetail(
+                                          FornalhaWeek.fireStepsPerX,
+                                        ),
                                         accent: _hotAccent,
                                         ink: ink,
                                       ),
@@ -491,7 +496,7 @@ class _LitKicker extends StatelessWidget {
               Container(
                 padding: const EdgeInsets.fromLTRB(9, 4, 9, 4),
                 decoration: BoxDecoration(
-                  borderRadius: BorderRadius.circular(999),
+                  borderRadius: BorderRadius.circular(AppRadii.pill),
                   gradient: LinearGradient(
                     begin: Alignment.topLeft,
                     end: Alignment.bottomRight,
@@ -646,43 +651,6 @@ class _BubbleTail extends CustomPainter {
       old.fill != fill || old.border != border;
 }
 
-class _CloseButton extends StatelessWidget {
-  const _CloseButton({required this.ink});
-
-  final AppearanceStyle ink;
-
-  @override
-  Widget build(BuildContext context) {
-    return Semantics(
-      button: true,
-      label: MaterialLocalizations.of(context).closeButtonTooltip,
-      excludeSemantics: true,
-      child: Material(
-        color: ink.text.withValues(alpha: 0.06),
-        shape: CircleBorder(
-          side: BorderSide(color: ink.text.withValues(alpha: 0.12)),
-        ),
-        clipBehavior: Clip.antiAlias,
-        child: InkWell(
-          onTap: () => Navigator.of(context).maybePop(),
-          child: SizedBox(
-            width: 40,
-            height: 40,
-            child: Center(
-              child: CinematicIcon(
-                glyph: CinematicGlyph.close,
-                size: 16,
-                accent: ink.textSecondary,
-                framed: false,
-              ),
-            ),
-          ),
-        ),
-      ),
-    );
-  }
-}
-
 /// Uma linha do "o que está em jogo": o número grande à esquerda, o que ele
 /// vale à direita. Fundo escuro por baixo para ler bem sobre o fogo.
 class _StakeRow extends StatelessWidget {
@@ -761,7 +729,7 @@ class _StakeRow extends StatelessWidget {
                     children: [
                       CinematicIcon(
                         glyph: glyph,
-                        size: 14,
+                        size: AppMetrics.chipIcon,
                         accent: accent,
                         framed: false,
                       ),

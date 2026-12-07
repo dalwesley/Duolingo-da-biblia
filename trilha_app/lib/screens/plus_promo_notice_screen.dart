@@ -91,8 +91,7 @@ class PlusPromoNoticeScreen extends StatelessWidget {
                 children: [
                   Align(
                     alignment: Alignment.centerRight,
-                    child: IconButton(
-                      tooltip: l10n.commonNotNow,
+                    child: AppCloseButton(
                       onPressed: () {
                         AnalyticsService.instance.logOfferSheet(
                           kind: kind.source,
@@ -100,12 +99,7 @@ class PlusPromoNoticeScreen extends StatelessWidget {
                         );
                         Navigator.of(context).pop();
                       },
-                      icon: CinematicIcon(
-                        glyph: CinematicGlyph.close,
-                        size: AppMetrics.iconLg,
-                        accent: a.textSecondary,
-                        framed: false,
-                      ),
+                      tooltip: l10n.commonNotNow,
                     ),
                   ),
                   // O recado de abertura é a fala do Anan.

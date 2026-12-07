@@ -24,7 +24,6 @@ import '../widgets/bible_note_tag.dart';
 import '../widgets/bible_passage_picker.dart';
 import '../widgets/cinematic_icon.dart';
 import '../widgets/postcard.dart';
-import '../widgets/relic_panel.dart';
 import '../widgets/share_verse_sheet.dart';
 import '../widgets/top_bar.dart';
 import '../widgets/ui_primitives.dart';
@@ -1000,9 +999,9 @@ class _ChapterPageState extends State<_ChapterPage> {
                 textAlign: TextAlign.center,
                 style: reading.metaStyle,
               ),
+              const SizedBox(height: AppSpace.md),
+              _InlineTextSize(reading: reading),
               const SizedBox(height: AppSpace.lg),
-              RelicHairline(accent: reading.verseNumber),
-              const SizedBox(height: AppSpace.xl),
             ],
           );
         }
@@ -1420,7 +1419,7 @@ class _ChapterEnd extends StatelessWidget {
                     const SizedBox(width: AppSpace.md),
                     CinematicIcon(
                       glyph: CinematicGlyph.forward,
-                      size: 20,
+                      size: AppMetrics.iconMd,
                       accent: reading.ink,
                       framed: false,
                     ),
@@ -1528,7 +1527,7 @@ class _ReaderDock extends StatelessWidget {
                       onTap: onPrevious,
                       child: CinematicIcon(
                         glyph: CinematicGlyph.back,
-                        size: 20,
+                        size: AppMetrics.iconMd,
                         accent: reading.ink,
                         framed: false,
                       ),
@@ -1581,7 +1580,7 @@ class _ReaderDock extends StatelessWidget {
                       onTap: onNext,
                       child: CinematicIcon(
                         glyph: CinematicGlyph.forward,
-                        size: 20,
+                        size: AppMetrics.iconMd,
                         accent: reading.ink,
                         framed: false,
                       ),
@@ -1621,16 +1620,9 @@ Widget _paperSheet(BibleReadingStyle reading, Widget child) {
           mainAxisSize: MainAxisSize.min,
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            Center(
-              child: Container(
-                width: 36,
-                height: 4,
-                margin: const EdgeInsets.only(bottom: AppSpace.lg),
-                decoration: BoxDecoration(
-                  color: reading.pageBorder,
-                  borderRadius: BorderRadius.circular(AppRadii.pill),
-                ),
-              ),
+            const Padding(
+              padding: EdgeInsets.only(bottom: AppSpace.lg),
+              child: Center(child: SheetGrabber()),
             ),
             child,
           ],
@@ -2247,15 +2239,6 @@ Future<void> _showReadingSettings(BuildContext context) {
             : progress.bibleSepia
             ? BiblePaper.sepia
             : BiblePaper.light;
-        final scale = settings.fontScale;
-
-        Future<void> setScale(double delta) async {
-          final next = (scale + delta).clamp(0.85, 1.35);
-          if (next == scale) return;
-          ActHaptics.tap();
-          await progress.updateSettings(settings.copyWith(fontScale: next));
-        }
-
         Future<void> setPaper(BiblePaper p) async {
           if (p == paper) return;
           ActHaptics.tap();
@@ -2267,7 +2250,6 @@ Future<void> _showReadingSettings(BuildContext context) {
 
         final a = Appearance.of(ctx);
         final active = BibleService.byId(activeId);
-        final percent = (scale * 100).round();
         // Rola: com a seção de voz, a folha passa da tela em celular pequeno.
         return AppSheetPanel(
           child: ConstrainedBox(
@@ -2283,51 +2265,6 @@ Future<void> _showReadingSettings(BuildContext context) {
                   const SizedBox(height: AppSpace.md),
                   // Prévia ao vivo: versão, papel e tamanho escolhidos.
                   _ReadingPreview(translation: active, reading: reading),
-                  const SizedBox(height: AppSpace.xl),
-                  Row(
-                    children: [
-                      Expanded(
-                        child: SectionLabel(
-                          context.l10n.bibleReaderTextSize,
-                          color: a.sectionLabel,
-                        ),
-                      ),
-                      Text(
-                        '$percent%',
-                        style: AppTypography.label(
-                          size: 12,
-                          color: a.textSecondary,
-                        ),
-                      ),
-                    ],
-                  ),
-                  const SizedBox(height: AppSpace.sm),
-                  Row(
-                    children: [
-                      _SettingButton(
-                        label: 'A−',
-                        enabled: scale > 0.86,
-                        onTap: () => setScale(-0.1),
-                      ),
-                      Expanded(
-                        child: Padding(
-                          padding: const EdgeInsets.symmetric(
-                            horizontal: AppSpace.md,
-                          ),
-                          child: AppProgressBar(
-                            value: (scale - 0.85) / 0.5,
-                            height: 6,
-                            color: a.chrome,
-                          ),
-                        ),
-                      ),
-                      _SettingButton(
-                        label: 'A+',
-                        enabled: scale < 1.34,
-                        onTap: () => setScale(0.1),
-                      ),
-                    ],
-                  ),
                   const SizedBox(height: AppSpace.xl),
                   SectionLabel(
                     context.l10n.bibleReaderPaper,
@@ -2597,42 +2534,65 @@ Future<void> _applyTranslation(
   );
 }
 
-class _SettingButton extends StatelessWidget {
-  final String label;
-  final bool enabled;
-  final VoidCallback onTap;
+/// Tamanho do texto no topo do capítulo: A− · barra · A+, compacto.
+class _InlineTextSize extends StatelessWidget {
+  final BibleReadingStyle reading;
 
-  const _SettingButton({
-    required this.label,
-    required this.enabled,
-    required this.onTap,
-  });
+  const _InlineTextSize({required this.reading});
 
   @override
   Widget build(BuildContext context) {
-    final a = Appearance.of(context);
-    return Material(
-      color: Colors.transparent,
+    final progress = context.read<ProgressService>();
+    final scale = context.select((ProgressService p) => p.settings.fontScale);
+
+    Future<void> setScale(double delta) async {
+      final next = (scale + delta).clamp(0.85, 1.35);
+      if (next == scale) return;
+      ActHaptics.tap();
+      await progress.updateSettings(
+        progress.settings.copyWith(fontScale: next),
+      );
+    }
+
+    Widget button(String label, bool enabled, double delta) => Semantics(
+      button: true,
+      label: '${context.l10n.bibleReaderTextSize} $label',
       child: InkWell(
-        onTap: enabled ? onTap : null,
+        onTap: enabled ? () => setScale(delta) : null,
         borderRadius: BorderRadius.circular(AppRadii.md),
-        child: Ink(
-          width: 56,
-          height: 44,
-          decoration: BoxDecoration(
-            color: a.cardFillSoft,
-            borderRadius: BorderRadius.circular(AppRadii.md),
-            border: Border.all(color: a.cardBorder),
-          ),
+        child: SizedBox(
+          width: 44,
+          height: 36,
           child: Center(
             child: Text(
               label,
               style: AppTypography.title(
-                size: label == 'A+' ? 18 : 14,
-                color: enabled ? a.text : a.textFaint,
+                size: label == 'A+' ? 17 : 13,
+                color: enabled
+                    ? reading.verseNumber
+                    : reading.verseNumber.withValues(alpha: 0.35),
               ),
             ),
           ),
+        ),
+      ),
+    );
+
+    return Center(
+      child: ConstrainedBox(
+        constraints: const BoxConstraints(maxWidth: 280),
+        child: Row(
+          children: [
+            button('A−', scale > 0.86, -0.1),
+            Expanded(
+              child: AppProgressBar(
+                value: (scale - 0.85) / 0.5,
+                height: 4,
+                color: reading.verseNumber,
+              ),
+            ),
+            button('A+', scale < 1.34, 0.1),
+          ],
         ),
       ),
     );

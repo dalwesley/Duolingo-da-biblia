@@ -59,35 +59,41 @@ class PaintedStage extends StatelessWidget {
     return ProfilePanel(
       accent: accent,
       lit: true,
-      padding: const EdgeInsets.fromLTRB(
-        AppSpace.md,
-        AppSpace.md,
-        AppSpace.md,
-        AppSpace.lg,
-      ),
+      padding: const EdgeInsets.fromLTRB(20, 18, 20, 18),
       backdrop: [
         if (slug != null)
+          // Pintura no canto direito, sumindo para a esquerda (padrão da
+          // etapa da Caravana): o texto lê à esquerda, a cena respira ao lado.
           Positioned(
-            left: 0,
             right: 0,
             top: 0,
-            height: 260,
-            child: FutureBuilder<SceneLookup>(
-              future: SceneLookup.load(),
-              builder: (context, snap) {
-                final art = snap.data?.artOf(slug);
-                return AnimatedOpacity(
-                  opacity: art == null ? 0 : (a.onDark ? 0.62 : 0.9),
-                  duration: const Duration(milliseconds: 420),
-                  child: art == null
-                      ? const SizedBox.shrink()
-                      : SceneArtImage(
-                          art,
-                          veiled: false,
-                          alignment: const Alignment(0, -0.3),
-                        ),
-                );
-              },
+            bottom: 0,
+            width: 230,
+            child: ShaderMask(
+              shaderCallback: (r) => const LinearGradient(
+                begin: Alignment.centerRight,
+                end: Alignment.centerLeft,
+                colors: [Colors.white, Colors.transparent],
+                stops: [0.2, 1],
+              ).createShader(r),
+              blendMode: BlendMode.dstIn,
+              child: FutureBuilder<SceneLookup>(
+                future: SceneLookup.load(),
+                builder: (context, snap) {
+                  final art = snap.data?.artOf(slug);
+                  return AnimatedOpacity(
+                    opacity: art == null ? 0 : (a.onDark ? 0.5 : 0.7),
+                    duration: const Duration(milliseconds: 420),
+                    child: art == null
+                        ? const SizedBox.shrink()
+                        : SceneArtImage(
+                            art,
+                            veiled: false,
+                            alignment: const Alignment(0.6, -0.3),
+                          ),
+                  );
+                },
+              ),
             ),
           ),
         // A noite sobe de baixo e cobre a pintura até o meio do palco.
@@ -99,12 +105,11 @@ class PaintedStage extends StatelessWidget {
                   begin: Alignment.topCenter,
                   end: Alignment.bottomCenter,
                   colors: [
-                    base.withValues(alpha: 0.05),
-                    base.withValues(alpha: 0.55),
-                    base.withValues(alpha: 0.96),
-                    base,
+                    base.withValues(alpha: 0),
+                    base.withValues(alpha: 0.35),
+                    base.withValues(alpha: 0.8),
                   ],
-                  stops: const [0, 0.22, 0.42, 1],
+                  stops: const [0, 0.6, 1],
                 ),
               ),
             ),
@@ -198,26 +203,23 @@ class JuntosHero extends StatelessWidget {
           if (header case final header?) ...[
             header,
             const SizedBox(height: AppSpace.sm),
-          ] else
-            // Com pintura, ela respira um pouco antes do título.
-            SizedBox(height: sceneSlug == null ? AppSpace.sm : 56),
+          ],
+          // Padrão compacto: título à esquerda, frase curta logo abaixo.
           Text(
             title,
-            textAlign: TextAlign.center,
-            style: AppTypography.display(size: 26, color: a.text, height: 1.1),
+            style: AppTypography.title(size: 20, color: a.text, height: 1.15),
           ),
-          const SizedBox(height: 6),
+          const SizedBox(height: 4),
           Text(
             body,
-            textAlign: TextAlign.center,
             style: AppTypography.body(
-              size: 13,
-              height: 1.45,
+              size: 14,
+              height: 1.4,
               color: a.textSecondary,
             ),
           ),
           if (middle case final middle?) ...[
-            const SizedBox(height: AppSpace.lg),
+            const SizedBox(height: AppSpace.md),
             middle,
           ],
           if (loading) ...[
@@ -302,7 +304,19 @@ class StageSteps extends StatelessWidget {
   /// Uma linha de detalhe por passo (opcional): o rótulo vira título curto.
   final List<String>? details;
 
-  const StageSteps({super.key, required this.steps, this.details});
+  /// Marca própria no lugar do glifo (ex.: espadas cruzadas), por passo.
+  final List<Widget?>? marks;
+
+  /// Ladrilhos cheios, na cor do passo, com selo sólido e glifo claro.
+  final bool solid;
+
+  const StageSteps({
+    super.key,
+    required this.steps,
+    this.details,
+    this.marks,
+    this.solid = true,
+  });
 
   @override
   Widget build(BuildContext context) {
@@ -312,7 +326,12 @@ class StageSteps extends StatelessWidget {
         for (var i = 0; i < steps.length; i++) ...[
           if (i > 0) const SizedBox(width: AppSpace.sm),
           Expanded(
-            child: _StepTile(step: steps[i], detail: details?[i]),
+            child: _StepTile(
+              step: steps[i],
+              detail: details?[i],
+              mark: marks?[i],
+              solid: solid,
+            ),
           ),
         ],
       ],
@@ -323,8 +342,15 @@ class StageSteps extends StatelessWidget {
 class _StepTile extends StatelessWidget {
   final (CinematicGlyph, String, Color) step;
   final String? detail;
+  final Widget? mark;
+  final bool solid;
 
-  const _StepTile({required this.step, this.detail});
+  const _StepTile({
+    required this.step,
+    this.detail,
+    this.mark,
+    this.solid = true,
+  });
 
   @override
   Widget build(BuildContext context) {
@@ -337,12 +363,11 @@ class _StepTile extends StatelessWidget {
         gradient: LinearGradient(
           begin: Alignment.topCenter,
           end: Alignment.bottomCenter,
-          colors: [
-            color.withValues(alpha: 0.16),
-            color.withValues(alpha: 0.04),
-          ],
+          colors: solid
+              ? [color.withValues(alpha: 0.34), color.withValues(alpha: 0.14)]
+              : [color.withValues(alpha: 0.08), color.withValues(alpha: 0.02)],
         ),
-        border: Border.all(color: color.withValues(alpha: 0.35)),
+        border: Border.all(color: color.withValues(alpha: solid ? 0.65 : 0.2)),
       ),
       child: Column(
         children: [
@@ -351,21 +376,26 @@ class _StepTile extends StatelessWidget {
             height: 30,
             decoration: BoxDecoration(
               shape: BoxShape.circle,
-              color: color.withValues(alpha: 0.2),
-              border: Border.all(color: color.withValues(alpha: 0.7)),
-              boxShadow: [
-                BoxShadow(color: color.withValues(alpha: 0.35), blurRadius: 10),
-              ],
+              color: solid ? color : color.withValues(alpha: 0.14),
+              border: Border.all(
+                color: solid
+                    ? Color.lerp(color, Colors.white, 0.35)!
+                    : color.withValues(alpha: 0.45),
+              ),
             ),
             alignment: Alignment.center,
-            child: CinematicIcon(
-              glyph: glyph,
-              size: 15,
-              accent: a.onDark
-                  ? Color.lerp(color, Colors.white, 0.2)!
-                  : a.ink(color),
-              framed: false,
-            ),
+            child:
+                mark ??
+                CinematicIcon(
+                  glyph: glyph,
+                  size: 15,
+                  accent: solid
+                      ? Colors.white
+                      : a.onDark
+                      ? Color.lerp(color, Colors.white, 0.2)!
+                      : a.ink(color),
+                  framed: false,
+                ),
           ),
           const SizedBox(height: 6),
           if (detail case final detail?) ...[
@@ -398,7 +428,7 @@ class _StepTile extends StatelessWidget {
                 size: 11,
                 height: 1.25,
                 weight: FontWeight.w700,
-                color: a.textSecondary,
+                color: solid ? a.text : a.textSecondary,
               ),
             ),
         ],

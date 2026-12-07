@@ -674,10 +674,7 @@ class _GestureRow extends StatelessWidget {
                 width: 14,
                 height: 14,
                 child: busy
-                    ? CircularProgressIndicator(
-                        color: a.textSecondary,
-                        strokeWidth: 1.6,
-                      )
+                    ? AppSpinner(inline: true, color: a.textSecondary)
                     : ListChevron(color: a.textFaint, size: 14),
               ),
             ],
@@ -848,7 +845,7 @@ class _PlusGestureNudge extends StatelessWidget {
         children: [
           const CinematicIcon(
             glyph: CinematicGlyph.lock,
-            size: 14,
+            size: AppMetrics.chipIcon,
             accent: AppRoles.reward,
             framed: false,
           ),
@@ -951,7 +948,6 @@ Future<void> startReinforce(
     title: l10n.reinforceMissionTitle(gesture.labelPt),
     intro: l10n.reinforceMissionIntro(gesture.labelPt),
     type: 'lesson',
-    stepsReward: 30,
     questions: const [],
   );
   await Navigator.of(context).push(

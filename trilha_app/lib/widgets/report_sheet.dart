@@ -4,7 +4,6 @@ import '../theme/app_theme.dart';
 import '../utils/appearance.dart';
 import 'act_feel.dart';
 import 'app_sheet.dart';
-import 'cinematic_icon.dart';
 import 'cloud_mascot.dart';
 import 'ui_primitives.dart';
 
@@ -125,14 +124,8 @@ class _ReportSheetState<T> extends State<_ReportSheet<T>> {
                 Expanded(
                   child: AppSheetHeader(face: widget.face, title: widget.title),
                 ),
-                IconButton(
+                AppCloseButton(
                   onPressed: () => Navigator.of(context).pop(false),
-                  icon: CinematicIcon(
-                    glyph: CinematicGlyph.close,
-                    size: AppMetrics.iconLg,
-                    accent: a.textFaint,
-                    framed: false,
-                  ),
                 ),
               ],
             ),

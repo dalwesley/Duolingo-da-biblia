@@ -300,7 +300,6 @@ class _WeeklyReviewScreenState extends State<WeeklyReviewScreen> {
       title: context.l10n.weeklyReviewMissionTitle,
       intro: context.l10n.weeklyReviewMissionIntro,
       type: 'lesson',
-      stepsReward: 30,
       questions: const [],
       centralInsight: insights.take(3).join(' · '),
     );

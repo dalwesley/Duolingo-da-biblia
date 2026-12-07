@@ -79,8 +79,8 @@ class _PaperArt extends StatelessWidget {
   }
 
   static final _afternoon = _duotone(
-    const Color(0xFF0E2848),
-    const Color(0xFF4A8CD2),
+    const Color(0xFF1B293B),
+    const Color(0xFF698DB3),
   );
 
   @override

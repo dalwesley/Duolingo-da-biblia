@@ -36,6 +36,11 @@ class JuntosSegmentTabs extends StatelessWidget {
   /// não atravessa o texto.
   final Color? fill;
 
+  /// Compacto: a aba ativa cresce e mostra o nome; as outras ficam só com
+  /// o ícone. Para quatro abas ou mais numa tela estreita. Pede [glyph] ou
+  /// [mark] em todos os itens.
+  final bool compact;
+
   const JuntosSegmentTabs({
     super.key,
     required this.index,
@@ -43,14 +48,20 @@ class JuntosSegmentTabs extends StatelessWidget {
     required this.items,
     this.accent,
     this.fill,
+    this.compact = false,
   });
+
+  /// Largura de uma aba só com ícone no modo [compact].
+  static const double _iconSlot = 52;
 
   @override
   Widget build(BuildContext context) {
     const height = 52.0;
     const inset = 4.0;
     final a = Appearance.of(context);
-    final tone = accent ?? (a.onDark ? a.chrome : a.selected);
+    final raw = accent ?? (a.onDark ? a.chrome : a.selected);
+    // No escuro, tons pastel apagam a aba ativa: sobe a saturação.
+    final tone = a.onDark ? _vivid(raw) : raw;
     return Container(
       height: height,
       padding: const EdgeInsets.all(inset),
@@ -70,8 +81,11 @@ class JuntosSegmentTabs extends StatelessWidget {
       child: LayoutBuilder(
         builder: (context, c) {
           final n = items.length;
-          final slot = n == 0 ? c.maxWidth : c.maxWidth / n;
           final selected = index >= 0 && index < n;
+          if (compact && n > 1) {
+            return _compactRow(context, a, c.maxWidth, tone, selected);
+          }
+          final slot = n == 0 ? c.maxWidth : c.maxWidth / n;
           return Stack(
             children: [
               if (selected)
@@ -82,28 +96,7 @@ class JuntosSegmentTabs extends StatelessWidget {
                   top: 0,
                   bottom: 0,
                   width: slot,
-                  child: Container(
-                    decoration: BoxDecoration(
-                      color: Color.lerp(a.cardFill, tone, 0.22)!,
-                      borderRadius: BorderRadius.circular(AppRadii.md),
-                      border: Border.all(
-                        color: tone.withValues(alpha: 0.75),
-                        width: 1.25,
-                      ),
-                      boxShadow: [
-                        BoxShadow(
-                          color: tone.withValues(alpha: 0.28),
-                          blurRadius: 14,
-                          offset: const Offset(0, 3),
-                        ),
-                        BoxShadow(
-                          color: Colors.black.withValues(alpha: 0.22),
-                          blurRadius: 8,
-                          offset: const Offset(0, 2),
-                        ),
-                      ],
-                    ),
-                  ),
+                  child: Container(decoration: _pill(a, tone)),
                 ),
               Row(
                 children: [
@@ -118,13 +111,80 @@ class JuntosSegmentTabs extends StatelessWidget {
     );
   }
 
+  static Color _vivid(Color c) {
+    final hsl = HSLColor.fromColor(c);
+    if (hsl.saturation < 0.08) return c;
+    return hsl
+        .withSaturation(hsl.saturation.clamp(0.75, 1.0))
+        .withLightness(hsl.lightness.clamp(0.58, 0.7))
+        .toColor();
+  }
+
+  BoxDecoration _pill(AppearanceStyle a, Color tone) => BoxDecoration(
+    color: Color.lerp(a.cardFill, tone, 0.20)!,
+    borderRadius: BorderRadius.circular(AppRadii.md),
+    border: Border.all(color: tone, width: 1.5),
+    boxShadow: [
+      BoxShadow(
+        color: tone.withValues(alpha: 0.4),
+        blurRadius: 14,
+        offset: const Offset(0, 3),
+      ),
+      BoxShadow(
+        color: Colors.black.withValues(alpha: 0.22),
+        blurRadius: 8,
+        offset: const Offset(0, 2),
+      ),
+    ],
+  );
+
+  Widget _compactRow(
+    BuildContext context,
+    AppearanceStyle a,
+    double width,
+    Color tone,
+    bool selected,
+  ) {
+    final n = items.length;
+    final active = selected ? index : -1;
+    final icon = math.min(_iconSlot, width / n);
+    final wide = selected ? width - icon * (n - 1) : icon;
+    final l10n = context.l10n;
+    return Stack(
+      children: [
+        if (selected)
+          AnimatedPositioned(
+            duration: AppMotion.gentle,
+            curve: AppMotion.settle,
+            left: icon * active,
+            top: 0,
+            bottom: 0,
+            width: wide,
+            child: Container(decoration: _pill(a, tone)),
+          ),
+        Row(
+          children: [
+            for (var i = 0; i < n; i++)
+              AnimatedContainer(
+                duration: AppMotion.gentle,
+                curve: AppMotion.settle,
+                width: i == active ? wide : icon,
+                child: _tab(l10n, a, i, items[i], tone, showLabel: i == active),
+              ),
+          ],
+        ),
+      ],
+    );
+  }
+
   Widget _tab(
     AppLocalizations l10n,
     AppearanceStyle a,
     int i,
     ({String label, CinematicGlyph? glyph, Widget? mark, bool alert}) item,
-    Color tone,
-  ) {
+    Color tone, {
+    bool showLabel = true,
+  }) {
     final selected = i == index;
     // Ativo = tinta do accent; idle = texto de apoio do tema. O ícone
     // inativo (50% no escuro) sumia sobre a arte e o rótulo não lia.
@@ -168,18 +228,19 @@ class JuntosSegmentTabs extends StatelessWidget {
                           ),
                       ],
                     ),
-                    const SizedBox(width: 5),
+                    if (showLabel) const SizedBox(width: 5),
                   ],
-                  AnimatedDefaultTextStyle(
-                    duration: AppMotion.quick,
-                    style: AppTypography.label(
-                      size: 13,
-                      letterSpacing: 0.2,
-                      weight: selected ? FontWeight.w900 : FontWeight.w700,
-                      color: ink,
+                  if (showLabel || leading == null)
+                    AnimatedDefaultTextStyle(
+                      duration: AppMotion.quick,
+                      style: AppTypography.label(
+                        size: 13,
+                        letterSpacing: 0.2,
+                        weight: selected ? FontWeight.w900 : FontWeight.w700,
+                        color: ink,
+                      ),
+                      child: Text(item.label),
                     ),
-                    child: Text(item.label),
-                  ),
                 ],
               ),
             ),

@@ -271,7 +271,7 @@ class FornalhaShareCard extends StatelessWidget {
                     ),
                     decoration: BoxDecoration(
                       color: AppRoles.reward,
-                      borderRadius: BorderRadius.circular(999),
+                      borderRadius: BorderRadius.circular(AppRadii.pill),
                     ),
                     child: Text(
                       l10n.fornalhaCardCta,
@@ -300,7 +300,7 @@ class _Chip extends StatelessWidget {
       padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 5),
       decoration: BoxDecoration(
         color: color.withValues(alpha: 0.14),
-        borderRadius: BorderRadius.circular(999),
+        borderRadius: BorderRadius.circular(AppRadii.pill),
         border: Border.all(color: color.withValues(alpha: 0.5)),
       ),
       child: Text(

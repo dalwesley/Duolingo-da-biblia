@@ -164,7 +164,7 @@ class RoomStudyCard extends StatelessWidget {
                       glyph: meDone
                           ? CinematicGlyph.check
                           : CinematicGlyph.book,
-                      size: 14,
+                      size: AppMetrics.chipIcon,
                       accent: meDone ? AppRoles.presence : a.textSecondary,
                       framed: false,
                     ),
@@ -183,7 +183,7 @@ class RoomStudyCard extends StatelessWidget {
                     ),
                     CinematicIcon(
                       glyph: CinematicGlyph.chevron,
-                      size: 14,
+                      size: AppMetrics.chipIcon,
                       accent: a.textSecondary,
                       framed: false,
                     ),
@@ -897,7 +897,7 @@ class _SeatAnswers extends StatelessWidget {
                     children: [
                       CinematicIcon(
                         glyph: CinematicGlyph.lock,
-                        size: 14,
+                        size: AppMetrics.chipIcon,
                         accent: a.textSecondary,
                         framed: false,
                       ),
@@ -2129,27 +2129,12 @@ class _TrailDisc extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Container(
-      width: 40,
-      height: 40,
-      decoration: BoxDecoration(
-        shape: BoxShape.circle,
-        gradient: visuals.iconGradient,
-        boxShadow: [
-          BoxShadow(
-            color: visuals.glow.withValues(alpha: 0.35),
-            blurRadius: 10,
-          ),
-        ],
-      ),
-      child: Center(
-        child: CinematicIcon(
-          glyph: visuals.glyph,
-          size: AppMetrics.iconMd,
-          accent: AppColors.inkOnAccent,
-          framed: false,
-        ),
-      ),
+    // Selo sólido padrão (IconWell) na cor da trilha.
+    return CinematicIcon(
+      glyph: visuals.glyph,
+      size: 40,
+      accent: visuals.accent,
+      glowing: false,
     );
   }
 }

@@ -276,25 +276,10 @@ class PathPreviewSheet extends StatelessWidget {
                             Positioned(
                               top: AppSpace.sm,
                               right: AppSpace.sm,
-                              child: IconButton(
-                                tooltip: l10n.commonClose,
-                                style: IconButton.styleFrom(
-                                  backgroundColor: Colors.black.withValues(
-                                    alpha: 0.45,
-                                  ),
-                                  foregroundColor: Colors.white,
-                                  padding: const EdgeInsets.all(8),
-                                  minimumSize: const Size(40, 40),
-                                  tapTargetSize:
-                                      MaterialTapTargetSize.shrinkWrap,
-                                ),
+                              child: AppCloseButton(
                                 onPressed: () => Navigator.pop(context),
-                                icon: const CinematicIcon(
-                                  glyph: CinematicGlyph.close,
-                                  size: AppMetrics.iconMd,
-                                  accent: Colors.white,
-                                  framed: false,
-                                ),
+                                tooltip: l10n.commonClose,
+                                onImage: true,
                               ),
                             ),
                           ],

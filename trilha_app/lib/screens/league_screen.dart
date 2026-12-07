@@ -36,6 +36,7 @@ import '../services/app_update_service.dart';
 import '../theme/app_theme.dart';
 import '../utils/guest_gate.dart';
 import '../utils/juntos_invite_pace.dart';
+import '../utils/app_glyphs.dart';
 import '../utils/appearance.dart';
 import '../utils/layout_utils.dart';
 import '../utils/content_filter.dart';
@@ -51,7 +52,7 @@ import '../widgets/medal_art.dart';
 import '../widgets/juntos_inbox.dart';
 import '../widgets/juntos_invite_sheet.dart';
 import '../widgets/caravan_goal_card.dart';
-import '../widgets/postcard.dart' show showPostcardReveal;
+import '../widgets/postcard.dart' show SceneArtImage, showPostcardReveal;
 import '../widgets/caravan_pilgrim_sheet.dart';
 import '../widgets/accept_invite_sheet.dart';
 import '../widgets/app_sheet.dart';
@@ -649,6 +650,46 @@ class _LeagueScreenState extends State<LeagueScreen>
       _tabCompanhia when !companhiaOn => _tabCaravana,
       _ => _tab,
     };
+    // Mesma regra do painel: metade fechada cai na outra.
+    final desafioPane = (_companhiaPane == 1 && challengeOn) || !companionOn;
+    final tabIndex = switch (tab) {
+      _tabCompanhia => desafioPane ? 1 : 0,
+      _tabCaravana => 2,
+      _ => 3,
+    };
+    final alerts = [
+      companionOn && (companionNudge != null || companionInvites),
+      challengeOn && cornerFace != null,
+      JuntosInbox.caravanPending(context) > 0,
+      groupsOn && roomIncoming.isNotEmpty,
+    ];
+    void selectTab(int i) {
+      ActHaptics.tap();
+      // Aba fechada: aviso em tela inteira, a aba atual fica.
+      final closed = switch (i) {
+        0 when !companionOn => ComingSoonFeature.companion,
+        1 when !challengeOn => ComingSoonFeature.challenge,
+        3 when !groupsOn => ComingSoonFeature.groups,
+        _ => null,
+      };
+      if (closed != null) {
+        openComingSoon(context, closed, source: 'tab');
+        return;
+      }
+      setState(() {
+        switch (i) {
+          case 0 || 1:
+            _tab = _tabCompanhia;
+            _companhiaPane = i;
+          case 2:
+            _tab = _tabCaravana;
+          default:
+            _tab = _tabGrupos;
+        }
+      });
+    }
+
+    final topBar = widget.topBar;
     return Stack(
       children: [
         RefreshIndicator(
@@ -661,19 +702,19 @@ class _LeagueScreenState extends State<LeagueScreen>
                 physics: const AlwaysScrollableScrollPhysics(),
                 padding: EdgeInsets.fromLTRB(
                   0,
-                  widget.topBar == null
+                  topBar == null
                       ? AppSpace.sm
                       : MediaQuery.viewPaddingOf(context).top + AppSpace.sm,
                   0,
                   scrollPaddingBelowNav(context),
                 ),
                 children: [
-                  if (widget.topBar != null) ...[
+                  if (topBar != null) ...[
                     Padding(
                       padding: const EdgeInsets.symmetric(
                         horizontal: AppSpace.screen,
                       ),
-                      child: widget.topBar!,
+                      child: topBar,
                     ),
                     const SizedBox(height: AppSpace.afterTopBar),
                   ],
@@ -684,43 +725,20 @@ class _LeagueScreenState extends State<LeagueScreen>
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.stretch,
                       children: [
-                        _reveal(
-                          0,
-                          _SegmentTabs(
-                            index: tab,
-                            caravanAlert:
-                                JuntosInbox.caravanPending(context) > 0,
-                            companionAlert:
-                                (companionOn &&
-                                    (companionNudge != null ||
-                                        companionInvites)) ||
-                                (challengeOn && cornerFace != null),
-                            gruposAlert: groupsOn && roomIncoming.isNotEmpty,
-                            onChanged: (i) {
-                              ActHaptics.tap();
-                              // Aba fechada: aviso em tela inteira, a aba
-                              // atual fica.
-                              if (i == _tabGrupos && !groupsOn) {
-                                openComingSoon(
-                                  context,
-                                  ComingSoonFeature.groups,
-                                  source: 'tab',
-                                );
-                                return;
-                              }
-                              if (i == _tabCompanhia && !companhiaOn) {
-                                openComingSoon(
-                                  context,
-                                  ComingSoonFeature.companion,
-                                  source: 'tab',
-                                );
-                                return;
-                              }
-                              setState(() => _tab = i);
-                            },
+                        ...[
+                          _reveal(
+                            0,
+                            _SegmentTabs(
+                              index: tabIndex,
+                              companionAlert: alerts[0],
+                              desafioAlert: alerts[1],
+                              caravanAlert: alerts[2],
+                              gruposAlert: alerts[3],
+                              onChanged: selectTab,
+                            ),
                           ),
-                        ),
-                        const SizedBox(height: AppSpace.section),
+                          const SizedBox(height: AppSpace.section),
+                        ],
                         // Troca de aba: um filho só — empilhar o anterior dobrava paint.
                         AnimatedSwitcher(
                           duration: AppMotion.standard,
@@ -822,6 +840,15 @@ class _LeagueScreenState extends State<LeagueScreen>
       _reveal(1, const _CaravanStageCard()),
       const SizedBox(height: AppSpace.md),
     ];
+    final weekScenes = context.select(
+      (ProgressService p) => p.currentWeekScenes,
+    );
+    final level = _CaravanLevel(
+      tier: league.tier,
+      isMaxTier: league.isMaxTier,
+      steadyWeeks: league.steadyWeeks,
+      weekScenes: weekScenes,
+    );
 
     final me = LeagueEntry(
       uid: backend.uid,
@@ -872,12 +899,17 @@ class _LeagueScreenState extends State<LeagueScreen>
     }
 
     if (!overallCompetitive && !_playersLoading) {
-      children.add(_reveal(2, const _CaravanEmptyCard()));
+      children.addAll([
+        _reveal(2, ProfilePanel(accent: AppRoles.navTogether, child: level)),
+        const SizedBox(height: AppSpace.md),
+        _reveal(2, const _CaravanEmptyCard()),
+      ]);
     } else if (rows.isNotEmpty) {
       children.add(
         _reveal(
           2,
           _LeaderboardBoard(
+            level: level,
             rows: rows,
             myRank: userRank,
             total: w?.total ?? rows.length,
@@ -903,11 +935,11 @@ class _LeagueScreenState extends State<LeagueScreen>
         onTap: () => _shareCaravanInvite(context),
       ),
       if (context.watch<RemoteConfigService>().companionEnabled) ...[
-        const SizedBox(height: AppSpace.sm),
-        GhostCta(
+        const SizedBox(height: AppSpace.xs),
+        // Atalho para outra aba: link discreto, o convite fica sozinho.
+        TextCta(
           label: context.l10n.juntosOrInviteCompanion,
           leading: CinematicGlyph.link,
-          expanded: true,
           onTap: () => setState(() {
             _tab = _tabCompanhia;
             _companhiaPane = 0;
@@ -958,35 +990,16 @@ class _LeagueScreenState extends State<LeagueScreen>
       if (desafioEmpty) {
         stageBody = _DesafioEmptyStage(
           me: me,
-          onPick: () => _openCornerPick(context),
+          onPick: (kind) => _openCornerPick(context, kind: kind),
         );
       }
     }
 
     final list = <Widget>[
-      _reveal(
-        1,
-        _CompanhiaStageCard(
-          pane: pane,
-          companionAlert:
-              rc.companionEnabled &&
-              (companions.incomingNudge != null ||
-                  companions.incomingInvites.isNotEmpty),
-          desafioAlert: rc.challengeEnabled && corners.face != null,
-          onPaneChanged: (value) {
-            final closed = value == 0
-                ? (rc.companionEnabled ? null : ComingSoonFeature.companion)
-                : (rc.challengeEnabled ? null : ComingSoonFeature.challenge);
-            if (closed != null) {
-              openComingSoon(context, closed, source: 'pane');
-              return;
-            }
-            setState(() => _companhiaPane = value.clamp(0, 1));
-          },
-          body: stageBody,
-        ),
-      ),
-      const SizedBox(height: AppSpace.md),
+      if (stageBody != null) ...[
+        _reveal(1, stageBody),
+        const SizedBox(height: AppSpace.md),
+      ],
     ];
 
     if (pane == 1) {
@@ -1077,6 +1090,7 @@ class _LeagueScreenState extends State<LeagueScreen>
           _CompanionCard(
             companion: ordered[i],
             myName: progress.publicUserName,
+            onGoToday: widget.onGoToday,
             calledName: companions.outgoingFor(ordered[i].code)?.toName,
             onCall: () => _openCompanionCall(context, ordered[i]),
             onShowQr: () => _openCompanionInvite(context, ordered[i]),
@@ -1200,13 +1214,18 @@ class _LeagueScreenState extends State<LeagueScreen>
   }
 
   /// Escolher quem desafiar — fora da nuvem ou com desafio na semana, avisa.
-  void _openCornerPick(BuildContext context) {
+  void _openCornerPick(
+    BuildContext context, {
+    CornerKind kind = CornerKind.scenes,
+  }) {
     final backend = context.read<BackendService>();
     final corners = context.read<CornerService>();
     final blocked = !backend.isActive
         ? CornerCopy.needsCloud
-        : corners.isBusy()
-        ? CornerCopy.busyWeek
+        : corners.isBusy(kind: kind)
+        ? (kind == CornerKind.fornalha
+              ? CornerCopy.fornalhaBusy
+              : CornerCopy.busyWeek)
         : null;
     if (blocked != null) {
       showAppToastFor(
@@ -1219,6 +1238,7 @@ class _LeagueScreenState extends State<LeagueScreen>
     }
     showCornerPickSheet(
       context,
+      initialKind: kind,
       people: _caravanPeople(backend.uid),
       // Buscar pelo nome alcança a Caravana inteira, não só a lista inicial.
       loadRoster: () async => _withoutBlocked([
@@ -1555,6 +1575,14 @@ class _LeagueScreenState extends State<LeagueScreen>
     final weeklyContent = study != null || reading != null;
 
     return [
+      if (rooms.lastError != null) ...[
+        InlineNotice(
+          message: rooms.lastError!,
+          busy: rooms.loading,
+          onRetry: () => context.read<RoomService>().syncIfNeeded(),
+        ),
+        const SizedBox(height: AppSpace.md),
+      ],
       for (final invite in incoming) ...[
         _reveal(1, _incomingInviteCard(context, invite)),
         const SizedBox(height: AppSpace.md),
@@ -1654,15 +1682,6 @@ class _LeagueScreenState extends State<LeagueScreen>
               : null,
         ),
       ),
-      const SizedBox(height: AppSpace.md),
-      if (rooms.lastError != null) ...[
-        InlineNotice(
-          message: rooms.lastError!,
-          busy: rooms.loading,
-          onRetry: () => context.read<RoomService>().syncIfNeeded(),
-        ),
-        const SizedBox(height: AppSpace.md),
-      ],
       if (rooms.loading)
         const Padding(
           padding: EdgeInsets.symmetric(vertical: AppSpace.xxl),
@@ -2861,6 +2880,7 @@ class _SegmentTabs extends StatelessWidget {
   final ValueChanged<int> onChanged;
   final bool caravanAlert;
   final bool companionAlert;
+  final bool desafioAlert;
   final bool gruposAlert;
 
   const _SegmentTabs({
@@ -2868,17 +2888,20 @@ class _SegmentTabs extends StatelessWidget {
     required this.onChanged,
     this.caravanAlert = false,
     this.companionAlert = false,
+    this.desafioAlert = false,
     this.gruposAlert = false,
   });
 
   @override
   Widget build(BuildContext context) {
-    // Mesmo trilho da Bíblia: fundo do card, a arte não atravessa o texto.
+    // Quatro abas: a ativa cresce com o nome, as outras ficam no ícone.
     return AppSegmentedTabs(
       index: index,
       onChanged: onChanged,
-      accent: AppRoles.presence,
+      // Tinta do lugar: mesma cor da aba Juntos na barra.
+      accent: Appearance.of(context).place,
       fill: Appearance.of(context).cardFill,
+      compact: true,
       items: [
         (
           label: context.l10n.juntosTabCompanion,
@@ -2887,8 +2910,19 @@ class _SegmentTabs extends StatelessWidget {
           alert: companionAlert,
         ),
         (
+          label: context.l10n.juntosTabChallenge,
+          glyph: null,
+          // Duas espadas cruzadas: o Phosphor só tem uma, a outra é o espelho.
+          mark: _CrossedSwords(
+            color: index == 1
+                ? Appearance.of(context).place
+                : Appearance.of(context).textSecondary,
+          ),
+          alert: desafioAlert,
+        ),
+        (
           label: context.l10n.juntosTabCaravan,
-          glyph: CinematicGlyph.podium,
+          glyph: CinematicGlyph.path,
           mark: null,
           alert: caravanAlert,
         ),
@@ -2903,66 +2937,49 @@ class _SegmentTabs extends StatelessWidget {
   }
 }
 
-class _CompanhiaStageCard extends StatelessWidget {
-  final int pane;
-  final ValueChanged<int> onPaneChanged;
-  final bool companionAlert;
-  final bool desafioAlert;
-  final Widget? body;
+class _CrossedSwords extends StatelessWidget {
+  final Color color;
 
-  const _CompanhiaStageCard({
-    required this.pane,
-    required this.onPaneChanged,
-    this.companionAlert = false,
-    this.desafioAlert = false,
-    this.body,
-  });
+  const _CrossedSwords({required this.color});
 
   @override
-  Widget build(BuildContext context) {
-    final hasBody = body != null;
-    // Submenu e abas-mãe usam o azul da nuvem. O ouro fica no botão.
-    const tone = AppRoles.presence;
-    final tabs = AppSegmentedTabs(
-      index: pane,
-      accent: tone,
-      // Solto na tela (sem card em volta), igual à Bíblia; dentro do card
-      // fica o poço translúcido.
-      fill: Appearance.of(context).cardFill,
-      onChanged: (i) {
-        ActHaptics.tap();
-        onPaneChanged(i);
-      },
-      items: [
-        // Sem glifo: a aba-mãe já leva o elo + "Companhia".
-        (
-          label: context.l10n.juntosTabCompanion,
-          glyph: null,
-          mark: null,
-          alert: companionAlert,
-        ),
-        (
-          label: context.l10n.juntosTabChallenge,
-          glyph: null,
-          mark: null,
-          alert: desafioAlert,
-        ),
-      ],
-    );
-    // Só a troca, sem card em volta: um card inteiro para dois botões
-    // empurrava a companhia para baixo da dobra. O card volta quando há
-    // explicação embaixo (sem companhia ou no Desafio).
-    if (!hasBody) return tabs;
-    // A explicação é um quadro do Perfil logo abaixo da troca.
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: [
-        tabs,
-        const SizedBox(height: AppSpace.md),
-        body!,
-      ],
-    );
+  Widget build(BuildContext context) => CustomPaint(
+    size: const Size.square(AppMetrics.iconSm),
+    painter: _CrossedSwordsPainter(color),
+  );
+}
+
+/// Duas espadas em X, traço redondo no peso do Phosphor Bold.
+class _CrossedSwordsPainter extends CustomPainter {
+  final Color color;
+
+  const _CrossedSwordsPainter(this.color);
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final u = size.width / 24; // grade de 24, igual ao Phosphor
+    final stroke = Paint()
+      ..color = color
+      ..style = PaintingStyle.stroke
+      ..strokeWidth = 2 * u
+      ..strokeCap = StrokeCap.round
+      ..strokeJoin = StrokeJoin.round;
+    void sword(bool mirror) {
+      Offset p(double x, double y) => Offset((mirror ? 24 - x : x) * u, y * u);
+      // Lâmina: da guarda até a ponta.
+      canvas.drawLine(p(8, 16), p(19.5, 4.5), stroke);
+      // Guarda.
+      canvas.drawLine(p(5, 14.5), p(9.5, 19), stroke);
+      // Cabo.
+      canvas.drawLine(p(7.2, 16.8), p(4, 20), stroke);
+    }
+
+    sword(false);
+    sword(true);
   }
+
+  @override
+  bool shouldRepaint(_CrossedSwordsPainter old) => old.color != color;
 }
 
 /// Stage da Caravana — ranking do mês + nível (semanas firmes).
@@ -2997,37 +3014,31 @@ class _CaravanStageCard extends StatelessWidget {
     final a = Appearance.of(context);
     final l10n = context.l10n;
     final (tone, blink) = _monthUrgency();
-    final league = context.watch<LeagueService>();
-    final weekScenes = context.select(
-      (ProgressService p) => p.currentWeekScenes,
-    );
-    // Sem pintura: a capa do cartão da etapa logo abaixo já é a imagem.
-    // Aqui o protagonista é o relógio do mês.
-    return JuntosHero(
+    // Título, relógio do mês e a regra embaixo — o nível foi para o
+    // cartão do ranking.
+    return ProfilePanel(
       accent: tone,
-      title: l10n.juntosCaravanMonthTitle,
-      body: l10n.juntosCaravanMonthBody,
-      middle: Column(
+      child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
+          Text(
+            l10n.juntosCaravanMonthTitle,
+            style: AppTypography.title(size: 20, color: a.text),
+          ),
+          const SizedBox(height: AppSpace.sm),
           SeasonCountdown(
             large: true,
+            showLabel: false,
             opens: _monthClosesAt(),
-            color: a.onDark ? tone : a.ink(tone),
+            color: a.onDark ? a.text : a.ink(tone),
             muted: a.textSecondary,
             accent: tone,
-            centered: true,
             blink: blink,
-            label: l10n.juntosCaravanMonthCloses,
           ),
-          const SizedBox(height: AppSpace.md),
-          const ListDivider(),
           const SizedBox(height: AppSpace.sm),
-          _CaravanLevel(
-            tier: league.tier,
-            isMaxTier: league.isMaxTier,
-            steadyWeeks: league.steadyWeeks,
-            weekScenes: weekScenes,
+          Text(
+            l10n.juntosCaravanMonthBody,
+            style: AppTypography.body(size: 14, color: a.textSecondary),
           ),
         ],
       ),
@@ -3089,7 +3100,7 @@ class _CaravanLevel extends StatelessWidget {
           child: CinematicIcon(
             glyph: CinematicGlyph.tree,
             size: AppMetrics.iconMd,
-            accent: tone,
+            accent: Colors.white,
             framed: false,
           ),
         ),
@@ -3202,10 +3213,10 @@ class _ClosedRoomNotice extends StatelessWidget {
                   ),
                 ),
               ),
-              IconButton(
+              AppCloseButton(
                 tooltip: l10n.commonClose,
                 onPressed: rooms.dismissClosedRoom,
-                icon: Icon(Icons.close, size: 18, color: a.textFaint),
+                color: a.textFaint,
               ),
             ],
           ),
@@ -3259,12 +3270,19 @@ class _CompanionEmptyStage extends StatelessWidget {
       accent: AppRoles.presence,
       sceneSlug: me.cover,
       title: l10n.juntosCompanionExplainerTitle,
-      body: l10n.juntosCompanionExplainerBody,
+      body: l10n.juntosCompanionExplainerBody(
+        WalkCompanion.weekTogetherBonusSteps,
+        ProgressService.referralFirstMissionBonus,
+      ),
       middle: StageSteps(
         steps: [
           (CinematicGlyph.path, l10n.juntosCompanionStep1, AppRoles.presence),
           (CinematicGlyph.flame, l10n.juntosCompanionStep2, AppRoles.streak),
-          (CinematicGlyph.lamp, l10n.juntosCompanionStep3, AppRoles.lamp),
+          (
+            CinematicGlyph.rise,
+            l10n.juntosCompanionStep3(WalkCompanion.weekTogetherBonusSteps),
+            AppRoles.reward,
+          ),
         ],
       ),
       loading: loading,
@@ -3277,7 +3295,7 @@ class _CompanionEmptyStage extends StatelessWidget {
         ),
         GhostCta(
           label: l10n.juntosCallFromCaravan,
-          leading: CinematicGlyph.people,
+          leading: CinematicGlyph.podium,
           expanded: true,
           onTap: onCall,
         ),
@@ -3295,37 +3313,215 @@ class _CompanionEmptyStage extends StatelessWidget {
 /// Sem desafio: o mesmo palco, só o convite — sem retratos nem bandeira.
 class _DesafioEmptyStage extends StatelessWidget {
   final _Me me;
-  final VoidCallback onPick;
+  final ValueChanged<CornerKind> onPick;
 
   const _DesafioEmptyStage({required this.me, required this.onPick});
 
   @override
   Widget build(BuildContext context) {
     final l10n = context.l10n;
-    return JuntosHero(
-      accent: AppRoles.navTrails,
-      sceneSlug: me.cover,
-      title: l10n.juntosChallengeExplainerTitle,
-      body: l10n.juntosChallengeExplainerBody(CornerCopy.reward),
-      middle: StageSteps(
-        steps: [
-          (CinematicGlyph.path, l10n.juntosChallengeStep1, AppRoles.presence),
-          (
-            CinematicGlyph.calendar,
-            l10n.juntosChallengeStep2,
-            AppRoles.navTrails,
+    // Palco igual ao da Companhia; abaixo, um card por tipo com o botão.
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        JuntosHero(
+          accent: AppRoles.navTrails,
+          sceneSlug: me.cover,
+          title: l10n.juntosChallengePickTitle,
+          body: l10n.juntosChallengePickBody,
+          middle: StageSteps(
+            marks: const [
+              SizedBox.square(
+                dimension: 16,
+                child: FittedBox(child: _CrossedSwords(color: Colors.white)),
+              ),
+              null,
+              null,
+            ],
+            steps: [
+              (
+                AppGlyphs.desafio,
+                l10n.juntosChallengeStepOne,
+                AppRoles.presence,
+              ),
+              (
+                CinematicGlyph.calendar,
+                l10n.juntosChallengeStepTwo,
+                AppRoles.risk,
+              ),
+              (
+                CinematicGlyph.crown,
+                l10n.juntosChallengeStepThree,
+                AppRoles.reward,
+              ),
+            ],
           ),
-          (CinematicGlyph.rise, l10n.juntosChallengeStep3, AppRoles.reward),
-        ],
-      ),
-      actions: [
-        CopperCta(
-          label: CornerCopy.boardPickCta,
-          leading: CinematicGlyph.flag,
-          trailing: null,
-          onTap: onPick,
+        ),
+        const SizedBox(height: AppSpace.md),
+        _DesafioKindPanel(
+          glyph: CinematicGlyph.path,
+          tone: AppRoles.navTrails,
+          title: CornerCopy.kindScenes,
+          body: l10n.juntosChallengeScenesCardBody(cornerArrivalBonusSteps),
+          art: 'assets/art/scene_daniel-palacio-01-proposito-no-coracao.jpg',
+          onTap: () => onPick(CornerKind.scenes),
+          cta: CopperCta(
+            label: l10n.juntosChallengeCtaScenes,
+            leading: CinematicGlyph.path,
+            trailing: null,
+            onTap: () => onPick(CornerKind.scenes),
+          ),
+        ),
+        const SizedBox(height: AppSpace.md),
+        _DesafioKindPanel(
+          glyph: CinematicGlyph.flame,
+          tone: AppRoles.risk,
+          title: CornerCopy.kindFornalha,
+          body: l10n.juntosChallengeFornalhaCardBody(cornerFornalhaTieSteps),
+          art: 'assets/art/scene_daniel-palacio-02-a-fornalha.jpg',
+          onTap: () => onPick(CornerKind.fornalha),
+          cta: GhostCta(
+            label: l10n.juntosChallengeCtaFornalha,
+            leading: CinematicGlyph.flame,
+            expanded: true,
+            onTap: () => onPick(CornerKind.fornalha),
+          ),
         ),
       ],
+    );
+  }
+}
+
+/// Card de um modo do Desafio: pintura do lugar à direita, que some na
+/// noite do card; cabeçalho com selo, nome e seta; o card inteiro abre.
+class _DesafioKindPanel extends StatelessWidget {
+  final CinematicGlyph glyph;
+  final Color tone;
+  final String title;
+  final String body;
+  final String art;
+  final VoidCallback onTap;
+  final Widget cta;
+
+  const _DesafioKindPanel({
+    required this.glyph,
+    required this.tone,
+    required this.title,
+    required this.body,
+    required this.art,
+    required this.onTap,
+    required this.cta,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final a = Appearance.of(context);
+    final base = ProfilePanel.baseOf(a);
+    return ProfilePanel(
+      accent: tone,
+      lit: true,
+      onTap: onTap,
+      padding: AppMetrics.cardPadding,
+      backdrop: [
+        Positioned(
+          top: 0,
+          right: 0,
+          bottom: 0,
+          width: 230,
+          child: IgnorePointer(
+            child: Opacity(
+              opacity: a.onDark ? 0.55 : 0.8,
+              child: SceneArtImage(
+                art,
+                veiled: false,
+                alignment: const Alignment(0.4, -0.2),
+              ),
+            ),
+          ),
+        ),
+        Positioned.fill(
+          child: IgnorePointer(
+            child: DecoratedBox(
+              decoration: BoxDecoration(
+                gradient: LinearGradient(
+                  begin: Alignment.centerLeft,
+                  end: Alignment.centerRight,
+                  colors: [
+                    base,
+                    base.withValues(alpha: 0.85),
+                    base.withValues(alpha: 0.2),
+                  ],
+                  stops: const [0.3, 0.55, 1],
+                ),
+              ),
+            ),
+          ),
+        ),
+        // Faixa do lugar no topo: o tom do modo desce e some.
+        Positioned(
+          left: 0,
+          right: 0,
+          top: 0,
+          height: 70,
+          child: IgnorePointer(
+            child: DecoratedBox(
+              decoration: BoxDecoration(
+                gradient: LinearGradient(
+                  begin: Alignment.topLeft,
+                  end: Alignment.bottomCenter,
+                  colors: [
+                    tone.withValues(alpha: 0.28),
+                    tone.withValues(alpha: 0),
+                  ],
+                ),
+              ),
+            ),
+          ),
+        ),
+      ],
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          Row(
+            children: [
+              CinematicIcon(
+                glyph: glyph,
+                size: 40,
+                accent: tone,
+                glowing: false,
+              ),
+              const SizedBox(width: AppSpace.sm),
+              Expanded(
+                child: Text(
+                  title,
+                  style: AppTypography.title(size: 20, color: a.text),
+                ),
+              ),
+              CinematicIcon(
+                glyph: CinematicGlyph.chevron,
+                size: 18,
+                accent: a.textSecondary,
+                framed: false,
+              ),
+            ],
+          ),
+          const SizedBox(height: AppSpace.sm),
+          Padding(
+            padding: const EdgeInsets.only(right: 48),
+            child: Text(
+              body,
+              style: AppTypography.body(
+                size: 14,
+                height: 1.4,
+                weight: FontWeight.w600,
+                color: a.textSecondary,
+              ),
+            ),
+          ),
+          const SizedBox(height: AppSpace.md),
+          cta,
+        ],
+      ),
     );
   }
 }
@@ -3408,7 +3604,7 @@ class _FormingSeats extends StatelessWidget {
             child: CinematicIcon(
               glyph: CinematicGlyph.people,
               size: AppMetrics.iconMd,
-              accent: i < filled ? AppRoles.lamp : a.textFaint,
+              accent: Colors.white,
               framed: false,
             ),
           ),
@@ -3688,7 +3884,29 @@ class _RoomHearth extends StatelessWidget {
       textAlign: TextAlign.center,
       style: AppTypography.display(size: 26, color: a.text),
     );
+    final doneToday = members.where((m) => m.walkedToday()).length;
     final people = <Widget>[
+      if (total > 1) ...[
+        Text.rich(
+          TextSpan(
+            text: l10n.juntosRoomTodayCount(doneToday, total),
+            children: [
+              if (!walkedToday)
+                TextSpan(
+                  text: ' · ${l10n.juntosRoomTodayMissingYou}',
+                  style: const TextStyle(color: AppRoles.risk),
+                ),
+            ],
+          ),
+          textAlign: TextAlign.center,
+          style: AppTypography.body(
+            size: 14,
+            weight: FontWeight.w800,
+            color: a.text,
+          ),
+        ),
+        const SizedBox(height: AppSpace.md),
+      ],
       roster,
       if (footer != null) ...[const SizedBox(height: AppSpace.lg), footer!],
       if (goal != null && goal > 0) ...[
@@ -3875,6 +4093,9 @@ class _TextInputDialogState extends State<_TextInputDialog> {
 class _LeaderboardBoard extends StatelessWidget {
   /// O trecho ([LeagueService.caravanWindow]): `entry == null` = `···`.
   final List<({LeagueEntry? entry, int rank})> rows;
+
+  /// Seu nível abre o cartão, acima da lista.
+  final Widget? level;
   final int myRank;
   final int total;
 
@@ -3890,6 +4111,7 @@ class _LeaderboardBoard extends StatelessWidget {
   final VoidCallback? onSeeAll;
 
   const _LeaderboardBoard({
+    this.level,
     required this.rows,
     required this.myRank,
     required this.total,
@@ -3988,7 +4210,17 @@ class _LeaderboardBoard extends StatelessWidget {
 
     // O `···` entre o topo e você diz quantos ficaram de fora (e quais
     // posições) e abre a caravana toda.
-    final children = <Widget>[header];
+    final children = <Widget>[
+      if (level case final level?) ...[
+        Padding(
+          padding: const EdgeInsets.fromLTRB(10, 2, 10, 12),
+          child: level,
+        ),
+        const ListDivider(),
+        const SizedBox(height: 8),
+      ],
+      header,
+    ];
     var person = 0;
     for (var i = 0; i < rows.length; i++) {
       final r = rows[i];
@@ -4040,6 +4272,7 @@ class _LeaderboardBoard extends StatelessWidget {
 
     return ProfilePanel(
       accent: AppRoles.navTogether,
+      flat: true,
       padding: const EdgeInsets.fromLTRB(6, 12, 6, 8),
       child: Column(children: children),
     );
@@ -4654,7 +4887,7 @@ class _MarkedAvatar extends StatelessWidget {
                 ),
                 child: const Center(
                   child: CinematicIcon(
-                    glyph: CinematicGlyph.plus,
+                    glyph: AppGlyphs.plus,
                     size: 11,
                     accent: AppColors.inkOnAccent,
                     framed: false,
@@ -5020,8 +5253,12 @@ class _CompanionCard extends StatelessWidget {
   final VoidCallback onCall;
   final String? calledName;
 
+  /// Sua vez (o outro já estudou): leva direto para a cena do dia.
+  final VoidCallback? onGoToday;
+
   const _CompanionCard({
     required this.companion,
+    this.onGoToday,
     required this.myName,
     required this.onLeave,
     required this.onShowQr,
@@ -5082,6 +5319,24 @@ class _CompanionCard extends StatelessWidget {
             mainAxisSize: MainAxisSize.min,
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
+              // O outro já foi e você não: o alerta abre o card.
+              if (yourTurn) ...[
+                Text(
+                  l10n.juntosCompanionYourTurn(partnerName),
+                  textAlign: TextAlign.center,
+                  style: AppTypography.title(size: 20, color: a.text),
+                ),
+                if (onGoToday != null) ...[
+                  const SizedBox(height: AppSpace.md),
+                  CopperCta(
+                    label: l10n.juntosCompanionYourTurnCta,
+                    leading: CinematicGlyph.book,
+                    trailing: null,
+                    onTap: onGoToday,
+                  ),
+                ],
+                const SizedBox(height: AppSpace.lg),
+              ],
               // Os dois nas pontas e a semana acendendo entre eles — o
               // mesmo palco vivo do Desafio, com o elo no meio.
               _CompanionRace(
@@ -5436,6 +5691,19 @@ class _OpenInviteStage extends StatelessWidget {
                 textAlign: TextAlign.center,
                 style: AppTypography.title(size: 16, color: a.text),
               ),
+              const SizedBox(height: AppSpace.sm),
+              Text(
+                context.l10n.juntosInviteReferralHint(
+                  ProgressService.referralFirstMissionBonus,
+                ),
+                textAlign: TextAlign.center,
+                style: AppTypography.body(
+                  size: 13,
+                  height: 1.35,
+                  weight: FontWeight.w700,
+                  color: AppRoles.reward,
+                ),
+              ),
             ],
           ),
         ),
@@ -5457,7 +5725,7 @@ class _OpenInviteStage extends StatelessWidget {
         const SizedBox(height: AppSpace.sm),
         GhostCta(
           label: context.l10n.juntosCancelInvite,
-          leading: CinematicGlyph.close,
+          leading: AppGlyphs.close,
           danger: true,
           expanded: true,
           onTap: onLeave,
@@ -5618,6 +5886,63 @@ class _CompanionWeekStrip extends StatelessWidget {
               style: a,
             ),
           ],
+        ),
+        const SizedBox(height: 14),
+        _WeekBonusLine(
+          together: together,
+          bothToday: companion.bothWalkedToday,
+          todayIdx: todayIdx,
+        ),
+      ],
+    );
+  }
+}
+
+/// O que a semana juntos rende: 7 dias juntos = passos no domingo.
+class _WeekBonusLine extends StatelessWidget {
+  final int together;
+  final bool bothToday;
+  final int todayIdx; // seg=0
+
+  const _WeekBonusLine({
+    required this.together,
+    required this.bothToday,
+    required this.todayIdx,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = context.l10n;
+    const steps = WalkCompanion.weekTogetherBonusSteps;
+    // Dia passado sem os dois: a semana não chega mais a 7.
+    final pastTogether = together - (bothToday ? 1 : 0);
+    final (text, tone) = together >= 7
+        ? (l10n.juntosWeekBonusDone(steps), AppRoles.success)
+        : pastTogether < todayIdx
+        ? (
+            l10n.juntosWeekBonusBroken(steps),
+            Appearance.of(context).textSecondary,
+          )
+        : (l10n.juntosWeekBonusLeft(7 - together, steps), AppRoles.reward);
+    return Row(
+      children: [
+        CinematicIcon(
+          glyph: CinematicGlyph.rise,
+          size: AppMetrics.iconSm,
+          accent: tone,
+          framed: false,
+        ),
+        const SizedBox(width: AppSpace.sm),
+        Expanded(
+          child: Text(
+            text,
+            style: AppTypography.body(
+              size: 13,
+              height: 1.35,
+              weight: FontWeight.w700,
+              color: tone,
+            ),
+          ),
         ),
       ],
     );

@@ -5,6 +5,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import '../l10n/l10n_global.dart';
 import '../models/portrait_style.dart';
+import '../models/steps_rules.g.dart';
 
 /// Níveis da caravana — sobem com semanas firmes, nunca descem.
 enum LeagueTier { semente, videira, oliveira, cedro, estrela }
@@ -216,7 +217,7 @@ class LeagueService extends ChangeNotifier {
   static const _keyProcessedWeek = 'leagueProcessedWeek';
   static const _keyOutcome = 'leaguePendingOutcome';
 
-  static const promotionBonusXp = 50;
+  static const promotionBonusXp = StepsRules.bonusesLeaguePromotion;
 
   /// Cenas novas que firmam uma semana.
   static const steadyWeekScenes = 5;

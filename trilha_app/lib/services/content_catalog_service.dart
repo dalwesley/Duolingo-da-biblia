@@ -689,7 +689,6 @@ class ContentCatalogService {
                                   'subtitle': ms.subtitle,
                                   'intro': ms.intro,
                                   'type': ms.type,
-                                  'xpReward': ms.stepsReward,
                                   // Sem estes, o app aberto pelo cache
                                   // perdia a frase "Hoje" e o versículo de
                                   // entrada até o refresh chegar.

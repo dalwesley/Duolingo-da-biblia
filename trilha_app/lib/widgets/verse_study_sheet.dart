@@ -486,15 +486,7 @@ class _VerseStudySheetState extends State<_VerseStudySheet> {
                       title: _ref,
                     ),
                   ),
-                  IconButton(
-                    onPressed: () => Navigator.pop(context),
-                    icon: CinematicIcon(
-                      glyph: CinematicGlyph.close,
-                      size: AppMetrics.iconLg,
-                      accent: a.textSecondary,
-                      framed: false,
-                    ),
-                  ),
+                  AppCloseButton(onPressed: () => Navigator.pop(context)),
                 ],
               ),
             ),
@@ -640,9 +632,17 @@ class _VerseStudySheetState extends State<_VerseStudySheet> {
                               if (_selected == null &&
                                   study.crossRefs.isNotEmpty) ...[
                                 const SizedBox(height: 18),
-                                _SectionEyebrow(
-                                  context.l10n.verseStudyCrossRefs,
-                                  count: study.crossRefs.length,
+                                Row(
+                                  children: [
+                                    SectionLabel(
+                                      context.l10n.verseStudyCrossRefs,
+                                    ),
+                                    const SizedBox(width: 8),
+                                    CountBadge(
+                                      '${study.crossRefs.length}',
+                                      filled: false,
+                                    ),
+                                  ],
                                 ),
                                 const SizedBox(height: 10),
                                 ..._crossRefTiles(study.crossRefs, books),
@@ -727,9 +727,12 @@ class _VerseStudySheetState extends State<_VerseStudySheet> {
         return Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            _SectionEyebrow(
-              context.l10n.verseStudyCrossRefs,
-              count: study.crossRefs.length,
+            Row(
+              children: [
+                SectionLabel(context.l10n.verseStudyCrossRefs),
+                const SizedBox(width: 8),
+                CountBadge('${study.crossRefs.length}', filled: false),
+              ],
             ),
             const SizedBox(height: 10),
             if (study.crossRefs.isEmpty)
@@ -1629,7 +1632,7 @@ class _WordPaneState extends State<_WordPane> {
         ],
         if (!widget.loading && glosses.length > 1) ...[
           const SizedBox(height: 16),
-          _SectionEyebrow(context.l10n.verseStudyTranslations),
+          SectionLabel(context.l10n.verseStudyTranslations),
           const SizedBox(height: 6),
           Text(
             context.l10n.verseStudyTranslationsBody,
@@ -1685,7 +1688,7 @@ class _WordPaneState extends State<_WordPane> {
         ] else ...[
           if (senses.isNotEmpty) ...[
             const SizedBox(height: 16),
-            _SectionEyebrow(context.l10n.verseStudyDefinition),
+            SectionLabel(context.l10n.verseStudyDefinition),
             const SizedBox(height: 8),
             for (var i = 0; i < senses.length; i++) ...[
               if (i > 0) const SizedBox(height: 10),
@@ -1899,7 +1902,7 @@ class _ConcordancePane extends StatelessWidget {
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         if (!view.isAffix && (glosses.length > 1 || forms.length > 1)) ...[
-          _SectionEyebrow(context.l10n.verseStudyTranslations),
+          SectionLabel(context.l10n.verseStudyTranslations),
           const SizedBox(height: 6),
           if (forms.isNotEmpty)
             Text(
@@ -2002,7 +2005,7 @@ class _ConcordancePane extends StatelessWidget {
           ],
         if (!filtered && scriptureHits.isNotEmpty) ...[
           const SizedBox(height: 16),
-          _SectionEyebrow(context.l10n.verseStudyOtherBooks),
+          SectionLabel(context.l10n.verseStudyOtherBooks),
           const SizedBox(height: 8),
           Text(
             context.l10n.verseStudyOtherBooksBody,
@@ -2272,26 +2275,6 @@ class _CrossRefTile extends StatelessWidget {
           ),
         ),
       ),
-    );
-  }
-}
-
-class _SectionEyebrow extends StatelessWidget {
-  final String text;
-  final int? count;
-
-  const _SectionEyebrow(this.text, {this.count});
-
-  @override
-  Widget build(BuildContext context) {
-    return Row(
-      children: [
-        SectionLabel(text),
-        if (count != null) ...[
-          const SizedBox(width: 8),
-          CountBadge('$count', filled: false),
-        ],
-      ],
     );
   }
 }

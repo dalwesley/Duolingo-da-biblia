@@ -11,7 +11,6 @@ import '../utils/appearance.dart';
 import '../utils/layout_utils.dart';
 import '../utils/liturgical_calendar.dart';
 import 'app_sheet.dart';
-import 'cinematic_icon.dart';
 import 'season_countdown.dart';
 import 'season_walk_together.dart';
 import 'ui_primitives.dart';
@@ -137,22 +136,10 @@ class _SeasonWalkSheetState extends State<_SeasonWalkSheet>
           Positioned(
             top: AppSpace.sm,
             right: AppSpace.sm,
-            child: IconButton(
+            child: AppCloseButton(
               tooltip: l10n.commonClose,
-              style: IconButton.styleFrom(
-                backgroundColor: Colors.black.withValues(alpha: 0.45),
-                foregroundColor: Colors.white,
-                padding: const EdgeInsets.all(8),
-                minimumSize: const Size(40, 40),
-                tapTargetSize: MaterialTapTargetSize.shrinkWrap,
-              ),
+              onImage: true,
               onPressed: () => Navigator.pop(context),
-              icon: const CinematicIcon(
-                glyph: CinematicGlyph.close,
-                size: AppMetrics.iconMd,
-                accent: Colors.white,
-                framed: false,
-              ),
             ),
           ),
           Positioned(
@@ -304,7 +291,7 @@ class _Pill extends StatelessWidget {
     return Container(
       padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 5),
       decoration: BoxDecoration(
-        borderRadius: BorderRadius.circular(999),
+        borderRadius: BorderRadius.circular(AppRadii.pill),
         color: Colors.black.withValues(alpha: 0.35),
         border: Border.all(color: accent.withValues(alpha: 0.6)),
       ),

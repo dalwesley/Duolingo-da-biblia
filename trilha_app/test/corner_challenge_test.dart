@@ -352,7 +352,7 @@ void main() {
       final board = CornerScoreboard.of([alone], me);
       expect(board.won, 1);
       expect(board.closed.single.mark, CornerResultMark.won);
-      expect(board.closed.single.caption(me), '3 jan · Com Natã · +10 passos');
+      expect(board.closed.single.caption(me), '3 jan · Com Natã · +20 passos');
     });
 
     test('the other person arriving is a loss', () {
@@ -506,6 +506,26 @@ void main() {
       expect(CornerResult.settle(lost, me)!.canAskRevenge(me), isTrue);
     });
 
+    test(
+      'stake: win doubles, loss gives back half, tie and walkover fixed',
+      () {
+        const past = '2020-01-01';
+        int? stake(CornerChallenge c) =>
+            c.fornalhaStake(me, stepsPerCorrect: 15);
+        expect(stake(duel(day: past, mine: 3, theirs: 2)), 45);
+        expect(stake(duel(day: past, mine: 3, theirs: 5)), -22);
+        expect(
+          stake(duel(day: past, mine: 2, theirs: 2)),
+          cornerFornalhaTieSteps,
+        );
+        expect(stake(duel(day: past, mine: 2)), cornerFornalhaWalkoverSteps);
+        // Não joguei: perde por W.O., sem desconto.
+        expect(stake(duel(day: past, theirs: 3)), isNull);
+        // Ainda aberto: nada a aplicar.
+        expect(stake(duel(day: tomorrow, mine: 3)), isNull);
+      },
+    );
+
     test('pair key is the same from both sides', () {
       expect(cornerPairKey('a', 'b'), cornerPairKey('b', 'a'));
     });
@@ -540,7 +560,6 @@ Mission _mission(String slug, String title) => Mission(
   title: title,
   intro: '',
   type: 'lesson',
-  stepsReward: 50,
   questions: const [],
 );
 

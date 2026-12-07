@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 
 import '../l10n/app_language.dart';
-import '../services/session_composer.dart';
 import '../services/tts_service.dart';
 import '../widgets/cinematic_icon.dart';
+import '../utils/appearance.dart';
 import '../widgets/ui_primitives.dart';
 
 /// Ouvir passagem + insight (~90 s). Mesmo TTS da aba Bíblia.
@@ -24,10 +24,7 @@ class MissionListenButton extends StatelessWidget {
     String? insight,
     required AppLocalizations l10n,
   }) {
-    final passage = SessionComposer.clipEntranceVerse(
-      (verse ?? '').trim(),
-      maxWords: 80,
-    );
+    final passage = (verse ?? '').trim().replaceAll(RegExp(r'\s+'), ' ');
     final hoje = (insight ?? '').trim();
     final parts = <String>[
       if (passage.isNotEmpty) passage,
@@ -44,10 +41,7 @@ class MissionListenButton extends StatelessWidget {
     }
     // Versículo do palco (JFAAL) em voz PT; insight na língua do app —
     // cada parte com a sua voz.
-    final passage = SessionComposer.clipEntranceVerse(
-      (verse ?? '').trim(),
-      maxWords: 80,
-    );
+    final passage = (verse ?? '').trim().replaceAll(RegExp(r'\s+'), ' ');
     final hoje = (insight ?? '').trim();
     TtsService.instance.speakSequence(
       [
@@ -79,6 +73,20 @@ class MissionListenButton extends StatelessWidget {
               : context.l10n.lessonListen,
           leading: speaking ? CinematicGlyph.stop : CinematicGlyph.echo,
           expanded: true,
+          // Tinted in the mode color so the intro page is not grey.
+          // Neutral, opaque (a translucent fill lets the lip show through),
+          // with the same hard bottom edge as the Começar button.
+          fill: Color.alphaBlend(
+            Appearance.of(context).text.withValues(alpha: 0.07),
+            Appearance.of(context).stageFill,
+          ),
+          // Edge = lighter grey so it reads on the dark page (the fill's
+          // own darker tone would vanish there). No outline, like Começar.
+          lipColor: Color.alphaBlend(
+            Appearance.of(context).text.withValues(alpha: 0.35),
+            Appearance.of(context).stageFill,
+          ),
+          borderColor: Colors.transparent,
           onTap: () => toggle(l10n, verse: verse, insight: insight),
         );
       },
