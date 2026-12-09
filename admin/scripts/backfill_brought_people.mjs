@@ -4,8 +4,10 @@
  * (functions/referral.js passou a gravar isso na atribuição).
  *
  * Para cada `users/{convidado}/server/referral` sem `newAccount`:
- * conta nova = `firstOpenDate` do convidado no máximo 7 dias antes da
- * atribuição (o Auth não está à mão aqui; o servidor usa a data do Auth).
+ * conta nova = conta do Auth criada no máximo 7 dias antes da atribuição
+ * (mesma regra de `isNewAccount` em functions/referral.js). `firstOpenDate`
+ * não serve: só é gravado na 1ª cena, então uma conta antiga que joga a 1ª
+ * cena depois do convite pareceria nova. Sem a data do Auth, o script para.
  * Conta nova vira `referralRewards/{quemConvidou}/people/{convidado}` e
  * soma `broughtCount` no resumo e em `users/{quemConvidou}` (medalha
  * Convite). Também grava `newAccount` na atribuição, então rodar de novo
@@ -18,6 +20,8 @@
  */
 import { createRequire } from 'module';
 import { FieldValue, Firestore } from '@google-cloud/firestore';
+import { applicationDefault, initializeApp } from 'firebase-admin/app';
+import { getAuth } from 'firebase-admin/auth';
 
 const require = createRequire(import.meta.url);
 const { getGlobalDefaultAccount } = require('firebase-tools/lib/auth');
@@ -26,7 +30,7 @@ const { getCredentialPathAsync } = require('firebase-tools/lib/defaultCredential
 const PROJECT_ID = process.env.PROJECT_ID || 'trilha-biblia';
 const APPLY = process.argv.includes('--apply');
 const NEW_ACCOUNT_MS = 7 * 24 * 3600 * 1000;
-const DAY_MS = 24 * 3600 * 1000;
+const CLOCK_SLACK_MS = 60 * 1000;
 
 async function getDb() {
   const account = getGlobalDefaultAccount();
@@ -44,6 +48,22 @@ function toMs(v) {
   return Date.parse(String(v));
 }
 
+/** Criação da conta no Auth por uid (lotes de 100). Falha = para tudo. */
+async function authCreatedAt(uids) {
+  const app = initializeApp({ credential: applicationDefault(), projectId: PROJECT_ID });
+  const auth = getAuth(app);
+  const out = new Map();
+  const list = [...new Set(uids)];
+  for (let i = 0; i < list.length; i += 100) {
+    const { users } = await auth.getUsers(list.slice(i, i + 100).map((uid) => ({ uid })));
+    for (const u of users) {
+      const ms = Date.parse(u.metadata?.creationTime || '');
+      if (Number.isFinite(ms)) out.set(u.uid, ms);
+    }
+  }
+  return out;
+}
+
 function firstName(data) {
   const raw = (data && (data.userName || data.name || data.displayName)) || '';
   return String(raw).trim().split(/\s+/)[0].slice(0, 40);
@@ -58,6 +78,9 @@ async function main() {
   );
 
   const counts = new Map();
+  const created = await authCreatedAt(
+    marks.filter((m) => typeof m.get('newAccount') !== 'boolean').map((m) => m.ref.parent.parent.id),
+  );
   let skipped = 0;
   let brought = 0;
   for (const mark of marks) {
@@ -71,12 +94,14 @@ async function main() {
     const invitee = await db.doc(`users/${inviteeUid}`).get();
     const data = invitee.exists ? invitee.data() : null;
     const atMs = toMs(mark.get('createdAt'));
-    // firstOpenDate é dia (AAAA-MM-DD): conta o dia inteiro.
-    const openedMs = toMs(data?.firstOpenDate);
+    // Conta apagada no Auth (sem data): não conta como trazida.
+    const createdMs = created.get(inviteeUid);
+    const age = atMs - createdMs;
     const isNew =
       Number.isFinite(atMs) &&
-      Number.isFinite(openedMs) &&
-      atMs - openedMs <= NEW_ACCOUNT_MS + DAY_MS;
+      Number.isFinite(createdMs) &&
+      age >= -CLOCK_SLACK_MS &&
+      age <= NEW_ACCOUNT_MS;
     console.log(
       `  ${inviterUid} ← ${inviteeUid} (${mark.get('via')}) ${isNew ? 'NOVA' : 'antiga'}`,
     );
