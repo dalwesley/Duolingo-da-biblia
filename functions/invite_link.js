@@ -87,7 +87,12 @@ async function claim({ db, auth, attribute, now = Date.now() }, inviteeUid, rawC
   try {
     const user = await auth.getUser(inviteeUid);
     createdAtMs = Date.parse(user.metadata?.creationTime || '');
-  } catch (_) {
+  } catch (e) {
+    // Falha passageira do Auth não pode virar "conta antiga" (o app apaga
+    // o código): devolve erro e o app tenta de novo depois.
+    if (e?.code !== 'auth/user-not-found') {
+      throw new InviteLinkError('unavailable', 'Tente de novo em instantes.');
+    }
     createdAtMs = null;
   }
   const refusal = claimRefusal({ inviteeUid, inviterUid, createdAtMs, now });

@@ -182,10 +182,12 @@ function judgeEntry(key, entry, { today, index, nowMs }) {
   const { slug, mode } = parseKey(key);
   const base = index.steps[slug] ?? DEFAULT_BASE_STEPS;
   const multiplier = mode == null ? 1 : index.multipliers[mode] ?? 1;
-  // Builds antigos pagam pela conta velha; os novos, pela nova. Tirar a
-  // conta velha (e DEFAULT_BASE_STEPS / xpReward) quando o minBuild passar
-  // dos builds que ainda a usam.
-  const cap = Math.max(maxSceneSteps(base, multiplier, c, t), maxSceneStepsV2(mode, c, t));
+  // Entrada marcada `v: 2` vem da conta nova: só o teto novo. Sem marca
+  // (builds antigos), o maior dos dois. Tirar a conta velha (e
+  // DEFAULT_BASE_STEPS / xpReward) quando o minBuild passar dos builds que
+  // ainda a usam.
+  const v2 = maxSceneStepsV2(mode, c, t);
+  const cap = e.v === 2 ? v2 : Math.max(maxSceneSteps(base, multiplier, c, t), v2);
   return { ...out, s: Math.min(s, cap) };
 }
 

@@ -151,6 +151,18 @@ test('conta nova entra em "quem você trouxe"; conta antiga só atribui', async 
   assert.equal(db.store.has('referralRewards/a/people/velho'), false);
   assert.equal(db.store.get('users/a').broughtCount, 1);
 
+  // Auth fora do ar: atribui, sem `newAccount` (o backfill decide depois).
+  assert.equal(
+    await R.attribute(db, {
+      inviteeUid: 'incerto', inviterUid: 'a', via: 'companhia',
+      inviteeCreatedAtMs: undefined, inviteeAgeUnknown: true, now: NOW,
+    }),
+    true,
+  );
+  assert.equal('newAccount' in db.store.get('users/incerto/server/referral'), false);
+  assert.equal(db.store.has('referralRewards/a/people/incerto'), false);
+  assert.equal(db.store.get('users/a').broughtCount, 1);
+
   // Sem data de criação: atribui, não conta como trazido.
   assert.equal(await R.attribute(db, { inviteeUid: 'semdata', inviterUid: 'a', via: 'grupo', now: NOW }), true);
   assert.equal(db.store.get('referralRewards/a').broughtCount, 1);

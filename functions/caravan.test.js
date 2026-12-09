@@ -288,3 +288,15 @@ test('maxSceneStepsV2: new scene formula cap per mode', () => {
   assert.equal(C.maxSceneStepsV2('semente', 6, 6), 150);
   assert.equal(C.maxSceneStepsV2('semente', 0, 5), 35);
 });
+
+test('judgeEntry: entrada v2 usa só o teto novo, mesmo com base grande', () => {
+  const ctx = {
+    today: '2026-12-02',
+    index: { steps: { big: 100 }, multipliers: { semente: 1 } },
+    nowMs: 0,
+  };
+  const v2 = C.judgeEntry('big@semente', { d: '2026-12-02', c: 5, t: 5, s: 9999, v: 2 }, ctx);
+  assert.equal(v2.s, 125);
+  const old = C.judgeEntry('big@semente', { d: '2026-12-02', c: 5, t: 5, s: 9999 }, ctx);
+  assert.equal(old.s, 138);
+});

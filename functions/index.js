@@ -745,14 +745,19 @@ exports.familyAction = functions
 
 // ---- Convite que vira assinatura (ver referral.js) --------------------------
 
-/** Quando a conta foi criada (Auth), ou null. */
+/**
+ * Quando a conta foi criada (Auth), ou null (conta sumiu). `undefined`
+ * quando o Auth falhou: idade desconhecida, não "conta antiga".
+ */
 async function accountCreatedAtMs(uid) {
   try {
     const user = await getAuth().getUser(uid);
     const ms = Date.parse(user.metadata?.creationTime || '');
     return Number.isFinite(ms) ? ms : null;
-  } catch (_) {
-    return null;
+  } catch (e) {
+    if (e?.code === 'auth/user-not-found') return null;
+    logger.warn('indicação: não consegui ler a idade da conta', { uid, error: e?.message });
+    return undefined;
   }
 }
 
@@ -763,7 +768,11 @@ async function accountCreatedAtMs(uid) {
 async function attributeReferral(db, input) {
   try {
     const inviteeCreatedAtMs = await accountCreatedAtMs(input.inviteeUid);
-    const saved = await referral.attribute(db, { ...input, inviteeCreatedAtMs });
+    const saved = await referral.attribute(db, {
+      ...input,
+      inviteeCreatedAtMs,
+      inviteeAgeUnknown: inviteeCreatedAtMs === undefined,
+    });
     if (saved) logger.info('indicação: convite atribuído', input);
   } catch (e) {
     logger.error('indicação: falha ao atribuir', { ...input, error: e.message });

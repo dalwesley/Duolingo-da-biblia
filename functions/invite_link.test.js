@@ -57,3 +57,16 @@ test('claim attributes via link for a new account', async () => {
   });
   await assert.rejects(L.claim({ db, auth, attribute, now }, 'newbie', 'ZZZZZZZ'), { code: 'not-found' });
 });
+
+test('claim: falha passageira do Auth pede para tentar de novo', async () => {
+  const db = {
+    doc: () => ({ async get() { return { exists: true, get: () => 'inviter' }; } }),
+  };
+  const auth = { async getUser() { const e = new Error('boom'); e.code = 'auth/internal-error'; throw e; } };
+  let called = false;
+  await assert.rejects(
+    L.claim({ db, auth, attribute: async () => { called = true; return true; } }, 'invitee', 'ABCDEFGH'.slice(0, L.CODE_LENGTH)),
+    (e) => e instanceof L.InviteLinkError && e.code === 'unavailable',
+  );
+  assert.equal(called, false);
+});

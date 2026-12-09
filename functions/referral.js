@@ -226,7 +226,10 @@ function revenueCatClient(secretKey, fetchImpl = fetch) {
  * [inviteeCreatedAtMs]: quando a conta do convidado foi criada (Auth);
  * sem ele, a pessoa não conta como trazida. Devolve true quando gravou.
  */
-async function attribute(db, { inviteeUid, inviterUid, via, code, inviteeCreatedAtMs, now = Date.now() }) {
+async function attribute(
+  db,
+  { inviteeUid, inviterUid, via, code, inviteeCreatedAtMs, inviteeAgeUnknown = false, now = Date.now() },
+) {
   inviteeUid = cleanUid(inviteeUid);
   inviterUid = cleanUid(inviterUid);
   if (!inviteeUid || !inviterUid || inviteeUid === inviterUid) return false;
@@ -248,12 +251,14 @@ async function attribute(db, { inviteeUid, inviterUid, via, code, inviteeCreated
       inviteePaidPlus: paidPlusFromProfile(inviteeData),
     });
     if (!ok) return false;
-    const newAccount = isNewAccount(inviteeCreatedAtMs, now);
+    // Auth fora do ar na hora: a atribuição vale (mês de Plus), mas sem
+    // `newAccount`; admin/scripts/backfill_brought_people.mjs decide depois.
+    const newAccount = !inviteeAgeUnknown && isNewAccount(inviteeCreatedAtMs, now);
     tx.set(ref, {
       inviterUid,
       via,
       code: String(code || ''),
-      newAccount,
+      ...(inviteeAgeUnknown ? {} : { newAccount }),
       createdAt: FieldValue.serverTimestamp(),
     });
     if (newAccount) {
