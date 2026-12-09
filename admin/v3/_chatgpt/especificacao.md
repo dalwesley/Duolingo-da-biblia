@@ -59,7 +59,7 @@ O gesto é o movimento da mão. O modo muda **a tarefa mental**. Nenhum modo rep
 | 03 | Escolha (`choice`) | fato explícito | relação entre partes do texto | melhor interpretação; distratores tirados de `misreadings` |
 | 04 | Ordenar (`order`) | frases do versículo na ordem do texto | movimentos do trecho (`structure`), com rótulos próprios | encadeamento bíblico (ex.: promessa → cumprimento) ou lógica do argumento |
 | 05 | Completar (`complete`) | lembrar a palavra-chave concreta | lembrar a palavra que carrega a relação ou a ação | lembrar o termo que carrega o sentido teológico (`keyTerms`) |
-| 06 | Conectar (`connect`) | versículo ↔ fato da cena (`passageB.ref` = "Contexto") | versículo ↔ texto cruzado real (`crossRefs`) | versículo ↔ texto cruzado que mostra tema ou cumprimento |
+| 06 | Conectar (`connect`) | versículo ↔ cenário fora do versículo (`passageB.ref` = "Contexto") | versículo ↔ texto cruzado real (`crossRefs`) | versículo ↔ texto cruzado que mostra tema ou cumprimento |
 
 Desafios (`gen-boss-*`) têm 8 perguntas por modo: 01–06 como acima, **07 = Toque**, **08 = Ordenar**. Misturam versículos das cenas anteriores do bloco.
 
@@ -112,9 +112,15 @@ Comum a todas as perguntas:
 
 ### 06 Conectar (`connect`)
 - `passageA` = `{ref, text}`: `text` é trecho exato da JFAAL de `ref` (pode ser só uma parte do versículo)
-- `passageB`: Observação usa `{"ref":"Contexto","text":"<fato da cena>"}`; Compreensão e Interpretação usam **texto real** `{ref, text}` com trecho exato da JFAAL de `ref`
-- 3 opções, a certa **nomeia a ponte** em 1 a 6 palavras
-- `question`: "O que liga Gênesis 1:1 a Hebreus 11:3?" (ou "O que Gênesis 1:1 comunica que se liga a este contexto?" na Observação)
+- `passageB`: Observação usa `{"ref":"Contexto","text":"<cenário>"}`; Compreensão e Interpretação usam **texto real** `{ref, text}` com trecho exato da JFAAL de `ref`
+- Compreensão e Interpretação: 3 opções, a certa **nomeia a ponte** em 1 a 6 palavras; `question`: "O que liga Gênesis 1:1 a Hebreus 11:3?"
+- Observação (contexto):
+  - `passageB.text` é um **cenário de fora do versículo** (quem, onde, o que veio antes), em 1 frase. Nunca paráfrase nem resumo do versículo, e nunca contém a resposta
+  - `question`: "Diante disso, o que Gênesis 1:27 mostra?" (o app sempre mostra esse enunciado)
+  - 3 opções em **frase curta e completa** (até 9 palavras), não etiqueta: "Só o ser humano é feito à imagem de Deus", não "Só o humano leva a imagem"
+  - As erradas precisam parecer certas para quem leu só o contexto; só o versículo decide
+  - `hint` ensina a olhar o versículo, sem apontar a resposta
+  - Exemplo: contexto "Deus fez plantas e animais, cada um segundo a sua espécie." / Gn 1:27 / opções "Só o ser humano é feito à imagem de Deus" ✓, "Homem e mulher vêm de criações diferentes", "O ser humano é mais um animal da sua espécie"
 
 ---
 

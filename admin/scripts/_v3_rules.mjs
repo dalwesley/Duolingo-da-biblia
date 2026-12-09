@@ -238,7 +238,9 @@ export function createV3Validator({ parseRef, passageText, verseCount }) {
       }
       case 'connect': {
         if (opts.length !== 3) err(`${where}: conectar precisa de 3 opções`);
-        for (const t of texts) if (words(t) > 6) err(`${where}: opção de conectar > 6 palavras "${t}"`);
+        // Observação: frase curta e completa (até 9); ponte entre textos: até 6.
+        const maxWords = mode === 'semente' ? 9 : 6;
+        for (const t of texts) if (words(t) > maxWords) err(`${where}: opção de conectar > ${maxWords} palavras "${t}"`);
         const a = q.passageA || {};
         const b = q.passageB || {};
         const at = passageText(a.ref);
@@ -247,6 +249,9 @@ export function createV3Validator({ parseRef, passageText, verseCount }) {
         if (mode === 'semente') {
           if (b.ref !== 'Contexto') warn(`${where}: Observação deveria usar passageB "Contexto"`);
           if (!norm(b.text)) err(`${where}: passageB sem texto`);
+          else if (correctText && words(correctText) > 1 && norm(b.text).includes(norm(correctText))) {
+            err(`${where}: o contexto entrega a resposta`);
+          }
         } else {
           const bt = passageText(b.ref);
           if (!bt) err(`${where}: passageB precisa de referência real (tem "${b.ref}")`);
