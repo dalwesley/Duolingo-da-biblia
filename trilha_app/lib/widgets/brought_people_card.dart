@@ -1,10 +1,11 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'package:share_plus/share_plus.dart';
 
 import '../l10n/app_language.dart';
 import '../models/pilgrim_medal_catalog.dart';
-import '../services/app_update_service.dart';
 import '../services/backend_service.dart';
 import '../services/invite_link_service.dart';
 import '../services/referral_rewards_service.dart';
@@ -48,11 +49,15 @@ class _BroughtPeopleCardState extends State<BroughtPeopleCard> {
         ? null
         : await InviteLinkService.instance.myLink(uid);
     if (!mounted) return;
+    // Sem o link pessoal, quem instalar não conta como trazido: melhor
+    // avisar e tentar de novo do que mandar o link da loja.
+    if (link == null) {
+      unawaited(showAppToastFor(context, message: l10n.offlineNoInternet));
+      return;
+    }
     await SharePlus.instance.share(
       ShareParams(
-        text: l10n.juntosCaravanShareText(
-          link ?? AppUpdateService.androidStoreUrl,
-        ),
+        text: l10n.juntosCaravanShareText(link),
         subject: l10n.juntosCaravanShareSubject,
       ),
     );

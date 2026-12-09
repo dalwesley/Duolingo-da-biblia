@@ -4,9 +4,13 @@
 functions/steps_rules.json is the single source of every steps number: the
 Cloud Functions require it directly, the app reads the generated Dart.
 Edit the JSON, never the .g.dart. Usage: python3 tool/steps_rules_gen.py
+(`--stdout` prints the Dart instead of writing it; the sync test uses it).
+The output is already in `dart format` shape, so formatting the repo does
+not make the sync test fail.
 """
 import json
 import pathlib
+import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SRC = ROOT.parent / "functions" / "steps_rules.json"
@@ -35,8 +39,10 @@ def main() -> int:
         if group.startswith("_"):
             continue
         if group == "modeMultipliers":
-            entries = ", ".join(f"'{k}': {lit(float(v))}" for k, v in values.items())
-            lines.append(f"  static const modeMultipliers = <String, double>{{{entries}}};")
+            lines.append("  static const modeMultipliers = <String, double>{")
+            for k, v in values.items():
+                lines.append(f"    '{k}': {lit(float(v))},")
+            lines.append("  };")
             continue
         for key, v in values.items():
             if key.startswith("_"):
@@ -46,7 +52,11 @@ def main() -> int:
                 v = float(v)
             lines.append(f"  static const {name} = {lit(v)};")
     lines.append("}")
-    OUT.write_text("\n".join(lines) + "\n")
+    text = "\n".join(lines) + "\n"
+    if "--stdout" in sys.argv[1:]:
+        sys.stdout.write(text)
+        return 0
+    OUT.write_text(text)
     print(f"wrote {OUT.relative_to(ROOT)}")
     return 0
 

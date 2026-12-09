@@ -3730,9 +3730,23 @@
   "juntosIntroChallengeHeadline": "Um contra um",
   "juntosIntroChallengeLead": "Chame alguém que joga no mesmo modo que você e escolha a arena: Cenas, até domingo, ou a Fornalha de amanhã.",
   "juntosIntroChallengeTileFornalha": "Fornalha",
-  "juntosIntroChallengeTileFornalhaDetail": "a de amanhã: quem acertar mais dobra os passos; quem perder devolve metade",
+  "juntosIntroChallengeTileFornalhaDetail": "a de amanhã: quem acertar mais dobra os passos (até + {steps} passos); quem perder devolve metade",
+  "@juntosIntroChallengeTileFornalhaDetail": {
+    "placeholders": {
+      "steps": {
+        "type": "int"
+      }
+    }
+  },
   "juntosIntroChallengeTileScenes": "Cenas",
-  "juntosIntroChallengeTileScenesDetail": "próxima cena até domingo; chegou, dobra os passos (1x por semana)",
+  "juntosIntroChallengeTileScenesDetail": "próxima cena até domingo; chegou, dobra os passos: até + {steps} passos (1x por semana)",
+  "@juntosIntroChallengeTileScenesDetail": {
+    "placeholders": {
+      "steps": {
+        "type": "int"
+      }
+    }
+  },
   "juntosIntroChallengeTileWho": "Com quem",
   "juntosIntroChallengeTileWhoDetail": "alguém da Caravana que joga no seu modo",
   "juntosIntroCompanionAnan": "“O cordão de três dobras não se rompe com facilidade.” Eclesiastes 4:12",

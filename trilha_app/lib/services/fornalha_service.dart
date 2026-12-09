@@ -265,10 +265,21 @@ class FornalhaService {
     for (var i = 0; i < 7; i++) {
       final d = FornalhaWeek.addDays(monday, i);
       if (d.compareTo(day) > 0) break;
-      final r = _missed.contains(d) ? null : await myResult(d, uid);
+      FornalhaResult? r;
+      var readOk = true;
+      if (!_missed.contains(d)) {
+        try {
+          r = await myResult(d, uid, throwOnError: true);
+        } catch (_) {
+          // Falha de leitura não é falta: tenta de novo na próxima vez.
+          readOk = false;
+        }
+      }
       // Dia de antes de ontem sem resultado não muda mais (ontem ainda
       // pode chegar: entrega pendente até o fim do dia seguinte).
-      if (r == null && d.compareTo(FornalhaWeek.addDays(day, -1)) < 0) {
+      if (readOk &&
+          r == null &&
+          d.compareTo(FornalhaWeek.addDays(day, -1)) < 0) {
         _missed.add(d);
       }
       results.add(r);

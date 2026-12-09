@@ -8089,8 +8089,8 @@ abstract class AppLocalizations {
   /// No description provided for @juntosIntroChallengeTileFornalhaDetail.
   ///
   /// In pt, this message translates to:
-  /// **'a de amanhã: quem acertar mais dobra os passos; quem perder devolve metade'**
-  String get juntosIntroChallengeTileFornalhaDetail;
+  /// **'a de amanhã: quem acertar mais dobra os passos (até + {steps} passos); quem perder devolve metade'**
+  String juntosIntroChallengeTileFornalhaDetail(int steps);
 
   /// No description provided for @juntosIntroChallengeTileScenes.
   ///
@@ -8101,8 +8101,8 @@ abstract class AppLocalizations {
   /// No description provided for @juntosIntroChallengeTileScenesDetail.
   ///
   /// In pt, this message translates to:
-  /// **'próxima cena até domingo; chegou, dobra os passos (1x por semana)'**
-  String get juntosIntroChallengeTileScenesDetail;
+  /// **'próxima cena até domingo; chegou, dobra os passos: até + {steps} passos (1x por semana)'**
+  String juntosIntroChallengeTileScenesDetail(int steps);
 
   /// No description provided for @juntosIntroChallengeTileWho.
   ///

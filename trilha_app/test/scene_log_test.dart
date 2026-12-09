@@ -27,6 +27,7 @@ void main() {
       'c': 9,
       't': 10,
       's': 227,
+      'v': 2,
     });
     expect(p.toCloudMap()['sceneLog'], contains('amc-01@caminhada'));
   });

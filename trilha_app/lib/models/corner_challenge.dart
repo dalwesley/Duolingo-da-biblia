@@ -2,6 +2,7 @@ import 'package:intl/intl.dart';
 
 import '../l10n/app_language.dart';
 import '../l10n/l10n_global.dart';
+import '../services/fornalha_service.dart';
 import '../services/progress_service.dart';
 import '../utils/plus_access.dart';
 import '../utils/trail_progress.dart';
@@ -612,6 +613,11 @@ class CornerChallenge {
   final int? opponentCorrect;
   final int? opponentTotal;
 
+  /// Fornalha: passos do dia de cada um (domingo inclui a pergunta de
+  /// fogo). `null` em desafios antigos: a aposta cai em acertos × passos.
+  final int? challengerDaySteps;
+  final int? opponentDaySteps;
+
   /// Passos que cada um ganhou ao chegar (dobro da cena ou o fixo).
   final int? challengerBonus;
   final int? opponentBonus;
@@ -666,6 +672,8 @@ class CornerChallenge {
     this.challengerTotal,
     this.opponentCorrect,
     this.opponentTotal,
+    this.challengerDaySteps,
+    this.opponentDaySteps,
     this.challengerBonus,
     this.opponentBonus,
     this.withdrawnBy,
@@ -691,6 +699,8 @@ class CornerChallenge {
     int? challengerTotal,
     int? opponentCorrect,
     int? opponentTotal,
+    int? challengerDaySteps,
+    int? opponentDaySteps,
     int? challengerBonus,
     int? opponentBonus,
   }) {
@@ -719,6 +729,8 @@ class CornerChallenge {
       challengerTotal: challengerTotal ?? this.challengerTotal,
       opponentCorrect: opponentCorrect ?? this.opponentCorrect,
       opponentTotal: opponentTotal ?? this.opponentTotal,
+      challengerDaySteps: challengerDaySteps ?? this.challengerDaySteps,
+      opponentDaySteps: opponentDaySteps ?? this.opponentDaySteps,
       challengerBonus: challengerBonus ?? this.challengerBonus,
       opponentBonus: opponentBonus ?? this.opponentBonus,
       withdrawnBy: withdrawnBy ?? this.withdrawnBy,
@@ -752,6 +764,9 @@ class CornerChallenge {
 
   int? correctOf(String uid) =>
       uid == challengerId ? challengerCorrect : opponentCorrect;
+
+  int? dayStepsOf(String uid) =>
+      uid == challengerId ? challengerDaySteps : opponentDaySteps;
 
   /// Passos que [uid] ganhou ao chegar. `null` em desafios antigos.
   int? bonusOf(String uid) =>
@@ -794,8 +809,11 @@ class CornerChallenge {
 
   bool get isWithdrawn => withdrawnBy != null && withdrawnBy!.isNotEmpty;
 
-  /// Convite cancelado antes do aceite (ou recusado).
-  bool get isCancelled => status == CornerStatus.declined && !wasAccepted;
+  /// Convite cancelado antes do aceite (ou recusado). Fornalha que passou
+  /// do dia sem aceite também: quem jogou antes não ganha W.O.
+  bool get isCancelled =>
+      (status == CornerStatus.declined && !wasAccepted) ||
+      (status == CornerStatus.pending && isClosed);
 
   /// Chegou a valer: alguém fez a cena ou alguém saiu depois do aceite.
   bool get wasAccepted =>
@@ -924,7 +942,16 @@ class CornerChallenge {
     final per = sunday
         ? StepsRules.fornalhaSundayStepsPerCorrect
         : stepsPerCorrect;
-    final daySteps = (correctOf(uid) ?? 0) * per;
+    // Passos reais do dia quando gravados (domingo soma a pergunta de fogo).
+    // O doc é escrito pelos aparelhos: limita ao máximo possível do dia.
+    final maxDay = sunday
+        ? FornalhaWeek.sundayPlain * StepsRules.fornalhaSundayStepsPerCorrect +
+              StepsRules.fornalhaFireStepsPerX * FornalhaWeek.maxHeat
+        : FornalhaWeek.weekdayQuestions * stepsPerCorrect;
+    final daySteps = (dayStepsOf(uid) ?? (correctOf(uid) ?? 0) * per).clamp(
+      0,
+      maxDay,
+    );
     return switch (outcome(uid)) {
       CornerOutcome.onlyMe => daySteps,
       CornerOutcome.together => cornerFornalhaTieSteps,

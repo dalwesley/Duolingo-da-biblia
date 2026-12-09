@@ -5244,15 +5244,17 @@ class AppLocalizationsPt extends AppLocalizations {
   String get juntosIntroChallengeTileFornalha => 'Fornalha';
 
   @override
-  String get juntosIntroChallengeTileFornalhaDetail =>
-      'a de amanhã: quem acertar mais dobra os passos; quem perder devolve metade';
+  String juntosIntroChallengeTileFornalhaDetail(int steps) {
+    return 'a de amanhã: quem acertar mais dobra os passos (até + $steps passos); quem perder devolve metade';
+  }
 
   @override
   String get juntosIntroChallengeTileScenes => 'Cenas';
 
   @override
-  String get juntosIntroChallengeTileScenesDetail =>
-      'próxima cena até domingo; chegou, dobra os passos (1x por semana)';
+  String juntosIntroChallengeTileScenesDetail(int steps) {
+    return 'próxima cena até domingo; chegou, dobra os passos: até + $steps passos (1x por semana)';
+  }
 
   @override
   String get juntosIntroChallengeTileWho => 'Com quem';

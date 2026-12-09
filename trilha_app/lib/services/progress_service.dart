@@ -2044,10 +2044,20 @@ class ProgressService extends ChangeNotifier {
           day.compareTo(companionCordPaidDay!) <= 0) {
         continue;
       }
-      // Só o dia de hoje ou de ontem: cordão velho no doc não paga.
-      if (day != _todayKey() && day != _yesterdayKey()) {
-        continue;
-      }
+      // Só o dia de hoje ou de ontem: cordão velho no doc não paga. A
+      // mesma dupla já paga antes ainda recebe um dia que ficou para trás
+      // (abriu o app dois dias depois do último dia juntos), até 7 dias.
+      final recent = day == _todayKey() || day == _yesterdayKey();
+      final sameCordLate =
+          companionCordPaidCode == c.code &&
+          day.compareTo(
+                addCivilDays(
+                  DateTime.now(),
+                  -7,
+                ).toIso8601String().substring(0, 10),
+              ) >=
+              0;
+      if (!recent && !sameCordLate) continue;
       if (best == null || c.sharedDays > best.sharedDays) best = c;
     }
     if (best == null) return null;
@@ -3678,6 +3688,7 @@ class ProgressService extends ChangeNotifier {
       return SceneScore.replay(steps);
     }
     final f = SceneScore.goalFactor(_paidScenesToday() + 1, settings.dailyGoal);
+    if (steps <= 0) return 0;
     return f < 1 ? (steps * f).round().clamp(1, steps) : steps;
   }
 
@@ -3819,7 +3830,9 @@ class ProgressService extends ChangeNotifier {
         final position = _paidScenesToday() + 1;
         final factor = SceneScore.goalFactor(position, settings.dailyGoal);
         if (factor < 1) {
-          awarded = (awarded * factor).round().clamp(1, awarded);
+          if (awarded > 0) {
+            awarded = (awarded * factor).round().clamp(1, awarded);
+          }
           lastSceneGoalFactor = factor;
         } else {
           lastSceneGoalFactor = 1;
@@ -3832,7 +3845,9 @@ class ProgressService extends ChangeNotifier {
         final rankKey = mode == null ? slug : '$slug@$mode';
         sceneLog = _pruneSceneLog({
           ...sceneLog,
-          rankKey: {'d': today, 'c': correct, 't': total, 's': awarded},
+          // v: 2 = conta nova da cena (functions/caravan.js usa só o teto
+          // novo para esta entrada).
+          rankKey: {'d': today, 'c': correct, 't': total, 's': awarded, 'v': 2},
         });
       } else {
         _gainSteps(awarded);

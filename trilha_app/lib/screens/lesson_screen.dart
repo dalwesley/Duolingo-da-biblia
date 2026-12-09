@@ -260,6 +260,7 @@ class _LessonScreenState extends State<LessonScreen>
           results: Map.of(_results),
           requeued: Set.of(_requeuedSlots),
           lamps: _lamps,
+          late: _lateRights,
           mistake: _mistakeInSession,
           reviewInserted: _reviewInserted,
           savedAtMs: DateTime.now().millisecondsSinceEpoch,
@@ -620,7 +621,19 @@ class _LessonScreenState extends State<LessonScreen>
       final byId = {for (final e in plan.acts) e.id: e};
       final list = <Exercise>[];
       for (final id in resume.exerciseIds) {
-        final e = byId[id];
+        var e = byId[id];
+        // A revisão extra não está no plano: busca a mesma pergunta no banco.
+        if (e == null && resume.reviewInserted && id.isNotEmpty) {
+          final q = QuestionBank.instance.bankQuestionsCacheOrEmpty
+              .where((q) => q.id == id)
+              .firstOrNull;
+          if (q != null) {
+            e = await PalcoVerse.hydrate(
+              PalcoVerse.apply(SessionComposer.fromBankQuestion(q)),
+            );
+            if (!mounted) return;
+          }
+        }
         if (e == null) {
           list.clear();
           break;
@@ -668,7 +681,10 @@ class _LessonScreenState extends State<LessonScreen>
           ..addAll(resume.requeued);
         _mistakeInSession = resume.mistake;
         _reviewInserted = resume.reviewInserted;
-        _lamps = resume.lamps.clamp(1, _lampCount);
+        _lateRights = resume.late;
+        // Zero lâmpadas fica zero: a cena salva sem lâmpada acabou.
+        _lamps = resume.lamps.clamp(0, _lampCount);
+        _outOfLamps = _lamps == 0;
       }
       // Lab: vai direto à placa Hoje quando há frase; senão cai na intro.
       _phase = widget.startAtInsight && plan.insight.trim().isNotEmpty
@@ -698,6 +714,13 @@ class _LessonScreenState extends State<LessonScreen>
     if (mission.isBoss) unawaited(_openCrossing(mission));
     _guideOn =
         restored == null && _guideWanted(freshProgress, isBoss: mission.isBoss);
+    if (restored != null && _outOfLamps) {
+      // Saiu depois de apagar a última lâmpada: a cena fecha como falha,
+      // sem voltar a uma pergunta que não aceita mais resposta.
+      _startQuiz();
+      _finishLesson(forced: true);
+      return;
+    }
     if (restored != null) {
       // Retomada vai direto à pergunta: o palco já foi lido.
       _startQuiz();
@@ -1038,7 +1061,12 @@ class _LessonScreenState extends State<LessonScreen>
 
   /// Passos que o último acerto rendeu: diferença do total da cena antes
   /// e depois dele, então a soma do que aparece bate com o total.
+  /// A última resposta rendeu passos (não é a pergunta já acertada antes
+  /// de sair e voltar).
+  bool _lastPaid = false;
+
   int get _lastAnswerSteps {
+    if (!_lastPaid) return 0;
     final now = _sceneScore(withLamps: false);
     final before = SceneScore(
       firstTry: _lastFirstTry ? now.firstTry - 1 : now.firstTry,
@@ -1242,10 +1270,14 @@ class _LessonScreenState extends State<LessonScreen>
     final slot = _questionIndex;
     final requeued = _requeuedSlots.contains(slot);
     final firstTry = !_results.containsKey(slot);
+    // Retomada na pergunta já acertada (saiu durante o feedback): o +10 já
+    // está no placar; responder de novo não paga outra vez.
+    final alreadyRight = _results[slot] == true;
     final attempt = _wrongsHere + 1;
     _results.putIfAbsent(slot, () => correct);
-    if (correct && (!firstTry || requeued)) _lateRights++;
+    if (correct && !alreadyRight && (!firstTry || requeued)) _lateRights++;
     _lastFirstTry = correct && firstTry && !requeued;
+    _lastPaid = correct && !alreadyRight;
     if (correct) {
       SoundService.instance.playCorrect();
       _combo++;
@@ -1741,7 +1773,9 @@ class _LessonScreenState extends State<LessonScreen>
 
   /// [skip]: o aluno escolheu deixar a pergunta para o fim da cena.
   void _continue({bool skip = false}) {
-    if (_mission == null) return;
+    // Revisão extra ainda carregando: um segundo toque fecharia a cena
+    // sem ela.
+    if (_mission == null || _insertingReview) return;
     _impactFlash
       ..stop()
       ..value = 0;
@@ -1807,9 +1841,20 @@ class _LessonScreenState extends State<LessonScreen>
     }
   }
 
+  bool _insertingReview = false;
+
   Future<void> _insertReview() async {
     if (_reviewInserted || _mission == null) return;
     _reviewInserted = true;
+    _insertingReview = true;
+    try {
+      await _insertReviewNow();
+    } finally {
+      _insertingReview = false;
+    }
+  }
+
+  Future<void> _insertReviewNow() async {
     // Mesmo banco do compose: trilha emprestada e seção própria da cena.
     final base = _baseMission;
     final borrowed = (base?.bankTrailSlug ?? '').trim();

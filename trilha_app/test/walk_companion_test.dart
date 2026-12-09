@@ -85,7 +85,7 @@ void main() {
       final dusty = _base(theyLastWalk: _daysAgo(5));
       expect(dusty.delayCopy?.tier, CompanionDelayTier.dusty);
       expect(dusty.nudgeShareText(), contains('caminho continua aberto'));
-      expect(dusty.statusLine, contains('dias sem estudar'));
+      expect(dusty.statusLine, contains('dias sem caminhar'));
 
       final lost = _base(theyLastWalk: _daysAgo(9));
       expect(lost.delayCopy?.tier, CompanionDelayTier.lost);

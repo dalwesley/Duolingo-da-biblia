@@ -287,6 +287,7 @@ class _FornalhaScreenState extends State<FornalhaScreen>
               day: _day,
               correct: result.score,
               total: result.total,
+              daySteps: steps,
             )
             .then((_) => corners.claimFornalhaResults(progress)),
       );

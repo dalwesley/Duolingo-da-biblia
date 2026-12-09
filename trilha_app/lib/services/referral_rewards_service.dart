@@ -106,6 +106,8 @@ class ReferralRewardsService extends ChangeNotifier {
           .doc('referralRewards/$uid')
           .get();
       final data = snap.data() ?? const <String, dynamic>{};
+      // Outra conta: a lista de quem a anterior trouxe não fica na tela.
+      if (_uid != uid) people = null;
       _uid = uid;
       banked = (data['banked'] as num?)?.toInt() ?? 0;
       earnedTotal = (data['earnedTotal'] as num?)?.toInt() ?? 0;

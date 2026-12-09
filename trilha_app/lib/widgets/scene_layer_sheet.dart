@@ -21,6 +21,7 @@ Future<void> showSceneLayerSheet(
   required String missionSlug,
   required String sceneTitle,
   required String eyebrow,
+  bool travessia = false,
 }) {
   ActHaptics.tap();
   return showAppSheet<void>(
@@ -30,6 +31,7 @@ Future<void> showSceneLayerSheet(
       missionSlug: missionSlug,
       sceneTitle: sceneTitle,
       eyebrow: eyebrow,
+      travessia: travessia,
       onPlay: (d) {
         final progress = sheetContext.read<ProgressService>();
         final trailMode = progress.difficultyForTrail(trailSlug);
@@ -47,6 +49,9 @@ class _SceneLayerSheet extends StatefulWidget {
   final String missionSlug;
   final String sceneTitle;
   final String eyebrow;
+
+  /// Travessia tem 8 perguntas: o teto de passos é outro.
+  final bool travessia;
   final ValueChanged<TrailDifficulty> onPlay;
 
   const _SceneLayerSheet({
@@ -54,6 +59,7 @@ class _SceneLayerSheet extends StatefulWidget {
     required this.missionSlug,
     required this.sceneTitle,
     required this.eyebrow,
+    this.travessia = false,
     required this.onPlay,
   });
 
@@ -130,6 +136,7 @@ class _SceneLayerSheetState extends State<_SceneLayerSheet> {
                 widget.trailSlug,
                 widget.missionSlug,
                 d.id,
+                travessia: widget.travessia,
               ),
               earned: progress.sceneEarned(widget.missionSlug, d.id),
               onTap: open(d)

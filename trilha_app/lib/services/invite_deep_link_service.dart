@@ -83,8 +83,10 @@ class InviteDeepLinkService extends ChangeNotifier {
     notifyListeners();
   }
 
-  /// O resgate terminou (atribuído ou recusado de vez): esquece o código.
-  void clearInviteLinkCode() {
+  /// O resgate de [code] terminou (atribuído ou recusado de vez): esquece
+  /// o código. Se outro link chegou no meio do resgate, ele fica.
+  void clearInviteLinkCode([String? code]) {
+    if (code != null && _pendingInviteLinkCode != code) return;
     _pendingInviteLinkCode = null;
     unawaited(
       SharedPreferences.getInstance().then((p) => p.remove(_prefsInviteLink)),

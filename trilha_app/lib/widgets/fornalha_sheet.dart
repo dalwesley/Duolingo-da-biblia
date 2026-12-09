@@ -232,8 +232,14 @@ class _FornalhaPanelState extends State<_FornalhaPanel>
       _refresh();
     }
     // Relógio da próxima Fornalha (só aparece depois de entrar).
+    // Também pega a virada do dia com a folha parada na tela.
     _clock = Timer.periodic(const Duration(minutes: 1), (_) {
-      if (mounted && _result != null) setState(() {});
+      if (!mounted) return;
+      if (FornalhaService.dayKey() != _day) {
+        _refresh();
+      } else if (_result != null) {
+        setState(() {});
+      }
     });
   }
 
@@ -257,10 +263,20 @@ class _FornalhaPanelState extends State<_FornalhaPanel>
   }
 
   Future<void> _refresh() async {
-    _day = FornalhaService.dayKey();
+    final day = FornalhaService.dayKey();
+    if (day != _day && _loaded) {
+      // Dia novo: o cartão de ontem (feita, brasas, domingo) sai já.
+      setState(() {
+        _loaded = false;
+        _result = null;
+        _today = null;
+        _week = null;
+      });
+    }
+    _day = day;
     final uid = context.read<BackendService>().uid;
-    final d = await _FornalhaData.load(_day, uid);
-    if (!mounted) return;
+    final d = await _FornalhaData.load(day, uid);
+    if (!mounted || day != _day) return;
     setState(() {
       _result = d.result;
       _today = d.today;

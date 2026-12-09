@@ -172,6 +172,8 @@ class _CordPainter extends CustomPainter {
 
   @override
   void paint(Canvas canvas, Size size) {
+    // Largura zero (layout recolhido): a onda dividiria por zero.
+    if (size.width <= 0 || size.height <= 0) return;
     final key = (size, look, fibers, firm, meLit, themLit);
     if (cache.key != key || cache.braid == null) {
       cache.clear();

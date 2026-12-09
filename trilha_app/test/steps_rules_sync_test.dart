@@ -8,11 +8,14 @@ import 'package:flutter_test/flutter_test.dart';
 void main() {
   test('steps_rules.g.dart matches functions/steps_rules.json', () {
     final generated = File('lib/models/steps_rules.g.dart').readAsStringSync();
-    final result = Process.runSync('python3', ['tool/steps_rules_gen.py']);
+    // --stdout: compara sem reescrever o arquivo no meio da suíte.
+    final result = Process.runSync('python3', [
+      'tool/steps_rules_gen.py',
+      '--stdout',
+    ]);
     expect(result.exitCode, 0, reason: '${result.stderr}');
-    final fresh = File('lib/models/steps_rules.g.dart').readAsStringSync();
     expect(
-      fresh,
+      result.stdout as String,
       generated,
       reason: 'Run python3 tool/steps_rules_gen.py and commit the result.',
     );

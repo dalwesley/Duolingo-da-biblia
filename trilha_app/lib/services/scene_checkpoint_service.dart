@@ -18,6 +18,10 @@ class SceneCheckpoint {
   final Map<int, bool> results;
   final Set<int> requeued;
   final int lamps;
+
+  /// Acertos depois de errar (+5 cada): o placar não dá para refazer a
+  /// partir de [results], que guarda só a primeira resposta.
+  final int late;
   final bool mistake;
   final bool reviewInserted;
   final int savedAtMs;
@@ -31,6 +35,7 @@ class SceneCheckpoint {
     required this.results,
     required this.requeued,
     required this.lamps,
+    this.late = 0,
     required this.mistake,
     required this.reviewInserted,
     required this.savedAtMs,
@@ -45,6 +50,7 @@ class SceneCheckpoint {
     'r': {for (final e in results.entries) '${e.key}': e.value},
     'q': requeued.toList(),
     'l': lamps,
+    'n': late,
     'x': mistake,
     'v': reviewInserted,
     't': savedAtMs,
@@ -64,6 +70,7 @@ class SceneCheckpoint {
         },
         requeued: {for (final v in j['q'] as List) (v as num).toInt()},
         lamps: (j['l'] as num).toInt(),
+        late: (j['n'] as num?)?.toInt() ?? 0,
         mistake: j['x'] == true,
         reviewInserted: j['v'] == true,
         savedAtMs: (j['t'] as num).toInt(),

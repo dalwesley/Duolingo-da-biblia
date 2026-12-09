@@ -335,12 +335,20 @@ class CornerService extends ChangeNotifier {
     final c = mine.where((c) => c.id == id).firstOrNull;
     final day = c?.fornalhaDay;
     if (ok && c != null && c.isFornalha && day != null) {
-      final played = await FornalhaService.instance.myResult(day, _uid);
+      final fornalha = FornalhaService.instance;
+      final played = await fornalha.myResult(day, _uid);
       if (played != null) {
+        // Mesmos passos que a Fornalha deu (domingo soma a de fogo).
+        final sunday = FornalhaWeek.weekdayOf(day) == 6;
+        final week = sunday ? await fornalha.weekOf(day, _uid) : null;
         await reportFornalha(
           day: day,
           correct: played.score,
           total: played.total,
+          daySteps: played.daySteps(
+            sunday: sunday,
+            heatBeforeSunday: week?.heatBeforeSunday ?? 0,
+          ),
         );
       }
     }
@@ -373,7 +381,9 @@ class CornerService extends ChangeNotifier {
           next = CornerStatus.declined;
         } else if (c.status == CornerStatus.active) {
           if (c.theyLeft(uid)) {
-            next = CornerStatus.declined;
+            // Os dois saíram depois do aceite: fecha valendo (não é convite
+            // cancelado), cada um com a marca de quem saiu.
+            next = CornerStatus.settled;
           } else if (c.theyDone(uid)) {
             next = CornerStatus.settled;
           } else {
@@ -421,14 +431,27 @@ class CornerService extends ChangeNotifier {
     final uid = _uid;
     if (!backend.isActive || uid == null) return false;
     try {
-      await FirebaseFirestore.instance
-          .doc('corners/$id')
-          .set({
-            'status': status.name,
-            'updatedAt': FieldValue.serverTimestamp(),
-            ...extra,
-          }, SetOptions(merge: true))
-          .timeout(_writeWait, onTimeout: () {});
+      final ref = FirebaseFirestore.instance.doc('corners/$id');
+      final data = {
+        'status': status.name,
+        'updatedAt': FieldValue.serverTimestamp(),
+        ...extra,
+      };
+      if (status == CornerStatus.active || status == CornerStatus.declined) {
+        // Aceitar ou recusar só vale sobre convite ainda aberto: lista velha
+        // não ressuscita convite que quem chamou já cancelou.
+        await FirebaseFirestore.instance.runTransaction((tx) async {
+          final snap = await tx.get(ref);
+          if (_fromDoc(snap).status != CornerStatus.pending) {
+            throw StateError('corner $id não está mais aberto');
+          }
+          tx.set(ref, data, SetOptions(merge: true));
+        });
+      } else {
+        await ref
+            .set(data, SetOptions(merge: true))
+            .timeout(_writeWait, onTimeout: () {});
+      }
       mine = [
         for (final c in mine)
           if (c.id == id)
@@ -553,6 +576,7 @@ class CornerService extends ChangeNotifier {
     required String day,
     required int correct,
     required int total,
+    int? daySteps,
   }) async {
     final uid = _uid;
     if (!backend.isActive || uid == null) return null;
@@ -588,10 +612,12 @@ class CornerService extends ChangeNotifier {
               'challengerDoneAt': now,
               'challengerCorrect': correct,
               'challengerTotal': total,
+              'challengerDaySteps': ?daySteps,
             } else ...{
               'opponentDoneAt': now,
               'opponentCorrect': correct,
               'opponentTotal': total,
+              'opponentDaySteps': ?daySteps,
             },
           }, SetOptions(merge: true))
           .timeout(_writeWait, onTimeout: () {});
@@ -601,12 +627,14 @@ class CornerService extends ChangeNotifier {
               challengerDoneAt: now,
               challengerCorrect: correct,
               challengerTotal: total,
+              challengerDaySteps: daySteps,
             )
           : match.copyWith(
               status: nextStatus,
               opponentDoneAt: now,
               opponentCorrect: correct,
               opponentTotal: total,
+              opponentDaySteps: daySteps,
             );
       mine = [
         for (final c in mine)
@@ -713,6 +741,8 @@ class CornerService extends ChangeNotifier {
       challengerTotal: (d['challengerTotal'] as num?)?.toInt(),
       opponentCorrect: (d['opponentCorrect'] as num?)?.toInt(),
       opponentTotal: (d['opponentTotal'] as num?)?.toInt(),
+      challengerDaySteps: (d['challengerDaySteps'] as num?)?.toInt(),
+      opponentDaySteps: (d['opponentDaySteps'] as num?)?.toInt(),
       challengerBonus: (d['challengerBonus'] as num?)?.toInt(),
       opponentBonus: (d['opponentBonus'] as num?)?.toInt(),
       withdrawnBy: d['withdrawnBy'] as String?,

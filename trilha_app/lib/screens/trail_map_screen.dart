@@ -516,6 +516,11 @@ class _TrailMapScreenState extends State<TrailMapScreen> {
                                           missionSlug: slug,
                                           sceneTitle: title,
                                           eyebrow: eyebrow,
+                                          travessia: trail.modules.any(
+                                            (m) => m.missions.any(
+                                              (x) => x.slug == slug && x.isBoss,
+                                            ),
+                                          ),
                                         )
                                   : null,
                               plusLocked: plusOpen

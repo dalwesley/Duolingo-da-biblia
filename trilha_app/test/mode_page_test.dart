@@ -60,7 +60,7 @@ void main() {
   testWidgets('abre em Observação com os três modos à vista', (tester) async {
     await open(tester);
     expect(tester.takeException(), isNull);
-    expect(find.text('MODO DE ESTUDO'), findsOneWidget);
+    expect(find.text('MODO'), findsOneWidget);
     expect(find.text('Observação'), findsOneWidget);
     // Só a camada aberta mostra o exemplo.
     expect(find.text('O que Deus disse no primeiro dia?'), findsOneWidget);
@@ -112,6 +112,6 @@ void main() {
       await tester.pump(const Duration(milliseconds: 100));
     }
     expect(p.storedDifficultyForTrail(trail), 'caminhada');
-    expect(find.text('MODO DE ESTUDO'), findsNothing);
+    expect(find.text('MODO'), findsNothing);
   });
 }

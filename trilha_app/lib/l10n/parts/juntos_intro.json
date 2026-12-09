@@ -102,9 +102,12 @@
     "es": "Escenas"
   },
   "juntosIntroChallengeTileScenesDetail": {
-    "pt": "próxima cena até domingo; chegou, dobra os passos (1x por semana)",
-    "en": "next scene by Sunday; make it and double the steps (once a week)",
-    "es": "próxima escena hasta el domingo; llegaste, duplicas los pasos (1 vez por semana)"
+    "pt": "próxima cena até domingo; chegou, dobra os passos: até + {steps} passos (1x por semana)",
+    "en": "next scene by Sunday; make it and double the steps: up to + {steps} steps (once a week)",
+    "es": "próxima escena hasta el domingo; llegaste, duplicas los pasos: hasta + {steps} pasos (1 vez por semana)",
+    "placeholders": {
+      "steps": "int"
+    }
   },
   "juntosIntroChallengeTileFornalha": {
     "pt": "Fornalha",
@@ -112,9 +115,12 @@
     "es": "Horno"
   },
   "juntosIntroChallengeTileFornalhaDetail": {
-    "pt": "a de amanhã: quem acertar mais dobra os passos; quem perder devolve metade",
-    "en": "tomorrow's: more right answers doubles the steps; the loser gives back half",
-    "es": "la de mañana: quien acierte más duplica los pasos; quien pierda devuelve la mitad"
+    "pt": "a de amanhã: quem acertar mais dobra os passos (até + {steps} passos); quem perder devolve metade",
+    "en": "tomorrow's: more right answers doubles the steps (up to + {steps} steps); the loser gives back half",
+    "es": "la de mañana: quien acierte más duplica los pasos (hasta + {steps} pasos); quien pierda devuelve la mitad",
+    "placeholders": {
+      "steps": "int"
+    }
   },
   "juntosIntroChallengeTileWho": {
     "pt": "Com quem",

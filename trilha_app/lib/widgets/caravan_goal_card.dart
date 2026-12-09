@@ -158,6 +158,10 @@ class _CaravanGoalCardState extends State<CaravanGoalCard> {
   /// Dias desde a última vez que a soma da caravana subiu (visto daqui).
   int _sinceAdvance = 0;
 
+  /// Pouso já anunciado nesta tela: duas leituras seguidas (cena nova e
+  /// meta mudando juntas) não dão dois avisos.
+  int _announcedStop = -1;
+
   /// Progresso (0–1) e revelação de onde a animação parte: o que a pessoa
   /// viu na última visita. `null` até ler.
   double? _fromProgress;
@@ -213,7 +217,8 @@ class _CaravanGoalCardState extends State<CaravanGoalCard> {
     setState(() {
       _fromProgress = seen < 0 ? 0 : stops[seen];
     });
-    if (stop <= seen) return;
+    if (stop <= seen || stop <= _announcedStop) return;
+    _announcedStop = stop;
     // Pouso novo (a chegada tem a revelação própria): avisa depois que a
     // trilha andou — e só com a aba à vista; fora dela, fica para depois.
     if (stop < stops.length - 1) {

@@ -71,7 +71,9 @@ void main() {
     expect(morning.cardFill.computeLuminance(), greaterThan(0.7));
     expect(
       afternoon.cardFill.computeLuminance(),
-      greaterThan(night.cardFill.computeLuminance() + 0.05),
+      // Paleta de 65248173: tarde e noite ficaram próximas (ardósia),
+      // mas a tarde segue mais clara.
+      greaterThan(night.cardFill.computeLuminance()),
     );
     expect(
       DayPhaseHelper.backgroundGradient(DayPhase.morning).colors.first,
@@ -79,7 +81,7 @@ void main() {
     );
     expect(
       DayPhaseHelper.backgroundGradient(DayPhase.afternoon).colors.first,
-      const Color(0xFF3C526E),
+      const Color(0xFF2E405A),
     );
   });
 }

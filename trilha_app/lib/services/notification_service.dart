@@ -331,6 +331,8 @@ class NotificationService {
     final enabled =
         progress.notificationsPrompted && progress.settings.notifications;
     await _cancelAll();
+    // O cordão tem id próprio (fora de [_allIds]); desligado, sai também.
+    if (!enabled) await cancelCompanionCord();
     // O aviso do fim do teste não é lembrete de estudo: o paywall promete
     // ("lembramos 1 dia antes da cobrança") e ele fica mesmo com os
     // lembretes desligados. Quem cancela é a assinatura (SubscriptionService).
@@ -794,10 +796,8 @@ class NotificationService {
   /// [_allIds]): o sync geral não apaga.
   static const _idCord = 120;
 
-  Future<void> syncCompanionCord({
-    required WalkCompanion? companion,
-    required bool enabled,
-  }) async {
+  /// Tira o lembrete do cordão (saiu da dupla, desligou lembretes).
+  Future<void> cancelCompanionCord() async {
     await init();
     if (!_available || !_initialized) return;
     try {
@@ -805,8 +805,19 @@ class NotificationService {
     } catch (e, st) {
       quietError(e, st, 'notify:cord-cancel');
     }
+  }
+
+  /// [walkedToday]: a cena de hoje no aparelho. A nuvem pode ainda não ter
+  /// recebido (sync falhou): sem isso o lembrete toca depois da cena.
+  Future<void> syncCompanionCord({
+    required WalkCompanion? companion,
+    required bool enabled,
+    bool walkedToday = false,
+  }) async {
+    await cancelCompanionCord();
+    if (!_available || !_initialized) return;
     final c = companion;
-    if (c == null || !enabled || c.iWalkedToday) return;
+    if (c == null || !enabled || walkedToday || c.iWalkedToday) return;
     final clock = DateTime.now();
     final state = c.cordState(clock);
     if (state != CordState.waiting &&

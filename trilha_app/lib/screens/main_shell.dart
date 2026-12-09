@@ -346,7 +346,7 @@ class _MainShellState extends State<MainShell> with WidgetsBindingObserver {
     try {
       final (result, name) = await InviteLinkService.instance.claim(code);
       if (result == InviteLinkClaim.retryLater) return;
-      links.clearInviteLinkCode();
+      links.clearInviteLinkCode(code);
       if (result == InviteLinkClaim.attributed && name.isNotEmpty && mounted) {
         await showAppToastFor(
           context,
@@ -356,6 +356,11 @@ class _MainShellState extends State<MainShell> with WidgetsBindingObserver {
       }
     } finally {
       _inviteLinkClaiming = false;
+    }
+    // Chegou outro link durante o resgate: resgata agora.
+    final next = links.pendingInviteLinkCode;
+    if (next != null && next != code && mounted) {
+      unawaited(_claimInviteLinkIfPending());
     }
   }
 

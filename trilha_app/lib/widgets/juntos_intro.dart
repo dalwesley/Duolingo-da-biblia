@@ -4,8 +4,11 @@ import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
 
 import '../l10n/app_language.dart';
+import '../models/difficulty.dart';
+import '../models/scene_score.dart';
 import '../models/steps_rules.g.dart';
 import '../services/analytics_service.dart';
+import '../services/fornalha_service.dart';
 import '../services/intro_prefs.dart';
 import '../services/league_service.dart';
 import '../services/remote_config_service.dart';
@@ -197,8 +200,14 @@ class _IntroCopy {
             ),
           ],
           details: [
-            l10n.juntosIntroChallengeTileScenesDetail,
-            l10n.juntosIntroChallengeTileFornalhaDetail,
+            // Teto do dobro: a cena no modo mais alto.
+            l10n.juntosIntroChallengeTileScenesDetail(
+              SceneScore.maxSteps(
+                SceneScore.sceneQuestions,
+                TrailDifficulty.values.last.id,
+              ),
+            ),
+            l10n.juntosIntroChallengeTileFornalhaDetail(_fornalhaTomorrowMax()),
             l10n.juntosIntroChallengeTileWhoDetail,
           ],
           demoLabel: l10n.juntosIntroChallengeDemoLabel,
@@ -885,4 +894,16 @@ class _LightDemoState extends State<_LightDemo>
       ),
     );
   }
+}
+
+/// Teto de passos da Fornalha de amanhã (o que o Desafio dobra): dia comum,
+/// acertos × 10; domingo, as 6 comuns × 20 mais a de fogo no maior
+/// multiplicador (o domingo aceso ainda sobe um antes do fogo).
+int _fornalhaTomorrowMax() {
+  final tomorrow = (FornalhaWeek.weekdayOf(FornalhaService.dayKey()) + 1) % 7;
+  if (tomorrow == 6) {
+    return FornalhaWeek.sundayPlain * FornalhaWeek.sundayStepsPerCorrect +
+        FornalhaWeek.fireStepsPerX * FornalhaWeek.maxHeat;
+  }
+  return FornalhaWeek.weekdayQuestions * FornalhaWeek.stepsPerCorrect;
 }

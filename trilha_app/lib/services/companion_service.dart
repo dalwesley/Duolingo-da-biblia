@@ -386,6 +386,10 @@ class CompanionService extends ChangeNotifier {
   /// Concede referral (1ª missão do convidado) e o bônus da semana junta.
   Future<CompanionSyncResult> syncPresence(ProgressService progress) async {
     if (!backend.isActive || companions.isEmpty) {
+      // Sem dupla: nenhum lembrete do cordão fica agendado.
+      if (companions.isEmpty) {
+        unawaited(NotificationService.instance.cancelCompanionCord());
+      }
       return const CompanionSyncResult();
     }
     final codes = companions.map((c) => c.code).toList();
@@ -417,6 +421,7 @@ class CompanionService extends ChangeNotifier {
         companion: longest,
         enabled:
             progress.notificationsPrompted && progress.settings.notifications,
+        walkedToday: progress.walkedToday,
       ),
     );
     return CompanionSyncResult(referralCodes: rewarded, cord: cord);
@@ -465,6 +470,9 @@ class CompanionService extends ChangeNotifier {
     ];
     await _saveCodes(codes, progress: progress);
     await refresh();
+    // O lembrete das 20h pode ser desta dupla; o próximo sync agenda o da
+    // que sobrar.
+    unawaited(NotificationService.instance.cancelCompanionCord());
     return true;
   }
 
@@ -481,6 +489,7 @@ class CompanionService extends ChangeNotifier {
     }
     await _saveCodes(kept, progress: progress);
     await refresh();
+    unawaited(NotificationService.instance.cancelCompanionCord());
     if (kept.isNotEmpty) {
       lastError = L10n.current.companionErrorLeave;
       notifyListeners();
