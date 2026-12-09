@@ -278,7 +278,7 @@ function rowTags(u, latestBuild) {
   if (seen && Date.now() - Date.parse(`${seen}T12:00:00Z`) <= 7 * DAY_MS) tags.push('active7');
   const away = daysAgo(lastSeenKey(u));
   if (activeDays(u) >= 3 && away != null && away > 7) tags.push('gone');
-  const age = daysAgo(u.firstOpenDate);
+  const age = daysAgo(createdKey(u));
   if (scenesDone(u) <= 1 && age != null && age >= 1) tags.push('first');
   if (inAdvent(u)) tags.push('advent');
   const mod = modState(u)?.kind;
@@ -353,12 +353,17 @@ function sortValue(u, key) {
     case 'social':
       return socialTags(u).length;
     case 'created':
-      return dayKey(u.firstOpenDate);
+      return dayKey(createdKey(u));
     case 'seen':
       return dayKey(u.lastSeenDate);
     default:
       return '';
   }
+}
+
+// firstOpenDate stays null until the first scene; fall back to the first seen day.
+function createdKey(u) {
+  return u.firstOpenDate || u.lastSeenDate || null;
 }
 
 function sortUsers(users, key, dir) {
@@ -700,7 +705,7 @@ function usersTable(users, sort, latestBuild, filter) {
                 <td>${daysCell(u)}</td>
                 <td>${accuracyCell(u)}</td>
                 <td>${socialCell(u)}</td>
-                <td>${escapeHtml(dayLabel(u.firstOpenDate))}</td>
+                <td>${escapeHtml(dayLabel(createdKey(u)))}</td>
                 <td>${escapeHtml(dayLabel(u.lastSeenDate))}</td>
               </tr>`;
           }).join('')}

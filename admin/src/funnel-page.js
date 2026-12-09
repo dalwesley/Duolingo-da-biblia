@@ -110,6 +110,7 @@ function engageCard(e) {
         <li><span>Links de convite criados</span><strong>${e.invite.links}</strong></li>
         ${e.invite.ok ? `<li><span>Pessoas que convidaram alguém que entrou</span><strong>${e.invite.inviters}</strong></li>
         <li><span>Entraram por convite</span><strong>${e.invite.joined}</strong></li>
+        <li><span>Contas novas trazidas por convite (desde 12/2026)</span><strong>${e.invite.newAccounts ?? 0}</strong></li>
         <li><span>Convites que viraram mês grátis (convidado assinou)</span><strong>${e.invite.rewarded}</strong></li>` : '<li><span>Entradas por convite</span><strong>precisa de índice</strong></li>'}
       </ul>
     </section>
