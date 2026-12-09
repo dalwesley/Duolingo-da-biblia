@@ -8,6 +8,7 @@ import '../data/season_walk_catalog.dart';
 import '../models/advent_prize.dart';
 import '../models/corner_challenge.dart';
 import '../services/advent_prize_service.dart';
+import '../widgets/journey.dart';
 import '../widgets/whats_new_sheet.dart';
 import '../widgets/advent_prize_card.dart';
 import '../widgets/companion_cord.dart';
@@ -485,6 +486,7 @@ class _MainShellState extends State<MainShell> with WidgetsBindingObserver {
         progress.removeListener(once);
         NotificationService.instance.syncFromProgress(progress);
         HomeWidgetService.syncFromProgress(progress);
+        unawaited(JourneyMemory.seed(progress.steps));
       }
 
       progress.addListener(once);
@@ -492,6 +494,7 @@ class _MainShellState extends State<MainShell> with WidgetsBindingObserver {
     }
     NotificationService.instance.syncFromProgress(progress);
     HomeWidgetService.syncFromProgress(progress, immediate: true);
+    unawaited(JourneyMemory.seed(progress.steps));
   }
 
   void _flushCloudSave() {

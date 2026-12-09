@@ -3464,10 +3464,46 @@
   "inviteTrailGiftShareLine": "🎁 Aceitando, você ganha uma trilha do Peregrino+ por minha conta. Você escolhe qual.",
   "inviteTrailGiftTitle": "Uma trilha de presente",
   "journeyAntigoTestamentoBody": "De Gênesis a Malaquias: a criação, os patriarcas, a Lei, a conquista, os reis, os salmos, a sabedoria e os profetas. Cada livro é uma trilha, do Pentateuco ao silêncio entre os Testamentos.",
+  "journeyAt": "aos {count} passos",
+  "@journeyAt": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
   "journeyBeyondHorizon": "Ainda além do horizonte",
   "@journeyBeyondHorizon": {
     "description": "Locked trail on the area path"
   },
+  "journeyEyebrow": "Jornada",
+  "journeyHere": "Você está aqui",
+  "journeyLineAntioch": "Onde os discípulos foram chamados cristãos.",
+  "journeyLineBabylon": "Onde Daniel orou de janela aberta.",
+  "journeyLineBeersheba": "Onde Abraão invocou o Deus eterno.",
+  "journeyLineBethel": "Onde Jacó sonhou com a escada.",
+  "journeyLineBethlehem": "Onde o Menino nasceu.",
+  "journeyLineCapernaum": "Onde Jesus morou e ensinou.",
+  "journeyLineCarmel": "Onde o fogo desceu sobre o altar.",
+  "journeyLineEden": "Onde tudo começou.",
+  "journeyLineEgypt": "Onde José guardou pão para a fome.",
+  "journeyLineElah": "Onde Davi enfrentou o gigante.",
+  "journeyLineGethsemane": "Onde Jesus orou: seja feita a tua vontade.",
+  "journeyLineHaran": "Onde Abraão ouviu: sai da tua terra.",
+  "journeyLineHebron": "Onde Abraão armou suas tendas.",
+  "journeyLineJericho": "Onde as muralhas caíram.",
+  "journeyLineJerusalem": "Onde o túmulo ficou vazio.",
+  "journeyLineJordan": "Onde o povo atravessou a seco.",
+  "journeyLineNazareth": "Onde Jesus cresceu.",
+  "journeyLineNewJerusalem": "Onde Deus enxuga toda lágrima.",
+  "journeyLineNineveh": "Onde Jonas pregou e a cidade ouviu.",
+  "journeyLinePatmos": "Onde João viu as visões do fim.",
+  "journeyLineRedSea": "Onde o mar se abriu.",
+  "journeyLineRome": "Onde Paulo pregou até o fim.",
+  "journeyLineShechem": "Onde Deus prometeu a terra a Abraão.",
+  "journeyLineShiloh": "Onde Ana orou por um filho.",
+  "journeyLineSinai": "Onde a Lei foi dada.",
+  "journeyLineUr": "De onde Abraão partiu.",
   "journeyLockedFinish": "Termine {trail} para abrir",
   "@journeyLockedFinish": {
     "placeholders": {
@@ -3493,8 +3529,31 @@
       }
     }
   },
+  "journeyNext": "Próxima: {place} · faltam {count} passos",
+  "@journeyNext": {
+    "placeholders": {
+      "place": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "journeyNextShort": "{count} até {place}",
+  "@journeyNextShort": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "place": {
+        "type": "String"
+      }
+    }
+  },
   "journeyNovoTestamentoBody": "De Mateus ao Apocalipse: a vida de Jesus nos Evangelhos, o nascimento da igreja em Atos, as cartas às primeiras comunidades e a esperança da volta de Cristo.",
   "journeyNow": "Agora",
+  "journeyOpen": "Abrir a jornada",
   "journeyPhase": "Fase {nn}",
   "@journeyPhase": {
     "description": "Rótulo do marco de fase no mapa da área",
@@ -3504,6 +3563,32 @@
       }
     }
   },
+  "journeyPlaceAntioch": "Antioquia",
+  "journeyPlaceBabylon": "Babilônia",
+  "journeyPlaceBeersheba": "Berseba",
+  "journeyPlaceBethel": "Betel",
+  "journeyPlaceBethlehem": "Belém",
+  "journeyPlaceCapernaum": "Cafarnaum",
+  "journeyPlaceCarmel": "Carmelo",
+  "journeyPlaceEden": "Éden",
+  "journeyPlaceEgypt": "Egito",
+  "journeyPlaceElah": "Vale de Elá",
+  "journeyPlaceGethsemane": "Getsêmani",
+  "journeyPlaceHaran": "Harã",
+  "journeyPlaceHebron": "Hebrom",
+  "journeyPlaceJericho": "Jericó",
+  "journeyPlaceJerusalem": "Jerusalém",
+  "journeyPlaceJordan": "Jordão",
+  "journeyPlaceNazareth": "Nazaré",
+  "journeyPlaceNewJerusalem": "Nova Jerusalém",
+  "journeyPlaceNineveh": "Nínive",
+  "journeyPlacePatmos": "Patmos",
+  "journeyPlaceRedSea": "Mar Vermelho",
+  "journeyPlaceRome": "Roma",
+  "journeyPlaceShechem": "Siquém",
+  "journeyPlaceShiloh": "Siló",
+  "journeyPlaceSinai": "Sinai",
+  "journeyPlaceUr": "Ur",
   "journeyPlusCtaDetail": "com o Peregrino+",
   "@journeyPlusCtaDetail": {
     "description": "Segunda linha do botão da estação atual quando a cena pede o Peregrino+. A primeira é commonContinue."
@@ -3516,7 +3601,18 @@
       }
     }
   },
+  "journeySetPieceEyebrow": "Nova parada da jornada",
+  "journeySheetLead": "Cada passo leva você por um lugar da Bíblia, do Éden à Nova Jerusalém.",
+  "journeySheetTitle": "Sua jornada",
   "journeySoonHint": "Em breve · esta trilha ainda está sendo escrita.",
+  "journeyStopNumber": "Parada {number}",
+  "@journeyStopNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
   "juntosAccept": "Aceitar",
   "juntosBeforeLeaveBody": "Escolha quem vai conduzir o grupo depois de você.",
   "juntosBeforeLeaveTitle": "Antes de sair",
@@ -4300,6 +4396,22 @@
   "lessonBoss": "Travessia",
   "@lessonBoss": {
     "description": "Cena de revisão de etapa (boss)"
+  },
+  "lessonComboLabel": "{count} acertos seguidos",
+  "@lessonComboLabel": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "lessonComboLine": "{count} seguidos",
+  "@lessonComboLine": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
   },
   "lessonDuration": "~3 min",
   "@lessonDuration": {

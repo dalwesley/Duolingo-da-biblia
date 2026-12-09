@@ -12,6 +12,7 @@ import '../services/session_composer.dart';
 import '../theme/app_theme.dart';
 import '../utils/appearance.dart';
 import '../utils/guest_gate.dart';
+import 'act_feel.dart';
 import 'cinematic_icon.dart';
 import 'cloud_mascot.dart';
 import 'evidence_verse.dart';
@@ -1047,12 +1048,16 @@ class StepsImpact extends StatelessWidget {
     this.bonus,
     this.sceneTotal,
     this.big = false,
+    this.combo = 0,
   });
 
   final int steps;
   final String? bonus;
   final String? sceneTotal;
   final bool big;
+
+  /// Acertos seguidos: a partir de 3 o placar mostra a chama da série.
+  final int combo;
 
   @override
   Widget build(BuildContext context) {
@@ -1066,34 +1071,102 @@ class StepsImpact extends StatelessWidget {
         ),
         child: Align(
           alignment: const Alignment(0, -0.1),
-          child: Container(
-            margin: const EdgeInsets.symmetric(horizontal: 32),
-            padding: const EdgeInsets.fromLTRB(24, 24, 24, 20),
-            decoration: BoxDecoration(
-              color: const Color(0xFF151A26),
-              borderRadius: BorderRadius.circular(28),
-              border: Border.all(
-                color: AppRoles.reward.withValues(alpha: 0.55),
-                width: 1.5,
-              ),
-              boxShadow: [
-                BoxShadow(
-                  color: AppRoles.reward.withValues(alpha: 0.25),
-                  blurRadius: 32,
+          child: _ImpactEntrance(
+            child: Container(
+              margin: const EdgeInsets.symmetric(horizontal: 32),
+              padding: const EdgeInsets.fromLTRB(24, 24, 24, 20),
+              decoration: BoxDecoration(
+                color: const Color(0xFF151A26),
+                borderRadius: BorderRadius.circular(28),
+                border: Border.all(
+                  color: AppRoles.reward.withValues(alpha: 0.55),
+                  width: 1.5,
                 ),
-              ],
-            ),
-            child: Column(
-              mainAxisSize: MainAxisSize.min,
-              children: [
-                StepsBurst(steps: steps, big: true),
-                const SizedBox(height: 14),
-                BonusRow(bonus: bonus, sceneTotal: sceneTotal),
-              ],
+                boxShadow: [
+                  BoxShadow(
+                    color: AppRoles.reward.withValues(alpha: 0.25),
+                    blurRadius: 32,
+                  ),
+                ],
+              ),
+              child: Column(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  StepsBurst(steps: steps, big: true),
+                  if (combo >= 3) ...[
+                    const SizedBox(height: 10),
+                    _ComboLine(combo: combo),
+                  ],
+                  const SizedBox(height: 14),
+                  BonusRow(bonus: bonus, sceneTotal: sceneTotal),
+                ],
+              ),
             ),
           ),
         ),
       ),
+    );
+  }
+}
+
+/// Placar entra com quique e um anel de faíscas atrás.
+class _ImpactEntrance extends StatelessWidget {
+  final Widget child;
+
+  const _ImpactEntrance({required this.child});
+
+  @override
+  Widget build(BuildContext context) {
+    if (MediaQuery.disableAnimationsOf(context)) return child;
+    return Stack(
+      clipBehavior: Clip.none,
+      alignment: Alignment.center,
+      children: [
+        const Positioned.fill(
+          child: ActSparkBurst(active: true, color: AppRoles.reward),
+        ),
+        TweenAnimationBuilder<double>(
+          tween: Tween(begin: 0, end: 1),
+          duration: AppMotion.gentle,
+          curve: AppMotion.pop,
+          child: child,
+          builder: (context, t, child) =>
+              Transform.scale(scale: 0.72 + 0.28 * t, child: child),
+        ),
+      ],
+    );
+  }
+}
+
+/// "5 seguidos" com a chama, no tom da série (sequência → recompensa).
+class _ComboLine extends StatelessWidget {
+  final int combo;
+
+  const _ComboLine({required this.combo});
+
+  @override
+  Widget build(BuildContext context) {
+    final tone = combo >= 5 ? AppRoles.reward : AppRoles.streak;
+    return Row(
+      mainAxisSize: MainAxisSize.min,
+      children: [
+        CinematicIcon(
+          glyph: CinematicGlyph.flame,
+          size: 18,
+          accent: tone,
+          glowing: false,
+          framed: false,
+        ),
+        const SizedBox(width: 4),
+        Text(
+          context.l10n.lessonComboLine(combo),
+          style: AppTypography.title(
+            size: 14,
+            weight: FontWeight.w900,
+            color: tone,
+          ),
+        ),
+      ],
     );
   }
 }

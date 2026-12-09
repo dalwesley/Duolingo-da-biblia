@@ -68,6 +68,13 @@ class _TrailMapScreenState extends State<TrailMapScreen> {
   Trail? _trail;
   bool _checkingDifficulty = true;
 
+  /// Cenas feitas da última vez que o mapa esteve à vista. Na volta da
+  /// cena, a diferença vira o momento: a feita sela e a seguinte abre.
+  List<String>? _seenCompleted;
+  String? _justCleared;
+  String? _justOpened;
+  Timer? _arrivalTimer;
+
   @override
   void initState() {
     super.initState();
@@ -76,8 +83,41 @@ class _TrailMapScreenState extends State<TrailMapScreen> {
 
   @override
   void dispose() {
+    _arrivalTimer?.cancel();
     _scrollController.dispose();
     super.dispose();
+  }
+
+  /// Só conta o que mudou com o mapa à vista: por baixo da cena e da
+  /// celebração ele também reconstrói, e o momento ficaria escondido.
+  void _noteArrival(List<String> completed, String? currentSlug) {
+    if (ModalRoute.isCurrentOf(context) == false) return;
+    final seen = _seenCompleted;
+    _seenCompleted = completed;
+    if (seen == null) return;
+    final fresh = completed.where((s) => !seen.contains(s)).toList();
+    if (fresh.isEmpty) return;
+    _justCleared = fresh.last;
+    _justOpened = currentSlug;
+    _arrivalTimer?.cancel();
+    _arrivalTimer = Timer(const Duration(milliseconds: 2400), () {
+      if (!mounted) return;
+      setState(() {
+        _justCleared = null;
+        _justOpened = null;
+      });
+    });
+    // Leva a câmera até a estação que abriu.
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      final ctx = _currentKey.currentContext;
+      if (ctx == null || !ctx.mounted) return;
+      Scrollable.ensureVisible(
+        ctx,
+        alignment: 0.45,
+        duration: AppMotion.slow,
+        curve: AppMotion.settle,
+      );
+    });
   }
 
   bool get _fromBank =>
@@ -312,6 +352,7 @@ class _TrailMapScreenState extends State<TrailMapScreen> {
     final appearance = AppearanceStyle.resolve(mode);
 
     final currentSlug = TrailProgress.getCurrentMission(trail, completed)?.slug;
+    _noteArrival(completed, currentSlug);
     final medalChip = _trailMedalChip(progress, trail);
 
     // Cabeçalhos antes dos módulos (virtualizados com ListView.builder).
@@ -501,6 +542,8 @@ class _TrailMapScreenState extends State<TrailMapScreen> {
                               ).pushNamed('/lesson', arguments: slug),
                               currentKey: _currentKey,
                               currentSlug: currentSlug,
+                              justCleared: _justCleared,
+                              justOpened: _justOpened,
                               revealed: progress.sceneRevealed,
                               layersFor: _fromBank
                                   ? (slug) => progress.layersForScene(

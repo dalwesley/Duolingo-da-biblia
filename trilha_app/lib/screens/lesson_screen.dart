@@ -1,3 +1,4 @@
+import 'dart:math' as math;
 import 'dart:async';
 
 import 'package:flutter/material.dart';
@@ -57,6 +58,7 @@ import '../widgets/share_insight_card.dart';
 import '../widgets/postcard_share.dart';
 import '../widgets/today_stage.dart';
 import '../widgets/exercise_panel.dart';
+import '../widgets/combo_flame.dart';
 import '../widgets/lamps_bar.dart';
 import '../widgets/brand_flip_card.dart';
 import '../widgets/stage_plate.dart';
@@ -2085,6 +2087,8 @@ class _LessonScreenState extends State<LessonScreen>
                                         child: Row(
                                           mainAxisSize: MainAxisSize.min,
                                           children: [
+                                            ComboFlame(combo: _combo),
+                                            const SizedBox(width: 8),
                                             LampsBar(
                                               current: _lamps,
                                               max: _maxLamps,
@@ -2308,6 +2312,7 @@ class _LessonScreenState extends State<LessonScreen>
                   Positioned.fill(
                     child: StepsImpact(
                       steps: _lastAnswerSteps,
+                      combo: _combo,
                       bonus: _lastFirstTry && !widget.practiceMode
                           ? context.l10n.lessonBonusMultiplierHint(
                               _correctCount,
@@ -2515,15 +2520,43 @@ class _ActProgress extends StatelessWidget {
                             ),
                     ),
                   );
-                  // Passo em jogo pisca até a resposta.
-                  return i == index && results[i] == null
-                      ? _StepBlink(child: bar)
-                      : bar;
+                  // Passo em jogo pisca até a resposta; a resposta que
+                  // cai no passo dá um estalo (cresce e assenta).
+                  if (i == index && results[i] == null) {
+                    return _StepBlink(child: bar);
+                  }
+                  if (results[i] == null) return bar;
+                  return _SegmentPop(
+                    key: ValueKey('seg-$i-${results[i]}'),
+                    child: bar,
+                  );
                 },
               ),
             ),
           ],
         ],
+      ),
+    );
+  }
+}
+
+/// Estalo do passo da barra quando a resposta cai nele (uma vez).
+class _SegmentPop extends StatelessWidget {
+  final Widget child;
+
+  const _SegmentPop({super.key, required this.child});
+
+  @override
+  Widget build(BuildContext context) {
+    if (MediaQuery.disableAnimationsOf(context)) return child;
+    return TweenAnimationBuilder<double>(
+      tween: Tween(begin: 0, end: 1),
+      duration: AppMotion.gentle,
+      child: child,
+      builder: (context, t, child) => Transform.scale(
+        scaleY: 1 + 0.6 * math.sin(math.pi * t),
+        scaleX: 1 + 0.06 * math.sin(math.pi * t),
+        child: child,
       ),
     );
   }

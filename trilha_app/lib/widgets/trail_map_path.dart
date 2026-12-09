@@ -1,16 +1,21 @@
+import 'dart:math' as math;
+
 import 'package:flutter/material.dart';
 import '../data/trail_art.dart';
 import '../l10n/app_language.dart';
 import '../models/difficulty.dart';
 import '../models/trail.dart';
+import '../services/sound_service.dart';
 import '../theme/app_theme.dart';
 import '../utils/appearance.dart';
 import '../utils/difficulty_visuals.dart';
 import '../utils/genesis_theme.dart';
 import '../utils/trail_progress.dart';
+import 'act_feel.dart';
 import 'cinematic_icon.dart';
 import 'cloud_mascot.dart';
 import 'journey_station_card.dart';
+import 'ui_primitives.dart';
 import 'winding_trail.dart';
 
 /// Cenas de uma etapa como cards numa curva — mesmo padrão do mapa do reino.
@@ -54,6 +59,11 @@ class TrailMapPath extends StatelessWidget {
   /// Toque numa cena já feita (com camadas): abre a folha das leituras.
   final void Function(String slug, String title, String eyebrow)? onDoneTap;
 
+  /// Volta da cena: a que acabou de ser feita sela (gema nova estoura) e a
+  /// que abriu acende logo depois. Null fora desse momento.
+  final String? justCleared;
+  final String? justOpened;
+
   const TrailMapPath({
     super.key,
     required this.missions,
@@ -73,6 +83,8 @@ class TrailMapPath extends StatelessWidget {
     this.revealed,
     this.layersFor,
     this.onDoneTap,
+    this.justCleared,
+    this.justOpened,
   });
 
   bool _completed(String slug) => completedMissions.contains(slug);
@@ -144,58 +156,176 @@ class TrailMapPath extends StatelessWidget {
       isBoss: mission.isBoss,
     );
 
+    // Gemas: uma por modo, acesa na cor dele quando a leitura foi feita.
+    final gems = layers == null
+        ? null
+        : [
+            for (final d in TrailDifficulty.values)
+              layers.contains(d.id) ? DifficultyVisuals.accentFor(d) : null,
+          ];
+    final cleared = mission.slug == justCleared;
+    final opened = mission.slug == justOpened;
+    final freshGem = cleared && layers != null && layers.isNotEmpty
+        ? TrailDifficulty.values.indexWhere((d) => d.id == layers.last)
+        : null;
+
+    final card = JourneyStationCard(
+      title: mission.localizedTitle,
+      eyebrow: eyebrow,
+      watermark: roman,
+      glyph: glyph,
+      art: TrailArt.ofScene(trailSlug, mission.slug),
+      artVeiled: !(revealed?.call(mission.slug) ?? true),
+      state: state,
+      accent: accent,
+      glow: glow,
+      chrome: chrome,
+      // Barra no tom do modo, nunca o amarelo da Travessia.
+      meterColor: modeTone,
+      // Fechada pela ordem e também paga: o toque é a compra, como o
+      // status ("Só no Peregrino+") já diz.
+      onTap: !unlocked && !(needsPlus && onPlusTap != null)
+          ? (onLockedTap == null ? null : () => onLockedTap!(mission.slug))
+          : needsPlus && onPlusTap != null
+          ? () => onPlusTap!(mission.slug)
+          : completed && onDoneTap != null
+          ? () => onDoneTap!(mission.slug, mission.localizedTitle, eyebrow)
+          : () => onMissionTap?.call(mission.slug),
+      plusLocked: needsPlus,
+      showMeter: true,
+      currentSubtitle: modeLabel == null || layers != null
+          ? null
+          : context.l10n.modeNamed(modeLabel!),
+      done: completed ? 1 : 0,
+      total: 1,
+      gems: completed ? gems : null,
+      freshGem: freshGem == null || freshGem < 0 ? null : freshGem,
+      statusLine: completed
+          ? (layers == null
+                ? context.l10n.trailsCleared
+                : context.l10n.layerCount(layers.length))
+          : needsPlus
+          ? context.l10n.plusNoticeLockedHeader
+          : (unlocked
+                ? null
+                : (mission.subtitle.trim().isEmpty
+                      ? context.l10n.journeyBeyondHorizon
+                      : mission.subtitle)),
+      semanticsLabel: mission.localizedTitle,
+    );
+
     return WindingStop(
       key: mission.slug == currentSlug ? currentKey : null,
       nodeSize: 72,
       passed: completed,
       centerAnchor: true,
       beacon: current,
-      child: JourneyStationCard(
-        title: mission.localizedTitle,
-        eyebrow: eyebrow,
-        watermark: roman,
-        glyph: glyph,
-        art: TrailArt.ofScene(trailSlug, mission.slug),
-        artVeiled: !(revealed?.call(mission.slug) ?? true),
-        state: state,
-        accent: accent,
-        glow: glow,
-        chrome: chrome,
-        // Barra no tom do modo, nunca o amarelo da Travessia.
-        meterColor: modeTone,
-        // Fechada pela ordem e também paga: o toque é a compra, como o
-        // status ("Só no Peregrino+") já diz.
-        onTap: !unlocked && !(needsPlus && onPlusTap != null)
-            ? (onLockedTap == null ? null : () => onLockedTap!(mission.slug))
-            : needsPlus && onPlusTap != null
-            ? () => onPlusTap!(mission.slug)
-            : completed && onDoneTap != null
-            ? () => onDoneTap!(mission.slug, mission.localizedTitle, eyebrow)
-            : () => onMissionTap?.call(mission.slug),
-        plusLocked: needsPlus,
-        showMeter: true,
-        currentSubtitle: modeLabel == null || layers != null
-            ? null
-            : context.l10n.modeNamed(modeLabel!),
-        done: completed ? 1 : 0,
-        total: 1,
-        statusLine: completed
-            ? (layers == null
-                  ? context.l10n.trailsCleared
-                  : '${_dots(layers.length)}   '
-                        '${context.l10n.layerCount(layers.length)}')
-            : needsPlus
-            ? context.l10n.plusNoticeLockedHeader
-            : (unlocked
-                  ? null
-                  : (mission.subtitle.trim().isEmpty
-                        ? context.l10n.journeyBeyondHorizon
-                        : mission.subtitle)),
-        semanticsLabel: mission.localizedTitle,
-      ),
+      child: cleared || opened
+          ? StationArrival(
+              key: ValueKey('arrival-${mission.slug}-${cleared ? 'c' : 'o'}'),
+              opened: opened,
+              tone: opened ? (chrome ?? accent) : modeTone,
+              child: card,
+            )
+          : card,
     );
   }
+}
 
-  static String _dots(int n) =>
-      List.generate(3, (i) => i < n ? '●' : '○').join();
+/// Momento da estação na volta da cena. Feita: o card dá um passo à frente
+/// e assenta com um clarão no tom do modo. Aberta (a seguinte): espera a
+/// feita selar, então cresce do recuo com quique, háptico e som.
+class StationArrival extends StatefulWidget {
+  final bool opened;
+  final Color tone;
+  final Widget child;
+
+  const StationArrival({
+    super.key,
+    required this.opened,
+    required this.tone,
+    required this.child,
+  });
+
+  @override
+  State<StationArrival> createState() => _StationArrivalState();
+}
+
+class _StationArrivalState extends State<StationArrival>
+    with SingleTickerProviderStateMixin {
+  late final AnimationController _c = AnimationController(
+    vsync: this,
+    duration: widget.opened
+        ? AppMotion.scene + AppMotion.slow
+        : AppMotion.scene,
+  );
+
+  @override
+  void initState() {
+    super.initState();
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (!mounted) return;
+      if (MediaQuery.disableAnimationsOf(context)) {
+        _c.value = 1;
+        return;
+      }
+      _c.forward();
+      if (widget.opened) {
+        // Mesmo frame do quique (depois da espera da feita).
+        Future<void>.delayed(AppMotion.scene, () {
+          if (!mounted) return;
+          ActHaptics.success();
+          SoundService.instance.playStreak();
+        });
+      }
+    });
+  }
+
+  @override
+  void dispose() {
+    _c.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final waitShare = widget.opened
+        ? AppMotion.scene.inMilliseconds /
+              (AppMotion.scene + AppMotion.slow).inMilliseconds
+        : 0.0;
+    return AnimatedBuilder(
+      animation: _c,
+      child: widget.child,
+      builder: (context, child) {
+        final p = ((_c.value - waitShare) / (1 - waitShare)).clamp(0.0, 1.0);
+        final double scale;
+        if (widget.opened) {
+          // Recuada e apagada até a vez dela; então cresce com quique.
+          scale = p == 0 ? 0.92 : 0.92 + 0.08 * AppMotion.pop.transform(p);
+        } else {
+          scale = 1 + 0.05 * math.sin(math.pi * p);
+        }
+        final flash = math.sin(math.pi * p);
+        return Transform.scale(
+          scale: scale,
+          child: DecoratedBox(
+            position: DecorationPosition.foreground,
+            decoration: BoxDecoration(
+              borderRadius: BorderRadius.circular(AppMetrics.cardRadius),
+              boxShadow: flash <= 0
+                  ? null
+                  : [
+                      BoxShadow(
+                        color: widget.tone.withValues(alpha: 0.55 * flash),
+                        blurRadius: 28 * flash,
+                        spreadRadius: 2 * flash,
+                      ),
+                    ],
+            ),
+            child: child,
+          ),
+        );
+      },
+    );
+  }
 }

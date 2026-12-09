@@ -34,6 +34,7 @@ import '../utils/difficulty_trails.dart';
 import '../utils/mascot_messages.dart';
 import '../models/trail.dart';
 import '../services/bible_service.dart';
+import '../widgets/journey.dart';
 import '../widgets/store_rating_sheet.dart';
 import '../widgets/book_finished_sheet.dart';
 import '../utils/plus_access.dart';
@@ -937,6 +938,13 @@ class _CelebrationScreenState extends State<CelebrationScreen>
       );
     }
 
+    // Parada nova da jornada (marcada quando o momento aparece).
+    final arrived = await JourneyMemory.pending(progress.steps);
+    if (arrived != null && mounted) {
+      ids.add('journey:${arrived.number}');
+      pieces.add(journeySetPiece(context, arrived));
+    }
+
     final trail = await TrailRepository().getTrailBySlug(widget.trailSlug);
     if (trail != null &&
         TrailProgress.isTrailCompleted(trail, progress.completedMissions)) {
@@ -976,6 +984,12 @@ class _CelebrationScreenState extends State<CelebrationScreen>
     for (var i = 0; i < pieces.length; i++) {
       if (!mounted || _leaving) return;
       if (ModalRoute.of(context)?.isCurrent == false) return;
+      final journey = ids[i].startsWith('journey:')
+          ? int.tryParse(ids[i].substring('journey:'.length))
+          : null;
+      // A chegada conta como vista ao aparecer, mesmo sem tocar o CTA.
+      if (journey != null) await JourneyMemory.mark(journey);
+      if (!mounted) return;
       if (await showSetPiece(context, pieces[i])) {
         await SetPieceMemory.claim(ids[i]);
       }

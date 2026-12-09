@@ -4847,7 +4847,99 @@ class AppLocalizationsEn extends AppLocalizations {
       'From Genesis to Malachi: creation, the patriarchs, the Law, the conquest, the kings, the psalms, wisdom and the prophets. Each book is a trail, from the Pentateuch to the silence between the Testaments.';
 
   @override
+  String journeyAt(String count) {
+    return 'at $count steps';
+  }
+
+  @override
   String get journeyBeyondHorizon => 'Still beyond the horizon';
+
+  @override
+  String get journeyEyebrow => 'Journey';
+
+  @override
+  String get journeyHere => 'You are here';
+
+  @override
+  String get journeyLineAntioch =>
+      'Where the disciples were first called Christians.';
+
+  @override
+  String get journeyLineBabylon => 'Where Daniel prayed with his window open.';
+
+  @override
+  String get journeyLineBeersheba =>
+      'Where Abraham called on the Everlasting God.';
+
+  @override
+  String get journeyLineBethel => 'Where Jacob dreamed of the ladder.';
+
+  @override
+  String get journeyLineBethlehem => 'Where the Child was born.';
+
+  @override
+  String get journeyLineCapernaum => 'Where Jesus lived and taught.';
+
+  @override
+  String get journeyLineCarmel => 'Where fire fell on the altar.';
+
+  @override
+  String get journeyLineEden => 'Where it all began.';
+
+  @override
+  String get journeyLineEgypt => 'Where Joseph stored grain for the famine.';
+
+  @override
+  String get journeyLineElah => 'Where David faced the giant.';
+
+  @override
+  String get journeyLineGethsemane => 'Where Jesus prayed: your will be done.';
+
+  @override
+  String get journeyLineHaran => 'Where Abraham heard: leave your country.';
+
+  @override
+  String get journeyLineHebron => 'Where Abraham pitched his tents.';
+
+  @override
+  String get journeyLineJericho => 'Where the walls came down.';
+
+  @override
+  String get journeyLineJerusalem => 'Where the tomb was found empty.';
+
+  @override
+  String get journeyLineJordan => 'Where the people crossed on dry ground.';
+
+  @override
+  String get journeyLineNazareth => 'Where Jesus grew up.';
+
+  @override
+  String get journeyLineNewJerusalem => 'Where God wipes away every tear.';
+
+  @override
+  String get journeyLineNineveh =>
+      'Where Jonah preached and the city listened.';
+
+  @override
+  String get journeyLinePatmos => 'Where John saw the visions of the end.';
+
+  @override
+  String get journeyLineRedSea => 'Where the sea parted.';
+
+  @override
+  String get journeyLineRome => 'Where Paul preached to the end.';
+
+  @override
+  String get journeyLineShechem => 'Where God promised Abraham the land.';
+
+  @override
+  String get journeyLineShiloh => 'Where Hannah prayed for a son.';
+
+  @override
+  String get journeyLineSinai => 'Where the Law was given.';
+
+  @override
+  String get journeyLineUr => 'Where Abraham set out from.';
 
   @override
   String journeyLockedFinish(String trail) {
@@ -4869,6 +4961,16 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
+  String journeyNext(String place, int count) {
+    return 'Next: $place · $count steps to go';
+  }
+
+  @override
+  String journeyNextShort(int count, String place) {
+    return '$count to $place';
+  }
+
+  @override
   String get journeyNovoTestamentoBody =>
       'From Matthew to Revelation: the life of Jesus in the Gospels, the birth of the church in Acts, the letters to the first communities and the hope of Christ\'s return.';
 
@@ -4876,9 +4978,90 @@ class AppLocalizationsEn extends AppLocalizations {
   String get journeyNow => 'Now';
 
   @override
+  String get journeyOpen => 'Open your journey';
+
+  @override
   String journeyPhase(String nn) {
     return 'Phase $nn';
   }
+
+  @override
+  String get journeyPlaceAntioch => 'Antioch';
+
+  @override
+  String get journeyPlaceBabylon => 'Babylon';
+
+  @override
+  String get journeyPlaceBeersheba => 'Beersheba';
+
+  @override
+  String get journeyPlaceBethel => 'Bethel';
+
+  @override
+  String get journeyPlaceBethlehem => 'Bethlehem';
+
+  @override
+  String get journeyPlaceCapernaum => 'Capernaum';
+
+  @override
+  String get journeyPlaceCarmel => 'Carmel';
+
+  @override
+  String get journeyPlaceEden => 'Eden';
+
+  @override
+  String get journeyPlaceEgypt => 'Egypt';
+
+  @override
+  String get journeyPlaceElah => 'Valley of Elah';
+
+  @override
+  String get journeyPlaceGethsemane => 'Gethsemane';
+
+  @override
+  String get journeyPlaceHaran => 'Haran';
+
+  @override
+  String get journeyPlaceHebron => 'Hebron';
+
+  @override
+  String get journeyPlaceJericho => 'Jericho';
+
+  @override
+  String get journeyPlaceJerusalem => 'Jerusalem';
+
+  @override
+  String get journeyPlaceJordan => 'Jordan';
+
+  @override
+  String get journeyPlaceNazareth => 'Nazareth';
+
+  @override
+  String get journeyPlaceNewJerusalem => 'New Jerusalem';
+
+  @override
+  String get journeyPlaceNineveh => 'Nineveh';
+
+  @override
+  String get journeyPlacePatmos => 'Patmos';
+
+  @override
+  String get journeyPlaceRedSea => 'Red Sea';
+
+  @override
+  String get journeyPlaceRome => 'Rome';
+
+  @override
+  String get journeyPlaceShechem => 'Shechem';
+
+  @override
+  String get journeyPlaceShiloh => 'Shiloh';
+
+  @override
+  String get journeyPlaceSinai => 'Sinai';
+
+  @override
+  String get journeyPlaceUr => 'Ur';
 
   @override
   String get journeyPlusCtaDetail => 'with Pilgrim+';
@@ -4895,8 +5078,23 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
+  String get journeySetPieceEyebrow => 'New stop on your journey';
+
+  @override
+  String get journeySheetLead =>
+      'Every step takes you through a place in the Bible, from Eden to the New Jerusalem.';
+
+  @override
+  String get journeySheetTitle => 'Your journey';
+
+  @override
   String get journeySoonHint =>
       'Coming soon · this trail is still being written.';
+
+  @override
+  String journeyStopNumber(int number) {
+    return 'Stop $number';
+  }
 
   @override
   String get juntosAccept => 'Accept';
@@ -5919,6 +6117,16 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get lessonBoss => 'Crossing';
+
+  @override
+  String lessonComboLabel(int count) {
+    return '$count right in a row';
+  }
+
+  @override
+  String lessonComboLine(int count) {
+    return '$count in a row';
+  }
 
   @override
   String get lessonDuration => '~3 min';

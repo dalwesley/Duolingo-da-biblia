@@ -242,9 +242,15 @@ Tudo o mais é subordinado a isso:
 - **lâmpada** é a vida dentro da cena; **lamparina** é a semana no perfil;
 - **medalha** é a recompensa; o conjunto delas é o **cofre**.
 
-Na cena (partida): HUD = progresso das perguntas + lâmpadas. Sequência
-(`×N`) só no veredito da base — sem medidor no topo. Combo não cura
-lâmpada nem soma passos extras. Erro = flash vermelho + lâmpada que apaga.
+Na cena (partida) o juice é **game-first** (decisão de 2026-12-09): toda
+interação responde. HUD = progresso das perguntas + chama dos acertos
+seguidos (`ComboFlame`, aparece no 2º seguido, estoura a cada acerto,
+esquenta lâmpada → sequência → recompensa, tremula a partir de 5 e racha
+no erro) + lâmpadas. O passo da barra dá um estalo quando a resposta cai
+nele. O placar de passos entra com quique e faíscas e, a partir de 3
+seguidos, mostra "N seguidos". A série não cura lâmpada nem soma passos
+extras. Erro = flash vermelho + tremida + lâmpada que apaga. Fora da cena
+(Bíblia, Ajustes, leitura) continua o filme.
 
 Na celebração: contagem de passos sobe e, ao fechar, háptico + pop no cartão
 de passos. O multiplicador de cena limpa já está em `computeLessonSteps`.
@@ -253,8 +259,23 @@ No mapa da área: estação atual é nível jogável (glow, barra, "Jogar", avis
 de Travessia). Estações quietas com progresso mostram filete; beacon atual
 pulsa. Toque com `ActPress`.
 
+No mapa da trilha: cena feita mostra **gemas** das leituras (`SceneGems`,
+uma por modo, na cor dele; a que falta é contorno). Na volta da cena
+(`StationArrival`), a cena feita dá um passo à frente com clarão no tom do
+modo e a gema nova estoura; depois a seguinte cresce do recuo com háptico e
+som, e a câmera rola até ela.
+
 No Hoje (lobby): `HomePlayerHeader` é cartão de jogador — sequência, meta
-com barra, gelo, passos, semana em orbs. Lâmpadas não aparecem fora da cena.
+com barra, gelo, semana em orbs. Lâmpadas não aparecem fora da cena.
+
+No perfil: `JourneyStrip` mostra a jornada (lugar atual, barra até a
+próxima parada; toque abre a folha das paradas).
+
+**Jornada** = progressão pessoal pelos passos de toda a vida. Cada degrau é
+uma **parada**, com nome de lugar da Bíblia, do Éden à Nova Jerusalém (26;
+depois continua na última com o número). Distância cresce 100 passos por
+parada (0, 150, 400, 750…). Só sobe. Não é "nível" (palavra da caravana)
+nem "grau" (Fornalha). Modelo em `models/journey_stop.dart`.
 
 Fora do mundo (não usar em UI): céu como tema visual, poeira/perseguição,
 teatro (atos), escada, moeda, emblema, galeria.
@@ -280,6 +301,7 @@ como nome de coisa: não é área, não é progresso salvo, não é assinatura.
 | Pontos | **passos** ("+40 passos") | pontos, XP; "passo" como sinônimo de cena; "primeiros passos" como marco |
 | Curso | **trilha** | trilha como "online" ("Na trilha agora") |
 | Progresso geral | **jornada** | caminhada, caminho |
+| Degrau da jornada | **parada** ("Nova parada da jornada", "Parada 6") | nível, rank, patente |
 | Dias seguidos | **sequência** | constância, dias seguidos |
 | Proteção da sequência | **gelo** | — |
 | Meta diária (cenas por dia) | **meta** / "Seu ritmo" como título | passos por dia |
@@ -474,5 +496,6 @@ o quadro final. Cada momento acontece **uma vez** (`SetPieceMemory`).
 | Marco de sequência | compromisso escolhido ou 7/30/50/100/200/365 dias | sequência | chama |
 | Nova estação | primeira abertura depois da virada litúrgica | cor da estação | conclusão |
 | Trilha concluída | fim da trilha (por modo) | recompensa | travessia |
+| Nova parada da jornada | celebração depois que os passos passam do limiar | recompensa | conclusão |
 
 Momento novo usa o mesmo palco — não desenhe outro overlay.

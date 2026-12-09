@@ -54,6 +54,13 @@ class JourneyStationCard extends StatelessWidget {
   /// Usado nas cenas de cada trilha.
   final bool showMeter;
 
+  /// Gemas das leituras (uma por modo): cor acesa ou null (falta).
+  /// Ficam no pé da cena feita, antes do [statusLine].
+  final List<Color?>? gems;
+
+  /// Índice da gema recém-ganha: entra com estouro (volta da cena).
+  final int? freshGem;
+
   const JourneyStationCard({
     super.key,
     required this.title,
@@ -75,6 +82,8 @@ class JourneyStationCard extends StatelessWidget {
     this.watermark,
     this.plusLocked = false,
     this.showMeter = false,
+    this.gems,
+    this.freshGem,
   });
 
   @override
@@ -245,17 +254,28 @@ class JourneyStationCard extends StatelessWidget {
             ],
             if (meter && total > 0) ...[
               const Spacer(),
-              Text(
-                left > 0
-                    ? context.l10n.journeyScenesLeft(left)
-                    : (statusLine ?? context.l10n.trailsScenesOf(done, total)),
-                maxLines: 1,
-                overflow: TextOverflow.ellipsis,
-                style: AppTypography.body(
-                  size: 12,
-                  weight: FontWeight.w700,
-                  color: a.text,
-                ),
+              Row(
+                children: [
+                  if (left <= 0 && gems != null) ...[
+                    SceneGems(gems: gems!, fresh: freshGem),
+                    const SizedBox(width: 8),
+                  ],
+                  Expanded(
+                    child: Text(
+                      left > 0
+                          ? context.l10n.journeyScenesLeft(left)
+                          : (statusLine ??
+                                context.l10n.trailsScenesOf(done, total)),
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                      style: AppTypography.body(
+                        size: 12,
+                        weight: FontWeight.w700,
+                        color: a.text,
+                      ),
+                    ),
+                  ),
+                ],
               ),
               const SizedBox(height: 2),
               AppProgressBar(
@@ -622,4 +642,108 @@ String journeyRomanNumeral(int n) {
   ];
   if (n >= 1 && n <= map.length) return map[n - 1];
   return '$n';
+}
+
+/// Gemas das leituras de uma cena — as "estrelas" do mapa. Uma por modo,
+/// na cor dele; a que falta é só o contorno. [fresh] entra com estouro.
+class SceneGems extends StatelessWidget {
+  final List<Color?> gems;
+  final int? fresh;
+  final double size;
+
+  const SceneGems({super.key, required this.gems, this.fresh, this.size = 13});
+
+  @override
+  Widget build(BuildContext context) {
+    return Row(
+      mainAxisSize: MainAxisSize.min,
+      children: [
+        for (var i = 0; i < gems.length; i++) ...[
+          if (i > 0) SizedBox(width: size * 0.45),
+          i == fresh && gems[i] != null
+              ? _FreshGem(color: gems[i]!, size: size)
+              : _Gem(color: gems[i], size: size),
+        ],
+      ],
+    );
+  }
+}
+
+class _Gem extends StatelessWidget {
+  final Color? color;
+  final double size;
+  final double glow;
+
+  const _Gem({required this.color, required this.size, this.glow = 0});
+
+  @override
+  Widget build(BuildContext context) {
+    final a = Appearance.of(context);
+    final c = color;
+    final side = size / math.sqrt2;
+    return SizedBox(
+      width: size,
+      height: size,
+      child: Center(
+        child: Transform.rotate(
+          angle: math.pi / 4,
+          child: Container(
+            width: side,
+            height: side,
+            decoration: BoxDecoration(
+              borderRadius: BorderRadius.circular(1.5),
+              gradient: c == null
+                  ? null
+                  : LinearGradient(
+                      begin: Alignment.topLeft,
+                      end: Alignment.bottomRight,
+                      colors: [Color.lerp(c, Colors.white, 0.45)!, c],
+                    ),
+              border: Border.all(
+                color: c ?? a.textFaint.withValues(alpha: 0.55),
+                width: c == null ? 1.2 : 0.8,
+              ),
+              boxShadow: c == null
+                  ? null
+                  : [
+                      BoxShadow(
+                        color: c.withValues(alpha: 0.35 + 0.45 * glow),
+                        blurRadius: 4 + 10 * glow,
+                      ),
+                    ],
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/// Gema recém-ganha: cresce do nada com quique e um clarão que assenta.
+class _FreshGem extends StatelessWidget {
+  final Color color;
+  final double size;
+
+  const _FreshGem({required this.color, required this.size});
+
+  @override
+  Widget build(BuildContext context) {
+    if (MediaQuery.disableAnimationsOf(context)) {
+      return _Gem(color: color, size: size);
+    }
+    return TweenAnimationBuilder<double>(
+      tween: Tween(begin: 0, end: 1),
+      duration: AppMotion.scene,
+      builder: (context, t, _) {
+        // Espera o card selar (primeiro terço), depois estoura.
+        final p = ((t - 0.3) / 0.7).clamp(0.0, 1.0);
+        if (p == 0) return SizedBox(width: size, height: size);
+        final scale = AppMotion.pop.transform(p) + 0.35 * math.sin(math.pi * p);
+        return Transform.scale(
+          scale: scale,
+          child: _Gem(color: color, size: size, glow: 1 - p),
+        );
+      },
+    );
+  }
 }

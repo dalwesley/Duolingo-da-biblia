@@ -26,6 +26,7 @@ import '../widgets/cinematic_icon.dart';
 import '../widgets/fold_header.dart';
 import '../widgets/home_brand_backdrop.dart';
 import '../widgets/immersive_background.dart';
+import '../widgets/journey.dart';
 import '../widgets/milestone_chests.dart';
 import '../widgets/pilgrim_identity_card.dart';
 import '../widgets/pilgrim_profile_sections.dart';
@@ -303,6 +304,14 @@ class _MeScreenState extends State<MeScreen> {
             recordLine: !challengeOn || record.isEmpty ? null : record.line,
           ),
         ),
+      const SizedBox(height: AppSpace.section),
+      // Jornada: lugar atual e barra até a próxima parada (saiu da home).
+      pad(
+        const ProfilePanel(
+          accent: AppRoles.reward,
+          child: JourneyStrip(),
+        ),
+      ),
       const SizedBox(height: AppSpace.section),
       // Sequência: pulso, semana, próximo marco e missões (grátis); a
       // tendência de 12 semanas é do Peregrino+.

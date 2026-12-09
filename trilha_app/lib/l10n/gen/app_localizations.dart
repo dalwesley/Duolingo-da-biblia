@@ -7456,11 +7456,185 @@ abstract class AppLocalizations {
   /// **'De Gênesis a Malaquias: a criação, os patriarcas, a Lei, a conquista, os reis, os salmos, a sabedoria e os profetas. Cada livro é uma trilha, do Pentateuco ao silêncio entre os Testamentos.'**
   String get journeyAntigoTestamentoBody;
 
+  /// No description provided for @journeyAt.
+  ///
+  /// In pt, this message translates to:
+  /// **'aos {count} passos'**
+  String journeyAt(String count);
+
   /// Locked trail on the area path
   ///
   /// In pt, this message translates to:
   /// **'Ainda além do horizonte'**
   String get journeyBeyondHorizon;
+
+  /// No description provided for @journeyEyebrow.
+  ///
+  /// In pt, this message translates to:
+  /// **'Jornada'**
+  String get journeyEyebrow;
+
+  /// No description provided for @journeyHere.
+  ///
+  /// In pt, this message translates to:
+  /// **'Você está aqui'**
+  String get journeyHere;
+
+  /// No description provided for @journeyLineAntioch.
+  ///
+  /// In pt, this message translates to:
+  /// **'Onde os discípulos foram chamados cristãos.'**
+  String get journeyLineAntioch;
+
+  /// No description provided for @journeyLineBabylon.
+  ///
+  /// In pt, this message translates to:
+  /// **'Onde Daniel orou de janela aberta.'**
+  String get journeyLineBabylon;
+
+  /// No description provided for @journeyLineBeersheba.
+  ///
+  /// In pt, this message translates to:
+  /// **'Onde Abraão invocou o Deus eterno.'**
+  String get journeyLineBeersheba;
+
+  /// No description provided for @journeyLineBethel.
+  ///
+  /// In pt, this message translates to:
+  /// **'Onde Jacó sonhou com a escada.'**
+  String get journeyLineBethel;
+
+  /// No description provided for @journeyLineBethlehem.
+  ///
+  /// In pt, this message translates to:
+  /// **'Onde o Menino nasceu.'**
+  String get journeyLineBethlehem;
+
+  /// No description provided for @journeyLineCapernaum.
+  ///
+  /// In pt, this message translates to:
+  /// **'Onde Jesus morou e ensinou.'**
+  String get journeyLineCapernaum;
+
+  /// No description provided for @journeyLineCarmel.
+  ///
+  /// In pt, this message translates to:
+  /// **'Onde o fogo desceu sobre o altar.'**
+  String get journeyLineCarmel;
+
+  /// No description provided for @journeyLineEden.
+  ///
+  /// In pt, this message translates to:
+  /// **'Onde tudo começou.'**
+  String get journeyLineEden;
+
+  /// No description provided for @journeyLineEgypt.
+  ///
+  /// In pt, this message translates to:
+  /// **'Onde José guardou pão para a fome.'**
+  String get journeyLineEgypt;
+
+  /// No description provided for @journeyLineElah.
+  ///
+  /// In pt, this message translates to:
+  /// **'Onde Davi enfrentou o gigante.'**
+  String get journeyLineElah;
+
+  /// No description provided for @journeyLineGethsemane.
+  ///
+  /// In pt, this message translates to:
+  /// **'Onde Jesus orou: seja feita a tua vontade.'**
+  String get journeyLineGethsemane;
+
+  /// No description provided for @journeyLineHaran.
+  ///
+  /// In pt, this message translates to:
+  /// **'Onde Abraão ouviu: sai da tua terra.'**
+  String get journeyLineHaran;
+
+  /// No description provided for @journeyLineHebron.
+  ///
+  /// In pt, this message translates to:
+  /// **'Onde Abraão armou suas tendas.'**
+  String get journeyLineHebron;
+
+  /// No description provided for @journeyLineJericho.
+  ///
+  /// In pt, this message translates to:
+  /// **'Onde as muralhas caíram.'**
+  String get journeyLineJericho;
+
+  /// No description provided for @journeyLineJerusalem.
+  ///
+  /// In pt, this message translates to:
+  /// **'Onde o túmulo ficou vazio.'**
+  String get journeyLineJerusalem;
+
+  /// No description provided for @journeyLineJordan.
+  ///
+  /// In pt, this message translates to:
+  /// **'Onde o povo atravessou a seco.'**
+  String get journeyLineJordan;
+
+  /// No description provided for @journeyLineNazareth.
+  ///
+  /// In pt, this message translates to:
+  /// **'Onde Jesus cresceu.'**
+  String get journeyLineNazareth;
+
+  /// No description provided for @journeyLineNewJerusalem.
+  ///
+  /// In pt, this message translates to:
+  /// **'Onde Deus enxuga toda lágrima.'**
+  String get journeyLineNewJerusalem;
+
+  /// No description provided for @journeyLineNineveh.
+  ///
+  /// In pt, this message translates to:
+  /// **'Onde Jonas pregou e a cidade ouviu.'**
+  String get journeyLineNineveh;
+
+  /// No description provided for @journeyLinePatmos.
+  ///
+  /// In pt, this message translates to:
+  /// **'Onde João viu as visões do fim.'**
+  String get journeyLinePatmos;
+
+  /// No description provided for @journeyLineRedSea.
+  ///
+  /// In pt, this message translates to:
+  /// **'Onde o mar se abriu.'**
+  String get journeyLineRedSea;
+
+  /// No description provided for @journeyLineRome.
+  ///
+  /// In pt, this message translates to:
+  /// **'Onde Paulo pregou até o fim.'**
+  String get journeyLineRome;
+
+  /// No description provided for @journeyLineShechem.
+  ///
+  /// In pt, this message translates to:
+  /// **'Onde Deus prometeu a terra a Abraão.'**
+  String get journeyLineShechem;
+
+  /// No description provided for @journeyLineShiloh.
+  ///
+  /// In pt, this message translates to:
+  /// **'Onde Ana orou por um filho.'**
+  String get journeyLineShiloh;
+
+  /// No description provided for @journeyLineSinai.
+  ///
+  /// In pt, this message translates to:
+  /// **'Onde a Lei foi dada.'**
+  String get journeyLineSinai;
+
+  /// No description provided for @journeyLineUr.
+  ///
+  /// In pt, this message translates to:
+  /// **'De onde Abraão partiu.'**
+  String get journeyLineUr;
 
   /// No description provided for @journeyLockedFinish.
   ///
@@ -7486,6 +7660,18 @@ abstract class AppLocalizations {
   /// **'{mode} em curso'**
   String journeyModeInProgress(String mode);
 
+  /// No description provided for @journeyNext.
+  ///
+  /// In pt, this message translates to:
+  /// **'Próxima: {place} · faltam {count} passos'**
+  String journeyNext(String place, int count);
+
+  /// No description provided for @journeyNextShort.
+  ///
+  /// In pt, this message translates to:
+  /// **'{count} até {place}'**
+  String journeyNextShort(int count, String place);
+
   /// No description provided for @journeyNovoTestamentoBody.
   ///
   /// In pt, this message translates to:
@@ -7498,11 +7684,173 @@ abstract class AppLocalizations {
   /// **'Agora'**
   String get journeyNow;
 
+  /// No description provided for @journeyOpen.
+  ///
+  /// In pt, this message translates to:
+  /// **'Abrir a jornada'**
+  String get journeyOpen;
+
   /// Rótulo do marco de fase no mapa da área
   ///
   /// In pt, this message translates to:
   /// **'Fase {nn}'**
   String journeyPhase(String nn);
+
+  /// No description provided for @journeyPlaceAntioch.
+  ///
+  /// In pt, this message translates to:
+  /// **'Antioquia'**
+  String get journeyPlaceAntioch;
+
+  /// No description provided for @journeyPlaceBabylon.
+  ///
+  /// In pt, this message translates to:
+  /// **'Babilônia'**
+  String get journeyPlaceBabylon;
+
+  /// No description provided for @journeyPlaceBeersheba.
+  ///
+  /// In pt, this message translates to:
+  /// **'Berseba'**
+  String get journeyPlaceBeersheba;
+
+  /// No description provided for @journeyPlaceBethel.
+  ///
+  /// In pt, this message translates to:
+  /// **'Betel'**
+  String get journeyPlaceBethel;
+
+  /// No description provided for @journeyPlaceBethlehem.
+  ///
+  /// In pt, this message translates to:
+  /// **'Belém'**
+  String get journeyPlaceBethlehem;
+
+  /// No description provided for @journeyPlaceCapernaum.
+  ///
+  /// In pt, this message translates to:
+  /// **'Cafarnaum'**
+  String get journeyPlaceCapernaum;
+
+  /// No description provided for @journeyPlaceCarmel.
+  ///
+  /// In pt, this message translates to:
+  /// **'Carmelo'**
+  String get journeyPlaceCarmel;
+
+  /// No description provided for @journeyPlaceEden.
+  ///
+  /// In pt, this message translates to:
+  /// **'Éden'**
+  String get journeyPlaceEden;
+
+  /// No description provided for @journeyPlaceEgypt.
+  ///
+  /// In pt, this message translates to:
+  /// **'Egito'**
+  String get journeyPlaceEgypt;
+
+  /// No description provided for @journeyPlaceElah.
+  ///
+  /// In pt, this message translates to:
+  /// **'Vale de Elá'**
+  String get journeyPlaceElah;
+
+  /// No description provided for @journeyPlaceGethsemane.
+  ///
+  /// In pt, this message translates to:
+  /// **'Getsêmani'**
+  String get journeyPlaceGethsemane;
+
+  /// No description provided for @journeyPlaceHaran.
+  ///
+  /// In pt, this message translates to:
+  /// **'Harã'**
+  String get journeyPlaceHaran;
+
+  /// No description provided for @journeyPlaceHebron.
+  ///
+  /// In pt, this message translates to:
+  /// **'Hebrom'**
+  String get journeyPlaceHebron;
+
+  /// No description provided for @journeyPlaceJericho.
+  ///
+  /// In pt, this message translates to:
+  /// **'Jericó'**
+  String get journeyPlaceJericho;
+
+  /// No description provided for @journeyPlaceJerusalem.
+  ///
+  /// In pt, this message translates to:
+  /// **'Jerusalém'**
+  String get journeyPlaceJerusalem;
+
+  /// No description provided for @journeyPlaceJordan.
+  ///
+  /// In pt, this message translates to:
+  /// **'Jordão'**
+  String get journeyPlaceJordan;
+
+  /// No description provided for @journeyPlaceNazareth.
+  ///
+  /// In pt, this message translates to:
+  /// **'Nazaré'**
+  String get journeyPlaceNazareth;
+
+  /// No description provided for @journeyPlaceNewJerusalem.
+  ///
+  /// In pt, this message translates to:
+  /// **'Nova Jerusalém'**
+  String get journeyPlaceNewJerusalem;
+
+  /// No description provided for @journeyPlaceNineveh.
+  ///
+  /// In pt, this message translates to:
+  /// **'Nínive'**
+  String get journeyPlaceNineveh;
+
+  /// No description provided for @journeyPlacePatmos.
+  ///
+  /// In pt, this message translates to:
+  /// **'Patmos'**
+  String get journeyPlacePatmos;
+
+  /// No description provided for @journeyPlaceRedSea.
+  ///
+  /// In pt, this message translates to:
+  /// **'Mar Vermelho'**
+  String get journeyPlaceRedSea;
+
+  /// No description provided for @journeyPlaceRome.
+  ///
+  /// In pt, this message translates to:
+  /// **'Roma'**
+  String get journeyPlaceRome;
+
+  /// No description provided for @journeyPlaceShechem.
+  ///
+  /// In pt, this message translates to:
+  /// **'Siquém'**
+  String get journeyPlaceShechem;
+
+  /// No description provided for @journeyPlaceShiloh.
+  ///
+  /// In pt, this message translates to:
+  /// **'Siló'**
+  String get journeyPlaceShiloh;
+
+  /// No description provided for @journeyPlaceSinai.
+  ///
+  /// In pt, this message translates to:
+  /// **'Sinai'**
+  String get journeyPlaceSinai;
+
+  /// No description provided for @journeyPlaceUr.
+  ///
+  /// In pt, this message translates to:
+  /// **'Ur'**
+  String get journeyPlaceUr;
 
   /// Segunda linha do botão da estação atual quando a cena pede o Peregrino+. A primeira é commonContinue.
   ///
@@ -7516,11 +7864,35 @@ abstract class AppLocalizations {
   /// **'{count, plural, =1{Falta 1 cena} other{Faltam {count} cenas}}'**
   String journeyScenesLeft(int count);
 
+  /// No description provided for @journeySetPieceEyebrow.
+  ///
+  /// In pt, this message translates to:
+  /// **'Nova parada da jornada'**
+  String get journeySetPieceEyebrow;
+
+  /// No description provided for @journeySheetLead.
+  ///
+  /// In pt, this message translates to:
+  /// **'Cada passo leva você por um lugar da Bíblia, do Éden à Nova Jerusalém.'**
+  String get journeySheetLead;
+
+  /// No description provided for @journeySheetTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Sua jornada'**
+  String get journeySheetTitle;
+
   /// No description provided for @journeySoonHint.
   ///
   /// In pt, this message translates to:
   /// **'Em breve · esta trilha ainda está sendo escrita.'**
   String get journeySoonHint;
+
+  /// No description provided for @journeyStopNumber.
+  ///
+  /// In pt, this message translates to:
+  /// **'Parada {number}'**
+  String journeyStopNumber(int number);
 
   /// No description provided for @juntosAccept.
   ///
@@ -9134,6 +9506,18 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Travessia'**
   String get lessonBoss;
+
+  /// No description provided for @lessonComboLabel.
+  ///
+  /// In pt, this message translates to:
+  /// **'{count} acertos seguidos'**
+  String lessonComboLabel(int count);
+
+  /// No description provided for @lessonComboLine.
+  ///
+  /// In pt, this message translates to:
+  /// **'{count} seguidos'**
+  String lessonComboLine(int count);
 
   /// Duração estimada da cena
   ///
