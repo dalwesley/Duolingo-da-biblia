@@ -6,12 +6,14 @@ import 'package:intl/intl.dart';
 import '../l10n/app_language.dart';
 import '../screens/fornalha_screen.dart';
 import '../services/fornalha_service.dart';
+import '../services/intro_prefs.dart';
 import '../theme/app_theme.dart';
 import '../utils/appearance.dart';
 import 'cinematic_icon.dart';
-import '../utils/app_glyphs.dart';
 import 'crossing_burst.dart';
 import 'esh_mascot.dart';
+import 'fornalha_rule_tiles.dart';
+import 'intro_dismiss_check.dart';
 import 'fire_takeover.dart';
 import 'furnace_painter.dart';
 import 'ui_primitives.dart';
@@ -336,46 +338,19 @@ class _FornalhaIntroScreenState extends State<FornalhaIntroScreen>
                                     ],
                                     _rise(
                                       4,
-                                      _StakeRow(
-                                        glyph: AppGlyphs.steps,
-                                        value: hot
-                                            ? l10n.fornalhaStakeStepsValueHot
-                                            : l10n.fornalhaStakeStepsValue,
-                                        title: l10n.fornalhaStakeStepsCaption,
-                                        detail: l10n.fornalhaStakeStepsDetail,
-                                        accent: AppGlyphs.stepsColor,
-                                        ink: ink,
+                                      FornalhaRuleTiles(
+                                        FornalhaRules.day(
+                                          l10n,
+                                          hot: hot,
+                                          count: hot
+                                              ? FornalhaWeek.sundayPlain
+                                              : (_today?.questions.length ?? 3),
+                                        ),
                                       ),
                                     ),
-                                    const SizedBox(height: 8),
+                                    const SizedBox(height: 20),
                                     _rise(
                                       5,
-                                      _StakeRow(
-                                        glyph: CinematicGlyph.flame,
-                                        value: l10n.fornalhaStakeDayValue,
-                                        title: l10n.fornalhaStakeDayCaption,
-                                        detail: l10n.fornalhaStakeDayDetail,
-                                        accent: const Color(0xFFFF7A2F),
-                                        ink: ink,
-                                      ),
-                                    ),
-                                    const SizedBox(height: 8),
-                                    _rise(
-                                      6,
-                                      _StakeRow(
-                                        glyph: CinematicGlyph.star,
-                                        value: l10n.fornalhaStakeSundayValue,
-                                        title: l10n.fornalhaStakeSundayCaption,
-                                        detail: l10n.fornalhaStakeSundayDetail(
-                                          FornalhaWeek.fireStepsPerX,
-                                        ),
-                                        accent: _hotAccent,
-                                        ink: ink,
-                                      ),
-                                    ),
-                                    const SizedBox(height: 16),
-                                    _rise(
-                                      7,
                                       _WeekDemo(
                                         day: _day,
                                         accent: accent,
@@ -383,6 +358,17 @@ class _FornalhaIntroScreenState extends State<FornalhaIntroScreen>
                                         label: l10n.fornalhaWeekDemoLabel,
                                       ),
                                     ),
+                                    // Domingo: a ficha de fogo do dia já
+                                    // conta o que o multiplicador paga.
+                                    if (!hot) ...[
+                                      const SizedBox(height: 20),
+                                      _rise(
+                                        6,
+                                        FornalhaRuleTiles(
+                                          FornalhaRules.week(l10n, hot: hot),
+                                        ),
+                                      ),
+                                    ],
                                     const SizedBox(height: 12),
                                     const Spacer(),
                                   ],
@@ -402,11 +388,26 @@ class _FornalhaIntroScreenState extends State<FornalhaIntroScreen>
                       ),
                       child: _rise(
                         8,
-                        HoldToConfirmCta(
-                          label: l10n.fornalhaHoldEnter,
-                          leading: CinematicGlyph.flame,
-                          onProgress: _onHold,
-                          onConfirm: _entering ? null : _enter,
+                        Column(
+                          mainAxisSize: MainAxisSize.min,
+                          crossAxisAlignment: CrossAxisAlignment.stretch,
+                          children: [
+                            Appearance(
+                              style: ink,
+                              mode: AppearanceMode.night,
+                              child: IntroDismissCheck(
+                                intro: AppIntro.fornalha,
+                                accent: accent,
+                              ),
+                            ),
+                            const SizedBox(height: AppSpace.sm),
+                            HoldToConfirmCta(
+                              label: l10n.fornalhaHoldEnter,
+                              leading: CinematicGlyph.flame,
+                              onProgress: _onHold,
+                              onConfirm: _entering ? null : _enter,
+                            ),
+                          ],
                         ),
                       ),
                     ),
@@ -651,125 +652,6 @@ class _BubbleTail extends CustomPainter {
       old.fill != fill || old.border != border;
 }
 
-/// Uma linha do "o que está em jogo": o número grande à esquerda, o que ele
-/// vale à direita. Fundo escuro por baixo para ler bem sobre o fogo.
-class _StakeRow extends StatelessWidget {
-  const _StakeRow({
-    required this.glyph,
-    required this.value,
-    required this.title,
-    required this.detail,
-    required this.accent,
-    required this.ink,
-  });
-
-  final CinematicGlyph glyph;
-  final String value;
-  final String title;
-  final String detail;
-  final Color accent;
-  final AppearanceStyle ink;
-
-  @override
-  Widget build(BuildContext context) {
-    return MergeSemantics(
-      child: Container(
-        padding: const EdgeInsets.fromLTRB(14, 9, 12, 9),
-        decoration: BoxDecoration(
-          borderRadius: BorderRadius.circular(14),
-          gradient: LinearGradient(
-            begin: Alignment.centerLeft,
-            end: Alignment.centerRight,
-            colors: [
-              Color.alphaBlend(
-                accent.withValues(alpha: 0.18),
-                const Color(0xE60B0605),
-              ),
-              const Color(0xD90B0605),
-            ],
-          ),
-          border: Border.all(color: accent.withValues(alpha: 0.32)),
-          boxShadow: [
-            BoxShadow(
-              color: accent.withValues(alpha: 0.10),
-              blurRadius: 16,
-              offset: const Offset(0, 4),
-            ),
-          ],
-        ),
-        child: Row(
-          children: [
-            // Número à esquerda, texto encostado na direita.
-            Text(
-              value,
-              maxLines: 1,
-              style:
-                  AppTypography.display(
-                    size: 34,
-                    color: Color.lerp(accent, Colors.white, 0.18)!,
-                    height: 1,
-                  ).copyWith(
-                    // Algarismos alinhados: "+10" não vira "+IO".
-                    fontFeatures: const [FontFeature.liningFigures()],
-                    shadows: [
-                      Shadow(
-                        color: accent.withValues(alpha: 0.55),
-                        blurRadius: 14,
-                      ),
-                    ],
-                  ),
-            ),
-            const SizedBox(width: 12),
-            Expanded(
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.end,
-                children: [
-                  Row(
-                    mainAxisAlignment: MainAxisAlignment.end,
-                    children: [
-                      CinematicIcon(
-                        glyph: glyph,
-                        size: AppMetrics.chipIcon,
-                        accent: accent,
-                        framed: false,
-                      ),
-                      const SizedBox(width: 6),
-                      Flexible(
-                        child: Text(
-                          title,
-                          maxLines: 1,
-                          textAlign: TextAlign.end,
-                          overflow: TextOverflow.ellipsis,
-                          style: AppTypography.body(
-                            size: 15,
-                            height: 1.2,
-                            color: ink.text,
-                          ).copyWith(fontWeight: FontWeight.w600),
-                        ),
-                      ),
-                    ],
-                  ),
-                  const SizedBox(height: 2),
-                  Text(
-                    detail,
-                    maxLines: 2,
-                    textAlign: TextAlign.end,
-                    style: AppTypography.body(
-                      size: 12.5,
-                      height: 1.3,
-                      color: ink.textSecondary,
-                    ),
-                  ),
-                ],
-              ),
-            ),
-          ],
-        ),
-      ),
-    );
-  }
-}
-
 /// A semana ensinada por animação: segunda a sábado acendem um a um, o
 /// domingo vira fogo azul e o número sobe até 7×; pausa e recomeça.
 /// Movimento reduzido: a semana já aparece acesa.
@@ -827,7 +709,6 @@ class _WeekDemoState extends State<_WeekDemo>
 
   @override
   Widget build(BuildContext context) {
-    final ink = widget.ink;
     final letter = DateFormat.EEEEE(context.l10n.localeName);
     final monday = FornalhaWeek.mondayOf(widget.day);
     return ExcludeSemantics(
@@ -845,13 +726,11 @@ class _WeekDemoState extends State<_WeekDemo>
                 crossAxisAlignment: CrossAxisAlignment.end,
                 children: [
                   Expanded(
-                    child: Text(
+                    child: SectionLabel(
                       widget.label,
-                      style: AppTypography.body(
-                        size: 12,
-                        weight: FontWeight.w700,
-                        color: ink.textSecondary,
-                      ),
+                      size: 11,
+                      color: widget.accent,
+                      maxLines: 1,
                     ),
                   ),
                   AnimatedSwitcher(

@@ -21,7 +21,7 @@ import '../l10n/app_language.dart';
 import 'app_sheet.dart';
 import 'cinematic_icon.dart';
 import 'corner_burst.dart';
-import 'juntos_chrome.dart';
+import 'app_segmented_tabs.dart';
 import 'people_search_field.dart';
 import 'ui_primitives.dart';
 import 'user_avatar.dart';

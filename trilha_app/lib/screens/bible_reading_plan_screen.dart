@@ -20,7 +20,7 @@ import '../widgets/app_sheet.dart';
 import '../widgets/cinematic_icon.dart';
 import '../widgets/cloud_mascot.dart';
 import '../widgets/immersive_background.dart';
-import '../widgets/juntos_chrome.dart';
+import '../widgets/app_segmented_tabs.dart';
 import '../widgets/profile_section.dart';
 import '../widgets/top_bar.dart';
 import '../widgets/ui_primitives.dart';

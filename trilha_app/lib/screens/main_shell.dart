@@ -10,7 +10,7 @@ import '../models/corner_challenge.dart';
 import '../services/advent_prize_service.dart';
 import '../widgets/whats_new_sheet.dart';
 import '../widgets/advent_prize_card.dart';
-import '../models/walk_companion.dart';
+import '../widgets/companion_cord.dart';
 import '../services/referral_rewards_service.dart';
 import '../services/app_update_service.dart';
 import '../services/backend_service.dart';
@@ -585,10 +585,7 @@ class _MainShellState extends State<MainShell> with WidgetsBindingObserver {
           result.referralCodes.length *
               ProgressService.referralFirstMissionBonus,
         ),
-      if (result.weekTogetherBonusGranted)
-        context.l10n.shellWeekTogetherBonus(
-          WalkCompanion.weekTogetherBonusSteps,
-        ),
+      if (result.cord case final cord?) cordPayoutMessage(context, cord),
     ];
     if (messages.isEmpty) return;
     showAppToastFor(

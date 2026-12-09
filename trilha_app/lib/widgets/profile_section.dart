@@ -97,10 +97,6 @@ class ProfilePanel extends StatelessWidget {
   /// brilha no escuro. Os outros painéis seguem o céu do app.
   final bool night;
 
-  /// Fundo liso no cinza da barra (cardFill) e contorno na tinta do lugar,
-  /// sem véu nem brilho de canto — o card fala a língua das barras.
-  final bool flat;
-
   const ProfilePanel({
     super.key,
     required this.accent,
@@ -110,7 +106,6 @@ class ProfilePanel extends StatelessWidget {
     this.onTap,
     this.lit = false,
     this.night = false,
-    this.flat = false,
   });
 
   static const nightBase = Color(0xFF0C111C);
@@ -131,14 +126,17 @@ class ProfilePanel extends StatelessWidget {
         : outer;
     final dark = style.onDark;
 
+    // Abas com luz de topo (Bíblia, Juntos, Ajustes): o card fala a língua
+    // dos testamentos da Bíblia — fundo neutro, cor só no contorno.
+    if (!night && CardTopLightScope.on(context)) {
+      return _tappable(_matte(style, outer.place));
+    }
+
     // Fundo: veludo na cor da seção. Noite = quase preto; tarde = o azul
     // da tarde mais fundo; manhã = papel claro com um véu da cor.
     final Color base;
     final Color top;
-    if (flat) {
-      base = style.cardFill;
-      top = base;
-    } else if (!dark) {
+    if (!dark) {
       // Papel claro como o dos cards de Explorar, com um véu leve da cor.
       base = Color.lerp(style.cardFill, Colors.white, 0.45)!;
       top = Color.lerp(base, accent, lit ? 0.12 : 0.08)!;
@@ -158,19 +156,16 @@ class ProfilePanel extends StatelessWidget {
       decoration: BoxDecoration(
         borderRadius: BorderRadius.circular(AppRadii.lg),
         // Moldura: a luz da seção bate em cima e some embaixo.
-        color: flat ? style.place.withValues(alpha: 0.55) : null,
-        gradient: flat
-            ? null
-            : LinearGradient(
-                begin: Alignment.topLeft,
-                end: Alignment.bottomRight,
-                colors: [
-                  edgeHi,
-                  accent.withValues(alpha: lit ? 0.5 : (dark ? 0.30 : 0.4)),
-                  accent.withValues(alpha: lit ? 0.24 : (dark ? 0.12 : 0.2)),
-                ],
-                stops: const [0, 0.45, 1],
-              ),
+        gradient: LinearGradient(
+          begin: Alignment.topLeft,
+          end: Alignment.bottomRight,
+          colors: [
+            edgeHi,
+            accent.withValues(alpha: lit ? 0.5 : (dark ? 0.30 : 0.4)),
+            accent.withValues(alpha: lit ? 0.24 : (dark ? 0.12 : 0.2)),
+          ],
+          stops: const [0, 0.45, 1],
+        ),
         boxShadow: [
           BoxShadow(
             color: dark
@@ -202,25 +197,24 @@ class ProfilePanel extends StatelessWidget {
               ),
             ),
             // Brilho no canto do ícone.
-            if (!flat)
-              Positioned.fill(
-                child: IgnorePointer(
-                  child: DecoratedBox(
-                    decoration: BoxDecoration(
-                      gradient: RadialGradient(
-                        center: const Alignment(-0.95, -1.05),
-                        radius: 1.0,
-                        colors: [
-                          accent.withValues(alpha: glow),
-                          accent.withValues(alpha: 0.06),
-                          accent.withValues(alpha: 0),
-                        ],
-                        stops: const [0, 0.45, 1],
-                      ),
+            Positioned.fill(
+              child: IgnorePointer(
+                child: DecoratedBox(
+                  decoration: BoxDecoration(
+                    gradient: RadialGradient(
+                      center: const Alignment(-0.95, -1.05),
+                      radius: 1.0,
+                      colors: [
+                        accent.withValues(alpha: glow),
+                        accent.withValues(alpha: 0.06),
+                        accent.withValues(alpha: 0),
+                      ],
+                      stops: const [0, 0.45, 1],
                     ),
                   ),
                 ),
               ),
+            ),
             if (CardTopLightScope.on(context))
               ...CardTopLightScope.layers(outer.place),
             ...backdrop,
@@ -230,16 +224,48 @@ class ProfilePanel extends StatelessWidget {
       ),
     );
 
-    final tap = onTap;
-    final body = tap == null
-        ? panel
-        : GestureDetector(
-            behavior: HitTestBehavior.opaque,
-            onTap: tap,
-            child: panel,
-          );
+    final body = _tappable(panel);
     if (!forceNight) return body;
     return Appearance(style: style, mode: AppearanceMode.night, child: body);
+  }
+
+  Widget _tappable(Widget panel) {
+    final tap = onTap;
+    if (tap == null) return panel;
+    return GestureDetector(
+      behavior: HitTestBehavior.opaque,
+      onTap: tap,
+      child: panel,
+    );
+  }
+
+  /// Padrão dos testamentos da Bíblia: fundo do card (o pé da pintura
+  /// quando há [backdrop]), contorno fino na cor, sombra do app e a luz do
+  /// lugar no topo. [lit] só acende o contorno.
+  Widget _matte(AppearanceStyle style, Color place) {
+    const border = AppMetrics.cardBorderWidth + 0.25;
+    final fill = backdrop.isEmpty ? style.cardFill : baseOf(style);
+    return Container(
+      decoration: BoxDecoration(
+        borderRadius: BorderRadius.circular(AppRadii.lg),
+        color: fill,
+        border: Border.all(
+          color: accent.withValues(alpha: lit ? 0.55 : 0.3),
+          width: border,
+        ),
+        boxShadow: AppMetrics.cardShadow(elevated: lit, tint: accent),
+      ),
+      child: ClipRRect(
+        borderRadius: BorderRadius.circular(AppRadii.lg - border),
+        child: Stack(
+          children: [
+            ...CardTopLightScope.layers(place),
+            ...backdrop,
+            Padding(padding: padding, child: child),
+          ],
+        ),
+      ),
+    );
   }
 }
 

@@ -50,9 +50,24 @@ enum CornerKind {
       raw == CornerKind.fornalha.name ? CornerKind.fornalha : CornerKind.scenes;
 }
 
-/// Quem chega (faz a cena combinada até domingo) ganha isto na jornada —
-/// soma no total, não no ranking da Caravana.
+/// Quem chega (faz a cena combinada até domingo) dobra os passos da cena
+/// na jornada — soma no total, não no ranking da Caravana. O dobro vale
+/// [cornerSceneDoublesPerWeek] vez por semana (seg–dom); depois disso, e
+/// como piso, quem chega ganha isto.
 const cornerArrivalBonusSteps = StepsRules.cornerArrivalBonus;
+
+/// Quantos desafios de Cenas por semana dobram a cena.
+const cornerSceneDoublesPerWeek = StepsRules.cornerSceneDoublesPerWeek;
+
+/// Prêmio de chegar na cena do desafio: os passos da cena de novo
+/// ([sceneSteps], nunca menos que [cornerArrivalBonusSteps]) quando ainda
+/// há dobro na semana; senão [cornerArrivalBonusSteps].
+int cornerArrivalAward({required int sceneSteps, required bool doubleLeft}) {
+  if (!doubleLeft) return cornerArrivalBonusSteps;
+  return sceneSteps > cornerArrivalBonusSteps
+      ? sceneSteps
+      : cornerArrivalBonusSteps;
+}
 
 /// Desafio da Fornalha vale aposta, só na jornada (o ranking da Caravana
 /// fica com os passos por acerto inteiros):
@@ -93,6 +108,11 @@ class CornerCopy {
   static String get kicker => _l.cornerKicker;
   static String get incomingTitle => _l.cornerIncomingTitle;
   static String get reward => _l.commonPlusSteps(cornerArrivalBonusSteps);
+
+  /// Corpo do card de Cenas: o dobro, ou o fixo se o dobro da semana já foi.
+  static String scenesCardBody({required bool doubleLeft}) => doubleLeft
+      ? _l.juntosChallengeScenesCardBody
+      : _l.juntosChallengeScenesCardBodyUsed(cornerArrivalBonusSteps);
   static String plusSteps(int count) => _l.commonPlusSteps(count);
   static String minusSteps(int count) => _l.cornerMinusSteps(count);
   static String get deadline => _l.cornerDeadline;
@@ -170,8 +190,7 @@ class CornerCopy {
   static String get differentMode => _l.cornerDifferentMode;
   static String get noCorner => _l.cornerNoCorner;
 
-  static String get sameStretch =>
-      _l.cornerSameStretch(cornerArrivalBonusSteps);
+  static String get sameStretch => _l.cornerSameStretch;
 
   static String inviteTitle(String mission) => _l.cornerInviteTitle(mission);
 
@@ -222,7 +241,7 @@ class CornerCopy {
 
   static String withdrawBody(String name, {required bool pending}) {
     if (pending) return _l.cornerWithdrawPending(_whoLower(name));
-    return _l.cornerWithdrawBody(_who(name), cornerArrivalBonusSteps);
+    return _l.cornerWithdrawBody(_who(name));
   }
 
   static String recordLine({required int arrived, required int together}) {
@@ -240,8 +259,7 @@ class CornerCopy {
   static String get tallyTogether => _l.cornerTallyTogether;
   static String get markLeft => _l.cornerLeftMark;
   static String get boardEmptyTitle => _l.cornerBoardEmptyTitle;
-  static String get boardEmptyBody =>
-      _l.cornerBoardEmptyBody(cornerArrivalBonusSteps);
+  static String get boardEmptyBody => _l.cornerBoardEmptyBody;
   static String get boardPickCta => _l.cornerBoardPickCta;
   static String get pickTitle => _l.cornerPickTitle;
   static String get pickSubtitle => _l.cornerPickSubtitle;
@@ -279,13 +297,17 @@ class CornerCopy {
     return '${_l.cornerStripWon(won)} · ${_l.cornerStripLost(lost)}';
   }
 
-  static String get resultLeft => _l.cornerResultLeft(cornerArrivalBonusSteps);
+  static String get resultLeft => _l.cornerResultLeft;
 
-  static String resultWon(String name) =>
-      _l.cornerResultWon(_whoLower(name), cornerArrivalBonusSteps);
+  static String resultWon(String name, int steps) =>
+      _l.cornerResultWon(_whoLower(name), steps);
 
-  static String resultTogether(String name) =>
-      _l.cornerResultTogether(_whoLower(name));
+  static String resultTogether(String name, int? steps) {
+    final line = _l.cornerResultTogether(_whoLower(name));
+    return steps == null || steps <= 0
+        ? line
+        : '$line · ${_l.commonPlusSteps(steps)}';
+  }
 
   static String resultNone(String name) => _l.cornerResultNone(_whoLower(name));
 
@@ -590,6 +612,10 @@ class CornerChallenge {
   final int? opponentCorrect;
   final int? opponentTotal;
 
+  /// Passos que cada um ganhou ao chegar (dobro da cena ou o fixo).
+  final int? challengerBonus;
+  final int? opponentBonus;
+
   /// Quem saiu. Convite cancelado → `declined`; desafio aceito segue
   /// `active` para quem ficou.
   final String? withdrawnBy;
@@ -640,6 +666,8 @@ class CornerChallenge {
     this.challengerTotal,
     this.opponentCorrect,
     this.opponentTotal,
+    this.challengerBonus,
+    this.opponentBonus,
     this.withdrawnBy,
     this.challengerPhotoUrl,
     this.opponentPhotoUrl,
@@ -663,6 +691,8 @@ class CornerChallenge {
     int? challengerTotal,
     int? opponentCorrect,
     int? opponentTotal,
+    int? challengerBonus,
+    int? opponentBonus,
   }) {
     return CornerChallenge(
       id: id,
@@ -689,6 +719,8 @@ class CornerChallenge {
       challengerTotal: challengerTotal ?? this.challengerTotal,
       opponentCorrect: opponentCorrect ?? this.opponentCorrect,
       opponentTotal: opponentTotal ?? this.opponentTotal,
+      challengerBonus: challengerBonus ?? this.challengerBonus,
+      opponentBonus: opponentBonus ?? this.opponentBonus,
       withdrawnBy: withdrawnBy ?? this.withdrawnBy,
       challengerPhotoUrl: challengerPhotoUrl,
       opponentPhotoUrl: opponentPhotoUrl ?? this.opponentPhotoUrl,
@@ -720,6 +752,10 @@ class CornerChallenge {
 
   int? correctOf(String uid) =>
       uid == challengerId ? challengerCorrect : opponentCorrect;
+
+  /// Passos que [uid] ganhou ao chegar. `null` em desafios antigos.
+  int? bonusOf(String uid) =>
+      uid == challengerId ? challengerBonus : opponentBonus;
 
   /// Título do card: a cena de cada um, ou a Fornalha do dia.
   String titleFor(String uid) {
@@ -880,7 +916,15 @@ class CornerChallenge {
   int? fornalhaStake(String uid, {required int stepsPerCorrect}) {
     if (!isFornalha || isCancelled || !isClosed || !iDone(uid)) return null;
     if (!theyDone(uid)) return cornerFornalhaWalkoverSteps;
-    final daySteps = (correctOf(uid) ?? 0) * stepsPerCorrect;
+    // Domingo vale dobro por acerto (functions/fornalha.js).
+    final day = fornalhaDay;
+    final sunday =
+        day != null &&
+        DateTime.parse('${day}T12:00:00Z').weekday == DateTime.sunday;
+    final per = sunday
+        ? StepsRules.fornalhaSundayStepsPerCorrect
+        : stepsPerCorrect;
+    final daySteps = (correctOf(uid) ?? 0) * per;
     return switch (outcome(uid)) {
       CornerOutcome.onlyMe => daySteps,
       CornerOutcome.together => cornerFornalhaTieSteps,
@@ -1065,8 +1109,14 @@ class CornerResult {
       return when.isEmpty ? rest : '$when · $rest';
     }
     final rest = switch (mark) {
-      CornerResultMark.won => CornerCopy.resultWon(name),
-      CornerResultMark.together => CornerCopy.resultTogether(name),
+      CornerResultMark.won => CornerCopy.resultWon(
+        name,
+        c.bonusOf(uid) ?? cornerArrivalBonusSteps,
+      ),
+      CornerResultMark.together => CornerCopy.resultTogether(
+        name,
+        c.bonusOf(uid),
+      ),
       CornerResultMark.left => CornerCopy.resultLeft,
       CornerResultMark.lost =>
         c.theyLeft(uid)

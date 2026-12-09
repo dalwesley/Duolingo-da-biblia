@@ -55,9 +55,9 @@
     "es": "Meta de hoy"
   },
   "notifReturningBody": {
-    "pt": "{name}, faz {count, plural, =1{1 dia} other{{count} dias}} sem estudar. Uma cena retoma a sequência.",
-    "en": "{name}, it's been {count, plural, =1{1 day} other{{count} days}} without studying. One scene restarts the streak.",
-    "es": "{name}, llevas {count, plural, =1{1 día} other{{count} días}} sin estudiar. Una escena retoma la racha.",
+    "pt": "{name}, faz {count, plural, =1{1 dia} other{{count} dias}} sem caminhar. Uma cena retoma a sequência.",
+    "en": "{name}, it's been {count, plural, =1{1 day} other{{count} days}} without walking. One scene restarts the streak.",
+    "es": "{name}, llevas {count, plural, =1{1 día} other{{count} días}} sin caminar. Una escena retoma la racha.",
     "placeholders": {
       "name": "String",
       "count": "int"

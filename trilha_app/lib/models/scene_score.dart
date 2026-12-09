@@ -103,7 +103,18 @@ class SceneScore {
         steps,
       );
 
-  int get total => questionSteps + lampSteps + bonusSteps;
+  /// Arredonda uma vez só, no fim (como `maxSceneStepsV2` no servidor):
+  /// somar as partes já arredondadas passava 1 passo do teto em ×1,5.
+  int get total {
+    final b = !bonusAsked
+        ? 0
+        : bonusRight
+        ? bonusFull(firstTry)
+        : bonusFull(firstTry) ~/ 2;
+    final raw =
+        firstTry * perFirstTry + late * perLate + lampsLit * perLamp + b;
+    return (raw * _m).round();
+  }
 
   /// Valor das cenas no dia pela meta (o ritmo, 1 a 5): até a meta valem
   /// tudo, até o dobro metade, depois 10%. [position] = esta cena no dia

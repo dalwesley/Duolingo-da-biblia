@@ -4,7 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:provider/provider.dart';
 import '../l10n/app_language.dart';
-import '../models/walk_companion.dart';
+import '../models/steps_rules.g.dart';
 import '../services/companion_service.dart';
 import '../services/subscription_service.dart';
 import '../services/invite_deep_link_service.dart';
@@ -79,7 +79,9 @@ class _CompanionInvitePromptSheetState
       return;
     }
     await Clipboard.setData(
-      ClipboardData(text: InviteDeepLinkService.companionUri(created.code)),
+      ClipboardData(
+        text: InviteDeepLinkService.companionHttpsUrl(created.code),
+      ),
     );
     if (!mounted) return;
     Navigator.of(context).pop(created.code);
@@ -88,7 +90,7 @@ class _CompanionInvitePromptSheetState
   @override
   Widget build(BuildContext context) {
     final scene = widget.tomorrowTitle?.trim() ?? '';
-    final steps = WalkCompanion.weekTogetherBonusSteps;
+    final steps = StepsRules.companionCordDayReward;
     final String body;
     final String title;
     if (widget.dayTwo) {

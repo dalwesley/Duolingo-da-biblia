@@ -129,9 +129,49 @@ class InviteDeepLinkService extends ChangeNotifier {
     _pendingTrailGiftCode = code;
   }
 
-  /// Link tocável no WhatsApp / QR — convite.
+  /// Link do app (só abre com o Stway instalado).
   static String companionUri(String code) =>
       '$scheme://$companionHost/${code.trim().toUpperCase()}';
+
+  /// Link tocável no WhatsApp / QR — convite da Companhia. A página
+  /// (`site/abrir/c/`) abre [companionUri] ou leva à Play Store com
+  /// `referrer=stway_c=CODIGO`: no Android o convite chega sozinho depois de
+  /// instalar (InstallReferrerService).
+  static const companionLinkBase = 'https://stway.com.br/c';
+  static String companionHttpsUrl(String code) =>
+      '$companionLinkBase/${code.trim().toUpperCase()}';
+
+  /// Convite da Companhia que veio da loja (Install Referrer). Fica no disco
+  /// até a pessoa entrar e a aba Juntos consumir: criar a conta pode levar
+  /// mais de uma abertura.
+  static const _prefsCompanion = 'companion_invite.pending';
+
+  /// O app foi instalado por um convite da Companhia (Android).
+  void holdCompanionFromInstall(String code) {
+    final normalized = cleanCompanionCode(code);
+    if (normalized == null) return;
+    unawaited(
+      SharedPreferences.getInstance().then(
+        (p) => p.setString(_prefsCompanion, normalized),
+      ),
+    );
+    offerCompanionCode(normalized);
+  }
+
+  Future<void> _loadPendingCompanion() async {
+    if (_pendingCompanionCode != null) return;
+    try {
+      final prefs = await SharedPreferences.getInstance();
+      final code = prefs.getString(_prefsCompanion);
+      if (code != null) offerCompanionCode(code);
+    } catch (_) {}
+  }
+
+  /// Código de companhia limpo (4–8 letras e números) ou null.
+  static String? cleanCompanionCode(String? raw) {
+    final code = raw?.trim().toUpperCase() ?? '';
+    return RegExp(r'^[A-Z0-9]{4,8}$').hasMatch(code) ? code : null;
+  }
 
   /// Abre o app na aba Juntos → Companhia (animar / voltar à caminhada).
   static String juntosUri() => '$scheme://$juntosHost';
@@ -254,6 +294,12 @@ $juntosHttpsUrl
     if (raw == null || raw.trim().isEmpty) return null;
     final text = raw.trim();
     final uri = Uri.tryParse(text);
+    // https://stway.com.br/c/CODIGO (link do convite colado).
+    if (uri != null && (uri.scheme == 'https' || uri.scheme == 'http')) {
+      final segs = _segments(uri);
+      final i = segs.indexWhere((s) => s.toLowerCase() == 'c');
+      if (i >= 0 && i + 1 < segs.length) return _normalizeCode(segs[i + 1]);
+    }
     if (uri != null && uri.scheme == scheme) {
       final host = uri.host.toLowerCase();
       if (host == companionHost || host == 'c' || host == 'companion') {
@@ -348,6 +394,7 @@ $juntosHttpsUrl
 
   Future<void> init() async {
     await _loadPendingInviteLink();
+    await _loadPendingCompanion();
     try {
       final initial = await _appLinks.getInitialLink();
       if (initial != null) _ingestUri(initial);
@@ -513,6 +560,11 @@ $juntosHttpsUrl
   String? takePendingCompanionCode() {
     final code = _pendingCompanionCode;
     _pendingCompanionCode = null;
+    if (code != null) {
+      unawaited(
+        SharedPreferences.getInstance().then((p) => p.remove(_prefsCompanion)),
+      );
+    }
     return code;
   }
 

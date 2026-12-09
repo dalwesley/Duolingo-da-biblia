@@ -13,13 +13,16 @@ import 'season_walk_screen.dart';
 import '../models/season_walk.dart';
 import '../l10n/app_language.dart';
 import '../models/corner_challenge.dart';
+import '../models/scene_score.dart';
 import '../models/pilgrim_medal_models.dart';
 import '../models/room_plan.dart';
 import '../models/room_week.dart';
 import '../models/study_room.dart';
 import '../models/companion_invite.dart';
+import '../models/steps_rules.g.dart';
 import '../models/walk_companion.dart';
 import '../services/backend_service.dart';
+import '../services/fornalha_service.dart';
 import '../services/invite_link_service.dart';
 import '../services/subscription_service.dart';
 import '../services/medal_engagement_service.dart';
@@ -46,11 +49,13 @@ import '../widgets/act_feel.dart';
 import '../widgets/anan_speech.dart';
 import '../widgets/corner_board.dart';
 import '../widgets/corner_pick_sheet.dart';
-import '../widgets/corner_home_card.dart' show RaceDashes;
+import '../widgets/app_segmented_tabs.dart';
 import '../widgets/juntos_chrome.dart';
 import '../widgets/medal_art.dart';
 import '../widgets/juntos_inbox.dart';
 import '../widgets/juntos_invite_sheet.dart';
+import '../widgets/juntos_intro.dart';
+import '../services/intro_prefs.dart';
 import '../widgets/caravan_goal_card.dart';
 import '../widgets/postcard.dart' show SceneArtImage, showPostcardReveal;
 import '../widgets/caravan_pilgrim_sheet.dart';
@@ -61,6 +66,7 @@ import '../widgets/room_plan_cards.dart';
 import '../widgets/room_plan_editor.dart';
 import '../widgets/cinematic_icon.dart';
 import '../widgets/companion_call_sheet.dart';
+import '../widgets/companion_cord.dart';
 import '../widgets/companion_formed_sheet.dart';
 import '../widgets/companion_invite_confirm_sheet.dart';
 import '../widgets/companion_nudge_sheet.dart';
@@ -77,7 +83,6 @@ import '../widgets/user_avatar.dart';
 import '../widgets/user_moderation_sheet.dart';
 import '../models/recognition.dart';
 import '../widgets/recognition_actions.dart';
-import '../widgets/relic_panel.dart';
 import '../widgets/room_roster.dart';
 import '../widgets/room_panels.dart';
 import 'bible_reader_screen.dart';
@@ -220,6 +225,39 @@ class _LeagueScreenState extends State<LeagueScreen>
 
   bool _pitchOpen = false;
 
+  /// Apresentação de primeira visita aberta (ou sendo decidida).
+  bool _introOpen = false;
+
+  /// Primeira visita à aba [kind] nesta abertura do app: abre a
+  /// apresentação em tela cheia (até a pessoa marcar "Não mostrar de novo").
+  /// Não disputa a tela com convite chegando, folha de convite ou postal.
+  Future<void> _maybeShowIntro(JuntosIntroKind kind) async {
+    if (!mounted || !widget.active || _introOpen) return;
+    if (_handlingInvite || _pitchOpen) return;
+    final links = InviteDeepLinkService.instance;
+    if (links.pendingCompanionCode != null || links.pendingRoomCode != null) {
+      return;
+    }
+    if (!IntroPrefs.claimSession(kind.intro)) return;
+    _introOpen = true;
+    try {
+      if (await IntroPrefs.dismissed(kind.intro)) return;
+      if (!mounted || !widget.active) {
+        IntroPrefs.releaseSession(kind.intro);
+        return;
+      }
+      if (!(ModalRoute.of(context)?.isCurrent ?? true)) {
+        IntroPrefs.releaseSession(
+          kind.intro,
+        ); // algo por cima: tenta na próxima
+        return;
+      }
+      await showJuntosIntro(context, kind);
+    } finally {
+      _introOpen = false;
+    }
+  }
+
   /// Depois de carregar: primeiro o postal do mês que fechou (se houver),
   /// senão o convite.
   Future<void> _afterSettle() async {
@@ -236,6 +274,7 @@ class _LeagueScreenState extends State<LeagueScreen>
   /// revelação do postal (sem prazo). `true` quando revelou.
   Future<bool> _maybeRevealLastMonth() async {
     if (!mounted || !widget.active || _tab != _tabCaravana) return false;
+    if (_introOpen) return false;
     if (GuestGate.isGuest(context)) return false;
     final progress = context.read<ProgressService>();
     final backend = context.read<BackendService>();
@@ -285,6 +324,7 @@ class _LeagueScreenState extends State<LeagueScreen>
   /// e sem outra tela por cima.
   Future<void> _maybeInvitePitch() async {
     if (!mounted || !widget.active || _handlingInvite || _pitchOpen) return;
+    if (_introOpen) return;
     if (GuestGate.isGuest(context)) return;
     final links = InviteDeepLinkService.instance;
     if (links.pendingCompanionCode != null || links.pendingRoomCode != null) {
@@ -571,12 +611,10 @@ class _LeagueScreenState extends State<LeagueScreen>
           .syncPresence(progress)
           .timeout(const Duration(seconds: 10));
       if (!mounted) return;
-      if (result.weekTogetherBonusGranted) {
+      if (result.cord case final cord?) {
         showAppToastFor(
           context,
-          message: context.l10n.juntosWeekTogetherBonus(
-            WalkCompanion.weekTogetherBonusSteps,
-          ),
+          message: cordPayoutMessage(context, cord),
           glyph: CinematicGlyph.people,
         );
       }
@@ -657,6 +695,18 @@ class _LeagueScreenState extends State<LeagueScreen>
       _tabCaravana => 2,
       _ => 3,
     };
+    // Primeira visita à aba visível: a apresentação dela.
+    if (widget.active) {
+      final introKind = switch (tabIndex) {
+        0 => JuntosIntroKind.companion,
+        1 => JuntosIntroKind.challenge,
+        2 => JuntosIntroKind.caravan,
+        _ => JuntosIntroKind.groups,
+      };
+      WidgetsBinding.instance.addPostFrameCallback(
+        (_) => _maybeShowIntro(introKind),
+      );
+    }
     final alerts = [
       companionOn && (companionNudge != null || companionInvites),
       challengeOn && cornerFace != null,
@@ -972,24 +1022,33 @@ class _LeagueScreenState extends State<LeagueScreen>
     );
     // Sem desafio aberto na semana: o palco convida, como na Companhia —
     // o placar e o histórico (se houver) ficam abaixo.
-    final desafioEmpty =
-        backend.isActive &&
-        !(corners.loading && corners.mine.isEmpty) &&
-        CornerScoreboard.of(corners.mine, backend.uid ?? '').open.isEmpty;
+    final desafioReady =
+        backend.isActive && !(corners.loading && corners.mine.isEmpty);
+    final desafioOpen = desafioReady
+        ? CornerScoreboard.of(corners.mine, backend.uid ?? '').open
+        : const <CornerChallenge>[];
+    final desafioEmpty = desafioReady && desafioOpen.isEmpty;
 
     Widget? stageBody;
-    if (pane == 0 && companions.isLoaded && companions.companions.isEmpty) {
+    // Com companhia ou convite aberto, o palco "Quem caminha com você?"
+    // continua no topo, só sem os botões (as ações moram no card abaixo).
+    if (pane == 0 && companions.isLoaded) {
       stageBody = _CompanionEmptyStage(
         me: me,
+        showActions: companions.companions.isEmpty,
         loading: companions.loading,
         onInvite: () => _createCompanion(context),
         onCall: () => _createAndCallCompanion(context),
         onJoin: () => _joinCompanion(context),
       );
     } else if (pane == 1) {
-      if (desafioEmpty) {
+      // Com desafio aberto, o palco "Quem você encara?" continua no topo;
+      // só os cards por tipo somem (um desafio por vez).
+      if (desafioReady) {
         stageBody = _DesafioEmptyStage(
           me: me,
+          showKinds: desafioEmpty,
+          open: desafioOpen.firstOrNull,
           onPick: (kind) => _openCornerPick(context, kind: kind),
         );
       }
@@ -1003,7 +1062,7 @@ class _LeagueScreenState extends State<LeagueScreen>
     ];
 
     if (pane == 1) {
-      list.addAll(_desafioPane(context, pickInStage: desafioEmpty));
+      list.addAll(_desafioPane(context, pickInStage: desafioReady));
       return list;
     }
 
@@ -1189,7 +1248,7 @@ class _LeagueScreenState extends State<LeagueScreen>
         onOpenMission: widget.onOpenMission ?? (_) {},
         onOpenCaravana: () => setState(() => _tab = _tabCaravana),
       ),
-      // Vazio: a ação já mora no palco acima.
+      // Com o palco acima, a ação mora nele (ou o desafio aberto trava).
       if (!pickInStage) ...[
         const SizedBox(height: AppSpace.md),
         CopperCta(
@@ -1368,7 +1427,9 @@ class _LeagueScreenState extends State<LeagueScreen>
       return;
     }
     await Clipboard.setData(
-      ClipboardData(text: InviteDeepLinkService.companionUri(created.code)),
+      ClipboardData(
+        text: InviteDeepLinkService.companionHttpsUrl(created.code),
+      ),
     );
     if (!context.mounted) return;
     await showInviteQrSheet(
@@ -2895,13 +2956,9 @@ class _SegmentTabs extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     // Quatro abas: a ativa cresce com o nome, as outras ficam no ícone.
-    return AppSegmentedTabs(
+    return AppSegmentedTabs.bar(
       index: index,
       onChanged: onChanged,
-      // Tinta do lugar: mesma cor da aba Juntos na barra.
-      accent: Appearance.of(context).place,
-      fill: Appearance.of(context).cardFill,
-      compact: true,
       items: [
         (
           label: context.l10n.juntosTabCompanion,
@@ -3250,6 +3307,7 @@ typedef _Me = ({
 /// retratos nem fio (o Anan aparece só no carregando).
 class _CompanionEmptyStage extends StatelessWidget {
   final _Me me;
+  final bool showActions;
   final bool loading;
   final VoidCallback onInvite;
   final VoidCallback onCall;
@@ -3257,6 +3315,7 @@ class _CompanionEmptyStage extends StatelessWidget {
 
   const _CompanionEmptyStage({
     required this.me,
+    this.showActions = true,
     required this.loading,
     required this.onInvite,
     required this.onCall,
@@ -3270,41 +3329,60 @@ class _CompanionEmptyStage extends StatelessWidget {
       accent: AppRoles.presence,
       sceneSlug: me.cover,
       title: l10n.juntosCompanionExplainerTitle,
-      body: l10n.juntosCompanionExplainerBody(
-        WalkCompanion.weekTogetherBonusSteps,
-        ProgressService.referralFirstMissionBonus,
-      ),
+      body: l10n.juntosCompanionExplainerRule,
+      // Recompensas nos cartões (passos sempre à vista): cordão, primeira
+      // cena de quem você chamar e o mês de Plus se a pessoa assinar.
       middle: StageSteps(
         steps: [
-          (CinematicGlyph.path, l10n.juntosCompanionStep1, AppRoles.presence),
-          (CinematicGlyph.flame, l10n.juntosCompanionStep2, AppRoles.streak),
           (
-            CinematicGlyph.rise,
-            l10n.juntosCompanionStep3(WalkCompanion.weekTogetherBonusSteps),
+            CinematicGlyph.chain,
+            l10n.juntosCompanionTileCordTitle,
+            AppRoles.presence,
+          ),
+          (
+            CinematicGlyph.book,
+            l10n.juntosCompanionTileSceneTitle,
+            // Tom das Cenas (o mesmo do card Cenas no Desafio): três
+            // cartões, três cores, como a fileira do Desafio.
+            AppRoles.navTrails,
+          ),
+          (
+            CinematicGlyph.gift,
+            l10n.juntosCompanionTilePlusTitle,
             AppRoles.reward,
           ),
         ],
+        details: [
+          l10n.juntosCompanionTileCordDetail(StepsRules.companionCordDayReward),
+          l10n.juntosCompanionTileSceneDetail(
+            ProgressService.referralFirstMissionBonus,
+          ),
+          l10n.juntosCompanionTilePlusDetail,
+        ],
       ),
-      loading: loading,
+      // O carregando só no lugar dos botões; sem eles, o card abaixo avisa.
+      loading: loading && showActions,
       actions: [
-        CopperCta(
-          label: l10n.juntosInviteCompanion,
-          onTap: onInvite,
-          leading: CinematicGlyph.people,
-          trailing: null,
-        ),
-        GhostCta(
-          label: l10n.juntosCallFromCaravan,
-          leading: CinematicGlyph.podium,
-          expanded: true,
-          onTap: onCall,
-        ),
-        GhostCta(
-          label: l10n.juntosHaveCode,
-          leading: CinematicGlyph.qr,
-          expanded: true,
-          onTap: onJoin,
-        ),
+        if (showActions) ...[
+          CopperCta(
+            label: l10n.juntosInviteCompanion,
+            onTap: onInvite,
+            leading: CinematicGlyph.people,
+            trailing: null,
+          ),
+          GhostCta(
+            label: l10n.juntosCallFromCaravan,
+            leading: CinematicGlyph.podium,
+            expanded: true,
+            onTap: onCall,
+          ),
+          GhostCta(
+            label: l10n.juntosHaveCode,
+            leading: CinematicGlyph.qr,
+            expanded: true,
+            onTap: onJoin,
+          ),
+        ],
       ],
     );
   }
@@ -3313,13 +3391,24 @@ class _CompanionEmptyStage extends StatelessWidget {
 /// Sem desafio: o mesmo palco, só o convite — sem retratos nem bandeira.
 class _DesafioEmptyStage extends StatelessWidget {
   final _Me me;
+  final bool showKinds;
+
+  /// Desafio aberto: os passos do palco falam da regra desse tipo e do
+  /// máximo de passos que ele paga.
+  final CornerChallenge? open;
   final ValueChanged<CornerKind> onPick;
 
-  const _DesafioEmptyStage({required this.me, required this.onPick});
+  const _DesafioEmptyStage({
+    required this.me,
+    required this.onPick,
+    this.showKinds = true,
+    this.open,
+  });
 
   @override
   Widget build(BuildContext context) {
     final l10n = context.l10n;
+    final doubleLeft = context.watch<ProgressService>().cornerDoubleLeft();
     // Palco igual ao da Companhia; abaixo, um card por tipo com o botão.
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -3329,67 +3418,148 @@ class _DesafioEmptyStage extends StatelessWidget {
           sceneSlug: me.cover,
           title: l10n.juntosChallengePickTitle,
           body: l10n.juntosChallengePickBody,
-          middle: StageSteps(
-            marks: const [
-              SizedBox.square(
-                dimension: 16,
-                child: FittedBox(child: _CrossedSwords(color: Colors.white)),
-              ),
-              null,
-              null,
-            ],
-            steps: [
-              (
-                AppGlyphs.desafio,
-                l10n.juntosChallengeStepOne,
-                AppRoles.presence,
-              ),
-              (
-                CinematicGlyph.calendar,
-                l10n.juntosChallengeStepTwo,
-                AppRoles.risk,
-              ),
-              (
-                CinematicGlyph.crown,
-                l10n.juntosChallengeStepThree,
-                AppRoles.reward,
-              ),
-            ],
-          ),
+          middle: switch (open?.kind) {
+            CornerKind.fornalha => StageSteps(
+              steps: [
+                (
+                  CinematicGlyph.flame,
+                  l10n.juntosChallengeFornalhaStepOne,
+                  AppRoles.streak,
+                ),
+                (
+                  CinematicGlyph.crown,
+                  l10n.juntosChallengeFornalhaStepTwoTitle,
+                  AppRoles.reward,
+                ),
+                (
+                  CinematicGlyph.demote,
+                  l10n.juntosChallengeFornalhaStepThree,
+                  AppRoles.risk,
+                ),
+              ],
+              details: [
+                l10n.juntosChallengeFornalhaStepOneDetail,
+                l10n.juntosChallengeFornalhaStepTwo(
+                  _fornalhaMaxWin(open!.fornalhaDay),
+                ),
+                l10n.juntosChallengeFornalhaStepThreeDetail,
+              ],
+            ),
+            CornerKind.scenes => StageSteps(
+              steps: [
+                (
+                  CinematicGlyph.path,
+                  l10n.juntosChallengeScenesStepOne,
+                  AppRoles.navTrails,
+                ),
+                (
+                  CinematicGlyph.calendar,
+                  l10n.juntosChallengeScenesStepTwo,
+                  AppRoles.risk,
+                ),
+                (
+                  CinematicGlyph.crown,
+                  l10n.juntosChallengeScenesStepThreeTitle,
+                  AppRoles.reward,
+                ),
+              ],
+              details: [
+                l10n.juntosChallengeScenesStepOneDetail,
+                l10n.juntosChallengeScenesStepTwoDetail,
+                doubleLeft
+                    ? l10n.juntosChallengeScenesStepThree(
+                        SceneScore.maxSteps(
+                          SceneScore.sceneQuestions,
+                          open!.mode,
+                        ),
+                      )
+                    : l10n.juntosChallengeScenesStepThreeUsed(
+                        cornerArrivalBonusSteps,
+                      ),
+              ],
+            ),
+            null => StageSteps(
+              marks: const [
+                SizedBox.square(
+                  dimension: 16,
+                  child: FittedBox(child: _CrossedSwords(color: Colors.white)),
+                ),
+                null,
+                null,
+              ],
+              steps: [
+                (
+                  AppGlyphs.desafio,
+                  l10n.juntosChallengeStepOne,
+                  AppRoles.presence,
+                ),
+                (
+                  CinematicGlyph.calendar,
+                  l10n.juntosChallengeStepTwo,
+                  AppRoles.risk,
+                ),
+                (
+                  CinematicGlyph.crown,
+                  l10n.juntosChallengeStepThree,
+                  AppRoles.reward,
+                ),
+              ],
+              // Como na Companhia: título curto e o detalhe embaixo.
+              details: [
+                l10n.juntosChallengeStepOneDetail,
+                l10n.juntosChallengeStepTwoDetail,
+                l10n.juntosChallengeStepThreeDetail,
+              ],
+            ),
+          },
         ),
-        const SizedBox(height: AppSpace.md),
-        _DesafioKindPanel(
-          glyph: CinematicGlyph.path,
-          tone: AppRoles.navTrails,
-          title: CornerCopy.kindScenes,
-          body: l10n.juntosChallengeScenesCardBody(cornerArrivalBonusSteps),
-          art: 'assets/art/scene_daniel-palacio-01-proposito-no-coracao.jpg',
-          onTap: () => onPick(CornerKind.scenes),
-          cta: CopperCta(
-            label: l10n.juntosChallengeCtaScenes,
-            leading: CinematicGlyph.path,
-            trailing: null,
+        if (showKinds) ...[
+          const SizedBox(height: AppSpace.md),
+          _DesafioKindPanel(
+            glyph: CinematicGlyph.path,
+            tone: AppRoles.navTrails,
+            title: CornerCopy.kindScenes,
+            body: CornerCopy.scenesCardBody(doubleLeft: doubleLeft),
+            art: 'assets/art/scene_daniel-palacio-01-proposito-no-coracao.jpg',
             onTap: () => onPick(CornerKind.scenes),
+            cta: CopperCta(
+              label: l10n.juntosChallengeCtaScenes,
+              leading: CinematicGlyph.path,
+              trailing: null,
+              onTap: () => onPick(CornerKind.scenes),
+            ),
           ),
-        ),
-        const SizedBox(height: AppSpace.md),
-        _DesafioKindPanel(
-          glyph: CinematicGlyph.flame,
-          tone: AppRoles.risk,
-          title: CornerCopy.kindFornalha,
-          body: l10n.juntosChallengeFornalhaCardBody(cornerFornalhaTieSteps),
-          art: 'assets/art/scene_daniel-palacio-02-a-fornalha.jpg',
-          onTap: () => onPick(CornerKind.fornalha),
-          cta: GhostCta(
-            label: l10n.juntosChallengeCtaFornalha,
-            leading: CinematicGlyph.flame,
-            expanded: true,
+          const SizedBox(height: AppSpace.md),
+          _DesafioKindPanel(
+            glyph: CinematicGlyph.flame,
+            tone: AppRoles.risk,
+            title: CornerCopy.kindFornalha,
+            body: l10n.juntosChallengeFornalhaCardBody,
+            art: 'assets/art/scene_daniel-palacio-02-a-fornalha.jpg',
             onTap: () => onPick(CornerKind.fornalha),
+            cta: GhostCta(
+              label: l10n.juntosChallengeCtaFornalha,
+              leading: CinematicGlyph.flame,
+              expanded: true,
+              onTap: () => onPick(CornerKind.fornalha),
+            ),
           ),
-        ),
+        ],
       ],
     );
   }
+}
+
+/// Teto do que a Fornalha do desafio paga a quem vence: todos os acertos
+/// do dia, dobrados (domingo: 7 perguntas a 20; nos outros, 3 a 10).
+/// Mesma conta de [CornerChallenge.fornalhaStake].
+int _fornalhaMaxWin(String? day) {
+  final sunday =
+      day != null &&
+      DateTime.parse('${day}T12:00:00Z').weekday == DateTime.sunday;
+  return sunday
+      ? FornalhaWeek.sundayQuestions * FornalhaWeek.sundayStepsPerCorrect
+      : FornalhaWeek.weekdayQuestions * FornalhaWeek.stepsPerCorrect;
 }
 
 /// Card de um modo do Desafio: pintura do lugar à direita, que some na
@@ -3644,12 +3814,15 @@ class _RoomsEmptyState extends StatelessWidget {
             l10n.juntosRoomBenefitList,
             AppRoles.presence,
           ),
-          (CinematicGlyph.bell, l10n.juntosRoomBenefitWave, AppRoles.lamp),
+          // Como na Companhia: a recompensa à vista, em ouro.
+          (CinematicGlyph.gift, l10n.juntosRoomBenefitChest, AppRoles.reward),
         ],
         details: [
           l10n.juntosRoomBenefitStudyDetail,
           l10n.juntosRoomBenefitListDetail,
-          l10n.juntosRoomBenefitWaveDetail,
+          l10n.juntosRoomBenefitChestDetail(
+            RemoteConfigService.instance.roomChestBonusSteps,
+          ),
         ],
       ),
       loading: loading,
@@ -4272,7 +4445,6 @@ class _LeaderboardBoard extends StatelessWidget {
 
     return ProfilePanel(
       accent: AppRoles.navTogether,
-      flat: true,
       padding: const EdgeInsets.fromLTRB(6, 12, 6, 8),
       child: Column(children: children),
     );
@@ -5353,7 +5525,8 @@ class _CompanionCard extends StatelessWidget {
               const SizedBox(height: AppSpace.md),
               _CompanionWeekStrip(companion: companion),
               const SizedBox(height: AppSpace.lg),
-              _CompanionMilestonesBlock(companion: companion),
+              // O cordão: cresce a cada dia juntos (passos sempre à vista).
+              CompanionCordBlock(companion: companion, showCord: false),
             ],
           ),
         ),
@@ -5450,79 +5623,90 @@ class _CompanionRace extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final c = companion;
-    final mine = context.select((ProgressService p) => p.playDates);
+    final a = Appearance.of(context);
     final now = DateTime.now();
-    final todayIdx = now.weekday - 1;
-    final monday = DateTime(
-      now.year,
-      now.month,
-      now.day,
-    ).subtract(Duration(days: todayIdx));
-    var meDays = 0;
-    var themDays = 0;
-    for (var i = 0; i <= todayIdx; i++) {
-      final day = c.presenceOn(
-        monday.add(Duration(days: i)),
-        now: now,
-        alsoMine: mine,
-      );
-      // Hoje vem do estado ao vivo (o mapa da semana pode atrasar um sync).
-      if (day.me || (i == todayIdx && c.iWalkedToday)) meDays++;
-      if (day.them || (i == todayIdx && c.theyWalkedToday)) themDays++;
-    }
+    final days = c.cordDays(now);
+    // Centro do retrato (halo = retrato + anel de 1.6 de cada lado).
+    const ring = AppMetrics.avatarLg * 2 + 3.2;
+    const cordHeight = 40.0;
 
-    return Row(
-      crossAxisAlignment: CrossAxisAlignment.start,
+    // O cordão vai de um retrato ao outro, por trás dos dois e do Anan.
+    return Stack(
       children: [
-        _BondMember(
-          name: myName,
-          walked: c.iWalkedToday,
-          highlight: c.waitingOnMe,
-          isUser: true,
-          photoUrl: myPhoto,
-          seed: mySeed,
-          style: myStyle,
-        ),
-        Expanded(
-          child: SizedBox(
-            height: 68,
-            child: Stack(
-              alignment: Alignment.center,
-              children: [
-                Positioned.fill(
-                  child: Center(
-                    child: RaceDashes(
-                      left: meDays,
-                      right: themDays,
-                      leftTone: AppRoles.presence,
-                      rightTone: AppRoles.presence,
-                    ),
-                  ),
-                ),
-                // O Anan no meio da dupla: comemora quando os dois foram,
-                // sorri com um já no caminho, entristece com o outro sumido.
-                CloudMascot(
-                  face: c.bothWalkedToday
-                      ? CloudFace.sucesso
-                      : c.theyAreDusty
-                      ? CloudFace.triste
-                      : (c.iWalkedToday || c.theyWalkedToday)
-                      ? CloudFace.feliz
-                      : CloudFace.carregando,
-                  size: 64,
-                ),
-              ],
-            ),
+        Positioned(
+          left: _BondMember.width / 2,
+          right: _BondMember.width / 2,
+          top: ring / 2 - cordHeight / 2,
+          height: cordHeight,
+          child: CompanionCordView(
+            days: days,
+            state: c.cordState(now),
+            meToday: c.iWalkedToday,
+            themToday: c.theyWalkedToday,
+            height: cordHeight,
           ),
         ),
-        _BondMember(
-          name: c.displayName.isEmpty
-              ? context.l10n.juntosCompanionFallback
-              : c.partnerFirstName,
-          walked: c.theyWalkedToday,
-          highlight: c.waitingOnThem,
-          dusty: c.theyAreDusty,
-          seed: c.displayName,
+        Row(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            _BondMember(
+              name: myName,
+              walked: c.iWalkedToday,
+              highlight: c.waitingOnMe,
+              isUser: true,
+              photoUrl: myPhoto,
+              seed: mySeed,
+              style: myStyle,
+            ),
+            // O Anan no meio do cordão e os dias logo abaixo.
+            Expanded(
+              child: Column(
+                children: [
+                  SizedBox(
+                    height: ring,
+                    child: Stack(
+                      alignment: Alignment.center,
+                      clipBehavior: Clip.none,
+                      children: [
+                        // O Anan no meio da dupla: comemora quando os dois foram,
+                        // sorri com um já no caminho, entristece com o outro sumido.
+                        CloudMascot(
+                          face: c.bothWalkedToday
+                              ? CloudFace.sucesso
+                              : c.theyAreDusty
+                              ? CloudFace.triste
+                              : (c.iWalkedToday || c.theyWalkedToday)
+                              ? CloudFace.feliz
+                              : CloudFace.carregando,
+                          size: 64,
+                        ),
+                      ],
+                    ),
+                  ),
+                  const SizedBox(height: 4),
+                  ExcludeSemantics(
+                    child: Text(
+                      '$days',
+                      textAlign: TextAlign.center,
+                      style: AppTypography.title(
+                        size: 26,
+                        color: days > 0 ? a.text : a.textFaint,
+                      ),
+                    ),
+                  ),
+                ],
+              ),
+            ),
+            _BondMember(
+              name: c.displayName.isEmpty
+                  ? context.l10n.juntosCompanionFallback
+                  : c.partnerFirstName,
+              walked: c.theyWalkedToday,
+              highlight: c.waitingOnThem,
+              dusty: c.theyAreDusty,
+              seed: c.displayName,
+            ),
+          ],
         ),
       ],
     );
@@ -5690,19 +5874,6 @@ class _OpenInviteStage extends StatelessWidget {
                       ),
                 textAlign: TextAlign.center,
                 style: AppTypography.title(size: 16, color: a.text),
-              ),
-              const SizedBox(height: AppSpace.sm),
-              Text(
-                context.l10n.juntosInviteReferralHint(
-                  ProgressService.referralFirstMissionBonus,
-                ),
-                textAlign: TextAlign.center,
-                style: AppTypography.body(
-                  size: 13,
-                  height: 1.35,
-                  weight: FontWeight.w700,
-                  color: AppRoles.reward,
-                ),
               ),
             ],
           ),
@@ -5887,63 +6058,6 @@ class _CompanionWeekStrip extends StatelessWidget {
             ),
           ],
         ),
-        const SizedBox(height: 14),
-        _WeekBonusLine(
-          together: together,
-          bothToday: companion.bothWalkedToday,
-          todayIdx: todayIdx,
-        ),
-      ],
-    );
-  }
-}
-
-/// O que a semana juntos rende: 7 dias juntos = passos no domingo.
-class _WeekBonusLine extends StatelessWidget {
-  final int together;
-  final bool bothToday;
-  final int todayIdx; // seg=0
-
-  const _WeekBonusLine({
-    required this.together,
-    required this.bothToday,
-    required this.todayIdx,
-  });
-
-  @override
-  Widget build(BuildContext context) {
-    final l10n = context.l10n;
-    const steps = WalkCompanion.weekTogetherBonusSteps;
-    // Dia passado sem os dois: a semana não chega mais a 7.
-    final pastTogether = together - (bothToday ? 1 : 0);
-    final (text, tone) = together >= 7
-        ? (l10n.juntosWeekBonusDone(steps), AppRoles.success)
-        : pastTogether < todayIdx
-        ? (
-            l10n.juntosWeekBonusBroken(steps),
-            Appearance.of(context).textSecondary,
-          )
-        : (l10n.juntosWeekBonusLeft(7 - together, steps), AppRoles.reward);
-    return Row(
-      children: [
-        CinematicIcon(
-          glyph: CinematicGlyph.rise,
-          size: AppMetrics.iconSm,
-          accent: tone,
-          framed: false,
-        ),
-        const SizedBox(width: AppSpace.sm),
-        Expanded(
-          child: Text(
-            text,
-            style: AppTypography.body(
-              size: 13,
-              height: 1.35,
-              weight: FontWeight.w700,
-              color: tone,
-            ),
-          ),
-        ),
       ],
     );
   }
@@ -5991,63 +6105,6 @@ class _WeekLegend extends StatelessWidget {
           ),
         ),
       ],
-    );
-  }
-}
-
-class _CompanionMilestonesBlock extends StatelessWidget {
-  final WalkCompanion companion;
-
-  const _CompanionMilestonesBlock({required this.companion});
-
-  @override
-  Widget build(BuildContext context) {
-    final a = Appearance.of(context);
-    final shared = companion.sharedDays;
-    final next = companion.nextMilestone;
-    final marks = WalkCompanion.milestones;
-    final l10n = context.l10n;
-    final caption = shared == 0
-        ? l10n.juntosFirstMilestone(next)
-        : shared >= marks.last
-        ? l10n.juntosNextMilestone(next)
-        : l10n.juntosMilestoneLeft(next - shared, next);
-
-    // Mesmo idioma do próximo marco da sequência no perfil: frase + barra.
-    return Semantics(
-      label: '$caption · $shared/$next',
-      excludeSemantics: true,
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: [
-          Row(
-            children: [
-              Expanded(
-                child: Text(
-                  caption,
-                  style: AppTypography.body(
-                    size: 13,
-                    weight: FontWeight.w800,
-                    color: a.text,
-                  ),
-                ),
-              ),
-              Text(
-                '$shared/$next',
-                style: AppTypography.label(
-                  size: 11,
-                  color: shared > 0 ? AppRoles.presence : a.textFaint,
-                ),
-              ),
-            ],
-          ),
-          const SizedBox(height: 8),
-          RelicProgress(
-            value: companion.milestoneProgress,
-            accent: AppRoles.presence,
-          ),
-        ],
-      ),
     );
   }
 }

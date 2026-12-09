@@ -515,6 +515,11 @@ class FornalhaWeek {
   /// Pergunta de fogo: passos por 1× do multiplicador.
   static const fireStepsPerX = StepsRules.fornalhaFireStepsPerX;
 
+  /// Perguntas do dia: segunda a sábado e domingo (com a de fogo). Mesmos
+  /// números de `WEEKDAY_QUESTIONS`/`SUNDAY_QUESTIONS` em functions/fornalha.js.
+  static const weekdayQuestions = 3;
+  static const sundayQuestions = 7;
+
   /// Domingo: perguntas comuns antes da de fogo; acertos que acendem.
   static const sundayPlain = 6;
   static const sundayMin = 4;

@@ -330,28 +330,28 @@ class _CaravanGoalCardState extends State<CaravanGoalCard> {
       right: 0,
       bottom: 0,
       width: 230,
-      child: ShaderMask(
-        shaderCallback: (r) => const LinearGradient(
-          begin: Alignment.centerRight,
-          end: Alignment.centerLeft,
-          colors: [Colors.white, Colors.transparent],
-          stops: [0.2, 1],
-        ).createShader(r),
-        blendMode: BlendMode.dstIn,
-        child: Opacity(
-          opacity: 0.55,
-          child: ImageFiltered(
-            imageFilter: ui.ImageFilter.blur(
-              sigmaX: claimed ? 0 : 6 * (1 - reveal),
-              sigmaY: claimed ? 0 : 6 * (1 - reveal),
-              tileMode: TileMode.decal,
-            ),
-            child: Image.asset(
-              CaravanPostcards.artOf(month),
-              fit: BoxFit.cover,
-              alignment: Alignment.topRight,
-              cacheWidth: 480,
-            ),
+      // Blur goes outside the mask: blurring first and masking after left
+      // a hard seam at the art's left edge (the blur's halo spilled past
+      // the mask's bounds). The 0.55 opacity lives in the gradient.
+      child: ImageFiltered(
+        imageFilter: ui.ImageFilter.blur(
+          sigmaX: claimed ? 0 : 6 * (1 - reveal),
+          sigmaY: claimed ? 0 : 6 * (1 - reveal),
+          tileMode: TileMode.decal,
+        ),
+        child: ShaderMask(
+          shaderCallback: (r) => const LinearGradient(
+            begin: Alignment.centerRight,
+            end: Alignment.centerLeft,
+            colors: [Color(0x8CFFFFFF), Color(0x00FFFFFF)],
+            stops: [0.2, 1],
+          ).createShader(r),
+          blendMode: BlendMode.dstIn,
+          child: Image.asset(
+            CaravanPostcards.artOf(month),
+            fit: BoxFit.cover,
+            alignment: Alignment.topRight,
+            cacheWidth: 480,
           ),
         ),
       ),

@@ -50,6 +50,11 @@ class AnalyticsService {
 
   Future<void> logAppOpen() => _log('app_open');
 
+  /// Primeira abertura de um app instalado por convite (Install Referrer,
+  /// só Android). [via]: companhia · link · passe.
+  Future<void> logInviteInstall(String via) =>
+      _log('invite_install', {'via': via});
+
   /// Pulso de retenção (D1/D7) — toda abertura, com ou sem conta.
   Future<void> logRetentionPulse({
     required int daysSinceFirstOpen,

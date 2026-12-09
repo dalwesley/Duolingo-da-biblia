@@ -37,5 +37,119 @@
     "placeholders": {
       "count": "int"
     }
+  },
+  "medalTrackInviteTitle": {
+    "pt": "Convite",
+    "en": "Invites",
+    "es": "Invitación"
+  },
+  "medalTrackInviteSubtitle": {
+    "pt": "Gente nova que chegou pelo seu convite",
+    "en": "New people who came through your invite",
+    "es": "Gente nueva que llegó por tu invitación"
+  },
+  "medalInvite1Title": {
+    "pt": "Porta aberta",
+    "en": "Open door",
+    "es": "Puerta abierta"
+  },
+  "medalInvite10Title": {
+    "pt": "Casa cheia",
+    "en": "Full house",
+    "es": "Casa llena"
+  },
+  "medalInvite100Title": {
+    "pt": "Pescador de gente",
+    "en": "Fisher of people",
+    "es": "Pescador de personas"
+  },
+  "medalHintBringPeople": {
+    "pt": "{count, plural, =1{Traga 1 pessoa nova pelo seu convite} other{Traga {count} pessoas novas pelo seu convite}}",
+    "en": "{count, plural, =1{Bring 1 new person with your invite} other{Bring {count} new people with your invite}}",
+    "es": "{count, plural, =1{Trae 1 persona nueva con tu invitación} other{Trae {count} personas nuevas con tu invitación}}",
+    "placeholders": {
+      "count": "int"
+    }
+  },
+  "medalUnitBroughtPeople": {
+    "pt": "{count, plural, =1{1 pessoa trazida} other{{count} pessoas trazidas}}",
+    "en": "{count, plural, =1{1 person brought} other{{count} people brought}}",
+    "es": "{count, plural, =1{1 persona traída} other{{count} personas traídas}}",
+    "placeholders": {
+      "count": "int"
+    }
+  },
+  "broughtTitle": {
+    "pt": "Quem você trouxe",
+    "en": "Who you brought",
+    "es": "A quién trajiste"
+  },
+  "broughtEmpty": {
+    "pt": "Ninguém ainda. Cada pessoa nova que entrar pelo seu convite aparece aqui e conta para a medalha Convite.",
+    "en": "No one yet. Everyone new who joins through your invite shows up here and counts toward the Invites medal.",
+    "es": "Nadie todavía. Cada persona nueva que entre por tu invitación aparece aquí y cuenta para la medalla Invitación."
+  },
+  "broughtCount": {
+    "pt": "{count, plural, =1{1 pessoa nova chegou pelo seu convite} other{{count} pessoas novas chegaram pelo seu convite}}",
+    "en": "{count, plural, =1{1 new person came through your invite} other{{count} new people came through your invite}}",
+    "es": "{count, plural, =1{1 persona nueva llegó por tu invitación} other{{count} personas nuevas llegaron por tu invitación}}",
+    "placeholders": {
+      "count": "int"
+    }
+  },
+  "broughtNextMedal": {
+    "pt": "{current} de {target} para a próxima medalha Convite",
+    "en": "{current} of {target} to the next Invites medal",
+    "es": "{current} de {target} para la próxima medalla Invitación",
+    "placeholders": {
+      "current": "int",
+      "target": "int"
+    }
+  },
+  "broughtViaCompanion": {
+    "pt": "pela Companhia",
+    "en": "through Companion",
+    "es": "por la Compañía"
+  },
+  "broughtViaGroup": {
+    "pt": "pelo grupo",
+    "en": "through your group",
+    "es": "por el grupo"
+  },
+  "broughtViaGift": {
+    "pt": "pelo passe de trilha",
+    "en": "through a trail pass",
+    "es": "por el pase de ruta"
+  },
+  "broughtViaLink": {
+    "pt": "pelo seu link",
+    "en": "through your link",
+    "es": "por tu enlace"
+  },
+  "broughtPlusBadge": {
+    "pt": "Assinou",
+    "en": "Subscribed",
+    "es": "Suscrito"
+  },
+  "broughtSeeAll": {
+    "pt": "Ver todos ({count})",
+    "en": "See all ({count})",
+    "es": "Ver todos ({count})",
+    "placeholders": {
+      "count": "int"
+    }
+  },
+  "broughtMonthsEarned": {
+    "pt": "{count, plural, =1{Você já ganhou 1 mês de Peregrino+ por convites.} other{Você já ganhou {count} meses de Peregrino+ por convites.}}",
+    "en": "{count, plural, =1{You've earned 1 month of Peregrino+ from invites.} other{You've earned {count} months of Peregrino+ from invites.}}",
+    "es": "{count, plural, =1{Ya ganaste 1 mes de Peregrino+ por invitaciones.} other{Ya ganaste {count} meses de Peregrino+ por invitaciones.}}",
+    "placeholders": {
+      "count": "int"
+    }
+  },
+  "broughtInvite": {
+    "pt": "Convidar alguém",
+    "en": "Invite someone",
+    "es": "Invitar a alguien"
   }
 }

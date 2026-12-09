@@ -53,6 +53,10 @@ class AppSheetPanel extends StatelessWidget {
   /// Camada atrás do conteúdo (confete, atmosfera), recortada no raio.
   final Widget? background;
 
+  /// Conteúdo rola quando não cabe — folhas com campo de texto, que
+  /// encolhem quando o teclado sobe.
+  final bool scrollable;
+
   const AppSheetPanel({
     super.key,
     required this.child,
@@ -65,6 +69,7 @@ class AppSheetPanel extends StatelessWidget {
     ),
     this.showGrabber = true,
     this.background,
+    this.scrollable = false,
   });
 
   @override
@@ -116,7 +121,16 @@ class AppSheetPanel extends StatelessWidget {
                     const Center(child: SheetGrabber()),
                     const SizedBox(height: AppSpace.lg),
                   ],
-                  child,
+                  if (scrollable)
+                    Flexible(
+                      child: SingleChildScrollView(
+                        keyboardDismissBehavior:
+                            ScrollViewKeyboardDismissBehavior.onDrag,
+                        child: child,
+                      ),
+                    )
+                  else
+                    child,
                 ],
               ),
             ),

@@ -47,10 +47,13 @@ class WalkCompanion {
   /// Peregrino+): quem aceitar escolhe uma trilha do Plus.
   final String? giftCode;
 
-  static const milestones = [3, 7, 14, 30, 60, 100];
+  /// Mês (`YYYY-MM`) em que a dupla já usou o reatar do cordão.
+  final String? cordRepairMonth;
 
-  /// Os dois ganham na jornada só se a dupla fechar os 7 dias (seg–dom).
-  static const weekTogetherBonusSteps = StepsRules.bonusesCompanionWeek;
+  /// Dia (`YYYY-MM-DD`) que faltou e foi reatado: fica fora dos dias juntos.
+  final String? cordRepairedDay;
+
+  static const milestones = [3, 7, 14, 30, 60, 100];
 
   const WalkCompanion({
     required this.code,
@@ -74,6 +77,8 @@ class WalkCompanion {
     this.myWalkDates = const [],
     this.theirWalkDates = const [],
     this.giftCode,
+    this.cordRepairMonth,
+    this.cordRepairedDay,
   });
 
   /// Ambos caminharam hoje — a companhia está viva.
@@ -163,12 +168,61 @@ class WalkCompanion {
     if (sharedDays <= 0) return const {};
     final last = _parseYmd(lastSharedDate ?? '');
     if (last == null) return const {};
-    return {
-      for (var i = 0; i < sharedDays; i++)
-        // Calendário, não 24h: no início do horário de verão o dia tem 23h
-        // e subtrair 24h pulava um dia.
-        _dateKey(DateTime(last.year, last.month, last.day - i)),
-    };
+    final keys = <String>{};
+    // Calendário, não 24h: no início do horário de verão o dia tem 23h e
+    // subtrair 24h pulava um dia. O dia reatado não foi junto: pula.
+    for (
+      var back = 0;
+      keys.length < sharedDays && back < sharedDays + 2;
+      back++
+    ) {
+      final key = _dateKey(DateTime(last.year, last.month, last.day - back));
+      if (key == cordRepairedDay) continue;
+      keys.add(key);
+    }
+    return keys;
+  }
+
+  // ---- Cordão (Ec 4:12) ---------------------------------------------------
+
+  /// Estado do cordão agora (veja [CordState]).
+  CordState cordState([DateTime? now]) {
+    if (awaitingPartner || sharedDays <= 0) return CordState.none;
+    final clock = now ?? DateTime.now();
+    final day = DateTime(clock.year, clock.month, clock.day);
+    final last = lastSharedDate ?? '';
+    if (last == _dateKey(day) || bothWalkedToday) return CordState.firm;
+    if (last == _dateKey(DateTime(day.year, day.month, day.day - 1))) {
+      return clock.hour >= CompanionCord.frayHour
+          ? CordState.fraying
+          : CordState.waiting;
+    }
+    if (last == _dateKey(DateTime(day.year, day.month, day.day - 2)) &&
+        cordRepairAvailable(clock)) {
+      return CordState.repairable;
+    }
+    return CordState.broken;
+  }
+
+  /// O reatar do mês ainda está livre.
+  bool cordRepairAvailable([DateTime? now]) {
+    final clock = now ?? DateTime.now();
+    return cordRepairMonth != CompanionCord.monthKey(clock);
+  }
+
+  /// Dias do cordão que valem agora (0 se arrebentou de vez).
+  int cordDays([DateTime? now]) => switch (cordState(now)) {
+    CordState.none || CordState.broken => 0,
+    _ => sharedDays,
+  };
+
+  /// Passos de hoje para cada um: o que já rendeu (cordão firme) ou o que
+  /// rende se os dois fizerem a cena hoje.
+  int cordRewardToday([DateTime? now]) {
+    final state = cordState(now);
+    final day = state == CordState.firm ? sharedDays : cordDays(now) + 1;
+    return CompanionCord.dayReward(day) +
+        (state == CordState.firm ? 0 : CompanionCord.milestoneReward(day));
   }
 
   /// Dias da semana da caravana (seg–dom) em que os dois caminharam juntos.
@@ -412,4 +466,118 @@ class CompanionDelayCopy {
     required this.shareCardLine,
     required this.shareBody,
   });
+}
+
+/// Como está o cordão da dupla hoje.
+enum CordState {
+  /// Convite aberto ou nenhum dia juntos ainda.
+  none,
+
+  /// Os dois fizeram a cena hoje.
+  firm,
+
+  /// Ontem foi junto; hoje ainda falta alguém.
+  waiting,
+
+  /// Como [waiting], mas já é noite: o cordão está desfiando.
+  fraying,
+
+  /// Arrebentou ontem; se os dois fizerem a cena hoje, ele volta.
+  repairable,
+
+  /// Arrebentou: o próximo dia juntos recomeça do 1.
+  broken,
+}
+
+/// Aparência do cordão pelo tamanho.
+enum CordLook {
+  /// Começo: fio de Deus e os fios de cada um, uma fibra só.
+  twoStrands,
+
+  /// Uma semana de cordão (7 dias).
+  goldThread,
+
+  /// Cordão de ouro (30 dias).
+  goldCord,
+
+  /// Cordão de ouro com brilho (100 dias).
+  radiant,
+}
+
+/// Regras do cordão da Companhia (números em functions/steps_rules.json).
+abstract final class CompanionCord {
+  /// Depois desta hora, sem os dois, o cordão desfia.
+  static const frayHour = 20;
+
+  /// Marcos grandes que pagam passos, em ordem.
+  static const milestoneDays = [7, 30, 100, 365];
+
+  static String monthKey(DateTime d) =>
+      '${d.year.toString().padLeft(4, '0')}-${d.month.toString().padLeft(2, '0')}';
+
+  /// Passos de um dia juntos (cada um), no dia [day] do cordão. Fixo: o
+  /// que cresce com o tempo é o bônus de cada mês e os marcos.
+  static int dayReward(int day) =>
+      day <= 0 ? 0 : StepsRules.companionCordDayReward;
+
+  /// Mês do cordão em que cai o dia [day] (dias 1–30 = 1, 31–60 = 2...).
+  static int monthOf(int day) =>
+      day <= 0 ? 0 : (day - 1) ~/ StepsRules.companionCordMonthDays + 1;
+
+  /// Bônus do mês, pago no 1º dia de cada mês do cordão (dias 1, 31,
+  /// 61...): 10 no 1º mês, 20 no 2º, 30 no 3º, até o teto.
+  static int monthStartReward(int day) {
+    if (day <= 0 || (day - 1) % StepsRules.companionCordMonthDays != 0) {
+      return 0;
+    }
+    final v = StepsRules.companionCordMonthStartStep * monthOf(day);
+    return v > StepsRules.companionCordMonthStartMax
+        ? StepsRules.companionCordMonthStartMax
+        : v;
+  }
+
+  /// Prêmio do marco grande ao chegar exatamente no dia [day].
+  static int bigMilestoneReward(int day) => switch (day) {
+    7 => StepsRules.companionCordMilestone7,
+    30 => StepsRules.companionCordMilestone30,
+    100 => StepsRules.companionCordMilestone100,
+    365 => StepsRules.companionCordMilestone365,
+    _ => 0,
+  };
+
+  /// Tudo o que paga uma vez só no dia [day]: bônus do mês + marco grande.
+  static int milestoneReward(int day) =>
+      monthStartReward(day) + bigMilestoneReward(day);
+
+  /// Próximo marco pago depois de [day], ou null depois do último.
+  static int? nextMilestone(int day) {
+    for (final m in milestoneDays) {
+      if (day < m) return m;
+    }
+    return null;
+  }
+
+  static CordLook look(int days) {
+    if (days >= StepsRules.companionCordRadiantDay) return CordLook.radiant;
+    if (days >= StepsRules.companionCordGoldCordDay) return CordLook.goldCord;
+    if (days >= StepsRules.companionCordGoldThreadDay) {
+      return CordLook.goldThread;
+    }
+    return CordLook.twoStrands;
+  }
+
+  /// Passos de um pagamento: dia [day] do cordão, com os marcos que ficaram
+  /// entre o último dia pago [paidDays] (mesma dupla) e [day].
+  static ({int day, int milestone}) payout({
+    required int day,
+    required int? paidDays,
+  }) {
+    final from = paidDays != null && paidDays < day ? paidDays : day - 1;
+    var milestone = 0;
+    // Dias pulados entre dois pagamentos: bônus de mês e marcos vêm juntos.
+    for (var d = from + 1; d <= day; d++) {
+      milestone += milestoneReward(d);
+    }
+    return (day: dayReward(day), milestone: milestone);
+  }
 }

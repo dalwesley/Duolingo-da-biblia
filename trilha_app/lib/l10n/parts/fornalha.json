@@ -383,11 +383,6 @@
     "en": "6 questions and the fire question. Sunday counts double.",
     "es": "6 preguntas y la pregunta de fuego. El domingo vale doble."
   },
-  "fornalhaSundayLabel": {
-    "pt": "Cada dia aceso: +1×. Domingo vale dobro.",
-    "en": "Each lit day: +1×. Sunday counts double.",
-    "es": "Cada día encendido: +1×. El domingo vale doble."
-  },
   "fornalhaSundayLabelHot": {
     "pt": "Seu multiplicador da semana",
     "en": "Your multiplier this week",
@@ -428,66 +423,125 @@
     "en": "Hold to step into the furnace",
     "es": "Mantén para entrar al horno"
   },
-  "fornalhaStakeStepsValue": {
-    "pt": "+10",
-    "en": "+10",
-    "es": "+10"
+  "fornalhaTitleMonday": {
+    "pt": "A semana começa no fogo",
+    "en": "The week starts in the fire",
+    "es": "La semana empieza en el fuego"
   },
-  "fornalhaStakeStepsCaption": {
-    "pt": "passos por acerto",
-    "en": "steps per right answer",
-    "es": "pasos por acierto"
+  "fornalhaTitleTuesday": {
+    "pt": "O calor está subindo",
+    "en": "The heat is rising",
+    "es": "El calor está subiendo"
   },
-  "fornalhaStakeDayValue": {
-    "pt": "2 de 3",
-    "en": "2 of 3",
-    "es": "2 de 3"
+  "fornalhaTitleWednesday": {
+    "pt": "Metade do caminho até domingo",
+    "en": "Halfway to Sunday",
+    "es": "A mitad de camino al domingo"
   },
-  "fornalhaStakeDayCaption": {
-    "pt": "e o seu dia acende",
-    "en": "and your day lights up",
-    "es": "y tu día se enciende"
+  "fornalhaTitleThursday": {
+    "pt": "Mais lenha na fornalha",
+    "en": "More wood on the furnace",
+    "es": "Más leña al horno"
   },
-  "fornalhaStakeSundayValue": {
-    "pt": "7×",
-    "en": "7×",
-    "es": "7×"
+  "fornalhaTitleFriday": {
+    "pt": "O domingo já esquenta",
+    "en": "Sunday is warming up",
+    "es": "El domingo ya se calienta"
   },
-  "fornalhaStakeSundayCaption": {
-    "pt": "multiplicador máximo da semana",
-    "en": "top multiplier of the week",
-    "es": "multiplicador máximo de la semana"
+  "fornalhaTitleSaturday": {
+    "pt": "Última chance antes do domingo",
+    "en": "Last chance before Sunday",
+    "es": "Última oportunidad antes del domingo"
   },
-  "fornalhaAct2FirstDay": {
-    "pt": "Acenda o primeiro dia",
-    "en": "Light your first day",
-    "es": "Enciende tu primer día"
+  "fornalhaTitleSunday": {
+    "pt": "Dia da pergunta de fogo",
+    "en": "Fire question day",
+    "es": "Día de la pregunta de fuego"
   },
-  "fornalhaAct2Lit": {
-    "pt": "Você está em {count}×. Vamos aumentar?",
-    "en": "You're at {count}×. Turn it up?",
-    "es": "Estás en {count}×. ¿Lo subimos?",
+  "fornalhaBodyStart": {
+    "pt": "Acerte {goal} das {total} e ganhe 1× de multiplicador de domingo.",
+    "en": "Get {goal} of {total} right and earn 1× of Sunday multiplier.",
+    "es": "Acierta {goal} de {total} y gana 1× de multiplicador del domingo.",
     "placeholders": {
-      "count": "int"
+      "goal": "int",
+      "total": "int"
     }
   },
-  "fornalhaAct2Saturday": {
-    "pt": "Sábado: a última brasa antes do domingo",
-    "en": "Saturday: the last ember before Sunday",
-    "es": "Sábado: la última brasa antes del domingo"
-  },
-  "fornalhaAct2Sunday": {
-    "pt": "Aquecida a {heat}×. Encara?",
-    "en": "Heated to {heat}×. Up for it?",
-    "es": "Calentado a {heat}×. ¿Te animas?",
+  "fornalhaBodyUp": {
+    "pt": "Seu multiplicador de domingo está em {heat}×. Acerte {goal} e ele sobe para {next}×.",
+    "en": "Your Sunday multiplier is at {heat}×. Get {goal} right and it goes up to {next}×.",
+    "es": "Tu multiplicador del domingo está en {heat}×. Acierta {goal} y sube a {next}×.",
     "placeholders": {
-      "heat": "int"
+      "heat": "int",
+      "goal": "int",
+      "next": "int"
     }
   },
-  "fornalhaAct2SundayCold": {
-    "pt": "A mais quente da semana. Encara?",
-    "en": "The hottest of the week. Up for it?",
-    "es": "El más caliente de la semana. ¿Te animas?"
+  "fornalhaBodyBack": {
+    "pt": "Ontem seu multiplicador de domingo desceu para {heat}×. Acerte {goal} e ele volta a {next}×.",
+    "en": "Yesterday your Sunday multiplier dropped to {heat}×. Get {goal} right and it goes back to {next}×.",
+    "es": "Ayer tu multiplicador del domingo bajó a {heat}×. Acierta {goal} y vuelve a {next}×.",
+    "placeholders": {
+      "heat": "int",
+      "goal": "int",
+      "next": "int"
+    }
+  },
+  "fornalhaSundayBodyStart": {
+    "pt": "Você chega sem multiplicador. Acerte {goal} das {total} e ganhe 1×.",
+    "en": "You arrive with no multiplier. Get {goal} of {total} right and earn 1×.",
+    "es": "Llegas sin multiplicador. Acierta {goal} de {total} y gana 1×.",
+    "placeholders": {
+      "goal": "int",
+      "total": "int"
+    }
+  },
+  "fornalhaSundayBodyUp": {
+    "pt": "Você chega com {heat}×. Acerte {goal} das {total} e ele sobe para {next}×.",
+    "en": "You arrive at {heat}×. Get {goal} of {total} right and it goes up to {next}×.",
+    "es": "Llegas con {heat}×. Acierta {goal} de {total} y sube a {next}×.",
+    "placeholders": {
+      "heat": "int",
+      "goal": "int",
+      "total": "int",
+      "next": "int"
+    }
+  },
+  "fornalhaSundayBodyBack": {
+    "pt": "Ontem seu multiplicador desceu para {heat}×. Acerte {goal} das {total} e ele volta a {next}×.",
+    "en": "Yesterday your multiplier dropped to {heat}×. Get {goal} of {total} right and it goes back to {next}×.",
+    "es": "Ayer tu multiplicador bajó a {heat}×. Acierta {goal} de {total} y vuelve a {next}×.",
+    "placeholders": {
+      "heat": "int",
+      "goal": "int",
+      "total": "int",
+      "next": "int"
+    }
+  },
+  "fornalhaFireEach": {
+    "pt": "Cada multiplicador vale +{steps} passos na pergunta de fogo.",
+    "en": "Each multiplier is worth +{steps} steps on the fire question.",
+    "es": "Cada multiplicador vale +{steps} pasos en la pregunta de fuego.",
+    "placeholders": {
+      "steps": "int"
+    }
+  },
+  "fornalhaFireAt": {
+    "pt": "Com {next}×, a pergunta de fogo vale +{steps} passos.",
+    "en": "At {next}×, the fire question is worth +{steps} steps.",
+    "es": "Con {next}×, la pregunta de fuego vale +{steps} pasos.",
+    "placeholders": {
+      "next": "int",
+      "steps": "int"
+    }
+  },
+  "fornalhaSundayTotal": {
+    "pt": "Hoje: até +{steps} passos",
+    "en": "Today: up to +{steps} steps",
+    "es": "Hoy: hasta +{steps} pasos",
+    "placeholders": {
+      "steps": "int"
+    }
   },
   "fornalhaAct2Line": {
     "pt": "{ref} · {count} perguntas, uma chance cada",
@@ -506,45 +560,10 @@
       "count": "int"
     }
   },
-  "fornalhaStakeStepsDetail": {
-    "pt": "No seu total e na Caravana. Domingo vale dobro.",
-    "en": "Into your total and the Caravan. Sunday counts double.",
-    "es": "En tu total y en la Caravana. El domingo vale doble."
-  },
-  "fornalhaStakeDayDetail": {
-    "pt": "Acerte 2 das 3 perguntas: +1×. Errou as 3: −1×.",
-    "en": "Get 2 of the 3 right: +1×. Miss all 3: −1×.",
-    "es": "Acierta 2 de las 3: +1×. Fallas las 3: −1×."
-  },
-  "fornalhaStakeSundayDetail": {
-    "pt": "Domingo, a pergunta de fogo vale {fire} × o seu multiplicador.",
-    "en": "On Sunday the fire question is worth {fire} × your multiplier.",
-    "es": "El domingo, la pregunta de fuego vale {fire} × tu multiplicador.",
-    "placeholders": {
-      "fire": "int"
-    }
-  },
   "fornalhaEshHello": {
     "pt": "Sou o Esh, o fogo que caminhava com o povo no deserto. Aqui não tem lâmpada nem segunda chance.",
     "en": "I'm Esh, the fire that walked with the people in the desert. Here there are no lamps and no second tries.",
     "es": "Soy Esh, el fuego que caminaba con el pueblo en el desierto. Aquí no hay lámparas ni segunda oportunidad."
-  },
-  "fornalhaStakeGoal": {
-    "pt": "Acerte {goal} de {count} e acenda o dia",
-    "en": "Get {goal} of {count} right to light the day",
-    "es": "Acierta {goal} de {count} y enciende el día",
-    "placeholders": {
-      "goal": "int",
-      "count": "int"
-    }
-  },
-  "fornalhaStakePerRight": {
-    "pt": "+{steps} passos por acerto",
-    "en": "+{steps} steps per right answer",
-    "es": "+{steps} pasos por acierto",
-    "placeholders": {
-      "steps": "int"
-    }
   },
   "fornalhaDoneLit": {
     "pt": "Dia aceso",
@@ -581,28 +600,6 @@
       "time": "String"
     }
   },
-  "fornalhaStakePerRightHot": {
-    "pt": "+{steps} passos por acerto · fogo vale {fire} × multiplicador",
-    "en": "+{steps} steps per right answer · fire is worth {fire} × multiplier",
-    "es": "+{steps} pasos por acierto · el fuego vale {fire} × multiplicador",
-    "placeholders": {
-      "steps": "int",
-      "fire": "int"
-    }
-  },
-  "fornalhaCardTest": {
-    "pt": "Teste seu conhecimento.\n{count} perguntas. Uma chance.",
-    "en": "Test what you know.\n{count} questions. One shot.",
-    "es": "Pon a prueba lo que sabes.\n{count} preguntas. Una oportunidad.",
-    "placeholders": {
-      "count": "int"
-    }
-  },
-  "fornalhaCardTestHot": {
-    "pt": "Teste seu conhecimento.\n6 perguntas e a pergunta de fogo. Uma chance.",
-    "en": "Test what you know.\n6 questions and the fire question. One shot.",
-    "es": "Pon a prueba lo que sabes.\n6 preguntas y la pregunta de fuego. Una oportunidad."
-  },
   "fornalhaFireKicker": {
     "pt": "PERGUNTA DE FOGO",
     "en": "FIRE QUESTION",
@@ -622,9 +619,105 @@
     "en": "Miss it? You keep half.",
     "es": "¿Fallas? Te llevas la mitad."
   },
-  "fornalhaStakeStepsValueHot": {
-    "pt": "+20",
-    "en": "+20",
-    "es": "+20"
+  "fornalhaTileQuestions": {
+    "pt": "{count} perguntas",
+    "en": "{count} questions",
+    "es": "{count} preguntas",
+    "placeholders": {
+      "count": "int"
+    }
+  },
+  "fornalhaTileQuestionsDetail": {
+    "pt": "Uma tentativa em cada",
+    "en": "One try each",
+    "es": "Un intento en cada una"
+  },
+  "fornalhaTileGoal": {
+    "pt": "Acerte {goal}",
+    "en": "Get {goal} right",
+    "es": "Acierta {goal}",
+    "placeholders": {
+      "goal": "int"
+    }
+  },
+  "fornalhaTileGoalDetail": {
+    "pt": "e o dia acende",
+    "en": "and the day lights up",
+    "es": "y el día se enciende"
+  },
+  "fornalhaTileGoalLine": {
+    "pt": "Acerte {goal} e o dia acende",
+    "en": "Get {goal} right and the day lights up",
+    "es": "Acierta {goal} y el día se enciende",
+    "placeholders": {
+      "goal": "int"
+    }
+  },
+  "fornalhaTileSteps": {
+    "pt": "Passos",
+    "en": "Steps",
+    "es": "Pasos"
+  },
+  "fornalhaTileStepsDetail": {
+    "pt": "+{steps} passos por acerto",
+    "en": "+{steps} steps per right answer",
+    "es": "+{steps} pasos por acierto",
+    "placeholders": {
+      "steps": "int"
+    }
+  },
+  "fornalhaTileFire": {
+    "pt": "Pergunta de fogo",
+    "en": "Fire question",
+    "es": "Pregunta de fuego"
+  },
+  "fornalhaTileFireDetail": {
+    "pt": "{fire} passos × seu multiplicador. Errou? Metade.",
+    "en": "{fire} steps × your multiplier. Missed? Half.",
+    "es": "{fire} pasos × tu multiplicador. ¿Fallaste? La mitad.",
+    "placeholders": {
+      "fire": "int"
+    }
+  },
+  "fornalhaWeekTileLit": {
+    "pt": "Dia aceso",
+    "en": "Day lit",
+    "es": "Día encendido"
+  },
+  "fornalhaWeekTileLitDetail": {
+    "pt": "multiplicador sobe 1×. Errou as 3? Desce 1×.",
+    "en": "multiplier goes up 1×. Missed all 3? Down 1×.",
+    "es": "el multiplicador sube 1×. ¿Fallaste las 3? Baja 1×."
+  },
+  "fornalhaWeekTileSunday": {
+    "pt": "Domingo",
+    "en": "Sunday",
+    "es": "Domingo"
+  },
+  "fornalhaWeekTileSundayDetail": {
+    "pt": "a pergunta de fogo vale {fire} passos × multiplicador",
+    "en": "the fire question is worth {fire} steps × multiplier",
+    "es": "la pregunta de fuego vale {fire} pasos × multiplicador",
+    "placeholders": {
+      "fire": "int"
+    }
+  },
+  "fornalhaWeekTileFull": {
+    "pt": "Semana toda",
+    "en": "Whole week",
+    "es": "Semana entera"
+  },
+  "fornalhaWeekTileFullDetail": {
+    "pt": "7 dias acesos: +{max} passos",
+    "en": "7 lit days: +{max} steps",
+    "es": "7 días encendidos: +{max} pasos",
+    "placeholders": {
+      "max": "int"
+    }
+  },
+  "fornalhaChallengeCta": {
+    "pt": "Desafiar alguém",
+    "en": "Challenge someone",
+    "es": "Desafiar a alguien"
   }
 }

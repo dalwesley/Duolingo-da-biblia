@@ -87,9 +87,9 @@
     "es": "Tu falta en la ruta"
   },
   "companionPartnerAway": {
-    "pt": "{days, plural, =1{Faz 1 dia sem estudar — a trilha sente falta de {name}} other{Faz {days} dias sem estudar — a trilha sente falta de {name}}}",
-    "en": "{days, plural, =1{1 day without studying — the trail misses {name}} other{{days} days without studying — the trail misses {name}}}",
-    "es": "{days, plural, =1{Hace 1 día sin estudiar — la ruta echa de menos a {name}} other{Hace {days} días sin estudiar — la ruta echa de menos a {name}}}",
+    "pt": "{days, plural, =1{Faz 1 dia sem caminhar — a trilha sente falta de {name}} other{Faz {days} dias sem caminhar — a trilha sente falta de {name}}}",
+    "en": "{days, plural, =1{1 day without walking — the trail misses {name}} other{{days} days without walking — the trail misses {name}}}",
+    "es": "{days, plural, =1{Hace 1 día sin caminar — la ruta echa de menos a {name}} other{Hace {days} días sin caminar — la ruta echa de menos a {name}}}",
     "placeholders": {
       "name": "String",
       "days": "int"

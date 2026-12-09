@@ -39,6 +39,8 @@ def main() -> int:
             lines.append(f"  static const modeMultipliers = <String, double>{{{entries}}};")
             continue
         for key, v in values.items():
+            if key.startswith("_"):
+                continue
             name = group + key[0].upper() + key[1:]
             if isinstance(v, float) or group == "dailyGoal" and key != "max":
                 v = float(v)

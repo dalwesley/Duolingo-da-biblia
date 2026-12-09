@@ -1185,6 +1185,7 @@ class _RoomSetupSheetState extends State<_RoomSetupSheet> {
   Widget build(BuildContext context) {
     final a = Appearance.of(context);
     return AppSheetPanel(
+      scrollable: true,
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
@@ -1192,17 +1193,34 @@ class _RoomSetupSheetState extends State<_RoomSetupSheet> {
           const SizedBox(height: AppSpace.lg),
           SectionLabel(context.l10n.groupSetupKindLabel),
           const SizedBox(height: AppSpace.sm),
-          Wrap(
-            spacing: 8,
-            runSpacing: 8,
+          AppChipGrid(
+            columns: 3,
             children: [
               for (final k in RoomKind.values)
-                _KindChip(
+                _KindTile(
                   kind: k,
                   selected: k == _kind,
                   onTap: () => setState(() => _kind = k),
                 ),
             ],
+          ),
+          const SizedBox(height: AppSpace.sm),
+          // O tipo muda o nome de quem conduz — mostra antes de criar.
+          AnimatedSwitcher(
+            duration: AppMotion.quick,
+            layoutBuilder: (current, previous) => Stack(
+              alignment: Alignment.centerLeft,
+              children: [...previous, ?current],
+            ),
+            child: Text(
+              context.l10n.groupSetupRoleLine(_kind.leaderTitle),
+              key: ValueKey(_kind),
+              style: AppTypography.body(
+                size: 13,
+                height: 1.35,
+                color: a.textSecondary,
+              ),
+            ),
           ),
           const SizedBox(height: AppSpace.lg),
           SectionLabel(context.l10n.groupSetupNameLabel),
@@ -1211,11 +1229,22 @@ class _RoomSetupSheetState extends State<_RoomSetupSheet> {
             controller: _name,
             maxLength: 40,
             textCapitalization: TextCapitalization.sentences,
+            textInputAction: TextInputAction.done,
             style: AppTypography.body(size: 16, color: a.text),
             decoration: InputDecoration(
               hintText: _kind.namePlaceholder,
               counterText: '',
               errorText: _error,
+              prefixIcon: Padding(
+                padding: const EdgeInsets.only(left: 14, right: 10),
+                child: CinematicIcon(
+                  glyph: _kind.glyph,
+                  size: AppMetrics.chipIcon + 2,
+                  accent: a.textSecondary,
+                  framed: false,
+                ),
+              ),
+              prefixIconConstraints: const BoxConstraints(),
             ),
             onChanged: (_) {
               if (_error != null) setState(() => _error = null);
@@ -1228,7 +1257,7 @@ class _RoomSetupSheetState extends State<_RoomSetupSheet> {
             style: AppTypography.body(
               size: 12,
               height: 1.35,
-              color: a.textFaint,
+              color: a.textSecondary,
             ),
           ),
           const SizedBox(height: AppSpace.lg),
@@ -1247,12 +1276,14 @@ class _RoomSetupSheetState extends State<_RoomSetupSheet> {
   }
 }
 
-class _KindChip extends StatelessWidget {
+/// Ladrilho de um tipo de grupo: selo com o glifo e o nome. Selecionado,
+/// o selo enche e o contorno acende ([AppChoiceTile]).
+class _KindTile extends StatelessWidget {
   final RoomKind kind;
   final bool selected;
   final VoidCallback onTap;
 
-  const _KindChip({
+  const _KindTile({
     required this.kind,
     required this.selected,
     required this.onTap,
@@ -1261,37 +1292,48 @@ class _KindChip extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final a = Appearance.of(context);
-    return GestureDetector(
-      onTap: () {
-        ActHaptics.tap();
-        onTap();
-      },
-      child: AnimatedContainer(
-        duration: AppMotion.quick,
-        padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 9),
-        decoration: BoxDecoration(
-          color: selected ? a.selected.withValues(alpha: 0.12) : a.cardFillSoft,
-          borderRadius: BorderRadius.circular(AppRadii.pill),
-          border: Border.all(
-            color: selected ? a.selected.withValues(alpha: 0.7) : a.cardBorder,
-          ),
-        ),
-        child: Row(
+    final tone = a.selected;
+    return Semantics(
+      selected: selected,
+      button: true,
+      child: AppChoiceTile(
+        selected: selected,
+        onTap: () {
+          ActHaptics.tap();
+          onTap();
+        },
+        child: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
-            CinematicIcon(
-              glyph: kind.glyph,
-              size: AppMetrics.chipIcon,
-              accent: selected ? a.selected : a.textSecondary,
-              framed: false,
+            AnimatedContainer(
+              duration: AppMotion.quick,
+              width: 34,
+              height: 34,
+              decoration: BoxDecoration(
+                shape: BoxShape.circle,
+                color: selected ? tone : a.cardFill,
+                border: Border.all(color: selected ? tone : a.cardBorder),
+              ),
+              alignment: Alignment.center,
+              child: CinematicIcon(
+                glyph: kind.glyph,
+                size: AppMetrics.chipIcon,
+                accent: selected ? a.onSelected : a.textSecondary,
+                framed: false,
+              ),
             ),
-            const SizedBox(width: 6),
-            Text(
-              kind.label,
-              style: AppTypography.body(
-                size: 13,
-                weight: FontWeight.w800,
-                color: selected ? a.selected : a.text,
+            const SizedBox(height: 6),
+            FittedBox(
+              fit: BoxFit.scaleDown,
+              child: Text(
+                kind.label,
+                maxLines: 1,
+                textAlign: TextAlign.center,
+                style: AppTypography.body(
+                  size: 13,
+                  weight: FontWeight.w800,
+                  color: selected ? a.text : a.textSecondary,
+                ),
               ),
             ),
           ],

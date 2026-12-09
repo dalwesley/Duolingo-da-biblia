@@ -17,6 +17,10 @@ class PilgrimMedalCatalog {
   static const trackPathId = 'track:path';
   static const trackWitnessId = 'track:witness';
   static const trackMemoryId = 'track:memory';
+  static const trackInviteId = 'track:invite';
+
+  /// Pessoas novas trazidas pelo convite para cada degrau da medalha Convite.
+  static const inviteTargets = [1, 10, 100];
 
   static String trailTrackId(String slug) => 'track:trail:$slug';
 
@@ -335,6 +339,39 @@ class PilgrimMedalCatalog {
           title: L10n.current.medalMemoryVerse50Title,
           hint: L10n.current.medalHintMemorizeVerses(50),
           glyph: CinematicGlyph.tree,
+        ),
+      ],
+    ),
+    // Gente nova que chegou pelo convite (conta criada até 7 dias antes de
+    // entrar: functions/referral.js soma `broughtCount`).
+    PilgrimMedalTrackDef(
+      id: trackInviteId,
+      title: L10n.current.medalTrackInviteTitle,
+      subtitle: L10n.current.medalTrackInviteSubtitle,
+      glyph: CinematicGlyph.people,
+      family: PilgrimMedalFamily.witness,
+      kind: PilgrimVaultKind.journey,
+      levels: [
+        PilgrimMedalLevelDef(
+          id: 'track:invite:people_1',
+          tier: PilgrimMedalTier.bronze,
+          title: L10n.current.medalInvite1Title,
+          hint: L10n.current.medalHintBringPeople(inviteTargets[0]),
+          glyph: CinematicGlyph.door,
+        ),
+        PilgrimMedalLevelDef(
+          id: 'track:invite:people_10',
+          tier: PilgrimMedalTier.silver,
+          title: L10n.current.medalInvite10Title,
+          hint: L10n.current.medalHintBringPeople(inviteTargets[1]),
+          glyph: CinematicGlyph.home,
+        ),
+        PilgrimMedalLevelDef(
+          id: 'track:invite:people_100',
+          tier: PilgrimMedalTier.gold,
+          title: L10n.current.medalInvite100Title,
+          hint: L10n.current.medalHintBringPeople(inviteTargets[2]),
+          glyph: CinematicGlyph.sea,
         ),
       ],
     ),

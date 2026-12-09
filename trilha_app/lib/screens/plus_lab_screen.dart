@@ -26,6 +26,8 @@ import '../utils/home_support.dart';
 import '../utils/plus_offers.dart';
 import '../utils/season_walk_debug.dart';
 import '../widgets/fornalha_intro.dart';
+import '../widgets/juntos_intro.dart';
+import '../services/intro_prefs.dart';
 import '../widgets/fornalha_sheet.dart';
 import '../widgets/store_rating_sheet.dart';
 import '../widgets/juntos_invite_sheet.dart';
@@ -39,6 +41,7 @@ import '../widgets/relic_panel.dart';
 import '../widgets/top_bar.dart';
 import '../widgets/ui_primitives.dart';
 import '../widgets/year_review_home_card.dart';
+import 'cord_lab_screen.dart';
 import 'lesson_screen.dart';
 import 'paywall_screen.dart';
 import 'room_reveal_screen.dart';
@@ -539,6 +542,21 @@ class _PlusLabScreenState extends State<PlusLabScreen> {
                         }),
                         button('Limpar registro', PlusLog.instance.clear),
                       ]),
+                      section('Cordão da Companhia', [
+                        line(
+                          'Todos os estados e tamanhos do cordão (fio de '
+                          'Deus, fibras por semana, ouro, brilho; esperando, desfiando, '
+                          'reatar, arrebentado) e os avisos de passos.',
+                        ),
+                        button(
+                          'Ver prévia do cordão',
+                          () => Navigator.of(context).push(
+                            MaterialPageRoute<void>(
+                              builder: (_) => const CordLabScreen(),
+                            ),
+                          ),
+                        ),
+                      ]),
                       section('Assinatura e apoio', [
                         toggle(
                           'Assinante (simulado)',
@@ -918,6 +936,15 @@ class _PlusLabScreenState extends State<PlusLabScreen> {
                           'Mostrar o Ato 1 da Fornalha (primeira vez)',
                           () => showFornalhaIntro(context),
                         ),
+                        for (final k in JuntosIntroKind.values)
+                          button(
+                            'Juntos: apresentação de ${k.name}',
+                            () => showJuntosIntro(context, k),
+                          ),
+                        button('Rearmar todas as apresentações', () async {
+                          await IntroPrefs.setAll(show: true);
+                          _toast('Apresentações voltam na próxima visita');
+                        }),
                       ]),
                       section('Abrir telas', [
                         button(

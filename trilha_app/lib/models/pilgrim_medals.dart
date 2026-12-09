@@ -308,6 +308,9 @@ class PilgrimMedals {
     PilgrimTrackProximity? best;
 
     void consider(PilgrimTrackState trackState, String vaultTitle) {
+      // Convite depende de outra pessoa entrar: não vira o "falta pouco" de
+      // todo mundo com zero (o card Quem você trouxe mostra o caminho).
+      if (trackState.track.id == PilgrimMedalCatalog.trackInviteId) return;
       final step = _progressTowardTrack(trackState, profile, catalog, ctx);
       if (step == null || step.remaining > step.showWithin) return;
       final next = trackState.nextLevel;
@@ -452,6 +455,7 @@ class PilgrimMedals {
       PilgrimMedalCatalog.trackPathId => _pathLevel(levelIndex, profile),
       PilgrimMedalCatalog.trackWitnessId => _witnessLevel(levelIndex, profile),
       PilgrimMedalCatalog.trackMemoryId => _memoryLevel(levelIndex, profile),
+      PilgrimMedalCatalog.trackInviteId => _inviteLevel(levelIndex, profile),
       _ => false,
     };
   }
@@ -487,6 +491,11 @@ class PilgrimMedals {
         2 => profile.sharedVerseCount >= 50,
         _ => false,
       };
+
+  static bool _inviteLevel(int level, CaravanPilgrimProfile profile) =>
+      level >= 0 &&
+      level < PilgrimMedalCatalog.inviteTargets.length &&
+      profile.broughtCount >= PilgrimMedalCatalog.inviteTargets[level];
 
   static bool _memoryLevel(int level, CaravanPilgrimProfile profile) =>
       switch (level) {
@@ -770,6 +779,7 @@ class PilgrimMedals {
         profile,
       ),
       PilgrimMedalCatalog.trackMemoryId => _memoryProgress(levelIndex, profile),
+      PilgrimMedalCatalog.trackInviteId => _inviteProgress(levelIndex, profile),
       _ => null,
     };
   }
@@ -857,6 +867,16 @@ class PilgrimMedals {
     ),
     _ => null,
   };
+
+  static _MedalStep? _inviteProgress(int level, CaravanPilgrimProfile profile) {
+    const targets = PilgrimMedalCatalog.inviteTargets;
+    if (level < 0 || level >= targets.length) return null;
+    return _step(
+      current: profile.broughtCount,
+      target: targets[level],
+      units: L10n.current.medalUnitBroughtPeople,
+    );
+  }
 
   static _MedalStep? _memoryProgress(
     int level,

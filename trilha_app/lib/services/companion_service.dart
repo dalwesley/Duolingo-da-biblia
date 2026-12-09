@@ -7,20 +7,20 @@ import '../models/companion_invite.dart';
 import '../models/walk_companion.dart';
 import 'backend_service.dart';
 import 'moderation_service.dart';
+import 'notification_service.dart';
 import 'progress_service.dart';
 import 'subscription_service.dart';
 
-/// Resultado do sync de presença — referral e/ou bônus da semana junta.
+/// Resultado do sync de presença — referral e/ou o dia do cordão.
 class CompanionSyncResult {
   final List<String> referralCodes;
-  final bool weekTogetherBonusGranted;
 
-  const CompanionSyncResult({
-    this.referralCodes = const [],
-    this.weekTogetherBonusGranted = false,
-  });
+  /// O cordão rendeu passos agora (dia juntos e talvez um marco).
+  final CordPayout? cord;
 
-  bool get hasFeedback => referralCodes.isNotEmpty || weekTogetherBonusGranted;
+  const CompanionSyncResult({this.referralCodes = const [], this.cord});
+
+  bool get hasFeedback => referralCodes.isNotEmpty || cord != null;
 }
 
 /// Companhia — uma dupla de caminhada (friend streak de passos).
@@ -405,13 +405,21 @@ class CompanionService extends ChangeNotifier {
         if (granted) rewarded.add(c.code);
       }
     }
-    final weekTogether = await progress.claimCompanionWeekTogetherBonus(
-      companions,
+    final cord = await progress.claimCompanionCord(companions);
+    // Lembrete das 20h do cordão (o maior, se houver mais de uma dupla).
+    WalkCompanion? longest;
+    for (final c in companions) {
+      if (c.awaitingPartner) continue;
+      if (longest == null || c.cordDays() > longest.cordDays()) longest = c;
+    }
+    unawaited(
+      NotificationService.instance.syncCompanionCord(
+        companion: longest,
+        enabled:
+            progress.notificationsPrompted && progress.settings.notifications,
+      ),
     );
-    return CompanionSyncResult(
-      referralCodes: rewarded,
-      weekTogetherBonusGranted: weekTogether,
-    );
+    return CompanionSyncResult(referralCodes: rewarded, cord: cord);
   }
 
   /// Envia um aceno no app. WhatsApp continua opcional no sheet.

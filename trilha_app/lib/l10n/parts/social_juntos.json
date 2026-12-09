@@ -14,14 +14,6 @@
     "en": "Couldn't load the caravan. Pull to refresh.",
     "es": "No se pudo cargar la caravana. Desliza para actualizar."
   },
-  "juntosWeekTogetherBonus": {
-    "pt": "A companhia ganhou +{count} passos na jornada",
-    "en": "Your companionship earned +{count} steps on the journey",
-    "es": "La compañía ganó +{count} pasos en el camino",
-    "placeholders": {
-      "count": "int"
-    }
-  },
   "juntosCaravanInviteCta": {
     "pt": "Chamar para a caravana",
     "en": "Invite to the caravan",
@@ -191,14 +183,14 @@
     "es": "Líder"
   },
   "juntosRoomStudySet": {
-    "pt": "Estudo marcado para o grupo",
-    "en": "Study set for the group",
-    "es": "Estudio marcado para el grupo"
+    "pt": "Cena marcada para o grupo",
+    "en": "Scene set for the group",
+    "es": "Escena marcada para el grupo"
   },
   "juntosRoomStudySetError": {
-    "pt": "Não foi possível marcar o estudo. Tente de novo.",
-    "en": "Couldn't set the study. Try again.",
-    "es": "No se pudo marcar el estudio. Inténtalo de nuevo."
+    "pt": "Não foi possível marcar a cena. Tente de novo.",
+    "en": "Couldn't set the scene. Try again.",
+    "es": "No se pudo marcar la escena. Inténtalo de nuevo."
   },
   "juntosWavedAt": {
     "pt": "Você acenou para {name}",
@@ -239,9 +231,9 @@
     "es": "Pasar el liderazgo"
   },
   "juntosTransferBody": {
-    "pt": "Quem assumir marca o estudo, a meta e acena para o grupo. Você continua na lista.",
-    "en": "Whoever takes over sets the study and the goal, and waves to the group. You stay on the list.",
-    "es": "Quien asuma marca el estudio y la meta, y saluda al grupo. Sigues en la lista."
+    "pt": "Quem assumir marca a cena, a meta e acena para o grupo. Você continua na lista.",
+    "en": "Whoever takes over sets the scene and the goal, and waves to the group. You stay on the list.",
+    "es": "Quien asuma marca la escena y la meta, y saluda al grupo. Sigues en la lista."
   },
   "juntosTransferDone": {
     "pt": "{name} agora conduz o grupo",
@@ -346,15 +338,6 @@
     "en": "Who walks with you?",
     "es": "¿Quién camina contigo?"
   },
-  "juntosCompanionExplainerBody": {
-    "pt": "7 dias juntos: +{week} passos para os dois. Quem você chamar te dá +{invite}.",
-    "en": "7 days together: +{week} steps each. Whoever you invite gives you +{invite}.",
-    "es": "7 días juntos: +{week} pasos para los dos. Quien invites te da +{invite}.",
-    "placeholders": {
-      "week": "int",
-      "invite": "int"
-    }
-  },
   "juntosChallengeExplainerTitle": {
     "pt": "Quem chega até domingo?",
     "en": "Who gets there by Sunday?",
@@ -368,15 +351,25 @@
       "reward": "String"
     }
   },
-  "juntosChallengeStep1": {
-    "pt": "Mesmo\nmodo",
-    "en": "Same\nmode",
-    "es": "Mismo\nmodo"
+  "juntosChallengeScenesStepOne": {
+    "pt": "Mesmo modo",
+    "en": "Same mode",
+    "es": "Mismo modo"
   },
-  "juntosChallengeStep2": {
-    "pt": "Chegar até\ndomingo",
-    "en": "Get there\nby Sunday",
-    "es": "Llegar antes\ndel domingo"
+  "juntosChallengeScenesStepOneDetail": {
+    "pt": "cada um faz a sua próxima cena",
+    "en": "each plays their own next scene",
+    "es": "cada uno hace su próxima escena"
+  },
+  "juntosChallengeScenesStepTwo": {
+    "pt": "Até domingo",
+    "en": "By Sunday",
+    "es": "Hasta el domingo"
+  },
+  "juntosChallengeScenesStepTwoDetail": {
+    "pt": "para fazer a próxima cena",
+    "en": "to do the next scene",
+    "es": "para hacer la próxima escena"
   },
   "juntosRoomsOfflineTitle": {
     "pt": "Entre para criar o grupo",
@@ -404,24 +397,24 @@
     "es": "Célula · Discipulado · Escuela dominical"
   },
   "juntosRoomsEmptyTitle": {
-    "pt": "Quem estuda com você?",
-    "en": "Who studies with you?",
-    "es": "¿Quién estudia contigo?"
+    "pt": "O grupo no mesmo caminho",
+    "en": "Your group on the same path",
+    "es": "El grupo en el mismo camino"
   },
   "juntosRoomsEmptyBody": {
-    "pt": "Um grupo fechado: célula, discipulado ou EBD. Marque a cena da semana e veja quem estudou — o convite vai no app ou no WhatsApp.",
-    "en": "A closed group: small group, discipleship or Sunday school. Set the scene of the week and see who studied — invite in the app or on WhatsApp.",
-    "es": "Un grupo cerrado: célula, discipulado o escuela dominical. Marca la escena de la semana y mira quién estudió — la invitación va por la app o por WhatsApp."
+    "pt": "Um grupo fechado: célula, discipulado ou EBD. Marque a cena da semana e veja quem já chegou — o convite vai no app ou no WhatsApp.",
+    "en": "A closed group: small group, discipleship or Sunday school. Set the scene of the week and see who has made it — invite in the app or on WhatsApp.",
+    "es": "Un grupo cerrado: célula, discipulado o escuela dominical. Marca la escena de la semana y mira quién ya llegó — la invitación va en la app o por WhatsApp."
   },
   "juntosRoomBenefitStudy": {
-    "pt": "Estudo",
-    "en": "Study",
-    "es": "Estudio"
-  },
-  "juntosRoomBenefitStudyDetail": {
     "pt": "Mesma cena",
     "en": "Same scene",
     "es": "Misma escena"
+  },
+  "juntosRoomBenefitStudyDetail": {
+    "pt": "a mesma cena da semana para o grupo todo",
+    "en": "the same scene of the week for the whole group",
+    "es": "la misma escena de la semana para todo el grupo"
   },
   "juntosRoomBenefitList": {
     "pt": "Lista",
@@ -429,19 +422,22 @@
     "es": "Lista"
   },
   "juntosRoomBenefitListDetail": {
-    "pt": "Quem estudou",
-    "en": "Who studied",
-    "es": "Quién estudió"
+    "pt": "quem já fez a cena e, para quem sumiu, você acena",
+    "en": "who did the scene, and you wave to who went quiet",
+    "es": "quién ya hizo la escena y, a quien desapareció, saludas"
   },
-  "juntosRoomBenefitWave": {
-    "pt": "Acenar",
-    "en": "Wave",
-    "es": "Saludar"
+  "juntosRoomBenefitChest": {
+    "pt": "Baú do grupo",
+    "en": "Group chest",
+    "es": "Cofre del grupo"
   },
-  "juntosRoomBenefitWaveDetail": {
-    "pt": "Quem sumiu",
-    "en": "Who's gone quiet",
-    "es": "Quién desapareció"
+  "juntosRoomBenefitChestDetail": {
+    "pt": "metade do grupo fez a cena: + {count} passos para você",
+    "en": "half the group did the scene: + {count} steps for you",
+    "es": "la mitad del grupo hizo la escena: + {count} pasos para ti",
+    "placeholders": {
+      "count": "int"
+    }
   },
   "juntosCreateRoom": {
     "pt": "Criar grupo",
@@ -468,9 +464,9 @@
     }
   },
   "juntosStudyToday": {
-    "pt": "Estudar hoje",
-    "en": "Study today",
-    "es": "Estudiar hoy"
+    "pt": "Caminhar hoje",
+    "en": "Walk today",
+    "es": "Caminar hoy"
   },
   "juntosRoomChestOpen": {
     "pt": "Abrir o baú do grupo · +{count} passos",
@@ -531,24 +527,6 @@
     "en": "Invite a companion",
     "es": "Invitar a un compañero"
   },
-  "juntosCompanionStep1": {
-    "pt": "Os dois\nestudam",
-    "en": "You both\nstudy",
-    "es": "Los dos\nestudian"
-  },
-  "juntosCompanionStep2": {
-    "pt": "Um falta,\nos dois perdem",
-    "en": "One misses,\nboth lose",
-    "es": "Uno falla,\npierden los dos"
-  },
-  "juntosCompanionStep3": {
-    "pt": "+{count} passos\nna semana juntos",
-    "en": "+{count} steps\nfor a week together",
-    "es": "+{count} pasos\nen la semana juntos",
-    "placeholders": {
-      "count": "int"
-    }
-  },
   "juntosCompanionFallback": {
     "pt": "Companheiro",
     "en": "Companion",
@@ -568,9 +546,9 @@
     "es": "Salir de la compañía"
   },
   "juntosBondNotStudying": {
-    "pt": "Sem estudar",
-    "en": "Not studying",
-    "es": "Sin estudiar"
+    "pt": "Sem caminhar",
+    "en": "Not walking",
+    "es": "Sin caminar"
   },
   "juntosBondYourTurn": {
     "pt": "Sua vez",
@@ -613,9 +591,9 @@
     "es": "Ninguna compañía aún"
   },
   "juntosCompanionEmptyBody": {
-    "pt": "Chame alguém para caminhar com você. No dia em que os dois estudam, o fio acende e a sequência cresce.",
-    "en": "Invite someone to walk with you. On the days you both study, the thread lights up and the streak grows.",
-    "es": "Invita a alguien a caminar contigo. El día en que los dos estudian, el hilo se enciende y la racha crece."
+    "pt": "Chame alguém para caminhar com você. No dia em que os dois fazem a cena, o cordão cresce.",
+    "en": "Invite someone to walk with you. On the days you both do the scene, the cord grows.",
+    "es": "Invita a alguien a caminar contigo. El día en que los dos hacen la escena, el cordón crece."
   },
   "juntosWho": {
     "pt": "Quem?",
@@ -807,39 +785,6 @@
       "name": "String"
     }
   },
-  "juntosWeekBonusLeft": {
-    "pt": "{count, plural, =1{Falta 1 dia juntos: +{steps} passos no domingo} other{Faltam {count} dias juntos: +{steps} passos no domingo}}",
-    "en": "{count, plural, =1{1 more day together: +{steps} steps on Sunday} other{{count} more days together: +{steps} steps on Sunday}}",
-    "es": "{count, plural, =1{Falta 1 día juntos: +{steps} pasos el domingo} other{Faltan {count} días juntos: +{steps} pasos el domingo}}",
-    "placeholders": {
-      "count": "int",
-      "steps": "int"
-    }
-  },
-  "juntosWeekBonusBroken": {
-    "pt": "Esta semana não fecha mais. Na segunda recomeça: 7 dias juntos valem +{steps} passos.",
-    "en": "This week can't close anymore. Monday starts again: 7 days together earn +{steps} steps.",
-    "es": "Esta semana ya no cierra. El lunes empieza de nuevo: 7 días juntos valen +{steps} pasos.",
-    "placeholders": {
-      "steps": "int"
-    }
-  },
-  "juntosWeekBonusDone": {
-    "pt": "Semana fechada juntos: +{steps} passos na jornada.",
-    "en": "Week closed together: +{steps} steps on the journey.",
-    "es": "Semana cerrada juntos: +{steps} pasos en el camino.",
-    "placeholders": {
-      "steps": "int"
-    }
-  },
-  "juntosInviteReferralHint": {
-    "pt": "Quando a pessoa terminar a primeira cena, você ganha +{steps} passos.",
-    "en": "When they finish their first scene, you earn +{steps} steps.",
-    "es": "Cuando la persona termine su primera escena, ganas +{steps} pasos.",
-    "placeholders": {
-      "steps": "int"
-    }
-  },
   "juntosChallengePickTitle": {
     "pt": "Quem você encara?",
     "en": "Who will you take on?",
@@ -877,53 +822,124 @@
     }
   },
   "juntosChallengeScenesCardBody": {
-    "pt": "Próxima cena até domingo. Chegou, +{steps} passos.",
-    "en": "Next scene by Sunday. Make it, +{steps} steps.",
-    "es": "Próxima escena hasta el domingo. Llegaste, +{steps} pasos.",
+    "pt": "Os dois têm até domingo para fazer a próxima cena. Quem chegar dobra os passos da cena.",
+    "en": "You both have until Sunday to do your next scene. Whoever arrives doubles the scene's steps.",
+    "es": "Los dos tienen hasta el domingo para hacer la próxima escena. Quien llegue duplica los pasos de la escena."
+  },
+  "juntosChallengeScenesCardBodyUsed": {
+    "pt": "Próxima cena até domingo. O dobro desta semana já foi; chegou, +{steps} passos. Segunda tem dobro de novo.",
+    "en": "Next scene by Sunday. This week's double is used; make it, +{steps} steps. Monday the double is back.",
+    "es": "Próxima escena hasta el domingo. El doble de esta semana ya se usó; llegaste, +{steps} pasos. El lunes vuelve el doble.",
     "placeholders": {
       "steps": "int"
     }
   },
   "juntosChallengeFornalhaCardBody": {
-    "pt": "Fornalha de amanhã. Quem acerta mais dobra o dia. Quem perde, perde metade. Empate, +{tie}.",
-    "en": "Tomorrow's Furnace. Most right doubles the day. The loser loses half. Tie, +{tie}.",
-    "es": "Horno de mañana. Quien acierta más duplica el día. Quien pierde, pierde la mitad. Empate, +{tie}.",
-    "placeholders": {
-      "tie": "int"
-    }
+    "pt": "Fornalha de amanhã. Quem acertar mais dobra os passos do dia. Quem perder devolve metade.",
+    "en": "Tomorrow's Furnace. Most right answers doubles the day's steps. The loser gives back half.",
+    "es": "Horno de mañana. Quien acierte más duplica los pasos del día. Quien pierda devuelve la mitad."
   },
   "juntosChallengeStepOne": {
-    "pt": "Um contra\num",
-    "en": "One\non one",
-    "es": "Uno contra\nuno"
+    "pt": "Um contra um",
+    "en": "One on one",
+    "es": "Uno contra uno"
+  },
+  "juntosChallengeStepOneDetail": {
+    "pt": "você e quem você chamar, no mesmo modo",
+    "en": "you and whoever you call, same mode",
+    "es": "tú y quien llames, mismo modo"
   },
   "juntosChallengeStepTwo": {
-    "pt": "Um desafio\npor vez",
-    "en": "One challenge\nat a time",
-    "es": "Un desafío\na la vez"
+    "pt": "Um por vez",
+    "en": "One at a time",
+    "es": "Uno a la vez"
+  },
+  "juntosChallengeStepTwoDetail": {
+    "pt": "termine este para abrir outro",
+    "en": "finish it to open another",
+    "es": "termínalo para abrir otro"
   },
   "juntosChallengeStepThree": {
-    "pt": "Quem vence\nganha passos",
-    "en": "The winner\nearns steps",
-    "es": "Quien gana\nsuma pasos"
+    "pt": "Quem vence",
+    "en": "The winner",
+    "es": "Quien gana"
+  },
+  "juntosChallengeStepThreeDetail": {
+    "pt": "ganha passos na cena ou na Fornalha",
+    "en": "earns steps in the scene or the Furnace",
+    "es": "suma pasos en la escena o en el Horno"
+  },
+  "juntosChallengeScenesStepThree": {
+    "pt": "dobra a cena: até + {steps} passos",
+    "en": "doubles the scene: up to + {steps} steps",
+    "es": "duplica la escena: hasta + {steps} pasos",
+    "placeholders": {
+      "steps": "int"
+    }
+  },
+  "juntosChallengeScenesStepThreeTitle": {
+    "pt": "Quem chegar",
+    "en": "Who gets there",
+    "es": "Quien llegue"
+  },
+  "juntosChallengeScenesStepThreeUsed": {
+    "pt": "dobro da semana já usado: + {steps} passos",
+    "en": "weekly double used: + {steps} steps",
+    "es": "doble de la semana usado: + {steps} pasos",
+    "placeholders": {
+      "steps": "int"
+    }
+  },
+  "juntosChallengeFornalhaStepOne": {
+    "pt": "Mesma Fornalha",
+    "en": "Same Furnace",
+    "es": "Mismo Horno"
+  },
+  "juntosChallengeFornalhaStepOneDetail": {
+    "pt": "a de amanhã, para os dois",
+    "en": "tomorrow's, for both",
+    "es": "el de mañana, para los dos"
+  },
+  "juntosChallengeFornalhaStepTwo": {
+    "pt": "dobra o dia: até + {steps} passos",
+    "en": "doubles the day: up to + {steps} steps",
+    "es": "duplica el día: hasta + {steps} pasos",
+    "placeholders": {
+      "steps": "int"
+    }
+  },
+  "juntosChallengeFornalhaStepTwoTitle": {
+    "pt": "Acertou mais",
+    "en": "Most right",
+    "es": "Acertó más"
+  },
+  "juntosChallengeFornalhaStepThree": {
+    "pt": "Perdeu",
+    "en": "Lost",
+    "es": "Perdió"
+  },
+  "juntosChallengeFornalhaStepThreeDetail": {
+    "pt": "devolve metade dos passos do dia",
+    "en": "gives back half the day's steps",
+    "es": "devuelve la mitad de los pasos del día"
   },
   "juntosCompanionYourTurn": {
-    "pt": "{name} já estudou. Falta você.",
-    "en": "{name} already studied. You're missing.",
-    "es": "{name} ya estudió. Faltas tú.",
+    "pt": "{name} já fez a cena. Falta você.",
+    "en": "{name} already did the scene. You're missing.",
+    "es": "{name} ya hizo la escena. Faltas tú.",
     "placeholders": {
       "name": "String"
     }
   },
   "juntosCompanionYourTurnCta": {
-    "pt": "Estudar agora",
-    "en": "Study now",
-    "es": "Estudiar ahora"
+    "pt": "Fazer a cena agora",
+    "en": "Do the scene now",
+    "es": "Hacer la escena ahora"
   },
   "juntosRoomTodayCount": {
-    "pt": "{done} de {total} estudaram hoje",
-    "en": "{done} of {total} studied today",
-    "es": "{done} de {total} estudiaron hoy",
+    "pt": "{done} de {total} fizeram a cena hoje",
+    "en": "{done} of {total} did the scene today",
+    "es": "{done} de {total} hicieron la escena hoy",
     "placeholders": {
       "done": "int",
       "total": "int"
@@ -933,5 +949,229 @@
     "pt": "Falta você",
     "en": "You're missing",
     "es": "Faltas tú"
+  },
+  "cordTitle": {
+    "pt": "Cordão",
+    "en": "Cord",
+    "es": "Cordón"
+  },
+  "cordVerse": {
+    "pt": "O cordão de três dobras não se rompe com facilidade. (Ec 4:12)",
+    "en": "A cord of three strands is not quickly broken. (Eccl 4:12)",
+    "es": "El cordón de tres dobleces no se rompe fácilmente. (Ec 4:12)"
+  },
+  "cordDays": {
+    "pt": "{count, plural, =1{1 dia} other{{count} dias}}",
+    "en": "{count, plural, =1{1 day} other{{count} days}}",
+    "es": "{count, plural, =1{1 día} other{{count} días}}",
+    "placeholders": {
+      "count": "int"
+    }
+  },
+  "cordLookTwo": {
+    "pt": "Cordão novo",
+    "en": "New cord",
+    "es": "Cordón nuevo"
+  },
+  "cordLookGoldThread": {
+    "pt": "Uma semana",
+    "en": "One week",
+    "es": "Una semana"
+  },
+  "cordLookGoldCord": {
+    "pt": "Cordão de ouro",
+    "en": "Golden cord",
+    "es": "Cordón de oro"
+  },
+  "cordLookRadiant": {
+    "pt": "Cordão que brilha",
+    "en": "Shining cord",
+    "es": "Cordón que brilla"
+  },
+  "cordStateNone": {
+    "pt": "Façam a cena no mesmo dia para começar o cordão: + {steps} passos para cada um.",
+    "en": "Do the scene on the same day to start the cord: + {steps} steps each.",
+    "es": "Hagan la escena el mismo día para empezar el cordón: + {steps} pasos para cada uno.",
+    "placeholders": {
+      "steps": "int"
+    }
+  },
+  "cordStateFirm": {
+    "pt": "Cordão firme hoje. Vocês dois ganharam + {steps} passos.",
+    "en": "Cord holding today. You both earned + {steps} steps.",
+    "es": "Cordón firme hoy. Los dos ganaron + {steps} pasos.",
+    "placeholders": {
+      "steps": "int"
+    }
+  },
+  "cordStateWaitingMe": {
+    "pt": "Falta você. Faça a cena e o cordão cresce: + {steps} passos para cada um.",
+    "en": "You're missing. Do the scene and the cord grows: + {steps} steps each.",
+    "es": "Faltas tú. Haz la escena y el cordón crece: + {steps} pasos para cada uno.",
+    "placeholders": {
+      "steps": "int"
+    }
+  },
+  "cordStateWaitingThem": {
+    "pt": "Falta {name}. Quando {name} fizer a cena, o cordão cresce: + {steps} passos para cada um.",
+    "en": "{name} is missing. When {name} does the scene, the cord grows: + {steps} steps each.",
+    "es": "Falta {name}. Cuando {name} haga la escena, el cordón crece: + {steps} pasos para cada uno.",
+    "placeholders": {
+      "name": "String",
+      "steps": "int"
+    }
+  },
+  "cordStateWaitingBoth": {
+    "pt": "Hoje ainda falta a cena de vocês dois. Juntos, o cordão cresce: + {steps} passos para cada um.",
+    "en": "You both still have today's scene to do. Together, the cord grows: + {steps} steps each.",
+    "es": "Hoy aún falta la escena de los dos. Juntos, el cordón crece: + {steps} pasos para cada uno.",
+    "placeholders": {
+      "steps": "int"
+    }
+  },
+  "cordStateFraying": {
+    "pt": "O cordão está desfiando. Ainda dá tempo hoje: + {steps} passos para cada um.",
+    "en": "The cord is fraying. There's still time today: + {steps} steps each.",
+    "es": "El cordón se está deshilachando. Aún hay tiempo hoy: + {steps} pasos para cada uno.",
+    "placeholders": {
+      "steps": "int"
+    }
+  },
+  "cordStateRepairable": {
+    "pt": "O cordão arrebentou ontem. Se os dois fizerem a cena hoje, ele volta com {days} dias (1 reatar por mês): + {steps} passos para cada um.",
+    "en": "The cord snapped yesterday. If you both do the scene today, it comes back with {days} days (1 mend a month): + {steps} steps each.",
+    "es": "El cordón se rompió ayer. Si los dos hacen la escena hoy, vuelve con {days} días (1 remiendo al mes): + {steps} pasos para cada uno.",
+    "placeholders": {
+      "days": "int",
+      "steps": "int"
+    }
+  },
+  "cordStateBroken": {
+    "pt": "O cordão arrebentou. O próximo dia juntos recomeça: + {steps} passos para cada um.",
+    "en": "The cord snapped. The next day together starts it again: + {steps} steps each.",
+    "es": "El cordón se rompió. El próximo día juntos lo empieza de nuevo: + {steps} pasos para cada uno.",
+    "placeholders": {
+      "steps": "int"
+    }
+  },
+  "cordNextGoldThread": {
+    "pt": "{count, plural, =1{Falta 1 dia para uma semana de cordão: + {steps} passos} other{Faltam {count} dias para uma semana de cordão: + {steps} passos}}",
+    "en": "{count, plural, =1{1 day to a week of cord: + {steps} steps} other{{count} days to a week of cord: + {steps} steps}}",
+    "es": "{count, plural, =1{Falta 1 día para una semana de cordón: + {steps} pasos} other{Faltan {count} días para una semana de cordón: + {steps} pasos}}",
+    "placeholders": {
+      "count": "int",
+      "steps": "int"
+    }
+  },
+  "cordNextGoldCord": {
+    "pt": "{count, plural, =1{Falta 1 dia para o cordão de ouro: + {steps} passos} other{Faltam {count} dias para o cordão de ouro: + {steps} passos}}",
+    "en": "{count, plural, =1{1 day to the golden cord: + {steps} steps} other{{count} days to the golden cord: + {steps} steps}}",
+    "es": "{count, plural, =1{Falta 1 día para el cordón de oro: + {steps} pasos} other{Faltan {count} días para el cordón de oro: + {steps} pasos}}",
+    "placeholders": {
+      "count": "int",
+      "steps": "int"
+    }
+  },
+  "cordNextRadiant": {
+    "pt": "{count, plural, =1{Falta 1 dia para o cordão que brilha: + {steps} passos} other{Faltam {count} dias para o cordão que brilha: + {steps} passos}}",
+    "en": "{count, plural, =1{1 day to the shining cord: + {steps} steps} other{{count} days to the shining cord: + {steps} steps}}",
+    "es": "{count, plural, =1{Falta 1 día para el cordón que brilla: + {steps} pasos} other{Faltan {count} días para el cordón que brilla: + {steps} pasos}}",
+    "placeholders": {
+      "count": "int",
+      "steps": "int"
+    }
+  },
+  "cordNextYear": {
+    "pt": "{count, plural, =1{Falta 1 dia para um ano de cordão: + {steps} passos} other{Faltam {count} dias para um ano de cordão: + {steps} passos}}",
+    "en": "{count, plural, =1{1 day to a year of cord: + {steps} steps} other{{count} days to a year of cord: + {steps} steps}}",
+    "es": "{count, plural, =1{Falta 1 día para un año de cordón: + {steps} pasos} other{Faltan {count} días para un año de cordón: + {steps} pasos}}",
+    "placeholders": {
+      "count": "int",
+      "steps": "int"
+    }
+  },
+  "cordPayout": {
+    "pt": "Cordão de {days} dias: + {steps} passos",
+    "en": "{days}-day cord: + {steps} steps",
+    "es": "Cordón de {days} días: + {steps} pasos",
+    "placeholders": {
+      "days": "int",
+      "steps": "int"
+    }
+  },
+  "cordPayoutMilestone": {
+    "pt": "Cordão de {days} dias: + {steps} passos e + {bonus} do marco",
+    "en": "{days}-day cord: + {steps} steps and + {bonus} for the milestone",
+    "es": "Cordón de {days} días: + {steps} pasos y + {bonus} del hito",
+    "placeholders": {
+      "days": "int",
+      "steps": "int",
+      "bonus": "int"
+    }
+  },
+  "notifCordFrayTitle": {
+    "pt": "O cordão com {name} está desfiando",
+    "en": "Your cord with {name} is fraying",
+    "es": "El cordón con {name} se está deshilachando",
+    "placeholders": {
+      "name": "String"
+    }
+  },
+  "notifCordRepairTitle": {
+    "pt": "O cordão com {name} arrebentou ontem. Hoje dá para reatar",
+    "en": "Your cord with {name} snapped yesterday. You can mend it today",
+    "es": "El cordón con {name} se rompió ayer. Hoy se puede remendar",
+    "placeholders": {
+      "name": "String"
+    }
+  },
+  "notifCordBody": {
+    "pt": "Faça a cena hoje: o cordão cresce e vocês dois ganham + {steps} passos.",
+    "en": "Do today's scene: the cord grows and you both earn + {steps} steps.",
+    "es": "Haz la escena hoy: el cordón crece y los dos ganan + {steps} pasos.",
+    "placeholders": {
+      "steps": "int"
+    }
+  },
+  "juntosCompanionExplainerRule": {
+    "pt": "Os dois fazem a cena todo dia. Se um falta, o cordão arrebenta para os dois.",
+    "en": "You both do the scene every day. If one misses, the cord snaps for both.",
+    "es": "Los dos hacen la escena cada día. Si uno falta, el cordón se rompe para los dos."
+  },
+  "juntosCompanionTileCordTitle": {
+    "pt": "Cordão",
+    "en": "Cord",
+    "es": "Cordón"
+  },
+  "juntosCompanionTileCordDetail": {
+    "pt": "+ {count} passos por dia juntos, e mais com 7, 30 e 100 dias",
+    "en": "+ {count} steps a day together, and more at 7, 30 and 100 days",
+    "es": "+ {count} pasos por día juntos, y más a los 7, 30 y 100 días",
+    "placeholders": {
+      "count": "int"
+    }
+  },
+  "juntosCompanionTileSceneTitle": {
+    "pt": "Primeira cena",
+    "en": "First scene",
+    "es": "Primera escena"
+  },
+  "juntosCompanionTileSceneDetail": {
+    "pt": "de quem você chamar: + {count} passos para você",
+    "en": "of whoever you invite: + {count} steps for you",
+    "es": "de quien invites: + {count} pasos para ti",
+    "placeholders": {
+      "count": "int"
+    }
+  },
+  "juntosCompanionTilePlusTitle": {
+    "pt": "Assinou o Plus",
+    "en": "Got Plus",
+    "es": "Se suscribió a Plus"
+  },
+  "juntosCompanionTilePlusDetail": {
+    "pt": "1 mês grátis de Peregrino+ para você",
+    "en": "1 free month of Peregrino+ for you",
+    "es": "1 mes gratis de Peregrino+ para ti"
   }
 }

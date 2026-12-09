@@ -10,6 +10,7 @@ import '../screens/fornalha_screen.dart';
 import '../services/backend_service.dart';
 import '../services/fornalha_service.dart';
 import '../theme/app_theme.dart';
+import '../utils/app_glyphs.dart';
 import '../utils/appearance.dart';
 import 'act_feel.dart';
 import 'app_sheet.dart';
@@ -17,21 +18,28 @@ import 'cinematic_icon.dart';
 import 'crossing_burst.dart';
 import 'esh_mascot.dart';
 import 'fire_takeover.dart';
+import '../services/intro_prefs.dart';
 import 'fornalha_intro.dart';
 import 'furnace_painter.dart';
 import 'immersive_background.dart';
+import 'fornalha_rule_tiles.dart';
 import 'ui_primitives.dart';
 
 /// Fornalha de hoje numa folha, não num card da Home: chega sozinha uma vez
 /// por dia (enquanto não foi feita) e depois espera na linha "Mais para hoje".
 /// Assim a Home não divide a atenção com a cena do dia.
 /// Volta quando a pessoa sai da folha ou, se entrou, da própria Fornalha.
-Future<void> showFornalhaSheet(BuildContext context) async {
+/// Com [onChallenge], a folha mostra "Desafiar alguém": fecha e chama
+/// (a Home abre Juntos no Desafio).
+Future<void> showFornalhaSheet(
+  BuildContext context, {
+  VoidCallback? onChallenge,
+}) async {
   ActHaptics.tap();
-  // Primeira vez: Ato 1, a apresentação em tela cheia, no lugar da folha.
-  if (!await _introSeen()) {
-    if (!context.mounted) return;
-    await _markIntroSeen();
+  // Ato 1, a apresentação em tela cheia, no lugar da folha: uma vez por
+  // abertura do app até a pessoa marcar "Não mostrar de novo".
+  if (IntroPrefs.claimSession(AppIntro.fornalha) &&
+      !await IntroPrefs.dismissed(AppIntro.fornalha)) {
     if (context.mounted) await showFornalhaIntro(context);
     return;
   }
@@ -53,6 +61,7 @@ Future<void> showFornalhaSheet(BuildContext context) async {
   // false = foi ver o resultado (já feita).
   bool? throughFire;
   var hot = false;
+  var challenge = false;
   await showAppSheet<void>(
     context,
     useRootNavigator: true,
@@ -63,9 +72,20 @@ Future<void> showFornalhaSheet(BuildContext context) async {
         hot = isHot;
         Navigator.of(ctx).pop();
       },
+      onChallenge: onChallenge == null
+          ? null
+          : () {
+              challenge = true;
+              Navigator.of(ctx).pop();
+            },
     ),
   );
-  if (!context.mounted || throughFire == null) return;
+  if (!context.mounted) return;
+  if (challenge) {
+    onChallenge?.call();
+    return;
+  }
+  if (throughFire == null) return;
   if (throughFire!) {
     // Fecha a folha e, junto, o fogo sobe e toma a tela.
     await enterFornalhaThroughFire(context, hot: hot);
@@ -75,23 +95,6 @@ Future<void> showFornalhaSheet(BuildContext context) async {
 }
 
 const _prefsOfferedDay = 'fornalha_offered_day';
-const _prefsIntroSeen = 'fornalha_intro_seen';
-
-Future<bool> _introSeen() async {
-  try {
-    final prefs = await SharedPreferences.getInstance();
-    return prefs.getBool(_prefsIntroSeen) ?? false;
-  } catch (_) {
-    return true;
-  }
-}
-
-Future<void> _markIntroSeen() async {
-  try {
-    final prefs = await SharedPreferences.getInstance();
-    await prefs.setBool(_prefsIntroSeen, true);
-  } catch (_) {}
-}
 
 /// A folha chega sozinha uma vez por dia (dia de Brasília, igual à Fornalha)
 /// para cada conta do aparelho.
@@ -107,7 +110,8 @@ Future<bool> takeFornalhaOffer(String? uid) async {
 Future<void> resetFornalhaOffer() async {
   final prefs = await SharedPreferences.getInstance();
   await prefs.remove(_prefsOfferedDay);
-  await prefs.remove(_prefsIntroSeen);
+  await IntroPrefs.setDismissed(AppIntro.fornalha, false);
+  IntroPrefs.releaseSession(AppIntro.fornalha);
 }
 
 /// Saída da folha: [throughFire] = entrou segurando (clarão); senão foi ver
@@ -139,10 +143,11 @@ class _FornalhaData {
 }
 
 class _FornalhaSheet extends StatelessWidget {
-  const _FornalhaSheet({required this.onEnter, this.initial});
+  const _FornalhaSheet({required this.onEnter, this.initial, this.onChallenge});
 
   final _OnEnter onEnter;
   final _FornalhaData? initial;
+  final VoidCallback? onChallenge;
 
   @override
   Widget build(BuildContext context) {
@@ -157,7 +162,16 @@ class _FornalhaSheet extends StatelessWidget {
             padding: EdgeInsets.only(bottom: 10),
             child: Center(child: SheetGrabber()),
           ),
-          _FornalhaPanel(onEnter: onEnter, initial: initial),
+          // Tela baixa: a folha rola em vez de cortar o botão.
+          Flexible(
+            child: SingleChildScrollView(
+              child: _FornalhaPanel(
+                onEnter: onEnter,
+                initial: initial,
+                onChallenge: onChallenge,
+              ),
+            ),
+          ),
         ],
       ),
     );
@@ -169,9 +183,12 @@ class _FornalhaSheet extends StatelessWidget {
 /// lacradas das perguntas de hoje e o botão de segurar — o fogo cresce
 /// enquanto segura. Feita: o placar, a semana e quando acende a próxima.
 class _FornalhaPanel extends StatefulWidget {
-  const _FornalhaPanel({required this.onEnter, this.initial});
+  const _FornalhaPanel({required this.onEnter, this.initial, this.onChallenge});
 
   final _OnEnter onEnter;
+
+  /// "Desafiar alguém" embaixo do botão principal (Desafio ligado).
+  final VoidCallback? onChallenge;
 
   /// Já carregado antes de abrir (o normal). Sem ele, a folha espera.
   final _FornalhaData? initial;
@@ -270,18 +287,68 @@ class _FornalhaPanelState extends State<_FornalhaPanel>
     _hold.value = p;
   }
 
-  /// O desafio de hoje no título: muda com a semana.
-  String _challengeTitle(AppLocalizations l10n, {required bool hot}) {
-    final heat = _week?.heat ?? 0;
-    if (hot) {
-      return heat > 0
-          ? l10n.fornalhaAct2Sunday(heat)
-          : l10n.fornalhaAct2SundayCold;
+  /// O título do dia: um por dia da semana, igual para todo mundo.
+  String _challengeTitle(AppLocalizations l10n) =>
+      switch (FornalhaWeek.weekdayOf(_day)) {
+        0 => l10n.fornalhaTitleMonday,
+        1 => l10n.fornalhaTitleTuesday,
+        2 => l10n.fornalhaTitleWednesday,
+        3 => l10n.fornalhaTitleThursday,
+        4 => l10n.fornalhaTitleFriday,
+        5 => l10n.fornalhaTitleSaturday,
+        _ => l10n.fornalhaTitleSunday,
+      };
+
+  /// O que hoje vale, em linhas (os passos por acerto já estão na ficha):
+  /// o que acertar faz com o multiplicador de domingo (subir, ou voltar se ontem desceu); quanto a
+  /// pergunta de fogo vale com ele. Domingo: mais o total possível do dia.
+  List<String> _challengeLines(
+    AppLocalizations l10n, {
+    required bool hot,
+    required int count,
+  }) {
+    final week = _week;
+    final heat = week?.heat ?? 0;
+    final next = math.min(heat + 1, FornalhaWeek.maxHeat);
+    final today = FornalhaWeek.weekdayOf(_day);
+    // Ontem desceu: errou todas ontem (segunda não tem ontem na semana).
+    final grids = week?.grids ?? const <String?>[];
+    final droppedYesterday =
+        today > 0 &&
+        today - 1 < grids.length &&
+        FornalhaWeek.dayDelta(grids[today - 1]) < 0;
+    final goal = hot ? FornalhaWeek.sundayMin : 2;
+    final perCorrect = hot
+        ? FornalhaWeek.sundayStepsPerCorrect
+        : FornalhaWeek.stepsPerCorrect;
+    final fire = FornalhaWeek.fireSteps(next, right: true);
+
+    final String move;
+    if (droppedYesterday) {
+      move = hot
+          ? l10n.fornalhaSundayBodyBack(heat, goal, count, next)
+          : l10n.fornalhaBodyBack(heat, goal, next);
+    } else if (heat == 0) {
+      move = hot
+          ? l10n.fornalhaSundayBodyStart(goal, count)
+          : l10n.fornalhaBodyStart(goal, count);
+    } else {
+      move = hot
+          ? l10n.fornalhaSundayBodyUp(heat, goal, count, next)
+          : l10n.fornalhaBodyUp(heat, goal, next);
     }
-    if (FornalhaWeek.weekdayOf(_day) == 5) return l10n.fornalhaAct2Saturday;
-    if (heat == 0) return l10n.fornalhaAct2FirstDay;
-    return l10n.fornalhaAct2Lit(heat);
+    return [
+      move,
+      next <= 1
+          ? l10n.fornalhaFireEach(FornalhaWeek.fireStepsPerX)
+          : l10n.fornalhaFireAt(next, fire),
+      if (hot) l10n.fornalhaSundayTotal(count * perCorrect + fire),
+    ];
   }
+
+  /// Linha de passos (a fazer): no domingo, a do total do dia.
+  static bool _isStepsLine(int i, int length, bool done, bool hot) =>
+      !done && hot && i == length - 1;
 
   /// Tempo até a meia-noite de Brasília (UTC−3), quando acende a próxima.
   String _untilNext() {
@@ -316,7 +383,6 @@ class _FornalhaPanelState extends State<_FornalhaPanel>
     final count = hot
         ? FornalhaWeek.sundayPlain
         : (_today?.questions.length ?? 3);
-    final goal = hot ? FornalhaWeek.sundayMin : 2;
 
     final kicker = hot ? l10n.fornalhaHotKicker : l10n.fornalhaCardKicker;
     // Mesma regra do servidor (2/3 da grade; domingo, das 6 comuns).
@@ -327,15 +393,19 @@ class _FornalhaPanelState extends State<_FornalhaPanel>
         );
     final title = done
         ? (lit ? l10n.fornalhaDoneLit : l10n.fornalhaDoneOut)
-        : _challengeTitle(l10n, hot: hot);
+        : _challengeTitle(l10n);
     // O convite (sem o trecho: quem lê é a pergunta), ou o placar e quando
     // volta.
-    final body = done
-        ? '${l10n.fornalhaDoneMarks(r.score, r.total)}\n'
-              '${l10n.fornalhaDoneNext(_untilNext())}'
-        : hot
-        ? l10n.fornalhaCardTestHot
-        : l10n.fornalhaCardTest(count);
+    // A fazer: no domingo, a última linha (total do dia) vai na cor dos
+    // passos.
+    final lines = done
+        ? [
+            l10n.fornalhaDoneMarks(r.score, r.total),
+            l10n.fornalhaDoneNext(_untilNext()),
+          ]
+        : _challengeLines(l10n, hot: hot, count: count);
+    final body = lines.join('\n');
+    // Feita: o placar em brasas e os passos do dia.
     final stake = done
         ? l10n.fornalhaDoneSteps(
             r.daySteps(
@@ -343,15 +413,9 @@ class _FornalhaPanelState extends State<_FornalhaPanel>
               heatBeforeSunday: week?.heatBeforeSunday ?? 0,
             ),
           )
-        : l10n.fornalhaStakeGoal(goal, count);
-    final stakeDetail = done
-        ? null
-        : hot
-        ? l10n.fornalhaStakePerRightHot(
-            FornalhaWeek.sundayStepsPerCorrect,
-            FornalhaWeek.fireStepsPerX,
-          )
-        : l10n.fornalhaStakePerRight(FornalhaWeek.stepsPerCorrect);
+        : null;
+    // A fazer: as regras do dia em fichas (as mesmas da apresentação).
+    final dayRules = FornalhaRules.day(l10n, hot: hot, count: count);
     // Esh no canto do fogo: desafia antes; depois, alegre se acendeu o dia
     // (2 de 3; domingo 5 de 7), triste se não.
     final eshFace = !done
@@ -359,15 +423,19 @@ class _FornalhaPanelState extends State<_FornalhaPanel>
         : (lit ? EshFace.feliz : EshFace.triste);
     final weekLabel = hot
         ? l10n.fornalhaSundayLabelHot
-        : l10n.fornalhaSundayLabel;
+        : l10n.fornalhaWeekDemoLabel;
+    // A regra que move a semana: cada dia aceso sobe o multiplicador e o
+    // domingo paga por ele.
+    final weekRules = FornalhaRules.week(l10n, hot: hot);
 
     return Semantics(
       label: [
         title,
         body,
-        stake,
-        ?stakeDetail,
+        ?stake,
+        if (!done) ...dayRules.spoken,
         '$weekLabel: $heat×',
+        ...weekRules.spoken,
       ].join('. '),
       // A fazer: o card só se lê; entrar é o botão de segurar.
       button: done,
@@ -463,7 +531,7 @@ class _FornalhaPanelState extends State<_FornalhaPanel>
                     ),
                   ),
                   Padding(
-                    padding: AppMetrics.cardPadding,
+                    padding: const EdgeInsets.fromLTRB(22, 26, 22, 22),
                     child: Column(
                       mainAxisSize: MainAxisSize.min,
                       crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -477,30 +545,19 @@ class _FornalhaPanelState extends State<_FornalhaPanel>
                                 children: [
                                   SectionLabel(
                                     kicker,
-                                    size: 10,
+                                    size: 11,
                                     color: accent,
                                     maxLines: 1,
                                   ),
-                                  const SizedBox(height: 6),
+                                  const SizedBox(height: 8),
                                   Text(
                                     title,
-                                    maxLines: 2,
+                                    maxLines: 3,
                                     overflow: TextOverflow.ellipsis,
                                     style: AppTypography.display(
-                                      size: 26,
+                                      size: 30,
                                       color: ink.text,
                                       height: 1.05,
-                                    ),
-                                  ),
-                                  const SizedBox(height: 6),
-                                  Text(
-                                    body,
-                                    maxLines: done ? 3 : 2,
-                                    overflow: TextOverflow.ellipsis,
-                                    style: AppTypography.body(
-                                      size: 14,
-                                      height: 1.35,
-                                      color: ink.textSecondary,
                                     ),
                                   ),
                                 ],
@@ -511,52 +568,74 @@ class _FornalhaPanelState extends State<_FornalhaPanel>
                               child: EshMascot(
                                 face: eshFace,
                                 flame: hot ? EshFlame.azul : EshFlame.vermelho,
-                                size: 68,
+                                size: 92,
                                 fire: done ? null : _fire,
                               ),
                             ),
                           ],
                         ),
-                        const SizedBox(height: 16),
-                        // A fazer: as perguntas de hoje, lacradas, e a meta.
-                        // Feita: a mesma fila, brasa = acerto, cinza = erro.
-                        _SealedEmbers(
-                          count: done ? r.grid.length : count,
-                          grid: done ? r.grid : null,
-                          pulse: done ? null : _fire,
-                          hot: hot,
-                          label: stake,
-                          detail: stakeDetail,
-                          ink: ink,
-                        ),
+                        const SizedBox(height: 14),
+                        // O texto do dia em largura cheia (o Esh fica só
+                        // ao lado do título).
+                        for (var i = 0; i < lines.length; i++)
+                          Padding(
+                            padding: EdgeInsets.only(top: i == 0 ? 0 : 4),
+                            child: Text(
+                              lines[i],
+                              style: _isStepsLine(i, lines.length, done, hot)
+                                  ? AppTypography.body(
+                                      size: 16,
+                                      height: 1.35,
+                                      weight: FontWeight.w800,
+                                      color: AppRoles.reward,
+                                    )
+                                  : AppTypography.body(
+                                      size: 16,
+                                      height: 1.35,
+                                      color: ink.textSecondary,
+                                    ),
+                            ),
+                          ),
+                        const SizedBox(height: 24),
+                        // A fazer: as regras em fichas (sempre noite: a
+                        // fornalha é escura mesmo com o app no claro).
+                        // Feita: o placar, brasa = acerto, cinza = erro.
+                        if (done)
+                          _SealedEmbers(
+                            count: r.grid.length,
+                            grid: r.grid,
+                            hot: hot,
+                            label: stake!,
+                            ink: ink,
+                          )
+                        else
+                          FornalhaRuleTiles(dayRules),
                         const SizedBox(height: 20),
                         // A semana: um grau por dia, o número à direita
                         // (só depois do primeiro grau: 0× soa como derrota).
                         Row(
-                          crossAxisAlignment: CrossAxisAlignment.end,
+                          crossAxisAlignment: CrossAxisAlignment.center,
                           children: [
                             Expanded(
-                              child: Text(
+                              child: SectionLabel(
                                 weekLabel,
-                                style: AppTypography.body(
-                                  size: 12,
-                                  weight: FontWeight.w700,
-                                  color: ink.textSecondary,
-                                ),
+                                size: 11,
+                                color: accent,
+                                maxLines: 1,
                               ),
                             ),
                             if (heat > 0)
                               Text(
                                 '$heat×',
                                 style: AppTypography.display(
-                                  size: 22,
+                                  size: 26,
                                   color: accent,
                                   height: 1,
                                 ),
                               ),
                           ],
                         ),
-                        const SizedBox(height: 8),
+                        const SizedBox(height: 10),
                         _Thermometer(
                           days: week?.days ?? List<bool?>.filled(7, null),
                           played: week?.played ?? const [],
@@ -566,7 +645,11 @@ class _FornalhaPanelState extends State<_FornalhaPanel>
                           ink: ink,
                           pulse: done ? null : _fire,
                         ),
-                        const SizedBox(height: 22),
+                        if (!weekRules.isEmpty) ...[
+                          const SizedBox(height: 20),
+                          FornalhaRuleTiles(weekRules),
+                        ],
+                        const SizedBox(height: 28),
                         if (done)
                           CopperCta(label: l10n.fornalhaSeeResult, onTap: _open)
                         else
@@ -576,6 +659,23 @@ class _FornalhaPanelState extends State<_FornalhaPanel>
                             onProgress: _onHold,
                             onConfirm: _enter,
                           ),
+                        // Chamar alguém para a Fornalha: abre o Desafio. Contorno neutro:
+                        // o verde do Desafio brigava com o fogo.
+                        if (widget.onChallenge case final challenge?) ...[
+                          const SizedBox(height: 10),
+                          Appearance(
+                            style: ink,
+                            mode: AppearanceMode.night,
+                            child: OutlineCta(
+                              label: l10n.fornalhaChallengeCta,
+                              leading: AppGlyphs.desafio,
+                              onTap: () {
+                                ActHaptics.tap();
+                                challenge();
+                              },
+                            ),
+                          ),
+                        ],
                       ],
                     ),
                   ),
@@ -602,7 +702,7 @@ class _FornalhaLoading extends StatelessWidget {
       glow: 0.4,
       padding: EdgeInsets.zero,
       child: const SizedBox(
-        height: 320,
+        height: 460,
         child: Center(
           child: AppSpinner(inline: true, color: Color(0xFFFF7A2F)),
         ),
@@ -611,81 +711,46 @@ class _FornalhaLoading extends StatelessWidget {
   }
 }
 
-/// As perguntas de hoje como brasas lacradas: cada uma respira no seu tempo,
-/// esperando ser aberta. Ao lado, a meta e o que vale.
-/// Com [grid] ("101"): o resultado, brasa acesa = acerto, cinza = erro.
+/// O placar de hoje em brasas: acesa = acerto, cinza = erro. Ao lado, os
+/// passos do dia.
 class _SealedEmbers extends StatelessWidget {
   const _SealedEmbers({
     required this.count,
+    required this.grid,
     required this.hot,
     required this.label,
     required this.ink,
-    this.pulse,
-    this.grid,
-    this.detail,
   });
 
   final int count;
-  final Animation<double>? pulse;
-  final String? grid;
+  final String grid;
   final bool hot;
   final String label;
-  final String? detail;
   final AppearanceStyle ink;
 
   @override
   Widget build(BuildContext context) {
     final core = hot ? const Color(0xFFF4F9FF) : const Color(0xFFFFC34D);
     final rim = hot ? const Color(0xFF4A7BFF) : const Color(0xFFFF5A1F);
-    final size = count > 3 ? 14.0 : 18.0;
-    Widget row() => Row(
-      mainAxisSize: MainAxisSize.min,
-      children: [
-        for (var i = 0; i < count; i++) ...[
-          if (i > 0) SizedBox(width: count > 3 ? 6 : 8),
-          _ember(i, size, core, rim),
-        ],
-      ],
-    );
-    final p = pulse;
-    final d = detail;
+    final size = count > 3 ? 18.0 : 24.0;
     return Row(
       children: [
-        if (p == null)
-          row()
-        else
-          AnimatedBuilder(animation: p, builder: (context, _) => row()),
-        const SizedBox(width: 14),
+        for (var i = 0; i < count; i++) ...[
+          if (i > 0) SizedBox(width: count > 3 ? 7 : 10),
+          _ember(i, size, core, rim),
+        ],
+        const SizedBox(width: 18),
         Expanded(
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            mainAxisSize: MainAxisSize.min,
-            children: [
-              Text(
-                label,
-                maxLines: 2,
-                overflow: TextOverflow.ellipsis,
-                style: AppTypography.body(
-                  size: 13,
-                  weight: FontWeight.w800,
-                  height: 1.25,
-                  color: ink.text,
-                ),
-              ),
-              if (d != null) ...[
-                const SizedBox(height: 2),
-                Text(
-                  d,
-                  maxLines: 1,
-                  overflow: TextOverflow.ellipsis,
-                  style: AppTypography.body(
-                    size: 12,
-                    weight: FontWeight.w700,
-                    color: ink.textSecondary,
-                  ),
-                ),
-              ],
-            ],
+          child: Text(
+            label,
+            maxLines: 2,
+            overflow: TextOverflow.ellipsis,
+            style: AppTypography.body(
+              size: 15,
+              weight: FontWeight.w800,
+              height: 1.25,
+              color: ink.text,
+            ),
           ),
         ),
       ],
@@ -693,9 +758,8 @@ class _SealedEmbers extends StatelessWidget {
   }
 
   Widget _ember(int i, double size, Color core, Color rim) {
-    final g = grid;
     // Erro: brasa apagada, só cinza com um fio de calor na borda.
-    if (g != null && (i >= g.length || g[i] != '1')) {
+    if (i >= grid.length || grid[i] != '1') {
       return Container(
         width: size,
         height: size,
@@ -706,11 +770,6 @@ class _SealedEmbers extends StatelessWidget {
         ),
       );
     }
-    final p = pulse;
-    // Sem pulso (resultado): acesa e parada.
-    final b = p == null
-        ? 0.8
-        : (math.sin((p.value * 5 + i * 0.37) * math.pi * 2) + 1) / 2;
     return Container(
       width: size,
       height: size,
@@ -718,17 +777,14 @@ class _SealedEmbers extends StatelessWidget {
         shape: BoxShape.circle,
         gradient: RadialGradient(
           colors: [
-            Color.lerp(rim, core, 0.4 + 0.6 * b)!,
+            Color.lerp(rim, core, 0.88)!,
             rim.withValues(alpha: 0.85),
             const Color(0xFF2A1105),
           ],
           stops: const [0.0, 0.6, 1.0],
         ),
         boxShadow: [
-          BoxShadow(
-            color: rim.withValues(alpha: 0.25 + 0.4 * b),
-            blurRadius: 6 + 8 * b,
-          ),
+          BoxShadow(color: rim.withValues(alpha: 0.57), blurRadius: 12.4),
         ],
       ),
     );
@@ -767,7 +823,7 @@ class _Thermometer extends StatelessWidget {
     return Row(
       children: [
         for (var i = 0; i < FornalhaWeek.maxHeat; i++) ...[
-          if (i > 0) const SizedBox(width: 5),
+          if (i > 0) const SizedBox(width: 6),
           Expanded(child: _maybePulsing(i, _cell(i, letter))),
         ],
       ],
@@ -817,7 +873,7 @@ class _Thermometer extends StatelessWidget {
     const ember = Color(0xFFFF7A2F);
     return AnimatedContainer(
       duration: AppMotion.quick,
-      height: 30,
+      height: 40,
       decoration: BoxDecoration(
         borderRadius: BorderRadius.circular(8),
         gradient: lit
@@ -865,7 +921,7 @@ class _Thermometer extends StatelessWidget {
           Text(
             name,
             style: AppTypography.body(
-              size: 12,
+              size: 14,
               weight: FontWeight.w800,
               color: lit
                   ? const Color(0xFF2A1105)

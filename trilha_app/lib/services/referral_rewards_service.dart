@@ -18,6 +18,30 @@ class ReferralReward {
   });
 }
 
+/// Pessoa nova que entrou pelo seu convite
+/// (`referralRewards/{uid}/people/{pessoa}`, functions/referral.js).
+class BroughtPerson {
+  final String uid;
+
+  /// Primeiro nome no momento em que entrou (pode vir vazio).
+  final String name;
+
+  /// Por onde entrou: companhia · grupo · passe · link.
+  final String via;
+  final int atMs;
+
+  /// Assinou o Peregrino+ (quem convidou ganhou o mês).
+  final bool plus;
+
+  const BroughtPerson({
+    required this.uid,
+    required this.name,
+    required this.via,
+    required this.atMs,
+    required this.plus,
+  });
+}
+
 /// Saldo de `referralRewards/{uid}` (functions/referral.js grava; o dono
 /// só lê). [banked] = meses guardados para quando o Plus acabar.
 class ReferralRewardsService extends ChangeNotifier {
@@ -29,6 +53,37 @@ class ReferralRewardsService extends ChangeNotifier {
   ReferralReward? last;
   String? _uid;
 
+  /// Contas novas que entraram pelo convite (o resumo soma).
+  int broughtCount = 0;
+
+  /// As mais recentes primeiro ([loadPeople]); null = ainda não leu.
+  List<BroughtPerson>? people;
+
+  /// Lista "quem você trouxe" (até [limit], mais recentes primeiro).
+  Future<void> loadPeople(String? uid, {int limit = 100}) async {
+    if (uid == null || uid.isEmpty) return;
+    try {
+      final snap = await FirebaseFirestore.instance
+          .collection('referralRewards/$uid/people')
+          .orderBy('at', descending: true)
+          .limit(limit)
+          .get();
+      people = [
+        for (final d in snap.docs)
+          BroughtPerson(
+            uid: d.id,
+            name: (d.data()['name'] as String?)?.trim() ?? '',
+            via: (d.data()['via'] as String?) ?? '',
+            atMs: (d.data()['at'] as num?)?.toInt() ?? 0,
+            plus: d.data()['plus'] == true,
+          ),
+      ];
+      notifyListeners();
+    } catch (e) {
+      debugPrint('referralRewards people: $e');
+    }
+  }
+
   static String _seenKey(String uid) => 'referral_reward_seen_$uid';
 
   /// Relê o saldo. Devolve o mês ganho que esta pessoa ainda não viu
@@ -39,6 +94,8 @@ class ReferralRewardsService extends ChangeNotifier {
         _uid = null;
         banked = 0;
         earnedTotal = 0;
+        broughtCount = 0;
+        people = null;
         last = null;
         notifyListeners();
       }
@@ -52,6 +109,7 @@ class ReferralRewardsService extends ChangeNotifier {
       _uid = uid;
       banked = (data['banked'] as num?)?.toInt() ?? 0;
       earnedTotal = (data['earnedTotal'] as num?)?.toInt() ?? 0;
+      broughtCount = (data['broughtCount'] as num?)?.toInt() ?? 0;
       final raw = data['lastReward'];
       last = raw is Map && raw['at'] is num
           ? ReferralReward(

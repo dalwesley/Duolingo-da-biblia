@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import '../l10n/app_language.dart';
-import '../models/walk_companion.dart';
+import '../models/steps_rules.g.dart';
 import '../theme/app_theme.dart';
 import '../utils/appearance.dart';
 import 'act_feel.dart';
@@ -57,10 +57,10 @@ class _CompanionFormedSheet extends StatelessWidget {
             hasName
                 ? context.l10n.companionSheetFormedBodyNamed(
                     name,
-                    WalkCompanion.weekTogetherBonusSteps,
+                    StepsRules.companionCordDayReward,
                   )
                 : context.l10n.companionSheetFormedBody(
-                    WalkCompanion.weekTogetherBonusSteps,
+                    StepsRules.companionCordDayReward,
                   ),
             textAlign: TextAlign.center,
             style: AppTypography.body(

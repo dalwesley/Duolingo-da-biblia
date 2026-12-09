@@ -26,7 +26,7 @@ import '../widgets/cloud_mascot.dart';
 import '../widgets/coming_soon_trails_card.dart';
 import '../widgets/confetti_overlay.dart';
 import '../widgets/immersive_background.dart';
-import '../widgets/juntos_chrome.dart';
+import '../widgets/app_segmented_tabs.dart';
 import '../widgets/plus_perks.dart';
 import '../widgets/stway_brand.dart';
 import '../widgets/tilt_star_sky.dart';

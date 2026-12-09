@@ -21,7 +21,7 @@ import '../utils/study_gloss.dart';
 import 'act_feel.dart';
 import 'app_sheet.dart';
 import 'cinematic_icon.dart';
-import 'juntos_chrome.dart';
+import 'app_segmented_tabs.dart';
 import 'ui_primitives.dart';
 
 Future<void> showVerseStudySheet(

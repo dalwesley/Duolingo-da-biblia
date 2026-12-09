@@ -13,6 +13,7 @@ import '../data/memory_verses.dart';
 import '../data/season_walk_catalog.dart';
 import '../data/trail_repository.dart';
 import '../l10n/l10n_global.dart';
+import '../models/walk_companion.dart';
 import '../models/caravan_pilgrim_profile.dart';
 import '../models/daily_quest.dart';
 import '../models/pilgrim_medals.dart';
@@ -785,6 +786,60 @@ class NotificationService {
       await _plugin.cancel(_idTrialEnding);
     } catch (e, st) {
       quietError(e, st, 'notify:trial-ending-cancel');
+    }
+  }
+
+  /// Cordão da Companhia: às 20h, se ontem foi junto (ou arrebentou ontem e
+  /// dá para reatar) e você ainda não fez a cena hoje. Id próprio (fora de
+  /// [_allIds]): o sync geral não apaga.
+  static const _idCord = 120;
+
+  Future<void> syncCompanionCord({
+    required WalkCompanion? companion,
+    required bool enabled,
+  }) async {
+    await init();
+    if (!_available || !_initialized) return;
+    try {
+      await _plugin.cancel(_idCord);
+    } catch (e, st) {
+      quietError(e, st, 'notify:cord-cancel');
+    }
+    final c = companion;
+    if (c == null || !enabled || c.iWalkedToday) return;
+    final clock = DateTime.now();
+    final state = c.cordState(clock);
+    if (state != CordState.waiting &&
+        state != CordState.fraying &&
+        state != CordState.repairable) {
+      return;
+    }
+    final now = tz.TZDateTime.now(tz.local);
+    final when = tz.TZDateTime(
+      tz.local,
+      now.year,
+      now.month,
+      now.day,
+      CompanionCord.frayHour,
+    );
+    if (!when.isAfter(now)) return;
+    final l = L10n.current;
+    final steps = c.cordRewardToday(clock);
+    try {
+      await _schedule(
+        id: _idCord,
+        when: when,
+        copy: _ReminderCopy(
+          title: state == CordState.repairable
+              ? l.notifCordRepairTitle(c.partnerFirstName)
+              : l.notifCordFrayTitle(c.partnerFirstName),
+          body: l.notifCordBody(steps),
+          action: ReminderAction.league,
+          priority: 2,
+        ),
+      );
+    } catch (e, st) {
+      quietError(e, st, 'notify:cord');
     }
   }
 

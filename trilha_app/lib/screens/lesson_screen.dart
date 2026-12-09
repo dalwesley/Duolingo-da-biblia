@@ -1026,7 +1026,12 @@ class _LessonScreenState extends State<LessonScreen>
     if (r >= 1) return null;
     final pct = (r * 100).round();
     final progress = context.read<ProgressService>();
-    return _isReplayRun(progress) && r == StepsRules.replayFactor
+    final replay = progress.paysReplayRate(
+      _mission!.slug,
+      isReplay: _isReplayRun(progress),
+      mode: _modeId,
+    );
+    return replay && r == StepsRules.replayFactor
         ? context.l10n.lessonRateReplay(pct)
         : context.l10n.lessonRateExtra(pct);
   }

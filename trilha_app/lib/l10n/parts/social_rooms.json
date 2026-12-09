@@ -5,18 +5,18 @@
     "es": "Compañía formada"
   },
   "companionSheetFormedBodyNamed": {
-    "pt": "Agora você e {name} caminham juntos.\nFechem os 7 dias da semana: +{steps} passos na jornada para os dois.",
-    "en": "Now you and {name} walk together.\nComplete all 7 days of the week: +{steps} journey steps for both of you.",
-    "es": "Ahora tú y {name} caminan juntos.\nCompleten los 7 días de la semana: +{steps} pasos en el camino para los dos.",
+    "pt": "Agora você e {name} caminham juntos.\nCada dia em que os dois fazem a cena, o cordão cresce e os dois ganham passos: +{steps} por dia, com bônus todo mês.",
+    "en": "Now you and {name} walk together.\nEvery day you both do the scene, the cord grows and you both earn steps: +{steps} a day, with a bonus every month.",
+    "es": "Ahora tú y {name} caminan juntos.\nCada día que los dos hacen la escena, el cordón crece y los dos ganan pasos: +{steps} por día, con bono cada mes.",
     "placeholders": {
       "name": "String",
       "steps": "int"
     }
   },
   "companionSheetFormedBody": {
-    "pt": "Vocês caminham juntos agora.\nFechem os 7 dias da semana: +{steps} passos na jornada para os dois.",
-    "en": "You walk together now.\nComplete all 7 days of the week: +{steps} journey steps for both of you.",
-    "es": "Ahora caminan juntos.\nCompleten los 7 días de la semana: +{steps} pasos en el camino para los dos.",
+    "pt": "Vocês caminham juntos agora.\nCada dia em que os dois fazem a cena, o cordão cresce e os dois ganham passos: +{steps} por dia, com bônus todo mês.",
+    "en": "You walk together now.\nEvery day you both do the scene, the cord grows and you both earn steps: +{steps} a day, with a bonus every month.",
+    "es": "Ahora caminan juntos.\nCada día que los dos hacen la escena, el cordón crece y los dos ganan pasos: +{steps} por día, con bono cada mes.",
     "placeholders": {
       "steps": "int"
     }
@@ -47,9 +47,9 @@
     "es": "No se pudo crear la invitación. Inténtalo de nuevo."
   },
   "companionSheetPromptBody": {
-    "pt": "Um companheiro. Fechem os 7 dias da semana juntos — os dois ganham +{steps} passos na jornada.",
-    "en": "One companion. Complete all 7 days of the week together — you both get +{steps} journey steps.",
-    "es": "Un compañero. Completen juntos los 7 días de la semana: los dos ganan +{steps} pasos en el camino.",
+    "pt": "Um companheiro. Cada dia em que os dois fazem a cena, o cordão cresce — e os passos também: +{steps} por dia, com bônus todo mês.",
+    "en": "One companion. Every day you both do the scene, the cord grows — and so do the steps: +{steps} a day, with a bonus every month.",
+    "es": "Un compañero. Cada día que los dos hacen la escena, el cordón crece — y los pasos también: +{steps} por día, con bono cada mes.",
     "placeholders": {
       "steps": "int"
     }
@@ -63,9 +63,9 @@
     }
   },
   "companionSheetPromptBodyDay2": {
-    "pt": "Dois dias de sequência. Estuda com uma pessoa — não com trezentos. Vocês ganham +{steps} passos na semana juntos.",
-    "en": "Two streak days. Study with one person — not three hundred. You both get +{steps} steps for the week together.",
-    "es": "Dos días de racha. Estudia con una persona — no con trescientos. Ganan +{steps} pasos en la semana juntos.",
+    "pt": "Dois dias de sequência. Caminhe com uma pessoa — não com trezentos. Cada dia juntos o cordão cresce: +{steps} passos por dia para os dois, com bônus todo mês.",
+    "en": "Two streak days. Walk with one person — not three hundred. Every day together the cord grows: +{steps} steps a day for both, with a bonus every month.",
+    "es": "Dos días de racha. Camina con una persona — no con trescientos. Cada día juntos el cordón crece: +{steps} pasos por día para los dos, con bono cada mes.",
     "placeholders": {
       "steps": "int"
     }
@@ -195,9 +195,9 @@
     "description": "Share image, friend voice."
   },
   "nudgeCardDaysAway": {
-    "pt": "{count, plural, =1{1 dia sem estudar} other{{count} dias sem estudar}}",
-    "en": "{count, plural, =1{1 day without studying} other{{count} days without studying}}",
-    "es": "{count, plural, =1{1 día sin estudiar} other{{count} días sin estudiar}}",
+    "pt": "{count, plural, =1{1 dia sem caminhar} other{{count} dias sem caminhar}}",
+    "en": "{count, plural, =1{1 day without walking} other{{count} days without walking}}",
+    "es": "{count, plural, =1{1 día sin caminar} other{{count} días sin caminar}}",
     "placeholders": {
       "count": "int"
     }
@@ -237,12 +237,11 @@
     "description": "Share text sent from the user's own phone: first person, Bible gotcha hook first, no sender name."
   },
   "inviteCompanionShareText": {
-    "pt": "Sem pesquisar: quem disse \"aonde quer que tu fores, eu irei\"?\n\nSe pensou num casal… errou. Foi Rute pra sogra, Noemi. 😏 (Rute 1:16)\n\nNo Stway você lê a cena e o quiz te pega nesses detalhes.\n\nQuer caminhar comigo? Sem ranking: um só anima o outro a não parar. 🤝\n\nJá tem o app? Aceita aqui: {link}\nAinda não tem? Baixa e toca no link de novo: {installUrl}",
-    "en": "No googling: who said \"where you go, I will go\"?\n\nIf you thought of a couple… wrong. It was Ruth to her mother-in-law, Naomi. 😏 (Ruth 1:16)\n\nOn Stway you read the scene, and the quiz catches you on details like that.\n\nWant to walk with me? No leaderboard: we just keep each other going. 🤝\n\nHave the app? Accept here: {link}\nNot yet? Download it and tap the link again: {installUrl}",
-    "es": "Sin buscar: ¿quién dijo \"a dondequiera que tú vayas, iré yo\"?\n\nSi pensaste en una pareja… fallaste. Fue Rut a su suegra, Noemí. 😏 (Rut 1:16)\n\nEn Stway lees la escena y el quiz te atrapa en esos detalles.\n\n¿Caminas conmigo? Sin ranking: solo nos animamos a no parar. 🤝\n\n¿Ya tienes la app? Acepta aquí: {link}\n¿Aún no? Descárgala y toca el enlace otra vez: {installUrl}",
+    "pt": "Sem pesquisar: quem disse \"aonde quer que tu fores, eu irei\"?\n\nSe pensou num casal… errou. Foi Rute pra sogra, Noemi. 😏 (Rute 1:16)\n\nNo Stway você lê a cena e o quiz te pega nesses detalhes.\n\nQuer caminhar comigo? Sem ranking: um só anima o outro a não parar. 🤝\n\nAceita aqui (se não tiver o app, o link leva pra baixar): {link}",
+    "en": "No googling: who said \"where you go, I will go\"?\n\nIf you thought of a couple… wrong. It was Ruth to her mother-in-law, Naomi. 😏 (Ruth 1:16)\n\nOn Stway you read the scene, and the quiz catches you on details like that.\n\nWant to walk with me? No leaderboard: we just keep each other going. 🤝\n\nAccept here (no app yet? the link takes you to download it): {link}",
+    "es": "Sin buscar: ¿quién dijo \"a dondequiera que tú vayas, iré yo\"?\n\nSi pensaste en una pareja… fallaste. Fue Rut a su suegra, Noemí. 😏 (Rut 1:16)\n\nEn Stway lees la escena y el quiz te atrapa en esos detalles.\n\n¿Caminas conmigo? Sin ranking: solo nos animamos a no parar. 🤝\n\nAcepta aquí (si no tienes la app, el enlace te lleva a descargarla): {link}",
     "placeholders": {
-      "link": "String",
-      "installUrl": "String"
+      "link": "String"
     },
     "description": "Share text sent from the user's own phone: first person, Bible gotcha hook first, no sender name."
   },
@@ -354,9 +353,9 @@
     }
   },
   "groupWeekStudy": {
-    "pt": "Estudo da semana",
-    "en": "Study of the week",
-    "es": "Estudio de la semana"
+    "pt": "Cena da semana",
+    "en": "Scene of the week",
+    "es": "Escena de la semana"
   },
   "groupStudySwap": {
     "pt": "Trocar",
@@ -374,9 +373,9 @@
     "description": "Leader role title followed by first name, e.g. 'Líder Ana'."
   },
   "groupEmptyLeaderTitle": {
-    "pt": "Qual texto o grupo vai estudar nesta semana?",
-    "en": "Which passage will the group study this week?",
-    "es": "¿Qué texto va a estudiar el grupo esta semana?"
+    "pt": "Qual cena o grupo vai fazer nesta semana?",
+    "en": "Which scene will the group do this week?",
+    "es": "¿Qué escena va a hacer el grupo esta semana?"
   },
   "groupEmptyMemberTitle": {
     "pt": "O texto da semana ainda não chegou.",
@@ -389,17 +388,17 @@
     "es": "Todos reciben la misma escena, incluso quien aún no llegó a ella en la ruta."
   },
   "groupEmptyMemberBody": {
-    "pt": "{leader} escolhe a cena que o grupo estuda junto.",
-    "en": "{leader} picks the scene the group studies together.",
-    "es": "{leader} elige la escena que el grupo estudia junto.",
+    "pt": "{leader} escolhe a cena que o grupo faz junto.",
+    "en": "{leader} picks the scene the group does together.",
+    "es": "{leader} elige la escena que el grupo hace junto.",
     "placeholders": {
       "leader": "String"
     }
   },
   "groupPickStudyCta": {
-    "pt": "Escolher o estudo",
-    "en": "Choose the study",
-    "es": "Elegir el estudio"
+    "pt": "Escolher a cena",
+    "en": "Choose the scene",
+    "es": "Elegir la escena"
   },
   "groupSeatDaysInWeek": {
     "pt": "Dias na semana",
@@ -435,9 +434,9 @@
     }
   },
   "groupSeatMakeLeaderBody": {
-    "pt": "{name} passa a marcar o estudo, a meta e acenar para o grupo. Você continua na lista.",
-    "en": "{name} will set the study and goal and wave to the group. You stay on the list.",
-    "es": "{name} marcará el estudio y la meta y saludará al grupo. Tú sigues en la lista.",
+    "pt": "{name} passa a marcar a cena, a meta e acenar para o grupo. Você continua na lista.",
+    "en": "{name} will set the scene and goal and wave to the group. You stay on the list.",
+    "es": "{name} marcará la escena y la meta y saludará al grupo. Tú sigues en la lista.",
     "placeholders": {
       "name": "String"
     }
@@ -469,6 +468,14 @@
     "pt": "Nome",
     "en": "Name",
     "es": "Nombre"
+  },
+  "groupSetupRoleLine": {
+    "pt": "No grupo, você aparece como {title}.",
+    "en": "In the group, you show up as {title}.",
+    "es": "En el grupo, apareces como {title}.",
+    "placeholders": {
+      "title": "String"
+    }
   },
   "groupSetupLimitHint": {
     "pt": "Até {limit} pessoas. Grupo grande? Abra outro — discipulado acontece em grupo pequeno.",
@@ -547,9 +554,9 @@
     "es": "Definir meta de la semana"
   },
   "groupMenuClearStudy": {
-    "pt": "Tirar estudo da semana",
-    "en": "Remove study of the week",
-    "es": "Quitar estudio de la semana"
+    "pt": "Tirar cena da semana",
+    "en": "Remove scene of the week",
+    "es": "Quitar escena de la semana"
   },
   "groupMenuTransfer": {
     "pt": "Passar a liderança",
@@ -662,9 +669,9 @@
     }
   },
   "groupMemberDidStudy": {
-    "pt": "Fez o estudo da semana",
-    "en": "Did this week's study",
-    "es": "Hizo el estudio de la semana"
+    "pt": "Fez a cena da semana",
+    "en": "Did this week's scene",
+    "es": "Hizo la escena de la semana"
   },
   "juntosRoomWeekLabel": {
     "pt": "Semana do grupo",
@@ -677,14 +684,14 @@
     "es": "Compartir · código QR y código"
   },
   "groupMenuSwapStudy": {
-    "pt": "Trocar estudo da semana",
-    "en": "Change study of the week",
-    "es": "Cambiar estudio de la semana"
+    "pt": "Trocar cena da semana",
+    "en": "Change scene of the week",
+    "es": "Cambiar escena de la semana"
   },
   "groupMenuPickStudy": {
-    "pt": "Escolher estudo da semana",
-    "en": "Choose study of the week",
-    "es": "Elegir estudio de la semana"
+    "pt": "Escolher cena da semana",
+    "en": "Choose scene of the week",
+    "es": "Elegir escena de la semana"
   },
   "waveSheetSubtitle": {
     "pt": "Escolha o recado. Chega como notificação para {name}.",
@@ -720,9 +727,9 @@
     "description": "Wave message: missing them."
   },
   "waveKindStudy": {
-    "pt": "Vem estudar com o grupo",
-    "en": "Come study with the group",
-    "es": "Ven a estudiar con el grupo",
+    "pt": "Vem caminhar com o grupo",
+    "en": "Come walk with the group",
+    "es": "Ven a caminar con el grupo",
     "description": "Wave message: default call to study."
   }
 }

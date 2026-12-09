@@ -247,19 +247,19 @@
     "es": "Tres lecturas del mismo texto · completa un modo para desbloquear el siguiente"
   },
   "modeSheetEyebrow": {
-    "pt": "Modo de estudo",
-    "en": "Study mode",
-    "es": "Modo de estudio"
+    "pt": "Modo",
+    "en": "Mode",
+    "es": "Modo"
   },
   "modeSheetTitle": {
-    "pt": "Como você quer estudar?",
-    "en": "How do you want to study?",
-    "es": "¿Cómo quieres estudiar?"
+    "pt": "Como você quer caminhar?",
+    "en": "How do you want to walk?",
+    "es": "¿Cómo quieres caminar?"
   },
   "modePickerTitle": {
-    "pt": "Como você quer\nestudar?",
-    "en": "How do you want\nto study?",
-    "es": "¿Cómo quieres\nestudiar?"
+    "pt": "Como você quer\ncaminhar?",
+    "en": "How do you want\nto walk?",
+    "es": "¿Cómo quieres\ncaminar?"
   },
   "modePickerTopBar": {
     "pt": "Antes de partir",
@@ -291,17 +291,17 @@
     }
   },
   "modeCtaStudy": {
-    "pt": "Estudar em {name}",
-    "en": "Study in {name}",
-    "es": "Estudiar en {name}",
+    "pt": "Caminhar em {name}",
+    "en": "Walk in {name}",
+    "es": "Caminar en {name}",
     "placeholders": {
       "name": "String"
     }
   },
   "modeBannerSemantics": {
-    "pt": "Modo de estudo: {name}. {tagline}.",
-    "en": "Study mode: {name}. {tagline}.",
-    "es": "Modo de estudio: {name}. {tagline}.",
+    "pt": "Modo: {name}. {tagline}.",
+    "en": "Mode: {name}. {tagline}.",
+    "es": "Modo: {name}. {tagline}.",
     "placeholders": {
       "name": "String",
       "tagline": "String"
@@ -393,21 +393,27 @@
     "pt": "até {steps} passos",
     "en": "up to {steps} steps",
     "es": "hasta {steps} pasos",
-    "placeholders": {"steps": "int"},
+    "placeholders": {
+      "steps": "int"
+    },
     "description": "Folha de modos da cena: teto de passos da cena naquele modo"
   },
   "layerReplaySteps": {
     "pt": "até {steps} passos",
     "en": "up to {steps} steps",
     "es": "hasta {steps} pasos",
-    "placeholders": {"steps": "int"},
+    "placeholders": {
+      "steps": "int"
+    },
     "description": "Folha de modos: camada já feita, quanto rende refazer (35%); ícone de refazer ao lado indica a releitura"
   },
   "layerEarnedSteps": {
     "pt": "Você ganhou {steps} passos nesta leitura.",
     "en": "You earned {steps} steps in this reading.",
     "es": "Ganaste {steps} pasos en esta lectura.",
-    "placeholders": {"steps": "int"}
+    "placeholders": {
+      "steps": "int"
+    }
   },
   "layerDone": {
     "pt": "Lida",

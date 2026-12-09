@@ -27,9 +27,9 @@ String? profileCoverSceneOf(ProgressService p) {
   return best;
 }
 
-/// Palco de Juntos na língua do Perfil: a moldura de luz do [ProfilePanel]
-/// com a pintura da capa do usuário ao fundo, coberta por uma noite que
-/// sobe de baixo — o conteúdo lê sobre o escuro, a cena respira em cima.
+/// Palco de Juntos: o [ProfilePanel] com a pintura da capa do usuário ao
+/// fundo, coberta pelo fundo do card que sobe de baixo — o conteúdo lê
+/// sobre o liso, a cena respira em cima (como o hero da Bíblia).
 class PaintedStage extends StatelessWidget {
   final Color accent;
   final String? sceneSlug;
@@ -110,23 +110,6 @@ class PaintedStage extends StatelessWidget {
                     base.withValues(alpha: 0.8),
                   ],
                   stops: const [0, 0.6, 1],
-                ),
-              ),
-            ),
-          ),
-        ),
-        // Luz da seção vazando por baixo, atrás da ação.
-        Positioned.fill(
-          child: IgnorePointer(
-            child: DecoratedBox(
-              decoration: BoxDecoration(
-                gradient: RadialGradient(
-                  center: const Alignment(0, 1.25),
-                  radius: 0.9,
-                  colors: [
-                    accent.withValues(alpha: 0.22),
-                    accent.withValues(alpha: 0),
-                  ],
                 ),
               ),
             ),
@@ -297,7 +280,8 @@ class StageChip extends StatelessWidget {
   }
 }
 
-/// Os três passos em fichas de vidro, cada um aceso na sua cor.
+/// Os três passos em fichas, cada uma acesa na sua cor. A ficha é
+/// opaca: a pintura do palco não vaza por trás e o texto segue legível.
 class StageSteps extends StatelessWidget {
   final List<(CinematicGlyph, String, Color)> steps;
 
@@ -307,67 +291,109 @@ class StageSteps extends StatelessWidget {
   /// Marca própria no lugar do glifo (ex.: espadas cruzadas), por passo.
   final List<Widget?>? marks;
 
-  /// Ladrilhos cheios, na cor do passo, com selo sólido e glifo claro.
-  final bool solid;
-
-  const StageSteps({
-    super.key,
-    required this.steps,
-    this.details,
-    this.marks,
-    this.solid = true,
-  });
+  const StageSteps({super.key, required this.steps, this.details, this.marks});
 
   @override
   Widget build(BuildContext context) {
-    return Row(
-      crossAxisAlignment: CrossAxisAlignment.start,
-      children: [
-        for (var i = 0; i < steps.length; i++) ...[
-          if (i > 0) const SizedBox(width: AppSpace.sm),
-          Expanded(
-            child: _StepTile(
-              step: steps[i],
-              detail: details?[i],
-              mark: marks?[i],
-              solid: solid,
+    return IntrinsicHeight(
+      child: Row(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          for (var i = 0; i < steps.length; i++) ...[
+            if (i > 0) const SizedBox(width: AppSpace.sm),
+            Expanded(
+              child: StageStepTile(
+                step: steps[i],
+                detail: details?[i],
+                mark: marks?[i],
+              ),
             ),
-          ),
+          ],
         ],
-      ],
+      ),
     );
   }
 }
 
-class _StepTile extends StatelessWidget {
+/// Uma ficha de [StageSteps]: fundo sólido do painel com um véu da cor,
+/// contorno na cor, selo cheio com o glifo claro e o rótulo embaixo.
+class StageStepTile extends StatelessWidget {
   final (CinematicGlyph, String, Color) step;
   final String? detail;
   final Widget? mark;
-  final bool solid;
 
-  const _StepTile({
-    required this.step,
-    this.detail,
-    this.mark,
-    this.solid = true,
-  });
+  const StageStepTile({super.key, required this.step, this.detail, this.mark});
+
+  /// "+ 60 passos" / "+ 100 steps" / "+ 10 pasos": a recompensa dentro do
+  /// texto, que ganha negrito e o ouro de [AppRoles.reward]. Também o mês
+  /// de Plus ("1 mês grátis") e o prêmio do Desafio ("ganha passos").
+  static final _stepsPattern = RegExp(
+    r'\+\s?\d+(?:\s\p{L}+)?'
+    r'|\d+\s(?:mês|mes|meses)\sgr[áa]tis'
+    r'|\d+\sfree\smonths?'
+    // Desafio: "ganha passos" / "earns steps" / "suma pasos".
+    r'|ganha\spassos|earns\ssteps|suma\spasos',
+    unicode: true,
+  );
+
+  /// O texto com cada trecho de passos destacado.
+  static Widget _rich(
+    String text, {
+    required TextStyle style,
+    required Color highlight,
+    required int maxLines,
+  }) {
+    final spans = <TextSpan>[];
+    var last = 0;
+    for (final m in _stepsPattern.allMatches(text)) {
+      if (m.start > last) {
+        spans.add(TextSpan(text: text.substring(last, m.start)));
+      }
+      spans.add(
+        TextSpan(
+          text: m.group(0),
+          style: TextStyle(color: highlight, fontWeight: FontWeight.w800),
+        ),
+      );
+      last = m.end;
+    }
+    if (last < text.length) spans.add(TextSpan(text: text.substring(last)));
+    return Text.rich(
+      TextSpan(style: style, children: spans),
+      textAlign: TextAlign.center,
+      maxLines: maxLines,
+      overflow: TextOverflow.ellipsis,
+    );
+  }
 
   @override
   Widget build(BuildContext context) {
     final (glyph, label, color) = step;
     final a = Appearance.of(context);
+    // No palco escuro o ouro puro; no papel claro, a tinta com contraste.
+    final highlight = a.onDark ? AppRoles.reward : a.ink(AppRoles.reward);
+    final base = ProfilePanel.baseOf(a);
+    final veil = a.onDark ? 0.22 : 0.16;
     return Container(
-      padding: const EdgeInsets.fromLTRB(8, 10, 8, 10),
+      padding: const EdgeInsets.fromLTRB(8, 12, 8, 12),
       decoration: BoxDecoration(
         borderRadius: BorderRadius.circular(AppRadii.md),
         gradient: LinearGradient(
           begin: Alignment.topCenter,
           end: Alignment.bottomCenter,
-          colors: solid
-              ? [color.withValues(alpha: 0.34), color.withValues(alpha: 0.14)]
-              : [color.withValues(alpha: 0.08), color.withValues(alpha: 0.02)],
+          colors: [
+            Color.lerp(base, color, veil)!,
+            Color.lerp(base, color, veil * 0.4)!,
+          ],
         ),
-        border: Border.all(color: color.withValues(alpha: solid ? 0.65 : 0.2)),
+        border: Border.all(color: color.withValues(alpha: 0.6)),
+        boxShadow: [
+          BoxShadow(
+            color: Colors.black.withValues(alpha: a.onDark ? 0.28 : 0.08),
+            blurRadius: 10,
+            offset: const Offset(0, 4),
+          ),
+        ],
       ),
       child: Column(
         children: [
@@ -376,12 +402,8 @@ class _StepTile extends StatelessWidget {
             height: 30,
             decoration: BoxDecoration(
               shape: BoxShape.circle,
-              color: solid ? color : color.withValues(alpha: 0.14),
-              border: Border.all(
-                color: solid
-                    ? Color.lerp(color, Colors.white, 0.35)!
-                    : color.withValues(alpha: 0.45),
-              ),
+              color: color,
+              border: Border.all(color: Color.lerp(color, Colors.white, 0.35)!),
             ),
             alignment: Alignment.center,
             child:
@@ -389,11 +411,7 @@ class _StepTile extends StatelessWidget {
                 CinematicIcon(
                   glyph: glyph,
                   size: 15,
-                  accent: solid
-                      ? Colors.white
-                      : a.onDark
-                      ? Color.lerp(color, Colors.white, 0.2)!
-                      : a.ink(color),
+                  accent: Colors.white,
                   framed: false,
                 ),
           ),
@@ -402,33 +420,34 @@ class _StepTile extends StatelessWidget {
             Text(
               label,
               textAlign: TextAlign.center,
-              maxLines: 1,
+              maxLines: 2,
               overflow: TextOverflow.ellipsis,
               style: AppTypography.label(letterSpacing: 0, color: a.text),
             ),
             const SizedBox(height: 2),
-            Text(
+            // O card cresce com o texto (a fileira iguala as alturas):
+            // a recompensa nunca some atrás de reticências.
+            _rich(
               detail,
-              textAlign: TextAlign.center,
-              maxLines: 2,
-              overflow: TextOverflow.ellipsis,
+              highlight: highlight,
+              maxLines: 5,
               style: AppTypography.body(
-                size: 11,
+                size: 12,
                 height: 1.25,
                 weight: FontWeight.w600,
                 color: a.textSecondary,
               ),
             ),
           ] else
-            Text(
+            _rich(
               label,
-              textAlign: TextAlign.center,
-              maxLines: 2,
+              highlight: highlight,
+              maxLines: 4,
               style: AppTypography.body(
-                size: 11,
+                size: 12,
                 height: 1.25,
                 weight: FontWeight.w700,
-                color: solid ? a.text : a.textSecondary,
+                color: a.text,
               ),
             ),
         ],

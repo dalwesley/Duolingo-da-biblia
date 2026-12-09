@@ -22,7 +22,8 @@ enum RoomKind {
   discipulado('discipulado', CinematicGlyph.path),
   ebd('ebd', CinematicGlyph.book),
   familia('familia', CinematicGlyph.heart),
-  amigos('amigos', CinematicGlyph.people);
+  amigos('amigos', CinematicGlyph.people),
+  outro('outro', CinematicGlyph.tent);
 
   final String storageKey;
   final CinematicGlyph glyph;
@@ -35,6 +36,7 @@ enum RoomKind {
     RoomKind.ebd => L10n.current.roomKindEbd,
     RoomKind.familia => L10n.current.roomKindFamilia,
     RoomKind.amigos => L10n.current.roomKindAmigos,
+    RoomKind.outro => L10n.current.roomKindOutro,
   };
 
   /// Quem conduz o grupo, no vocabulário de cada tipo.
@@ -44,6 +46,7 @@ enum RoomKind {
     RoomKind.ebd => L10n.current.roomLeaderEbd,
     RoomKind.familia => L10n.current.roomLeaderFamilia,
     RoomKind.amigos => L10n.current.roomLeaderAmigos,
+    RoomKind.outro => L10n.current.roomLeaderOutro,
   };
 
   String get namePlaceholder => switch (this) {
@@ -52,6 +55,7 @@ enum RoomKind {
     RoomKind.ebd => L10n.current.roomNameHintEbd,
     RoomKind.familia => L10n.current.roomNameHintFamilia,
     RoomKind.amigos => L10n.current.roomNameHintAmigos,
+    RoomKind.outro => L10n.current.roomNameHintOutro,
   };
 
   static RoomKind fromKey(String? raw) {

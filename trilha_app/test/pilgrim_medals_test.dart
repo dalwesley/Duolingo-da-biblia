@@ -304,6 +304,34 @@ void main() {
       expect(proximity?.actionMessage, contains('Palavra'));
     });
 
+    test(
+      'invite track: 1 · 10 · 100 people brought, never the nearest hint',
+      () {
+        const profile = CaravanPilgrimProfile(
+          name: 'Test',
+          steps: 10,
+          broughtCount: 10,
+        );
+        final journey = PilgrimMedals.evaluateVaults(
+          profile: profile,
+          catalog: const [],
+        ).firstWhere((v) => v.vault.id == PilgrimMedalCatalog.journeyVaultId);
+        final invite = journey.tracks.firstWhere(
+          (t) => t.track.id == PilgrimMedalCatalog.trackInviteId,
+        );
+        expect(invite.levelIndex, 1);
+        expect(invite.currentLevel?.id, 'track:invite:people_10');
+
+        const none = CaravanPilgrimProfile(name: 'Zero', steps: 0);
+        final proximity = PilgrimMedals.nearestLocked(
+          profile: none,
+          catalog: const [],
+          ctx: PilgrimMedalEvalContext(now: DateTime(2026, 6, 15)),
+        );
+        expect(proximity?.track.id, isNot(PilgrimMedalCatalog.trackInviteId));
+      },
+    );
+
     test('isJourneyVaultComplete when all journey tracks maxed', () {
       final profile = CaravanPilgrimProfile(
         name: 'Test',
@@ -312,6 +340,7 @@ void main() {
         bibleChaptersRead: 200,
         sharedVerseCount: 50,
         memoryMasteredCount: 50,
+        broughtCount: 100,
         perfectMissions: List.filled(25, 'm'),
         completeBibleBooks: const ['gn', 'mt'],
         completeNtBooks: const ['mt'],

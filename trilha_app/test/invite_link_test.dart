@@ -33,7 +33,9 @@ void main() {
         isNull,
       );
       expect(
-        InviteDeepLinkService.extractInviteLinkCode('https://stway.com.br/sobre'),
+        InviteDeepLinkService.extractInviteLinkCode(
+          'https://stway.com.br/sobre',
+        ),
         isNull,
       );
     });
@@ -60,5 +62,33 @@ void main() {
       expect(organic.passe, isNull);
       expect(InstallReferrerService.parse(null).invite, isNull);
     });
+
+    test('reads stway_c (Companhia) and rejects junk', () {
+      final c = InstallReferrerService.parse(
+        'utm_source=google-play&stway_c=ab12cd',
+      );
+      expect(c.companion, 'AB12CD');
+      expect(c.invite, isNull);
+      expect(
+        InstallReferrerService.parse('stway_c=%3Cscript%3E').companion,
+        isNull,
+      );
+      expect(organicCompanion(), isNull);
+    });
+  });
+
+  group('Companion https link', () {
+    test('builds and parses stway.com.br/c/CODE', () {
+      final url = InviteDeepLinkService.companionHttpsUrl('ab12cd');
+      expect(url, 'https://stway.com.br/c/AB12CD');
+      expect(InviteDeepLinkService.extractCompanionCode(url), 'AB12CD');
+      expect(
+        InviteDeepLinkService.extractCompanionCode('stway://companhia/XY34ZW'),
+        'XY34ZW',
+      );
+    });
   });
 }
+
+String? organicCompanion() =>
+    InstallReferrerService.parse('utm_medium=organic').companion;

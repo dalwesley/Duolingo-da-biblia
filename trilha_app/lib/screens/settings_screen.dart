@@ -10,6 +10,7 @@ import '../data/trail_repository.dart';
 import '../l10n/app_language.dart';
 import '../models/difficulty.dart';
 import '../models/user_intent.dart';
+import '../services/intro_prefs.dart';
 import '../services/referral_rewards_service.dart';
 import '../services/app_update_service.dart';
 import '../services/backend_service.dart';
@@ -45,6 +46,7 @@ import '../widgets/app_update_sheet.dart';
 import '../widgets/cinematic_icon.dart';
 import '../widgets/coming_soon_trails_card.dart';
 import '../widgets/immersive_background.dart';
+import '../widgets/app_segmented_tabs.dart';
 import '../widgets/juntos_chrome.dart';
 import '../widgets/appearance_selector.dart';
 import '../widgets/language_flag.dart';
@@ -138,6 +140,22 @@ class _SettingsScreenState extends State<SettingsScreen>
     _loadGenesisMissions();
     _loadVersionLabel();
     _nameController.addListener(_onNameChanged);
+  }
+
+  /// Telas de apresentação: ligado se alguma ainda aparece.
+  bool _introsOn = true;
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    // Volta à aba: a pessoa pode ter marcado "Não mostrar de novo" numa
+    // apresentação enquanto Ajustes estava escondido.
+    if (ShellTabScope.of(context)) _loadIntros();
+  }
+
+  Future<void> _loadIntros() async {
+    final on = await IntroPrefs.anyOn();
+    if (mounted && on != _introsOn) setState(() => _introsOn = on);
   }
 
   Future<void> _loadVersionLabel() async {
@@ -321,12 +339,8 @@ class _SettingsScreenState extends State<SettingsScreen>
   }
 
   Widget _tabs() {
-    return AppSegmentedTabs(
+    return AppSegmentedTabs.bar(
       index: _tab,
-      // Igual Juntos/Bíblia: tinta do lugar, ativa com nome, outras no ícone.
-      accent: Appearance.of(context).place,
-      fill: Appearance.of(context).cardFill,
-      compact: true,
       onChanged: (i) {
         if (i == _tab) return;
         ActHaptics.tap();
@@ -516,6 +530,20 @@ class _SettingsScreenState extends State<SettingsScreen>
           },
           glyph: CinematicGlyph.echo,
           tone: AppRoles.areaChristianLife,
+        ),
+        const AppNavDivider(),
+        _toggle(
+          a,
+          context.l10n.settingsIntros,
+          context.l10n.settingsIntrosSubtitle,
+          _introsOn,
+          (v) {
+            ActHaptics.tap();
+            setState(() => _introsOn = v);
+            IntroPrefs.setAll(show: v);
+          },
+          glyph: CinematicGlyph.book,
+          tone: AppRoles.navBible,
         ),
       ],
     );
@@ -2054,23 +2082,28 @@ class _RhythmTile extends StatelessWidget {
           child: Column(
             mainAxisSize: MainAxisSize.min,
             children: [
+              // Cinco cartões numa linha: até 5 chamas não cabem no tamanho
+              // cheio em telas estreitas; encolhe a fileira em vez de vazar.
               SizedBox(
                 height: 18,
-                child: Row(
-                  mainAxisAlignment: MainAxisAlignment.center,
-                  children: [
-                    for (var i = 0; i < steps; i++)
-                      Padding(
-                        padding: const EdgeInsets.symmetric(horizontal: 1),
-                        child: CinematicIcon(
-                          glyph: CinematicGlyph.flame,
-                          size: AppMetrics.iconSm,
-                          accent: selected ? AppRoles.streak : a.textFaint,
-                          glowing: selected,
-                          framed: false,
+                child: FittedBox(
+                  fit: BoxFit.scaleDown,
+                  child: Row(
+                    mainAxisSize: MainAxisSize.min,
+                    children: [
+                      for (var i = 0; i < steps; i++)
+                        Padding(
+                          padding: const EdgeInsets.symmetric(horizontal: 1),
+                          child: CinematicIcon(
+                            glyph: CinematicGlyph.flame,
+                            size: AppMetrics.iconSm,
+                            accent: selected ? AppRoles.streak : a.textFaint,
+                            glowing: selected,
+                            framed: false,
+                          ),
                         ),
-                      ),
-                  ],
+                    ],
+                  ),
                 ),
               ),
               const SizedBox(height: 6),

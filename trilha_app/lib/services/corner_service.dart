@@ -455,6 +455,7 @@ class CornerService extends ChangeNotifier {
     required String missionSlug,
     required int correct,
     required int total,
+    int sceneSteps = 0,
   }) async {
     final uid = _uid;
     if (!backend.isActive || uid == null) return;
@@ -482,6 +483,12 @@ class CornerService extends ChangeNotifier {
     // Fecha quando o outro já se resolveu (chegou ou saiu).
     final theyAlready = match.theyDone(uid) || match.theyLeft(uid);
     final nextStatus = theyAlready ? CornerStatus.settled : CornerStatus.active;
+    // Prêmio: dobra os passos da cena, 1× por semana; depois, o fixo.
+    final doubleLeft = progress.cornerDoubleLeft();
+    final bonus = cornerArrivalAward(
+      sceneSteps: sceneSteps,
+      doubleLeft: doubleLeft,
+    );
     final payload = <String, dynamic>{
       'updatedAt': FieldValue.serverTimestamp(),
       'status': nextStatus.name,
@@ -489,10 +496,12 @@ class CornerService extends ChangeNotifier {
         'challengerDoneAt': now,
         'challengerCorrect': correct,
         'challengerTotal': total,
+        'challengerBonus': bonus,
       } else ...{
         'opponentDoneAt': now,
         'opponentCorrect': correct,
         'opponentTotal': total,
+        'opponentBonus': bonus,
       },
     };
     try {
@@ -508,18 +517,24 @@ class CornerService extends ChangeNotifier {
                     challengerDoneAt: now,
                     challengerCorrect: correct,
                     challengerTotal: total,
+                    challengerBonus: bonus,
                   )
                 : c.copyWith(
                     status: nextStatus,
                     opponentDoneAt: now,
                     opponentCorrect: correct,
                     opponentTotal: total,
+                    opponentBonus: bonus,
                   )
           else
             c,
       ];
       notifyListeners();
-      await progress.claimCornerArrivalBonus(match.id);
+      await progress.claimCornerArrivalBonus(
+        match.id,
+        amount: bonus,
+        usesDouble: doubleLeft,
+      );
       unawaited(
         AnalyticsService.instance.logEvent('corner_complete', {
           'mission_slug': missionSlug,
@@ -698,6 +713,8 @@ class CornerService extends ChangeNotifier {
       challengerTotal: (d['challengerTotal'] as num?)?.toInt(),
       opponentCorrect: (d['opponentCorrect'] as num?)?.toInt(),
       opponentTotal: (d['opponentTotal'] as num?)?.toInt(),
+      challengerBonus: (d['challengerBonus'] as num?)?.toInt(),
+      opponentBonus: (d['opponentBonus'] as num?)?.toInt(),
       withdrawnBy: d['withdrawnBy'] as String?,
       challengerPhotoUrl: d['challengerPhotoUrl'] as String?,
       opponentPhotoUrl: d['opponentPhotoUrl'] as String?,

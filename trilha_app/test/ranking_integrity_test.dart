@@ -59,7 +59,9 @@ void main() {
       final journeyBefore = p.steps;
       await p.completeMission('cena-1', 50, mode: 'semente');
       expect(p.currentMonthSteps, 125, reason: 'modo já pago não conta');
-      expect(p.steps - journeyBefore, 50, reason: 'a jornada continua somando');
+      // Modo já pago rende como refeita (35%) e não gasta a meta do dia.
+      expect(p.steps - journeyBefore, 18, reason: 'paga como refeita');
+      expect(p.completedMissions, contains('cena-1'));
       expect(p.currentWeekScenes, 2);
     });
   });

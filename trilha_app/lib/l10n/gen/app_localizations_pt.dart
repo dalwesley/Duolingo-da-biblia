@@ -313,7 +313,7 @@ class AppLocalizationsPt extends AppLocalizations {
   String get bibleCompareReading => 'em leitura';
 
   @override
-  String get bibleCompareStudyCta => 'Estudar palavra por palavra';
+  String get bibleCompareStudyCta => 'Palavra por palavra no original';
 
   @override
   String bibleCompareVerseOf(int verse, int total) {
@@ -485,7 +485,7 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get bibleReaderStrongMarksBody =>
-      'Marca as palavras ligadas ao hebraico e ao grego. Toque numa para estudar.';
+      'Marca as palavras ligadas ao hebraico e ao grego. Toque numa para ver no original.';
 
   @override
   String bibleReaderSubtitle(int chapter, String translation) {
@@ -643,7 +643,7 @@ class AppLocalizationsPt extends AppLocalizations {
   }
 
   @override
-  String get bibleVerseStudy => 'Estudar este versículo';
+  String get bibleVerseStudy => 'Ver no original';
 
   @override
   String get bibleVerseStudyDetail =>
@@ -718,6 +718,63 @@ class AppLocalizationsPt extends AppLocalizations {
   String bookFinishedTitle(String book) {
     return 'Você concluiu $book';
   }
+
+  @override
+  String broughtCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count pessoas novas chegaram pelo seu convite',
+      one: '1 pessoa nova chegou pelo seu convite',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get broughtEmpty =>
+      'Ninguém ainda. Cada pessoa nova que entrar pelo seu convite aparece aqui e conta para a medalha Convite.';
+
+  @override
+  String get broughtInvite => 'Convidar alguém';
+
+  @override
+  String broughtMonthsEarned(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Você já ganhou $count meses de Peregrino+ por convites.',
+      one: 'Você já ganhou 1 mês de Peregrino+ por convites.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String broughtNextMedal(int current, int target) {
+    return '$current de $target para a próxima medalha Convite';
+  }
+
+  @override
+  String get broughtPlusBadge => 'Assinou';
+
+  @override
+  String broughtSeeAll(int count) {
+    return 'Ver todos ($count)';
+  }
+
+  @override
+  String get broughtTitle => 'Quem você trouxe';
+
+  @override
+  String get broughtViaCompanion => 'pela Companhia';
+
+  @override
+  String get broughtViaGift => 'pelo passe de trilha';
+
+  @override
+  String get broughtViaGroup => 'pelo grupo';
+
+  @override
+  String get broughtViaLink => 'pelo seu link';
 
   @override
   String get canonEvangelhosBlurb => 'A vida de Jesus';
@@ -1653,8 +1710,8 @@ class AppLocalizationsPt extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       days,
       locale: localeName,
-      other: 'Faz $days dias sem estudar — a trilha sente falta de $name',
-      one: 'Faz 1 dia sem estudar — a trilha sente falta de $name',
+      other: 'Faz $days dias sem caminhar — a trilha sente falta de $name',
+      one: 'Faz 1 dia sem caminhar — a trilha sente falta de $name',
     );
     return '$_temp0';
   }
@@ -1724,12 +1781,12 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String companionSheetFormedBody(int steps) {
-    return 'Vocês caminham juntos agora.\nFechem os 7 dias da semana: +$steps passos na jornada para os dois.';
+    return 'Vocês caminham juntos agora.\nCada dia em que os dois fazem a cena, o cordão cresce e os dois ganham passos: +$steps por dia, com bônus todo mês.';
   }
 
   @override
   String companionSheetFormedBodyNamed(String name, int steps) {
-    return 'Agora você e $name caminham juntos.\nFechem os 7 dias da semana: +$steps passos na jornada para os dois.';
+    return 'Agora você e $name caminham juntos.\nCada dia em que os dois fazem a cena, o cordão cresce e os dois ganham passos: +$steps por dia, com bônus todo mês.';
   }
 
   @override
@@ -1750,12 +1807,12 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String companionSheetPromptBody(int steps) {
-    return 'Um companheiro. Fechem os 7 dias da semana juntos — os dois ganham +$steps passos na jornada.';
+    return 'Um companheiro. Cada dia em que os dois fazem a cena, o cordão cresce — e os passos também: +$steps por dia, com bônus todo mês.';
   }
 
   @override
   String companionSheetPromptBodyDay2(int steps) {
-    return 'Dois dias de sequência. Estuda com uma pessoa — não com trezentos. Vocês ganham +$steps passos na semana juntos.';
+    return 'Dois dias de sequência. Caminhe com uma pessoa — não com trezentos. Cada dia juntos o cordão cresce: +$steps passos por dia para os dois, com bônus todo mês.';
   }
 
   @override
@@ -1820,6 +1877,130 @@ class AppLocalizationsPt extends AppLocalizations {
       'Esse recado tem palavras que não podem ser usadas.';
 
   @override
+  String cordDays(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count dias',
+      one: '1 dia',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get cordLookGoldCord => 'Cordão de ouro';
+
+  @override
+  String get cordLookGoldThread => 'Uma semana';
+
+  @override
+  String get cordLookRadiant => 'Cordão que brilha';
+
+  @override
+  String get cordLookTwo => 'Cordão novo';
+
+  @override
+  String cordNextGoldCord(int count, int steps) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Faltam $count dias para o cordão de ouro: + $steps passos',
+      one: 'Falta 1 dia para o cordão de ouro: + $steps passos',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String cordNextGoldThread(int count, int steps) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Faltam $count dias para uma semana de cordão: + $steps passos',
+      one: 'Falta 1 dia para uma semana de cordão: + $steps passos',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String cordNextRadiant(int count, int steps) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Faltam $count dias para o cordão que brilha: + $steps passos',
+      one: 'Falta 1 dia para o cordão que brilha: + $steps passos',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String cordNextYear(int count, int steps) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Faltam $count dias para um ano de cordão: + $steps passos',
+      one: 'Falta 1 dia para um ano de cordão: + $steps passos',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String cordPayout(int days, int steps) {
+    return 'Cordão de $days dias: + $steps passos';
+  }
+
+  @override
+  String cordPayoutMilestone(int days, int steps, int bonus) {
+    return 'Cordão de $days dias: + $steps passos e + $bonus do marco';
+  }
+
+  @override
+  String cordStateBroken(int steps) {
+    return 'O cordão arrebentou. O próximo dia juntos recomeça: + $steps passos para cada um.';
+  }
+
+  @override
+  String cordStateFirm(int steps) {
+    return 'Cordão firme hoje. Vocês dois ganharam + $steps passos.';
+  }
+
+  @override
+  String cordStateFraying(int steps) {
+    return 'O cordão está desfiando. Ainda dá tempo hoje: + $steps passos para cada um.';
+  }
+
+  @override
+  String cordStateNone(int steps) {
+    return 'Façam a cena no mesmo dia para começar o cordão: + $steps passos para cada um.';
+  }
+
+  @override
+  String cordStateRepairable(int days, int steps) {
+    return 'O cordão arrebentou ontem. Se os dois fizerem a cena hoje, ele volta com $days dias (1 reatar por mês): + $steps passos para cada um.';
+  }
+
+  @override
+  String cordStateWaitingBoth(int steps) {
+    return 'Hoje ainda falta a cena de vocês dois. Juntos, o cordão cresce: + $steps passos para cada um.';
+  }
+
+  @override
+  String cordStateWaitingMe(int steps) {
+    return 'Falta você. Faça a cena e o cordão cresce: + $steps passos para cada um.';
+  }
+
+  @override
+  String cordStateWaitingThem(String name, int steps) {
+    return 'Falta $name. Quando $name fizer a cena, o cordão cresce: + $steps passos para cada um.';
+  }
+
+  @override
+  String get cordTitle => 'Cordão';
+
+  @override
+  String get cordVerse =>
+      'O cordão de três dobras não se rompe com facilidade. (Ec 4:12)';
+
+  @override
   String cornerAcceptedBy(String name) {
     return '$name aceitou o desafio';
   }
@@ -1834,9 +2015,8 @@ class AppLocalizationsPt extends AppLocalizations {
   String get cornerAskRevenge => 'Pedir revanche';
 
   @override
-  String cornerBoardEmptyBody(int count) {
-    return 'Escolha alguém da caravana no mesmo modo e chame para o desafio. Cada um faz a próxima cena da sua trilha; quem chega até domingo ganha +$count passos.';
-  }
+  String get cornerBoardEmptyBody =>
+      'Escolha alguém da caravana no mesmo modo e chame para o desafio. Cada um faz a próxima cena da sua trilha; quem chega até domingo dobra os passos da cena (1 vez por semana).';
 
   @override
   String get cornerBoardEmptyTitle => 'Nenhum desafio ainda';
@@ -2060,9 +2240,7 @@ class AppLocalizationsPt extends AppLocalizations {
   }
 
   @override
-  String cornerResultLeft(int count) {
-    return 'Você saiu · sem os +$count passos';
-  }
+  String get cornerResultLeft => 'Você saiu · sem o prêmio da cena';
 
   @override
   String cornerResultNone(String name) {
@@ -2103,9 +2281,8 @@ class AppLocalizationsPt extends AppLocalizations {
   }
 
   @override
-  String cornerSameStretch(int count) {
-    return 'Cada um na sua próxima cena até domingo. +$count passos para cada um que chegar.';
-  }
+  String get cornerSameStretch =>
+      'Cada um na sua próxima cena até domingo. Quem chegar dobra os passos da cena (1 vez por semana).';
 
   @override
   String get cornerScoreMine => 'Seus desafios';
@@ -2216,8 +2393,8 @@ class AppLocalizationsPt extends AppLocalizations {
   String get cornerWithdraw => 'Sair do desafio';
 
   @override
-  String cornerWithdrawBody(String name, int count) {
-    return '$name continua e ainda pode chegar. Você fica sem os +$count passos.';
+  String cornerWithdrawBody(String name) {
+    return '$name continua e ainda pode chegar. Você fica sem o prêmio da cena.';
   }
 
   @override
@@ -3077,7 +3254,7 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get exploreSoonMeanwhile =>
-      'Enquanto isso, na Bíblia, toque num versículo e em \"Estudar este versículo\" para ver a palavra original e as conexões com outros textos.';
+      'Enquanto isso, na Bíblia, toque num versículo e em \"Ver no original\" para ver a palavra em hebraico ou grego e as conexões com outros textos.';
 
   @override
   String get exploreSoonPickHeader => 'O que você quer usar?';
@@ -3335,9 +3512,6 @@ class AppLocalizationsPt extends AppLocalizations {
   String get feedbackTryAgain => 'Tente de novo.';
 
   @override
-  String get fornalhaAct2FirstDay => 'Acenda o primeiro dia';
-
-  @override
   String fornalhaAct2Line(String ref, int count) {
     return '$ref · $count perguntas, uma chance cada';
   }
@@ -3348,23 +3522,22 @@ class AppLocalizationsPt extends AppLocalizations {
   }
 
   @override
-  String fornalhaAct2Lit(int count) {
-    return 'Você está em $count×. Vamos aumentar?';
-  }
-
-  @override
-  String get fornalhaAct2Saturday => 'Sábado: a última brasa antes do domingo';
-
-  @override
-  String fornalhaAct2Sunday(int heat) {
-    return 'Aquecida a $heat×. Encara?';
-  }
-
-  @override
-  String get fornalhaAct2SundayCold => 'A mais quente da semana. Encara?';
-
-  @override
   String get fornalhaBack => 'Voltar ao início';
+
+  @override
+  String fornalhaBodyBack(int heat, int goal, int next) {
+    return 'Ontem seu multiplicador de domingo desceu para $heat×. Acerte $goal e ele volta a $next×.';
+  }
+
+  @override
+  String fornalhaBodyStart(int goal, int total) {
+    return 'Acerte $goal das $total e ganhe 1× de multiplicador de domingo.';
+  }
+
+  @override
+  String fornalhaBodyUp(int heat, int goal, int next) {
+    return 'Seu multiplicador de domingo está em $heat×. Acerte $goal e ele sobe para $next×.';
+  }
 
   @override
   String fornalhaBonus(int bonus) {
@@ -3404,16 +3577,10 @@ class AppLocalizationsPt extends AppLocalizations {
   }
 
   @override
-  String fornalhaCardTest(int count) {
-    return 'Teste seu conhecimento.\n$count perguntas. Uma chance.';
-  }
-
-  @override
-  String get fornalhaCardTestHot =>
-      'Teste seu conhecimento.\n6 perguntas e a pergunta de fogo. Uma chance.';
-
-  @override
   String get fornalhaCardTitle => 'Fornalha de hoje';
+
+  @override
+  String get fornalhaChallengeCta => 'Desafiar alguém';
 
   @override
   String fornalhaDayLine(String ref) {
@@ -3444,6 +3611,16 @@ class AppLocalizationsPt extends AppLocalizations {
   @override
   String get fornalhaEshHello =>
       'Sou o Esh, o fogo que caminhava com o povo no deserto. Aqui não tem lâmpada nem segunda chance.';
+
+  @override
+  String fornalhaFireAt(int next, int steps) {
+    return 'Com $next×, a pergunta de fogo vale +$steps passos.';
+  }
+
+  @override
+  String fornalhaFireEach(int steps) {
+    return 'Cada multiplicador vale +$steps passos na pergunta de fogo.';
+  }
 
   @override
   String get fornalhaFireHalf => 'Errou? Leva metade.';
@@ -3644,55 +3821,6 @@ class AppLocalizationsPt extends AppLocalizations {
       'Hoje é domingo: 7× mais quente e vale mais pontos.';
 
   @override
-  String get fornalhaStakeDayCaption => 'e o seu dia acende';
-
-  @override
-  String get fornalhaStakeDayDetail =>
-      'Acerte 2 das 3 perguntas: +1×. Errou as 3: −1×.';
-
-  @override
-  String get fornalhaStakeDayValue => '2 de 3';
-
-  @override
-  String fornalhaStakeGoal(int goal, int count) {
-    return 'Acerte $goal de $count e acenda o dia';
-  }
-
-  @override
-  String fornalhaStakePerRight(int steps) {
-    return '+$steps passos por acerto';
-  }
-
-  @override
-  String fornalhaStakePerRightHot(int steps, int fire) {
-    return '+$steps passos por acerto · fogo vale $fire × multiplicador';
-  }
-
-  @override
-  String get fornalhaStakeStepsCaption => 'passos por acerto';
-
-  @override
-  String get fornalhaStakeStepsDetail =>
-      'No seu total e na Caravana. Domingo vale dobro.';
-
-  @override
-  String get fornalhaStakeStepsValue => '+10';
-
-  @override
-  String get fornalhaStakeStepsValueHot => '+20';
-
-  @override
-  String get fornalhaStakeSundayCaption => 'multiplicador máximo da semana';
-
-  @override
-  String fornalhaStakeSundayDetail(int fire) {
-    return 'Domingo, a pergunta de fogo vale $fire × o seu multiplicador.';
-  }
-
-  @override
-  String get fornalhaStakeSundayValue => '7×';
-
-  @override
   String get fornalhaStakesLabel => 'O que está em jogo';
 
   @override
@@ -3709,7 +3837,19 @@ class AppLocalizationsPt extends AppLocalizations {
   }
 
   @override
-  String get fornalhaSundayLabel => 'Cada dia aceso: +1×. Domingo vale dobro.';
+  String fornalhaSundayBodyBack(int heat, int goal, int total, int next) {
+    return 'Ontem seu multiplicador desceu para $heat×. Acerte $goal das $total e ele volta a $next×.';
+  }
+
+  @override
+  String fornalhaSundayBodyStart(int goal, int total) {
+    return 'Você chega sem multiplicador. Acerte $goal das $total e ganhe 1×.';
+  }
+
+  @override
+  String fornalhaSundayBodyUp(int heat, int goal, int total, int next) {
+    return 'Você chega com $heat×. Acerte $goal das $total e ele sobe para $next×.';
+  }
 
   @override
   String get fornalhaSundayLabelHot => 'Seu multiplicador da semana';
@@ -3719,7 +3859,70 @@ class AppLocalizationsPt extends AppLocalizations {
       '6 perguntas e a pergunta de fogo. Domingo vale dobro.';
 
   @override
+  String fornalhaSundayTotal(int steps) {
+    return 'Hoje: até +$steps passos';
+  }
+
+  @override
+  String get fornalhaTileFire => 'Pergunta de fogo';
+
+  @override
+  String fornalhaTileFireDetail(int fire) {
+    return '$fire passos × seu multiplicador. Errou? Metade.';
+  }
+
+  @override
+  String fornalhaTileGoal(int goal) {
+    return 'Acerte $goal';
+  }
+
+  @override
+  String get fornalhaTileGoalDetail => 'e o dia acende';
+
+  @override
+  String fornalhaTileGoalLine(int goal) {
+    return 'Acerte $goal e o dia acende';
+  }
+
+  @override
+  String fornalhaTileQuestions(int count) {
+    return '$count perguntas';
+  }
+
+  @override
+  String get fornalhaTileQuestionsDetail => 'Uma tentativa em cada';
+
+  @override
+  String get fornalhaTileSteps => 'Passos';
+
+  @override
+  String fornalhaTileStepsDetail(int steps) {
+    return '+$steps passos por acerto';
+  }
+
+  @override
   String get fornalhaTitle => 'Fornalha';
+
+  @override
+  String get fornalhaTitleFriday => 'O domingo já esquenta';
+
+  @override
+  String get fornalhaTitleMonday => 'A semana começa no fogo';
+
+  @override
+  String get fornalhaTitleSaturday => 'Última chance antes do domingo';
+
+  @override
+  String get fornalhaTitleSunday => 'Dia da pergunta de fogo';
+
+  @override
+  String get fornalhaTitleThursday => 'Mais lenha na fornalha';
+
+  @override
+  String get fornalhaTitleTuesday => 'O calor está subindo';
+
+  @override
+  String get fornalhaTitleWednesday => 'Metade do caminho até domingo';
 
   @override
   String get fornalhaUnavailableBody =>
@@ -3730,6 +3933,29 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get fornalhaWeekDemoLabel => 'Sua semana na fornalha';
+
+  @override
+  String get fornalhaWeekTileFull => 'Semana toda';
+
+  @override
+  String fornalhaWeekTileFullDetail(int max) {
+    return '7 dias acesos: +$max passos';
+  }
+
+  @override
+  String get fornalhaWeekTileLit => 'Dia aceso';
+
+  @override
+  String get fornalhaWeekTileLitDetail =>
+      'multiplicador sobe 1×. Errou as 3? Desce 1×.';
+
+  @override
+  String get fornalhaWeekTileSunday => 'Domingo';
+
+  @override
+  String fornalhaWeekTileSundayDetail(int fire) {
+    return 'a pergunta de fogo vale $fire passos × multiplicador';
+  }
 
   @override
   String get fornalhaYou => 'Você';
@@ -3778,11 +4004,11 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get groupEmptyLeaderTitle =>
-      'Qual texto o grupo vai estudar nesta semana?';
+      'Qual cena o grupo vai fazer nesta semana?';
 
   @override
   String groupEmptyMemberBody(String leader) {
-    return '$leader escolhe a cena que o grupo estuda junto.';
+    return '$leader escolhe a cena que o grupo faz junto.';
   }
 
   @override
@@ -3825,10 +4051,10 @@ class AppLocalizationsPt extends AppLocalizations {
   }
 
   @override
-  String get groupMemberDidStudy => 'Fez o estudo da semana';
+  String get groupMemberDidStudy => 'Fez a cena da semana';
 
   @override
-  String get groupMenuClearStudy => 'Tirar estudo da semana';
+  String get groupMenuClearStudy => 'Tirar cena da semana';
 
   @override
   String get groupMenuClose => 'Encerrar o grupo';
@@ -3854,13 +4080,13 @@ class AppLocalizationsPt extends AppLocalizations {
   String get groupMenuLeave => 'Sair do grupo';
 
   @override
-  String get groupMenuPickStudy => 'Escolher estudo da semana';
+  String get groupMenuPickStudy => 'Escolher cena da semana';
 
   @override
   String get groupMenuSetGoal => 'Definir meta da semana';
 
   @override
-  String get groupMenuSwapStudy => 'Trocar estudo da semana';
+  String get groupMenuSwapStudy => 'Trocar cena da semana';
 
   @override
   String get groupMenuTransfer => 'Passar a liderança';
@@ -3869,7 +4095,7 @@ class AppLocalizationsPt extends AppLocalizations {
   String get groupNewTitle => 'Novo grupo';
 
   @override
-  String get groupPickStudyCta => 'Escolher o estudo';
+  String get groupPickStudyCta => 'Escolher a cena';
 
   @override
   String get groupPickerConfirmCta => 'Marcar para o grupo';
@@ -3929,7 +4155,7 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String groupSeatMakeLeaderBody(String name) {
-    return '$name passa a marcar o estudo, a meta e acenar para o grupo. Você continua na lista.';
+    return '$name passa a marcar a cena, a meta e acenar para o grupo. Você continua na lista.';
   }
 
   @override
@@ -3965,13 +4191,18 @@ class AppLocalizationsPt extends AppLocalizations {
   String get groupSetupNameLabel => 'Nome';
 
   @override
+  String groupSetupRoleLine(String title) {
+    return 'No grupo, você aparece como $title.';
+  }
+
+  @override
   String get groupStudyDoneTapAgain => 'Você já fez · toque para rever';
 
   @override
   String get groupStudySwap => 'Trocar';
 
   @override
-  String get groupStudyTapToOpen => 'Toque para estudar';
+  String get groupStudyTapToOpen => 'Toque para fazer a cena';
 
   @override
   String groupStudyTrailLine(String trail, int n, int total) {
@@ -3979,7 +4210,7 @@ class AppLocalizationsPt extends AppLocalizations {
   }
 
   @override
-  String get groupWeekStudy => 'Estudo da semana';
+  String get groupWeekStudy => 'Cena da semana';
 
   @override
   String get groupsSoonBody =>
@@ -3989,7 +4220,7 @@ class AppLocalizationsPt extends AppLocalizations {
   String get groupsSoonItemLeader => 'O líder acompanha quem já fez';
 
   @override
-  String get groupsSoonItemStudy => 'Um estudo por semana para o grupo';
+  String get groupsSoonItemStudy => 'Uma cena por semana para o grupo';
 
   @override
   String get groupsSoonItemTogether =>
@@ -4512,6 +4743,13 @@ class AppLocalizationsPt extends AppLocalizations {
   String get intentUnderstandSkill3 => 'Guardar';
 
   @override
+  String get introDontShowAgain => 'Não mostrar de novo';
+
+  @override
+  String get introSettingsHint =>
+      'Você pode mudar isso em Ajustes › Preferências › Telas de apresentação.';
+
+  @override
   String get inviteAcceptCta => 'Aceitar convite';
 
   @override
@@ -4538,8 +4776,8 @@ class AppLocalizationsPt extends AppLocalizations {
   String get inviteCodeHint => 'Código';
 
   @override
-  String inviteCompanionShareText(String link, String installUrl) {
-    return 'Sem pesquisar: quem disse \"aonde quer que tu fores, eu irei\"?\n\nSe pensou num casal… errou. Foi Rute pra sogra, Noemi. 😏 (Rute 1:16)\n\nNo Stway você lê a cena e o quiz te pega nesses detalhes.\n\nQuer caminhar comigo? Sem ranking: um só anima o outro a não parar. 🤝\n\nJá tem o app? Aceita aqui: $link\nAinda não tem? Baixa e toca no link de novo: $installUrl';
+  String inviteCompanionShareText(String link) {
+    return 'Sem pesquisar: quem disse \"aonde quer que tu fores, eu irei\"?\n\nSe pensou num casal… errou. Foi Rute pra sogra, Noemi. 😏 (Rute 1:16)\n\nNo Stway você lê a cena e o quiz te pega nesses detalhes.\n\nQuer caminhar comigo? Sem ranking: um só anima o outro a não parar. 🤝\n\nAceita aqui (se não tiver o app, o link leva pra baixar): $link';
   }
 
   @override
@@ -4673,7 +4911,7 @@ class AppLocalizationsPt extends AppLocalizations {
   String get juntosBeforeLeaveTitle => 'Antes de sair';
 
   @override
-  String get juntosBondNotStudying => 'Sem estudar';
+  String get juntosBondNotStudying => 'Sem caminhar';
 
   @override
   String get juntosBondNotYet => 'Ainda não';
@@ -4756,9 +4994,30 @@ class AppLocalizationsPt extends AppLocalizations {
   String get juntosChallengeExplainerTitle => 'Quem chega até domingo?';
 
   @override
-  String juntosChallengeFornalhaCardBody(int tie) {
-    return 'Fornalha de amanhã. Quem acerta mais dobra o dia. Quem perde, perde metade. Empate, +$tie.';
+  String get juntosChallengeFornalhaCardBody =>
+      'Fornalha de amanhã. Quem acertar mais dobra os passos do dia. Quem perder devolve metade.';
+
+  @override
+  String get juntosChallengeFornalhaStepOne => 'Mesma Fornalha';
+
+  @override
+  String get juntosChallengeFornalhaStepOneDetail =>
+      'a de amanhã, para os dois';
+
+  @override
+  String get juntosChallengeFornalhaStepThree => 'Perdeu';
+
+  @override
+  String get juntosChallengeFornalhaStepThreeDetail =>
+      'devolve metade dos passos do dia';
+
+  @override
+  String juntosChallengeFornalhaStepTwo(int steps) {
+    return 'dobra o dia: até + $steps passos';
   }
+
+  @override
+  String get juntosChallengeFornalhaStepTwoTitle => 'Acertou mais';
 
   @override
   String get juntosChallengePickBody => 'Um contra um. Escolha a arena.';
@@ -4767,24 +5026,59 @@ class AppLocalizationsPt extends AppLocalizations {
   String get juntosChallengePickTitle => 'Quem você encara?';
 
   @override
-  String juntosChallengeScenesCardBody(int steps) {
-    return 'Próxima cena até domingo. Chegou, +$steps passos.';
+  String get juntosChallengeScenesCardBody =>
+      'Os dois têm até domingo para fazer a próxima cena. Quem chegar dobra os passos da cena.';
+
+  @override
+  String juntosChallengeScenesCardBodyUsed(int steps) {
+    return 'Próxima cena até domingo. O dobro desta semana já foi; chegou, +$steps passos. Segunda tem dobro de novo.';
   }
 
   @override
-  String get juntosChallengeStep1 => 'Mesmo\nmodo';
+  String get juntosChallengeScenesStepOne => 'Mesmo modo';
 
   @override
-  String get juntosChallengeStep2 => 'Chegar até\ndomingo';
+  String get juntosChallengeScenesStepOneDetail =>
+      'cada um faz a sua próxima cena';
 
   @override
-  String get juntosChallengeStepOne => 'Um contra\num';
+  String juntosChallengeScenesStepThree(int steps) {
+    return 'dobra a cena: até + $steps passos';
+  }
 
   @override
-  String get juntosChallengeStepThree => 'Quem vence\nganha passos';
+  String get juntosChallengeScenesStepThreeTitle => 'Quem chegar';
 
   @override
-  String get juntosChallengeStepTwo => 'Um desafio\npor vez';
+  String juntosChallengeScenesStepThreeUsed(int steps) {
+    return 'dobro da semana já usado: + $steps passos';
+  }
+
+  @override
+  String get juntosChallengeScenesStepTwo => 'Até domingo';
+
+  @override
+  String get juntosChallengeScenesStepTwoDetail => 'para fazer a próxima cena';
+
+  @override
+  String get juntosChallengeStepOne => 'Um contra um';
+
+  @override
+  String get juntosChallengeStepOneDetail =>
+      'você e quem você chamar, no mesmo modo';
+
+  @override
+  String get juntosChallengeStepThree => 'Quem vence';
+
+  @override
+  String get juntosChallengeStepThreeDetail =>
+      'ganha passos na cena ou na Fornalha';
+
+  @override
+  String get juntosChallengeStepTwo => 'Um por vez';
+
+  @override
+  String get juntosChallengeStepTwoDetail => 'termine este para abrir outro';
 
   @override
   String get juntosChoose => 'Escolher';
@@ -4806,15 +5100,14 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get juntosCompanionEmptyBody =>
-      'Chame alguém para caminhar com você. No dia em que os dois estudam, o fio acende e a sequência cresce.';
+      'Chame alguém para caminhar com você. No dia em que os dois fazem a cena, o cordão cresce.';
 
   @override
   String get juntosCompanionEmptyTitle => 'Nenhuma companhia ainda';
 
   @override
-  String juntosCompanionExplainerBody(int week, int invite) {
-    return '7 dias juntos: +$week passos para os dois. Quem você chamar te dá +$invite.';
-  }
+  String get juntosCompanionExplainerRule =>
+      'Os dois fazem a cena todo dia. Se um falta, o cordão arrebenta para os dois.';
 
   @override
   String get juntosCompanionExplainerTitle => 'Quem caminha com você?';
@@ -4823,23 +5116,35 @@ class AppLocalizationsPt extends AppLocalizations {
   String get juntosCompanionFallback => 'Companheiro';
 
   @override
-  String get juntosCompanionStep1 => 'Os dois\nestudam';
-
-  @override
-  String get juntosCompanionStep2 => 'Um falta,\nos dois perdem';
-
-  @override
-  String juntosCompanionStep3(int count) {
-    return '+$count passos\nna semana juntos';
+  String juntosCompanionTileCordDetail(int count) {
+    return '+ $count passos por dia juntos, e mais com 7, 30 e 100 dias';
   }
+
+  @override
+  String get juntosCompanionTileCordTitle => 'Cordão';
+
+  @override
+  String get juntosCompanionTilePlusDetail =>
+      '1 mês grátis de Peregrino+ para você';
+
+  @override
+  String get juntosCompanionTilePlusTitle => 'Assinou o Plus';
+
+  @override
+  String juntosCompanionTileSceneDetail(int count) {
+    return 'de quem você chamar: + $count passos para você';
+  }
+
+  @override
+  String get juntosCompanionTileSceneTitle => 'Primeira cena';
 
   @override
   String juntosCompanionYourTurn(String name) {
-    return '$name já estudou. Falta você.';
+    return '$name já fez a cena. Falta você.';
   }
 
   @override
-  String get juntosCompanionYourTurnCta => 'Estudar agora';
+  String get juntosCompanionYourTurnCta => 'Fazer a cena agora';
 
   @override
   String get juntosCompanionsOfflineBody =>
@@ -4889,6 +5194,157 @@ class AppLocalizationsPt extends AppLocalizations {
   }
 
   @override
+  String get juntosIntroCaravanDemoLabel => 'A etapa do mês';
+
+  @override
+  String get juntosIntroCaravanHeadline => 'Ninguém caminha sozinho';
+
+  @override
+  String get juntosIntroCaravanLead =>
+      'A caravana é todo mundo que caminha no Stway neste mês. Cada cena sua conta para você e empurra o grupo todo até o postal do mês.';
+
+  @override
+  String get juntosIntroCaravanTileLevel => 'Seu nível';
+
+  @override
+  String juntosIntroCaravanTileLevelDetail(int scenes, int weeks) {
+    return '$scenes cenas novas na semana é semana firme; $weeks firmes e você sobe';
+  }
+
+  @override
+  String get juntosIntroCaravanTilePostcard => 'Postal do mês';
+
+  @override
+  String juntosIntroCaravanTilePostcardDetail(int count) {
+    return 'a caravana bate a meta e quem fez $count cenas no mês ganha o postal';
+  }
+
+  @override
+  String get juntosIntroCaravanTileRank => 'Ranking do mês';
+
+  @override
+  String get juntosIntroCaravanTileRankDetail =>
+      'seus passos do mês; no dia 1 todo mundo volta ao zero';
+
+  @override
+  String get juntosIntroChallengeAnan =>
+      'Você chama, escolhe a arena e a gente vê quem vence.';
+
+  @override
+  String get juntosIntroChallengeDemoLabel => 'Cenas · até domingo';
+
+  @override
+  String get juntosIntroChallengeHeadline => 'Um contra um';
+
+  @override
+  String get juntosIntroChallengeLead =>
+      'Chame alguém que joga no mesmo modo que você e escolha a arena: Cenas, até domingo, ou a Fornalha de amanhã.';
+
+  @override
+  String get juntosIntroChallengeTileFornalha => 'Fornalha';
+
+  @override
+  String get juntosIntroChallengeTileFornalhaDetail =>
+      'a de amanhã: quem acertar mais dobra os passos; quem perder devolve metade';
+
+  @override
+  String get juntosIntroChallengeTileScenes => 'Cenas';
+
+  @override
+  String get juntosIntroChallengeTileScenesDetail =>
+      'próxima cena até domingo; chegou, dobra os passos (1x por semana)';
+
+  @override
+  String get juntosIntroChallengeTileWho => 'Com quem';
+
+  @override
+  String get juntosIntroChallengeTileWhoDetail =>
+      'alguém da Caravana que joga no seu modo';
+
+  @override
+  String get juntosIntroCompanionAnan =>
+      '“O cordão de três dobras não se rompe com facilidade.” Eclesiastes 4:12';
+
+  @override
+  String get juntosIntroCompanionDemoLabel =>
+      'Dias seguidos juntos · passos a mais';
+
+  @override
+  String get juntosIntroCompanionHeadline => 'O cordão de três dobras';
+
+  @override
+  String get juntosIntroCompanionLead =>
+      'Chame alguém para caminhar com você. Os dois fazem a cena todo dia e o cordão cresce. Se um falta, ele arrebenta para os dois. Voltaram os dois no dia seguinte? O cordão é reatado (1 vez por mês).';
+
+  @override
+  String get juntosIntroCompanionTileDay => 'Todo dia';
+
+  @override
+  String juntosIntroCompanionTileDayDetail(int count) {
+    return 'os dois fizeram a cena: + $count passos para cada um';
+  }
+
+  @override
+  String get juntosIntroCompanionTileLong => 'Dias juntos';
+
+  @override
+  String juntosIntroCompanionTileLongDetail(int max) {
+    return 'com 7, 30, 100 e 365 dias seguidos: até + $max passos';
+  }
+
+  @override
+  String get juntosIntroCompanionTileMonth => 'Todo mês';
+
+  @override
+  String juntosIntroCompanionTileMonthDetail(int first, int second, int max) {
+    return 'um bônus que cresce: + $first, + $second… até + $max passos';
+  }
+
+  @override
+  String get juntosIntroCta => 'Vamos juntos';
+
+  @override
+  String juntosIntroDays(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count dias',
+      one: '1 dia',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get juntosIntroGroupsAnan =>
+      'Célula, discipulado, EBD ou família: caminhando junto, ninguém fica para trás.';
+
+  @override
+  String get juntosIntroGroupsDemoLabel => 'Metade fez a cena, o baú abre';
+
+  @override
+  String get juntosIntroGroupsLead =>
+      'Um grupo fechado, com líder que marca a cena e a leitura da semana; cada um vai no seu ritmo e o grupo vê quem já chegou.';
+
+  @override
+  String get juntosIntroGroupsTileSeal => 'Selo de fiel';
+
+  @override
+  String get juntosIntroGroupsTileSealDetail =>
+      'quem fez tudo o que o líder marcou ganha o selo da semana';
+
+  @override
+  String get juntosIntroGroupsTileWeek => 'Semana do grupo';
+
+  @override
+  String get juntosIntroGroupsTileWeekDetail =>
+      'o líder marca a cena e a leitura até a reunião';
+
+  @override
+  String juntosIntroStepsShort(int count) {
+    return '+ $count';
+  }
+
+  @override
   String get juntosInviteAdventBody =>
       'Juntos, o presente sobe. Quem conclui as cenas ganha Peregrino+:';
 
@@ -4904,11 +5360,6 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get juntosInviteReferralEyebrow => 'Convite que vira presente';
-
-  @override
-  String juntosInviteReferralHint(int steps) {
-    return 'Quando a pessoa terminar a primeira cena, você ganha +$steps passos.';
-  }
 
   @override
   String get juntosInviteReferralHow =>
@@ -5028,22 +5479,26 @@ class AppLocalizationsPt extends AppLocalizations {
   String get juntosOrInviteCompanion => 'Ou chamar um companheiro';
 
   @override
+  String get juntosRoomBenefitChest => 'Baú do grupo';
+
+  @override
+  String juntosRoomBenefitChestDetail(int count) {
+    return 'metade do grupo fez a cena: + $count passos para você';
+  }
+
+  @override
   String get juntosRoomBenefitList => 'Lista';
 
   @override
-  String get juntosRoomBenefitListDetail => 'Quem estudou';
+  String get juntosRoomBenefitListDetail =>
+      'quem já fez a cena e, para quem sumiu, você acena';
 
   @override
-  String get juntosRoomBenefitStudy => 'Estudo';
+  String get juntosRoomBenefitStudy => 'Mesma cena';
 
   @override
-  String get juntosRoomBenefitStudyDetail => 'Mesma cena';
-
-  @override
-  String get juntosRoomBenefitWave => 'Acenar';
-
-  @override
-  String get juntosRoomBenefitWaveDetail => 'Quem sumiu';
+  String get juntosRoomBenefitStudyDetail =>
+      'a mesma cena da semana para o grupo todo';
 
   @override
   String get juntosRoomChestAlready => 'Baú já coletado nesta semana';
@@ -5102,15 +5557,15 @@ class AppLocalizationsPt extends AppLocalizations {
   }
 
   @override
-  String get juntosRoomStudySet => 'Estudo marcado para o grupo';
+  String get juntosRoomStudySet => 'Cena marcada para o grupo';
 
   @override
   String get juntosRoomStudySetError =>
-      'Não foi possível marcar o estudo. Tente de novo.';
+      'Não foi possível marcar a cena. Tente de novo.';
 
   @override
   String juntosRoomTodayCount(int done, int total) {
-    return '$done de $total estudaram hoje';
+    return '$done de $total fizeram a cena hoje';
   }
 
   @override
@@ -5121,13 +5576,13 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get juntosRoomsEmptyBody =>
-      'Um grupo fechado: célula, discipulado ou EBD. Marque a cena da semana e veja quem estudou — o convite vai no app ou no WhatsApp.';
+      'Um grupo fechado: célula, discipulado ou EBD. Marque a cena da semana e veja quem já chegou — o convite vai no app ou no WhatsApp.';
 
   @override
   String get juntosRoomsEmptyEyebrow => 'Célula · Discipulado · EBD';
 
   @override
-  String get juntosRoomsEmptyTitle => 'Quem estuda com você?';
+  String get juntosRoomsEmptyTitle => 'O grupo no mesmo caminho';
 
   @override
   String get juntosRoomsOfflineBody =>
@@ -5149,7 +5604,7 @@ class AppLocalizationsPt extends AppLocalizations {
   String get juntosSomeone => 'Alguém';
 
   @override
-  String get juntosStudyToday => 'Estudar hoje';
+  String get juntosStudyToday => 'Caminhar hoje';
 
   @override
   String get juntosStudyingNow => 'Por aqui hoje';
@@ -5187,7 +5642,7 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get juntosTransferBody =>
-      'Quem assumir marca o estudo, a meta e acena para o grupo. Você continua na lista.';
+      'Quem assumir marca a cena, a meta e acena para o grupo. Você continua na lista.';
 
   @override
   String juntosTransferDone(String name) {
@@ -5223,32 +5678,6 @@ class AppLocalizationsPt extends AppLocalizations {
   @override
   String juntosWavedAtYou(String name) {
     return '$name acenou para você';
-  }
-
-  @override
-  String juntosWeekBonusBroken(int steps) {
-    return 'Esta semana não fecha mais. Na segunda recomeça: 7 dias juntos valem +$steps passos.';
-  }
-
-  @override
-  String juntosWeekBonusDone(int steps) {
-    return 'Semana fechada juntos: +$steps passos na jornada.';
-  }
-
-  @override
-  String juntosWeekBonusLeft(int count, int steps) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: 'Faltam $count dias juntos: +$steps passos no domingo',
-      one: 'Falta 1 dia juntos: +$steps passos no domingo',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String juntosWeekTogetherBonus(int count) {
-    return 'A companhia ganhou +$count passos na jornada';
   }
 
   @override
@@ -5569,7 +5998,7 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get lessonGuideStudy =>
-      'Em Estudar você vê as palavras deste versículo no original, sem sair da cena.';
+      'Em Original você vê as palavras deste versículo em hebraico ou grego, sem sair da cena.';
 
   @override
   String get lessonInsightSubtitle => 'O que ficou';
@@ -5674,16 +6103,16 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get lessonStrongTeachBody =>
-      'Abra Estudar no versículo do palco. Você vê a palavra no original — sem sair da cena.';
+      'Toque em Original no versículo do palco: a palavra em hebraico ou grego, sem sair da cena.';
 
   @override
-  String get lessonStrongTeachCta => 'Abrir Estudar';
+  String get lessonStrongTeachCta => 'Ver no original';
 
   @override
   String get lessonStrongTeachTitle => 'Toque na referência';
 
   @override
-  String get lessonStudyRefCta => 'Estudar';
+  String get lessonStudyRefCta => 'Original';
 
   @override
   String get lessonVerseFallback => 'Versículo';
@@ -5989,6 +6418,17 @@ class AppLocalizationsPt extends AppLocalizations {
   }
 
   @override
+  String medalHintBringPeople(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Traga $count pessoas novas pelo seu convite',
+      one: 'Traga 1 pessoa nova pelo seu convite',
+    );
+    return '$_temp0';
+  }
+
+  @override
   String medalHintLentDays(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
@@ -6058,6 +6498,15 @@ class AppLocalizationsPt extends AppLocalizations {
   String medalHowToEarn(String hint) {
     return 'Como ganhar: $hint';
   }
+
+  @override
+  String get medalInvite100Title => 'Pescador de gente';
+
+  @override
+  String get medalInvite10Title => 'Casa cheia';
+
+  @override
+  String get medalInvite1Title => 'Porta aberta';
 
   @override
   String get medalJourneyVaultSubtitle => 'Faísca acende; medalha fica';
@@ -6252,6 +6701,13 @@ class AppLocalizationsPt extends AppLocalizations {
   String get medalTrackFormationTitle => 'Formação';
 
   @override
+  String get medalTrackInviteSubtitle =>
+      'Gente nova que chegou pelo seu convite';
+
+  @override
+  String get medalTrackInviteTitle => 'Convite';
+
+  @override
   String get medalTrackMemorySubtitle => 'Versículos guardados no coração';
 
   @override
@@ -6311,6 +6767,17 @@ class AppLocalizationsPt extends AppLocalizations {
       locale: localeName,
       other: '$count dias no Advento',
       one: '1 dia no Advento',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String medalUnitBroughtPeople(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count pessoas trazidas',
+      one: '1 pessoa trazida',
     );
     return '$_temp0';
   }
@@ -6497,7 +6964,7 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String modeBannerSemantics(String name, String tagline) {
-    return 'Modo de estudo: $name. $tagline.';
+    return 'Modo: $name. $tagline.';
   }
 
   @override
@@ -6560,7 +7027,7 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String modeCtaStudy(String name) {
-    return 'Estudar em $name';
+    return 'Caminhar em $name';
   }
 
   @override
@@ -6607,7 +7074,7 @@ class AppLocalizationsPt extends AppLocalizations {
   }
 
   @override
-  String get modePickerTitle => 'Como você quer\nestudar?';
+  String get modePickerTitle => 'Como você quer\ncaminhar?';
 
   @override
   String get modePickerTopBar => 'Antes de partir';
@@ -6702,10 +7169,10 @@ class AppLocalizationsPt extends AppLocalizations {
   }
 
   @override
-  String get modeSheetEyebrow => 'Modo de estudo';
+  String get modeSheetEyebrow => 'Modo';
 
   @override
-  String get modeSheetTitle => 'Como você quer estudar?';
+  String get modeSheetTitle => 'Como você quer caminhar?';
 
   @override
   String get modeStartFirstScene => 'Comece pela primeira cena';
@@ -7483,6 +7950,21 @@ class AppLocalizationsPt extends AppLocalizations {
   String get notifContinueTitle => 'Continue de onde parou';
 
   @override
+  String notifCordBody(int steps) {
+    return 'Faça a cena hoje: o cordão cresce e vocês dois ganham + $steps passos.';
+  }
+
+  @override
+  String notifCordFrayTitle(String name) {
+    return 'O cordão com $name está desfiando';
+  }
+
+  @override
+  String notifCordRepairTitle(String name) {
+    return 'O cordão com $name arrebentou ontem. Hoje dá para reatar';
+  }
+
+  @override
   String get notifDailyTitle => 'Do dia';
 
   @override
@@ -7603,7 +8085,7 @@ class AppLocalizationsPt extends AppLocalizations {
       other: '$count dias',
       one: '1 dia',
     );
-    return '$name, faz $_temp0 sem estudar. Uma cena retoma a sequência.';
+    return '$name, faz $_temp0 sem caminhar. Uma cena retoma a sequência.';
   }
 
   @override
@@ -7700,8 +8182,8 @@ class AppLocalizationsPt extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count dias sem estudar',
-      one: '1 dia sem estudar',
+      other: '$count dias sem caminhar',
+      one: '1 dia sem caminhar',
     );
     return '$_temp0';
   }
@@ -8274,7 +8756,7 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get paywallPerkGroupsBody =>
-      'Como líder, você põe o grupo para estudar qualquer trilha de tema ou estação.';
+      'Como líder, você leva o grupo por qualquer trilha de tema ou estação.';
 
   @override
   String get paywallPerkGroupsTitle => 'Grupos com todas as trilhas';
@@ -8631,7 +9113,7 @@ class AppLocalizationsPt extends AppLocalizations {
   }
 
   @override
-  String get pilgrimLastStudyDay => 'Último dia de estudo';
+  String get pilgrimLastStudyDay => 'Última vez no caminho';
 
   @override
   String get pilgrimLedOverall => 'Já liderou o ranking geral';
@@ -9725,7 +10207,7 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get planSourceSceneEmpty =>
-      'O grupo ainda não tem estudo. Escolha a cena de partida da trilha.';
+      'O grupo ainda não tem cena marcada. Escolha a cena de partida da trilha.';
 
   @override
   String planSourceSceneFrom(String trail, String title) {
@@ -10404,7 +10886,7 @@ class AppLocalizationsPt extends AppLocalizations {
   String get profileStudyErrorsNone => 'Erros explicados';
 
   @override
-  String get profileStudyTitle => 'Meu estudo';
+  String get profileStudyTitle => 'Meu caminho';
 
   @override
   String get profileThisWeek => 'Esta semana';
@@ -11300,6 +11782,9 @@ class AppLocalizationsPt extends AppLocalizations {
   String get roomKindFamilia => 'Família';
 
   @override
+  String get roomKindOutro => 'Outro';
+
+  @override
   String get roomLeaderAmigos => 'Anfitrião';
 
   @override
@@ -11313,6 +11798,9 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get roomLeaderFamilia => 'Responsável';
+
+  @override
+  String get roomLeaderOutro => 'Líder';
 
   @override
   String roomLeaderWeekDays(int count) {
@@ -11345,6 +11833,9 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get roomNameHintFamilia => 'Ex.: Família Souza';
+
+  @override
+  String get roomNameHintOutro => 'Ex.: Grupo de oração';
 
   @override
   String get roomReadingBook => 'Livro';
@@ -11382,7 +11873,7 @@ class AppLocalizationsPt extends AppLocalizations {
   }
 
   @override
-  String get roomReadingSameAsStudy => 'Mesmo texto do estudo';
+  String get roomReadingSameAsStudy => 'Mesmo texto da cena';
 
   @override
   String roomReadingSameAsStudyBody(String reading, String study) {
@@ -11552,7 +12043,7 @@ class AppLocalizationsPt extends AppLocalizations {
   }
 
   @override
-  String get roomStudyFallbackTitle => 'Estudo da semana';
+  String get roomStudyFallbackTitle => 'Cena da semana';
 
   @override
   String sceneAddress(String collection, String trail, int number) {
@@ -11701,7 +12192,7 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get seasonReviewMissionIntro =>
-      'Três perguntas dos textos que você já estudou.';
+      'Três perguntas dos textos por onde você já passou.';
 
   @override
   String get seasonReviewMissionTitle => 'Revisão da semana';
@@ -12028,11 +12519,11 @@ class AppLocalizationsPt extends AppLocalizations {
   String get settingsCheckingUpdate => 'Procurando atualização…';
 
   @override
-  String get settingsCreditsRowSubtitle => 'Textos bíblicos e estudo';
+  String get settingsCreditsRowSubtitle => 'Textos bíblicos e ferramentas';
 
   @override
   String get settingsCreditsSubtitle =>
-      'Textos bíblicos e ferramentas de estudo usados no Stway.';
+      'Textos bíblicos e ferramentas usados no Stway.';
 
   @override
   String get settingsCreditsTitle => 'Traduções e créditos';
@@ -12115,6 +12606,13 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get settingsIntentNone => 'Ainda não escolhido';
+
+  @override
+  String get settingsIntros => 'Telas de apresentação';
+
+  @override
+  String get settingsIntrosSubtitle =>
+      'Juntos e Fornalha explicam as regras ao abrir';
 
   @override
   String settingsLastBackup(String date) {
@@ -12289,14 +12787,14 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String settingsStudyAttribution(String attribution) {
-    return 'Estudo (Strong) — $attribution';
+    return 'Original (Strong) — $attribution';
   }
 
   @override
   String get settingsStudySubtitle => 'O modo das cenas e o seu motivo.';
 
   @override
-  String get settingsStudyTitle => 'Como você estuda';
+  String get settingsStudyTitle => 'Como você caminha';
 
   @override
   String get settingsSubscriptionActive => 'Assinatura ativa';
@@ -12413,11 +12911,6 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get shellTrailsSubtitle => 'O mapa da jornada';
-
-  @override
-  String shellWeekTogetherBonus(int steps) {
-    return 'A companhia ganhou +$steps passos na jornada';
-  }
 
   @override
   String get splashPreparing => 'Preparando sua jornada…';
@@ -13077,7 +13570,7 @@ class AppLocalizationsPt extends AppLocalizations {
   String get trailsHubBibleBody => 'Antigo e Novo Testamento, e o Panorama.';
 
   @override
-  String get trailsHubStudy => 'Estudo';
+  String get trailsHubStudy => 'Fundamentos';
 
   @override
   String get trailsHubStudyBody => 'Hermenêutica, línguas e doutrina.';
@@ -13330,7 +13823,7 @@ class AppLocalizationsPt extends AppLocalizations {
   String get verseStudyEmptyTitle => 'Toque numa palavra original';
 
   @override
-  String get verseStudyEyebrow => 'Estudar';
+  String get verseStudyEyebrow => 'No original';
 
   @override
   String get verseStudyFirst => 'primeira';
@@ -13359,7 +13852,7 @@ class AppLocalizationsPt extends AppLocalizations {
   String get verseStudyListenLemma => 'Ouvir o original';
 
   @override
-  String get verseStudyLoadFailed => 'Não foi possível carregar o estudo.';
+  String get verseStudyLoadFailed => 'Não foi possível carregar o original.';
 
   @override
   String get verseStudyLoading => 'Abrindo o léxico…';
@@ -13369,7 +13862,7 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get verseStudyNeedsRestart =>
-      'Feche e abra o app de novo para carregar o estudo.';
+      'Feche e abra o app de novo para carregar o original.';
 
   @override
   String get verseStudyNoCrossRefs =>
@@ -13592,7 +14085,7 @@ class AppLocalizationsPt extends AppLocalizations {
   String get waveKindPray => 'Estou orando por você';
 
   @override
-  String get waveKindStudy => 'Vem estudar com o grupo';
+  String get waveKindStudy => 'Vem caminhar com o grupo';
 
   @override
   String waveSheetSubtitle(String name) {

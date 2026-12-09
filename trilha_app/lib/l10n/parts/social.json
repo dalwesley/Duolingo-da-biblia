@@ -213,12 +213,9 @@
     "es": "Ninguna ruta en curso para el desafío."
   },
   "cornerSameStretch": {
-    "pt": "Cada um na sua próxima cena até domingo. +{count} passos para cada um que chegar.",
-    "en": "Each on your own next scene by Sunday. +{count} steps for each one who arrives.",
-    "es": "Cada uno en su próxima escena hasta el domingo. +{count} pasos para cada uno que llegue.",
-    "placeholders": {
-      "count": "int"
-    }
+    "pt": "Cada um na sua próxima cena até domingo. Quem chegar dobra os passos da cena (1 vez por semana).",
+    "en": "Each on your own next scene by Sunday. Whoever arrives doubles the scene's steps (once a week).",
+    "es": "Cada uno en su próxima escena hasta el domingo. Quien llegue duplica los pasos de la escena (1 vez por semana)."
   },
   "cornerInviteTitle": {
     "pt": "Desafio: {mission}",
@@ -326,12 +323,11 @@
     }
   },
   "cornerWithdrawBody": {
-    "pt": "{name} continua e ainda pode chegar. Você fica sem os +{count} passos.",
-    "en": "{name} keeps going and can still arrive. You won't get the +{count} steps.",
-    "es": "{name} sigue y todavía puede llegar. Te quedas sin los +{count} pasos.",
+    "pt": "{name} continua e ainda pode chegar. Você fica sem o prêmio da cena.",
+    "en": "{name} keeps going and can still arrive. You won't get the scene prize.",
+    "es": "{name} sigue y todavía puede llegar. Te quedas sin el premio de la escena.",
     "placeholders": {
-      "name": "String",
-      "count": "int"
+      "name": "String"
     }
   },
   "cornerRecordArrived": {
@@ -371,12 +367,9 @@
     "es": "Ningún desafío aún"
   },
   "cornerBoardEmptyBody": {
-    "pt": "Escolha alguém da caravana no mesmo modo e chame para o desafio. Cada um faz a próxima cena da sua trilha; quem chega até domingo ganha +{count} passos.",
-    "en": "Pick someone from the caravan in the same mode and invite them to the challenge. Each of you does the next scene of your own trail; whoever arrives by Sunday gets +{count} steps.",
-    "es": "Elige a alguien de la caravana en el mismo modo e invítalo al desafío. Cada uno hace la próxima escena de su ruta; quien llegue hasta el domingo gana +{count} pasos.",
-    "placeholders": {
-      "count": "int"
-    }
+    "pt": "Escolha alguém da caravana no mesmo modo e chame para o desafio. Cada um faz a próxima cena da sua trilha; quem chega até domingo dobra os passos da cena (1 vez por semana).",
+    "en": "Pick someone from the caravan in the same mode and invite them to the challenge. Each of you does the next scene of your own trail; whoever arrives by Sunday doubles the scene's steps (once a week).",
+    "es": "Elige a alguien de la caravana en el mismo modo e invítalo al desafío. Cada uno hace la próxima escena de su ruta; quien llegue hasta el domingo duplica los pasos de la escena (1 vez por semana)."
   },
   "cornerBoardPickCta": {
     "pt": "Escolher quem desafiar",
@@ -451,12 +444,9 @@
     }
   },
   "cornerResultLeft": {
-    "pt": "Você saiu · sem os +{count} passos",
-    "en": "You left · without the +{count} steps",
-    "es": "Saliste · sin los +{count} pasos",
-    "placeholders": {
-      "count": "int"
-    }
+    "pt": "Você saiu · sem o prêmio da cena",
+    "en": "You left · without the scene prize",
+    "es": "Saliste · sin el premio de la escena"
   },
   "cornerResultWon": {
     "pt": "Com {name} · +{count} passos",

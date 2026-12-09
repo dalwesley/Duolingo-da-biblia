@@ -1,0 +1,241 @@
+{
+  "juntosIntroCta": {
+    "pt": "Vamos juntos",
+    "en": "Let's go together",
+    "es": "Vamos juntos"
+  },
+  "juntosIntroDays": {
+    "pt": "{count, plural, =1{1 dia} other{{count} dias}}",
+    "en": "{count, plural, =1{1 day} other{{count} days}}",
+    "es": "{count, plural, =1{1 día} other{{count} días}}",
+    "placeholders": {
+      "count": "int"
+    }
+  },
+  "juntosIntroStepsShort": {
+    "pt": "+ {count}",
+    "en": "+ {count}",
+    "es": "+ {count}",
+    "placeholders": {
+      "count": "int"
+    }
+  },
+  "juntosIntroCompanionHeadline": {
+    "pt": "O cordão de três dobras",
+    "en": "A cord of three strands",
+    "es": "El cordón de tres dobleces"
+  },
+  "juntosIntroCompanionAnan": {
+    "pt": "“O cordão de três dobras não se rompe com facilidade.” Eclesiastes 4:12",
+    "en": "“A cord of three strands is not quickly broken.” Ecclesiastes 4:12",
+    "es": "“Cordón de tres dobleces no se rompe pronto.” Eclesiastés 4:12"
+  },
+  "juntosIntroCompanionLead": {
+    "pt": "Chame alguém para caminhar com você. Os dois fazem a cena todo dia e o cordão cresce. Se um falta, ele arrebenta para os dois. Voltaram os dois no dia seguinte? O cordão é reatado (1 vez por mês).",
+    "en": "Invite someone to walk with you. You both do the scene every day and the cord grows. If one misses, it snaps for both. Both back the next day? The cord is tied again (once a month).",
+    "es": "Invita a alguien a caminar contigo. Los dos hacen la escena cada día y el cordón crece. Si uno falta, se rompe para los dos. ¿Volvieron los dos al día siguiente? El cordón se vuelve a atar (1 vez al mes)."
+  },
+  "juntosIntroCompanionTileDay": {
+    "pt": "Todo dia",
+    "en": "Every day",
+    "es": "Cada día"
+  },
+  "juntosIntroCompanionTileDayDetail": {
+    "pt": "os dois fizeram a cena: + {count} passos para cada um",
+    "en": "you both did the scene: + {count} steps each",
+    "es": "los dos hicieron la escena: + {count} pasos para cada uno",
+    "placeholders": {
+      "count": "int"
+    }
+  },
+  "juntosIntroCompanionTileMonth": {
+    "pt": "Todo mês",
+    "en": "Every month",
+    "es": "Cada mes"
+  },
+  "juntosIntroCompanionTileMonthDetail": {
+    "pt": "um bônus que cresce: + {first}, + {second}… até + {max} passos",
+    "en": "a bonus that grows: + {first}, + {second}… up to + {max} steps",
+    "es": "un bono que crece: + {first}, + {second}… hasta + {max} pasos",
+    "placeholders": {
+      "first": "int",
+      "second": "int",
+      "max": "int"
+    }
+  },
+  "juntosIntroCompanionTileLong": {
+    "pt": "Dias juntos",
+    "en": "Days together",
+    "es": "Días juntos"
+  },
+  "juntosIntroCompanionTileLongDetail": {
+    "pt": "com 7, 30, 100 e 365 dias seguidos: até + {max} passos",
+    "en": "at 7, 30, 100 and 365 days in a row: up to + {max} steps",
+    "es": "a los 7, 30, 100 y 365 días seguidos: hasta + {max} pasos",
+    "placeholders": {
+      "max": "int"
+    }
+  },
+  "juntosIntroCompanionDemoLabel": {
+    "pt": "Dias seguidos juntos · passos a mais",
+    "en": "Days in a row together · extra steps",
+    "es": "Días seguidos juntos · pasos extra"
+  },
+  "juntosIntroChallengeHeadline": {
+    "pt": "Um contra um",
+    "en": "One on one",
+    "es": "Uno contra uno"
+  },
+  "juntosIntroChallengeAnan": {
+    "pt": "Você chama, escolhe a arena e a gente vê quem vence.",
+    "en": "You invite, pick the arena and we'll see who wins.",
+    "es": "Tú invitas, eliges la arena y vemos quién gana."
+  },
+  "juntosIntroChallengeLead": {
+    "pt": "Chame alguém que joga no mesmo modo que você e escolha a arena: Cenas, até domingo, ou a Fornalha de amanhã.",
+    "en": "Invite someone who plays the same mode as you and pick the arena: Scenes, by Sunday, or tomorrow's Furnace.",
+    "es": "Invita a alguien que juega en el mismo modo que tú y elige la arena: Escenas, hasta el domingo, o el Horno de mañana."
+  },
+  "juntosIntroChallengeTileScenes": {
+    "pt": "Cenas",
+    "en": "Scenes",
+    "es": "Escenas"
+  },
+  "juntosIntroChallengeTileScenesDetail": {
+    "pt": "próxima cena até domingo; chegou, dobra os passos (1x por semana)",
+    "en": "next scene by Sunday; make it and double the steps (once a week)",
+    "es": "próxima escena hasta el domingo; llegaste, duplicas los pasos (1 vez por semana)"
+  },
+  "juntosIntroChallengeTileFornalha": {
+    "pt": "Fornalha",
+    "en": "Furnace",
+    "es": "Horno"
+  },
+  "juntosIntroChallengeTileFornalhaDetail": {
+    "pt": "a de amanhã: quem acertar mais dobra os passos; quem perder devolve metade",
+    "en": "tomorrow's: more right answers doubles the steps; the loser gives back half",
+    "es": "la de mañana: quien acierte más duplica los pasos; quien pierda devuelve la mitad"
+  },
+  "juntosIntroChallengeTileWho": {
+    "pt": "Com quem",
+    "en": "With whom",
+    "es": "Con quién"
+  },
+  "juntosIntroChallengeTileWhoDetail": {
+    "pt": "alguém da Caravana que joga no seu modo",
+    "en": "someone from the Caravan who plays your mode",
+    "es": "alguien de la Caravana que juega en tu modo"
+  },
+  "juntosIntroChallengeDemoLabel": {
+    "pt": "Cenas · até domingo",
+    "en": "Scenes · by Sunday",
+    "es": "Escenas · hasta el domingo"
+  },
+  "juntosIntroCaravanHeadline": {
+    "pt": "Ninguém caminha sozinho",
+    "en": "No one walks alone",
+    "es": "Nadie camina solo"
+  },
+  "juntosIntroCaravanLead": {
+    "pt": "A caravana é todo mundo que caminha no Stway neste mês. Cada cena sua conta para você e empurra o grupo todo até o postal do mês.",
+    "en": "The caravan is everyone walking on Stway this month. Every scene you do counts for you and pushes everyone toward the month's postcard.",
+    "es": "La caravana es todo el que camina en Stway este mes. Cada escena tuya cuenta para ti y empuja a todos hasta la postal del mes."
+  },
+  "juntosIntroCaravanTileRank": {
+    "pt": "Ranking do mês",
+    "en": "Month ranking",
+    "es": "Ranking del mes"
+  },
+  "juntosIntroCaravanTileRankDetail": {
+    "pt": "seus passos do mês; no dia 1 todo mundo volta ao zero",
+    "en": "your steps this month; on day 1 everyone starts from zero",
+    "es": "tus pasos del mes; el día 1 todos vuelven a cero"
+  },
+  "juntosIntroCaravanTilePostcard": {
+    "pt": "Postal do mês",
+    "en": "Month postcard",
+    "es": "Postal del mes"
+  },
+  "juntosIntroCaravanTilePostcardDetail": {
+    "pt": "a caravana bate a meta e quem fez {count} cenas no mês ganha o postal",
+    "en": "the caravan hits the goal and everyone with {count} scenes that month gets the postcard",
+    "es": "la caravana llega a la meta y quien hizo {count} escenas en el mes gana la postal",
+    "placeholders": {
+      "count": "int"
+    }
+  },
+  "juntosIntroCaravanTileLevel": {
+    "pt": "Seu nível",
+    "en": "Your level",
+    "es": "Tu nivel"
+  },
+  "juntosIntroCaravanTileLevelDetail": {
+    "pt": "{scenes} cenas novas na semana é semana firme; {weeks} firmes e você sobe",
+    "en": "{scenes} new scenes in a week is a steady week; {weeks} steady weeks and you move up",
+    "es": "{scenes} escenas nuevas en la semana es semana firme; {weeks} firmes y subes",
+    "placeholders": {
+      "scenes": "int",
+      "weeks": "int"
+    }
+  },
+  "juntosIntroCaravanDemoLabel": {
+    "pt": "A etapa do mês",
+    "en": "The month's stage",
+    "es": "La etapa del mes"
+  },
+  "juntosIntroGroupsAnan": {
+    "pt": "Célula, discipulado, EBD ou família: caminhando junto, ninguém fica para trás.",
+    "en": "Small group, discipleship, Sunday school or family: walking together, no one is left behind.",
+    "es": "Célula, discipulado, escuela dominical o familia: caminando juntos, nadie se queda atrás."
+  },
+  "juntosIntroGroupsLead": {
+    "pt": "Um grupo fechado, com líder que marca a cena e a leitura da semana; cada um vai no seu ritmo e o grupo vê quem já chegou.",
+    "en": "A closed group, with a leader who sets the week's scene and reading; each one goes at their own pace and the group sees who has made it.",
+    "es": "Un grupo cerrado, con un líder que marca la escena y la lectura de la semana; cada uno va a su ritmo y el grupo ve quién ya llegó."
+  },
+  "juntosIntroGroupsTileWeek": {
+    "pt": "Semana do grupo",
+    "en": "Group week",
+    "es": "Semana del grupo"
+  },
+  "juntosIntroGroupsTileWeekDetail": {
+    "pt": "o líder marca a cena e a leitura até a reunião",
+    "en": "the leader sets the scene and the reading before the meeting",
+    "es": "el líder marca la escena y la lectura hasta la reunión"
+  },
+  "juntosIntroGroupsTileSeal": {
+    "pt": "Selo de fiel",
+    "en": "Faithful seal",
+    "es": "Sello de fiel"
+  },
+  "juntosIntroGroupsTileSealDetail": {
+    "pt": "quem fez tudo o que o líder marcou ganha o selo da semana",
+    "en": "whoever did everything the leader set gets the week's seal",
+    "es": "quien hizo todo lo que marcó el líder gana el sello de la semana"
+  },
+  "juntosIntroGroupsDemoLabel": {
+    "pt": "Metade fez a cena, o baú abre",
+    "en": "Half did the scene, the chest opens",
+    "es": "La mitad hizo la escena, el cofre se abre"
+  },
+  "introDontShowAgain": {
+    "pt": "Não mostrar de novo",
+    "en": "Don't show again",
+    "es": "No mostrar de nuevo"
+  },
+  "introSettingsHint": {
+    "pt": "Você pode mudar isso em Ajustes › Preferências › Telas de apresentação.",
+    "en": "You can change this in Settings › Preferences › Intro screens.",
+    "es": "Puedes cambiarlo en Ajustes › Preferencias › Pantallas de presentación."
+  },
+  "settingsIntros": {
+    "pt": "Telas de apresentação",
+    "en": "Intro screens",
+    "es": "Pantallas de presentación"
+  },
+  "settingsIntrosSubtitle": {
+    "pt": "Juntos e Fornalha explicam as regras ao abrir",
+    "en": "Together and Furnace explain the rules when you open them",
+    "es": "Juntos y el Horno explican las reglas al abrirlos"
+  }
+}

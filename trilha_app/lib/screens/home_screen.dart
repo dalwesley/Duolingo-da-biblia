@@ -615,7 +615,7 @@ class _HomeScreenState extends State<HomeScreen>
         if (!(ModalRoute.of(context)?.isCurrent ?? false)) return;
         if (!await takeFornalhaOffer(backend.uid) || !mounted) return;
         _autoSheetShown = true;
-        await showFornalhaSheet(context);
+        await showFornalhaSheet(context, onChallenge: _fornalhaChallenge());
         if (mounted) setState(() {});
       } finally {
         _fornalhaOfferPending = false;
@@ -800,7 +800,7 @@ class _HomeScreenState extends State<HomeScreen>
               ? null
               : l10n.fornalhaRowMarks(fornalhaDone.score, fornalhaDone.total),
           onTap: () async {
-            await showFornalhaSheet(context);
+            await showFornalhaSheet(context, onChallenge: _fornalhaChallenge());
             if (mounted) setState(() {});
           },
         ),
@@ -921,6 +921,12 @@ class _HomeScreenState extends State<HomeScreen>
       },
     );
   }
+
+  /// "Desafiar alguém" na folha da Fornalha: só com o Desafio ligado.
+  VoidCallback? _fornalhaChallenge() =>
+      context.read<RemoteConfigService>().challengeEnabled
+      ? widget.onOpenDesafio
+      : null;
 
   Future<void> _openCardSheet(Widget card) {
     // O card já é o painel (GlassCard próprio): sem AppSheetPanel, para não

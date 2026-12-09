@@ -501,8 +501,8 @@ class _ExerciseFeedbackDialogState extends State<ExerciseFeedbackDialog>
                                   const SizedBox(height: 10),
                                   BonusRow(
                                     bonus: switch (widget.bonusMultiplier) {
-                                      final m? => l10n
-                                          .lessonBonusMultiplierHint(m),
+                                      final m? =>
+                                        l10n.lessonBonusMultiplierHint(m),
                                       null => null,
                                     },
                                     sceneTotal:
@@ -1013,10 +1013,7 @@ class BonusRow extends StatelessWidget {
                 children: [
                   const Text('🔥', style: TextStyle(fontSize: 16)),
                   const SizedBox(width: 6),
-                  Text(
-                    b,
-                    style: AppTypography.display(size: 17, color: _gold),
-                  ),
+                  Text(b, style: AppTypography.display(size: 17, color: _gold)),
                 ],
               ),
             ),

@@ -517,7 +517,7 @@ abstract class AppLocalizations {
   /// No description provided for @bibleCompareStudyCta.
   ///
   /// In pt, this message translates to:
-  /// **'Estudar palavra por palavra'**
+  /// **'Palavra por palavra no original'**
   String get bibleCompareStudyCta;
 
   /// No description provided for @bibleCompareVerseOf.
@@ -823,7 +823,7 @@ abstract class AppLocalizations {
   /// No description provided for @bibleReaderStrongMarksBody.
   ///
   /// In pt, this message translates to:
-  /// **'Marca as palavras ligadas ao hebraico e ao grego. Toque numa para estudar.'**
+  /// **'Marca as palavras ligadas ao hebraico e ao grego. Toque numa para ver no original.'**
   String get bibleReaderStrongMarksBody;
 
   /// No description provided for @bibleReaderSubtitle.
@@ -1075,7 +1075,7 @@ abstract class AppLocalizations {
   /// No description provided for @bibleVerseStudy.
   ///
   /// In pt, this message translates to:
-  /// **'Estudar este versículo'**
+  /// **'Ver no original'**
   String get bibleVerseStudy;
 
   /// No description provided for @bibleVerseStudyDetail.
@@ -1185,6 +1185,78 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Você concluiu {book}'**
   String bookFinishedTitle(String book);
+
+  /// No description provided for @broughtCount.
+  ///
+  /// In pt, this message translates to:
+  /// **'{count, plural, =1{1 pessoa nova chegou pelo seu convite} other{{count} pessoas novas chegaram pelo seu convite}}'**
+  String broughtCount(int count);
+
+  /// No description provided for @broughtEmpty.
+  ///
+  /// In pt, this message translates to:
+  /// **'Ninguém ainda. Cada pessoa nova que entrar pelo seu convite aparece aqui e conta para a medalha Convite.'**
+  String get broughtEmpty;
+
+  /// No description provided for @broughtInvite.
+  ///
+  /// In pt, this message translates to:
+  /// **'Convidar alguém'**
+  String get broughtInvite;
+
+  /// No description provided for @broughtMonthsEarned.
+  ///
+  /// In pt, this message translates to:
+  /// **'{count, plural, =1{Você já ganhou 1 mês de Peregrino+ por convites.} other{Você já ganhou {count} meses de Peregrino+ por convites.}}'**
+  String broughtMonthsEarned(int count);
+
+  /// No description provided for @broughtNextMedal.
+  ///
+  /// In pt, this message translates to:
+  /// **'{current} de {target} para a próxima medalha Convite'**
+  String broughtNextMedal(int current, int target);
+
+  /// No description provided for @broughtPlusBadge.
+  ///
+  /// In pt, this message translates to:
+  /// **'Assinou'**
+  String get broughtPlusBadge;
+
+  /// No description provided for @broughtSeeAll.
+  ///
+  /// In pt, this message translates to:
+  /// **'Ver todos ({count})'**
+  String broughtSeeAll(int count);
+
+  /// No description provided for @broughtTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Quem você trouxe'**
+  String get broughtTitle;
+
+  /// No description provided for @broughtViaCompanion.
+  ///
+  /// In pt, this message translates to:
+  /// **'pela Companhia'**
+  String get broughtViaCompanion;
+
+  /// No description provided for @broughtViaGift.
+  ///
+  /// In pt, this message translates to:
+  /// **'pelo passe de trilha'**
+  String get broughtViaGift;
+
+  /// No description provided for @broughtViaGroup.
+  ///
+  /// In pt, this message translates to:
+  /// **'pelo grupo'**
+  String get broughtViaGroup;
+
+  /// No description provided for @broughtViaLink.
+  ///
+  /// In pt, this message translates to:
+  /// **'pelo seu link'**
+  String get broughtViaLink;
 
   /// No description provided for @canonEvangelhosBlurb.
   ///
@@ -2581,7 +2653,7 @@ abstract class AppLocalizations {
   /// No description provided for @companionPartnerAway.
   ///
   /// In pt, this message translates to:
-  /// **'{days, plural, =1{Faz 1 dia sem estudar — a trilha sente falta de {name}} other{Faz {days} dias sem estudar — a trilha sente falta de {name}}}'**
+  /// **'{days, plural, =1{Faz 1 dia sem caminhar — a trilha sente falta de {name}} other{Faz {days} dias sem caminhar — a trilha sente falta de {name}}}'**
   String companionPartnerAway(String name, int days);
 
   /// No description provided for @companionPartnerAwayAfterStep.
@@ -2677,13 +2749,13 @@ abstract class AppLocalizations {
   /// No description provided for @companionSheetFormedBody.
   ///
   /// In pt, this message translates to:
-  /// **'Vocês caminham juntos agora.\nFechem os 7 dias da semana: +{steps} passos na jornada para os dois.'**
+  /// **'Vocês caminham juntos agora.\nCada dia em que os dois fazem a cena, o cordão cresce e os dois ganham passos: +{steps} por dia, com bônus todo mês.'**
   String companionSheetFormedBody(int steps);
 
   /// No description provided for @companionSheetFormedBodyNamed.
   ///
   /// In pt, this message translates to:
-  /// **'Agora você e {name} caminham juntos.\nFechem os 7 dias da semana: +{steps} passos na jornada para os dois.'**
+  /// **'Agora você e {name} caminham juntos.\nCada dia em que os dois fazem a cena, o cordão cresce e os dois ganham passos: +{steps} por dia, com bônus todo mês.'**
   String companionSheetFormedBodyNamed(String name, int steps);
 
   /// No description provided for @companionSheetFormedCta.
@@ -2719,13 +2791,13 @@ abstract class AppLocalizations {
   /// No description provided for @companionSheetPromptBody.
   ///
   /// In pt, this message translates to:
-  /// **'Um companheiro. Fechem os 7 dias da semana juntos — os dois ganham +{steps} passos na jornada.'**
+  /// **'Um companheiro. Cada dia em que os dois fazem a cena, o cordão cresce — e os passos também: +{steps} por dia, com bônus todo mês.'**
   String companionSheetPromptBody(int steps);
 
   /// No description provided for @companionSheetPromptBodyDay2.
   ///
   /// In pt, this message translates to:
-  /// **'Dois dias de sequência. Estuda com uma pessoa — não com trezentos. Vocês ganham +{steps} passos na semana juntos.'**
+  /// **'Dois dias de sequência. Caminhe com uma pessoa — não com trezentos. Cada dia juntos o cordão cresce: +{steps} passos por dia para os dois, com bônus todo mês.'**
   String companionSheetPromptBodyDay2(int steps);
 
   /// No description provided for @companionSheetPromptBodyTomorrow.
@@ -2824,6 +2896,132 @@ abstract class AppLocalizations {
   /// **'Esse recado tem palavras que não podem ser usadas.'**
   String get contentTextNotAllowed;
 
+  /// No description provided for @cordDays.
+  ///
+  /// In pt, this message translates to:
+  /// **'{count, plural, =1{1 dia} other{{count} dias}}'**
+  String cordDays(int count);
+
+  /// No description provided for @cordLookGoldCord.
+  ///
+  /// In pt, this message translates to:
+  /// **'Cordão de ouro'**
+  String get cordLookGoldCord;
+
+  /// No description provided for @cordLookGoldThread.
+  ///
+  /// In pt, this message translates to:
+  /// **'Uma semana'**
+  String get cordLookGoldThread;
+
+  /// No description provided for @cordLookRadiant.
+  ///
+  /// In pt, this message translates to:
+  /// **'Cordão que brilha'**
+  String get cordLookRadiant;
+
+  /// No description provided for @cordLookTwo.
+  ///
+  /// In pt, this message translates to:
+  /// **'Cordão novo'**
+  String get cordLookTwo;
+
+  /// No description provided for @cordNextGoldCord.
+  ///
+  /// In pt, this message translates to:
+  /// **'{count, plural, =1{Falta 1 dia para o cordão de ouro: + {steps} passos} other{Faltam {count} dias para o cordão de ouro: + {steps} passos}}'**
+  String cordNextGoldCord(int count, int steps);
+
+  /// No description provided for @cordNextGoldThread.
+  ///
+  /// In pt, this message translates to:
+  /// **'{count, plural, =1{Falta 1 dia para uma semana de cordão: + {steps} passos} other{Faltam {count} dias para uma semana de cordão: + {steps} passos}}'**
+  String cordNextGoldThread(int count, int steps);
+
+  /// No description provided for @cordNextRadiant.
+  ///
+  /// In pt, this message translates to:
+  /// **'{count, plural, =1{Falta 1 dia para o cordão que brilha: + {steps} passos} other{Faltam {count} dias para o cordão que brilha: + {steps} passos}}'**
+  String cordNextRadiant(int count, int steps);
+
+  /// No description provided for @cordNextYear.
+  ///
+  /// In pt, this message translates to:
+  /// **'{count, plural, =1{Falta 1 dia para um ano de cordão: + {steps} passos} other{Faltam {count} dias para um ano de cordão: + {steps} passos}}'**
+  String cordNextYear(int count, int steps);
+
+  /// No description provided for @cordPayout.
+  ///
+  /// In pt, this message translates to:
+  /// **'Cordão de {days} dias: + {steps} passos'**
+  String cordPayout(int days, int steps);
+
+  /// No description provided for @cordPayoutMilestone.
+  ///
+  /// In pt, this message translates to:
+  /// **'Cordão de {days} dias: + {steps} passos e + {bonus} do marco'**
+  String cordPayoutMilestone(int days, int steps, int bonus);
+
+  /// No description provided for @cordStateBroken.
+  ///
+  /// In pt, this message translates to:
+  /// **'O cordão arrebentou. O próximo dia juntos recomeça: + {steps} passos para cada um.'**
+  String cordStateBroken(int steps);
+
+  /// No description provided for @cordStateFirm.
+  ///
+  /// In pt, this message translates to:
+  /// **'Cordão firme hoje. Vocês dois ganharam + {steps} passos.'**
+  String cordStateFirm(int steps);
+
+  /// No description provided for @cordStateFraying.
+  ///
+  /// In pt, this message translates to:
+  /// **'O cordão está desfiando. Ainda dá tempo hoje: + {steps} passos para cada um.'**
+  String cordStateFraying(int steps);
+
+  /// No description provided for @cordStateNone.
+  ///
+  /// In pt, this message translates to:
+  /// **'Façam a cena no mesmo dia para começar o cordão: + {steps} passos para cada um.'**
+  String cordStateNone(int steps);
+
+  /// No description provided for @cordStateRepairable.
+  ///
+  /// In pt, this message translates to:
+  /// **'O cordão arrebentou ontem. Se os dois fizerem a cena hoje, ele volta com {days} dias (1 reatar por mês): + {steps} passos para cada um.'**
+  String cordStateRepairable(int days, int steps);
+
+  /// No description provided for @cordStateWaitingBoth.
+  ///
+  /// In pt, this message translates to:
+  /// **'Hoje ainda falta a cena de vocês dois. Juntos, o cordão cresce: + {steps} passos para cada um.'**
+  String cordStateWaitingBoth(int steps);
+
+  /// No description provided for @cordStateWaitingMe.
+  ///
+  /// In pt, this message translates to:
+  /// **'Falta você. Faça a cena e o cordão cresce: + {steps} passos para cada um.'**
+  String cordStateWaitingMe(int steps);
+
+  /// No description provided for @cordStateWaitingThem.
+  ///
+  /// In pt, this message translates to:
+  /// **'Falta {name}. Quando {name} fizer a cena, o cordão cresce: + {steps} passos para cada um.'**
+  String cordStateWaitingThem(String name, int steps);
+
+  /// No description provided for @cordTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Cordão'**
+  String get cordTitle;
+
+  /// No description provided for @cordVerse.
+  ///
+  /// In pt, this message translates to:
+  /// **'O cordão de três dobras não se rompe com facilidade. (Ec 4:12)'**
+  String get cordVerse;
+
   /// No description provided for @cornerAcceptedBy.
   ///
   /// In pt, this message translates to:
@@ -2851,8 +3049,8 @@ abstract class AppLocalizations {
   /// No description provided for @cornerBoardEmptyBody.
   ///
   /// In pt, this message translates to:
-  /// **'Escolha alguém da caravana no mesmo modo e chame para o desafio. Cada um faz a próxima cena da sua trilha; quem chega até domingo ganha +{count} passos.'**
-  String cornerBoardEmptyBody(int count);
+  /// **'Escolha alguém da caravana no mesmo modo e chame para o desafio. Cada um faz a próxima cena da sua trilha; quem chega até domingo dobra os passos da cena (1 vez por semana).'**
+  String get cornerBoardEmptyBody;
 
   /// No description provided for @cornerBoardEmptyTitle.
   ///
@@ -3205,8 +3403,8 @@ abstract class AppLocalizations {
   /// No description provided for @cornerResultLeft.
   ///
   /// In pt, this message translates to:
-  /// **'Você saiu · sem os +{count} passos'**
-  String cornerResultLeft(int count);
+  /// **'Você saiu · sem o prêmio da cena'**
+  String get cornerResultLeft;
 
   /// No description provided for @cornerResultNone.
   ///
@@ -3259,8 +3457,8 @@ abstract class AppLocalizations {
   /// No description provided for @cornerSameStretch.
   ///
   /// In pt, this message translates to:
-  /// **'Cada um na sua próxima cena até domingo. +{count} passos para cada um que chegar.'**
-  String cornerSameStretch(int count);
+  /// **'Cada um na sua próxima cena até domingo. Quem chegar dobra os passos da cena (1 vez por semana).'**
+  String get cornerSameStretch;
 
   /// No description provided for @cornerScoreMine.
   ///
@@ -3415,8 +3613,8 @@ abstract class AppLocalizations {
   /// No description provided for @cornerWithdrawBody.
   ///
   /// In pt, this message translates to:
-  /// **'{name} continua e ainda pode chegar. Você fica sem os +{count} passos.'**
-  String cornerWithdrawBody(String name, int count);
+  /// **'{name} continua e ainda pode chegar. Você fica sem o prêmio da cena.'**
+  String cornerWithdrawBody(String name);
 
   /// No description provided for @cornerWithdrawConfirm.
   ///
@@ -4777,7 +4975,7 @@ abstract class AppLocalizations {
   /// No description provided for @exploreSoonMeanwhile.
   ///
   /// In pt, this message translates to:
-  /// **'Enquanto isso, na Bíblia, toque num versículo e em \"Estudar este versículo\" para ver a palavra original e as conexões com outros textos.'**
+  /// **'Enquanto isso, na Bíblia, toque num versículo e em \"Ver no original\" para ver a palavra em hebraico ou grego e as conexões com outros textos.'**
   String get exploreSoonMeanwhile;
 
   /// No description provided for @exploreSoonPickHeader.
@@ -5200,12 +5398,6 @@ abstract class AppLocalizations {
   /// **'Tente de novo.'**
   String get feedbackTryAgain;
 
-  /// No description provided for @fornalhaAct2FirstDay.
-  ///
-  /// In pt, this message translates to:
-  /// **'Acenda o primeiro dia'**
-  String get fornalhaAct2FirstDay;
-
   /// No description provided for @fornalhaAct2Line.
   ///
   /// In pt, this message translates to:
@@ -5218,35 +5410,29 @@ abstract class AppLocalizations {
   /// **'{count} perguntas, uma chance cada'**
   String fornalhaAct2LineNoRef(int count);
 
-  /// No description provided for @fornalhaAct2Lit.
-  ///
-  /// In pt, this message translates to:
-  /// **'Você está em {count}×. Vamos aumentar?'**
-  String fornalhaAct2Lit(int count);
-
-  /// No description provided for @fornalhaAct2Saturday.
-  ///
-  /// In pt, this message translates to:
-  /// **'Sábado: a última brasa antes do domingo'**
-  String get fornalhaAct2Saturday;
-
-  /// No description provided for @fornalhaAct2Sunday.
-  ///
-  /// In pt, this message translates to:
-  /// **'Aquecida a {heat}×. Encara?'**
-  String fornalhaAct2Sunday(int heat);
-
-  /// No description provided for @fornalhaAct2SundayCold.
-  ///
-  /// In pt, this message translates to:
-  /// **'A mais quente da semana. Encara?'**
-  String get fornalhaAct2SundayCold;
-
   /// No description provided for @fornalhaBack.
   ///
   /// In pt, this message translates to:
   /// **'Voltar ao início'**
   String get fornalhaBack;
+
+  /// No description provided for @fornalhaBodyBack.
+  ///
+  /// In pt, this message translates to:
+  /// **'Ontem seu multiplicador de domingo desceu para {heat}×. Acerte {goal} e ele volta a {next}×.'**
+  String fornalhaBodyBack(int heat, int goal, int next);
+
+  /// No description provided for @fornalhaBodyStart.
+  ///
+  /// In pt, this message translates to:
+  /// **'Acerte {goal} das {total} e ganhe 1× de multiplicador de domingo.'**
+  String fornalhaBodyStart(int goal, int total);
+
+  /// No description provided for @fornalhaBodyUp.
+  ///
+  /// In pt, this message translates to:
+  /// **'Seu multiplicador de domingo está em {heat}×. Acerte {goal} e ele sobe para {next}×.'**
+  String fornalhaBodyUp(int heat, int goal, int next);
 
   /// No description provided for @fornalhaBonus.
   ///
@@ -5302,23 +5488,17 @@ abstract class AppLocalizations {
   /// **'Hoje: {ref}. As mesmas perguntas para todo mundo.'**
   String fornalhaCardTeaser(String ref);
 
-  /// No description provided for @fornalhaCardTest.
-  ///
-  /// In pt, this message translates to:
-  /// **'Teste seu conhecimento.\n{count} perguntas. Uma chance.'**
-  String fornalhaCardTest(int count);
-
-  /// No description provided for @fornalhaCardTestHot.
-  ///
-  /// In pt, this message translates to:
-  /// **'Teste seu conhecimento.\n6 perguntas e a pergunta de fogo. Uma chance.'**
-  String get fornalhaCardTestHot;
-
   /// No description provided for @fornalhaCardTitle.
   ///
   /// In pt, this message translates to:
   /// **'Fornalha de hoje'**
   String get fornalhaCardTitle;
+
+  /// No description provided for @fornalhaChallengeCta.
+  ///
+  /// In pt, this message translates to:
+  /// **'Desafiar alguém'**
+  String get fornalhaChallengeCta;
 
   /// No description provided for @fornalhaDayLine.
   ///
@@ -5361,6 +5541,18 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Sou o Esh, o fogo que caminhava com o povo no deserto. Aqui não tem lâmpada nem segunda chance.'**
   String get fornalhaEshHello;
+
+  /// No description provided for @fornalhaFireAt.
+  ///
+  /// In pt, this message translates to:
+  /// **'Com {next}×, a pergunta de fogo vale +{steps} passos.'**
+  String fornalhaFireAt(int next, int steps);
+
+  /// No description provided for @fornalhaFireEach.
+  ///
+  /// In pt, this message translates to:
+  /// **'Cada multiplicador vale +{steps} passos na pergunta de fogo.'**
+  String fornalhaFireEach(int steps);
 
   /// No description provided for @fornalhaFireHalf.
   ///
@@ -5674,84 +5866,6 @@ abstract class AppLocalizations {
   /// **'Hoje é domingo: 7× mais quente e vale mais pontos.'**
   String get fornalhaShareWeekHot;
 
-  /// No description provided for @fornalhaStakeDayCaption.
-  ///
-  /// In pt, this message translates to:
-  /// **'e o seu dia acende'**
-  String get fornalhaStakeDayCaption;
-
-  /// No description provided for @fornalhaStakeDayDetail.
-  ///
-  /// In pt, this message translates to:
-  /// **'Acerte 2 das 3 perguntas: +1×. Errou as 3: −1×.'**
-  String get fornalhaStakeDayDetail;
-
-  /// No description provided for @fornalhaStakeDayValue.
-  ///
-  /// In pt, this message translates to:
-  /// **'2 de 3'**
-  String get fornalhaStakeDayValue;
-
-  /// No description provided for @fornalhaStakeGoal.
-  ///
-  /// In pt, this message translates to:
-  /// **'Acerte {goal} de {count} e acenda o dia'**
-  String fornalhaStakeGoal(int goal, int count);
-
-  /// No description provided for @fornalhaStakePerRight.
-  ///
-  /// In pt, this message translates to:
-  /// **'+{steps} passos por acerto'**
-  String fornalhaStakePerRight(int steps);
-
-  /// No description provided for @fornalhaStakePerRightHot.
-  ///
-  /// In pt, this message translates to:
-  /// **'+{steps} passos por acerto · fogo vale {fire} × multiplicador'**
-  String fornalhaStakePerRightHot(int steps, int fire);
-
-  /// No description provided for @fornalhaStakeStepsCaption.
-  ///
-  /// In pt, this message translates to:
-  /// **'passos por acerto'**
-  String get fornalhaStakeStepsCaption;
-
-  /// No description provided for @fornalhaStakeStepsDetail.
-  ///
-  /// In pt, this message translates to:
-  /// **'No seu total e na Caravana. Domingo vale dobro.'**
-  String get fornalhaStakeStepsDetail;
-
-  /// No description provided for @fornalhaStakeStepsValue.
-  ///
-  /// In pt, this message translates to:
-  /// **'+10'**
-  String get fornalhaStakeStepsValue;
-
-  /// No description provided for @fornalhaStakeStepsValueHot.
-  ///
-  /// In pt, this message translates to:
-  /// **'+20'**
-  String get fornalhaStakeStepsValueHot;
-
-  /// No description provided for @fornalhaStakeSundayCaption.
-  ///
-  /// In pt, this message translates to:
-  /// **'multiplicador máximo da semana'**
-  String get fornalhaStakeSundayCaption;
-
-  /// No description provided for @fornalhaStakeSundayDetail.
-  ///
-  /// In pt, this message translates to:
-  /// **'Domingo, a pergunta de fogo vale {fire} × o seu multiplicador.'**
-  String fornalhaStakeSundayDetail(int fire);
-
-  /// No description provided for @fornalhaStakeSundayValue.
-  ///
-  /// In pt, this message translates to:
-  /// **'7×'**
-  String get fornalhaStakeSundayValue;
-
   /// No description provided for @fornalhaStakesLabel.
   ///
   /// In pt, this message translates to:
@@ -5776,11 +5890,23 @@ abstract class AppLocalizations {
   /// **'7× MAIS QUENTE · {date}'**
   String fornalhaStoryKickerHot(String date);
 
-  /// No description provided for @fornalhaSundayLabel.
+  /// No description provided for @fornalhaSundayBodyBack.
   ///
   /// In pt, this message translates to:
-  /// **'Cada dia aceso: +1×. Domingo vale dobro.'**
-  String get fornalhaSundayLabel;
+  /// **'Ontem seu multiplicador desceu para {heat}×. Acerte {goal} das {total} e ele volta a {next}×.'**
+  String fornalhaSundayBodyBack(int heat, int goal, int total, int next);
+
+  /// No description provided for @fornalhaSundayBodyStart.
+  ///
+  /// In pt, this message translates to:
+  /// **'Você chega sem multiplicador. Acerte {goal} das {total} e ganhe 1×.'**
+  String fornalhaSundayBodyStart(int goal, int total);
+
+  /// No description provided for @fornalhaSundayBodyUp.
+  ///
+  /// In pt, this message translates to:
+  /// **'Você chega com {heat}×. Acerte {goal} das {total} e ele sobe para {next}×.'**
+  String fornalhaSundayBodyUp(int heat, int goal, int total, int next);
 
   /// No description provided for @fornalhaSundayLabelHot.
   ///
@@ -5794,11 +5920,113 @@ abstract class AppLocalizations {
   /// **'6 perguntas e a pergunta de fogo. Domingo vale dobro.'**
   String get fornalhaSundayLine;
 
+  /// No description provided for @fornalhaSundayTotal.
+  ///
+  /// In pt, this message translates to:
+  /// **'Hoje: até +{steps} passos'**
+  String fornalhaSundayTotal(int steps);
+
+  /// No description provided for @fornalhaTileFire.
+  ///
+  /// In pt, this message translates to:
+  /// **'Pergunta de fogo'**
+  String get fornalhaTileFire;
+
+  /// No description provided for @fornalhaTileFireDetail.
+  ///
+  /// In pt, this message translates to:
+  /// **'{fire} passos × seu multiplicador. Errou? Metade.'**
+  String fornalhaTileFireDetail(int fire);
+
+  /// No description provided for @fornalhaTileGoal.
+  ///
+  /// In pt, this message translates to:
+  /// **'Acerte {goal}'**
+  String fornalhaTileGoal(int goal);
+
+  /// No description provided for @fornalhaTileGoalDetail.
+  ///
+  /// In pt, this message translates to:
+  /// **'e o dia acende'**
+  String get fornalhaTileGoalDetail;
+
+  /// No description provided for @fornalhaTileGoalLine.
+  ///
+  /// In pt, this message translates to:
+  /// **'Acerte {goal} e o dia acende'**
+  String fornalhaTileGoalLine(int goal);
+
+  /// No description provided for @fornalhaTileQuestions.
+  ///
+  /// In pt, this message translates to:
+  /// **'{count} perguntas'**
+  String fornalhaTileQuestions(int count);
+
+  /// No description provided for @fornalhaTileQuestionsDetail.
+  ///
+  /// In pt, this message translates to:
+  /// **'Uma tentativa em cada'**
+  String get fornalhaTileQuestionsDetail;
+
+  /// No description provided for @fornalhaTileSteps.
+  ///
+  /// In pt, this message translates to:
+  /// **'Passos'**
+  String get fornalhaTileSteps;
+
+  /// No description provided for @fornalhaTileStepsDetail.
+  ///
+  /// In pt, this message translates to:
+  /// **'+{steps} passos por acerto'**
+  String fornalhaTileStepsDetail(int steps);
+
   /// No description provided for @fornalhaTitle.
   ///
   /// In pt, this message translates to:
   /// **'Fornalha'**
   String get fornalhaTitle;
+
+  /// No description provided for @fornalhaTitleFriday.
+  ///
+  /// In pt, this message translates to:
+  /// **'O domingo já esquenta'**
+  String get fornalhaTitleFriday;
+
+  /// No description provided for @fornalhaTitleMonday.
+  ///
+  /// In pt, this message translates to:
+  /// **'A semana começa no fogo'**
+  String get fornalhaTitleMonday;
+
+  /// No description provided for @fornalhaTitleSaturday.
+  ///
+  /// In pt, this message translates to:
+  /// **'Última chance antes do domingo'**
+  String get fornalhaTitleSaturday;
+
+  /// No description provided for @fornalhaTitleSunday.
+  ///
+  /// In pt, this message translates to:
+  /// **'Dia da pergunta de fogo'**
+  String get fornalhaTitleSunday;
+
+  /// No description provided for @fornalhaTitleThursday.
+  ///
+  /// In pt, this message translates to:
+  /// **'Mais lenha na fornalha'**
+  String get fornalhaTitleThursday;
+
+  /// No description provided for @fornalhaTitleTuesday.
+  ///
+  /// In pt, this message translates to:
+  /// **'O calor está subindo'**
+  String get fornalhaTitleTuesday;
+
+  /// No description provided for @fornalhaTitleWednesday.
+  ///
+  /// In pt, this message translates to:
+  /// **'Metade do caminho até domingo'**
+  String get fornalhaTitleWednesday;
 
   /// No description provided for @fornalhaUnavailableBody.
   ///
@@ -5817,6 +6045,42 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Sua semana na fornalha'**
   String get fornalhaWeekDemoLabel;
+
+  /// No description provided for @fornalhaWeekTileFull.
+  ///
+  /// In pt, this message translates to:
+  /// **'Semana toda'**
+  String get fornalhaWeekTileFull;
+
+  /// No description provided for @fornalhaWeekTileFullDetail.
+  ///
+  /// In pt, this message translates to:
+  /// **'7 dias acesos: +{max} passos'**
+  String fornalhaWeekTileFullDetail(int max);
+
+  /// No description provided for @fornalhaWeekTileLit.
+  ///
+  /// In pt, this message translates to:
+  /// **'Dia aceso'**
+  String get fornalhaWeekTileLit;
+
+  /// No description provided for @fornalhaWeekTileLitDetail.
+  ///
+  /// In pt, this message translates to:
+  /// **'multiplicador sobe 1×. Errou as 3? Desce 1×.'**
+  String get fornalhaWeekTileLitDetail;
+
+  /// No description provided for @fornalhaWeekTileSunday.
+  ///
+  /// In pt, this message translates to:
+  /// **'Domingo'**
+  String get fornalhaWeekTileSunday;
+
+  /// No description provided for @fornalhaWeekTileSundayDetail.
+  ///
+  /// In pt, this message translates to:
+  /// **'a pergunta de fogo vale {fire} passos × multiplicador'**
+  String fornalhaWeekTileSundayDetail(int fire);
 
   /// No description provided for @fornalhaYou.
   ///
@@ -5887,13 +6151,13 @@ abstract class AppLocalizations {
   /// No description provided for @groupEmptyLeaderTitle.
   ///
   /// In pt, this message translates to:
-  /// **'Qual texto o grupo vai estudar nesta semana?'**
+  /// **'Qual cena o grupo vai fazer nesta semana?'**
   String get groupEmptyLeaderTitle;
 
   /// No description provided for @groupEmptyMemberBody.
   ///
   /// In pt, this message translates to:
-  /// **'{leader} escolhe a cena que o grupo estuda junto.'**
+  /// **'{leader} escolhe a cena que o grupo faz junto.'**
   String groupEmptyMemberBody(String leader);
 
   /// No description provided for @groupEmptyMemberTitle.
@@ -5965,13 +6229,13 @@ abstract class AppLocalizations {
   /// No description provided for @groupMemberDidStudy.
   ///
   /// In pt, this message translates to:
-  /// **'Fez o estudo da semana'**
+  /// **'Fez a cena da semana'**
   String get groupMemberDidStudy;
 
   /// No description provided for @groupMenuClearStudy.
   ///
   /// In pt, this message translates to:
-  /// **'Tirar estudo da semana'**
+  /// **'Tirar cena da semana'**
   String get groupMenuClearStudy;
 
   /// No description provided for @groupMenuClose.
@@ -6007,7 +6271,7 @@ abstract class AppLocalizations {
   /// No description provided for @groupMenuPickStudy.
   ///
   /// In pt, this message translates to:
-  /// **'Escolher estudo da semana'**
+  /// **'Escolher cena da semana'**
   String get groupMenuPickStudy;
 
   /// No description provided for @groupMenuSetGoal.
@@ -6019,7 +6283,7 @@ abstract class AppLocalizations {
   /// No description provided for @groupMenuSwapStudy.
   ///
   /// In pt, this message translates to:
-  /// **'Trocar estudo da semana'**
+  /// **'Trocar cena da semana'**
   String get groupMenuSwapStudy;
 
   /// No description provided for @groupMenuTransfer.
@@ -6037,7 +6301,7 @@ abstract class AppLocalizations {
   /// No description provided for @groupPickStudyCta.
   ///
   /// In pt, this message translates to:
-  /// **'Escolher o estudo'**
+  /// **'Escolher a cena'**
   String get groupPickStudyCta;
 
   /// No description provided for @groupPickerConfirmCta.
@@ -6127,7 +6391,7 @@ abstract class AppLocalizations {
   /// No description provided for @groupSeatMakeLeaderBody.
   ///
   /// In pt, this message translates to:
-  /// **'{name} passa a marcar o estudo, a meta e acenar para o grupo. Você continua na lista.'**
+  /// **'{name} passa a marcar a cena, a meta e acenar para o grupo. Você continua na lista.'**
   String groupSeatMakeLeaderBody(String name);
 
   /// No description provided for @groupSeatNever.
@@ -6190,6 +6454,12 @@ abstract class AppLocalizations {
   /// **'Nome'**
   String get groupSetupNameLabel;
 
+  /// No description provided for @groupSetupRoleLine.
+  ///
+  /// In pt, this message translates to:
+  /// **'No grupo, você aparece como {title}.'**
+  String groupSetupRoleLine(String title);
+
   /// No description provided for @groupStudyDoneTapAgain.
   ///
   /// In pt, this message translates to:
@@ -6205,7 +6475,7 @@ abstract class AppLocalizations {
   /// No description provided for @groupStudyTapToOpen.
   ///
   /// In pt, this message translates to:
-  /// **'Toque para estudar'**
+  /// **'Toque para fazer a cena'**
   String get groupStudyTapToOpen;
 
   /// No description provided for @groupStudyTrailLine.
@@ -6217,7 +6487,7 @@ abstract class AppLocalizations {
   /// No description provided for @groupWeekStudy.
   ///
   /// In pt, this message translates to:
-  /// **'Estudo da semana'**
+  /// **'Cena da semana'**
   String get groupWeekStudy;
 
   /// No description provided for @groupsSoonBody.
@@ -6235,7 +6505,7 @@ abstract class AppLocalizations {
   /// No description provided for @groupsSoonItemStudy.
   ///
   /// In pt, this message translates to:
-  /// **'Um estudo por semana para o grupo'**
+  /// **'Uma cena por semana para o grupo'**
   String get groupsSoonItemStudy;
 
   /// No description provided for @groupsSoonItemTogether.
@@ -7012,6 +7282,18 @@ abstract class AppLocalizations {
   /// **'Guardar'**
   String get intentUnderstandSkill3;
 
+  /// No description provided for @introDontShowAgain.
+  ///
+  /// In pt, this message translates to:
+  /// **'Não mostrar de novo'**
+  String get introDontShowAgain;
+
+  /// No description provided for @introSettingsHint.
+  ///
+  /// In pt, this message translates to:
+  /// **'Você pode mudar isso em Ajustes › Preferências › Telas de apresentação.'**
+  String get introSettingsHint;
+
   /// No description provided for @inviteAcceptCta.
   ///
   /// In pt, this message translates to:
@@ -7057,8 +7339,8 @@ abstract class AppLocalizations {
   /// Share text sent from the user's own phone: first person, Bible gotcha hook first, no sender name.
   ///
   /// In pt, this message translates to:
-  /// **'Sem pesquisar: quem disse \"aonde quer que tu fores, eu irei\"?\n\nSe pensou num casal… errou. Foi Rute pra sogra, Noemi. 😏 (Rute 1:16)\n\nNo Stway você lê a cena e o quiz te pega nesses detalhes.\n\nQuer caminhar comigo? Sem ranking: um só anima o outro a não parar. 🤝\n\nJá tem o app? Aceita aqui: {link}\nAinda não tem? Baixa e toca no link de novo: {installUrl}'**
-  String inviteCompanionShareText(String link, String installUrl);
+  /// **'Sem pesquisar: quem disse \"aonde quer que tu fores, eu irei\"?\n\nSe pensou num casal… errou. Foi Rute pra sogra, Noemi. 😏 (Rute 1:16)\n\nNo Stway você lê a cena e o quiz te pega nesses detalhes.\n\nQuer caminhar comigo? Sem ranking: um só anima o outro a não parar. 🤝\n\nAceita aqui (se não tiver o app, o link leva pra baixar): {link}'**
+  String inviteCompanionShareText(String link);
 
   /// No description provided for @inviteCreateFailed.
   ///
@@ -7261,7 +7543,7 @@ abstract class AppLocalizations {
   /// No description provided for @juntosBondNotStudying.
   ///
   /// In pt, this message translates to:
-  /// **'Sem estudar'**
+  /// **'Sem caminhar'**
   String get juntosBondNotStudying;
 
   /// No description provided for @juntosBondNotYet.
@@ -7393,8 +7675,44 @@ abstract class AppLocalizations {
   /// No description provided for @juntosChallengeFornalhaCardBody.
   ///
   /// In pt, this message translates to:
-  /// **'Fornalha de amanhã. Quem acerta mais dobra o dia. Quem perde, perde metade. Empate, +{tie}.'**
-  String juntosChallengeFornalhaCardBody(int tie);
+  /// **'Fornalha de amanhã. Quem acertar mais dobra os passos do dia. Quem perder devolve metade.'**
+  String get juntosChallengeFornalhaCardBody;
+
+  /// No description provided for @juntosChallengeFornalhaStepOne.
+  ///
+  /// In pt, this message translates to:
+  /// **'Mesma Fornalha'**
+  String get juntosChallengeFornalhaStepOne;
+
+  /// No description provided for @juntosChallengeFornalhaStepOneDetail.
+  ///
+  /// In pt, this message translates to:
+  /// **'a de amanhã, para os dois'**
+  String get juntosChallengeFornalhaStepOneDetail;
+
+  /// No description provided for @juntosChallengeFornalhaStepThree.
+  ///
+  /// In pt, this message translates to:
+  /// **'Perdeu'**
+  String get juntosChallengeFornalhaStepThree;
+
+  /// No description provided for @juntosChallengeFornalhaStepThreeDetail.
+  ///
+  /// In pt, this message translates to:
+  /// **'devolve metade dos passos do dia'**
+  String get juntosChallengeFornalhaStepThreeDetail;
+
+  /// No description provided for @juntosChallengeFornalhaStepTwo.
+  ///
+  /// In pt, this message translates to:
+  /// **'dobra o dia: até + {steps} passos'**
+  String juntosChallengeFornalhaStepTwo(int steps);
+
+  /// No description provided for @juntosChallengeFornalhaStepTwoTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Acertou mais'**
+  String get juntosChallengeFornalhaStepTwoTitle;
 
   /// No description provided for @juntosChallengePickBody.
   ///
@@ -7411,38 +7729,92 @@ abstract class AppLocalizations {
   /// No description provided for @juntosChallengeScenesCardBody.
   ///
   /// In pt, this message translates to:
-  /// **'Próxima cena até domingo. Chegou, +{steps} passos.'**
-  String juntosChallengeScenesCardBody(int steps);
+  /// **'Os dois têm até domingo para fazer a próxima cena. Quem chegar dobra os passos da cena.'**
+  String get juntosChallengeScenesCardBody;
 
-  /// No description provided for @juntosChallengeStep1.
+  /// No description provided for @juntosChallengeScenesCardBodyUsed.
   ///
   /// In pt, this message translates to:
-  /// **'Mesmo\nmodo'**
-  String get juntosChallengeStep1;
+  /// **'Próxima cena até domingo. O dobro desta semana já foi; chegou, +{steps} passos. Segunda tem dobro de novo.'**
+  String juntosChallengeScenesCardBodyUsed(int steps);
 
-  /// No description provided for @juntosChallengeStep2.
+  /// No description provided for @juntosChallengeScenesStepOne.
   ///
   /// In pt, this message translates to:
-  /// **'Chegar até\ndomingo'**
-  String get juntosChallengeStep2;
+  /// **'Mesmo modo'**
+  String get juntosChallengeScenesStepOne;
+
+  /// No description provided for @juntosChallengeScenesStepOneDetail.
+  ///
+  /// In pt, this message translates to:
+  /// **'cada um faz a sua próxima cena'**
+  String get juntosChallengeScenesStepOneDetail;
+
+  /// No description provided for @juntosChallengeScenesStepThree.
+  ///
+  /// In pt, this message translates to:
+  /// **'dobra a cena: até + {steps} passos'**
+  String juntosChallengeScenesStepThree(int steps);
+
+  /// No description provided for @juntosChallengeScenesStepThreeTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Quem chegar'**
+  String get juntosChallengeScenesStepThreeTitle;
+
+  /// No description provided for @juntosChallengeScenesStepThreeUsed.
+  ///
+  /// In pt, this message translates to:
+  /// **'dobro da semana já usado: + {steps} passos'**
+  String juntosChallengeScenesStepThreeUsed(int steps);
+
+  /// No description provided for @juntosChallengeScenesStepTwo.
+  ///
+  /// In pt, this message translates to:
+  /// **'Até domingo'**
+  String get juntosChallengeScenesStepTwo;
+
+  /// No description provided for @juntosChallengeScenesStepTwoDetail.
+  ///
+  /// In pt, this message translates to:
+  /// **'para fazer a próxima cena'**
+  String get juntosChallengeScenesStepTwoDetail;
 
   /// No description provided for @juntosChallengeStepOne.
   ///
   /// In pt, this message translates to:
-  /// **'Um contra\num'**
+  /// **'Um contra um'**
   String get juntosChallengeStepOne;
+
+  /// No description provided for @juntosChallengeStepOneDetail.
+  ///
+  /// In pt, this message translates to:
+  /// **'você e quem você chamar, no mesmo modo'**
+  String get juntosChallengeStepOneDetail;
 
   /// No description provided for @juntosChallengeStepThree.
   ///
   /// In pt, this message translates to:
-  /// **'Quem vence\nganha passos'**
+  /// **'Quem vence'**
   String get juntosChallengeStepThree;
+
+  /// No description provided for @juntosChallengeStepThreeDetail.
+  ///
+  /// In pt, this message translates to:
+  /// **'ganha passos na cena ou na Fornalha'**
+  String get juntosChallengeStepThreeDetail;
 
   /// No description provided for @juntosChallengeStepTwo.
   ///
   /// In pt, this message translates to:
-  /// **'Um desafio\npor vez'**
+  /// **'Um por vez'**
   String get juntosChallengeStepTwo;
+
+  /// No description provided for @juntosChallengeStepTwoDetail.
+  ///
+  /// In pt, this message translates to:
+  /// **'termine este para abrir outro'**
+  String get juntosChallengeStepTwoDetail;
 
   /// No description provided for @juntosChoose.
   ///
@@ -7477,7 +7849,7 @@ abstract class AppLocalizations {
   /// No description provided for @juntosCompanionEmptyBody.
   ///
   /// In pt, this message translates to:
-  /// **'Chame alguém para caminhar com você. No dia em que os dois estudam, o fio acende e a sequência cresce.'**
+  /// **'Chame alguém para caminhar com você. No dia em que os dois fazem a cena, o cordão cresce.'**
   String get juntosCompanionEmptyBody;
 
   /// No description provided for @juntosCompanionEmptyTitle.
@@ -7486,11 +7858,11 @@ abstract class AppLocalizations {
   /// **'Nenhuma companhia ainda'**
   String get juntosCompanionEmptyTitle;
 
-  /// No description provided for @juntosCompanionExplainerBody.
+  /// No description provided for @juntosCompanionExplainerRule.
   ///
   /// In pt, this message translates to:
-  /// **'7 dias juntos: +{week} passos para os dois. Quem você chamar te dá +{invite}.'**
-  String juntosCompanionExplainerBody(int week, int invite);
+  /// **'Os dois fazem a cena todo dia. Se um falta, o cordão arrebenta para os dois.'**
+  String get juntosCompanionExplainerRule;
 
   /// No description provided for @juntosCompanionExplainerTitle.
   ///
@@ -7504,34 +7876,52 @@ abstract class AppLocalizations {
   /// **'Companheiro'**
   String get juntosCompanionFallback;
 
-  /// No description provided for @juntosCompanionStep1.
+  /// No description provided for @juntosCompanionTileCordDetail.
   ///
   /// In pt, this message translates to:
-  /// **'Os dois\nestudam'**
-  String get juntosCompanionStep1;
+  /// **'+ {count} passos por dia juntos, e mais com 7, 30 e 100 dias'**
+  String juntosCompanionTileCordDetail(int count);
 
-  /// No description provided for @juntosCompanionStep2.
+  /// No description provided for @juntosCompanionTileCordTitle.
   ///
   /// In pt, this message translates to:
-  /// **'Um falta,\nos dois perdem'**
-  String get juntosCompanionStep2;
+  /// **'Cordão'**
+  String get juntosCompanionTileCordTitle;
 
-  /// No description provided for @juntosCompanionStep3.
+  /// No description provided for @juntosCompanionTilePlusDetail.
   ///
   /// In pt, this message translates to:
-  /// **'+{count} passos\nna semana juntos'**
-  String juntosCompanionStep3(int count);
+  /// **'1 mês grátis de Peregrino+ para você'**
+  String get juntosCompanionTilePlusDetail;
+
+  /// No description provided for @juntosCompanionTilePlusTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Assinou o Plus'**
+  String get juntosCompanionTilePlusTitle;
+
+  /// No description provided for @juntosCompanionTileSceneDetail.
+  ///
+  /// In pt, this message translates to:
+  /// **'de quem você chamar: + {count} passos para você'**
+  String juntosCompanionTileSceneDetail(int count);
+
+  /// No description provided for @juntosCompanionTileSceneTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Primeira cena'**
+  String get juntosCompanionTileSceneTitle;
 
   /// No description provided for @juntosCompanionYourTurn.
   ///
   /// In pt, this message translates to:
-  /// **'{name} já estudou. Falta você.'**
+  /// **'{name} já fez a cena. Falta você.'**
   String juntosCompanionYourTurn(String name);
 
   /// No description provided for @juntosCompanionYourTurnCta.
   ///
   /// In pt, this message translates to:
-  /// **'Estudar agora'**
+  /// **'Fazer a cena agora'**
   String get juntosCompanionYourTurnCta;
 
   /// No description provided for @juntosCompanionsOfflineBody.
@@ -7612,6 +8002,240 @@ abstract class AppLocalizations {
   /// **'Novidades · {count}'**
   String juntosInboxNews(int count);
 
+  /// No description provided for @juntosIntroCaravanDemoLabel.
+  ///
+  /// In pt, this message translates to:
+  /// **'A etapa do mês'**
+  String get juntosIntroCaravanDemoLabel;
+
+  /// No description provided for @juntosIntroCaravanHeadline.
+  ///
+  /// In pt, this message translates to:
+  /// **'Ninguém caminha sozinho'**
+  String get juntosIntroCaravanHeadline;
+
+  /// No description provided for @juntosIntroCaravanLead.
+  ///
+  /// In pt, this message translates to:
+  /// **'A caravana é todo mundo que caminha no Stway neste mês. Cada cena sua conta para você e empurra o grupo todo até o postal do mês.'**
+  String get juntosIntroCaravanLead;
+
+  /// No description provided for @juntosIntroCaravanTileLevel.
+  ///
+  /// In pt, this message translates to:
+  /// **'Seu nível'**
+  String get juntosIntroCaravanTileLevel;
+
+  /// No description provided for @juntosIntroCaravanTileLevelDetail.
+  ///
+  /// In pt, this message translates to:
+  /// **'{scenes} cenas novas na semana é semana firme; {weeks} firmes e você sobe'**
+  String juntosIntroCaravanTileLevelDetail(int scenes, int weeks);
+
+  /// No description provided for @juntosIntroCaravanTilePostcard.
+  ///
+  /// In pt, this message translates to:
+  /// **'Postal do mês'**
+  String get juntosIntroCaravanTilePostcard;
+
+  /// No description provided for @juntosIntroCaravanTilePostcardDetail.
+  ///
+  /// In pt, this message translates to:
+  /// **'a caravana bate a meta e quem fez {count} cenas no mês ganha o postal'**
+  String juntosIntroCaravanTilePostcardDetail(int count);
+
+  /// No description provided for @juntosIntroCaravanTileRank.
+  ///
+  /// In pt, this message translates to:
+  /// **'Ranking do mês'**
+  String get juntosIntroCaravanTileRank;
+
+  /// No description provided for @juntosIntroCaravanTileRankDetail.
+  ///
+  /// In pt, this message translates to:
+  /// **'seus passos do mês; no dia 1 todo mundo volta ao zero'**
+  String get juntosIntroCaravanTileRankDetail;
+
+  /// No description provided for @juntosIntroChallengeAnan.
+  ///
+  /// In pt, this message translates to:
+  /// **'Você chama, escolhe a arena e a gente vê quem vence.'**
+  String get juntosIntroChallengeAnan;
+
+  /// No description provided for @juntosIntroChallengeDemoLabel.
+  ///
+  /// In pt, this message translates to:
+  /// **'Cenas · até domingo'**
+  String get juntosIntroChallengeDemoLabel;
+
+  /// No description provided for @juntosIntroChallengeHeadline.
+  ///
+  /// In pt, this message translates to:
+  /// **'Um contra um'**
+  String get juntosIntroChallengeHeadline;
+
+  /// No description provided for @juntosIntroChallengeLead.
+  ///
+  /// In pt, this message translates to:
+  /// **'Chame alguém que joga no mesmo modo que você e escolha a arena: Cenas, até domingo, ou a Fornalha de amanhã.'**
+  String get juntosIntroChallengeLead;
+
+  /// No description provided for @juntosIntroChallengeTileFornalha.
+  ///
+  /// In pt, this message translates to:
+  /// **'Fornalha'**
+  String get juntosIntroChallengeTileFornalha;
+
+  /// No description provided for @juntosIntroChallengeTileFornalhaDetail.
+  ///
+  /// In pt, this message translates to:
+  /// **'a de amanhã: quem acertar mais dobra os passos; quem perder devolve metade'**
+  String get juntosIntroChallengeTileFornalhaDetail;
+
+  /// No description provided for @juntosIntroChallengeTileScenes.
+  ///
+  /// In pt, this message translates to:
+  /// **'Cenas'**
+  String get juntosIntroChallengeTileScenes;
+
+  /// No description provided for @juntosIntroChallengeTileScenesDetail.
+  ///
+  /// In pt, this message translates to:
+  /// **'próxima cena até domingo; chegou, dobra os passos (1x por semana)'**
+  String get juntosIntroChallengeTileScenesDetail;
+
+  /// No description provided for @juntosIntroChallengeTileWho.
+  ///
+  /// In pt, this message translates to:
+  /// **'Com quem'**
+  String get juntosIntroChallengeTileWho;
+
+  /// No description provided for @juntosIntroChallengeTileWhoDetail.
+  ///
+  /// In pt, this message translates to:
+  /// **'alguém da Caravana que joga no seu modo'**
+  String get juntosIntroChallengeTileWhoDetail;
+
+  /// No description provided for @juntosIntroCompanionAnan.
+  ///
+  /// In pt, this message translates to:
+  /// **'“O cordão de três dobras não se rompe com facilidade.” Eclesiastes 4:12'**
+  String get juntosIntroCompanionAnan;
+
+  /// No description provided for @juntosIntroCompanionDemoLabel.
+  ///
+  /// In pt, this message translates to:
+  /// **'Dias seguidos juntos · passos a mais'**
+  String get juntosIntroCompanionDemoLabel;
+
+  /// No description provided for @juntosIntroCompanionHeadline.
+  ///
+  /// In pt, this message translates to:
+  /// **'O cordão de três dobras'**
+  String get juntosIntroCompanionHeadline;
+
+  /// No description provided for @juntosIntroCompanionLead.
+  ///
+  /// In pt, this message translates to:
+  /// **'Chame alguém para caminhar com você. Os dois fazem a cena todo dia e o cordão cresce. Se um falta, ele arrebenta para os dois. Voltaram os dois no dia seguinte? O cordão é reatado (1 vez por mês).'**
+  String get juntosIntroCompanionLead;
+
+  /// No description provided for @juntosIntroCompanionTileDay.
+  ///
+  /// In pt, this message translates to:
+  /// **'Todo dia'**
+  String get juntosIntroCompanionTileDay;
+
+  /// No description provided for @juntosIntroCompanionTileDayDetail.
+  ///
+  /// In pt, this message translates to:
+  /// **'os dois fizeram a cena: + {count} passos para cada um'**
+  String juntosIntroCompanionTileDayDetail(int count);
+
+  /// No description provided for @juntosIntroCompanionTileLong.
+  ///
+  /// In pt, this message translates to:
+  /// **'Dias juntos'**
+  String get juntosIntroCompanionTileLong;
+
+  /// No description provided for @juntosIntroCompanionTileLongDetail.
+  ///
+  /// In pt, this message translates to:
+  /// **'com 7, 30, 100 e 365 dias seguidos: até + {max} passos'**
+  String juntosIntroCompanionTileLongDetail(int max);
+
+  /// No description provided for @juntosIntroCompanionTileMonth.
+  ///
+  /// In pt, this message translates to:
+  /// **'Todo mês'**
+  String get juntosIntroCompanionTileMonth;
+
+  /// No description provided for @juntosIntroCompanionTileMonthDetail.
+  ///
+  /// In pt, this message translates to:
+  /// **'um bônus que cresce: + {first}, + {second}… até + {max} passos'**
+  String juntosIntroCompanionTileMonthDetail(int first, int second, int max);
+
+  /// No description provided for @juntosIntroCta.
+  ///
+  /// In pt, this message translates to:
+  /// **'Vamos juntos'**
+  String get juntosIntroCta;
+
+  /// No description provided for @juntosIntroDays.
+  ///
+  /// In pt, this message translates to:
+  /// **'{count, plural, =1{1 dia} other{{count} dias}}'**
+  String juntosIntroDays(int count);
+
+  /// No description provided for @juntosIntroGroupsAnan.
+  ///
+  /// In pt, this message translates to:
+  /// **'Célula, discipulado, EBD ou família: caminhando junto, ninguém fica para trás.'**
+  String get juntosIntroGroupsAnan;
+
+  /// No description provided for @juntosIntroGroupsDemoLabel.
+  ///
+  /// In pt, this message translates to:
+  /// **'Metade fez a cena, o baú abre'**
+  String get juntosIntroGroupsDemoLabel;
+
+  /// No description provided for @juntosIntroGroupsLead.
+  ///
+  /// In pt, this message translates to:
+  /// **'Um grupo fechado, com líder que marca a cena e a leitura da semana; cada um vai no seu ritmo e o grupo vê quem já chegou.'**
+  String get juntosIntroGroupsLead;
+
+  /// No description provided for @juntosIntroGroupsTileSeal.
+  ///
+  /// In pt, this message translates to:
+  /// **'Selo de fiel'**
+  String get juntosIntroGroupsTileSeal;
+
+  /// No description provided for @juntosIntroGroupsTileSealDetail.
+  ///
+  /// In pt, this message translates to:
+  /// **'quem fez tudo o que o líder marcou ganha o selo da semana'**
+  String get juntosIntroGroupsTileSealDetail;
+
+  /// No description provided for @juntosIntroGroupsTileWeek.
+  ///
+  /// In pt, this message translates to:
+  /// **'Semana do grupo'**
+  String get juntosIntroGroupsTileWeek;
+
+  /// No description provided for @juntosIntroGroupsTileWeekDetail.
+  ///
+  /// In pt, this message translates to:
+  /// **'o líder marca a cena e a leitura até a reunião'**
+  String get juntosIntroGroupsTileWeekDetail;
+
+  /// No description provided for @juntosIntroStepsShort.
+  ///
+  /// In pt, this message translates to:
+  /// **'+ {count}'**
+  String juntosIntroStepsShort(int count);
+
   /// No description provided for @juntosInviteAdventBody.
   ///
   /// In pt, this message translates to:
@@ -7641,12 +8265,6 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Convite que vira presente'**
   String get juntosInviteReferralEyebrow;
-
-  /// No description provided for @juntosInviteReferralHint.
-  ///
-  /// In pt, this message translates to:
-  /// **'Quando a pessoa terminar a primeira cena, você ganha +{steps} passos.'**
-  String juntosInviteReferralHint(int steps);
 
   /// No description provided for @juntosInviteReferralHow.
   ///
@@ -7822,6 +8440,18 @@ abstract class AppLocalizations {
   /// **'Ou chamar um companheiro'**
   String get juntosOrInviteCompanion;
 
+  /// No description provided for @juntosRoomBenefitChest.
+  ///
+  /// In pt, this message translates to:
+  /// **'Baú do grupo'**
+  String get juntosRoomBenefitChest;
+
+  /// No description provided for @juntosRoomBenefitChestDetail.
+  ///
+  /// In pt, this message translates to:
+  /// **'metade do grupo fez a cena: + {count} passos para você'**
+  String juntosRoomBenefitChestDetail(int count);
+
   /// No description provided for @juntosRoomBenefitList.
   ///
   /// In pt, this message translates to:
@@ -7831,32 +8461,20 @@ abstract class AppLocalizations {
   /// No description provided for @juntosRoomBenefitListDetail.
   ///
   /// In pt, this message translates to:
-  /// **'Quem estudou'**
+  /// **'quem já fez a cena e, para quem sumiu, você acena'**
   String get juntosRoomBenefitListDetail;
 
   /// No description provided for @juntosRoomBenefitStudy.
   ///
   /// In pt, this message translates to:
-  /// **'Estudo'**
+  /// **'Mesma cena'**
   String get juntosRoomBenefitStudy;
 
   /// No description provided for @juntosRoomBenefitStudyDetail.
   ///
   /// In pt, this message translates to:
-  /// **'Mesma cena'**
+  /// **'a mesma cena da semana para o grupo todo'**
   String get juntosRoomBenefitStudyDetail;
-
-  /// No description provided for @juntosRoomBenefitWave.
-  ///
-  /// In pt, this message translates to:
-  /// **'Acenar'**
-  String get juntosRoomBenefitWave;
-
-  /// No description provided for @juntosRoomBenefitWaveDetail.
-  ///
-  /// In pt, this message translates to:
-  /// **'Quem sumiu'**
-  String get juntosRoomBenefitWaveDetail;
 
   /// No description provided for @juntosRoomChestAlready.
   ///
@@ -7944,19 +8562,19 @@ abstract class AppLocalizations {
   /// No description provided for @juntosRoomStudySet.
   ///
   /// In pt, this message translates to:
-  /// **'Estudo marcado para o grupo'**
+  /// **'Cena marcada para o grupo'**
   String get juntosRoomStudySet;
 
   /// No description provided for @juntosRoomStudySetError.
   ///
   /// In pt, this message translates to:
-  /// **'Não foi possível marcar o estudo. Tente de novo.'**
+  /// **'Não foi possível marcar a cena. Tente de novo.'**
   String get juntosRoomStudySetError;
 
   /// No description provided for @juntosRoomTodayCount.
   ///
   /// In pt, this message translates to:
-  /// **'{done} de {total} estudaram hoje'**
+  /// **'{done} de {total} fizeram a cena hoje'**
   String juntosRoomTodayCount(int done, int total);
 
   /// No description provided for @juntosRoomTodayMissingYou.
@@ -7974,7 +8592,7 @@ abstract class AppLocalizations {
   /// No description provided for @juntosRoomsEmptyBody.
   ///
   /// In pt, this message translates to:
-  /// **'Um grupo fechado: célula, discipulado ou EBD. Marque a cena da semana e veja quem estudou — o convite vai no app ou no WhatsApp.'**
+  /// **'Um grupo fechado: célula, discipulado ou EBD. Marque a cena da semana e veja quem já chegou — o convite vai no app ou no WhatsApp.'**
   String get juntosRoomsEmptyBody;
 
   /// No description provided for @juntosRoomsEmptyEyebrow.
@@ -7986,7 +8604,7 @@ abstract class AppLocalizations {
   /// No description provided for @juntosRoomsEmptyTitle.
   ///
   /// In pt, this message translates to:
-  /// **'Quem estuda com você?'**
+  /// **'O grupo no mesmo caminho'**
   String get juntosRoomsEmptyTitle;
 
   /// No description provided for @juntosRoomsOfflineBody.
@@ -8028,7 +8646,7 @@ abstract class AppLocalizations {
   /// No description provided for @juntosStudyToday.
   ///
   /// In pt, this message translates to:
-  /// **'Estudar hoje'**
+  /// **'Caminhar hoje'**
   String get juntosStudyToday;
 
   /// No description provided for @juntosStudyingNow.
@@ -8094,7 +8712,7 @@ abstract class AppLocalizations {
   /// No description provided for @juntosTransferBody.
   ///
   /// In pt, this message translates to:
-  /// **'Quem assumir marca o estudo, a meta e acena para o grupo. Você continua na lista.'**
+  /// **'Quem assumir marca a cena, a meta e acena para o grupo. Você continua na lista.'**
   String get juntosTransferBody;
 
   /// No description provided for @juntosTransferDone.
@@ -8150,30 +8768,6 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'{name} acenou para você'**
   String juntosWavedAtYou(String name);
-
-  /// No description provided for @juntosWeekBonusBroken.
-  ///
-  /// In pt, this message translates to:
-  /// **'Esta semana não fecha mais. Na segunda recomeça: 7 dias juntos valem +{steps} passos.'**
-  String juntosWeekBonusBroken(int steps);
-
-  /// No description provided for @juntosWeekBonusDone.
-  ///
-  /// In pt, this message translates to:
-  /// **'Semana fechada juntos: +{steps} passos na jornada.'**
-  String juntosWeekBonusDone(int steps);
-
-  /// No description provided for @juntosWeekBonusLeft.
-  ///
-  /// In pt, this message translates to:
-  /// **'{count, plural, =1{Falta 1 dia juntos: +{steps} passos no domingo} other{Faltam {count} dias juntos: +{steps} passos no domingo}}'**
-  String juntosWeekBonusLeft(int count, int steps);
-
-  /// No description provided for @juntosWeekTogetherBonus.
-  ///
-  /// In pt, this message translates to:
-  /// **'A companhia ganhou +{count} passos na jornada'**
-  String juntosWeekTogetherBonus(int count);
 
   /// No description provided for @juntosWho.
   ///
@@ -8661,10 +9255,10 @@ abstract class AppLocalizations {
   /// **'Quando estiver pronto, toque em Começar. Lá dentro eu te mostro o resto.'**
   String get lessonGuideStart;
 
-  /// Guia da cena: o chip Estudar do palco
+  /// Guia da cena: o chip Original do palco
   ///
   /// In pt, this message translates to:
-  /// **'Em Estudar você vê as palavras deste versículo no original, sem sair da cena.'**
+  /// **'Em Original você vê as palavras deste versículo em hebraico ou grego, sem sair da cena.'**
   String get lessonGuideStudy;
 
   /// No description provided for @lessonInsightSubtitle.
@@ -8802,13 +9396,13 @@ abstract class AppLocalizations {
   /// No description provided for @lessonStrongTeachBody.
   ///
   /// In pt, this message translates to:
-  /// **'Abra Estudar no versículo do palco. Você vê a palavra no original — sem sair da cena.'**
+  /// **'Toque em Original no versículo do palco: a palavra em hebraico ou grego, sem sair da cena.'**
   String get lessonStrongTeachBody;
 
   /// No description provided for @lessonStrongTeachCta.
   ///
   /// In pt, this message translates to:
-  /// **'Abrir Estudar'**
+  /// **'Ver no original'**
   String get lessonStrongTeachCta;
 
   /// No description provided for @lessonStrongTeachTitle.
@@ -8820,7 +9414,7 @@ abstract class AppLocalizations {
   /// Chip na referência do palco → Strong
   ///
   /// In pt, this message translates to:
-  /// **'Estudar'**
+  /// **'Original'**
   String get lessonStudyRefCta;
 
   /// Referência quando o versículo não tem referência
@@ -9357,6 +9951,12 @@ abstract class AppLocalizations {
   /// **'{count, plural, =1{Caminhe 1 dia no Advento} other{Caminhe {count} dias no Advento}}'**
   String medalHintAdventDays(int count);
 
+  /// No description provided for @medalHintBringPeople.
+  ///
+  /// In pt, this message translates to:
+  /// **'{count, plural, =1{Traga 1 pessoa nova pelo seu convite} other{Traga {count} pessoas novas pelo seu convite}}'**
+  String medalHintBringPeople(int count);
+
   /// No description provided for @medalHintLentDays.
   ///
   /// In pt, this message translates to:
@@ -9398,6 +9998,24 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Como ganhar: {hint}'**
   String medalHowToEarn(String hint);
+
+  /// No description provided for @medalInvite100Title.
+  ///
+  /// In pt, this message translates to:
+  /// **'Pescador de gente'**
+  String get medalInvite100Title;
+
+  /// No description provided for @medalInvite10Title.
+  ///
+  /// In pt, this message translates to:
+  /// **'Casa cheia'**
+  String get medalInvite10Title;
+
+  /// No description provided for @medalInvite1Title.
+  ///
+  /// In pt, this message translates to:
+  /// **'Porta aberta'**
+  String get medalInvite1Title;
 
   /// No description provided for @medalJourneyVaultSubtitle.
   ///
@@ -9669,6 +10287,18 @@ abstract class AppLocalizations {
   /// **'Formação'**
   String get medalTrackFormationTitle;
 
+  /// No description provided for @medalTrackInviteSubtitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Gente nova que chegou pelo seu convite'**
+  String get medalTrackInviteSubtitle;
+
+  /// No description provided for @medalTrackInviteTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Convite'**
+  String get medalTrackInviteTitle;
+
   /// No description provided for @medalTrackMemorySubtitle.
   ///
   /// In pt, this message translates to:
@@ -9770,6 +10400,12 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'{count, plural, =1{1 dia no Advento} other{{count} dias no Advento}}'**
   String medalUnitAdventDays(int count);
+
+  /// No description provided for @medalUnitBroughtPeople.
+  ///
+  /// In pt, this message translates to:
+  /// **'{count, plural, =1{1 pessoa trazida} other{{count} pessoas trazidas}}'**
+  String medalUnitBroughtPeople(int count);
 
   /// No description provided for @medalUnitChapters.
   ///
@@ -10008,7 +10644,7 @@ abstract class AppLocalizations {
   /// No description provided for @modeBannerSemantics.
   ///
   /// In pt, this message translates to:
-  /// **'Modo de estudo: {name}. {tagline}.'**
+  /// **'Modo: {name}. {tagline}.'**
   String modeBannerSemantics(String name, String tagline);
 
   /// No description provided for @modeCaminhadaBlurb.
@@ -10110,7 +10746,7 @@ abstract class AppLocalizations {
   /// No description provided for @modeCtaStudy.
   ///
   /// In pt, this message translates to:
-  /// **'Estudar em {name}'**
+  /// **'Caminhar em {name}'**
   String modeCtaStudy(String name);
 
   /// No description provided for @modeCurrent.
@@ -10169,7 +10805,7 @@ abstract class AppLocalizations {
   /// No description provided for @modePickerTitle.
   ///
   /// In pt, this message translates to:
-  /// **'Como você quer\nestudar?'**
+  /// **'Como você quer\ncaminhar?'**
   String get modePickerTitle;
 
   /// No description provided for @modePickerTopBar.
@@ -10319,13 +10955,13 @@ abstract class AppLocalizations {
   /// No description provided for @modeSheetEyebrow.
   ///
   /// In pt, this message translates to:
-  /// **'Modo de estudo'**
+  /// **'Modo'**
   String get modeSheetEyebrow;
 
   /// No description provided for @modeSheetTitle.
   ///
   /// In pt, this message translates to:
-  /// **'Como você quer estudar?'**
+  /// **'Como você quer caminhar?'**
   String get modeSheetTitle;
 
   /// No description provided for @modeStartFirstScene.
@@ -11702,6 +12338,24 @@ abstract class AppLocalizations {
   /// **'Continue de onde parou'**
   String get notifContinueTitle;
 
+  /// No description provided for @notifCordBody.
+  ///
+  /// In pt, this message translates to:
+  /// **'Faça a cena hoje: o cordão cresce e vocês dois ganham + {steps} passos.'**
+  String notifCordBody(int steps);
+
+  /// No description provided for @notifCordFrayTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'O cordão com {name} está desfiando'**
+  String notifCordFrayTitle(String name);
+
+  /// No description provided for @notifCordRepairTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'O cordão com {name} arrebentou ontem. Hoje dá para reatar'**
+  String notifCordRepairTitle(String name);
+
   /// No description provided for @notifDailyTitle.
   ///
   /// In pt, this message translates to:
@@ -11825,7 +12479,7 @@ abstract class AppLocalizations {
   /// No description provided for @notifReturningBody.
   ///
   /// In pt, this message translates to:
-  /// **'{name}, faz {count, plural, =1{1 dia} other{{count} dias}} sem estudar. Uma cena retoma a sequência.'**
+  /// **'{name}, faz {count, plural, =1{1 dia} other{{count} dias}} sem caminhar. Uma cena retoma a sequência.'**
   String notifReturningBody(String name, int count);
 
   /// No description provided for @notifSceneWaitingBody.
@@ -11945,7 +12599,7 @@ abstract class AppLocalizations {
   /// No description provided for @nudgeCardDaysAway.
   ///
   /// In pt, this message translates to:
-  /// **'{count, plural, =1{1 dia sem estudar} other{{count} dias sem estudar}}'**
+  /// **'{count, plural, =1{1 dia sem caminhar} other{{count} dias sem caminhar}}'**
   String nudgeCardDaysAway(int count);
 
   /// Share image, friend voice.
@@ -12863,7 +13517,7 @@ abstract class AppLocalizations {
   /// Benefício Plus, texto
   ///
   /// In pt, this message translates to:
-  /// **'Como líder, você põe o grupo para estudar qualquer trilha de tema ou estação.'**
+  /// **'Como líder, você leva o grupo por qualquer trilha de tema ou estação.'**
   String get paywallPerkGroupsBody;
 
   /// Benefício Plus: líder escolhe trilha Plus para o grupo
@@ -13367,7 +14021,7 @@ abstract class AppLocalizations {
   /// No description provided for @pilgrimLastStudyDay.
   ///
   /// In pt, this message translates to:
-  /// **'Último dia de estudo'**
+  /// **'Última vez no caminho'**
   String get pilgrimLastStudyDay;
 
   /// No description provided for @pilgrimLedOverall.
@@ -14849,7 +15503,7 @@ abstract class AppLocalizations {
   /// No description provided for @planSourceSceneEmpty.
   ///
   /// In pt, this message translates to:
-  /// **'O grupo ainda não tem estudo. Escolha a cena de partida da trilha.'**
+  /// **'O grupo ainda não tem cena marcada. Escolha a cena de partida da trilha.'**
   String get planSourceSceneEmpty;
 
   /// No description provided for @planSourceSceneFrom.
@@ -15839,7 +16493,7 @@ abstract class AppLocalizations {
   /// No description provided for @profileStudyTitle.
   ///
   /// In pt, this message translates to:
-  /// **'Meu estudo'**
+  /// **'Meu caminho'**
   String get profileStudyTitle;
 
   /// No description provided for @profileThisWeek.
@@ -17264,6 +17918,12 @@ abstract class AppLocalizations {
   /// **'Família'**
   String get roomKindFamilia;
 
+  /// No description provided for @roomKindOutro.
+  ///
+  /// In pt, this message translates to:
+  /// **'Outro'**
+  String get roomKindOutro;
+
   /// No description provided for @roomLeaderAmigos.
   ///
   /// In pt, this message translates to:
@@ -17293,6 +17953,12 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Responsável'**
   String get roomLeaderFamilia;
+
+  /// No description provided for @roomLeaderOutro.
+  ///
+  /// In pt, this message translates to:
+  /// **'Líder'**
+  String get roomLeaderOutro;
 
   /// No description provided for @roomLeaderWeekDays.
   ///
@@ -17341,6 +18007,12 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Ex.: Família Souza'**
   String get roomNameHintFamilia;
+
+  /// No description provided for @roomNameHintOutro.
+  ///
+  /// In pt, this message translates to:
+  /// **'Ex.: Grupo de oração'**
+  String get roomNameHintOutro;
 
   /// No description provided for @roomReadingBook.
   ///
@@ -17405,7 +18077,7 @@ abstract class AppLocalizations {
   /// No description provided for @roomReadingSameAsStudy.
   ///
   /// In pt, this message translates to:
-  /// **'Mesmo texto do estudo'**
+  /// **'Mesmo texto da cena'**
   String get roomReadingSameAsStudy;
 
   /// No description provided for @roomReadingSameAsStudyBody.
@@ -17657,7 +18329,7 @@ abstract class AppLocalizations {
   /// No description provided for @roomStudyFallbackTitle.
   ///
   /// In pt, this message translates to:
-  /// **'Estudo da semana'**
+  /// **'Cena da semana'**
   String get roomStudyFallbackTitle;
 
   /// No description provided for @sceneAddress.
@@ -17861,7 +18533,7 @@ abstract class AppLocalizations {
   /// No description provided for @seasonReviewMissionIntro.
   ///
   /// In pt, this message translates to:
-  /// **'Três perguntas dos textos que você já estudou.'**
+  /// **'Três perguntas dos textos por onde você já passou.'**
   String get seasonReviewMissionIntro;
 
   /// No description provided for @seasonReviewMissionTitle.
@@ -18419,13 +19091,13 @@ abstract class AppLocalizations {
   /// No description provided for @settingsCreditsRowSubtitle.
   ///
   /// In pt, this message translates to:
-  /// **'Textos bíblicos e estudo'**
+  /// **'Textos bíblicos e ferramentas'**
   String get settingsCreditsRowSubtitle;
 
   /// No description provided for @settingsCreditsSubtitle.
   ///
   /// In pt, this message translates to:
-  /// **'Textos bíblicos e ferramentas de estudo usados no Stway.'**
+  /// **'Textos bíblicos e ferramentas usados no Stway.'**
   String get settingsCreditsSubtitle;
 
   /// No description provided for @settingsCreditsTitle.
@@ -18565,6 +19237,18 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Ainda não escolhido'**
   String get settingsIntentNone;
+
+  /// No description provided for @settingsIntros.
+  ///
+  /// In pt, this message translates to:
+  /// **'Telas de apresentação'**
+  String get settingsIntros;
+
+  /// No description provided for @settingsIntrosSubtitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Juntos e Fornalha explicam as regras ao abrir'**
+  String get settingsIntrosSubtitle;
 
   /// No description provided for @settingsLastBackup.
   ///
@@ -18833,7 +19517,7 @@ abstract class AppLocalizations {
   /// No description provided for @settingsStudyAttribution.
   ///
   /// In pt, this message translates to:
-  /// **'Estudo (Strong) — {attribution}'**
+  /// **'Original (Strong) — {attribution}'**
   String settingsStudyAttribution(String attribution);
 
   /// No description provided for @settingsStudySubtitle.
@@ -18845,7 +19529,7 @@ abstract class AppLocalizations {
   /// Settings: card with mode, intent and auto advance
   ///
   /// In pt, this message translates to:
-  /// **'Como você estuda'**
+  /// **'Como você caminha'**
   String get settingsStudyTitle;
 
   /// No description provided for @settingsSubscriptionActive.
@@ -19045,12 +19729,6 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'O mapa da jornada'**
   String get shellTrailsSubtitle;
-
-  /// No description provided for @shellWeekTogetherBonus.
-  ///
-  /// In pt, this message translates to:
-  /// **'A companhia ganhou +{steps} passos na jornada'**
-  String shellWeekTogetherBonus(int steps);
 
   /// No description provided for @splashPreparing.
   ///
@@ -20069,7 +20747,7 @@ abstract class AppLocalizations {
   /// No description provided for @trailsHubStudy.
   ///
   /// In pt, this message translates to:
-  /// **'Estudo'**
+  /// **'Fundamentos'**
   String get trailsHubStudy;
 
   /// No description provided for @trailsHubStudyBody.
@@ -20429,7 +21107,7 @@ abstract class AppLocalizations {
   /// No description provided for @verseStudyEyebrow.
   ///
   /// In pt, this message translates to:
-  /// **'Estudar'**
+  /// **'No original'**
   String get verseStudyEyebrow;
 
   /// No description provided for @verseStudyFirst.
@@ -20483,7 +21161,7 @@ abstract class AppLocalizations {
   /// No description provided for @verseStudyLoadFailed.
   ///
   /// In pt, this message translates to:
-  /// **'Não foi possível carregar o estudo.'**
+  /// **'Não foi possível carregar o original.'**
   String get verseStudyLoadFailed;
 
   /// No description provided for @verseStudyLoading.
@@ -20501,7 +21179,7 @@ abstract class AppLocalizations {
   /// No description provided for @verseStudyNeedsRestart.
   ///
   /// In pt, this message translates to:
-  /// **'Feche e abra o app de novo para carregar o estudo.'**
+  /// **'Feche e abra o app de novo para carregar o original.'**
   String get verseStudyNeedsRestart;
 
   /// No description provided for @verseStudyNoCrossRefs.
@@ -20812,7 +21490,7 @@ abstract class AppLocalizations {
   /// Wave message: default call to study.
   ///
   /// In pt, this message translates to:
-  /// **'Vem estudar com o grupo'**
+  /// **'Vem caminhar com o grupo'**
   String get waveKindStudy;
 
   /// Wave picker subtitle.

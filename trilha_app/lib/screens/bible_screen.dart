@@ -25,7 +25,7 @@ import '../widgets/bible_passage_picker.dart';
 import '../widgets/cloud_mascot.dart';
 import '../widgets/cinematic_icon.dart';
 import '../widgets/immersive_background.dart';
-import '../widgets/juntos_chrome.dart';
+import '../widgets/app_segmented_tabs.dart';
 import '../widgets/profile_section.dart';
 import '../widgets/juntos_stage.dart' show profileCoverSceneOf;
 import '../widgets/pilgrim_profile_cover.dart' show SceneLookup;
@@ -441,13 +441,10 @@ class _BibleLibrary extends StatelessWidget {
     return LayoutBuilder(
       builder: (context, constraints) {
         final side = AppSpace.screen + contentGutterOf(constraints.maxWidth);
-        final a = Appearance.of(context);
         final fixed = topBarStaysFixed(topBar);
         final library = <Widget>[
-          AppSegmentedTabs(
+          AppSegmentedTabs.bar(
             index: pane,
-            accent: a.place,
-            fill: Color.lerp(a.cardFill, a.place, 0.12),
             onChanged: (i) {
               if (i == pane) return;
               ActHaptics.tap();
@@ -1109,14 +1106,8 @@ class _OrderChips extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final index = BibleReadingOrder.values.indexOf(order);
-    final a = Appearance.of(context);
-    return AppSegmentedTabs(
+    return AppSegmentedTabs.bar(
       index: index,
-      accent: Appearance.of(context).place,
-      // Na arte da trilha o poço translúcido deixa a onda atravessar o texto.
-      fill: a.cardFill,
-      // Igual ao Juntos: a ativa cresce com o nome, as outras no ícone.
-      compact: true,
       onChanged: (i) {
         if (i == index) return;
         ActHaptics.tap();

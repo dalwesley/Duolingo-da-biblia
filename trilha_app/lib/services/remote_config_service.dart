@@ -25,8 +25,9 @@ class RemoteConfigService extends ChangeNotifier {
   static const _keyYearReviewFrom = 'year_review_from';
 
   static const _defaults = <String, Object>{
-    _keyReferralBonus: 50,
-    _keyRoomChestBonus: 15,
+    // Rebalanço social de 2026-12-08: convocação 150, baú do grupo 35.
+    _keyReferralBonus: 150,
+    _keyRoomChestBonus: 35,
     _keyPlusLaunchFreeUntil: '',
     _keyPioneerUntil: '',
     _keyPioneerReserved: 0,

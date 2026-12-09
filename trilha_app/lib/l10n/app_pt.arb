@@ -231,7 +231,7 @@
   "bibleCompareOriginalMissing": "O original deste versículo ainda não está no app.",
   "bibleComparePrevVerse": "Versículo anterior",
   "bibleCompareReading": "em leitura",
-  "bibleCompareStudyCta": "Estudar palavra por palavra",
+  "bibleCompareStudyCta": "Palavra por palavra no original",
   "bibleCompareVerseOf": "Versículo {verse} de {total}",
   "@bibleCompareVerseOf": {
     "placeholders": {
@@ -350,7 +350,7 @@
   "bibleReaderSettings": "Ajustes de leitura",
   "bibleReaderStop": "Parar",
   "bibleReaderStrongMarks": "Palavras do original",
-  "bibleReaderStrongMarksBody": "Marca as palavras ligadas ao hebraico e ao grego. Toque numa para estudar.",
+  "bibleReaderStrongMarksBody": "Marca as palavras ligadas ao hebraico e ao grego. Toque numa para ver no original.",
   "bibleReaderSubtitle": "Capítulo {chapter} · {translation}",
   "@bibleReaderSubtitle": {
     "placeholders": {
@@ -474,7 +474,7 @@
       }
     }
   },
-  "bibleVerseStudy": "Estudar este versículo",
+  "bibleVerseStudy": "Ver no original",
   "bibleVerseStudyDetail": "Originais, Strong, concordância e referências",
   "bibleVoiceEnglish": "inglês",
   "bibleVoicePortuguese": "português",
@@ -547,6 +547,49 @@
       }
     }
   },
+  "broughtCount": "{count, plural, =1{1 pessoa nova chegou pelo seu convite} other{{count} pessoas novas chegaram pelo seu convite}}",
+  "@broughtCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "broughtEmpty": "Ninguém ainda. Cada pessoa nova que entrar pelo seu convite aparece aqui e conta para a medalha Convite.",
+  "broughtInvite": "Convidar alguém",
+  "broughtMonthsEarned": "{count, plural, =1{Você já ganhou 1 mês de Peregrino+ por convites.} other{Você já ganhou {count} meses de Peregrino+ por convites.}}",
+  "@broughtMonthsEarned": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "broughtNextMedal": "{current} de {target} para a próxima medalha Convite",
+  "@broughtNextMedal": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "target": {
+        "type": "int"
+      }
+    }
+  },
+  "broughtPlusBadge": "Assinou",
+  "broughtSeeAll": "Ver todos ({count})",
+  "@broughtSeeAll": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "broughtTitle": "Quem você trouxe",
+  "broughtViaCompanion": "pela Companhia",
+  "broughtViaGift": "pelo passe de trilha",
+  "broughtViaGroup": "pelo grupo",
+  "broughtViaLink": "pelo seu link",
   "canonEvangelhosBlurb": "A vida de Jesus",
   "canonEvangelhosTitle": "Evangelhos",
   "canonGeraisBlurb": "Hebreus a Judas",
@@ -1109,7 +1152,7 @@
   "companionInviteGone": "Esse convite não está mais aberto.",
   "companionInviteLabel": "Convite de companhia",
   "companionNextStepTogether": "Vamos dar o próximo passo juntos?",
-  "companionPartnerAway": "{days, plural, =1{Faz 1 dia sem estudar — a trilha sente falta de {name}} other{Faz {days} dias sem estudar — a trilha sente falta de {name}}}",
+  "companionPartnerAway": "{days, plural, =1{Faz 1 dia sem caminhar — a trilha sente falta de {name}} other{Faz {days} dias sem caminhar — a trilha sente falta de {name}}}",
   "@companionPartnerAway": {
     "placeholders": {
       "name": {
@@ -1186,7 +1229,7 @@
     }
   },
   "companionSheetEyebrow": "Companhia",
-  "companionSheetFormedBody": "Vocês caminham juntos agora.\nFechem os 7 dias da semana: +{steps} passos na jornada para os dois.",
+  "companionSheetFormedBody": "Vocês caminham juntos agora.\nCada dia em que os dois fazem a cena, o cordão cresce e os dois ganham passos: +{steps} por dia, com bônus todo mês.",
   "@companionSheetFormedBody": {
     "placeholders": {
       "steps": {
@@ -1194,7 +1237,7 @@
       }
     }
   },
-  "companionSheetFormedBodyNamed": "Agora você e {name} caminham juntos.\nFechem os 7 dias da semana: +{steps} passos na jornada para os dois.",
+  "companionSheetFormedBodyNamed": "Agora você e {name} caminham juntos.\nCada dia em que os dois fazem a cena, o cordão cresce e os dois ganham passos: +{steps} por dia, com bônus todo mês.",
   "@companionSheetFormedBodyNamed": {
     "placeholders": {
       "name": {
@@ -1210,7 +1253,7 @@
   "companionSheetInviteConfirmSubtitle": "Alguém te chamou para caminhar junto.\nUm toque — sem digitar código.",
   "companionSheetInviteConfirmTitle": "Convite de companhia",
   "companionSheetInviteCta": "Chamar um companheiro",
-  "companionSheetPromptBody": "Um companheiro. Fechem os 7 dias da semana juntos — os dois ganham +{steps} passos na jornada.",
+  "companionSheetPromptBody": "Um companheiro. Cada dia em que os dois fazem a cena, o cordão cresce — e os passos também: +{steps} por dia, com bônus todo mês.",
   "@companionSheetPromptBody": {
     "placeholders": {
       "steps": {
@@ -1218,7 +1261,7 @@
       }
     }
   },
-  "companionSheetPromptBodyDay2": "Dois dias de sequência. Estuda com uma pessoa — não com trezentos. Vocês ganham +{steps} passos na semana juntos.",
+  "companionSheetPromptBodyDay2": "Dois dias de sequência. Caminhe com uma pessoa — não com trezentos. Cada dia juntos o cordão cresce: +{steps} passos por dia para os dois, com bônus todo mês.",
   "@companionSheetPromptBodyDay2": {
     "placeholders": {
       "steps": {
@@ -1270,6 +1313,159 @@
   },
   "contentNameNotAllowed": "Esse nome não pode ser usado. Escolha outro.",
   "contentTextNotAllowed": "Esse recado tem palavras que não podem ser usadas.",
+  "cordDays": "{count, plural, =1{1 dia} other{{count} dias}}",
+  "@cordDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "cordLookGoldCord": "Cordão de ouro",
+  "cordLookGoldThread": "Uma semana",
+  "cordLookRadiant": "Cordão que brilha",
+  "cordLookTwo": "Cordão novo",
+  "cordNextGoldCord": "{count, plural, =1{Falta 1 dia para o cordão de ouro: + {steps} passos} other{Faltam {count} dias para o cordão de ouro: + {steps} passos}}",
+  "@cordNextGoldCord": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "steps": {
+        "type": "int"
+      }
+    }
+  },
+  "cordNextGoldThread": "{count, plural, =1{Falta 1 dia para uma semana de cordão: + {steps} passos} other{Faltam {count} dias para uma semana de cordão: + {steps} passos}}",
+  "@cordNextGoldThread": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "steps": {
+        "type": "int"
+      }
+    }
+  },
+  "cordNextRadiant": "{count, plural, =1{Falta 1 dia para o cordão que brilha: + {steps} passos} other{Faltam {count} dias para o cordão que brilha: + {steps} passos}}",
+  "@cordNextRadiant": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "steps": {
+        "type": "int"
+      }
+    }
+  },
+  "cordNextYear": "{count, plural, =1{Falta 1 dia para um ano de cordão: + {steps} passos} other{Faltam {count} dias para um ano de cordão: + {steps} passos}}",
+  "@cordNextYear": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "steps": {
+        "type": "int"
+      }
+    }
+  },
+  "cordPayout": "Cordão de {days} dias: + {steps} passos",
+  "@cordPayout": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      },
+      "steps": {
+        "type": "int"
+      }
+    }
+  },
+  "cordPayoutMilestone": "Cordão de {days} dias: + {steps} passos e + {bonus} do marco",
+  "@cordPayoutMilestone": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      },
+      "steps": {
+        "type": "int"
+      },
+      "bonus": {
+        "type": "int"
+      }
+    }
+  },
+  "cordStateBroken": "O cordão arrebentou. O próximo dia juntos recomeça: + {steps} passos para cada um.",
+  "@cordStateBroken": {
+    "placeholders": {
+      "steps": {
+        "type": "int"
+      }
+    }
+  },
+  "cordStateFirm": "Cordão firme hoje. Vocês dois ganharam + {steps} passos.",
+  "@cordStateFirm": {
+    "placeholders": {
+      "steps": {
+        "type": "int"
+      }
+    }
+  },
+  "cordStateFraying": "O cordão está desfiando. Ainda dá tempo hoje: + {steps} passos para cada um.",
+  "@cordStateFraying": {
+    "placeholders": {
+      "steps": {
+        "type": "int"
+      }
+    }
+  },
+  "cordStateNone": "Façam a cena no mesmo dia para começar o cordão: + {steps} passos para cada um.",
+  "@cordStateNone": {
+    "placeholders": {
+      "steps": {
+        "type": "int"
+      }
+    }
+  },
+  "cordStateRepairable": "O cordão arrebentou ontem. Se os dois fizerem a cena hoje, ele volta com {days} dias (1 reatar por mês): + {steps} passos para cada um.",
+  "@cordStateRepairable": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      },
+      "steps": {
+        "type": "int"
+      }
+    }
+  },
+  "cordStateWaitingBoth": "Hoje ainda falta a cena de vocês dois. Juntos, o cordão cresce: + {steps} passos para cada um.",
+  "@cordStateWaitingBoth": {
+    "placeholders": {
+      "steps": {
+        "type": "int"
+      }
+    }
+  },
+  "cordStateWaitingMe": "Falta você. Faça a cena e o cordão cresce: + {steps} passos para cada um.",
+  "@cordStateWaitingMe": {
+    "placeholders": {
+      "steps": {
+        "type": "int"
+      }
+    }
+  },
+  "cordStateWaitingThem": "Falta {name}. Quando {name} fizer a cena, o cordão cresce: + {steps} passos para cada um.",
+  "@cordStateWaitingThem": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "steps": {
+        "type": "int"
+      }
+    }
+  },
+  "cordTitle": "Cordão",
+  "cordVerse": "O cordão de três dobras não se rompe com facilidade. (Ec 4:12)",
   "cornerAcceptedBy": "{name} aceitou o desafio",
   "@cornerAcceptedBy": {
     "placeholders": {
@@ -1281,14 +1477,7 @@
   "cornerActionFailed": "Não foi possível concluir. Tente de novo.",
   "cornerArrivedMark": "Já jogou",
   "cornerAskRevenge": "Pedir revanche",
-  "cornerBoardEmptyBody": "Escolha alguém da caravana no mesmo modo e chame para o desafio. Cada um faz a próxima cena da sua trilha; quem chega até domingo ganha +{count} passos.",
-  "@cornerBoardEmptyBody": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
+  "cornerBoardEmptyBody": "Escolha alguém da caravana no mesmo modo e chame para o desafio. Cada um faz a próxima cena da sua trilha; quem chega até domingo dobra os passos da cena (1 vez por semana).",
   "cornerBoardEmptyTitle": "Nenhum desafio ainda",
   "cornerBoardFilterEmpty": "Nenhum ainda",
   "cornerBoardIdle": "Nenhum desafio nesta semana. Chame alguém da caravana.",
@@ -1427,14 +1616,7 @@
       }
     }
   },
-  "cornerResultLeft": "Você saiu · sem os +{count} passos",
-  "@cornerResultLeft": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
+  "cornerResultLeft": "Você saiu · sem o prêmio da cena",
   "cornerResultNone": "Com {name} · ninguém chegou",
   "@cornerResultNone": {
     "placeholders": {
@@ -1498,14 +1680,7 @@
       }
     }
   },
-  "cornerSameStretch": "Cada um na sua próxima cena até domingo. +{count} passos para cada um que chegar.",
-  "@cornerSameStretch": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
+  "cornerSameStretch": "Cada um na sua próxima cena até domingo. Quem chegar dobra os passos da cena (1 vez por semana).",
   "cornerScoreMine": "Seus desafios",
   "cornerSendFailed": "Não foi possível enviar o convite. Tente de novo.",
   "cornerSomeone": "Alguém",
@@ -1608,14 +1783,11 @@
     }
   },
   "cornerWithdraw": "Sair do desafio",
-  "cornerWithdrawBody": "{name} continua e ainda pode chegar. Você fica sem os +{count} passos.",
+  "cornerWithdrawBody": "{name} continua e ainda pode chegar. Você fica sem o prêmio da cena.",
   "@cornerWithdrawBody": {
     "placeholders": {
       "name": {
         "type": "String"
-      },
-      "count": {
-        "type": "int"
       }
     }
   },
@@ -2065,7 +2237,7 @@
   "exploreSoonItemCharacters": "Personagens: quem é quem, famílias e histórias",
   "exploreSoonItemTimeline": "Linha do tempo: reis, profetas e impérios lado a lado",
   "exploreSoonJoined": "Combinado! Avisaremos você quando abrir.",
-  "exploreSoonMeanwhile": "Enquanto isso, na Bíblia, toque num versículo e em \"Estudar este versículo\" para ver a palavra original e as conexões com outros textos.",
+  "exploreSoonMeanwhile": "Enquanto isso, na Bíblia, toque num versículo e em \"Ver no original\" para ver a palavra em hebraico ou grego e as conexões com outros textos.",
   "exploreSoonPickHeader": "O que você quer usar?",
   "exploreSoonTitle": "O Atlas da Bíblia está chegando",
   "familyAllWalkedToday": "A casa inteira caminhou hoje!",
@@ -2218,7 +2390,6 @@
   "feedbackSeeText": "Veja no texto",
   "feedbackSkipToEnd": "Pular e tentar no fim",
   "feedbackTryAgain": "Tente de novo.",
-  "fornalhaAct2FirstDay": "Acenda o primeiro dia",
   "fornalhaAct2Line": "{ref} · {count} perguntas, uma chance cada",
   "@fornalhaAct2Line": {
     "placeholders": {
@@ -2238,25 +2409,46 @@
       }
     }
   },
-  "fornalhaAct2Lit": "Você está em {count}×. Vamos aumentar?",
-  "@fornalhaAct2Lit": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "fornalhaAct2Saturday": "Sábado: a última brasa antes do domingo",
-  "fornalhaAct2Sunday": "Aquecida a {heat}×. Encara?",
-  "@fornalhaAct2Sunday": {
+  "fornalhaBack": "Voltar ao início",
+  "fornalhaBodyBack": "Ontem seu multiplicador de domingo desceu para {heat}×. Acerte {goal} e ele volta a {next}×.",
+  "@fornalhaBodyBack": {
     "placeholders": {
       "heat": {
         "type": "int"
+      },
+      "goal": {
+        "type": "int"
+      },
+      "next": {
+        "type": "int"
       }
     }
   },
-  "fornalhaAct2SundayCold": "A mais quente da semana. Encara?",
-  "fornalhaBack": "Voltar ao início",
+  "fornalhaBodyStart": "Acerte {goal} das {total} e ganhe 1× de multiplicador de domingo.",
+  "@fornalhaBodyStart": {
+    "placeholders": {
+      "goal": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "fornalhaBodyUp": "Seu multiplicador de domingo está em {heat}×. Acerte {goal} e ele sobe para {next}×.",
+  "@fornalhaBodyUp": {
+    "placeholders": {
+      "heat": {
+        "type": "int"
+      },
+      "goal": {
+        "type": "int"
+      },
+      "next": {
+        "type": "int"
+      }
+    }
+  },
   "fornalhaBonus": "🔥 Pergunta de fogo: +{bonus} passos",
   "@fornalhaBonus": {
     "placeholders": {
@@ -2301,16 +2493,8 @@
       }
     }
   },
-  "fornalhaCardTest": "Teste seu conhecimento.\n{count} perguntas. Uma chance.",
-  "@fornalhaCardTest": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "fornalhaCardTestHot": "Teste seu conhecimento.\n6 perguntas e a pergunta de fogo. Uma chance.",
   "fornalhaCardTitle": "Fornalha de hoje",
+  "fornalhaChallengeCta": "Desafiar alguém",
   "fornalhaDayLine": "{ref} · acerte 2 de 3",
   "@fornalhaDayLine": {
     "placeholders": {
@@ -2349,6 +2533,25 @@
     }
   },
   "fornalhaEshHello": "Sou o Esh, o fogo que caminhava com o povo no deserto. Aqui não tem lâmpada nem segunda chance.",
+  "fornalhaFireAt": "Com {next}×, a pergunta de fogo vale +{steps} passos.",
+  "@fornalhaFireAt": {
+    "placeholders": {
+      "next": {
+        "type": "int"
+      },
+      "steps": {
+        "type": "int"
+      }
+    }
+  },
+  "fornalhaFireEach": "Cada multiplicador vale +{steps} passos na pergunta de fogo.",
+  "@fornalhaFireEach": {
+    "placeholders": {
+      "steps": {
+        "type": "int"
+      }
+    }
+  },
   "fornalhaFireHalf": "Errou? Leva metade.",
   "fornalhaFireKicker": "PERGUNTA DE FOGO",
   "fornalhaFireValue": "Valendo {x}× · {steps} passos",
@@ -2483,53 +2686,6 @@
   },
   "fornalhaShareWeek": "Domingo ela fica 7× mais quente e vale mais pontos.",
   "fornalhaShareWeekHot": "Hoje é domingo: 7× mais quente e vale mais pontos.",
-  "fornalhaStakeDayCaption": "e o seu dia acende",
-  "fornalhaStakeDayDetail": "Acerte 2 das 3 perguntas: +1×. Errou as 3: −1×.",
-  "fornalhaStakeDayValue": "2 de 3",
-  "fornalhaStakeGoal": "Acerte {goal} de {count} e acenda o dia",
-  "@fornalhaStakeGoal": {
-    "placeholders": {
-      "goal": {
-        "type": "int"
-      },
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "fornalhaStakePerRight": "+{steps} passos por acerto",
-  "@fornalhaStakePerRight": {
-    "placeholders": {
-      "steps": {
-        "type": "int"
-      }
-    }
-  },
-  "fornalhaStakePerRightHot": "+{steps} passos por acerto · fogo vale {fire} × multiplicador",
-  "@fornalhaStakePerRightHot": {
-    "placeholders": {
-      "steps": {
-        "type": "int"
-      },
-      "fire": {
-        "type": "int"
-      }
-    }
-  },
-  "fornalhaStakeStepsCaption": "passos por acerto",
-  "fornalhaStakeStepsDetail": "No seu total e na Caravana. Domingo vale dobro.",
-  "fornalhaStakeStepsValue": "+10",
-  "fornalhaStakeStepsValueHot": "+20",
-  "fornalhaStakeSundayCaption": "multiplicador máximo da semana",
-  "fornalhaStakeSundayDetail": "Domingo, a pergunta de fogo vale {fire} × o seu multiplicador.",
-  "@fornalhaStakeSundayDetail": {
-    "placeholders": {
-      "fire": {
-        "type": "int"
-      }
-    }
-  },
-  "fornalhaStakeSundayValue": "7×",
   "fornalhaStakesLabel": "O que está em jogo",
   "fornalhaStart": "Entrar na fornalha",
   "fornalhaStoryKicker": "FORNALHA · {date}",
@@ -2548,13 +2704,136 @@
       }
     }
   },
-  "fornalhaSundayLabel": "Cada dia aceso: +1×. Domingo vale dobro.",
+  "fornalhaSundayBodyBack": "Ontem seu multiplicador desceu para {heat}×. Acerte {goal} das {total} e ele volta a {next}×.",
+  "@fornalhaSundayBodyBack": {
+    "placeholders": {
+      "heat": {
+        "type": "int"
+      },
+      "goal": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      },
+      "next": {
+        "type": "int"
+      }
+    }
+  },
+  "fornalhaSundayBodyStart": "Você chega sem multiplicador. Acerte {goal} das {total} e ganhe 1×.",
+  "@fornalhaSundayBodyStart": {
+    "placeholders": {
+      "goal": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "fornalhaSundayBodyUp": "Você chega com {heat}×. Acerte {goal} das {total} e ele sobe para {next}×.",
+  "@fornalhaSundayBodyUp": {
+    "placeholders": {
+      "heat": {
+        "type": "int"
+      },
+      "goal": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      },
+      "next": {
+        "type": "int"
+      }
+    }
+  },
   "fornalhaSundayLabelHot": "Seu multiplicador da semana",
   "fornalhaSundayLine": "6 perguntas e a pergunta de fogo. Domingo vale dobro.",
+  "fornalhaSundayTotal": "Hoje: até +{steps} passos",
+  "@fornalhaSundayTotal": {
+    "placeholders": {
+      "steps": {
+        "type": "int"
+      }
+    }
+  },
+  "fornalhaTileFire": "Pergunta de fogo",
+  "fornalhaTileFireDetail": "{fire} passos × seu multiplicador. Errou? Metade.",
+  "@fornalhaTileFireDetail": {
+    "placeholders": {
+      "fire": {
+        "type": "int"
+      }
+    }
+  },
+  "fornalhaTileGoal": "Acerte {goal}",
+  "@fornalhaTileGoal": {
+    "placeholders": {
+      "goal": {
+        "type": "int"
+      }
+    }
+  },
+  "fornalhaTileGoalDetail": "e o dia acende",
+  "fornalhaTileGoalLine": "Acerte {goal} e o dia acende",
+  "@fornalhaTileGoalLine": {
+    "placeholders": {
+      "goal": {
+        "type": "int"
+      }
+    }
+  },
+  "fornalhaTileQuestions": "{count} perguntas",
+  "@fornalhaTileQuestions": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "fornalhaTileQuestionsDetail": "Uma tentativa em cada",
+  "fornalhaTileSteps": "Passos",
+  "fornalhaTileStepsDetail": "+{steps} passos por acerto",
+  "@fornalhaTileStepsDetail": {
+    "placeholders": {
+      "steps": {
+        "type": "int"
+      }
+    }
+  },
   "fornalhaTitle": "Fornalha",
+  "fornalhaTitleFriday": "O domingo já esquenta",
+  "fornalhaTitleMonday": "A semana começa no fogo",
+  "fornalhaTitleSaturday": "Última chance antes do domingo",
+  "fornalhaTitleSunday": "Dia da pergunta de fogo",
+  "fornalhaTitleThursday": "Mais lenha na fornalha",
+  "fornalhaTitleTuesday": "O calor está subindo",
+  "fornalhaTitleWednesday": "Metade do caminho até domingo",
   "fornalhaUnavailableBody": "Não deu para carregar a de hoje. Confira a internet e tente de novo.",
   "fornalhaUnavailableTitle": "A Fornalha ainda está acendendo",
   "fornalhaWeekDemoLabel": "Sua semana na fornalha",
+  "fornalhaWeekTileFull": "Semana toda",
+  "fornalhaWeekTileFullDetail": "7 dias acesos: +{max} passos",
+  "@fornalhaWeekTileFullDetail": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "fornalhaWeekTileLit": "Dia aceso",
+  "fornalhaWeekTileLitDetail": "multiplicador sobe 1×. Errou as 3? Desce 1×.",
+  "fornalhaWeekTileSunday": "Domingo",
+  "fornalhaWeekTileSundayDetail": "a pergunta de fogo vale {fire} passos × multiplicador",
+  "@fornalhaWeekTileSundayDetail": {
+    "placeholders": {
+      "fire": {
+        "type": "int"
+      }
+    }
+  },
   "fornalhaYou": "Você",
   "groupCallEmpty": "Ninguém da caravana para chamar agora.",
   "groupCallFull": "Este grupo já tem {count} pessoas.",
@@ -2580,8 +2859,8 @@
     }
   },
   "groupEmptyLeaderBody": "Todos recebem a mesma cena — mesmo quem ainda não chegou nela na trilha.",
-  "groupEmptyLeaderTitle": "Qual texto o grupo vai estudar nesta semana?",
-  "groupEmptyMemberBody": "{leader} escolhe a cena que o grupo estuda junto.",
+  "groupEmptyLeaderTitle": "Qual cena o grupo vai fazer nesta semana?",
+  "groupEmptyMemberBody": "{leader} escolhe a cena que o grupo faz junto.",
   "@groupEmptyMemberBody": {
     "placeholders": {
       "leader": {
@@ -2621,8 +2900,8 @@
       }
     }
   },
-  "groupMemberDidStudy": "Fez o estudo da semana",
-  "groupMenuClearStudy": "Tirar estudo da semana",
+  "groupMemberDidStudy": "Fez a cena da semana",
+  "groupMenuClearStudy": "Tirar cena da semana",
   "groupMenuClose": "Encerrar o grupo",
   "groupMenuEdit": "Editar nome e tipo",
   "groupMenuGoal": "{count, plural, =1{Meta da semana · 1 passo} other{Meta da semana · {count} passos}}",
@@ -2635,12 +2914,12 @@
   },
   "groupMenuLeadSection": "Conduzir o grupo",
   "groupMenuLeave": "Sair do grupo",
-  "groupMenuPickStudy": "Escolher estudo da semana",
+  "groupMenuPickStudy": "Escolher cena da semana",
   "groupMenuSetGoal": "Definir meta da semana",
-  "groupMenuSwapStudy": "Trocar estudo da semana",
+  "groupMenuSwapStudy": "Trocar cena da semana",
   "groupMenuTransfer": "Passar a liderança",
   "groupNewTitle": "Novo grupo",
-  "groupPickStudyCta": "Escolher o estudo",
+  "groupPickStudyCta": "Escolher a cena",
   "groupPickerConfirmCta": "Marcar para o grupo",
   "groupPickerIntro": "Todos do grupo recebem a mesma cena, mesmo quem ainda não chegou nela.",
   "groupPickerMarkScene": "Marcar a cena",
@@ -2679,7 +2958,7 @@
       }
     }
   },
-  "groupSeatMakeLeaderBody": "{name} passa a marcar o estudo, a meta e acenar para o grupo. Você continua na lista.",
+  "groupSeatMakeLeaderBody": "{name} passa a marcar a cena, a meta e acenar para o grupo. Você continua na lista.",
   "@groupSeatMakeLeaderBody": {
     "placeholders": {
       "name": {
@@ -2704,9 +2983,17 @@
     }
   },
   "groupSetupNameLabel": "Nome",
+  "groupSetupRoleLine": "No grupo, você aparece como {title}.",
+  "@groupSetupRoleLine": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
   "groupStudyDoneTapAgain": "Você já fez · toque para rever",
   "groupStudySwap": "Trocar",
-  "groupStudyTapToOpen": "Toque para estudar",
+  "groupStudyTapToOpen": "Toque para fazer a cena",
   "groupStudyTrailLine": "{trail} · cena {n} de {total}",
   "@groupStudyTrailLine": {
     "placeholders": {
@@ -2721,10 +3008,10 @@
       }
     }
   },
-  "groupWeekStudy": "Estudo da semana",
+  "groupWeekStudy": "Cena da semana",
   "groupsSoonBody": "Estamos preparando os grupos para células, discipulado e EBD. Aguarde: quando abrirem, você fica sabendo aqui.",
   "groupsSoonItemLeader": "O líder acompanha quem já fez",
-  "groupsSoonItemStudy": "Um estudo por semana para o grupo",
+  "groupsSoonItemStudy": "Uma cena por semana para o grupo",
   "groupsSoonItemTogether": "Todos caminham juntos, com meta semanal",
   "groupsSoonJoined": "Combinado! Avisaremos você quando os grupos abrirem.",
   "groupsSoonTitle": "Os grupos estão chegando",
@@ -3108,6 +3395,8 @@
   "intentUnderstandSkill1": "Ler",
   "intentUnderstandSkill2": "Ligar",
   "intentUnderstandSkill3": "Guardar",
+  "introDontShowAgain": "Não mostrar de novo",
+  "introSettingsHint": "Você pode mudar isso em Ajustes › Preferências › Telas de apresentação.",
   "inviteAcceptCta": "Aceitar convite",
   "inviteCalledYou": "{name} te chamou",
   "@inviteCalledYou": {
@@ -3129,14 +3418,11 @@
   "inviteCardInstallHint": "Já tem o app? Toque no link do convite.\nAinda não? Baixe o Stway e toque de novo.",
   "inviteCodeCopied": "Código copiado",
   "inviteCodeHint": "Código",
-  "inviteCompanionShareText": "Sem pesquisar: quem disse \"aonde quer que tu fores, eu irei\"?\n\nSe pensou num casal… errou. Foi Rute pra sogra, Noemi. 😏 (Rute 1:16)\n\nNo Stway você lê a cena e o quiz te pega nesses detalhes.\n\nQuer caminhar comigo? Sem ranking: um só anima o outro a não parar. 🤝\n\nJá tem o app? Aceita aqui: {link}\nAinda não tem? Baixa e toca no link de novo: {installUrl}",
+  "inviteCompanionShareText": "Sem pesquisar: quem disse \"aonde quer que tu fores, eu irei\"?\n\nSe pensou num casal… errou. Foi Rute pra sogra, Noemi. 😏 (Rute 1:16)\n\nNo Stway você lê a cena e o quiz te pega nesses detalhes.\n\nQuer caminhar comigo? Sem ranking: um só anima o outro a não parar. 🤝\n\nAceita aqui (se não tiver o app, o link leva pra baixar): {link}",
   "@inviteCompanionShareText": {
     "description": "Share text sent from the user's own phone: first person, Bible gotcha hook first, no sender name.",
     "placeholders": {
       "link": {
-        "type": "String"
-      },
-      "installUrl": {
         "type": "String"
       }
     }
@@ -3234,7 +3520,7 @@
   "juntosAccept": "Aceitar",
   "juntosBeforeLeaveBody": "Escolha quem vai conduzir o grupo depois de você.",
   "juntosBeforeLeaveTitle": "Antes de sair",
-  "juntosBondNotStudying": "Sem estudar",
+  "juntosBondNotStudying": "Sem caminhar",
   "juntosBondNotYet": "Ainda não",
   "juntosBondYourTurn": "Sua vez",
   "juntosCallFromCaravan": "Chamar alguém da Caravana",
@@ -3278,29 +3564,58 @@
     }
   },
   "juntosChallengeExplainerTitle": "Quem chega até domingo?",
-  "juntosChallengeFornalhaCardBody": "Fornalha de amanhã. Quem acerta mais dobra o dia. Quem perde, perde metade. Empate, +{tie}.",
-  "@juntosChallengeFornalhaCardBody": {
-    "placeholders": {
-      "tie": {
-        "type": "int"
-      }
-    }
-  },
-  "juntosChallengePickBody": "Um contra um. Escolha a arena.",
-  "juntosChallengePickTitle": "Quem você encara?",
-  "juntosChallengeScenesCardBody": "Próxima cena até domingo. Chegou, +{steps} passos.",
-  "@juntosChallengeScenesCardBody": {
+  "juntosChallengeFornalhaCardBody": "Fornalha de amanhã. Quem acertar mais dobra os passos do dia. Quem perder devolve metade.",
+  "juntosChallengeFornalhaStepOne": "Mesma Fornalha",
+  "juntosChallengeFornalhaStepOneDetail": "a de amanhã, para os dois",
+  "juntosChallengeFornalhaStepThree": "Perdeu",
+  "juntosChallengeFornalhaStepThreeDetail": "devolve metade dos passos do dia",
+  "juntosChallengeFornalhaStepTwo": "dobra o dia: até + {steps} passos",
+  "@juntosChallengeFornalhaStepTwo": {
     "placeholders": {
       "steps": {
         "type": "int"
       }
     }
   },
-  "juntosChallengeStep1": "Mesmo\nmodo",
-  "juntosChallengeStep2": "Chegar até\ndomingo",
-  "juntosChallengeStepOne": "Um contra\num",
-  "juntosChallengeStepThree": "Quem vence\nganha passos",
-  "juntosChallengeStepTwo": "Um desafio\npor vez",
+  "juntosChallengeFornalhaStepTwoTitle": "Acertou mais",
+  "juntosChallengePickBody": "Um contra um. Escolha a arena.",
+  "juntosChallengePickTitle": "Quem você encara?",
+  "juntosChallengeScenesCardBody": "Os dois têm até domingo para fazer a próxima cena. Quem chegar dobra os passos da cena.",
+  "juntosChallengeScenesCardBodyUsed": "Próxima cena até domingo. O dobro desta semana já foi; chegou, +{steps} passos. Segunda tem dobro de novo.",
+  "@juntosChallengeScenesCardBodyUsed": {
+    "placeholders": {
+      "steps": {
+        "type": "int"
+      }
+    }
+  },
+  "juntosChallengeScenesStepOne": "Mesmo modo",
+  "juntosChallengeScenesStepOneDetail": "cada um faz a sua próxima cena",
+  "juntosChallengeScenesStepThree": "dobra a cena: até + {steps} passos",
+  "@juntosChallengeScenesStepThree": {
+    "placeholders": {
+      "steps": {
+        "type": "int"
+      }
+    }
+  },
+  "juntosChallengeScenesStepThreeTitle": "Quem chegar",
+  "juntosChallengeScenesStepThreeUsed": "dobro da semana já usado: + {steps} passos",
+  "@juntosChallengeScenesStepThreeUsed": {
+    "placeholders": {
+      "steps": {
+        "type": "int"
+      }
+    }
+  },
+  "juntosChallengeScenesStepTwo": "Até domingo",
+  "juntosChallengeScenesStepTwoDetail": "para fazer a próxima cena",
+  "juntosChallengeStepOne": "Um contra um",
+  "juntosChallengeStepOneDetail": "você e quem você chamar, no mesmo modo",
+  "juntosChallengeStepThree": "Quem vence",
+  "juntosChallengeStepThreeDetail": "ganha passos na cena ou na Fornalha",
+  "juntosChallengeStepTwo": "Um por vez",
+  "juntosChallengeStepTwoDetail": "termine este para abrir outro",
   "juntosChoose": "Escolher",
   "juntosChromeTabAlert": "{label}, novidade",
   "@juntosChromeTabAlert": {
@@ -3314,32 +3629,32 @@
   "juntosCloseConfirm": "Encerrar",
   "juntosCloseRoomBody": "O grupo fica inativo para todos: o código para de funcionar e ninguém registra mais nada. Membros, propósito e respostas continuam guardados, e você pode reabrir depois.",
   "juntosCloseRoomTitle": "Encerrar o grupo?",
-  "juntosCompanionEmptyBody": "Chame alguém para caminhar com você. No dia em que os dois estudam, o fio acende e a sequência cresce.",
+  "juntosCompanionEmptyBody": "Chame alguém para caminhar com você. No dia em que os dois fazem a cena, o cordão cresce.",
   "juntosCompanionEmptyTitle": "Nenhuma companhia ainda",
-  "juntosCompanionExplainerBody": "7 dias juntos: +{week} passos para os dois. Quem você chamar te dá +{invite}.",
-  "@juntosCompanionExplainerBody": {
-    "placeholders": {
-      "week": {
-        "type": "int"
-      },
-      "invite": {
-        "type": "int"
-      }
-    }
-  },
+  "juntosCompanionExplainerRule": "Os dois fazem a cena todo dia. Se um falta, o cordão arrebenta para os dois.",
   "juntosCompanionExplainerTitle": "Quem caminha com você?",
   "juntosCompanionFallback": "Companheiro",
-  "juntosCompanionStep1": "Os dois\nestudam",
-  "juntosCompanionStep2": "Um falta,\nos dois perdem",
-  "juntosCompanionStep3": "+{count} passos\nna semana juntos",
-  "@juntosCompanionStep3": {
+  "juntosCompanionTileCordDetail": "+ {count} passos por dia juntos, e mais com 7, 30 e 100 dias",
+  "@juntosCompanionTileCordDetail": {
     "placeholders": {
       "count": {
         "type": "int"
       }
     }
   },
-  "juntosCompanionYourTurn": "{name} já estudou. Falta você.",
+  "juntosCompanionTileCordTitle": "Cordão",
+  "juntosCompanionTilePlusDetail": "1 mês grátis de Peregrino+ para você",
+  "juntosCompanionTilePlusTitle": "Assinou o Plus",
+  "juntosCompanionTileSceneDetail": "de quem você chamar: + {count} passos para você",
+  "@juntosCompanionTileSceneDetail": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "juntosCompanionTileSceneTitle": "Primeira cena",
+  "juntosCompanionYourTurn": "{name} já fez a cena. Falta você.",
   "@juntosCompanionYourTurn": {
     "placeholders": {
       "name": {
@@ -3347,7 +3662,7 @@
       }
     }
   },
-  "juntosCompanionYourTurnCta": "Estudar agora",
+  "juntosCompanionYourTurnCta": "Fazer a cena agora",
   "juntosCompanionsOfflineBody": "Entre com Google para caminhar com alguém de verdade.",
   "juntosCompanionsOfflineTitle": "Companhia precisa da nuvem",
   "juntosConnecting": "Conectando…",
@@ -3384,19 +3699,108 @@
       }
     }
   },
+  "juntosIntroCaravanDemoLabel": "A etapa do mês",
+  "juntosIntroCaravanHeadline": "Ninguém caminha sozinho",
+  "juntosIntroCaravanLead": "A caravana é todo mundo que caminha no Stway neste mês. Cada cena sua conta para você e empurra o grupo todo até o postal do mês.",
+  "juntosIntroCaravanTileLevel": "Seu nível",
+  "juntosIntroCaravanTileLevelDetail": "{scenes} cenas novas na semana é semana firme; {weeks} firmes e você sobe",
+  "@juntosIntroCaravanTileLevelDetail": {
+    "placeholders": {
+      "scenes": {
+        "type": "int"
+      },
+      "weeks": {
+        "type": "int"
+      }
+    }
+  },
+  "juntosIntroCaravanTilePostcard": "Postal do mês",
+  "juntosIntroCaravanTilePostcardDetail": "a caravana bate a meta e quem fez {count} cenas no mês ganha o postal",
+  "@juntosIntroCaravanTilePostcardDetail": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "juntosIntroCaravanTileRank": "Ranking do mês",
+  "juntosIntroCaravanTileRankDetail": "seus passos do mês; no dia 1 todo mundo volta ao zero",
+  "juntosIntroChallengeAnan": "Você chama, escolhe a arena e a gente vê quem vence.",
+  "juntosIntroChallengeDemoLabel": "Cenas · até domingo",
+  "juntosIntroChallengeHeadline": "Um contra um",
+  "juntosIntroChallengeLead": "Chame alguém que joga no mesmo modo que você e escolha a arena: Cenas, até domingo, ou a Fornalha de amanhã.",
+  "juntosIntroChallengeTileFornalha": "Fornalha",
+  "juntosIntroChallengeTileFornalhaDetail": "a de amanhã: quem acertar mais dobra os passos; quem perder devolve metade",
+  "juntosIntroChallengeTileScenes": "Cenas",
+  "juntosIntroChallengeTileScenesDetail": "próxima cena até domingo; chegou, dobra os passos (1x por semana)",
+  "juntosIntroChallengeTileWho": "Com quem",
+  "juntosIntroChallengeTileWhoDetail": "alguém da Caravana que joga no seu modo",
+  "juntosIntroCompanionAnan": "“O cordão de três dobras não se rompe com facilidade.” Eclesiastes 4:12",
+  "juntosIntroCompanionDemoLabel": "Dias seguidos juntos · passos a mais",
+  "juntosIntroCompanionHeadline": "O cordão de três dobras",
+  "juntosIntroCompanionLead": "Chame alguém para caminhar com você. Os dois fazem a cena todo dia e o cordão cresce. Se um falta, ele arrebenta para os dois. Voltaram os dois no dia seguinte? O cordão é reatado (1 vez por mês).",
+  "juntosIntroCompanionTileDay": "Todo dia",
+  "juntosIntroCompanionTileDayDetail": "os dois fizeram a cena: + {count} passos para cada um",
+  "@juntosIntroCompanionTileDayDetail": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "juntosIntroCompanionTileLong": "Dias juntos",
+  "juntosIntroCompanionTileLongDetail": "com 7, 30, 100 e 365 dias seguidos: até + {max} passos",
+  "@juntosIntroCompanionTileLongDetail": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "juntosIntroCompanionTileMonth": "Todo mês",
+  "juntosIntroCompanionTileMonthDetail": "um bônus que cresce: + {first}, + {second}… até + {max} passos",
+  "@juntosIntroCompanionTileMonthDetail": {
+    "placeholders": {
+      "first": {
+        "type": "int"
+      },
+      "second": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "juntosIntroCta": "Vamos juntos",
+  "juntosIntroDays": "{count, plural, =1{1 dia} other{{count} dias}}",
+  "@juntosIntroDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "juntosIntroGroupsAnan": "Célula, discipulado, EBD ou família: caminhando junto, ninguém fica para trás.",
+  "juntosIntroGroupsDemoLabel": "Metade fez a cena, o baú abre",
+  "juntosIntroGroupsLead": "Um grupo fechado, com líder que marca a cena e a leitura da semana; cada um vai no seu ritmo e o grupo vê quem já chegou.",
+  "juntosIntroGroupsTileSeal": "Selo de fiel",
+  "juntosIntroGroupsTileSealDetail": "quem fez tudo o que o líder marcou ganha o selo da semana",
+  "juntosIntroGroupsTileWeek": "Semana do grupo",
+  "juntosIntroGroupsTileWeekDetail": "o líder marca a cena e a leitura até a reunião",
+  "juntosIntroStepsShort": "+ {count}",
+  "@juntosIntroStepsShort": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "juntosInviteAdventBody": "Juntos, o presente sobe. Quem conclui as cenas ganha Peregrino+:",
   "juntosInviteAdventTitle": "Chame alguém para o Advento",
   "juntosInviteCompanion": "Chamar um companheiro",
   "juntosInviteReferralCap": "Cada pessoa que assinar é 1 mês a mais, até 12 meses por ano.",
   "juntosInviteReferralEyebrow": "Convite que vira presente",
-  "juntosInviteReferralHint": "Quando a pessoa terminar a primeira cena, você ganha +{steps} passos.",
-  "@juntosInviteReferralHint": {
-    "placeholders": {
-      "steps": {
-        "type": "int"
-      }
-    }
-  },
   "juntosInviteReferralHow": "Vale o convite da Companhia e do grupo.",
   "juntosInviteReferralTitle": "Convide alguém para caminhar com você",
   "juntosInviteShort": "Chamar",
@@ -3487,12 +3891,19 @@
   "juntosOpenInvite": "Convite aberto",
   "juntosOpenInviteMissing": "Falta uma pessoa do outro lado",
   "juntosOrInviteCompanion": "Ou chamar um companheiro",
+  "juntosRoomBenefitChest": "Baú do grupo",
+  "juntosRoomBenefitChestDetail": "metade do grupo fez a cena: + {count} passos para você",
+  "@juntosRoomBenefitChestDetail": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "juntosRoomBenefitList": "Lista",
-  "juntosRoomBenefitListDetail": "Quem estudou",
-  "juntosRoomBenefitStudy": "Estudo",
-  "juntosRoomBenefitStudyDetail": "Mesma cena",
-  "juntosRoomBenefitWave": "Acenar",
-  "juntosRoomBenefitWaveDetail": "Quem sumiu",
+  "juntosRoomBenefitListDetail": "quem já fez a cena e, para quem sumiu, você acena",
+  "juntosRoomBenefitStudy": "Mesma cena",
+  "juntosRoomBenefitStudyDetail": "a mesma cena da semana para o grupo todo",
   "juntosRoomChestAlready": "Baú já coletado nesta semana",
   "juntosRoomChestClaimed": "Baú do grupo · +{count} passos",
   "@juntosRoomChestClaimed": {
@@ -3554,9 +3965,9 @@
       }
     }
   },
-  "juntosRoomStudySet": "Estudo marcado para o grupo",
-  "juntosRoomStudySetError": "Não foi possível marcar o estudo. Tente de novo.",
-  "juntosRoomTodayCount": "{done} de {total} estudaram hoje",
+  "juntosRoomStudySet": "Cena marcada para o grupo",
+  "juntosRoomStudySetError": "Não foi possível marcar a cena. Tente de novo.",
+  "juntosRoomTodayCount": "{done} de {total} fizeram a cena hoje",
   "@juntosRoomTodayCount": {
     "placeholders": {
       "done": {
@@ -3569,16 +3980,16 @@
   },
   "juntosRoomTodayMissingYou": "Falta você",
   "juntosRoomWeekLabel": "Semana do grupo",
-  "juntosRoomsEmptyBody": "Um grupo fechado: célula, discipulado ou EBD. Marque a cena da semana e veja quem estudou — o convite vai no app ou no WhatsApp.",
+  "juntosRoomsEmptyBody": "Um grupo fechado: célula, discipulado ou EBD. Marque a cena da semana e veja quem já chegou — o convite vai no app ou no WhatsApp.",
   "juntosRoomsEmptyEyebrow": "Célula · Discipulado · EBD",
-  "juntosRoomsEmptyTitle": "Quem estuda com você?",
+  "juntosRoomsEmptyTitle": "O grupo no mesmo caminho",
   "juntosRoomsOfflineBody": "O grupo fica na sua conta. Entre com Google para criar ou usar um código.",
   "juntosRoomsOfflineFoot": "Sem login, o código não funciona",
   "juntosRoomsOfflineTitle": "Entre para criar o grupo",
   "juntosSeenToday": "Visto hoje",
   "juntosShowQrShare": "Compartilhar",
   "juntosSomeone": "Alguém",
-  "juntosStudyToday": "Estudar hoje",
+  "juntosStudyToday": "Caminhar hoje",
   "juntosStudyingNow": "Por aqui hoje",
   "juntosSwitchRoomBody": "Você sai do grupo em que está agora.",
   "juntosSwitchRoomTitle": "Entrar em {name}?",
@@ -3603,7 +4014,7 @@
       }
     }
   },
-  "juntosTransferBody": "Quem assumir marca o estudo, a meta e acena para o grupo. Você continua na lista.",
+  "juntosTransferBody": "Quem assumir marca a cena, a meta e acena para o grupo. Você continua na lista.",
   "juntosTransferDone": "{name} agora conduz o grupo",
   "@juntosTransferDone": {
     "placeholders": {
@@ -3638,41 +4049,6 @@
     "placeholders": {
       "name": {
         "type": "String"
-      }
-    }
-  },
-  "juntosWeekBonusBroken": "Esta semana não fecha mais. Na segunda recomeça: 7 dias juntos valem +{steps} passos.",
-  "@juntosWeekBonusBroken": {
-    "placeholders": {
-      "steps": {
-        "type": "int"
-      }
-    }
-  },
-  "juntosWeekBonusDone": "Semana fechada juntos: +{steps} passos na jornada.",
-  "@juntosWeekBonusDone": {
-    "placeholders": {
-      "steps": {
-        "type": "int"
-      }
-    }
-  },
-  "juntosWeekBonusLeft": "{count, plural, =1{Falta 1 dia juntos: +{steps} passos no domingo} other{Faltam {count} dias juntos: +{steps} passos no domingo}}",
-  "@juntosWeekBonusLeft": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      },
-      "steps": {
-        "type": "int"
-      }
-    }
-  },
-  "juntosWeekTogetherBonus": "A companhia ganhou +{count} passos na jornada",
-  "@juntosWeekTogetherBonus": {
-    "placeholders": {
-      "count": {
-        "type": "int"
       }
     }
   },
@@ -3993,9 +4369,9 @@
   "@lessonGuideStart": {
     "description": "Guia da cena: o botão Começar, última fala da entrada"
   },
-  "lessonGuideStudy": "Em Estudar você vê as palavras deste versículo no original, sem sair da cena.",
+  "lessonGuideStudy": "Em Original você vê as palavras deste versículo em hebraico ou grego, sem sair da cena.",
   "@lessonGuideStudy": {
-    "description": "Guia da cena: o chip Estudar do palco"
+    "description": "Guia da cena: o chip Original do palco"
   },
   "lessonInsightSubtitle": "O que ficou",
   "lessonIntroBossPulse": "{count, plural, =1{Travessia · 1 pergunta} other{Travessia · {count} perguntas}}",
@@ -4105,10 +4481,10 @@
       }
     }
   },
-  "lessonStrongTeachBody": "Abra Estudar no versículo do palco. Você vê a palavra no original — sem sair da cena.",
-  "lessonStrongTeachCta": "Abrir Estudar",
+  "lessonStrongTeachBody": "Toque em Original no versículo do palco: a palavra em hebraico ou grego, sem sair da cena.",
+  "lessonStrongTeachCta": "Ver no original",
   "lessonStrongTeachTitle": "Toque na referência",
-  "lessonStudyRefCta": "Estudar",
+  "lessonStudyRefCta": "Original",
   "@lessonStudyRefCta": {
     "description": "Chip na referência do palco → Strong"
   },
@@ -4269,6 +4645,14 @@
       }
     }
   },
+  "medalHintBringPeople": "{count, plural, =1{Traga 1 pessoa nova pelo seu convite} other{Traga {count} pessoas novas pelo seu convite}}",
+  "@medalHintBringPeople": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "medalHintLentDays": "{count, plural, =1{Caminhe 1 dia na Quaresma} other{Caminhe {count} dias na Quaresma}}",
   "@medalHintLentDays": {
     "placeholders": {
@@ -4325,6 +4709,9 @@
       }
     }
   },
+  "medalInvite100Title": "Pescador de gente",
+  "medalInvite10Title": "Casa cheia",
+  "medalInvite1Title": "Porta aberta",
   "medalJourneyVaultSubtitle": "Faísca acende; medalha fica",
   "medalJourneyVaultTitle": "Cofre da jornada",
   "medalLeaderHint": "Ficou em 1º no ranking geral por um dia",
@@ -4474,6 +4861,8 @@
   "medalTrackComplete": "Completa",
   "medalTrackFormationSubtitle": "Acertos e domínio nas cenas",
   "medalTrackFormationTitle": "Formação",
+  "medalTrackInviteSubtitle": "Gente nova que chegou pelo seu convite",
+  "medalTrackInviteTitle": "Convite",
   "medalTrackMemorySubtitle": "Versículos guardados no coração",
   "medalTrackMemoryTitle": "Memória",
   "medalTrackPathSubtitle": "Sequência na jornada",
@@ -4506,6 +4895,14 @@
   "medalTrailTrackSubtitle": "Progresso nesta trilha",
   "medalUnitAdventDays": "{count, plural, =1{1 dia no Advento} other{{count} dias no Advento}}",
   "@medalUnitAdventDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "medalUnitBroughtPeople": "{count, plural, =1{1 pessoa trazida} other{{count} pessoas trazidas}}",
+  "@medalUnitBroughtPeople": {
     "placeholders": {
       "count": {
         "type": "int"
@@ -4620,7 +5017,7 @@
   },
   "modeBadgeReview": "Revisão",
   "modeBannerHint": "Toque para trocar de modo",
-  "modeBannerSemantics": "Modo de estudo: {name}. {tagline}.",
+  "modeBannerSemantics": "Modo: {name}. {tagline}.",
   "@modeBannerSemantics": {
     "placeholders": {
       "name": {
@@ -4682,7 +5079,7 @@
       }
     }
   },
-  "modeCtaStudy": "Estudar em {name}",
+  "modeCtaStudy": "Caminhar em {name}",
   "@modeCtaStudy": {
     "placeholders": {
       "name": {
@@ -4763,7 +5160,7 @@
       }
     }
   },
-  "modePickerTitle": "Como você quer\nestudar?",
+  "modePickerTitle": "Como você quer\ncaminhar?",
   "modePickerTopBar": "Antes de partir",
   "modePlacementLine": "Você acertou {pct}% de primeira em Observação. Nesta trilha, já pode começar em Compreensão.",
   "@modePlacementLine": {
@@ -4836,8 +5233,8 @@
       }
     }
   },
-  "modeSheetEyebrow": "Modo de estudo",
-  "modeSheetTitle": "Como você quer estudar?",
+  "modeSheetEyebrow": "Modo",
+  "modeSheetTitle": "Como você quer caminhar?",
   "modeStartFirstScene": "Comece pela primeira cena",
   "modeSwitch": "Trocar",
   "moderationAlsoBlock": "Bloquear também",
@@ -5230,6 +5627,30 @@
   "notifChannelDesc": "Meta diária, cenas, prática, memorização e favoritos",
   "notifChannelName": "Lembretes Stway",
   "notifContinueTitle": "Continue de onde parou",
+  "notifCordBody": "Faça a cena hoje: o cordão cresce e vocês dois ganham + {steps} passos.",
+  "@notifCordBody": {
+    "placeholders": {
+      "steps": {
+        "type": "int"
+      }
+    }
+  },
+  "notifCordFrayTitle": "O cordão com {name} está desfiando",
+  "@notifCordFrayTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "notifCordRepairTitle": "O cordão com {name} arrebentou ontem. Hoje dá para reatar",
+  "@notifCordRepairTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "notifDailyTitle": "Do dia",
   "notifFavoritesBody": "{count, plural, =1{Você guardou um versículo. Que tal revisá-lo agora?} other{Você tem {count} favoritos. Releia um e treine a memória.}}",
   "@notifFavoritesBody": {
@@ -5326,7 +5747,7 @@
   },
   "notifReadingPlanTitle": "Hora da leitura",
   "notifResumeTitle": "Hora de continuar",
-  "notifReturningBody": "{name}, faz {count, plural, =1{1 dia} other{{count} dias}} sem estudar. Uma cena retoma a sequência.",
+  "notifReturningBody": "{name}, faz {count, plural, =1{1 dia} other{{count} dias}} sem caminhar. Uma cena retoma a sequência.",
   "@notifReturningBody": {
     "placeholders": {
       "name": {
@@ -5403,7 +5824,7 @@
   "@nudgeCardCta": {
     "description": "Share image, friend voice."
   },
-  "nudgeCardDaysAway": "{count, plural, =1{1 dia sem estudar} other{{count} dias sem estudar}}",
+  "nudgeCardDaysAway": "{count, plural, =1{1 dia sem caminhar} other{{count} dias sem caminhar}}",
   "@nudgeCardDaysAway": {
     "placeholders": {
       "count": {
@@ -5763,7 +6184,7 @@
   "paywallPerkBadgeTitle": "Selo de Peregrino no perfil",
   "paywallPerkGiftBody": "Todo mês, 1 trilha do Peregrino+ inteira de presente para quem você escolher. Quem recebe não paga nada.",
   "paywallPerkGiftTitle": "Uma trilha de presente por mês",
-  "paywallPerkGroupsBody": "Como líder, você põe o grupo para estudar qualquer trilha de tema ou estação.",
+  "paywallPerkGroupsBody": "Como líder, você leva o grupo por qualquer trilha de tema ou estação.",
   "@paywallPerkGroupsBody": {
     "description": "Benefício Plus, texto"
   },
@@ -6066,7 +6487,7 @@
       }
     }
   },
-  "pilgrimLastStudyDay": "Último dia de estudo",
+  "pilgrimLastStudyDay": "Última vez no caminho",
   "pilgrimLedOverall": "Já liderou o ranking geral",
   "pilgrimMoreBooks": "{count, plural, =1{+1 livro} other{+{count} livros}}",
   "@pilgrimMoreBooks": {
@@ -7024,7 +7445,7 @@
       }
     }
   },
-  "planSourceSceneEmpty": "O grupo ainda não tem estudo. Escolha a cena de partida da trilha.",
+  "planSourceSceneEmpty": "O grupo ainda não tem cena marcada. Escolha a cena de partida da trilha.",
   "planSourceSceneFrom": "{trail} · a partir de “{title}”",
   "@planSourceSceneFrom": {
     "placeholders": {
@@ -7580,7 +8001,7 @@
     }
   },
   "profileStudyErrorsNone": "Erros explicados",
-  "profileStudyTitle": "Meu estudo",
+  "profileStudyTitle": "Meu caminho",
   "profileThisWeek": "Esta semana",
   "profileThisWeekSemantics": "Esta semana: {count} de 7 dias caminhados",
   "@profileThisWeekSemantics": {
@@ -8082,11 +8503,13 @@
   "roomKindDiscipulado": "Discipulado",
   "roomKindEbd": "EBD",
   "roomKindFamilia": "Família",
+  "roomKindOutro": "Outro",
   "roomLeaderAmigos": "Anfitrião",
   "roomLeaderCelula": "Líder",
   "roomLeaderDiscipulado": "Discipulador",
   "roomLeaderEbd": "Professor",
   "roomLeaderFamilia": "Responsável",
+  "roomLeaderOutro": "Líder",
   "roomLeaderWeekDays": "{count, plural, =1{1 dia} other{{count} dias}}",
   "@roomLeaderWeekDays": {
     "placeholders": {
@@ -8102,6 +8525,7 @@
   "roomNameHintDiscipulado": "Ex.: Discipulado de quinta",
   "roomNameHintEbd": "Ex.: EBD Jovens",
   "roomNameHintFamilia": "Ex.: Família Souza",
+  "roomNameHintOutro": "Ex.: Grupo de oração",
   "roomReadingBook": "Livro",
   "roomReadingChange": "Trocar",
   "roomReadingDone": "Leitura feita nesta semana · toque para reler",
@@ -8129,7 +8553,7 @@
       }
     }
   },
-  "roomReadingSameAsStudy": "Mesmo texto do estudo",
+  "roomReadingSameAsStudy": "Mesmo texto da cena",
   "roomReadingSameAsStudyBody": "{reading} — a passagem de “{study}”. O grupo lê o capítulo e faz a cena.",
   "@roomReadingSameAsStudyBody": {
     "placeholders": {
@@ -8244,7 +8668,7 @@
       }
     }
   },
-  "roomStudyFallbackTitle": "Estudo da semana",
+  "roomStudyFallbackTitle": "Cena da semana",
   "sceneAddress": "{collection} › {trail} › Cena {number}",
   "@sceneAddress": {
     "placeholders": {
@@ -8420,7 +8844,7 @@
     }
   },
   "seasonReviewEmpty": "Ainda não há perguntas desta semana no aparelho. Abra um dia primeiro.",
-  "seasonReviewMissionIntro": "Três perguntas dos textos que você já estudou.",
+  "seasonReviewMissionIntro": "Três perguntas dos textos por onde você já passou.",
   "seasonReviewMissionTitle": "Revisão da semana",
   "seasonReviewPreparing": "Preparando…",
   "seasonReviewStart": "3 perguntas de revisão",
@@ -8599,8 +9023,8 @@
   },
   "settingsCheckUpdate": "Procurar atualização",
   "settingsCheckingUpdate": "Procurando atualização…",
-  "settingsCreditsRowSubtitle": "Textos bíblicos e estudo",
-  "settingsCreditsSubtitle": "Textos bíblicos e ferramentas de estudo usados no Stway.",
+  "settingsCreditsRowSubtitle": "Textos bíblicos e ferramentas",
+  "settingsCreditsSubtitle": "Textos bíblicos e ferramentas usados no Stway.",
   "settingsCreditsTitle": "Traduções e créditos",
   "settingsDailyReminder": "Lembrete diário",
   "settingsDangerSubtitle": "Não tem como desfazer.",
@@ -8641,6 +9065,8 @@
   "settingsIntentHint": "Define a trilha de entrada. Depois, o app segue a última trilha que você andou.",
   "settingsIntentLabel": "Seu motivo",
   "settingsIntentNone": "Ainda não escolhido",
+  "settingsIntros": "Telas de apresentação",
+  "settingsIntrosSubtitle": "Juntos e Fornalha explicam as regras ao abrir",
   "settingsLastBackup": "Último backup · {date}",
   "@settingsLastBackup": {
     "placeholders": {
@@ -8741,7 +9167,7 @@
   "settingsSoundsSubtitle": "Efeitos nas cenas",
   "settingsStreakGoalHint": "Até quantos dias você quer levar sua sequência.",
   "settingsStreakGoalLabel": "Compromisso de sequência",
-  "settingsStudyAttribution": "Estudo (Strong) — {attribution}",
+  "settingsStudyAttribution": "Original (Strong) — {attribution}",
   "@settingsStudyAttribution": {
     "placeholders": {
       "attribution": {
@@ -8750,7 +9176,7 @@
     }
   },
   "settingsStudySubtitle": "O modo das cenas e o seu motivo.",
-  "settingsStudyTitle": "Como você estuda",
+  "settingsStudyTitle": "Como você caminha",
   "@settingsStudyTitle": {
     "description": "Settings: card with mode, intent and auto advance"
   },
@@ -8811,14 +9237,6 @@
   },
   "shellTogetherSubtitle": "Companhia · Desafio · Caravana · Grupos",
   "shellTrailsSubtitle": "O mapa da jornada",
-  "shellWeekTogetherBonus": "A companhia ganhou +{steps} passos na jornada",
-  "@shellWeekTogetherBonus": {
-    "placeholders": {
-      "steps": {
-        "type": "int"
-      }
-    }
-  },
   "splashPreparing": "Preparando sua jornada…",
   "storeRatingBody": "Sua avaliação na loja ajuda outras pessoas a acharem o caminho. Leva menos de um minuto.",
   "storeRatingCta": "Avaliar na loja",
@@ -9272,7 +9690,7 @@
   "trailsHorizonBody": "Novas trilhas estão sendo preparadas.",
   "trailsHorizonEyebrow": "No horizonte",
   "trailsHubBibleBody": "Antigo e Novo Testamento, e o Panorama.",
-  "trailsHubStudy": "Estudo",
+  "trailsHubStudy": "Fundamentos",
   "trailsHubStudyBody": "Hermenêutica, línguas e doutrina.",
   "trailsHubThemes": "Temas",
   "trailsHubThemesBody": "Sabedoria e os fios da Bíblia.",
@@ -9489,7 +9907,7 @@
   "verseStudyDefinition": "Definição",
   "verseStudyEmptyBody": "O léxico Strong, a gramática e cada vez que ela aparece nas Escrituras abrem aqui.",
   "verseStudyEmptyTitle": "Toque numa palavra original",
-  "verseStudyEyebrow": "Estudar",
+  "verseStudyEyebrow": "No original",
   "verseStudyFirst": "primeira",
   "verseStudyGlossCount": "{gloss} · {count}×",
   "@verseStudyGlossCount": {
@@ -9508,10 +9926,10 @@
   "verseStudyLast": "última",
   "verseStudyLemma": "Lema",
   "verseStudyListenLemma": "Ouvir o original",
-  "verseStudyLoadFailed": "Não foi possível carregar o estudo.",
+  "verseStudyLoadFailed": "Não foi possível carregar o original.",
   "verseStudyLoading": "Abrindo o léxico…",
   "verseStudyMorphTap": "Toque um termo para explicar",
-  "verseStudyNeedsRestart": "Feche e abra o app de novo para carregar o estudo.",
+  "verseStudyNeedsRestart": "Feche e abra o app de novo para carregar o original.",
   "verseStudyNoCrossRefs": "Sem conexões catalogadas para este versículo.",
   "verseStudyNoData": "Sem dados de originais para este versículo.",
   "verseStudyNoOtherHits": "Sem outras ocorrências neste recorte.",
@@ -9705,7 +10123,7 @@
   "@waveKindPray": {
     "description": "Wave message: prayer support."
   },
-  "waveKindStudy": "Vem estudar com o grupo",
+  "waveKindStudy": "Vem caminhar com o grupo",
   "@waveKindStudy": {
     "description": "Wave message: default call to study."
   },

@@ -2996,6 +2996,8 @@ class BackendService extends ChangeNotifier {
       displayName: otherName,
       sharedDays: (data['sharedDays'] as num?)?.toInt() ?? 0,
       lastSharedDate: data['lastSharedDate'] as String?,
+      cordRepairMonth: data['cordRepairMonth'] as String?,
+      cordRepairedDay: data['cordRepairedDay'] as String?,
       iWalkedToday: iWalked,
       theyWalkedToday: theyWalked,
       awaitingPartner: awaiting,
@@ -3181,6 +3183,13 @@ class BackendService extends ChangeNotifier {
     if (!isActive || codes.isEmpty) return;
     final today = _todayKey();
     final yesterday = _yesterdayKey();
+    final now = DateTime.now();
+    final beforeYesterday = DateTime(
+      now.year,
+      now.month,
+      now.day - 2,
+    ).toIso8601String().substring(0, 10);
+    final month = CompanionCord.monthKey(now);
     for (final raw in codes) {
       final code = raw.trim().toUpperCase();
       try {
@@ -3231,6 +3240,14 @@ class BackendService extends ChangeNotifier {
                 var days = (data['sharedDays'] as num?)?.toInt() ?? 0;
                 if (lastShared == yesterday) {
                   days += 1;
+                } else if (lastShared == beforeYesterday &&
+                    days > 0 &&
+                    data['cordRepairMonth'] != month) {
+                  // Reatar: arrebentou ontem e os dois vieram hoje. Uma vez
+                  // por mês; o dia que faltou não conta como junto.
+                  days += 1;
+                  updates['cordRepairMonth'] = month;
+                  updates['cordRepairedDay'] = yesterday;
                 } else {
                   days = 1;
                 }

@@ -147,6 +147,10 @@ class CaravanPilgrimProfile {
   /// Testou o app antes do lançamento (`desbravador`, só o servidor marca).
   final bool desbravador;
 
+  /// Contas novas que entraram pelo convite desta pessoa (`broughtCount`,
+  /// só o servidor soma: functions/referral.js). Medalha Convites.
+  final int broughtCount;
+
   /// Cena escolhida para a capa do perfil (null = a mais recente).
   final String? coverScene;
 
@@ -195,6 +199,7 @@ class CaravanPilgrimProfile {
     this.pilgrim = false,
     this.pioneer = false,
     this.desbravador = false,
+    this.broughtCount = 0,
     this.coverScene,
   });
 
@@ -246,6 +251,7 @@ class CaravanPilgrimProfile {
         pilgrim: pilgrim,
         pioneer: pioneer,
         desbravador: desbravador,
+        broughtCount: broughtCount,
         coverScene: coverScene,
       );
 
@@ -321,6 +327,7 @@ class CaravanPilgrimProfile {
       lastMissionCompletedDate: progress.lastMissionCompletedDate,
       prefs: progress.caravanProfilePrefs,
       desbravador: progress.desbravador,
+      broughtCount: progress.broughtCount,
       coverScene: progress.settings.coverScene,
       extras: CaravanProfileExtras.fromProgress(progress),
     );
@@ -394,6 +401,7 @@ class CaravanPilgrimProfile {
           data['plusActive'] == true &&
           PlusAccess.isPioneerProduct(data['plusProductId'] as String?),
       desbravador: data['desbravador'] == true,
+      broughtCount: _asInt(data['broughtCount']) ?? 0,
       coverScene:
           (data['coverScene'] is String &&
               (data['coverScene'] as String).trim().isNotEmpty)
@@ -573,6 +581,7 @@ class CaravanPilgrimProfile {
       pilgrim: pilgrim,
       pioneer: pioneer,
       desbravador: desbravador,
+      broughtCount: broughtCount,
       coverScene: coverScene,
     );
   }

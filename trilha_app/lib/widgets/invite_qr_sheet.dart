@@ -103,8 +103,9 @@ class _InviteQrSheetState extends State<_InviteQrSheet> {
 
   String get _installUrl => AppUpdateService.androidStoreUrl;
 
+  // Companhia: link https (abre o app, ou a loja com o convite junto).
   String get _inviteLink => widget.companionMode
-      ? InviteDeepLinkService.companionUri(widget.code)
+      ? InviteDeepLinkService.companionHttpsUrl(widget.code)
       : InviteDeepLinkService.roomHttpsUrl(widget.code);
 
   String get _defaultShareText {
@@ -112,9 +113,7 @@ class _InviteQrSheetState extends State<_InviteQrSheet> {
       return widget.shareMessage ??
           context.l10n.inviteRoomShareText(widget.code, _installUrl);
     }
-    final text = context.l10n
-        .inviteCompanionShareText(_inviteLink, _installUrl)
-        .trim();
+    final text = context.l10n.inviteCompanionShareText(_inviteLink).trim();
     return widget.trailGift
         ? '$text\n\n${context.l10n.inviteTrailGiftShareLine}'
         : text;

@@ -21,6 +21,7 @@ import '../utils/layout_utils.dart';
 import '../widgets/act_feel.dart';
 import '../widgets/app_sheet.dart';
 import '../widgets/bible_note_tag.dart';
+import '../widgets/brought_people_card.dart';
 import '../widgets/cinematic_icon.dart';
 import '../widgets/fold_header.dart';
 import '../widgets/home_brand_backdrop.dart';
@@ -44,6 +45,7 @@ import 'bible_screen.dart';
 import 'paywall_screen.dart';
 import 'settings_screen.dart';
 import '../utils/app_glyphs.dart';
+import '../utils/guest_gate.dart';
 
 /// Abre o perfil completo do usuário (avatar na home ou card na caravana).
 void openMeProfile(BuildContext context) {
@@ -356,6 +358,11 @@ class _MeScreenState extends State<MeScreen> {
       if (progress.groupSealWeeks.isNotEmpty) ...[
         const SizedBox(height: AppSpace.section),
         pad(GroupSealsCard(count: progress.groupSealWeeks.length)),
+      ],
+      // Quem chegou pelo seu convite + medalha Convite + mês de Plus.
+      if (!GuestGate.isGuest(context)) ...[
+        const SizedBox(height: AppSpace.section),
+        pad(const BroughtPeopleCard()),
       ],
       // Casal e Família: quem paga e quem entrou pelo convite.
       if (family != null && FamilyPlanCard.visible(family, sub)) ...[

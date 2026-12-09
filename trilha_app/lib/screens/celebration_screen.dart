@@ -619,11 +619,12 @@ class _CelebrationScreenState extends State<CelebrationScreen>
         mode: sceneMode,
       );
       // Camada nova (outro modo) paga cheio: não é "Refeita · 35%".
+      // Trilha zerada e refeita num modo já pago também é refeita.
       _paidAsReplay =
-          widget.isReplay &&
+          !widget.failed &&
           progress.paysReplayRate(
             widget.missionSlug,
-            isReplay: true,
+            isReplay: widget.isReplay,
             mode: sceneMode,
           );
       final postcardRef = widget.postcardRef;
@@ -810,6 +811,7 @@ class _CelebrationScreenState extends State<CelebrationScreen>
                 missionSlug: widget.missionSlug,
                 correct: widget.correct,
                 total: widget.total,
+                sceneSteps: awarded > 0 ? awarded : _awardedSteps,
               );
               // Mostra a travessia desta cena assim que eu chego — fechada
               // ("Chegaram juntos") ou ainda esperando a outra pessoa.

@@ -1,5 +1,6 @@
 import 'dart:async';
 import 'dart:convert';
+import 'dart:math' as math;
 import 'package:flutter/foundation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import '../l10n/app_language.dart';
@@ -115,6 +116,26 @@ class AppSettings {
   }
 }
 
+/// O que o cordão da Companhia rendeu agora (cada um ganha o mesmo).
+class CordPayout {
+  /// Dia do cordão que foi pago.
+  final int days;
+
+  /// Passos do dia juntos.
+  final int day;
+
+  /// Passos de uma vez só: bônus do mês e marcos (7 · 30 · 100 · 365).
+  final int milestone;
+
+  const CordPayout({
+    required this.days,
+    required this.day,
+    required this.milestone,
+  });
+
+  int get total => day + milestone;
+}
+
 class ProgressService extends ChangeNotifier {
   static const _keySteps = 'xp';
   static const _keyStreak = 'streak';
@@ -184,6 +205,7 @@ class ProgressService extends ChangeNotifier {
   /// Coorte D7: primeiro open / primeira missão (ISO date YYYY-MM-DD).
   static const _keyFirstOpenDate = 'cohortFirstOpenDate';
   static const _keyDesbravador = 'desbravador';
+  static const _keyBroughtCount = 'broughtCount';
   static const _keyFirstLessonDate = 'cohortFirstLessonDate';
   static const _keyFirstLessonTrail = 'cohortFirstLessonTrail';
   static const _keyFirstOpenAtMs = 'cohortFirstOpenAtMs';
@@ -589,8 +611,13 @@ class ProgressService extends ChangeNotifier {
   /// Códigos de companhia cuja recompensa de referral já foi concedida ao host.
   List<String> claimedReferralRewards = [];
 
-  /// Desafios cuja chegada (+10) já entrou na jornada.
+  /// Desafios cuja chegada já entrou na jornada.
   List<String> claimedCornerRewards = [];
+
+  /// Semana (segunda, YYYY-MM-DD) e quantos desafios de Cenas já dobraram a
+  /// cena nela. Limite: [cornerSceneDoublesPerWeek].
+  String? cornerDoubleWeek;
+  int cornerDoubleCount = 0;
 
   /// Coorte de retenção (D7) — datas locais YYYY-MM-DD + epoch do 1º open.
   String? firstOpenDate;
@@ -861,6 +888,10 @@ class ProgressService extends ChangeNotifier {
   /// Testou o app antes do lançamento. Vem de `users/{uid}.desbravador`,
   /// que só o servidor grava: o app lê e guarda, nunca envia.
   bool desbravador = false;
+
+  /// Contas novas que entraram pelo seu convite. Vem de
+  /// `users/{uid}.broughtCount` (só o servidor soma); medalha Convites.
+  int broughtCount = 0;
   int daysAsCaravanLeader = 0;
   String? lastLeaderRankDay;
 
@@ -920,8 +951,12 @@ class ProgressService extends ChangeNotifier {
   /// Gelo acabou de cobrir ontem neste boot — Home consome 1×.
   bool _pendingGeloTeach = false;
 
-  /// Semana (segunda YYYY-MM-DD) em que o bônus da dupla já entrou na jornada.
-  String? companionWeekBonusWeek;
+  /// Cordão da Companhia: último dia juntos (`lastSharedDate`) já pago na
+  /// jornada, de qual dupla e em que dia do cordão. Evita pagar duas vezes
+  /// e acha os marcos que ficaram entre um pagamento e outro.
+  String? companionCordPaidDay;
+  String? companionCordPaidCode;
+  int companionCordPaidDays = 0;
 
   bool get isLoaded => _loaded;
   bool get canPersistCloud => _cloudReadyToPersist;
@@ -1308,6 +1343,7 @@ class ProgressService extends ChangeNotifier {
     hasSeenOnboarding = prefs.getBool(_keyHasSeenOnboarding) ?? false;
     firstOpenDate = prefs.getString(_keyFirstOpenDate);
     desbravador = prefs.getBool(_keyDesbravador) ?? false;
+    broughtCount = prefs.getInt(_keyBroughtCount) ?? 0;
     firstLessonDate = prefs.getString(_keyFirstLessonDate);
     firstLessonTrailSlug = prefs.getString(_keyFirstLessonTrail);
     firstOpenAtMs = prefs.getInt(_keyFirstOpenAtMs);
@@ -1713,7 +1749,11 @@ class ProgressService extends ChangeNotifier {
     celebratedMedalIds = [];
     claimedReferralRewards = [];
     claimedCornerRewards = [];
-    companionWeekBonusWeek = null;
+    cornerDoubleWeek = null;
+    cornerDoubleCount = 0;
+    companionCordPaidDay = null;
+    companionCordPaidCode = null;
+    companionCordPaidDays = 0;
     medalCelebrationSeeded = false;
     vaultCompleteCelebratedIds = [];
     medalVaultCompleteCelebrated = false;
@@ -1752,6 +1792,7 @@ class ProgressService extends ChangeNotifier {
     bibleBeforeMission = false;
     fornalhaMedal = false;
     desbravador = false;
+    broughtCount = 0;
     lifetimeQuestionsCorrect = 0;
     lifetimeQuestionsAnswered = 0;
     daysAsCaravanLeader = 0;
@@ -1766,6 +1807,7 @@ class ProgressService extends ChangeNotifier {
     await prefs.remove(_keyHasSeenOnboarding);
     await prefs.remove(_keyFirstOpenDate);
     await prefs.remove(_keyDesbravador);
+    await prefs.remove(_keyBroughtCount);
     await prefs.remove(_keyFirstLessonDate);
     await prefs.remove(_keyFirstLessonTrail);
     await prefs.remove(_keyFirstOpenAtMs);
@@ -1988,37 +2030,67 @@ class ProgressService extends ChangeNotifier {
     return true;
   }
 
-  /// +50 na jornada para você quando a dupla fecha os 7 dias. O par ganha
-  /// o mesmo ao sincronizar. 1× por semana.
-  Future<bool> claimCompanionWeekTogetherBonus(
-    Iterable<WalkCompanion> companions, {
-    DateTime? now,
-  }) async {
-    _ensureWeeklyWeek();
-    final week = _weekMondayKey(now);
-    if (companionWeekBonusWeek == week) return false;
-    var eligible = false;
+  /// Cordão da Companhia: paga na jornada o último dia juntos ainda não
+  /// pago (o maior cordão, se houver mais de uma dupla) e os marcos que ele
+  /// cruzou. O outro ganha o mesmo ao sincronizar. Null se nada novo.
+  Future<CordPayout?> claimCompanionCord(
+    Iterable<WalkCompanion> companions,
+  ) async {
+    WalkCompanion? best;
     for (final c in companions) {
-      if (c.coveredLeagueWeekTogether(now)) {
-        eligible = true;
-        break;
+      final day = c.lastSharedDate;
+      if (c.awaitingPartner || c.sharedDays <= 0 || day == null) continue;
+      if (companionCordPaidDay != null &&
+          day.compareTo(companionCordPaidDay!) <= 0) {
+        continue;
       }
+      // Só o dia de hoje ou de ontem: cordão velho no doc não paga.
+      if (day != _todayKey() && day != _yesterdayKey()) {
+        continue;
+      }
+      if (best == null || c.sharedDays > best.sharedDays) best = c;
     }
-    if (!eligible) return false;
-    companionWeekBonusWeek = week;
-    _gainSteps(WalkCompanion.weekTogetherBonusSteps);
+    if (best == null) return null;
+    final days = best.sharedDays;
+    final pay = CompanionCord.payout(
+      day: days,
+      paidDays: companionCordPaidCode == best.code
+          ? companionCordPaidDays
+          : null,
+    );
+    companionCordPaidDay = best.lastSharedDate;
+    companionCordPaidCode = best.code;
+    companionCordPaidDays = days;
+    _gainSteps(pay.day + pay.milestone);
     await _save();
     notifyListeners();
-    return true;
+    return CordPayout(days: days, day: pay.day, milestone: pay.milestone);
+  }
+
+  /// Ainda há dobro de cena no Desafio nesta semana ([week], segunda).
+  bool cornerDoubleLeft([String? week]) {
+    final w = week ?? cornerWeekStart();
+    final used = cornerDoubleWeek == w ? cornerDoubleCount : 0;
+    return used < cornerSceneDoublesPerWeek;
   }
 
   /// [cornerArrivalBonusSteps] na jornada ao fechar a cena do desafio (ou
-  /// [amount], a aposta da Fornalha: negativo tira). 1× por desafio. O total
-  /// nunca fica abaixo de zero; o ranking da Caravana não muda.
-  Future<bool> claimCornerArrivalBonus(String cornerId, {int? amount}) async {
+  /// [amount]: o dobro da cena, ou a aposta da Fornalha — negativo tira).
+  /// 1× por desafio. [usesDouble]: gasta o dobro da semana. O total nunca
+  /// fica abaixo de zero; o ranking da Caravana não muda.
+  Future<bool> claimCornerArrivalBonus(
+    String cornerId, {
+    int? amount,
+    bool usesDouble = false,
+  }) async {
     final id = cornerId.trim();
     if (id.isEmpty || claimedCornerRewards.contains(id)) return false;
     claimedCornerRewards = [...claimedCornerRewards, id];
+    if (usesDouble) {
+      final week = cornerWeekStart();
+      cornerDoubleCount = cornerDoubleWeek == week ? cornerDoubleCount + 1 : 1;
+      cornerDoubleWeek = week;
+    }
     final delta = amount ?? cornerArrivalBonusSteps;
     if (delta >= 0) {
       _gainSteps(delta);
@@ -3574,7 +3646,11 @@ class ProgressService extends ChangeNotifier {
   /// refeita e não é uma camada nova escolhida na folha. A lição usa isso
   /// para mostrar os passos já com o desconto desde a primeira pergunta.
   bool paysReplayRate(String slug, {required bool isReplay, String? mode}) {
-    if (!isReplay) return false;
+    // Cena já paga neste modo (trilha zerada e refeita): rende como refeita.
+    if (!isReplay) {
+      return !completedMissions.contains(slug) &&
+          rankedScenes.contains(mode == null ? slug : '$slug@$mode');
+    }
     final deeperLayer =
         mode != null &&
         _sceneLayerPicks[slug] == mode &&
@@ -3660,6 +3736,7 @@ class ProgressService extends ChangeNotifier {
       ];
     }
     var ranked = false;
+    var paidBefore = false;
     await _batch(() async {
       _ensureQuestDay();
       if (slug.startsWith(weeklyReviewSlugPrefix)) {
@@ -3721,6 +3798,10 @@ class ProgressService extends ChangeNotifier {
           if (!rankedScenes.contains(rankKey)) {
             rankedScenes = [...rankedScenes, rankKey];
             ranked = true;
+          } else {
+            // Já pagou neste modo (trilha zerada e refeita): progresso
+            // volta, passos só de refeita e fora da meta do dia.
+            paidBefore = true;
           }
         }
       }
@@ -3729,12 +3810,12 @@ class ProgressService extends ChangeNotifier {
         rankedScenes = [...rankedScenes, '$slug@$mode'];
         ranked = true;
       }
-      awarded = isReplay && !deeperLayer
+      awarded = (isReplay && !deeperLayer) || paidBefore
           ? SceneScore.replay(rewardSteps)
           : rewardSteps;
       // Ritmo: até a meta do dia a cena vale tudo; até o dobro, metade;
       // depois, 10%. Voltar amanhã vale mais que maratonar hoje.
-      if (!isReplay || deeperLayer) {
+      if ((!isReplay || deeperLayer) && !paidBefore) {
         final position = _paidScenesToday() + 1;
         final factor = SceneScore.goalFactor(position, settings.dailyGoal);
         if (factor < 1) {
@@ -4082,7 +4163,11 @@ class ProgressService extends ChangeNotifier {
       'activeRoomCode': activeRoomCode,
       'claimedReferralRewards': claimedReferralRewards,
       'claimedCornerRewards': claimedCornerRewards,
-      'companionWeekBonusWeek': companionWeekBonusWeek,
+      'cornerDoubleWeek': cornerDoubleWeek,
+      'cornerDoubleCount': cornerDoubleCount,
+      'companionCordPaidDay': companionCordPaidDay,
+      'companionCordPaidCode': companionCordPaidCode,
+      'companionCordPaidDays': companionCordPaidDays,
       'firstOpenDate': firstOpenDate,
       'firstLessonDate': firstLessonDate,
       'firstLessonTrailSlug': firstLessonTrailSlug,
@@ -4340,6 +4425,13 @@ class ProgressService extends ChangeNotifier {
       desbravador = true;
       final prefs = await SharedPreferences.getInstance();
       await prefs.setBool(_keyDesbravador, true);
+    }
+    // Pessoas trazidas: o servidor só soma, então só sobe aqui.
+    final brought = (data['broughtCount'] as num?)?.toInt() ?? 0;
+    if (brought > broughtCount) {
+      broughtCount = brought;
+      final prefs = await SharedPreferences.getInstance();
+      await prefs.setInt(_keyBroughtCount, brought);
     }
 
     if (data.containsKey('xp') || data.containsKey('steps')) {
@@ -4763,15 +4855,28 @@ class ProgressService extends ChangeNotifier {
           ..._asStringList(data['claimedCornerRewards']),
         }.toList();
       }
-      if (data.containsKey('companionWeekBonusWeek')) {
-        final cloudWeek = (data['companionWeekBonusWeek'] as String?)?.trim();
-        if (cloudWeek != null && cloudWeek.isNotEmpty) {
-          if (companionWeekBonusWeek == null ||
-              companionWeekBonusWeek!.isEmpty ||
-              cloudWeek.compareTo(companionWeekBonusWeek!) > 0) {
-            companionWeekBonusWeek = cloudWeek;
-          }
+      if (data.containsKey('cornerDoubleWeek')) {
+        final cloudWeek = (data['cornerDoubleWeek'] as String?)?.trim() ?? '';
+        final cloudCount = (data['cornerDoubleCount'] as num?)?.toInt() ?? 0;
+        final localWeek = cornerDoubleWeek ?? '';
+        final cmp = cloudWeek.compareTo(localWeek);
+        if (cloudWeek.isNotEmpty && cmp > 0) {
+          cornerDoubleWeek = cloudWeek;
+          cornerDoubleCount = cloudCount;
+        } else if (cloudWeek.isNotEmpty && cmp == 0) {
+          cornerDoubleCount = math.max(cornerDoubleCount, cloudCount);
         }
+      }
+      // Cordão: vale o pagamento mais recente (nunca volta para trás).
+      final cloudCordDay = (data['companionCordPaidDay'] as String?)?.trim();
+      if (cloudCordDay != null &&
+          cloudCordDay.isNotEmpty &&
+          (companionCordPaidDay == null ||
+              cloudCordDay.compareTo(companionCordPaidDay!) > 0)) {
+        companionCordPaidDay = cloudCordDay;
+        companionCordPaidCode = data['companionCordPaidCode'] as String?;
+        companionCordPaidDays =
+            (data['companionCordPaidDays'] as num?)?.toInt() ?? 0;
       }
       if (data.containsKey('medalCelebrationSeeded')) {
         medalCelebrationSeeded =
@@ -5509,7 +5614,11 @@ class ProgressService extends ChangeNotifier {
     celebratedMedalIds = [];
     claimedReferralRewards = [];
     claimedCornerRewards = [];
-    companionWeekBonusWeek = null;
+    cornerDoubleWeek = null;
+    cornerDoubleCount = 0;
+    companionCordPaidDay = null;
+    companionCordPaidCode = null;
+    companionCordPaidDays = 0;
     medalCelebrationSeeded = false;
     vaultCompleteCelebratedIds = [];
     medalVaultCompleteCelebrated = false;
