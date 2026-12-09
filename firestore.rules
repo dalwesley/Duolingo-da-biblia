@@ -231,6 +231,12 @@ service cloud.firestore {
             ? !('desbravador' in request.resource.data)
             : request.resource.data.get('desbravador', false)
                 == resource.data.get('desbravador', false))
+        // Pessoas trazidas por convite (medalha Convites): só o servidor
+        // soma (functions/referral.js).
+        && (resource == null
+            ? !('broughtCount' in request.resource.data)
+            : request.resource.data.get('broughtCount', 0)
+                == resource.data.get('broughtCount', 0))
         // Líder do piloto de grupos: só o script do admin marca
         // (admin/scripts/mark_group_pilots.mjs).
         && (resource == null
@@ -608,7 +614,16 @@ service cloud.firestore {
                     || request.resource.data.nudgeMessage
                       in companionNudgePresets()
                     || (userExists()
-                        && userData().get('plusActive', false) == true))));
+                        && userData().get('plusActive', false) == true))))
+        // Cordão (dias juntos): sobe no máximo 1 por escrita, e só quando o
+        // dia compartilhado muda. Zerar ou manter sempre pode. O prêmio em
+        // passos sai disto (só na jornada, fora do ranking).
+        && (request.resource.data.get('sharedDays', 0)
+              <= resource.data.get('sharedDays', 0)
+            || (request.resource.data.get('sharedDays', 0)
+                  == resource.data.get('sharedDays', 0) + 1
+                && request.resource.data.get('lastSharedDate', '')
+                  != resource.data.get('lastSharedDate', '')));
       allow delete: if isSignedIn()
         && resource.data.hostId == request.auth.uid;
     }
@@ -696,7 +711,7 @@ service cloud.firestore {
           && data.toName is string
           && data.toName.size() > 0
           && data.toName.size() <= 120
-          && data.kind in ['celula', 'discipulado', 'ebd', 'familia', 'amigos']
+          && data.kind in ['celula', 'discipulado', 'ebd', 'familia', 'amigos', 'outro']
           && data.participantIds is list
           && data.participantIds.size() == 2
           && data.participantIds.hasAll([request.auth.uid, data.toUid])
@@ -927,6 +942,12 @@ service cloud.firestore {
     match /referralRewards/{uid} {
       allow get: if isSignedIn() && request.auth.uid == uid;
       allow list, write: if false;
+
+      // Quem esta pessoa trouxe (conta nova pelo convite). O dono lista.
+      match /people/{personUid} {
+        allow read: if isSignedIn() && request.auth.uid == uid;
+        allow write: if false;
+      }
     }
 
     // Casal e Família (functions/family.js): o titular e os membros leem;

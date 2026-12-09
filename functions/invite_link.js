@@ -100,6 +100,8 @@ async function claim({ db, auth, attribute, now = Date.now() }, inviteeUid, rawC
     inviterUid,
     via: 'link',
     code,
+    inviteeCreatedAtMs: createdAtMs,
+    now,
   });
   const inviter = await db.doc(`users/${inviterUid}`).get();
   const name = String(inviter.get('userName') || '').trim().split(/\s+/)[0] || '';

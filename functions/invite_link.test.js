@@ -47,6 +47,13 @@ test('claim attributes via link for a new account', async () => {
   const out = await L.claim({ db, auth, attribute, now }, 'newbie', 'abcdefg');
   assert.equal(out.attributed, true);
   assert.equal(out.inviterName, 'Ana');
-  assert.deepEqual(calls[0], { inviteeUid: 'newbie', inviterUid: 'inviter', via: 'link', code: 'ABCDEFG' });
+  assert.deepEqual(calls[0], {
+    inviteeUid: 'newbie',
+    inviterUid: 'inviter',
+    via: 'link',
+    code: 'ABCDEFG',
+    inviteeCreatedAtMs: Date.parse('2026-12-01T10:00:00Z'),
+    now,
+  });
   await assert.rejects(L.claim({ db, auth, attribute, now }, 'newbie', 'ZZZZZZZ'), { code: 'not-found' });
 });

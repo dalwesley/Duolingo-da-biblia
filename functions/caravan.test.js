@@ -62,12 +62,13 @@ test('maxSceneSteps mirrors computeLessonSteps with the lamp bonus', () => {
 test('judgeEntry caps the claim by base, mode and accuracy', () => {
   const ctx = { today: '2026-12-02', index: INDEX, nowMs: NOW };
   const ok = C.judgeEntry('rmc-08@profundezas', { d: '2026-12-02', c: 10, t: 10, s: 9999 }, ctx);
-  assert.equal(ok.s, 303);
+  // Conta nova (10 perguntas, Interpretação ×2) passa da velha (303).
+  assert.equal(ok.s, 500);
   assert.equal(ok.x, undefined);
   const honest = C.judgeEntry('amc-01@semente', { d: '2026-12-02', c: 5, t: 10, s: 30 }, ctx);
   assert.equal(honest.s, 30);
-  // Sem modo: multiplicador 1. Cena fora do catálogo: base 50.
-  assert.equal(C.judgeEntry('x', { d: '2026-12-02', c: 10, t: 10, s: 999 }, ctx).s, 69);
+  // Sem modo: multiplicador 1; a conta nova (250) passa a velha (69).
+  assert.equal(C.judgeEntry('x', { d: '2026-12-02', c: 10, t: 10, s: 999 }, ctx).s, 250);
 });
 
 test('judgeEntry refuses bad dates and shapes', () => {
@@ -214,7 +215,7 @@ test('syncProgress records server steps with the daily cap', async () => {
   const res = await C.syncProgress(db, 'u1', {}, after, FV, NOW);
   assert.deepEqual(res.months, ['2026-12']);
   const row = db.docs.get('caravanScenes/2026-12/walkers/u1');
-  assert.deepEqual([row.scenes, row.steps, row.days], [1, 303, 1]);
+  assert.deepEqual([row.scenes, row.steps, row.days], [1, 500, 1]);
   assert.equal(db.docs.get('content_meta/scene_steps').steps['amc-01'], 110);
 
   // Mesmo save de novo: nada novo, nada muda.
@@ -233,10 +234,10 @@ test('syncProgress records server steps with the daily cap', async () => {
   await C.syncProgress(db, 'u1', after, tampered, FV, NOW);
   const rec = db.docs.get('users/u1/server/sceneSteps').scenes;
   assert.equal(rec['amc-01@profundezas'].d, '2026-12-02');
-  // b: fora do catálogo, base 50 × 2 = 100 → 138.
+  // b: teto da conta nova, 10 perguntas em Interpretação = 500.
   const row2 = db.docs.get('caravanScenes/2026-12/walkers/u1');
-  assert.deepEqual([row2.steps, row2.days], [303 + 138, 2]);
-  assert.deepEqual(row2.modeSteps, { profundezas: 441 });
+  assert.deepEqual([row2.steps, row2.days], [1000, 2]);
+  assert.deepEqual(row2.modeSteps, { profundezas: 1000 });
   assert.equal(row2.mainMode, 'profundezas');
 });
 
@@ -256,4 +257,34 @@ test('Fornalha steps join the total and the main-mode podium, not scenes', () =>
 test('acceptLog ignores fornalha keys sent by the app', () => {
   const res = C.acceptLog({}, { 'fornalha:2026-12-02': { d: '2026-12-02', c: 5, t: 5, s: 999 } }, { nowMs: NOW, index: INDEX });
   assert.deepEqual(res.record, {});
+});
+
+test('monthScenes counts each mode of a scene once, never the first twice', () => {
+  const record = {
+    'gn-1@semente': { d: '2026-12-02', s: 50 },
+    'gn-1@caminhada': { d: '2026-12-05', s: 60 },
+    'gn-2@semente': { d: '2026-12-05', s: 0, x: 'date' },
+    'fornalha:2026-12-05': { d: '2026-12-05', s: 30 },
+    'gn-3@caminhada': { d: '2026-11-30', s: 60 },
+  };
+  const completedOn = {
+    'gn-1': '2026-12-02',
+    'gn-2': '2026-12-05',
+    'gn-4': '2026-12-01',
+    'gn-3': '2026-11-02',
+  };
+  // gn-1: 2 leituras; gn-2: só missionCompletedOn (registro recusado) = 1;
+  // gn-4: build antigo = 1; gn-3 fora do mês.
+  assert.equal(C.monthScenes(record, completedOn, '2026-12'), 4);
+  assert.equal(C.monthScenes(undefined, undefined, '2026-12'), 0);
+});
+
+test('maxSceneStepsV2: new scene formula cap per mode', () => {
+  assert.equal(C.maxSceneStepsV2('semente', 5, 5), 125);
+  assert.equal(C.maxSceneStepsV2('caminhada', 5, 5), 188);
+  assert.equal(C.maxSceneStepsV2('profundezas', 5, 5), 250);
+  assert.equal(C.maxSceneStepsV2(null, 8, 8), 200);
+  // Six-question scene: the cap follows the real question count (60 + 30 + 60).
+  assert.equal(C.maxSceneStepsV2('semente', 6, 6), 150);
+  assert.equal(C.maxSceneStepsV2('semente', 0, 5), 35);
 });

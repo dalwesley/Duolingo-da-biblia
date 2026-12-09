@@ -4,11 +4,14 @@
  * Fornalha (Dn 3): todo dia, o mesmo trecho e as mesmas perguntas para todo
  * mundo, tiradas do banco V3. Uma tentativa por pergunta, sem lâmpadas.
  *
- * Semana (segunda a domingo, Brasília):
+ * Semana (segunda a domingo, Brasília). O multiplicador da semana começa em
+ * 0× na segunda e vai até 7×:
  * - Segunda a sábado: 3 perguntas, Observação e Interpretação (2+1 e 1+2
- *   alternando). Dia com 2 acertos ou mais acende 1 grau da fornalha.
- * - Domingo: 7 perguntas de Compreensão e Interpretação para todos; 5
- *   acertos ou mais acendem o 7º grau. Bônus de 10 passos por grau aceso.
+ *   alternando), 10 passos por acerto. 2 ou 3 acertos acendem o dia (+1×);
+ *   1 acerto não muda nada; 0 apaga (−1×, nunca abaixo de 0×).
+ * - Domingo vale dobro: 6 perguntas a 20 passos (4 ou mais acendem, +1×;
+ *   0 apaga, −1×) e a 7ª é a pergunta de fogo, que vale 20 × multiplicador
+ *   (mínimo 20). Errou a de fogo: ganha metade.
  * - 7 domingos seguidos chegando com 7×: medalha "Sem cheiro de fumaça"
  *   (Dn 3:27).
  *
@@ -28,18 +31,21 @@
 const WEEKDAY_QUESTIONS = 3;
 const SUNDAY_QUESTIONS = 7;
 
-/** Temperatura máxima e passos de bônus por grau no domingo. */
+/** Multiplicador máximo da semana e passos da pergunta de fogo por 1×. */
 const MAX_HEAT = 7;
-const HEAT_BONUS = 10;
+const STEPS_RULES = require('./steps_rules.json');
+const HEAT_BONUS = STEPS_RULES.fornalha.fireStepsPerX;
 
-/** Acertos que acendem o grau: 2 de 3 na semana, 5 de 7 no domingo. */
-const SUNDAY_MIN = 5;
+/** Domingo: 6 perguntas comuns (4 acendem) e a de fogo por último. */
+const SUNDAY_PLAIN = 6;
+const SUNDAY_MIN = 4;
 
 /** Domingos seguidos com 7× para a medalha. */
 const MEDAL_SUNDAYS = 7;
 
-/** Passos por acerto: total e ranking da Caravana (igual ao app). */
-const STEPS_PER_CORRECT = 15;
+/** Passos por acerto (domingo vale dobro): total e Caravana (igual ao app). */
+const STEPS_PER_CORRECT = STEPS_RULES.fornalha.stepsPerCorrect;
+const SUNDAY_STEPS_PER_CORRECT = STEPS_RULES.fornalha.sundayStepsPerCorrect;
 
 const caravan = require('./caravan');
 
@@ -98,23 +104,61 @@ function planFor(day) {
     : [['semente', 1], ['profundezas', 2]];
 }
 
-/** O dia acendeu? 2 de 3 (dois terços, para dias com outro tamanho). */
+/** O dia acendeu? 2 de 3 (dois terços: no domingo, 4 das 6 comuns). */
 function dayLit(grid) {
   if (typeof grid !== 'string' || !grid.length) return false;
   const right = [...grid].filter((c) => c === '1').length;
   return right * 3 >= grid.length * 2;
 }
 
+/** O dia apagou? Jogou e não acertou nenhuma. */
+function dayOut(grid) {
+  return typeof grid === 'string' && grid.length > 0 && !grid.includes('1');
+}
+
+/** Efeito do dia no multiplicador: +1 acendeu, −1 apagou, 0 resto. */
+function dayDelta(grid) {
+  if (dayLit(grid)) return 1;
+  if (dayOut(grid)) return -1;
+  return 0;
+}
+
+/** Domingo: só as perguntas comuns contam para acender (a de fogo não). */
+function sundayPlainGrid(grid) {
+  return typeof grid === 'string' ? grid.slice(0, SUNDAY_PLAIN) : grid;
+}
+
 /**
- * Graus da semana. [grids] = resultado de segunda a sábado ("101", ou null
- * se não jogou); [sundayScore] = acertos do domingo (ou null). Cada dia com
- * 2 de 3 acende 1 grau; domingo com 5 de 7 acende o 7º.
+ * Multiplicador da semana. [grids] = resultado de segunda a sábado ("101",
+ * ou null se não jogou); [sundayGrid] = grade do domingo (ou null). Começa
+ * em 0×, dia a dia: acendeu +1, apagou −1 (nunca abaixo de 0), até 7×.
+ * [before] = o que a pessoa leva para o domingo; [heat] = depois dele.
  */
-function heatOf(grids, sundayScore = null) {
-  const days = grids.map(dayLit);
-  const sunday = typeof sundayScore === 'number' && sundayScore >= SUNDAY_MIN;
-  const heat = days.filter(Boolean).length + (sunday ? 1 : 0);
-  return { heat: Math.min(MAX_HEAT, heat), days: [...days, sunday] };
+function heatOf(grids, sundayGrid = null) {
+  let heat = 0;
+  for (const g of grids) heat = Math.min(MAX_HEAT, Math.max(0, heat + dayDelta(g)));
+  const before = heat;
+  const plain = sundayPlainGrid(sundayGrid);
+  heat = Math.min(MAX_HEAT, Math.max(0, heat + dayDelta(plain)));
+  return { heat, before, days: [...grids.map(dayLit), dayLit(plain)] };
+}
+
+/** Passos da pergunta de fogo: 20 × multiplicador (mín. 20); errou, metade. */
+function fireSteps(heat, right) {
+  const full = HEAT_BONUS * Math.max(1, heat);
+  return right ? full : Math.floor(full / 2);
+}
+
+/**
+ * Passos do dia. Segunda a sábado: 10 por acerto. Domingo: 20 por acerto
+ * nas 6 comuns + a pergunta de fogo (a última da grade).
+ */
+function dayStepsOf(grid, sunday, heat = 0) {
+  const g = typeof grid === 'string' ? grid : '';
+  if (!sunday) return [...g].filter((c) => c === '1').length * STEPS_PER_CORRECT;
+  const plain = [...g.slice(0, SUNDAY_PLAIN)].filter((c) => c === '1').length;
+  const fire = g.length > SUNDAY_PLAIN ? fireSteps(heat, g[SUNDAY_PLAIN] === '1') : 0;
+  return plain * SUNDAY_STEPS_PER_CORRECT + fire;
 }
 
 /** Hash estável (FNV-1a 32 bits) para embaralhar sem aleatório. */
@@ -414,6 +458,7 @@ async function submit({ db, FieldValue, nowMs = Date.now() }, uid, data) {
         already: true,
         score: prev.score,
         grid: prev.grid,
+        steps: prev.steps || 0,
         heat: prev.heat || 0,
         bonus: prev.bonus || 0,
         hotSundays: prev.hotSundays || 0,
@@ -422,15 +467,17 @@ async function submit({ db, FieldValue, nowMs = Date.now() }, uid, data) {
       };
     }
     const result = grade(questions, data?.answers);
-    // Domingo: bônus pelos graus acesos na semana e no próprio domingo;
-    // 7× conta para a medalha.
+    // Domingo: a pergunta de fogo vale 20 × o multiplicador da semana
+    // (com o próprio domingo); 7× conta para a medalha.
     let sundayFields = {};
     let bonus = 0;
     if (sunday) {
       const grids = week.map((snap) =>
         (snap && snap.exists && typeof snap.data().grid === 'string' ? snap.data().grid : null));
-      const { heat, days } = heatOf(grids, result.score);
-      bonus = heat * HEAT_BONUS;
+      const { heat, days } = heatOf(grids, result.grid);
+      bonus = result.grid.length > SUNDAY_PLAIN
+        ? fireSteps(heat, result.grid[SUNDAY_PLAIN] === '1')
+        : 0;
       const prev = prevSunday && prevSunday.exists ? prevSunday.data() : null;
       const hotSundays = heat === MAX_HEAT
         ? (prev && prev.heat === MAX_HEAT ? (prev.hotSundays || 1) : 0) + 1
@@ -444,9 +491,12 @@ async function submit({ db, FieldValue, nowMs = Date.now() }, uid, data) {
         medal,
       };
     }
-    const steps = result.score * STEPS_PER_CORRECT + bonus;
+    const steps = sunday
+      ? dayStepsOf(result.grid, true, sundayFields.heat)
+      : dayStepsOf(result.grid, false);
     tx.set(playerRef, {
       score: result.score,
+      steps,
       grid: result.grid,
       total: questions.length,
       name: profile.name,
@@ -491,11 +541,17 @@ module.exports = {
   WEEKDAY_QUESTIONS,
   SUNDAY_QUESTIONS,
   STEPS_PER_CORRECT,
+  SUNDAY_STEPS_PER_CORRECT,
   MAX_HEAT,
   HEAT_BONUS,
+  SUNDAY_PLAIN,
   SUNDAY_MIN,
   MEDAL_SUNDAYS,
   dayLit,
+  dayOut,
+  dayDelta,
+  fireSteps,
+  dayStepsOf,
   FornalhaError,
   weekdayOf,
   mondayOf,

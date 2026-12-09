@@ -83,20 +83,32 @@ test('pickQuestions follows the plan, mixes types, stable per day', () => {
   assert.equal(F.pickQuestions(noInterp, '2026-12-08').length, 3);
 });
 
-test('heatOf: 1 degree per day with 2 of 3, Sunday 5 of 7 lights the 7th', () => {
+test('heatOf: multiplier +1 lit, -1 out (floor 0), Sunday lights with 4 of 6', () => {
   const all = ['111', '111', '111', '111', '111', '111'];
-  assert.deepEqual(F.heatOf(all, 7), { heat: 7, days: [true, true, true, true, true, true, true] });
-  assert.equal(F.heatOf(all, 4).heat, 6);
-  // 2 de 3 acende; 1 de 3 não.
-  assert.equal(F.heatOf(['110', '101', '011', '100', '000', '111'], 5).heat, 5);
-  // Dia perdido só perde o grau dele.
-  assert.equal(F.heatOf(['111', null, '111', '111', '111', '111'], 6).heat, 6);
-  assert.equal(F.heatOf([null, null, null, null, null, null], 7).heat, 1);
-  // Antes do domingo: só a semana.
-  assert.equal(F.heatOf(['111', '110']).heat, 2);
-  // Dia antigo de 5 perguntas: dois terços (4 de 5).
+  assert.deepEqual(F.heatOf(all, '1111111'), {
+    heat: 7, before: 6, days: [true, true, true, true, true, true, true],
+  });
+  // Domingo com 3 de 6: não muda; a pergunta de fogo não conta para acender.
+  assert.equal(F.heatOf(all, '1110001').heat, 6);
+  // 1 de 3 não muda; 0 de 3 apaga um.
+  assert.equal(F.heatOf(['110', '101', '011', '100', '000', '111']).heat, 3);
+  // Nunca abaixo de 0×.
+  assert.equal(F.heatOf(['000', '000', '111']).heat, 1);
+  // Dia sem jogar não muda nada.
+  assert.equal(F.heatOf(['111', null, '111', '111', '111', '111'], '1111000').heat, 6);
+  assert.equal(F.heatOf([null, null, null, null, null, null], '0000001').heat, 0);
   assert.equal(F.dayLit('11110'), true);
   assert.equal(F.dayLit('11100'), false);
+});
+
+test('fireSteps and dayStepsOf: weekday 10, Sunday 20 plus 20 x multiplier, half if wrong', () => {
+  assert.equal(F.fireSteps(7, true), 140);
+  assert.equal(F.fireSteps(5, false), 50);
+  assert.equal(F.fireSteps(0, true), 20);
+  assert.equal(F.fireSteps(0, false), 10);
+  assert.equal(F.dayStepsOf('101', false), 20);
+  assert.equal(F.dayStepsOf('1111111', true, 7), 260);
+  assert.equal(F.dayStepsOf('1111110', true, 3), 150);
 });
 
 test('grade compares option ids and order lists', () => {
@@ -210,16 +222,17 @@ test('ensureDays writes today and tomorrow once, then submit grades once', async
   assert.deepEqual([player.score, player.name], [2, 'Ana']);
   assert.equal(db.docs.get('fornalha/2026-12-02').players, 1);
   // 2 acertos = 20 passos no ranking do mês (registro do servidor).
-  assert.equal(r.steps, 30);
-  assert.equal(db.docs.get('users/u1/server/sceneSteps').scenes['fornalha:2026-12-02'].s, 30);
+  assert.equal(r.steps, 20);
+  assert.equal(player.steps, 20);
+  assert.equal(db.docs.get('users/u1/server/sceneSteps').scenes['fornalha:2026-12-02'].s, 20);
   const row = db.docs.get('caravanScenes/2026-12/walkers/u1');
-  assert.deepEqual([row.scenes, row.steps, row.days], [0, 30, 0]);
+  assert.deepEqual([row.scenes, row.steps, row.days], [0, 20, 0]);
 
   // Segunda entrega: devolve a primeira, não regrava.
   const all = {};
   day.questions.forEach((x) => { all[x.id] = 'a'; });
   const again = await F.submit({ db, FieldValue: db.FieldValue, nowMs: NOW }, 'u1', { day: '2026-12-02', answers: all });
-  assert.deepEqual([again.already, again.score], [true, 2]);
+  assert.deepEqual([again.already, again.score, again.steps], [true, 2, 20]);
   assert.equal(db.docs.get('fornalha/2026-12-02').players, 1);
 });
 
@@ -231,7 +244,7 @@ test('submit refuses a closed day', async () => {
   );
 });
 
-test('Sunday: 7 questions, bonus by the week heat, 7 hot Sundays give the medal', async () => {
+test('Sunday: 6 questions + fire question at 20 x multiplier, 7 hot Sundays give the medal', async () => {
   const sunday = '2026-12-13';
   const seed = seedBank();
   // Semana toda certa (7×), e o domingo anterior também 7× com 6 seguidos.
@@ -251,14 +264,14 @@ test('Sunday: 7 questions, bonus by the week heat, 7 hot Sundays give the medal'
   const answers = {};
   day.questions.forEach((x, i) => { answers[x.id] = i === 0 ? 'b' : 'a'; });
   const r = await F.submit({ db, FieldValue: db.FieldValue, nowMs: now }, 'u1', { day: sunday, answers });
-  // 6 acertos (60) + 7× (70).
-  assert.deepEqual([r.score, r.heat, r.bonus, r.steps, r.days], [6, 7, 70, 160, '1111111']);
+  // 5 de 6 comuns (100) acendem o domingo: 7×; fogo certo = 140.
+  assert.deepEqual([r.score, r.heat, r.bonus, r.steps, r.days], [6, 7, 140, 240, '1111111']);
   assert.deepEqual([r.hotSundays, r.medal], [7, true]);
   const player = db.docs.get(`fornalha/${sunday}/players/u1`);
   assert.deepEqual([player.heat, player.hotSundays, player.medal], [7, 7, true]);
 });
 
-test('Sunday with a missed day and few right: lower heat, hot Sundays reset', async () => {
+test('Sunday with a missed day and the fire question wrong: half, hot Sundays reset', async () => {
   const sunday = '2026-12-13';
   const seed = seedBank();
   // Faltou segunda; terça a sábado 2 de 3 ou mais.
@@ -274,7 +287,7 @@ test('Sunday with a missed day and few right: lower heat, hot Sundays reset', as
   const answers = {};
   day.questions.forEach((x, i) => { answers[x.id] = i < 4 ? 'a' : 'b'; });
   const r = await F.submit({ db, FieldValue: db.FieldValue, nowMs: now }, 'u2', { day: sunday, answers });
-  // 5 dias acesos, domingo 4 de 7 não acende: 5× = 50 + 40 dos acertos.
-  assert.deepEqual([r.score, r.heat, r.bonus, r.steps, r.days], [4, 5, 50, 110, '0111110']);
+  // 5 dias acesos; domingo 4 de 6 acende: 6×. Fogo errado = metade (60).
+  assert.deepEqual([r.score, r.heat, r.bonus, r.steps, r.days], [4, 6, 60, 140, '0111111']);
   assert.deepEqual([r.hotSundays, r.medal], [0, false]);
 });

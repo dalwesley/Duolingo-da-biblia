@@ -47,6 +47,10 @@
           "destination": "/abrir/i/index.html"
         },
         {
+          "source": "/c/**",
+          "destination": "/abrir/c/index.html"
+        },
+        {
           "source": "/api/form",
           "function": {
             "functionId": "submitSiteForm",

@@ -21,6 +21,13 @@
  * Saldo visível ao dono em `referralRewards/{uid}` (só leitura; no topo
  * para a varredura consultar `banked > 0` sem índice de collection group).
  * Reembolso do convidado não revoga o mês (decisão de produto).
+ *
+ * "Quem você trouxe": a atribuição de uma conta nova (criada até
+ * NEW_ACCOUNT_MS antes de entrar pelo convite) entra em
+ * `referralRewards/{quemConvidou}/people/{convidado}` (o dono lê) e soma
+ * `broughtCount` no resumo e em `users/{quemConvidou}` (público: medalha
+ * Convites 1/10/100; só o servidor grava). Quem já usava o app e só aceitou
+ * a companhia continua atribuído (mês de Plus), mas não conta como trazido.
  */
 
 const { FieldValue } = require('firebase-admin/firestore');
@@ -31,9 +38,13 @@ const MONTH_MS = 30 * 24 * 3600 * 1000;
 const YEAR_MS = 365 * 24 * 3600 * 1000;
 const YEARLY_CAP = 12;
 const VIA = new Set(['companhia', 'grupo', 'passe', 'link']);
+/** Conta criada até 7 dias antes de entrar pelo convite = veio pelo convite. */
+const NEW_ACCOUNT_MS = 7 * 24 * 3600 * 1000;
 
 const attributionRef = (db, uid) => db.doc(`users/${uid}/server/referral`);
 const summaryRef = (db, uid) => db.doc(`referralRewards/${uid}`);
+const personRef = (db, inviterUid, inviteeUid) =>
+  db.doc(`referralRewards/${inviterUid}/people/${inviteeUid}`);
 
 function cleanUid(v) {
   const s = String(v || '').trim();
@@ -80,6 +91,22 @@ function attributionDecision({ inviteeUid, inviterUid, via, alreadyAttributed, i
   if (alreadyAttributed) return false;
   if (inviteePaidPlus) return false;
   return true;
+}
+
+/**
+ * A conta do convidado nasceu por causa do convite? Criada no máximo
+ * NEW_ACCOUNT_MS antes da atribuição (1 min de folga para relógio).
+ */
+function isNewAccount(createdAtMs, now) {
+  if (!Number.isFinite(createdAtMs) || !Number.isFinite(now)) return false;
+  const age = now - createdAtMs;
+  return age >= -60_000 && age <= NEW_ACCOUNT_MS;
+}
+
+/** Primeiro nome do perfil público (vazio se não houver). */
+function firstNameOf(data) {
+  const raw = (data && (data.userName || data.name || data.displayName)) || '';
+  return String(raw).trim().split(/\s+/)[0].slice(0, 40);
 }
 
 /**
@@ -196,9 +223,10 @@ function revenueCatClient(secretKey, fetchImpl = fetch) {
 
 /**
  * Marca quem convidou. Idempotente: a primeira atribuição fica.
- * Devolve true quando gravou.
+ * [inviteeCreatedAtMs]: quando a conta do convidado foi criada (Auth);
+ * sem ele, a pessoa não conta como trazida. Devolve true quando gravou.
  */
-async function attribute(db, { inviteeUid, inviterUid, via, code }) {
+async function attribute(db, { inviteeUid, inviterUid, via, code, inviteeCreatedAtMs, now = Date.now() }) {
   inviteeUid = cleanUid(inviteeUid);
   inviterUid = cleanUid(inviterUid);
   if (!inviteeUid || !inviterUid || inviteeUid === inviterUid) return false;
@@ -211,20 +239,41 @@ async function attribute(db, { inviteeUid, inviterUid, via, code }) {
       tx.get(db.doc(`${TOMBSTONES}/${inviterUid}`)),
     ]);
     if (tombA.exists || tombB.exists) return false;
+    const inviteeData = invitee.exists ? invitee.data() : null;
     const ok = attributionDecision({
       inviteeUid,
       inviterUid,
       via,
       alreadyAttributed: mark.exists,
-      inviteePaidPlus: paidPlusFromProfile(invitee.exists ? invitee.data() : null),
+      inviteePaidPlus: paidPlusFromProfile(inviteeData),
     });
     if (!ok) return false;
+    const newAccount = isNewAccount(inviteeCreatedAtMs, now);
     tx.set(ref, {
       inviterUid,
       via,
       code: String(code || ''),
+      newAccount,
       createdAt: FieldValue.serverTimestamp(),
     });
+    if (newAccount) {
+      tx.set(personRef(db, inviterUid, inviteeUid), {
+        name: firstNameOf(inviteeData),
+        via,
+        at: now,
+        plus: false,
+      });
+      tx.set(
+        summaryRef(db, inviterUid),
+        { broughtCount: FieldValue.increment(1), updatedAt: FieldValue.serverTimestamp() },
+        { merge: true },
+      );
+      tx.set(
+        db.doc(`users/${inviterUid}`),
+        { broughtCount: FieldValue.increment(1) },
+        { merge: true },
+      );
+    }
     return true;
   });
 }
@@ -253,20 +302,26 @@ async function rewardInviter(db, rc, inviteeUid, logger, now = Date.now()) {
   }
 
   const invitee = await db.doc(`users/${inviteeUid}`).get();
-  const inviteeName =
-    String((invitee.exists && (invitee.get('name') || invitee.get('displayName'))) || '')
-      .trim()
-      .split(/\s+/)[0]
-      .slice(0, 40);
+  const inviteeName = firstNameOf(invitee.exists ? invitee.data() : null);
 
   const sumRef = summaryRef(db, inviterUid);
+  const person = personRef(db, inviterUid, inviteeUid);
   const decision = await db.runTransaction(async (tx) => {
-    const [mark, sum, tomb] = await Promise.all([
+    const [mark, sum, tomb, personSnap] = await Promise.all([
       tx.get(ref),
       tx.get(sumRef),
       tx.get(db.doc(`${TOMBSTONES}/${inviterUid}`)),
+      tx.get(person),
     ]);
     if (!mark.exists || mark.get('rewardedAt')) return null;
+    // Na lista "quem você trouxe": marca que assinou (com ou sem teto).
+    if (personSnap.exists) {
+      tx.set(
+        person,
+        { plus: true, plusAt: now, ...(inviteeName ? { name: inviteeName } : {}) },
+        { merge: true },
+      );
+    }
     if (tomb.exists) {
       tx.set(ref, { rewardedAt: now, outcome: 'gone' }, { merge: true });
       return null;
@@ -357,6 +412,9 @@ module.exports = {
   ENTITLEMENT_ID,
   YEARLY_CAP,
   MONTH_MS,
+  NEW_ACCOUNT_MS,
+  isNewAccount,
+  firstNameOf,
   paidUidFromEvent,
   expiredUidFromEvent,
   attributionDecision,

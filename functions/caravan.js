@@ -68,6 +68,31 @@ function scenesByMonth(completedOn) {
   return out;
 }
 
+/**
+ * Cenas de [month] para a meta coletiva: cada leitura conta. Mesma cena em
+ * outro modo tem perguntas diferentes, então "gn-1@semente" e
+ * "gn-1@caminhada" são duas cenas. Por cena (slug): o maior entre as
+ * chaves aceitas do registro no mês e 1 do `missionCompletedOn` (builds
+ * antigos não gravam registro) — a primeira leitura nunca conta em dobro.
+ */
+function monthScenes(record, completedOn, month) {
+  const perSlug = {};
+  for (const [key, e] of Object.entries(record || {})) {
+    if (!e || e.x || typeof e.d !== 'string' || !e.d.startsWith(month)) continue;
+    if (isFornalhaKey(key)) continue;
+    const { slug } = parseKey(key);
+    perSlug[slug] = (perSlug[slug] || 0) + 1;
+  }
+  if (completedOn && typeof completedOn === 'object') {
+    for (const [slug, day] of Object.entries(completedOn)) {
+      if (typeof day !== 'string' || !DAY_RE.test(day)) continue;
+      if (!day.startsWith(month)) continue;
+      perSlug[slug] = Math.max(perSlug[slug] || 0, 1);
+    }
+  }
+  return Object.values(perSlug).reduce((a, b) => a + b, 0);
+}
+
 /** Meses cuja contagem mudou entre [before] e [after] (para gravar só eles). */
 function changedMonths(before, after) {
   const a = scenesByMonth(before);
@@ -115,6 +140,25 @@ function maxSceneSteps(base, multiplier, correct, total) {
   return Math.min(Math.max(Math.round(reward), 10), scaled * 2);
 }
 
+/** Números da conta de passos (fonte única, gerada também para o app). */
+const STEPS_RULES = require('./steps_rules.json');
+
+/** Multiplicador de passos por modo (igual ao app, `SceneScore.modeMultiplier`). */
+const MODE_MULTIPLIERS = STEPS_RULES.modeMultipliers;
+
+/**
+ * Teto da conta nova da cena (app >= 1.0.52): 10 por acerto de primeira,
+ * 5 por acerto depois do erro, 5 por lâmpada acesa (= acertos de primeira)
+ * e a bônus de 10 × acertos de primeira (mín. 10), tudo × o modo.
+ */
+function maxSceneStepsV2(mode, correct, total) {
+  if (!(total > 0)) return 0;
+  const c = Math.min(Math.max(0, correct), total);
+  const { perFirstTry, perLamp, bonusPerFirstTry } = STEPS_RULES.scene;
+  const raw = perFirstTry * c + perLamp * total + Math.max(bonusPerFirstTry, bonusPerFirstTry * c);
+  return Math.round(raw * (MODE_MULTIPLIERS[mode] ?? 1));
+}
+
 function isInt(v, min, max) {
   return Number.isInteger(v) && v >= min && v <= max;
 }
@@ -138,7 +182,11 @@ function judgeEntry(key, entry, { today, index, nowMs }) {
   const { slug, mode } = parseKey(key);
   const base = index.steps[slug] ?? DEFAULT_BASE_STEPS;
   const multiplier = mode == null ? 1 : index.multipliers[mode] ?? 1;
-  return { ...out, s: Math.min(s, maxSceneSteps(base, multiplier, c, t)) };
+  // Builds antigos pagam pela conta velha; os novos, pela nova. Tirar a
+  // conta velha (e DEFAULT_BASE_STEPS / xpReward) quando o minBuild passar
+  // dos builds que ainda a usam.
+  const cap = Math.max(maxSceneSteps(base, multiplier, c, t), maxSceneStepsV2(mode, c, t));
+  return { ...out, s: Math.min(s, cap) };
 }
 
 /**
@@ -244,7 +292,7 @@ function isFornalhaKey(key) {
 /** Linha do mês na Caravana (dentro de uma transação). */
 function writeMonthRow(tx, db, uid, month, record, completedOn, FieldValue) {
   const ref = db.doc(`caravanScenes/${month}/walkers/${uid}`);
-  const scenes = scenesByMonth(completedOn)[month] || 0;
+  const scenes = monthScenes(record, completedOn, month);
   const t = monthTotals(record, completedOn, month);
   if (scenes === 0 && t.steps === 0) {
     tx.delete(ref);
@@ -357,6 +405,7 @@ async function syncProgress(db, uid, before, after, FieldValue, nowMs = Date.now
 module.exports = {
   DAILY_SCENE_CAP,
   scenesByMonth,
+  monthScenes,
   changedMonths,
   newLogKeys,
   brDay,
@@ -364,6 +413,8 @@ module.exports = {
   previousMonthStart,
   parseKey,
   maxSceneSteps,
+  maxSceneStepsV2,
+  MODE_MULTIPLIERS,
   judgeEntry,
   acceptLog,
   MODES,

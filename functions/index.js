@@ -745,10 +745,25 @@ exports.familyAction = functions
 
 // ---- Convite que vira assinatura (ver referral.js) --------------------------
 
-/** Atribuição nunca derruba o trigger que a chama. */
+/** Quando a conta foi criada (Auth), ou null. */
+async function accountCreatedAtMs(uid) {
+  try {
+    const user = await getAuth().getUser(uid);
+    const ms = Date.parse(user.metadata?.creationTime || '');
+    return Number.isFinite(ms) ? ms : null;
+  } catch (_) {
+    return null;
+  }
+}
+
+/**
+ * Atribuição nunca derruba o trigger que a chama. Lê a idade da conta do
+ * convidado: conta nova entra em "quem você trouxe" (referral.js).
+ */
 async function attributeReferral(db, input) {
   try {
-    const saved = await referral.attribute(db, input);
+    const inviteeCreatedAtMs = await accountCreatedAtMs(input.inviteeUid);
+    const saved = await referral.attribute(db, { ...input, inviteeCreatedAtMs });
     if (saved) logger.info('indicação: convite atribuído', input);
   } catch (e) {
     logger.error('indicação: falha ao atribuir', { ...input, error: e.message });

@@ -508,6 +508,8 @@ async function engagement(db) {
     links: links.size,
     inviters: new Set(invited.map((d) => d.get('inviterUid'))).size,
     joined: invited.length,
+    // Conta criada até 7 dias antes de entrar pelo convite (referral.js).
+    newAccounts: invited.filter((d) => d.get('newAccount') === true).length,
     rewarded: invited.filter((d) => d.get('rewardedAt')).length,
     ok: !!refs,
   };

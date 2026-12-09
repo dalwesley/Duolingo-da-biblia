@@ -123,7 +123,62 @@ test('conta excluída não é atribuída', async () => {
   assert.equal(await R.attribute(db, { inviteeUid: 'b', inviterUid: 'a', via: 'grupo' }), false);
 });
 
+test('conta nova entra em "quem você trouxe"; conta antiga só atribui', async () => {
+  const DAY = 24 * 3600 * 1000;
+  const db = fakeDb({ 'users/novo': { userName: 'Ana Maria' } });
+  assert.equal(
+    await R.attribute(db, {
+      inviteeUid: 'novo', inviterUid: 'a', via: 'companhia', code: 'C1',
+      inviteeCreatedAtMs: NOW - DAY, now: NOW,
+    }),
+    true,
+  );
+  assert.equal(db.store.get('users/novo/server/referral').newAccount, true);
+  assert.deepEqual(db.store.get('referralRewards/a/people/novo'), {
+    name: 'Ana', via: 'companhia', at: NOW, plus: false,
+  });
+  assert.equal(db.store.get('referralRewards/a').broughtCount, 1);
+  assert.equal(db.store.get('users/a').broughtCount, 1);
+
+  assert.equal(
+    await R.attribute(db, {
+      inviteeUid: 'velho', inviterUid: 'a', via: 'companhia',
+      inviteeCreatedAtMs: NOW - 30 * DAY, now: NOW,
+    }),
+    true,
+  );
+  assert.equal(db.store.get('users/velho/server/referral').newAccount, false);
+  assert.equal(db.store.has('referralRewards/a/people/velho'), false);
+  assert.equal(db.store.get('users/a').broughtCount, 1);
+
+  // Sem data de criação: atribui, não conta como trazido.
+  assert.equal(await R.attribute(db, { inviteeUid: 'semdata', inviterUid: 'a', via: 'grupo', now: NOW }), true);
+  assert.equal(db.store.get('referralRewards/a').broughtCount, 1);
+});
+
+test('isNewAccount: até 7 dias, com folga de relógio', () => {
+  assert.equal(R.isNewAccount(NOW - R.NEW_ACCOUNT_MS, NOW), true);
+  assert.equal(R.isNewAccount(NOW - R.NEW_ACCOUNT_MS - 1, NOW), false);
+  assert.equal(R.isNewAccount(NOW + 30_000, NOW), true);
+  assert.equal(R.isNewAccount(NOW + 120_000, NOW), false);
+  assert.equal(R.isNewAccount(null, NOW), false);
+});
+
 // ---- Recompensa ----
+
+test('assinatura marca a pessoa trazida como Plus', async () => {
+  const db = fakeDb({
+    'users/b/server/referral': { inviterUid: 'a', via: 'companhia', newAccount: true },
+    'referralRewards/a/people/b': { name: 'Bia', via: 'companhia', at: 1, plus: false },
+    'users/b': { userName: 'Beatriz Souza' },
+  });
+  const rc = fakeRc();
+  assert.equal(await R.rewardInviter(db, rc, 'b', null, NOW), 'grant');
+  const person = db.store.get('referralRewards/a/people/b');
+  assert.equal(person.plus, true);
+  assert.equal(person.plusAt, NOW);
+  assert.equal(person.name, 'Beatriz');
+});
 
 test('quem convidou sem Plus ganha o mês na hora, uma vez só', async () => {
   const db = fakeDb({
