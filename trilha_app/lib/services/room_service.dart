@@ -412,7 +412,10 @@ class RoomService extends ChangeNotifier {
       return null;
     }
     final closing = group.close();
-    final ok = await backend.saveRoomClosing(room.code, closing);
+    var ok = await backend.saveRoomClosing(room.code, closing);
+    if (!ok && await _recountIfFormed(room.code)) {
+      ok = await backend.saveRoomClosing(room.code, closing);
+    }
     if (!ok) return null;
     latestClosing = closing;
     notifyListeners();
@@ -807,7 +810,10 @@ class RoomService extends ChangeNotifier {
     // Grupo se formando não fecha semana (nem dá selo).
     if (room == null || !room.isOwner(backend.uid) || !isFormed) return null;
     final closing = week.close(week: LeagueService.weekKey());
-    final ok = await backend.saveRoomClosing(room.code, closing);
+    var ok = await backend.saveRoomClosing(room.code, closing);
+    if (!ok && await _recountIfFormed(room.code)) {
+      ok = await backend.saveRoomClosing(room.code, closing);
+    }
     if (!ok) return null;
     latestClosing = closing;
     notifyListeners();
@@ -854,12 +860,36 @@ class RoomService extends ChangeNotifier {
   ) async {
     final room = activeRoom;
     if (room == null || !backend.isActive) return false;
-    final ok = await backend.updateRoom(room.code, fields);
+    var ok = await backend.updateRoom(room.code, fields);
+    if (!ok && await _recountIfFormed(room.code, fields)) {
+      ok = await backend.updateRoom(room.code, fields);
+    }
     if (ok) {
       activeRoom = apply(room);
       notifyListeners();
     }
     return ok;
+  }
+
+  /// As rules só aceitam propósito, estudo, leitura e fechamento com
+  /// `memberCount` >= 3, gravado pelo servidor. Se a lista já tem 3 e a
+  /// gravação falhou, o contador pode ter ficado para trás: pede a
+  /// recontagem. true = vale tentar de novo.
+  Future<bool> _recountIfFormed(
+    String code, [
+    Map<String, Object?>? fields,
+  ]) async {
+    if (members.length < 3) return false;
+    if (fields != null &&
+        !fields.entries.any(
+          (e) =>
+              const {'plan', 'study', 'reading'}.contains(e.key) &&
+              e.value != null,
+        )) {
+      return false;
+    }
+    final n = await backend.syncRoomMemberCount(code);
+    return n != null && n >= 3;
   }
 
   /// Líder abre ou fecha as respostas do propósito para os membros.

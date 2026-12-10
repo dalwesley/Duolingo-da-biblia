@@ -2,6 +2,7 @@ import 'dart:convert';
 import 'dart:async';
 import 'dart:math';
 import 'package:cloud_firestore/cloud_firestore.dart';
+import 'package:cloud_functions/cloud_functions.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/foundation.dart';
@@ -1769,6 +1770,23 @@ class BackendService extends ChangeNotifier {
       rethrow;
     } catch (e) {
       debugPrint('Falha ao entrar na sala: $e');
+      return null;
+    }
+  }
+
+  /// Pede ao servidor a recontagem de `memberCount` (o trigger de entrada
+  /// às vezes perde o evento e as rules recusam propósito/estudo/leitura).
+  /// Devolve a contagem nova, ou null se falhou.
+  Future<int?> syncRoomMemberCount(String code) async {
+    if (!isActive) return null;
+    try {
+      final res = await FirebaseFunctions.instanceFor(region: 'us-central1')
+          .httpsCallable('syncRoomMemberCount')
+          .call<Map<String, dynamic>>({'code': code.trim().toUpperCase()})
+          .timeout(const Duration(seconds: 10));
+      return (res.data['count'] as num?)?.toInt();
+    } catch (e) {
+      debugPrint('Falha ao recontar o grupo: $e');
       return null;
     }
   }

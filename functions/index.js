@@ -188,12 +188,37 @@ async function syncRoomMemberCount(db, code) {
     const agg = await db.collection(`rooms/${code}/members`).count().get();
     const n = agg.data().count;
     const room = await roomRef.get();
-    if (!room.exists || room.get('memberCount') === n) return;
-    await roomRef.set({ memberCount: n }, { merge: true });
+    if (!room.exists) return null;
+    if (room.get('memberCount') !== n) {
+      await roomRef.set({ memberCount: n }, { merge: true });
+    }
+    return n;
   } catch (e) {
     logger.warn('grupo: não contei os membros', { code, error: e.message });
+    return null;
   }
 }
+
+/**
+ * O trigger de entrada às vezes não dispara (evento perdido) e o grupo
+ * fica com `memberCount` velho: as rules recusam propósito, estudo e
+ * leitura. Quem é do grupo pede a recontagem e o app tenta de novo.
+ */
+exports.syncRoomMemberCount = functions.https.onCall(async (data, context) => {
+  if (!context.auth) {
+    throw new functions.https.HttpsError('unauthenticated', 'Entre na sua conta.');
+  }
+  const code = typeof data?.code === 'string' ? data.code.trim().toUpperCase() : '';
+  if (!/^[A-Z0-9]{4,12}$/.test(code)) {
+    throw new functions.https.HttpsError('invalid-argument', 'Código inválido.');
+  }
+  const db = getFirestore();
+  const mine = await db.doc(`rooms/${code}/members/${context.auth.uid}`).get();
+  if (!mine.exists) {
+    throw new functions.https.HttpsError('permission-denied', 'Você não está neste grupo.');
+  }
+  return { count: await syncRoomMemberCount(db, code) };
+});
 
 exports.onRoomMemberDelete = functions.firestore
   .document('rooms/{code}/members/{uid}')
