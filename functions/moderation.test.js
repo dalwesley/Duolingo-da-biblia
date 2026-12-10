@@ -339,3 +339,30 @@ test('mensagem da equipe: título e texto obrigatórios no envio', async () => {
     { code: 'invalid-argument' },
   );
 });
+
+test('mensagem da equipe: token morto sai do perfil, token trocado fica', async () => {
+  const db = fakeDb({
+    ...seed,
+    'users/u1/private/data': { fcmToken: 'dead-1' },
+    'users/u2/private/data': { fcmToken: 'new-2' },
+  });
+  const d = {
+    ...deps(db, fakeAuth()),
+    messaging: {
+      async send() {
+        const e = new Error('NotRegistered');
+        e.code = 'messaging/registration-token-not-registered';
+        throw e;
+      },
+    },
+    // u2 já trocou de token entre a leitura e a resposta do Google.
+    fcmTokenOf: async (_db, uid) => (uid === 'u1' ? 'dead-1' : 'old-2'),
+  };
+  const res = await M.moderate(d, admin, { action: 'message', uids: ['u1', 'u2'], title: 'Olá', body: 'Sua cena te espera.' });
+  assert.equal(res.failed, 2);
+  assert.equal(res.deadTokens, 1);
+  // O fake não aplica FieldValue.delete(): basta não ser mais o token morto.
+  assert.notEqual(db.docs.get('users/u1/private/data').fcmToken, 'dead-1');
+  assert.equal(db.docs.get('users/u2/private/data').fcmToken, 'new-2');
+  assert.equal(db.docs.get('moderation/u1'), undefined);
+});

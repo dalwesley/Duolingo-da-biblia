@@ -780,7 +780,8 @@ function openMessageModal({ uids, segment, filterKey }) {
     sendBtn.textContent = 'Mandando…';
     try {
       const { data } = await moderateUser({ action: 'message', uids, title, body, segment });
-      const failed = data.failed ? ` · ${data.failed} falharam (aparelho antigo ou app removido)` : '';
+      const dead = data.deadTokens ? ` · ${data.deadTokens} aparelho(s) sem app limpo(s)` : '';
+      const failed = data.failed ? ` · ${data.failed} falharam (${Object.entries(data.errors || {}).map(([k, v]) => `${k}: ${v}`).join(', ') || 'erro'})${dead}` : '';
       showToast(`Mensagem enviada a ${data.sent} conta${data.sent === 1 ? '' : 's'}${failed}`, data.failed ? 'info' : 'success');
       close();
     } catch (e) {

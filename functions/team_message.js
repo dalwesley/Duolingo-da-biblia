@@ -11,6 +11,11 @@
  * Fica de fora: conta da equipe, suspensa ou inativa, e quem recebeu outra
  * mensagem nos últimos 7 dias (`moderation/{uid}.lastTeamMessageAt`).
  * `dryRun` só conta. Cada envio vira um doc em `team_messages` (só o admin lê).
+ *
+ * Token que o Google diz que morreu (app removido, dados apagados, token
+ * trocado) é apagado do perfil, se ainda for o mesmo: na próxima contagem a
+ * pessoa entra como "sem aparelho" em vez de "recebe" e depois "falhou".
+ * O app grava um token novo quando a pessoa abre com notificação ligada.
  */
 
 const { FieldValue, Timestamp } = require('firebase-admin/firestore');
@@ -20,6 +25,10 @@ const COOLDOWN_MS = 7 * 24 * 3600 * 1000;
 const TITLE_MAX = 60;
 const BODY_MAX = 180;
 const CHUNK = 20;
+const DEAD_TOKEN = new Set([
+  'messaging/registration-token-not-registered',
+  'messaging/invalid-registration-token',
+]);
 
 class TeamMessageError extends Error {
   constructor(code, message) {
@@ -46,6 +55,18 @@ function millis(v) {
   if (typeof v.toMillis === 'function') return v.toMillis();
   const n = Date.parse(v);
   return Number.isNaN(n) ? 0 : n;
+}
+
+/** Apaga o token morto onde ele ainda estiver (privado e perfil antigo). */
+async function dropDeadToken(db, uid, token) {
+  let n = 0;
+  for (const ref of [db.doc(`users/${uid}/private/data`), db.doc(`users/${uid}`)]) {
+    const snap = await ref.get();
+    if (!snap.exists || snap.data()?.fcmToken !== token) continue;
+    await ref.update({ fcmToken: FieldValue.delete() });
+    n += 1;
+  }
+  return n > 0;
 }
 
 /** Por que a conta fica de fora (ou null se recebe). */
@@ -89,7 +110,9 @@ async function sendTeamMessage(deps, caller, input) {
   }
 
   const now = Date.now();
-  const counts = { total: uids.length, team: 0, moderated: 0, recent: 0, noToken: 0, ready: 0, sent: 0, failed: 0 };
+  const counts = {
+    total: uids.length, team: 0, moderated: 0, recent: 0, noToken: 0, ready: 0, sent: 0, failed: 0, deadTokens: 0,
+  };
   const targets = [];
   for (let i = 0; i < uids.length; i += CHUNK) {
     const chunk = uids.slice(i, i + CHUNK);
@@ -127,6 +150,13 @@ async function sendTeamMessage(deps, caller, input) {
         counts.failed += 1;
         const code = String(e?.code || e?.message || 'erro');
         errors[code] = (errors[code] || 0) + 1;
+        if (DEAD_TOKEN.has(code)) {
+          try {
+            if (await dropDeadToken(db, uid, token)) counts.deadTokens += 1;
+          } catch (err) {
+            logger?.warn?.('mensagem da equipe: token morto não apagado', { uid, error: err?.message });
+          }
+        }
       }
     }));
   }
