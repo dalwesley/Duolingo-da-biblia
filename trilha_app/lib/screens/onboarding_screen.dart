@@ -11,6 +11,7 @@ import '../models/user_intent.dart';
 import '../services/analytics_service.dart';
 import '../services/backend_service.dart';
 import '../services/league_service.dart';
+import '../services/notification_service.dart';
 import '../services/progress_service.dart';
 import '../services/sound_service.dart';
 import '../services/tilt_parallax.dart';
@@ -476,6 +477,19 @@ class _OnboardingScreenState extends State<OnboardingScreen>
           intent: _intent,
         ),
       );
+      // Firmou com hora escolhida → pede a notificação do sistema já aqui.
+      // Quem sai antes da 1ª cena nunca via a folha da celebração e ficava
+      // sem lembrete nem push. Recusou ou não deu para saber: a folha da
+      // 1ª cena pergunta de novo, com o porquê.
+      if (!_skipped && !progress.notificationsPrompted) {
+        final granted = await NotificationService.instance.requestOsPermission(
+          source: 'onboarding',
+        );
+        if (granted == true) {
+          await progress.markNotificationsPrompted(enabled: true);
+          await NotificationService.instance.syncFromProgress(progress);
+        }
+      }
       await progress.setHasSeenOnboarding(true);
       // Firmou → Home abre a 1ª cena sozinha (time-to-value).
       progress.requestOpenFirstScene();
@@ -1422,7 +1436,10 @@ class _FirstMissionHero extends StatelessWidget {
                           textColor: a.text,
                         ),
                         SoftBadge(
-                          text: l10n.onboardingFiveLamps,
+                          text: l10n.onboardingLamps(
+                            ProgressService.normalQuestionCount +
+                                ProgressService.spareLamps,
+                          ),
                           glyph: AppGlyphs.lamp,
                           accent: AppRoles.chrome,
                           textColor: a.text,

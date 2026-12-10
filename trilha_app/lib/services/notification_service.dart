@@ -202,7 +202,8 @@ class NotificationService {
 
   /// Registra push remoto (FCM): permissão, token e escuta.
   /// O envio do aceno é a Cloud Function `onCompanionNudge`.
-  /// [requestPermission] só depois da 1ª celebração (ou toggle em Ajustes).
+  /// [requestPermission] depois de firmar o onboarding, da 1ª celebração
+  /// ou do toggle em Ajustes.
   Future<void> initRemote({bool requestPermission = false}) async {
     try {
       final messaging = FirebaseMessaging.instance;
@@ -236,9 +237,10 @@ class NotificationService {
     }
   }
 
-  /// Pedido explícito (celebração / Ajustes) — local + FCM.
-  /// [source] vai para o evento `notification_permission`.
-  Future<void> requestOsPermission({String source = 'other'}) async {
+  /// Pedido explícito (onboarding / celebração / Ajustes) — local + FCM.
+  /// [source] vai para o evento `notification_permission`. Devolve a resposta
+  /// do sistema (null se já foi pedida nesta sessão ou não deu para saber).
+  Future<bool?> requestOsPermission({String source = 'other'}) async {
     await init();
     final asked = _permissionAsked;
     final granted = await _askPermission();
@@ -255,6 +257,7 @@ class NotificationService {
       );
     }
     await initRemote(requestPermission: true);
+    return granted;
   }
 
   /// Reemite o token atual (login depois do 1º frame).
