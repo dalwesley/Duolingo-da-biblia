@@ -109,6 +109,19 @@ export function bindModalDismiss(modal, onClose) {
   return close;
 }
 
+/**
+ * Texto completo do erro de uma callable (painel é só da equipe: mostra tudo).
+ * `internal` sem mensagem = a função nem respondeu (fora do ar, 5xx, rede).
+ */
+export function callableErrorText(e) {
+  const code = String(e?.code || '').replace(/^functions\//, '');
+  const msg = String(e?.message || e || '');
+  const details = e?.details != null ? ` · ${typeof e.details === 'string' ? e.details : JSON.stringify(e.details)}` : '';
+  const bare = code === 'internal' && (!msg || msg === 'internal' || msg === 'INTERNAL');
+  const hint = bare ? ' · a função não respondeu (fora do ar, reiniciando ou erro de rede). Veja os logs da função.' : '';
+  return `${code ? `[${code}] ` : ''}${msg}${details}${hint}`;
+}
+
 export function escapeHtml(value) {
   return String(value ?? '')
     .replaceAll('&', '&amp;')

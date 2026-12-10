@@ -9,7 +9,7 @@ import { getFunctions, httpsCallable } from 'firebase/functions';
 import { app } from './firebase.js';
 import { COL, formatDate, getDocById, listWhere } from './db.js';
 import { getRole } from './roles.js';
-import { confirmAction, escapeHtml, hideModalElement, setLoading, showModalElement, showToast } from './ui.js';
+import { callableErrorText, confirmAction, escapeHtml, hideModalElement, setLoading, showModalElement, showToast } from './ui.js';
 
 const moderateUser = httpsCallable(getFunctions(app, 'us-central1'), 'moderateUser');
 
@@ -128,7 +128,10 @@ export async function openPersonModal({ uid, name = '', reportId = '', onChanged
       safe(listWhere(COL.userReports, 'targetUid', uid), []),
       safe(listWhere(COL.userReports, 'reporterUid', uid), []),
       isAdmin ? safe(listWhere('moderation_log', 'uid', uid), []) : [],
-      isAdmin ? safe(moderateUser({ uid, action: 'info' }).then((r) => r.data), { error: true }) : null,
+      isAdmin ? moderateUser({ uid, action: 'info' }).then((r) => r.data).catch((e) => {
+        console.warn(e);
+        return { error: callableErrorText(e) };
+      }) : null,
       safe(listWhere(COL.appReports, 'uid', uid), []),
     ]);
     const ms = (x) => x?.toMillis?.() ?? (x ? new Date(x).getTime() : 0);
@@ -222,7 +225,7 @@ export async function openPersonModal({ uid, name = '', reportId = '', onChanged
     const authRows = !isAdmin
       ? ''
       : info.mod?.error
-        ? '<p class="ez-hint">Dados de login indisponíveis (a Function <code>moderateUser</code> já foi publicada?).</p>'
+        ? `<p class="ez-hint">Dados de login indisponíveis: ${escapeHtml(info.mod.error)}</p>`
         : a?.exists === false
           ? '<p class="ez-hint">Conta não existe mais no login (excluída).</p>'
           : `<ul class="db-list">
@@ -419,7 +422,8 @@ export async function openPersonModal({ uid, name = '', reportId = '', onChanged
       await load();
       paint();
     } catch (e) {
-      showToast(e.message || 'Falhou', 'error');
+      console.error(e);
+      showToast(callableErrorText(e), 'error');
     } finally {
       setLoading(false);
     }

@@ -18,7 +18,7 @@ import { getFunctions, httpsCallable } from 'firebase/functions';
 import { app } from './firebase.js';
 import { COL, formatDate, getAppRelease, getDocById, listDocs, listWhere } from './db.js';
 import { getRole } from './roles.js';
-import { bindModalDismiss, confirmAction, escapeHtml, showModalElement, showToast } from './ui.js';
+import { bindModalDismiss, callableErrorText, confirmAction, escapeHtml, showModalElement, showToast } from './ui.js';
 import { openPersonModal, accountTabsHtml } from './person-modal.js';
 
 const moderateUser = httpsCallable(getFunctions(app, 'us-central1'), 'moderateUser');
@@ -754,7 +754,8 @@ function openMessageModal({ uids, segment, filterKey }) {
       sendBtn.disabled = !ready;
     })
     .catch((e) => {
-      reachEl.textContent = `Não deu para contar: ${e.message || e}`;
+      console.error(e);
+      reachEl.textContent = `Não deu para contar: ${callableErrorText(e)}`;
     });
 
   sendBtn.addEventListener('click', async () => {
@@ -783,7 +784,9 @@ function openMessageModal({ uids, segment, filterKey }) {
       showToast(`Mensagem enviada a ${data.sent} conta${data.sent === 1 ? '' : 's'}${failed}`, data.failed ? 'info' : 'success');
       close();
     } catch (e) {
-      showToast(e.message || String(e), 'error');
+      console.error(e);
+      reachEl.textContent = `Falhou ao mandar: ${callableErrorText(e)}`;
+      showToast(callableErrorText(e), 'error');
       sendBtn.disabled = false;
       sendBtn.textContent = `Mandar para ${ready}`;
     }
