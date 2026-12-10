@@ -6998,6 +6998,10 @@ html.theme-dark .card:hover { box-shadow: var(--shadow-sm); border-color: rgba(2
 .us-muted { color: var(--muted); font-size: var(--text-sm); }
 .us-filters { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-bottom: var(--space-3); }
 .us-filters .ez-chip { padding: 0.3rem 0.7rem; }
+.us-bulk { margin: 0 0 var(--space-3); }
+.us-msg-field { display: flex; flex-direction: column; gap: var(--space-1); margin-bottom: var(--space-3); }
+.us-msg-field small { color: var(--text-muted, inherit); opacity: 0.7; font-weight: normal; }
+.us-msg-field input, .us-msg-field textarea { width: 100%; }
 .us-pills { display: inline-flex; flex-wrap: wrap; gap: 0.25rem; }
 .us-timeline { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; max-height: 360px; overflow: auto; }
 .us-timeline li { display: grid; grid-template-columns: 4.6rem 1.4rem minmax(0, 1fr); gap: var(--space-2); align-items: baseline; padding: 0.35rem 0; border-bottom: 1px solid var(--border-light); font-size: var(--text-sm); }

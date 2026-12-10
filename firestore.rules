@@ -1041,6 +1041,11 @@ service cloud.firestore {
       allow read: if isAdmin();
       allow write: if false;
     }
+    // Mensagens da equipe para grupos de contas (functions/team_message.js).
+    match /team_messages/{id} {
+      allow read: if isAdmin();
+      allow write: if false;
+    }
 
     // Denúncias de outros peregrinos (usuários criam; editores revisam).
     match /user_reports/{id} {

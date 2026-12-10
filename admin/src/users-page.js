@@ -18,7 +18,7 @@ import { getFunctions, httpsCallable } from 'firebase/functions';
 import { app } from './firebase.js';
 import { COL, formatDate, getAppRelease, getDocById, listDocs, listWhere } from './db.js';
 import { getRole } from './roles.js';
-import { bindModalDismiss, escapeHtml, showModalElement, showToast } from './ui.js';
+import { bindModalDismiss, confirmAction, escapeHtml, showModalElement, showToast } from './ui.js';
 import { openPersonModal, accountTabsHtml } from './person-modal.js';
 
 const moderateUser = httpsCallable(getFunctions(app, 'us-central1'), 'moderateUser');
@@ -673,6 +673,123 @@ function giftCard(g) {
     </section>`;
 }
 
+/** Texto inicial da mensagem por filtro (o admin edita antes de mandar). */
+const MESSAGE_PRESET = {
+  first: {
+    title: 'Sua próxima cena te espera',
+    body: 'Leva uns 3 minutos. Volte para o caminho e veja o que vem depois.',
+  },
+  gone: {
+    title: 'O caminho continua aqui',
+    body: 'Sua sequência pode recomeçar hoje. Uma cena basta.',
+  },
+};
+const MESSAGE_TITLE_MAX = 60;
+const MESSAGE_BODY_MAX = 180;
+
+/**
+ * Push da equipe para as contas visíveis na lista (`moderateUser` action
+ * `message`). Primeiro conta quem recebe (dryRun), depois manda.
+ */
+function openMessageModal({ uids, segment, filterKey }) {
+  const modal = document.getElementById('modal');
+  if (!modal || !uids.length) return;
+  const preset = MESSAGE_PRESET[filterKey] || { title: '', body: '' };
+  modal.innerHTML = `
+    <div class="modal-backdrop qs-backdrop">
+      <div class="modal-card card qs-modal us-modal" role="dialog" aria-modal="true">
+        <header class="qs-head">
+          <div>
+            <p class="simple-kicker">Mensagem da equipe</p>
+            <h2>${uids.length} conta${uids.length === 1 ? '' : 's'} · ${escapeHtml(segment)}</h2>
+          </div>
+          <button type="button" class="modal-close" aria-label="Fechar">×</button>
+        </header>
+        <p class="ez-hint">Chega como notificação no celular. O toque abre o início do app. Fica de fora: equipe, conta suspensa ou inativa, quem já recebeu mensagem nos últimos 7 dias e quem não tem aparelho registrado.</p>
+        <label class="us-msg-field">Título <small data-count="title"></small>
+          <input data-msg="title" maxlength="${MESSAGE_TITLE_MAX}" value="${escapeHtml(preset.title)}" autocomplete="off" />
+        </label>
+        <label class="us-msg-field">Texto <small data-count="body"></small>
+          <textarea data-msg="body" rows="3" maxlength="${MESSAGE_BODY_MAX}">${escapeHtml(preset.body)}</textarea>
+        </label>
+        <p class="ez-hint" data-msg-reach>Contando quem recebe…</p>
+        <div class="us-actions">
+          <button type="button" class="btn btn-primary" data-msg-send disabled>Mandar</button>
+          <button type="button" class="btn btn-ghost" data-msg-cancel>Cancelar</button>
+        </div>
+      </div>
+    </div>`;
+  showModalElement(modal);
+  const close = bindModalDismiss(modal);
+  modal.querySelector('[data-msg-cancel]')?.addEventListener('click', close);
+
+  const field = (k) => modal.querySelector(`[data-msg="${k}"]`);
+  const sendBtn = modal.querySelector('[data-msg-send]');
+  const reachEl = modal.querySelector('[data-msg-reach]');
+  let ready = 0;
+  const paintCount = () => {
+    for (const [k, max] of [['title', MESSAGE_TITLE_MAX], ['body', MESSAGE_BODY_MAX]]) {
+      modal.querySelector(`[data-count="${k}"]`).textContent = `${field(k).value.trim().length}/${max}`;
+    }
+  };
+  field('title').addEventListener('input', paintCount);
+  field('body').addEventListener('input', paintCount);
+  paintCount();
+
+  const reachText = (d) => {
+    const out = [
+      d.team ? `${d.team} da equipe` : '',
+      d.moderated ? `${d.moderated} suspensa(s)/inativa(s)` : '',
+      d.recent ? `${d.recent} já recebeu(ram) nos últimos 7 dias` : '',
+      d.noToken ? `${d.noToken} sem aparelho registrado` : '',
+    ].filter(Boolean).join(' · ');
+    return `<strong>${d.ready}</strong> de ${d.total} recebem${out ? ` · fora: ${out}` : ''}`;
+  };
+
+  moderateUser({ action: 'message', uids, dryRun: true })
+    .then(({ data }) => {
+      ready = data.ready || 0;
+      reachEl.innerHTML = reachText(data);
+      sendBtn.textContent = `Mandar para ${ready}`;
+      sendBtn.disabled = !ready;
+    })
+    .catch((e) => {
+      reachEl.textContent = `Não deu para contar: ${e.message || e}`;
+    });
+
+  sendBtn.addEventListener('click', async () => {
+    const title = field('title').value.trim();
+    const body = field('body').value.trim();
+    if (title.length < 3) {
+      showToast('Escreva o título', 'error');
+      field('title').focus();
+      return;
+    }
+    if (body.length < 5) {
+      showToast('Escreva o texto', 'error');
+      field('body').focus();
+      return;
+    }
+    const ok = await confirmAction(`Mandar “${title}” para ${ready} conta${ready === 1 ? '' : 's'}?`, {
+      confirmLabel: 'Mandar',
+      danger: false,
+    });
+    if (!ok) return;
+    sendBtn.disabled = true;
+    sendBtn.textContent = 'Mandando…';
+    try {
+      const { data } = await moderateUser({ action: 'message', uids, title, body, segment });
+      const failed = data.failed ? ` · ${data.failed} falharam (aparelho antigo ou app removido)` : '';
+      showToast(`Mensagem enviada a ${data.sent} conta${data.sent === 1 ? '' : 's'}${failed}`, data.failed ? 'info' : 'success');
+      close();
+    } catch (e) {
+      showToast(e.message || String(e), 'error');
+      sendBtn.disabled = false;
+      sendBtn.textContent = `Mandar para ${ready}`;
+    }
+  });
+}
+
 function usersTable(users, sort, latestBuild, filter) {
   if (!users.length) return '<p class="ez-hint">Nenhuma conta em <code>users</code>.</p>';
   const tagged = users.map((u) => ({ u, tags: rowTags(u, latestBuild) }));
@@ -681,6 +798,9 @@ function usersTable(users, sort, latestBuild, filter) {
     <div class="us-filters" role="group" aria-label="Filtros rápidos">
       ${FILTERS.map((f) => `<button type="button" class="ez-chip${filter === f.key ? ' active' : ''}" data-filter-key="${f.key}"${f.title ? ` title="${escapeHtml(f.title)}"` : ''}>${escapeHtml(f.label)} <small>${count(f.key)}</small></button>`).join('')}
     </div>
+    <p class="us-bulk" id="us-bulk" hidden>
+      <button type="button" class="btn btn-secondary btn-sm" data-msg-open>Mandar mensagem</button>
+    </p>
     <p class="db-lead"><span id="us-count">${users.length}</span> contas · clique no cabeçalho para ordenar${latestBuild ? ` · loja no build ${latestBuild}` : ''}</p>
     <div class="table-wrap">
       <table class="data-table" id="us-table">
@@ -815,6 +935,27 @@ export async function renderUsersPage(root) {
     });
     const countEl = listEl.querySelector('#us-count');
     if (countEl) countEl.textContent = shown === allUsers.length ? String(shown) : `${shown} de ${allUsers.length}`;
+    // Mensagem só para um recorte (filtro ou busca), nunca para a base toda.
+    const bulk = listEl.querySelector('#us-bulk');
+    if (bulk) {
+      const narrowed = shown > 0 && shown < allUsers.length && (filter !== 'all' || Boolean(q));
+      bulk.hidden = !narrowed;
+      const btn = bulk.querySelector('[data-msg-open]');
+      if (btn) btn.textContent = `Mandar mensagem para ${shown} conta${shown === 1 ? '' : 's'}`;
+    }
+  }
+
+  function visibleUids() {
+    return [...listEl.querySelectorAll('#us-table tbody tr')]
+      .filter((tr) => !tr.hidden)
+      .map((tr) => tr.dataset.abrir)
+      .filter(Boolean);
+  }
+
+  function segmentLabel() {
+    const q = (input?.value || '').trim();
+    const f = FILTERS.find((x) => x.key === filter);
+    return [filter !== 'all' ? f?.label : '', q ? `busca “${q}”` : ''].filter(Boolean).join(' · ') || 'lista';
   }
 
   function openFicha(uid, name = '') {
@@ -856,6 +997,14 @@ export async function renderUsersPage(root) {
       : '<p class="ez-hint">E-mails do login não carregaram. A lista mostra só o que ainda está no perfil público.</p>';
     listEl.innerHTML = note + usersTable(sorted, sort, latestBuild, filter);
     wireRowActions(listEl);
+    listEl.querySelector('[data-msg-open]')?.addEventListener('click', () => {
+      const uids = visibleUids();
+      if (uids.length > 500) {
+        showToast('No máximo 500 contas por mensagem. Filtre mais.', 'error');
+        return;
+      }
+      openMessageModal({ uids, segment: segmentLabel(), filterKey: filter });
+    });
     listEl.querySelectorAll('[data-filter-key]').forEach((btn) => {
       btn.addEventListener('click', () => {
         filter = btn.dataset.filterKey;

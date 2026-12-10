@@ -292,3 +292,50 @@ test('nome travado: app que regrava o nome antigo leva o neutro de volta', async
   assert.equal(await M.enforceNameLock(deps2, 'abcd123', { userName: 'Ofensivo' }, { userName: 'Ofensivo' }), false);
   assert.equal(await M.enforceNameLock(deps2, 'zzz', { userName: 'a' }, { userName: 'b' }), false);
 });
+
+test('mensagem da equipe: só admin, pula equipe, suspensos, recentes e sem token', async () => {
+  const recent = { toMillis: () => Date.now() - 2 * 24 * 3600 * 1000 };
+  const old = { toMillis: () => Date.now() - 10 * 24 * 3600 * 1000 };
+  const db = fakeDb({
+    ...seed,
+    'moderation/u2': { state: 'banned' },
+    'moderation/u3': { lastTeamMessageAt: recent },
+    'moderation/u4': { lastTeamMessageAt: old },
+  });
+  const sent = [];
+  const d = {
+    ...deps(db, fakeAuth()),
+    messaging: { async send(m) { sent.push(m); } },
+    fcmTokenOf: async (_db, uid) => (uid === 'u5' ? null : `tok-${uid}`),
+  };
+  const input = { action: 'message', uids: ['u1', 'u2', 'u3', 'u4', 'u5', 'ed', 'u1'], title: 'Sua cena', body: 'A próxima cena te espera.', segment: 'Parou na 1ª cena' };
+
+  await assert.rejects(M.moderate(d, { uid: 'ed' }, input), { code: 'permission-denied' });
+
+  const dry = await M.moderate(d, admin, { ...input, dryRun: true });
+  assert.equal(dry.total, 6);
+  assert.equal(dry.ready, 2);
+  assert.deepEqual([dry.team, dry.moderated, dry.recent, dry.noToken], [1, 1, 1, 1]);
+  assert.equal(sent.length, 0);
+
+  const res = await M.moderate(d, admin, input);
+  assert.equal(res.sent, 2);
+  assert.deepEqual(sent.map((m) => m.token).sort(), ['tok-u1', 'tok-u4']);
+  assert.equal(sent[0].data.type, 'team_message');
+  assert.ok(db.docs.get('moderation/u1').lastTeamMessageAt);
+  const logged = db.added.find((a) => a.path === 'team_messages');
+  assert.deepEqual(logged.data.uids.sort(), ['u1', 'u4']);
+  assert.equal(db.added.some((a) => a.path.endsWith('/notices')), false);
+});
+
+test('mensagem da equipe: título e texto obrigatórios no envio', async () => {
+  const db = fakeDb(seed);
+  await assert.rejects(
+    M.moderate(deps(db, fakeAuth()), admin, { action: 'message', uids: ['u1'], title: '', body: 'oi oi oi' }),
+    { code: 'invalid-argument' },
+  );
+  await assert.rejects(
+    M.moderate(deps(db, fakeAuth()), admin, { action: 'message', uids: [], title: 'Olá', body: 'oi oi oi', dryRun: true }),
+    { code: 'invalid-argument' },
+  );
+});

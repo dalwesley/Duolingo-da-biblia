@@ -14,6 +14,7 @@
  *   emails       e-mail do Auth de uma lista de uids (a lista do Suporte;
  *                o perfil público não guarda mais e-mail)
  *   ops / advent / timeline   leituras do painel (admin_insights.js)
+ *   message      push da equipe para uma lista de contas (team_message.js)
  *   warn         aviso por push (fica no histórico mesmo sem push)
  *   rename       nome neutro no perfil, placares, grupos e companhias
  *   removePhoto  tira a foto do perfil, dos placares e do Auth
@@ -28,6 +29,7 @@
 const { FieldValue, Timestamp } = require('firebase-admin/firestore');
 const { rankingRefs } = require('./account');
 const insights = require('./admin_insights');
+const teamMessage = require('./team_message');
 
 const ACTIONS = new Set(['info', 'warn', 'rename', 'removePhoto', 'suspend', 'ban', 'reactivate']);
 const SUSPEND_DAYS = new Set([1, 3, 7, 15, 30]);
@@ -203,6 +205,14 @@ async function moderate(deps, caller, input) {
   }
   if (action === 'roomPlusOn' || action === 'roomPlusOff') {
     return setRoomPlus(deps, caller, input, action === 'roomPlusOn');
+  }
+  if (action === 'message') {
+    try {
+      return await teamMessage.sendTeamMessage(deps, caller, input);
+    } catch (e) {
+      if (e instanceof teamMessage.TeamMessageError) throw new ModerationError(e.code, e.message);
+      throw e;
+    }
   }
   if (action === 'timeline') {
     const who = String(input?.uid || '').trim();
