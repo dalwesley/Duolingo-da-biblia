@@ -123,7 +123,7 @@ export async function openPersonModal({ uid, name = '', reportId = '', onChanged
       console.warn(e);
       return fallback;
     });
-    const [user, against, by, log, mod, appReports] = await Promise.all([
+    const [user, against, by, log, mod, appReports, teamMessages] = await Promise.all([
       safe(getDocById(COL.users, uid), null),
       safe(listWhere(COL.userReports, 'targetUid', uid), []),
       safe(listWhere(COL.userReports, 'reporterUid', uid), []),
@@ -133,12 +133,16 @@ export async function openPersonModal({ uid, name = '', reportId = '', onChanged
         return { error: callableErrorText(e) };
       }) : null,
       safe(listWhere(COL.appReports, 'uid', uid), []),
+      isAdmin ? moderateUser({ uid, action: 'teamMessages' }).then((r) => r.data?.messages || []).catch((e) => {
+        console.warn(e);
+        return { error: callableErrorText(e) };
+      }) : [],
     ]);
     const ms = (x) => x?.toMillis?.() ?? (x ? new Date(x).getTime() : 0);
     log.sort((a, b) => ms(b.at) - ms(a.at));
     against.sort((a, b) => ms(b.createdAt) - ms(a.createdAt));
     appReports.sort((a, b) => ms(b.createdAt) - ms(a.createdAt));
-    info = { user, against, by, log, mod, appReports };
+    info = { user, against, by, log, mod, appReports, teamMessages };
   }
 
   function platformOf() {
@@ -289,6 +293,25 @@ export async function openPersonModal({ uid, name = '', reportId = '', onChanged
       </section>`;
   }
 
+  /** Pushes da equipe (Suporte → Mandar mensagem) que esta conta recebeu. */
+  function teamMessagesHtml() {
+    if (!isAdmin) return '';
+    const tm = info.teamMessages;
+    let body;
+    if (tm?.error) body = `<p class="ez-hint">Não deu para ler: ${escapeHtml(tm.error)}</p>`;
+    else if (!tm?.length) body = '<p class="ez-hint">Nenhuma mensagem enviada a esta conta.</p>';
+    else {
+      body = `<ul class="db-list">${tm.map((m) => `
+        <li><span><strong>${escapeHtml(m.title)}</strong>${m.segment ? ` · ${escapeHtml(m.segment)}` : ''}<br><small>“${escapeHtml(m.body)}”${m.status === 'failed' ? ' · push não chegou (aparelho sem o app)' : ''}</small></span>
+        <strong>${escapeHtml(formatDate(new Date(m.at), { time: true }))}<br><small>${m.status === 'failed' ? 'falhou' : 'entregue'}${m.by ? ` · ${escapeHtml(m.by)}` : ''}</small></strong></li>`).join('')}</ul>`;
+    }
+    return `
+      <section class="qs-block">
+        <p class="qs-block-title">Mensagens da equipe</p>
+        ${body}
+      </section>`;
+  }
+
   /** Denúncia que motivou a ação: a da abertura (se for contra esta pessoa) ou a aberta mais recente. */
   function sourceReport() {
     const mine = info.against.find((r) => r.id === reportId);
@@ -358,6 +381,7 @@ export async function openPersonModal({ uid, name = '', reportId = '', onChanged
               ${accountHtml()}
               ${reportsHtml()}
               ${historyHtml()}
+              ${teamMessagesHtml()}
             </div>
             ${actionsHtml()}
           </div>

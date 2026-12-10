@@ -15,6 +15,7 @@
  *                o perfil público não guarda mais e-mail)
  *   ops / advent / timeline   leituras do painel (admin_insights.js)
  *   message      push da equipe para uma lista de contas (team_message.js)
+ *   teamMessages mensagens da equipe que uma conta recebeu
  *   warn         aviso por push (fica no histórico mesmo sem push)
  *   rename       nome neutro no perfil, placares, grupos e companhias
  *   removePhoto  tira a foto do perfil, dos placares e do Auth
@@ -213,6 +214,11 @@ async function moderate(deps, caller, input) {
       if (e instanceof teamMessage.TeamMessageError) throw new ModerationError(e.code, e.message);
       throw e;
     }
+  }
+  if (action === 'teamMessages') {
+    const who = String(input?.uid || '').trim();
+    if (!who || who.length > 128) throw new ModerationError('invalid-argument', 'uid inválido.');
+    return { messages: await teamMessage.messagesFor(db, who) };
   }
   if (action === 'timeline') {
     const who = String(input?.uid || '').trim();

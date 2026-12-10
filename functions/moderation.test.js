@@ -366,3 +366,24 @@ test('mensagem da equipe: token morto sai do perfil, token trocado fica', async 
   assert.equal(db.docs.get('users/u2/private/data').fcmToken, 'new-2');
   assert.equal(db.docs.get('moderation/u1'), undefined);
 });
+
+test('mensagens da equipe de uma conta: entregues e falhas, mais novas primeiro', async () => {
+  const db = fakeDb(seed);
+  const msg = (id, at, extra) => ({ id, data: () => ({ title: `T${id}`, body: 'b', at: { toMillis: () => at }, ...extra }) });
+  db.collection = ((orig) => (path) => {
+    if (path !== 'team_messages') return orig(path);
+    return {
+      where: (field, _op, uid) => ({
+        limit: () => ({
+          async get() {
+            const all = [msg('a', 1, { uids: ['u1'] }), msg('b', 3, { failedUids: ['u1'] }), msg('c', 2, { uids: ['u2'] })];
+            return { docs: all.filter((d) => (d.data()[field] || []).includes(uid)) };
+          },
+        }),
+      }),
+    };
+  })(db.collection);
+  const res = await M.moderate(deps(db, fakeAuth()), admin, { action: 'teamMessages', uid: 'u1' });
+  assert.deepEqual(res.messages.map((m) => [m.id, m.status]), [['b', 'failed'], ['a', 'sent']]);
+  await assert.rejects(M.moderate(deps(db, fakeAuth()), { uid: 'ed' }, { action: 'teamMessages', uid: 'u1' }), { code: 'permission-denied' });
+});

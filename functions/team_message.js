@@ -131,6 +131,7 @@ async function sendTeamMessage(deps, caller, input) {
   if (dryRun) return counts;
 
   const sentUids = [];
+  const failedUids = [];
   const errors = {};
   for (let i = 0; i < targets.length; i += CHUNK) {
     const chunk = targets.slice(i, i + CHUNK);
@@ -148,6 +149,7 @@ async function sendTeamMessage(deps, caller, input) {
         );
       } catch (e) {
         counts.failed += 1;
+        failedUids.push(uid);
         const code = String(e?.code || e?.message || 'erro');
         errors[code] = (errors[code] || 0) + 1;
         if (DEAD_TOKEN.has(code)) {
@@ -172,9 +174,37 @@ async function sendTeamMessage(deps, caller, input) {
     counts,
     errors,
     uids: sentUids,
+    failedUids,
   });
   logger?.info?.('mensagem da equipe', { segment, ...counts });
   return { ...counts, errors };
 }
 
-module.exports = { sendTeamMessage, TeamMessageError, MAX_UIDS, TITLE_MAX, BODY_MAX };
+/**
+ * Mensagens da equipe que uma conta recebeu (ou em que o push falhou), mais
+ * novas primeiro. Lida pelo servidor: `team_messages` não abre para o cliente.
+ */
+async function messagesFor(db, uid) {
+  const [sent, failed] = await Promise.all([
+    db.collection('team_messages').where('uids', 'array-contains', uid).limit(50).get(),
+    db.collection('team_messages').where('failedUids', 'array-contains', uid).limit(50).get(),
+  ]);
+  const row = (d, status) => {
+    const m = d.data() || {};
+    return {
+      id: d.id,
+      status,
+      title: m.title || '',
+      body: m.body || '',
+      segment: m.segment || '',
+      at: millis(m.at),
+      by: m.byEmail || m.by || '',
+    };
+  };
+  return [
+    ...sent.docs.map((d) => row(d, 'sent')),
+    ...failed.docs.map((d) => row(d, 'failed')),
+  ].sort((a, b) => b.at - a.at);
+}
+
+module.exports = { messagesFor, sendTeamMessage, TeamMessageError, MAX_UIDS, TITLE_MAX, BODY_MAX };
