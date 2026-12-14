@@ -209,11 +209,11 @@
         },
         {
           "id": "b",
-          "text": "Acaz"
+          "text": "lavadeiro"
         },
         {
           "id": "c",
-          "text": "lavadeiro"
+          "text": "Acaz"
         }
       ],
       "correctOptionId": "a",
@@ -221,8 +221,8 @@
       "evidenceSpan": "teu filho, que se chama Um-Resto-Volverá",
       "feedbackCorrect": "O nome do filho é Um-Resto-Volverá.",
       "feedbackWrong": {
-        "b": "Acaz é quem eles encontram.",
-        "c": "Lavadeiro marca o lugar do encontro."
+        "b": "Lavadeiro marca o lugar do encontro.",
+        "c": "Acaz é quem eles encontram."
       },
       "hint": "Veja o nome do filho.",
       "learningObjective": "Identificar o sinal no nome do filho.",
@@ -245,29 +245,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Isso certamente prevalecerá"
-        },
-        {
-          "id": "b",
           "text": "Isso depende só de Acaz"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Isso não subsistirá nem ocorrerá"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Isso já aconteceu"
+        },
+        {
+          "id": "d",
+          "text": "Isso certamente prevalecerá"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Isso não subsistirá nem tampouco ocorrerá",
       "feedbackCorrect": "A palavra do Senhor anula o plano.",
       "feedbackWrong": {
-        "a": "O texto nega a subsistência do plano.",
-        "b": "A palavra é do Senhor Deus.",
-        "d": "Ele diz que não ocorrerá."
+        "a": "A palavra é do Senhor Deus.",
+        "c": "Ele diz que não ocorrerá.",
+        "d": "O texto nega a subsistência do plano."
       },
       "hint": "Leia a declaração divina.",
       "learningObjective": "Notar a sentença sobre o plano.",
@@ -339,22 +339,22 @@
         },
         {
           "id": "b",
-          "text": "permanecereis"
+          "text": "pelejareis"
         },
         {
           "id": "c",
-          "text": "pelejareis"
+          "text": "permanecereis"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "se vós não crerdes, certamente não permanecereis",
       "feedbackCorrect": "Sem fé, não há permanência.",
       "feedbackWrong": {
         "a": "O texto fala de permanecer firmes.",
-        "c": "O verbo do aviso é permanecer, não pelejareis."
+        "b": "O verbo do aviso é permanecer, não pelejareis."
       },
-      "hint": "Veja o fim do versículo.",
+      "hint": "Sem fé, Judá não ficaria de pé diante da ameaça.",
       "learningObjective": "Lembrar a consequência de não crer.",
       "evidence": [
         "Isaías 7:9"
@@ -383,24 +383,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Plano inimigo vence"
+          "text": "Fé para permanecer"
         },
         {
           "id": "b",
-          "text": "Medo garante vitória"
+          "text": "Plano inimigo vence"
         },
         {
           "id": "c",
-          "text": "Fé para permanecer"
+          "text": "Medo garante vitória"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "se vós não crerdes, certamente não permanecereis",
       "feedbackCorrect": "Crer e permanecer estão ligados.",
       "feedbackWrong": {
-        "a": "O Senhor diz que o plano não ocorrerá.",
-        "b": "O medo agitou o coração; a fé firmá."
+        "b": "O Senhor diz que o plano não ocorrerá.",
+        "c": "O medo agitou o coração; a fé firmá."
       },
       "hint": "Ligue crer e permanecer.",
       "learningObjective": "Ligar fé e firmeza no contexto.",
@@ -458,26 +458,26 @@
       "options": [
         {
           "id": "a",
-          "text": "pelejarem"
-        },
-        {
-          "id": "b",
           "text": "Jerusalém"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "porém"
+        },
+        {
+          "id": "c",
+          "text": "pelejarem"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "porém não prevaleceram contra ela",
       "feedbackCorrect": "\"Porém\" vira a ameaça em fracasso.",
       "feedbackWrong": {
-        "a": "Pelejarem é a intenção; o contraste é porém.",
-        "b": "Jerusalém é o alvo, não o marcador."
+        "a": "Jerusalém é o alvo, não o marcador.",
+        "c": "Pelejarem é a intenção; o contraste é porém."
       },
-      "hint": "É a palavra antes de \"não prevaleceram\".",
+      "hint": "Vira a frase: os reis subiram, mas não venceram Jerusalém.",
       "learningObjective": "Tocar o marcador de contraste.",
       "evidence": [
         "Isaías 7:1"
@@ -498,7 +498,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Aquieta-te: o plano inimigo não ocorrerá"
+          "text": "Ignore a palavra e fuja"
         },
         {
           "id": "b",
@@ -506,21 +506,21 @@
         },
         {
           "id": "c",
-          "text": "Ignore a palavra e fuja"
+          "text": "Tema mais, porque o plano vencerá"
         },
         {
           "id": "d",
-          "text": "Tema mais, porque o plano vencerá"
+          "text": "Aquieta-te: o plano inimigo não ocorrerá"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Acautela-te e aquieta-te; não temas",
       "feedbackCorrect": "A ordem de aquietar-se casa com a sentença do v.7.",
       "feedbackWrong": {
+        "a": "Isaías é enviado com palavra.",
         "b": "São tocos fumegantes.",
-        "c": "Isaías é enviado com palavra.",
-        "d": "O Senhor manda não temer."
+        "c": "O Senhor manda não temer."
       },
       "hint": "Una a ordem do v.4 à sentença do v.7.",
       "learningObjective": "Relacionar aquietar-se e a palavra divina.",
@@ -588,7 +588,7 @@
       "options": [
         {
           "id": "a",
-          "text": "subsistirá"
+          "text": "começará"
         },
         {
           "id": "b",
@@ -596,16 +596,16 @@
         },
         {
           "id": "c",
-          "text": "começará"
+          "text": "subsistirá"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Isso não subsistirá nem tampouco ocorrerá",
       "feedbackCorrect": "\"Subsistirá\" carrega a anulação do plano.",
       "feedbackWrong": {
-        "b": "O texto não diz cessará; diz não subsistirá.",
-        "c": "O plano não começa a valer: não ocorrerá."
+        "a": "O plano não começa a valer: não ocorrerá.",
+        "b": "O texto não diz cessará; diz não subsistirá."
       },
       "hint": "É o verbo negado junto com ocorrerá.",
       "learningObjective": "Lembrar o verbo da sentença divina.",
@@ -636,24 +636,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Só armas salvam"
-        },
-        {
-          "id": "b",
           "text": "Fé dispensável"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Crede e sereis firmes"
+        },
+        {
+          "id": "c",
+          "text": "Só armas salvam"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "se vós não crerdes, certamente não permanecereis",
       "feedbackCorrect": "Os dois textos ligam crer e firmeza.",
       "feedbackWrong": {
-        "a": "A ênfase é crer no Senhor.",
-        "b": "Nos dois, a fé é condição."
+        "a": "Nos dois, a fé é condição.",
+        "c": "A ênfase é crer no Senhor."
       },
       "hint": "Compare crer e permanecer.",
       "learningObjective": "Ligar fé e firmeza nos dois textos.",
@@ -712,23 +712,23 @@
       "options": [
         {
           "id": "a",
-          "text": "tições fumegantes"
+          "text": "Acautela-te"
         },
         {
           "id": "b",
-          "text": "Acautela-te"
+          "text": "tições fumegantes"
         },
         {
           "id": "c",
           "text": "teu coração"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "dois tocos de tições fumegantes",
       "feedbackCorrect": "Tições fumegantes: ainda fumegam, mas já são tocos.",
       "feedbackWrong": {
-        "b": "Acautela-te é a ordem; a imagem é tições.",
+        "a": "Acautela-te é a ordem; a imagem é tições.",
         "c": "O coração é de Acaz; a imagem dos inimigos é tições."
       },
       "hint": "Procure a imagem dos inimigos.",
@@ -752,29 +752,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O plano inimigo cai; a firmeza exige fé"
-        },
-        {
-          "id": "b",
           "text": "O medo de Acaz é a solução"
         },
         {
+          "id": "b",
+          "text": "O plano inimigo cai; a firmeza exige fé"
+        },
+        {
           "id": "c",
-          "text": "Permanecer não depende de crer"
+          "text": "O Senhor confirma o plano de Rezim"
         },
         {
           "id": "d",
-          "text": "O Senhor confirma o plano de Rezim"
+          "text": "Permanecer não depende de crer"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "se vós não crerdes, certamente não permanecereis",
       "feedbackCorrect": "Não ocorrerá o plano; sem fé não há firmeza.",
       "feedbackWrong": {
-        "b": "O Senhor manda aquietar-se e não temer.",
-        "c": "O v.9 liga crer e permanecer.",
-        "d": "Ele diz que não ocorrerá."
+        "a": "O Senhor manda aquietar-se e não temer.",
+        "c": "Ele diz que não ocorrerá.",
+        "d": "O v.9 liga crer e permanecer."
       },
       "hint": "Una o v.7 ao v.9.",
       "learningObjective": "Escolher a leitura do arco da cena.",
@@ -844,24 +844,24 @@
       "options": [
         {
           "id": "a",
-          "text": "aquieta-te"
-        },
-        {
-          "id": "b",
           "text": "agita-te"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "esconde-te"
+        },
+        {
+          "id": "c",
+          "text": "aquieta-te"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Acautela-te e aquieta-te; não temas",
       "feedbackCorrect": "Aquietar-se é o verbo da confiança pedida.",
       "feedbackWrong": {
-        "b": "O povo já se agitava; a ordem é aquietar-se.",
-        "c": "O termo do texto é aquieta-te."
+        "a": "O povo já se agitava; a ordem é aquietar-se.",
+        "b": "O termo do texto é aquieta-te."
       },
       "hint": "É o verbo ao lado de Acautela-te.",
       "learningObjective": "Lembrar o termo da ordem divina.",
@@ -896,11 +896,11 @@
         },
         {
           "id": "b",
-          "text": "Confiar nos tições"
+          "text": "Agitar-se com o vento"
         },
         {
           "id": "c",
-          "text": "Agitar-se com o vento"
+          "text": "Confiar nos tições"
         }
       ],
       "correctOptionId": "a",
@@ -908,8 +908,8 @@
       "evidenceSpan": "Acautela-te e aquieta-te; não temas",
       "feedbackCorrect": "Os dois textos pedem quietude diante de Deus.",
       "feedbackWrong": {
-        "b": "Os tições são a ameaça diminuída.",
-        "c": "Agitar-se é o problema de Isaías 7:2."
+        "b": "Agitar-se é o problema de Isaías 7:2.",
+        "c": "Os tições são a ameaça diminuída."
       },
       "hint": "Compare a quietude pedida.",
       "learningObjective": "Ligar aquietar-se em Isaías e nos Salmos.",

@@ -1,709 +1,695 @@
 {
-  "study": {
-    "passageRef": "Deuteronômio 21:18–23",
-    "passages": [
-      {
-        "ref": "Deuteronômio 21:18–23"
-      }
-    ],
-    "context": "Cena de Filho rebelde e madeira: o Senhor instrui Israel sobre culto, pureza e vida santa.",
-    "keyword": "Senhor",
-    "keywordGloss": "Nome ou título central neste trecho.",
-    "focusQuestion": "O que esta cena pede de você diante de Deus?",
-    "reflectionPrompts": [
-      "Filho rebelde e madeira",
-      "Fidelidade",
-      "Decisão"
-    ],
-    "facts": [
-      {
-        "text": "Quando alguém tiver um filho contumaz e rebelde.",
-        "evidenceRef": "Deuteronômio 21:18",
-        "evidenceSpan": "Quando alguém tiver um filho contumaz e rebelde"
-      },
-      {
-        "text": "Então.",
-        "evidenceRef": "Deuteronômio 21:19",
-        "evidenceSpan": "Então"
-      },
-      {
-        "text": "E.",
-        "evidenceRef": "Deuteronômio 21:20",
-        "evidenceSpan": "E"
-      },
-      {
-        "text": "Então.",
-        "evidenceRef": "Deuteronômio 21:21",
-        "evidenceSpan": "Então"
-      },
-      {
-        "text": "Se alguém cometer um pecado passível de pena.",
-        "evidenceRef": "Deuteronômio 21:22",
-        "evidenceSpan": "Se alguém cometer um pecado passível de pena"
-      },
-      {
-        "text": "O seu corpo não permanecerá no madeiro durante.",
-        "evidenceRef": "Deuteronômio 21:23",
-        "evidenceSpan": "O seu corpo não permanecerá no madeiro durante"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "Senhor",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "Deus",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "terra",
-        "gloss": "Nome ou título central neste trecho."
-      }
-    ],
-    "structure": [
-      {
-        "label": "Quando alguém tiver um filho contumaz",
-        "evidenceRef": "Deuteronômio 21:18"
-      },
-      {
-        "label": "Então seu pai e sua mãe",
-        "evidenceRef": "Deuteronômio 21:19"
-      },
-      {
-        "label": "E dirão aos anciãos da cidade",
-        "evidenceRef": "Deuteronômio 21:20"
-      },
-      {
-        "label": "Então todos os homens da sua",
-        "evidenceRef": "Deuteronômio 21:21"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"Quando\".",
-        "marker": "Quando",
-        "evidenceRef": "Deuteronômio 21:18"
-      },
-      {
-        "kind": "resultado",
-        "text": "O texto liga as partes com \"Então\".",
-        "marker": "Então",
-        "evidenceRef": "Deuteronômio 21:19"
-      },
-      {
-        "kind": "resultado",
-        "text": "O texto liga as partes com \"Então\".",
-        "marker": "Então",
-        "evidenceRef": "Deuteronômio 21:21"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "Mateus 4:4",
-        "bridge": "Nem só de pão"
-      },
-      {
-        "ref": "Hebreus 12:29",
-        "bridge": "Deus é fogo consumidor"
-      },
-      {
-        "ref": "Números 14:22–23",
-        "bridge": "Não entrarão na terra"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O culto é só formalidade; o Senhor não se importa com o detalhe.",
-        "why": "O texto detalha oferta, sangue e altar com precisão."
-      },
-      {
-        "text": "Qualquer animal ou gesto serve, mesmo contra a regra do texto.",
-        "why": "Há exigências claras: sem defeito, lugar e rito definidos."
-      },
-      {
-        "text": "Santidade é só sentimento, sem distinção prática.",
-        "why": "O texto exige distinguir limpo e imundo, santo e profano."
-      }
-    ],
-    "centralInsight": "A rebelião grave se trata em público, e a terra não se contamina com o corpo.",
-    "anchorQuestion": "O que Deuteronômio 21:18 destaca neste trecho?"
+ "study": {
+  "passageRef": "Deuteronômio 21:18–23",
+  "passages": [
+   {
+    "ref": "Deuteronômio 21:18–23"
+   }
+  ],
+  "context": "A lei trata do filho que rejeita pai e mãe e do corpo de um executado: a casa leva o caso à cidade, e a terra não pode ser contaminada.",
+  "keyword": "contumaz",
+  "keywordGloss": "Teimoso que insiste no erro.",
+  "focusQuestion": "Que correção você tem recusado ouvir?",
+  "reflectionPrompts": [
+   "O filho que não ouve",
+   "Os anciãos na porta",
+   "O corpo no madeiro"
+  ],
+  "facts": [
+   {
+    "text": "O filho não obedece ao pai nem à mãe.",
+    "evidenceRef": "Deuteronômio 21:18",
+    "evidenceSpan": "não obedece à voz de seu pai"
+   },
+   {
+    "text": "Os pais levam o filho aos anciãos.",
+    "evidenceRef": "Deuteronômio 21:19",
+    "evidenceSpan": "o levarão aos anciãos da cidade"
+   },
+   {
+    "text": "O filho é dissoluto e beberrão.",
+    "evidenceRef": "Deuteronômio 21:20",
+    "evidenceSpan": "um dissoluto e beberrão"
+   },
+   {
+    "text": "O corpo é enterrado no mesmo dia.",
+    "evidenceRef": "Deuteronômio 21:23",
+    "evidenceSpan": "o enterrarás no mesmo dia"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "contumaz",
+    "gloss": "Teimoso no erro."
+   },
+   {
+    "term": "anciãos",
+    "gloss": "Líderes mais velhos da cidade."
+   },
+   {
+    "term": "madeiro",
+    "gloss": "Tronco onde se pendurava o executado."
+   }
+  ],
+  "structure": [
+   {
+    "label": "O filho que não ouve",
+    "evidenceRef": "Deuteronômio 21:18"
+   },
+   {
+    "label": "Os anciãos e a pena",
+    "evidenceRef": "Deuteronômio 21:19–21"
+   },
+   {
+    "label": "O corpo no madeiro",
+    "evidenceRef": "Deuteronômio 21:22–23"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "propósito",
+    "text": "A pena é pública para que Israel ouça e tema.",
+    "marker": "para que",
+    "evidenceRef": "Deuteronômio 21:21"
+   },
+   {
+    "kind": "causa",
+    "text": "O corpo não fica, pois o pendurado é maldito.",
+    "marker": "pois",
+    "evidenceRef": "Deuteronômio 21:23"
+   },
+   {
+    "kind": "resultado",
+    "text": "Assim a terra não é contaminada.",
+    "marker": "assim",
+    "evidenceRef": "Deuteronômio 21:23"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "Gálatas 3:13",
+    "bridge": "Cristo se fez maldição"
+   },
+   {
+    "ref": "Efésios 6:1",
+    "bridge": "Filhos, obedecei aos pais"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "Os pais nunca tentaram corrigir.",
+    "why": "\"mesmo após ser corrigido\" (21:18)."
+   },
+   {
+    "text": "Os pais decidiam sozinhos.",
+    "why": "Levavam aos anciãos (21:19)."
+   },
+   {
+    "text": "O corpo ficava à vista dias.",
+    "why": "Era enterrado \"no mesmo dia\" (21:23)."
+   }
+  ],
+  "centralInsight": "A rebelião grave se trata em público, e a terra não se contamina com o corpo.",
+  "anchorQuestion": "Por que a lei leva o caso do filho rebelde à cidade?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Deuteronômio 21:19, os pais levavam o filho rebelde aos anciãos, na porta da cidade.",
+   "verseRef": "Deuteronômio 21:19",
+   "correctOptionId": "true",
+   "evidenceSpan": "o levarão aos anciãos da cidade",
+   "feedbackCorrect": "O caso sai de casa.",
+   "feedbackWrong": {
+    "false": "O verso diz isso."
+   },
+   "hint": "Veja a quem o pai e a mãe recorrem.",
+   "learningObjective": "Julgar uma afirmação pelo texto (21:19).",
+   "evidence": [
+    "Deuteronômio 21:19"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Deuteronômio 21:20, toque o vício de bebida dito sobre o filho.",
+   "verseRef": "Deuteronômio 21:20",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Em Deuteronômio 21:18, o texto inclui Quando alguém tiver um filho contumaz e rebelde.",
-      "verseRef": "Deuteronômio 21:18",
-      "correctOptionId": "true",
-      "evidenceSpan": "Quando alguém tiver um filho contumaz e rebelde",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Deuteronômio 21:18 afirma.",
-      "evidence": [
-        "Deuteronômio 21:18"
-      ]
+     "id": "a",
+     "text": "dissoluto"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Deuteronômio 21:18, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Deuteronômio 21:18",
-      "options": [
-        {
-          "id": "a",
-          "text": "alguém"
-        },
-        {
-          "id": "b",
-          "text": "tiver"
-        },
-        {
-          "id": "c",
-          "text": "filho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "alguém",
-      "feedbackCorrect": "O versículo destaca alguém.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Deuteronômio 21:18"
-      ]
+     "id": "b",
+     "text": "contumaz"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Deuteronômio 21:20, o que o texto apresenta com clareza.",
-      "verseRef": "Deuteronômio 21:20",
-      "options": [
-        {
-          "id": "a",
-          "text": "E"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total sem nenhuma fala"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer personagem"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de agir no relato"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Deuteronômio 21:20"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Deuteronômio 21:19 na ordem do texto.",
-      "verseRef": "Deuteronômio 21:19",
-      "options": [
-        {
-          "id": "a",
-          "text": "Então"
-        },
-        {
-          "id": "b",
-          "text": "sua mãe o pegarão"
-        },
-        {
-          "id": "c",
-          "text": "e o levarão aos anciãos da cidade"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Deuteronômio 21:19"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Deuteronômio 21:21, complete a palavra que o texto usa com peso.",
-      "verseRef": "Deuteronômio 21:21",
-      "options": [
-        {
-          "id": "a",
-          "text": "Então"
-        },
-        {
-          "id": "b",
-          "text": "Quando"
-        },
-        {
-          "id": "c",
-          "text": "alguém"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "A palavra do versículo é Então.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Deuteronômio 21:21"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Deuteronômio 21:18 comunica que se liga a este contexto.",
-      "verseRef": "Deuteronômio 21:18",
-      "passageA": {
-        "ref": "Deuteronômio 21:18"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Cena de Filho rebelde e madeira: o Senhor instrui Israel sobre culto, pureza e vida santa."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Relato ligado ao contexto"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Quando",
-      "feedbackCorrect": "O versículo conversa com o contexto da cena.",
-      "feedbackWrong": {
-        "b": "O texto chama a enfrentar, não a fugir.",
-        "c": "O texto fala no meio da história, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Deuteronômio 21:18"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Deuteronômio 21:18, a palavra Quando liga ideias no fluxo do texto.",
-      "verseRef": "Deuteronômio 21:18",
-      "correctOptionId": "true",
-      "evidenceSpan": "Quando",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Deuteronômio 21:18 afirma.",
-      "evidence": [
-        "Deuteronômio 21:18"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Deuteronômio 21:18, toque a palavra que marca a relação no texto.",
-      "verseRef": "Deuteronômio 21:18",
-      "options": [
-        {
-          "id": "a",
-          "text": "Quando"
-        },
-        {
-          "id": "b",
-          "text": "alguém"
-        },
-        {
-          "id": "c",
-          "text": "tiver"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Quando",
-      "feedbackCorrect": "O versículo destaca Quando.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Deuteronômio 21:18"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Segundo Deuteronômio 21:21, o que o texto apresenta com clareza.",
-      "verseRef": "Deuteronômio 21:21",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto mostra: então, todos os homens da sua cidade o apedrejarão até"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então, todos os homens da sua cidade o apedrejarão até",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Deuteronômio 21:21"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Como avança o movimento desta cena.",
-      "verseRef": "Deuteronômio 21:18",
-      "options": [
-        {
-          "id": "a",
-          "text": "Quando alguém tiver um filho contumaz"
-        },
-        {
-          "id": "b",
-          "text": "Então seu pai e sua mãe"
-        },
-        {
-          "id": "c",
-          "text": "E dirão aos anciãos da cidade"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Quando",
-      "feedbackCorrect": "Os movimentos seguem a ordem do texto.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do texto.",
-      "evidence": [
-        "Deuteronômio 21:18"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Deuteronômio 21:20, complete a palavra que o texto usa com peso.",
-      "verseRef": "Deuteronômio 21:20",
-      "options": [
-        {
-          "id": "a",
-          "text": "dirão"
-        },
-        {
-          "id": "b",
-          "text": "Quando"
-        },
-        {
-          "id": "c",
-          "text": "alguém"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "dirão",
-      "feedbackCorrect": "A palavra do versículo é dirão.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Deuteronômio 21:20"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Deuteronômio 21:18 a Mateus 4:4.",
-      "verseRef": "Deuteronômio 21:18",
-      "passageA": {
-        "ref": "Deuteronômio 21:18"
-      },
-      "passageB": {
-        "ref": "Mateus 4:4"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Nem só de pão"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Quando",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Deuteronômio 21:18"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "O texto permite concluir que Deus está ausente e indiferente.",
-      "verseRef": "Deuteronômio 21:23",
-      "correctOptionId": "false",
-      "evidenceSpan": "O",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Deuteronômio 21:23 afirma.",
-      "evidence": [
-        "Deuteronômio 21:23"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Deuteronômio 21:23, toque o trecho que sustenta a leitura do texto.",
-      "verseRef": "Deuteronômio 21:23",
-      "options": [
-        {
-          "id": "a",
-          "text": "seu"
-        },
-        {
-          "id": "b",
-          "text": "corpo"
-        },
-        {
-          "id": "c",
-          "text": "permanecerá"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "seu",
-      "feedbackCorrect": "O versículo destaca seu.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Deuteronômio 21:23"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Segundo Deuteronômio 21:22, o que o texto apresenta com clareza.",
-      "verseRef": "Deuteronômio 21:22",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto afirma que se alguém cometer um pecado passível de pena de morte e for"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Se alguém cometer um pecado passível de pena",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Deuteronômio 21:22"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência mostra a lógica do texto.",
-      "verseRef": "Deuteronômio 21:18",
-      "options": [
-        {
-          "id": "a",
-          "text": "A cena apresenta a situação"
-        },
-        {
-          "id": "b",
-          "text": "Alguém age ou decide no relato"
-        },
-        {
-          "id": "c",
-          "text": "O trecho chega ao desfecho"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Quando",
-      "feedbackCorrect": "A lógica vai da situação ao desfecho.",
-      "feedbackWrong": {
-        "default": "Comece pela situação do relato."
-      },
-      "hint": "Da situação ao desfecho.",
-      "learningObjective": "Ver o encadeamento do texto.",
-      "evidence": [
-        "Deuteronômio 21:18"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Deuteronômio 21:22, complete a palavra que o texto usa com peso.",
-      "verseRef": "Deuteronômio 21:22",
-      "options": [
-        {
-          "id": "a",
-          "text": "cometer"
-        },
-        {
-          "id": "b",
-          "text": "Quando"
-        },
-        {
-          "id": "c",
-          "text": "alguém"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "cometer",
-      "feedbackCorrect": "A palavra do versículo é cometer.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Deuteronômio 21:22"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Deuteronômio 21:18 a Hebreus 12:29.",
-      "verseRef": "Deuteronômio 21:18",
-      "passageA": {
-        "ref": "Deuteronômio 21:18"
-      },
-      "passageB": {
-        "ref": "Hebreus 12:29"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Deus é fogo consumidor"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Quando",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Deuteronômio 21:18"
-      ]
+     "id": "c",
+     "text": "beberrão"
     }
-  ]
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "é um dissoluto e beberrão",
+   "feedbackCorrect": "Ele vive na bebida.",
+   "feedbackWrong": {
+    "a": "\"Dissoluto\" é vida solta.",
+    "b": "\"Contumaz\" é teimoso."
+   },
+   "hint": "Pense no que o filho fazia com o vinho.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (21:20).",
+   "evidence": [
+    "Deuteronômio 21:20"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Deuteronômio 21:18, como era o filho descrito?",
+   "verseRef": "Deuteronômio 21:18",
+   "options": [
+    {
+     "id": "a",
+     "text": "Era doente e não podia andar"
+    },
+    {
+     "id": "b",
+     "text": "Não obedecia ao pai nem à mãe"
+    },
+    {
+     "id": "c",
+     "text": "Era estrangeiro sem família"
+    },
+    {
+     "id": "d",
+     "text": "Era pobre e sem herança"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "não obedece à voz de seu pai",
+   "feedbackCorrect": "A rebeldia é contra os pais.",
+   "feedbackWrong": {
+    "a": "Não é doença.",
+    "c": "Ele tem pais.",
+    "d": "Pobreza não aparece."
+   },
+   "hint": "Veja o que o filho não fazia.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (21:18).",
+   "evidence": [
+    "Deuteronômio 21:18"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Deuteronômio 21:21 na ordem do texto.",
+   "verseRef": "Deuteronômio 21:21",
+   "options": [
+    {
+     "id": "a",
+     "text": "assim, você eliminará o mal do meio de vocês"
+    },
+    {
+     "id": "b",
+     "text": "Então, todos os homens da sua cidade o apedrejarão até que morra"
+    },
+    {
+     "id": "c",
+     "text": "para que todo Israel ouça e tema."
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "a",
+    "c"
+   ],
+   "evidenceSpan": "eliminará o mal",
+   "feedbackCorrect": "Pena, limpeza e lição.",
+   "feedbackWrong": {
+    "default": "A lição fecha."
+   },
+   "hint": "Pense em quem precisa ouvir o que aconteceu.",
+   "learningObjective": "Reconhecer a sequência do texto (21:21).",
+   "evidence": [
+    "Deuteronômio 21:21"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Deuteronômio 21:23: \"O seu corpo não permanecerá no madeiro durante a noite, mas, certamente, o ___ no mesmo dia; pois o que for pendurado no madeiro é maldito de Deus; assim, não contaminarás a terra que o Senhor, teu Deus, te dá em herança.\"",
+   "verseRef": "Deuteronômio 21:23",
+   "options": [
+    {
+     "id": "a",
+     "text": "deixarás"
+    },
+    {
+     "id": "b",
+     "text": "enterrarás"
+    },
+    {
+     "id": "c",
+     "text": "venderás"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "o enterrarás no mesmo dia",
+   "feedbackCorrect": "O corpo não fica exposto.",
+   "feedbackWrong": {
+    "a": "Deixar contradiz \"não permanecerá\".",
+    "c": "Vender não cabe."
+   },
+   "hint": "Pense no que se faz antes de cair a noite.",
+   "learningObjective": "Lembrar a palavra exata do versículo (21:23).",
+   "evidence": [
+    "Deuteronômio 21:23"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Deuteronômio 21:18 mostra?",
+   "verseRef": "Deuteronômio 21:18",
+   "passageA": {
+    "ref": "Deuteronômio 21:18"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "Os pais já tinham corrigido o filho."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Mesmo corrigido, ele não lhes dava ouvidos"
+    },
+    {
+     "id": "b",
+     "text": "Ele mudou depois da correção"
+    },
+    {
+     "id": "c",
+     "text": "Os pais nunca o corrigiram"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "mesmo após ser corrigido",
+   "feedbackCorrect": "A correção foi recusada.",
+   "feedbackWrong": {
+    "b": "Ele não mudou.",
+    "c": "Houve correção."
+   },
+   "hint": "Veja o que o filho fazia depois de corrigido.",
+   "learningObjective": "Ligar o versículo ao seu contexto (21:18).",
+   "evidence": [
+    "Deuteronômio 21:18"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Deuteronômio 21:23, o corpo pendurado devia ficar no madeiro a noite toda.",
+   "verseRef": "Deuteronômio 21:23",
+   "correctOptionId": "false",
+   "evidenceSpan": "não permanecerá no madeiro durante a noite",
+   "feedbackCorrect": "O corpo saía no mesmo dia.",
+   "feedbackWrong": {
+    "true": "O verso proíbe a noite."
+   },
+   "hint": "Veja quando o corpo devia ser enterrado.",
+   "learningObjective": "Julgar uma afirmação pelo texto (21:23).",
+   "evidence": [
+    "Deuteronômio 21:23"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Deuteronômio 21:19, toque onde ficavam os anciãos.",
+   "verseRef": "Deuteronômio 21:19",
+   "options": [
+    {
+     "id": "a",
+     "text": "pai"
+    },
+    {
+     "id": "b",
+     "text": "mãe"
+    },
+    {
+     "id": "c",
+     "text": "porta"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "à porta do seu território",
+   "feedbackCorrect": "A porta era o lugar do juízo.",
+   "feedbackWrong": {
+    "a": "O pai leva o filho.",
+    "b": "A mãe também."
+   },
+   "hint": "Pense no lugar público dos julgamentos.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (21:19).",
+   "evidence": [
+    "Deuteronômio 21:19"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Em Deuteronômio 21:21, para que a pena seria pública?",
+   "verseRef": "Deuteronômio 21:21",
+   "options": [
+    {
+     "id": "a",
+     "text": "Para que os pais fiquem com a herança"
+    },
+    {
+     "id": "b",
+     "text": "Para que a cidade fique mais rica"
+    },
+    {
+     "id": "c",
+     "text": "Para que o povo todo aprenda a temer"
+    },
+    {
+     "id": "d",
+     "text": "Para que o filho mude de cidade"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "para que todo Israel ouça e tema",
+   "feedbackCorrect": "A pena ensina o povo.",
+   "feedbackWrong": {
+    "a": "Herança não é citada.",
+    "b": "Riqueza não.",
+    "d": "Ele não muda de cidade."
+   },
+   "hint": "Veja o efeito sobre o povo todo.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (21:21).",
+   "evidence": [
+    "Deuteronômio 21:21"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Deuteronômio 21:19–20?",
+   "verseRef": "Deuteronômio 21:19–20",
+   "options": [
+    {
+     "id": "a",
+     "text": "Levam-no aos anciãos"
+    },
+    {
+     "id": "b",
+     "text": "Os pais pegam o filho"
+    },
+    {
+     "id": "c",
+     "text": "Declaram a rebeldia dele"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "a",
+    "c"
+   ],
+   "evidenceSpan": "Este nosso filho é rebelde",
+   "feedbackCorrect": "Ação, lugar e declaração.",
+   "feedbackWrong": {
+    "default": "A declaração fecha."
+   },
+   "hint": "Pense em como o caso sai de casa.",
+   "learningObjective": "Reconhecer a sequência do texto (21:19–20).",
+   "evidence": [
+    "Deuteronômio 21:19–20"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Deuteronômio 21:22: \"Se alguém cometer um pecado passível de pena de morte e for executado e você o pendurar em um ___,\"",
+   "verseRef": "Deuteronômio 21:22",
+   "options": [
+    {
+     "id": "a",
+     "text": "poço"
+    },
+    {
+     "id": "b",
+     "text": "madeiro"
+    },
+    {
+     "id": "c",
+     "text": "muro"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "o pendurar em um madeiro",
+   "feedbackCorrect": "O corpo ficava num tronco.",
+   "feedbackWrong": {
+    "a": "Não se pendura em poço.",
+    "c": "Muro não é citado."
+   },
+   "hint": "Veja onde o corpo fica em 21:23.",
+   "learningObjective": "Lembrar a palavra exata do versículo (21:22).",
+   "evidence": [
+    "Deuteronômio 21:22"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Deuteronômio 21:23 a Gálatas 3:13?",
+   "verseRef": "Deuteronômio 21:23",
+   "passageA": {
+    "ref": "Deuteronômio 21:23",
+    "text": "o que for pendurado no madeiro é maldito de Deus"
+   },
+   "passageB": {
+    "ref": "Gálatas 3:13"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Cristo leva a maldição por nós"
+    },
+    {
+     "id": "b",
+     "text": "Cristo evita o madeiro"
+    },
+    {
+     "id": "c",
+     "text": "A maldição fica com o povo"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "maldito de Deus",
+   "feedbackCorrect": "Paulo cita o verso sobre a cruz.",
+   "feedbackWrong": {
+    "b": "Cristo foi pendurado.",
+    "c": "Ele a tirou."
+   },
+   "hint": "Veja o que Paulo diz que Cristo se fez.",
+   "learningObjective": "Ligar o versículo ao seu contexto (21:23).",
+   "evidence": [
+    "Deuteronômio 21:23",
+    "Gálatas 3:13"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Deuteronômio 21:21, o castigo do filho rebelde tinha também o fim de ensinar o povo.",
+   "verseRef": "Deuteronômio 21:21",
+   "correctOptionId": "true",
+   "evidenceSpan": "para que todo Israel ouça e tema",
+   "feedbackCorrect": "A pena forma o temor.",
+   "feedbackWrong": {
+    "false": "O verso dá esse fim."
+   },
+   "hint": "Veja o efeito sobre todo Israel.",
+   "learningObjective": "Julgar uma afirmação pelo texto (21:21).",
+   "evidence": [
+    "Deuteronômio 21:21"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Deuteronômio 21:23, toque o que não deve ser contaminado.",
+   "verseRef": "Deuteronômio 21:23",
+   "options": [
+    {
+     "id": "a",
+     "text": "corpo"
+    },
+    {
+     "id": "b",
+     "text": "terra"
+    },
+    {
+     "id": "c",
+     "text": "noite"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "não contaminarás a terra",
+   "feedbackCorrect": "A terra é herança santa.",
+   "feedbackWrong": {
+    "a": "O corpo é enterrado.",
+    "c": "A noite é o limite."
+   },
+   "hint": "Pense na herança que Deus dá.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (21:23).",
+   "evidence": [
+    "Deuteronômio 21:23"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura Deuteronômio 21:22–23 sustenta?",
+   "verseRef": "Deuteronômio 21:22–23",
+   "options": [
+    {
+     "id": "a",
+     "text": "O corpo deve ficar à vista por dias"
+    },
+    {
+     "id": "b",
+     "text": "Até na pena há limite e cuidado com a terra"
+    },
+    {
+     "id": "c",
+     "text": "A pena de morte não tem regra alguma"
+    },
+    {
+     "id": "d",
+     "text": "A terra não importa para o Senhor"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "no mesmo dia",
+   "feedbackCorrect": "A lei põe limite até na morte.",
+   "feedbackWrong": {
+    "a": "É no mesmo dia.",
+    "c": "Há regra.",
+    "d": "A terra importa."
+   },
+   "hint": "Veja o prazo para o corpo.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (21:22–23).",
+   "evidence": [
+    "Deuteronômio 21:22–23"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de Deuteronômio 21:18–19?",
+   "verseRef": "Deuteronômio 21:18–19",
+   "options": [
+    {
+     "id": "a",
+     "text": "O filho não ouve os pais"
+    },
+    {
+     "id": "b",
+     "text": "O caso vai aos anciãos"
+    },
+    {
+     "id": "c",
+     "text": "Os pais o corrigem sem resultado"
+    }
+   ],
+   "correctOrder": [
+    "a",
+    "c",
+    "b"
+   ],
+   "evidenceSpan": "o levarão aos anciãos",
+   "feedbackCorrect": "Rebeldia, correção e juízo.",
+   "feedbackWrong": {
+    "default": "O juízo fecha."
+   },
+   "hint": "Pense em quando a casa pede ajuda da cidade.",
+   "learningObjective": "Reconhecer a sequência do texto (21:18–19).",
+   "evidence": [
+    "Deuteronômio 21:18–19"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Deuteronômio 21:18: \"Quando alguém tiver um filho contumaz e ___, que não obedece à voz de seu pai e à voz de sua mãe e, mesmo após ser corrigido, não lhes dá ouvidos,\"",
+   "verseRef": "Deuteronômio 21:18",
+   "options": [
+    {
+     "id": "a",
+     "text": "doente"
+    },
+    {
+     "id": "b",
+     "text": "rebelde"
+    },
+    {
+     "id": "c",
+     "text": "órfão"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "contumaz e rebelde",
+   "feedbackCorrect": "O filho resiste aos pais.",
+   "feedbackWrong": {
+    "a": "Doença não é desobediência.",
+    "c": "Órfão não tem pais."
+   },
+   "hint": "Pense no filho que não dá ouvidos.",
+   "learningObjective": "Lembrar a palavra exata do versículo (21:18).",
+   "evidence": [
+    "Deuteronômio 21:18"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Deuteronômio 21:18 a Efésios 6:1?",
+   "verseRef": "Deuteronômio 21:18",
+   "passageA": {
+    "ref": "Deuteronômio 21:18",
+    "text": "não obedece à voz de seu pai e à voz de sua mãe"
+   },
+   "passageB": {
+    "ref": "Efésios 6:1"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Pais devem obedecer aos filhos"
+    },
+    {
+     "id": "b",
+     "text": "Filhos devem obedecer aos pais"
+    },
+    {
+     "id": "c",
+     "text": "Obediência só vale na infância"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "não obedece à voz",
+   "feedbackCorrect": "Paulo manda os filhos obedecerem.",
+   "feedbackWrong": {
+    "a": "É o contrário.",
+    "c": "Não há limite assim."
+   },
+   "hint": "Veja o que Paulo pede aos filhos.",
+   "learningObjective": "Ligar o versículo ao seu contexto (21:18).",
+   "evidence": [
+    "Deuteronômio 21:18",
+    "Efésios 6:1"
+   ]
+  }
+ ]
 }

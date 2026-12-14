@@ -13,144 +13,139 @@
         "text": "E houve uma contenda entre os pastores do gado de Abrão e os pastores do gado de Ló; os cananeus e os ferezeus habitavam naquela terra."
       }
     ],
-    "context": "Abrão sobe do Egito rico em gado, e a terra não basta para ele e Ló juntos.",
-    "keyword": "Senhor",
-    "keywordGloss": "Palavra que carrega o sentido desta cena.",
-    "focusQuestion": "O que este trecho pede de você diante de Deus?",
+    "context": "Abrão tinha descido ao Egito por causa da fome e mentido sobre Sarai. Faraó o mandou embora com tudo o que possuía.",
+    "keyword": "Invocou o nome",
+    "keywordGloss": "Abrão volta a orar ao Senhor no lugar onde tinha erguido um altar.",
+    "focusQuestion": "Para onde você costuma voltar quando precisa recomeçar com Deus?",
     "reflectionPrompts": [
-      "De volta ao altar",
-      "Confiança",
-      "Obediência"
+      "A volta do Egito",
+      "O altar de antes",
+      "A contenda dos pastores"
     ],
     "facts": [
       {
-        "text": "Abrão saiu egito direção neguebe mulher.",
+        "text": "Abrão saiu do Egito com a mulher, os bens e Ló.",
         "evidenceRef": "Gênesis 13:1",
-        "evidenceSpan": "E Abrão saiu do Egito em direção ao"
+        "evidenceSpan": "levando tudo o que tinha, e Ló com ele"
       },
       {
-        "text": "Abrão era extremamente rico possuindo gado.",
+        "text": "Abrão era extremamente rico.",
         "evidenceRef": "Gênesis 13:2",
-        "evidenceSpan": "E Abrão era extremamente rico"
+        "evidenceSpan": "Abrão era extremamente rico"
       },
       {
-        "text": "Fez jornadas sul betel lugar onde.",
-        "evidenceRef": "Gênesis 13:3",
-        "evidenceSpan": "E fez as suas jornadas do Sul até"
-      },
-      {
-        "text": "Lugar altar havia construído ali abraão.",
+        "text": "Abrão voltou ao lugar do altar e invocou o nome do Senhor.",
         "evidenceRef": "Gênesis 13:4",
-        "evidenceSpan": "até o lugar do altar que havia construído"
+        "evidenceSpan": "ali Abraão invocou o nome do Senhor"
       },
       {
-        "text": "Ló acompanhava abrão possuía rebanhos gado.",
+        "text": "Ló também possuía rebanhos, gado e tendas.",
         "evidenceRef": "Gênesis 13:5",
-        "evidenceSpan": "que acompanhava Abrão"
+        "evidenceSpan": "também possuía rebanhos, gado e tendas"
       },
       {
-        "text": "Terra tinha espaço suficiente pudessem habitar.",
-        "evidenceRef": "Gênesis 13:6",
-        "evidenceSpan": "terra não tinha espaço suficiente para que pudessem"
+        "text": "Houve contenda entre os pastores de Abrão e de Ló.",
+        "evidenceRef": "Gênesis 13:7",
+        "evidenceSpan": "houve uma contenda entre os pastores"
       }
     ],
     "keyTerms": [
       {
-        "term": "Senhor",
-        "gloss": "Palavra que carrega o sentido desta cena."
+        "term": "Neguebe",
+        "gloss": "Região seca ao sul de Canaã."
       },
       {
-        "term": "Abrão",
-        "gloss": "Termo literal do trecho desta cena."
+        "term": "contenda",
+        "gloss": "Briga, disputa entre os pastores."
       },
       {
-        "term": "saiu",
-        "gloss": "Termo literal do trecho desta cena."
+        "term": "Betel",
+        "gloss": "Lugar onde Abrão tinha erguido um altar; o nome quer dizer \"casa de Deus\"."
       }
     ],
     "structure": [
       {
-        "label": "Abrão saiu egito direção neguebe",
-        "evidenceRef": "Gênesis 13:1"
+        "label": "A saída do Egito",
+        "evidenceRef": "Gênesis 13:1–2"
       },
       {
-        "label": "Abrão era extremamente rico possuindo",
-        "evidenceRef": "Gênesis 13:2"
+        "label": "A volta ao altar",
+        "evidenceRef": "Gênesis 13:3–4"
       },
       {
-        "label": "Fez jornadas sul betel lugar",
-        "evidenceRef": "Gênesis 13:3"
+        "label": "Os bens de Ló",
+        "evidenceRef": "Gênesis 13:5"
       },
       {
-        "label": "Lugar altar havia construído ali",
-        "evidenceRef": "Gênesis 13:4"
+        "label": "A terra fica pequena e surge a briga",
+        "evidenceRef": "Gênesis 13:6–7"
       }
     ],
     "relations": [
       {
-        "kind": "sequência",
-        "text": "O marcador \"antes\" liga o fluxo do relato neste versículo.",
-        "marker": "antes",
-        "evidenceRef": "Gênesis 13:3"
+        "kind": "causa",
+        "text": "A terra não dava para os dois porque os bens eram muitos.",
+        "marker": "pois",
+        "evidenceRef": "Gênesis 13:6"
+      },
+      {
+        "kind": "resultado",
+        "text": "Por terem muitos bens, não conseguiam viver juntos.",
+        "marker": "de modo que",
+        "evidenceRef": "Gênesis 13:6"
       },
       {
         "kind": "sequência",
-        "text": "O marcador \"antes\" liga o fluxo do relato neste versículo.",
-        "marker": "antes",
+        "text": "Abrão volta ao lugar do altar e ali invoca o Senhor.",
+        "marker": "ali",
         "evidenceRef": "Gênesis 13:4"
-      },
-      {
-        "kind": "sequência",
-        "text": "O marcador \"também\" liga o fluxo do relato neste versículo.",
-        "marker": "também",
-        "evidenceRef": "Gênesis 13:5"
       }
     ],
     "crossRefs": [
       {
-        "ref": "Gênesis 12:2",
-        "bridge": "Promessa de nação",
-        "text": "Farei de você uma grande nação, e o abençoarei, engrandecendo o seu nome; você será uma bênção!"
+        "ref": "Salmo 116:17",
+        "bridge": "Invocar o nome do Senhor",
+        "text": "Oferecerei a Ti sacrifícios de ação de graças e invocarei o nome do Senhor."
       },
       {
-        "ref": "Gênesis 15:6",
-        "bridge": "Abraão creu",
-        "text": "E ele creu no Senhor, e isso lhe foi imputado como justiça."
+        "ref": "1 Timóteo 6:9",
+        "bridge": "Riqueza que traz laço",
+        "text": "Mas aqueles que desejam enriquecer caem em tentação e em laços, e em muitos desejos insensatos e prejudiciais, os quais afogam os homens na ruína e na perdição."
       },
       {
-        "ref": "Gênesis 17:7",
-        "bridge": "Aliança perpetua",
-        "text": "Estabelecerei a minha aliança entre mim e você, e a sua descendência após você, ao longo das gerações, como uma aliança perpétua, para ser o seu Deus e o Deus da sua descendência."
+        "ref": "Gênesis 12:8",
+        "bridge": "O primeiro altar de Abrão",
+        "text": "E seguiu dali para a montanha a leste de Betel, onde armou sua tenda, ficando Betel ao ocidente e Ai ao oriente. Ali edificou um altar ao Senhor e invocou o nome do Senhor."
       }
     ],
     "misreadings": [
       {
-        "text": "Deus está ausente e o texto só registra acaso humano.",
-        "why": "O relato nomeia a ação ou a palavra de Deus no trecho."
+        "text": "A riqueza resolveu os problemas de Abrão.",
+        "why": "Os muitos bens trouxeram contenda (13:6–7)."
       },
       {
-        "text": "O trecho autoriza qualquer conduta sem juízo moral.",
-        "why": "As ações humanas são narradas com consequências claras."
+        "text": "Abrão foi para um lugar novo sem lembrar o passado.",
+        "why": "Ele volta ao lugar onde antes estivera a tenda e o altar (13:3–4)."
       },
       {
-        "text": "A promessa de Deus falhou e o texto admite derrota final.",
-        "why": "Abrão volta ao lugar do altar; a bênção material também traz tensão."
+        "text": "A briga era entre Abrão e Ló pessoalmente.",
+        "why": "A contenda foi entre os pastores do gado dos dois (13:7)."
       }
     ],
     "centralInsight": "Abrão volta ao lugar do altar; a bênção material também traz tensão.",
-    "anchorQuestion": "O que Gênesis 13:1 destaca nesta cena?",
+    "anchorQuestion": "Para que lugar Abrão voltou depois do Egito, e o que fez ali?",
     "relatedVerses": [
       {
-        "reference": "Gênesis 12:2",
-        "reason": "Promessa de nação"
+        "reference": "Salmo 116:17",
+        "reason": "Invocar o nome do Senhor"
       },
       {
-        "reference": "Gênesis 15:6",
-        "reason": "Abraão creu"
+        "reference": "1 Timóteo 6:9",
+        "reason": "Riqueza que traz laço"
       },
       {
-        "reference": "Gênesis 17:7",
-        "reason": "Aliança perpetua"
+        "reference": "Gênesis 12:8",
+        "reason": "O primeiro altar de Abrão"
       }
     ]
   },
@@ -162,11 +157,11 @@
       "difficulty": "semente",
       "type": "true_false",
       "skill": "observe",
-      "question": "Segundo Gênesis 13:1, e Abrão saiu do Egito em direção ao.",
-      "prompt": "Segundo Gênesis 13:1, e Abrão saiu do Egito em direção ao.",
-      "cue": "Segundo Gênesis 13:1, e Abrão saiu do Egito em direção ao.",
-      "verseRef": "Gênesis 13:1",
-      "passageText": "E Abrão saiu do Egito em direção ao Neguebe, ele e sua mulher, levando tudo o que tinha, e Ló com ele.",
+      "question": "Em Gênesis 13:2, Abrão possuía gado, prata e ouro.",
+      "prompt": "Em Gênesis 13:2, Abrão possuía gado, prata e ouro.",
+      "cue": "Em Gênesis 13:2, Abrão possuía gado, prata e ouro.",
+      "verseRef": "Gênesis 13:2",
+      "passageText": "E Abrão era extremamente rico, possuindo gado, prata e ouro.",
       "options": [
         {
           "id": "true",
@@ -179,15 +174,15 @@
       ],
       "correctOptionId": "true",
       "correctAnswer": "true",
-      "evidenceSpan": "E Abrão saiu do Egito em direção ao",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
+      "evidenceSpan": "possuindo gado, prata e ouro",
+      "feedbackCorrect": "Abrão sai do Egito muito rico.",
       "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
+        "false": "O texto lista gado, prata e ouro."
       },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Gênesis 13:1 afirma.",
+      "hint": "Veja o que Abrão possuía.",
+      "learningObjective": "Julgar uma afirmação pelo texto (13:2).",
       "evidence": [
-        "Gênesis 13:1"
+        "Gênesis 13:2"
       ]
     },
     {
@@ -197,37 +192,37 @@
       "difficulty": "semente",
       "type": "find_in_text",
       "skill": "observe",
-      "question": "Em Gênesis 13:1, toque quem ou o quê o versículo destaca.",
-      "prompt": "Em Gênesis 13:1, toque quem ou o quê o versículo destaca.",
-      "cue": "Em Gênesis 13:1, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Gênesis 13:1",
-      "passageText": "E Abrão saiu do Egito em direção ao Neguebe, ele e sua mulher, levando tudo o que tinha, e Ló com ele.",
+      "question": "Em Gênesis 13:7, toque o povo que habitava naquela terra junto com os cananeus.",
+      "prompt": "Em Gênesis 13:7, toque o povo que habitava naquela terra junto com os cananeus.",
+      "cue": "Em Gênesis 13:7, toque o povo que habitava naquela terra junto com os cananeus.",
+      "verseRef": "Gênesis 13:7",
+      "passageText": "E houve uma contenda entre os pastores do gado de Abrão e os pastores do gado de Ló; os cananeus e os ferezeus habitavam naquela terra.",
       "options": [
         {
           "id": "a",
-          "text": "saiu"
+          "text": "pastores"
         },
         {
           "id": "b",
-          "text": "Egito"
+          "text": "gado"
         },
         {
           "id": "c",
-          "text": "Abrão"
+          "text": "ferezeus"
         }
       ],
       "correctOptionId": "c",
       "correctAnswer": "c",
-      "evidenceSpan": "Abrão",
-      "feedbackCorrect": "O versículo destaca essa expressão no texto.",
+      "evidenceSpan": "os cananeus e os ferezeus habitavam naquela terra",
+      "feedbackCorrect": "Os ferezeus também moravam ali: a terra era disputada.",
       "feedbackWrong": {
-        "a": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "b": "Essa opção aparece no texto, mas não é o alvo."
+        "a": "Pastores são os que brigavam.",
+        "b": "Gado é o rebanho."
       },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
+      "hint": "Procure o nome de um povo.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (13:7).",
       "evidence": [
-        "Gênesis 13:1"
+        "Gênesis 13:7"
       ]
     },
     {
@@ -237,40 +232,40 @@
       "difficulty": "semente",
       "type": "choice",
       "skill": "observe",
-      "question": "Segundo Gênesis 13:3, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Gênesis 13:3, o que o texto apresenta com clareza.",
-      "cue": "Segundo Gênesis 13:3, o que o texto apresenta com clareza.",
+      "question": "Segundo Gênesis 13:3, para onde Abrão fez as suas jornadas?",
+      "prompt": "Segundo Gênesis 13:3, para onde Abrão fez as suas jornadas?",
+      "cue": "Segundo Gênesis 13:3, para onde Abrão fez as suas jornadas?",
       "verseRef": "Gênesis 13:3",
       "passageText": "E fez as suas jornadas do Sul até Betel, até o lugar onde antes estivera a sua tenda, entre Betel e Ai;",
       "options": [
         {
           "id": "a",
-          "text": "O texto só lista números sem ação"
+          "text": "Até o lugar da tenda, entre Betel e Ai"
         },
         {
           "id": "b",
-          "text": "O relato omite qualquer personagem"
+          "text": "Até Harã, onde morava a família"
         },
         {
           "id": "c",
-          "text": "Há fez jornadas sul betel no relato"
+          "text": "Até o mar, para morar perto da água"
         },
         {
           "id": "d",
-          "text": "Nada acontece neste versículo"
+          "text": "Até o Egito, para buscar mais gado"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "E fez as suas",
-      "feedbackCorrect": "Essa opção resume o que o versículo sustenta.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "até o lugar onde antes estivera a sua tenda, entre Betel e Ai",
+      "feedbackCorrect": "Abrão volta ao lugar onde tinha morado antes.",
       "feedbackWrong": {
-        "a": "Essa opção não encontra apoio no texto.",
-        "b": "O texto não sustenta essa leitura.",
-        "d": "Releia o versículo, o relato diz outra coisa."
+        "b": "Harã não é citada aqui.",
+        "c": "O texto não fala de mar.",
+        "d": "Ele está saindo do Egito."
       },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
+      "hint": "Veja os dois nomes de lugar no verso.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (13:3).",
       "evidence": [
         "Gênesis 13:3"
       ]
@@ -282,41 +277,41 @@
       "difficulty": "semente",
       "type": "order",
       "skill": "observe",
-      "question": "Monte Gênesis 13:1 na ordem do texto.",
-      "prompt": "Monte Gênesis 13:1 na ordem do texto.",
-      "cue": "Monte Gênesis 13:1 na ordem do texto.",
-      "verseRef": "Gênesis 13:1",
-      "passageText": "E Abrão saiu do Egito em direção ao Neguebe, ele e sua mulher, levando tudo o que tinha, e Ló com ele.",
+      "question": "Monte Gênesis 13:6 na ordem do texto.",
+      "prompt": "Monte Gênesis 13:6 na ordem do texto.",
+      "cue": "Monte Gênesis 13:6 na ordem do texto.",
+      "verseRef": "Gênesis 13:6",
+      "passageText": "E a terra não tinha espaço suficiente para que pudessem habitar juntos, pois eram muitos os seus bens, de modo que não conseguiam viver em comunhão.",
       "options": [
         {
           "id": "a",
-          "text": "E Abrão saiu"
+          "text": "de modo que não conseguiam viver em comunhão."
         },
         {
           "id": "b",
-          "text": "do Egito em"
+          "text": "para que pudessem habitar juntos, pois eram muitos os seus bens"
         },
         {
           "id": "c",
-          "text": "direção ao Neguebe"
+          "text": "E a terra não tinha espaço suficiente"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "c",
       "correctOrder": [
-        "a",
+        "c",
         "b",
-        "c"
+        "a"
       ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "E Abrão saiu",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
+      "correctAnswer": "c,b,a",
+      "evidenceSpan": "E a terra não tinha espaço suficiente",
+      "feedbackCorrect": "Falta de espaço, motivo, resultado.",
       "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
+        "default": "O resultado vem no fim, com \"de modo que\"."
       },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
+      "hint": "Comece pelo problema da terra.",
+      "learningObjective": "Reconhecer a sequência do texto (13:6).",
       "evidence": [
-        "Gênesis 13:1"
+        "Gênesis 13:6"
       ]
     },
     {
@@ -326,36 +321,36 @@
       "difficulty": "semente",
       "type": "complete",
       "skill": "observe",
-      "question": "Em Gênesis 13:1, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Gênesis 13:1, complete a palavra que o texto usa com peso.",
-      "cue": "Em Gênesis 13:1, complete a palavra que o texto usa com peso.",
+      "question": "Em Gênesis 13:1, para que região Abrão foi ao sair do Egito?",
+      "prompt": "Em Gênesis 13:1, para que região Abrão foi ao sair do Egito?",
+      "cue": "Em Gênesis 13:1, para que região Abrão foi ao sair do Egito?",
       "verseRef": "Gênesis 13:1",
       "passageText": "E Abrão saiu do Egito em direção ao Neguebe, ele e sua mulher, levando tudo o que tinha, e Ló com ele.",
-      "template": "E Abrão ___ do Egito em direção ao Neguebe, ele e sua mulher, levando tudo o que tinha, e Ló com ele.",
+      "template": "E Abrão saiu do Egito em direção ao ___, ele e sua mulher, levando tudo o que tinha, e Ló com ele.",
       "options": [
         {
           "id": "a",
-          "text": "saiu"
+          "text": "Sodoma"
         },
         {
           "id": "b",
-          "text": "Abrão"
+          "text": "Canaã"
         },
         {
           "id": "c",
-          "text": "Egito"
+          "text": "Neguebe"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "saiu",
-      "feedbackCorrect": "Essa é a palavra que o versículo usa.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "em direção ao Neguebe",
+      "feedbackCorrect": "O Neguebe é a região seca do sul.",
       "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
+        "a": "Sodoma aparece mais tarde.",
+        "b": "Canaã é a terra toda; o verso nomeia uma região."
       },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
+      "hint": "Veja que Abrão saía do Egito levando tudo o que tinha, e Ló com ele.",
+      "learningObjective": "Lembrar a palavra exata do versículo (13:1).",
       "evidence": [
         "Gênesis 13:1"
       ]
@@ -367,45 +362,45 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Gênesis 13:1 comunica que se liga a este contexto.",
-      "prompt": "O que Gênesis 13:1 comunica que se liga a este contexto.",
-      "cue": "O que Gênesis 13:1 comunica que se liga a este contexto.",
-      "verseRef": "Gênesis 13:1",
-      "passageText": "E Abrão saiu do Egito em direção ao Neguebe, ele e sua mulher, levando tudo o que tinha, e Ló com ele.",
+      "question": "Diante disso, o que Gênesis 13:4 mostra?",
+      "prompt": "Diante disso, o que Gênesis 13:4 mostra?",
+      "cue": "Diante disso, o que Gênesis 13:4 mostra?",
+      "verseRef": "Gênesis 13:4",
+      "passageText": "até o lugar do altar que havia construído antes; e ali Abraão invocou o nome do Senhor.",
       "passageA": {
-        "ref": "Gênesis 13:1",
-        "text": "E Abrão saiu do Egito em direção ao Neguebe, ele e sua mulher, levando tudo o que tinha, e Ló com ele."
+        "ref": "Gênesis 13:4",
+        "text": "até o lugar do altar que havia construído antes; e ali Abraão invocou o nome do Senhor."
       },
       "passageB": {
         "ref": "Contexto",
-        "text": "Abrão sobe do Egito rico em gado, e a terra não basta para ele e Ló juntos."
+        "text": "No Egito, Abrão mentiu sobre Sarai por medo, e Faraó o mandou embora."
       },
       "options": [
         {
           "id": "a",
-          "text": "Fato ligado ao relato"
+          "text": "Abrão constrói um altar novo no Egito"
         },
         {
           "id": "b",
-          "text": "Silêncio sem Deus"
+          "text": "Abrão desiste de seguir o Senhor"
         },
         {
           "id": "c",
-          "text": "Fuga de toda oração"
+          "text": "Abrão volta a orar no lugar do primeiro altar"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "O versículo conversa com o contexto da cena.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "ali Abraão invocou o nome do Senhor",
+      "feedbackCorrect": "Depois da falha, Abrão volta ao altar e ora.",
       "feedbackWrong": {
-        "b": "O texto fala de Deus, não de silêncio vazio.",
-        "c": "O texto chama à confiança, não à fuga."
+        "a": "O altar é o de antes, fora do Egito.",
+        "b": "Ele invoca o nome do Senhor."
       },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
+      "hint": "Veja o que Abrão faz no lugar do altar.",
+      "learningObjective": "Ligar o versículo ao seu contexto (13:4).",
       "evidence": [
-        "Gênesis 13:1"
+        "Gênesis 13:4"
       ]
     },
     {
@@ -415,265 +410,11 @@
       "difficulty": "caminhada",
       "type": "true_false",
       "skill": "understand",
-      "question": "Em Gênesis 13:3, o marcador antes une ideias no fluxo do texto.",
-      "prompt": "Em Gênesis 13:3, o marcador antes une ideias no fluxo do texto.",
-      "cue": "Em Gênesis 13:3, o marcador antes une ideias no fluxo do texto.",
-      "verseRef": "Gênesis 13:3",
-      "passageText": "E fez as suas jornadas do Sul até Betel, até o lugar onde antes estivera a sua tenda, entre Betel e Ai;",
-      "options": [
-        {
-          "id": "true",
-          "text": "Verdadeiro"
-        },
-        {
-          "id": "false",
-          "text": "Falso"
-        }
-      ],
-      "correctOptionId": "true",
-      "correctAnswer": "true",
-      "evidenceSpan": "antes",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Gênesis 13:3 afirma.",
-      "evidence": [
-        "Gênesis 13:3"
-      ]
-    },
-    {
-      "id": "genesis-cap-cam-gnc-11-de-volta-ao-altar-02",
-      "trail": "genesis-cap",
-      "section": "gnc-11-de-volta-ao-altar",
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "skill": "understand",
-      "question": "Em Gênesis 13:3, toque a palavra que marca a relação no texto.",
-      "prompt": "Em Gênesis 13:3, toque a palavra que marca a relação no texto.",
-      "cue": "Em Gênesis 13:3, toque a palavra que marca a relação no texto.",
-      "verseRef": "Gênesis 13:3",
-      "passageText": "E fez as suas jornadas do Sul até Betel, até o lugar onde antes estivera a sua tenda, entre Betel e Ai;",
-      "options": [
-        {
-          "id": "a",
-          "text": "fez"
-        },
-        {
-          "id": "b",
-          "text": "antes"
-        },
-        {
-          "id": "c",
-          "text": "jornadas"
-        }
-      ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "antes",
-      "feedbackCorrect": "O versículo destaca essa expressão no texto.",
-      "feedbackWrong": {
-        "a": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Gênesis 13:3"
-      ]
-    },
-    {
-      "id": "genesis-cap-cam-gnc-11-de-volta-ao-altar-03",
-      "trail": "genesis-cap",
-      "section": "gnc-11-de-volta-ao-altar",
-      "difficulty": "caminhada",
-      "type": "choice",
-      "skill": "understand",
-      "question": "Segundo Gênesis 13:4, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Gênesis 13:4, o que o texto apresenta com clareza.",
-      "cue": "Segundo Gênesis 13:4, o que o texto apresenta com clareza.",
-      "verseRef": "Gênesis 13:4",
-      "passageText": "até o lugar do altar que havia construído antes; e ali Abraão invocou o nome do Senhor.",
-      "options": [
-        {
-          "id": "a",
-          "text": "Não há avanço entre as falas"
-        },
-        {
-          "id": "b",
-          "text": "O texto só repete o mesmo ato"
-        },
-        {
-          "id": "c",
-          "text": "As ideias ficam soltas sem relação"
-        },
-        {
-          "id": "d",
-          "text": "As partes do texto se ligam no fluxo do relato"
-        }
-      ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
-      "evidenceSpan": "até o lugar do",
-      "feedbackCorrect": "Essa opção resume o que o versículo sustenta.",
-      "feedbackWrong": {
-        "a": "Essa opção não encontra apoio no texto.",
-        "b": "Releia o versículo, o relato diz outra coisa.",
-        "c": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Gênesis 13:4"
-      ]
-    },
-    {
-      "id": "genesis-cap-cam-gnc-11-de-volta-ao-altar-04",
-      "trail": "genesis-cap",
-      "section": "gnc-11-de-volta-ao-altar",
-      "difficulty": "caminhada",
-      "type": "order",
-      "skill": "understand",
-      "question": "Como avança o movimento desta cena.",
-      "prompt": "Como avança o movimento desta cena.",
-      "cue": "Como avança o movimento desta cena.",
-      "verseRef": "Gênesis 13:1",
-      "passageText": "E Abrão saiu do Egito em direção ao Neguebe, ele e sua mulher, levando tudo o que tinha, e Ló com ele.",
-      "options": [
-        {
-          "id": "a",
-          "text": "Abrão saiu egito direção neguebe"
-        },
-        {
-          "id": "b",
-          "text": "Abrão era extremamente rico possuindo"
-        },
-        {
-          "id": "c",
-          "text": "Fez jornadas sul betel lugar"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "Os movimentos seguem a ordem do texto.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do texto.",
-      "evidence": [
-        "Gênesis 13:1"
-      ]
-    },
-    {
-      "id": "genesis-cap-cam-gnc-11-de-volta-ao-altar-05",
-      "trail": "genesis-cap",
-      "section": "gnc-11-de-volta-ao-altar",
-      "difficulty": "caminhada",
-      "type": "complete",
-      "skill": "understand",
-      "question": "Em Gênesis 13:3, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Gênesis 13:3, complete a palavra que o texto usa com peso.",
-      "cue": "Em Gênesis 13:3, complete a palavra que o texto usa com peso.",
-      "verseRef": "Gênesis 13:3",
-      "passageText": "E fez as suas jornadas do Sul até Betel, até o lugar onde antes estivera a sua tenda, entre Betel e Ai;",
-      "template": "E fez as suas ___ do Sul até Betel, até o lugar onde antes estivera a sua tenda, entre Betel e Ai;",
-      "options": [
-        {
-          "id": "a",
-          "text": "jornadas"
-        },
-        {
-          "id": "b",
-          "text": "Abrão"
-        },
-        {
-          "id": "c",
-          "text": "saiu"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "jornadas",
-      "feedbackCorrect": "Essa é a palavra que o versículo usa.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Gênesis 13:3"
-      ]
-    },
-    {
-      "id": "genesis-cap-cam-gnc-11-de-volta-ao-altar-06",
-      "trail": "genesis-cap",
-      "section": "gnc-11-de-volta-ao-altar",
-      "difficulty": "caminhada",
-      "type": "connect",
-      "skill": "understand",
-      "question": "O que liga Gênesis 13:1 a Gênesis 12:2.",
-      "prompt": "O que liga Gênesis 13:1 a Gênesis 12:2.",
-      "cue": "O que liga Gênesis 13:1 a Gênesis 12:2.",
-      "verseRef": "Gênesis 13:1",
-      "passageText": "E Abrão saiu do Egito em direção ao Neguebe, ele e sua mulher, levando tudo o que tinha, e Ló com ele.",
-      "passageA": {
-        "ref": "Gênesis 13:1",
-        "text": "E Abrão saiu do Egito em direção ao Neguebe, ele e sua mulher, levando tudo o que tinha, e Ló com ele."
-      },
-      "passageB": {
-        "ref": "Gênesis 12:2",
-        "text": "Farei de você uma grande nação, e o abençoarei, engrandecendo o seu nome; você será uma bênção!"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Tema de guerra só"
-        },
-        {
-          "id": "b",
-          "text": "Contradição sem ponte"
-        },
-        {
-          "id": "c",
-          "text": "Promessa de nação"
-        }
-      ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "Os textos se encontram nesse tema.",
-      "feedbackWrong": {
-        "a": "A ponte não é só guerra.",
-        "b": "Há ponte temática entre os textos."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a um cruzamento bíblico.",
-      "evidence": [
-        "Gênesis 13:1",
-        "Gênesis 12:2"
-      ]
-    },
-    {
-      "id": "genesis-cap-pro-gnc-11-de-volta-ao-altar-01",
-      "trail": "genesis-cap",
-      "section": "gnc-11-de-volta-ao-altar",
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "skill": "interpret",
-      "question": "O texto permite concluir que Deus está ausente e indiferente nesta cena.",
-      "prompt": "O texto permite concluir que Deus está ausente e indiferente nesta cena.",
-      "cue": "O texto permite concluir que Deus está ausente e indiferente nesta cena.",
-      "verseRef": "Gênesis 13:7",
-      "passageText": "E houve uma contenda entre os pastores do gado de Abrão e os pastores do gado de Ló; os cananeus e os ferezeus habitavam naquela terra.",
+      "question": "Em Gênesis 13:6, Abrão e Ló não podiam morar juntos porque tinham poucos bens.",
+      "prompt": "Em Gênesis 13:6, Abrão e Ló não podiam morar juntos porque tinham poucos bens.",
+      "cue": "Em Gênesis 13:6, Abrão e Ló não podiam morar juntos porque tinham poucos bens.",
+      "verseRef": "Gênesis 13:6",
+      "passageText": "E a terra não tinha espaço suficiente para que pudessem habitar juntos, pois eram muitos os seus bens, de modo que não conseguiam viver em comunhão.",
       "options": [
         {
           "id": "true",
@@ -686,15 +427,269 @@
       ],
       "correctOptionId": "false",
       "correctAnswer": "false",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
+      "evidenceSpan": "pois eram muitos os seus bens",
+      "feedbackCorrect": "O problema era excesso, não falta.",
       "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
+        "true": "O texto diz que eram muitos os bens."
       },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Gênesis 13:7 afirma.",
+      "hint": "Veja o motivo que o \"pois\" dá.",
+      "learningObjective": "Julgar uma afirmação pelo texto (13:6).",
       "evidence": [
-        "Gênesis 13:7"
+        "Gênesis 13:6"
+      ]
+    },
+    {
+      "id": "genesis-cap-cam-gnc-11-de-volta-ao-altar-02",
+      "trail": "genesis-cap",
+      "section": "gnc-11-de-volta-ao-altar",
+      "difficulty": "caminhada",
+      "type": "find_in_text",
+      "skill": "understand",
+      "question": "Em Gênesis 13:6, toque as palavras que marcam o resultado de tantos bens.",
+      "prompt": "Em Gênesis 13:6, toque as palavras que marcam o resultado de tantos bens.",
+      "cue": "Em Gênesis 13:6, toque as palavras que marcam o resultado de tantos bens.",
+      "verseRef": "Gênesis 13:6",
+      "passageText": "E a terra não tinha espaço suficiente para que pudessem habitar juntos, pois eram muitos os seus bens, de modo que não conseguiam viver em comunhão.",
+      "options": [
+        {
+          "id": "a",
+          "text": "de modo que"
+        },
+        {
+          "id": "b",
+          "text": "habitar juntos"
+        },
+        {
+          "id": "c",
+          "text": "espaço suficiente"
+        }
+      ],
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "de modo que não conseguiam viver em comunhão",
+      "feedbackCorrect": "\"De modo que\" mostra a consequência: não podiam viver juntos.",
+      "feedbackWrong": {
+        "b": "\"Habitar juntos\" é o que queriam.",
+        "c": "\"Espaço suficiente\" é o que faltava."
+      },
+      "hint": "Ache a expressão que traz a consequência.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (13:6).",
+      "evidence": [
+        "Gênesis 13:6"
+      ]
+    },
+    {
+      "id": "genesis-cap-cam-gnc-11-de-volta-ao-altar-03",
+      "trail": "genesis-cap",
+      "section": "gnc-11-de-volta-ao-altar",
+      "difficulty": "caminhada",
+      "type": "choice",
+      "skill": "understand",
+      "question": "Em Gênesis 13:6–7, como se ligam a riqueza e a contenda?",
+      "prompt": "Em Gênesis 13:6–7, como se ligam a riqueza e a contenda?",
+      "cue": "Em Gênesis 13:6–7, como se ligam a riqueza e a contenda?",
+      "verseRef": "Gênesis 13:6–7",
+      "passageText": "E a terra não tinha espaço suficiente para que pudessem habitar juntos, pois eram muitos os seus bens, de modo que não conseguiam viver em comunhão. E houve uma contenda entre os pastores do gado de Abrão e os pastores do gado de Ló; os cananeus e os ferezeus habitavam naquela terra.",
+      "options": [
+        {
+          "id": "a",
+          "text": "A riqueza trouxe paz entre os pastores"
+        },
+        {
+          "id": "b",
+          "text": "Os muitos bens apertam a terra e geram a briga"
+        },
+        {
+          "id": "c",
+          "text": "A briga começa porque Ló era pobre"
+        },
+        {
+          "id": "d",
+          "text": "A contenda vem dos cananeus contra Abrão"
+        }
+      ],
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "pois eram muitos os seus bens",
+      "feedbackCorrect": "A bênção material, sem espaço, vira tensão.",
+      "feedbackWrong": {
+        "a": "Houve contenda, não paz.",
+        "c": "Ló também era rico (13:5).",
+        "d": "A briga é entre os pastores de Abrão e Ló."
+      },
+      "hint": "Veja o que gerou o aperto na terra.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (13:6–7).",
+      "evidence": [
+        "Gênesis 13:6–7"
+      ]
+    },
+    {
+      "id": "genesis-cap-cam-gnc-11-de-volta-ao-altar-04",
+      "trail": "genesis-cap",
+      "section": "gnc-11-de-volta-ao-altar",
+      "difficulty": "caminhada",
+      "type": "order",
+      "skill": "understand",
+      "question": "Como avança Gênesis 13:3–4?",
+      "prompt": "Como avança Gênesis 13:3–4?",
+      "cue": "Como avança Gênesis 13:3–4?",
+      "verseRef": "Gênesis 13:3–4",
+      "passageText": "E fez as suas jornadas do Sul até Betel, até o lugar onde antes estivera a sua tenda, entre Betel e Ai; até o lugar do altar que havia construído antes; e ali Abraão invocou o nome do Senhor.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Abrão viaja do Sul até Betel"
+        },
+        {
+          "id": "b",
+          "text": "Ele invoca o Senhor junto ao altar"
+        },
+        {
+          "id": "c",
+          "text": "Ele chega ao lugar da antiga tenda"
+        }
+      ],
+      "correctOptionId": "a",
+      "correctOrder": [
+        "a",
+        "c",
+        "b"
+      ],
+      "correctAnswer": "a,c,b",
+      "evidenceSpan": "ali Abraão invocou o nome do Senhor",
+      "feedbackCorrect": "Viagem, chegada, oração.",
+      "feedbackWrong": {
+        "default": "A oração vem quando ele chega ao lugar do altar."
+      },
+      "hint": "Pense no que Abrão faz ao chegar.",
+      "learningObjective": "Reconhecer a sequência do texto (13:3–4).",
+      "evidence": [
+        "Gênesis 13:3–4"
+      ]
+    },
+    {
+      "id": "genesis-cap-cam-gnc-11-de-volta-ao-altar-05",
+      "trail": "genesis-cap",
+      "section": "gnc-11-de-volta-ao-altar",
+      "difficulty": "caminhada",
+      "type": "complete",
+      "skill": "understand",
+      "question": "Em Gênesis 13:4, o que Abrão fez com o nome do Senhor?",
+      "prompt": "Em Gênesis 13:4, o que Abrão fez com o nome do Senhor?",
+      "cue": "Em Gênesis 13:4, o que Abrão fez com o nome do Senhor?",
+      "verseRef": "Gênesis 13:4",
+      "passageText": "até o lugar do altar que havia construído antes; e ali Abraão invocou o nome do Senhor.",
+      "template": "até o lugar do altar que havia construído antes; e ali Abraão ___ o nome do Senhor.",
+      "options": [
+        {
+          "id": "a",
+          "text": "invocou"
+        },
+        {
+          "id": "b",
+          "text": "esqueceu"
+        },
+        {
+          "id": "c",
+          "text": "escondeu"
+        }
+      ],
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "ali Abraão invocou o nome do Senhor",
+      "feedbackCorrect": "Abrão volta a orar ao Senhor.",
+      "feedbackWrong": {
+        "b": "Ele não esquece; volta ao altar.",
+        "c": "Nada é escondido aqui."
+      },
+      "hint": "Veja que Abrão volta ao altar que tinha construído antes.",
+      "learningObjective": "Lembrar a palavra exata do versículo (13:4).",
+      "evidence": [
+        "Gênesis 13:4"
+      ]
+    },
+    {
+      "id": "genesis-cap-cam-gnc-11-de-volta-ao-altar-06",
+      "trail": "genesis-cap",
+      "section": "gnc-11-de-volta-ao-altar",
+      "difficulty": "caminhada",
+      "type": "connect",
+      "skill": "understand",
+      "question": "O que liga Gênesis 13:4 a Salmo 116:17?",
+      "prompt": "O que liga Gênesis 13:4 a Salmo 116:17?",
+      "cue": "O que liga Gênesis 13:4 a Salmo 116:17?",
+      "verseRef": "Gênesis 13:4",
+      "passageText": "até o lugar do altar que havia construído antes; e ali Abraão invocou o nome do Senhor.",
+      "passageA": {
+        "ref": "Gênesis 13:4",
+        "text": "ali Abraão invocou o nome do Senhor"
+      },
+      "passageB": {
+        "ref": "Salmo 116:17",
+        "text": "Oferecerei a Ti sacrifícios de ação de graças e invocarei o nome do Senhor."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Fugir para o Egito"
+        },
+        {
+          "id": "b",
+          "text": "Construir um templo grande"
+        },
+        {
+          "id": "c",
+          "text": "Invocar o nome do Senhor"
+        }
+      ],
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "ali Abraão invocou o nome do Senhor",
+      "feedbackCorrect": "O salmista também oferece ação de graças e invoca o nome do Senhor.",
+      "feedbackWrong": {
+        "a": "Não há fuga no salmo.",
+        "b": "O salmo fala de oferta, não de templo."
+      },
+      "hint": "Veja o que o salmista faz com o nome do Senhor.",
+      "learningObjective": "Ligar o versículo ao seu contexto (13:4).",
+      "evidence": [
+        "Gênesis 13:4",
+        "Salmo 116:17"
+      ]
+    },
+    {
+      "id": "genesis-cap-pro-gnc-11-de-volta-ao-altar-01",
+      "trail": "genesis-cap",
+      "section": "gnc-11-de-volta-ao-altar",
+      "difficulty": "profundezas",
+      "type": "true_false",
+      "skill": "interpret",
+      "question": "Em Gênesis 13:4, Abrão volta ao altar que tinha construído antes.",
+      "prompt": "Em Gênesis 13:4, Abrão volta ao altar que tinha construído antes.",
+      "cue": "Em Gênesis 13:4, Abrão volta ao altar que tinha construído antes.",
+      "verseRef": "Gênesis 13:4",
+      "passageText": "até o lugar do altar que havia construído antes; e ali Abraão invocou o nome do Senhor.",
+      "options": [
+        {
+          "id": "true",
+          "text": "Verdadeiro"
+        },
+        {
+          "id": "false",
+          "text": "Falso"
+        }
+      ],
+      "correctOptionId": "true",
+      "correctAnswer": "true",
+      "evidenceSpan": "até o lugar do altar que havia construído antes",
+      "feedbackCorrect": "Recomeçar é voltar ao lugar da oração.",
+      "feedbackWrong": {
+        "false": "O texto diz que é o altar que ele havia construído antes."
+      },
+      "hint": "Veja de que altar o verso fala.",
+      "learningObjective": "Julgar uma afirmação pelo texto (13:4).",
+      "evidence": [
+        "Gênesis 13:4"
       ]
     },
     {
@@ -704,37 +699,37 @@
       "difficulty": "profundezas",
       "type": "find_in_text",
       "skill": "interpret",
-      "question": "Em Gênesis 13:5, toque o trecho que sustenta a leitura do texto.",
-      "prompt": "Em Gênesis 13:5, toque o trecho que sustenta a leitura do texto.",
-      "cue": "Em Gênesis 13:5, toque o trecho que sustenta a leitura do texto.",
-      "verseRef": "Gênesis 13:5",
-      "passageText": "E Ló, que acompanhava Abrão, também possuía rebanhos, gado e tendas.",
+      "question": "Em Gênesis 13:4, toque o trecho que mostra Abrão voltando ao que fazia antes.",
+      "prompt": "Em Gênesis 13:4, toque o trecho que mostra Abrão voltando ao que fazia antes.",
+      "cue": "Em Gênesis 13:4, toque o trecho que mostra Abrão voltando ao que fazia antes.",
+      "verseRef": "Gênesis 13:4",
+      "passageText": "até o lugar do altar que havia construído antes; e ali Abraão invocou o nome do Senhor.",
       "options": [
         {
           "id": "a",
-          "text": "acompanhava"
+          "text": "ali"
         },
         {
           "id": "b",
-          "text": "Abrão"
+          "text": "construído antes"
         },
         {
           "id": "c",
-          "text": "possuía"
+          "text": "nome do Senhor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "acompanhava",
-      "feedbackCorrect": "O versículo destaca essa expressão no texto.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "o altar que havia construído antes",
+      "feedbackCorrect": "O altar \"de antes\" mostra a volta ao começo com Deus.",
       "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
+        "a": "\"Ali\" só aponta o lugar.",
+        "c": "\"Nome do Senhor\" é a quem ele ora."
       },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
+      "hint": "Procure a palavra de tempo junto ao altar.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (13:4).",
       "evidence": [
-        "Gênesis 13:5"
+        "Gênesis 13:4"
       ]
     },
     {
@@ -744,42 +739,42 @@
       "difficulty": "profundezas",
       "type": "choice",
       "skill": "interpret",
-      "question": "Segundo Gênesis 13:5, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Gênesis 13:5, o que o texto apresenta com clareza.",
-      "cue": "Segundo Gênesis 13:5, o que o texto apresenta com clareza.",
-      "verseRef": "Gênesis 13:5",
-      "passageText": "E Ló, que acompanhava Abrão, também possuía rebanhos, gado e tendas.",
+      "question": "Que leitura Gênesis 13:3–4 sustenta?",
+      "prompt": "Que leitura Gênesis 13:3–4 sustenta?",
+      "cue": "Que leitura Gênesis 13:3–4 sustenta?",
+      "verseRef": "Gênesis 13:3–4",
+      "passageText": "E fez as suas jornadas do Sul até Betel, até o lugar onde antes estivera a sua tenda, entre Betel e Ai; até o lugar do altar que havia construído antes; e ali Abraão invocou o nome do Senhor.",
       "options": [
         {
           "id": "a",
-          "text": "A leitura firme segue o que o texto afirma"
+          "text": "A riqueza mostra que Abrão não precisava de Deus"
         },
         {
           "id": "b",
-          "text": "O texto anula toda promessa anterior"
+          "text": "Abrão ora só para pedir mais gado e prata"
         },
         {
           "id": "c",
-          "text": "Deus some e o acaso governa a cena"
+          "text": "Mesmo rico, Abrão volta a buscar o Senhor no altar"
         },
         {
           "id": "d",
-          "text": "Qualquer leitura vale igualmente"
+          "text": "Abrão esquece o altar depois de enriquecer"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "Essa opção resume o que o versículo sustenta.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "ali Abraão invocou o nome do Senhor",
+      "feedbackCorrect": "A riqueza não substitui o altar.",
       "feedbackWrong": {
-        "b": "Releia o versículo, o relato diz outra coisa.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "Essa opção não encontra apoio no texto."
+        "a": "Ele volta ao altar; não dispensa Deus.",
+        "b": "O texto não diz o que pediu.",
+        "d": "Ele volta ao altar."
       },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
+      "hint": "Pense no que Abrão faz depois de ficar rico.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (13:3–4).",
       "evidence": [
-        "Gênesis 13:5"
+        "Gênesis 13:3–4"
       ]
     },
     {
@@ -789,41 +784,41 @@
       "difficulty": "profundezas",
       "type": "order",
       "skill": "interpret",
-      "question": "Qual sequência mostra a lógica do texto.",
-      "prompt": "Qual sequência mostra a lógica do texto.",
-      "cue": "Qual sequência mostra a lógica do texto.",
-      "verseRef": "Gênesis 13:1",
-      "passageText": "E Abrão saiu do Egito em direção ao Neguebe, ele e sua mulher, levando tudo o que tinha, e Ló com ele.",
+      "question": "Siga o encadeamento de Gênesis 13:6–7.",
+      "prompt": "Siga o encadeamento de Gênesis 13:6–7.",
+      "cue": "Siga o encadeamento de Gênesis 13:6–7.",
+      "verseRef": "Gênesis 13:6–7",
+      "passageText": "E a terra não tinha espaço suficiente para que pudessem habitar juntos, pois eram muitos os seus bens, de modo que não conseguiam viver em comunhão. E houve uma contenda entre os pastores do gado de Abrão e os pastores do gado de Ló; os cananeus e os ferezeus habitavam naquela terra.",
       "options": [
         {
           "id": "a",
-          "text": "A cena apresenta a situação dos personagens"
+          "text": "A convivência fica impossível"
         },
         {
           "id": "b",
-          "text": "Deus ou o personagem age no relato"
+          "text": "Os pastores começam a brigar"
         },
         {
           "id": "c",
-          "text": "O relato chega ao desfecho do trecho"
+          "text": "A terra não comporta os dois rebanhos"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "c",
       "correctOrder": [
+        "c",
         "a",
-        "b",
-        "c"
+        "b"
       ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "A lógica vai da situação ao desfecho.",
+      "correctAnswer": "c,a,b",
+      "evidenceSpan": "houve uma contenda entre os pastores",
+      "feedbackCorrect": "Aperto, convivência difícil, contenda.",
       "feedbackWrong": {
-        "default": "Comece pela situação e avance ao fim."
+        "default": "A briga é o fruto do aperto, não a causa."
       },
-      "hint": "Da situação ao desfecho.",
-      "learningObjective": "Ver o encadeamento do texto.",
+      "hint": "Pense no que veio primeiro: o aperto ou a briga.",
+      "learningObjective": "Reconhecer a sequência do texto (13:6–7).",
       "evidence": [
-        "Gênesis 13:1"
+        "Gênesis 13:6–7"
       ]
     },
     {
@@ -833,38 +828,38 @@
       "difficulty": "profundezas",
       "type": "complete",
       "skill": "interpret",
-      "question": "Em Gênesis 13:5, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Gênesis 13:5, complete a palavra que o texto usa com peso.",
-      "cue": "Em Gênesis 13:5, complete a palavra que o texto usa com peso.",
-      "verseRef": "Gênesis 13:5",
-      "passageText": "E Ló, que acompanhava Abrão, também possuía rebanhos, gado e tendas.",
-      "template": "E Ló, que acompanhava Abrão, também ___ rebanhos, gado e tendas.",
+      "question": "Em Gênesis 13:6, de que modo Abrão e Ló não conseguiam viver?",
+      "prompt": "Em Gênesis 13:6, de que modo Abrão e Ló não conseguiam viver?",
+      "cue": "Em Gênesis 13:6, de que modo Abrão e Ló não conseguiam viver?",
+      "verseRef": "Gênesis 13:6",
+      "passageText": "E a terra não tinha espaço suficiente para que pudessem habitar juntos, pois eram muitos os seus bens, de modo que não conseguiam viver em comunhão.",
+      "template": "E a terra não tinha espaço suficiente para que pudessem habitar juntos, pois eram muitos os seus bens, de modo que não conseguiam viver em ___.",
       "options": [
         {
           "id": "a",
-          "text": "saiu"
+          "text": "pobreza"
         },
         {
           "id": "b",
-          "text": "Abrão"
+          "text": "guerra"
         },
         {
           "id": "c",
-          "text": "possuía"
+          "text": "comunhão"
         }
       ],
       "correctOptionId": "c",
       "correctAnswer": "c",
-      "evidenceSpan": "possuía",
-      "feedbackCorrect": "Essa é a palavra que o versículo usa.",
+      "evidenceSpan": "não conseguiam viver em comunhão",
+      "feedbackCorrect": "A riqueza tirou a comunhão.",
       "feedbackWrong": {
-        "a": "Essa palavra não é a que o versículo usa aqui.",
-        "b": "Essa palavra não é a que o versículo usa aqui."
+        "a": "Pobreza não era o problema.",
+        "b": "Não havia guerra, mas contenda."
       },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
+      "hint": "Veja por que a terra não bastava: eram muitos os bens.",
+      "learningObjective": "Lembrar a palavra exata do versículo (13:6).",
       "evidence": [
-        "Gênesis 13:5"
+        "Gênesis 13:6"
       ]
     },
     {
@@ -874,46 +869,46 @@
       "difficulty": "profundezas",
       "type": "connect",
       "skill": "interpret",
-      "question": "O que liga Gênesis 13:1 a Gênesis 15:6.",
-      "prompt": "O que liga Gênesis 13:1 a Gênesis 15:6.",
-      "cue": "O que liga Gênesis 13:1 a Gênesis 15:6.",
-      "verseRef": "Gênesis 13:1",
-      "passageText": "E Abrão saiu do Egito em direção ao Neguebe, ele e sua mulher, levando tudo o que tinha, e Ló com ele.",
+      "question": "O que liga Gênesis 13:6 a 1 Timóteo 6:9?",
+      "prompt": "O que liga Gênesis 13:6 a 1 Timóteo 6:9?",
+      "cue": "O que liga Gênesis 13:6 a 1 Timóteo 6:9?",
+      "verseRef": "Gênesis 13:6",
+      "passageText": "E a terra não tinha espaço suficiente para que pudessem habitar juntos, pois eram muitos os seus bens, de modo que não conseguiam viver em comunhão.",
       "passageA": {
-        "ref": "Gênesis 13:1",
-        "text": "E Abrão saiu do Egito em direção ao Neguebe, ele e sua mulher, levando tudo o que tinha, e Ló com ele."
+        "ref": "Gênesis 13:6",
+        "text": "pois eram muitos os seus bens"
       },
       "passageB": {
-        "ref": "Gênesis 15:6",
-        "text": "E ele creu no Senhor, e isso lhe foi imputado como justiça."
+        "ref": "1 Timóteo 6:9",
+        "text": "Mas aqueles que desejam enriquecer caem em tentação e em laços, e em muitos desejos insensatos e prejudiciais, os quais afogam os homens na ruína e na perdição."
       },
       "options": [
         {
           "id": "a",
-          "text": "Tema de guerra só"
+          "text": "Pobreza que traz briga"
         },
         {
           "id": "b",
-          "text": "Contradição sem ponte"
+          "text": "Bens que dão paz"
         },
         {
           "id": "c",
-          "text": "Abraão creu"
+          "text": "Riqueza que vira laço"
         }
       ],
       "correctOptionId": "c",
       "correctAnswer": "c",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "Os textos se encontram nesse tema.",
+      "evidenceSpan": "pois eram muitos os seus bens",
+      "feedbackCorrect": "Paulo alerta que querer ficar rico traz tentação e laço.",
       "feedbackWrong": {
-        "a": "A ponte não é só guerra.",
-        "b": "Há ponte temática entre os textos."
+        "a": "Paulo fala de riqueza, não de pobreza.",
+        "b": "Paulo mostra o perigo, não a paz."
       },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a um cruzamento bíblico.",
+      "hint": "Veja o que Paulo diz dos que querem ficar ricos.",
+      "learningObjective": "Ligar o versículo ao seu contexto (13:6).",
       "evidence": [
-        "Gênesis 13:1",
-        "Gênesis 15:6"
+        "Gênesis 13:6",
+        "1 Timóteo 6:9"
       ]
     }
   ]

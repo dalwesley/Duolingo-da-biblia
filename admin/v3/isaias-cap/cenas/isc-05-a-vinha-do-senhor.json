@@ -205,24 +205,24 @@
       "options": [
         {
           "id": "a",
-          "text": "planta dileta"
+          "text": "clamor"
         },
         {
           "id": "b",
-          "text": "casa de Israel"
+          "text": "planta dileta"
         },
         {
           "id": "c",
-          "text": "clamor"
+          "text": "casa de Israel"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a vinha do SENHOR dos Exércitos é a casa de Israel",
       "feedbackCorrect": "O canto se explica: a vinha é a casa de Israel.",
       "feedbackWrong": {
-        "a": "Planta dileta descreve Judá; a vinha é a casa de Israel.",
-        "c": "Clamor é o fruto errado, não a identidade da vinha."
+        "a": "Clamor é o fruto errado, não a identidade da vinha.",
+        "b": "Planta dileta descreve Judá; a vinha é a casa de Israel."
       },
       "hint": "Leia a identificação depois de \"é\".",
       "learningObjective": "Identificar a vinha como Israel.",
@@ -245,29 +245,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Entregar a sebe aos moradores"
+          "text": "Trocar a sebe por um lagar"
         },
         {
           "id": "b",
-          "text": "Tirar a sebe para que se torne pasto"
-        },
-        {
-          "id": "c",
           "text": "Reforçar a sebe com pedras novas"
         },
         {
+          "id": "c",
+          "text": "Tirar a sebe para que se torne pasto"
+        },
+        {
           "id": "d",
-          "text": "Trocar a sebe por um lagar"
+          "text": "Entregar a sebe aos moradores"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "tirarei a sua sebe para que ela se torne pasto",
       "feedbackCorrect": "O juízo começa removendo a proteção: a sebe sai.",
       "feedbackWrong": {
-        "a": "Não há entrega da sebe; há remoção.",
-        "c": "O texto fala em tirar, não reforçar.",
-        "d": "O lagar já estava no v.2; aqui a sebe é tirada."
+        "a": "O lagar já estava no v.2; aqui a sebe é tirada.",
+        "b": "O texto fala em tirar, não reforçar.",
+        "d": "Não há entrega da sebe; há remoção."
       },
       "hint": "Leia o primeiro ato anunciado.",
       "learningObjective": "Notar o primeiro ato do juízo.",
@@ -339,20 +339,20 @@
         },
         {
           "id": "b",
-          "text": "outeiro"
+          "text": "opressão"
         },
         {
           "id": "c",
-          "text": "opressão"
+          "text": "outeiro"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Ele esperou que produzissem juízo, mas eis que houve opressão",
       "feedbackCorrect": "No lugar do juízo veio opressão.",
       "feedbackWrong": {
         "a": "Lagar é estrutura do cuidado no v.2.",
-        "b": "Outeiro é o lugar fértil do v.1."
+        "c": "Outeiro é o lugar fértil do v.1."
       },
       "hint": "Veja o que veio no lugar do juízo.",
       "learningObjective": "Lembrar o fruto errado da vinha.",
@@ -387,20 +387,20 @@
         },
         {
           "id": "b",
-          "text": "Vinha é o povo"
+          "text": "Só agricultura local"
         },
         {
           "id": "c",
-          "text": "Só agricultura local"
+          "text": "Vinha é o povo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a vinha do SENHOR dos Exércitos é a casa de Israel",
       "feedbackCorrect": "O v.7 revela: a vinha é Israel.",
       "feedbackWrong": {
         "a": "Há identificação explícita no versículo.",
-        "c": "O texto dá identidade teológica à vinha."
+        "b": "O texto dá identidade teológica à vinha."
       },
       "hint": "Veja o que a vinha \"é\".",
       "learningObjective": "Ligar a metáfora ao povo.",
@@ -458,7 +458,7 @@
       "options": [
         {
           "id": "a",
-          "text": "clamor"
+          "text": "Porque"
         },
         {
           "id": "b",
@@ -466,18 +466,18 @@
         },
         {
           "id": "c",
-          "text": "Porque"
+          "text": "clamor"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Porque a vinha do SENHOR dos Exércitos é a casa de Israel",
       "feedbackCorrect": "\"Porque\" abre a explicação: a vinha é Israel.",
       "feedbackWrong": {
-        "a": "Clamor é o fruto errado, não o marcador.",
-        "b": "Planta dileta descreve Judá; o marcador abre o versículo."
+        "b": "Planta dileta descreve Judá; o marcador abre o versículo.",
+        "c": "Clamor é o fruto errado, não o marcador."
       },
-      "hint": "É a primeira palavra do versículo.",
+      "hint": "Liga a parábola à explicação de quem é a vinha.",
       "learningObjective": "Tocar o marcador causal do v.7.",
       "evidence": [
         "Isaías 5:7"
@@ -498,29 +498,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O fruto bom veio sem contraste"
+          "text": "Esperou opressão e recebeu juízo e justiça"
         },
         {
           "id": "b",
-          "text": "Não havia expectativa nenhuma"
+          "text": "O fruto bom veio sem nenhum contraste"
         },
         {
           "id": "c",
-          "text": "Esperou juízo e justiça; veio opressão e clamor"
+          "text": "Não havia expectativa nenhuma sobre a vinha"
         },
         {
           "id": "d",
-          "text": "Esperou opressão e recebeu juízo"
+          "text": "Esperou juízo e justiça; veio opressão e clamor"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "esperou também por justiça, mas eis que houve clamor",
       "feedbackCorrect": "Dois pares de contraste: juízo/opressão e justiça/clamor.",
       "feedbackWrong": {
-        "a": "Há contraste marcado por \"mas\".",
-        "b": "O texto diz que Ele esperou.",
-        "d": "A ordem é a inversa: esperou o bem e veio o mal."
+        "a": "A ordem é a inversa: esperou o bem e veio o mal.",
+        "b": "Há contraste marcado por \"mas\".",
+        "c": "O texto diz que Ele esperou."
       },
       "hint": "Compare o que se esperou com o que houve.",
       "learningObjective": "Relacionar expectativa e fruto no v.7.",
@@ -588,24 +588,24 @@
       "options": [
         {
           "id": "a",
-          "text": "mas"
-        },
-        {
-          "id": "b",
           "text": "logo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "pois"
+        },
+        {
+          "id": "c",
+          "text": "mas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "esperava colher uvas boas, mas produziu uvas bravas",
       "feedbackCorrect": "\"Mas\" carrega o contraste do fruto.",
       "feedbackWrong": {
-        "b": "\"Logo\" não aparece neste contraste.",
-        "c": "\"Pois\" não é a palavra do contraste aqui."
+        "a": "\"Logo\" não aparece neste contraste.",
+        "b": "\"Pois\" não é a palavra do contraste aqui."
       },
       "hint": "É a palavra curta do contraste.",
       "learningObjective": "Lembrar o marcador do contraste.",
@@ -640,20 +640,20 @@
         },
         {
           "id": "b",
-          "text": "Só colheita feliz"
+          "text": "Parábola da vinha"
         },
         {
           "id": "c",
-          "text": "Parábola da vinha"
+          "text": "Só colheita feliz"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a vinha do SENHOR dos Exércitos é a casa de Israel",
       "feedbackCorrect": "Jesus retoma a imagem da vinha cuidada e cobrada.",
       "feedbackWrong": {
         "a": "Há dono: o Senhor / o proprietário.",
-        "b": "Nos dois textos há cobrança de fruto, não só festa."
+        "c": "Nos dois textos há cobrança de fruto, não só festa."
       },
       "hint": "Compare a imagem da vinha.",
       "learningObjective": "Ligar a vinha de Isaías à parábola.",
@@ -712,24 +712,24 @@
       "options": [
         {
           "id": "a",
-          "text": "houve clamor"
-        },
-        {
-          "id": "b",
           "text": "planta dileta"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "opressão"
+        },
+        {
+          "id": "c",
+          "text": "houve clamor"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "os homens de Judá são a planta dileta do SENHOR",
       "feedbackCorrect": "Judá é chamado planta dileta: amado, não descartável.",
       "feedbackWrong": {
-        "a": "Clamor é o fruto errado, não o valor de Judá.",
-        "c": "Opressão é o que houve; planta dileta descreve Judá."
+        "b": "Opressão é o que houve; planta dileta descreve Judá.",
+        "c": "Clamor é o fruto errado, não o valor de Judá."
       },
       "hint": "Procure como Judá é descrito.",
       "learningObjective": "Sustentar o valor de Judá no texto.",
@@ -760,11 +760,11 @@
         },
         {
           "id": "c",
-          "text": "A vinha não tem ligação com o povo"
+          "text": "Falhou porque o Senhor não fez nada"
         },
         {
           "id": "d",
-          "text": "Falhou porque o Senhor não fez nada"
+          "text": "A vinha não tem ligação com o povo"
         }
       ],
       "correctOptionId": "a",
@@ -773,8 +773,8 @@
       "feedbackCorrect": "A pergunta do v.4 presume cuidado total; o fruto ainda assim falhou.",
       "feedbackWrong": {
         "b": "Ele esperava juízo e justiça.",
-        "c": "O v.7 identifica a vinha com Israel.",
-        "d": "O v.2 lista o cuidado; o v.4 pergunta o que mais falta."
+        "c": "O v.2 lista o cuidado; o v.4 pergunta o que mais falta.",
+        "d": "O v.7 identifica a vinha com Israel."
       },
       "hint": "Leia a pergunta do dono no v.4.",
       "learningObjective": "Escolher a leitura do cuidado e da falha.",
@@ -848,20 +848,20 @@
         },
         {
           "id": "b",
-          "text": "juízo"
+          "text": "muro"
         },
         {
           "id": "c",
-          "text": "muro"
+          "text": "juízo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Ele esperou que produzissem juízo, mas eis que houve opressão",
       "feedbackCorrect": "Juízo é o fruto teológico esperado da vinha.",
       "feedbackWrong": {
         "a": "Pasto é o destino da vinha sem sebe.",
-        "c": "Muro é proteção derrubada no v.5."
+        "b": "Muro é proteção derrubada no v.5."
       },
       "hint": "É o que Ele esperava no primeiro contraste.",
       "learningObjective": "Lembrar o termo teológico do fruto esperado.",
@@ -892,24 +892,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Videira nobre virou estranha"
+          "text": "Sem plantio algum"
         },
         {
           "id": "b",
-          "text": "Fruto sempre perfeito"
+          "text": "Videira nobre virou estranha"
         },
         {
           "id": "c",
-          "text": "Sem plantio algum"
+          "text": "Fruto sempre perfeito"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "esperava colher uvas boas, mas produziu uvas bravas",
       "feedbackCorrect": "Os dois profetas lamentam a videira que não correspondeu ao plantio.",
       "feedbackWrong": {
-        "b": "Nos dois textos o fruto decepciona.",
-        "c": "Há plantio e cuidado em ambos."
+        "a": "Há plantio e cuidado em ambos.",
+        "c": "Nos dois textos o fruto decepciona."
       },
       "hint": "Compare plantio nobre e fruto estranho.",
       "learningObjective": "Ligar uvas bravas à videira de Jeremias.",

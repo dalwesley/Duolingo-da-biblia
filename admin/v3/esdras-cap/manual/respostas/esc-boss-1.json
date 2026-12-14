@@ -1,922 +1,921 @@
 {
-  "study": {
-    "passageRef": "Esdras 2:64–67",
-    "passages": [
-      {
-        "ref": "Esdras 2:64–67"
-      },
-      {
-        "ref": "Esdras 3:1–5"
-      },
-      {
-        "ref": "Esdras 4:4–8"
-      },
-      {
-        "ref": "Esdras 5:1–4"
-      },
-      {
-        "ref": "Esdras 6:13–17"
-      }
-    ],
-    "context": "Cena de Travessia: Volta e oposição: o texto acompanha personagens e decisões diante de Deus.",
-    "keyword": "Senhor",
-    "keywordGloss": "Nome ou título central neste trecho.",
-    "focusQuestion": "O que esta cena pede de você diante de Deus?",
-    "reflectionPrompts": [
-      "Travessia: Volta e oposição",
-      "Fidelidade",
-      "Decisão"
-    ],
-    "facts": [
-      {
-        "text": "Toda esta congregação reunida era de quarenta e.",
-        "evidenceRef": "Esdras 2:64",
-        "evidenceSpan": "Toda esta congregação reunida era de quarenta e"
-      },
-      {
-        "text": "Os camelos eram quatrocentos e trinta e cinco.",
-        "evidenceRef": "Esdras 2:67",
-        "evidenceSpan": "Os camelos eram quatrocentos e trinta e cinco"
-      },
-      {
-        "text": "E.",
-        "evidenceRef": "Esdras 3:1",
-        "evidenceSpan": "E"
-      },
-      {
-        "text": "E.",
-        "evidenceRef": "Esdras 3:5",
-        "evidenceSpan": "E"
-      },
-      {
-        "text": "Então.",
-        "evidenceRef": "Esdras 4:4",
-        "evidenceSpan": "Então"
-      },
-      {
-        "text": "Escreveram.",
-        "evidenceRef": "Esdras 4:8",
-        "evidenceSpan": "Escreveram"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "Senhor",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "Deus",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "Toda",
-        "gloss": "Termo que carrega o sentido desta cena."
-      }
-    ],
-    "structure": [
-      {
-        "label": "Toda esta congregação reunida era",
-        "evidenceRef": "Esdras 2:64"
-      },
-      {
-        "label": "Os camelos eram quatrocentos e trinta",
-        "evidenceRef": "Esdras 2:67"
-      },
-      {
-        "label": "E aconteceu que quando chegou",
-        "evidenceRef": "Esdras 3:1"
-      },
-      {
-        "label": "E depois disso foram oferecidos",
-        "evidenceRef": "Esdras 3:5"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"quando\".",
-        "marker": "quando",
-        "evidenceRef": "Esdras 3:1"
-      },
-      {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"também\".",
-        "marker": "também",
-        "evidenceRef": "Esdras 3:5"
-      },
-      {
-        "kind": "resultado",
-        "text": "O texto liga as partes com \"Então\".",
-        "marker": "Então",
-        "evidenceRef": "Esdras 4:4"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "2 Crônicas 36:23",
-        "bridge": "Decreto de Ciro"
-      },
-      {
-        "ref": "Ageu 1:8",
-        "bridge": "Edificar a casa"
-      },
-      {
-        "ref": "Salmos 126:1",
-        "bridge": "Cativos que voltam"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O trecho é só história humana, sem ação de Deus.",
-        "why": "O texto nomeia o Senhor e suas obras no meio do relato."
-      },
-      {
-        "text": "Os personagens agem sem risco nem escolha real.",
-        "why": "O relato mostra decisões custosas e consequências claras."
-      },
-      {
-        "text": "Qualquer leitura serve, mesmo contra as palavras do texto.",
-        "why": "As afirmações do texto são concretas e verificáveis no versículo."
-      }
-    ],
-    "centralInsight": "Deus traz o povo de volta e sustenta a obra até o fim",
-    "anchorQuestion": "O que Esdras 2:64 destaca neste trecho?"
+ "study": {
+  "passageRef": "Esdras 5:1–5",
+  "passages": [
+   {
+    "ref": "Esdras 5:1–5"
+   },
+   {
+    "ref": "Esdras 2:64–70"
+   },
+   {
+    "ref": "Esdras 3:1–8"
+   },
+   {
+    "ref": "Esdras 4:4–11"
+   },
+   {
+    "ref": "Esdras 5:6"
+   },
+   {
+    "ref": "Esdras 6:13–20"
+   }
+  ],
+  "context": "Esta travessia revisa Esdras 2 a 6: a volta do exílio, o altar, a oposição, os profetas e a casa concluída. Ciro deu a permissão, mas a obra enfrentou anos de resistência.",
+  "keyword": "Obra",
+  "keywordGloss": "A reconstrução da casa de Deus, que começa com ofertas, para sob oposição e é concluída pela palavra de Deus.",
+  "focusQuestion": "Que obra de Deus você precisa continuar, mesmo com oposição?",
+  "reflectionPrompts": [
+   "Ofertas e altar",
+   "Oposição e profetas",
+   "A casa concluída"
+  ],
+  "facts": [
+   {
+    "text": "Os líderes deram ofertas voluntárias para restaurar a Casa de Deus.",
+    "evidenceRef": "Esdras 2:68",
+    "evidenceSpan": "deram ofertas voluntárias para a Casa de Deus"
+   },
+   {
+    "text": "Mesmo com medo dos povos, ofereceram holocaustos ao Senhor.",
+    "evidenceRef": "Esdras 3:3",
+    "evidenceSpan": "embora estivessem amedrontados pelos povos das terras"
+   },
+   {
+    "text": "O povo da terra desanimou os judeus na construção.",
+    "evidenceRef": "Esdras 4:4",
+    "evidenceSpan": "o povo da terra desanimou os judeus"
+   },
+   {
+    "text": "Os olhos de Deus estavam sobre os anciãos dos judeus.",
+    "evidenceRef": "Esdras 5:5",
+    "evidenceSpan": "Os olhos de Deus estavam sobre os anciãos dos judeus"
+   },
+   {
+    "text": "A casa foi consagrada com grande alegria.",
+    "evidenceRef": "Esdras 6:16",
+    "evidenceSpan": "consagraram esta Casa de Deus com grande alegria"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "altar",
+    "gloss": "Reerguido antes do templo, marca a volta do culto ao Senhor."
+   },
+   {
+    "term": "profetas",
+    "gloss": "Ageu e Zacarias, que levantam o povo para retomar a obra."
+   },
+   {
+    "term": "Páscoa",
+    "gloss": "A festa da libertação, celebrada pelos que voltaram com a casa pronta."
+   }
+  ],
+  "structure": [
+   {
+    "label": "O altar e o começo da obra",
+    "evidenceRef": "Esdras 3:1–8"
+   },
+   {
+    "label": "A oposição à construção",
+    "evidenceRef": "Esdras 4:4–5"
+   },
+   {
+    "label": "Os profetas e a obra guardada",
+    "evidenceRef": "Esdras 5:1–5"
+   },
+   {
+    "label": "A casa concluída e consagrada",
+    "evidenceRef": "Esdras 6:13–20"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "contraste",
+    "text": "Estavam com medo, mas ofereceram holocaustos.",
+    "marker": "embora",
+    "evidenceRef": "Esdras 3:3"
+   },
+   {
+    "kind": "propósito",
+    "text": "Os inimigos alugam conselheiros para frustrar o plano.",
+    "marker": "para",
+    "evidenceRef": "Esdras 4:5"
+   },
+   {
+    "kind": "resultado",
+    "text": "Os olhos de Deus estão sobre os anciãos, de forma que a obra não é impedida.",
+    "marker": "de forma que",
+    "evidenceRef": "Esdras 5:5"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "Zacarias 4:6",
+    "bridge": "Não por força, mas pelo Espírito"
+   },
+   {
+    "ref": "Isaías 54:17",
+    "bridge": "Arma contra ti não prosperará"
+   },
+   {
+    "ref": "Salmos 127:1",
+    "bridge": "O Senhor edifica a casa"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "A obra andou sem nenhuma resistência.",
+    "why": "Houve desânimo, conselheiros alugados e cartas ao rei (4:4–8)."
+   },
+   {
+    "text": "A oposição venceu, e a casa não foi terminada.",
+    "why": "A casa foi finalizada no sexto ano de Dario (6:15)."
+   },
+   {
+    "text": "Os reis sozinhos explicam a conclusão.",
+    "why": "A casa foi concluída pelo mandado do Deus de Israel e pelo decreto dos reis (6:14)."
+   }
+  ],
+  "centralInsight": "Deus traz o povo de volta e sustenta a obra até o fim",
+  "anchorQuestion": "O que sustentou a obra apesar da oposição?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Esdras 3:2, o altar foi erguido conforme o costume dos povos das terras.",
+   "verseRef": "Esdras 3:2",
+   "correctOptionId": "false",
+   "evidenceSpan": "conforme está escrito na Lei de Moisés",
+   "feedbackCorrect": "O altar segue a Lei de Moisés, não o costume dos povos.",
+   "feedbackWrong": {
+    "true": "Releia 3:2: \"conforme está escrito na Lei de Moisés\"."
+   },
+   "hint": "Veja o que guiava o culto.",
+   "learningObjective": "Observar o que guiava o culto da volta.",
+   "evidence": [
+    "Esdras 3:2"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Esdras 2:69, toque o metal que foi dado em arráteis.",
+   "verseRef": "Esdras 2:69",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Em Esdras 2:64, o texto inclui Toda esta congregação reunida era de quarenta e.",
-      "verseRef": "Esdras 2:64",
-      "correctOptionId": "true",
-      "evidenceSpan": "Toda esta congregação reunida era de quarenta e",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Esdras 2:64 afirma.",
-      "evidence": [
-        "Esdras 2:64"
-      ]
+     "id": "a",
+     "text": "ouro"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Esdras 2:64, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Esdras 2:64",
-      "options": [
-        {
-          "id": "a",
-          "text": "Toda"
-        },
-        {
-          "id": "b",
-          "text": "esta"
-        },
-        {
-          "id": "c",
-          "text": "congregação"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Toda",
-      "feedbackCorrect": "O versículo destaca Toda.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Esdras 2:64"
-      ]
+     "id": "b",
+     "text": "prata"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Esdras 3:1, o que o texto apresenta com clareza.",
-      "verseRef": "Esdras 3:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "E"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total sem nenhuma fala"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer personagem"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de agir no relato"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Esdras 3:1"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Esdras 2:67 na ordem do texto.",
-      "verseRef": "Esdras 2:67",
-      "options": [
-        {
-          "id": "a",
-          "text": "Os camelos eram quatrocentos"
-        },
-        {
-          "id": "b",
-          "text": "e trinta e cinco"
-        },
-        {
-          "id": "c",
-          "text": "os jumentos"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Os camelos eram quatrocentos",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Esdras 2:67"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Esdras 3:5, complete a palavra que o texto usa com peso.",
-      "verseRef": "Esdras 3:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "depois"
-        },
-        {
-          "id": "b",
-          "text": "Toda"
-        },
-        {
-          "id": "c",
-          "text": "esta"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "depois",
-      "feedbackCorrect": "A palavra do versículo é depois.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Esdras 3:5"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Esdras 2:64 comunica que se liga a este contexto.",
-      "verseRef": "Esdras 2:64",
-      "passageA": {
-        "ref": "Esdras 2:64"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Cena de Travessia: Volta e oposição: o texto acompanha personagens e decisões diante de Deus."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Relato ligado ao contexto"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Toda",
-      "feedbackCorrect": "O versículo conversa com o contexto da cena.",
-      "feedbackWrong": {
-        "b": "O texto chama a enfrentar, não a fugir.",
-        "c": "O texto fala no meio da história, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Esdras 2:64"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Esdras 5:1, toque outra palavra central do trecho.",
-      "verseRef": "Esdras 5:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Ageu"
-        },
-        {
-          "id": "b",
-          "text": "Zacarias"
-        },
-        {
-          "id": "c",
-          "text": "filho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Ageu",
-      "feedbackCorrect": "O trecho destaca Ageu.",
-      "feedbackWrong": {
-        "b": "Não é o alvo deste toque.",
-        "c": "Não é o alvo deste toque."
-      },
-      "hint": "Busque outra palavra forte no versículo.",
-      "learningObjective": "Identificar mais um trecho do bloco.",
-      "evidence": [
-        "Esdras 5:1"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Esdras 6:20 na ordem correta do texto.",
-      "verseRef": "Esdras 6:20",
-      "options": [
-        {
-          "id": "a",
-          "text": "os levitas se purificaram"
-        },
-        {
-          "id": "b",
-          "text": "como um só homem"
-        },
-        {
-          "id": "c",
-          "text": "todos estavam limpos"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "os levitas se purificaram",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência do versículo."
-      },
-      "hint": "Comece pelo início.",
-      "learningObjective": "Ordenar outro trecho do bloco.",
-      "evidence": [
-        "Esdras 6:20"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Esdras 3:1, o texto trata as ideias como desconexas, sem ligação.",
-      "verseRef": "Esdras 3:1",
-      "correctOptionId": "false",
-      "evidenceSpan": "quando",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Esdras 3:1 afirma.",
-      "evidence": [
-        "Esdras 3:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Esdras 3:1, toque a palavra que marca a relação no texto.",
-      "verseRef": "Esdras 3:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "quando"
-        },
-        {
-          "id": "b",
-          "text": "aconteceu"
-        },
-        {
-          "id": "c",
-          "text": "chegou"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "quando",
-      "feedbackCorrect": "O versículo destaca quando.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Esdras 3:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Segundo Esdras 3:5, o que o texto apresenta com clareza.",
-      "verseRef": "Esdras 3:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "O relato mostra uma decisão concreta"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Esdras 3:5"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Como avança o movimento desta cena.",
-      "verseRef": "Esdras 2:64",
-      "options": [
-        {
-          "id": "a",
-          "text": "Toda esta congregação reunida era"
-        },
-        {
-          "id": "b",
-          "text": "Os camelos eram quatrocentos e trinta"
-        },
-        {
-          "id": "c",
-          "text": "E aconteceu que quando chegou"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Toda",
-      "feedbackCorrect": "Os movimentos seguem a ordem do texto.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do texto.",
-      "evidence": [
-        "Esdras 2:64"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Esdras 4:4, complete a palavra que o texto usa com peso.",
-      "verseRef": "Esdras 4:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "Então"
-        },
-        {
-          "id": "b",
-          "text": "Toda"
-        },
-        {
-          "id": "c",
-          "text": "esta"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "A palavra do versículo é Então.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Esdras 4:4"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Esdras 2:64 a 2 Crônicas 36:23.",
-      "verseRef": "Esdras 2:64",
-      "passageA": {
-        "ref": "Esdras 2:64"
-      },
-      "passageB": {
-        "ref": "2 Crônicas 36:23"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Decreto de Ciro"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Toda",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Esdras 2:64"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Esdras 5:4, toque outra palavra central do trecho.",
-      "verseRef": "Esdras 5:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "nós"
-        },
-        {
-          "id": "b",
-          "text": "Então"
-        },
-        {
-          "id": "c",
-          "text": "perguntamos"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "nós",
-      "feedbackCorrect": "O trecho destaca nós.",
-      "feedbackWrong": {
-        "b": "Não é o alvo deste toque.",
-        "c": "Não é o alvo deste toque."
-      },
-      "hint": "Busque outra palavra forte no versículo.",
-      "learningObjective": "Identificar mais um trecho do bloco.",
-      "evidence": [
-        "Esdras 5:4"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Ordene os passos deste trecho do bloco.",
-      "verseRef": "Esdras 6:17",
-      "options": [
-        {
-          "id": "a",
-          "text": "A tensão do bloco aparece"
-        },
-        {
-          "id": "b",
-          "text": "Alguém decide e age com firmeza"
-        },
-        {
-          "id": "c",
-          "text": "O desfecho do bloco chega"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "E",
-      "feedbackCorrect": "O bloco caminha da tensão ao desfecho.",
-      "feedbackWrong": {
-        "default": "Comece pela tensão do bloco."
-      },
-      "hint": "Da tensão ao desfecho.",
-      "learningObjective": "Ordenar a lógica do bloco.",
-      "evidence": [
-        "Esdras 6:17"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "O texto permite concluir que Deus está ausente e indiferente.",
-      "verseRef": "Esdras 6:17",
-      "correctOptionId": "false",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Esdras 6:17 afirma.",
-      "evidence": [
-        "Esdras 6:17"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Esdras 4:8, toque o trecho que sustenta a leitura do texto.",
-      "verseRef": "Esdras 4:8",
-      "options": [
-        {
-          "id": "a",
-          "text": "Escreveram"
-        },
-        {
-          "id": "b",
-          "text": "Reum"
-        },
-        {
-          "id": "c",
-          "text": "governador"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Escreveram",
-      "feedbackCorrect": "O versículo destaca Escreveram.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Esdras 4:8"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Segundo Esdras 4:4, o que o texto apresenta com clareza.",
-      "verseRef": "Esdras 4:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto aponta a ação dos personagens"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Esdras 4:4"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência mostra a lógica do texto.",
-      "verseRef": "Esdras 2:64",
-      "options": [
-        {
-          "id": "a",
-          "text": "A cena apresenta a situação"
-        },
-        {
-          "id": "b",
-          "text": "Alguém age ou decide no relato"
-        },
-        {
-          "id": "c",
-          "text": "O trecho chega ao desfecho"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Toda",
-      "feedbackCorrect": "A lógica vai da situação ao desfecho.",
-      "feedbackWrong": {
-        "default": "Comece pela situação do relato."
-      },
-      "hint": "Da situação ao desfecho.",
-      "learningObjective": "Ver o encadeamento do texto.",
-      "evidence": [
-        "Esdras 2:64"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Esdras 4:4, complete a palavra que o texto usa com peso (pro).",
-      "verseRef": "Esdras 4:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "povo"
-        },
-        {
-          "id": "b",
-          "text": "Toda"
-        },
-        {
-          "id": "c",
-          "text": "esta"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "povo",
-      "feedbackCorrect": "A palavra do versículo é povo.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Esdras 4:4"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Esdras 2:64 a Ageu 1:8.",
-      "verseRef": "Esdras 2:64",
-      "passageA": {
-        "ref": "Esdras 2:64"
-      },
-      "passageB": {
-        "ref": "Ageu 1:8"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Edificar a casa"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Toda",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Esdras 2:64"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Esdras 6:13, toque outra palavra central do trecho.",
-      "verseRef": "Esdras 6:13",
-      "options": [
-        {
-          "id": "a",
-          "text": "Tatenai"
-        },
-        {
-          "id": "b",
-          "text": "Então"
-        },
-        {
-          "id": "c",
-          "text": "o"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Tatenai",
-      "feedbackCorrect": "O trecho destaca Tatenai.",
-      "feedbackWrong": {
-        "b": "Não é o alvo deste toque.",
-        "c": "Não é o alvo deste toque."
-      },
-      "hint": "Busque outra palavra forte no versículo.",
-      "learningObjective": "Identificar mais um trecho do bloco.",
-      "evidence": [
-        "Esdras 6:13"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Encadeie a lógica deste trecho do bloco.",
-      "verseRef": "Esdras 2:64",
-      "options": [
-        {
-          "id": "a",
-          "text": "O risco ou o desafio se mostra"
-        },
-        {
-          "id": "b",
-          "text": "A resposta fiel entra em cena"
-        },
-        {
-          "id": "c",
-          "text": "O plano chega ao seu termo"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Toda",
-      "feedbackCorrect": "O bloco caminha da tensão ao desfecho.",
-      "feedbackWrong": {
-        "default": "Comece pela tensão do bloco."
-      },
-      "hint": "Da tensão ao desfecho.",
-      "learningObjective": "Ordenar a lógica do bloco.",
-      "evidence": [
-        "Esdras 2:64"
-      ]
+     "id": "c",
+     "text": "vestes sacerdotais"
     }
-  ]
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "em prata, cinco mil arráteis",
+   "feedbackCorrect": "A prata foi dada em arráteis: cinco mil.",
+   "feedbackWrong": {
+    "a": "O ouro foi contado em dracmas.",
+    "c": "As vestes não são metal."
+   },
+   "hint": "Veja que cada metal tem sua medida: dracmas ou arráteis.",
+   "learningObjective": "Observar as ofertas para a obra.",
+   "evidence": [
+    "Esdras 2:69"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Esdras 5:3, quem foi questionar os construtores?",
+   "verseRef": "Esdras 5:3",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ageu, o profeta que animava a obra"
+    },
+    {
+     "id": "b",
+     "text": "Tatenai, governador além do Eufrates"
+    },
+    {
+     "id": "c",
+     "text": "Reum, o comandante que escreveu ao rei"
+    },
+    {
+     "id": "d",
+     "text": "O próprio rei Dario, vindo da Pérsia"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "foi até eles Tatenai, governador além do Eufrates",
+   "feedbackCorrect": "Tatenai e seus companheiros vão perguntar quem autorizou a obra.",
+   "feedbackWrong": {
+    "a": "Ageu animava a obra; não a questionava.",
+    "c": "Reum escreveu contra Jerusalém em outro tempo (4:8).",
+    "d": "Dario recebe a carta; não vai até lá."
+   },
+   "hint": "Veja quem chegou com Setar-Boznai.",
+   "learningObjective": "Observar quem questionou a obra.",
+   "evidence": [
+    "Esdras 5:3"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Esdras 6:16 na ordem do texto.",
+   "verseRef": "Esdras 6:16",
+   "options": [
+    {
+     "id": "a",
+     "text": "e o restante dos exilados"
+    },
+    {
+     "id": "b",
+     "text": "consagraram esta Casa de Deus com grande alegria."
+    },
+    {
+     "id": "c",
+     "text": "E os filhos de Israel, os sacerdotes, os levitas"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "a",
+    "b"
+   ],
+   "evidenceSpan": "consagraram esta Casa de Deus com grande alegria",
+   "feedbackCorrect": "Todo o povo, sacerdotes, levitas e exilados, consagra a casa com alegria.",
+   "feedbackWrong": {
+    "default": "Quem consagra vem antes; a consagração vem depois."
+   },
+   "hint": "Veja quantos grupos tomam parte na consagração.",
+   "learningObjective": "Reconhecer a sequência de Esdras 6:16.",
+   "evidence": [
+    "Esdras 6:16"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Esdras 3:7, que madeira os sidônios e tírios trariam do Líbano?",
+   "verseRef": "Esdras 3:7",
+   "options": [
+    {
+     "id": "a",
+     "text": "oliveira"
+    },
+    {
+     "id": "b",
+     "text": "cedro"
+    },
+    {
+     "id": "c",
+     "text": "acácia"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "madeira de cedro",
+   "feedbackCorrect": "O cedro do Líbano era a madeira nobre usada na casa.",
+   "feedbackWrong": {
+    "a": "O texto fala de outra árvore, típica do Líbano.",
+    "c": "A acácia foi usada no tabernáculo; aqui é outra madeira."
+   },
+   "hint": "Veja de que região a madeira viria.",
+   "learningObjective": "Lembrar a preparação da obra.",
+   "evidence": [
+    "Esdras 3:7"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Esdras 4:5 mostra?",
+   "verseRef": "Esdras 4:5",
+   "passageA": {
+    "ref": "Esdras 4:5"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "Na Pérsia, conselheiros influentes podiam mudar as decisões do rei."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Os inimigos usam a corte contra a obra"
+    },
+    {
+     "id": "b",
+     "text": "Os inimigos atacam Jerusalém com soldados"
+    },
+    {
+     "id": "c",
+     "text": "Os inimigos pedem para ajudar na obra"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "alugaram conselheiros contra eles",
+   "feedbackCorrect": "Os inimigos pagam conselheiros: a oposição vai até a corte do rei.",
+   "feedbackWrong": {
+    "b": "O texto não fala de soldados.",
+    "c": "Aqui eles já trabalham contra a obra."
+   },
+   "hint": "Veja quem os inimigos alugaram.",
+   "learningObjective": "Ligar os conselheiros ao poder da corte.",
+   "evidence": [
+    "Esdras 4:5"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Esdras 6:19, toque a festa celebrada pelos que voltaram do cativeiro.",
+   "verseRef": "Esdras 6:19",
+   "options": [
+    {
+     "id": "a",
+     "text": "Páscoa"
+    },
+    {
+     "id": "b",
+     "text": "cativeiro"
+    },
+    {
+     "id": "c",
+     "text": "primeiro mês"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "celebraram a Páscoa",
+   "feedbackCorrect": "Com a casa pronta, os que voltaram celebram a Páscoa.",
+   "feedbackWrong": {
+    "b": "\"Cativeiro\" é de onde voltaram.",
+    "c": "\"Primeiro mês\" é quando, não a festa."
+   },
+   "hint": "Veja a data: dia catorze do primeiro mês.",
+   "learningObjective": "Observar a festa que fecha a etapa.",
+   "evidence": [
+    "Esdras 6:19"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Esdras 5:2 na ordem do texto.",
+   "verseRef": "Esdras 5:2",
+   "options": [
+    {
+     "id": "a",
+     "text": "e com eles os referidos profetas de Deus, que os ajudavam"
+    },
+    {
+     "id": "b",
+     "text": "Então, se levantaram Zorobabel, filho de Sealtiel"
+    },
+    {
+     "id": "c",
+     "text": "e começaram a edificar a Casa de Deus"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "c",
+    "a"
+   ],
+   "evidenceSpan": "e começaram a edificar a Casa de Deus",
+   "feedbackCorrect": "Os líderes se levantam, começam a edificar, e os profetas ajudam.",
+   "feedbackWrong": {
+    "default": "Quem se levanta vem antes da obra; os profetas aparecem ajudando."
+   },
+   "hint": "Veja o que a palavra dos profetas pôs em movimento.",
+   "learningObjective": "Reconhecer a sequência de Esdras 5:2.",
+   "evidence": [
+    "Esdras 5:2"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Esdras 6:15, a casa foi finalizada no reinado de Ciro.",
+   "verseRef": "Esdras 6:15",
+   "correctOptionId": "false",
+   "evidenceSpan": "no sexto ano do reinado do rei Dario",
+   "feedbackCorrect": "A casa foi finalizada no sexto ano de Dario.",
+   "feedbackWrong": {
+    "true": "Releia 6:15: \"no sexto ano do reinado do rei Dario\"."
+   },
+   "hint": "Veja qual rei é citado na conclusão.",
+   "learningObjective": "Compreender quanto tempo levou a obra.",
+   "evidence": [
+    "Esdras 6:15"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Esdras 3:6, toque a palavra que contrasta os holocaustos com o templo ainda sem fundamentos.",
+   "verseRef": "Esdras 3:6",
+   "options": [
+    {
+     "id": "a",
+     "text": "Desde"
+    },
+    {
+     "id": "b",
+     "text": "entretanto"
+    },
+    {
+     "id": "c",
+     "text": "holocaustos"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "entretanto, ainda não tinham sido lançados os fundamentos",
+   "feedbackCorrect": "\"Entretanto\" marca o contraste: o culto já existe, o templo ainda não.",
+   "feedbackWrong": {
+    "a": "\"Desde\" marca quando os holocaustos começaram.",
+    "c": "\"Holocaustos\" é o que ofereciam."
+   },
+   "hint": "Compare o culto já começado com o templo ainda por fazer.",
+   "learningObjective": "Reconhecer o marcador de contraste.",
+   "evidence": [
+    "Esdras 3:6"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Como a oposição age em Esdras 4:4–5?",
+   "verseRef": "Esdras 4:4–5",
+   "options": [
+    {
+     "id": "a",
+     "text": "Com soldados e cercos"
+    },
+    {
+     "id": "b",
+     "text": "Com desânimo e conselheiros pagos"
+    },
+    {
+     "id": "c",
+     "text": "Com ofertas falsas para a obra"
+    },
+    {
+     "id": "d",
+     "text": "Com profetas contrários"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "alugaram conselheiros contra eles, para frustrarem o seu plano",
+   "feedbackCorrect": "A oposição age por desânimo e por conselheiros pagos.",
+   "feedbackWrong": {
+    "a": "O texto não fala de guerra.",
+    "c": "Não há ofertas; há oposição.",
+    "d": "Os profetas da cena estão a favor da obra."
+   },
+   "hint": "Veja os meios usados pelo povo da terra.",
+   "learningObjective": "Compreender a estratégia da oposição.",
+   "evidence": [
+    "Esdras 4:4–5"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança o culto em Esdras 3:1–2?",
+   "verseRef": "Esdras 3:1–2",
+   "options": [
+    {
+     "id": "a",
+     "text": "Jesua e Zorobabel erguem o altar"
+    },
+    {
+     "id": "b",
+     "text": "Oferecem holocaustos como manda a Lei"
+    },
+    {
+     "id": "c",
+     "text": "O povo se reúne em Jerusalém"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "a",
+    "b"
+   ],
+   "evidenceSpan": "ergueram o altar do Deus de Israel",
+   "feedbackCorrect": "Reunidos, erguem o altar para oferecer holocaustos como a Lei manda.",
+   "feedbackWrong": {
+    "default": "Os holocaustos só são oferecidos depois que o altar está erguido."
+   },
+   "hint": "Pense no motivo do altar: os holocaustos.",
+   "learningObjective": "Compreender a volta do culto.",
+   "evidence": [
+    "Esdras 3:1–2"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Esdras 6:16, com que o povo consagrou a Casa de Deus?",
+   "verseRef": "Esdras 6:16",
+   "options": [
+    {
+     "id": "a",
+     "text": "tristeza"
+    },
+    {
+     "id": "b",
+     "text": "alegria"
+    },
+    {
+     "id": "c",
+     "text": "pressa"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "consagraram esta Casa de Deus com grande alegria",
+   "feedbackCorrect": "Depois de anos de luta, a consagração é feita com grande alegria.",
+   "feedbackWrong": {
+    "a": "É o contrário: o texto fala de festa.",
+    "c": "O texto não fala de pressa; fala de alegria."
+   },
+   "hint": "Pense em como os exilados viam a casa enfim pronta.",
+   "learningObjective": "Compreender o clima da dedicação.",
+   "evidence": [
+    "Esdras 6:16"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Esdras 5:1 a Zacarias 4:6?",
+   "verseRef": "Esdras 5:1",
+   "passageA": {
+    "ref": "Esdras 5:1",
+    "text": "em nome do Deus de Israel, cujo Espírito estava com eles"
+   },
+   "passageB": {
+    "ref": "Zacarias 4:6"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Não por força, mas pelo Espírito"
+    },
+    {
+     "id": "b",
+     "text": "Pela força do exército"
+    },
+    {
+     "id": "c",
+     "text": "Pelo poder do rei"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "cujo Espírito estava com eles",
+   "feedbackCorrect": "Zacarias, um dos profetas da cena, diz que a obra avança pelo Espírito do Senhor.",
+   "feedbackWrong": {
+    "b": "Zacarias nega isso: não por força.",
+    "c": "Zacarias diz: nem por poder."
+   },
+   "hint": "Veja como Zacarias diz que a obra se fará.",
+   "learningObjective": "Relacionar a profecia à força da obra.",
+   "evidence": [
+    "Esdras 5:1"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Esdras 5:5, toque a expressão que liga os olhos de Deus à obra não impedida.",
+   "verseRef": "Esdras 5:5",
+   "options": [
+    {
+     "id": "a",
+     "text": "de forma que"
+    },
+    {
+     "id": "b",
+     "text": "até que"
+    },
+    {
+     "id": "c",
+     "text": "resposta"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "de forma que não os impediram",
+   "feedbackCorrect": "\"De forma que\" mostra o efeito: Deus cuida, e a obra não é impedida.",
+   "feedbackWrong": {
+    "b": "\"Até que\" marca quanto tempo, não o efeito.",
+    "c": "\"Resposta\" é o que viria de Dario."
+   },
+   "hint": "Veja o efeito de Deus vigiar os anciãos.",
+   "learningObjective": "Reconhecer o marcador de resultado.",
+   "evidence": [
+    "Esdras 5:5"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Esdras 6:18–19?",
+   "verseRef": "Esdras 6:18–19",
+   "options": [
+    {
+     "id": "a",
+     "text": "Os que voltaram celebram a Páscoa"
+    },
+    {
+     "id": "b",
+     "text": "Os levitas são postos em suas divisões"
+    },
+    {
+     "id": "c",
+     "text": "Os sacerdotes são dispostos em turmas"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "b",
+    "a"
+   ],
+   "evidenceSpan": "celebraram a Páscoa no dia catorze do primeiro mês",
+   "feedbackCorrect": "Sacerdotes e levitas são organizados, e os que voltaram celebram a Páscoa.",
+   "feedbackWrong": {
+    "default": "A Páscoa vem depois que o serviço está organizado."
+   },
+   "hint": "Pense em como o serviço foi organizado para a festa.",
+   "learningObjective": "Compreender a retomada do serviço na casa.",
+   "evidence": [
+    "Esdras 6:18–19"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Esdras 5:5, a obra segue mesmo sob investigação, porque Deus cuidava dos anciãos.",
+   "verseRef": "Esdras 5:5",
+   "correctOptionId": "true",
+   "evidenceSpan": "Os olhos de Deus estavam sobre os anciãos dos judeus, de forma que não os impediram",
+   "feedbackCorrect": "A investigação não para a obra: os olhos de Deus estão sobre os anciãos.",
+   "feedbackWrong": {
+    "false": "Releia 5:5: os olhos de Deus estavam sobre os anciãos, \"de forma que não os impediram\"."
+   },
+   "hint": "Veja o que estava sobre os anciãos.",
+   "learningObjective": "Interpretar a proteção da obra.",
+   "evidence": [
+    "Esdras 5:5"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Esdras 6:17, toque o trecho que mostra que a oferta era pelo povo inteiro.",
+   "verseRef": "Esdras 6:17",
+   "options": [
+    {
+     "id": "a",
+     "text": "cem novilhos"
+    },
+    {
+     "id": "b",
+     "text": "todo o Israel"
+    },
+    {
+     "id": "c",
+     "text": "oferta pelo pecado"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "pelo pecado de todo o Israel",
+   "feedbackCorrect": "\"Todo o Israel\": o remanescente oferece pelo povo inteiro.",
+   "feedbackWrong": {
+    "a": "\"Cem novilhos\" é parte da oferta, não por quem.",
+    "c": "\"Oferta pelo pecado\" diz o tipo, não por quem."
+   },
+   "hint": "Volte a Esdras 6:17 e compare as três opções.",
+   "learningObjective": "Sustentar com o texto a identidade do povo.",
+   "evidence": [
+    "Esdras 6:17"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura Esdras 3:6 sustenta sobre a volta?",
+   "verseRef": "Esdras 3:6",
+   "options": [
+    {
+     "id": "a",
+     "text": "O prédio importa mais que o culto"
+    },
+    {
+     "id": "b",
+     "text": "O culto ao Senhor vem antes do prédio"
+    },
+    {
+     "id": "c",
+     "text": "O culto só vale com o templo pronto"
+    },
+    {
+     "id": "d",
+     "text": "Os holocaustos eram proibidos sem templo"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "ainda não tinham sido lançados os fundamentos do templo do Senhor",
+   "feedbackCorrect": "Os holocaustos começam antes dos fundamentos: o culto vem primeiro.",
+   "feedbackWrong": {
+    "a": "O povo começa pelo altar, não pelo prédio.",
+    "c": "Eles oferecem antes de ter templo.",
+    "d": "Eles oferecem sobre o altar, conforme a Lei."
+   },
+   "hint": "Compare o que já havia e o que ainda faltava.",
+   "learningObjective": "Escolher a leitura que o texto sustenta sobre a prioridade do culto.",
+   "evidence": [
+    "Esdras 3:6"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra o caminho da obra até Esdras 6:15?",
+   "verseRef": "Esdras 6:14–15",
+   "options": [
+    {
+     "id": "a",
+     "text": "Concluem conforme o mandado de Deus"
+    },
+    {
+     "id": "b",
+     "text": "Os anciãos prosperam com a profecia"
+    },
+    {
+     "id": "c",
+     "text": "A casa fica pronta no sexto ano de Dario"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "a",
+    "c"
+   ],
+   "evidenceSpan": "E a casa foi finalizada",
+   "feedbackCorrect": "Da profecia à obediência e à conclusão.",
+   "feedbackWrong": {
+    "default": "A obra prospera pela Palavra até terminar."
+   },
+   "hint": "Pense na relação entre a profecia e a data em Adar.",
+   "learningObjective": "Ver a Palavra sustentando a obra.",
+   "evidence": [
+    "Esdras 6:14–15"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Esdras 4:5, para que os inimigos alugaram conselheiros?",
+   "verseRef": "Esdras 4:5",
+   "options": [
+    {
+     "id": "a",
+     "text": "apoiarem"
+    },
+    {
+     "id": "b",
+     "text": "frustrarem"
+    },
+    {
+     "id": "c",
+     "text": "conhecerem"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "para frustrarem o seu plano",
+   "feedbackCorrect": "O alvo era frustrar o plano; mas a casa foi concluída.",
+   "feedbackWrong": {
+    "a": "É o contrário: eles queriam derrubar o plano.",
+    "c": "Eles não queriam conhecer o plano; queriam derrubá-lo."
+   },
+   "hint": "Veja que os conselheiros agiam contra os judeus.",
+   "learningObjective": "Lembrar o alvo da oposição.",
+   "evidence": [
+    "Esdras 4:5"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Esdras 4:4 a Isaías 54:17?",
+   "verseRef": "Esdras 4:4",
+   "passageA": {
+    "ref": "Esdras 4:4"
+   },
+   "passageB": {
+    "ref": "Isaías 54:17"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Arma contra ti não prosperará"
+    },
+    {
+     "id": "b",
+     "text": "Os inimigos sempre vencem"
+    },
+    {
+     "id": "c",
+     "text": "Deus ignora as ameaças"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "desanimou os judeus inquietando-os na construção",
+   "feedbackCorrect": "A oposição foi real, mas não prosperou: a casa foi concluída (6:15).",
+   "feedbackWrong": {
+    "b": "A casa foi concluída; a oposição não venceu.",
+    "c": "Isaías diz que o Senhor dá o direito aos seus servos."
+   },
+   "hint": "Veja o que Isaías diz das armas contra os servos do Senhor.",
+   "learningObjective": "Ligar a oposição à promessa de Isaías.",
+   "evidence": [
+    "Esdras 4:4"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Esdras 6:14, toque a palavra que mostra a autoridade de Deus sobre a conclusão da casa.",
+   "verseRef": "Esdras 6:14",
+   "options": [
+    {
+     "id": "a",
+     "text": "mandado"
+    },
+    {
+     "id": "b",
+     "text": "Artaxerxes"
+    },
+    {
+     "id": "c",
+     "text": "prosperar"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "de acordo com o mandado do Deus de Israel",
+   "feedbackCorrect": "\"Mandado\": a casa é concluída antes de tudo porque Deus a ordenou.",
+   "feedbackWrong": {
+    "b": "Artaxerxes é um dos reis, não Deus.",
+    "c": "\"Prosperar\" descreve o progresso, não a autoridade."
+   },
+   "hint": "Veja que o versículo cita duas fontes de autorização para a obra.",
+   "learningObjective": "Sustentar com o texto a autoridade de Deus.",
+   "evidence": [
+    "Esdras 6:14"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica da proteção em Esdras 5:4–5?",
+   "verseRef": "Esdras 5:4–5",
+   "options": [
+    {
+     "id": "a",
+     "text": "A questão chega a Dario por carta"
+    },
+    {
+     "id": "b",
+     "text": "Pedem os nomes dos construtores"
+    },
+    {
+     "id": "c",
+     "text": "A obra segue sem ser impedida"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "c",
+    "a"
+   ],
+   "evidenceSpan": "de forma que não os impediram até que a questão chegasse a Dario",
+   "feedbackCorrect": "Pedem os nomes, a obra segue sem ser impedida e a questão vai ao rei.",
+   "feedbackWrong": {
+    "default": "A obra segue sem ser impedida até a questão chegar a Dario."
+   },
+   "hint": "Pense na lógica que une Esdras 5:4 e Esdras 5:5.",
+   "learningObjective": "Seguir a lógica da proteção de Deus.",
+   "evidence": [
+    "Esdras 5:4–5"
+   ]
+  }
+ ]
 }

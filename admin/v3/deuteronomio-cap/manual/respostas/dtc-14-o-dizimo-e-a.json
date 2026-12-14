@@ -1,712 +1,698 @@
 {
-  "study": {
-    "passageRef": "Deuteronômio 14:22–27",
-    "passages": [
-      {
-        "ref": "Deuteronômio 14:22–27"
-      },
-      {
-        "ref": "Deuteronômio 14:28–29"
-      }
-    ],
-    "context": "Cena de O dízimo e a festa: o Senhor instrui Israel sobre culto, pureza e vida santa.",
-    "keyword": "Senhor",
-    "keywordGloss": "Nome ou título central neste trecho.",
-    "focusQuestion": "O que esta cena pede de você diante de Deus?",
-    "reflectionPrompts": [
-      "O dízimo e a festa",
-      "Fidelidade",
-      "Decisão"
-    ],
-    "facts": [
-      {
-        "text": "Certamente.",
-        "evidenceRef": "Deuteronômio 14:22",
-        "evidenceSpan": "Certamente"
-      },
-      {
-        "text": "E.",
-        "evidenceRef": "Deuteronômio 14:23",
-        "evidenceSpan": "E"
-      },
-      {
-        "text": "E se o caminho for muito longo e.",
-        "evidenceRef": "Deuteronômio 14:24",
-        "evidenceSpan": "E se o caminho for muito longo e"
-      },
-      {
-        "text": "Então.",
-        "evidenceRef": "Deuteronômio 14:25",
-        "evidenceSpan": "Então"
-      },
-      {
-        "text": "E com esse dinheiro usarás para tudo o.",
-        "evidenceRef": "Deuteronômio 14:26",
-        "evidenceSpan": "E com esse dinheiro usarás para tudo o"
-      },
-      {
-        "text": "Mas não desampararás o levita que está dentro.",
-        "evidenceRef": "Deuteronômio 14:27",
-        "evidenceSpan": "Mas não desampararás o levita que está dentro"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "Senhor",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "Deus",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "Certamente",
-        "gloss": "Termo que carrega o sentido desta cena."
-      }
-    ],
-    "structure": [
-      {
-        "label": "Certamente você deverá dar os dízimos",
-        "evidenceRef": "Deuteronômio 14:22"
-      },
-      {
-        "label": "E perante o senhor teu deus",
-        "evidenceRef": "Deuteronômio 14:23"
-      },
-      {
-        "label": "E se o caminho for muito",
-        "evidenceRef": "Deuteronômio 14:24"
-      },
-      {
-        "label": "Então vende os e leva",
-        "evidenceRef": "Deuteronômio 14:25"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"para que\".",
-        "marker": "para que",
-        "evidenceRef": "Deuteronômio 14:23"
-      },
-      {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"quando\".",
-        "marker": "quando",
-        "evidenceRef": "Deuteronômio 14:24"
-      },
-      {
-        "kind": "resultado",
-        "text": "O texto liga as partes com \"Então\".",
-        "marker": "Então",
-        "evidenceRef": "Deuteronômio 14:25"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "João 5:46",
-        "bridge": "Moisés escreveu de mim"
-      },
-      {
-        "ref": "Romanos 12:19",
-        "bridge": "A mim pertence a vingança"
-      },
-      {
-        "ref": "Mateus 22:37",
-        "bridge": "Amar a Deus de todo o"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O culto é só formalidade; o Senhor não se importa com o detalhe.",
-        "why": "O texto detalha oferta, sangue e altar com precisão."
-      },
-      {
-        "text": "Qualquer animal ou gesto serve, mesmo contra a regra do texto.",
-        "why": "Há exigências claras: sem defeito, lugar e rito definidos."
-      },
-      {
-        "text": "Santidade é só sentimento, sem distinção prática.",
-        "why": "O texto exige distinguir limpo e imundo, santo e profano."
-      }
-    ],
-    "centralInsight": "Adorar inclui festa e partilha com quem não tem porção própria.",
-    "anchorQuestion": "O que Deuteronômio 14:22 destaca neste trecho?"
+ "study": {
+  "passageRef": "Deuteronômio 14:22–27",
+  "passages": [
+   {
+    "ref": "Deuteronômio 14:22–27"
+   },
+   {
+    "ref": "Deuteronômio 14:28–29"
+   }
+  ],
+  "context": "O dízimo é comido com festa diante do Senhor; de três em três anos, ele vai para o levita, o estrangeiro, o órfão e a viúva.",
+  "keyword": "dízimo",
+  "keywordGloss": "Décima parte da colheita, separada para Deus e para partilhar.",
+  "focusQuestion": "Com quem a sua mesa tem sido partilhada?",
+  "reflectionPrompts": [
+   "Comer diante do Senhor",
+   "Vender e levar o dinheiro",
+   "O dízimo do terceiro ano"
+  ],
+  "facts": [
+   {
+    "text": "O dízimo vem da colheita de cada ano.",
+    "evidenceRef": "Deuteronômio 14:22",
+    "evidenceSpan": "ano após ano"
+   },
+   {
+    "text": "O dízimo é comido no lugar escolhido.",
+    "evidenceRef": "Deuteronômio 14:23",
+    "evidenceSpan": "comerás os dízimos"
+   },
+   {
+    "text": "Se o lugar fosse longe, vendiam-se os animais.",
+    "evidenceRef": "Deuteronômio 14:25",
+    "evidenceSpan": "vende-os"
+   },
+   {
+    "text": "No terceiro ano, o dízimo fica na cidade.",
+    "evidenceRef": "Deuteronômio 14:28",
+    "evidenceSpan": "os armazenarás na tua cidade"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "levita",
+    "gloss": "Servo do santuário, sem terra própria."
+   },
+   {
+    "term": "primogênitos",
+    "gloss": "Primeiras crias do rebanho."
+   },
+   {
+    "term": "bebidas fortes",
+    "gloss": "Bebidas fermentadas para a festa."
+   }
+  ],
+  "structure": [
+   {
+    "label": "O dízimo diante do Senhor",
+    "evidenceRef": "Deuteronômio 14:22–23"
+   },
+   {
+    "label": "Quando o lugar é longe",
+    "evidenceRef": "Deuteronômio 14:24–26"
+   },
+   {
+    "label": "O levita e os pobres",
+    "evidenceRef": "Deuteronômio 14:27–29"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "propósito",
+    "text": "Come-se o dízimo para que se aprenda a temer ao Senhor.",
+    "marker": "para que",
+    "evidenceRef": "Deuteronômio 14:23"
+   },
+   {
+    "kind": "causa",
+    "text": "Não se desampara o levita, pois ele não tem herança.",
+    "marker": "pois",
+    "evidenceRef": "Deuteronômio 14:27"
+   },
+   {
+    "kind": "propósito",
+    "text": "Partilhar é para que o Senhor abençoe as obras.",
+    "marker": "para que",
+    "evidenceRef": "Deuteronômio 14:29"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "Tiago 1:27",
+    "bridge": "Visitar órfãos e viúvas"
+   },
+   {
+    "ref": "2 Coríntios 9:7",
+    "bridge": "Deus ama quem dá com alegria"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "O dízimo era só um peso.",
+    "why": "\"te alegrarás tu e a tua casa\" (14:26)."
+   },
+   {
+    "text": "A distância dispensava o dízimo.",
+    "why": "\"vende-os, e leva o dinheiro\" (14:25)."
+   },
+   {
+    "text": "O dízimo era só para o dono.",
+    "why": "O levita, o órfão e a viúva comem (14:29)."
+   }
+  ],
+  "centralInsight": "Adorar inclui festa e partilha com quem não tem porção própria.",
+  "anchorQuestion": "Por que o dízimo inclui festa e partilha?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Deuteronômio 14:22, o dízimo vinha da colheita de cada ano.",
+   "verseRef": "Deuteronômio 14:22",
+   "correctOptionId": "true",
+   "evidenceSpan": "ano após ano",
+   "feedbackCorrect": "Todo ano havia dízimo.",
+   "feedbackWrong": {
+    "false": "O verso diz \"ano após ano\"."
+   },
+   "hint": "Veja de onde vem o dízimo e com que frequência.",
+   "learningObjective": "Julgar uma afirmação pelo texto (14:22).",
+   "evidence": [
+    "Deuteronômio 14:22"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Deuteronômio 14:27, toque quem não devia ser desamparado.",
+   "verseRef": "Deuteronômio 14:27",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Em Deuteronômio 14:22, o texto inclui Certamente.",
-      "verseRef": "Deuteronômio 14:22",
-      "correctOptionId": "true",
-      "evidenceSpan": "Certamente",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Deuteronômio 14:22 afirma.",
-      "evidence": [
-        "Deuteronômio 14:22"
-      ]
+     "id": "a",
+     "text": "cidades"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Deuteronômio 14:22, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Deuteronômio 14:22",
-      "options": [
-        {
-          "id": "a",
-          "text": "Certamente"
-        },
-        {
-          "id": "b",
-          "text": "você"
-        },
-        {
-          "id": "c",
-          "text": "deverá"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Certamente",
-      "feedbackCorrect": "O versículo destaca Certamente.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Deuteronômio 14:22"
-      ]
+     "id": "b",
+     "text": "levita"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Deuteronômio 14:24, o que o texto apresenta com clareza.",
-      "verseRef": "Deuteronômio 14:24",
-      "options": [
-        {
-          "id": "a",
-          "text": "E"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total sem nenhuma fala"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer personagem"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de agir no relato"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Deuteronômio 14:24"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Deuteronômio 14:23 na ordem do texto.",
-      "verseRef": "Deuteronômio 14:23",
-      "options": [
-        {
-          "id": "a",
-          "text": "E"
-        },
-        {
-          "id": "b",
-          "text": "teu Deus"
-        },
-        {
-          "id": "c",
-          "text": "que escolher para ali fazer habitar o seu nome"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "E",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Deuteronômio 14:23"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Deuteronômio 14:25, complete a palavra que o texto usa com peso.",
-      "verseRef": "Deuteronômio 14:25",
-      "options": [
-        {
-          "id": "a",
-          "text": "Então"
-        },
-        {
-          "id": "b",
-          "text": "Certamente"
-        },
-        {
-          "id": "c",
-          "text": "você"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "A palavra do versículo é Então.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Deuteronômio 14:25"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Deuteronômio 14:22 comunica que se liga a este contexto.",
-      "verseRef": "Deuteronômio 14:22",
-      "passageA": {
-        "ref": "Deuteronômio 14:22"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Cena de O dízimo e a festa: o Senhor instrui Israel sobre culto, pureza e vida santa."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Relato ligado ao contexto"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Certamente",
-      "feedbackCorrect": "O versículo conversa com o contexto da cena.",
-      "feedbackWrong": {
-        "b": "O texto chama a enfrentar, não a fugir.",
-        "c": "O texto fala no meio da história, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Deuteronômio 14:22"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Deuteronômio 14:23, a palavra para que liga ideias no fluxo do texto.",
-      "verseRef": "Deuteronômio 14:23",
-      "correctOptionId": "true",
-      "evidenceSpan": "para que",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Deuteronômio 14:23 afirma.",
-      "evidence": [
-        "Deuteronômio 14:23"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Deuteronômio 14:23, toque a palavra que marca a relação no texto.",
-      "verseRef": "Deuteronômio 14:23",
-      "options": [
-        {
-          "id": "a",
-          "text": "para que"
-        },
-        {
-          "id": "b",
-          "text": "perante"
-        },
-        {
-          "id": "c",
-          "text": "Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "para que",
-      "feedbackCorrect": "O versículo destaca para que.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Deuteronômio 14:23"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Segundo Deuteronômio 14:25, o que o texto apresenta com clareza.",
-      "verseRef": "Deuteronômio 14:25",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto afirma que então, vende-os, e leva o dinheiro na tua mão, e vai ao lugar"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Deuteronômio 14:25"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Como avança o movimento desta cena.",
-      "verseRef": "Deuteronômio 14:22",
-      "options": [
-        {
-          "id": "a",
-          "text": "Certamente você deverá dar os dízimos"
-        },
-        {
-          "id": "b",
-          "text": "E perante o senhor teu deus"
-        },
-        {
-          "id": "c",
-          "text": "E se o caminho for muito"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Certamente",
-      "feedbackCorrect": "Os movimentos seguem a ordem do texto.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do texto.",
-      "evidence": [
-        "Deuteronômio 14:22"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Deuteronômio 14:24, complete a palavra que o texto usa com peso.",
-      "verseRef": "Deuteronômio 14:24",
-      "options": [
-        {
-          "id": "a",
-          "text": "caminho"
-        },
-        {
-          "id": "b",
-          "text": "Certamente"
-        },
-        {
-          "id": "c",
-          "text": "você"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "caminho",
-      "feedbackCorrect": "A palavra do versículo é caminho.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Deuteronômio 14:24"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Deuteronômio 14:22 a João 5:46.",
-      "verseRef": "Deuteronômio 14:22",
-      "passageA": {
-        "ref": "Deuteronômio 14:22"
-      },
-      "passageB": {
-        "ref": "João 5:46"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Moisés escreveu de mim"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Certamente",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Deuteronômio 14:22"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "O texto permite concluir que Deus está ausente e indiferente.",
-      "verseRef": "Deuteronômio 14:29",
-      "correctOptionId": "false",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Deuteronômio 14:29 afirma.",
-      "evidence": [
-        "Deuteronômio 14:29"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Deuteronômio 14:27, toque o trecho que sustenta a leitura do texto.",
-      "verseRef": "Deuteronômio 14:27",
-      "options": [
-        {
-          "id": "a",
-          "text": "desampararás"
-        },
-        {
-          "id": "b",
-          "text": "levita"
-        },
-        {
-          "id": "c",
-          "text": "está"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "desampararás",
-      "feedbackCorrect": "O versículo destaca desampararás.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Deuteronômio 14:27"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Segundo Deuteronômio 14:26, o que o texto apresenta com clareza.",
-      "verseRef": "Deuteronômio 14:26",
-      "options": [
-        {
-          "id": "a",
-          "text": "O trecho registra o que o Senhor fala e faz"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E com esse dinheiro usarás para tudo o",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Deuteronômio 14:26"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência mostra a lógica do texto.",
-      "verseRef": "Deuteronômio 14:22",
-      "options": [
-        {
-          "id": "a",
-          "text": "A cena apresenta a situação"
-        },
-        {
-          "id": "b",
-          "text": "Alguém age ou decide no relato"
-        },
-        {
-          "id": "c",
-          "text": "O trecho chega ao desfecho"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Certamente",
-      "feedbackCorrect": "A lógica vai da situação ao desfecho.",
-      "feedbackWrong": {
-        "default": "Comece pela situação do relato."
-      },
-      "hint": "Da situação ao desfecho.",
-      "learningObjective": "Ver o encadeamento do texto.",
-      "evidence": [
-        "Deuteronômio 14:22"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Deuteronômio 14:26, complete a palavra que o texto usa com peso.",
-      "verseRef": "Deuteronômio 14:26",
-      "options": [
-        {
-          "id": "a",
-          "text": "esse"
-        },
-        {
-          "id": "b",
-          "text": "Certamente"
-        },
-        {
-          "id": "c",
-          "text": "você"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "esse",
-      "feedbackCorrect": "A palavra do versículo é esse.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Deuteronômio 14:26"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Deuteronômio 14:22 a Romanos 12:19.",
-      "verseRef": "Deuteronômio 14:22",
-      "passageA": {
-        "ref": "Deuteronômio 14:22"
-      },
-      "passageB": {
-        "ref": "Romanos 12:19"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "A mim pertence a vingança"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Certamente",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Deuteronômio 14:22"
-      ]
+     "id": "c",
+     "text": "herança"
     }
-  ]
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "não desampararás o levita",
+   "feedbackCorrect": "O levita dependia do povo.",
+   "feedbackWrong": {
+    "a": "Cidades é onde ele mora.",
+    "c": "Herança é o que lhe falta."
+   },
+   "hint": "Pense em quem não tem parte nem herança.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (14:27).",
+   "evidence": [
+    "Deuteronômio 14:27"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Deuteronômio 14:25, o que fazer se o lugar fosse muito longe?",
+   "verseRef": "Deuteronômio 14:25",
+   "options": [
+    {
+     "id": "a",
+     "text": "Comer o dízimo em casa mesmo"
+    },
+    {
+     "id": "b",
+     "text": "Deixar o dízimo para o ano seguinte"
+    },
+    {
+     "id": "c",
+     "text": "Vender os animais e levar o dinheiro"
+    },
+    {
+     "id": "d",
+     "text": "Dar os animais ao vizinho"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "vende-os, e leva o dinheiro",
+   "feedbackCorrect": "A distância não cancela a festa.",
+   "feedbackWrong": {
+    "a": "O verso manda ir ao lugar.",
+    "b": "Não há adiamento.",
+    "d": "O vizinho não é citado."
+   },
+   "hint": "Veja o que vai na mão de quem viaja.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (14:25).",
+   "evidence": [
+    "Deuteronômio 14:25"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Deuteronômio 14:23 na ordem do texto.",
+   "verseRef": "Deuteronômio 14:23",
+   "options": [
+    {
+     "id": "a",
+     "text": "para que aprendas a temer ao Senhor, teu Deus, todos os dias"
+    },
+    {
+     "id": "b",
+     "text": "E, perante o Senhor, teu Deus, no lugar que escolher"
+    },
+    {
+     "id": "c",
+     "text": "comerás os dízimos do teu grão, do teu vinho e do teu azeite"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "c",
+    "a"
+   ],
+   "evidenceSpan": "comerás os dízimos",
+   "feedbackCorrect": "Lugar, refeição e lição.",
+   "feedbackWrong": {
+    "default": "A lição do temor fecha."
+   },
+   "hint": "Pense no que o dízimo ensina ao comer.",
+   "learningObjective": "Reconhecer a sequência do texto (14:23).",
+   "evidence": [
+    "Deuteronômio 14:23"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Deuteronômio 14:28: \"Ao final de três anos, recolherás todos os dízimos do fruto do terceiro ano e os ___ na tua cidade.\"",
+   "verseRef": "Deuteronômio 14:28",
+   "options": [
+    {
+     "id": "a",
+     "text": "armazenarás"
+    },
+    {
+     "id": "b",
+     "text": "venderás"
+    },
+    {
+     "id": "c",
+     "text": "queimarás"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "os armazenarás na tua cidade",
+   "feedbackCorrect": "O dízimo fica guardado para os pobres.",
+   "feedbackWrong": {
+    "b": "Vender tira dos pobres.",
+    "c": "Queimar não alimenta ninguém."
+   },
+   "hint": "Veja quem vem buscar esse dízimo em 14:29.",
+   "learningObjective": "Lembrar a palavra exata do versículo (14:28).",
+   "evidence": [
+    "Deuteronômio 14:28"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Deuteronômio 14:29 mostra?",
+   "verseRef": "Deuteronômio 14:29",
+   "passageA": {
+    "ref": "Deuteronômio 14:29"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "O levita não tinha terra própria em Israel."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "O levita devia pedir esmolas"
+    },
+    {
+     "id": "b",
+     "text": "O dízimo do terceiro ano o sustentava"
+    },
+    {
+     "id": "c",
+     "text": "O levita trabalhava nos campos"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "Então, virá o levita",
+   "feedbackCorrect": "O povo sustentava o levita.",
+   "feedbackWrong": {
+    "a": "O dízimo era a provisão.",
+    "c": "Ele não tinha campo."
+   },
+   "hint": "Veja quem vem comer na cidade.",
+   "learningObjective": "Ligar o versículo ao seu contexto (14:29).",
+   "evidence": [
+    "Deuteronômio 14:29"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Deuteronômio 14:23, comer o dízimo diante do Senhor ensina a temê-lo.",
+   "verseRef": "Deuteronômio 14:23",
+   "correctOptionId": "true",
+   "evidenceSpan": "para que aprendas a temer",
+   "feedbackCorrect": "A refeição forma o coração.",
+   "feedbackWrong": {
+    "false": "O verso dá esse propósito."
+   },
+   "hint": "Veja o que a refeição ensina.",
+   "learningObjective": "Julgar uma afirmação pelo texto (14:23).",
+   "evidence": [
+    "Deuteronômio 14:23"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Deuteronômio 14:29, toque quem também comeria, junto com o levita e o estrangeiro.",
+   "verseRef": "Deuteronômio 14:29",
+   "options": [
+    {
+     "id": "a",
+     "text": "cidade"
+    },
+    {
+     "id": "b",
+     "text": "mãos"
+    },
+    {
+     "id": "c",
+     "text": "viúva"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "o órfão e a viúva",
+   "feedbackCorrect": "Os frágeis comem do dízimo.",
+   "feedbackWrong": {
+    "a": "\"Cidade\" é o lugar.",
+    "b": "\"Mãos\" fazem as obras."
+   },
+   "hint": "Veja os mais frágeis listados na cidade.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (14:29).",
+   "evidence": [
+    "Deuteronômio 14:29"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Em Deuteronômio 14:26, para que servia o dinheiro levado?",
+   "verseRef": "Deuteronômio 14:26",
+   "options": [
+    {
+     "id": "a",
+     "text": "Para pagar os sacerdotes do lugar"
+    },
+    {
+     "id": "b",
+     "text": "Para comprar o que desejasse e festejar"
+    },
+    {
+     "id": "c",
+     "text": "Para guardar no tesouro do templo"
+    },
+    {
+     "id": "d",
+     "text": "Para comprar terras perto do lugar"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "tudo o que a tua alma deseja",
+   "feedbackCorrect": "O dinheiro vira festa diante de Deus.",
+   "feedbackWrong": {
+    "a": "Sacerdotes não são citados.",
+    "c": "Não se guarda.",
+    "d": "Terras não aparecem."
+   },
+   "hint": "Veja a lista de compras do verso.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (14:26).",
+   "evidence": [
+    "Deuteronômio 14:26"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Deuteronômio 14:24–25?",
+   "verseRef": "Deuteronômio 14:24–25",
+   "options": [
+    {
+     "id": "a",
+     "text": "O caminho até o lugar é longo demais"
+    },
+    {
+     "id": "b",
+     "text": "Leva o dinheiro ao lugar escolhido"
+    },
+    {
+     "id": "c",
+     "text": "O dono vende os animais"
+    }
+   ],
+   "correctOrder": [
+    "a",
+    "c",
+    "b"
+   ],
+   "evidenceSpan": "leva o dinheiro na tua mão",
+   "feedbackCorrect": "Problema, solução e viagem.",
+   "feedbackWrong": {
+    "default": "A viagem fecha."
+   },
+   "hint": "Pense em como a distância não impede a festa.",
+   "learningObjective": "Reconhecer a sequência do texto (14:24–25).",
+   "evidence": [
+    "Deuteronômio 14:24–25"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Deuteronômio 14:27: \"Mas não ___ o levita que está dentro das suas cidades pois ele não tem parte nem herança contigo.\"",
+   "verseRef": "Deuteronômio 14:27",
+   "options": [
+    {
+     "id": "a",
+     "text": "desampararás"
+    },
+    {
+     "id": "b",
+     "text": "ouvirás"
+    },
+    {
+     "id": "c",
+     "text": "venderás"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "não desampararás o levita",
+   "feedbackCorrect": "O levita deve ser cuidado.",
+   "feedbackWrong": {
+    "b": "Ouvir não explica o motivo da herança.",
+    "c": "Vender um levita não cabe."
+   },
+   "hint": "Pense em quem não tem herança própria.",
+   "learningObjective": "Lembrar a palavra exata do versículo (14:27).",
+   "evidence": [
+    "Deuteronômio 14:27"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Deuteronômio 14:29 a Tiago 1:27?",
+   "verseRef": "Deuteronômio 14:29",
+   "passageA": {
+    "ref": "Deuteronômio 14:29",
+    "text": "o estrangeiro, o órfão e a viúva"
+   },
+   "passageB": {
+    "ref": "Tiago 1:27"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "A fé ignora a viúva"
+    },
+    {
+     "id": "b",
+     "text": "Cuidar do órfão é religião pura"
+    },
+    {
+     "id": "c",
+     "text": "O órfão cuida de si"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "o órfão e a viúva",
+   "feedbackCorrect": "Tiago chama de religião pura.",
+   "feedbackWrong": {
+    "a": "A fé visita.",
+    "c": "Eles precisam de cuidado."
+   },
+   "hint": "Veja o que Tiago chama de religião pura.",
+   "learningObjective": "Ligar o versículo ao seu contexto (14:29).",
+   "evidence": [
+    "Deuteronômio 14:29",
+    "Tiago 1:27"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Deuteronômio 14:26, o dízimo devia ser comido em tristeza e silêncio.",
+   "verseRef": "Deuteronômio 14:26",
+   "correctOptionId": "false",
+   "evidenceSpan": "te alegrarás tu e a tua casa",
+   "feedbackCorrect": "O dízimo é festa.",
+   "feedbackWrong": {
+    "true": "O verso manda se alegrar."
+   },
+   "hint": "Veja como a casa fica diante do Senhor.",
+   "learningObjective": "Julgar uma afirmação pelo texto (14:26).",
+   "evidence": [
+    "Deuteronômio 14:26"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Deuteronômio 14:29, toque o que o Senhor faz por quem partilha o dízimo.",
+   "verseRef": "Deuteronômio 14:29",
+   "options": [
+    {
+     "id": "a",
+     "text": "abençoe"
+    },
+    {
+     "id": "b",
+     "text": "fartarão"
+    },
+    {
+     "id": "c",
+     "text": "realizarem"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "te abençoe em todas as obras",
+   "feedbackCorrect": "Partilhar traz bênção.",
+   "feedbackWrong": {
+    "b": "\"Fartarão\" é dos pobres.",
+    "c": "\"Realizarem\" é das mãos."
+   },
+   "hint": "Pense no retorno prometido às obras das mãos.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (14:29).",
+   "evidence": [
+    "Deuteronômio 14:29"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura Deuteronômio 14:28–29 sustenta?",
+   "verseRef": "Deuteronômio 14:28–29",
+   "options": [
+    {
+     "id": "a",
+     "text": "Partilhar com o pobre faz parte do culto"
+    },
+    {
+     "id": "b",
+     "text": "O dízimo serve só ao dono da terra"
+    },
+    {
+     "id": "c",
+     "text": "O pobre deve buscar comida sozinho"
+    },
+    {
+     "id": "d",
+     "text": "O terceiro ano é ano sem dízimo"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "e comerão e se fartarão",
+   "feedbackCorrect": "O culto alcança os pobres.",
+   "feedbackWrong": {
+    "b": "Eles comem.",
+    "c": "O dízimo vai até eles.",
+    "d": "Há dízimo."
+   },
+   "hint": "Veja quem se farta no terceiro ano.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (14:28–29).",
+   "evidence": [
+    "Deuteronômio 14:28–29"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de Deuteronômio 14:22–23?",
+   "verseRef": "Deuteronômio 14:22–23",
+   "options": [
+    {
+     "id": "a",
+     "text": "Separar o dízimo da colheita"
+    },
+    {
+     "id": "b",
+     "text": "Aprender a temê-lo todos os dias"
+    },
+    {
+     "id": "c",
+     "text": "Comê-lo diante do Senhor"
+    }
+   ],
+   "correctOrder": [
+    "a",
+    "c",
+    "b"
+   ],
+   "evidenceSpan": "para que aprendas",
+   "feedbackCorrect": "Separar, comer, aprender.",
+   "feedbackWrong": {
+    "default": "Aprender fecha."
+   },
+   "hint": "Pense no que a colheita vira diante de Deus.",
+   "learningObjective": "Reconhecer a sequência do texto (14:22–23).",
+   "evidence": [
+    "Deuteronômio 14:22–23"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Deuteronômio 14:22: \"Certamente, você deverá dar os dízimos de toda a ___ de suas sementes, que ano após ano for recolhida do campo.\"",
+   "verseRef": "Deuteronômio 14:22",
+   "options": [
+    {
+     "id": "a",
+     "text": "dívida"
+    },
+    {
+     "id": "b",
+     "text": "guerra"
+    },
+    {
+     "id": "c",
+     "text": "colheita"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "toda a colheita de suas sementes",
+   "feedbackCorrect": "O dízimo sai do que se colhe.",
+   "feedbackWrong": {
+    "a": "Dívida não se recolhe do campo.",
+    "b": "Guerra não dá sementes."
+   },
+   "hint": "Pense no que é recolhido do campo.",
+   "learningObjective": "Lembrar a palavra exata do versículo (14:22).",
+   "evidence": [
+    "Deuteronômio 14:22"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Deuteronômio 14:26 a 2 Coríntios 9:7?",
+   "verseRef": "Deuteronômio 14:26",
+   "passageA": {
+    "ref": "Deuteronômio 14:26",
+    "text": "te alegrarás tu e a tua casa"
+   },
+   "passageB": {
+    "ref": "2 Coríntios 9:7"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Dar com tristeza é melhor"
+    },
+    {
+     "id": "b",
+     "text": "Dar com alegria agrada a Deus"
+    },
+    {
+     "id": "c",
+     "text": "Só os ricos devem dar"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "te alegrarás",
+   "feedbackCorrect": "Paulo diz que Deus ama quem dá com alegria.",
+   "feedbackWrong": {
+    "a": "A tristeza não é o ideal.",
+    "c": "Todos dão."
+   },
+   "hint": "Veja quem Deus ama em 2 Coríntios.",
+   "learningObjective": "Ligar o versículo ao seu contexto (14:26).",
+   "evidence": [
+    "Deuteronômio 14:26",
+    "2 Coríntios 9:7"
+   ]
+  }
+ ]
 }

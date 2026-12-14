@@ -1,712 +1,704 @@
 {
-  "study": {
-    "passageRef": "Números 20:1–6",
-    "passages": [
-      {
-        "ref": "Números 20:1–6"
-      },
-      {
-        "ref": "Números 20:7–13"
-      }
-    ],
-    "context": "Cena de Águas de Meribá: o Senhor instrui Israel sobre culto, pureza e vida santa.",
-    "keyword": "Senhor",
-    "keywordGloss": "Nome ou título central neste trecho.",
-    "focusQuestion": "O que esta cena pede de você diante de Deus?",
-    "reflectionPrompts": [
-      "Águas de Meribá",
-      "Fidelidade",
-      "Decisão"
-    ],
-    "facts": [
-      {
-        "text": "Chegando.",
-        "evidenceRef": "Números 20:1",
-        "evidenceSpan": "Chegando"
-      },
-      {
-        "text": "E.",
-        "evidenceRef": "Números 20:2",
-        "evidenceSpan": "E"
-      },
-      {
-        "text": "E o povo discutiu com Moisés e disseram.",
-        "evidenceRef": "Números 20:3",
-        "evidenceSpan": "E o povo discutiu com Moisés e disseram"
-      },
-      {
-        "text": "Por que trouxeram a congregação do Senhor a.",
-        "evidenceRef": "Números 20:4",
-        "evidenceSpan": "Por que trouxeram a congregação do Senhor a"
-      },
-      {
-        "text": "E por que nos fizestes subir do Egito.",
-        "evidenceRef": "Números 20:5",
-        "evidenceSpan": "E por que nos fizestes subir do Egito"
-      },
-      {
-        "text": "Então.",
-        "evidenceRef": "Números 20:6",
-        "evidenceSpan": "Então"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "Senhor",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "Moisés",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "Arão",
-        "gloss": "Nome ou título central neste trecho."
-      }
-    ],
-    "structure": [
-      {
-        "label": "Chegando os filhos de israel toda",
-        "evidenceRef": "Números 20:1"
-      },
-      {
-        "label": "E não havia água",
-        "evidenceRef": "Números 20:2"
-      },
-      {
-        "label": "E o povo discutiu com moisés",
-        "evidenceRef": "Números 20:3"
-      },
-      {
-        "label": "Por que trouxeram a congregação",
-        "evidenceRef": "Números 20:4"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "resultado",
-        "text": "O texto liga as partes com \"então\".",
-        "marker": "então",
-        "evidenceRef": "Números 20:2"
-      },
-      {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"quando\".",
-        "marker": "quando",
-        "evidenceRef": "Números 20:3"
-      },
-      {
-        "kind": "contraste",
-        "text": "O texto liga as partes com \"nem\".",
-        "marker": "nem",
-        "evidenceRef": "Números 20:5"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "Deuteronômio 18:18",
-        "bridge": "Profeta como Moisés"
-      },
-      {
-        "ref": "Êxodo 32:26",
-        "bridge": "Levi se põe com o Senhor"
-      },
-      {
-        "ref": "1 Coríntios 10:9",
-        "bridge": "Não tentem o Senhor"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O culto é só formalidade; o Senhor não se importa com o detalhe.",
-        "why": "O texto detalha oferta, sangue e altar com precisão."
-      },
-      {
-        "text": "Qualquer animal ou gesto serve, mesmo contra a regra do texto.",
-        "why": "Há exigências claras: sem defeito, lugar e rito definidos."
-      },
-      {
-        "text": "Santidade é só sentimento, sem distinção prática.",
-        "why": "O texto exige distinguir limpo e imundo, santo e profano."
-      }
-    ],
-    "centralInsight": "A água sai, mas Moisés não santificou o Senhor diante do povo.",
-    "anchorQuestion": "O que Números 20:1 destaca neste trecho?"
+ "study": {
+  "passageRef": "Números 20:7–12",
+  "passages": [
+   {
+    "ref": "Números 20:7–12"
+   },
+   {
+    "ref": "Números 20:1–6"
+   },
+   {
+    "ref": "Números 20:13"
+   }
+  ],
+  "context": "Quase quarenta anos depois, Israel volta a Cades. Miriã morre, falta água, e o povo briga de novo com Moisés e Arão.",
+  "keyword": "Meribá",
+  "keywordGloss": "\"Contenda\": nome do lugar onde o povo brigou com o Senhor.",
+  "focusQuestion": "Quando você obedece a Deus, faz isso de modo que ele seja honrado?",
+  "reflectionPrompts": [
+   "Sem água em Cades",
+   "Fala à rocha",
+   "Não santificaram o Senhor"
+  ],
+  "facts": [
+   {
+    "text": "Miriã morreu em Cades.",
+    "evidenceRef": "Números 20:1",
+    "evidenceSpan": "ali, Miriã morreu e foi sepultada"
+   },
+   {
+    "text": "Não havia água para o povo.",
+    "evidenceRef": "Números 20:2",
+    "evidenceSpan": "não havia água para o povo"
+   },
+   {
+    "text": "O Senhor mandou Moisés falar à rocha.",
+    "evidenceRef": "Números 20:8",
+    "evidenceSpan": "fala à rocha, diante deles"
+   },
+   {
+    "text": "Moisés feriu a rocha duas vezes.",
+    "evidenceRef": "Números 20:11",
+    "evidenceSpan": "feriu a rocha duas vezes"
+   },
+   {
+    "text": "Moisés e Arão não levariam o povo à terra.",
+    "evidenceRef": "Números 20:12",
+    "evidenceSpan": "não levarão esta assembleia à terra"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "Meribá",
+    "gloss": "Contenda, briga."
+   },
+   {
+    "term": "rocha",
+    "gloss": "Pedra de onde Deus deu água."
+   },
+   {
+    "term": "santificar",
+    "gloss": "Mostrar diante do povo que Deus é santo."
+   }
+  ],
+  "structure": [
+   {
+    "label": "Falta de água e queixa",
+    "evidenceRef": "Números 20:1–5"
+   },
+   {
+    "label": "Ordem do Senhor",
+    "evidenceRef": "Números 20:6–8"
+   },
+   {
+    "label": "Moisés fere a rocha",
+    "evidenceRef": "Números 20:9–11"
+   },
+   {
+    "label": "A sentença",
+    "evidenceRef": "Números 20:12–13"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "contraste",
+    "text": "Deus manda falar à rocha, mas Moisés a fere.",
+    "marker": null,
+    "evidenceRef": "Números 20:11"
+   },
+   {
+    "kind": "causa",
+    "text": "Eles não entram porque não creram para santificar a Deus.",
+    "marker": "Visto que",
+    "evidenceRef": "Números 20:12"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "1 Coríntios 10:4",
+    "bridge": "A rocha era Cristo"
+   },
+   {
+    "ref": "Salmos 106:32–33",
+    "bridge": "Moisés falou sem pensar"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "Moisés foi punido só por bater na pedra.",
+    "why": "Deus fala de não crer e não santificar (20:12)."
+   },
+   {
+    "text": "A água não saiu porque Moisés errou.",
+    "why": "Saíram muitas águas (20:11)."
+   },
+   {
+    "text": "O povo estava certo em reclamar.",
+    "why": "Eles contenderam com o Senhor (20:13)."
+   }
+  ],
+  "centralInsight": "A água sai, mas Moisés não santificou o Senhor diante do povo.",
+  "anchorQuestion": "Por que Moisés e Arão não entraram na terra?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Números 20:1, Arão morreu e foi sepultado em Cades.",
+   "verseRef": "Números 20:1",
+   "correctOptionId": "false",
+   "evidenceSpan": "ali, Miriã morreu e foi sepultada",
+   "feedbackCorrect": "Quem morreu em Cades foi Miriã.",
+   "feedbackWrong": {
+    "true": "O verso cita Miriã."
+   },
+   "hint": "Veja quem morreu em Cades.",
+   "learningObjective": "Julgar uma afirmação pelo texto (20:1).",
+   "evidence": [
+    "Números 20:1"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Números 20:5, toque o que, além de comida, o povo dizia faltar.",
+   "verseRef": "Números 20:5",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Em Números 20:1, o texto inclui Chegando.",
-      "verseRef": "Números 20:1",
-      "correctOptionId": "true",
-      "evidenceSpan": "Chegando",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Números 20:1 afirma.",
-      "evidence": [
-        "Números 20:1"
-      ]
+     "id": "a",
+     "text": "figos"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Números 20:1, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Números 20:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Chegando"
-        },
-        {
-          "id": "b",
-          "text": "filhos"
-        },
-        {
-          "id": "c",
-          "text": "Israel"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Chegando",
-      "feedbackCorrect": "O versículo destaca Chegando.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Números 20:1"
-      ]
+     "id": "b",
+     "text": "água"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Números 20:3, o que o texto apresenta com clareza.",
-      "verseRef": "Números 20:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "E"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total sem nenhuma fala"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer personagem"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de agir no relato"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Números 20:3"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Números 20:2 na ordem do texto.",
-      "verseRef": "Números 20:2",
-      "options": [
-        {
-          "id": "a",
-          "text": "E não havia água"
-        },
-        {
-          "id": "b",
-          "text": "para o povo"
-        },
-        {
-          "id": "c",
-          "text": "se juntaram contra Moisés e contra Arão"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "E não havia água",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Números 20:2"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Números 20:4, complete a palavra que o texto usa com peso.",
-      "verseRef": "Números 20:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "trouxeram"
-        },
-        {
-          "id": "b",
-          "text": "Chegando"
-        },
-        {
-          "id": "c",
-          "text": "filhos"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "trouxeram",
-      "feedbackCorrect": "A palavra do versículo é trouxeram.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Números 20:4"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Números 20:1 comunica que se liga a este contexto.",
-      "verseRef": "Números 20:1",
-      "passageA": {
-        "ref": "Números 20:1"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Cena de Águas de Meribá: o Senhor instrui Israel sobre culto, pureza e vida santa."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Relato ligado ao contexto"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Chegando",
-      "feedbackCorrect": "O versículo conversa com o contexto da cena.",
-      "feedbackWrong": {
-        "b": "O texto chama a enfrentar, não a fugir.",
-        "c": "O texto fala no meio da história, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Números 20:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Números 20:2, o texto trata as ideias como desconexas, sem ligação.",
-      "verseRef": "Números 20:2",
-      "correctOptionId": "false",
-      "evidenceSpan": "então",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Números 20:2 afirma.",
-      "evidence": [
-        "Números 20:2"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Números 20:2, toque a palavra que marca a relação no texto.",
-      "verseRef": "Números 20:2",
-      "options": [
-        {
-          "id": "a",
-          "text": "então"
-        },
-        {
-          "id": "b",
-          "text": "havia"
-        },
-        {
-          "id": "c",
-          "text": "água"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "então",
-      "feedbackCorrect": "O versículo destaca então.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Números 20:2"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Segundo Números 20:4, o que o texto apresenta com clareza.",
-      "verseRef": "Números 20:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "O trecho registra o que o Senhor fala e faz"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Por que trouxeram a congregação do Senhor a",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Números 20:4"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Como avança o movimento desta cena.",
-      "verseRef": "Números 20:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Chegando os filhos de israel toda"
-        },
-        {
-          "id": "b",
-          "text": "E não havia água no relato"
-        },
-        {
-          "id": "c",
-          "text": "E o povo discutiu com moisés"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Chegando",
-      "feedbackCorrect": "Os movimentos seguem a ordem do texto.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do texto.",
-      "evidence": [
-        "Números 20:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Números 20:3, complete a palavra que o texto usa com peso.",
-      "verseRef": "Números 20:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "povo"
-        },
-        {
-          "id": "b",
-          "text": "Chegando"
-        },
-        {
-          "id": "c",
-          "text": "filhos"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "povo",
-      "feedbackCorrect": "A palavra do versículo é povo.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Números 20:3"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Números 20:1 a Deuteronômio 18:18.",
-      "verseRef": "Números 20:1",
-      "passageA": {
-        "ref": "Números 20:1"
-      },
-      "passageB": {
-        "ref": "Deuteronômio 18:18"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Profeta como Moisés"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Chegando",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Números 20:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "O texto permite concluir que Deus está ausente e indiferente.",
-      "verseRef": "Números 20:13",
-      "correctOptionId": "false",
-      "evidenceSpan": "Estas",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Números 20:13 afirma.",
-      "evidence": [
-        "Números 20:13"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Números 20:6, toque o trecho que sustenta a leitura do texto.",
-      "verseRef": "Números 20:6",
-      "options": [
-        {
-          "id": "a",
-          "text": "Moisés"
-        },
-        {
-          "id": "b",
-          "text": "Então"
-        },
-        {
-          "id": "c",
-          "text": "Arão"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Moisés",
-      "feedbackCorrect": "O versículo destaca Moisés.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Números 20:6"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Segundo Números 20:5, o que o texto apresenta com clareza.",
-      "verseRef": "Números 20:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto afirma que por que nos fizestes subir do Egito para nos trazer a este mau"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E por que nos fizestes subir do Egito",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Números 20:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência mostra a lógica do texto.",
-      "verseRef": "Números 20:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "A cena apresenta a situação"
-        },
-        {
-          "id": "b",
-          "text": "Alguém age ou decide no relato"
-        },
-        {
-          "id": "c",
-          "text": "O trecho chega ao desfecho"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Chegando",
-      "feedbackCorrect": "A lógica vai da situação ao desfecho.",
-      "feedbackWrong": {
-        "default": "Comece pela situação do relato."
-      },
-      "hint": "Da situação ao desfecho.",
-      "learningObjective": "Ver o encadeamento do texto.",
-      "evidence": [
-        "Números 20:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Números 20:5, complete a palavra que o texto usa com peso.",
-      "verseRef": "Números 20:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "fizestes"
-        },
-        {
-          "id": "b",
-          "text": "Chegando"
-        },
-        {
-          "id": "c",
-          "text": "filhos"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "fizestes",
-      "feedbackCorrect": "A palavra do versículo é fizestes.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Números 20:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Números 20:1 a Êxodo 32:26.",
-      "verseRef": "Números 20:1",
-      "passageA": {
-        "ref": "Números 20:1"
-      },
-      "passageB": {
-        "ref": "Êxodo 32:26"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Levi se põe com o Senhor"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Chegando",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Números 20:1"
-      ]
+     "id": "c",
+     "text": "romãs"
     }
-  ]
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "nem água para beber",
+   "feedbackCorrect": "A falta principal era água.",
+   "feedbackWrong": {
+    "a": "Figos são comida.",
+    "c": "Romãs são comida."
+   },
+   "hint": "Veja o que se bebe.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (20:5).",
+   "evidence": [
+    "Números 20:5"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Números 20:11, quantas vezes Moisés feriu a rocha?",
+   "verseRef": "Números 20:11",
+   "options": [
+    {
+     "id": "a",
+     "text": "Uma vez"
+    },
+    {
+     "id": "b",
+     "text": "Três vezes"
+    },
+    {
+     "id": "c",
+     "text": "Duas vezes"
+    },
+    {
+     "id": "d",
+     "text": "Sete vezes"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "feriu a rocha duas vezes",
+   "feedbackCorrect": "Moisés bateu duas vezes.",
+   "feedbackWrong": {
+    "a": "Foi mais de uma.",
+    "b": "Três não aparece.",
+    "d": "Sete é de outros ritos."
+   },
+   "hint": "Conte as batidas no verso 11.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (20:11).",
+   "evidence": [
+    "Números 20:11"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Números 20:11 na ordem do texto.",
+   "verseRef": "Números 20:11",
+   "options": [
+    {
+     "id": "a",
+     "text": "saíram muitas águas"
+    },
+    {
+     "id": "b",
+     "text": "e feriu a rocha duas vezes com sua vara"
+    },
+    {
+     "id": "c",
+     "text": "Então Moisés levantou a mão"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "b",
+    "a"
+   ],
+   "evidenceSpan": "saíram muitas águas",
+   "feedbackCorrect": "Mão, batida, água.",
+   "feedbackWrong": {
+    "default": "A água vem depois das batidas."
+   },
+   "hint": "Pense no gesto e no resultado.",
+   "learningObjective": "Reconhecer a sequência do texto (20:11).",
+   "evidence": [
+    "Números 20:11"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Números 20:6: \"e se prostraram com o rosto em terra; e a ___ do Senhor lhes apareceu.\"",
+   "verseRef": "Números 20:6",
+   "options": [
+    {
+     "id": "a",
+     "text": "glória"
+    },
+    {
+     "id": "b",
+     "text": "mão"
+    },
+    {
+     "id": "c",
+     "text": "voz"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "a glória do Senhor lhes apareceu",
+   "feedbackCorrect": "A presença de Deus responde à prostração.",
+   "feedbackWrong": {
+    "b": "\"Mão\" não aparece aqui.",
+    "c": "\"Voz\" vem depois."
+   },
+   "hint": "Pense no que aparece quando eles se prostram.",
+   "learningObjective": "Lembrar a palavra exata do versículo (20:6).",
+   "evidence": [
+    "Números 20:6"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Números 20:2 mostra?",
+   "verseRef": "Números 20:2",
+   "passageA": {
+    "ref": "Números 20:2"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "O povo tinha acabado de chegar a Cades, no deserto de Zin."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "O povo encontra água logo ao chegar"
+    },
+    {
+     "id": "b",
+     "text": "Sem água, o povo se volta contra os líderes"
+    },
+    {
+     "id": "c",
+     "text": "O povo agradece a Deus pela viagem"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "então se juntaram contra Moisés e contra Arão",
+   "feedbackCorrect": "A falta de água vira revolta.",
+   "feedbackWrong": {
+    "a": "Não havia água.",
+    "c": "Não há gratidão."
+   },
+   "hint": "Veja o que a falta de água provoca.",
+   "learningObjective": "Ligar o versículo ao seu contexto (20:2).",
+   "evidence": [
+    "Números 20:2"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Números 20:12, Moisés e Arão não entram na terra porque não creram para santificar a Deus diante do povo.",
+   "verseRef": "Números 20:12",
+   "correctOptionId": "true",
+   "evidenceSpan": "Visto que não creram em mim para me santificar",
+   "feedbackCorrect": "O motivo é incredulidade e falta de honra a Deus.",
+   "feedbackWrong": {
+    "false": "O verso dá esse motivo."
+   },
+   "hint": "Veja o motivo que o Senhor dá.",
+   "learningObjective": "Julgar uma afirmação pelo texto (20:12).",
+   "evidence": [
+    "Números 20:12"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Números 20:12, toque a expressão que dá o motivo da sentença.",
+   "verseRef": "Números 20:12",
+   "options": [
+    {
+     "id": "a",
+     "text": "assembleia"
+    },
+    {
+     "id": "b",
+     "text": "terra"
+    },
+    {
+     "id": "c",
+     "text": "Visto que"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "Visto que não creram em mim",
+   "feedbackCorrect": "\"Visto que\" abre a causa.",
+   "feedbackWrong": {
+    "a": "\"Assembleia\" é o povo.",
+    "b": "\"Terra\" é o destino."
+   },
+   "hint": "Procure a expressão de causa.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (20:12).",
+   "evidence": [
+    "Números 20:12"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Em Números 20:10–11, como a ação de Moisés se compara à ordem do verso 8?",
+   "verseRef": "Números 20:10–11",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ele faz tudo como o Senhor mandou"
+    },
+    {
+     "id": "b",
+     "text": "Ele se recusa a tomar a vara"
+    },
+    {
+     "id": "c",
+     "text": "Ele repreende o povo e fere a rocha"
+    },
+    {
+     "id": "d",
+     "text": "Ele pede a Arão que fale à rocha"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "feriu a rocha duas vezes",
+   "feedbackCorrect": "Deus mandou falar; Moisés feriu.",
+   "feedbackWrong": {
+    "a": "Ele não fez como Deus mandou.",
+    "b": "Ele tomou a vara.",
+    "d": "Arão não fala à rocha."
+   },
+   "hint": "Compare o verbo da ordem com o gesto de Moisés.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (20:10–11).",
+   "evidence": [
+    "Números 20:10–11"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Números 20:8–9?",
+   "verseRef": "Números 20:8–9",
+   "options": [
+    {
+     "id": "a",
+     "text": "Moisés toma a vara como lhe foi ordenado"
+    },
+    {
+     "id": "b",
+     "text": "Promete água para o povo e os animais"
+    },
+    {
+     "id": "c",
+     "text": "Deus manda tomar a vara e falar à rocha"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "b",
+    "a"
+   ],
+   "evidenceSpan": "como lhe havia ordenado",
+   "feedbackCorrect": "Ordem, promessa, obediência inicial.",
+   "feedbackWrong": {
+    "default": "Moisés obedece no começo."
+   },
+   "hint": "Pense no que Moisés faz primeiro.",
+   "learningObjective": "Reconhecer a sequência do texto (20:8–9).",
+   "evidence": [
+    "Números 20:8–9"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Números 20:13: \"Estas são as águas de Meribá, porque os filhos de Israel ___ com o Senhor\"",
+   "verseRef": "Números 20:13",
+   "options": [
+    {
+     "id": "a",
+     "text": "cantaram"
+    },
+    {
+     "id": "b",
+     "text": "contenderam"
+    },
+    {
+     "id": "c",
+     "text": "jantaram"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "contenderam com o Senhor",
+   "feedbackCorrect": "Meribá lembra a briga com Deus.",
+   "feedbackWrong": {
+    "a": "Cantar não dá nome de briga.",
+    "c": "Jantar não combina."
+   },
+   "hint": "Ligue ao sentido do nome Meribá.",
+   "learningObjective": "Lembrar a palavra exata do versículo (20:13).",
+   "evidence": [
+    "Números 20:13"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Números 20:11 a 1 Coríntios 10:4?",
+   "verseRef": "Números 20:11",
+   "passageA": {
+    "ref": "Números 20:11",
+    "text": "feriu a rocha duas vezes"
+   },
+   "passageB": {
+    "ref": "1 Coríntios 10:4"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "A rocha era Moisés"
+    },
+    {
+     "id": "b",
+     "text": "A rocha era Cristo"
+    },
+    {
+     "id": "c",
+     "text": "Água sem fonte"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "feriu a rocha",
+   "feedbackCorrect": "Paulo vê Cristo na rocha que dá água.",
+   "feedbackWrong": {
+    "a": "A rocha não é Moisés.",
+    "c": "A fonte é Cristo."
+   },
+   "hint": "Veja quem Paulo diz que era a rocha.",
+   "learningObjective": "Ligar o versículo ao seu contexto (20:11).",
+   "evidence": [
+    "Números 20:11",
+    "1 Coríntios 10:4"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Números 20:12, Moisés é punido só por ter batido na pedra, sem relação com a fé.",
+   "verseRef": "Números 20:12",
+   "correctOptionId": "false",
+   "evidenceSpan": "Visto que não creram em mim",
+   "feedbackCorrect": "Deus fala de incredulidade.",
+   "feedbackWrong": {
+    "true": "O verso diz \"não creram\"."
+   },
+   "hint": "Veja o verbo que Deus usa na sentença.",
+   "learningObjective": "Julgar uma afirmação pelo texto (20:12).",
+   "evidence": [
+    "Números 20:12"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Números 20:10, toque como Moisés chama o povo.",
+   "verseRef": "Números 20:10",
+   "options": [
+    {
+     "id": "a",
+     "text": "rebeldes"
+    },
+    {
+     "id": "b",
+     "text": "rocha"
+    },
+    {
+     "id": "c",
+     "text": "água"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "Ouçam agora, rebeldes",
+   "feedbackCorrect": "A fala dura mostra irritação.",
+   "feedbackWrong": {
+    "b": "\"Rocha\" é de onde sai a água.",
+    "c": "\"Água\" é o que pedem."
+   },
+   "hint": "Veja o nome que Moisés dá ao povo.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (20:10).",
+   "evidence": [
+    "Números 20:10"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura Números 20:10 sustenta sobre a fala de Moisés?",
+   "verseRef": "Números 20:10",
+   "options": [
+    {
+     "id": "a",
+     "text": "Moisés honra o Senhor diante de todos"
+    },
+    {
+     "id": "b",
+     "text": "Moisés fala com mansidão ao povo"
+    },
+    {
+     "id": "c",
+     "text": "Moisés pede ao povo que ore com ele"
+    },
+    {
+     "id": "d",
+     "text": "Moisés põe a si e Arão no lugar de Deus"
+    }
+   ],
+   "correctOptionId": "d",
+   "evidenceSpan": "será que faremos sair água desta rocha",
+   "feedbackCorrect": "\"Faremos\" tira o Senhor do centro.",
+   "feedbackWrong": {
+    "a": "Ele não honra o Senhor aqui.",
+    "b": "Ele chama o povo de rebeldes.",
+    "c": "Não há oração."
+   },
+   "hint": "Repare em quem é o sujeito de \"faremos\".",
+   "learningObjective": "Escolher a leitura que o texto sustenta (20:10).",
+   "evidence": [
+    "Números 20:10"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de Números 20:12–13?",
+   "verseRef": "Números 20:12–13",
+   "options": [
+    {
+     "id": "a",
+     "text": "O lugar fica marcado como Meribá"
+    },
+    {
+     "id": "b",
+     "text": "Eles não levarão o povo à terra"
+    },
+    {
+     "id": "c",
+     "text": "Moisés e Arão não honram a Deus diante do povo"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "b",
+    "a"
+   ],
+   "evidenceSpan": "as águas de Meribá",
+   "feedbackCorrect": "Falha, sentença, memória.",
+   "feedbackWrong": {
+    "default": "A memória fica no nome do lugar."
+   },
+   "hint": "Pense no que o nome guarda.",
+   "learningObjective": "Reconhecer a sequência do texto (20:12–13).",
+   "evidence": [
+    "Números 20:12–13"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Números 20:12: \"Visto que não creram em mim para me ___ diante dos filhos de Israel\"",
+   "verseRef": "Números 20:12",
+   "options": [
+    {
+     "id": "a",
+     "text": "esconder"
+    },
+    {
+     "id": "b",
+     "text": "santificar"
+    },
+    {
+     "id": "c",
+     "text": "vingar"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "para me santificar",
+   "feedbackCorrect": "Faltou mostrar a santidade de Deus ao povo.",
+   "feedbackWrong": {
+    "a": "Esconder não é o que Deus queria.",
+    "c": "Vingar não combina."
+   },
+   "hint": "Pense no que faltou para Deus ser honrado diante do povo.",
+   "learningObjective": "Lembrar a palavra exata do versículo (20:12).",
+   "evidence": [
+    "Números 20:12"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Números 20:10 a Salmos 106:32–33?",
+   "verseRef": "Números 20:10",
+   "passageA": {
+    "ref": "Números 20:10",
+    "text": "Ouçam agora, rebeldes"
+   },
+   "passageB": {
+    "ref": "Salmos 106:32–33"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Moisés falou sem pensar"
+    },
+    {
+     "id": "b",
+     "text": "Moisés falou com mansidão"
+    },
+    {
+     "id": "c",
+     "text": "O povo honrou Moisés"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "Ouçam agora, rebeldes",
+   "feedbackCorrect": "O salmo diz que Moisés falou imprudentemente.",
+   "feedbackWrong": {
+    "b": "O salmo nega a mansidão aqui.",
+    "c": "O povo provocou Moisés."
+   },
+   "hint": "Veja o que o salmo diz dos lábios de Moisés.",
+   "learningObjective": "Ligar o versículo ao seu contexto (20:10).",
+   "evidence": [
+    "Números 20:10",
+    "Salmos 106:32–33"
+   ]
+  }
+ ]
 }

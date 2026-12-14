@@ -13,144 +13,121 @@
         "text": "Quando entrares na seara do teu próximo, com as mãos colherás as espigas; porém não usarás a foice na seara do teu próximo."
       }
     ],
-    "context": "Cena de Juros e voto: o Senhor instrui Israel sobre culto, pureza e vida santa.",
-    "keyword": "Senhor",
-    "keywordGloss": "Nome ou título central neste trecho.",
-    "focusQuestion": "O que esta cena pede de você diante de Deus?",
+    "context": "A lei fala de dinheiro e de palavra: sem juros ao irmão, voto cumprido sem demora e respeito à vinha do próximo.",
+    "keyword": "voto",
+    "keywordGloss": "Promessa livre feita ao Senhor.",
+    "focusQuestion": "Que promessa sua a Deus está esperando para ser cumprida?",
     "reflectionPrompts": [
-      "Juros e voto",
-      "Fidelidade",
-      "Decisão"
+      "Sem juros ao irmão",
+      "O voto sem demora",
+      "A vinha do próximo"
     ],
     "facts": [
       {
-        "text": "Não.",
+        "text": "Não se cobra juros do irmão.",
         "evidenceRef": "Deuteronômio 23:19",
-        "evidenceSpan": "Não"
+        "evidenceSpan": "Não emprestarás a teu irmão com juros"
       },
       {
-        "text": "Ao.",
+        "text": "Do estrangeiro se podia cobrar juros.",
         "evidenceRef": "Deuteronômio 23:20",
-        "evidenceSpan": "Ao"
+        "evidenceSpan": "Ao estrangeiro emprestarás com juros"
       },
       {
-        "text": "Quando.",
+        "text": "O voto não deve tardar.",
         "evidenceRef": "Deuteronômio 23:21",
-        "evidenceSpan": "Quando"
+        "evidenceSpan": "não tardarás em cumpri-lo"
       },
       {
-        "text": "Porém.",
-        "evidenceRef": "Deuteronômio 23:22",
-        "evidenceSpan": "Porém"
-      },
-      {
-        "text": "O.",
-        "evidenceRef": "Deuteronômio 23:23",
-        "evidenceSpan": "O"
-      },
-      {
-        "text": "Quando.",
+        "text": "Na vinha se comia, mas sem cesto.",
         "evidenceRef": "Deuteronômio 23:24",
-        "evidenceSpan": "Quando"
+        "evidenceSpan": "não as colocarás no cesto"
       }
     ],
     "keyTerms": [
       {
-        "term": "Senhor",
-        "gloss": "Nome ou título central neste trecho."
+        "term": "juros",
+        "gloss": "Valor a mais cobrado no empréstimo."
       },
       {
-        "term": "Deus",
-        "gloss": "Nome ou título central neste trecho."
+        "term": "voto",
+        "gloss": "Promessa feita a Deus."
       },
       {
-        "term": "terra",
-        "gloss": "Nome ou título central neste trecho."
+        "term": "seara",
+        "gloss": "Campo de trigo pronto."
       }
     ],
     "structure": [
       {
-        "label": "Não emprestarás a teu irmão",
-        "evidenceRef": "Deuteronômio 23:19"
+        "label": "Juros",
+        "evidenceRef": "Deuteronômio 23:19–20"
       },
       {
-        "label": "Ao estrangeiro emprestarás com juros",
-        "evidenceRef": "Deuteronômio 23:20"
+        "label": "Votos",
+        "evidenceRef": "Deuteronômio 23:21–23"
       },
       {
-        "label": "Quando fizeres um voto ao senhor",
-        "evidenceRef": "Deuteronômio 23:21"
-      },
-      {
-        "label": "Porém se te abstiveres de fazer",
-        "evidenceRef": "Deuteronômio 23:22"
+        "label": "A vinha e a seara",
+        "evidenceRef": "Deuteronômio 23:24–25"
       }
     ],
     "relations": [
       {
-        "kind": "contraste",
-        "text": "O texto liga as partes com \"mas\".",
-        "marker": "mas",
+        "kind": "propósito",
+        "text": "Sem juros ao irmão, para que Deus abençoe.",
+        "marker": "para que",
         "evidenceRef": "Deuteronômio 23:20"
       },
       {
         "kind": "causa",
-        "text": "O texto liga as partes com \"porque\".",
+        "text": "Cumpre-se o voto porque Deus o requererá.",
         "marker": "porque",
         "evidenceRef": "Deuteronômio 23:21"
       },
       {
         "kind": "contraste",
-        "text": "O texto liga as partes com \"Porém\".",
-        "marker": "Porém",
-        "evidenceRef": "Deuteronômio 23:22"
+        "text": "Come-se na vinha, porém não se enche o cesto.",
+        "marker": "porém",
+        "evidenceRef": "Deuteronômio 23:24"
       }
     ],
     "crossRefs": [
       {
-        "ref": "Romanos 12:19",
-        "bridge": "A mim pertence a vingança",
-        "text": "Não se vinguem, amados, mas deixem espaço para a ira; porque está escrito: A mim pertence a vingança; eu retribuirei, diz o Senhor."
+        "ref": "Lucas 6:35",
+        "bridge": "Emprestai sem esperar nada",
+        "text": "Amem, portanto, os seus inimigos, façam o bem e emprestem, sem esperar nada em troca. Grande será a recompensa de vocês, e vocês serão filhos do Altíssimo, pois Ele é bondoso até mesmo com os ingratos e maus."
       },
       {
-        "ref": "Mateus 22:37",
-        "bridge": "Amar a Deus de todo o",
-        "text": "Jesus lhe respondeu: \"Amarás o Senhor, teu Deus, de todo o teu coração, de toda a tua alma e de todo o teu entendimento.\""
-      },
-      {
-        "ref": "Josué 1:7–8",
-        "bridge": "Meditar na lei",
-        "text": "Esforça-te e sê muito corajoso para teres o cuidado de cumprir toda a lei que meu servo Moisés te ordenou; dela não te desvies, nem para a direita nem para a esquerda, para que tenhas sucesso por onde quer que fores. Não se afaste da tua boca o Livro desta Lei; antes, medita nele dia e noite, para que tenhas cuidado de fazer segundo tudo o que nele está escrito; pois assim farás prosperar o teu caminho e serás bem-sucedido."
+        "ref": "Eclesiastes 5:4",
+        "bridge": "Cumpre o voto que fizeste",
+        "text": "Quando fizeres um voto a Deus, não tardes em cumpri-lo; pois Ele não se agrada de insensatos. Cumpre o voto que fizeste."
       }
     ],
     "misreadings": [
       {
-        "text": "O culto é só formalidade; o Senhor não se importa com o detalhe.",
-        "why": "O texto detalha oferta, sangue e altar com precisão."
+        "text": "Todo voto é obrigatório antes de feito.",
+        "why": "Não votar não é pecado (23:22)."
       },
       {
-        "text": "Qualquer animal ou gesto serve, mesmo contra a regra do texto.",
-        "why": "Há exigências claras: sem defeito, lugar e rito definidos."
+        "text": "Quem passa pode encher o cesto.",
+        "why": "\"não as colocarás no cesto\" (23:24)."
       },
       {
-        "text": "Santidade é só sentimento, sem distinção prática.",
-        "why": "O texto exige distinguir limpo e imundo, santo e profano."
+        "text": "Juros ao irmão eram normais.",
+        "why": "\"Não emprestarás a teu irmão com juros\" (23:19)."
       }
     ],
     "centralInsight": "A solidariedade e a palavra dada marcam a vida econômica do povo.",
-    "anchorQuestion": "O que Deuteronômio 23:19 destaca neste trecho?",
+    "anchorQuestion": "Por que a palavra dada a Deus pesa tanto?",
     "relatedVerses": [
       {
-        "reference": "Romanos 12:19",
-        "reason": "A mim pertence a vingança"
+        "reference": "Lucas 6:35",
+        "reason": "Emprestai sem esperar nada"
       },
       {
-        "reference": "Mateus 22:37",
-        "reason": "Amar a Deus de todo o"
-      },
-      {
-        "reference": "Josué 1:7–8",
-        "reason": "Meditar na lei"
+        "reference": "Eclesiastes 5:4",
+        "reason": "Cumpre o voto que fizeste"
       }
     ]
   },
@@ -162,11 +139,518 @@
       "difficulty": "semente",
       "type": "true_false",
       "skill": "observe",
-      "question": "Em Deuteronômio 23:19, o texto inclui Não.",
-      "prompt": "Em Deuteronômio 23:19, o texto inclui Não.",
-      "cue": "Em Deuteronômio 23:19, o texto inclui Não.",
+      "question": "Em Deuteronômio 23:19, Israel podia cobrar juros do irmão sobre alimento.",
+      "prompt": "Em Deuteronômio 23:19, Israel podia cobrar juros do irmão sobre alimento.",
+      "cue": "Em Deuteronômio 23:19, Israel podia cobrar juros do irmão sobre alimento.",
       "verseRef": "Deuteronômio 23:19",
       "passageText": "Não emprestarás a teu irmão com juros, seja dinheiro, seja alimento, seja qualquer outra coisa que se costuma emprestar a juros.",
+      "options": [
+        {
+          "id": "true",
+          "text": "Verdadeiro"
+        },
+        {
+          "id": "false",
+          "text": "Falso"
+        }
+      ],
+      "correctOptionId": "false",
+      "correctAnswer": "false",
+      "evidenceSpan": "Não emprestarás a teu irmão com juros",
+      "feedbackCorrect": "Ao irmão não há juros.",
+      "feedbackWrong": {
+        "true": "O verso proíbe juros ao irmão."
+      },
+      "hint": "Veja o que a lei diz do empréstimo ao irmão.",
+      "learningObjective": "Julgar uma afirmação pelo texto (23:19).",
+      "evidence": [
+        "Deuteronômio 23:19"
+      ]
+    },
+    {
+      "id": "deuteronomio-cap-sem-dtc-23-juros-e-voto-02",
+      "trail": "deuteronomio-cap",
+      "section": "dtc-23-juros-e-voto",
+      "difficulty": "semente",
+      "type": "find_in_text",
+      "skill": "observe",
+      "question": "Em Deuteronômio 23:24, toque onde não se podiam pôr as uvas da vinha do próximo.",
+      "prompt": "Em Deuteronômio 23:24, toque onde não se podiam pôr as uvas da vinha do próximo.",
+      "cue": "Em Deuteronômio 23:24, toque onde não se podiam pôr as uvas da vinha do próximo.",
+      "verseRef": "Deuteronômio 23:24",
+      "passageText": "Quando entrares na vinha do teu próximo, comerás uvas conforme o teu desejo, até te satisfizeres; porém, não as colocarás no cesto.",
+      "options": [
+        {
+          "id": "a",
+          "text": "desejo"
+        },
+        {
+          "id": "b",
+          "text": "cesto"
+        },
+        {
+          "id": "c",
+          "text": "vinha"
+        }
+      ],
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "não as colocarás no cesto",
+      "feedbackCorrect": "Comer sim, levar não.",
+      "feedbackWrong": {
+        "a": "O desejo é a medida.",
+        "c": "A vinha é onde se come."
+      },
+      "hint": "Pense no que levaria a uva para casa.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (23:24).",
+      "evidence": [
+        "Deuteronômio 23:24"
+      ]
+    },
+    {
+      "id": "deuteronomio-cap-sem-dtc-23-juros-e-voto-03",
+      "trail": "deuteronomio-cap",
+      "section": "dtc-23-juros-e-voto",
+      "difficulty": "semente",
+      "type": "choice",
+      "skill": "observe",
+      "question": "Segundo Deuteronômio 23:25, o que não se podia usar na seara do próximo?",
+      "prompt": "Segundo Deuteronômio 23:25, o que não se podia usar na seara do próximo?",
+      "cue": "Segundo Deuteronômio 23:25, o que não se podia usar na seara do próximo?",
+      "verseRef": "Deuteronômio 23:25",
+      "passageText": "Quando entrares na seara do teu próximo, com as mãos colherás as espigas; porém não usarás a foice na seara do teu próximo.",
+      "options": [
+        {
+          "id": "a",
+          "text": "O cesto"
+        },
+        {
+          "id": "b",
+          "text": "A foice"
+        },
+        {
+          "id": "c",
+          "text": "As mãos"
+        },
+        {
+          "id": "d",
+          "text": "O carro"
+        }
+      ],
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "não usarás a foice",
+      "feedbackCorrect": "Colher à mão, não ceifar.",
+      "feedbackWrong": {
+        "a": "O cesto é da vinha.",
+        "c": "As mãos podem.",
+        "d": "Carro não aparece."
+      },
+      "hint": "Veja a ferramenta proibida.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (23:25).",
+      "evidence": [
+        "Deuteronômio 23:25"
+      ]
+    },
+    {
+      "id": "deuteronomio-cap-sem-dtc-23-juros-e-voto-04",
+      "trail": "deuteronomio-cap",
+      "section": "dtc-23-juros-e-voto",
+      "difficulty": "semente",
+      "type": "order",
+      "skill": "observe",
+      "question": "Monte Deuteronômio 23:23 na ordem do texto.",
+      "prompt": "Monte Deuteronômio 23:23 na ordem do texto.",
+      "cue": "Monte Deuteronômio 23:23 na ordem do texto.",
+      "verseRef": "Deuteronômio 23:23",
+      "passageText": "O que saiu dos teus lábios, isso guardarás e farás; pois votaste livremente ao Senhor, teu Deus, o que falaste com a tua boca.",
+      "options": [
+        {
+          "id": "a",
+          "text": "pois votaste livremente ao Senhor, teu Deus"
+        },
+        {
+          "id": "b",
+          "text": "o que falaste com a tua boca."
+        },
+        {
+          "id": "c",
+          "text": "O que saiu dos teus lábios, isso guardarás e farás"
+        }
+      ],
+      "correctOptionId": "c",
+      "correctOrder": [
+        "c",
+        "a",
+        "b"
+      ],
+      "correctAnswer": "c,a,b",
+      "evidenceSpan": "votaste livremente",
+      "feedbackCorrect": "Palavra, liberdade e boca.",
+      "feedbackWrong": {
+        "default": "A boca fecha."
+      },
+      "hint": "Pense no peso da palavra dita.",
+      "learningObjective": "Reconhecer a sequência do texto (23:23).",
+      "evidence": [
+        "Deuteronômio 23:23"
+      ]
+    },
+    {
+      "id": "deuteronomio-cap-sem-dtc-23-juros-e-voto-05",
+      "trail": "deuteronomio-cap",
+      "section": "dtc-23-juros-e-voto",
+      "difficulty": "semente",
+      "type": "complete",
+      "skill": "observe",
+      "question": "Em Deuteronômio 23:22: \"Porém, se te ___ de fazer o voto, não haverá pecado contra ti.\"",
+      "prompt": "Em Deuteronômio 23:22: \"Porém, se te ___ de fazer o voto, não haverá pecado contra ti.\"",
+      "cue": "Em Deuteronômio 23:22: \"Porém, se te ___ de fazer o voto, não haverá pecado contra ti.\"",
+      "verseRef": "Deuteronômio 23:22",
+      "passageText": "Porém, se te abstiveres de fazer o voto, não haverá pecado contra ti.",
+      "template": "Porém, se te ___ de fazer o voto, não haverá pecado contra ti.",
+      "options": [
+        {
+          "id": "a",
+          "text": "lembrares"
+        },
+        {
+          "id": "b",
+          "text": "abstiveres"
+        },
+        {
+          "id": "c",
+          "text": "alegrares"
+        }
+      ],
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "se te abstiveres",
+      "feedbackCorrect": "Não prometer é livre.",
+      "feedbackWrong": {
+        "a": "\"Lembrares\" não combina com \"de fazer\".",
+        "c": "\"Alegrares\" muda o sentido."
+      },
+      "hint": "Pense em quem nunca prometeu ao Senhor.",
+      "learningObjective": "Lembrar a palavra exata do versículo (23:22).",
+      "evidence": [
+        "Deuteronômio 23:22"
+      ]
+    },
+    {
+      "id": "deuteronomio-cap-sem-dtc-23-juros-e-voto-06",
+      "trail": "deuteronomio-cap",
+      "section": "dtc-23-juros-e-voto",
+      "difficulty": "semente",
+      "type": "connect",
+      "skill": "observe",
+      "question": "Diante disso, o que Deuteronômio 23:20 mostra?",
+      "prompt": "Diante disso, o que Deuteronômio 23:20 mostra?",
+      "cue": "Diante disso, o que Deuteronômio 23:20 mostra?",
+      "verseRef": "Deuteronômio 23:20",
+      "passageText": "Ao estrangeiro emprestarás com juros, mas a teu irmão não emprestarás com juros, para que o SENHOR, teu Deus, te abençoe em todos os teus empreendimentos na terra a qual passas a possuir.",
+      "passageA": {
+        "ref": "Deuteronômio 23:20",
+        "text": "Ao estrangeiro emprestarás com juros, mas a teu irmão não emprestarás com juros, para que o SENHOR, teu Deus, te abençoe em todos os teus empreendimentos na terra a qual passas a possuir."
+      },
+      "passageB": {
+        "ref": "Contexto",
+        "text": "Israel fazia negócios com outros povos."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Só o irmão pagava juros"
+        },
+        {
+          "id": "b",
+          "text": "Juros eram proibidos com todos"
+        },
+        {
+          "id": "c",
+          "text": "Do estrangeiro cobra juros, do irmão não"
+        }
+      ],
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "Ao estrangeiro emprestarás com juros",
+      "feedbackCorrect": "O irmão é protegido.",
+      "feedbackWrong": {
+        "a": "É o contrário.",
+        "b": "O estrangeiro podia pagar."
+      },
+      "hint": "Veja a diferença entre irmão e estrangeiro.",
+      "learningObjective": "Ligar o versículo ao seu contexto (23:20).",
+      "evidence": [
+        "Deuteronômio 23:20"
+      ]
+    },
+    {
+      "id": "deuteronomio-cap-cam-dtc-23-juros-e-voto-01",
+      "trail": "deuteronomio-cap",
+      "section": "dtc-23-juros-e-voto",
+      "difficulty": "caminhada",
+      "type": "true_false",
+      "skill": "understand",
+      "question": "Em Deuteronômio 23:21, um voto ao Senhor podia ser cumprido quando fosse mais cômodo.",
+      "prompt": "Em Deuteronômio 23:21, um voto ao Senhor podia ser cumprido quando fosse mais cômodo.",
+      "cue": "Em Deuteronômio 23:21, um voto ao Senhor podia ser cumprido quando fosse mais cômodo.",
+      "verseRef": "Deuteronômio 23:21",
+      "passageText": "Quando fizeres um voto ao Senhor, teu Deus, não tardarás em cumpri-lo; porque o Senhor, teu Deus, certamente o requererá de ti, e isso será considerado um pecado para ti.",
+      "options": [
+        {
+          "id": "true",
+          "text": "Verdadeiro"
+        },
+        {
+          "id": "false",
+          "text": "Falso"
+        }
+      ],
+      "correctOptionId": "false",
+      "correctAnswer": "false",
+      "evidenceSpan": "não tardarás em cumpri-lo",
+      "feedbackCorrect": "O voto não espera.",
+      "feedbackWrong": {
+        "true": "O verso proíbe tardar."
+      },
+      "hint": "Veja a pressa pedida no voto.",
+      "learningObjective": "Julgar uma afirmação pelo texto (23:21).",
+      "evidence": [
+        "Deuteronômio 23:21"
+      ]
+    },
+    {
+      "id": "deuteronomio-cap-cam-dtc-23-juros-e-voto-02",
+      "trail": "deuteronomio-cap",
+      "section": "dtc-23-juros-e-voto",
+      "difficulty": "caminhada",
+      "type": "find_in_text",
+      "skill": "understand",
+      "question": "Em Deuteronômio 23:20, toque o que o Senhor faria por quem não cobra juros do irmão.",
+      "prompt": "Em Deuteronômio 23:20, toque o que o Senhor faria por quem não cobra juros do irmão.",
+      "cue": "Em Deuteronômio 23:20, toque o que o Senhor faria por quem não cobra juros do irmão.",
+      "verseRef": "Deuteronômio 23:20",
+      "passageText": "Ao estrangeiro emprestarás com juros, mas a teu irmão não emprestarás com juros, para que o SENHOR, teu Deus, te abençoe em todos os teus empreendimentos na terra a qual passas a possuir.",
+      "options": [
+        {
+          "id": "a",
+          "text": "terra"
+        },
+        {
+          "id": "b",
+          "text": "possuir"
+        },
+        {
+          "id": "c",
+          "text": "abençoe"
+        }
+      ],
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "te abençoe em todos os teus empreendimentos",
+      "feedbackCorrect": "A bondade traz bênção.",
+      "feedbackWrong": {
+        "a": "\"Terra\" é o lugar.",
+        "b": "\"Possuir\" é a terra."
+      },
+      "hint": "Pense no retorno prometido nos empreendimentos.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (23:20).",
+      "evidence": [
+        "Deuteronômio 23:20"
+      ]
+    },
+    {
+      "id": "deuteronomio-cap-cam-dtc-23-juros-e-voto-03",
+      "trail": "deuteronomio-cap",
+      "section": "dtc-23-juros-e-voto",
+      "difficulty": "caminhada",
+      "type": "choice",
+      "skill": "understand",
+      "question": "Em Deuteronômio 23:24, o que o viajante podia fazer na vinha do próximo?",
+      "prompt": "Em Deuteronômio 23:24, o que o viajante podia fazer na vinha do próximo?",
+      "cue": "Em Deuteronômio 23:24, o que o viajante podia fazer na vinha do próximo?",
+      "verseRef": "Deuteronômio 23:24",
+      "passageText": "Quando entrares na vinha do teu próximo, comerás uvas conforme o teu desejo, até te satisfizeres; porém, não as colocarás no cesto.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Comer uvas até se satisfazer"
+        },
+        {
+          "id": "b",
+          "text": "Cortar os ramos para levar"
+        },
+        {
+          "id": "c",
+          "text": "Encher o cesto para vender"
+        },
+        {
+          "id": "d",
+          "text": "Pisar as uvas para fazer vinho"
+        }
+      ],
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "comerás uvas conforme o teu desejo",
+      "feedbackCorrect": "A fome é saciada no lugar.",
+      "feedbackWrong": {
+        "b": "Ramos não aparecem.",
+        "c": "O cesto é proibido.",
+        "d": "Vinho não é citado."
+      },
+      "hint": "Veja o que a lei permite ali.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (23:24).",
+      "evidence": [
+        "Deuteronômio 23:24"
+      ]
+    },
+    {
+      "id": "deuteronomio-cap-cam-dtc-23-juros-e-voto-04",
+      "trail": "deuteronomio-cap",
+      "section": "dtc-23-juros-e-voto",
+      "difficulty": "caminhada",
+      "type": "order",
+      "skill": "understand",
+      "question": "Como avança Deuteronômio 23:21–22?",
+      "prompt": "Como avança Deuteronômio 23:21–22?",
+      "cue": "Como avança Deuteronômio 23:21–22?",
+      "verseRef": "Deuteronômio 23:21–22",
+      "passageText": "Quando fizeres um voto ao Senhor, teu Deus, não tardarás em cumpri-lo; porque o Senhor, teu Deus, certamente o requererá de ti, e isso será considerado um pecado para ti. Porém, se te abstiveres de fazer o voto, não haverá pecado contra ti.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Quem faz voto deve cumpri-lo logo"
+        },
+        {
+          "id": "b",
+          "text": "Não votar não é pecado"
+        },
+        {
+          "id": "c",
+          "text": "Deus cobrará o voto atrasado"
+        }
+      ],
+      "correctOptionId": "a",
+      "correctOrder": [
+        "a",
+        "c",
+        "b"
+      ],
+      "correctAnswer": "a,c,b",
+      "evidenceSpan": "não haverá pecado",
+      "feedbackCorrect": "Dever, cobrança e liberdade.",
+      "feedbackWrong": {
+        "default": "A liberdade fecha."
+      },
+      "hint": "Pense na liberdade antes de prometer.",
+      "learningObjective": "Reconhecer a sequência do texto (23:21–22).",
+      "evidence": [
+        "Deuteronômio 23:21–22"
+      ]
+    },
+    {
+      "id": "deuteronomio-cap-cam-dtc-23-juros-e-voto-05",
+      "trail": "deuteronomio-cap",
+      "section": "dtc-23-juros-e-voto",
+      "difficulty": "caminhada",
+      "type": "complete",
+      "skill": "understand",
+      "question": "Em Deuteronômio 23:25: \"Quando entrares na seara do teu próximo, com as mãos colherás as ___; porém não usarás a foice na seara do teu próximo.\"",
+      "prompt": "Em Deuteronômio 23:25: \"Quando entrares na seara do teu próximo, com as mãos colherás as ___; porém não usarás a foice na seara do teu próximo.\"",
+      "cue": "Em Deuteronômio 23:25: \"Quando entrares na seara do teu próximo, com as mãos colherás as ___; porém não usarás a foice na seara do teu próximo.\"",
+      "verseRef": "Deuteronômio 23:25",
+      "passageText": "Quando entrares na seara do teu próximo, com as mãos colherás as espigas; porém não usarás a foice na seara do teu próximo.",
+      "template": "Quando entrares na seara do teu próximo, com as mãos colherás as ___; porém não usarás a foice na seara do teu próximo.",
+      "options": [
+        {
+          "id": "a",
+          "text": "pedras"
+        },
+        {
+          "id": "b",
+          "text": "espigas"
+        },
+        {
+          "id": "c",
+          "text": "uvas"
+        }
+      ],
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "colherás as espigas",
+      "feedbackCorrect": "Na seara há espigas.",
+      "feedbackWrong": {
+        "a": "Pedras não se colhem.",
+        "c": "Uvas são da vinha."
+      },
+      "hint": "Veja o que as mãos podem colher ali.",
+      "learningObjective": "Lembrar a palavra exata do versículo (23:25).",
+      "evidence": [
+        "Deuteronômio 23:25"
+      ]
+    },
+    {
+      "id": "deuteronomio-cap-cam-dtc-23-juros-e-voto-06",
+      "trail": "deuteronomio-cap",
+      "section": "dtc-23-juros-e-voto",
+      "difficulty": "caminhada",
+      "type": "connect",
+      "skill": "understand",
+      "question": "O que liga Deuteronômio 23:19 a Lucas 6:35?",
+      "prompt": "O que liga Deuteronômio 23:19 a Lucas 6:35?",
+      "cue": "O que liga Deuteronômio 23:19 a Lucas 6:35?",
+      "verseRef": "Deuteronômio 23:19",
+      "passageText": "Não emprestarás a teu irmão com juros, seja dinheiro, seja alimento, seja qualquer outra coisa que se costuma emprestar a juros.",
+      "passageA": {
+        "ref": "Deuteronômio 23:19",
+        "text": "Não emprestarás a teu irmão com juros"
+      },
+      "passageB": {
+        "ref": "Lucas 6:35",
+        "text": "Amem, portanto, os seus inimigos, façam o bem e emprestem, sem esperar nada em troca. Grande será a recompensa de vocês, e vocês serão filhos do Altíssimo, pois Ele é bondoso até mesmo com os ingratos e maus."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Cobrar juros dos pobres"
+        },
+        {
+          "id": "b",
+          "text": "Emprestar sem esperar retorno"
+        },
+        {
+          "id": "c",
+          "text": "Emprestar só a amigos ricos"
+        }
+      ],
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "Não emprestarás",
+      "feedbackCorrect": "Jesus manda emprestar sem esperar nada.",
+      "feedbackWrong": {
+        "a": "Jesus não manda cobrar.",
+        "c": "Ele inclui inimigos."
+      },
+      "hint": "Veja o que Jesus diz sobre emprestar.",
+      "learningObjective": "Ligar o versículo ao seu contexto (23:19).",
+      "evidence": [
+        "Deuteronômio 23:19",
+        "Lucas 6:35"
+      ]
+    },
+    {
+      "id": "deuteronomio-cap-pro-dtc-23-juros-e-voto-01",
+      "trail": "deuteronomio-cap",
+      "section": "dtc-23-juros-e-voto",
+      "difficulty": "profundezas",
+      "type": "true_false",
+      "skill": "interpret",
+      "question": "Em Deuteronômio 23:23, o voto é obrigatório porque foi feito livremente pela própria boca.",
+      "prompt": "Em Deuteronômio 23:23, o voto é obrigatório porque foi feito livremente pela própria boca.",
+      "cue": "Em Deuteronômio 23:23, o voto é obrigatório porque foi feito livremente pela própria boca.",
+      "verseRef": "Deuteronômio 23:23",
+      "passageText": "O que saiu dos teus lábios, isso guardarás e farás; pois votaste livremente ao Senhor, teu Deus, o que falaste com a tua boca.",
       "options": [
         {
           "id": "true",
@@ -179,521 +663,15 @@
       ],
       "correctOptionId": "true",
       "correctAnswer": "true",
-      "evidenceSpan": "Não",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
+      "evidenceSpan": "pois votaste livremente",
+      "feedbackCorrect": "A liberdade dá peso à palavra.",
       "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
+        "false": "O verso liga os dois."
       },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Deuteronômio 23:19 afirma.",
+      "hint": "Veja por que a palavra dita deve ser cumprida.",
+      "learningObjective": "Julgar uma afirmação pelo texto (23:23).",
       "evidence": [
-        "Deuteronômio 23:19"
-      ]
-    },
-    {
-      "id": "deuteronomio-cap-sem-dtc-23-juros-e-voto-02",
-      "trail": "deuteronomio-cap",
-      "section": "dtc-23-juros-e-voto",
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "skill": "observe",
-      "question": "Em Deuteronômio 23:19, toque quem ou o quê o versículo destaca.",
-      "prompt": "Em Deuteronômio 23:19, toque quem ou o quê o versículo destaca.",
-      "cue": "Em Deuteronômio 23:19, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Deuteronômio 23:19",
-      "passageText": "Não emprestarás a teu irmão com juros, seja dinheiro, seja alimento, seja qualquer outra coisa que se costuma emprestar a juros.",
-      "options": [
-        {
-          "id": "a",
-          "text": "emprestarás"
-        },
-        {
-          "id": "b",
-          "text": "teu"
-        },
-        {
-          "id": "c",
-          "text": "irmão"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "emprestarás",
-      "feedbackCorrect": "O versículo destaca emprestarás.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Deuteronômio 23:19"
-      ]
-    },
-    {
-      "id": "deuteronomio-cap-sem-dtc-23-juros-e-voto-03",
-      "trail": "deuteronomio-cap",
-      "section": "dtc-23-juros-e-voto",
-      "difficulty": "semente",
-      "type": "choice",
-      "skill": "observe",
-      "question": "Segundo Deuteronômio 23:21, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Deuteronômio 23:21, o que o texto apresenta com clareza.",
-      "cue": "Segundo Deuteronômio 23:21, o que o texto apresenta com clareza.",
-      "verseRef": "Deuteronômio 23:21",
-      "passageText": "Quando fizeres um voto ao Senhor, teu Deus, não tardarás em cumpri-lo; porque o Senhor, teu Deus, certamente o requererá de ti, e isso será considerado um pecado para ti.",
-      "options": [
-        {
-          "id": "a",
-          "text": "Quando"
-        },
-        {
-          "id": "b",
-          "text": "A ausência de qualquer personagem"
-        },
-        {
-          "id": "c",
-          "text": "O silêncio total sem nenhuma fala"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de agir no relato"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Quando",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Deuteronômio 23:21"
-      ]
-    },
-    {
-      "id": "deuteronomio-cap-sem-dtc-23-juros-e-voto-04",
-      "trail": "deuteronomio-cap",
-      "section": "dtc-23-juros-e-voto",
-      "difficulty": "semente",
-      "type": "order",
-      "skill": "observe",
-      "question": "Monte Deuteronômio 23:20 na ordem do texto.",
-      "prompt": "Monte Deuteronômio 23:20 na ordem do texto.",
-      "cue": "Monte Deuteronômio 23:20 na ordem do texto.",
-      "verseRef": "Deuteronômio 23:20",
-      "passageText": "Ao estrangeiro emprestarás com juros, mas a teu irmão não emprestarás com juros, para que o SENHOR, teu Deus, te abençoe em todos os teus empreendimentos na terra a qual passas a possuir.",
-      "options": [
-        {
-          "id": "a",
-          "text": "Ao estrangeiro emprestarás com juros"
-        },
-        {
-          "id": "b",
-          "text": "mas a teu irmão não emprestarás com juros"
-        },
-        {
-          "id": "c",
-          "text": "para que o SENHOR, teu Deus, te abençoe"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "Ao estrangeiro emprestarás com juros, mas a teu irmão",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Deuteronômio 23:20"
-      ]
-    },
-    {
-      "id": "deuteronomio-cap-sem-dtc-23-juros-e-voto-05",
-      "trail": "deuteronomio-cap",
-      "section": "dtc-23-juros-e-voto",
-      "difficulty": "semente",
-      "type": "complete",
-      "skill": "observe",
-      "question": "Em Deuteronômio 23:22, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Deuteronômio 23:22, complete a palavra que o texto usa com peso.",
-      "cue": "Em Deuteronômio 23:22, complete a palavra que o texto usa com peso.",
-      "verseRef": "Deuteronômio 23:22",
-      "passageText": "Porém, se te abstiveres de fazer o voto, não haverá pecado contra ti.",
-      "template": "Porém, se te ___ de fazer o voto, não haverá pecado contra ti.",
-      "options": [
-        {
-          "id": "a",
-          "text": "abstiveres"
-        },
-        {
-          "id": "b",
-          "text": "Não"
-        },
-        {
-          "id": "c",
-          "text": "emprestarás"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "abstiveres",
-      "feedbackCorrect": "A palavra do versículo é abstiveres.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Deuteronômio 23:22"
-      ]
-    },
-    {
-      "id": "deuteronomio-cap-sem-dtc-23-juros-e-voto-06",
-      "trail": "deuteronomio-cap",
-      "section": "dtc-23-juros-e-voto",
-      "difficulty": "semente",
-      "type": "connect",
-      "skill": "observe",
-      "question": "O que Deuteronômio 23:19 comunica que se liga a este contexto.",
-      "prompt": "O que Deuteronômio 23:19 comunica que se liga a este contexto.",
-      "cue": "O que Deuteronômio 23:19 comunica que se liga a este contexto.",
-      "verseRef": "Deuteronômio 23:19",
-      "passageText": "Não emprestarás a teu irmão com juros, seja dinheiro, seja alimento, seja qualquer outra coisa que se costuma emprestar a juros.",
-      "passageA": {
-        "ref": "Deuteronômio 23:19",
-        "text": "Não emprestarás a teu irmão com juros, seja dinheiro, seja alimento, seja qualquer outra coisa que se costuma emprestar a juros."
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Cena de Juros e voto: o Senhor instrui Israel sobre culto, pureza e vida santa."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Fuga de toda decisão"
-        },
-        {
-          "id": "b",
-          "text": "Silêncio sem Deus"
-        },
-        {
-          "id": "c",
-          "text": "Relato ligado ao contexto"
-        }
-      ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "Não",
-      "feedbackCorrect": "O versículo conversa com o contexto da cena.",
-      "feedbackWrong": {
-        "a": "O texto chama a enfrentar, não a fugir.",
-        "b": "O texto fala no meio da história, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Deuteronômio 23:19"
-      ]
-    },
-    {
-      "id": "deuteronomio-cap-cam-dtc-23-juros-e-voto-01",
-      "trail": "deuteronomio-cap",
-      "section": "dtc-23-juros-e-voto",
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "skill": "understand",
-      "question": "Em Deuteronômio 23:20, o texto trata as ideias como desconexas, sem ligação.",
-      "prompt": "Em Deuteronômio 23:20, o texto trata as ideias como desconexas, sem ligação.",
-      "cue": "Em Deuteronômio 23:20, o texto trata as ideias como desconexas, sem ligação.",
-      "verseRef": "Deuteronômio 23:20",
-      "passageText": "Ao estrangeiro emprestarás com juros, mas a teu irmão não emprestarás com juros, para que o SENHOR, teu Deus, te abençoe em todos os teus empreendimentos na terra a qual passas a possuir.",
-      "options": [
-        {
-          "id": "true",
-          "text": "Verdadeiro"
-        },
-        {
-          "id": "false",
-          "text": "Falso"
-        }
-      ],
-      "correctOptionId": "false",
-      "correctAnswer": "false",
-      "evidenceSpan": "mas",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Deuteronômio 23:20 afirma.",
-      "evidence": [
-        "Deuteronômio 23:20"
-      ]
-    },
-    {
-      "id": "deuteronomio-cap-cam-dtc-23-juros-e-voto-02",
-      "trail": "deuteronomio-cap",
-      "section": "dtc-23-juros-e-voto",
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "skill": "understand",
-      "question": "Em Deuteronômio 23:20, toque a palavra que marca a relação no texto.",
-      "prompt": "Em Deuteronômio 23:20, toque a palavra que marca a relação no texto.",
-      "cue": "Em Deuteronômio 23:20, toque a palavra que marca a relação no texto.",
-      "verseRef": "Deuteronômio 23:20",
-      "passageText": "Ao estrangeiro emprestarás com juros, mas a teu irmão não emprestarás com juros, para que o SENHOR, teu Deus, te abençoe em todos os teus empreendimentos na terra a qual passas a possuir.",
-      "options": [
-        {
-          "id": "a",
-          "text": "mas"
-        },
-        {
-          "id": "b",
-          "text": "estrangeiro"
-        },
-        {
-          "id": "c",
-          "text": "emprestarás"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "mas",
-      "feedbackCorrect": "O versículo destaca mas.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Deuteronômio 23:20"
-      ]
-    },
-    {
-      "id": "deuteronomio-cap-cam-dtc-23-juros-e-voto-03",
-      "trail": "deuteronomio-cap",
-      "section": "dtc-23-juros-e-voto",
-      "difficulty": "caminhada",
-      "type": "choice",
-      "skill": "understand",
-      "question": "Segundo Deuteronômio 23:22, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Deuteronômio 23:22, o que o texto apresenta com clareza.",
-      "cue": "Segundo Deuteronômio 23:22, o que o texto apresenta com clareza.",
-      "verseRef": "Deuteronômio 23:22",
-      "passageText": "Porém, se te abstiveres de fazer o voto, não haverá pecado contra ti.",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto afirma que porém, se te abstiveres de fazer o voto, não haverá pecado contra"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Porém",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Deuteronômio 23:22"
-      ]
-    },
-    {
-      "id": "deuteronomio-cap-cam-dtc-23-juros-e-voto-04",
-      "trail": "deuteronomio-cap",
-      "section": "dtc-23-juros-e-voto",
-      "difficulty": "caminhada",
-      "type": "order",
-      "skill": "understand",
-      "question": "Como avança o movimento desta cena.",
-      "prompt": "Como avança o movimento desta cena.",
-      "cue": "Como avança o movimento desta cena.",
-      "verseRef": "Deuteronômio 23:19",
-      "passageText": "Não emprestarás a teu irmão com juros, seja dinheiro, seja alimento, seja qualquer outra coisa que se costuma emprestar a juros.",
-      "options": [
-        {
-          "id": "a",
-          "text": "Não emprestarás a teu irmão com juros"
-        },
-        {
-          "id": "b",
-          "text": "seja dinheiro, seja alimento"
-        },
-        {
-          "id": "c",
-          "text": "seja qualquer outra coisa emprestada a juros"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "Não emprestarás a teu irmão com juros, seja dinheiro",
-      "feedbackCorrect": "Os movimentos seguem a ordem do texto.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do texto.",
-      "evidence": [
-        "Deuteronômio 23:19"
-      ]
-    },
-    {
-      "id": "deuteronomio-cap-cam-dtc-23-juros-e-voto-05",
-      "trail": "deuteronomio-cap",
-      "section": "dtc-23-juros-e-voto",
-      "difficulty": "caminhada",
-      "type": "complete",
-      "skill": "understand",
-      "question": "Em Deuteronômio 23:21, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Deuteronômio 23:21, complete a palavra que o texto usa com peso.",
-      "cue": "Em Deuteronômio 23:21, complete a palavra que o texto usa com peso.",
-      "verseRef": "Deuteronômio 23:21",
-      "passageText": "Quando fizeres um voto ao Senhor, teu Deus, não tardarás em cumpri-lo; porque o Senhor, teu Deus, certamente o requererá de ti, e isso será considerado um pecado para ti.",
-      "template": "Quando ___ um voto ao Senhor, teu Deus, não tardarás em cumpri-lo; porque o Senhor, teu Deus, certamente o requererá de ti, e isso será considerado um pecado para ti.",
-      "options": [
-        {
-          "id": "a",
-          "text": "emprestarás"
-        },
-        {
-          "id": "b",
-          "text": "fizeres"
-        },
-        {
-          "id": "c",
-          "text": "Não"
-        }
-      ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "fizeres",
-      "feedbackCorrect": "A palavra do versículo é fizeres.",
-      "feedbackWrong": {
-        "a": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Deuteronômio 23:21"
-      ]
-    },
-    {
-      "id": "deuteronomio-cap-cam-dtc-23-juros-e-voto-06",
-      "trail": "deuteronomio-cap",
-      "section": "dtc-23-juros-e-voto",
-      "difficulty": "caminhada",
-      "type": "connect",
-      "skill": "understand",
-      "question": "O que liga Deuteronômio 23:19 a Romanos 12:19.",
-      "prompt": "O que liga Deuteronômio 23:19 a Romanos 12:19.",
-      "cue": "O que liga Deuteronômio 23:19 a Romanos 12:19.",
-      "verseRef": "Deuteronômio 23:19",
-      "passageText": "Não emprestarás a teu irmão com juros, seja dinheiro, seja alimento, seja qualquer outra coisa que se costuma emprestar a juros.",
-      "passageA": {
-        "ref": "Deuteronômio 23:19",
-        "text": "Não emprestarás a teu irmão com juros, seja dinheiro, seja alimento, seja qualquer outra coisa que se costuma emprestar a juros."
-      },
-      "passageB": {
-        "ref": "Romanos 12:19",
-        "text": "Não se vinguem, amados, mas deixem espaço para a ira; porque está escrito: A mim pertence a vingança; eu retribuirei, diz o Senhor."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Ausência de sentido"
-        },
-        {
-          "id": "b",
-          "text": "A mim pertence a vingança"
-        },
-        {
-          "id": "c",
-          "text": "Negação de Deus"
-        }
-      ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "Não",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "a": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Deuteronômio 23:19"
-      ]
-    },
-    {
-      "id": "deuteronomio-cap-pro-dtc-23-juros-e-voto-01",
-      "trail": "deuteronomio-cap",
-      "section": "dtc-23-juros-e-voto",
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "skill": "interpret",
-      "question": "O texto permite concluir que Deus está ausente e indiferente.",
-      "prompt": "O texto permite concluir que Deus está ausente e indiferente.",
-      "cue": "O texto permite concluir que Deus está ausente e indiferente.",
-      "verseRef": "Deuteronômio 23:25",
-      "passageText": "Quando entrares na seara do teu próximo, com as mãos colherás as espigas; porém não usarás a foice na seara do teu próximo.",
-      "options": [
-        {
-          "id": "true",
-          "text": "Verdadeiro"
-        },
-        {
-          "id": "false",
-          "text": "Falso"
-        }
-      ],
-      "correctOptionId": "false",
-      "correctAnswer": "false",
-      "evidenceSpan": "Quando",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Deuteronômio 23:25 afirma.",
-      "evidence": [
-        "Deuteronômio 23:25"
+        "Deuteronômio 23:23"
       ]
     },
     {
@@ -703,37 +681,37 @@
       "difficulty": "profundezas",
       "type": "find_in_text",
       "skill": "interpret",
-      "question": "Em Deuteronômio 23:24, toque o trecho que sustenta a leitura do texto.",
-      "prompt": "Em Deuteronômio 23:24, toque o trecho que sustenta a leitura do texto.",
-      "cue": "Em Deuteronômio 23:24, toque o trecho que sustenta a leitura do texto.",
-      "verseRef": "Deuteronômio 23:24",
-      "passageText": "Quando entrares na vinha do teu próximo, comerás uvas conforme o teu desejo, até te satisfizeres; porém, não as colocarás no cesto.",
+      "question": "Em Deuteronômio 23:21, toque o que será considerado o voto não cumprido.",
+      "prompt": "Em Deuteronômio 23:21, toque o que será considerado o voto não cumprido.",
+      "cue": "Em Deuteronômio 23:21, toque o que será considerado o voto não cumprido.",
+      "verseRef": "Deuteronômio 23:21",
+      "passageText": "Quando fizeres um voto ao Senhor, teu Deus, não tardarás em cumpri-lo; porque o Senhor, teu Deus, certamente o requererá de ti, e isso será considerado um pecado para ti.",
       "options": [
         {
           "id": "a",
-          "text": "vinha"
+          "text": "Senhor"
         },
         {
           "id": "b",
-          "text": "entrares"
+          "text": "voto"
         },
         {
           "id": "c",
-          "text": "teu"
+          "text": "pecado"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "entrares",
-      "feedbackCorrect": "O versículo destaca entrares.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "isso será considerado um pecado",
+      "feedbackCorrect": "Atrasar o voto é pecado.",
       "feedbackWrong": {
-        "a": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
+        "a": "O Senhor cobra.",
+        "b": "O voto é o assunto."
       },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
+      "hint": "Pense no peso de prometer e não fazer.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (23:21).",
       "evidence": [
-        "Deuteronômio 23:24"
+        "Deuteronômio 23:21"
       ]
     },
     {
@@ -743,42 +721,42 @@
       "difficulty": "profundezas",
       "type": "choice",
       "skill": "interpret",
-      "question": "Segundo Deuteronômio 23:23, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Deuteronômio 23:23, o que o texto apresenta com clareza.",
-      "cue": "Segundo Deuteronômio 23:23, o que o texto apresenta com clareza.",
-      "verseRef": "Deuteronômio 23:23",
-      "passageText": "O que saiu dos teus lábios, isso guardarás e farás; pois votaste livremente ao Senhor, teu Deus, o que falaste com a tua boca.",
+      "question": "Que leitura Deuteronômio 23:24–25 sustenta?",
+      "prompt": "Que leitura Deuteronômio 23:24–25 sustenta?",
+      "cue": "Que leitura Deuteronômio 23:24–25 sustenta?",
+      "verseRef": "Deuteronômio 23:24–25",
+      "passageText": "Quando entrares na vinha do teu próximo, comerás uvas conforme o teu desejo, até te satisfizeres; porém, não as colocarás no cesto. Quando entrares na seara do teu próximo, com as mãos colherás as espigas; porém não usarás a foice na seara do teu próximo.",
       "options": [
         {
           "id": "a",
-          "text": "O texto apaga o nome de Deus da cena"
+          "text": "Pode-se matar a fome sem lesar o próximo"
         },
         {
           "id": "b",
-          "text": "O texto mostra: o que saiu dos teus lábios, isso guardarás e farás"
+          "text": "Tudo da vinha é de quem passa"
         },
         {
           "id": "c",
-          "text": "Nada de concreto acontece no trecho"
+          "text": "Quem passa não pode tocar em nada"
         },
         {
           "id": "d",
-          "text": "Os personagens fogem de toda decisão"
+          "text": "O dono não pode negar nada a ninguém"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "O que saiu dos teus lábios, isso guardarás e farás; pois",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "porém, não as colocarás no cesto",
+      "feedbackCorrect": "Generosidade com limite.",
       "feedbackWrong": {
-        "a": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
+        "b": "Há limite.",
+        "c": "Pode comer.",
+        "d": "O dono é protegido."
       },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
+      "hint": "Compare o que se permite com o que se proíbe.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (23:24–25).",
       "evidence": [
-        "Deuteronômio 23:23"
+        "Deuteronômio 23:24–25"
       ]
     },
     {
@@ -788,41 +766,41 @@
       "difficulty": "profundezas",
       "type": "order",
       "skill": "interpret",
-      "question": "Qual sequência mostra a lógica do texto.",
-      "prompt": "Qual sequência mostra a lógica do texto.",
-      "cue": "Qual sequência mostra a lógica do texto.",
-      "verseRef": "Deuteronômio 23:19",
-      "passageText": "Não emprestarás a teu irmão com juros, seja dinheiro, seja alimento, seja qualquer outra coisa que se costuma emprestar a juros.",
+      "question": "Qual sequência mostra a lógica de Deuteronômio 23:19–20?",
+      "prompt": "Qual sequência mostra a lógica de Deuteronômio 23:19–20?",
+      "cue": "Qual sequência mostra a lógica de Deuteronômio 23:19–20?",
+      "verseRef": "Deuteronômio 23:19–20",
+      "passageText": "Não emprestarás a teu irmão com juros, seja dinheiro, seja alimento, seja qualquer outra coisa que se costuma emprestar a juros. Ao estrangeiro emprestarás com juros, mas a teu irmão não emprestarás com juros, para que o SENHOR, teu Deus, te abençoe em todos os teus empreendimentos na terra a qual passas a possuir.",
       "options": [
         {
           "id": "a",
-          "text": "A cena apresenta a situação"
+          "text": "O estrangeiro pode pagar"
         },
         {
           "id": "b",
-          "text": "Alguém age ou decide no relato"
+          "text": "Deus abençoa quem poupa o irmão"
         },
         {
           "id": "c",
-          "text": "O trecho chega ao desfecho"
+          "text": "O irmão não paga juros"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "c",
       "correctOrder": [
+        "c",
         "a",
-        "b",
-        "c"
+        "b"
       ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "Não",
-      "feedbackCorrect": "A lógica vai da situação ao desfecho.",
+      "correctAnswer": "c,a,b",
+      "evidenceSpan": "para que o SENHOR, teu Deus, te abençoe",
+      "feedbackCorrect": "Regra, exceção e bênção.",
       "feedbackWrong": {
-        "default": "Comece pela situação do relato."
+        "default": "A bênção fecha."
       },
-      "hint": "Da situação ao desfecho.",
-      "learningObjective": "Ver o encadeamento do texto.",
+      "hint": "Pense no motivo da regra para o irmão.",
+      "learningObjective": "Reconhecer a sequência do texto (23:19–20).",
       "evidence": [
-        "Deuteronômio 23:19"
+        "Deuteronômio 23:19–20"
       ]
     },
     {
@@ -832,38 +810,38 @@
       "difficulty": "profundezas",
       "type": "complete",
       "skill": "interpret",
-      "question": "Em Deuteronômio 23:23, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Deuteronômio 23:23, complete a palavra que o texto usa com peso.",
-      "cue": "Em Deuteronômio 23:23, complete a palavra que o texto usa com peso.",
-      "verseRef": "Deuteronômio 23:23",
-      "passageText": "O que saiu dos teus lábios, isso guardarás e farás; pois votaste livremente ao Senhor, teu Deus, o que falaste com a tua boca.",
-      "template": "O que ___ dos teus lábios, isso guardarás e farás; pois votaste livremente ao Senhor, teu Deus, o que falaste com a tua boca.",
+      "question": "Em Deuteronômio 23:21: \"Quando fizeres um voto ao Senhor, teu Deus, não tardarás em cumpri-lo; porque o Senhor, teu Deus, certamente o ___ de ti, e isso será considerado um pecado para ti.\"",
+      "prompt": "Em Deuteronômio 23:21: \"Quando fizeres um voto ao Senhor, teu Deus, não tardarás em cumpri-lo; porque o Senhor, teu Deus, certamente o ___ de ti, e isso será considerado um pecado para ti.\"",
+      "cue": "Em Deuteronômio 23:21: \"Quando fizeres um voto ao Senhor, teu Deus, não tardarás em cumpri-lo; porque o Senhor, teu Deus, certamente o ___ de ti, e isso será considerado um pecado para ti.\"",
+      "verseRef": "Deuteronômio 23:21",
+      "passageText": "Quando fizeres um voto ao Senhor, teu Deus, não tardarás em cumpri-lo; porque o Senhor, teu Deus, certamente o requererá de ti, e isso será considerado um pecado para ti.",
+      "template": "Quando fizeres um voto ao Senhor, teu Deus, não tardarás em cumpri-lo; porque o Senhor, teu Deus, certamente o ___ de ti, e isso será considerado um pecado para ti.",
       "options": [
         {
           "id": "a",
-          "text": "emprestarás"
+          "text": "requererá"
         },
         {
           "id": "b",
-          "text": "Não"
+          "text": "perdoará"
         },
         {
           "id": "c",
-          "text": "saiu"
+          "text": "esquecerá"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "saiu",
-      "feedbackCorrect": "A palavra do versículo é saiu.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "certamente o requererá",
+      "feedbackCorrect": "Deus cobra o voto.",
       "feedbackWrong": {
-        "a": "Essa palavra não é a que o versículo usa aqui.",
-        "b": "Essa palavra não é a que o versículo usa aqui."
+        "b": "\"Perdoará\" contradiz o pecado.",
+        "c": "Deus não esquece."
       },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
+      "hint": "Pense no que Deus faz com a promessa adiada.",
+      "learningObjective": "Lembrar a palavra exata do versículo (23:21).",
       "evidence": [
-        "Deuteronômio 23:23"
+        "Deuteronômio 23:21"
       ]
     },
     {
@@ -873,45 +851,46 @@
       "difficulty": "profundezas",
       "type": "connect",
       "skill": "interpret",
-      "question": "O que liga Deuteronômio 23:19 a Mateus 22:37.",
-      "prompt": "O que liga Deuteronômio 23:19 a Mateus 22:37.",
-      "cue": "O que liga Deuteronômio 23:19 a Mateus 22:37.",
-      "verseRef": "Deuteronômio 23:19",
-      "passageText": "Não emprestarás a teu irmão com juros, seja dinheiro, seja alimento, seja qualquer outra coisa que se costuma emprestar a juros.",
+      "question": "O que liga Deuteronômio 23:23 a Eclesiastes 5:4?",
+      "prompt": "O que liga Deuteronômio 23:23 a Eclesiastes 5:4?",
+      "cue": "O que liga Deuteronômio 23:23 a Eclesiastes 5:4?",
+      "verseRef": "Deuteronômio 23:23",
+      "passageText": "O que saiu dos teus lábios, isso guardarás e farás; pois votaste livremente ao Senhor, teu Deus, o que falaste com a tua boca.",
       "passageA": {
-        "ref": "Deuteronômio 23:19",
-        "text": "Não emprestarás a teu irmão com juros, seja dinheiro, seja alimento, seja qualquer outra coisa que se costuma emprestar a juros."
+        "ref": "Deuteronômio 23:23",
+        "text": "O que saiu dos teus lábios, isso guardarás"
       },
       "passageB": {
-        "ref": "Mateus 22:37",
-        "text": "Jesus lhe respondeu: \"Amarás o Senhor, teu Deus, de todo o teu coração, de toda a tua alma e de todo o teu entendimento.\""
+        "ref": "Eclesiastes 5:4",
+        "text": "Quando fizeres um voto a Deus, não tardes em cumpri-lo; pois Ele não se agrada de insensatos. Cumpre o voto que fizeste."
       },
       "options": [
         {
           "id": "a",
-          "text": "Negação de Deus"
+          "text": "Prometer muito é sempre bom"
         },
         {
           "id": "b",
-          "text": "Amar a Deus de coração"
+          "text": "Deus gosta de votos esquecidos"
         },
         {
           "id": "c",
-          "text": "Ausência de sentido"
+          "text": "Promessa a Deus se cumpre logo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "Não",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "guardarás e farás",
+      "feedbackCorrect": "O sábio manda cumprir o voto.",
       "feedbackWrong": {
-        "a": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
+        "a": "Melhor não votar que falhar.",
+        "b": "Deus não gosta disso."
       },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
+      "hint": "Veja o conselho do sábio sobre votos.",
+      "learningObjective": "Ligar o versículo ao seu contexto (23:23).",
       "evidence": [
-        "Deuteronômio 23:19"
+        "Deuteronômio 23:23",
+        "Eclesiastes 5:4"
       ]
     }
   ]

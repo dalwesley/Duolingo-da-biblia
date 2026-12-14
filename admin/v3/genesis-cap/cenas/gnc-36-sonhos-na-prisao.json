@@ -13,144 +13,135 @@
         "text": "Porque, de fato, fui roubado da terra dos hebreus; e, além disso, nada fiz aqui para que me pusessem nesta masmorra."
       }
     ],
-    "context": "O copeiro conta o sonho; José interpreta e pede que se lembrem dele.",
-    "keyword": "copeiro-chefe",
-    "keywordGloss": "Termo literal do trecho desta cena.",
-    "focusQuestion": "O que este trecho pede de você diante de Deus?",
+    "context": "Acusado falsamente, José foi para a prisão. Lá, o Senhor estava com ele, e o copeiro-chefe e o padeiro-chefe de Faraó também foram presos e tiveram sonhos.",
+    "keyword": "Interpretação",
+    "keywordGloss": "O sentido que Deus dá ao sonho, explicado por José.",
+    "focusQuestion": "Como você pode servir aos outros mesmo num tempo de espera?",
     "reflectionPrompts": [
-      "Sonhos na prisão",
-      "Confiança",
-      "Obediência"
+      "A videira de três ramos",
+      "Três dias",
+      "Lembra-te de mim"
     ],
     "facts": [
       {
-        "text": "Copeiro-chefe contou josé sonho disse eis.",
+        "text": "No sonho do copeiro havia uma videira diante dele.",
         "evidenceRef": "Gênesis 40:9",
-        "evidenceSpan": "o copeiro-chefe contou a José o seu sonho"
+        "evidenceSpan": "havia uma videira diante de mim"
       },
       {
-        "text": "Videira havia três sarmentos brotarem flores.",
+        "text": "A videira tinha três sarmentos.",
         "evidenceRef": "Gênesis 40:10",
-        "evidenceSpan": "e seus cachos amadureciam em uvas"
+        "evidenceSpan": "havia três sarmentos"
       },
       {
-        "text": "Copo faraó estava mão tomei uvas.",
+        "text": "O copeiro espremeu as uvas no copo do faraó.",
         "evidenceRef": "Gênesis 40:11",
-        "evidenceSpan": "O copo do faraó estava na minha mão"
+        "evidenceSpan": "espremi-as no copo do faraó"
       },
       {
-        "text": "José disse interpretação três ramos representam.",
+        "text": "Os três ramos representam três dias.",
         "evidenceRef": "Gênesis 40:12",
         "evidenceSpan": "os três ramos representam três dias"
       },
       {
-        "text": "Dentro três dias faraó reabilitará reintegrará.",
-        "evidenceRef": "Gênesis 40:13",
-        "evidenceSpan": "Faraó te reabilitará e te reintegrará ao teu"
-      },
-      {
-        "text": "Lembra-te mim tudo for bem rogo-te.",
+        "text": "José pede que o copeiro faça menção dele a Faraó.",
         "evidenceRef": "Gênesis 40:14",
-        "evidenceSpan": "que tenhas compaixão de mim e que faças"
+        "evidenceSpan": "faças menção de mim a Faraó"
       }
     ],
     "keyTerms": [
       {
-        "term": "copeiro-chefe",
-        "gloss": "Termo literal do trecho desta cena."
+        "term": "sarmentos",
+        "gloss": "Ramos novos da videira."
       },
       {
-        "term": "contou",
-        "gloss": "Termo literal do trecho desta cena."
+        "term": "reabilitará",
+        "gloss": "Devolverá a honra e o posto."
       },
       {
-        "term": "José",
-        "gloss": "Termo literal do trecho desta cena."
+        "term": "masmorra",
+        "gloss": "Prisão escura e funda."
       }
     ],
     "structure": [
       {
-        "label": "Copeiro-chefe contou josé sonho disse",
-        "evidenceRef": "Gênesis 40:9"
+        "label": "O sonho do copeiro",
+        "evidenceRef": "Gênesis 40:9–11"
       },
       {
-        "label": "Videira havia três sarmentos brotarem",
-        "evidenceRef": "Gênesis 40:10"
+        "label": "A interpretação de José",
+        "evidenceRef": "Gênesis 40:12–13"
       },
       {
-        "label": "Copo faraó estava mão tomei",
-        "evidenceRef": "Gênesis 40:11"
-      },
-      {
-        "label": "José disse interpretação três ramos",
-        "evidenceRef": "Gênesis 40:12"
+        "label": "O pedido de José",
+        "evidenceRef": "Gênesis 40:14–15"
       }
     ],
     "relations": [
       {
         "kind": "resultado",
-        "text": "O marcador \"Então\" liga o fluxo do relato neste versículo.",
-        "marker": "Então",
-        "evidenceRef": "Gênesis 40:9"
+        "text": "José pede para ser lembrado, para que possa sair da prisão.",
+        "marker": "para que",
+        "evidenceRef": "Gênesis 40:14"
       },
       {
-        "kind": "resultado",
-        "text": "O marcador \"Então\" liga o fluxo do relato neste versículo.",
-        "marker": "Então",
-        "evidenceRef": "Gênesis 40:12"
+        "kind": "causa",
+        "text": "José explica o pedido: foi roubado da terra dos hebreus.",
+        "marker": "Porque",
+        "evidenceRef": "Gênesis 40:15"
       },
       {
         "kind": "sequência",
-        "text": "O marcador \"quando\" liga o fluxo do relato neste versículo.",
-        "marker": "quando",
-        "evidenceRef": "Gênesis 40:13"
+        "text": "Interpretado o sonho, José então explica o sentido.",
+        "marker": "Então",
+        "evidenceRef": "Gênesis 40:12"
       }
     ],
     "crossRefs": [
       {
-        "ref": "Gênesis 45:8",
-        "bridge": "Deus enviou José",
-        "text": "Assim, não foram vocês que me enviaram para cá, mas Deus, que me estabeleceu como pai de Faraó, senhor de toda a sua casa, e governador de toda a terra do Egito."
+        "ref": "Gênesis 40:23",
+        "bridge": "O copeiro se esquece de José",
+        "text": "O copeiro-chefe, porém, não se lembrou de José; na verdade, esqueceu-se dele."
       },
       {
-        "ref": "Gênesis 32:28",
-        "bridge": "Nome Israel",
-        "text": "Então, disse: Não te chamarás mais Jacó, mas sim Israel; pois como príncipe lutaste com Deus e com os homens, e prevaleceste."
+        "ref": "Salmos 105:19",
+        "bridge": "A palavra do Senhor o provou",
+        "text": "Até que se cumprisse a profecia a seu respeito, e a palavra do Senhor o tivesse provado"
       },
       {
-        "ref": "Gênesis 50:20",
-        "bridge": "Deus tornou em bem",
-        "text": "Vocês, na verdade, intentaram o mal contra mim; contudo, Deus o transformou em bem, para realizar, como vocês veem agora, que se conservem muitos em vida."
+        "ref": "Daniel 2:28",
+        "bridge": "Há um Deus que revela mistérios",
+        "text": "Mas há um Deus nos céus que revela os mistérios; Ele fez conhecer ao rei Nabucodonosor o que deve acontecer nos últimos dias. O teu sonho e as visões da tua cabeça, quando estavas no teu leito, são estas:"
       }
     ],
     "misreadings": [
       {
-        "text": "Deus está ausente e o texto só registra acaso humano.",
-        "why": "O relato nomeia a ação ou a palavra de Deus no trecho."
+        "text": "José interpretou o sonho para ganhar a liberdade.",
+        "why": "Ele interpreta primeiro e só depois pede (40:12–14)."
       },
       {
-        "text": "O trecho autoriza qualquer conduta sem juízo moral.",
-        "why": "As ações humanas são narradas com consequências claras."
+        "text": "José diz que mereceu a prisão.",
+        "why": "Ele diz que nada fez para estar ali (40:15)."
       },
       {
-        "text": "A promessa de Deus falhou e o texto admite derrota final.",
-        "why": "José serve com o dom de Deus na prisão e ainda espera ser lembrado."
+        "text": "O sonho falava de colheita no Egito.",
+        "why": "Os ramos representam três dias até o copeiro voltar ao cargo (40:12–13)."
       }
     ],
     "centralInsight": "José serve com o dom de Deus na prisão e ainda espera ser lembrado.",
-    "anchorQuestion": "O que Gênesis 40:9 destaca nesta cena?",
+    "anchorQuestion": "O que José pede ao copeiro depois de interpretar o sonho?",
     "relatedVerses": [
       {
-        "reference": "Gênesis 45:8",
-        "reason": "Deus enviou José"
+        "reference": "Gênesis 40:23",
+        "reason": "O copeiro se esquece de José"
       },
       {
-        "reference": "Gênesis 32:28",
-        "reason": "Nome Israel"
+        "reference": "Salmos 105:19",
+        "reason": "A palavra do Senhor o provou"
       },
       {
-        "reference": "Gênesis 50:20",
-        "reason": "Deus tornou em bem"
+        "reference": "Daniel 2:28",
+        "reason": "Há um Deus que revela mistérios"
       }
     ]
   },
@@ -162,11 +153,11 @@
       "difficulty": "semente",
       "type": "true_false",
       "skill": "observe",
-      "question": "Segundo Gênesis 40:9, o copeiro-chefe contou a José o seu sonho.",
-      "prompt": "Segundo Gênesis 40:9, o copeiro-chefe contou a José o seu sonho.",
-      "cue": "Segundo Gênesis 40:9, o copeiro-chefe contou a José o seu sonho.",
-      "verseRef": "Gênesis 40:9",
-      "passageText": "Então, o copeiro-chefe contou a José o seu sonho e disse: Eis que, em meu sonho, havia uma videira diante de mim.",
+      "question": "Em Gênesis 40:10, a videira do sonho tinha três sarmentos.",
+      "prompt": "Em Gênesis 40:10, a videira do sonho tinha três sarmentos.",
+      "cue": "Em Gênesis 40:10, a videira do sonho tinha três sarmentos.",
+      "verseRef": "Gênesis 40:10",
+      "passageText": "Na videira, havia três sarmentos; e, ao brotarem, suas flores surgiam, e seus cachos amadureciam em uvas.",
       "options": [
         {
           "id": "true",
@@ -179,15 +170,15 @@
       ],
       "correctOptionId": "true",
       "correctAnswer": "true",
-      "evidenceSpan": "o copeiro-chefe contou a José o seu sonho",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
+      "evidenceSpan": "havia três sarmentos",
+      "feedbackCorrect": "Três sarmentos, como três dias.",
       "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
+        "false": "O texto diz três."
       },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Gênesis 40:9 afirma.",
+      "hint": "Veja quantos ramos havia.",
+      "learningObjective": "Julgar uma afirmação pelo texto (40:10).",
       "evidence": [
-        "Gênesis 40:9"
+        "Gênesis 40:10"
       ]
     },
     {
@@ -197,37 +188,37 @@
       "difficulty": "semente",
       "type": "find_in_text",
       "skill": "observe",
-      "question": "Em Gênesis 40:9, toque quem ou o quê o versículo destaca.",
-      "prompt": "Em Gênesis 40:9, toque quem ou o quê o versículo destaca.",
-      "cue": "Em Gênesis 40:9, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Gênesis 40:9",
-      "passageText": "Então, o copeiro-chefe contou a José o seu sonho e disse: Eis que, em meu sonho, havia uma videira diante de mim.",
+      "question": "Em Gênesis 40:11, toque o que o copeiro fez para tirar o suco das uvas.",
+      "prompt": "Em Gênesis 40:11, toque o que o copeiro fez para tirar o suco das uvas.",
+      "cue": "Em Gênesis 40:11, toque o que o copeiro fez para tirar o suco das uvas.",
+      "verseRef": "Gênesis 40:11",
+      "passageText": "O copo do faraó estava na minha mão; tomei as uvas, espremi-as no copo do faraó e o entreguei na mão do faraó.",
       "options": [
         {
           "id": "a",
-          "text": "copeiro-chefe"
+          "text": "entreguei"
         },
         {
           "id": "b",
-          "text": "José"
+          "text": "espremi-as"
         },
         {
           "id": "c",
-          "text": "contou"
+          "text": "minha mão"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "copeiro-chefe",
-      "feedbackCorrect": "O versículo destaca essa expressão no texto.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "espremi-as no copo do faraó",
+      "feedbackCorrect": "Ele espremia as uvas no copo, como no ofício.",
       "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não é o alvo.",
-        "c": "Essa opção aparece no texto, mas não responde ao pedido."
+        "a": "\"Entreguei\" é o copo dado a Faraó.",
+        "c": "\"Minha mão\" é onde estava o copo."
       },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
+      "hint": "Procure o gesto sobre as uvas.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (40:11).",
       "evidence": [
-        "Gênesis 40:9"
+        "Gênesis 40:11"
       ]
     },
     {
@@ -237,42 +228,42 @@
       "difficulty": "semente",
       "type": "choice",
       "skill": "observe",
-      "question": "Segundo Gênesis 40:11, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Gênesis 40:11, o que o texto apresenta com clareza.",
-      "cue": "Segundo Gênesis 40:11, o que o texto apresenta com clareza.",
-      "verseRef": "Gênesis 40:11",
-      "passageText": "O copo do faraó estava na minha mão; tomei as uvas, espremi-as no copo do faraó e o entreguei na mão do faraó.",
+      "question": "Segundo Gênesis 40:13, o que Faraó fará em três dias?",
+      "prompt": "Segundo Gênesis 40:13, o que Faraó fará em três dias?",
+      "cue": "Segundo Gênesis 40:13, o que Faraó fará em três dias?",
+      "verseRef": "Gênesis 40:13",
+      "passageText": "Dentro de três dias, Faraó te reabilitará e te reintegrará ao teu cargo; colocarás o copo na mão de Faraó, conforme o antigo costume, quando eras seu copeiro.",
       "options": [
         {
           "id": "a",
-          "text": "Nada acontece neste versículo"
+          "text": "Vai reintegrar o copeiro ao cargo"
         },
         {
           "id": "b",
-          "text": "O relato omite qualquer personagem"
+          "text": "Vai dar ao copeiro uma terra nova"
         },
         {
           "id": "c",
-          "text": "Há copo faraó estava mão no relato"
+          "text": "Vai libertar José da masmorra"
         },
         {
           "id": "d",
-          "text": "O texto só lista números sem ação"
+          "text": "Vai mandar matar o copeiro na prisão"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "O copo do faraó",
-      "feedbackCorrect": "Essa opção resume o que o versículo sustenta.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "te reintegrará ao teu cargo",
+      "feedbackCorrect": "O copeiro voltará a servir Faraó.",
       "feedbackWrong": {
-        "a": "Releia o versículo, o relato diz outra coisa.",
-        "b": "O texto não sustenta essa leitura.",
-        "d": "Essa opção não encontra apoio no texto."
+        "b": "Não fala de terra.",
+        "c": "José ainda fica preso.",
+        "d": "Esse é outro sonho."
       },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
+      "hint": "Veja o futuro do copeiro.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (40:13).",
       "evidence": [
-        "Gênesis 40:11"
+        "Gênesis 40:13"
       ]
     },
     {
@@ -282,41 +273,41 @@
       "difficulty": "semente",
       "type": "order",
       "skill": "observe",
-      "question": "Monte Gênesis 40:9 na ordem do texto.",
-      "prompt": "Monte Gênesis 40:9 na ordem do texto.",
-      "cue": "Monte Gênesis 40:9 na ordem do texto.",
-      "verseRef": "Gênesis 40:9",
-      "passageText": "Então, o copeiro-chefe contou a José o seu sonho e disse: Eis que, em meu sonho, havia uma videira diante de mim.",
+      "question": "Monte Gênesis 40:11 na ordem do texto.",
+      "prompt": "Monte Gênesis 40:11 na ordem do texto.",
+      "cue": "Monte Gênesis 40:11 na ordem do texto.",
+      "verseRef": "Gênesis 40:11",
+      "passageText": "O copo do faraó estava na minha mão; tomei as uvas, espremi-as no copo do faraó e o entreguei na mão do faraó.",
       "options": [
         {
           "id": "a",
-          "text": "Então"
+          "text": "tomei as uvas, espremi-as no copo do faraó"
         },
         {
           "id": "b",
-          "text": "o copeiro-chefe contou"
+          "text": "e o entreguei na mão do faraó."
         },
         {
           "id": "c",
-          "text": "a José"
+          "text": "O copo do faraó estava na minha mão"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "c",
       "correctOrder": [
+        "c",
         "a",
-        "b",
-        "c"
+        "b"
       ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
+      "correctAnswer": "c,a,b",
+      "evidenceSpan": "espremi-as no copo do faraó",
+      "feedbackCorrect": "Copo, uvas, entrega.",
       "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
+        "default": "A entrega vem por último."
       },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
+      "hint": "Comece pelo que estava na mão.",
+      "learningObjective": "Reconhecer a sequência do texto (40:11).",
       "evidence": [
-        "Gênesis 40:9"
+        "Gênesis 40:11"
       ]
     },
     {
@@ -326,36 +317,36 @@
       "difficulty": "semente",
       "type": "complete",
       "skill": "observe",
-      "question": "Em Gênesis 40:9, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Gênesis 40:9, complete a palavra que o texto usa com peso.",
-      "cue": "Em Gênesis 40:9, complete a palavra que o texto usa com peso.",
+      "question": "Em Gênesis 40:9, que planta estava diante do copeiro no sonho?",
+      "prompt": "Em Gênesis 40:9, que planta estava diante do copeiro no sonho?",
+      "cue": "Em Gênesis 40:9, que planta estava diante do copeiro no sonho?",
       "verseRef": "Gênesis 40:9",
       "passageText": "Então, o copeiro-chefe contou a José o seu sonho e disse: Eis que, em meu sonho, havia uma videira diante de mim.",
-      "template": "Então, o copeiro-chefe ___ a José o seu sonho e disse: Eis que, em meu sonho, havia uma videira diante de mim.",
+      "template": "Então, o copeiro-chefe contou a José o seu sonho e disse: Eis que, em meu sonho, havia uma ___ diante de mim.",
       "options": [
         {
           "id": "a",
-          "text": "José"
+          "text": "oliveira"
         },
         {
           "id": "b",
-          "text": "copeiro-chefe"
+          "text": "figueira"
         },
         {
           "id": "c",
-          "text": "contou"
+          "text": "videira"
         }
       ],
       "correctOptionId": "c",
       "correctAnswer": "c",
-      "evidenceSpan": "contou",
-      "feedbackCorrect": "Essa é a palavra que o versículo usa.",
+      "evidenceSpan": "havia uma videira diante de mim",
+      "feedbackCorrect": "A videira combina com o vinho do copeiro.",
       "feedbackWrong": {
-        "a": "Essa palavra não é a que o versículo usa aqui.",
-        "b": "Essa palavra não é a que o versículo usa aqui."
+        "a": "Não é oliveira.",
+        "b": "Não é figueira."
       },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
+      "hint": "Lembre o ofício do copeiro-chefe e veja o que ele viu no sonho.",
+      "learningObjective": "Lembrar a palavra exata do versículo (40:9).",
       "evidence": [
         "Gênesis 40:9"
       ]
@@ -367,45 +358,45 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Gênesis 40:9 comunica que se liga a este contexto.",
-      "prompt": "O que Gênesis 40:9 comunica que se liga a este contexto.",
-      "cue": "O que Gênesis 40:9 comunica que se liga a este contexto.",
-      "verseRef": "Gênesis 40:9",
-      "passageText": "Então, o copeiro-chefe contou a José o seu sonho e disse: Eis que, em meu sonho, havia uma videira diante de mim.",
+      "question": "Diante disso, o que Gênesis 40:12 mostra?",
+      "prompt": "Diante disso, o que Gênesis 40:12 mostra?",
+      "cue": "Diante disso, o que Gênesis 40:12 mostra?",
+      "verseRef": "Gênesis 40:12",
+      "passageText": "Então, José lhe disse: Esta é a sua interpretação: os três ramos representam três dias.",
       "passageA": {
-        "ref": "Gênesis 40:9",
-        "text": "Então, o copeiro-chefe contou a José o seu sonho e disse: Eis que, em meu sonho, havia uma videira diante de mim."
+        "ref": "Gênesis 40:12",
+        "text": "Então, José lhe disse: Esta é a sua interpretação: os três ramos representam três dias."
       },
       "passageB": {
         "ref": "Contexto",
-        "text": "O copeiro conta o sonho; José interpreta e pede que se lembrem dele."
+        "text": "O copeiro e o padeiro estavam tristes porque não havia quem interpretasse seus sonhos."
       },
       "options": [
         {
           "id": "a",
-          "text": "Silêncio sem Deus"
+          "text": "José diz que sonhos não importam"
         },
         {
           "id": "b",
-          "text": "Fuga de toda oração"
+          "text": "José pede dinheiro para interpretar"
         },
         {
           "id": "c",
-          "text": "Fato ligado ao relato"
+          "text": "José explica o sonho que ninguém sabia explicar"
         }
       ],
       "correctOptionId": "c",
       "correctAnswer": "c",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo conversa com o contexto da cena.",
+      "evidenceSpan": "Esta é a sua interpretação",
+      "feedbackCorrect": "José serve onde está.",
       "feedbackWrong": {
-        "a": "O texto fala de Deus, não de silêncio vazio.",
-        "b": "O texto chama à confiança, não à fuga."
+        "a": "Ele leva o sonho a sério.",
+        "b": "Não há pagamento."
       },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
+      "hint": "Veja o que José oferece.",
+      "learningObjective": "Ligar o versículo ao seu contexto (40:12).",
       "evidence": [
-        "Gênesis 40:9"
+        "Gênesis 40:12"
       ]
     },
     {
@@ -415,11 +406,11 @@
       "difficulty": "caminhada",
       "type": "true_false",
       "skill": "understand",
-      "question": "Em Gênesis 40:9, o marcador Então une ideias no fluxo do texto.",
-      "prompt": "Em Gênesis 40:9, o marcador Então une ideias no fluxo do texto.",
-      "cue": "Em Gênesis 40:9, o marcador Então une ideias no fluxo do texto.",
-      "verseRef": "Gênesis 40:9",
-      "passageText": "Então, o copeiro-chefe contou a José o seu sonho e disse: Eis que, em meu sonho, havia uma videira diante de mim.",
+      "question": "Em Gênesis 40:14, José pede que o copeiro se lembre dele quando tudo lhe for bem.",
+      "prompt": "Em Gênesis 40:14, José pede que o copeiro se lembre dele quando tudo lhe for bem.",
+      "cue": "Em Gênesis 40:14, José pede que o copeiro se lembre dele quando tudo lhe for bem.",
+      "verseRef": "Gênesis 40:14",
+      "passageText": "Lembra-te de mim, quando tudo te for bem; rogo-te que tenhas compaixão de mim e que faças menção de mim a Faraó, para que eu possa sair desta prisão",
       "options": [
         {
           "id": "true",
@@ -432,15 +423,15 @@
       ],
       "correctOptionId": "true",
       "correctAnswer": "true",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
+      "evidenceSpan": "Lembra-te de mim, quando tudo te for bem",
+      "feedbackCorrect": "José espera ser lembrado.",
       "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
+        "false": "O texto diz isso."
       },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Gênesis 40:9 afirma.",
+      "hint": "Veja o pedido de José.",
+      "learningObjective": "Julgar uma afirmação pelo texto (40:14).",
       "evidence": [
-        "Gênesis 40:9"
+        "Gênesis 40:14"
       ]
     },
     {
@@ -450,37 +441,37 @@
       "difficulty": "caminhada",
       "type": "find_in_text",
       "skill": "understand",
-      "question": "Em Gênesis 40:9, toque a palavra que marca a relação no texto.",
-      "prompt": "Em Gênesis 40:9, toque a palavra que marca a relação no texto.",
-      "cue": "Em Gênesis 40:9, toque a palavra que marca a relação no texto.",
-      "verseRef": "Gênesis 40:9",
-      "passageText": "Então, o copeiro-chefe contou a José o seu sonho e disse: Eis que, em meu sonho, havia uma videira diante de mim.",
+      "question": "Em Gênesis 40:14, toque a expressão que mostra o objetivo do pedido.",
+      "prompt": "Em Gênesis 40:14, toque a expressão que mostra o objetivo do pedido.",
+      "cue": "Em Gênesis 40:14, toque a expressão que mostra o objetivo do pedido.",
+      "verseRef": "Gênesis 40:14",
+      "passageText": "Lembra-te de mim, quando tudo te for bem; rogo-te que tenhas compaixão de mim e que faças menção de mim a Faraó, para que eu possa sair desta prisão",
       "options": [
         {
           "id": "a",
-          "text": "copeiro-chefe"
+          "text": "menção"
         },
         {
           "id": "b",
-          "text": "Então"
+          "text": "compaixão"
         },
         {
           "id": "c",
-          "text": "contou"
+          "text": "para que"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo destaca essa expressão no texto.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "para que eu possa sair desta prisão",
+      "feedbackCorrect": "\"Para que\" mostra a meta: sair da prisão.",
       "feedbackWrong": {
-        "a": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
+        "a": "\"Menção\" é o meio.",
+        "b": "\"Compaixão\" é o que pede."
       },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
+      "hint": "Pense no fim desejado.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (40:14).",
       "evidence": [
-        "Gênesis 40:9"
+        "Gênesis 40:14"
       ]
     },
     {
@@ -490,42 +481,42 @@
       "difficulty": "caminhada",
       "type": "choice",
       "skill": "understand",
-      "question": "Segundo Gênesis 40:12, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Gênesis 40:12, o que o texto apresenta com clareza.",
-      "cue": "Segundo Gênesis 40:12, o que o texto apresenta com clareza.",
-      "verseRef": "Gênesis 40:12",
-      "passageText": "Então, José lhe disse: Esta é a sua interpretação: os três ramos representam três dias.",
+      "question": "Em Gênesis 40:12–13, o que os três ramos significam?",
+      "prompt": "Em Gênesis 40:12–13, o que os três ramos significam?",
+      "cue": "Em Gênesis 40:12–13, o que os três ramos significam?",
+      "verseRef": "Gênesis 40:12–13",
+      "passageText": "Então, José lhe disse: Esta é a sua interpretação: os três ramos representam três dias. Dentro de três dias, Faraó te reabilitará e te reintegrará ao teu cargo; colocarás o copo na mão de Faraó, conforme o antigo costume, quando eras seu copeiro.",
       "options": [
         {
           "id": "a",
-          "text": "Não há avanço entre as falas"
+          "text": "Três filhos que nascerão ao copeiro"
         },
         {
           "id": "b",
-          "text": "O texto só repete o mesmo ato"
+          "text": "Três dias até o copeiro voltar ao cargo"
         },
         {
           "id": "c",
-          "text": "As ideias ficam soltas sem relação"
+          "text": "Três anos de fome que virão ao Egito"
         },
         {
           "id": "d",
-          "text": "As partes do texto se ligam no fluxo do relato"
+          "text": "Três presos que serão soltos juntos"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "Essa opção resume o que o versículo sustenta.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "os três ramos representam três dias",
+      "feedbackCorrect": "O tempo é curto: três dias.",
       "feedbackWrong": {
-        "a": "Essa opção não encontra apoio no texto.",
-        "b": "Releia o versículo, o relato diz outra coisa.",
-        "c": "O texto não sustenta essa leitura."
+        "a": "Não fala de filhos.",
+        "c": "A fome é outro sonho.",
+        "d": "Não fala de presos."
       },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
+      "hint": "Veja o sentido do número.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (40:12–13).",
       "evidence": [
-        "Gênesis 40:12"
+        "Gênesis 40:12–13"
       ]
     },
     {
@@ -535,41 +526,41 @@
       "difficulty": "caminhada",
       "type": "order",
       "skill": "understand",
-      "question": "Como avança o movimento desta cena.",
-      "prompt": "Como avança o movimento desta cena.",
-      "cue": "Como avança o movimento desta cena.",
-      "verseRef": "Gênesis 40:9",
-      "passageText": "Então, o copeiro-chefe contou a José o seu sonho e disse: Eis que, em meu sonho, havia uma videira diante de mim.",
+      "question": "Como avança Gênesis 40:12–13?",
+      "prompt": "Como avança Gênesis 40:12–13?",
+      "cue": "Como avança Gênesis 40:12–13?",
+      "verseRef": "Gênesis 40:12–13",
+      "passageText": "Então, José lhe disse: Esta é a sua interpretação: os três ramos representam três dias. Dentro de três dias, Faraó te reabilitará e te reintegrará ao teu cargo; colocarás o copo na mão de Faraó, conforme o antigo costume, quando eras seu copeiro.",
       "options": [
         {
           "id": "a",
-          "text": "Copeiro-chefe contou josé sonho disse"
+          "text": "Faraó vai restaurar o copeiro"
         },
         {
           "id": "b",
-          "text": "Videira havia três sarmentos brotarem"
+          "text": "José dá o sentido dos ramos"
         },
         {
           "id": "c",
-          "text": "Copo faraó estava mão tomei"
+          "text": "O copeiro servirá o copo de novo"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "b",
       "correctOrder": [
-        "a",
         "b",
+        "a",
         "c"
       ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "Os movimentos seguem a ordem do texto.",
+      "correctAnswer": "b,a,c",
+      "evidenceSpan": "colocarás o copo na mão de Faraó",
+      "feedbackCorrect": "Sentido, restauração, serviço.",
       "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
+        "default": "O serviço vem por último."
       },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do texto.",
+      "hint": "Pense no fim da interpretação.",
+      "learningObjective": "Reconhecer a sequência do texto (40:12–13).",
       "evidence": [
-        "Gênesis 40:9"
+        "Gênesis 40:12–13"
       ]
     },
     {
@@ -579,38 +570,38 @@
       "difficulty": "caminhada",
       "type": "complete",
       "skill": "understand",
-      "question": "Em Gênesis 40:11, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Gênesis 40:11, complete a palavra que o texto usa com peso.",
-      "cue": "Em Gênesis 40:11, complete a palavra que o texto usa com peso.",
-      "verseRef": "Gênesis 40:11",
-      "passageText": "O copo do faraó estava na minha mão; tomei as uvas, espremi-as no copo do faraó e o entreguei na mão do faraó.",
-      "template": "O ___ do faraó estava na minha mão; tomei as uvas, espremi-as no copo do faraó e o entreguei na mão do faraó.",
+      "question": "Em Gênesis 40:14, o que José roga ao copeiro que tenha dele?",
+      "prompt": "Em Gênesis 40:14, o que José roga ao copeiro que tenha dele?",
+      "cue": "Em Gênesis 40:14, o que José roga ao copeiro que tenha dele?",
+      "verseRef": "Gênesis 40:14",
+      "passageText": "Lembra-te de mim, quando tudo te for bem; rogo-te que tenhas compaixão de mim e que faças menção de mim a Faraó, para que eu possa sair desta prisão",
+      "template": "Lembra-te de mim, quando tudo te for bem; rogo-te que tenhas ___ de mim e que faças menção de mim a Faraó, para que eu possa sair desta prisão",
       "options": [
         {
           "id": "a",
-          "text": "contou"
+          "text": "inveja"
         },
         {
           "id": "b",
-          "text": "copo"
+          "text": "compaixão"
         },
         {
           "id": "c",
-          "text": "copeiro-chefe"
+          "text": "medo"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "copo",
-      "feedbackCorrect": "Essa é a palavra que o versículo usa.",
+      "evidenceSpan": "rogo-te que tenhas compaixão de mim",
+      "feedbackCorrect": "José pede bondade.",
       "feedbackWrong": {
-        "a": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
+        "a": "Não pede inveja.",
+        "c": "Não pede medo."
       },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
+      "hint": "Veja o que José pede para quando tudo for bem ao copeiro.",
+      "learningObjective": "Lembrar a palavra exata do versículo (40:14).",
       "evidence": [
-        "Gênesis 40:11"
+        "Gênesis 40:14"
       ]
     },
     {
@@ -620,46 +611,46 @@
       "difficulty": "caminhada",
       "type": "connect",
       "skill": "understand",
-      "question": "O que liga Gênesis 40:9 a Gênesis 45:8.",
-      "prompt": "O que liga Gênesis 40:9 a Gênesis 45:8.",
-      "cue": "O que liga Gênesis 40:9 a Gênesis 45:8.",
-      "verseRef": "Gênesis 40:9",
-      "passageText": "Então, o copeiro-chefe contou a José o seu sonho e disse: Eis que, em meu sonho, havia uma videira diante de mim.",
+      "question": "O que liga Gênesis 40:14 a Gênesis 40:23?",
+      "prompt": "O que liga Gênesis 40:14 a Gênesis 40:23?",
+      "cue": "O que liga Gênesis 40:14 a Gênesis 40:23?",
+      "verseRef": "Gênesis 40:14",
+      "passageText": "Lembra-te de mim, quando tudo te for bem; rogo-te que tenhas compaixão de mim e que faças menção de mim a Faraó, para que eu possa sair desta prisão",
       "passageA": {
-        "ref": "Gênesis 40:9",
-        "text": "Então, o copeiro-chefe contou a José o seu sonho e disse: Eis que, em meu sonho, havia uma videira diante de mim."
+        "ref": "Gênesis 40:14",
+        "text": "Lembra-te de mim"
       },
       "passageB": {
-        "ref": "Gênesis 45:8",
-        "text": "Assim, não foram vocês que me enviaram para cá, mas Deus, que me estabeleceu como pai de Faraó, senhor de toda a sua casa, e governador de toda a terra do Egito."
+        "ref": "Gênesis 40:23",
+        "text": "O copeiro-chefe, porém, não se lembrou de José; na verdade, esqueceu-se dele."
       },
       "options": [
         {
           "id": "a",
-          "text": "Deus enviou José"
+          "text": "O copeiro liberta José"
         },
         {
           "id": "b",
-          "text": "Tema de guerra só"
+          "text": "O copeiro esquece José"
         },
         {
           "id": "c",
-          "text": "Contradição sem ponte"
+          "text": "Faraó chama José"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "Os textos se encontram nesse tema.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "Lembra-te de mim",
+      "feedbackCorrect": "Logo depois de solto, o copeiro não se lembrou de José.",
       "feedbackWrong": {
-        "b": "A ponte não é só guerra.",
-        "c": "Há ponte temática entre os textos."
+        "a": "Ele esquece.",
+        "c": "Ninguém o chama ainda."
       },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a um cruzamento bíblico.",
+      "hint": "Veja o que o copeiro fez.",
+      "learningObjective": "Ligar o versículo ao seu contexto (40:14).",
       "evidence": [
-        "Gênesis 40:9",
-        "Gênesis 45:8"
+        "Gênesis 40:14",
+        "Gênesis 40:23"
       ]
     },
     {
@@ -669,9 +660,9 @@
       "difficulty": "profundezas",
       "type": "true_false",
       "skill": "interpret",
-      "question": "O texto permite concluir que Deus está ausente e indiferente nesta cena.",
-      "prompt": "O texto permite concluir que Deus está ausente e indiferente nesta cena.",
-      "cue": "O texto permite concluir que Deus está ausente e indiferente nesta cena.",
+      "question": "Em Gênesis 40:15, José admite que fez algo para merecer a masmorra.",
+      "prompt": "Em Gênesis 40:15, José admite que fez algo para merecer a masmorra.",
+      "cue": "Em Gênesis 40:15, José admite que fez algo para merecer a masmorra.",
       "verseRef": "Gênesis 40:15",
       "passageText": "Porque, de fato, fui roubado da terra dos hebreus; e, além disso, nada fiz aqui para que me pusessem nesta masmorra.",
       "options": [
@@ -686,13 +677,13 @@
       ],
       "correctOptionId": "false",
       "correctAnswer": "false",
-      "evidenceSpan": "Porque",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
+      "evidenceSpan": "nada fiz aqui para que me pusessem nesta masmorra",
+      "feedbackCorrect": "José afirma a inocência.",
       "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
+        "true": "O texto diz que nada fez."
       },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Gênesis 40:15 afirma.",
+      "hint": "Veja o que José diz de si.",
+      "learningObjective": "Julgar uma afirmação pelo texto (40:15).",
       "evidence": [
         "Gênesis 40:15"
       ]
@@ -704,37 +695,37 @@
       "difficulty": "profundezas",
       "type": "find_in_text",
       "skill": "interpret",
-      "question": "Em Gênesis 40:13, toque o trecho que sustenta a leitura do texto.",
-      "prompt": "Em Gênesis 40:13, toque o trecho que sustenta a leitura do texto.",
-      "cue": "Em Gênesis 40:13, toque o trecho que sustenta a leitura do texto.",
-      "verseRef": "Gênesis 40:13",
-      "passageText": "Dentro de três dias, Faraó te reabilitará e te reintegrará ao teu cargo; colocarás o copo na mão de Faraó, conforme o antigo costume, quando eras seu copeiro.",
+      "question": "Em Gênesis 40:15, toque a palavra que liga as duas injustiças.",
+      "prompt": "Em Gênesis 40:15, toque a palavra que liga as duas injustiças.",
+      "cue": "Em Gênesis 40:15, toque a palavra que liga as duas injustiças.",
+      "verseRef": "Gênesis 40:15",
+      "passageText": "Porque, de fato, fui roubado da terra dos hebreus; e, além disso, nada fiz aqui para que me pusessem nesta masmorra.",
       "options": [
         {
           "id": "a",
-          "text": "dias"
+          "text": "hebreus"
         },
         {
           "id": "b",
-          "text": "três"
+          "text": "roubado"
         },
         {
           "id": "c",
-          "text": "Dentro"
+          "text": "além disso"
         }
       ],
       "correctOptionId": "c",
       "correctAnswer": "c",
-      "evidenceSpan": "Dentro",
-      "feedbackCorrect": "O versículo destaca essa expressão no texto.",
+      "evidenceSpan": "e, além disso, nada fiz aqui",
+      "feedbackCorrect": "\"Além disso\" soma: roubado e preso sem culpa.",
       "feedbackWrong": {
-        "a": "Essa opção aparece no texto, mas não é o alvo.",
-        "b": "Essa opção aparece no texto, mas não responde ao pedido."
+        "a": "\"Hebreus\" é a terra.",
+        "b": "\"Roubado\" é a primeira."
       },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
+      "hint": "Procure o que acrescenta.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (40:15).",
       "evidence": [
-        "Gênesis 40:13"
+        "Gênesis 40:15"
       ]
     },
     {
@@ -744,42 +735,42 @@
       "difficulty": "profundezas",
       "type": "choice",
       "skill": "interpret",
-      "question": "Segundo Gênesis 40:13, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Gênesis 40:13, o que o texto apresenta com clareza.",
-      "cue": "Segundo Gênesis 40:13, o que o texto apresenta com clareza.",
-      "verseRef": "Gênesis 40:13",
-      "passageText": "Dentro de três dias, Faraó te reabilitará e te reintegrará ao teu cargo; colocarás o copo na mão de Faraó, conforme o antigo costume, quando eras seu copeiro.",
+      "question": "Que leitura Gênesis 40:14–15 sustenta?",
+      "prompt": "Que leitura Gênesis 40:14–15 sustenta?",
+      "cue": "Que leitura Gênesis 40:14–15 sustenta?",
+      "verseRef": "Gênesis 40:14–15",
+      "passageText": "Lembra-te de mim, quando tudo te for bem; rogo-te que tenhas compaixão de mim e que faças menção de mim a Faraó, para que eu possa sair desta prisão Porque, de fato, fui roubado da terra dos hebreus; e, além disso, nada fiz aqui para que me pusessem nesta masmorra.",
       "options": [
         {
           "id": "a",
-          "text": "O texto anula toda promessa anterior"
+          "text": "José desiste de sair e aceita o seu fim"
         },
         {
           "id": "b",
-          "text": "Deus some e o acaso governa a cena"
+          "text": "José serve com o dom e ainda espera ser lembrado"
         },
         {
           "id": "c",
-          "text": "A leitura firme segue o que o texto afirma"
+          "text": "José culpa o copeiro pela sua prisão"
         },
         {
           "id": "d",
-          "text": "Qualquer leitura vale igualmente"
+          "text": "José promete vingança contra os irmãos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "Dentro de três dias",
-      "feedbackCorrect": "Essa opção resume o que o versículo sustenta.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "Lembra-te de mim",
+      "feedbackCorrect": "Ele interpreta, mas também pede ajuda.",
       "feedbackWrong": {
-        "a": "Releia o versículo, o relato diz outra coisa.",
-        "b": "O texto não sustenta essa leitura.",
-        "d": "Essa opção não encontra apoio no texto."
+        "a": "Ele pede para sair.",
+        "c": "Não culpa o copeiro.",
+        "d": "Não fala de vingança."
       },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
+      "hint": "Repare no pedido junto com a inocência.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (40:14–15).",
       "evidence": [
-        "Gênesis 40:13"
+        "Gênesis 40:14–15"
       ]
     },
     {
@@ -789,41 +780,41 @@
       "difficulty": "profundezas",
       "type": "order",
       "skill": "interpret",
-      "question": "Qual sequência mostra a lógica do texto.",
-      "prompt": "Qual sequência mostra a lógica do texto.",
-      "cue": "Qual sequência mostra a lógica do texto.",
-      "verseRef": "Gênesis 40:9",
-      "passageText": "Então, o copeiro-chefe contou a José o seu sonho e disse: Eis que, em meu sonho, havia uma videira diante de mim.",
+      "question": "Siga o encadeamento de Gênesis 40:14–15.",
+      "prompt": "Siga o encadeamento de Gênesis 40:14–15.",
+      "cue": "Siga o encadeamento de Gênesis 40:14–15.",
+      "verseRef": "Gênesis 40:14–15",
+      "passageText": "Lembra-te de mim, quando tudo te for bem; rogo-te que tenhas compaixão de mim e que faças menção de mim a Faraó, para que eu possa sair desta prisão Porque, de fato, fui roubado da terra dos hebreus; e, além disso, nada fiz aqui para que me pusessem nesta masmorra.",
       "options": [
         {
           "id": "a",
-          "text": "A cena apresenta a situação dos personagens"
+          "text": "Ele diz que foi roubado e é inocente"
         },
         {
           "id": "b",
-          "text": "Deus ou o personagem age no relato"
+          "text": "José pede para ser lembrado"
         },
         {
           "id": "c",
-          "text": "O relato chega ao desfecho do trecho"
+          "text": "Ele quer sair da prisão"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "b",
       "correctOrder": [
-        "a",
         "b",
-        "c"
+        "c",
+        "a"
       ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "A lógica vai da situação ao desfecho.",
+      "correctAnswer": "b,c,a",
+      "evidenceSpan": "fui roubado da terra dos hebreus",
+      "feedbackCorrect": "Pedido, meta, motivo.",
       "feedbackWrong": {
-        "default": "Comece pela situação e avance ao fim."
+        "default": "O motivo vem no final."
       },
-      "hint": "Da situação ao desfecho.",
-      "learningObjective": "Ver o encadeamento do texto.",
+      "hint": "Pense no porquê do pedido.",
+      "learningObjective": "Reconhecer a sequência do texto (40:14–15).",
       "evidence": [
-        "Gênesis 40:9"
+        "Gênesis 40:14–15"
       ]
     },
     {
@@ -833,38 +824,38 @@
       "difficulty": "profundezas",
       "type": "complete",
       "skill": "interpret",
-      "question": "Em Gênesis 40:13, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Gênesis 40:13, complete a palavra que o texto usa com peso.",
-      "cue": "Em Gênesis 40:13, complete a palavra que o texto usa com peso.",
-      "verseRef": "Gênesis 40:13",
-      "passageText": "Dentro de três dias, Faraó te reabilitará e te reintegrará ao teu cargo; colocarás o copo na mão de Faraó, conforme o antigo costume, quando eras seu copeiro.",
-      "template": "Dentro de ___ dias, Faraó te reabilitará e te reintegrará ao teu cargo; colocarás o copo na mão de Faraó, conforme o antigo costume, quando eras seu copeiro.",
+      "question": "Em Gênesis 40:15, de onde José diz que foi roubado?",
+      "prompt": "Em Gênesis 40:15, de onde José diz que foi roubado?",
+      "cue": "Em Gênesis 40:15, de onde José diz que foi roubado?",
+      "verseRef": "Gênesis 40:15",
+      "passageText": "Porque, de fato, fui roubado da terra dos hebreus; e, além disso, nada fiz aqui para que me pusessem nesta masmorra.",
+      "template": "Porque, de fato, fui roubado da terra dos ___; e, além disso, nada fiz aqui para que me pusessem nesta masmorra.",
       "options": [
         {
           "id": "a",
-          "text": "copeiro-chefe"
+          "text": "hebreus"
         },
         {
           "id": "b",
-          "text": "contou"
+          "text": "egípcios"
         },
         {
           "id": "c",
-          "text": "três"
+          "text": "cananeus"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "três",
-      "feedbackCorrect": "Essa é a palavra que o versículo usa.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "fui roubado da terra dos hebreus",
+      "feedbackCorrect": "José lembra de onde veio.",
       "feedbackWrong": {
-        "a": "Essa palavra não é a que o versículo usa aqui.",
-        "b": "Essa palavra não é a que o versículo usa aqui."
+        "b": "Não é o Egito.",
+        "c": "O texto fala dos hebreus."
       },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
+      "hint": "Veja que José diz que foi roubado da própria terra.",
+      "learningObjective": "Lembrar a palavra exata do versículo (40:15).",
       "evidence": [
-        "Gênesis 40:13"
+        "Gênesis 40:15"
       ]
     },
     {
@@ -874,46 +865,46 @@
       "difficulty": "profundezas",
       "type": "connect",
       "skill": "interpret",
-      "question": "O que liga Gênesis 40:9 a Gênesis 32:28.",
-      "prompt": "O que liga Gênesis 40:9 a Gênesis 32:28.",
-      "cue": "O que liga Gênesis 40:9 a Gênesis 32:28.",
-      "verseRef": "Gênesis 40:9",
-      "passageText": "Então, o copeiro-chefe contou a José o seu sonho e disse: Eis que, em meu sonho, havia uma videira diante de mim.",
+      "question": "O que liga Gênesis 40:15 a Salmos 105:19?",
+      "prompt": "O que liga Gênesis 40:15 a Salmos 105:19?",
+      "cue": "O que liga Gênesis 40:15 a Salmos 105:19?",
+      "verseRef": "Gênesis 40:15",
+      "passageText": "Porque, de fato, fui roubado da terra dos hebreus; e, além disso, nada fiz aqui para que me pusessem nesta masmorra.",
       "passageA": {
-        "ref": "Gênesis 40:9",
-        "text": "Então, o copeiro-chefe contou a José o seu sonho e disse: Eis que, em meu sonho, havia uma videira diante de mim."
+        "ref": "Gênesis 40:15",
+        "text": "nada fiz aqui"
       },
       "passageB": {
-        "ref": "Gênesis 32:28",
-        "text": "Então, disse: Não te chamarás mais Jacó, mas sim Israel; pois como príncipe lutaste com Deus e com os homens, e prevaleceste."
+        "ref": "Salmos 105:19",
+        "text": "Até que se cumprisse a profecia a seu respeito, e a palavra do Senhor o tivesse provado"
       },
       "options": [
         {
           "id": "a",
-          "text": "Tema de guerra só"
+          "text": "A palavra o provou"
         },
         {
           "id": "b",
-          "text": "Contradição sem ponte"
+          "text": "A prisão sem sentido"
         },
         {
           "id": "c",
-          "text": "Nome Israel"
+          "text": "José foi culpado"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "Os textos se encontram nesse tema.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "nada fiz aqui",
+      "feedbackCorrect": "O salmo diz que a palavra do Senhor provou José até se cumprir.",
       "feedbackWrong": {
-        "a": "A ponte não é só guerra.",
-        "b": "Há ponte temática entre os textos."
+        "b": "Há propósito.",
+        "c": "O salmo fala de prova."
       },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a um cruzamento bíblico.",
+      "hint": "Veja o que o salmo diz da espera.",
+      "learningObjective": "Ligar o versículo ao seu contexto (40:15).",
       "evidence": [
-        "Gênesis 40:9",
-        "Gênesis 32:28"
+        "Gênesis 40:15",
+        "Salmos 105:19"
       ]
     }
   ]

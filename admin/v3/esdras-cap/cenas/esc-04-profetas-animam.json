@@ -9,138 +9,139 @@
         "text": "E Ageu e Zacarias, filho de Ido, profetas, profetizaram aos judeus que estavam em Judá e em Jerusalém, em nome do Deus de Israel, cujo Espírito estava com eles. Então, se levantaram Zorobabel, filho de Sealtiel, e Jesua, filho de Jozadaque, e começaram a edificar a Casa de Deus, a qual está em Jerusalém; e com eles os referidos profetas de Deus, que os ajudavam. Naquele tempo, foi até eles Tatenai, governador além do Eufrates, e Setar-Boznai, com seus companheiros, e lhes perguntaram: Quem deu a vocês a ordem para reedificarem esta casa e restaurarem este muro? Então, nós perguntamos: Quais são os nomes dos homens que edificaram este prédio? Os olhos de Deus estavam sobre os anciãos dos judeus, de forma que não os impediram até que a questão chegasse a Dario, e que uma resposta fosse enviada por carta a respeito disso. Cópia da carta que Tatenai, o governador daquém do Eufrates, junto com Setar-Bozenai e seus companheiros, os afarsaquitas, que estavam neste lado do rio, enviaram ao rei Dario."
       }
     ],
-    "context": "Cena de Profetas animam: o texto acompanha personagens e decisões diante de Deus.",
-    "keyword": "Deus",
-    "keywordGloss": "Nome ou título central neste trecho.",
-    "focusQuestion": "O que esta cena pede de você diante de Deus?",
+    "context": "Por causa da oposição, a obra da casa de Deus ficou parada até o segundo ano do rei Dario. Nesse tempo, Deus levantou os profetas Ageu e Zacarias.",
+    "keyword": "Profetizaram",
+    "keywordGloss": "Falaram em nome do Deus de Israel; a palavra deles levanta o povo para voltar à obra.",
+    "focusQuestion": "Que palavra de Deus está chamando você a retomar algo que parou?",
     "reflectionPrompts": [
-      "Profetas animam",
-      "Fidelidade",
-      "Decisão"
+      "A palavra que levanta",
+      "Profetas que ajudam",
+      "Os olhos de Deus"
     ],
     "facts": [
       {
-        "text": "E.",
+        "text": "Ageu e Zacarias profetizaram aos judeus em nome do Deus de Israel.",
         "evidenceRef": "Esdras 5:1",
-        "evidenceSpan": "E"
+        "evidenceSpan": "profetizaram aos judeus que estavam em Judá e em Jerusalém, em nome do Deus de Israel"
       },
       {
-        "text": "Então.",
+        "text": "Zorobabel e Jesua começaram a edificar a Casa de Deus.",
         "evidenceRef": "Esdras 5:2",
-        "evidenceSpan": "Então"
+        "evidenceSpan": "começaram a edificar a Casa de Deus"
       },
       {
-        "text": "Naquele.",
+        "text": "Os profetas ajudavam os construtores.",
+        "evidenceRef": "Esdras 5:2",
+        "evidenceSpan": "os referidos profetas de Deus, que os ajudavam"
+      },
+      {
+        "text": "Tatenai perguntou quem tinha dado a ordem para reconstruir.",
         "evidenceRef": "Esdras 5:3",
-        "evidenceSpan": "Naquele"
+        "evidenceSpan": "Quem deu a vocês a ordem para reedificarem esta casa"
       },
       {
-        "text": "Então.",
-        "evidenceRef": "Esdras 5:4",
-        "evidenceSpan": "Então"
-      },
-      {
-        "text": "Os olhos de Deus estavam sobre os anciãos.",
+        "text": "Os olhos de Deus estavam sobre os anciãos, e a obra não foi impedida.",
         "evidenceRef": "Esdras 5:5",
-        "evidenceSpan": "Os olhos de Deus estavam sobre os anciãos"
-      },
-      {
-        "text": "Cópia.",
-        "evidenceRef": "Esdras 5:6",
-        "evidenceSpan": "Cópia"
+        "evidenceSpan": "Os olhos de Deus estavam sobre os anciãos dos judeus"
       }
     ],
     "keyTerms": [
       {
-        "term": "Deus",
-        "gloss": "Nome ou título central neste trecho."
+        "term": "profetas",
+        "gloss": "Ageu e Zacarias, que falam em nome de Deus e também ajudam na obra."
       },
       {
-        "term": "Ageu",
-        "gloss": "Termo que carrega o sentido desta cena."
+        "term": "Espírito",
+        "gloss": "O Espírito do Deus de Israel, que estava com os profetas."
       },
       {
-        "term": "Zacarias",
-        "gloss": "Termo que carrega o sentido desta cena."
+        "term": "anciãos",
+        "gloss": "Os líderes dos judeus, sobre os quais estavam os olhos de Deus."
       }
     ],
     "structure": [
       {
-        "label": "E ageu e zacarias filho",
+        "label": "Os profetas falam",
         "evidenceRef": "Esdras 5:1"
       },
       {
-        "label": "Então se levantaram zorobabel filho",
+        "label": "Os líderes voltam à obra",
         "evidenceRef": "Esdras 5:2"
       },
       {
-        "label": "Naquele tempo foi até eles tatenai",
-        "evidenceRef": "Esdras 5:3"
+        "label": "O governador questiona",
+        "evidenceRef": "Esdras 5:3–4"
       },
       {
-        "label": "Então nós perguntamos quais são",
-        "evidenceRef": "Esdras 5:4"
+        "label": "A obra segue sob os olhos de Deus",
+        "evidenceRef": "Esdras 5:5–6"
       }
     ],
     "relations": [
       {
         "kind": "resultado",
-        "text": "O texto liga as partes com \"Então\".",
+        "text": "Os profetas falam e, então, os líderes se levantam para edificar.",
         "marker": "Então",
         "evidenceRef": "Esdras 5:2"
       },
       {
         "kind": "resultado",
-        "text": "O texto liga as partes com \"Então\".",
-        "marker": "Então",
-        "evidenceRef": "Esdras 5:4"
+        "text": "Os olhos de Deus estão sobre os anciãos, de forma que não os impedem.",
+        "marker": "de forma que",
+        "evidenceRef": "Esdras 5:5"
+      },
+      {
+        "kind": "sequência",
+        "text": "A obra continua até que a questão chegue a Dario.",
+        "marker": "até que",
+        "evidenceRef": "Esdras 5:5"
       }
     ],
     "crossRefs": [
       {
-        "ref": "Ageu 1:8",
-        "bridge": "Edificar a casa",
-        "text": "Subam ao monte, tragam madeira e construam a casa; dela me agradarei e serei glorificado, diz o SENHOR."
+        "ref": "Ageu 1:14",
+        "bridge": "O Senhor desperta o espírito",
+        "text": "E o Senhor despertou o espírito de Zorobabel, filho de Salatiel, governador de Judá, o espírito de Josué, filho de Jozadaque, sumo sacerdote, e o espírito do resto de todo o povo; e eles vieram e se puseram a realizar a obra na casa do Senhor dos Exércitos, seu Deus;"
       },
       {
-        "ref": "Salmos 126:1",
-        "bridge": "Cativos que voltam",
-        "text": "Quando o Senhor restaurou a sorte de Sião, éramos como aqueles que sonham."
+        "ref": "Salmos 33:18",
+        "bridge": "Os olhos atentos do Senhor",
+        "text": "Eis que os olhos do Senhor estão atentos aos que o temem, aos que esperam na sua misericórdia;"
       },
       {
-        "ref": "Isaías 44:28",
-        "bridge": "Ciro e a casa",
-        "text": "Que digo de Ciro: Ele é meu pastor e cumprirá todo o que me agrada; que digo também de Jerusalém: Será edificada; e do templo: Será fundado."
+        "ref": "Zacarias 4:6",
+        "bridge": "Não por força, mas pelo Espírito",
+        "text": "E respondeu-me, dizendo: Esta é a palavra do Senhor a Zorobabel: \"Não por força nem por poder, mas pelo meu Espírito, declara o Senhor dos Exércitos."
       }
     ],
     "misreadings": [
       {
-        "text": "O trecho é só história humana, sem ação de Deus.",
-        "why": "O texto nomeia o Senhor e suas obras no meio do relato."
+        "text": "A obra recomeçou por ordem do rei.",
+        "why": "Recomeçou pela palavra dos profetas, em nome do Deus de Israel (5:1–2)."
       },
       {
-        "text": "Os personagens agem sem risco nem escolha real.",
-        "why": "O relato mostra decisões custosas e consequências claras."
+        "text": "Os profetas só falavam e não se envolviam.",
+        "why": "O texto diz que estavam com os construtores e os ajudavam (5:2)."
       },
       {
-        "text": "Qualquer leitura serve, mesmo contra as palavras do texto.",
-        "why": "As afirmações do texto são concretas e verificáveis no versículo."
+        "text": "A pergunta do governador parou a obra.",
+        "why": "Não os impediram até que a questão chegasse a Dario (5:5)."
       }
     ],
-    "centralInsight": "Pela palavra dos profetas, o povo se levanta e a boa mão de Deus está sobre a obra.",
-    "anchorQuestion": "O que Esdras 5:1 destaca neste trecho?",
+    "centralInsight": "Pela palavra dos profetas, o povo se levanta, e os olhos de Deus estão sobre os anciãos.",
+    "anchorQuestion": "O que fez o povo voltar a edificar a Casa de Deus?",
     "relatedVerses": [
       {
-        "reference": "Ageu 1:8",
-        "reason": "Edificar a casa"
+        "reference": "Ageu 1:14",
+        "reason": "O Senhor desperta o espírito"
       },
       {
-        "reference": "Salmos 126:1",
-        "reason": "Cativos que voltam"
+        "reference": "Salmos 33:18",
+        "reason": "Os olhos atentos do Senhor"
       },
       {
-        "reference": "Isaías 44:28",
-        "reason": "Ciro e a casa"
+        "reference": "Zacarias 4:6",
+        "reason": "Não por força, mas pelo Espírito"
       }
     ]
   },
@@ -152,11 +153,517 @@
       "difficulty": "semente",
       "type": "true_false",
       "skill": "observe",
-      "question": "Em Esdras 5:1, o texto inclui E.",
-      "prompt": "Em Esdras 5:1, o texto inclui E.",
-      "cue": "Em Esdras 5:1, o texto inclui E.",
+      "question": "Em Esdras 5:1, Ageu e Zacarias profetizaram em nome do rei Dario.",
+      "prompt": "Em Esdras 5:1, Ageu e Zacarias profetizaram em nome do rei Dario.",
+      "cue": "Em Esdras 5:1, Ageu e Zacarias profetizaram em nome do rei Dario.",
       "verseRef": "Esdras 5:1",
       "passageText": "E Ageu e Zacarias, filho de Ido, profetas, profetizaram aos judeus que estavam em Judá e em Jerusalém, em nome do Deus de Israel, cujo Espírito estava com eles.",
+      "options": [
+        {
+          "id": "true",
+          "text": "Verdadeiro"
+        },
+        {
+          "id": "false",
+          "text": "Falso"
+        }
+      ],
+      "correctOptionId": "false",
+      "correctAnswer": "false",
+      "evidenceSpan": "em nome do Deus de Israel",
+      "feedbackCorrect": "Os profetas falam em nome do Deus de Israel, não do rei.",
+      "feedbackWrong": {
+        "true": "Releia 5:1: profetizaram \"em nome do Deus de Israel\"."
+      },
+      "hint": "Veja em nome de quem os profetas falaram.",
+      "learningObjective": "Observar a autoridade dos profetas.",
+      "evidence": [
+        "Esdras 5:1"
+      ]
+    },
+    {
+      "id": "esdras-cap-sem-esc-04-profetas-animam-02",
+      "trail": "esdras-cap",
+      "section": "esc-04-profetas-animam",
+      "difficulty": "semente",
+      "type": "find_in_text",
+      "skill": "observe",
+      "question": "Em Esdras 5:1, toque o nome do profeta chamado de filho de Ido.",
+      "prompt": "Em Esdras 5:1, toque o nome do profeta chamado de filho de Ido.",
+      "cue": "Em Esdras 5:1, toque o nome do profeta chamado de filho de Ido.",
+      "verseRef": "Esdras 5:1",
+      "passageText": "E Ageu e Zacarias, filho de Ido, profetas, profetizaram aos judeus que estavam em Judá e em Jerusalém, em nome do Deus de Israel, cujo Espírito estava com eles.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Zacarias"
+        },
+        {
+          "id": "b",
+          "text": "Ageu"
+        },
+        {
+          "id": "c",
+          "text": "Ido"
+        }
+      ],
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "Zacarias, filho de Ido",
+      "feedbackCorrect": "Zacarias é o filho de Ido; Ageu profetiza junto com ele.",
+      "feedbackWrong": {
+        "b": "Ageu é o outro profeta, sem pai citado aqui.",
+        "c": "Ido é o pai, não o profeta."
+      },
+      "hint": "Ido é o pai; veja qual dos dois profetas é ligado a ele.",
+      "learningObjective": "Observar quem são os profetas.",
+      "evidence": [
+        "Esdras 5:1"
+      ]
+    },
+    {
+      "id": "esdras-cap-sem-esc-04-profetas-animam-03",
+      "trail": "esdras-cap",
+      "section": "esc-04-profetas-animam",
+      "difficulty": "semente",
+      "type": "choice",
+      "skill": "observe",
+      "question": "Segundo Esdras 5:2, o que Zorobabel e Jesua fizeram?",
+      "prompt": "Segundo Esdras 5:2, o que Zorobabel e Jesua fizeram?",
+      "cue": "Segundo Esdras 5:2, o que Zorobabel e Jesua fizeram?",
+      "verseRef": "Esdras 5:2",
+      "passageText": "Então, se levantaram Zorobabel, filho de Sealtiel, e Jesua, filho de Jozadaque, e começaram a edificar a Casa de Deus, a qual está em Jerusalém; e com eles os referidos profetas de Deus, que os ajudavam.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Foram falar com Tatenai, o governador"
+        },
+        {
+          "id": "b",
+          "text": "Voltaram para a Babilônia com o povo"
+        },
+        {
+          "id": "c",
+          "text": "Escreveram uma carta ao rei Dario"
+        },
+        {
+          "id": "d",
+          "text": "Começaram a edificar a Casa de Deus"
+        }
+      ],
+      "correctOptionId": "d",
+      "correctAnswer": "d",
+      "evidenceSpan": "começaram a edificar a Casa de Deus",
+      "feedbackCorrect": "Animados pelos profetas, os líderes voltam a edificar a Casa de Deus.",
+      "feedbackWrong": {
+        "a": "Tatenai é quem vai até eles.",
+        "b": "Eles ficam e trabalham em Jerusalém.",
+        "c": "Quem escreve a Dario é Tatenai (5:6)."
+      },
+      "hint": "Veja o que a profecia moveu os líderes a fazer.",
+      "learningObjective": "Observar a resposta dos líderes.",
+      "evidence": [
+        "Esdras 5:2"
+      ]
+    },
+    {
+      "id": "esdras-cap-sem-esc-04-profetas-animam-04",
+      "trail": "esdras-cap",
+      "section": "esc-04-profetas-animam",
+      "difficulty": "semente",
+      "type": "order",
+      "skill": "observe",
+      "question": "Monte Esdras 5:3 na ordem do texto.",
+      "prompt": "Monte Esdras 5:3 na ordem do texto.",
+      "cue": "Monte Esdras 5:3 na ordem do texto.",
+      "verseRef": "Esdras 5:3",
+      "passageText": "Naquele tempo, foi até eles Tatenai, governador além do Eufrates, e Setar-Boznai, com seus companheiros, e lhes perguntaram: Quem deu a vocês a ordem para reedificarem esta casa e restaurarem este muro?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Quem deu a vocês a ordem para reedificarem esta casa"
+        },
+        {
+          "id": "b",
+          "text": "Naquele tempo, foi até eles Tatenai, governador além do Eufrates"
+        },
+        {
+          "id": "c",
+          "text": "e Setar-Boznai, com seus companheiros, e lhes perguntaram"
+        }
+      ],
+      "correctOptionId": "b",
+      "correctOrder": [
+        "b",
+        "c",
+        "a"
+      ],
+      "correctAnswer": "b,c,a",
+      "evidenceSpan": "Naquele tempo, foi até eles Tatenai",
+      "feedbackCorrect": "Tatenai e seus companheiros vão até os judeus e pedem a autorização da obra.",
+      "feedbackWrong": {
+        "default": "Quem vai até eles vem antes da pergunta."
+      },
+      "hint": "Veja quem acompanhava Tatenai na visita.",
+      "learningObjective": "Reconhecer a sequência de Esdras 5:3.",
+      "evidence": [
+        "Esdras 5:3"
+      ]
+    },
+    {
+      "id": "esdras-cap-sem-esc-04-profetas-animam-05",
+      "trail": "esdras-cap",
+      "section": "esc-04-profetas-animam",
+      "difficulty": "semente",
+      "type": "complete",
+      "skill": "observe",
+      "question": "Em Esdras 5:1, o que do Deus de Israel estava com os profetas?",
+      "prompt": "Em Esdras 5:1, o que do Deus de Israel estava com os profetas?",
+      "cue": "Em Esdras 5:1, o que do Deus de Israel estava com os profetas?",
+      "verseRef": "Esdras 5:1",
+      "passageText": "E Ageu e Zacarias, filho de Ido, profetas, profetizaram aos judeus que estavam em Judá e em Jerusalém, em nome do Deus de Israel, cujo Espírito estava com eles.",
+      "template": "E Ageu e Zacarias, filho de Ido, profetas, profetizaram aos judeus que estavam em Judá e em Jerusalém, em nome do Deus de Israel, cujo ___ estava com eles.",
+      "options": [
+        {
+          "id": "a",
+          "text": "medo"
+        },
+        {
+          "id": "b",
+          "text": "Espírito"
+        },
+        {
+          "id": "c",
+          "text": "exército"
+        }
+      ],
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "cujo Espírito estava com eles",
+      "feedbackCorrect": "O Espírito do Deus de Israel estava com os profetas.",
+      "feedbackWrong": {
+        "a": "Não era medo; era o Espírito de Deus.",
+        "c": "Não havia exército; havia o Espírito."
+      },
+      "hint": "Veja em nome de quem os profetas falavam.",
+      "learningObjective": "Lembrar quem estava com os profetas.",
+      "evidence": [
+        "Esdras 5:1"
+      ]
+    },
+    {
+      "id": "esdras-cap-sem-esc-04-profetas-animam-06",
+      "trail": "esdras-cap",
+      "section": "esc-04-profetas-animam",
+      "difficulty": "semente",
+      "type": "connect",
+      "skill": "observe",
+      "question": "Diante disso, o que Esdras 5:2 mostra?",
+      "prompt": "Diante disso, o que Esdras 5:2 mostra?",
+      "cue": "Diante disso, o que Esdras 5:2 mostra?",
+      "verseRef": "Esdras 5:2",
+      "passageText": "Então, se levantaram Zorobabel, filho de Sealtiel, e Jesua, filho de Jozadaque, e começaram a edificar a Casa de Deus, a qual está em Jerusalém; e com eles os referidos profetas de Deus, que os ajudavam.",
+      "passageA": {
+        "ref": "Esdras 5:2",
+        "text": "Então, se levantaram Zorobabel, filho de Sealtiel, e Jesua, filho de Jozadaque, e começaram a edificar a Casa de Deus, a qual está em Jerusalém; e com eles os referidos profetas de Deus, que os ajudavam."
+      },
+      "passageB": {
+        "ref": "Contexto",
+        "text": "A obra da casa estava parada havia anos por causa da oposição."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "A palavra dos profetas faz a obra recomeçar"
+        },
+        {
+          "id": "b",
+          "text": "O rei manda reiniciar a obra"
+        },
+        {
+          "id": "c",
+          "text": "Os inimigos desistem, e a obra volta"
+        }
+      ],
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "começaram a edificar a Casa de Deus",
+      "feedbackCorrect": "Depois de anos parada, a obra recomeça quando os profetas falam.",
+      "feedbackWrong": {
+        "b": "Não há ordem do rei aqui; o rei ainda vai ser consultado.",
+        "c": "Os inimigos continuam: Tatenai vem questionar."
+      },
+      "hint": "Pense no que levantou os líderes para a obra.",
+      "learningObjective": "Ligar a retomada à palavra dos profetas.",
+      "evidence": [
+        "Esdras 5:2"
+      ]
+    },
+    {
+      "id": "esdras-cap-cam-esc-04-profetas-animam-01",
+      "trail": "esdras-cap",
+      "section": "esc-04-profetas-animam",
+      "difficulty": "caminhada",
+      "type": "true_false",
+      "skill": "understand",
+      "question": "Em Esdras 5:5, os governadores pararam a obra até a resposta de Dario chegar.",
+      "prompt": "Em Esdras 5:5, os governadores pararam a obra até a resposta de Dario chegar.",
+      "cue": "Em Esdras 5:5, os governadores pararam a obra até a resposta de Dario chegar.",
+      "verseRef": "Esdras 5:5",
+      "passageText": "Os olhos de Deus estavam sobre os anciãos dos judeus, de forma que não os impediram até que a questão chegasse a Dario, e que uma resposta fosse enviada por carta a respeito disso.",
+      "options": [
+        {
+          "id": "true",
+          "text": "Verdadeiro"
+        },
+        {
+          "id": "false",
+          "text": "Falso"
+        }
+      ],
+      "correctOptionId": "false",
+      "correctAnswer": "false",
+      "evidenceSpan": "não os impediram até que a questão chegasse a Dario",
+      "feedbackCorrect": "A obra não parou: não os impediram enquanto a questão ia a Dario.",
+      "feedbackWrong": {
+        "true": "Releia 5:5: \"não os impediram até que a questão chegasse a Dario\"."
+      },
+      "hint": "Veja se a obra parou durante a consulta.",
+      "learningObjective": "Compreender o que aconteceu durante a consulta.",
+      "evidence": [
+        "Esdras 5:5"
+      ]
+    },
+    {
+      "id": "esdras-cap-cam-esc-04-profetas-animam-02",
+      "trail": "esdras-cap",
+      "section": "esc-04-profetas-animam",
+      "difficulty": "caminhada",
+      "type": "find_in_text",
+      "skill": "understand",
+      "question": "Em Esdras 5:2, toque a palavra que liga a profecia à retomada da obra.",
+      "prompt": "Em Esdras 5:2, toque a palavra que liga a profecia à retomada da obra.",
+      "cue": "Em Esdras 5:2, toque a palavra que liga a profecia à retomada da obra.",
+      "verseRef": "Esdras 5:2",
+      "passageText": "Então, se levantaram Zorobabel, filho de Sealtiel, e Jesua, filho de Jozadaque, e começaram a edificar a Casa de Deus, a qual está em Jerusalém; e com eles os referidos profetas de Deus, que os ajudavam.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Então"
+        },
+        {
+          "id": "b",
+          "text": "referidos profetas"
+        },
+        {
+          "id": "c",
+          "text": "Casa de Deus"
+        }
+      ],
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "Então, se levantaram Zorobabel",
+      "feedbackCorrect": "\"Então\" mostra o efeito: os profetas falam, e os líderes se levantam.",
+      "feedbackWrong": {
+        "b": "\"Referidos profetas\" retoma os profetas, não liga causa e efeito.",
+        "c": "\"Casa de Deus\" é o que constroem, não a ligação."
+      },
+      "hint": "Veja como a palavra dos profetas põe os líderes de pé.",
+      "learningObjective": "Reconhecer o marcador de resultado.",
+      "evidence": [
+        "Esdras 5:2"
+      ]
+    },
+    {
+      "id": "esdras-cap-cam-esc-04-profetas-animam-03",
+      "trail": "esdras-cap",
+      "section": "esc-04-profetas-animam",
+      "difficulty": "caminhada",
+      "type": "choice",
+      "skill": "understand",
+      "question": "O que Tatenai quer saber em Esdras 5:3?",
+      "prompt": "O que Tatenai quer saber em Esdras 5:3?",
+      "cue": "O que Tatenai quer saber em Esdras 5:3?",
+      "verseRef": "Esdras 5:3",
+      "passageText": "Naquele tempo, foi até eles Tatenai, governador além do Eufrates, e Setar-Boznai, com seus companheiros, e lhes perguntaram: Quem deu a vocês a ordem para reedificarem esta casa e restaurarem este muro?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Quanto custa a obra"
+        },
+        {
+          "id": "b",
+          "text": "Quem autorizou a reconstrução"
+        },
+        {
+          "id": "c",
+          "text": "Quando a casa ficará pronta"
+        },
+        {
+          "id": "d",
+          "text": "Por que os profetas falam"
+        }
+      ],
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "Quem deu a vocês a ordem para reedificarem esta casa",
+      "feedbackCorrect": "Tatenai pede a autorização da obra: quer saber quem a permitiu.",
+      "feedbackWrong": {
+        "a": "Ele não pergunta pelo custo.",
+        "c": "Ele não pergunta por prazos.",
+        "d": "Ele não questiona os profetas."
+      },
+      "hint": "Pense no cargo de Tatenai, governador além do Eufrates.",
+      "learningObjective": "Compreender a pergunta do governador.",
+      "evidence": [
+        "Esdras 5:3"
+      ]
+    },
+    {
+      "id": "esdras-cap-cam-esc-04-profetas-animam-04",
+      "trail": "esdras-cap",
+      "section": "esc-04-profetas-animam",
+      "difficulty": "caminhada",
+      "type": "order",
+      "skill": "understand",
+      "question": "Como avança a investigação em Esdras 5:3–4?",
+      "prompt": "Como avança a investigação em Esdras 5:3–4?",
+      "cue": "Como avança a investigação em Esdras 5:3–4?",
+      "verseRef": "Esdras 5:3–4",
+      "passageText": "Naquele tempo, foi até eles Tatenai, governador além do Eufrates, e Setar-Boznai, com seus companheiros, e lhes perguntaram: Quem deu a vocês a ordem para reedificarem esta casa e restaurarem este muro? Então, nós perguntamos: Quais são os nomes dos homens que edificaram este prédio?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Perguntam quem deu a ordem de reedificar"
+        },
+        {
+          "id": "b",
+          "text": "Pedem os nomes dos construtores"
+        },
+        {
+          "id": "c",
+          "text": "Tatenai e seus companheiros vão até eles"
+        }
+      ],
+      "correctOptionId": "c",
+      "correctOrder": [
+        "c",
+        "a",
+        "b"
+      ],
+      "correctAnswer": "c,a,b",
+      "evidenceSpan": "Quais são os nomes dos homens que edificaram este prédio?",
+      "feedbackCorrect": "Tatenai chega, pergunta pela ordem e pede os nomes dos construtores.",
+      "feedbackWrong": {
+        "default": "Primeiro ele chega e pergunta pela ordem; só depois pede os nomes."
+      },
+      "hint": "Veja que os oficiais fazem duas perguntas diferentes.",
+      "learningObjective": "Compreender como a obra continua sob investigação.",
+      "evidence": [
+        "Esdras 5:3–4"
+      ]
+    },
+    {
+      "id": "esdras-cap-cam-esc-04-profetas-animam-05",
+      "trail": "esdras-cap",
+      "section": "esc-04-profetas-animam",
+      "difficulty": "caminhada",
+      "type": "complete",
+      "skill": "understand",
+      "question": "Em Esdras 5:2, o que os profetas faziam com os construtores?",
+      "prompt": "Em Esdras 5:2, o que os profetas faziam com os construtores?",
+      "cue": "Em Esdras 5:2, o que os profetas faziam com os construtores?",
+      "verseRef": "Esdras 5:2",
+      "passageText": "Então, se levantaram Zorobabel, filho de Sealtiel, e Jesua, filho de Jozadaque, e começaram a edificar a Casa de Deus, a qual está em Jerusalém; e com eles os referidos profetas de Deus, que os ajudavam.",
+      "template": "Então, se levantaram Zorobabel, filho de Sealtiel, e Jesua, filho de Jozadaque, e começaram a edificar a Casa de Deus, a qual está em Jerusalém; e com eles os referidos profetas de Deus, que os ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ajudavam"
+        },
+        {
+          "id": "b",
+          "text": "impediam"
+        },
+        {
+          "id": "c",
+          "text": "vigiavam"
+        }
+      ],
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "os referidos profetas de Deus, que os ajudavam",
+      "feedbackCorrect": "Os profetas não ficam só na palavra: ajudam na obra.",
+      "feedbackWrong": {
+        "b": "É o contrário: eles animam a obra.",
+        "c": "Eles não estão ali para vigiar; trabalham juntos."
+      },
+      "hint": "Veja que os profetas estavam com Zorobabel e Jesua.",
+      "learningObjective": "Compreender o papel dos profetas.",
+      "evidence": [
+        "Esdras 5:2"
+      ]
+    },
+    {
+      "id": "esdras-cap-cam-esc-04-profetas-animam-06",
+      "trail": "esdras-cap",
+      "section": "esc-04-profetas-animam",
+      "difficulty": "caminhada",
+      "type": "connect",
+      "skill": "understand",
+      "question": "O que liga Esdras 5:1–2 a Ageu 1:14?",
+      "prompt": "O que liga Esdras 5:1–2 a Ageu 1:14?",
+      "cue": "O que liga Esdras 5:1–2 a Ageu 1:14?",
+      "verseRef": "Esdras 5:2",
+      "passageText": "Então, se levantaram Zorobabel, filho de Sealtiel, e Jesua, filho de Jozadaque, e começaram a edificar a Casa de Deus, a qual está em Jerusalém; e com eles os referidos profetas de Deus, que os ajudavam.",
+      "passageA": {
+        "ref": "Esdras 5:2",
+        "text": "Então, se levantaram Zorobabel, filho de Sealtiel, e Jesua, filho de Jozadaque"
+      },
+      "passageB": {
+        "ref": "Ageu 1:14",
+        "text": "E o Senhor despertou o espírito de Zorobabel, filho de Salatiel, governador de Judá, o espírito de Josué, filho de Jozadaque, sumo sacerdote, e o espírito do resto de todo o povo; e eles vieram e se puseram a realizar a obra na casa do Senhor dos Exércitos, seu Deus;"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "O povo trabalha sem Deus"
+        },
+        {
+          "id": "b",
+          "text": "O rei manda construir"
+        },
+        {
+          "id": "c",
+          "text": "O Senhor desperta o espírito"
+        }
+      ],
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "Então, se levantaram Zorobabel",
+      "feedbackCorrect": "Ageu mostra por dentro o que Esdras conta: o Senhor despertou o espírito dos líderes.",
+      "feedbackWrong": {
+        "a": "Ageu diz que foi o Senhor quem despertou o povo.",
+        "b": "Ageu fala do Senhor, não de ordem do rei."
+      },
+      "hint": "Veja quem desperta o espírito em Ageu.",
+      "learningObjective": "Relacionar a retomada à ação de Deus.",
+      "evidence": [
+        "Esdras 5:2"
+      ]
+    },
+    {
+      "id": "esdras-cap-pro-esc-04-profetas-animam-01",
+      "trail": "esdras-cap",
+      "section": "esc-04-profetas-animam",
+      "difficulty": "profundezas",
+      "type": "true_false",
+      "skill": "interpret",
+      "question": "Em Esdras 5:5, a obra continua porque os olhos de Deus estavam sobre os anciãos.",
+      "prompt": "Em Esdras 5:5, a obra continua porque os olhos de Deus estavam sobre os anciãos.",
+      "cue": "Em Esdras 5:5, a obra continua porque os olhos de Deus estavam sobre os anciãos.",
+      "verseRef": "Esdras 5:5",
+      "passageText": "Os olhos de Deus estavam sobre os anciãos dos judeus, de forma que não os impediram até que a questão chegasse a Dario, e que uma resposta fosse enviada por carta a respeito disso.",
       "options": [
         {
           "id": "true",
@@ -169,521 +676,15 @@
       ],
       "correctOptionId": "true",
       "correctAnswer": "true",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
+      "evidenceSpan": "Os olhos de Deus estavam sobre os anciãos dos judeus, de forma que não os impediram",
+      "feedbackCorrect": "O texto liga a obra protegida ao cuidado de Deus: \"de forma que não os impediram\".",
       "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
+        "false": "Releia 5:5: os olhos de Deus estavam sobre os anciãos, \"de forma que\" não os impediram."
       },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Esdras 5:1 afirma.",
+      "hint": "Veja o que o texto diz que estava sobre os anciãos.",
+      "learningObjective": "Interpretar a proteção da obra como cuidado de Deus.",
       "evidence": [
-        "Esdras 5:1"
-      ]
-    },
-    {
-      "id": "esdras-cap-sem-esc-04-profetas-animam-02",
-      "trail": "esdras-cap",
-      "section": "esc-04-profetas-animam",
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "skill": "observe",
-      "question": "Em Esdras 5:1, toque quem ou o quê o versículo destaca.",
-      "prompt": "Em Esdras 5:1, toque quem ou o quê o versículo destaca.",
-      "cue": "Em Esdras 5:1, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Esdras 5:1",
-      "passageText": "E Ageu e Zacarias, filho de Ido, profetas, profetizaram aos judeus que estavam em Judá e em Jerusalém, em nome do Deus de Israel, cujo Espírito estava com eles.",
-      "options": [
-        {
-          "id": "a",
-          "text": "Ageu"
-        },
-        {
-          "id": "b",
-          "text": "Zacarias"
-        },
-        {
-          "id": "c",
-          "text": "filho"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Ageu",
-      "feedbackCorrect": "O versículo destaca Ageu.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Esdras 5:1"
-      ]
-    },
-    {
-      "id": "esdras-cap-sem-esc-04-profetas-animam-03",
-      "trail": "esdras-cap",
-      "section": "esc-04-profetas-animam",
-      "difficulty": "semente",
-      "type": "choice",
-      "skill": "observe",
-      "question": "Segundo Esdras 5:3, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Esdras 5:3, o que o texto apresenta com clareza.",
-      "cue": "Segundo Esdras 5:3, o que o texto apresenta com clareza.",
-      "verseRef": "Esdras 5:3",
-      "passageText": "Naquele tempo, foi até eles Tatenai, governador além do Eufrates, e Setar-Boznai, com seus companheiros, e lhes perguntaram: Quem deu a vocês a ordem para reedificarem esta casa e restaurarem este muro?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Naquele"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total sem nenhuma fala"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer personagem"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de agir no relato"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Naquele",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Esdras 5:3"
-      ]
-    },
-    {
-      "id": "esdras-cap-sem-esc-04-profetas-animam-04",
-      "trail": "esdras-cap",
-      "section": "esc-04-profetas-animam",
-      "difficulty": "semente",
-      "type": "order",
-      "skill": "observe",
-      "question": "Monte Esdras 5:2 na ordem do texto.",
-      "prompt": "Monte Esdras 5:2 na ordem do texto.",
-      "cue": "Monte Esdras 5:2 na ordem do texto.",
-      "verseRef": "Esdras 5:2",
-      "passageText": "Então, se levantaram Zorobabel, filho de Sealtiel, e Jesua, filho de Jozadaque, e começaram a edificar a Casa de Deus, a qual está em Jerusalém; e com eles os referidos profetas de Deus, que os ajudavam.",
-      "options": [
-        {
-          "id": "a",
-          "text": "Então"
-        },
-        {
-          "id": "b",
-          "text": "filho de Sealtiel"
-        },
-        {
-          "id": "c",
-          "text": "Jesua"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Esdras 5:2"
-      ]
-    },
-    {
-      "id": "esdras-cap-sem-esc-04-profetas-animam-05",
-      "trail": "esdras-cap",
-      "section": "esc-04-profetas-animam",
-      "difficulty": "semente",
-      "type": "complete",
-      "skill": "observe",
-      "question": "Em Esdras 5:4, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Esdras 5:4, complete a palavra que o texto usa com peso.",
-      "cue": "Em Esdras 5:4, complete a palavra que o texto usa com peso.",
-      "verseRef": "Esdras 5:4",
-      "passageText": "Então, nós perguntamos: Quais são os nomes dos homens que edificaram este prédio?",
-      "template": "___, nós perguntamos: Quais são os nomes dos homens que edificaram este prédio?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Então"
-        },
-        {
-          "id": "b",
-          "text": "Ageu"
-        },
-        {
-          "id": "c",
-          "text": "Zacarias"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "A palavra do versículo é Então.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Esdras 5:4"
-      ]
-    },
-    {
-      "id": "esdras-cap-sem-esc-04-profetas-animam-06",
-      "trail": "esdras-cap",
-      "section": "esc-04-profetas-animam",
-      "difficulty": "semente",
-      "type": "connect",
-      "skill": "observe",
-      "question": "O que Esdras 5:1 comunica que se liga a este contexto.",
-      "prompt": "O que Esdras 5:1 comunica que se liga a este contexto.",
-      "cue": "O que Esdras 5:1 comunica que se liga a este contexto.",
-      "verseRef": "Esdras 5:1",
-      "passageText": "E Ageu e Zacarias, filho de Ido, profetas, profetizaram aos judeus que estavam em Judá e em Jerusalém, em nome do Deus de Israel, cujo Espírito estava com eles.",
-      "passageA": {
-        "ref": "Esdras 5:1",
-        "text": "E Ageu e Zacarias, filho de Ido, profetas, profetizaram aos judeus que estavam em Judá e em Jerusalém, em nome do Deus de Israel, cujo Espírito estava com eles."
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Cena de Profetas animam: o texto acompanha personagens e decisões diante de Deus."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Relato ligado ao contexto"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "O versículo conversa com o contexto da cena.",
-      "feedbackWrong": {
-        "b": "O texto chama a enfrentar, não a fugir.",
-        "c": "O texto fala no meio da história, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Esdras 5:1"
-      ]
-    },
-    {
-      "id": "esdras-cap-cam-esc-04-profetas-animam-01",
-      "trail": "esdras-cap",
-      "section": "esc-04-profetas-animam",
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "skill": "understand",
-      "question": "Em Esdras 5:2, o texto trata as ideias como desconexas, sem ligação.",
-      "prompt": "Em Esdras 5:2, o texto trata as ideias como desconexas, sem ligação.",
-      "cue": "Em Esdras 5:2, o texto trata as ideias como desconexas, sem ligação.",
-      "verseRef": "Esdras 5:2",
-      "passageText": "Então, se levantaram Zorobabel, filho de Sealtiel, e Jesua, filho de Jozadaque, e começaram a edificar a Casa de Deus, a qual está em Jerusalém; e com eles os referidos profetas de Deus, que os ajudavam.",
-      "options": [
-        {
-          "id": "true",
-          "text": "Verdadeiro"
-        },
-        {
-          "id": "false",
-          "text": "Falso"
-        }
-      ],
-      "correctOptionId": "false",
-      "correctAnswer": "false",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Esdras 5:2 afirma.",
-      "evidence": [
-        "Esdras 5:2"
-      ]
-    },
-    {
-      "id": "esdras-cap-cam-esc-04-profetas-animam-02",
-      "trail": "esdras-cap",
-      "section": "esc-04-profetas-animam",
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "skill": "understand",
-      "question": "Em Esdras 5:2, toque a palavra que marca a relação no texto.",
-      "prompt": "Em Esdras 5:2, toque a palavra que marca a relação no texto.",
-      "cue": "Em Esdras 5:2, toque a palavra que marca a relação no texto.",
-      "verseRef": "Esdras 5:2",
-      "passageText": "Então, se levantaram Zorobabel, filho de Sealtiel, e Jesua, filho de Jozadaque, e começaram a edificar a Casa de Deus, a qual está em Jerusalém; e com eles os referidos profetas de Deus, que os ajudavam.",
-      "options": [
-        {
-          "id": "a",
-          "text": "levantaram"
-        },
-        {
-          "id": "b",
-          "text": "Então"
-        },
-        {
-          "id": "c",
-          "text": "Zorobabel"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "levantaram",
-      "feedbackCorrect": "O versículo destaca levantaram.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Esdras 5:2"
-      ]
-    },
-    {
-      "id": "esdras-cap-cam-esc-04-profetas-animam-03",
-      "trail": "esdras-cap",
-      "section": "esc-04-profetas-animam",
-      "difficulty": "caminhada",
-      "type": "choice",
-      "skill": "understand",
-      "question": "Segundo Esdras 5:4, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Esdras 5:4, o que o texto apresenta com clareza.",
-      "cue": "Segundo Esdras 5:4, o que o texto apresenta com clareza.",
-      "verseRef": "Esdras 5:4",
-      "passageText": "Então, nós perguntamos: Quais são os nomes dos homens que edificaram este prédio?",
-      "options": [
-        {
-          "id": "a",
-          "text": "O relato mostra uma decisão concreta"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Esdras 5:4"
-      ]
-    },
-    {
-      "id": "esdras-cap-cam-esc-04-profetas-animam-04",
-      "trail": "esdras-cap",
-      "section": "esc-04-profetas-animam",
-      "difficulty": "caminhada",
-      "type": "order",
-      "skill": "understand",
-      "question": "Como avança o movimento desta cena.",
-      "prompt": "Como avança o movimento desta cena.",
-      "cue": "Como avança o movimento desta cena.",
-      "verseRef": "Esdras 5:1",
-      "passageText": "E Ageu e Zacarias, filho de Ido, profetas, profetizaram aos judeus que estavam em Judá e em Jerusalém, em nome do Deus de Israel, cujo Espírito estava com eles.",
-      "options": [
-        {
-          "id": "a",
-          "text": "E ageu e zacarias filho"
-        },
-        {
-          "id": "b",
-          "text": "Então se levantaram zorobabel filho"
-        },
-        {
-          "id": "c",
-          "text": "Naquele tempo foi até eles tatenai"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "Os movimentos seguem a ordem do texto.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do texto.",
-      "evidence": [
-        "Esdras 5:1"
-      ]
-    },
-    {
-      "id": "esdras-cap-cam-esc-04-profetas-animam-05",
-      "trail": "esdras-cap",
-      "section": "esc-04-profetas-animam",
-      "difficulty": "caminhada",
-      "type": "complete",
-      "skill": "understand",
-      "question": "Em Esdras 5:3, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Esdras 5:3, complete a palavra que o texto usa com peso.",
-      "cue": "Em Esdras 5:3, complete a palavra que o texto usa com peso.",
-      "verseRef": "Esdras 5:3",
-      "passageText": "Naquele tempo, foi até eles Tatenai, governador além do Eufrates, e Setar-Boznai, com seus companheiros, e lhes perguntaram: Quem deu a vocês a ordem para reedificarem esta casa e restaurarem este muro?",
-      "template": "___ tempo, foi até eles Tatenai, governador além do Eufrates, e Setar-Boznai, com seus companheiros, e lhes perguntaram: Quem deu a vocês a ordem para reedificarem esta casa e restaurarem este muro?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Naquele"
-        },
-        {
-          "id": "b",
-          "text": "Ageu"
-        },
-        {
-          "id": "c",
-          "text": "Zacarias"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Naquele",
-      "feedbackCorrect": "A palavra do versículo é Naquele.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Esdras 5:3"
-      ]
-    },
-    {
-      "id": "esdras-cap-cam-esc-04-profetas-animam-06",
-      "trail": "esdras-cap",
-      "section": "esc-04-profetas-animam",
-      "difficulty": "caminhada",
-      "type": "connect",
-      "skill": "understand",
-      "question": "O que liga Esdras 5:1 a Ageu 1:8.",
-      "prompt": "O que liga Esdras 5:1 a Ageu 1:8.",
-      "cue": "O que liga Esdras 5:1 a Ageu 1:8.",
-      "verseRef": "Esdras 5:1",
-      "passageText": "E Ageu e Zacarias, filho de Ido, profetas, profetizaram aos judeus que estavam em Judá e em Jerusalém, em nome do Deus de Israel, cujo Espírito estava com eles.",
-      "passageA": {
-        "ref": "Esdras 5:1",
-        "text": "E Ageu e Zacarias, filho de Ido, profetas, profetizaram aos judeus que estavam em Judá e em Jerusalém, em nome do Deus de Israel, cujo Espírito estava com eles."
-      },
-      "passageB": {
-        "ref": "Ageu 1:8",
-        "text": "Subam ao monte, tragam madeira e construam a casa; dela me agradarei e serei glorificado, diz o SENHOR."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Edificar a casa"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Esdras 5:1"
-      ]
-    },
-    {
-      "id": "esdras-cap-pro-esc-04-profetas-animam-01",
-      "trail": "esdras-cap",
-      "section": "esc-04-profetas-animam",
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "skill": "interpret",
-      "question": "O texto permite concluir que Deus está ausente e indiferente.",
-      "prompt": "O texto permite concluir que Deus está ausente e indiferente.",
-      "cue": "O texto permite concluir que Deus está ausente e indiferente.",
-      "verseRef": "Esdras 5:6",
-      "passageText": "Cópia da carta que Tatenai, o governador daquém do Eufrates, junto com Setar-Bozenai e seus companheiros, os afarsaquitas, que estavam neste lado do rio, enviaram ao rei Dario.",
-      "options": [
-        {
-          "id": "true",
-          "text": "Verdadeiro"
-        },
-        {
-          "id": "false",
-          "text": "Falso"
-        }
-      ],
-      "correctOptionId": "false",
-      "correctAnswer": "false",
-      "evidenceSpan": "Cópia",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Esdras 5:6 afirma.",
-      "evidence": [
-        "Esdras 5:6"
+        "Esdras 5:5"
       ]
     },
     {
@@ -693,37 +694,37 @@
       "difficulty": "profundezas",
       "type": "find_in_text",
       "skill": "interpret",
-      "question": "Em Esdras 5:6, toque o trecho que sustenta a leitura do texto.",
-      "prompt": "Em Esdras 5:6, toque o trecho que sustenta a leitura do texto.",
-      "cue": "Em Esdras 5:6, toque o trecho que sustenta a leitura do texto.",
-      "verseRef": "Esdras 5:6",
-      "passageText": "Cópia da carta que Tatenai, o governador daquém do Eufrates, junto com Setar-Bozenai e seus companheiros, os afarsaquitas, que estavam neste lado do rio, enviaram ao rei Dario.",
+      "question": "Em Esdras 5:5, toque a expressão que mostra o cuidado de Deus com os anciãos.",
+      "prompt": "Em Esdras 5:5, toque a expressão que mostra o cuidado de Deus com os anciãos.",
+      "cue": "Em Esdras 5:5, toque a expressão que mostra o cuidado de Deus com os anciãos.",
+      "verseRef": "Esdras 5:5",
+      "passageText": "Os olhos de Deus estavam sobre os anciãos dos judeus, de forma que não os impediram até que a questão chegasse a Dario, e que uma resposta fosse enviada por carta a respeito disso.",
       "options": [
         {
           "id": "a",
-          "text": "Cópia"
-        },
-        {
-          "id": "b",
           "text": "carta"
         },
         {
+          "id": "b",
+          "text": "olhos de Deus"
+        },
+        {
           "id": "c",
-          "text": "Tatenai"
+          "text": "resposta"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Cópia",
-      "feedbackCorrect": "O versículo destaca Cópia.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "Os olhos de Deus estavam sobre os anciãos",
+      "feedbackCorrect": "\"Olhos de Deus\": Deus vê e guarda os que fazem a obra.",
       "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
+        "a": "\"Carta\" é o meio da resposta, não o cuidado de Deus.",
+        "c": "\"Resposta\" é o que viria de Dario."
       },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
+      "hint": "Veja o que mantinha a obra de pé enquanto a carta ia a Dario.",
+      "learningObjective": "Sustentar com o texto o cuidado de Deus.",
       "evidence": [
-        "Esdras 5:6"
+        "Esdras 5:5"
       ]
     },
     {
@@ -733,42 +734,42 @@
       "difficulty": "profundezas",
       "type": "choice",
       "skill": "interpret",
-      "question": "Segundo Esdras 5:5, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Esdras 5:5, o que o texto apresenta com clareza.",
-      "cue": "Segundo Esdras 5:5, o que o texto apresenta com clareza.",
-      "verseRef": "Esdras 5:5",
-      "passageText": "Os olhos de Deus estavam sobre os anciãos dos judeus, de forma que não os impediram até que a questão chegasse a Dario, e que uma resposta fosse enviada por carta a respeito disso.",
+      "question": "Que leitura Esdras 5:2 sustenta sobre os profetas?",
+      "prompt": "Que leitura Esdras 5:2 sustenta sobre os profetas?",
+      "cue": "Que leitura Esdras 5:2 sustenta sobre os profetas?",
+      "verseRef": "Esdras 5:2",
+      "passageText": "Então, se levantaram Zorobabel, filho de Sealtiel, e Jesua, filho de Jozadaque, e começaram a edificar a Casa de Deus, a qual está em Jerusalém; e com eles os referidos profetas de Deus, que os ajudavam.",
       "options": [
         {
           "id": "a",
-          "text": "O texto aponta a ação dos personagens"
+          "text": "Eles pedem ao rei permissão para construir"
         },
         {
           "id": "b",
-          "text": "Os personagens fogem de toda decisão"
+          "text": "Eles falam e também trabalham ao lado do povo"
         },
         {
           "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
+          "text": "Eles falam, mas deixam o trabalho aos outros"
         },
         {
           "id": "d",
-          "text": "Nada de concreto acontece no trecho"
+          "text": "Eles substituem Zorobabel na liderança"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Os olhos de Deus estavam sobre os anciãos",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "e com eles os referidos profetas de Deus, que os ajudavam",
+      "feedbackCorrect": "A palavra e a obra andam juntas: os profetas falam e ajudam.",
       "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
+        "a": "Os profetas falam em nome de Deus; não pedem ao rei.",
+        "c": "O texto diz que estavam com eles e os ajudavam.",
+        "d": "Zorobabel e Jesua continuam à frente."
       },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
+      "hint": "Veja onde os profetas estavam durante a obra.",
+      "learningObjective": "Escolher a leitura que o texto sustenta sobre os profetas.",
       "evidence": [
-        "Esdras 5:5"
+        "Esdras 5:2"
       ]
     },
     {
@@ -778,41 +779,41 @@
       "difficulty": "profundezas",
       "type": "order",
       "skill": "interpret",
-      "question": "Qual sequência mostra a lógica do texto.",
-      "prompt": "Qual sequência mostra a lógica do texto.",
-      "cue": "Qual sequência mostra a lógica do texto.",
-      "verseRef": "Esdras 5:1",
-      "passageText": "E Ageu e Zacarias, filho de Ido, profetas, profetizaram aos judeus que estavam em Judá e em Jerusalém, em nome do Deus de Israel, cujo Espírito estava com eles.",
+      "question": "Qual sequência mostra a mudança que culmina em Esdras 5:2?",
+      "prompt": "Qual sequência mostra a mudança que culmina em Esdras 5:2?",
+      "cue": "Qual sequência mostra a mudança que culmina em Esdras 5:2?",
+      "verseRef": "Esdras 5:1–2",
+      "passageText": "E Ageu e Zacarias, filho de Ido, profetas, profetizaram aos judeus que estavam em Judá e em Jerusalém, em nome do Deus de Israel, cujo Espírito estava com eles. Então, se levantaram Zorobabel, filho de Sealtiel, e Jesua, filho de Jozadaque, e começaram a edificar a Casa de Deus, a qual está em Jerusalém; e com eles os referidos profetas de Deus, que os ajudavam.",
       "options": [
         {
           "id": "a",
-          "text": "A cena apresenta a situação"
+          "text": "Zorobabel e Jesua se levantam"
         },
         {
           "id": "b",
-          "text": "Alguém age ou decide no relato"
+          "text": "A obra da Casa de Deus recomeça"
         },
         {
           "id": "c",
-          "text": "O trecho chega ao desfecho"
+          "text": "Ageu e Zacarias profetizam em nome de Deus"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "c",
       "correctOrder": [
+        "c",
         "a",
-        "b",
-        "c"
+        "b"
       ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "A lógica vai da situação ao desfecho.",
+      "correctAnswer": "c,a,b",
+      "evidenceSpan": "começaram a edificar a Casa de Deus",
+      "feedbackCorrect": "Da palavra profética à ação dos líderes.",
       "feedbackWrong": {
-        "default": "Comece pela situação do relato."
+        "default": "A profecia levanta os líderes, e a obra recomeça."
       },
-      "hint": "Da situação ao desfecho.",
-      "learningObjective": "Ver o encadeamento do texto.",
+      "hint": "Pense no que precisou acontecer para a obra parada voltar.",
+      "learningObjective": "Ver a Palavra movendo o povo à obra.",
       "evidence": [
-        "Esdras 5:1"
+        "Esdras 5:1–2"
       ]
     },
     {
@@ -822,38 +823,38 @@
       "difficulty": "profundezas",
       "type": "complete",
       "skill": "interpret",
-      "question": "Em Esdras 5:5, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Esdras 5:5, complete a palavra que o texto usa com peso.",
-      "cue": "Em Esdras 5:5, complete a palavra que o texto usa com peso.",
-      "verseRef": "Esdras 5:5",
-      "passageText": "Os olhos de Deus estavam sobre os anciãos dos judeus, de forma que não os impediram até que a questão chegasse a Dario, e que uma resposta fosse enviada por carta a respeito disso.",
-      "template": "Os ___ de Deus estavam sobre os anciãos dos judeus, de forma que não os impediram até que a questão chegasse a Dario, e que uma resposta fosse enviada por carta a respeito disso.",
+      "question": "Em Esdras 5:3, além da casa, o que os governadores dizem que os judeus restauravam?",
+      "prompt": "Em Esdras 5:3, além da casa, o que os governadores dizem que os judeus restauravam?",
+      "cue": "Em Esdras 5:3, além da casa, o que os governadores dizem que os judeus restauravam?",
+      "verseRef": "Esdras 5:3",
+      "passageText": "Naquele tempo, foi até eles Tatenai, governador além do Eufrates, e Setar-Boznai, com seus companheiros, e lhes perguntaram: Quem deu a vocês a ordem para reedificarem esta casa e restaurarem este muro?",
+      "template": "Naquele tempo, foi até eles Tatenai, governador além do Eufrates, e Setar-Boznai, com seus companheiros, e lhes perguntaram: Quem deu a vocês a ordem para reedificarem esta casa e restaurarem este ___?",
       "options": [
         {
           "id": "a",
-          "text": "olhos"
+          "text": "palácio"
         },
         {
           "id": "b",
-          "text": "Ageu"
+          "text": "altar"
         },
         {
           "id": "c",
-          "text": "Zacarias"
+          "text": "muro"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "olhos",
-      "feedbackCorrect": "A palavra do versículo é olhos.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "restaurarem este muro",
+      "feedbackCorrect": "Casa e muro: a pergunta mostra que a obra já chamava a atenção das autoridades.",
       "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
+        "a": "Não se fala de palácio; os judeus restauravam a casa e o muro.",
+        "b": "O altar já existia desde a volta (3:2); a pergunta fala de outra coisa."
       },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
+      "hint": "Veja tudo o que os governadores dizem que estava sendo restaurado.",
+      "learningObjective": "Lembrar o que as autoridades viam na obra.",
       "evidence": [
-        "Esdras 5:5"
+        "Esdras 5:3"
       ]
     },
     {
@@ -863,45 +864,45 @@
       "difficulty": "profundezas",
       "type": "connect",
       "skill": "interpret",
-      "question": "O que liga Esdras 5:1 a Salmos 126:1.",
-      "prompt": "O que liga Esdras 5:1 a Salmos 126:1.",
-      "cue": "O que liga Esdras 5:1 a Salmos 126:1.",
-      "verseRef": "Esdras 5:1",
-      "passageText": "E Ageu e Zacarias, filho de Ido, profetas, profetizaram aos judeus que estavam em Judá e em Jerusalém, em nome do Deus de Israel, cujo Espírito estava com eles.",
+      "question": "O que liga Esdras 5:5 a Salmos 33:18?",
+      "prompt": "O que liga Esdras 5:5 a Salmos 33:18?",
+      "cue": "O que liga Esdras 5:5 a Salmos 33:18?",
+      "verseRef": "Esdras 5:5",
+      "passageText": "Os olhos de Deus estavam sobre os anciãos dos judeus, de forma que não os impediram até que a questão chegasse a Dario, e que uma resposta fosse enviada por carta a respeito disso.",
       "passageA": {
-        "ref": "Esdras 5:1",
-        "text": "E Ageu e Zacarias, filho de Ido, profetas, profetizaram aos judeus que estavam em Judá e em Jerusalém, em nome do Deus de Israel, cujo Espírito estava com eles."
+        "ref": "Esdras 5:5",
+        "text": "Os olhos de Deus estavam sobre os anciãos dos judeus"
       },
       "passageB": {
-        "ref": "Salmos 126:1",
-        "text": "Quando o Senhor restaurou a sorte de Sião, éramos como aqueles que sonham."
+        "ref": "Salmos 33:18",
+        "text": "Eis que os olhos do Senhor estão atentos aos que o temem, aos que esperam na sua misericórdia;"
       },
       "options": [
         {
           "id": "a",
-          "text": "Cativos que voltam"
+          "text": "Os olhos atentos do Senhor"
         },
         {
           "id": "b",
-          "text": "Negação de Deus"
+          "text": "O acaso protege a obra"
         },
         {
           "id": "c",
-          "text": "Ausência de sentido"
+          "text": "Deus distante da obra"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
+      "evidenceSpan": "Os olhos de Deus estavam sobre os anciãos",
+      "feedbackCorrect": "Nos dois textos, os olhos do Senhor estão sobre os seus, cuidando deles.",
       "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
+        "b": "Os dois textos falam dos olhos do Senhor, não de acaso.",
+        "c": "Os dois textos mostram Deus atento, não distante."
       },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
+      "hint": "Veja sobre quem estão os olhos do Senhor no salmo.",
+      "learningObjective": "Ligar a proteção da obra ao cuidado do Senhor.",
       "evidence": [
-        "Esdras 5:1"
+        "Esdras 5:5"
       ]
     }
   ]

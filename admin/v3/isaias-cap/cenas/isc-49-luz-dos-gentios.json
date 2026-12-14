@@ -205,26 +205,26 @@
       "options": [
         {
           "id": "a",
-          "text": "nascimento"
+          "text": "povos distantes"
         },
         {
           "id": "b",
-          "text": "povos distantes"
+          "text": "nascimento"
         },
         {
           "id": "c",
           "text": "terras do mar"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "O Senhor me chamou desde o meu nascimento",
       "feedbackCorrect": "O chamado começa cedo: desde o nascimento e o ventre.",
       "feedbackWrong": {
-        "b": "Isso também nomeia os ouvintes, não o tempo do chamado.",
+        "a": "Isso também nomeia os ouvintes, não o tempo do chamado.",
         "c": "Isso é quem deve ouvir, não desde quando ele foi chamado."
       },
-      "hint": "Procure a palavra depois de \"desde o meu\".",
+      "hint": "O chamado do Servo vem de antes de ele nascer, desde o ventre.",
       "learningObjective": "Identificar desde quando o Servo foi chamado.",
       "evidence": [
         "Isaías 49:1"
@@ -249,15 +249,15 @@
         },
         {
           "id": "b",
-          "text": "Como uma porta fechada"
-        },
-        {
-          "id": "c",
           "text": "Como um trono vazio"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Como um ídolo mudo"
+        },
+        {
+          "id": "d",
+          "text": "Como uma porta fechada"
         }
       ],
       "correctOptionId": "a",
@@ -265,9 +265,9 @@
       "evidenceSpan": "fez da minha boca uma espada afiada",
       "feedbackCorrect": "A palavra do Servo é preparada como arma e flecha polida.",
       "feedbackWrong": {
-        "b": "O texto fala de espada e flecha, não de porta.",
-        "c": "Trono vazio é imagem de Babilônia, não desta cena.",
-        "d": "O Servo fala; não é ídolo sem resposta."
+        "b": "Trono vazio é imagem de Babilônia, não desta cena.",
+        "c": "O Servo fala; não é ídolo sem resposta.",
+        "d": "O texto fala de espada e flecha, não de porta."
       },
       "hint": "Leia a primeira imagem do versículo.",
       "learningObjective": "Observar a imagem da boca do Servo.",
@@ -313,7 +313,7 @@
       "feedbackWrong": {
         "default": "Comece pela restauração de Jacó; os confins fecham."
       },
-      "hint": "O versículo começa com \"Pouco é\".",
+      "hint": "De Jacó restaurado, à luz dos gentios, à salvação no mundo todo.",
       "learningObjective": "Reconhecer a sequência de Isaías 49:6.",
       "evidence": [
         "Isaías 49:6"
@@ -383,7 +383,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Luz e salvação aos confins"
+          "text": "Salvação sem qualquer luz"
         },
         {
           "id": "b",
@@ -391,16 +391,16 @@
         },
         {
           "id": "c",
-          "text": "Salvação sem qualquer luz"
+          "text": "Luz e salvação aos confins"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "para que você seja minha salvação até os confins da terra",
       "feedbackCorrect": "Luz aos gentios e salvação até os confins: missão ampliada.",
       "feedbackWrong": {
-        "b": "O Senhor diz que pouco é só restaurar Jacó.",
-        "c": "A salvação vem justamente como luz aos gentios."
+        "a": "A salvação vem justamente como luz aos gentios.",
+        "b": "O Senhor diz que pouco é só restaurar Jacó."
       },
       "hint": "Veja o alcance final do versículo.",
       "learningObjective": "Ligar 49:6 à missão universal.",
@@ -458,24 +458,24 @@
       "options": [
         {
           "id": "a",
-          "text": "forças"
-        },
-        {
-          "id": "b",
           "text": "Debalde"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "contudo"
+        },
+        {
+          "id": "c",
+          "text": "forças"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "contudo, meu direito está diante do Senhor",
       "feedbackCorrect": "\"Contudo\" segura a fé: o cansaço não apaga o direito diante de Deus.",
       "feedbackWrong": {
-        "a": "Isso descreve o gasto, não o contraste.",
-        "b": "Isso abre o lamento, não a virada."
+        "a": "Isso abre o lamento, não a virada.",
+        "c": "Isso descreve o gasto, não o contraste."
       },
       "hint": "Procure a palavra no meio do versículo.",
       "learningObjective": "Reconhecer o marcador de contraste em 49:4.",
@@ -498,28 +498,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Além de Jacó, o Servo é luz até os confins"
+          "text": "Os gentios substituem totalmente Jacó"
         },
         {
           "id": "b",
-          "text": "A missão a Israel é cancelada de vez"
+          "text": "Além de Jacó, o Servo é luz até os confins"
         },
         {
           "id": "c",
-          "text": "Os gentios substituem totalmente Jacó"
+          "text": "A missão a Israel é cancelada de vez"
         },
         {
           "id": "d",
           "text": "O Servo deixa de ser chamado servo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "também o constituí como luz para os gentios",
       "feedbackCorrect": "Restaurar Jacó permanece, mas a missão cresce até as nações.",
       "feedbackWrong": {
-        "b": "Ele ainda é formado para trazer Jacó de volta.",
-        "c": "Jacó e o remanescente continuam na missão.",
+        "a": "Jacó e o remanescente continuam na missão.",
+        "c": "Ele ainda é formado para trazer Jacó de volta.",
         "d": "O Senhor ainda o trata como servo."
       },
       "hint": "Leia a palavra \"também\" em 49:6.",
@@ -588,11 +588,11 @@
       "options": [
         {
           "id": "a",
-          "text": "ídolos"
+          "text": "caldeus"
         },
         {
           "id": "b",
-          "text": "caldeus"
+          "text": "ídolos"
         },
         {
           "id": "c",
@@ -604,8 +604,8 @@
       "evidenceSpan": "também o constituí como luz para os gentios",
       "feedbackCorrect": "A salvação não para em Israel: alcança as nações.",
       "feedbackWrong": {
-        "a": "Ídolos não recebem a luz; são criticados noutros capítulos.",
-        "b": "Caldeus são o opressor; aqui o alvo são os gentios."
+        "a": "Caldeus são o opressor; aqui o alvo são os gentios.",
+        "b": "Ídolos não recebem a luz; são criticados noutros capítulos."
       },
       "hint": "Leia a quem a luz é dirigida.",
       "learningObjective": "Compreender o alcance aos gentios.",
@@ -636,24 +636,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Salvação sem confins"
-        },
-        {
-          "id": "b",
           "text": "Missão só a Israel"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Luz dos gentios enviada"
+        },
+        {
+          "id": "c",
+          "text": "Salvação sem confins"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "também o constituí como luz para os gentios",
       "feedbackCorrect": "Paulo e Barnabé citam este chamado: luz aos gentios.",
       "feedbackWrong": {
-        "a": "Os dois falam de salvação até os confins da terra.",
-        "b": "Atos usa Isaías justamente para ir além de Israel."
+        "a": "Atos usa Isaías justamente para ir além de Israel.",
+        "c": "Os dois falam de salvação até os confins da terra."
       },
       "hint": "Compare a missão citada em Atos com 49:6.",
       "learningObjective": "Relacionar Isaías 49 à missão em Atos.",
@@ -712,26 +712,26 @@
       "options": [
         {
           "id": "a",
-          "text": "remanescentes"
-        },
-        {
-          "id": "b",
           "text": "confins da terra"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "tribos de Jacó"
+        },
+        {
+          "id": "c",
+          "text": "remanescentes"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "para que você seja minha salvação até os confins da terra",
       "feedbackCorrect": "A salvação não para no remanescente: vai aos confins.",
       "feedbackWrong": {
-        "a": "Isso também pertence à restauração de Israel, não ao alcance final.",
-        "c": "Isso é a primeira parte da missão, chamada de \"pouco\"."
+        "b": "Isso é a primeira parte da missão, chamada de \"pouco\".",
+        "c": "Isso também pertence à restauração de Israel, não ao alcance final."
       },
-      "hint": "Leia o fim do versículo.",
+      "hint": "A salvação vai além das tribos: alcança o mundo inteiro.",
       "learningObjective": "Sustentar com o texto o alcance universal.",
       "evidence": [
         "Isaías 49:6"
@@ -752,29 +752,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Trabalho vão prova que Deus o rejeitou"
-        },
-        {
-          "id": "b",
-          "text": "Só Jacó importa; as nações ficam de fora"
-        },
-        {
-          "id": "c",
           "text": "O cansaço não cancela a missão ampliada por Deus"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "A recompensa depende de elogio humano imediato"
+        },
+        {
+          "id": "c",
+          "text": "Só Jacó importa; as nações ficam de fora"
+        },
+        {
+          "id": "d",
+          "text": "Trabalho vão prova que Deus o rejeitou"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "contudo, meu direito está diante do Senhor, e minha recompensa está diante do meu Deus",
       "feedbackCorrect": "Diante de Deus está a recompensa; e a missão cresce até os gentios.",
       "feedbackWrong": {
-        "a": "O \"contudo\" afirma direito e recompensa diante do Senhor.",
-        "b": "49:6 amplia a missão até os confins.",
-        "d": "A recompensa está diante de Deus, não do aplauso humano."
+        "b": "A recompensa está diante de Deus, não do aplauso humano.",
+        "c": "49:6 amplia a missão até os confins.",
+        "d": "O \"contudo\" afirma direito e recompensa diante do Senhor."
       },
       "hint": "Una o \"contudo\" de 4 ao \"também\" de 6.",
       "learningObjective": "Escolher a interpretação do cansaço e da missão.",
@@ -844,26 +844,26 @@
       "options": [
         {
           "id": "a",
-          "text": "pó"
+          "text": "luz"
         },
         {
           "id": "b",
-          "text": "trono"
+          "text": "pó"
         },
         {
           "id": "c",
-          "text": "luz"
+          "text": "trono"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "também o constituí como luz para os gentios",
       "feedbackCorrect": "Luz: a salvação do Senhor brilha até os confins.",
       "feedbackWrong": {
-        "a": "Pó é imagem da humilhação de Babilônia.",
-        "b": "Trono perdido também é de Babilônia, não deste papel."
+        "b": "Pó é imagem da humilhação de Babilônia.",
+        "c": "Trono perdido também é de Babilônia, não deste papel."
       },
-      "hint": "Procure a palavra antes de \"para os gentios\".",
+      "hint": "O Servo ilumina os povos que não eram de Israel.",
       "learningObjective": "Lembrar o termo que carrega a missão às nações.",
       "evidence": [
         "Isaías 49:6"
@@ -892,7 +892,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Luz só para Jacó"
+          "text": "Luz para revelação aos gentios"
         },
         {
           "id": "b",
@@ -900,16 +900,16 @@
         },
         {
           "id": "c",
-          "text": "Luz para revelação aos gentios"
+          "text": "Luz só para Jacó"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "também o constituí como luz para os gentios",
       "feedbackCorrect": "Simeão ecoa Isaías: luz para revelação aos gentios.",
       "feedbackWrong": {
-        "a": "Lucas fala explicitamente dos gentios.",
-        "b": "Os dois textos abrem a salvação às nações."
+        "b": "Os dois textos abrem a salvação às nações.",
+        "c": "Lucas fala explicitamente dos gentios."
       },
       "hint": "Compare a imagem da luz nos dois trechos.",
       "learningObjective": "Ligar Isaías 49 ao cântico de Simeão.",

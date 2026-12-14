@@ -1,712 +1,692 @@
 {
-  "study": {
-    "passageRef": "Levítico 2:1–6",
-    "passages": [
-      {
-        "ref": "Levítico 2:1–6"
-      },
-      {
-        "ref": "Levítico 2:7–10"
-      }
-    ],
-    "context": "Cena de Oferta de cereais: o Senhor instrui Israel sobre culto, pureza e vida santa.",
-    "keyword": "Senhor",
-    "keywordGloss": "Nome ou título central neste trecho.",
-    "focusQuestion": "O que esta cena pede de você diante de Deus?",
-    "reflectionPrompts": [
-      "Oferta de cereais",
-      "Fidelidade",
-      "Decisão"
-    ],
-    "facts": [
-      {
-        "text": "Quando alguém fizer uma oferta de manjares ao.",
-        "evidenceRef": "Levítico 2:1",
-        "evidenceSpan": "Quando alguém fizer uma oferta de manjares ao"
-      },
-      {
-        "text": "E.",
-        "evidenceRef": "Levítico 2:2",
-        "evidenceSpan": "E"
-      },
-      {
-        "text": "E o que restar da oferta de manjares.",
-        "evidenceRef": "Levítico 2:3",
-        "evidenceSpan": "E o que restar da oferta de manjares"
-      },
-      {
-        "text": "E.",
-        "evidenceRef": "Levítico 2:4",
-        "evidenceSpan": "E"
-      },
-      {
-        "text": "E.",
-        "evidenceRef": "Levítico 2:5",
-        "evidenceSpan": "E"
-      },
-      {
-        "text": "Em.",
-        "evidenceRef": "Levítico 2:6",
-        "evidenceSpan": "Em"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "Senhor",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "altar",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "sacerdote",
-        "gloss": "Nome ou título central neste trecho."
-      }
-    ],
-    "structure": [
-      {
-        "label": "Quando alguém fizer uma oferta",
-        "evidenceRef": "Levítico 2:1"
-      },
-      {
-        "label": "E a levará aos filhos",
-        "evidenceRef": "Levítico 2:2"
-      },
-      {
-        "label": "E o que restar da oferta",
-        "evidenceRef": "Levítico 2:3"
-      },
-      {
-        "label": "E quando você trouxer uma oferta",
-        "evidenceRef": "Levítico 2:4"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"Quando\".",
-        "marker": "Quando",
-        "evidenceRef": "Levítico 2:1"
-      },
-      {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"quando\".",
-        "marker": "quando",
-        "evidenceRef": "Levítico 2:4"
-      },
-      {
-        "kind": "resultado",
-        "text": "O texto liga as partes com \"Então\".",
-        "marker": "Então",
-        "evidenceRef": "Levítico 2:8"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "2 Coríntios 6:16",
-        "bridge": "Deus no meio do povo"
-      },
-      {
-        "ref": "Lucas 4:18",
-        "bridge": "Boa nova aos pobres"
-      },
-      {
-        "ref": "Hebreus 13:15",
-        "bridge": "Sacrifício de louvor"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O culto é só formalidade; o Senhor não se importa com o detalhe.",
-        "why": "O texto detalha oferta, sangue e altar com precisão."
-      },
-      {
-        "text": "Qualquer animal ou gesto serve, mesmo contra a regra do texto.",
-        "why": "Há exigências claras: sem defeito, lugar e rito definidos."
-      },
-      {
-        "text": "Santidade é só sentimento, sem distinção prática.",
-        "why": "O texto exige distinguir limpo e imundo, santo e profano."
-      }
-    ],
-    "centralInsight": "Até o grão da terra pode ser santo quando se oferece ao Senhor com sinceridade.",
-    "anchorQuestion": "O que Levítico 2:1 destaca neste trecho?"
+ "study": {
+  "passageRef": "Levítico 2:1–6",
+  "passages": [
+   {
+    "ref": "Levítico 2:1–6"
+   },
+   {
+    "ref": "Levítico 2:7–10"
+   }
+  ],
+  "context": "Depois do holocausto de animais (cap. 1), a lei apresenta a oferta de manjares, feita do grão da terra.",
+  "keyword": "Oferta de manjares",
+  "keywordGloss": "Oferta de farinha, azeite e incenso, levada ao Senhor como presente.",
+  "focusQuestion": "O que do seu trabalho de cada dia você pode entregar a Deus?",
+  "reflectionPrompts": [
+   "A flor de farinha",
+   "A porção memorial",
+   "O que fica para os sacerdotes"
+  ],
+  "facts": [
+   {
+    "text": "A oferta de manjares era de flor de farinha.",
+    "evidenceRef": "Levítico 2:1",
+    "evidenceSpan": "sua oferta será de flor de farinha"
+   },
+   {
+    "text": "O sacerdote queimava um punhado como porção memorial.",
+    "evidenceRef": "Levítico 2:2",
+    "evidenceSpan": "o sacerdote queimará como porção memorial sobre o altar"
+   },
+   {
+    "text": "O restante da oferta ficava para Arão e seus filhos.",
+    "evidenceRef": "Levítico 2:3",
+    "evidenceSpan": "será para Arão e seus filhos"
+   },
+   {
+    "text": "A oferta de assadeira não levava fermento.",
+    "evidenceRef": "Levítico 2:5",
+    "evidenceSpan": "será de flor de farinha sem fermento amassada com azeite"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "porção memorial",
+    "gloss": "Parte queimada no altar que representa a oferta inteira diante do Senhor."
+   },
+   {
+    "term": "asmos",
+    "gloss": "Pães feitos sem fermento."
+   }
+  ],
+  "structure": [
+   {
+    "label": "A oferta crua com azeite e incenso",
+    "evidenceRef": "Levítico 2:1–3"
+   },
+   {
+    "label": "A oferta cozida no forno",
+    "evidenceRef": "Levítico 2:4"
+   },
+   {
+    "label": "Assadeira e frigideira",
+    "evidenceRef": "Levítico 2:5–7"
+   },
+   {
+    "label": "A entrega ao sacerdote",
+    "evidenceRef": "Levítico 2:8–10"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "propósito",
+    "text": "O punhado é queimado para lembrar a oferta inteira diante do Senhor.",
+    "marker": "como",
+    "evidenceRef": "Levítico 2:2"
+   },
+   {
+    "kind": "sequência",
+    "text": "A pessoa traz a oferta, e o sacerdote a leva ao altar.",
+    "marker": "Então",
+    "evidenceRef": "Levítico 2:8"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "Filipenses 4:18",
+    "bridge": "Oferta de aroma agradável"
+   },
+   {
+    "ref": "João 6:35",
+    "bridge": "O pão que dá vida"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "A oferta de cereais era toda queimada no altar.",
+    "why": "Só a porção memorial era queimada; o resto ficava para os sacerdotes (2:2–3)."
+   },
+   {
+    "text": "Qualquer massa servia, com ou sem fermento.",
+    "why": "A lei pede bolos asmos e massa sem fermento (2:4–5)."
+   },
+   {
+    "text": "O ofertante colocava a oferta no altar sozinho.",
+    "why": "Ele a entregava ao sacerdote, que a levava ao altar (2:8)."
+   }
+  ],
+  "centralInsight": "Até o grão da terra pode ser santo quando se oferece ao Senhor com sinceridade.",
+  "anchorQuestion": "De que era feita a oferta de manjares, e o que acontecia com o que sobrava?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Levítico 2:1, a flor de farinha era oferecida pura, sem nada por cima.",
+   "verseRef": "Levítico 2:1",
+   "correctOptionId": "false",
+   "evidenceSpan": "nela, deve derramar azeite e colocar incenso por cima",
+   "feedbackCorrect": "A farinha recebia azeite e incenso.",
+   "feedbackWrong": {
+    "true": "O texto manda derramar azeite e pôr incenso sobre a farinha."
+   },
+   "hint": "Veja o que se coloca sobre a farinha.",
+   "learningObjective": "Julgar uma afirmação pelo texto (2:1).",
+   "evidence": [
+    "Levítico 2:1"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Levítico 2:2, toque a quantidade de flor de farinha que o sacerdote tomava para queimar.",
+   "verseRef": "Levítico 2:2",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Em Levítico 2:1, o texto inclui Quando alguém fizer uma oferta de manjares ao.",
-      "verseRef": "Levítico 2:1",
-      "correctOptionId": "true",
-      "evidenceSpan": "Quando alguém fizer uma oferta de manjares ao",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Levítico 2:1 afirma.",
-      "evidence": [
-        "Levítico 2:1"
-      ]
+     "id": "a",
+     "text": "incenso"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Levítico 2:1, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Levítico 2:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "alguém"
-        },
-        {
-          "id": "b",
-          "text": "fizer"
-        },
-        {
-          "id": "c",
-          "text": "oferta"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "alguém",
-      "feedbackCorrect": "O versículo destaca alguém.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Levítico 2:1"
-      ]
+     "id": "b",
+     "text": "altar"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Levítico 2:3, o que o texto apresenta com clareza.",
-      "verseRef": "Levítico 2:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "E"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total sem nenhuma fala"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer personagem"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de agir no relato"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Levítico 2:3"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Levítico 2:2 na ordem do texto.",
-      "verseRef": "Levítico 2:2",
-      "options": [
-        {
-          "id": "a",
-          "text": "E a levará"
-        },
-        {
-          "id": "b",
-          "text": "filhos de Arão"
-        },
-        {
-          "id": "c",
-          "text": "sacerdotes"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "E a levará aos",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Levítico 2:2"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Levítico 2:4, complete a palavra que o texto usa com peso.",
-      "verseRef": "Levítico 2:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "você"
-        },
-        {
-          "id": "b",
-          "text": "Quando"
-        },
-        {
-          "id": "c",
-          "text": "alguém"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "você",
-      "feedbackCorrect": "A palavra do versículo é você.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Levítico 2:4"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Levítico 2:1 comunica que se liga a este contexto.",
-      "verseRef": "Levítico 2:1",
-      "passageA": {
-        "ref": "Levítico 2:1"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Cena de Oferta de cereais: o Senhor instrui Israel sobre culto, pureza e vida santa."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Relato ligado ao contexto"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Quando",
-      "feedbackCorrect": "O versículo conversa com o contexto da cena.",
-      "feedbackWrong": {
-        "b": "O texto chama a enfrentar, não a fugir.",
-        "c": "O texto fala no meio da história, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Levítico 2:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Levítico 2:1, o texto trata as ideias como desconexas, sem ligação.",
-      "verseRef": "Levítico 2:1",
-      "correctOptionId": "false",
-      "evidenceSpan": "Quando",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Levítico 2:1 afirma.",
-      "evidence": [
-        "Levítico 2:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Levítico 2:1, toque a palavra que marca a relação no texto.",
-      "verseRef": "Levítico 2:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Quando"
-        },
-        {
-          "id": "b",
-          "text": "alguém"
-        },
-        {
-          "id": "c",
-          "text": "fizer"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Quando",
-      "feedbackCorrect": "O versículo destaca Quando.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Levítico 2:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Segundo Levítico 2:4, o que o texto apresenta com clareza.",
-      "verseRef": "Levítico 2:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto liga causa e efeito"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Levítico 2:4"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Como avança o movimento desta cena.",
-      "verseRef": "Levítico 2:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Quando alguém fizer uma oferta"
-        },
-        {
-          "id": "b",
-          "text": "E a levará aos filhos"
-        },
-        {
-          "id": "c",
-          "text": "E o que restar da oferta"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Quando",
-      "feedbackCorrect": "Os movimentos seguem a ordem do texto.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do texto.",
-      "evidence": [
-        "Levítico 2:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Levítico 2:3, complete a palavra que o texto usa com peso.",
-      "verseRef": "Levítico 2:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "restar"
-        },
-        {
-          "id": "b",
-          "text": "Quando"
-        },
-        {
-          "id": "c",
-          "text": "alguém"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "restar",
-      "feedbackCorrect": "A palavra do versículo é restar.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Levítico 2:3"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Levítico 2:1 a 2 Coríntios 6:16.",
-      "verseRef": "Levítico 2:1",
-      "passageA": {
-        "ref": "Levítico 2:1"
-      },
-      "passageB": {
-        "ref": "2 Coríntios 6:16"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Deus no meio do povo"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Quando",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Levítico 2:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "O texto permite concluir que Deus está ausente e indiferente.",
-      "verseRef": "Levítico 2:10",
-      "correctOptionId": "false",
-      "evidenceSpan": "Se",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Levítico 2:10 afirma.",
-      "evidence": [
-        "Levítico 2:10"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Levítico 2:6, toque o trecho que sustenta a leitura do texto.",
-      "verseRef": "Levítico 2:6",
-      "options": [
-        {
-          "id": "a",
-          "text": "pedaços"
-        },
-        {
-          "id": "b",
-          "text": "partirás"
-        },
-        {
-          "id": "c",
-          "text": "ela"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "pedaços",
-      "feedbackCorrect": "O versículo destaca pedaços.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Levítico 2:6"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Segundo Levítico 2:5, o que o texto apresenta com clareza.",
-      "verseRef": "Levítico 2:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "Santidade exige distinção prática"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Levítico 2:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência mostra a lógica do texto.",
-      "verseRef": "Levítico 2:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "A cena apresenta a situação"
-        },
-        {
-          "id": "b",
-          "text": "Alguém age ou decide no relato"
-        },
-        {
-          "id": "c",
-          "text": "O trecho chega ao desfecho"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Quando",
-      "feedbackCorrect": "A lógica vai da situação ao desfecho.",
-      "feedbackWrong": {
-        "default": "Comece pela situação do relato."
-      },
-      "hint": "Da situação ao desfecho.",
-      "learningObjective": "Ver o encadeamento do texto.",
-      "evidence": [
-        "Levítico 2:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Levítico 2:5, complete a palavra que o texto usa com peso.",
-      "verseRef": "Levítico 2:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "oferta"
-        },
-        {
-          "id": "b",
-          "text": "Quando"
-        },
-        {
-          "id": "c",
-          "text": "alguém"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "oferta",
-      "feedbackCorrect": "A palavra do versículo é oferta.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Levítico 2:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Levítico 2:1 a Lucas 4:18.",
-      "verseRef": "Levítico 2:1",
-      "passageA": {
-        "ref": "Levítico 2:1"
-      },
-      "passageB": {
-        "ref": "Lucas 4:18"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Boa nova aos pobres"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Quando",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Levítico 2:1"
-      ]
+     "id": "c",
+     "text": "punhado"
     }
-  ]
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "um deles tomará um punhado da flor de farinha",
+   "feedbackCorrect": "Um punhado basta como porção memorial.",
+   "feedbackWrong": {
+    "a": "O incenso ia inteiro, não em parte.",
+    "b": "O altar é onde se queima, não o que se toma."
+   },
+   "hint": "Veja quanto cabe na mão do sacerdote.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (2:2).",
+   "evidence": [
+    "Levítico 2:2"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Levítico 2:3, o que acontecia com o que restava da oferta de manjares?",
+   "verseRef": "Levítico 2:3",
+   "options": [
+    {
+     "id": "a",
+     "text": "Voltava para quem trouxe a oferta"
+    },
+    {
+     "id": "b",
+     "text": "Era queimado no dia seguinte"
+    },
+    {
+     "id": "c",
+     "text": "Era dado aos pobres do acampamento"
+    },
+    {
+     "id": "d",
+     "text": "Ficava para Arão e seus filhos"
+    }
+   ],
+   "correctOptionId": "d",
+   "evidenceSpan": "será para Arão e seus filhos",
+   "feedbackCorrect": "O resto sustentava os sacerdotes.",
+   "feedbackWrong": {
+    "a": "Quem trouxe não levava nada de volta.",
+    "b": "Só a porção memorial era queimada.",
+    "c": "O verso não fala dos pobres aqui."
+   },
+   "hint": "Veja a família que recebe a sobra.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (2:3).",
+   "evidence": [
+    "Levítico 2:3"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Levítico 2:4 na ordem do texto.",
+   "verseRef": "Levítico 2:4",
+   "options": [
+    {
+     "id": "a",
+     "text": "que seja de bolos asmos de flor de farinha fina amassados com azeite"
+    },
+    {
+     "id": "b",
+     "text": "e de obreias asmas untadas com azeite."
+    },
+    {
+     "id": "c",
+     "text": "E, quando você trouxer uma oferta de manjares cozida no forno"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "a",
+    "b"
+   ],
+   "evidenceSpan": "cozida no forno",
+   "feedbackCorrect": "Forno, bolos e obreias: a ordem do versículo.",
+   "feedbackWrong": {
+    "default": "Primeiro vem o tipo de oferta, depois o que ela leva."
+   },
+   "hint": "Veja qual dos dois pães é untado, e não amassado.",
+   "learningObjective": "Reconhecer a sequência do texto (2:4).",
+   "evidence": [
+    "Levítico 2:4"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Levítico 2:5, como devia ser a farinha da oferta de assadeira?",
+   "verseRef": "Levítico 2:5",
+   "options": [
+    {
+     "id": "a",
+     "text": "com mel"
+    },
+    {
+     "id": "b",
+     "text": "com sal"
+    },
+    {
+     "id": "c",
+     "text": "sem fermento"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "será de flor de farinha sem fermento amassada com azeite",
+   "feedbackCorrect": "Sem fermento, como os bolos do forno.",
+   "feedbackWrong": {
+    "a": "O mel não entra nesta oferta.",
+    "b": "O sal não é citado neste verso."
+   },
+   "hint": "Veja como a massa é preparada antes de ir à assadeira.",
+   "learningObjective": "Lembrar a palavra exata do versículo (2:5).",
+   "evidence": [
+    "Levítico 2:5"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Levítico 2:9 mostra?",
+   "verseRef": "Levítico 2:9",
+   "passageA": {
+    "ref": "Levítico 2:9"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "No capítulo 1, o holocausto era um animal inteiro queimado no altar."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "O grão substitui para sempre os animais"
+    },
+    {
+     "id": "b",
+     "text": "Também do grão sobe aroma agradável ao Senhor"
+    },
+    {
+     "id": "c",
+     "text": "Só os sacerdotes podem oferecer grão"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "é uma oferta queimada, de aroma agradável ao SENHOR",
+   "feedbackCorrect": "Como o holocausto, a oferta de grão agrada ao Senhor.",
+   "feedbackWrong": {
+    "a": "A lei mantém as duas ofertas, lado a lado.",
+    "c": "Qualquer pessoa traz a oferta; o sacerdote a leva ao altar."
+   },
+   "hint": "Compare o aroma do holocausto com o desta oferta.",
+   "learningObjective": "Ligar o versículo ao seu contexto (2:9).",
+   "evidence": [
+    "Levítico 2:9"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Levítico 2:2, a parte queimada servia como lembrança da oferta diante do Senhor.",
+   "verseRef": "Levítico 2:2",
+   "correctOptionId": "true",
+   "evidenceSpan": "o sacerdote queimará como porção memorial sobre o altar",
+   "feedbackCorrect": "A porção memorial representa a oferta inteira.",
+   "feedbackWrong": {
+    "false": "O texto chama a parte queimada de porção memorial."
+   },
+   "hint": "Veja o nome dado ao que sobe do altar.",
+   "learningObjective": "Julgar uma afirmação pelo texto (2:2).",
+   "evidence": [
+    "Levítico 2:2"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Levítico 2:3, toque a expressão que diz quão sagrada era a sobra da oferta.",
+   "verseRef": "Levítico 2:3",
+   "options": [
+    {
+     "id": "a",
+     "text": "ofertas queimadas"
+    },
+    {
+     "id": "b",
+     "text": "filhos"
+    },
+    {
+     "id": "c",
+     "text": "coisa santíssima"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "é coisa santíssima das ofertas queimadas ao Senhor",
+   "feedbackCorrect": "A sobra não era comida comum.",
+   "feedbackWrong": {
+    "a": "\"Ofertas queimadas\" é o grupo a que ela pertence.",
+    "b": "Os filhos de Arão são quem a recebe."
+   },
+   "hint": "Veja como o texto classifica o que os sacerdotes recebiam.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (2:3).",
+   "evidence": [
+    "Levítico 2:3"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Em Levítico 2:2–3, como se dividia a oferta de manjares?",
+   "verseRef": "Levítico 2:2–3",
+   "options": [
+    {
+     "id": "a",
+     "text": "Toda a oferta era queimada como aroma agradável"
+    },
+    {
+     "id": "b",
+     "text": "Um punhado ia ao altar e o resto aos sacerdotes"
+    },
+    {
+     "id": "c",
+     "text": "Metade ia ao altar e metade voltava ao ofertante"
+    },
+    {
+     "id": "d",
+     "text": "O ofertante comia a oferta com a sua família"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "o que restar da oferta de manjares será para Arão e seus filhos",
+   "feedbackCorrect": "Uma parte para Deus, o resto para quem serve.",
+   "feedbackWrong": {
+    "a": "Só a porção memorial era queimada.",
+    "c": "Nada voltava para quem trouxe.",
+    "d": "O texto dá a sobra a Arão e seus filhos."
+   },
+   "hint": "Compare o que o sacerdote queima com o que sobra.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (2:2–3).",
+   "evidence": [
+    "Levítico 2:2–3"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança a entrega em Levítico 2:8–9?",
+   "verseRef": "Levítico 2:8–9",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ele queima a porção memorial"
+    },
+    {
+     "id": "b",
+     "text": "A pessoa traz a oferta ao Senhor"
+    },
+    {
+     "id": "c",
+     "text": "O sacerdote a leva ao altar"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "c",
+    "a"
+   ],
+   "evidenceSpan": "a apresentará ao sacerdote, que a levará ao altar",
+   "feedbackCorrect": "Quem oferta traz; o sacerdote apresenta e queima.",
+   "feedbackWrong": {
+    "default": "O sacerdote só queima depois de receber a oferta e levá-la ao altar."
+   },
+   "hint": "Pense em quem toca o altar nesta lei.",
+   "learningObjective": "Reconhecer a sequência do texto (2:8–9).",
+   "evidence": [
+    "Levítico 2:8–9"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Levítico 2:6, o que se fazia com a oferta da assadeira antes de deitar azeite?",
+   "verseRef": "Levítico 2:6",
+   "options": [
+    {
+     "id": "a",
+     "text": "pedaços"
+    },
+    {
+     "id": "b",
+     "text": "cinzas"
+    },
+    {
+     "id": "c",
+     "text": "camadas"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "Em pedaços a partirás",
+   "feedbackCorrect": "A massa era partida e regada com azeite.",
+   "feedbackWrong": {
+    "b": "Cinzas não fazem parte desta oferta.",
+    "c": "O texto fala em partir, não em empilhar."
+   },
+   "hint": "Veja o que o ofertante faz com a massa antes do azeite.",
+   "learningObjective": "Lembrar a palavra exata do versículo (2:6).",
+   "evidence": [
+    "Levítico 2:6"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Levítico 2:1 a Salmo 141:2?",
+   "verseRef": "Levítico 2:1",
+   "passageA": {
+    "ref": "Levítico 2:1",
+    "text": "nela, deve derramar azeite e colocar incenso por cima"
+   },
+   "passageB": {
+    "ref": "Salmo 141:2"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Oração que sobe como incenso"
+    },
+    {
+     "id": "b",
+     "text": "Incenso que compra o perdão"
+    },
+    {
+     "id": "c",
+     "text": "Oferta que dispensa a oração"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "colocar incenso por cima",
+   "feedbackCorrect": "O salmista pede que a oração suba como o incenso.",
+   "feedbackWrong": {
+    "b": "O incenso é aroma, não pagamento.",
+    "c": "O salmo une oração e oferta."
+   },
+   "hint": "Veja com o que o salmista compara a sua oração.",
+   "learningObjective": "Ligar o versículo ao seu contexto (2:1).",
+   "evidence": [
+    "Levítico 2:1",
+    "Salmo 141:2"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Levítico 2:10, quem trazia a oferta podia levar para casa o que sobrasse.",
+   "verseRef": "Levítico 2:10",
+   "correctOptionId": "false",
+   "evidenceSpan": "ela será de Arão e de seus filhos",
+   "feedbackCorrect": "A sobra era dos sacerdotes, como coisa santíssima.",
+   "feedbackWrong": {
+    "true": "O verso dá a sobra a Arão e seus filhos."
+   },
+   "hint": "Veja a quem a lei entrega o que restar.",
+   "learningObjective": "Julgar uma afirmação pelo texto (2:10).",
+   "evidence": [
+    "Levítico 2:10"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Levítico 2:1, toque o que dava perfume à oferta.",
+   "verseRef": "Levítico 2:1",
+   "options": [
+    {
+     "id": "a",
+     "text": "azeite"
+    },
+    {
+     "id": "b",
+     "text": "incenso"
+    },
+    {
+     "id": "c",
+     "text": "farinha"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "colocar incenso por cima",
+   "feedbackCorrect": "O incenso subia com a porção memorial como aroma.",
+   "feedbackWrong": {
+    "a": "O azeite era derramado na massa.",
+    "c": "A farinha era a base da oferta."
+   },
+   "hint": "Veja o que ia por cima de tudo.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (2:1).",
+   "evidence": [
+    "Levítico 2:1"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura Levítico 2:2 sustenta sobre a porção memorial?",
+   "verseRef": "Levítico 2:2",
+   "options": [
+    {
+     "id": "a",
+     "text": "O Senhor precisa de comida para se sustentar"
+    },
+    {
+     "id": "b",
+     "text": "A oferta só vale se for queimada por inteiro"
+    },
+    {
+     "id": "c",
+     "text": "A parte queimada representa a oferta inteira a Deus"
+    },
+    {
+     "id": "d",
+     "text": "O sacerdote queima para mostrar a sua força"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "queimará como porção memorial sobre o altar",
+   "feedbackCorrect": "Um punhado lembra diante de Deus a oferta toda.",
+   "feedbackWrong": {
+    "a": "O texto fala de aroma agradável, não de fome.",
+    "b": "Só um punhado era queimado.",
+    "d": "O foco é o Senhor, não o sacerdote."
+   },
+   "hint": "Pense no que significa lembrar algo diante de Deus.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (2:2).",
+   "evidence": [
+    "Levítico 2:2"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica da oferta em Levítico 2:1–2?",
+   "verseRef": "Levítico 2:1–2",
+   "options": [
+    {
+     "id": "a",
+     "text": "A oferta é levada aos sacerdotes"
+    },
+    {
+     "id": "b",
+     "text": "A farinha é preparada com azeite e incenso"
+    },
+    {
+     "id": "c",
+     "text": "Uma porção sobe como aroma agradável"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "a",
+    "c"
+   ],
+   "evidenceSpan": "a levará aos filhos de Arão, os sacerdotes",
+   "feedbackCorrect": "Preparo, mediação e aceitação.",
+   "feedbackWrong": {
+    "default": "O aroma só sobe depois que o sacerdote recebe e queima."
+   },
+   "hint": "Pense no papel do sacerdote entre quem oferta e o altar.",
+   "learningObjective": "Reconhecer a sequência do texto (2:1–2).",
+   "evidence": [
+    "Levítico 2:1–2"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Levítico 2:7, em que utensílio se preparava esta oferta de manjares?",
+   "verseRef": "Levítico 2:7",
+   "options": [
+    {
+     "id": "a",
+     "text": "panela"
+    },
+    {
+     "id": "b",
+     "text": "grelha"
+    },
+    {
+     "id": "c",
+     "text": "frigideira"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "Se a sua oferta for uma oferta de manjares de frigideira",
+   "feedbackCorrect": "Forno, assadeira e frigideira: toda cozinha podia servir ao Senhor.",
+   "feedbackWrong": {
+    "a": "Panela não está entre as formas citadas.",
+    "b": "A lista do capítulo não cita grelha."
+   },
+   "hint": "Compare com o forno e a assadeira citados antes.",
+   "learningObjective": "Lembrar a palavra exata do versículo (2:7).",
+   "evidence": [
+    "Levítico 2:7"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Levítico 2:9 a Romanos 12:1?",
+   "verseRef": "Levítico 2:9",
+   "passageA": {
+    "ref": "Levítico 2:9",
+    "text": "é uma oferta queimada, de aroma agradável ao SENHOR"
+   },
+   "passageB": {
+    "ref": "Romanos 12:1"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Vida inteira oferecida a Deus"
+    },
+    {
+     "id": "b",
+     "text": "Sacrifício só de animais"
+    },
+    {
+     "id": "c",
+     "text": "Culto restrito ao templo"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "aroma agradável ao SENHOR",
+   "feedbackCorrect": "Paulo chama a vida entregue de sacrifício agradável a Deus.",
+   "feedbackWrong": {
+    "b": "Paulo fala de corpos vivos, não de animais.",
+    "c": "O culto racional acontece na vida toda."
+   },
+   "hint": "Veja o que Paulo pede que se apresente a Deus.",
+   "learningObjective": "Ligar o versículo ao seu contexto (2:9).",
+   "evidence": [
+    "Levítico 2:9",
+    "Romanos 12:1"
+   ]
+  }
+ ]
 }

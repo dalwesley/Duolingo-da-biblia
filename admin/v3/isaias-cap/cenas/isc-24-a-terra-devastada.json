@@ -238,7 +238,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Somente aos mercadores de Tiro"
+          "text": "Ao sacerdote"
         },
         {
           "id": "b",
@@ -246,21 +246,21 @@
         },
         {
           "id": "c",
-          "text": "Apenas aos animais"
+          "text": "Somente aos mercadores de Tiro"
         },
         {
           "id": "d",
-          "text": "Ao sacerdote"
+          "text": "Apenas aos animais"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Assim como sucede ao povo, assim também sucede ao sacerdote",
       "feedbackCorrect": "O juízo iguala povo e sacerdote.",
       "feedbackWrong": {
-        "a": "Tiro não aparece neste versículo.",
         "b": "O texto fala de classes internas, não só estrangeiros.",
-        "c": "O foco são relações humanas."
+        "c": "Tiro não aparece neste versículo.",
+        "d": "O foco são relações humanas."
       },
       "hint": "Leia o primeiro par do versículo.",
       "learningObjective": "Reconhecer a igualdade no juízo.",
@@ -332,20 +332,20 @@
         },
         {
           "id": "b",
-          "text": "colheita"
+          "text": "maldição"
         },
         {
           "id": "c",
-          "text": "maldição"
+          "text": "colheita"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a maldição consome a terra",
       "feedbackCorrect": "O resultado da culpa é a maldição que consome.",
       "feedbackWrong": {
         "a": "Aliança é o que quebram no v.5.",
-        "b": "Colheita não aparece neste versículo."
+        "c": "Colheita não aparece neste versículo."
       },
       "hint": "O sujeito que consome a terra.",
       "learningObjective": "Lembrar o resultado sobre a terra.",
@@ -451,7 +451,7 @@
       "options": [
         {
           "id": "a",
-          "text": "fogo"
+          "text": "Por isso"
         },
         {
           "id": "b",
@@ -459,16 +459,16 @@
         },
         {
           "id": "c",
-          "text": "Por isso"
+          "text": "fogo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Por isso, a maldição consome a terra",
       "feedbackCorrect": "\"Por isso\" introduz o resultado da culpa.",
       "feedbackWrong": {
-        "a": "Fogo é o meio do juízo, não o marcador.",
-        "b": "Culpados descreve os habitantes."
+        "b": "Culpados descreve os habitantes.",
+        "c": "Fogo é o meio do juízo, não o marcador."
       },
       "hint": "É a abertura do versículo.",
       "learningObjective": "Tocar o marcador de resultado.",
@@ -491,29 +491,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Só o sacerdote causa a maldição"
+          "text": "A transgressão contamina; por isso vem a maldição"
         },
         {
           "id": "b",
-          "text": "Quebrar a aliança livra da culpa"
+          "text": "Quebrar a aliança eterna livra o povo da culpa"
         },
         {
           "id": "c",
-          "text": "A transgressão contamina; por isso a maldição consome"
+          "text": "A maldição vem sem nenhuma causa moral na terra"
         },
         {
           "id": "d",
-          "text": "A maldição vem sem causa ética"
+          "text": "Só o sacerdote é a causa de toda a maldição"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Por isso, a maldição consome a terra",
       "feedbackCorrect": "Do \"pois\" do v.5 ao \"Por isso\" do v.6.",
       "feedbackWrong": {
-        "a": "Todos os habitantes são citados.",
         "b": "Quebrar a aliança gera culpa.",
-        "d": "A causa é a transgressão."
+        "c": "A causa é a transgressão.",
+        "d": "Todos os habitantes são citados."
       },
       "hint": "Una a causa do v.5 ao resultado do v.6.",
       "learningObjective": "Relacionar contaminação e maldição.",
@@ -583,23 +583,23 @@
       "options": [
         {
           "id": "a",
-          "text": "por"
+          "text": "após"
         },
         {
           "id": "b",
-          "text": "após"
+          "text": "por"
         },
         {
           "id": "c",
           "text": "sem"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "por causa de seus habitantes",
       "feedbackCorrect": "\"Por\" introduz a causa nos habitantes.",
       "feedbackWrong": {
-        "b": "Após não está nesta frase.",
+        "a": "Após não está nesta frase.",
         "c": "Sem negaria a causa explícita."
       },
       "hint": "A preposição antes de causa.",
@@ -630,24 +630,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Sacerdotes isentos"
-        },
-        {
-          "id": "b",
           "text": "Terra sem relação com a ética"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Terra pranteia pelo pecado"
+        },
+        {
+          "id": "c",
+          "text": "Sacerdotes isentos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "A terra está contaminada por causa de seus habitantes",
       "feedbackCorrect": "Nos dois profetas o pecado dos moradores afeta a terra.",
       "feedbackWrong": {
-        "a": "Povo e sacerdote caem juntos.",
-        "b": "A ligação ética é explícita."
+        "a": "A ligação ética é explícita.",
+        "c": "Povo e sacerdote caem juntos."
       },
       "hint": "Compare terra e pecado.",
       "learningObjective": "Ligar Isaías a Oséias no pranto da terra.",
@@ -706,24 +706,24 @@
       "options": [
         {
           "id": "a",
-          "text": "terra"
+          "text": "quebram a aliança"
         },
         {
           "id": "b",
-          "text": "habitantes"
+          "text": "terra"
         },
         {
           "id": "c",
-          "text": "quebram a aliança"
+          "text": "habitantes"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "quebram a aliança eterna",
       "feedbackCorrect": "Quebrar a aliança sustenta a leitura ética.",
       "feedbackWrong": {
-        "a": "Terra é o objeto contaminado.",
-        "b": "Habitantes são os agentes; o ato decisivo é quebrar a aliança."
+        "b": "Terra é o objeto contaminado.",
+        "c": "Habitantes são os agentes; o ato decisivo é quebrar a aliança."
       },
       "hint": "Veja o fim da lista depois de pois.",
       "learningObjective": "Tocar o trecho da causa ética.",
@@ -746,28 +746,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Pecado contamina a terra e traz maldição sobre todos"
+          "text": "A devastação é só natural, sem nenhuma aliança"
         },
         {
           "id": "b",
-          "text": "A devastação é só natural, sem aliança"
+          "text": "Só o povo comum sofre o juízo sobre a terra"
         },
         {
           "id": "c",
-          "text": "Só o povo comum sofre o juízo"
+          "text": "O pecado contamina a terra e traz maldição a todos"
         },
         {
           "id": "d",
-          "text": "Quebrar a aliança não gera culpa"
+          "text": "Quebrar a aliança eterna não gera culpa alguma"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Por isso, a maldição consome a terra",
       "feedbackCorrect": "Contaminação, culpa e maldição formam o arco.",
       "feedbackWrong": {
-        "b": "A causa é transgressão da aliança.",
-        "c": "As classes são igualadas.",
+        "a": "A causa é transgressão da aliança.",
+        "b": "As classes são igualadas.",
         "d": "Os habitantes se tornam culpados."
       },
       "hint": "Una v.5 e v.6.",
@@ -814,7 +814,7 @@
       "feedbackWrong": {
         "default": "Comece por Levítico; Romanos fecha."
       },
-      "hint": "Siga a ordem da revelação.",
+      "hint": "Da lei de Moisés ao profeta deste capítulo e à carta aos romanos.",
       "learningObjective": "Encadear o tema da terra e do pecado.",
       "evidence": [
         "Levítico 18:24–28",
@@ -842,20 +842,20 @@
         },
         {
           "id": "b",
-          "text": "eterna"
+          "text": "breve"
         },
         {
           "id": "c",
-          "text": "breve"
+          "text": "eterna"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "quebram a aliança eterna",
       "feedbackCorrect": "O termo teológico é aliança eterna.",
       "feedbackWrong": {
         "a": "Humana não qualifica a aliança aqui.",
-        "c": "O texto diz eterna, não breve."
+        "b": "O texto diz eterna, não breve."
       },
       "hint": "O adjetivo depois de aliança.",
       "learningObjective": "Lembrar o termo da aliança quebrada.",
@@ -885,11 +885,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Sacerdotes isentos"
+          "text": "Terra indiferente ao pecado"
         },
         {
           "id": "b",
-          "text": "Terra indiferente ao pecado"
+          "text": "Sacerdotes isentos"
         },
         {
           "id": "c",
@@ -901,8 +901,8 @@
       "evidenceSpan": "A terra está contaminada por causa de seus habitantes",
       "feedbackCorrect": "Nos dois textos o pecado dos moradores afeta a terra.",
       "feedbackWrong": {
-        "a": "Ninguém fica isento no juízo de Isaías.",
-        "b": "A terra responde ao pecado."
+        "a": "A terra responde ao pecado.",
+        "b": "Ninguém fica isento no juízo de Isaías."
       },
       "hint": "Compare terra e moradores.",
       "learningObjective": "Ligar a contaminação a Levítico.",

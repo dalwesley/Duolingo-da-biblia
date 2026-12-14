@@ -204,7 +204,7 @@
       "options": [
         {
           "id": "a",
-          "text": "homem de dores"
+          "text": "desprezado"
         },
         {
           "id": "b",
@@ -212,16 +212,16 @@
         },
         {
           "id": "c",
-          "text": "desprezado"
+          "text": "homem de dores"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "um homem de dores, familiarizado com o sofrimento",
       "feedbackCorrect": "Homem de dores: desprezado e familiarizado com o sofrimento.",
       "feedbackWrong": {
-        "b": "Renovo aparece em 53:2; aqui o título é homem de dores.",
-        "c": "O texto diz que não havia formosura que atraísse."
+        "a": "O texto diz que não havia formosura que atraísse.",
+        "b": "Renovo aparece em 53:2; aqui o título é homem de dores."
       },
       "hint": "Procure o título depois de \"rejeitado entre os homens\".",
       "learningObjective": "Identificar o título do Servo sofredor.",
@@ -244,7 +244,7 @@
       "options": [
         {
           "id": "a",
-          "text": "A riqueza dos ímpios"
+          "text": "A formosura das nações"
         },
         {
           "id": "b",
@@ -252,7 +252,7 @@
         },
         {
           "id": "c",
-          "text": "A formosura das nações"
+          "text": "A riqueza dos ímpios"
         },
         {
           "id": "d",
@@ -264,9 +264,9 @@
       "evidenceSpan": "o Senhor fez cair sobre ele a iniquidade de todos nós",
       "feedbackCorrect": "Enquanto cada um se desviava, a iniquidade de todos caiu sobre ele.",
       "feedbackWrong": {
-        "a": "O texto fala de iniquidade, não de riqueza.",
+        "a": "Ele não tinha formosura que atraísse.",
         "b": "Trono de Babilônia pertence a outro oráculo.",
-        "c": "Ele não tinha formosura que atraísse."
+        "c": "O texto fala de iniquidade, não de riqueza."
       },
       "hint": "Leia o fim do versículo 6.",
       "learningObjective": "Observar o que caiu sobre o Servo.",
@@ -312,7 +312,7 @@
       "feedbackWrong": {
         "default": "Comece pelo traspassado; a cura fecha."
       },
-      "hint": "O versículo começa com \"Ele, porém\".",
+      "hint": "Primeiro as transgressões, depois as iniquidades, por fim a cura.",
       "learningObjective": "Reconhecer a sequência de Isaías 53:5.",
       "evidence": [
         "Isaías 53:5"
@@ -334,23 +334,23 @@
       "options": [
         {
           "id": "a",
-          "text": "cordeiro"
+          "text": "águia"
         },
         {
           "id": "b",
-          "text": "águia"
+          "text": "cordeiro"
         },
         {
           "id": "c",
           "text": "leão"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "como cordeiro foi levado ao matadouro",
       "feedbackCorrect": "Como cordeiro: oprimido, silencioso, sem abrir a boca.",
       "feedbackWrong": {
-        "b": "A imagem é de cordeiro e ovelha muda.",
+        "a": "A imagem é de cordeiro e ovelha muda.",
         "c": "O texto não usa leão aqui; usa cordeiro."
       },
       "hint": "Leia a comparação no meio do versículo.",
@@ -386,20 +386,20 @@
         },
         {
           "id": "b",
-          "text": "Feridas sem qualquer fruto"
+          "text": "Feridas dele, cura nossa"
         },
         {
           "id": "c",
-          "text": "Feridas dele, cura nossa"
+          "text": "Feridas sem qualquer fruto"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "pelas suas feridas fomos curados",
       "feedbackCorrect": "O castigo sobre ele trouxe paz; as feridas curam.",
       "feedbackWrong": {
         "a": "O castigo que trouxe paz estava sobre ele.",
-        "b": "O texto liga as feridas à nossa cura."
+        "c": "O texto liga as feridas à nossa cura."
       },
       "hint": "Veja o fim do versículo 5.",
       "learningObjective": "Ligar 53:5 à cura vicária.",
@@ -476,7 +476,7 @@
         "a": "Feridas são o meio da cura, não a conjunção.",
         "c": "Paz é o fruto, não o marcador do contraste."
       },
-      "hint": "Procure a palavra depois de \"Ele,\".",
+      "hint": "Vira de \"nós o reputávamos ferido por Deus\" para a verdade do v.5.",
       "learningObjective": "Reconhecer o marcador de contraste em 53:5.",
       "evidence": [
         "Isaías 53:5"
@@ -497,29 +497,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Afirma que o Senhor não envolveu o Servo"
-        },
-        {
-          "id": "b",
-          "text": "Nega que tenhamos qualquer desvio"
-        },
-        {
-          "id": "c",
           "text": "Explica que nossa iniquidade desviada caiu sobre ele"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Diz que cada um carrega só a própria culpa"
+        },
+        {
+          "id": "c",
+          "text": "Afirma que o Senhor não envolveu o Servo"
+        },
+        {
+          "id": "d",
+          "text": "Nega que tenhamos qualquer desvio"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "o Senhor fez cair sobre ele a iniquidade de todos nós",
       "feedbackCorrect": "Todos desgarrados; a iniquidade de todos caiu sobre o Servo.",
       "feedbackWrong": {
-        "a": "É o Senhor quem faz cair a iniquidade sobre ele.",
-        "b": "O texto diz que todos andávamos desgarrados.",
-        "d": "A iniquidade de todos foi posta sobre ele."
+        "b": "A iniquidade de todos foi posta sobre ele.",
+        "c": "É o Senhor quem faz cair a iniquidade sobre ele.",
+        "d": "O texto diz que todos andávamos desgarrados."
       },
       "hint": "Veja o que o Senhor faz no fim de 53:6.",
       "learningObjective": "Relacionar o desvio do povo ao sofrimento do Servo.",
@@ -587,24 +587,24 @@
       "options": [
         {
           "id": "a",
-          "text": "dolo"
+          "text": "paz"
         },
         {
           "id": "b",
-          "text": "formosura"
+          "text": "dolo"
         },
         {
           "id": "c",
-          "text": "paz"
+          "text": "formosura"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "o castigo que nos trouxe paz estava sobre ele",
       "feedbackCorrect": "Paz e cura: frutos do castigo que estava sobre ele.",
       "feedbackWrong": {
-        "a": "Dolo é o que não houve em sua boca (53:9).",
-        "b": "Ele não tinha formosura que atraísse."
+        "b": "Dolo é o que não houve em sua boca (53:9).",
+        "c": "Ele não tinha formosura que atraísse."
       },
       "hint": "Leia o que o castigo trouxe.",
       "learningObjective": "Compreender o fruto do castigo vicário.",
@@ -635,24 +635,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Curados por suas feridas"
-        },
-        {
-          "id": "b",
           "text": "Curados sem o Servo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Feridas sem qualquer cura"
+        },
+        {
+          "id": "c",
+          "text": "Curados por suas feridas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "pelas suas feridas fomos curados",
       "feedbackCorrect": "Pedro ecoa Isaías: por suas chagas fomos sarados.",
       "feedbackWrong": {
-        "b": "Nos dois textos, a cura vem das feridas dele.",
-        "c": "Ambos afirmam a cura resultante."
+        "a": "Nos dois textos, a cura vem das feridas dele.",
+        "b": "Ambos afirmam a cura resultante."
       },
       "hint": "Compare a última frase dos dois trechos.",
       "learningObjective": "Relacionar Isaías 53 à citação em Pedro.",
@@ -711,24 +711,24 @@
       "options": [
         {
           "id": "a",
-          "text": "boca"
+          "text": "tosquiadores"
         },
         {
           "id": "b",
-          "text": "matadouro"
+          "text": "boca"
         },
         {
           "id": "c",
-          "text": "tosquiadores"
+          "text": "matadouro"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "não abriu a boca",
       "feedbackCorrect": "Oprimido e humilhado, permanece sem abrir a boca.",
       "feedbackWrong": {
-        "b": "Isso é o destino do cordeiro, não a ausência de protesto.",
-        "c": "Isso completa a imagem da ovelha muda, não a frase do silêncio."
+        "a": "Isso completa a imagem da ovelha muda, não a frase do silêncio.",
+        "c": "Isso é o destino do cordeiro, não a ausência de protesto."
       },
       "hint": "Procure o que ele não fez ao ser oprimido.",
       "learningObjective": "Sustentar com o texto o silêncio do Servo.",
@@ -751,11 +751,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Nossa iniquidade permaneceu só em nós"
+          "text": "Foi rejeitado porque não carregou nada nosso"
         },
         {
           "id": "b",
-          "text": "Foi rejeitado porque não carregou nada nosso"
+          "text": "Sofreu só por culpa própria"
         },
         {
           "id": "c",
@@ -763,7 +763,7 @@
         },
         {
           "id": "d",
-          "text": "Sofreu só por culpa própria"
+          "text": "Nossa iniquidade permaneceu só em nós"
         }
       ],
       "correctOptionId": "c",
@@ -771,9 +771,9 @@
       "evidenceSpan": "ele tomou sobre si nossas enfermidades e carregou nossas dores",
       "feedbackCorrect": "Desprezado, traspassado por nós e carregando a iniquidade de todos.",
       "feedbackWrong": {
-        "a": "A iniquidade de todos caiu sobre ele.",
-        "b": "Ele tomou nossas enfermidades e dores.",
-        "d": "O texto liga o sofrimento às nossas transgressões."
+        "a": "Ele tomou nossas enfermidades e dores.",
+        "b": "O texto liga o sofrimento às nossas transgressões.",
+        "d": "A iniquidade de todos caiu sobre ele."
       },
       "hint": "Una 53:4–5 ao fim de 53:6.",
       "learningObjective": "Escolher a interpretação do sofrimento vicário.",
@@ -895,11 +895,11 @@
         },
         {
           "id": "b",
-          "text": "Recusou carregar dores"
+          "text": "Sofreu só por si"
         },
         {
           "id": "c",
-          "text": "Sofreu só por si"
+          "text": "Recusou carregar dores"
         }
       ],
       "correctOptionId": "a",
@@ -907,8 +907,8 @@
       "evidenceSpan": "ele tomou sobre si nossas enfermidades e carregou nossas dores",
       "feedbackCorrect": "Mateus lê Isaías em Jesus: ele tomou nossas enfermidades.",
       "feedbackWrong": {
-        "b": "Os dois textos afirmam que ele carrega dores e enfermidades.",
-        "c": "Isaías e Mateus ligam o sofrimento ao que é nosso."
+        "b": "Isaías e Mateus ligam o sofrimento ao que é nosso.",
+        "c": "Os dois textos afirmam que ele carrega dores e enfermidades."
       },
       "hint": "Compare o que ele toma sobre si nos dois trechos.",
       "learningObjective": "Ligar Isaías 53 à leitura de Mateus.",

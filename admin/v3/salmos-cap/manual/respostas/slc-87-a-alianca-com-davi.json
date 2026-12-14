@@ -1,706 +1,698 @@
 {
-  "study": {
-    "passageRef": "Salmos 89:1–6",
-    "passages": [
-      {
-        "ref": "Salmos 89:1–6"
-      },
-      {
-        "ref": "Salmos 89:7–8"
-      }
-    ],
-    "context": "Cantarei as misericórdias do Senhor; fiz aliança com meu escolhido. Até quando, Senhor?",
-    "keyword": "Senhor",
-    "keywordGloss": "Palavra central neste trecho do salmo.",
-    "focusQuestion": "Como este salmo orienta a sua oração hoje?",
-    "reflectionPrompts": [
-      "A aliança com Davi",
-      "Confiança",
-      "Oração"
-    ],
-    "facts": [
-      {
-        "text": "Cantarei para sempre as tuas benignidades ó Senhor.",
-        "evidenceRef": "Salmos 89:1",
-        "evidenceSpan": "Cantarei para sempre as tuas benignidades ó Senhor"
-      },
-      {
-        "text": "Pois eu disse: a tua benignidade estará firmada para sempre; tu afirmarás a tua fidelidade nos céus.",
-        "evidenceRef": "Salmos 89:2",
-        "evidenceSpan": "Pois eu disse"
-      },
-      {
-        "text": "Fiz aliança com o meu escolhido.",
-        "evidenceRef": "Salmos 89:3",
-        "evidenceSpan": "Fiz aliança com o meu escolhido"
-      },
-      {
-        "text": "Estabelecerei a tua descendência para sempre e firmarei.",
-        "evidenceRef": "Salmos 89:4",
-        "evidenceSpan": "Estabelecerei a tua descendência para sempre e firmarei"
-      },
-      {
-        "text": "Os céus anunciarão as tuas maravilhas.",
-        "evidenceRef": "Salmos 89:5",
-        "evidenceSpan": "Os céus anunciarão as tuas maravilhas"
-      },
-      {
-        "text": "Pois quem nos céus pode se igualar ao.",
-        "evidenceRef": "Salmos 89:6",
-        "evidenceSpan": "Pois quem nos céus pode se igualar ao"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "Senhor",
-        "gloss": "Palavra central neste trecho do salmo."
-      },
-      {
-        "term": "Deus",
-        "gloss": "Palavra central neste trecho do salmo."
-      },
-      {
-        "term": "Cantarei",
-        "gloss": "Termo que carrega o sentido deste salmo."
-      }
-    ],
-    "structure": [
-      {
-        "label": "Cantarei para sempre as tuas benignidades",
-        "evidenceRef": "Salmos 89:1"
-      },
-      {
-        "label": "Pois eu disse a tua benignidade",
-        "evidenceRef": "Salmos 89:2"
-      },
-      {
-        "label": "Fiz aliança com o meu escolhido",
-        "evidenceRef": "Salmos 89:3"
-      },
-      {
-        "label": "Estabelecerei a tua descendência para sempre",
-        "evidenceRef": "Salmos 89:4"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "causa",
-        "text": "O texto liga as partes com \"Pois\".",
-        "marker": "Pois",
-        "evidenceRef": "Salmos 89:2"
-      },
-      {
-        "kind": "causa",
-        "text": "O texto liga as partes com \"Pois\".",
-        "marker": "Pois",
-        "evidenceRef": "Salmos 89:6"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "2 Coríntios 1:3",
-        "bridge": "Deus de toda consolação"
-      },
-      {
-        "ref": "Salmos 46:1",
-        "bridge": "Refúgio e fortaleza"
-      },
-      {
-        "ref": "Salmos 103:1",
-        "bridge": "Bendize a alma"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O salmo só fala de emoção humana, sem relação com Deus.",
-        "why": "O texto dirige-se a Deus e fala da sua ação."
-      },
-      {
-        "text": "Tudo no trecho é ameaça sem esperança.",
-        "why": "Promessa a Davi e crise presente: a fé segura a aliança mesmo na disciplina."
-      },
-      {
-        "text": "O texto permite qualquer leitura, sem apoiar-se nas palavras.",
-        "why": "As afirmações do salmo são concretas e verificáveis no versículo."
-      }
-    ],
-    "centralInsight": "Promessa a Davi e crise presente: a fé segura a aliança mesmo na disciplina.",
-    "anchorQuestion": "O que Salmos 89:1 destaca neste salmo?"
+ "study": {
+  "passageRef": "Salmos 89:1–6",
+  "passages": [
+   {
+    "ref": "Salmos 89:1–6"
+   },
+   {
+    "ref": "Salmos 89:7–8"
+   }
+  ],
+  "context": "Etã canta a fidelidade de Deus e lembra a aliança jurada a Davi; nos céus ninguém se compara ao Senhor.",
+  "keyword": "benignidades",
+  "keywordGloss": "Atos de bondade e amor fiel.",
+  "focusQuestion": "Que promessa de Deus você quer cantar para sempre?",
+  "reflectionPrompts": [
+   "Cantarei para sempre",
+   "Jurei a Davi",
+   "Quem é como tu?"
+  ],
+  "facts": [
+   {
+    "text": "Cantará as benignidades para sempre.",
+    "evidenceRef": "Salmos 89:1",
+    "evidenceSpan": "Cantarei para sempre as tuas benignidades"
+   },
+   {
+    "text": "Deus fez aliança com o seu escolhido.",
+    "evidenceRef": "Salmos 89:3",
+    "evidenceSpan": "Fiz aliança com o meu escolhido"
+   },
+   {
+    "text": "Deus firmará o trono de Davi.",
+    "evidenceRef": "Salmos 89:4",
+    "evidenceSpan": "firmarei o teu trono de geração em geração"
+   },
+   {
+    "text": "Ninguém nos céus se iguala ao Senhor.",
+    "evidenceRef": "Salmos 89:6",
+    "evidenceSpan": "quem nos céus pode se igualar ao Senhor?"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "descendência",
+    "gloss": "Filhos e netos que vêm depois."
+   },
+   {
+    "term": "assembleia",
+    "gloss": "Reunião."
+   },
+   {
+    "term": "temível",
+    "gloss": "Digno de reverência."
+   }
+  ],
+  "structure": [
+   {
+    "label": "Cântico da fidelidade",
+    "evidenceRef": "Salmos 89:1–2"
+   },
+   {
+    "label": "Aliança com Davi",
+    "evidenceRef": "Salmos 89:3–4"
+   },
+   {
+    "label": "Ninguém é como Deus",
+    "evidenceRef": "Salmos 89:5–8"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "causa",
+    "text": "Canta pois a benignidade está firmada.",
+    "marker": "Pois",
+    "evidenceRef": "Salmos 89:2"
+   },
+   {
+    "kind": "resultado",
+    "text": "A descendência de Davi será estabelecida.",
+    "marker": null,
+    "evidenceRef": "Salmos 89:4"
+   },
+   {
+    "kind": "causa",
+    "text": "Os céus louvam pois ninguém se iguala ao Senhor.",
+    "marker": "Pois",
+    "evidenceRef": "Salmos 89:6"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "2 Samuel 7:16",
+    "bridge": "Teu trono será firme"
+   },
+   {
+    "ref": "Lucas 1:32",
+    "bridge": "O trono de Davi a Jesus"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "A fidelidade de Deus dura pouco.",
+    "why": "\"de geração em geração\" (89:1)."
+   },
+   {
+    "text": "Davi escolheu Deus primeiro.",
+    "why": "\"Fiz aliança com o meu escolhido\" (89:3)."
+   },
+   {
+    "text": "Há seres celestiais iguais a Deus.",
+    "why": "\"Quem entre os seres celestiais pode ser semelhante ao Senhor?\" (89:6)."
+   }
+  ],
+  "centralInsight": "Promessa a Davi e crise presente: a fé segura a aliança mesmo na disciplina.",
+  "anchorQuestion": "Por que a fidelidade de Deus te dá segurança?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Salmos 89:3, Davi fez um juramento a Deus.",
+   "verseRef": "Salmos 89:3",
+   "correctOptionId": "false",
+   "evidenceSpan": "jurei ao meu servo Davi",
+   "feedbackCorrect": "Deus jurou a Davi.",
+   "feedbackWrong": {
+    "true": "Foi Deus quem jurou."
+   },
+   "hint": "Repare em quem jurou a quem.",
+   "learningObjective": "Julgar uma afirmação pelo texto (89:3).",
+   "evidence": [
+    "Salmos 89:3"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Salmos 89:1, toque o que o salmista proclamará de boca.",
+   "verseRef": "Salmos 89:1",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Segundo Salmos 89:1, cantarei para sempre as tuas benignidades ó Senhor.",
-      "verseRef": "Salmos 89:1",
-      "correctOptionId": "true",
-      "evidenceSpan": "Cantarei para sempre as tuas benignidades ó Senhor",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
-      "feedbackWrong": {
-        "false": "Releia o versículo: o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 89:1 afirma.",
-      "evidence": [
-        "Salmos 89:1"
-      ]
+     "id": "a",
+     "text": "benignidades"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Salmos 89:1, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Salmos 89:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Cantarei"
-        },
-        {
-          "id": "b",
-          "text": "sempre"
-        },
-        {
-          "id": "c",
-          "text": "tuas"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Cantarei",
-      "feedbackCorrect": "O versículo destaca «Cantarei».",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Salmos 89:1"
-      ]
+     "id": "b",
+     "text": "geração"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Salmos 89:3, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 89:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "Fiz aliança com o meu escolhido"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer orante no texto"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de louvar o Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Fiz aliança com o meu escolhido",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Salmos 89:3"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Salmos 89:1 na ordem do texto.",
-      "verseRef": "Salmos 89:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Cantarei"
-        },
-        {
-          "id": "b",
-          "text": "sempre"
-        },
-        {
-          "id": "c",
-          "text": "tuas benignidades"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Cantarei",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Salmos 89:1"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Salmos 89:4, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 89:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "Estabelecerei"
-        },
-        {
-          "id": "b",
-          "text": "Cantarei"
-        },
-        {
-          "id": "c",
-          "text": "para"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Estabelecerei",
-      "feedbackCorrect": "A palavra do versículo é «Estabelecerei».",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Salmos 89:4"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Salmos 89:1 comunica que se liga a este contexto.",
-      "verseRef": "Salmos 89:1",
-      "passageA": {
-        "ref": "Salmos 89:1"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Cantarei as misericórdias do Senhor; fiz aliança com meu escolhido. Até quando, Senhor?"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Oração ligada ao salmo"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda oração"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Cantarei",
-      "feedbackCorrect": "O versículo conversa com o contexto do salmo.",
-      "feedbackWrong": {
-        "b": "O salmo chama à oração, não à fuga.",
-        "c": "O texto fala a Deus, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Salmos 89:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Salmos 89:2, o salmo trata as ideias como desconexas, sem qualquer ligação.",
-      "verseRef": "Salmos 89:2",
-      "correctOptionId": "false",
-      "evidenceSpan": "Pois",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
-      "feedbackWrong": {
-        "true": "Releia o versículo: o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 89:2 afirma.",
-      "evidence": [
-        "Salmos 89:2"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Salmos 89:2, toque a palavra que marca a relação no texto.",
-      "verseRef": "Salmos 89:2",
-      "options": [
-        {
-          "id": "a",
-          "text": "Pois"
-        },
-        {
-          "id": "b",
-          "text": "disse"
-        },
-        {
-          "id": "c",
-          "text": "tua"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Pois",
-      "feedbackCorrect": "O versículo destaca «Pois».",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Salmos 89:2"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Segundo Salmos 89:4, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 89:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto liga a ação de Deus ao orante"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer orante no texto"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de louvar o Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Estabelecerei a tua descendência para sempre e firmarei",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Salmos 89:4"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "O texto mostra avança o movimento deste salmo.",
-      "verseRef": "Salmos 89:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Cantarei para sempre as tuas benignidades"
-        },
-        {
-          "id": "b",
-          "text": "Pois eu disse a tua benignidade"
-        },
-        {
-          "id": "c",
-          "text": "Fiz aliança com o meu escolhido"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Cantarei",
-      "feedbackCorrect": "Os movimentos seguem a ordem do salmo.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do salmo.",
-      "evidence": [
-        "Salmos 89:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Salmos 89:3, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 89:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "aliança"
-        },
-        {
-          "id": "b",
-          "text": "Cantarei"
-        },
-        {
-          "id": "c",
-          "text": "para"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "aliança",
-      "feedbackCorrect": "A palavra do versículo é «aliança».",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Salmos 89:3"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Salmos 89:1 a 2 Coríntios 1:3.",
-      "verseRef": "Salmos 89:1",
-      "passageA": {
-        "ref": "Salmos 89:1"
-      },
-      "passageB": {
-        "ref": "2 Coríntios 1:3"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Deus de toda consolação"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de oração"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Cantarei",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o salmo a outro texto.",
-      "evidence": [
-        "Salmos 89:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "O salmo permite concluir que Deus está ausente e indiferente ao orante.",
-      "verseRef": "Salmos 89:8",
-      "correctOptionId": "false",
-      "evidenceSpan": "Ó",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
-      "feedbackWrong": {
-        "true": "Releia o versículo: o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 89:8 afirma.",
-      "evidence": [
-        "Salmos 89:8"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Salmos 89:8, toque o trecho que sustenta a leitura do salmo.",
-      "verseRef": "Salmos 89:8",
-      "options": [
-        {
-          "id": "a",
-          "text": "Senhor"
-        },
-        {
-          "id": "b",
-          "text": "Deus"
-        },
-        {
-          "id": "c",
-          "text": "Exércitos"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Senhor",
-      "feedbackCorrect": "O versículo destaca «Senhor».",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Salmos 89:8"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Segundo Salmos 89:5, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 89:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto liga a ação de Deus ao orante"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer orante no texto"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de louvar o Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Os céus anunciarão as tuas maravilhas",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Salmos 89:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência mostra a lógica do salmo.",
-      "verseRef": "Salmos 89:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "O orante apresenta sua situação a Deus"
-        },
-        {
-          "id": "b",
-          "text": "O texto afirma a ação ou o caráter de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Surge confiança, louvor ou pedido final"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Cantarei",
-      "feedbackCorrect": "A lógica vai da situação à resposta de fé.",
-      "feedbackWrong": {
-        "default": "Comece pela situação do orante."
-      },
-      "hint": "Do clamor à confiança.",
-      "learningObjective": "Ver o encadeamento do salmo.",
-      "evidence": [
-        "Salmos 89:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Salmos 89:5, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 89:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "céus"
-        },
-        {
-          "id": "b",
-          "text": "Cantarei"
-        },
-        {
-          "id": "c",
-          "text": "para"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "céus",
-      "feedbackCorrect": "A palavra do versículo é «céus».",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Salmos 89:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Salmos 89:1 a Salmos 46:1.",
-      "verseRef": "Salmos 89:1",
-      "passageA": {
-        "ref": "Salmos 89:1"
-      },
-      "passageB": {
-        "ref": "Salmos 46:1"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Refúgio e fortaleza"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de oração"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Cantarei",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o salmo a outro texto.",
-      "evidence": [
-        "Salmos 89:1"
-      ]
+     "id": "c",
+     "text": "fidelidade"
     }
-  ]
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "de boca proclamarei a tua fidelidade",
+   "feedbackCorrect": "Ele anuncia a fidelidade.",
+   "feedbackWrong": {
+    "a": "\"Benignidades\" ele cantará.",
+    "b": "\"Geração\" marca o tempo."
+   },
+   "hint": "Compare com o que ele cantará para sempre.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (89:1).",
+   "evidence": [
+    "Salmos 89:1"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Salmos 89:4, o que Deus firmará?",
+   "verseRef": "Salmos 89:4",
+   "options": [
+    {
+     "id": "a",
+     "text": "O templo de Salomão"
+    },
+    {
+     "id": "b",
+     "text": "O exército de Israel"
+    },
+    {
+     "id": "c",
+     "text": "A casa de Faraó"
+    },
+    {
+     "id": "d",
+     "text": "O trono da casa de Davi"
+    }
+   ],
+   "correctOptionId": "d",
+   "evidenceSpan": "firmarei o teu trono",
+   "feedbackCorrect": "A promessa é ao rei.",
+   "feedbackWrong": {
+    "a": "Não é o templo.",
+    "b": "Não é exército.",
+    "c": "Não é Faraó."
+   },
+   "hint": "Pense na promessa ao rei.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (89:4).",
+   "evidence": [
+    "Salmos 89:4"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Salmos 89:3 na ordem do texto.",
+   "verseRef": "Salmos 89:3",
+   "options": [
+    {
+     "id": "a",
+     "text": "jurei ao meu servo Davi"
+    },
+    {
+     "id": "b",
+     "text": "Fiz aliança"
+    },
+    {
+     "id": "c",
+     "text": "com o meu escolhido"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "c",
+    "a"
+   ],
+   "evidenceSpan": "jurei ao meu servo Davi",
+   "feedbackCorrect": "Aliança e juramento.",
+   "feedbackWrong": {
+    "default": "Davi vem por último."
+   },
+   "hint": "Repare na aliança e no juramento.",
+   "learningObjective": "Reconhecer a sequência do texto (89:3).",
+   "evidence": [
+    "Salmos 89:3"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Salmos 89:5: \"Os céus anunciarão as tuas ___, ó Senhor, e a tua fidelidade na assembleia dos santos.\"",
+   "verseRef": "Salmos 89:5",
+   "options": [
+    {
+     "id": "a",
+     "text": "maravilhas"
+    },
+    {
+     "id": "b",
+     "text": "falhas"
+    },
+    {
+     "id": "c",
+     "text": "dívidas"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "anunciarão as tuas maravilhas",
+   "feedbackCorrect": "O céu louva.",
+   "feedbackWrong": {
+    "b": "Falhas inverte o sentido.",
+    "c": "Dívidas muda o sentido."
+   },
+   "hint": "Lembre o louvor que vem do alto.",
+   "learningObjective": "Lembrar a palavra exata do versículo (89:5).",
+   "evidence": [
+    "Salmos 89:5"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Salmos 89:6 mostra?",
+   "verseRef": "Salmos 89:6",
+   "passageA": {
+    "ref": "Salmos 89:6"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "Povos antigos achavam que havia muitos deuses nos céus."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Muitos deuses são iguais a ele"
+    },
+    {
+     "id": "b",
+     "text": "Ninguém nos céus se iguala ao Senhor"
+    },
+    {
+     "id": "c",
+     "text": "O Senhor é um deus pequeno"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "quem nos céus pode se igualar ao Senhor?",
+   "feedbackCorrect": "Deus é único.",
+   "feedbackWrong": {
+    "a": "Ninguém é igual.",
+    "c": "Ele é grande."
+   },
+   "hint": "Veja a pergunta sobre os seres celestiais.",
+   "learningObjective": "Ligar o versículo ao seu contexto (89:6).",
+   "evidence": [
+    "Salmos 89:6"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Salmos 89:7, Deus é pouco respeitado na assembleia dos santos.",
+   "verseRef": "Salmos 89:7",
+   "correctOptionId": "false",
+   "evidenceSpan": "Deus é sobremodo temível na assembleia dos santos",
+   "feedbackCorrect": "Ele é muito temido.",
+   "feedbackWrong": {
+    "true": "É sobremodo temível."
+   },
+   "hint": "Repare em como Deus é visto ali.",
+   "learningObjective": "Julgar uma afirmação pelo texto (89:7).",
+   "evidence": [
+    "Salmos 89:7"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Salmos 89:3, toque como Deus chama Davi, além de escolhido.",
+   "verseRef": "Salmos 89:3",
+   "options": [
+    {
+     "id": "a",
+     "text": "aliança"
+    },
+    {
+     "id": "b",
+     "text": "servo"
+    },
+    {
+     "id": "c",
+     "text": "jurei"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "jurei ao meu servo Davi",
+   "feedbackCorrect": "Davi serve a Deus.",
+   "feedbackWrong": {
+    "a": "\"Aliança\" é o pacto.",
+    "c": "\"Jurei\" é o ato."
+   },
+   "hint": "Veja o título dado a Davi no juramento.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (89:3).",
+   "evidence": [
+    "Salmos 89:3"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Em Salmos 89:2, onde Deus afirmará a fidelidade?",
+   "verseRef": "Salmos 89:2",
+   "options": [
+    {
+     "id": "a",
+     "text": "No fundo do mar"
+    },
+    {
+     "id": "b",
+     "text": "Nas tendas de Quedar"
+    },
+    {
+     "id": "c",
+     "text": "Lá no alto, nos céus"
+    },
+    {
+     "id": "d",
+     "text": "Na terra do Egito"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "tu afirmarás a tua fidelidade nos céus",
+   "feedbackCorrect": "A fidelidade é firme.",
+   "feedbackWrong": {
+    "a": "Não é o mar.",
+    "b": "Não é Quedar.",
+    "d": "Não é o Egito."
+   },
+   "hint": "Pense na benignidade firmada para sempre.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (89:2).",
+   "evidence": [
+    "Salmos 89:2"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Salmos 89:1–2?",
+   "verseRef": "Salmos 89:1–2",
+   "options": [
+    {
+     "id": "a",
+     "text": "Canta as benignidades para sempre"
+    },
+    {
+     "id": "b",
+     "text": "Diz que a benignidade está firmada"
+    },
+    {
+     "id": "c",
+     "text": "Proclama a fidelidade às gerações"
+    }
+   ],
+   "correctOrder": [
+    "a",
+    "c",
+    "b"
+   ],
+   "evidenceSpan": "a tua benignidade estará firmada",
+   "feedbackCorrect": "Canto e certeza.",
+   "feedbackWrong": {
+    "default": "A certeza vem por último."
+   },
+   "hint": "Pense no canto que vira certeza.",
+   "learningObjective": "Reconhecer a sequência do texto (89:1–2).",
+   "evidence": [
+    "Salmos 89:1–2"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Salmos 89:4: \"Estabelecerei a tua ___ para sempre e firmarei o teu trono de geração em geração.\"",
+   "verseRef": "Salmos 89:4",
+   "options": [
+    {
+     "id": "a",
+     "text": "desgraça"
+    },
+    {
+     "id": "b",
+     "text": "descendência"
+    },
+    {
+     "id": "c",
+     "text": "ruína"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "Estabelecerei a tua descendência",
+   "feedbackCorrect": "A promessa passa adiante.",
+   "feedbackWrong": {
+    "a": "Desgraça inverte o sentido.",
+    "c": "Ruína inverte o sentido."
+   },
+   "hint": "Lembre o trono firmado para sempre.",
+   "learningObjective": "Lembrar a palavra exata do versículo (89:4).",
+   "evidence": [
+    "Salmos 89:4"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Salmos 89:4 a Lucas 1:32?",
+   "verseRef": "Salmos 89:4",
+   "passageA": {
+    "ref": "Salmos 89:4",
+    "text": "firmarei o teu trono"
+   },
+   "passageB": {
+    "ref": "Lucas 1:32"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Jesus recusa o trono"
+    },
+    {
+     "id": "b",
+     "text": "Jesus recebe o trono de Davi"
+    },
+    {
+     "id": "c",
+     "text": "O trono acaba"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "firmarei o teu trono",
+   "feedbackCorrect": "Jesus cumpre a aliança.",
+   "feedbackWrong": {
+    "a": "Ele recebe.",
+    "c": "Não acaba."
+   },
+   "hint": "Veja o anúncio do anjo a Maria.",
+   "learningObjective": "Ligar o versículo ao seu contexto (89:4).",
+   "evidence": [
+    "Salmos 89:4",
+    "Lucas 1:32"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Salmos 89:8, a fidelidade de Deus o envolve por completo.",
+   "verseRef": "Salmos 89:8",
+   "correctOptionId": "true",
+   "evidenceSpan": "com Tua fidelidade ao teu redor",
+   "feedbackCorrect": "A fidelidade o cerca.",
+   "feedbackWrong": {
+    "false": "O verso diz isso."
+   },
+   "hint": "Repare no que está ao redor de Deus.",
+   "learningObjective": "Julgar uma afirmação pelo texto (89:8).",
+   "evidence": [
+    "Salmos 89:8"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Salmos 89:7, toque onde Deus é sobremodo temível.",
+   "verseRef": "Salmos 89:7",
+   "options": [
+    {
+     "id": "a",
+     "text": "assembleia"
+    },
+    {
+     "id": "b",
+     "text": "santos"
+    },
+    {
+     "id": "c",
+     "text": "cercam"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "na assembleia dos santos",
+   "feedbackCorrect": "Os céus o reverenciam.",
+   "feedbackWrong": {
+    "b": "\"Santos\" são os presentes.",
+    "c": "\"Cercam\" é o que fazem."
+   },
+   "hint": "Veja os que cercam o Senhor.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (89:7).",
+   "evidence": [
+    "Salmos 89:7"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura Salmos 89:3–4 sustenta?",
+   "verseRef": "Salmos 89:3–4",
+   "options": [
+    {
+     "id": "a",
+     "text": "Davi conquistou o trono por conta própria"
+    },
+    {
+     "id": "b",
+     "text": "O trono de Davi duraria só uma geração"
+    },
+    {
+     "id": "c",
+     "text": "Deus fez uma aliança com o rei Saul"
+    },
+    {
+     "id": "d",
+     "text": "A dinastia de Davi depende do juramento de Deus"
+    }
+   ],
+   "correctOptionId": "d",
+   "evidenceSpan": "Fiz aliança com o meu escolhido",
+   "feedbackCorrect": "Deus garante a casa.",
+   "feedbackWrong": {
+    "a": "Deus deu.",
+    "b": "É para sempre.",
+    "c": "É com Davi."
+   },
+   "hint": "Pense em quem jurou e no que prometeu.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (89:3–4).",
+   "evidence": [
+    "Salmos 89:3–4"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de Salmos 89:7–8?",
+   "verseRef": "Salmos 89:7–8",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ninguém é poderoso como ele"
+    },
+    {
+     "id": "b",
+     "text": "Deus é temível na assembleia"
+    },
+    {
+     "id": "c",
+     "text": "Todos ao redor o temem"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "c",
+    "a"
+   ],
+   "evidenceSpan": "quem é tão poderoso como Tu",
+   "feedbackCorrect": "Temor e pergunta.",
+   "feedbackWrong": {
+    "default": "A pergunta vem por último."
+   },
+   "hint": "Pense no temor que leva à pergunta.",
+   "learningObjective": "Reconhecer a sequência do texto (89:7–8).",
+   "evidence": [
+    "Salmos 89:7–8"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Salmos 89:2: \"Pois eu disse: a tua ___ estará firmada para sempre; tu afirmarás a tua fidelidade nos céus.\"",
+   "verseRef": "Salmos 89:2",
+   "options": [
+    {
+     "id": "a",
+     "text": "ira"
+    },
+    {
+     "id": "b",
+     "text": "benignidade"
+    },
+    {
+     "id": "c",
+     "text": "ausência"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "a tua benignidade estará firmada",
+   "feedbackCorrect": "O amor fiel é firme.",
+   "feedbackWrong": {
+    "a": "Ira muda o sentido.",
+    "c": "Ausência inverte o sentido."
+   },
+   "hint": "Lembre o canto de 89:1.",
+   "learningObjective": "Lembrar a palavra exata do versículo (89:2).",
+   "evidence": [
+    "Salmos 89:2"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Salmos 89:3 a 2 Samuel 7:16?",
+   "verseRef": "Salmos 89:3",
+   "passageA": {
+    "ref": "Salmos 89:3",
+    "text": "jurei ao meu servo Davi"
+   },
+   "passageB": {
+    "ref": "2 Samuel 7:16"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "O teu trono cairá"
+    },
+    {
+     "id": "b",
+     "text": "Davi não terá filhos"
+    },
+    {
+     "id": "c",
+     "text": "O teu trono será firme"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "jurei ao meu servo Davi",
+   "feedbackCorrect": "Natã anuncia a promessa.",
+   "feedbackWrong": {
+    "a": "Será firme.",
+    "b": "Terá filhos."
+   },
+   "hint": "Veja a promessa de Natã.",
+   "learningObjective": "Ligar o versículo ao seu contexto (89:3).",
+   "evidence": [
+    "Salmos 89:3",
+    "2 Samuel 7:16"
+   ]
+  }
+ ]
 }

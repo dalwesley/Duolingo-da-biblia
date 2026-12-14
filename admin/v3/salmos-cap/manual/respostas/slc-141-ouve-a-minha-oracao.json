@@ -1,712 +1,707 @@
 {
-  "study": {
-    "passageRef": "Salmos 143:1–6",
-    "passages": [
-      {
-        "ref": "Salmos 143:1–6"
-      },
-      {
-        "ref": "Salmos 143:7–12"
-      }
-    ],
-    "context": "Ouve, Senhor, a minha oração; não entres em juízo com o teu servo. Ensina-me a fazer a tua vontade.",
-    "keyword": "Senhor",
-    "keywordGloss": "Palavra central neste trecho do salmo.",
-    "focusQuestion": "Como este salmo orienta a sua oração hoje?",
-    "reflectionPrompts": [
-      "Ouve a minha oração",
-      "Confiança",
-      "Oração"
-    ],
-    "facts": [
-      {
-        "text": "Senhor, atende à minha oração; dá ouvidos às minhas súplicas. Responde-me, de acordo com a tua fide…",
-        "evidenceRef": "Salmos 143:1",
-        "evidenceSpan": "Senhor"
-      },
-      {
-        "text": "E não entre em juízo com o teu.",
-        "evidenceRef": "Salmos 143:2",
-        "evidenceSpan": "E não entre em juízo com o teu"
-      },
-      {
-        "text": "Pois o inimigo tem perseguido a minha alma.",
-        "evidenceRef": "Salmos 143:3",
-        "evidenceSpan": "Pois o inimigo tem perseguido a minha alma"
-      },
-      {
-        "text": "Por isso, meu espírito se enfraquece dentro de mim, e meu coração se vê perturbado.",
-        "evidenceRef": "Salmos 143:4",
-        "evidenceSpan": "Por isso"
-      },
-      {
-        "text": "Lembro-me dos dias de antigamente.",
-        "evidenceRef": "Salmos 143:5",
-        "evidenceSpan": "Lembro-me dos dias de antigamente"
-      },
-      {
-        "text": "Estendo minhas mãos a ti.",
-        "evidenceRef": "Salmos 143:6",
-        "evidenceSpan": "Estendo minhas mãos a ti"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "Senhor",
-        "gloss": "Palavra central neste trecho do salmo."
-      },
-      {
-        "term": "Deus",
-        "gloss": "Palavra central neste trecho do salmo."
-      },
-      {
-        "term": "atende",
-        "gloss": "Termo que carrega o sentido deste salmo."
-      }
-    ],
-    "structure": [
-      {
-        "label": "Senhor atende à minha oração dá",
-        "evidenceRef": "Salmos 143:1"
-      },
-      {
-        "label": "E não entre em juízo com",
-        "evidenceRef": "Salmos 143:2"
-      },
-      {
-        "label": "Pois o inimigo tem perseguido a",
-        "evidenceRef": "Salmos 143:3"
-      },
-      {
-        "label": "Por isso meu espírito se enfraquece",
-        "evidenceRef": "Salmos 143:4"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "causa",
-        "text": "O texto liga as partes com \"pois\".",
-        "marker": "pois",
-        "evidenceRef": "Salmos 143:2"
-      },
-      {
-        "kind": "causa",
-        "text": "O texto liga as partes com \"Pois\".",
-        "marker": "Pois",
-        "evidenceRef": "Salmos 143:3"
-      },
-      {
-        "kind": "resultado",
-        "text": "O texto liga as partes com \"Por isso\".",
-        "marker": "Por isso",
-        "evidenceRef": "Salmos 143:4"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "2 Coríntios 1:3",
-        "bridge": "Deus de toda consolação"
-      },
-      {
-        "ref": "Salmos 46:1",
-        "bridge": "Refúgio e fortaleza"
-      },
-      {
-        "ref": "Salmos 103:1",
-        "bridge": "Bendize a alma"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O salmo só fala de emoção humana, sem relação com Deus.",
-        "why": "O texto dirige-se a Deus e fala da sua ação."
-      },
-      {
-        "text": "Tudo no trecho é ameaça sem esperança.",
-        "why": "Espírito desfalecido e sede de Deus: o servo pede caminho pela manhã."
-      },
-      {
-        "text": "O texto permite qualquer leitura, sem apoiar-se nas palavras.",
-        "why": "As afirmações do salmo são concretas e verificáveis no versículo."
-      }
-    ],
-    "centralInsight": "Espírito desfalecido e sede de Deus: o servo pede caminho pela manhã.",
-    "anchorQuestion": "O que Salmos 143:1 destaca neste salmo?"
+ "study": {
+  "passageRef": "Salmos 143:1–6",
+  "passages": [
+   {
+    "ref": "Salmos 143:1–6"
+   },
+   {
+    "ref": "Salmos 143:7–12"
+   }
+  ],
+  "context": "Perseguido e com o espírito desfalecido, Davi reconhece que ninguém é justo diante de Deus, lembra as obras antigas e pede: ensina-me a fazer a tua vontade.",
+  "keyword": "sedenta",
+  "keywordGloss": "Com muita sede.",
+  "focusQuestion": "Que caminho você precisa que Deus te mostre amanhã cedo?",
+  "reflectionPrompts": [
+   "Não há justo",
+   "Terra sedenta",
+   "Ensina-me"
+  ],
+  "facts": [
+   {
+    "text": "Ninguém é justo diante de Deus.",
+    "evidenceRef": "Salmos 143:2",
+    "evidenceSpan": "diante de Ti não há justo nenhum"
+   },
+   {
+    "text": "Lembra os dias antigos.",
+    "evidenceRef": "Salmos 143:5",
+    "evidenceSpan": "Lembro-me dos dias de antigamente"
+   },
+   {
+    "text": "A alma como terra sedenta.",
+    "evidenceRef": "Salmos 143:6",
+    "evidenceSpan": "como uma terra sedenta"
+   },
+   {
+    "text": "Ouvir a graça pela manhã.",
+    "evidenceRef": "Salmos 143:8",
+    "evidenceSpan": "Faz-me ouvir, pela manhã, a tua graça"
+   },
+   {
+    "text": "Ensina-me a tua vontade.",
+    "evidenceRef": "Salmos 143:10",
+    "evidenceSpan": "Ensina-me a fazer a tua vontade"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "cova",
+    "gloss": "Sepultura."
+   },
+   {
+    "term": "tribulação",
+    "gloss": "Aflição."
+   },
+   {
+    "term": "urgência",
+    "gloss": "Pressa."
+   }
+  ],
+  "structure": [
+   {
+    "label": "Clamor e confissão",
+    "evidenceRef": "Salmos 143:1–2"
+   },
+   {
+    "label": "Escuridão e memória",
+    "evidenceRef": "Salmos 143:3–6"
+   },
+   {
+    "label": "Pedido de direção",
+    "evidenceRef": "Salmos 143:7–10"
+   },
+   {
+    "label": "Vida e livramento",
+    "evidenceRef": "Salmos 143:11–12"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "causa",
+    "text": "Não entre em juízo, pois ninguém é justo.",
+    "marker": "pois",
+    "evidenceRef": "Salmos 143:2"
+   },
+   {
+    "kind": "resultado",
+    "text": "Por isso o espírito se enfraquece.",
+    "marker": "Por isso",
+    "evidenceRef": "Salmos 143:4"
+   },
+   {
+    "kind": "propósito",
+    "text": "Não escondas a face para que não morra.",
+    "marker": "para que",
+    "evidenceRef": "Salmos 143:7"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "Romanos 3:10",
+    "bridge": "Não há justo"
+   },
+   {
+    "ref": "João 4:14",
+    "bridge": "Água que sacia"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "Davi se acha justo.",
+    "why": "\"diante de Ti não há justo nenhum\" (143:2)."
+   },
+   {
+    "text": "Davi esquece o passado.",
+    "why": "\"Lembro-me dos dias de antigamente\" (143:5)."
+   },
+   {
+    "text": "Davi quer seguir o próprio caminho.",
+    "why": "\"mostra-me o caminho por onde devo andar\" (143:8)."
+   }
+  ],
+  "centralInsight": "Espírito desfalecido e sede de Deus: o servo pede caminho pela manhã.",
+  "anchorQuestion": "O que você pode lembrar das obras de Deus hoje?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Salmos 143:2, Davi diz que muitos são justos diante de Deus.",
+   "verseRef": "Salmos 143:2",
+   "correctOptionId": "false",
+   "evidenceSpan": "diante de Ti não há justo nenhum",
+   "feedbackCorrect": "Ninguém é justo.",
+   "feedbackWrong": {
+    "true": "Não há justo."
+   },
+   "hint": "Repare no juízo que Davi evita.",
+   "learningObjective": "Julgar uma afirmação pelo texto (143:2).",
+   "evidence": [
+    "Salmos 143:2"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Salmos 143:6, toque o que Davi estende a Deus.",
+   "verseRef": "Salmos 143:6",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Segundo Salmos 143:1, senhor.",
-      "verseRef": "Salmos 143:1",
-      "correctOptionId": "true",
-      "evidenceSpan": "Senhor",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
-      "feedbackWrong": {
-        "false": "Releia o versículo: o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 143:1 afirma.",
-      "evidence": [
-        "Salmos 143:1"
-      ]
+     "id": "a",
+     "text": "mãos"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Salmos 143:1, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Salmos 143:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Senhor"
-        },
-        {
-          "id": "b",
-          "text": "atende"
-        },
-        {
-          "id": "c",
-          "text": "minha"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Senhor",
-      "feedbackCorrect": "O versículo destaca «Senhor».",
-      "feedbackWrong": {
-        "b": "Não é o alvo.",
-        "c": "Não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Salmos 143:1"
-      ]
+     "id": "b",
+     "text": "alma"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Salmos 143:3, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 143:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "Pois o inimigo tem perseguido a minha alma"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer orante no texto"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de louvar o Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Pois o inimigo tem perseguido a minha alma",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Salmos 143:3"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Salmos 143:1 na ordem do texto.",
-      "verseRef": "Salmos 143:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Senhor"
-        },
-        {
-          "id": "b",
-          "text": "atende"
-        },
-        {
-          "id": "c",
-          "text": "à"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Senhor",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Salmos 143:1"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Salmos 143:4, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 143:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "isso"
-        },
-        {
-          "id": "b",
-          "text": "Senhor"
-        },
-        {
-          "id": "c",
-          "text": "atende"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "isso",
-      "feedbackCorrect": "A palavra do versículo é «isso».",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Salmos 143:4"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Salmos 143:1 comunica que se liga a este contexto.",
-      "verseRef": "Salmos 143:1",
-      "passageA": {
-        "ref": "Salmos 143:1"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Ouve, Senhor, a minha oração; não entres em juízo com o teu servo. Ensina-me a fazer a tua vontade."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Oração ligada ao salmo"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda oração"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Senhor",
-      "feedbackCorrect": "O versículo conversa com o contexto do salmo.",
-      "feedbackWrong": {
-        "b": "O salmo chama à oração, não à fuga.",
-        "c": "O texto fala a Deus, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Salmos 143:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Salmos 143:2, o salmo trata as ideias como desconexas, sem qualquer ligação.",
-      "verseRef": "Salmos 143:2",
-      "correctOptionId": "false",
-      "evidenceSpan": "pois",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
-      "feedbackWrong": {
-        "true": "Releia o versículo: o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 143:2 afirma.",
-      "evidence": [
-        "Salmos 143:2"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Salmos 143:2, toque a palavra que marca a relação no texto.",
-      "verseRef": "Salmos 143:2",
-      "options": [
-        {
-          "id": "a",
-          "text": "não"
-        },
-        {
-          "id": "b",
-          "text": "entre"
-        },
-        {
-          "id": "c",
-          "text": "juízo"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "não",
-      "feedbackCorrect": "O versículo destaca «pois».",
-      "feedbackWrong": {
-        "b": "Não é o alvo.",
-        "c": "Não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Salmos 143:2"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Segundo Salmos 143:4, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 143:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto liga a ação de Deus ao orante"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer orante no texto"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de louvar o Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Por isso",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Salmos 143:4"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "O texto mostra avança o movimento deste salmo.",
-      "verseRef": "Salmos 143:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Senhor atende à minha oração dá"
-        },
-        {
-          "id": "b",
-          "text": "E não entre em juízo"
-        },
-        {
-          "id": "c",
-          "text": "Pois o inimigo tem perseguido"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Senhor",
-      "feedbackCorrect": "Os movimentos seguem a ordem do salmo.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do salmo.",
-      "evidence": [
-        "Salmos 143:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Salmos 143:3, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 143:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "inimigo"
-        },
-        {
-          "id": "b",
-          "text": "Senhor"
-        },
-        {
-          "id": "c",
-          "text": "atende"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "inimigo",
-      "feedbackCorrect": "A palavra do versículo é «inimigo».",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Salmos 143:3"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Salmos 143:1 a 2 Coríntios 1:3.",
-      "verseRef": "Salmos 143:1",
-      "passageA": {
-        "ref": "Salmos 143:1"
-      },
-      "passageB": {
-        "ref": "2 Coríntios 1:3"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Deus de toda consolação"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de oração"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Senhor",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o salmo a outro texto.",
-      "evidence": [
-        "Salmos 143:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "O salmo permite concluir que Deus está ausente e indiferente ao orante.",
-      "verseRef": "Salmos 143:12",
-      "correctOptionId": "false",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
-      "feedbackWrong": {
-        "true": "Releia o versículo: o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 143:12 afirma.",
-      "evidence": [
-        "Salmos 143:12"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Salmos 143:12, toque o trecho que sustenta a leitura do salmo.",
-      "verseRef": "Salmos 143:12",
-      "options": [
-        {
-          "id": "a",
-          "text": "por"
-        },
-        {
-          "id": "b",
-          "text": "tua"
-        },
-        {
-          "id": "c",
-          "text": "misericórdia"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "por",
-      "feedbackCorrect": "O versículo destaca «tua».",
-      "feedbackWrong": {
-        "b": "Não é o alvo.",
-        "c": "Não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Salmos 143:12"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Segundo Salmos 143:5, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 143:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto liga a ação de Deus ao orante"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer orante no texto"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de louvar o Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Lembro-me dos dias de antigamente",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Salmos 143:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência mostra a lógica do salmo.",
-      "verseRef": "Salmos 143:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "O orante apresenta sua situação a Deus"
-        },
-        {
-          "id": "b",
-          "text": "O texto afirma a ação ou o caráter de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Surge confiança, louvor ou pedido final"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Senhor",
-      "feedbackCorrect": "A lógica vai da situação à resposta de fé.",
-      "feedbackWrong": {
-        "default": "Comece pela situação do orante."
-      },
-      "hint": "Do clamor à confiança.",
-      "learningObjective": "Ver o encadeamento do salmo.",
-      "evidence": [
-        "Salmos 143:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Salmos 143:5, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 143:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "Lembro-me"
-        },
-        {
-          "id": "b",
-          "text": "Senhor"
-        },
-        {
-          "id": "c",
-          "text": "atende"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Lembro-me",
-      "feedbackCorrect": "A palavra do versículo é «Lembro-me».",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Salmos 143:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Salmos 143:1 a Salmos 46:1.",
-      "verseRef": "Salmos 143:1",
-      "passageA": {
-        "ref": "Salmos 143:1"
-      },
-      "passageB": {
-        "ref": "Salmos 46:1"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Refúgio e fortaleza"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de oração"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Senhor",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o salmo a outro texto.",
-      "evidence": [
-        "Salmos 143:1"
-      ]
+     "id": "c",
+     "text": "terra"
     }
-  ]
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "Estendo minhas mãos a ti",
+   "feedbackCorrect": "Busca.",
+   "feedbackWrong": {
+    "b": "\"Alma\" anseia.",
+    "c": "\"Terra\" é a comparação."
+   },
+   "hint": "Compare com a alma que anseia.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (143:6).",
+   "evidence": [
+    "Salmos 143:6"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Salmos 143:3, onde o inimigo o fez habitar?",
+   "verseRef": "Salmos 143:3",
+   "options": [
+    {
+     "id": "a",
+     "text": "No palácio do rei"
+    },
+    {
+     "id": "b",
+     "text": "No templo santo"
+    },
+    {
+     "id": "c",
+     "text": "No campo aberto"
+    },
+    {
+     "id": "d",
+     "text": "Num lugar sem luz"
+    }
+   ],
+   "correctOptionId": "d",
+   "evidenceSpan": "fez-me habitar na escuridão",
+   "feedbackCorrect": "Trevas.",
+   "feedbackWrong": {
+    "a": "Não palácio.",
+    "b": "Não templo.",
+    "c": "Não campo."
+   },
+   "hint": "Pense nos que já morreram há muito.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (143:3).",
+   "evidence": [
+    "Salmos 143:3"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Salmos 143:5 na ordem do texto.",
+   "verseRef": "Salmos 143:5",
+   "options": [
+    {
+     "id": "a",
+     "text": "considero a obra das tuas mãos"
+    },
+    {
+     "id": "b",
+     "text": "Lembro-me dos dias de antigamente"
+    },
+    {
+     "id": "c",
+     "text": "reflito sobre todas as tuas obras"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "c",
+    "a"
+   ],
+   "evidenceSpan": "considero a obra das tuas mãos",
+   "feedbackCorrect": "Memória.",
+   "feedbackWrong": {
+    "default": "A obra das mãos vem por último."
+   },
+   "hint": "Repare na memória que medita.",
+   "learningObjective": "Reconhecer a sequência do texto (143:5).",
+   "evidence": [
+    "Salmos 143:5"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Salmos 143:9: \"Livra-me, Senhor, dos meus inimigos; pois em Ti é que eu busco ___.\"",
+   "verseRef": "Salmos 143:9",
+   "options": [
+    {
+     "id": "a",
+     "text": "vingança"
+    },
+    {
+     "id": "b",
+     "text": "riqueza"
+    },
+    {
+     "id": "c",
+     "text": "refúgio"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "eu busco refúgio",
+   "feedbackCorrect": "Abrigo.",
+   "feedbackWrong": {
+    "a": "Vingança muda o sentido.",
+    "b": "Riqueza muda o sentido."
+   },
+   "hint": "Lembre os inimigos de Davi.",
+   "learningObjective": "Lembrar a palavra exata do versículo (143:9).",
+   "evidence": [
+    "Salmos 143:9"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Salmos 143:6 mostra?",
+   "verseRef": "Salmos 143:6",
+   "passageA": {
+    "ref": "Salmos 143:6"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "Em Israel, a terra seca rachava esperando a chuva."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "A alma de Davi está satisfeita"
+    },
+    {
+     "id": "b",
+     "text": "Davi busca água no poço"
+    },
+    {
+     "id": "c",
+     "text": "A alma de Davi tem sede de Deus"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "como uma terra sedenta",
+   "feedbackCorrect": "Sede de Deus.",
+   "feedbackWrong": {
+    "a": "Tem sede.",
+    "b": "Busca Deus."
+   },
+   "hint": "Veja com que Davi compara a alma.",
+   "learningObjective": "Ligar o versículo ao seu contexto (143:6).",
+   "evidence": [
+    "Salmos 143:6"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Salmos 143:4, o espírito de Davi está forte e animado.",
+   "verseRef": "Salmos 143:4",
+   "correctOptionId": "false",
+   "evidenceSpan": "meu espírito se enfraquece dentro de mim",
+   "feedbackCorrect": "Fraqueza.",
+   "feedbackWrong": {
+    "true": "Enfraquece."
+   },
+   "hint": "Repare no espírito de Davi.",
+   "learningObjective": "Julgar uma afirmação pelo texto (143:4).",
+   "evidence": [
+    "Salmos 143:4"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Salmos 143:8, toque quando Davi quer ouvir a graça.",
+   "verseRef": "Salmos 143:8",
+   "options": [
+    {
+     "id": "a",
+     "text": "caminho"
+    },
+    {
+     "id": "b",
+     "text": "manhã"
+    },
+    {
+     "id": "c",
+     "text": "alma"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "pela manhã",
+   "feedbackCorrect": "Começo do dia.",
+   "feedbackWrong": {
+    "a": "\"Caminho\" é mostrado.",
+    "c": "\"Alma\" é elevada."
+   },
+   "hint": "Compare com o caminho mostrado.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (143:8).",
+   "evidence": [
+    "Salmos 143:8"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Em Salmos 143:10, o que Davi pede para aprender?",
+   "verseRef": "Salmos 143:10",
+   "options": [
+    {
+     "id": "a",
+     "text": "Vencer todas as guerras"
+    },
+    {
+     "id": "b",
+     "text": "Ficar muito rico"
+    },
+    {
+     "id": "c",
+     "text": "Fazer o que Deus quer"
+    },
+    {
+     "id": "d",
+     "text": "Mandar no povo"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "Ensina-me a fazer a tua vontade",
+   "feedbackCorrect": "Obediência.",
+   "feedbackWrong": {
+    "a": "Não guerras.",
+    "b": "Não riqueza.",
+    "d": "Não poder."
+   },
+   "hint": "Pense no bom Espírito que guia.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (143:10).",
+   "evidence": [
+    "Salmos 143:10"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Salmos 143:3–4?",
+   "verseRef": "Salmos 143:3–4",
+   "options": [
+    {
+     "id": "a",
+     "text": "O espírito de Davi enfraquece"
+    },
+    {
+     "id": "b",
+     "text": "Fá-lo viver na escuridão"
+    },
+    {
+     "id": "c",
+     "text": "O inimigo persegue Davi"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "b",
+    "a"
+   ],
+   "evidenceSpan": "meu espírito se enfraquece",
+   "feedbackCorrect": "Peso por dentro.",
+   "feedbackWrong": {
+    "default": "O espírito fraco vem por último."
+   },
+   "hint": "Pense na perseguição que pesa por dentro.",
+   "learningObjective": "Reconhecer a sequência do texto (143:3–4).",
+   "evidence": [
+    "Salmos 143:3–4"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Salmos 143:7: \"Atende-me com urgência, Senhor; meu espírito desmaia; não escondas de mim a tua ___, para que eu não me torne como os que descem à cova.\"",
+   "verseRef": "Salmos 143:7",
+   "options": [
+    {
+     "id": "a",
+     "text": "espada"
+    },
+    {
+     "id": "b",
+     "text": "porta"
+    },
+    {
+     "id": "c",
+     "text": "face"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "não escondas de mim a tua face",
+   "feedbackCorrect": "Presença.",
+   "feedbackWrong": {
+    "a": "Espada muda o sentido.",
+    "b": "Porta muda o sentido."
+   },
+   "hint": "Lembre o espírito que desmaia.",
+   "learningObjective": "Lembrar a palavra exata do versículo (143:7).",
+   "evidence": [
+    "Salmos 143:7"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Salmos 143:2 a Romanos 3:10?",
+   "verseRef": "Salmos 143:2",
+   "passageA": {
+    "ref": "Salmos 143:2",
+    "text": "diante de Ti não há justo nenhum"
+   },
+   "passageB": {
+    "ref": "Romanos 3:10"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Muitos são justos"
+    },
+    {
+     "id": "b",
+     "text": "Não há justo, nem um sequer"
+    },
+    {
+     "id": "c",
+     "text": "Só Davi é justo"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "não há justo nenhum",
+   "feedbackCorrect": "Paulo cita.",
+   "feedbackWrong": {
+    "a": "Nenhum.",
+    "c": "Ninguém."
+   },
+   "hint": "Pense em Paulo citando os Salmos.",
+   "learningObjective": "Ligar o versículo ao seu contexto (143:2).",
+   "evidence": [
+    "Salmos 143:2",
+    "Romanos 3:10"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Salmos 143:10, Davi pede ser guiado pelo bom Espírito de Deus.",
+   "verseRef": "Salmos 143:10",
+   "correctOptionId": "true",
+   "evidenceSpan": "guia-me com o teu bom Espírito",
+   "feedbackCorrect": "Guia divino.",
+   "feedbackWrong": {
+    "false": "O verso diz isso."
+   },
+   "hint": "Repare em quem guia Davi.",
+   "learningObjective": "Julgar uma afirmação pelo texto (143:10).",
+   "evidence": [
+    "Salmos 143:10"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Salmos 143:11, toque por causa de que Davi pede vida.",
+   "verseRef": "Salmos 143:11",
+   "options": [
+    {
+     "id": "a",
+     "text": "justiça"
+    },
+    {
+     "id": "b",
+     "text": "nome"
+    },
+    {
+     "id": "c",
+     "text": "alma"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "por causa do Teu nome",
+   "feedbackCorrect": "Honra de Deus.",
+   "feedbackWrong": {
+    "a": "\"Justiça\" é por amor.",
+    "c": "\"Alma\" sai da tribulação."
+   },
+   "hint": "Compare com o amor da justiça.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (143:11).",
+   "evidence": [
+    "Salmos 143:11"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura Salmos 143:8–9 sustenta?",
+   "verseRef": "Salmos 143:8–9",
+   "options": [
+    {
+     "id": "a",
+     "text": "Davi já sabe o caminho sozinho"
+    },
+    {
+     "id": "b",
+     "text": "Davi busca refúgio nos homens"
+    },
+    {
+     "id": "c",
+     "text": "Confiar inclui pedir direção a Deus"
+    },
+    {
+     "id": "d",
+     "text": "A graça vem só à noite"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "mostra-me o caminho por onde devo andar",
+   "feedbackCorrect": "Dependência.",
+   "feedbackWrong": {
+    "a": "Pede.",
+    "b": "Em Deus.",
+    "d": "Pela manhã."
+   },
+   "hint": "Pense na manhã e no caminho.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (143:8–9).",
+   "evidence": [
+    "Salmos 143:8–9"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de Salmos 143:11–12?",
+   "verseRef": "Salmos 143:11–12",
+   "options": [
+    {
+     "id": "a",
+     "text": "Pede vida pelo nome de Deus"
+    },
+    {
+     "id": "b",
+     "text": "Lembra que é servo de Deus"
+    },
+    {
+     "id": "c",
+     "text": "Pede saída da tribulação"
+    }
+   ],
+   "correctOrder": [
+    "a",
+    "c",
+    "b"
+   ],
+   "evidenceSpan": "pois sou teu servo",
+   "feedbackCorrect": "Pedido e identidade.",
+   "feedbackWrong": {
+    "default": "O servo vem por último."
+   },
+   "hint": "Pense no pedido que termina na identidade.",
+   "learningObjective": "Reconhecer a sequência do texto (143:11–12).",
+   "evidence": [
+    "Salmos 143:11–12"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Salmos 143:1: \"Senhor, atende à minha oração; dá ouvidos às minhas súplicas. Responde-me, de acordo com a tua ___ e a tua justiça.\"",
+   "verseRef": "Salmos 143:1",
+   "options": [
+    {
+     "id": "a",
+     "text": "ira"
+    },
+    {
+     "id": "b",
+     "text": "pressa"
+    },
+    {
+     "id": "c",
+     "text": "fidelidade"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "de acordo com a tua fidelidade",
+   "feedbackCorrect": "Lealdade.",
+   "feedbackWrong": {
+    "a": "Ira muda o sentido.",
+    "b": "Pressa muda o sentido."
+   },
+   "hint": "Lembre as súplicas ouvidas.",
+   "learningObjective": "Lembrar a palavra exata do versículo (143:1).",
+   "evidence": [
+    "Salmos 143:1"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Salmos 143:6 a João 4:14?",
+   "verseRef": "Salmos 143:6",
+   "passageA": {
+    "ref": "Salmos 143:6",
+    "text": "como uma terra sedenta"
+   },
+   "passageB": {
+    "ref": "João 4:14"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Água que tira a sede"
+    },
+    {
+     "id": "b",
+     "text": "Água que dá mais sede"
+    },
+    {
+     "id": "c",
+     "text": "Não há água"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "terra sedenta",
+   "feedbackCorrect": "Jesus sacia.",
+   "feedbackWrong": {
+    "b": "Tira a sede.",
+    "c": "Há água."
+   },
+   "hint": "Pense na mulher junto ao poço.",
+   "learningObjective": "Ligar o versículo ao seu contexto (143:6).",
+   "evidence": [
+    "Salmos 143:6",
+    "João 4:14"
+   ]
+  }
+ ]
 }

@@ -1,714 +1,707 @@
 {
-  "study": {
-    "passageRef": "Gênesis 47:1–6",
-    "passages": [
-      {
-        "ref": "Gênesis 47:1–6"
-      },
-      {
-        "ref": "Gênesis 47:7–12"
-      }
-    ],
-    "context": "José apresenta a família; Faraó oferece o melhor da terra, e Jacó abençoa Faraó.",
-    "keyword": "José",
-    "keywordGloss": "Termo literal do trecho desta cena.",
-    "focusQuestion": "O que este trecho pede de você diante de Deus?",
-    "reflectionPrompts": [
-      "Diante de Faraó",
-      "Confiança",
-      "Obediência"
-    ],
-    "facts": [
-      {
-        "text": "José faraó disse pai meus irmãos.",
-        "evidenceRef": "Gênesis 47:1",
-        "evidenceSpan": "e seus rebanhos com tudo o que possuem"
-      },
-      {
-        "text": "Tomou cinco irmãos apresentou faraó.",
-        "evidenceRef": "Gênesis 47:2",
-        "evidenceSpan": "tomou cinco de seus irmãos e os apresentou"
-      },
-      {
-        "text": "Faraó perguntou irmãos josé qual vossa.",
-        "evidenceRef": "Gênesis 47:3",
-        "evidenceSpan": "o faraó perguntou aos irmãos de José"
-      },
-      {
-        "text": "Disseram faraó viemos habitar nesta terra.",
-        "evidenceRef": "Gênesis 47:4",
-        "evidenceSpan": "pois não há pasto suficiente para as ovelhas"
-      },
-      {
-        "text": "Faraó disse josé pai teus irmãos.",
-        "evidenceRef": "Gênesis 47:5",
-        "evidenceSpan": "Teu pai e teus irmãos chegaram até você"
-      },
-      {
-        "text": "Terra egito está disposição melhor terra.",
-        "evidenceRef": "Gênesis 47:6",
-        "evidenceSpan": "A terra do Egito está à sua disposição"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "José",
-        "gloss": "Termo literal do trecho desta cena."
-      },
-      {
-        "term": "Faraó",
-        "gloss": "Termo literal do trecho desta cena."
-      },
-      {
-        "term": "disse",
-        "gloss": "Termo literal do trecho desta cena."
-      }
-    ],
-    "structure": [
-      {
-        "label": "José faraó disse pai meus",
-        "evidenceRef": "Gênesis 47:1"
-      },
-      {
-        "label": "Tomou cinco irmãos apresentou faraó",
-        "evidenceRef": "Gênesis 47:2"
-      },
-      {
-        "label": "Faraó perguntou irmãos josé qual",
-        "evidenceRef": "Gênesis 47:3"
-      },
-      {
-        "label": "Disseram faraó viemos habitar nesta",
-        "evidenceRef": "Gênesis 47:4"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "resultado",
-        "text": "O marcador \"Então\" liga o fluxo do relato neste versículo.",
-        "marker": "Então",
-        "evidenceRef": "Gênesis 47:1"
-      },
-      {
-        "kind": "resultado",
-        "text": "O marcador \"Então\" liga o fluxo do relato neste versículo.",
-        "marker": "Então",
-        "evidenceRef": "Gênesis 47:3"
-      },
-      {
-        "kind": "causa",
-        "text": "O marcador \"pois\" liga o fluxo do relato neste versículo.",
-        "marker": "pois",
-        "evidenceRef": "Gênesis 47:4"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "Gênesis 45:8",
-        "bridge": "Deus enviou José"
-      },
-      {
-        "ref": "Gênesis 50:20",
-        "bridge": "Deus tornou em bem"
-      },
-      {
-        "ref": "Gênesis 32:28",
-        "bridge": "Nome Israel"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "Deus está ausente e o texto só registra acaso humano.",
-        "why": "O relato nomeia a ação ou a palavra de Deus no trecho."
-      },
-      {
-        "text": "O trecho autoriza qualquer conduta sem juízo moral.",
-        "why": "As ações humanas são narradas com consequências claras."
-      },
-      {
-        "text": "A promessa de Deus falhou e o texto admite derrota final.",
-        "why": "O pastor peregrino abençoa o rei; Deus sustenta Israel em Gósen."
-      }
-    ],
-    "centralInsight": "O pastor peregrino abençoa o rei; Deus sustenta Israel em Gósen.",
-    "anchorQuestion": "O que Gênesis 47:1 destaca nesta cena?"
+ "study": {
+  "passageRef": "Gênesis 47:7–12",
+  "passages": [
+   {
+    "ref": "Gênesis 47:7–12"
+   },
+   {
+    "ref": "Gênesis 47:1–6"
+   }
+  ],
+  "context": "Jacó e toda a família chegaram ao Egito. José foi ao encontro do pai em Gósen e depois o levou à presença de Faraó.",
+  "keyword": "Peregrinação",
+  "keywordGloss": "A vida de Jacó como estrangeiro, sempre a caminho.",
+  "focusQuestion": "Que bênção você pode levar a quem tem mais poder do que você?",
+  "reflectionPrompts": [
+   "Pastores diante do rei",
+   "Jacó abençoa Faraó",
+   "Pão para toda a casa"
+  ],
+  "facts": [
+   {
+    "text": "José disse que a família estava na terra de Gósen.",
+    "evidenceRef": "Gênesis 47:1",
+    "evidenceSpan": "agora estão na terra de Gósen"
+   },
+   {
+    "text": "Os irmãos disseram que eram pastores de rebanhos.",
+    "evidenceRef": "Gênesis 47:3",
+    "evidenceSpan": "Teus servos somos pastores de rebanhos"
+   },
+   {
+    "text": "Jacó abençoou a Faraó.",
+    "evidenceRef": "Gênesis 47:7",
+    "evidenceSpan": "Jacó abençoou a Faraó"
+   },
+   {
+    "text": "Jacó disse que tinha cento e trinta anos.",
+    "evidenceRef": "Gênesis 47:9",
+    "evidenceSpan": "cento e trinta anos"
+   },
+   {
+    "text": "José sustentou de pão toda a casa de seu pai.",
+    "evidenceRef": "Gênesis 47:12",
+    "evidenceSpan": "José sustentou de pão a seu pai"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "Gósen",
+    "gloss": "Região do Egito boa para pastagem."
+   },
+   {
+    "term": "peregrinação",
+    "gloss": "Vida de quem mora como estrangeiro."
+   },
+   {
+    "term": "Ramessés",
+    "gloss": "Região do Egito, parte de Gósen."
+   }
+  ],
+  "structure": [
+   {
+    "label": "Os irmãos diante de Faraó",
+    "evidenceRef": "Gênesis 47:1–6"
+   },
+   {
+    "label": "Jacó abençoa Faraó",
+    "evidenceRef": "Gênesis 47:7–10"
+   },
+   {
+    "label": "Propriedade e pão",
+    "evidenceRef": "Gênesis 47:11–12"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "causa",
+    "text": "Vieram porque não havia pasto em Canaã.",
+    "marker": "pois",
+    "evidenceRef": "Gênesis 47:4"
+   },
+   {
+    "kind": "sequência",
+    "text": "Depois de abençoar, Jacó sai da presença de Faraó.",
+    "marker": "E, tendo Jacó abençoado",
+    "evidenceRef": "Gênesis 47:10"
+   },
+   {
+    "kind": "contraste",
+    "text": "Os anos de Jacó foram poucos e maus diante dos de seus pais.",
+    "marker": "e não atingiram",
+    "evidenceRef": "Gênesis 47:9"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "Hebreus 7:7",
+    "bridge": "O menor é abençoado pelo maior"
+   },
+   {
+    "ref": "Hebreus 11:13",
+    "bridge": "Estrangeiros e peregrinos na terra"
+   },
+   {
+    "ref": "Gênesis 12:3",
+    "bridge": "Abençoarei os que te abençoarem"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "Faraó abençoou Jacó.",
+    "why": "Foi Jacó quem abençoou Faraó (47:7, 47:10)."
+   },
+   {
+    "text": "Jacó se gaba da longa vida.",
+    "why": "Ele diz: poucos e maus foram os dias (47:9)."
+   },
+   {
+    "text": "A família ficou sem terra no Egito.",
+    "why": "José lhe deu propriedade na melhor parte (47:11)."
+   }
+  ],
+  "centralInsight": "O pastor peregrino abençoa o rei; Deus sustenta Israel em Gósen.",
+  "anchorQuestion": "Quem abençoou quem quando Jacó esteve diante de Faraó?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Gênesis 47:7, Faraó abençoou Jacó.",
+   "verseRef": "Gênesis 47:7",
+   "correctOptionId": "false",
+   "evidenceSpan": "Jacó abençoou a Faraó",
+   "feedbackCorrect": "Foi Jacó quem abençoou o rei.",
+   "feedbackWrong": {
+    "true": "O texto inverte essa ordem."
+   },
+   "hint": "Veja quem abençoa.",
+   "learningObjective": "Julgar uma afirmação pelo texto (47:7).",
+   "evidence": [
+    "Gênesis 47:7"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Gênesis 47:11, toque a região onde a família ganhou propriedade.",
+   "verseRef": "Gênesis 47:11",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Segundo Gênesis 47:1, e seus rebanhos com tudo o que possuem.",
-      "verseRef": "Gênesis 47:1",
-      "correctOptionId": "true",
-      "evidenceSpan": "e seus rebanhos com tudo o que possuem",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Gênesis 47:1 afirma.",
-      "evidence": [
-        "Gênesis 47:1"
-      ]
+     "id": "a",
+     "text": "Egito"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Gênesis 47:1, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Gênesis 47:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "José"
-        },
-        {
-          "id": "b",
-          "text": "Faraó"
-        },
-        {
-          "id": "c",
-          "text": "disse"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "José",
-      "feedbackCorrect": "O versículo destaca essa expressão no texto.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Gênesis 47:1"
-      ]
+     "id": "b",
+     "text": "país"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Gênesis 47:3, o que o texto apresenta com clareza.",
-      "verseRef": "Gênesis 47:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "Há faraó perguntou irmãos josé no relato"
-        },
-        {
-          "id": "b",
-          "text": "O relato omite qualquer personagem"
-        },
-        {
-          "id": "c",
-          "text": "Nada acontece neste versículo"
-        },
-        {
-          "id": "d",
-          "text": "O texto só lista números sem ação"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "Essa opção resume o que o versículo sustenta.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "Releia o versículo, o relato diz outra coisa.",
-        "d": "Essa opção não encontra apoio no texto."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Gênesis 47:3"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Gênesis 47:1 na ordem do texto.",
-      "verseRef": "Gênesis 47:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Então"
-        },
-        {
-          "id": "b",
-          "text": "José foi até"
-        },
-        {
-          "id": "c",
-          "text": "Faraó e disse"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Gênesis 47:1"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Gênesis 47:1, complete a palavra que o texto usa com peso.",
-      "verseRef": "Gênesis 47:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Faraó"
-        },
-        {
-          "id": "b",
-          "text": "José"
-        },
-        {
-          "id": "c",
-          "text": "disse"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Faraó",
-      "feedbackCorrect": "Essa é a palavra que o versículo usa.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Gênesis 47:1"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Gênesis 47:1 comunica que se liga a este contexto.",
-      "verseRef": "Gênesis 47:1",
-      "passageA": {
-        "ref": "Gênesis 47:1"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "José apresenta a família; Faraó oferece o melhor da terra, e Jacó abençoa Faraó."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Fato ligado ao relato"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda oração"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo conversa com o contexto da cena.",
-      "feedbackWrong": {
-        "b": "O texto chama à confiança, não à fuga.",
-        "c": "O texto fala de Deus, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Gênesis 47:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Gênesis 47:1, o texto trata as ideias como desconexas, sem qualquer ligação.",
-      "verseRef": "Gênesis 47:1",
-      "correctOptionId": "false",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Gênesis 47:1 afirma.",
-      "evidence": [
-        "Gênesis 47:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Gênesis 47:1, toque a palavra que marca a relação no texto.",
-      "verseRef": "Gênesis 47:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Então"
-        },
-        {
-          "id": "b",
-          "text": "José"
-        },
-        {
-          "id": "c",
-          "text": "Faraó"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo destaca essa expressão no texto.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Gênesis 47:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Segundo Gênesis 47:4, o que o texto apresenta com clareza.",
-      "verseRef": "Gênesis 47:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "As partes do texto se ligam no fluxo do relato"
-        },
-        {
-          "id": "b",
-          "text": "As ideias ficam soltas sem relação"
-        },
-        {
-          "id": "c",
-          "text": "O texto só repete o mesmo ato"
-        },
-        {
-          "id": "d",
-          "text": "Não há avanço entre as falas"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Disseram ainda a Faraó",
-      "feedbackCorrect": "Essa opção resume o que o versículo sustenta.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "Releia o versículo, o relato diz outra coisa.",
-        "d": "Essa opção não encontra apoio no texto."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Gênesis 47:4"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Como avança o movimento desta cena.",
-      "verseRef": "Gênesis 47:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "José faraó disse pai meus"
-        },
-        {
-          "id": "b",
-          "text": "Tomou cinco irmãos apresentou faraó"
-        },
-        {
-          "id": "c",
-          "text": "Faraó perguntou irmãos josé qual"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "Os movimentos seguem a ordem do texto.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do texto.",
-      "evidence": [
-        "Gênesis 47:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Gênesis 47:3, complete a palavra que o texto usa com peso.",
-      "verseRef": "Gênesis 47:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "perguntou"
-        },
-        {
-          "id": "b",
-          "text": "José"
-        },
-        {
-          "id": "c",
-          "text": "Faraó"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "perguntou",
-      "feedbackCorrect": "Essa é a palavra que o versículo usa.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Gênesis 47:3"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Gênesis 47:1 a Gênesis 45:8.",
-      "verseRef": "Gênesis 47:1",
-      "passageA": {
-        "ref": "Gênesis 47:1"
-      },
-      "passageB": {
-        "ref": "Gênesis 45:8"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Deus enviou José"
-        },
-        {
-          "id": "b",
-          "text": "Contradição sem ponte"
-        },
-        {
-          "id": "c",
-          "text": "Tema de guerra só"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "Os textos se encontram nesse tema.",
-      "feedbackWrong": {
-        "b": "Há ponte temática entre os textos.",
-        "c": "A ponte não é só guerra."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a um cruzamento bíblico.",
-      "evidence": [
-        "Gênesis 47:1",
-        "Gênesis 45:8"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "O texto permite concluir que Deus está ausente e indiferente nesta cena.",
-      "verseRef": "Gênesis 47:12",
-      "correctOptionId": "false",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Gênesis 47:12 afirma.",
-      "evidence": [
-        "Gênesis 47:12"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Gênesis 47:5, toque o trecho que sustenta a leitura do texto.",
-      "verseRef": "Gênesis 47:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "disse"
-        },
-        {
-          "id": "b",
-          "text": "faraó"
-        },
-        {
-          "id": "c",
-          "text": "José"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "disse",
-      "feedbackCorrect": "O versículo destaca essa expressão no texto.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Gênesis 47:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Segundo Gênesis 47:5, o que o texto apresenta com clareza.",
-      "verseRef": "Gênesis 47:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "A leitura firme segue o que o texto afirma"
-        },
-        {
-          "id": "b",
-          "text": "Deus some e o acaso governa a cena"
-        },
-        {
-          "id": "c",
-          "text": "O texto anula toda promessa anterior"
-        },
-        {
-          "id": "d",
-          "text": "Qualquer leitura vale igualmente"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "Essa opção resume o que o versículo sustenta.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "Releia o versículo, o relato diz outra coisa.",
-        "d": "Essa opção não encontra apoio no texto."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Gênesis 47:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência mostra a lógica do texto.",
-      "verseRef": "Gênesis 47:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "A cena apresenta a situação dos personagens"
-        },
-        {
-          "id": "b",
-          "text": "Deus ou o personagem age no relato"
-        },
-        {
-          "id": "c",
-          "text": "O relato chega ao desfecho do trecho"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "A lógica vai da situação ao desfecho.",
-      "feedbackWrong": {
-        "default": "Comece pela situação e avance ao fim."
-      },
-      "hint": "Da situação ao desfecho.",
-      "learningObjective": "Ver o encadeamento do texto.",
-      "evidence": [
-        "Gênesis 47:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Gênesis 47:5, complete a palavra que o texto usa com peso.",
-      "verseRef": "Gênesis 47:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "teus"
-        },
-        {
-          "id": "b",
-          "text": "José"
-        },
-        {
-          "id": "c",
-          "text": "Faraó"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "teus",
-      "feedbackCorrect": "Essa é a palavra que o versículo usa.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Gênesis 47:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Gênesis 47:1 a Gênesis 50:20.",
-      "verseRef": "Gênesis 47:1",
-      "passageA": {
-        "ref": "Gênesis 47:1"
-      },
-      "passageB": {
-        "ref": "Gênesis 50:20"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Deus tornou em bem"
-        },
-        {
-          "id": "b",
-          "text": "Contradição sem ponte"
-        },
-        {
-          "id": "c",
-          "text": "Tema de guerra só"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "Os textos se encontram nesse tema.",
-      "feedbackWrong": {
-        "b": "Há ponte temática entre os textos.",
-        "c": "A ponte não é só guerra."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a um cruzamento bíblico.",
-      "evidence": [
-        "Gênesis 47:1",
-        "Gênesis 50:20"
-      ]
+     "id": "c",
+     "text": "Ramessés"
     }
-  ]
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "na região de Ramessés",
+   "feedbackCorrect": "José os põe no melhor lugar.",
+   "feedbackWrong": {
+    "a": "\"Egito\" é o país inteiro.",
+    "b": "\"País\" é geral."
+   },
+   "hint": "Procure o nome da região.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (47:11).",
+   "evidence": [
+    "Gênesis 47:11"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Gênesis 47:8, o que Faraó perguntou a Jacó?",
+   "verseRef": "Gênesis 47:8",
+   "options": [
+    {
+     "id": "a",
+     "text": "Quantos filhos e netos ele tinha"
+    },
+    {
+     "id": "b",
+     "text": "De que terra ele tinha vindo"
+    },
+    {
+     "id": "c",
+     "text": "Quantos dias têm os anos da sua vida"
+    },
+    {
+     "id": "d",
+     "text": "Qual era o trabalho da família"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "Quantos dias têm os anos da sua vida?",
+   "feedbackCorrect": "Faraó pergunta a idade de Jacó.",
+   "feedbackWrong": {
+    "a": "Não pergunta de filhos.",
+    "b": "Não pergunta a origem.",
+    "d": "Isso perguntou aos irmãos."
+   },
+   "hint": "Veja a pergunta a Jacó.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (47:8).",
+   "evidence": [
+    "Gênesis 47:8"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Gênesis 47:9 na ordem do texto.",
+   "verseRef": "Gênesis 47:9",
+   "options": [
+    {
+     "id": "a",
+     "text": "e não atingiram os dias dos anos da vida de meus pais"
+    },
+    {
+     "id": "b",
+     "text": "poucos e maus foram os dias dos anos da minha vida"
+    },
+    {
+     "id": "c",
+     "text": "Os dias dos anos da minha peregrinação são cento e trinta anos"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "b",
+    "a"
+   ],
+   "evidenceSpan": "poucos e maus foram os dias",
+   "feedbackCorrect": "Idade, avaliação, comparação.",
+   "feedbackWrong": {
+    "default": "A comparação vem por último."
+   },
+   "hint": "Comece pela idade.",
+   "learningObjective": "Reconhecer a sequência do texto (47:9).",
+   "evidence": [
+    "Gênesis 47:9"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Gênesis 47:12, com que José sustentou a casa do pai?",
+   "verseRef": "Gênesis 47:12",
+   "options": [
+    {
+     "id": "a",
+     "text": "pão"
+    },
+    {
+     "id": "b",
+     "text": "ouro"
+    },
+    {
+     "id": "c",
+     "text": "vinho"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "José sustentou de pão a seu pai",
+   "feedbackCorrect": "José alimenta a família na fome.",
+   "feedbackWrong": {
+    "b": "Não é ouro.",
+    "c": "Não é vinho."
+   },
+   "hint": "Veja que José sustentou a família conforme o número de filhos.",
+   "learningObjective": "Lembrar a palavra exata do versículo (47:12).",
+   "evidence": [
+    "Gênesis 47:12"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Gênesis 47:7 mostra?",
+   "verseRef": "Gênesis 47:7",
+   "passageA": {
+    "ref": "Gênesis 47:7"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "Deus disse a Abraão que nele seriam benditas todas as famílias da terra."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "O rei do Egito amaldiçoa Jacó"
+    },
+    {
+     "id": "b",
+     "text": "Jacó pede a bênção de Faraó"
+    },
+    {
+     "id": "c",
+     "text": "Jacó abençoa até o rei do Egito"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "Jacó abençoou a Faraó",
+   "feedbackCorrect": "A bênção de Abraão alcança as nações.",
+   "feedbackWrong": {
+    "a": "Ele abençoa.",
+    "b": "Jacó é quem abençoa."
+   },
+   "hint": "Lembre a promessa a Abraão.",
+   "learningObjective": "Ligar o versículo ao seu contexto (47:7).",
+   "evidence": [
+    "Gênesis 47:7"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Gênesis 47:12, José sustentou a casa do pai conforme o número de seus filhos.",
+   "verseRef": "Gênesis 47:12",
+   "correctOptionId": "true",
+   "evidenceSpan": "conforme o número de seus filhos",
+   "feedbackCorrect": "José cuida de cada um.",
+   "feedbackWrong": {
+    "false": "O texto diz isso."
+   },
+   "hint": "Veja a medida do sustento.",
+   "learningObjective": "Julgar uma afirmação pelo texto (47:12).",
+   "evidence": [
+    "Gênesis 47:12"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Gênesis 47:9, toque como Jacó chama os anos de sua vida.",
+   "verseRef": "Gênesis 47:9",
+   "options": [
+    {
+     "id": "a",
+     "text": "pais"
+    },
+    {
+     "id": "b",
+     "text": "peregrinação"
+    },
+    {
+     "id": "c",
+     "text": "cento"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "Os dias dos anos da minha peregrinação",
+   "feedbackCorrect": "Jacó se vê como estrangeiro.",
+   "feedbackWrong": {
+    "a": "\"Pais\" são Abraão e Isaque.",
+    "c": "\"Cento\" é número."
+   },
+   "hint": "Procure a palavra de estrangeiro.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (47:9).",
+   "evidence": [
+    "Gênesis 47:9"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Em Gênesis 47:9, como Jacó avalia os seus dias?",
+   "verseRef": "Gênesis 47:9",
+   "options": [
+    {
+     "id": "a",
+     "text": "Longos e felizes, cheios de vitórias"
+    },
+    {
+     "id": "b",
+     "text": "Poucos e maus perto dos de seus pais"
+    },
+    {
+     "id": "c",
+     "text": "Iguais aos de Abraão e de Isaque"
+    },
+    {
+     "id": "d",
+     "text": "Tranquilos e sem nenhum sofrimento"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "poucos e maus foram os dias dos anos da minha vida",
+   "feedbackCorrect": "Jacó é honesto sobre as suas dores.",
+   "feedbackWrong": {
+    "a": "Ele diz o contrário.",
+    "c": "Não atingiram os dos pais.",
+    "d": "Ele fala de males."
+   },
+   "hint": "Veja os adjetivos de Jacó.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (47:9).",
+   "evidence": [
+    "Gênesis 47:9"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Gênesis 47:7–8?",
+   "verseRef": "Gênesis 47:7–8",
+   "options": [
+    {
+     "id": "a",
+     "text": "Jacó abençoa o rei"
+    },
+    {
+     "id": "b",
+     "text": "Faraó pergunta a idade de Jacó"
+    },
+    {
+     "id": "c",
+     "text": "José apresenta Jacó a Faraó"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "a",
+    "b"
+   ],
+   "evidenceSpan": "Quantos dias têm os anos",
+   "feedbackCorrect": "Apresentação, bênção, pergunta.",
+   "feedbackWrong": {
+    "default": "A pergunta vem por último."
+   },
+   "hint": "Pense no que Faraó quer saber.",
+   "learningObjective": "Reconhecer a sequência do texto (47:7–8).",
+   "evidence": [
+    "Gênesis 47:7–8"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Gênesis 47:11, o que José concedeu à família na melhor parte do país?",
+   "verseRef": "Gênesis 47:11",
+   "options": [
+    {
+     "id": "a",
+     "text": "propriedade"
+    },
+    {
+     "id": "b",
+     "text": "coroa"
+    },
+    {
+     "id": "c",
+     "text": "exército"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "lhes concedeu propriedade",
+   "feedbackCorrect": "A família ganha um lugar seu.",
+   "feedbackWrong": {
+    "b": "Não há coroa.",
+    "c": "Não há exército."
+   },
+   "hint": "Veja que foi na melhor parte do país, em Ramessés.",
+   "learningObjective": "Lembrar a palavra exata do versículo (47:11).",
+   "evidence": [
+    "Gênesis 47:11"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Gênesis 47:9 a Hebreus 11:13?",
+   "verseRef": "Gênesis 47:9",
+   "passageA": {
+    "ref": "Gênesis 47:9",
+    "text": "Os dias dos anos da minha peregrinação"
+   },
+   "passageB": {
+    "ref": "Hebreus 11:13"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Donos de tudo"
+    },
+    {
+     "id": "b",
+     "text": "Peregrinos na terra"
+    },
+    {
+     "id": "c",
+     "text": "Sem esperança"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "Os dias dos anos da minha peregrinação",
+   "feedbackCorrect": "Hebreus diz que os patriarcas confessaram ser estrangeiros e peregrinos.",
+   "feedbackWrong": {
+    "a": "Eles peregrinam.",
+    "c": "Têm esperança."
+   },
+   "hint": "Veja como Hebreus os chama.",
+   "learningObjective": "Ligar o versículo ao seu contexto (47:9).",
+   "evidence": [
+    "Gênesis 47:9",
+    "Hebreus 11:13"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Gênesis 47:10, Jacó sai de Faraó sem dar a ele nenhuma bênção.",
+   "verseRef": "Gênesis 47:10",
+   "correctOptionId": "false",
+   "evidenceSpan": "tendo Jacó abençoado o faraó",
+   "feedbackCorrect": "Jacó abençoa ao chegar e ao sair.",
+   "feedbackWrong": {
+    "true": "O texto diz que ele abençoou."
+   },
+   "hint": "Veja como Jacó sai.",
+   "learningObjective": "Julgar uma afirmação pelo texto (47:10).",
+   "evidence": [
+    "Gênesis 47:10"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Gênesis 47:7, toque quem apresentou Jacó a Faraó.",
+   "verseRef": "Gênesis 47:7",
+   "options": [
+    {
+     "id": "a",
+     "text": "José"
+    },
+    {
+     "id": "b",
+     "text": "seu pai"
+    },
+    {
+     "id": "c",
+     "text": "Faraó"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "Então José levou seu pai Jacó",
+   "feedbackCorrect": "José leva o pai ao rei.",
+   "feedbackWrong": {
+    "b": "\"Seu pai\" é Jacó.",
+    "c": "\"Faraó\" é o rei."
+   },
+   "hint": "Procure quem leva Jacó.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (47:7).",
+   "evidence": [
+    "Gênesis 47:7"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura Gênesis 47:10 sustenta?",
+   "verseRef": "Gênesis 47:10",
+   "options": [
+    {
+     "id": "a",
+     "text": "O rei poderoso protege o fraco pastor"
+    },
+    {
+     "id": "b",
+     "text": "O pastor peregrino abençoa o rei poderoso"
+    },
+    {
+     "id": "c",
+     "text": "Jacó pede ao rei terra e proteção"
+    },
+    {
+     "id": "d",
+     "text": "Faraó faz de Jacó seu conselheiro"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "tendo Jacó abençoado o faraó",
+   "feedbackCorrect": "O menor no poder é quem leva a bênção.",
+   "feedbackWrong": {
+    "a": "É Jacó quem abençoa.",
+    "c": "Ele não pede.",
+    "d": "Não vira conselheiro."
+   },
+   "hint": "Repare em quem abençoa.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (47:10).",
+   "evidence": [
+    "Gênesis 47:10"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Siga o encadeamento de Gênesis 47:11–12.",
+   "verseRef": "Gênesis 47:11–12",
+   "options": [
+    {
+     "id": "a",
+     "text": "José instala a família no Egito"
+    },
+    {
+     "id": "b",
+     "text": "Sustenta todos de pão"
+    },
+    {
+     "id": "c",
+     "text": "Dá a ela a melhor terra"
+    }
+   ],
+   "correctOrder": [
+    "a",
+    "c",
+    "b"
+   ],
+   "evidenceSpan": "conforme o número de seus filhos",
+   "feedbackCorrect": "Lugar, terra, pão.",
+   "feedbackWrong": {
+    "default": "O pão vem por último."
+   },
+   "hint": "Pense no cuidado diário.",
+   "learningObjective": "Reconhecer a sequência do texto (47:11–12).",
+   "evidence": [
+    "Gênesis 47:11–12"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Gênesis 47:9, quantos anos Jacó tinha?",
+   "verseRef": "Gênesis 47:9",
+   "options": [
+    {
+     "id": "a",
+     "text": "vinte"
+    },
+    {
+     "id": "b",
+     "text": "trinta"
+    },
+    {
+     "id": "c",
+     "text": "setenta"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "cento e trinta anos",
+   "feedbackCorrect": "Jacó tinha cento e trinta anos.",
+   "feedbackWrong": {
+    "a": "Não é vinte.",
+    "c": "Não é setenta."
+   },
+   "hint": "Pense no número depois de cem.",
+   "learningObjective": "Lembrar a palavra exata do versículo (47:9).",
+   "evidence": [
+    "Gênesis 47:9"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Gênesis 47:7 a Hebreus 7:7?",
+   "verseRef": "Gênesis 47:7",
+   "passageA": {
+    "ref": "Gênesis 47:7",
+    "text": "Jacó abençoou a Faraó"
+   },
+   "passageB": {
+    "ref": "Hebreus 7:7"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "O maior abençoa o menor"
+    },
+    {
+     "id": "b",
+     "text": "O rei sempre abençoa"
+    },
+    {
+     "id": "c",
+     "text": "Ninguém abençoa"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "Jacó abençoou a Faraó",
+   "feedbackCorrect": "Hebreus diz que quem é menor é abençoado pelo maior.",
+   "feedbackWrong": {
+    "b": "Quem abençoa é maior.",
+    "c": "Há bênção."
+   },
+   "hint": "Veja a regra de Hebreus.",
+   "learningObjective": "Ligar o versículo ao seu contexto (47:7).",
+   "evidence": [
+    "Gênesis 47:7",
+    "Hebreus 7:7"
+   ]
+  }
+ ]
 }

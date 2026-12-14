@@ -209,11 +209,11 @@
         },
         {
           "id": "b",
-          "text": "lábios"
+          "text": "boca"
         },
         {
           "id": "c",
-          "text": "boca"
+          "text": "lábios"
         }
       ],
       "correctOptionId": "a",
@@ -221,8 +221,8 @@
       "evidenceSpan": "o seu coração está longe de mim",
       "feedbackCorrect": "Os lábios honram; o coração é o que está longe.",
       "feedbackWrong": {
-        "b": "Os lábios honram; o que está longe é o coração.",
-        "c": "A boca se aproxima; o coração está longe."
+        "b": "A boca se aproxima; o coração está longe.",
+        "c": "Os lábios honram; o que está longe é o coração."
       },
       "hint": "Veja o que fica longe depois do \"mas\".",
       "learningObjective": "Identificar o coração longe no culto falso.",
@@ -249,15 +249,15 @@
         },
         {
           "id": "b",
-          "text": "Será exaltada"
+          "text": "Governará o povo"
         },
         {
           "id": "c",
-          "text": "Substituirá a obra do Senhor"
+          "text": "Será exaltada"
         },
         {
           "id": "d",
-          "text": "Governará o povo"
+          "text": "Substituirá a obra do Senhor"
         }
       ],
       "correctOptionId": "a",
@@ -265,9 +265,9 @@
       "evidenceSpan": "a sabedoria de seus sábios perecerá",
       "feedbackCorrect": "Na obra maravilhosa, a sabedoria dos sábios perece.",
       "feedbackWrong": {
-        "b": "O texto diz que a sabedoria perecerá.",
-        "c": "A obra do Senhor faz a sabedoria perecer, não o contrário.",
-        "d": "Não há governo dos sábios aqui; há queda da sabedoria."
+        "b": "Não há governo dos sábios aqui; há queda da sabedoria.",
+        "c": "O texto diz que a sabedoria perecerá.",
+        "d": "A obra do Senhor faz a sabedoria perecer, não o contrário."
       },
       "hint": "Olhe o destino da sabedoria dos sábios.",
       "learningObjective": "Observar a queda da sabedoria humana.",
@@ -383,23 +383,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Honra externa sem coração"
+          "text": "Coração já perto"
         },
         {
           "id": "b",
-          "text": "Coração já perto"
+          "text": "Honra externa sem coração"
         },
         {
           "id": "c",
           "text": "Lábios em silêncio"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "me honra com os lábios, mas o seu coração está longe de mim",
       "feedbackCorrect": "Lábios honram; o coração permanece longe.",
       "feedbackWrong": {
-        "b": "O texto diz que o coração está longe.",
+        "a": "O texto diz que o coração está longe.",
         "c": "Os lábios honram; não estão em silêncio."
       },
       "hint": "Compare boca e coração.",
@@ -498,7 +498,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Os mandamentos humanos são confirmados como suficientes"
+          "text": "A obra maravilhosa responde ao culto de lábios sem coração"
         },
         {
           "id": "b",
@@ -506,20 +506,20 @@
         },
         {
           "id": "c",
-          "text": "A obra maravilhosa responde ao culto de lábios sem coração"
+          "text": "Os mandamentos humanos são confirmados como suficientes"
         },
         {
           "id": "d",
           "text": "O coração longe deixa de importar"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Portanto, eis que continuarei a realizar uma obra maravilhosa",
       "feedbackCorrect": "O \"Portanto\" liga o culto falso à obra que faz a sabedoria perecer.",
       "feedbackWrong": {
-        "a": "O temor feito só de mandamentos humanos é condenado.",
         "b": "A sabedoria dos sábios perecerá.",
+        "c": "O temor feito só de mandamentos humanos é condenado.",
         "d": "O problema do coração longe é o ponto de partida."
       },
       "hint": "Veja a palavra que abre o versículo 14.",
@@ -636,24 +636,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Culto sem palavras"
-        },
-        {
-          "id": "b",
           "text": "Coração já transformado"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Lábios que honram sem coração"
+        },
+        {
+          "id": "c",
+          "text": "Culto sem palavras"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "me honra com os lábios, mas o seu coração está longe de mim",
       "feedbackCorrect": "Jesus cita Isaías contra a religião só de lábios.",
       "feedbackWrong": {
-        "a": "Há honra de lábios; o problema é a distância do coração.",
-        "b": "Nos dois textos o problema é o coração longe."
+        "a": "Nos dois textos o problema é o coração longe.",
+        "c": "Há honra de lábios; o problema é a distância do coração."
       },
       "hint": "Veja como Jesus usa este versículo.",
       "learningObjective": "Relacionar Isaías 29:13 à citação de Jesus.",
@@ -752,7 +752,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Lábios e coração têm o mesmo valor no texto"
+          "text": "Mandamentos humanos bastam como temor verdadeiro"
         },
         {
           "id": "b",
@@ -760,7 +760,7 @@
         },
         {
           "id": "c",
-          "text": "Mandamentos humanos bastam como temor verdadeiro"
+          "text": "Lábios e coração têm o mesmo valor no texto"
         },
         {
           "id": "d",
@@ -772,8 +772,8 @@
       "evidenceSpan": "a sabedoria de seus sábios perecerá",
       "feedbackCorrect": "Culto de lábios é denunciado; a obra divina faz a sabedoria perecer.",
       "feedbackWrong": {
-        "a": "O contraste \"mas\" separa lábios e coração.",
-        "c": "O temor só de mandamentos humanos é o problema.",
+        "a": "O temor só de mandamentos humanos é o problema.",
+        "c": "O contraste \"mas\" separa lábios e coração.",
         "d": "A sabedoria perecerá."
       },
       "hint": "Una o contraste de 29:13 à obra de 29:14.",
@@ -835,24 +835,24 @@
       "difficulty": "profundezas",
       "type": "complete",
       "skill": "interpret",
-      "question": "Em Isaías 29:14, que tipo de obra o Senhor continuará a realizar?",
-      "prompt": "Em Isaías 29:14, que tipo de obra o Senhor continuará a realizar?",
-      "cue": "Em Isaías 29:14, que tipo de obra o Senhor continuará a realizar?",
+      "question": "Em Isaías 29:14, uma obra maravilhosa e ___.",
+      "prompt": "Em Isaías 29:14, uma obra maravilhosa e ___.",
+      "cue": "Em Isaías 29:14, uma obra maravilhosa e ___.",
       "verseRef": "Isaías 29:14",
       "passageText": "Portanto, eis que continuarei a realizar uma obra maravilhosa no meio deste povo; uma obra maravilhosa e portentosa de modo que a sabedoria de seus sábios perecerá e o entendimento de seus prudentes se esconderá.",
-      "template": "Portanto, eis que continuarei a realizar uma obra ___ no meio deste povo; uma obra maravilhosa e portentosa de modo que a sabedoria de seus sábios perecerá e o entendimento de seus prudentes se esconderá.",
+      "template": "Portanto, eis que continuarei a realizar uma obra maravilhosa no meio deste povo; uma obra maravilhosa e ___ de modo que a sabedoria de seus sábios perecerá e o entendimento de seus prudentes se esconderá.",
       "options": [
         {
           "id": "a",
-          "text": "maravilhosa"
+          "text": "portentosa"
         },
         {
           "id": "b",
-          "text": "humana"
+          "text": "escondida"
         },
         {
           "id": "c",
-          "text": "escondida"
+          "text": "humana"
         }
       ],
       "correctOptionId": "a",
@@ -860,10 +860,10 @@
       "evidenceSpan": "realizar uma obra maravilhosa",
       "feedbackCorrect": "A obra maravilhosa faz perecer a sabedoria dos sábios.",
       "feedbackWrong": {
-        "b": "A obra é do Senhor, não humana.",
-        "c": "Quem se esconde nas trevas são os denunciados em 29:15."
+        "b": "Quem se esconde nas trevas são os denunciados em 29:15.",
+        "c": "A obra é do Senhor, não humana."
       },
-      "hint": "Qual adjetivo descreve a obra?",
+      "hint": "Segundo adjetivo da obra, que faz perecer a sabedoria dos sábios.",
       "learningObjective": "Lembrar o termo da obra do Senhor.",
       "evidence": [
         "Isaías 29:14"
@@ -892,7 +892,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Barro e oleiro"
+          "text": "Culto só de lábios"
         },
         {
           "id": "b",
@@ -900,16 +900,16 @@
         },
         {
           "id": "c",
-          "text": "Culto só de lábios"
+          "text": "Barro e oleiro"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "como se o oleiro fosse igual ao barro",
       "feedbackCorrect": "Paulo ecoa a imagem: a criatura não julga o oleiro.",
       "feedbackWrong": {
-        "b": "Nos dois textos o oleiro tem prioridade sobre o barro.",
-        "c": "Romanos usa a imagem do oleiro, não o tema dos lábios."
+        "a": "Romanos usa a imagem do oleiro, não o tema dos lábios.",
+        "b": "Nos dois textos o oleiro tem prioridade sobre o barro."
       },
       "hint": "Compare a imagem do oleiro.",
       "learningObjective": "Ligar a imagem do oleiro em Isaías e em Paulo.",

@@ -205,23 +205,23 @@
       "options": [
         {
           "id": "a",
-          "text": "tolo"
+          "text": "Caminho Santo"
         },
         {
           "id": "b",
-          "text": "Caminho Santo"
+          "text": "tolo"
         },
         {
           "id": "c",
           "text": "impuro"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "um caminho que se chamará o Caminho Santo",
       "feedbackCorrect": "O caminho se chama Caminho Santo.",
       "feedbackWrong": {
-        "a": "Tolo é mencionado, mas não é o nome.",
+        "b": "Tolo é mencionado, mas não é o nome.",
         "c": "Impuro é quem não passa."
       },
       "hint": "Veja como o caminho se chamará.",
@@ -245,29 +245,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Só o impuro passará"
+          "text": "Deus não virá"
         },
         {
           "id": "b",
-          "text": "Fugi do deserto para sempre"
+          "text": "Só o impuro passará"
         },
         {
           "id": "c",
-          "text": "Sede fortes, não temais"
+          "text": "Fugi do deserto para sempre"
         },
         {
           "id": "d",
-          "text": "Deus não virá"
+          "text": "Sede fortes, não temais"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Sede fortes, não temais",
       "feedbackCorrect": "O ânimo é: sede fortes, não temais.",
       "feedbackWrong": {
-        "a": "O impuro não passa no Caminho Santo.",
-        "b": "O texto chama ao ânimo, não à fuga.",
-        "d": "Ele vem e vos salvará."
+        "a": "Ele vem e vos salvará.",
+        "b": "O impuro não passa no Caminho Santo.",
+        "c": "O texto chama ao ânimo, não à fuga."
       },
       "hint": "Leia a citação aos desalentados.",
       "learningObjective": "Notar o ânimo anunciado.",
@@ -387,20 +387,20 @@
         },
         {
           "id": "b",
-          "text": "Gemido permanente"
+          "text": "Retorno com júbilo"
         },
         {
           "id": "c",
-          "text": "Retorno com júbilo"
+          "text": "Gemido permanente"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "virão a Sião com cânticos de júbilo",
       "feedbackCorrect": "O retorno jubiloso fecha o florescimento.",
       "feedbackWrong": {
         "a": "O deserto floresce.",
-        "b": "Tristeza e gemido fogem."
+        "c": "Tristeza e gemido fogem."
       },
       "hint": "Veja como voltam a Sião.",
       "learningObjective": "Ligar o retorno ao contexto.",
@@ -477,7 +477,7 @@
         "a": "Surdos também; o marcador é Então.",
         "c": "Cegos são os beneficiados."
       },
-      "hint": "É a primeira palavra do versículo.",
+      "hint": "Liga o anúncio de que Deus vem salvar às curas que se seguem.",
       "learningObjective": "Tocar o marcador de resultado.",
       "evidence": [
         "Isaías 35:5"
@@ -498,29 +498,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus vem salvar; então cegos veem e surdos ouvem"
+          "text": "Os olhos dos cegos permanecem fechados"
         },
         {
           "id": "b",
-          "text": "A cura vem sem a vinda de Deus"
+          "text": "Deus vem salvar; então cegos veem e surdos ouvem"
         },
         {
           "id": "c",
-          "text": "Os cegos permanecem fechados"
+          "text": "Só há vingança, sem nenhuma salvação"
         },
         {
           "id": "d",
-          "text": "Só há vingança, sem salvação"
+          "text": "A cura vem sem que Deus precise vir salvar"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Ele vem e vos salvará",
       "feedbackCorrect": "A salvação anunciada precede o Então da cura.",
       "feedbackWrong": {
-        "b": "O Então segue a vinda.",
-        "c": "Os olhos se abrirão.",
-        "d": "Ele vem e vos salvará."
+        "a": "Os olhos se abrirão.",
+        "c": "Ele vem e vos salvará.",
+        "d": "O Então segue a vinda."
       },
       "hint": "Leia o Então depois do anúncio.",
       "learningObjective": "Relacionar salvação e cura.",
@@ -589,11 +589,11 @@
       "options": [
         {
           "id": "a",
-          "text": "oculto"
+          "text": "largo"
         },
         {
           "id": "b",
-          "text": "largo"
+          "text": "oculto"
         },
         {
           "id": "c",
@@ -605,8 +605,8 @@
       "evidenceSpan": "um caminho que se chamará o Caminho Santo",
       "feedbackCorrect": "Santo é o nome do caminho.",
       "feedbackWrong": {
-        "a": "Não se chama oculto.",
-        "b": "Não se chama largo."
+        "a": "Não se chama largo.",
+        "b": "Não se chama oculto."
       },
       "hint": "Veja o nome depois de Caminho.",
       "learningObjective": "Lembrar o nome do caminho.",
@@ -754,29 +754,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Não há alegria no retorno"
+          "text": "Não há alegria nenhuma na volta a Sião"
         },
         {
           "id": "b",
-          "text": "Só o impuro herda Sião"
+          "text": "O deserto floresce sem Deus nem caminho santo"
         },
         {
           "id": "c",
-          "text": "O deserto floresce sem Deus nem caminho"
+          "text": "Deus vem salvar: o deserto floresce e o povo volta"
         },
         {
           "id": "d",
-          "text": "Deus vem salvar: o deserto floresce e os resgatados voltam"
+          "text": "Só o impuro herda Sião e anda no caminho"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Ele vem e vos salvará",
       "feedbackCorrect": "Vinda, florescimento, caminho e retorno formam o arco.",
       "feedbackWrong": {
         "a": "Há júbilo e alegria eterna.",
-        "b": "O impuro não passa.",
-        "c": "O centro é a vinda de Deus."
+        "b": "O centro é a vinda de Deus.",
+        "d": "O impuro não passa."
       },
       "hint": "Una os vv.1, 4, 8 e 10.",
       "learningObjective": "Escolher a leitura da restauração.",
@@ -850,20 +850,20 @@
         },
         {
           "id": "b",
-          "text": "seca"
+          "text": "eterna"
         },
         {
           "id": "c",
-          "text": "eterna"
+          "text": "seca"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "alegria eterna haverá sobre as suas cabeças",
       "feedbackCorrect": "Eterna é o adjetivo da alegria.",
       "feedbackWrong": {
         "a": "Não é breve.",
-        "b": "Não é seca."
+        "c": "Não é seca."
       },
       "hint": "Veja o adjetivo de alegria.",
       "learningObjective": "Lembrar a alegria eterna.",
@@ -894,23 +894,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Caminho para o impuro"
+          "text": "Sem tristeza nem gemido"
         },
         {
           "id": "b",
-          "text": "Sem tristeza nem gemido"
+          "text": "Caminho para o impuro"
         },
         {
           "id": "c",
           "text": "Deserto permanente"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "a tristeza e o gemido fugirão",
       "feedbackCorrect": "Nos dois textos a tristeza cede à presença de Deus.",
       "feedbackWrong": {
-        "a": "O impuro não passa.",
+        "b": "O impuro não passa.",
         "c": "O deserto floresce."
       },
       "hint": "Compare o fim da tristeza.",

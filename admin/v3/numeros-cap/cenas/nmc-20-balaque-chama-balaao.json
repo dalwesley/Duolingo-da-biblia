@@ -13,144 +13,124 @@
         "text": "Então, os anciãos dos moabitas e os anciãos dos midianitas foram a Balaão, trazendo consigo o preço dos encantamentos, e lhe relataram as palavras de Balaque. Ele lhes disse: Fiquem aqui esta noite, e eu trarei a resposta que o Senhor me der; então, os príncipes dos moabitas permaneceram com Balaão. Deus veio a Balaão e disse: Quem são estes homens que estão com você? E Balaão respondeu a Deus: Balac, filho de Zipor, rei dos moabitas, me enviou com a seguinte mensagem: Eis que o povo que saiu do Egito cobre a face da terra; venha agora, amaldiçoe-me, pois talvez eu possa combatê-lo e expulsá-lo. Então, Deus disse a Balaão: Não irás com eles, nem amaldiçoarás este povo, pois ele é um povo abençoado."
       }
     ],
-    "context": "Cena de Balaque chama Balaão: o Senhor instrui Israel sobre culto, pureza e vida santa.",
-    "keyword": "Senhor",
-    "keywordGloss": "Nome ou título central neste trecho.",
-    "focusQuestion": "O que esta cena pede de você diante de Deus?",
+    "context": "Depois de vencer Seom, Israel acampa nas campinas de Moabe. O rei Balaque, com medo, manda buscar um adivinho famoso para amaldiçoar o povo.",
+    "keyword": "Amaldiçoar",
+    "keywordGloss": "Pronunciar o mal sobre alguém, como se a palavra tivesse poder próprio.",
+    "focusQuestion": "Que medo faz você buscar soluções longe de Deus?",
     "reflectionPrompts": [
-      "Balaque chama Balaão",
-      "Fidelidade",
-      "Decisão"
+      "O medo de Moabe",
+      "O chamado a Balaão",
+      "Um povo abençoado"
     ],
     "facts": [
       {
-        "text": "Os.",
+        "text": "Israel acampou nas campinas de Moabe, perto de Jericó.",
         "evidenceRef": "Números 22:1",
-        "evidenceSpan": "Os"
+        "evidenceSpan": "nas campinas de Moabe"
       },
       {
-        "text": "Balaque.",
-        "evidenceRef": "Números 22:2",
-        "evidenceSpan": "Balaque"
-      },
-      {
-        "text": "Moabe.",
+        "text": "Moabe teve grande medo porque Israel era numeroso.",
         "evidenceRef": "Números 22:3",
-        "evidenceSpan": "Moabe"
+        "evidenceSpan": "Moabe teve grande medo desse povo"
       },
       {
-        "text": "Então.",
-        "evidenceRef": "Números 22:4",
-        "evidenceSpan": "Então"
-      },
-      {
-        "text": "Enviou.",
+        "text": "Balaque mandou mensageiros a Balaão, filho de Beor.",
         "evidenceRef": "Números 22:5",
-        "evidenceSpan": "Enviou"
+        "evidenceSpan": "Enviou mensageiros a Balaão, filho de Beor"
       },
       {
-        "text": "Vem.",
-        "evidenceRef": "Números 22:6",
-        "evidenceSpan": "Vem"
+        "text": "Os anciãos levaram o preço dos encantamentos.",
+        "evidenceRef": "Números 22:7",
+        "evidenceSpan": "o preço dos encantamentos"
+      },
+      {
+        "text": "Deus proibiu Balaão de amaldiçoar Israel.",
+        "evidenceRef": "Números 22:12",
+        "evidenceSpan": "nem amaldiçoarás este povo"
       }
     ],
     "keyTerms": [
       {
-        "term": "Senhor",
-        "gloss": "Nome ou título central neste trecho."
+        "term": "encantamentos",
+        "gloss": "Práticas de adivinho para lançar maldição."
       },
       {
-        "term": "Deus",
-        "gloss": "Nome ou título central neste trecho."
+        "term": "Petor",
+        "gloss": "Cidade de Balaão, junto ao rio Eufrates."
       },
       {
-        "term": "terra",
-        "gloss": "Nome ou título central neste trecho."
+        "term": "abençoado",
+        "gloss": "Povo sobre quem está o favor de Deus."
       }
     ],
     "structure": [
       {
-        "label": "Os filhos de israel partiram",
-        "evidenceRef": "Números 22:1"
+        "label": "O medo de Moabe",
+        "evidenceRef": "Números 22:1–4"
       },
       {
-        "label": "Balaque filho de zipor observou tudo",
-        "evidenceRef": "Números 22:2"
+        "label": "O convite a Balaão",
+        "evidenceRef": "Números 22:5–7"
       },
       {
-        "label": "Moabe teve grande medo desse povo",
-        "evidenceRef": "Números 22:3"
+        "label": "Balaão espera a noite",
+        "evidenceRef": "Números 22:8–11"
       },
       {
-        "label": "Então moabe disse aos anciãos",
-        "evidenceRef": "Números 22:4"
+        "label": "Deus proíbe",
+        "evidenceRef": "Números 22:12"
       }
     ],
     "relations": [
       {
         "kind": "causa",
-        "text": "O texto liga as partes com \"pois\".",
+        "text": "Moabe teme Israel porque o povo era numeroso.",
         "marker": "pois",
         "evidenceRef": "Números 22:3"
       },
       {
-        "kind": "resultado",
-        "text": "O texto liga as partes com \"Então\".",
-        "marker": "Então",
-        "evidenceRef": "Números 22:4"
-      },
-      {
         "kind": "causa",
-        "text": "O texto liga as partes com \"pois\".",
+        "text": "Balaão não pode amaldiçoar porque Israel é abençoado.",
         "marker": "pois",
-        "evidenceRef": "Números 22:6"
+        "evidenceRef": "Números 22:12"
       }
     ],
     "crossRefs": [
       {
-        "ref": "1 Coríntios 10:9",
-        "bridge": "Não tentem o Senhor",
-        "text": "E não ponhamos à prova o Senhor, como alguns deles também fizeram e pereceram pelas mordeduras das serpentes."
+        "ref": "Gênesis 12:3",
+        "bridge": "Abençoarei os que te abençoarem",
+        "text": "Abençoarei os que te abençoarem e amaldiçoarei os que te amaldiçoarem; e em você todas as famílias da terra serão benditas."
       },
       {
-        "ref": "2 Pedro 2:15",
-        "bridge": "Caminho de Balaão",
-        "text": "Deixando o caminho reto, desviaram-se seguindo o caminho de Balaão, filho de Beor, que amou a recompensa da injustiça."
-      },
-      {
-        "ref": "Deuteronômio 18:18",
-        "bridge": "Profeta como Moisés",
-        "text": "Levantarei para eles um profeta do meio de seus irmãos, semelhante a você, e porei as minhas palavras na sua boca; ele lhes dirá tudo o que eu lhe ordenar."
+        "ref": "Romanos 8:31",
+        "bridge": "Se Deus é por nós",
+        "text": "O que diremos, pois, diante dessas coisas? Se Deus está por nós, quem será contra nós?"
       }
     ],
     "misreadings": [
       {
-        "text": "O culto é só formalidade; o Senhor não se importa com o detalhe.",
-        "why": "O texto detalha oferta, sangue e altar com precisão."
+        "text": "Balaão podia amaldiçoar quem quisesse.",
+        "why": "Deus proíbe e diz que o povo é abençoado (22:12)."
       },
       {
-        "text": "Qualquer animal ou gesto serve, mesmo contra a regra do texto.",
-        "why": "Há exigências claras: sem defeito, lugar e rito definidos."
+        "text": "Israel queria atacar Moabe.",
+        "why": "Moabe é que tem medo sem ser atacado (22:3)."
       },
       {
-        "text": "Santidade é só sentimento, sem distinção prática.",
-        "why": "O texto exige distinguir limpo e imundo, santo e profano."
+        "text": "O preço pago garantiria a maldição.",
+        "why": "Deus decide, não o dinheiro (22:12)."
       }
     ],
     "centralInsight": "Deus não deixa amaldiçoar o povo que ele abençoou.",
-    "anchorQuestion": "O que Números 22:1 destaca neste trecho?",
+    "anchorQuestion": "Por que Deus não deixou Balaão amaldiçoar Israel?",
     "relatedVerses": [
       {
-        "reference": "1 Coríntios 10:9",
-        "reason": "Não tentem o Senhor"
+        "reference": "Gênesis 12:3",
+        "reason": "Abençoarei os que te abençoarem"
       },
       {
-        "reference": "2 Pedro 2:15",
-        "reason": "Caminho de Balaão"
-      },
-      {
-        "reference": "Deuteronômio 18:18",
-        "reason": "Profeta como Moisés"
+        "reference": "Romanos 8:31",
+        "reason": "Se Deus é por nós"
       }
     ]
   },
@@ -162,264 +142,11 @@
       "difficulty": "semente",
       "type": "true_false",
       "skill": "observe",
-      "question": "Em Números 22:1, o texto inclui Os.",
-      "prompt": "Em Números 22:1, o texto inclui Os.",
-      "cue": "Em Números 22:1, o texto inclui Os.",
-      "verseRef": "Números 22:1",
-      "passageText": "Os filhos de Israel partiram e acamparam-se nas campinas de Moabe, além do Jordão, próximo a Jericó.",
-      "options": [
-        {
-          "id": "true",
-          "text": "Verdadeiro"
-        },
-        {
-          "id": "false",
-          "text": "Falso"
-        }
-      ],
-      "correctOptionId": "true",
-      "correctAnswer": "true",
-      "evidenceSpan": "Os",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Números 22:1 afirma.",
-      "evidence": [
-        "Números 22:1"
-      ]
-    },
-    {
-      "id": "numeros-cap-sem-nmc-20-balaque-chama-balaao-02",
-      "trail": "numeros-cap",
-      "section": "nmc-20-balaque-chama-balaao",
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "skill": "observe",
-      "question": "Em Números 22:1, toque quem ou o quê o versículo destaca.",
-      "prompt": "Em Números 22:1, toque quem ou o quê o versículo destaca.",
-      "cue": "Em Números 22:1, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Números 22:1",
-      "passageText": "Os filhos de Israel partiram e acamparam-se nas campinas de Moabe, além do Jordão, próximo a Jericó.",
-      "options": [
-        {
-          "id": "a",
-          "text": "filhos"
-        },
-        {
-          "id": "b",
-          "text": "partiram"
-        },
-        {
-          "id": "c",
-          "text": "Israel"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "filhos",
-      "feedbackCorrect": "O versículo destaca filhos.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não é o alvo.",
-        "c": "Essa opção aparece no texto, mas não responde ao pedido."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Números 22:1"
-      ]
-    },
-    {
-      "id": "numeros-cap-sem-nmc-20-balaque-chama-balaao-03",
-      "trail": "numeros-cap",
-      "section": "nmc-20-balaque-chama-balaao",
-      "difficulty": "semente",
-      "type": "choice",
-      "skill": "observe",
-      "question": "Segundo Números 22:3, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Números 22:3, o que o texto apresenta com clareza.",
-      "cue": "Segundo Números 22:3, o que o texto apresenta com clareza.",
-      "verseRef": "Números 22:3",
-      "passageText": "Moabe teve grande medo desse povo, pois eram muitos; e ficou angustiado por causa dos filhos de Israel;",
-      "options": [
-        {
-          "id": "a",
-          "text": "A proibição de agir no relato"
-        },
-        {
-          "id": "b",
-          "text": "A ausência de qualquer personagem"
-        },
-        {
-          "id": "c",
-          "text": "O silêncio total sem nenhuma fala"
-        },
-        {
-          "id": "d",
-          "text": "Moabe"
-        }
-      ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
-      "evidenceSpan": "Moabe",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "a": "O texto não sustenta essa leitura.",
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Números 22:3"
-      ]
-    },
-    {
-      "id": "numeros-cap-sem-nmc-20-balaque-chama-balaao-04",
-      "trail": "numeros-cap",
-      "section": "nmc-20-balaque-chama-balaao",
-      "difficulty": "semente",
-      "type": "order",
-      "skill": "observe",
-      "question": "Monte Números 22:2 na ordem do texto.",
-      "prompt": "Monte Números 22:2 na ordem do texto.",
-      "cue": "Monte Números 22:2 na ordem do texto.",
-      "verseRef": "Números 22:2",
-      "passageText": "Balaque filho de Zipor, observou tudo o que Israel havia realizado contra os amorreus;",
-      "options": [
-        {
-          "id": "a",
-          "text": "Balaque filho de Zipor"
-        },
-        {
-          "id": "b",
-          "text": "observou tudo"
-        },
-        {
-          "id": "c",
-          "text": "Israel havia realizado contra os amorreus"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "Balaque filho de Zipor",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Números 22:2"
-      ]
-    },
-    {
-      "id": "numeros-cap-sem-nmc-20-balaque-chama-balaao-05",
-      "trail": "numeros-cap",
-      "section": "nmc-20-balaque-chama-balaao",
-      "difficulty": "semente",
-      "type": "complete",
-      "skill": "observe",
-      "question": "Em Números 22:4, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Números 22:4, complete a palavra que o texto usa com peso.",
-      "cue": "Em Números 22:4, complete a palavra que o texto usa com peso.",
-      "verseRef": "Números 22:4",
-      "passageText": "Então Moabe disse aos anciãos de Midiã: Esta multidão vai devorar tudo ao nosso redor, como o boi devora a erva do campo. Naquele tempo, Balaque, filho de Zipor, era rei dos moabitas.",
-      "template": "___ Moabe disse aos anciãos de Midiã: Esta multidão vai devorar tudo ao nosso redor, como o boi devora a erva do campo. Naquele tempo, Balaque, filho de Zipor, era rei dos moabitas.",
-      "options": [
-        {
-          "id": "a",
-          "text": "Então"
-        },
-        {
-          "id": "b",
-          "text": "filhos"
-        },
-        {
-          "id": "c",
-          "text": "Israel"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "A palavra do versículo é Então.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Números 22:4"
-      ]
-    },
-    {
-      "id": "numeros-cap-sem-nmc-20-balaque-chama-balaao-06",
-      "trail": "numeros-cap",
-      "section": "nmc-20-balaque-chama-balaao",
-      "difficulty": "semente",
-      "type": "connect",
-      "skill": "observe",
-      "question": "O que Números 22:1 comunica que se liga a este contexto.",
-      "prompt": "O que Números 22:1 comunica que se liga a este contexto.",
-      "cue": "O que Números 22:1 comunica que se liga a este contexto.",
-      "verseRef": "Números 22:1",
-      "passageText": "Os filhos de Israel partiram e acamparam-se nas campinas de Moabe, além do Jordão, próximo a Jericó.",
-      "passageA": {
-        "ref": "Números 22:1",
-        "text": "Os filhos de Israel partiram e acamparam-se nas campinas de Moabe, além do Jordão, próximo a Jericó."
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Cena de Balaque chama Balaão: o Senhor instrui Israel sobre culto, pureza e vida santa."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Relato ligado ao contexto"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Os",
-      "feedbackCorrect": "O versículo conversa com o contexto da cena.",
-      "feedbackWrong": {
-        "b": "O texto chama a enfrentar, não a fugir.",
-        "c": "O texto fala no meio da história, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Números 22:1"
-      ]
-    },
-    {
-      "id": "numeros-cap-cam-nmc-20-balaque-chama-balaao-01",
-      "trail": "numeros-cap",
-      "section": "nmc-20-balaque-chama-balaao",
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "skill": "understand",
-      "question": "Em Números 22:3, o texto trata as ideias como desconexas, sem ligação.",
-      "prompt": "Em Números 22:3, o texto trata as ideias como desconexas, sem ligação.",
-      "cue": "Em Números 22:3, o texto trata as ideias como desconexas, sem ligação.",
-      "verseRef": "Números 22:3",
-      "passageText": "Moabe teve grande medo desse povo, pois eram muitos; e ficou angustiado por causa dos filhos de Israel;",
+      "question": "Em Números 22:5, Balaão morava em Petor, junto ao rio Jordão.",
+      "prompt": "Em Números 22:5, Balaão morava em Petor, junto ao rio Jordão.",
+      "cue": "Em Números 22:5, Balaão morava em Petor, junto ao rio Jordão.",
+      "verseRef": "Números 22:5",
+      "passageText": "Enviou mensageiros a Balaão, filho de Beor, a Petor, que está junto ao rio Eufrates, na terra dos filhos do seu povo, a chamá-lo, dizendo: Eis que um povo saiu do Egito, cobre a face da terra e está morando defronte de mim.",
       "options": [
         {
           "id": "true",
@@ -432,15 +159,268 @@
       ],
       "correctOptionId": "false",
       "correctAnswer": "false",
-      "evidenceSpan": "pois",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
+      "evidenceSpan": "junto ao rio Eufrates",
+      "feedbackCorrect": "Petor ficava junto ao Eufrates.",
       "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
+        "true": "O verso cita o Eufrates."
       },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Números 22:3 afirma.",
+      "hint": "Veja o rio citado no verso 5.",
+      "learningObjective": "Julgar uma afirmação pelo texto (22:5).",
+      "evidence": [
+        "Números 22:5"
+      ]
+    },
+    {
+      "id": "numeros-cap-sem-nmc-20-balaque-chama-balaao-02",
+      "trail": "numeros-cap",
+      "section": "nmc-20-balaque-chama-balaao",
+      "difficulty": "semente",
+      "type": "find_in_text",
+      "skill": "observe",
+      "question": "Em Números 22:4, toque o animal da comparação usada por Moabe.",
+      "prompt": "Em Números 22:4, toque o animal da comparação usada por Moabe.",
+      "cue": "Em Números 22:4, toque o animal da comparação usada por Moabe.",
+      "verseRef": "Números 22:4",
+      "passageText": "Então Moabe disse aos anciãos de Midiã: Esta multidão vai devorar tudo ao nosso redor, como o boi devora a erva do campo. Naquele tempo, Balaque, filho de Zipor, era rei dos moabitas.",
+      "options": [
+        {
+          "id": "a",
+          "text": "erva"
+        },
+        {
+          "id": "b",
+          "text": "boi"
+        },
+        {
+          "id": "c",
+          "text": "campo"
+        }
+      ],
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "como o boi devora a erva do campo",
+      "feedbackCorrect": "Moabe compara Israel a um boi comendo o pasto.",
+      "feedbackWrong": {
+        "a": "A erva é o que é comido.",
+        "c": "O campo é o lugar."
+      },
+      "hint": "Veja quem devora na comparação.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (22:4).",
+      "evidence": [
+        "Números 22:4"
+      ]
+    },
+    {
+      "id": "numeros-cap-sem-nmc-20-balaque-chama-balaao-03",
+      "trail": "numeros-cap",
+      "section": "nmc-20-balaque-chama-balaao",
+      "difficulty": "semente",
+      "type": "choice",
+      "skill": "observe",
+      "question": "Segundo Números 22:7, o que os anciãos levaram a Balaão?",
+      "prompt": "Segundo Números 22:7, o que os anciãos levaram a Balaão?",
+      "cue": "Segundo Números 22:7, o que os anciãos levaram a Balaão?",
+      "verseRef": "Números 22:7",
+      "passageText": "Então, os anciãos dos moabitas e os anciãos dos midianitas foram a Balaão, trazendo consigo o preço dos encantamentos, e lhe relataram as palavras de Balaque.",
+      "options": [
+        {
+          "id": "a",
+          "text": "O preço dos encantamentos"
+        },
+        {
+          "id": "b",
+          "text": "Armas para a guerra"
+        },
+        {
+          "id": "c",
+          "text": "Uma carta do rei de Edom"
+        },
+        {
+          "id": "d",
+          "text": "Uma oferta para o Senhor"
+        }
+      ],
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "trazendo consigo o preço dos encantamentos",
+      "feedbackCorrect": "Levaram pagamento pela maldição.",
+      "feedbackWrong": {
+        "b": "Não levaram armas.",
+        "c": "Edom não aparece.",
+        "d": "Não era oferta ao Senhor."
+      },
+      "hint": "Veja o que vinha nas mãos dos anciãos.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (22:7).",
+      "evidence": [
+        "Números 22:7"
+      ]
+    },
+    {
+      "id": "numeros-cap-sem-nmc-20-balaque-chama-balaao-04",
+      "trail": "numeros-cap",
+      "section": "nmc-20-balaque-chama-balaao",
+      "difficulty": "semente",
+      "type": "order",
+      "skill": "observe",
+      "question": "Monte Números 22:12 na ordem do texto.",
+      "prompt": "Monte Números 22:12 na ordem do texto.",
+      "cue": "Monte Números 22:12 na ordem do texto.",
+      "verseRef": "Números 22:12",
+      "passageText": "Então, Deus disse a Balaão: Não irás com eles, nem amaldiçoarás este povo, pois ele é um povo abençoado.",
+      "options": [
+        {
+          "id": "a",
+          "text": "nem amaldiçoarás este povo"
+        },
+        {
+          "id": "b",
+          "text": "Então, Deus disse a Balaão: Não irás com eles"
+        },
+        {
+          "id": "c",
+          "text": "pois ele é um povo abençoado."
+        }
+      ],
+      "correctOptionId": "b",
+      "correctOrder": [
+        "b",
+        "a",
+        "c"
+      ],
+      "correctAnswer": "b,a,c",
+      "evidenceSpan": "pois ele é um povo abençoado",
+      "feedbackCorrect": "Proibição de ir, de amaldiçoar, e a razão.",
+      "feedbackWrong": {
+        "default": "A razão fecha o verso."
+      },
+      "hint": "Pense no que Deus proíbe e por quê.",
+      "learningObjective": "Reconhecer a sequência do texto (22:12).",
+      "evidence": [
+        "Números 22:12"
+      ]
+    },
+    {
+      "id": "numeros-cap-sem-nmc-20-balaque-chama-balaao-05",
+      "trail": "numeros-cap",
+      "section": "nmc-20-balaque-chama-balaao",
+      "difficulty": "semente",
+      "type": "complete",
+      "skill": "observe",
+      "question": "Em Números 22:3: \"Moabe teve grande ___ desse povo, pois eram muitos\"",
+      "prompt": "Em Números 22:3: \"Moabe teve grande ___ desse povo, pois eram muitos\"",
+      "cue": "Em Números 22:3: \"Moabe teve grande ___ desse povo, pois eram muitos\"",
+      "verseRef": "Números 22:3",
+      "passageText": "Moabe teve grande medo desse povo, pois eram muitos; e ficou angustiado por causa dos filhos de Israel;",
+      "template": "Moabe teve grande ___ desse povo, pois eram muitos; e ficou angustiado por causa dos filhos de Israel;",
+      "options": [
+        {
+          "id": "a",
+          "text": "medo"
+        },
+        {
+          "id": "b",
+          "text": "pena"
+        },
+        {
+          "id": "c",
+          "text": "amor"
+        }
+      ],
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "teve grande medo",
+      "feedbackCorrect": "O número de Israel assustava Moabe.",
+      "feedbackWrong": {
+        "b": "Pena não combina com angústia.",
+        "c": "Amor contradiz o resto."
+      },
+      "hint": "Ligue ao \"ficou angustiado\" do mesmo verso.",
+      "learningObjective": "Lembrar a palavra exata do versículo (22:3).",
       "evidence": [
         "Números 22:3"
+      ]
+    },
+    {
+      "id": "numeros-cap-sem-nmc-20-balaque-chama-balaao-06",
+      "trail": "numeros-cap",
+      "section": "nmc-20-balaque-chama-balaao",
+      "difficulty": "semente",
+      "type": "connect",
+      "skill": "observe",
+      "question": "Diante disso, o que Números 22:2 mostra?",
+      "prompt": "Diante disso, o que Números 22:2 mostra?",
+      "cue": "Diante disso, o que Números 22:2 mostra?",
+      "verseRef": "Números 22:2",
+      "passageText": "Balaque filho de Zipor, observou tudo o que Israel havia realizado contra os amorreus;",
+      "passageA": {
+        "ref": "Números 22:2",
+        "text": "Balaque filho de Zipor, observou tudo o que Israel havia realizado contra os amorreus;"
+      },
+      "passageB": {
+        "ref": "Contexto",
+        "text": "Israel tinha acabado de vencer Seom e tomar as cidades dos amorreus."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Balaque observa tudo o que Israel fez"
+        },
+        {
+          "id": "b",
+          "text": "Balaque ignora a vitória de Israel"
+        },
+        {
+          "id": "c",
+          "text": "Balaque convida Israel para morar em Moabe"
+        }
+      ],
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "observou tudo o que Israel havia realizado contra os amorreus",
+      "feedbackCorrect": "A vitória de Israel chama a atenção de Moabe.",
+      "feedbackWrong": {
+        "b": "Ele observa tudo.",
+        "c": "Ele não convida Israel."
+      },
+      "hint": "Veja o que Balaque observou.",
+      "learningObjective": "Ligar o versículo ao seu contexto (22:2).",
+      "evidence": [
+        "Números 22:2"
+      ]
+    },
+    {
+      "id": "numeros-cap-cam-nmc-20-balaque-chama-balaao-01",
+      "trail": "numeros-cap",
+      "section": "nmc-20-balaque-chama-balaao",
+      "difficulty": "caminhada",
+      "type": "true_false",
+      "skill": "understand",
+      "question": "Em Números 22:6, Balaque quer a maldição porque Israel era mais poderoso do que ele.",
+      "prompt": "Em Números 22:6, Balaque quer a maldição porque Israel era mais poderoso do que ele.",
+      "cue": "Em Números 22:6, Balaque quer a maldição porque Israel era mais poderoso do que ele.",
+      "verseRef": "Números 22:6",
+      "passageText": "Vem, pois, agora, eu te imploro, amaldiçoa-me este povo, pois é mais poderoso do que eu; para ver se eu consigo feri-lo e lançá-lo para fora da terra, porque sei que a quem tu abençoares será abençoado, e a quem tu amaldiçoares será amaldiçoado.",
+      "options": [
+        {
+          "id": "true",
+          "text": "Verdadeiro"
+        },
+        {
+          "id": "false",
+          "text": "Falso"
+        }
+      ],
+      "correctOptionId": "true",
+      "correctAnswer": "true",
+      "evidenceSpan": "pois é mais poderoso do que eu",
+      "feedbackCorrect": "O medo da força de Israel motiva o pedido.",
+      "feedbackWrong": {
+        "false": "O verso dá esse motivo."
+      },
+      "hint": "Veja como Balaque se compara a Israel.",
+      "learningObjective": "Julgar uma afirmação pelo texto (22:6).",
+      "evidence": [
+        "Números 22:6"
       ]
     },
     {
@@ -450,11 +430,11 @@
       "difficulty": "caminhada",
       "type": "find_in_text",
       "skill": "understand",
-      "question": "Em Números 22:3, toque a palavra que marca a relação no texto.",
-      "prompt": "Em Números 22:3, toque a palavra que marca a relação no texto.",
-      "cue": "Em Números 22:3, toque a palavra que marca a relação no texto.",
-      "verseRef": "Números 22:3",
-      "passageText": "Moabe teve grande medo desse povo, pois eram muitos; e ficou angustiado por causa dos filhos de Israel;",
+      "question": "Em Números 22:12, toque a palavra que abre o motivo da proibição de Deus.",
+      "prompt": "Em Números 22:12, toque a palavra que abre o motivo da proibição de Deus.",
+      "cue": "Em Números 22:12, toque a palavra que abre o motivo da proibição de Deus.",
+      "verseRef": "Números 22:12",
+      "passageText": "Então, Deus disse a Balaão: Não irás com eles, nem amaldiçoarás este povo, pois ele é um povo abençoado.",
       "options": [
         {
           "id": "a",
@@ -462,25 +442,25 @@
         },
         {
           "id": "b",
-          "text": "teve"
+          "text": "nem"
         },
         {
           "id": "c",
-          "text": "Moabe"
+          "text": "eles"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
-      "evidenceSpan": "pois",
-      "feedbackCorrect": "O versículo destaca pois.",
+      "evidenceSpan": "pois ele é um povo abençoado",
+      "feedbackCorrect": "\"Pois\" dá a razão da proibição.",
       "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não é o alvo.",
-        "c": "Essa opção aparece no texto, mas não responde ao pedido."
+        "b": "\"Nem\" soma outra proibição.",
+        "c": "\"Eles\" são os mensageiros."
       },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
+      "hint": "Procure a palavra que explica o \"não\".",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (22:12).",
       "evidence": [
-        "Números 22:3"
+        "Números 22:12"
       ]
     },
     {
@@ -490,42 +470,42 @@
       "difficulty": "caminhada",
       "type": "choice",
       "skill": "understand",
-      "question": "Segundo Números 22:4, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Números 22:4, o que o texto apresenta com clareza.",
-      "cue": "Segundo Números 22:4, o que o texto apresenta com clareza.",
-      "verseRef": "Números 22:4",
-      "passageText": "Então Moabe disse aos anciãos de Midiã: Esta multidão vai devorar tudo ao nosso redor, como o boi devora a erva do campo. Naquele tempo, Balaque, filho de Zipor, era rei dos moabitas.",
+      "question": "Em Números 22:8, como Balaão responde aos mensageiros?",
+      "prompt": "Em Números 22:8, como Balaão responde aos mensageiros?",
+      "cue": "Em Números 22:8, como Balaão responde aos mensageiros?",
+      "verseRef": "Números 22:8",
+      "passageText": "Ele lhes disse: Fiquem aqui esta noite, e eu trarei a resposta que o Senhor me der; então, os príncipes dos moabitas permaneceram com Balaão.",
       "options": [
         {
           "id": "a",
-          "text": "Os personagens fogem de toda decisão"
+          "text": "Amaldiçoa Israel naquela mesma noite"
         },
         {
           "id": "b",
-          "text": "O texto apaga o nome de Deus da cena"
+          "text": "Recusa e manda todos embora de mãos vazias"
         },
         {
           "id": "c",
-          "text": "O texto afirma que então Moabe disse aos anciãos de Midiã: Esta multidão vai devorar"
+          "text": "Pede que esperem até ele ouvir o Senhor"
         },
         {
           "id": "d",
-          "text": "Nada de concreto acontece no trecho"
+          "text": "Parte com os anciãos na mesma hora"
         }
       ],
       "correctOptionId": "c",
       "correctAnswer": "c",
-      "evidenceSpan": "Moabe",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
+      "evidenceSpan": "eu trarei a resposta que o Senhor me der",
+      "feedbackCorrect": "Balaão diz que dependeria da resposta do Senhor.",
       "feedbackWrong": {
-        "a": "O texto não sustenta essa leitura.",
-        "b": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
+        "a": "Não há maldição.",
+        "b": "Ele hospeda os mensageiros.",
+        "d": "Ele não parte logo."
       },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
+      "hint": "Veja de quem Balaão diz que virá a resposta.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (22:8).",
       "evidence": [
-        "Números 22:4"
+        "Números 22:8"
       ]
     },
     {
@@ -535,41 +515,41 @@
       "difficulty": "caminhada",
       "type": "order",
       "skill": "understand",
-      "question": "Como avança o movimento desta cena.",
-      "prompt": "Como avança o movimento desta cena.",
-      "cue": "Como avança o movimento desta cena.",
-      "verseRef": "Números 22:1",
-      "passageText": "Os filhos de Israel partiram e acamparam-se nas campinas de Moabe, além do Jordão, próximo a Jericó.",
+      "question": "Como avança Números 22:4–5?",
+      "prompt": "Como avança Números 22:4–5?",
+      "cue": "Como avança Números 22:4–5?",
+      "verseRef": "Números 22:4–5",
+      "passageText": "Então Moabe disse aos anciãos de Midiã: Esta multidão vai devorar tudo ao nosso redor, como o boi devora a erva do campo. Naquele tempo, Balaque, filho de Zipor, era rei dos moabitas. Enviou mensageiros a Balaão, filho de Beor, a Petor, que está junto ao rio Eufrates, na terra dos filhos do seu povo, a chamá-lo, dizendo: Eis que um povo saiu do Egito, cobre a face da terra e está morando defronte de mim.",
       "options": [
         {
           "id": "a",
-          "text": "Os filhos de israel partiram"
+          "text": "Os mensageiros vão chamar Balaão"
         },
         {
           "id": "b",
-          "text": "Balaque filho de zipor observou tudo"
+          "text": "Moabe fala aos anciãos de Midiã"
         },
         {
           "id": "c",
-          "text": "Moabe teve grande medo desse povo"
+          "text": "Balaque, o rei, envia mensageiros"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "b",
       "correctOrder": [
-        "a",
         "b",
-        "c"
+        "c",
+        "a"
       ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "Os",
-      "feedbackCorrect": "Os movimentos seguem a ordem do texto.",
+      "correctAnswer": "b,c,a",
+      "evidenceSpan": "a chamá-lo",
+      "feedbackCorrect": "Aliança, envio, chamado.",
       "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
+        "default": "O chamado é o alvo do envio."
       },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do texto.",
+      "hint": "Pense no que Moabe faz com o medo.",
+      "learningObjective": "Reconhecer a sequência do texto (22:4–5).",
       "evidence": [
-        "Números 22:1"
+        "Números 22:4–5"
       ]
     },
     {
@@ -579,38 +559,38 @@
       "difficulty": "caminhada",
       "type": "complete",
       "skill": "understand",
-      "question": "Em Números 22:5, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Números 22:5, complete a palavra que o texto usa com peso.",
-      "cue": "Em Números 22:5, complete a palavra que o texto usa com peso.",
-      "verseRef": "Números 22:5",
-      "passageText": "Enviou mensageiros a Balaão, filho de Beor, a Petor, que está junto ao rio Eufrates, na terra dos filhos do seu povo, a chamá-lo, dizendo: Eis que um povo saiu do Egito, cobre a face da terra e está morando defronte de mim.",
-      "template": "___ mensageiros a Balaão, filho de Beor, a Petor, que está junto ao rio Eufrates, na terra dos filhos do seu povo, a chamá-lo, dizendo: Eis que um povo saiu do Egito, cobre a face da terra e está morando defronte de mim.",
+      "question": "Em Números 22:6: \"porque sei que a quem tu ___ será abençoado, e a quem tu amaldiçoares será amaldiçoado.\"",
+      "prompt": "Em Números 22:6: \"porque sei que a quem tu ___ será abençoado, e a quem tu amaldiçoares será amaldiçoado.\"",
+      "cue": "Em Números 22:6: \"porque sei que a quem tu ___ será abençoado, e a quem tu amaldiçoares será amaldiçoado.\"",
+      "verseRef": "Números 22:6",
+      "passageText": "Vem, pois, agora, eu te imploro, amaldiçoa-me este povo, pois é mais poderoso do que eu; para ver se eu consigo feri-lo e lançá-lo para fora da terra, porque sei que a quem tu abençoares será abençoado, e a quem tu amaldiçoares será amaldiçoado.",
+      "template": "Vem, pois, agora, eu te imploro, amaldiçoa-me este povo, pois é mais poderoso do que eu; para ver se eu consigo feri-lo e lançá-lo para fora da terra, porque sei que a quem tu ___ será abençoado, e a quem tu amaldiçoares será amaldiçoado.",
       "options": [
         {
           "id": "a",
-          "text": "Enviou"
+          "text": "visitares"
         },
         {
           "id": "b",
-          "text": "Israel"
+          "text": "pagares"
         },
         {
           "id": "c",
-          "text": "filhos"
+          "text": "abençoares"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Enviou",
-      "feedbackCorrect": "A palavra do versículo é Enviou.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "a quem tu abençoares",
+      "feedbackCorrect": "Balaque crê no poder da palavra de Balaão.",
       "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
+        "a": "Visitar não forma o par.",
+        "b": "Pagar não é o que ele crê."
       },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
+      "hint": "Compare com a segunda metade da frase.",
+      "learningObjective": "Lembrar a palavra exata do versículo (22:6).",
       "evidence": [
-        "Números 22:5"
+        "Números 22:6"
       ]
     },
     {
@@ -620,45 +600,46 @@
       "difficulty": "caminhada",
       "type": "connect",
       "skill": "understand",
-      "question": "O que liga Números 22:1 a 1 Coríntios 10:9.",
-      "prompt": "O que liga Números 22:1 a 1 Coríntios 10:9.",
-      "cue": "O que liga Números 22:1 a 1 Coríntios 10:9.",
-      "verseRef": "Números 22:1",
-      "passageText": "Os filhos de Israel partiram e acamparam-se nas campinas de Moabe, além do Jordão, próximo a Jericó.",
+      "question": "O que liga Números 22:12 a Gênesis 12:3?",
+      "prompt": "O que liga Números 22:12 a Gênesis 12:3?",
+      "cue": "O que liga Números 22:12 a Gênesis 12:3?",
+      "verseRef": "Números 22:12",
+      "passageText": "Então, Deus disse a Balaão: Não irás com eles, nem amaldiçoarás este povo, pois ele é um povo abençoado.",
       "passageA": {
-        "ref": "Números 22:1",
-        "text": "Os filhos de Israel partiram e acamparam-se nas campinas de Moabe, além do Jordão, próximo a Jericó."
+        "ref": "Números 22:12",
+        "text": "pois ele é um povo abençoado"
       },
       "passageB": {
-        "ref": "1 Coríntios 10:9",
-        "text": "E não ponhamos à prova o Senhor, como alguns deles também fizeram e pereceram pelas mordeduras das serpentes."
+        "ref": "Gênesis 12:3",
+        "text": "Abençoarei os que te abençoarem e amaldiçoarei os que te amaldiçoarem; e em você todas as famílias da terra serão benditas."
       },
       "options": [
         {
           "id": "a",
-          "text": "Negação de Deus"
+          "text": "Abençoarei os que te abençoarem"
         },
         {
           "id": "b",
-          "text": "Ausência de sentido"
+          "text": "Maldição sobre Abraão"
         },
         {
           "id": "c",
-          "text": "Não tentem o Senhor"
+          "text": "Bênção comprada com prata"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "Os",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "um povo abençoado",
+      "feedbackCorrect": "A bênção prometida a Abraão protege Israel.",
       "feedbackWrong": {
-        "a": "Os textos não sustentam essa ponte.",
-        "b": "Os textos não sustentam essa ponte."
+        "b": "Deus abençoa Abraão.",
+        "c": "A bênção não se compra."
       },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
+      "hint": "Veja a promessa de Deus a Abraão.",
+      "learningObjective": "Ligar o versículo ao seu contexto (22:12).",
       "evidence": [
-        "Números 22:1"
+        "Números 22:12",
+        "Gênesis 12:3"
       ]
     },
     {
@@ -668,9 +649,9 @@
       "difficulty": "profundezas",
       "type": "true_false",
       "skill": "interpret",
-      "question": "O texto permite concluir que Deus está ausente e indiferente.",
-      "prompt": "O texto permite concluir que Deus está ausente e indiferente.",
-      "cue": "O texto permite concluir que Deus está ausente e indiferente.",
+      "question": "Em Números 22:12, a bênção de Israel depende de Balaão aceitar ou não o pagamento.",
+      "prompt": "Em Números 22:12, a bênção de Israel depende de Balaão aceitar ou não o pagamento.",
+      "cue": "Em Números 22:12, a bênção de Israel depende de Balaão aceitar ou não o pagamento.",
       "verseRef": "Números 22:12",
       "passageText": "Então, Deus disse a Balaão: Não irás com eles, nem amaldiçoarás este povo, pois ele é um povo abençoado.",
       "options": [
@@ -685,13 +666,13 @@
       ],
       "correctOptionId": "false",
       "correctAnswer": "false",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
+      "evidenceSpan": "pois ele é um povo abençoado",
+      "feedbackCorrect": "A bênção vem de Deus, não de Balaão.",
       "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
+        "true": "O verso diz que o povo é abençoado."
       },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Números 22:12 afirma.",
+      "hint": "Veja quem declara o povo abençoado.",
+      "learningObjective": "Julgar uma afirmação pelo texto (22:12).",
       "evidence": [
         "Números 22:12"
       ]
@@ -703,35 +684,35 @@
       "difficulty": "profundezas",
       "type": "find_in_text",
       "skill": "interpret",
-      "question": "Em Números 22:6, toque o trecho que sustenta a leitura do texto.",
-      "prompt": "Em Números 22:6, toque o trecho que sustenta a leitura do texto.",
-      "cue": "Em Números 22:6, toque o trecho que sustenta a leitura do texto.",
+      "question": "Em Números 22:6, toque o que mostra que Balaque crê no poder da palavra humana.",
+      "prompt": "Em Números 22:6, toque o que mostra que Balaque crê no poder da palavra humana.",
+      "cue": "Em Números 22:6, toque o que mostra que Balaque crê no poder da palavra humana.",
       "verseRef": "Números 22:6",
       "passageText": "Vem, pois, agora, eu te imploro, amaldiçoa-me este povo, pois é mais poderoso do que eu; para ver se eu consigo feri-lo e lançá-lo para fora da terra, porque sei que a quem tu abençoares será abençoado, e a quem tu amaldiçoares será amaldiçoado.",
       "options": [
         {
           "id": "a",
-          "text": "agora"
+          "text": "povo"
         },
         {
           "id": "b",
-          "text": "Vem"
+          "text": "terra"
         },
         {
           "id": "c",
-          "text": "imploro"
+          "text": "sei"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "Vem",
-      "feedbackCorrect": "O versículo destaca Vem.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "porque sei que a quem tu abençoares",
+      "feedbackCorrect": "Balaque afirma saber que a palavra de Balaão decide.",
       "feedbackWrong": {
-        "a": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
+        "a": "\"Povo\" é Israel.",
+        "b": "\"Terra\" é de onde quer expulsar."
       },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
+      "hint": "Veja o verbo de certeza de Balaque.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (22:6).",
       "evidence": [
         "Números 22:6"
       ]
@@ -743,42 +724,42 @@
       "difficulty": "profundezas",
       "type": "choice",
       "skill": "interpret",
-      "question": "Segundo Números 22:5, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Números 22:5, o que o texto apresenta com clareza.",
-      "cue": "Segundo Números 22:5, o que o texto apresenta com clareza.",
-      "verseRef": "Números 22:5",
-      "passageText": "Enviou mensageiros a Balaão, filho de Beor, a Petor, que está junto ao rio Eufrates, na terra dos filhos do seu povo, a chamá-lo, dizendo: Eis que um povo saiu do Egito, cobre a face da terra e está morando defronte de mim.",
+      "question": "Que leitura Números 22:12 sustenta?",
+      "prompt": "Que leitura Números 22:12 sustenta?",
+      "cue": "Que leitura Números 22:12 sustenta?",
+      "verseRef": "Números 22:12",
+      "passageText": "Então, Deus disse a Balaão: Não irás com eles, nem amaldiçoarás este povo, pois ele é um povo abençoado.",
       "options": [
         {
           "id": "a",
-          "text": "Nada de concreto acontece no trecho"
+          "text": "Ninguém pode amaldiçoar quem Deus abençoou"
         },
         {
           "id": "b",
-          "text": "O texto apaga o nome de Deus da cena"
+          "text": "Deus muda de ideia se pagarem bem a ele"
         },
         {
           "id": "c",
-          "text": "Os personagens fogem de toda decisão"
+          "text": "Balaão tinha mais poder que o próprio Deus"
         },
         {
           "id": "d",
-          "text": "O texto afirma que enviou mensageiros a Balaão, filho de Beor, a Petor, que está"
+          "text": "A maldição dependia só do preço pago"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
-      "evidenceSpan": "Enviou",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "pois ele é um povo abençoado",
+      "feedbackCorrect": "A bênção de Deus protege Israel.",
       "feedbackWrong": {
-        "a": "O texto não sustenta essa leitura.",
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura."
+        "b": "Deus não muda.",
+        "c": "Deus manda em Balaão.",
+        "d": "O preço não decide."
       },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
+      "hint": "Veja a razão que Deus dá.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (22:12).",
       "evidence": [
-        "Números 22:5"
+        "Números 22:12"
       ]
     },
     {
@@ -788,41 +769,41 @@
       "difficulty": "profundezas",
       "type": "order",
       "skill": "interpret",
-      "question": "Qual sequência mostra a lógica do texto.",
-      "prompt": "Qual sequência mostra a lógica do texto.",
-      "cue": "Qual sequência mostra a lógica do texto.",
-      "verseRef": "Números 22:1",
-      "passageText": "Os filhos de Israel partiram e acamparam-se nas campinas de Moabe, além do Jordão, próximo a Jericó.",
+      "question": "Qual sequência mostra a lógica de Números 22:9–10?",
+      "prompt": "Qual sequência mostra a lógica de Números 22:9–10?",
+      "cue": "Qual sequência mostra a lógica de Números 22:9–10?",
+      "verseRef": "Números 22:9–10",
+      "passageText": "Deus veio a Balaão e disse: Quem são estes homens que estão com você? E Balaão respondeu a Deus: Balac, filho de Zipor, rei dos moabitas, me enviou com a seguinte mensagem:",
       "options": [
         {
           "id": "a",
-          "text": "A cena apresenta a situação"
+          "text": "Balaão conta que Balaque o chamou"
         },
         {
           "id": "b",
-          "text": "Alguém age ou decide no relato"
+          "text": "Pergunta quem são os homens"
         },
         {
           "id": "c",
-          "text": "O trecho chega ao desfecho"
+          "text": "Deus vem a Balaão de noite"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "c",
       "correctOrder": [
-        "a",
+        "c",
         "b",
-        "c"
+        "a"
       ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "Os",
-      "feedbackCorrect": "A lógica vai da situação ao desfecho.",
+      "correctAnswer": "c,b,a",
+      "evidenceSpan": "Balac, filho de Zipor, rei dos moabitas",
+      "feedbackCorrect": "Visita, pergunta, confissão.",
       "feedbackWrong": {
-        "default": "Comece pela situação do relato."
+        "default": "A confissão responde à pergunta."
       },
-      "hint": "Da situação ao desfecho.",
-      "learningObjective": "Ver o encadeamento do texto.",
+      "hint": "Pense em quem começa a conversa.",
+      "learningObjective": "Reconhecer a sequência do texto (22:9–10).",
       "evidence": [
-        "Números 22:1"
+        "Números 22:9–10"
       ]
     },
     {
@@ -832,38 +813,38 @@
       "difficulty": "profundezas",
       "type": "complete",
       "skill": "interpret",
-      "question": "Em Números 22:5, qual palavra completa o sentido do trecho.",
-      "prompt": "Em Números 22:5, qual palavra completa o sentido do trecho.",
-      "cue": "Em Números 22:5, qual palavra completa o sentido do trecho.",
-      "verseRef": "Números 22:5",
-      "passageText": "Enviou mensageiros a Balaão, filho de Beor, a Petor, que está junto ao rio Eufrates, na terra dos filhos do seu povo, a chamá-lo, dizendo: Eis que um povo saiu do Egito, cobre a face da terra e está morando defronte de mim.",
-      "template": "Enviou ___ a Balaão, filho de Beor, a Petor, que está junto ao rio Eufrates, na terra dos filhos do seu povo, a chamá-lo, dizendo: Eis que um povo saiu do Egito, cobre a face da terra e está morando defronte de mim.",
+      "question": "Em Números 22:11: \"Eis que o povo que saiu do Egito cobre a ___ da terra\"",
+      "prompt": "Em Números 22:11: \"Eis que o povo que saiu do Egito cobre a ___ da terra\"",
+      "cue": "Em Números 22:11: \"Eis que o povo que saiu do Egito cobre a ___ da terra\"",
+      "verseRef": "Números 22:11",
+      "passageText": "Eis que o povo que saiu do Egito cobre a face da terra; venha agora, amaldiçoe-me, pois talvez eu possa combatê-lo e expulsá-lo.",
+      "template": "Eis que o povo que saiu do Egito cobre a ___ da terra; venha agora, amaldiçoe-me, pois talvez eu possa combatê-lo e expulsá-lo.",
       "options": [
         {
           "id": "a",
-          "text": "Israel"
+          "text": "metade"
         },
         {
           "id": "b",
-          "text": "filhos"
+          "text": "beira"
         },
         {
           "id": "c",
-          "text": "mensageiros"
+          "text": "face"
         }
       ],
       "correctOptionId": "c",
       "correctAnswer": "c",
-      "evidenceSpan": "mensageiros",
-      "feedbackCorrect": "A palavra do versículo é mensageiros.",
+      "evidenceSpan": "cobre a face da terra",
+      "feedbackCorrect": "Israel parecia ocupar tudo.",
       "feedbackWrong": {
-        "a": "Essa palavra não é a que o versículo usa aqui.",
-        "b": "Essa palavra não é a que o versículo usa aqui."
+        "a": "Metade não é o exagero do texto.",
+        "b": "Beira diminui o povo."
       },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
+      "hint": "Pense no exagero de quem tem medo.",
+      "learningObjective": "Lembrar a palavra exata do versículo (22:11).",
       "evidence": [
-        "Números 22:5"
+        "Números 22:11"
       ]
     },
     {
@@ -873,45 +854,46 @@
       "difficulty": "profundezas",
       "type": "connect",
       "skill": "interpret",
-      "question": "O que liga Números 22:1 a 2 Pedro 2:15.",
-      "prompt": "O que liga Números 22:1 a 2 Pedro 2:15.",
-      "cue": "O que liga Números 22:1 a 2 Pedro 2:15.",
-      "verseRef": "Números 22:1",
-      "passageText": "Os filhos de Israel partiram e acamparam-se nas campinas de Moabe, além do Jordão, próximo a Jericó.",
+      "question": "O que liga Números 22:6 a Romanos 8:31?",
+      "prompt": "O que liga Números 22:6 a Romanos 8:31?",
+      "cue": "O que liga Números 22:6 a Romanos 8:31?",
+      "verseRef": "Números 22:6",
+      "passageText": "Vem, pois, agora, eu te imploro, amaldiçoa-me este povo, pois é mais poderoso do que eu; para ver se eu consigo feri-lo e lançá-lo para fora da terra, porque sei que a quem tu abençoares será abençoado, e a quem tu amaldiçoares será amaldiçoado.",
       "passageA": {
-        "ref": "Números 22:1",
-        "text": "Os filhos de Israel partiram e acamparam-se nas campinas de Moabe, além do Jordão, próximo a Jericó."
+        "ref": "Números 22:6",
+        "text": "amaldiçoa-me este povo"
       },
       "passageB": {
-        "ref": "2 Pedro 2:15",
-        "text": "Deixando o caminho reto, desviaram-se seguindo o caminho de Balaão, filho de Beor, que amou a recompensa da injustiça."
+        "ref": "Romanos 8:31",
+        "text": "O que diremos, pois, diante dessas coisas? Se Deus está por nós, quem será contra nós?"
       },
       "options": [
         {
           "id": "a",
-          "text": "Caminho de Balaão"
+          "text": "Se Deus é por nós"
         },
         {
           "id": "b",
-          "text": "Ausência de sentido"
+          "text": "Deus contra o seu povo"
         },
         {
           "id": "c",
-          "text": "Negação de Deus"
+          "text": "Maldição vence a bênção"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
-      "evidenceSpan": "Os",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
+      "evidenceSpan": "amaldiçoa-me este povo",
+      "feedbackCorrect": "Paulo pergunta quem pode ser contra os de Deus.",
       "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
+        "b": "Deus é a favor.",
+        "c": "A bênção vence."
       },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
+      "hint": "Veja a pergunta de Paulo.",
+      "learningObjective": "Ligar o versículo ao seu contexto (22:6).",
       "evidence": [
-        "Números 22:1"
+        "Números 22:6",
+        "Romanos 8:31"
       ]
     }
   ]

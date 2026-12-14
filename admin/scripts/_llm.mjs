@@ -1,5 +1,5 @@
 /**
- * Fornecedor configurável do pipeline V3: --provider openai | anthropic.
+ * Fornecedor configurável do pipeline V3: --provider openai | xai | anthropic.
  * Cada fornecedor fica no seu arquivo; aqui só se escolhe e se limpa a saída.
  */
 export async function complete(opts) {
@@ -7,6 +7,10 @@ export async function complete(opts) {
   if (provider === 'openai') {
     const { completeOpenAI } = await import('./_llm_openai.mjs');
     return completeOpenAI(opts);
+  }
+  if (provider === 'xai') {
+    const { completeXai } = await import('./_llm_openai.mjs');
+    return completeXai(opts);
   }
   if (provider === 'anthropic') {
     let mod;
@@ -26,7 +30,7 @@ export async function complete(opts) {
     const text = readFileSync(`${process.env.V3_MOCK_DIR}/${opts.tag}.json`, 'utf8');
     return { text, stop: 'end_turn', model: 'mock', usage: { input: 0, output: 0, cached: 0 } };
   }
-  throw new Error(`Fornecedor desconhecido: ${provider} (use openai ou anthropic)`);
+  throw new Error(`Fornecedor desconhecido: ${provider} (use openai, xai ou anthropic)`);
 }
 
 /** Primeiro objeto JSON da resposta (tolera cerca de ```json). */

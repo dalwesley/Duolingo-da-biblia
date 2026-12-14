@@ -201,24 +201,24 @@
       "options": [
         {
           "id": "a",
-          "text": "espada"
+          "text": "Leviatã"
         },
         {
           "id": "b",
-          "text": "vinha saborosa"
+          "text": "espada"
         },
         {
           "id": "c",
-          "text": "Leviatã"
+          "text": "vinha saborosa"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Cantem sobre a vinha saborosa",
       "feedbackCorrect": "O cântico é sobre a vinha saborosa, não sobre o monstro.",
       "feedbackWrong": {
-        "a": "A espada castiga o monstro; o canto é da vinha.",
-        "c": "O Leviatã é castigado no versículo 1; o cântico é da vinha."
+        "a": "O Leviatã é castigado no versículo 1; o cântico é da vinha.",
+        "b": "A espada castiga o monstro; o canto é da vinha."
       },
       "hint": "Leia o objeto do verbo \"Cantem\".",
       "learningObjective": "Identificar o tema do cântico da vinha.",
@@ -241,7 +241,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Fará dele guarda da vinha"
+          "text": "Matá-lo-á com a sua espada"
         },
         {
           "id": "b",
@@ -249,23 +249,23 @@
         },
         {
           "id": "c",
-          "text": "Matá-lo-á com a sua espada"
+          "text": "Convidá-lo-á ao banquete"
         },
         {
           "id": "d",
-          "text": "Convidá-lo-á ao banquete"
+          "text": "Fará dele guarda da vinha"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "matará o monstro que está no mar",
       "feedbackCorrect": "Com espada forte e poderosa, Ele castiga o Leviatã e mata o monstro.",
       "feedbackWrong": {
-        "a": "A vinha é cuidada pelo Senhor, não pelo monstro.",
         "b": "O texto fala de castigo e morte, não de reinado.",
-        "d": "Não há banquete para o Leviatã neste texto."
+        "c": "Não há banquete para o Leviatã neste texto.",
+        "d": "A vinha é cuidada pelo Senhor, não pelo monstro."
       },
-      "hint": "Olhe o fim do versículo.",
+      "hint": "Depois de castigar o Leviatã, o Senhor dá fim ao monstro do mar.",
       "learningObjective": "Observar o juízo sobre o Leviatã.",
       "evidence": [
         "Isaías 27:1"
@@ -322,35 +322,35 @@
       "difficulty": "semente",
       "type": "complete",
       "skill": "observe",
-      "question": "Em Isaías 27:5, o que o Senhor pede que os homens façam com ele?",
-      "prompt": "Em Isaías 27:5, o que o Senhor pede que os homens façam com ele?",
-      "cue": "Em Isaías 27:5, o que o Senhor pede que os homens façam com ele?",
+      "question": "Em Isaías 27:5, que os homens se apropriem da minha ___.",
+      "prompt": "Em Isaías 27:5, que os homens se apropriem da minha ___.",
+      "cue": "Em Isaías 27:5, que os homens se apropriem da minha ___.",
       "verseRef": "Isaías 27:5",
       "passageText": "Ou que homens se apropriem da minha força e façam paz comigo; sim, que façam paz comigo.",
-      "template": "Ou que homens se apropriem da minha força e façam ___ comigo; sim, que façam paz comigo.",
+      "template": "Ou que homens se apropriem da minha ___ e façam paz comigo; sim, que façam paz comigo.",
       "options": [
         {
           "id": "a",
-          "text": "indignação"
+          "text": "força"
         },
         {
           "id": "b",
-          "text": "paz"
+          "text": "indignação"
         },
         {
           "id": "c",
           "text": "guerra"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "façam paz comigo",
       "feedbackCorrect": "O convite se repete: façam paz comigo.",
       "feedbackWrong": {
-        "a": "A indignação já não está nele; o pedido é paz.",
+        "b": "A indignação já não está nele; o pedido é paz.",
         "c": "Guerra seria o destino dos espinhos; aos homens oferece-se paz."
       },
-      "hint": "A palavra se repete no versículo.",
+      "hint": "Deus convida a buscar abrigo no poder dele e fazer paz.",
       "learningObjective": "Lembrar o convite à paz com o Senhor.",
       "evidence": [
         "Isaías 27:5"
@@ -383,11 +383,11 @@
         },
         {
           "id": "b",
-          "text": "Proteção do Leviatã"
+          "text": "Abandono da vinha"
         },
         {
           "id": "c",
-          "text": "Abandono da vinha"
+          "text": "Proteção do Leviatã"
         }
       ],
       "correctOptionId": "a",
@@ -395,8 +395,8 @@
       "evidenceSpan": "a vigio e a rego a cada momento",
       "feedbackCorrect": "O Senhor vigia e rega para que ninguém cause dano.",
       "feedbackWrong": {
-        "b": "O Leviatã é castigado; a vinha é cuidada.",
-        "c": "O texto afirma cuidado a cada momento, não abandono."
+        "b": "O texto afirma cuidado a cada momento, não abandono.",
+        "c": "O Leviatã é castigado; a vinha é cuidada."
       },
       "hint": "Veja o que Ele faz pela vinha.",
       "learningObjective": "Ligar o cuidado da vinha ao juízo do monstro.",
@@ -433,7 +433,7 @@
       "feedbackWrong": {
         "true": "Releia a cláusula com \"para que\": o propósito está dito."
       },
-      "hint": "Procure a expressão \"para que\".",
+      "hint": "O cuidado constante tem um alvo: proteger a vinha de dano.",
       "learningObjective": "Compreender o propósito do cuidado da vinha.",
       "evidence": [
         "Isaías 27:3"
@@ -454,24 +454,24 @@
       "options": [
         {
           "id": "a",
-          "text": "a cada momento"
+          "text": "de noite"
         },
         {
           "id": "b",
-          "text": "para que"
+          "text": "a cada momento"
         },
         {
           "id": "c",
-          "text": "de noite"
+          "text": "para que"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "para que ninguém lhe cause dano",
       "feedbackCorrect": "\"Para que\" introduz o objetivo: ninguém cause dano.",
       "feedbackWrong": {
-        "a": "\"A cada momento\" marca a frequência, não o propósito.",
-        "c": "\"De noite\" completa o tempo do cuidado, não o propósito."
+        "a": "\"De noite\" completa o tempo do cuidado, não o propósito.",
+        "b": "\"A cada momento\" marca a frequência, não o propósito."
       },
       "hint": "Procure a locução que introduz finalidade.",
       "learningObjective": "Reconhecer o marcador de propósito em 27:3.",
@@ -494,29 +494,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Cancela o fim da indignação declarado antes"
-        },
-        {
-          "id": "b",
           "text": "Oferece paz como alternativa ao combate aos espinhos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Nega qualquer caminho de reconciliação"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Manda queimar a vinha junto com os espinhos"
+        },
+        {
+          "id": "d",
+          "text": "Cancela o fim da indignação declarado antes"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Ou que homens se apropriem da minha força e façam paz comigo",
       "feedbackCorrect": "O \"Ou\" abre a alternativa: em vez de combate, paz com o Senhor.",
       "feedbackWrong": {
-        "a": "A indignação já cessou; a paz é convite, não cancelamento.",
-        "c": "O texto repete: façam paz comigo.",
-        "d": "Espinhos seriam queimados; a vinha é cuidada."
+        "b": "O texto repete: façam paz comigo.",
+        "c": "Espinhos seriam queimados; a vinha é cuidada.",
+        "d": "A indignação já cessou; a paz é convite, não cancelamento."
       },
       "hint": "Repare na palavra \"Ou\" no início de 27:5.",
       "learningObjective": "Relacionar o combate aos espinhos ao convite de paz.",
@@ -584,26 +584,26 @@
       "options": [
         {
           "id": "a",
-          "text": "indignação"
+          "text": "força"
         },
         {
           "id": "b",
-          "text": "força"
+          "text": "indignação"
         },
         {
           "id": "c",
           "text": "cuidado"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Não há mais indignação em mim",
       "feedbackCorrect": "A indignação cessou; resta o cuidado e o convite à paz.",
       "feedbackWrong": {
-        "b": "A força dele ainda é oferecida a quem faz paz.",
+        "a": "A força dele ainda é oferecida a quem faz paz.",
         "c": "O cuidado continua no versículo anterior."
       },
-      "hint": "Leia a primeira frase do versículo.",
+      "hint": "Deus diz que a ira contra a vinha já não está nele.",
       "learningObjective": "Compreender o fim da indignação do Senhor.",
       "evidence": [
         "Isaías 27:4"
@@ -632,24 +632,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Vinha verdadeira sob cuidado"
+          "text": "Monstro como agricultor"
         },
         {
           "id": "b",
-          "text": "Vinha abandonada"
+          "text": "Vinha verdadeira sob cuidado"
         },
         {
           "id": "c",
-          "text": "Monstro como agricultor"
+          "text": "Vinha abandonada"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a vigio e a rego a cada momento",
       "feedbackCorrect": "Nos dois textos, o Senhor cuida da vinha com atenção contínua.",
       "feedbackWrong": {
-        "b": "Isaías e João mostram cuidado, não abandono.",
-        "c": "Quem cuida é o Senhor, não o Leviatã."
+        "a": "Quem cuida é o Senhor, não o Leviatã.",
+        "c": "Isaías e João mostram cuidado, não abandono."
       },
       "hint": "Compare quem cuida da vinha.",
       "learningObjective": "Relacionar a vinha de Isaías ao ensino de Jesus.",
@@ -748,29 +748,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Não há convite à paz após o juízo"
+          "text": "O Senhor vence o monstro e cuida da vinha que dá fruto"
         },
         {
           "id": "b",
-          "text": "Jacó fica sem raízes e sem fruto"
+          "text": "A vinha e o Leviatã recebem o mesmo destino no fim"
         },
         {
           "id": "c",
-          "text": "O Senhor derrota o monstro e cuida da vinha até dar fruto"
+          "text": "Jacó fica sem raízes e sem fruto para sempre"
         },
         {
           "id": "d",
-          "text": "A vinha e o Leviatã recebem o mesmo destino"
+          "text": "Não há convite à paz depois do juízo sobre o mar"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Eu, o SENHOR, a vigio e a rego a cada momento",
       "feedbackCorrect": "Juízo ao monstro, cuidado da vinha e futuro frutífero de Jacó.",
       "feedbackWrong": {
-        "a": "O versículo 5 convida duas vezes à paz.",
-        "b": "Jacó lançará raízes e o mundo se encherá de frutos.",
-        "d": "O monstro morre; a vinha é vigiada e regada."
+        "b": "O monstro morre; a vinha é vigiada e regada.",
+        "c": "Jacó lançará raízes e o mundo se encherá de frutos.",
+        "d": "O versículo 5 convida duas vezes à paz."
       },
       "hint": "Una juízo, cuidado e promessa final.",
       "learningObjective": "Escolher a interpretação que o texto sustenta sobre a vinha.",
@@ -840,23 +840,23 @@
       "options": [
         {
           "id": "a",
-          "text": "raízes"
+          "text": "espada"
         },
         {
           "id": "b",
-          "text": "espada"
+          "text": "raízes"
         },
         {
           "id": "c",
           "text": "espinhos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Jacó lançará raízes",
       "feedbackCorrect": "Raízes lançadas antecipam florescimento e fruto no mundo.",
       "feedbackWrong": {
-        "b": "A espada é contra o Leviatã, não o que Jacó lança.",
+        "a": "A espada é contra o Leviatã, não o que Jacó lança.",
         "c": "Espinhos seriam queimados; Jacó lança raízes."
       },
       "hint": "O que Jacó lançará?",
@@ -892,20 +892,20 @@
         },
         {
           "id": "b",
-          "text": "Cântico anterior da vinha"
+          "text": "Mesmo destino do Leviatã"
         },
         {
           "id": "c",
-          "text": "Mesmo destino do Leviatã"
+          "text": "Cântico anterior da vinha"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Cantem sobre a vinha saborosa",
       "feedbackCorrect": "Isaías já cantara a vinha; agora o tom é cuidado renovado.",
       "feedbackWrong": {
         "a": "Isaías 5 já tratou da vinha do Senhor.",
-        "c": "A vinha é cuidada; o Leviatã é castigado."
+        "b": "A vinha é cuidada; o Leviatã é castigado."
       },
       "hint": "Lembre o cântico da vinha no início de Isaías.",
       "learningObjective": "Ligar o novo cântico da vinha ao anterior.",

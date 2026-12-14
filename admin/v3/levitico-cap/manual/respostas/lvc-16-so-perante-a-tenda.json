@@ -1,706 +1,688 @@
 {
-  "study": {
-    "passageRef": "Levítico 17:1–6",
-    "passages": [
-      {
-        "ref": "Levítico 17:1–6"
-      },
-      {
-        "ref": "Levítico 17:7"
-      }
-    ],
-    "context": "Cena de Só perante a tenda: o Senhor instrui Israel sobre culto, pureza e vida santa.",
-    "keyword": "Senhor",
-    "keywordGloss": "Nome ou título central neste trecho.",
-    "focusQuestion": "O que esta cena pede de você diante de Deus?",
-    "reflectionPrompts": [
-      "Só perante a tenda",
-      "Fidelidade",
-      "Decisão"
-    ],
-    "facts": [
-      {
-        "text": "E.",
-        "evidenceRef": "Levítico 17:1",
-        "evidenceSpan": "E"
-      },
-      {
-        "text": "Fale.",
-        "evidenceRef": "Levítico 17:2",
-        "evidenceSpan": "Fale"
-      },
-      {
-        "text": "Qualquer homem da casa de Israel que sacrificar.",
-        "evidenceRef": "Levítico 17:3",
-        "evidenceSpan": "Qualquer homem da casa de Israel que sacrificar"
-      },
-      {
-        "text": "E.",
-        "evidenceRef": "Levítico 17:4",
-        "evidenceSpan": "E"
-      },
-      {
-        "text": "Para que os filhos de Israel tragam seus.",
-        "evidenceRef": "Levítico 17:5",
-        "evidenceSpan": "Para que os filhos de Israel tragam seus"
-      },
-      {
-        "text": "E o sacerdote aspergirá o sangue sobre o.",
-        "evidenceRef": "Levítico 17:6",
-        "evidenceSpan": "E o sacerdote aspergirá o sangue sobre o"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "Senhor",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "altar",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "sacerdote",
-        "gloss": "Nome ou título central neste trecho."
-      }
-    ],
-    "structure": [
-      {
-        "label": "E o senhor falou a moisés",
-        "evidenceRef": "Levítico 17:1"
-      },
-      {
-        "label": "Fale a arão a seus filhos",
-        "evidenceRef": "Levítico 17:2"
-      },
-      {
-        "label": "Qualquer homem da casa de israel",
-        "evidenceRef": "Levítico 17:3"
-      },
-      {
-        "label": "E se não trouxer à porta",
-        "evidenceRef": "Levítico 17:4"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"Para que\".",
-        "marker": "Para que",
-        "evidenceRef": "Levítico 17:5"
-      },
-      {
-        "kind": "sequência",
-        "text": "O relato avança de um gesto ao seguinte.",
-        "marker": null,
-        "evidenceRef": "Levítico 17:2"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "Hebreus 9:14",
-        "bridge": "Sangue que purifica"
-      },
-      {
-        "ref": "Efésios 5:2",
-        "bridge": "Cristo oferta agradável"
-      },
-      {
-        "ref": "Hebreus 10:19",
-        "bridge": "Entrada pelo sangue"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O culto é só formalidade; o Senhor não se importa com o detalhe.",
-        "why": "O texto detalha oferta, sangue e altar com precisão."
-      },
-      {
-        "text": "Qualquer animal ou gesto serve, mesmo contra a regra do texto.",
-        "why": "Há exigências claras: sem defeito, lugar e rito definidos."
-      },
-      {
-        "text": "Santidade é só sentimento, sem distinção prática.",
-        "why": "O texto exige distinguir limpo e imundo, santo e profano."
-      }
-    ],
-    "centralInsight": "O culto não se espalha nos campos: o sangue santo pertence ao Senhor.",
-    "anchorQuestion": "O que Levítico 17:1 destaca neste trecho?"
+ "study": {
+  "passageRef": "Levítico 17:2–7",
+  "passages": [
+   {
+    "ref": "Levítico 17:2–7"
+   },
+   {
+    "ref": "Levítico 17:1"
+   }
+  ],
+  "context": "Depois do Dia da Expiação, a lei regula onde os animais podiam ser sacrificados.",
+  "keyword": "Porta da tenda",
+  "keywordGloss": "O único lugar certo para o sacrifício ao Senhor.",
+  "focusQuestion": "Você entrega seu culto a Deus no lugar e do jeito que ele pede?",
+  "reflectionPrompts": [
+   "O sacrifício no campo",
+   "O sangue no altar",
+   "Nunca mais aos demônios"
+  ],
+  "facts": [
+   {
+    "text": "O sacrifício devia ir à porta da tenda.",
+    "evidenceRef": "Levítico 17:4",
+    "evidenceSpan": "se não trouxer à porta da tenda da congregação"
+   },
+   {
+    "text": "Quem não trazia era cortado do povo.",
+    "evidenceRef": "Levítico 17:4",
+    "evidenceSpan": "será cortado do meio do seu povo"
+   },
+   {
+    "text": "O sacerdote aspergia o sangue no altar do Senhor.",
+    "evidenceRef": "Levítico 17:6",
+    "evidenceSpan": "o sacerdote aspergirá o sangue sobre o altar"
+   },
+   {
+    "text": "O povo não devia mais sacrificar aos demônios.",
+    "evidenceRef": "Levítico 17:7",
+    "evidenceSpan": "nunca mais oferecerão seus sacrifícios aos demônios"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "imputada",
+    "gloss": "Atribuída, lançada na conta de alguém."
+   },
+   {
+    "term": "estatuto",
+    "gloss": "Lei fixa e permanente."
+   }
+  ],
+  "structure": [
+   {
+    "label": "A ordem a todos",
+    "evidenceRef": "Levítico 17:2"
+   },
+   {
+    "label": "O sacrifício fora da tenda",
+    "evidenceRef": "Levítico 17:3–4"
+   },
+   {
+    "label": "O motivo",
+    "evidenceRef": "Levítico 17:5–7"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "propósito",
+    "text": "A lei existe para que os sacrifícios do campo venham ao Senhor.",
+    "marker": "Para que",
+    "evidenceRef": "Levítico 17:5"
+   },
+   {
+    "kind": "resultado",
+    "text": "Quem sacrifica fora leva a culpa do sangue.",
+    "marker": "portanto",
+    "evidenceRef": "Levítico 17:4"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "1 Coríntios 10:20",
+    "bridge": "Sacrifícios oferecidos aos demônios"
+   },
+   {
+    "ref": "João 4:23",
+    "bridge": "Adorar em espírito e verdade"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "Cada um podia sacrificar onde quisesse.",
+    "why": "O sacrifício devia ir à porta da tenda (17:4)."
+   },
+   {
+    "text": "O sangue não tinha importância.",
+    "why": "Quem sacrificava fora levava a culpa do sangue (17:4)."
+   },
+   {
+    "text": "O povo nunca tinha sacrificado a outros.",
+    "why": "O verso fala de sacrifícios aos demônios (17:7)."
+   }
+  ],
+  "centralInsight": "O culto não se espalha nos campos: o sangue santo pertence ao Senhor.",
+  "anchorQuestion": "Onde o israelita devia levar o animal que sacrificava?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Levítico 17:5, os sacrifícios do campo deviam ser levados ao sacerdote.",
+   "verseRef": "Levítico 17:5",
+   "correctOptionId": "true",
+   "evidenceSpan": "à porta da tenda da congregação, ao sacerdote",
+   "feedbackCorrect": "O campo deixa de ser lugar de culto.",
+   "feedbackWrong": {
+    "false": "O verso manda levar à porta da tenda, ao sacerdote."
+   },
+   "hint": "Veja para onde vão os sacrifícios do campo.",
+   "learningObjective": "Julgar uma afirmação pelo texto (17:5).",
+   "evidence": [
+    "Levítico 17:5"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Levítico 17:3, toque o animal citado junto com o boi e o cordeiro.",
+   "verseRef": "Levítico 17:3",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Em Levítico 17:1, o texto inclui E.",
-      "verseRef": "Levítico 17:1",
-      "correctOptionId": "true",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Levítico 17:1 afirma.",
-      "evidence": [
-        "Levítico 17:1"
-      ]
+     "id": "a",
+     "text": "cabra"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Levítico 17:1, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Levítico 17:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Senhor"
-        },
-        {
-          "id": "b",
-          "text": "falou"
-        },
-        {
-          "id": "c",
-          "text": "Moisés"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Senhor",
-      "feedbackCorrect": "O versículo destaca Senhor.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Levítico 17:1"
-      ]
+     "id": "b",
+     "text": "homem"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Levítico 17:3, o que o texto apresenta com clareza.",
-      "verseRef": "Levítico 17:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "Qualquer homem da casa de Israel que sacrificar"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total sem nenhuma fala"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer personagem"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de agir no relato"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Qualquer homem da casa de Israel que sacrificar",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Levítico 17:3"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Levítico 17:2 na ordem do texto.",
-      "verseRef": "Levítico 17:2",
-      "options": [
-        {
-          "id": "a",
-          "text": "Fale a Arão"
-        },
-        {
-          "id": "b",
-          "text": "seus filhos"
-        },
-        {
-          "id": "c",
-          "text": "todos os filhos de Israel e diga"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Fale a Arão",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Levítico 17:2"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Levítico 17:4, complete a palavra que o texto usa com peso.",
-      "verseRef": "Levítico 17:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "trouxer"
-        },
-        {
-          "id": "b",
-          "text": "Senhor"
-        },
-        {
-          "id": "c",
-          "text": "falou"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "trouxer",
-      "feedbackCorrect": "A palavra do versículo é trouxer.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Levítico 17:4"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Levítico 17:1 comunica que se liga a este contexto.",
-      "verseRef": "Levítico 17:1",
-      "passageA": {
-        "ref": "Levítico 17:1"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Cena de Só perante a tenda: o Senhor instrui Israel sobre culto, pureza e vida santa."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Relato ligado ao contexto"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "O versículo conversa com o contexto da cena.",
-      "feedbackWrong": {
-        "b": "O texto chama a enfrentar, não a fugir.",
-        "c": "O texto fala no meio da história, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Levítico 17:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Levítico 17:5, a palavra Para que liga ideias no fluxo do texto.",
-      "verseRef": "Levítico 17:5",
-      "correctOptionId": "true",
-      "evidenceSpan": "Para que",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Levítico 17:5 afirma.",
-      "evidence": [
-        "Levítico 17:5"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Levítico 17:5, toque a palavra que marca a relação no texto.",
-      "verseRef": "Levítico 17:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "Para que"
-        },
-        {
-          "id": "b",
-          "text": "filhos"
-        },
-        {
-          "id": "c",
-          "text": "Israel"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Para que",
-      "feedbackCorrect": "O versículo destaca Para que.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Levítico 17:5"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Segundo Levítico 17:4, o que o texto apresenta com clareza.",
-      "verseRef": "Levítico 17:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto liga causa e efeito"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Levítico 17:4"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Como avança o movimento desta cena.",
-      "verseRef": "Levítico 17:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "E o senhor falou a moisés"
-        },
-        {
-          "id": "b",
-          "text": "Fale a arão a seus filhos"
-        },
-        {
-          "id": "c",
-          "text": "Qualquer homem da casa de israel"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "E",
-      "feedbackCorrect": "Os movimentos seguem a ordem do texto.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do texto.",
-      "evidence": [
-        "Levítico 17:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Levítico 17:3, complete a palavra que o texto usa com peso.",
-      "verseRef": "Levítico 17:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "Qualquer"
-        },
-        {
-          "id": "b",
-          "text": "Senhor"
-        },
-        {
-          "id": "c",
-          "text": "falou"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Qualquer",
-      "feedbackCorrect": "A palavra do versículo é Qualquer.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Levítico 17:3"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Levítico 17:1 a Hebreus 9:14.",
-      "verseRef": "Levítico 17:1",
-      "passageA": {
-        "ref": "Levítico 17:1"
-      },
-      "passageB": {
-        "ref": "Hebreus 9:14"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Sangue que purifica"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Levítico 17:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "O texto permite concluir que Deus está ausente e indiferente.",
-      "verseRef": "Levítico 17:7",
-      "correctOptionId": "false",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Levítico 17:7 afirma.",
-      "evidence": [
-        "Levítico 17:7"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Levítico 17:6, toque o trecho que sustenta a leitura do texto.",
-      "verseRef": "Levítico 17:6",
-      "options": [
-        {
-          "id": "a",
-          "text": "sacerdote"
-        },
-        {
-          "id": "b",
-          "text": "aspergirá"
-        },
-        {
-          "id": "c",
-          "text": "sangue"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "sacerdote",
-      "feedbackCorrect": "O versículo destaca sacerdote.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Levítico 17:6"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Segundo Levítico 17:5, o que o texto apresenta com clareza.",
-      "verseRef": "Levítico 17:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "Santidade exige distinção prática"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Levítico 17:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência mostra a lógica do texto.",
-      "verseRef": "Levítico 17:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "A cena apresenta a situação"
-        },
-        {
-          "id": "b",
-          "text": "Alguém age ou decide no relato"
-        },
-        {
-          "id": "c",
-          "text": "O trecho chega ao desfecho"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "E",
-      "feedbackCorrect": "A lógica vai da situação ao desfecho.",
-      "feedbackWrong": {
-        "default": "Comece pela situação do relato."
-      },
-      "hint": "Da situação ao desfecho.",
-      "learningObjective": "Ver o encadeamento do texto.",
-      "evidence": [
-        "Levítico 17:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Levítico 17:5, complete a palavra que o texto usa com peso.",
-      "verseRef": "Levítico 17:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "filhos"
-        },
-        {
-          "id": "b",
-          "text": "Senhor"
-        },
-        {
-          "id": "c",
-          "text": "falou"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "filhos",
-      "feedbackCorrect": "A palavra do versículo é filhos.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Levítico 17:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Levítico 17:1 a Efésios 5:2.",
-      "verseRef": "Levítico 17:1",
-      "passageA": {
-        "ref": "Levítico 17:1"
-      },
-      "passageB": {
-        "ref": "Efésios 5:2"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Cristo oferta agradável"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Levítico 17:1"
-      ]
+     "id": "c",
+     "text": "acampamento"
     }
-  ]
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "um boi, um cordeiro ou uma cabra",
+   "feedbackCorrect": "Três animais de sacrifício são citados.",
+   "feedbackWrong": {
+    "b": "O homem é quem sacrifica.",
+    "c": "O acampamento é o lugar."
+   },
+   "hint": "Veja o terceiro animal.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (17:3).",
+   "evidence": [
+    "Levítico 17:3"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Levítico 17:4, o que acontecia com quem não levava o animal à tenda?",
+   "verseRef": "Levítico 17:4",
+   "options": [
+    {
+     "id": "a",
+     "text": "Pagava uma multa ao sacerdote"
+    },
+    {
+     "id": "b",
+     "text": "Ficava impuro até à tarde"
+    },
+    {
+     "id": "c",
+     "text": "Era cortado do meio do seu povo"
+    },
+    {
+     "id": "d",
+     "text": "Devia oferecer dois animais"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "esse homem será cortado do meio do seu povo",
+   "feedbackCorrect": "A desobediência era grave.",
+   "feedbackWrong": {
+    "a": "Não há multa citada.",
+    "b": "O verso fala de algo bem mais sério.",
+    "d": "O texto não pede dobro."
+   },
+   "hint": "Veja o que acontece com esse homem.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (17:4).",
+   "evidence": [
+    "Levítico 17:4"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Levítico 17:6 na ordem do texto.",
+   "verseRef": "Levítico 17:6",
+   "options": [
+    {
+     "id": "a",
+     "text": "como oferta de aroma agradável ao SENHOR."
+    },
+    {
+     "id": "b",
+     "text": "e queimará a gordura"
+    },
+    {
+     "id": "c",
+     "text": "E o sacerdote aspergirá o sangue sobre o altar do SENHOR"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "b",
+    "a"
+   ],
+   "evidenceSpan": "queimará a gordura",
+   "feedbackCorrect": "Sangue, gordura, aroma.",
+   "feedbackWrong": {
+    "default": "A gordura vem depois do sangue."
+   },
+   "hint": "Veja o que o sacerdote faz com o sangue.",
+   "learningObjective": "Reconhecer a sequência do texto (17:6).",
+   "evidence": [
+    "Levítico 17:6"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Levítico 17:7, a quem o povo não devia mais oferecer sacrifícios?",
+   "verseRef": "Levítico 17:7",
+   "options": [
+    {
+     "id": "a",
+     "text": "pobres"
+    },
+    {
+     "id": "b",
+     "text": "demônios"
+    },
+    {
+     "id": "c",
+     "text": "reis"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "aos demônios",
+   "feedbackCorrect": "O culto do campo podia virar idolatria.",
+   "feedbackWrong": {
+    "a": "O texto não fala de pobres.",
+    "c": "Reis não aparecem."
+   },
+   "hint": "Veja a quem o povo se prostituía.",
+   "learningObjective": "Lembrar a palavra exata do versículo (17:7).",
+   "evidence": [
+    "Levítico 17:7"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Levítico 17:4 mostra?",
+   "verseRef": "Levítico 17:4",
+   "passageA": {
+    "ref": "Levítico 17:4"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "No Dia da Expiação, o sangue tinha sido levado ao santuário diante do Senhor."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "O sangue pode ser derramado em qualquer lugar"
+    },
+    {
+     "id": "b",
+     "text": "Todo sangue de sacrifício pertence ao altar"
+    },
+    {
+     "id": "c",
+     "text": "O sacrifício no campo é o mais aceito"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "a esse homem será imputada a culpa do sangue",
+   "feedbackCorrect": "O sangue é santo e tem lugar certo.",
+   "feedbackWrong": {
+    "a": "Fora da tenda, há culpa do sangue.",
+    "c": "O campo é o que a lei proíbe."
+   },
+   "hint": "Veja o que pesa sobre quem sacrifica fora.",
+   "learningObjective": "Ligar o versículo ao seu contexto (17:4).",
+   "evidence": [
+    "Levítico 17:4"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Levítico 17:7, a regra do lugar do sacrifício valia só por um tempo.",
+   "verseRef": "Levítico 17:7",
+   "correctOptionId": "false",
+   "evidenceSpan": "isso será um estatuto perpétuo",
+   "feedbackCorrect": "A regra era para todas as gerações.",
+   "feedbackWrong": {
+    "true": "O verso a chama de estatuto perpétuo."
+   },
+   "hint": "Veja como a regra é chamada.",
+   "learningObjective": "Julgar uma afirmação pelo texto (17:7).",
+   "evidence": [
+    "Levítico 17:7"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Levítico 17:5, toque onde o povo imolava seus sacrifícios.",
+   "verseRef": "Levítico 17:5",
+   "options": [
+    {
+     "id": "a",
+     "text": "campo"
+    },
+    {
+     "id": "b",
+     "text": "tenda"
+    },
+    {
+     "id": "c",
+     "text": "sacerdote"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "que imolam em campo aberto",
+   "feedbackCorrect": "O sacrifício no campo devia ser levado à tenda.",
+   "feedbackWrong": {
+    "b": "A tenda é para onde devem ir.",
+    "c": "O sacerdote é quem recebe."
+   },
+   "hint": "Veja o lugar aberto do verso.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (17:5).",
+   "evidence": [
+    "Levítico 17:5"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Em Levítico 17:5, para que a lei pede que tragam os sacrifícios à tenda?",
+   "verseRef": "Levítico 17:5",
+   "options": [
+    {
+     "id": "a",
+     "text": "Para que o sacerdote venda a carne no campo"
+    },
+    {
+     "id": "b",
+     "text": "Para oferecê-los ao Senhor como ofertas pacíficas"
+    },
+    {
+     "id": "c",
+     "text": "Para contar quantos animais havia no povo"
+    },
+    {
+     "id": "d",
+     "text": "Para guardar o sangue dentro do santuário"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "e os ofereçam como ofertas pacíficas ao SENHOR",
+   "feedbackCorrect": "O que era feito no campo vira culto ao Senhor.",
+   "feedbackWrong": {
+    "a": "Não há venda.",
+    "c": "O texto não fala de contagem.",
+    "d": "O sangue vai ao altar."
+   },
+   "hint": "Veja o tipo de oferta citado.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (17:5).",
+   "evidence": [
+    "Levítico 17:5"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Levítico 17:3–4?",
+   "verseRef": "Levítico 17:3–4",
+   "options": [
+    {
+     "id": "a",
+     "text": "Não o leva à porta da tenda"
+    },
+    {
+     "id": "b",
+     "text": "Alguém sacrifica um animal no acampamento ou fora"
+    },
+    {
+     "id": "c",
+     "text": "É cortado do meio do povo"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "a",
+    "c"
+   ],
+   "evidenceSpan": "será imputada a culpa do sangue",
+   "feedbackCorrect": "Ato, omissão, consequência.",
+   "feedbackWrong": {
+    "default": "O corte do povo vem pela omissão."
+   },
+   "hint": "Veja o que o homem deixa de fazer.",
+   "learningObjective": "Reconhecer a sequência do texto (17:3–4).",
+   "evidence": [
+    "Levítico 17:3–4"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Levítico 17:6, como era o aroma da gordura queimada?",
+   "verseRef": "Levítico 17:6",
+   "options": [
+    {
+     "id": "a",
+     "text": "agradável"
+    },
+    {
+     "id": "b",
+     "text": "forte"
+    },
+    {
+     "id": "c",
+     "text": "estranho"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "como oferta de aroma agradável ao SENHOR",
+   "feedbackCorrect": "No lugar certo, o sacrifício agrada ao Senhor.",
+   "feedbackWrong": {
+    "b": "O verso não fala de força.",
+    "c": "Estranho seria o contrário."
+   },
+   "hint": "Veja como o Senhor recebe essa oferta.",
+   "learningObjective": "Lembrar a palavra exata do versículo (17:6).",
+   "evidence": [
+    "Levítico 17:6"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Levítico 17:7 a 1 Coríntios 10:20?",
+   "verseRef": "Levítico 17:7",
+   "passageA": {
+    "ref": "Levítico 17:7",
+    "text": "E nunca mais oferecerão seus sacrifícios aos demônios"
+   },
+   "passageB": {
+    "ref": "1 Coríntios 10:20"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Ídolos não fazem diferença"
+    },
+    {
+     "id": "b",
+     "text": "Comunhão com todos os deuses"
+    },
+    {
+     "id": "c",
+     "text": "Sacrifício aos ídolos é aos demônios"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "aos demônios",
+   "feedbackCorrect": "Paulo também liga o sacrifício pagão aos demônios.",
+   "feedbackWrong": {
+    "a": "Paulo alerta contra isso.",
+    "b": "Paulo não quer comunhão com demônios."
+   },
+   "hint": "Veja a quem Paulo diz que vão os sacrifícios pagãos.",
+   "learningObjective": "Ligar o versículo ao seu contexto (17:7).",
+   "evidence": [
+    "Levítico 17:7",
+    "1 Coríntios 10:20"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Levítico 17:2, a ordem era dada aos sacerdotes e a todo o povo.",
+   "verseRef": "Levítico 17:2",
+   "correctOptionId": "true",
+   "evidenceSpan": "a seus filhos e a todos os filhos de Israel",
+   "feedbackCorrect": "A regra vale para todos.",
+   "feedbackWrong": {
+    "false": "O verso inclui todos os filhos de Israel."
+   },
+   "hint": "Veja a quem Moisés devia falar.",
+   "learningObjective": "Julgar uma afirmação pelo texto (17:2).",
+   "evidence": [
+    "Levítico 17:2"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Levítico 17:4, toque o que era imputado ao homem.",
+   "verseRef": "Levítico 17:4",
+   "options": [
+    {
+     "id": "a",
+     "text": "oferta"
+    },
+    {
+     "id": "b",
+     "text": "culpa"
+    },
+    {
+     "id": "c",
+     "text": "tabernáculo"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "será imputada a culpa do sangue",
+   "feedbackCorrect": "O sangue fora do lugar gera culpa.",
+   "feedbackWrong": {
+    "a": "A oferta é o que faltou levar.",
+    "c": "O tabernáculo é o lugar."
+   },
+   "hint": "Veja o que pesa na conta dele.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (17:4).",
+   "evidence": [
+    "Levítico 17:4"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura Levítico 17:7 sustenta sobre o lugar do culto?",
+   "verseRef": "Levítico 17:7",
+   "options": [
+    {
+     "id": "a",
+     "text": "O lugar do sacrifício não importava a Deus"
+    },
+    {
+     "id": "b",
+     "text": "O culto espalhado no campo abria porta à idolatria"
+    },
+    {
+     "id": "c",
+     "text": "Os demônios aceitavam ofertas pacíficas"
+    },
+    {
+     "id": "d",
+     "text": "O povo já não corria risco de idolatria"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "E nunca mais oferecerão seus sacrifícios aos demônios",
+   "feedbackCorrect": "O lugar certo protege o povo da idolatria.",
+   "feedbackWrong": {
+    "a": "A lei manda ir à tenda.",
+    "c": "O texto proíbe isso.",
+    "d": "O verso mostra que o risco era real."
+   },
+   "hint": "Veja a quem o povo oferecia sacrifícios no campo.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (17:7).",
+   "evidence": [
+    "Levítico 17:7"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de Levítico 17:5–6?",
+   "verseRef": "Levítico 17:5–6",
+   "options": [
+    {
+     "id": "a",
+     "text": "O povo traz ao Senhor o que imolava no campo"
+    },
+    {
+     "id": "b",
+     "text": "A gordura sobe como aroma agradável"
+    },
+    {
+     "id": "c",
+     "text": "O sacerdote asperge o sangue no altar"
+    }
+   ],
+   "correctOrder": [
+    "a",
+    "c",
+    "b"
+   ],
+   "evidenceSpan": "e queimará a gordura como oferta de aroma agradável",
+   "feedbackCorrect": "Do campo ao altar, do altar ao Senhor.",
+   "feedbackWrong": {
+    "default": "O aroma sobe depois do sangue no altar."
+   },
+   "hint": "Pense no caminho do sacrifício.",
+   "learningObjective": "Reconhecer a sequência do texto (17:5–6).",
+   "evidence": [
+    "Levítico 17:5–6"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Levítico 17:4, o que o homem que não trouxe o animal tinha feito?",
+   "verseRef": "Levítico 17:4",
+   "options": [
+    {
+     "id": "a",
+     "text": "derramou"
+    },
+    {
+     "id": "b",
+     "text": "guardou"
+    },
+    {
+     "id": "c",
+     "text": "vendeu"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "ele derramou sangue",
+   "feedbackCorrect": "Matar fora do altar era derramar sangue.",
+   "feedbackWrong": {
+    "b": "Ele não guardou o sangue.",
+    "c": "Não há venda."
+   },
+   "hint": "Veja como o verso descreve o ato dele.",
+   "learningObjective": "Lembrar a palavra exata do versículo (17:4).",
+   "evidence": [
+    "Levítico 17:4"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Levítico 17:5 a João 4:23?",
+   "verseRef": "Levítico 17:5",
+   "passageA": {
+    "ref": "Levítico 17:5",
+    "text": "à porta da tenda da congregação"
+   },
+   "passageB": {
+    "ref": "João 4:23"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Adorar só no monte"
+    },
+    {
+     "id": "b",
+     "text": "Adorar sem verdade"
+    },
+    {
+     "id": "c",
+     "text": "Adorar em espírito e verdade"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "à porta da tenda da congregação",
+   "feedbackCorrect": "Jesus fala de verdadeiros adoradores em espírito e verdade.",
+   "feedbackWrong": {
+    "a": "Jesus vai além do monte.",
+    "b": "Jesus pede verdade."
+   },
+   "hint": "Veja como Jesus descreve os verdadeiros adoradores.",
+   "learningObjective": "Ligar o versículo ao seu contexto (17:5).",
+   "evidence": [
+    "Levítico 17:5",
+    "João 4:23"
+   ]
+  }
+ ]
 }

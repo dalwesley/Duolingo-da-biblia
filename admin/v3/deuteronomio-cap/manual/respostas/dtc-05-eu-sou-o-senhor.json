@@ -1,712 +1,702 @@
 {
-  "study": {
-    "passageRef": "Deuteronômio 5:6–11",
-    "passages": [
-      {
-        "ref": "Deuteronômio 5:6–11"
-      },
-      {
-        "ref": "Deuteronômio 5:12–15"
-      }
-    ],
-    "context": "Cena de Eu sou o Senhor: o Senhor instrui Israel sobre culto, pureza e vida santa.",
-    "keyword": "Senhor",
-    "keywordGloss": "Nome ou título central neste trecho.",
-    "focusQuestion": "O que esta cena pede de você diante de Deus?",
-    "reflectionPrompts": [
-      "Eu sou o Senhor",
-      "Fidelidade",
-      "Decisão"
-    ],
-    "facts": [
-      {
-        "text": "Eu.",
-        "evidenceRef": "Deuteronômio 5:6",
-        "evidenceSpan": "Eu"
-      },
-      {
-        "text": "Não terás outros deuses diante de mim.",
-        "evidenceRef": "Deuteronômio 5:7",
-        "evidenceSpan": "Não terás outros deuses diante de mim"
-      },
-      {
-        "text": "Não.",
-        "evidenceRef": "Deuteronômio 5:8",
-        "evidenceSpan": "Não"
-      },
-      {
-        "text": "Não.",
-        "evidenceRef": "Deuteronômio 5:9",
-        "evidenceSpan": "Não"
-      },
-      {
-        "text": "E.",
-        "evidenceRef": "Deuteronômio 5:10",
-        "evidenceSpan": "E"
-      },
-      {
-        "text": "Não.",
-        "evidenceRef": "Deuteronômio 5:11",
-        "evidenceSpan": "Não"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "Senhor",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "Deus",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "terra",
-        "gloss": "Nome ou título central neste trecho."
-      }
-    ],
-    "structure": [
-      {
-        "label": "Eu sou o senhor teu deus",
-        "evidenceRef": "Deuteronômio 5:6"
-      },
-      {
-        "label": "Não terás outros deuses diante",
-        "evidenceRef": "Deuteronômio 5:7"
-      },
-      {
-        "label": "Não farás para ti nenhuma imagem",
-        "evidenceRef": "Deuteronômio 5:8"
-      },
-      {
-        "label": "Não te curvarás a elas nem",
-        "evidenceRef": "Deuteronômio 5:9"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "contraste",
-        "text": "O texto liga as partes com \"nem\".",
-        "marker": "nem",
-        "evidenceRef": "Deuteronômio 5:8"
-      },
-      {
-        "kind": "causa",
-        "text": "O texto liga as partes com \"pois\".",
-        "marker": "pois",
-        "evidenceRef": "Deuteronômio 5:9"
-      },
-      {
-        "kind": "causa",
-        "text": "O texto liga as partes com \"pois\".",
-        "marker": "pois",
-        "evidenceRef": "Deuteronômio 5:11"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "Josué 1:7–8",
-        "bridge": "Meditar na lei"
-      },
-      {
-        "ref": "João 5:46",
-        "bridge": "Moisés escreveu de mim"
-      },
-      {
-        "ref": "Romanos 12:19",
-        "bridge": "A mim pertence a vingança"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O culto é só formalidade; o Senhor não se importa com o detalhe.",
-        "why": "O texto detalha oferta, sangue e altar com precisão."
-      },
-      {
-        "text": "Qualquer animal ou gesto serve, mesmo contra a regra do texto.",
-        "why": "Há exigências claras: sem defeito, lugar e rito definidos."
-      },
-      {
-        "text": "Santidade é só sentimento, sem distinção prática.",
-        "why": "O texto exige distinguir limpo e imundo, santo e profano."
-      }
-    ],
-    "centralInsight": "O Deus que libertou do Egito pede amor exclusivo e descanso santo.",
-    "anchorQuestion": "O que Deuteronômio 5:6 destaca neste trecho?"
+ "study": {
+  "passageRef": "Deuteronômio 5:6–11",
+  "passages": [
+   {
+    "ref": "Deuteronômio 5:6–11"
+   },
+   {
+    "ref": "Deuteronômio 5:12–15"
+   }
+  ],
+  "context": "Moisés repete os mandamentos ao novo povo: o Deus que tirou Israel do Egito pede culto só a ele e dá o sábado como descanso para todos da casa.",
+  "keyword": "sábado",
+  "keywordGloss": "Sétimo dia separado para o Senhor e para o descanso.",
+  "focusQuestion": "Que lugar o descanso que Deus dá tem na sua semana?",
+  "reflectionPrompts": [
+   "O Deus que liberta",
+   "Nenhuma imagem",
+   "Descanso para todos"
+  ],
+  "facts": [
+   {
+    "text": "Deus tirou Israel da casa da servidão.",
+    "evidenceRef": "Deuteronômio 5:6",
+    "evidenceSpan": "da casa da servidão"
+   },
+   {
+    "text": "Israel não devia fazer imagem esculpida.",
+    "evidenceRef": "Deuteronômio 5:8",
+    "evidenceSpan": "nenhuma imagem esculpida"
+   },
+   {
+    "text": "Deus faz misericórdia a mil gerações.",
+    "evidenceRef": "Deuteronômio 5:10",
+    "evidenceSpan": "faço misericórdia a mil gerações"
+   },
+   {
+    "text": "O servo também descansa no sábado.",
+    "evidenceRef": "Deuteronômio 5:14",
+    "evidenceSpan": "para que o teu servo e a tua serva descansem"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "zeloso",
+    "gloss": "Que não divide o amor do povo com outros deuses."
+   },
+   {
+    "term": "em vão",
+    "gloss": "De modo leviano, sem respeito."
+   },
+   {
+    "term": "servidão",
+    "gloss": "Escravidão vivida no Egito."
+   }
+  ],
+  "structure": [
+   {
+    "label": "O Deus que liberta",
+    "evidenceRef": "Deuteronômio 5:6–7"
+   },
+   {
+    "label": "Imagens e culto",
+    "evidenceRef": "Deuteronômio 5:8–10"
+   },
+   {
+    "label": "O nome do Senhor",
+    "evidenceRef": "Deuteronômio 5:11"
+   },
+   {
+    "label": "O sábado",
+    "evidenceRef": "Deuteronômio 5:12–15"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "causa",
+    "text": "Israel não se curva às imagens, pois Deus é zeloso.",
+    "marker": "pois",
+    "evidenceRef": "Deuteronômio 5:9"
+   },
+   {
+    "kind": "propósito",
+    "text": "O sábado existe para que o servo descanse.",
+    "marker": "para que",
+    "evidenceRef": "Deuteronômio 5:14"
+   },
+   {
+    "kind": "causa",
+    "text": "O sábado lembra que Israel foi servo no Egito.",
+    "marker": "Porque",
+    "evidenceRef": "Deuteronômio 5:15"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "Êxodo 20:2",
+    "bridge": "O Deus que tirou do Egito"
+   },
+   {
+    "ref": "Marcos 2:27",
+    "bridge": "Sábado feito para o homem"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "Os mandamentos vêm antes da libertação.",
+    "why": "Deus se apresenta primeiro como quem tirou o povo do Egito (5:6)."
+   },
+   {
+    "text": "O sábado era só para os donos da casa.",
+    "why": "O servo, o animal e o estrangeiro também descansam (5:14)."
+   },
+   {
+    "text": "O castigo de Deus é maior que a sua misericórdia.",
+    "why": "O castigo vai a quatro gerações; a misericórdia, a mil (5:9–10)."
+   }
+  ],
+  "centralInsight": "O Deus que libertou do Egito pede amor exclusivo e descanso santo.",
+  "anchorQuestion": "Por que a lei começa lembrando a saída do Egito?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Deuteronômio 5:13, o povo devia trabalhar sete dias seguidos.",
+   "verseRef": "Deuteronômio 5:13",
+   "correctOptionId": "false",
+   "evidenceSpan": "Seis dias trabalharás",
+   "feedbackCorrect": "Eram seis dias de trabalho.",
+   "feedbackWrong": {
+    "true": "O verso fala de seis dias de trabalho."
+   },
+   "hint": "Conte os dias de trabalho do verso.",
+   "learningObjective": "Julgar uma afirmação pelo texto (5:13).",
+   "evidence": [
+    "Deuteronômio 5:13"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Deuteronômio 5:6, toque como o Senhor chama o lugar de onde tirou o povo.",
+   "verseRef": "Deuteronômio 5:6",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Em Deuteronômio 5:6, o texto inclui Eu.",
-      "verseRef": "Deuteronômio 5:6",
-      "correctOptionId": "true",
-      "evidenceSpan": "Eu",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Deuteronômio 5:6 afirma.",
-      "evidence": [
-        "Deuteronômio 5:6"
-      ]
+     "id": "a",
+     "text": "casa da servidão"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Deuteronômio 5:6, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Deuteronômio 5:6",
-      "options": [
-        {
-          "id": "a",
-          "text": "sou"
-        },
-        {
-          "id": "b",
-          "text": "Senhor"
-        },
-        {
-          "id": "c",
-          "text": "teu"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "sou",
-      "feedbackCorrect": "O versículo destaca sou.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Deuteronômio 5:6"
-      ]
+     "id": "b",
+     "text": "Senhor"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Deuteronômio 5:8, o que o texto apresenta com clareza.",
-      "verseRef": "Deuteronômio 5:8",
-      "options": [
-        {
-          "id": "a",
-          "text": "Não"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total sem nenhuma fala"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer personagem"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de agir no relato"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Não",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Deuteronômio 5:8"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Deuteronômio 5:7 na ordem do texto.",
-      "verseRef": "Deuteronômio 5:7",
-      "options": [
-        {
-          "id": "a",
-          "text": "Não terás"
-        },
-        {
-          "id": "b",
-          "text": "outros deuses"
-        },
-        {
-          "id": "c",
-          "text": "diante de mim"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Não terás",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Deuteronômio 5:7"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Deuteronômio 5:9, complete a palavra que o texto usa com peso.",
-      "verseRef": "Deuteronômio 5:9",
-      "options": [
-        {
-          "id": "a",
-          "text": "curvarás"
-        },
-        {
-          "id": "b",
-          "text": "sou"
-        },
-        {
-          "id": "c",
-          "text": "Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "curvarás",
-      "feedbackCorrect": "A palavra do versículo é curvarás.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Deuteronômio 5:9"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Deuteronômio 5:6 comunica que se liga a este contexto.",
-      "verseRef": "Deuteronômio 5:6",
-      "passageA": {
-        "ref": "Deuteronômio 5:6"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Cena de Eu sou o Senhor: o Senhor instrui Israel sobre culto, pureza e vida santa."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Relato ligado ao contexto"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Eu",
-      "feedbackCorrect": "O versículo conversa com o contexto da cena.",
-      "feedbackWrong": {
-        "b": "O texto chama a enfrentar, não a fugir.",
-        "c": "O texto fala no meio da história, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Deuteronômio 5:6"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Deuteronômio 5:8, o texto trata as ideias como desconexas, sem ligação.",
-      "verseRef": "Deuteronômio 5:8",
-      "correctOptionId": "false",
-      "evidenceSpan": "nem",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Deuteronômio 5:8 afirma.",
-      "evidence": [
-        "Deuteronômio 5:8"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Deuteronômio 5:8, toque a palavra que marca a relação no texto.",
-      "verseRef": "Deuteronômio 5:8",
-      "options": [
-        {
-          "id": "a",
-          "text": "nem"
-        },
-        {
-          "id": "b",
-          "text": "farás"
-        },
-        {
-          "id": "c",
-          "text": "nenhuma"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "nem",
-      "feedbackCorrect": "O versículo destaca nem.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Deuteronômio 5:8"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Segundo Deuteronômio 5:9, o que o texto apresenta com clareza.",
-      "verseRef": "Deuteronômio 5:9",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto afirma que não te curvarás a elas, nem lhes prestarás culto"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Não",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Deuteronômio 5:9"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Como avança o movimento desta cena.",
-      "verseRef": "Deuteronômio 5:6",
-      "options": [
-        {
-          "id": "a",
-          "text": "Eu sou o senhor teu deus"
-        },
-        {
-          "id": "b",
-          "text": "Não terás outros deuses diante"
-        },
-        {
-          "id": "c",
-          "text": "Não farás para ti nenhuma imagem"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Eu",
-      "feedbackCorrect": "Os movimentos seguem a ordem do texto.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do texto.",
-      "evidence": [
-        "Deuteronômio 5:6"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Deuteronômio 5:10, complete a palavra que o texto usa com peso.",
-      "verseRef": "Deuteronômio 5:10",
-      "options": [
-        {
-          "id": "a",
-          "text": "faço"
-        },
-        {
-          "id": "b",
-          "text": "sou"
-        },
-        {
-          "id": "c",
-          "text": "Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "faço",
-      "feedbackCorrect": "A palavra do versículo é faço.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Deuteronômio 5:10"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Deuteronômio 5:6 a Josué 1:7–8.",
-      "verseRef": "Deuteronômio 5:6",
-      "passageA": {
-        "ref": "Deuteronômio 5:6"
-      },
-      "passageB": {
-        "ref": "Josué 1:7–8"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Meditar na lei"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Eu",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Deuteronômio 5:6"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "O texto permite concluir que Deus está ausente e indiferente.",
-      "verseRef": "Deuteronômio 5:15",
-      "correctOptionId": "false",
-      "evidenceSpan": "Porque",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Deuteronômio 5:15 afirma.",
-      "evidence": [
-        "Deuteronômio 5:15"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Deuteronômio 5:11, toque o trecho que sustenta a leitura do texto.",
-      "verseRef": "Deuteronômio 5:11",
-      "options": [
-        {
-          "id": "a",
-          "text": "tomarás"
-        },
-        {
-          "id": "b",
-          "text": "nome"
-        },
-        {
-          "id": "c",
-          "text": "Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "tomarás",
-      "feedbackCorrect": "O versículo destaca tomarás.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Deuteronômio 5:11"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Segundo Deuteronômio 5:10, o que o texto apresenta com clareza.",
-      "verseRef": "Deuteronômio 5:10",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto mostra: faço misericórdia a mil gerações, àqueles que me amam"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E faço misericórdia a mil gerações, àqueles que me amam",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Deuteronômio 5:10"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência mostra a lógica do texto.",
-      "verseRef": "Deuteronômio 5:6",
-      "options": [
-        {
-          "id": "a",
-          "text": "A cena apresenta a situação"
-        },
-        {
-          "id": "b",
-          "text": "Alguém age ou decide no relato"
-        },
-        {
-          "id": "c",
-          "text": "O trecho chega ao desfecho"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Eu",
-      "feedbackCorrect": "A lógica vai da situação ao desfecho.",
-      "feedbackWrong": {
-        "default": "Comece pela situação do relato."
-      },
-      "hint": "Da situação ao desfecho.",
-      "learningObjective": "Ver o encadeamento do texto.",
-      "evidence": [
-        "Deuteronômio 5:6"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Deuteronômio 5:10, qual palavra completa o sentido do trecho.",
-      "verseRef": "Deuteronômio 5:10",
-      "options": [
-        {
-          "id": "a",
-          "text": "misericórdia"
-        },
-        {
-          "id": "b",
-          "text": "sou"
-        },
-        {
-          "id": "c",
-          "text": "Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "misericórdia",
-      "feedbackCorrect": "A palavra do versículo é misericórdia.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Deuteronômio 5:10"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Deuteronômio 5:6 a João 5:46.",
-      "verseRef": "Deuteronômio 5:6",
-      "passageA": {
-        "ref": "Deuteronômio 5:6"
-      },
-      "passageB": {
-        "ref": "João 5:46"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Moisés escreveu de mim"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Eu",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Deuteronômio 5:6"
-      ]
+     "id": "c",
+     "text": "tirei"
     }
-  ]
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "da casa da servidão",
+   "feedbackCorrect": "O Egito era casa de escravidão.",
+   "feedbackWrong": {
+    "b": "\"Senhor\" é quem fala.",
+    "c": "\"Tirei\" é a ação de Deus."
+   },
+   "hint": "Pense no que Israel era no Egito.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (5:6).",
+   "evidence": [
+    "Deuteronômio 5:6"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Deuteronômio 5:14, quem também devia descansar no sábado?",
+   "verseRef": "Deuteronômio 5:14",
+   "options": [
+    {
+     "id": "a",
+     "text": "O servo, os animais e o estrangeiro"
+    },
+    {
+     "id": "b",
+     "text": "Só os sacerdotes e os levitas"
+    },
+    {
+     "id": "c",
+     "text": "Só os chefes de cada família"
+    },
+    {
+     "id": "d",
+     "text": "Só quem tinha terra própria"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "nem o estrangeiro que está dentro das tuas portas",
+   "feedbackCorrect": "O descanso valia para toda a casa.",
+   "feedbackWrong": {
+    "b": "Os sacerdotes não são citados.",
+    "c": "O verso inclui filhos e servos.",
+    "d": "Terra não é a condição."
+   },
+   "hint": "Veja a lista de quem não trabalha no sétimo dia.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (5:14).",
+   "evidence": [
+    "Deuteronômio 5:14"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Deuteronômio 5:8 na ordem do texto.",
+   "verseRef": "Deuteronômio 5:8",
+   "options": [
+    {
+     "id": "a",
+     "text": "nem embaixo na terra"
+    },
+    {
+     "id": "b",
+     "text": "nem semelhança alguma do que há em cima nos céus"
+    },
+    {
+     "id": "c",
+     "text": "Não farás para ti nenhuma imagem esculpida"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "b",
+    "a"
+   ],
+   "evidenceSpan": "nenhuma imagem esculpida",
+   "feedbackCorrect": "Imagem, céu e terra.",
+   "feedbackWrong": {
+    "default": "A terra vem depois dos céus."
+   },
+   "hint": "Pense nos lugares de onde não se tira modelo de imagem.",
+   "learningObjective": "Reconhecer a sequência do texto (5:8).",
+   "evidence": [
+    "Deuteronômio 5:8"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Deuteronômio 5:11: \"Não tomarás o nome do Senhor, teu Deus, em ___, pois o Senhor não terá por inocente quem usar Seu nome de maneira leviana.\"",
+   "verseRef": "Deuteronômio 5:11",
+   "options": [
+    {
+     "id": "a",
+     "text": "vão"
+    },
+    {
+     "id": "b",
+     "text": "paz"
+    },
+    {
+     "id": "c",
+     "text": "casa"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "em vão",
+   "feedbackCorrect": "Usar o nome de Deus sem respeito é culpa.",
+   "feedbackWrong": {
+    "b": "\"Em paz\" não combina com \"leviana\".",
+    "c": "\"Em casa\" não fala do modo de usar o nome."
+   },
+   "hint": "Veja como o verso descreve o uso errado do nome.",
+   "learningObjective": "Lembrar a palavra exata do versículo (5:11).",
+   "evidence": [
+    "Deuteronômio 5:11"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Deuteronômio 5:15 mostra?",
+   "verseRef": "Deuteronômio 5:15",
+   "passageA": {
+    "ref": "Deuteronômio 5:15"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "Israel tinha sido escravo no Egito por muitos anos."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "O sábado serve para descansar dos inimigos"
+    },
+    {
+     "id": "b",
+     "text": "O sábado começou no tempo de Faraó"
+    },
+    {
+     "id": "c",
+     "text": "O sábado lembra a libertação do Egito"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "Porque te lembrarás de que foste servo",
+   "feedbackCorrect": "Descansar é lembrar a liberdade.",
+   "feedbackWrong": {
+    "a": "O verso não fala de inimigos.",
+    "b": "O verso não data o sábado assim."
+   },
+   "hint": "Veja o que Israel devia lembrar no sábado.",
+   "learningObjective": "Ligar o versículo ao seu contexto (5:15).",
+   "evidence": [
+    "Deuteronômio 5:15"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Deuteronômio 5:10, a misericórdia de Deus alcança só três ou quatro gerações.",
+   "verseRef": "Deuteronômio 5:10",
+   "correctOptionId": "false",
+   "evidenceSpan": "faço misericórdia a mil gerações",
+   "feedbackCorrect": "A misericórdia vai a mil gerações.",
+   "feedbackWrong": {
+    "true": "O verso fala de mil gerações."
+   },
+   "hint": "Compare o alcance da misericórdia com o do castigo.",
+   "learningObjective": "Julgar uma afirmação pelo texto (5:10).",
+   "evidence": [
+    "Deuteronômio 5:10"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Deuteronômio 5:9, toque como Deus se descreve ao proibir o culto às imagens.",
+   "verseRef": "Deuteronômio 5:9",
+   "options": [
+    {
+     "id": "a",
+     "text": "iniquidade"
+    },
+    {
+     "id": "b",
+     "text": "zeloso"
+    },
+    {
+     "id": "c",
+     "text": "pais"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "sou um Deus zeloso",
+   "feedbackCorrect": "Deus não aceita dividir o culto.",
+   "feedbackWrong": {
+    "a": "\"Iniquidade\" é o pecado visitado.",
+    "c": "\"Pais\" são os que pecaram."
+   },
+   "hint": "Pense no que Deus sente quando o povo se curva a outro.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (5:9).",
+   "evidence": [
+    "Deuteronômio 5:9"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Em Deuteronômio 5:15, por que Israel devia guardar o sábado?",
+   "verseRef": "Deuteronômio 5:15",
+   "options": [
+    {
+     "id": "a",
+     "text": "Porque foi servo e Deus o libertou"
+    },
+    {
+     "id": "b",
+     "text": "Porque a terra precisava descansar"
+    },
+    {
+     "id": "c",
+     "text": "Porque os pais já guardavam o dia"
+    },
+    {
+     "id": "d",
+     "text": "Porque o trabalho era castigo"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "foste servo na terra do Egito",
+   "feedbackCorrect": "O sábado nasce da libertação.",
+   "feedbackWrong": {
+    "b": "A terra não é o motivo aqui.",
+    "c": "Os pais não são citados.",
+    "d": "O trabalho não é chamado castigo."
+   },
+   "hint": "Pense no que Israel foi no Egito.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (5:15).",
+   "evidence": [
+    "Deuteronômio 5:15"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Deuteronômio 5:12–13?",
+   "verseRef": "Deuteronômio 5:12–13",
+   "options": [
+    {
+     "id": "a",
+     "text": "Seis dias ficam para o trabalho"
+    },
+    {
+     "id": "b",
+     "text": "Toda a obra se faz nesses dias"
+    },
+    {
+     "id": "c",
+     "text": "O sábado deve ser guardado e santificado"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "a",
+    "b"
+   ],
+   "evidenceSpan": "Seis dias trabalharás",
+   "feedbackCorrect": "Dia santo, dias de trabalho, obra feita.",
+   "feedbackWrong": {
+    "default": "A obra fica dentro dos seis dias."
+   },
+   "hint": "Pense no lugar que o trabalho tem perto do sábado.",
+   "learningObjective": "Reconhecer a sequência do texto (5:12–13).",
+   "evidence": [
+    "Deuteronômio 5:12–13"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Deuteronômio 5:7: \"Não terás outros ___ diante de mim.\"",
+   "verseRef": "Deuteronômio 5:7",
+   "options": [
+    {
+     "id": "a",
+     "text": "amigos"
+    },
+    {
+     "id": "b",
+     "text": "inimigos"
+    },
+    {
+     "id": "c",
+     "text": "deuses"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "outros deuses",
+   "feedbackCorrect": "Só o Senhor deve ser adorado.",
+   "feedbackWrong": {
+    "a": "Amigos não disputam o culto.",
+    "b": "Inimigos não é o que Israel \"teria\" diante de Deus."
+   },
+   "hint": "Veja quem se apresenta em 5:6 como teu Deus.",
+   "learningObjective": "Lembrar a palavra exata do versículo (5:7).",
+   "evidence": [
+    "Deuteronômio 5:7"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Deuteronômio 5:6 a Êxodo 20:2?",
+   "verseRef": "Deuteronômio 5:6",
+   "passageA": {
+    "ref": "Deuteronômio 5:6",
+    "text": "que te tirei do Egito, da casa da servidão"
+   },
+   "passageB": {
+    "ref": "Êxodo 20:2"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "A lei vem antes do êxodo"
+    },
+    {
+     "id": "b",
+     "text": "A lei vale só no Egito"
+    },
+    {
+     "id": "c",
+     "text": "A lei começa pela libertação"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "que te tirei do Egito",
+   "feedbackCorrect": "Êxodo abre os mandamentos do mesmo jeito.",
+   "feedbackWrong": {
+    "a": "O êxodo vem antes da lei.",
+    "b": "A lei vale fora do Egito."
+   },
+   "hint": "Veja como começam os mandamentos em Êxodo.",
+   "learningObjective": "Ligar o versículo ao seu contexto (5:6).",
+   "evidence": [
+    "Deuteronômio 5:6",
+    "Êxodo 20:2"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Deuteronômio 5:14, o descanso do sábado protegia também o servo e a serva.",
+   "verseRef": "Deuteronômio 5:14",
+   "correctOptionId": "true",
+   "evidenceSpan": "para que o teu servo e a tua serva descansem como tu",
+   "feedbackCorrect": "O sábado guarda os mais fracos da casa.",
+   "feedbackWrong": {
+    "false": "O verso diz que o servo descansa como o dono."
+   },
+   "hint": "Veja quem descansa como o dono da casa.",
+   "learningObjective": "Julgar uma afirmação pelo texto (5:14).",
+   "evidence": [
+    "Deuteronômio 5:14"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Deuteronômio 5:9, toque o que Deus visita sobre os filhos de quem o aborrece.",
+   "verseRef": "Deuteronômio 5:9",
+   "options": [
+    {
+     "id": "a",
+     "text": "culto"
+    },
+    {
+     "id": "b",
+     "text": "geração"
+    },
+    {
+     "id": "c",
+     "text": "iniquidade"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "visito a iniquidade dos pais",
+   "feedbackCorrect": "O pecado dos pais deixa marcas nos filhos.",
+   "feedbackWrong": {
+    "a": "\"Culto\" é o que não se presta às imagens.",
+    "b": "\"Geração\" mede o alcance."
+   },
+   "hint": "Pense no que passa dos pais que aborrecem a Deus.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (5:9).",
+   "evidence": [
+    "Deuteronômio 5:9"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura Deuteronômio 5:9–10 sustenta?",
+   "verseRef": "Deuteronômio 5:9–10",
+   "options": [
+    {
+     "id": "a",
+     "text": "Deus castiga para sempre todas as famílias"
+    },
+    {
+     "id": "b",
+     "text": "Deus não liga se o povo o ama ou não"
+    },
+    {
+     "id": "c",
+     "text": "A misericórdia de Deus vai muito além do castigo"
+    },
+    {
+     "id": "d",
+     "text": "A misericórdia vale só para quem nunca errou"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "faço misericórdia a mil gerações",
+   "feedbackCorrect": "Mil gerações contra quatro: a graça transborda.",
+   "feedbackWrong": {
+    "a": "O castigo tem limite.",
+    "b": "O verso distingue quem ama e quem aborrece.",
+    "d": "A graça é para quem ama."
+   },
+   "hint": "Pense em quantas gerações cada lado alcança.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (5:9–10).",
+   "evidence": [
+    "Deuteronômio 5:9–10"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de Deuteronômio 5:6–7?",
+   "verseRef": "Deuteronômio 5:6–7",
+   "options": [
+    {
+     "id": "a",
+     "text": "Lembra que libertou o povo"
+    },
+    {
+     "id": "b",
+     "text": "Deus se apresenta como o Senhor"
+    },
+    {
+     "id": "c",
+     "text": "Pede que não haja outros deuses"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "a",
+    "c"
+   ],
+   "evidenceSpan": "Não terás outros deuses",
+   "feedbackCorrect": "Identidade, graça e exigência.",
+   "feedbackWrong": {
+    "default": "A exigência vem depois da graça."
+   },
+   "hint": "Pense no que vem antes do primeiro mandamento.",
+   "learningObjective": "Reconhecer a sequência do texto (5:6–7).",
+   "evidence": [
+    "Deuteronômio 5:6–7"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Deuteronômio 5:13: \"Seis dias trabalharás e farás toda a tua ___.\"",
+   "verseRef": "Deuteronômio 5:13",
+   "options": [
+    {
+     "id": "a",
+     "text": "festa"
+    },
+    {
+     "id": "b",
+     "text": "guerra"
+    },
+    {
+     "id": "c",
+     "text": "obra"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "farás toda a tua obra",
+   "feedbackCorrect": "Os seis dias são de trabalho.",
+   "feedbackWrong": {
+    "a": "Festa não é o que se faz nos dias de trabalho.",
+    "b": "Guerra não é o assunto do mandamento."
+   },
+   "hint": "Veja o que se faz nos seis dias.",
+   "learningObjective": "Lembrar a palavra exata do versículo (5:13).",
+   "evidence": [
+    "Deuteronômio 5:13"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Deuteronômio 5:14 a Marcos 2:27?",
+   "verseRef": "Deuteronômio 5:14",
+   "passageA": {
+    "ref": "Deuteronômio 5:14",
+    "text": "não farás nenhum trabalho nele"
+   },
+   "passageB": {
+    "ref": "Marcos 2:27"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "O sábado é fardo pesado"
+    },
+    {
+     "id": "b",
+     "text": "O descanso é dom ao homem"
+    },
+    {
+     "id": "c",
+     "text": "O sábado é só dos animais"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "não farás nenhum trabalho nele",
+   "feedbackCorrect": "Jesus diz que o sábado foi feito para o homem.",
+   "feedbackWrong": {
+    "a": "O sábado é dom, não fardo.",
+    "c": "O homem também descansa."
+   },
+   "hint": "Veja para quem Jesus diz que o sábado foi feito.",
+   "learningObjective": "Ligar o versículo ao seu contexto (5:14).",
+   "evidence": [
+    "Deuteronômio 5:14",
+    "Marcos 2:27"
+   ]
+  }
+ ]
 }

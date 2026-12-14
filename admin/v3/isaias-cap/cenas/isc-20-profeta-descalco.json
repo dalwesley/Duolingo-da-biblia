@@ -200,24 +200,24 @@
       "options": [
         {
           "id": "a",
-          "text": "sapatos"
-        },
-        {
-          "id": "b",
           "text": "pano"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "cintura"
+        },
+        {
+          "id": "c",
+          "text": "sapatos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "retire os sapatos dos pés",
       "feedbackCorrect": "A ordem é soltar o pano e retirar os sapatos.",
       "feedbackWrong": {
-        "b": "O pano é da cintura; dos pés saem os sapatos.",
-        "c": "Cintura é onde está o pano, não o que se retira dos pés."
+        "a": "O pano é da cintura; dos pés saem os sapatos.",
+        "b": "Cintura é onde está o pano, não o que se retira dos pés."
       },
       "hint": "Leia a ordem sobre os pés.",
       "learningObjective": "Identificar o objeto retirado dos pés.",
@@ -240,19 +240,19 @@
       "options": [
         {
           "id": "a",
-          "text": "Protegerá a esperança dos etíopes"
+          "text": "Ungirá Isaías como rei sobre o Egito"
         },
         {
           "id": "b",
-          "text": "Ungirá Isaías como rei do Egito"
+          "text": "Protegerá a esperança dos etíopes"
         },
         {
           "id": "c",
-          "text": "Devolverá Asdode a Sargão em paz"
+          "text": "Devolverá Asdode a Sargão em plena paz"
         },
         {
           "id": "d",
-          "text": "Levará prisioneiros do Egito e exilados da Etiópia"
+          "text": "Levará cativos do Egito e da Etiópia"
         }
       ],
       "correctOptionId": "d",
@@ -260,8 +260,8 @@
       "evidenceSpan": "o rei da Assíria levará os prisioneiros do Egito e os exilados da Etiópia",
       "feedbackCorrect": "O sinal aponta o cativeiro egípcio e etíope.",
       "feedbackWrong": {
-        "a": "A esperança neles será envergonhada.",
-        "b": "Isaías é servo-sinal, não rei.",
+        "a": "Isaías é servo-sinal, não rei.",
+        "b": "A esperança neles será envergonhada.",
         "c": "Asdode já foi tomada no v.1; o foco é o cativeiro."
       },
       "hint": "Veja o que o rei levará.",
@@ -330,24 +330,24 @@
       "options": [
         {
           "id": "a",
-          "text": "esperança"
-        },
-        {
-          "id": "b",
           "text": "vergonha"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Asdode"
+        },
+        {
+          "id": "c",
+          "text": "esperança"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "em quem colocavam sua esperança",
       "feedbackCorrect": "A esperança nos etíopes é o que será envergonhada.",
       "feedbackWrong": {
-        "b": "Vergonha é o resultado, não o que colocavam neles.",
-        "c": "Asdode é a cidade tomada no v.1."
+        "a": "Vergonha é o resultado, não o que colocavam neles.",
+        "b": "Asdode é a cidade tomada no v.1."
       },
       "hint": "O que colocavam nos etíopes.",
       "learningObjective": "Lembrar a palavra da confiança falha.",
@@ -453,7 +453,7 @@
       "options": [
         {
           "id": "a",
-          "text": "servo"
+          "text": "Assim"
         },
         {
           "id": "b",
@@ -461,7 +461,7 @@
         },
         {
           "id": "c",
-          "text": "Assim"
+          "text": "servo"
         }
       ],
       "correctOptionId": "b",
@@ -469,8 +469,8 @@
       "evidenceSpan": "por sinal e prodígio contra o Egito",
       "feedbackCorrect": "\"Por\" introduz a finalidade: sinal e prodígio.",
       "feedbackWrong": {
-        "a": "Servo identifica Isaías, não o propósito.",
-        "c": "Assim compara o andar ao cativeiro seguinte."
+        "a": "Assim compara o andar ao cativeiro seguinte.",
+        "c": "Servo identifica Isaías, não o propósito."
       },
       "hint": "É a preposição antes de sinal e prodígio.",
       "learningObjective": "Tocar o marcador de propósito.",
@@ -493,29 +493,29 @@
       "options": [
         {
           "id": "a",
-          "text": "A esperança nos aliados vira vergonha e pergunta sem saída"
+          "text": "A vergonha prova que a Assíria nunca ameaçou"
         },
         {
           "id": "b",
-          "text": "A esperança no Egito garante fuga certa"
+          "text": "O socorro buscado livra sem nenhum custo"
         },
         {
           "id": "c",
-          "text": "A vergonha prova que Assíria nunca ameaçou"
+          "text": "A esperança nos aliados vira vergonha e medo"
         },
         {
           "id": "d",
-          "text": "O socorro buscado livra sem custo"
+          "text": "A esperança no Egito garante uma fuga certa"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Como, então, escaparemos nós?",
       "feedbackCorrect": "Da vergonha pelos aliados à pergunta: como escaparemos?",
       "feedbackWrong": {
-        "b": "O texto mostra o contrário: vergonha e medo.",
-        "c": "A ameaça da Assíria é o horizonte do sinal.",
-        "d": "O livramento esperado falha."
+        "a": "A ameaça da Assíria é o horizonte do sinal.",
+        "b": "O livramento esperado falha.",
+        "d": "O texto mostra o contrário: vergonha e medo."
       },
       "hint": "Una o v.5 ao fechamento do v.6.",
       "learningObjective": "Relacionar esperança falha e desespero.",
@@ -585,24 +585,24 @@
       "options": [
         {
           "id": "a",
-          "text": "jamais"
-        },
-        {
-          "id": "b",
           "text": "então"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "ainda"
+        },
+        {
+          "id": "c",
+          "text": "jamais"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Como, então, escaparemos nós?",
       "feedbackCorrect": "\"Então\" marca a virada depois da falha do socorro.",
       "feedbackWrong": {
-        "a": "Jamais não está no versículo.",
-        "c": "Ainda não é o marcador desta pergunta."
+        "b": "Ainda não é o marcador desta pergunta.",
+        "c": "Jamais não está no versículo."
       },
       "hint": "A palavra entre Como e escaparemos.",
       "learningObjective": "Lembrar o marcador da pergunta final.",
@@ -633,23 +633,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Confiança no Egito falha"
+          "text": "Assíria sem ameaça"
         },
         {
           "id": "b",
-          "text": "Assíria sem ameaça"
+          "text": "Confiança no Egito falha"
         },
         {
           "id": "c",
           "text": "Egito como rocha eterna"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "envergonhados por causa dos etíopes, em quem colocavam sua esperança",
       "feedbackCorrect": "Nos dois textos, apoiar-se no Egito e seus aliados leva a falha.",
       "feedbackWrong": {
-        "b": "A Assíria é a ameaça que expõe a falha.",
+        "a": "A Assíria é a ameaça que expõe a falha.",
         "c": "O texto envergonha essa confiança."
       },
       "hint": "Compare a esperança posta no Egito.",
@@ -709,24 +709,24 @@
       "options": [
         {
           "id": "a",
-          "text": "para vergonha"
-        },
-        {
-          "id": "b",
           "text": "Assíria"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "jovens"
+        },
+        {
+          "id": "c",
+          "text": "para vergonha"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "para vergonha do Egito",
       "feedbackCorrect": "O fim do cativeiro anunciado é a vergonha do Egito.",
       "feedbackWrong": {
-        "b": "Assíria é o agente; a finalidade é a vergonha.",
-        "c": "Jovens descreve quem é levado, não o sentido do ato."
+        "a": "Assíria é o agente; a finalidade é a vergonha.",
+        "b": "Jovens descreve quem é levado, não o sentido do ato."
       },
       "hint": "Procure a finalidade no fim do versículo.",
       "learningObjective": "Tocar o trecho que sustenta a vergonha.",
@@ -749,19 +749,19 @@
       "options": [
         {
           "id": "a",
-          "text": "Esperar no Egito e na Etiópia leva a vergonha e medo"
+          "text": "Esperar no Egito e na Etiópia leva à vergonha"
         },
         {
           "id": "b",
-          "text": "O socorro do Egito livra sem falha"
+          "text": "O sinal do profeta não fala às nações vizinhas"
         },
         {
           "id": "c",
-          "text": "O sinal do profeta não fala às nações"
+          "text": "Alianças humanas bastam contra a Assíria"
         },
         {
           "id": "d",
-          "text": "Alianças humanas bastam contra a Assíria"
+          "text": "O socorro do Egito livra sem nenhuma falha"
         }
       ],
       "correctOptionId": "a",
@@ -769,9 +769,9 @@
       "evidenceSpan": "ficarão assombrados e envergonhados por causa dos etíopes",
       "feedbackCorrect": "O arco fecha com vergonha e a pergunta sem saída.",
       "feedbackWrong": {
-        "b": "O livramento esperado falha no v.6.",
-        "c": "O Senhor chama o ato de sinal e prodígio.",
-        "d": "O texto mostra a falência dessas alianças."
+        "b": "O Senhor chama o ato de sinal e prodígio.",
+        "c": "O texto mostra a falência dessas alianças.",
+        "d": "O livramento esperado falha no v.6."
       },
       "hint": "Una vergonha e a pergunta final.",
       "learningObjective": "Escolher a leitura sustentável sobre alianças.",
@@ -841,24 +841,24 @@
       "options": [
         {
           "id": "a",
-          "text": "prodígio"
+          "text": "Asdode"
         },
         {
           "id": "b",
-          "text": "esperança"
+          "text": "prodígio"
         },
         {
           "id": "c",
-          "text": "Asdode"
+          "text": "esperança"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "por sinal e prodígio contra o Egito",
       "feedbackCorrect": "O termo teológico do sinal é prodígio.",
       "feedbackWrong": {
-        "b": "Esperança aparece no v.5 como confiança falha.",
-        "c": "Asdode é o cenário histórico do v.1."
+        "a": "Asdode é o cenário histórico do v.1.",
+        "c": "Esperança aparece no v.5 como confiança falha."
       },
       "hint": "A palavra pareada com sinal.",
       "learningObjective": "Lembrar o termo do sinal profético.",

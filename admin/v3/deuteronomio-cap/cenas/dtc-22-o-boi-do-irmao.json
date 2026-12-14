@@ -13,144 +13,121 @@
         "text": "Deixarás a mãe ir livremente, mas os filhotes tomarás para ti, para que te vá bem e prolongues os teus dias. Quando edificares uma casa nova, farás um parapeito no teu telhado, para que não ponhas culpa de sangue sobre a tua casa, se alguém de algum modo cair dali."
       }
     ],
-    "context": "Cena de O boi do irmão: o Senhor instrui Israel sobre culto, pureza e vida santa.",
-    "keyword": "Senhor",
-    "keywordGloss": "Nome ou título central neste trecho.",
-    "focusQuestion": "O que esta cena pede de você diante de Deus?",
+    "context": "A lei desce ao dia a dia: devolver o boi perdido, levantar o animal caído, poupar a ave mãe e fazer parapeito na casa nova.",
+    "keyword": "restituir",
+    "keywordGloss": "Devolver ao dono o que se achou dele.",
+    "focusQuestion": "O que do seu próximo você tem tratado como se não fosse problema seu?",
     "reflectionPrompts": [
-      "O boi do irmão",
-      "Fidelidade",
-      "Decisão"
+      "O achado devolvido",
+      "O animal levantado",
+      "A casa segura"
     ],
     "facts": [
       {
-        "text": "Se você encontrar o boi ou a ovelha.",
+        "text": "O boi perdido do irmão é devolvido.",
         "evidenceRef": "Deuteronômio 22:1",
-        "evidenceSpan": "Se você encontrar o boi ou a ovelha"
+        "evidenceSpan": "deverá restituí-los"
       },
       {
-        "text": "Se o teu irmão não estiver próximo de.",
+        "text": "O animal fica em casa até o dono buscar.",
         "evidenceRef": "Deuteronômio 22:2",
-        "evidenceSpan": "Se o teu irmão não estiver próximo de"
+        "evidenceSpan": "acolha-os em sua casa"
       },
       {
-        "text": "Da.",
-        "evidenceRef": "Deuteronômio 22:3",
-        "evidenceSpan": "Da"
-      },
-      {
-        "text": "Se o jumento ou o boi do teu.",
+        "text": "Não se esconde do animal caído.",
         "evidenceRef": "Deuteronômio 22:4",
-        "evidenceSpan": "Se o jumento ou o boi do teu"
+        "evidenceSpan": "não te esconderás"
       },
       {
-        "text": "A.",
-        "evidenceRef": "Deuteronômio 22:5",
-        "evidenceSpan": "A"
-      },
-      {
-        "text": "Quando encontrares um ninho de ave no caminho.",
-        "evidenceRef": "Deuteronômio 22:6",
-        "evidenceSpan": "Quando encontrares um ninho de ave no caminho"
+        "text": "A casa nova ganha parapeito.",
+        "evidenceRef": "Deuteronômio 22:8",
+        "evidenceSpan": "farás um parapeito"
       }
     ],
     "keyTerms": [
       {
-        "term": "Senhor",
-        "gloss": "Nome ou título central neste trecho."
+        "term": "restituí-los",
+        "gloss": "Devolver o que é do outro."
       },
       {
-        "term": "Deus",
-        "gloss": "Nome ou título central neste trecho."
+        "term": "parapeito",
+        "gloss": "Mureta na borda do telhado."
       },
       {
-        "term": "você",
-        "gloss": "Termo que carrega o sentido desta cena."
+        "term": "abominável",
+        "gloss": "Que Deus detesta."
       }
     ],
     "structure": [
       {
-        "label": "Se você encontrar o boi",
-        "evidenceRef": "Deuteronômio 22:1"
+        "label": "O achado do irmão",
+        "evidenceRef": "Deuteronômio 22:1–3"
       },
       {
-        "label": "Se o teu irmão não estiver",
-        "evidenceRef": "Deuteronômio 22:2"
-      },
-      {
-        "label": "Da mesma forma farás",
-        "evidenceRef": "Deuteronômio 22:3"
-      },
-      {
-        "label": "Se o jumento ou o boi",
+        "label": "O animal caído",
         "evidenceRef": "Deuteronômio 22:4"
+      },
+      {
+        "label": "Roupa, ninho e casa",
+        "evidenceRef": "Deuteronômio 22:5–8"
       }
     ],
     "relations": [
       {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"para que\".",
+        "kind": "propósito",
+        "text": "Guarda-se o animal para que fique até o dono procurar.",
         "marker": "para que",
         "evidenceRef": "Deuteronômio 22:2"
       },
       {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"também\".",
-        "marker": "também",
-        "evidenceRef": "Deuteronômio 22:3"
+        "kind": "propósito",
+        "text": "Deixa-se a mãe ir para que te vá bem.",
+        "marker": "para que",
+        "evidenceRef": "Deuteronômio 22:7"
       },
       {
-        "kind": "causa",
-        "text": "O texto liga as partes com \"porque\".",
-        "marker": "porque",
-        "evidenceRef": "Deuteronômio 22:5"
+        "kind": "propósito",
+        "text": "O parapeito evita culpa de sangue.",
+        "marker": "para que",
+        "evidenceRef": "Deuteronômio 22:8"
       }
     ],
     "crossRefs": [
       {
-        "ref": "Gálatas 3:10",
-        "bridge": "Sob a maldição da lei",
-        "text": "Todos aqueles que dependem das obras da lei estão sob maldição, pois está escrito: Maldito todo aquele que não permanece em todas as coisas escritas no livro da lei, para praticá-las."
+        "ref": "Lucas 14:5",
+        "bridge": "O boi caído no poço",
+        "text": "E, respondendo-lhes disse: Qual de vocês, se seu filho ou seu boi cair em um poço, não o tirará logo, mesmo em dia de sábado?"
       },
       {
-        "ref": "Mateus 4:4",
-        "bridge": "Nem só de pão",
-        "text": "Ele, porém, respondeu: Está escrito: Não só de pão viverá o homem, mas de toda palavra que procede da boca de Deus."
-      },
-      {
-        "ref": "Hebreus 12:29",
-        "bridge": "Deus é fogo consumidor",
-        "text": "Porque o nosso Deus é fogo que consome."
+        "ref": "Mateus 22:39",
+        "bridge": "Amarás o próximo",
+        "text": "Amarás o teu próximo como a ti mesmo; este é o segundo, semelhante ao primeiro."
       }
     ],
     "misreadings": [
       {
-        "text": "O culto é só formalidade; o Senhor não se importa com o detalhe.",
-        "why": "O texto detalha oferta, sangue e altar com precisão."
+        "text": "Achado não é roubado.",
+        "why": "\"deverá restituí-los sem falta\" (22:1)."
       },
       {
-        "text": "Qualquer animal ou gesto serve, mesmo contra a regra do texto.",
-        "why": "Há exigências claras: sem defeito, lugar e rito definidos."
+        "text": "O animal do outro não é problema meu.",
+        "why": "\"ajudarás a levantá-lo\" (22:4)."
       },
       {
-        "text": "Santidade é só sentimento, sem distinção prática.",
-        "why": "O texto exige distinguir limpo e imundo, santo e profano."
+        "text": "Pode-se levar tudo do ninho.",
+        "why": "\"Deixarás a mãe ir livremente\" (22:7)."
       }
     ],
     "centralInsight": "Amar o próximo é devolver o que se perde e prevenir a queda na casa.",
-    "anchorQuestion": "O que Deuteronômio 22:1 destaca neste trecho?",
+    "anchorQuestion": "Por que a lei manda cuidar até do boi do irmão?",
     "relatedVerses": [
       {
-        "reference": "Gálatas 3:10",
-        "reason": "Sob a maldição da lei"
+        "reference": "Lucas 14:5",
+        "reason": "O boi caído no poço"
       },
       {
-        "reference": "Mateus 4:4",
-        "reason": "Nem só de pão"
-      },
-      {
-        "reference": "Hebreus 12:29",
-        "reason": "Deus é fogo consumidor"
+        "reference": "Mateus 22:39",
+        "reason": "Amarás o próximo"
       }
     ]
   },
@@ -162,11 +139,518 @@
       "difficulty": "semente",
       "type": "true_false",
       "skill": "observe",
-      "question": "Em Deuteronômio 22:1, o texto inclui Se você encontrar o boi ou a ovelha.",
-      "prompt": "Em Deuteronômio 22:1, o texto inclui Se você encontrar o boi ou a ovelha.",
-      "cue": "Em Deuteronômio 22:1, o texto inclui Se você encontrar o boi ou a ovelha.",
+      "question": "Em Deuteronômio 22:1, quem achava o boi perdido do irmão podia ficar com ele.",
+      "prompt": "Em Deuteronômio 22:1, quem achava o boi perdido do irmão podia ficar com ele.",
+      "cue": "Em Deuteronômio 22:1, quem achava o boi perdido do irmão podia ficar com ele.",
       "verseRef": "Deuteronômio 22:1",
       "passageText": "Se você encontrar o boi ou a ovelha do seu irmão perdidos, não se furtará a eles; deverá restituí-los sem falta ao seu irmão.",
+      "options": [
+        {
+          "id": "true",
+          "text": "Verdadeiro"
+        },
+        {
+          "id": "false",
+          "text": "Falso"
+        }
+      ],
+      "correctOptionId": "false",
+      "correctAnswer": "false",
+      "evidenceSpan": "deverá restituí-los sem falta ao seu irmão",
+      "feedbackCorrect": "O achado volta ao dono.",
+      "feedbackWrong": {
+        "true": "O verso manda restituir."
+      },
+      "hint": "Veja o que fazer com o boi achado.",
+      "learningObjective": "Julgar uma afirmação pelo texto (22:1).",
+      "evidence": [
+        "Deuteronômio 22:1"
+      ]
+    },
+    {
+      "id": "deuteronomio-cap-sem-dtc-22-o-boi-do-irmao-02",
+      "trail": "deuteronomio-cap",
+      "section": "dtc-22-o-boi-do-irmao",
+      "difficulty": "semente",
+      "type": "find_in_text",
+      "skill": "observe",
+      "question": "Em Deuteronômio 22:8, toque o que se faz no telhado da casa nova.",
+      "prompt": "Em Deuteronômio 22:8, toque o que se faz no telhado da casa nova.",
+      "cue": "Em Deuteronômio 22:8, toque o que se faz no telhado da casa nova.",
+      "verseRef": "Deuteronômio 22:8",
+      "passageText": "Quando edificares uma casa nova, farás um parapeito no teu telhado, para que não ponhas culpa de sangue sobre a tua casa, se alguém de algum modo cair dali.",
+      "options": [
+        {
+          "id": "a",
+          "text": "casa"
+        },
+        {
+          "id": "b",
+          "text": "parapeito"
+        },
+        {
+          "id": "c",
+          "text": "sangue"
+        }
+      ],
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "farás um parapeito no teu telhado",
+      "feedbackCorrect": "A mureta evita a queda.",
+      "feedbackWrong": {
+        "a": "A casa é o todo.",
+        "c": "Sangue é a culpa evitada."
+      },
+      "hint": "Pense na proteção contra uma queda.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (22:8).",
+      "evidence": [
+        "Deuteronômio 22:8"
+      ]
+    },
+    {
+      "id": "deuteronomio-cap-sem-dtc-22-o-boi-do-irmao-03",
+      "trail": "deuteronomio-cap",
+      "section": "dtc-22-o-boi-do-irmao",
+      "difficulty": "semente",
+      "type": "choice",
+      "skill": "observe",
+      "question": "Segundo Deuteronômio 22:6, o que não se podia tomar do ninho?",
+      "prompt": "Segundo Deuteronômio 22:6, o que não se podia tomar do ninho?",
+      "cue": "Segundo Deuteronômio 22:6, o que não se podia tomar do ninho?",
+      "verseRef": "Deuteronômio 22:6",
+      "passageText": "Quando encontrares um ninho de ave no caminho, em alguma árvore ou no chão, com passarinhos ou ovos, e a mãe estiver sobre os passarinhos ou sobre os ovos, não tomarás a mãe com os filhotes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Os ovos sem a mãe por perto"
+        },
+        {
+          "id": "b",
+          "text": "O ninho vazio no chão"
+        },
+        {
+          "id": "c",
+          "text": "A mãe junto com os filhotes"
+        },
+        {
+          "id": "d",
+          "text": "Os galhos da árvore do ninho"
+        }
+      ],
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "não tomarás a mãe com os filhotes",
+      "feedbackCorrect": "A mãe é poupada.",
+      "feedbackWrong": {
+        "a": "Os ovos podem ser tomados.",
+        "b": "Ninho vazio não é o caso.",
+        "d": "Galhos não são citados."
+      },
+      "hint": "Veja o que fica proibido junto.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (22:6).",
+      "evidence": [
+        "Deuteronômio 22:6"
+      ]
+    },
+    {
+      "id": "deuteronomio-cap-sem-dtc-22-o-boi-do-irmao-04",
+      "trail": "deuteronomio-cap",
+      "section": "dtc-22-o-boi-do-irmao",
+      "difficulty": "semente",
+      "type": "order",
+      "skill": "observe",
+      "question": "Monte Deuteronômio 22:4 na ordem do texto.",
+      "prompt": "Monte Deuteronômio 22:4 na ordem do texto.",
+      "cue": "Monte Deuteronômio 22:4 na ordem do texto.",
+      "verseRef": "Deuteronômio 22:4",
+      "passageText": "Se o jumento ou o boi do teu irmão cair no caminho, não te esconderás; ao contrário, ajudarás a levantá-lo sem falta.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Se o jumento ou o boi do teu irmão cair no caminho"
+        },
+        {
+          "id": "b",
+          "text": "ao contrário, ajudarás a levantá-lo sem falta."
+        },
+        {
+          "id": "c",
+          "text": "não te esconderás"
+        }
+      ],
+      "correctOptionId": "a",
+      "correctOrder": [
+        "a",
+        "c",
+        "b"
+      ],
+      "correctAnswer": "a,c,b",
+      "evidenceSpan": "não te esconderás",
+      "feedbackCorrect": "Queda, proibição e ajuda.",
+      "feedbackWrong": {
+        "default": "A ajuda fecha."
+      },
+      "hint": "Pense no que fazer ao ver o animal caído.",
+      "learningObjective": "Reconhecer a sequência do texto (22:4).",
+      "evidence": [
+        "Deuteronômio 22:4"
+      ]
+    },
+    {
+      "id": "deuteronomio-cap-sem-dtc-22-o-boi-do-irmao-05",
+      "trail": "deuteronomio-cap",
+      "section": "dtc-22-o-boi-do-irmao",
+      "difficulty": "semente",
+      "type": "complete",
+      "skill": "observe",
+      "question": "Em Deuteronômio 22:3: \"Da mesma forma, farás com o teu jumento e com as tuas ___; farás também com toda coisa que se perder de teu irmão e que tu achares; não te poderás furtar a ela.\"",
+      "prompt": "Em Deuteronômio 22:3: \"Da mesma forma, farás com o teu jumento e com as tuas ___; farás também com toda coisa que se perder de teu irmão e que tu achares; não te poderás furtar a ela.\"",
+      "cue": "Em Deuteronômio 22:3: \"Da mesma forma, farás com o teu jumento e com as tuas ___; farás também com toda coisa que se perder de teu irmão e que tu achares; não te poderás furtar a ela.\"",
+      "verseRef": "Deuteronômio 22:3",
+      "passageText": "Da mesma forma, farás com o teu jumento e com as tuas vestes; farás também com toda coisa que se perder de teu irmão e que tu achares; não te poderás furtar a ela.",
+      "template": "Da mesma forma, farás com o teu jumento e com as tuas ___; farás também com toda coisa que se perder de teu irmão e que tu achares; não te poderás furtar a ela.",
+      "options": [
+        {
+          "id": "a",
+          "text": "dívidas"
+        },
+        {
+          "id": "b",
+          "text": "terras"
+        },
+        {
+          "id": "c",
+          "text": "vestes"
+        }
+      ],
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "com as tuas vestes",
+      "feedbackCorrect": "Até a roupa achada volta.",
+      "feedbackWrong": {
+        "a": "Dívidas não se \"acham\".",
+        "b": "Terras não se perdem pelo caminho."
+      },
+      "hint": "Veja o que vem junto do jumento na lista do que se perde.",
+      "learningObjective": "Lembrar a palavra exata do versículo (22:3).",
+      "evidence": [
+        "Deuteronômio 22:3"
+      ]
+    },
+    {
+      "id": "deuteronomio-cap-sem-dtc-22-o-boi-do-irmao-06",
+      "trail": "deuteronomio-cap",
+      "section": "dtc-22-o-boi-do-irmao",
+      "difficulty": "semente",
+      "type": "connect",
+      "skill": "observe",
+      "question": "Diante disso, o que Deuteronômio 22:2 mostra?",
+      "prompt": "Diante disso, o que Deuteronômio 22:2 mostra?",
+      "cue": "Diante disso, o que Deuteronômio 22:2 mostra?",
+      "verseRef": "Deuteronômio 22:2",
+      "passageText": "Se o teu irmão não estiver próximo de você, ou se você não o conhecer, acolha-os em sua casa para que permaneçam com você até que o seu irmão os procure, e você os devolva a ele.",
+      "passageA": {
+        "ref": "Deuteronômio 22:2",
+        "text": "Se o teu irmão não estiver próximo de você, ou se você não o conhecer, acolha-os em sua casa para que permaneçam com você até que o seu irmão os procure, e você os devolva a ele."
+      },
+      "passageB": {
+        "ref": "Contexto",
+        "text": "O dono do boi perdido morava longe."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "O animal pode ser vendido"
+        },
+        {
+          "id": "b",
+          "text": "O animal deve ser solto no campo"
+        },
+        {
+          "id": "c",
+          "text": "O animal fica em casa até o dono buscar"
+        }
+      ],
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "acolha-os em sua casa",
+      "feedbackCorrect": "O cuidado vai além do caminho.",
+      "feedbackWrong": {
+        "a": "Não se vende.",
+        "b": "Não se solta."
+      },
+      "hint": "Veja onde o animal fica.",
+      "learningObjective": "Ligar o versículo ao seu contexto (22:2).",
+      "evidence": [
+        "Deuteronômio 22:2"
+      ]
+    },
+    {
+      "id": "deuteronomio-cap-cam-dtc-22-o-boi-do-irmao-01",
+      "trail": "deuteronomio-cap",
+      "section": "dtc-22-o-boi-do-irmao",
+      "difficulty": "caminhada",
+      "type": "true_false",
+      "skill": "understand",
+      "question": "Em Deuteronômio 22:7, quem achasse o ninho devia levar a mãe e deixar os filhotes.",
+      "prompt": "Em Deuteronômio 22:7, quem achasse o ninho devia levar a mãe e deixar os filhotes.",
+      "cue": "Em Deuteronômio 22:7, quem achasse o ninho devia levar a mãe e deixar os filhotes.",
+      "verseRef": "Deuteronômio 22:7",
+      "passageText": "Deixarás a mãe ir livremente, mas os filhotes tomarás para ti, para que te vá bem e prolongues os teus dias.",
+      "options": [
+        {
+          "id": "true",
+          "text": "Verdadeiro"
+        },
+        {
+          "id": "false",
+          "text": "Falso"
+        }
+      ],
+      "correctOptionId": "false",
+      "correctAnswer": "false",
+      "evidenceSpan": "Deixarás a mãe ir livremente",
+      "feedbackCorrect": "É o contrário: a mãe fica livre.",
+      "feedbackWrong": {
+        "true": "O verso solta a mãe."
+      },
+      "hint": "Veja quem fica livre e quem é tomado.",
+      "learningObjective": "Julgar uma afirmação pelo texto (22:7).",
+      "evidence": [
+        "Deuteronômio 22:7"
+      ]
+    },
+    {
+      "id": "deuteronomio-cap-cam-dtc-22-o-boi-do-irmao-02",
+      "trail": "deuteronomio-cap",
+      "section": "dtc-22-o-boi-do-irmao",
+      "difficulty": "caminhada",
+      "type": "find_in_text",
+      "skill": "understand",
+      "question": "Em Deuteronômio 22:4, toque o que não se deve fazer ao ver o animal do irmão caído.",
+      "prompt": "Em Deuteronômio 22:4, toque o que não se deve fazer ao ver o animal do irmão caído.",
+      "cue": "Em Deuteronômio 22:4, toque o que não se deve fazer ao ver o animal do irmão caído.",
+      "verseRef": "Deuteronômio 22:4",
+      "passageText": "Se o jumento ou o boi do teu irmão cair no caminho, não te esconderás; ao contrário, ajudarás a levantá-lo sem falta.",
+      "options": [
+        {
+          "id": "a",
+          "text": "levantá-lo"
+        },
+        {
+          "id": "b",
+          "text": "caminho"
+        },
+        {
+          "id": "c",
+          "text": "esconderás"
+        }
+      ],
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "não te esconderás",
+      "feedbackCorrect": "Fingir não ver é proibido.",
+      "feedbackWrong": {
+        "a": "Levantar é o que se deve.",
+        "b": "Caminho é o lugar."
+      },
+      "hint": "Pense em quem finge não ver.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (22:4).",
+      "evidence": [
+        "Deuteronômio 22:4"
+      ]
+    },
+    {
+      "id": "deuteronomio-cap-cam-dtc-22-o-boi-do-irmao-03",
+      "trail": "deuteronomio-cap",
+      "section": "dtc-22-o-boi-do-irmao",
+      "difficulty": "caminhada",
+      "type": "choice",
+      "skill": "understand",
+      "question": "Em Deuteronômio 22:8, por que fazer um parapeito?",
+      "prompt": "Em Deuteronômio 22:8, por que fazer um parapeito?",
+      "cue": "Em Deuteronômio 22:8, por que fazer um parapeito?",
+      "verseRef": "Deuteronômio 22:8",
+      "passageText": "Quando edificares uma casa nova, farás um parapeito no teu telhado, para que não ponhas culpa de sangue sobre a tua casa, se alguém de algum modo cair dali.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Para não ter culpa se alguém cair"
+        },
+        {
+          "id": "b",
+          "text": "Para guardar o grão no telhado"
+        },
+        {
+          "id": "c",
+          "text": "Para marcar a casa como sua"
+        },
+        {
+          "id": "d",
+          "text": "Para enfeitar a casa nova"
+        }
+      ],
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "para que não ponhas culpa de sangue",
+      "feedbackCorrect": "A casa protege a vida.",
+      "feedbackWrong": {
+        "b": "Grão não é citado.",
+        "c": "Não é marca.",
+        "d": "Não é enfeite."
+      },
+      "hint": "Veja o \"para que\" da mureta.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (22:8).",
+      "evidence": [
+        "Deuteronômio 22:8"
+      ]
+    },
+    {
+      "id": "deuteronomio-cap-cam-dtc-22-o-boi-do-irmao-04",
+      "trail": "deuteronomio-cap",
+      "section": "dtc-22-o-boi-do-irmao",
+      "difficulty": "caminhada",
+      "type": "order",
+      "skill": "understand",
+      "question": "Como avança Deuteronômio 22:1–2?",
+      "prompt": "Como avança Deuteronômio 22:1–2?",
+      "cue": "Como avança Deuteronômio 22:1–2?",
+      "verseRef": "Deuteronômio 22:1–2",
+      "passageText": "Se você encontrar o boi ou a ovelha do seu irmão perdidos, não se furtará a eles; deverá restituí-los sem falta ao seu irmão. Se o teu irmão não estiver próximo de você, ou se você não o conhecer, acolha-os em sua casa para que permaneçam com você até que o seu irmão os procure, e você os devolva a ele.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Se o dono está longe, guarda-se em casa"
+        },
+        {
+          "id": "b",
+          "text": "Depois se devolve ao irmão"
+        },
+        {
+          "id": "c",
+          "text": "Acha-se o boi perdido do irmão"
+        }
+      ],
+      "correctOptionId": "c",
+      "correctOrder": [
+        "c",
+        "a",
+        "b"
+      ],
+      "correctAnswer": "c,a,b",
+      "evidenceSpan": "você os devolva a ele",
+      "feedbackCorrect": "Achado, guarda e devolução.",
+      "feedbackWrong": {
+        "default": "A devolução fecha."
+      },
+      "hint": "Pense no cuidado até a devolução.",
+      "learningObjective": "Reconhecer a sequência do texto (22:1–2).",
+      "evidence": [
+        "Deuteronômio 22:1–2"
+      ]
+    },
+    {
+      "id": "deuteronomio-cap-cam-dtc-22-o-boi-do-irmao-05",
+      "trail": "deuteronomio-cap",
+      "section": "dtc-22-o-boi-do-irmao",
+      "difficulty": "caminhada",
+      "type": "complete",
+      "skill": "understand",
+      "question": "Em Deuteronômio 22:1: \"Se você encontrar o boi ou a ovelha do seu irmão perdidos, não se ___ a eles; deverá restituí-los sem falta ao seu irmão.\"",
+      "prompt": "Em Deuteronômio 22:1: \"Se você encontrar o boi ou a ovelha do seu irmão perdidos, não se ___ a eles; deverá restituí-los sem falta ao seu irmão.\"",
+      "cue": "Em Deuteronômio 22:1: \"Se você encontrar o boi ou a ovelha do seu irmão perdidos, não se ___ a eles; deverá restituí-los sem falta ao seu irmão.\"",
+      "verseRef": "Deuteronômio 22:1",
+      "passageText": "Se você encontrar o boi ou a ovelha do seu irmão perdidos, não se furtará a eles; deverá restituí-los sem falta ao seu irmão.",
+      "template": "Se você encontrar o boi ou a ovelha do seu irmão perdidos, não se ___ a eles; deverá restituí-los sem falta ao seu irmão.",
+      "options": [
+        {
+          "id": "a",
+          "text": "casará"
+        },
+        {
+          "id": "b",
+          "text": "furtará"
+        },
+        {
+          "id": "c",
+          "text": "vestirá"
+        }
+      ],
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "não se furtará a eles",
+      "feedbackCorrect": "Não se ignora o perdido.",
+      "feedbackWrong": {
+        "a": "Casar não cabe.",
+        "c": "Vestir não cabe com animais."
+      },
+      "hint": "Pense em quem vira as costas ao que achou.",
+      "learningObjective": "Lembrar a palavra exata do versículo (22:1).",
+      "evidence": [
+        "Deuteronômio 22:1"
+      ]
+    },
+    {
+      "id": "deuteronomio-cap-cam-dtc-22-o-boi-do-irmao-06",
+      "trail": "deuteronomio-cap",
+      "section": "dtc-22-o-boi-do-irmao",
+      "difficulty": "caminhada",
+      "type": "connect",
+      "skill": "understand",
+      "question": "O que liga Deuteronômio 22:4 a Lucas 14:5?",
+      "prompt": "O que liga Deuteronômio 22:4 a Lucas 14:5?",
+      "cue": "O que liga Deuteronômio 22:4 a Lucas 14:5?",
+      "verseRef": "Deuteronômio 22:4",
+      "passageText": "Se o jumento ou o boi do teu irmão cair no caminho, não te esconderás; ao contrário, ajudarás a levantá-lo sem falta.",
+      "passageA": {
+        "ref": "Deuteronômio 22:4",
+        "text": "ajudarás a levantá-lo sem falta"
+      },
+      "passageB": {
+        "ref": "Lucas 14:5",
+        "text": "E, respondendo-lhes disse: Qual de vocês, se seu filho ou seu boi cair em um poço, não o tirará logo, mesmo em dia de sábado?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Animais não importam a Jesus"
+        },
+        {
+          "id": "b",
+          "text": "Jesus proíbe ajudar no sábado"
+        },
+        {
+          "id": "c",
+          "text": "Jesus tira o boi do poço"
+        }
+      ],
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "ajudarás a levantá-lo",
+      "feedbackCorrect": "Jesus lembra que se tira o boi caído.",
+      "feedbackWrong": {
+        "a": "Ele cita o boi.",
+        "b": "Ele aprova a ajuda."
+      },
+      "hint": "Veja o exemplo de Jesus sobre o boi no poço.",
+      "learningObjective": "Ligar o versículo ao seu contexto (22:4).",
+      "evidence": [
+        "Deuteronômio 22:4",
+        "Lucas 14:5"
+      ]
+    },
+    {
+      "id": "deuteronomio-cap-pro-dtc-22-o-boi-do-irmao-01",
+      "trail": "deuteronomio-cap",
+      "section": "dtc-22-o-boi-do-irmao",
+      "difficulty": "profundezas",
+      "type": "true_false",
+      "skill": "interpret",
+      "question": "Em Deuteronômio 22:2, cuidar do animal perdido inclui guardá-lo até o dono aparecer.",
+      "prompt": "Em Deuteronômio 22:2, cuidar do animal perdido inclui guardá-lo até o dono aparecer.",
+      "cue": "Em Deuteronômio 22:2, cuidar do animal perdido inclui guardá-lo até o dono aparecer.",
+      "verseRef": "Deuteronômio 22:2",
+      "passageText": "Se o teu irmão não estiver próximo de você, ou se você não o conhecer, acolha-os em sua casa para que permaneçam com você até que o seu irmão os procure, e você os devolva a ele.",
       "options": [
         {
           "id": "true",
@@ -179,521 +663,15 @@
       ],
       "correctOptionId": "true",
       "correctAnswer": "true",
-      "evidenceSpan": "Se você encontrar o boi ou a ovelha",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
+      "evidenceSpan": "até que o seu irmão os procure",
+      "feedbackCorrect": "O cuidado tem paciência.",
       "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
+        "false": "O verso diz isso."
       },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Deuteronômio 22:1 afirma.",
-      "evidence": [
-        "Deuteronômio 22:1"
-      ]
-    },
-    {
-      "id": "deuteronomio-cap-sem-dtc-22-o-boi-do-irmao-02",
-      "trail": "deuteronomio-cap",
-      "section": "dtc-22-o-boi-do-irmao",
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "skill": "observe",
-      "question": "Em Deuteronômio 22:1, toque quem ou o quê o versículo destaca.",
-      "prompt": "Em Deuteronômio 22:1, toque quem ou o quê o versículo destaca.",
-      "cue": "Em Deuteronômio 22:1, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Deuteronômio 22:1",
-      "passageText": "Se você encontrar o boi ou a ovelha do seu irmão perdidos, não se furtará a eles; deverá restituí-los sem falta ao seu irmão.",
-      "options": [
-        {
-          "id": "a",
-          "text": "encontrar"
-        },
-        {
-          "id": "b",
-          "text": "você"
-        },
-        {
-          "id": "c",
-          "text": "boi"
-        }
-      ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "você",
-      "feedbackCorrect": "O versículo destaca você.",
-      "feedbackWrong": {
-        "a": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Deuteronômio 22:1"
-      ]
-    },
-    {
-      "id": "deuteronomio-cap-sem-dtc-22-o-boi-do-irmao-03",
-      "trail": "deuteronomio-cap",
-      "section": "dtc-22-o-boi-do-irmao",
-      "difficulty": "semente",
-      "type": "choice",
-      "skill": "observe",
-      "question": "Segundo Deuteronômio 22:3, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Deuteronômio 22:3, o que o texto apresenta com clareza.",
-      "cue": "Segundo Deuteronômio 22:3, o que o texto apresenta com clareza.",
-      "verseRef": "Deuteronômio 22:3",
-      "passageText": "Da mesma forma, farás com o teu jumento e com as tuas vestes; farás também com toda coisa que se perder de teu irmão e que tu achares; não te poderás furtar a ela.",
-      "options": [
-        {
-          "id": "a",
-          "text": "O silêncio total sem nenhuma fala"
-        },
-        {
-          "id": "b",
-          "text": "A proibição de agir no relato"
-        },
-        {
-          "id": "c",
-          "text": "Da"
-        },
-        {
-          "id": "d",
-          "text": "A ausência de qualquer personagem"
-        }
-      ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "Da",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "a": "O texto não sustenta essa leitura.",
-        "b": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Deuteronômio 22:3"
-      ]
-    },
-    {
-      "id": "deuteronomio-cap-sem-dtc-22-o-boi-do-irmao-04",
-      "trail": "deuteronomio-cap",
-      "section": "dtc-22-o-boi-do-irmao",
-      "difficulty": "semente",
-      "type": "order",
-      "skill": "observe",
-      "question": "Monte Deuteronômio 22:2 na ordem do texto.",
-      "prompt": "Monte Deuteronômio 22:2 na ordem do texto.",
-      "cue": "Monte Deuteronômio 22:2 na ordem do texto.",
-      "verseRef": "Deuteronômio 22:2",
-      "passageText": "Se o teu irmão não estiver próximo de você, ou se você não o conhecer, acolha-os em sua casa para que permaneçam com você até que o seu irmão os procure, e você os devolva a ele.",
-      "options": [
-        {
-          "id": "a",
-          "text": "Se o teu irmão"
-        },
-        {
-          "id": "b",
-          "text": "não estiver próximo"
-        },
-        {
-          "id": "c",
-          "text": "você"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "Se o teu irmão",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
+      "hint": "Veja até quando o animal fica em casa.",
+      "learningObjective": "Julgar uma afirmação pelo texto (22:2).",
       "evidence": [
         "Deuteronômio 22:2"
-      ]
-    },
-    {
-      "id": "deuteronomio-cap-sem-dtc-22-o-boi-do-irmao-05",
-      "trail": "deuteronomio-cap",
-      "section": "dtc-22-o-boi-do-irmao",
-      "difficulty": "semente",
-      "type": "complete",
-      "skill": "observe",
-      "question": "Em Deuteronômio 22:4, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Deuteronômio 22:4, complete a palavra que o texto usa com peso.",
-      "cue": "Em Deuteronômio 22:4, complete a palavra que o texto usa com peso.",
-      "verseRef": "Deuteronômio 22:4",
-      "passageText": "Se o jumento ou o boi do teu irmão cair no caminho, não te esconderás; ao contrário, ajudarás a levantá-lo sem falta.",
-      "template": "Se o ___ ou o boi do teu irmão cair no caminho, não te esconderás; ao contrário, ajudarás a levantá-lo sem falta.",
-      "options": [
-        {
-          "id": "a",
-          "text": "você"
-        },
-        {
-          "id": "b",
-          "text": "encontrar"
-        },
-        {
-          "id": "c",
-          "text": "jumento"
-        }
-      ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "jumento",
-      "feedbackCorrect": "A palavra do versículo é jumento.",
-      "feedbackWrong": {
-        "a": "Essa palavra não é a que o versículo usa aqui.",
-        "b": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Deuteronômio 22:4"
-      ]
-    },
-    {
-      "id": "deuteronomio-cap-sem-dtc-22-o-boi-do-irmao-06",
-      "trail": "deuteronomio-cap",
-      "section": "dtc-22-o-boi-do-irmao",
-      "difficulty": "semente",
-      "type": "connect",
-      "skill": "observe",
-      "question": "O que Deuteronômio 22:1 comunica que se liga a este contexto.",
-      "prompt": "O que Deuteronômio 22:1 comunica que se liga a este contexto.",
-      "cue": "O que Deuteronômio 22:1 comunica que se liga a este contexto.",
-      "verseRef": "Deuteronômio 22:1",
-      "passageText": "Se você encontrar o boi ou a ovelha do seu irmão perdidos, não se furtará a eles; deverá restituí-los sem falta ao seu irmão.",
-      "passageA": {
-        "ref": "Deuteronômio 22:1",
-        "text": "Se você encontrar o boi ou a ovelha do seu irmão perdidos, não se furtará a eles; deverá restituí-los sem falta ao seu irmão."
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Cena de O boi do irmão: o Senhor instrui Israel sobre culto, pureza e vida santa."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Silêncio sem Deus"
-        },
-        {
-          "id": "b",
-          "text": "Relato ligado ao contexto"
-        },
-        {
-          "id": "c",
-          "text": "Fuga de toda decisão"
-        }
-      ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "Se",
-      "feedbackCorrect": "O versículo conversa com o contexto da cena.",
-      "feedbackWrong": {
-        "a": "O texto fala no meio da história, não de silêncio vazio.",
-        "c": "O texto chama a enfrentar, não a fugir."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Deuteronômio 22:1"
-      ]
-    },
-    {
-      "id": "deuteronomio-cap-cam-dtc-22-o-boi-do-irmao-01",
-      "trail": "deuteronomio-cap",
-      "section": "dtc-22-o-boi-do-irmao",
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "skill": "understand",
-      "question": "Em Deuteronômio 22:2, o texto trata as ideias como desconexas, sem ligação.",
-      "prompt": "Em Deuteronômio 22:2, o texto trata as ideias como desconexas, sem ligação.",
-      "cue": "Em Deuteronômio 22:2, o texto trata as ideias como desconexas, sem ligação.",
-      "verseRef": "Deuteronômio 22:2",
-      "passageText": "Se o teu irmão não estiver próximo de você, ou se você não o conhecer, acolha-os em sua casa para que permaneçam com você até que o seu irmão os procure, e você os devolva a ele.",
-      "options": [
-        {
-          "id": "true",
-          "text": "Verdadeiro"
-        },
-        {
-          "id": "false",
-          "text": "Falso"
-        }
-      ],
-      "correctOptionId": "false",
-      "correctAnswer": "false",
-      "evidenceSpan": "para que",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Deuteronômio 22:2 afirma.",
-      "evidence": [
-        "Deuteronômio 22:2"
-      ]
-    },
-    {
-      "id": "deuteronomio-cap-cam-dtc-22-o-boi-do-irmao-02",
-      "trail": "deuteronomio-cap",
-      "section": "dtc-22-o-boi-do-irmao",
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "skill": "understand",
-      "question": "Em Deuteronômio 22:2, toque a palavra que marca a relação no texto.",
-      "prompt": "Em Deuteronômio 22:2, toque a palavra que marca a relação no texto.",
-      "cue": "Em Deuteronômio 22:2, toque a palavra que marca a relação no texto.",
-      "verseRef": "Deuteronômio 22:2",
-      "passageText": "Se o teu irmão não estiver próximo de você, ou se você não o conhecer, acolha-os em sua casa para que permaneçam com você até que o seu irmão os procure, e você os devolva a ele.",
-      "options": [
-        {
-          "id": "a",
-          "text": "teu"
-        },
-        {
-          "id": "b",
-          "text": "irmão"
-        },
-        {
-          "id": "c",
-          "text": "para que"
-        }
-      ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "para que",
-      "feedbackCorrect": "O versículo destaca para que.",
-      "feedbackWrong": {
-        "a": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "b": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Deuteronômio 22:2"
-      ]
-    },
-    {
-      "id": "deuteronomio-cap-cam-dtc-22-o-boi-do-irmao-03",
-      "trail": "deuteronomio-cap",
-      "section": "dtc-22-o-boi-do-irmao",
-      "difficulty": "caminhada",
-      "type": "choice",
-      "skill": "understand",
-      "question": "Segundo Deuteronômio 22:4, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Deuteronômio 22:4, o que o texto apresenta com clareza.",
-      "cue": "Segundo Deuteronômio 22:4, o que o texto apresenta com clareza.",
-      "verseRef": "Deuteronômio 22:4",
-      "passageText": "Se o jumento ou o boi do teu irmão cair no caminho, não te esconderás; ao contrário, ajudarás a levantá-lo sem falta.",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "b",
-          "text": "Nada de concreto acontece no trecho"
-        },
-        {
-          "id": "c",
-          "text": "O texto mostra: se o jumento ou o boi do teu irmão cair no caminho, não te"
-        },
-        {
-          "id": "d",
-          "text": "Os personagens fogem de toda decisão"
-        }
-      ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "Se o jumento ou o boi do teu",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "a": "O texto não sustenta essa leitura.",
-        "b": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Deuteronômio 22:4"
-      ]
-    },
-    {
-      "id": "deuteronomio-cap-cam-dtc-22-o-boi-do-irmao-04",
-      "trail": "deuteronomio-cap",
-      "section": "dtc-22-o-boi-do-irmao",
-      "difficulty": "caminhada",
-      "type": "order",
-      "skill": "understand",
-      "question": "Como avança o movimento desta cena.",
-      "prompt": "Como avança o movimento desta cena.",
-      "cue": "Como avança o movimento desta cena.",
-      "verseRef": "Deuteronômio 22:1",
-      "passageText": "Se você encontrar o boi ou a ovelha do seu irmão perdidos, não se furtará a eles; deverá restituí-los sem falta ao seu irmão.",
-      "options": [
-        {
-          "id": "a",
-          "text": "Se você encontrar o boi"
-        },
-        {
-          "id": "b",
-          "text": "Se o teu irmão não estiver"
-        },
-        {
-          "id": "c",
-          "text": "Da mesma forma farás"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "Se",
-      "feedbackCorrect": "Os movimentos seguem a ordem do texto.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do texto.",
-      "evidence": [
-        "Deuteronômio 22:1"
-      ]
-    },
-    {
-      "id": "deuteronomio-cap-cam-dtc-22-o-boi-do-irmao-05",
-      "trail": "deuteronomio-cap",
-      "section": "dtc-22-o-boi-do-irmao",
-      "difficulty": "caminhada",
-      "type": "complete",
-      "skill": "understand",
-      "question": "Em Deuteronômio 22:3, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Deuteronômio 22:3, complete a palavra que o texto usa com peso.",
-      "cue": "Em Deuteronômio 22:3, complete a palavra que o texto usa com peso.",
-      "verseRef": "Deuteronômio 22:3",
-      "passageText": "Da mesma forma, farás com o teu jumento e com as tuas vestes; farás também com toda coisa que se perder de teu irmão e que tu achares; não te poderás furtar a ela.",
-      "template": "Da ___ forma, farás com o teu jumento e com as tuas vestes; farás também com toda coisa que se perder de teu irmão e que tu achares; não te poderás furtar a ela.",
-      "options": [
-        {
-          "id": "a",
-          "text": "você"
-        },
-        {
-          "id": "b",
-          "text": "mesma"
-        },
-        {
-          "id": "c",
-          "text": "encontrar"
-        }
-      ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "mesma",
-      "feedbackCorrect": "A palavra do versículo é mesma.",
-      "feedbackWrong": {
-        "a": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Deuteronômio 22:3"
-      ]
-    },
-    {
-      "id": "deuteronomio-cap-cam-dtc-22-o-boi-do-irmao-06",
-      "trail": "deuteronomio-cap",
-      "section": "dtc-22-o-boi-do-irmao",
-      "difficulty": "caminhada",
-      "type": "connect",
-      "skill": "understand",
-      "question": "O que liga Deuteronômio 22:1 a Gálatas 3:10.",
-      "prompt": "O que liga Deuteronômio 22:1 a Gálatas 3:10.",
-      "cue": "O que liga Deuteronômio 22:1 a Gálatas 3:10.",
-      "verseRef": "Deuteronômio 22:1",
-      "passageText": "Se você encontrar o boi ou a ovelha do seu irmão perdidos, não se furtará a eles; deverá restituí-los sem falta ao seu irmão.",
-      "passageA": {
-        "ref": "Deuteronômio 22:1",
-        "text": "Se você encontrar o boi ou a ovelha do seu irmão perdidos, não se furtará a eles; deverá restituí-los sem falta ao seu irmão."
-      },
-      "passageB": {
-        "ref": "Gálatas 3:10",
-        "text": "Todos aqueles que dependem das obras da lei estão sob maldição, pois está escrito: Maldito todo aquele que não permanece em todas as coisas escritas no livro da lei, para praticá-las."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "b",
-          "text": "Ausência de sentido"
-        },
-        {
-          "id": "c",
-          "text": "Sob a maldição da lei"
-        }
-      ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "Se",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "a": "Os textos não sustentam essa ponte.",
-        "b": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Deuteronômio 22:1"
-      ]
-    },
-    {
-      "id": "deuteronomio-cap-pro-dtc-22-o-boi-do-irmao-01",
-      "trail": "deuteronomio-cap",
-      "section": "dtc-22-o-boi-do-irmao",
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "skill": "interpret",
-      "question": "O texto permite concluir que Deus está ausente e indiferente.",
-      "prompt": "O texto permite concluir que Deus está ausente e indiferente.",
-      "cue": "O texto permite concluir que Deus está ausente e indiferente.",
-      "verseRef": "Deuteronômio 22:8",
-      "passageText": "Quando edificares uma casa nova, farás um parapeito no teu telhado, para que não ponhas culpa de sangue sobre a tua casa, se alguém de algum modo cair dali.",
-      "options": [
-        {
-          "id": "true",
-          "text": "Verdadeiro"
-        },
-        {
-          "id": "false",
-          "text": "Falso"
-        }
-      ],
-      "correctOptionId": "false",
-      "correctAnswer": "false",
-      "evidenceSpan": "Quando",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Deuteronômio 22:8 afirma.",
-      "evidence": [
-        "Deuteronômio 22:8"
       ]
     },
     {
@@ -703,37 +681,37 @@
       "difficulty": "profundezas",
       "type": "find_in_text",
       "skill": "interpret",
-      "question": "Em Deuteronômio 22:6, toque o trecho que sustenta a leitura do texto.",
-      "prompt": "Em Deuteronômio 22:6, toque o trecho que sustenta a leitura do texto.",
-      "cue": "Em Deuteronômio 22:6, toque o trecho que sustenta a leitura do texto.",
-      "verseRef": "Deuteronômio 22:6",
-      "passageText": "Quando encontrares um ninho de ave no caminho, em alguma árvore ou no chão, com passarinhos ou ovos, e a mãe estiver sobre os passarinhos ou sobre os ovos, não tomarás a mãe com os filhotes.",
+      "question": "Em Deuteronômio 22:3, toque o que não se pode fazer diante da coisa achada.",
+      "prompt": "Em Deuteronômio 22:3, toque o que não se pode fazer diante da coisa achada.",
+      "cue": "Em Deuteronômio 22:3, toque o que não se pode fazer diante da coisa achada.",
+      "verseRef": "Deuteronômio 22:3",
+      "passageText": "Da mesma forma, farás com o teu jumento e com as tuas vestes; farás também com toda coisa que se perder de teu irmão e que tu achares; não te poderás furtar a ela.",
       "options": [
         {
           "id": "a",
-          "text": "encontrares"
+          "text": "furtar"
         },
         {
           "id": "b",
-          "text": "ave"
+          "text": "vestes"
         },
         {
           "id": "c",
-          "text": "ninho"
+          "text": "jumento"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
-      "evidenceSpan": "encontrares",
-      "feedbackCorrect": "O versículo destaca encontrares.",
+      "evidenceSpan": "não te poderás furtar a ela",
+      "feedbackCorrect": "Não se foge do dever.",
       "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não é o alvo.",
-        "c": "Essa opção aparece no texto, mas não responde ao pedido."
+        "b": "Vestes também.",
+        "c": "Jumento é exemplo."
       },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
+      "hint": "Veja o que o verso proíbe diante do que se acha.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (22:3).",
       "evidence": [
-        "Deuteronômio 22:6"
+        "Deuteronômio 22:3"
       ]
     },
     {
@@ -743,42 +721,42 @@
       "difficulty": "profundezas",
       "type": "choice",
       "skill": "interpret",
-      "question": "Segundo Deuteronômio 22:5, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Deuteronômio 22:5, o que o texto apresenta com clareza.",
-      "cue": "Segundo Deuteronômio 22:5, o que o texto apresenta com clareza.",
-      "verseRef": "Deuteronômio 22:5",
-      "passageText": "A mulher não usará roupa de homem, e o homem não vestirá roupa de mulher; porque quem faz isso é abominável ao Senhor, teu Deus.",
+      "question": "Que leitura Deuteronômio 22:6–7 sustenta?",
+      "prompt": "Que leitura Deuteronômio 22:6–7 sustenta?",
+      "cue": "Que leitura Deuteronômio 22:6–7 sustenta?",
+      "verseRef": "Deuteronômio 22:6–7",
+      "passageText": "Quando encontrares um ninho de ave no caminho, em alguma árvore ou no chão, com passarinhos ou ovos, e a mãe estiver sobre os passarinhos ou sobre os ovos, não tomarás a mãe com os filhotes. Deixarás a mãe ir livremente, mas os filhotes tomarás para ti, para que te vá bem e prolongues os teus dias.",
       "options": [
         {
           "id": "a",
-          "text": "O texto mostra: a mulher não usará roupa de homem, e o homem não vestirá"
+          "text": "Deus não liga para os animais"
         },
         {
           "id": "b",
-          "text": "Os personagens fogem de toda decisão"
+          "text": "Até com aves Deus pede limite"
         },
         {
           "id": "c",
-          "text": "Nada de concreto acontece no trecho"
+          "text": "A ave mãe vale menos que os ovos"
         },
         {
           "id": "d",
-          "text": "O texto apaga o nome de Deus da cena"
+          "text": "Pode-se tomar tudo o que se acha"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "A mulher não usará roupa de homem, e o homem não vestirá",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "Deixarás a mãe ir livremente",
+      "feedbackCorrect": "O cuidado chega à criação.",
       "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
+        "a": "Ele liga.",
+        "c": "A mãe é poupada.",
+        "d": "Há limite."
       },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
+      "hint": "Veja o que acontece com a ave mãe.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (22:6–7).",
       "evidence": [
-        "Deuteronômio 22:5"
+        "Deuteronômio 22:6–7"
       ]
     },
     {
@@ -788,41 +766,41 @@
       "difficulty": "profundezas",
       "type": "order",
       "skill": "interpret",
-      "question": "Qual sequência mostra a lógica do texto.",
-      "prompt": "Qual sequência mostra a lógica do texto.",
-      "cue": "Qual sequência mostra a lógica do texto.",
-      "verseRef": "Deuteronômio 22:1",
-      "passageText": "Se você encontrar o boi ou a ovelha do seu irmão perdidos, não se furtará a eles; deverá restituí-los sem falta ao seu irmão.",
+      "question": "Qual sequência mostra a lógica de Deuteronômio 22:3–4?",
+      "prompt": "Qual sequência mostra a lógica de Deuteronômio 22:3–4?",
+      "cue": "Qual sequência mostra a lógica de Deuteronômio 22:3–4?",
+      "verseRef": "Deuteronômio 22:3–4",
+      "passageText": "Da mesma forma, farás com o teu jumento e com as tuas vestes; farás também com toda coisa que se perder de teu irmão e que tu achares; não te poderás furtar a ela. Se o jumento ou o boi do teu irmão cair no caminho, não te esconderás; ao contrário, ajudarás a levantá-lo sem falta.",
       "options": [
         {
           "id": "a",
-          "text": "A cena apresenta a situação"
+          "text": "Não se esconde do animal caído"
         },
         {
           "id": "b",
-          "text": "Alguém age ou decide no relato"
+          "text": "Devolve-se o que o irmão perdeu"
         },
         {
           "id": "c",
-          "text": "O trecho chega ao desfecho"
+          "text": "Ajuda-se a levantá-lo"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "b",
       "correctOrder": [
-        "a",
         "b",
+        "a",
         "c"
       ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "Se",
-      "feedbackCorrect": "A lógica vai da situação ao desfecho.",
+      "correctAnswer": "b,a,c",
+      "evidenceSpan": "ajudarás a levantá-lo",
+      "feedbackCorrect": "Devolver, não fugir, ajudar.",
       "feedbackWrong": {
-        "default": "Comece pela situação do relato."
+        "default": "A ajuda fecha."
       },
-      "hint": "Da situação ao desfecho.",
-      "learningObjective": "Ver o encadeamento do texto.",
+      "hint": "Pense no cuidado que vai do achado ao caído.",
+      "learningObjective": "Reconhecer a sequência do texto (22:3–4).",
       "evidence": [
-        "Deuteronômio 22:1"
+        "Deuteronômio 22:3–4"
       ]
     },
     {
@@ -832,36 +810,36 @@
       "difficulty": "profundezas",
       "type": "complete",
       "skill": "interpret",
-      "question": "Em Deuteronômio 22:5, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Deuteronômio 22:5, complete a palavra que o texto usa com peso.",
-      "cue": "Em Deuteronômio 22:5, complete a palavra que o texto usa com peso.",
+      "question": "Em Deuteronômio 22:5: \"A mulher não usará roupa de homem, e o homem não vestirá roupa de mulher; porque quem faz isso é ___ ao Senhor, teu Deus.\"",
+      "prompt": "Em Deuteronômio 22:5: \"A mulher não usará roupa de homem, e o homem não vestirá roupa de mulher; porque quem faz isso é ___ ao Senhor, teu Deus.\"",
+      "cue": "Em Deuteronômio 22:5: \"A mulher não usará roupa de homem, e o homem não vestirá roupa de mulher; porque quem faz isso é ___ ao Senhor, teu Deus.\"",
       "verseRef": "Deuteronômio 22:5",
       "passageText": "A mulher não usará roupa de homem, e o homem não vestirá roupa de mulher; porque quem faz isso é abominável ao Senhor, teu Deus.",
-      "template": "A ___ não usará roupa de homem, e o homem não vestirá roupa de mulher; porque quem faz isso é abominável ao Senhor, teu Deus.",
+      "template": "A mulher não usará roupa de homem, e o homem não vestirá roupa de mulher; porque quem faz isso é ___ ao Senhor, teu Deus.",
       "options": [
         {
           "id": "a",
-          "text": "mulher"
+          "text": "agradável"
         },
         {
           "id": "b",
-          "text": "você"
+          "text": "abominável"
         },
         {
           "id": "c",
-          "text": "encontrar"
+          "text": "visível"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "mulher",
-      "feedbackCorrect": "A palavra do versículo é mulher.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "é abominável ao Senhor",
+      "feedbackCorrect": "Deus rejeita essa troca.",
       "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
+        "a": "\"Agradável\" contradiz a proibição.",
+        "c": "\"Visível\" não dá motivo."
       },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
+      "hint": "Pense em como o Senhor vê essa troca.",
+      "learningObjective": "Lembrar a palavra exata do versículo (22:5).",
       "evidence": [
         "Deuteronômio 22:5"
       ]
@@ -873,45 +851,46 @@
       "difficulty": "profundezas",
       "type": "connect",
       "skill": "interpret",
-      "question": "O que liga Deuteronômio 22:1 a Mateus 4:4.",
-      "prompt": "O que liga Deuteronômio 22:1 a Mateus 4:4.",
-      "cue": "O que liga Deuteronômio 22:1 a Mateus 4:4.",
+      "question": "O que liga Deuteronômio 22:1 a Mateus 22:39?",
+      "prompt": "O que liga Deuteronômio 22:1 a Mateus 22:39?",
+      "cue": "O que liga Deuteronômio 22:1 a Mateus 22:39?",
       "verseRef": "Deuteronômio 22:1",
       "passageText": "Se você encontrar o boi ou a ovelha do seu irmão perdidos, não se furtará a eles; deverá restituí-los sem falta ao seu irmão.",
       "passageA": {
         "ref": "Deuteronômio 22:1",
-        "text": "Se você encontrar o boi ou a ovelha do seu irmão perdidos, não se furtará a eles; deverá restituí-los sem falta ao seu irmão."
+        "text": "deverá restituí-los sem falta ao seu irmão"
       },
       "passageB": {
-        "ref": "Mateus 4:4",
-        "text": "Ele, porém, respondeu: Está escrito: Não só de pão viverá o homem, mas de toda palavra que procede da boca de Deus."
+        "ref": "Mateus 22:39",
+        "text": "Amarás o teu próximo como a ti mesmo; este é o segundo, semelhante ao primeiro."
       },
       "options": [
         {
           "id": "a",
-          "text": "Ausência de sentido"
+          "text": "Achado não é roubado"
         },
         {
           "id": "b",
-          "text": "Nem só de pão"
+          "text": "Amar o próximo inclui seus bens"
         },
         {
           "id": "c",
-          "text": "Negação de Deus"
+          "text": "O próximo cuida de si"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "Se",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
+      "evidenceSpan": "deverá restituí-los",
+      "feedbackCorrect": "Jesus resume a lei no amor ao próximo.",
       "feedbackWrong": {
-        "a": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
+        "a": "É preciso devolver.",
+        "c": "O amor cuida."
       },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
+      "hint": "Veja o segundo mandamento citado por Jesus.",
+      "learningObjective": "Ligar o versículo ao seu contexto (22:1).",
       "evidence": [
-        "Deuteronômio 22:1"
+        "Deuteronômio 22:1",
+        "Mateus 22:39"
       ]
     }
   ]

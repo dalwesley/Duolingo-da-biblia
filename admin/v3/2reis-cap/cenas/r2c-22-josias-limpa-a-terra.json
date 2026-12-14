@@ -205,26 +205,26 @@
       "options": [
         {
           "id": "a",
-          "text": "sacerdote"
-        },
-        {
-          "id": "b",
           "text": "utensílios"
         },
         {
+          "id": "b",
+          "text": "Betel"
+        },
+        {
           "id": "c",
-          "text": "sumo"
+          "text": "campos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "utensílios",
-      "feedbackCorrect": "Isso: \"utensílios\" é o que o versículo diz.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "todos os utensílios que se tinham feito para Baal",
+      "feedbackCorrect": "Purificação.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
+        "b": "\"Betel\" recebeu as cinzas.",
+        "c": "\"campos\" são de Cedrom."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Pense nos objetos do culto a Baal.",
       "learningObjective": "Identificar o que sai do templo.",
       "evidence": [
         "2 Reis 23:4"
@@ -249,7 +249,7 @@
         },
         {
           "id": "b",
-          "text": "Somente os sacerdotes"
+          "text": "O povo inteiro"
         },
         {
           "id": "c",
@@ -257,19 +257,19 @@
         },
         {
           "id": "d",
-          "text": "Todo o povo"
+          "text": "Somente os sacerdotes"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "e todo o povo concordou com esta aliança",
       "feedbackCorrect": "A aliança não fica no rei: todo o povo concorda.",
       "feedbackWrong": {
         "a": "Volte ao texto e compare as opções.",
-        "b": "Volte ao texto e compare as opções.",
-        "c": "Volte ao texto e compare as opções."
+        "c": "Volte ao texto e compare as opções.",
+        "d": "Volte ao texto e compare as opções."
       },
-      "hint": "Leia o fim do versículo.",
+      "hint": "Pense em quem estava diante do rei na leitura.",
       "learningObjective": "Observar a adesão do povo à aliança.",
       "evidence": [
         "2 Reis 23:3"
@@ -326,38 +326,38 @@
       "difficulty": "semente",
       "type": "complete",
       "skill": "observe",
-      "question": "Em 2 Reis 23:3, complete: e todo o povo concordou com esta ___.",
-      "prompt": "Em 2 Reis 23:3, complete: e todo o povo concordou com esta ___.",
-      "cue": "Em 2 Reis 23:3, complete: e todo o povo concordou com esta ___.",
-      "verseRef": "2 Reis 23:3",
-      "passageText": "E o rei se levantou junto à coluna e fez uma aliança perante o Senhor, para que O seguissem, guardando os Seus mandamentos, testemunhos e estatutos, com todo o coração e com toda a alma, cumprindo as palavras desta aliança, que estavam escritas naquele livro; e todo o povo concordou com esta aliança.",
-      "template": "E o rei se levantou junto à coluna e fez uma ___ perante o Senhor, para que O seguissem, guardando os Seus mandamentos, testemunhos e estatutos, com todo o coração e com toda a alma, cumprindo as palavras desta aliança, que estavam escritas naquele livro; e todo o povo concordou com esta aliança.",
+      "question": "Em 2 Reis 23:4: \"e levou as ___ deles para Betel\"",
+      "prompt": "Em 2 Reis 23:4: \"e levou as ___ deles para Betel\"",
+      "cue": "Em 2 Reis 23:4: \"e levou as ___ deles para Betel\"",
+      "verseRef": "2 Reis 23:4",
+      "passageText": "O rei ordenou ao sumo sacerdote Hilquias, aos sacerdotes da segunda ordem e aos guardas da porta que tirassem do templo do SENHOR todos os utensílios que se tinham feito para Baal, e para o poste-ídolo e para todo o exército dos céus, e os queimou fora de Jerusalém, nos campos de Cedrom, e levou as cinzas deles para Betel.",
+      "template": "O rei ordenou ao sumo sacerdote Hilquias, aos sacerdotes da segunda ordem e aos guardas da porta que tirassem do templo do SENHOR todos os utensílios que se tinham feito para Baal, e para o poste-ídolo e para todo o exército dos céus, e os queimou fora de Jerusalém, nos campos de Cedrom, e levou as ___ deles para Betel.",
       "options": [
         {
           "id": "a",
-          "text": "aliança"
+          "text": "cinzas"
         },
         {
           "id": "b",
-          "text": "guerra"
+          "text": "ossos"
         },
         {
           "id": "c",
-          "text": "fuga"
+          "text": "pedras"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
-      "evidenceSpan": "todo o povo concordou com esta aliança",
-      "feedbackCorrect": "O povo confirma o compromisso: a aliança.",
+      "evidenceSpan": "levou as cinzas deles para Betel",
+      "feedbackCorrect": "Purificação.",
       "feedbackWrong": {
-        "b": "Volte ao texto e compare as opções.",
-        "c": "Volte ao texto e compare as opções."
+        "b": "Ossos muda a palavra.",
+        "c": "Pedras muda a palavra."
       },
-      "hint": "Qual palavra fecha o versículo?",
+      "hint": "Lembre os campos de Cedrom.",
       "learningObjective": "Lembrar o compromisso que o povo confirma.",
       "evidence": [
-        "2 Reis 23:3"
+        "2 Reis 23:4"
       ]
     },
     {
@@ -458,26 +458,26 @@
       "options": [
         {
           "id": "a",
-          "text": "para que"
+          "text": "livro"
         },
         {
           "id": "b",
-          "text": "junto"
+          "text": "para que"
         },
         {
           "id": "c",
           "text": "coluna"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "para que",
-      "feedbackCorrect": "Isso: \"para que\" é o que o versículo diz.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "para que O seguissem",
+      "feedbackCorrect": "Propósito.",
       "feedbackWrong": {
-        "b": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
+        "a": "\"livro\" tem as palavras.",
+        "c": "\"coluna\" é o lugar."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Pense no objetivo de seguir ao Senhor.",
       "learningObjective": "Reconhecer o marcador de propósito.",
       "evidence": [
         "2 Reis 23:3"
@@ -714,26 +714,26 @@
       "options": [
         {
           "id": "a",
-          "text": "sacerdotes"
+          "text": "porta de Josué"
         },
         {
           "id": "b",
-          "text": "Berseba"
+          "text": "Geba até Berseba"
         },
         {
           "id": "c",
-          "text": "cidades"
+          "text": "mão esquerda"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "Berseba",
-      "feedbackCorrect": "Isso: \"Berseba\" é o que o versículo diz.",
+      "evidenceSpan": "desde Geba até Berseba",
+      "feedbackCorrect": "Alcance.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
+        "a": "\"porta de Josué\" é um ponto.",
+        "c": "\"mão esquerda\" é a posição."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Pense de norte a sul de Judá.",
       "learningObjective": "Sustentar o alcance geográfico da reforma.",
       "evidence": [
         "2 Reis 23:8"

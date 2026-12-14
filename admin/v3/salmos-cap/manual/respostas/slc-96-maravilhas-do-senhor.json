@@ -1,712 +1,703 @@
 {
-  "study": {
-    "passageRef": "Salmos 98:1–6",
-    "passages": [
-      {
-        "ref": "Salmos 98:1–6"
-      },
-      {
-        "ref": "Salmos 98:7–9"
-      }
-    ],
-    "context": "Cantai ao Senhor um cântico novo, porque ele fez maravilhas; os rios batam palmas.",
-    "keyword": "Senhor",
-    "keywordGloss": "Palavra central neste trecho do salmo.",
-    "focusQuestion": "Como este salmo orienta a sua oração hoje?",
-    "reflectionPrompts": [
-      "Maravilhas do Senhor",
-      "Confiança",
-      "Oração"
-    ],
-    "facts": [
-      {
-        "text": "Cantai ao Senhor um cântico novo.",
-        "evidenceRef": "Salmos 98:1",
-        "evidenceSpan": "Cantai ao Senhor um cântico novo"
-      },
-      {
-        "text": "O Senhor tornou conhecida a sua salvação e.",
-        "evidenceRef": "Salmos 98:2",
-        "evidenceSpan": "O Senhor tornou conhecida a sua salvação e"
-      },
-      {
-        "text": "Lembrou-se da sua misericórdia e da sua fidelidade.",
-        "evidenceRef": "Salmos 98:3",
-        "evidenceSpan": "Lembrou-se da sua misericórdia e da sua fidelidade"
-      },
-      {
-        "text": "Celebrem com júbilo ao Senhor.",
-        "evidenceRef": "Salmos 98:4",
-        "evidenceSpan": "Celebrem com júbilo ao Senhor"
-      },
-      {
-        "text": "Cantem louvores ao SENHOR com a harpa e.",
-        "evidenceRef": "Salmos 98:5",
-        "evidenceSpan": "Cantem louvores ao SENHOR com a harpa e"
-      },
-      {
-        "text": "Com trombetas e ao som de cornetas.",
-        "evidenceRef": "Salmos 98:6",
-        "evidenceSpan": "Com trombetas e ao som de cornetas"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "Senhor",
-        "gloss": "Palavra central neste trecho do salmo."
-      },
-      {
-        "term": "Deus",
-        "gloss": "Palavra central neste trecho do salmo."
-      },
-      {
-        "term": "Cantai",
-        "gloss": "Termo que carrega o sentido deste salmo."
-      }
-    ],
-    "structure": [
-      {
-        "label": "Cantai ao senhor um cântico novo",
-        "evidenceRef": "Salmos 98:1"
-      },
-      {
-        "label": "O senhor tornou conhecida a sua",
-        "evidenceRef": "Salmos 98:2"
-      },
-      {
-        "label": "Lembrou-se da sua misericórdia e da",
-        "evidenceRef": "Salmos 98:3"
-      },
-      {
-        "label": "Celebrem com júbilo ao senhor todos",
-        "evidenceRef": "Salmos 98:4"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "causa",
-        "text": "O texto liga as partes com \"porque\".",
-        "marker": "porque",
-        "evidenceRef": "Salmos 98:1"
-      },
-      {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"se\".",
-        "marker": "se",
-        "evidenceRef": "Salmos 98:3"
-      },
-      {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"Se\".",
-        "marker": null,
-        "evidenceRef": "Salmos 98:4"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "Salmos 139:14",
-        "bridge": "Feitos de modo admirável"
-      },
-      {
-        "ref": "Hebreus 13:15",
-        "bridge": "Sacrifício de louvor"
-      },
-      {
-        "ref": "João 10:11",
-        "bridge": "Bom Pastor"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O salmo só fala de emoção humana, sem relação com Deus.",
-        "why": "O texto dirige-se a Deus e fala da sua ação."
-      },
-      {
-        "text": "Tudo no trecho é ameaça sem esperança.",
-        "why": "Salvação revelada às nações: toda a criação aplaude o juízo reto."
-      },
-      {
-        "text": "O texto permite qualquer leitura, sem apoiar-se nas palavras.",
-        "why": "As afirmações do salmo são concretas e verificáveis no versículo."
-      }
-    ],
-    "centralInsight": "Salvação revelada às nações: toda a criação aplaude o juízo reto.",
-    "anchorQuestion": "O que Salmos 98:1 destaca neste salmo?"
+ "study": {
+  "passageRef": "Salmos 98:1–6",
+  "passages": [
+   {
+    "ref": "Salmos 98:1–6"
+   },
+   {
+    "ref": "Salmos 98:7–9"
+   }
+  ],
+  "context": "Um cântico novo pela vitória de Deus; toda a terra, os rios e os montes celebram o Rei que vem julgar com justiça.",
+  "keyword": "destra",
+  "keywordGloss": "Mão direita, símbolo de poder.",
+  "focusQuestion": "Que maravilha de Deus merece um cântico novo hoje?",
+  "reflectionPrompts": [
+   "Cântico novo",
+   "Toda a terra canta",
+   "Rios batem palmas"
+  ],
+  "facts": [
+   {
+    "text": "Deus tem feito maravilhas.",
+    "evidenceRef": "Salmos 98:1",
+    "evidenceSpan": "Ele tem feito maravilhas"
+   },
+   {
+    "text": "O Senhor tornou conhecida a salvação.",
+    "evidenceRef": "Salmos 98:2",
+    "evidenceSpan": "O Senhor tornou conhecida a sua salvação"
+   },
+   {
+    "text": "Todos os cantos da terra viram a salvação.",
+    "evidenceRef": "Salmos 98:3",
+    "evidenceSpan": "todos os cantos da terra viram a salvação"
+   },
+   {
+    "text": "Os rios batem palmas.",
+    "evidenceRef": "Salmos 98:8",
+    "evidenceSpan": "Os rios batam palmas de alegria"
+   },
+   {
+    "text": "Ele vem julgar a terra.",
+    "evidenceRef": "Salmos 98:9",
+    "evidenceSpan": "Ele vem julgar a terra"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "cornetas",
+    "gloss": "Instrumentos de sopro."
+   },
+   {
+    "term": "plenitude",
+    "gloss": "Tudo o que enche."
+   },
+   {
+    "term": "equidade",
+    "gloss": "Justiça igual."
+   }
+  ],
+  "structure": [
+   {
+    "label": "Vitória de Deus",
+    "evidenceRef": "Salmos 98:1–3"
+   },
+   {
+    "label": "Louvor com música",
+    "evidenceRef": "Salmos 98:4–6"
+   },
+   {
+    "label": "A criação celebra",
+    "evidenceRef": "Salmos 98:7–9"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "causa",
+    "text": "Cantam porque Deus fez maravilhas.",
+    "marker": "porque",
+    "evidenceRef": "Salmos 98:1"
+   },
+   {
+    "kind": "causa",
+    "text": "A criação se alegra pois ele vem julgar.",
+    "marker": "pois",
+    "evidenceRef": "Salmos 98:9"
+   },
+   {
+    "kind": "resultado",
+    "text": "Todos os cantos da terra viram a salvação.",
+    "marker": null,
+    "evidenceRef": "Salmos 98:3"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "Lucas 2:30",
+    "bridge": "Meus olhos viram a salvação"
+   },
+   {
+    "ref": "Apocalipse 5:9",
+    "bridge": "Um cântico novo ao Cordeiro"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "A salvação ficou escondida.",
+    "why": "\"revelou a sua justiça diante dos olhos das nações\" (98:2)."
+   },
+   {
+    "text": "Só os homens louvam.",
+    "why": "\"Os rios batam palmas\" (98:8)."
+   },
+   {
+    "text": "Deus julgará com injustiça.",
+    "why": "\"julgará o mundo com justiça\" (98:9)."
+   }
+  ],
+  "centralInsight": "Salvação revelada às nações: toda a criação aplaude o juízo reto.",
+  "anchorQuestion": "Por que a vinda do Juiz é motivo de alegria?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Salmos 98:8, os montes ficam tristes diante do Senhor.",
+   "verseRef": "Salmos 98:8",
+   "correctOptionId": "false",
+   "evidenceSpan": "regozijem-se também os montes",
+   "feedbackCorrect": "Os montes se alegram.",
+   "feedbackWrong": {
+    "true": "Eles se regozijam."
+   },
+   "hint": "Repare na reação dos montes.",
+   "learningObjective": "Julgar uma afirmação pelo texto (98:8).",
+   "evidence": [
+    "Salmos 98:8"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Salmos 98:5, toque o instrumento junto com a voz.",
+   "verseRef": "Salmos 98:5",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Segundo Salmos 98:1, cantai ao Senhor um cântico novo.",
-      "verseRef": "Salmos 98:1",
-      "correctOptionId": "true",
-      "evidenceSpan": "Cantai ao Senhor um cântico novo",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
-      "feedbackWrong": {
-        "false": "Releia o versículo: o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 98:1 afirma.",
-      "evidence": [
-        "Salmos 98:1"
-      ]
+     "id": "a",
+     "text": "harpa"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Salmos 98:1, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Salmos 98:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Cantai"
-        },
-        {
-          "id": "b",
-          "text": "Senhor"
-        },
-        {
-          "id": "c",
-          "text": "cântico"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Cantai",
-      "feedbackCorrect": "O versículo destaca «Cantai».",
-      "feedbackWrong": {
-        "b": "Não é o alvo.",
-        "c": "Não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Salmos 98:1"
-      ]
+     "id": "b",
+     "text": "canto"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Salmos 98:3, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 98:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "Lembrou-se da sua misericórdia e da sua fidelidade"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer orante no texto"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de louvar o Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Lembrou-se da sua misericórdia e da sua fidelidade",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Salmos 98:3"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Salmos 98:1 na ordem do texto.",
-      "verseRef": "Salmos 98:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Cantai"
-        },
-        {
-          "id": "b",
-          "text": "ao"
-        },
-        {
-          "id": "c",
-          "text": "Senhor"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Cantai",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Salmos 98:1"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Salmos 98:4, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 98:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "Celebrem"
-        },
-        {
-          "id": "b",
-          "text": "Cantai"
-        },
-        {
-          "id": "c",
-          "text": "Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Celebrem",
-      "feedbackCorrect": "A palavra do versículo é «Celebrem».",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Salmos 98:4"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Salmos 98:1 comunica que se liga a este contexto.",
-      "verseRef": "Salmos 98:1",
-      "passageA": {
-        "ref": "Salmos 98:1"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Cantai ao Senhor um cântico novo, porque ele fez maravilhas; os rios batam palmas."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Oração ligada ao salmo"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda oração"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Cantai",
-      "feedbackCorrect": "O versículo conversa com o contexto do salmo.",
-      "feedbackWrong": {
-        "b": "O salmo chama à oração, não à fuga.",
-        "c": "O texto fala a Deus, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Salmos 98:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Salmos 98:1, o salmo trata as ideias como desconexas, sem qualquer ligação.",
-      "verseRef": "Salmos 98:1",
-      "correctOptionId": "false",
-      "evidenceSpan": "porque",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
-      "feedbackWrong": {
-        "true": "Releia o versículo: o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 98:1 afirma.",
-      "evidence": [
-        "Salmos 98:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Salmos 98:1, toque a palavra que marca a relação no texto.",
-      "verseRef": "Salmos 98:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Senhor"
-        },
-        {
-          "id": "b",
-          "text": "Cantai"
-        },
-        {
-          "id": "c",
-          "text": "cântico"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Senhor",
-      "feedbackCorrect": "O versículo destaca «porque».",
-      "feedbackWrong": {
-        "b": "Não é o alvo.",
-        "c": "Não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Salmos 98:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Segundo Salmos 98:4, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 98:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto liga a ação de Deus ao orante"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer orante no texto"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de louvar o Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Celebrem com júbilo ao Senhor",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Salmos 98:4"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "O texto mostra avança o movimento deste salmo.",
-      "verseRef": "Salmos 98:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Cantai ao senhor um cântico novo"
-        },
-        {
-          "id": "b",
-          "text": "O senhor tornou conhecida a sua"
-        },
-        {
-          "id": "c",
-          "text": "Lembrou-se da sua misericórdia"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Cantai",
-      "feedbackCorrect": "Os movimentos seguem a ordem do salmo.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do salmo.",
-      "evidence": [
-        "Salmos 98:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Salmos 98:3, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 98:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "Lembrou-se"
-        },
-        {
-          "id": "b",
-          "text": "Cantai"
-        },
-        {
-          "id": "c",
-          "text": "Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Lembrou-se",
-      "feedbackCorrect": "A palavra do versículo é «Lembrou-se».",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Salmos 98:3"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Salmos 98:1 a Salmos 139:14.",
-      "verseRef": "Salmos 98:1",
-      "passageA": {
-        "ref": "Salmos 98:1"
-      },
-      "passageB": {
-        "ref": "Salmos 139:14"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Feitos de modo admirável"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de oração"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Cantai",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o salmo a outro texto.",
-      "evidence": [
-        "Salmos 98:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "O salmo permite concluir que Deus está ausente e indiferente ao orante.",
-      "verseRef": "Salmos 98:9",
-      "correctOptionId": "false",
-      "evidenceSpan": "Perante",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
-      "feedbackWrong": {
-        "true": "Releia o versículo: o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 98:9 afirma.",
-      "evidence": [
-        "Salmos 98:9"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Salmos 98:9, toque o trecho que sustenta a leitura do salmo.",
-      "verseRef": "Salmos 98:9",
-      "options": [
-        {
-          "id": "a",
-          "text": "Perante"
-        },
-        {
-          "id": "b",
-          "text": "Senhor"
-        },
-        {
-          "id": "c",
-          "text": "pois"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Perante",
-      "feedbackCorrect": "O versículo destaca «Perante».",
-      "feedbackWrong": {
-        "b": "Não é o alvo.",
-        "c": "Não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Salmos 98:9"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Segundo Salmos 98:5, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 98:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto liga a ação de Deus ao orante"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer orante no texto"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de louvar o Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Cantem louvores ao SENHOR com a harpa e",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Salmos 98:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência mostra a lógica do salmo.",
-      "verseRef": "Salmos 98:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "O orante apresenta sua situação a Deus"
-        },
-        {
-          "id": "b",
-          "text": "O texto afirma a ação ou o caráter de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Surge confiança, louvor ou pedido final"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Cantai",
-      "feedbackCorrect": "A lógica vai da situação à resposta de fé.",
-      "feedbackWrong": {
-        "default": "Comece pela situação do orante."
-      },
-      "hint": "Do clamor à confiança.",
-      "learningObjective": "Ver o encadeamento do salmo.",
-      "evidence": [
-        "Salmos 98:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Salmos 98:5, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 98:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "Cantem"
-        },
-        {
-          "id": "b",
-          "text": "Cantai"
-        },
-        {
-          "id": "c",
-          "text": "Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Cantem",
-      "feedbackCorrect": "A palavra do versículo é «Cantem».",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Salmos 98:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Salmos 98:1 a Hebreus 13:15.",
-      "verseRef": "Salmos 98:1",
-      "passageA": {
-        "ref": "Salmos 98:1"
-      },
-      "passageB": {
-        "ref": "Hebreus 13:15"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Sacrifício de louvor"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de oração"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Cantai",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o salmo a outro texto.",
-      "evidence": [
-        "Salmos 98:1"
-      ]
+     "id": "c",
+     "text": "voz"
     }
-  ]
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "com a harpa e a voz do canto",
+   "feedbackCorrect": "Música para Deus.",
+   "feedbackWrong": {
+    "b": "\"Canto\" é da voz.",
+    "c": "\"Voz\" é o que canta."
+   },
+   "hint": "Compare com a voz do canto.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (98:5).",
+   "evidence": [
+    "Salmos 98:5"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Salmos 98:1, o que deu a vitória a Deus?",
+   "verseRef": "Salmos 98:1",
+   "options": [
+    {
+     "id": "a",
+     "text": "O seu braço santo"
+    },
+    {
+     "id": "b",
+     "text": "Um exército grande"
+    },
+    {
+     "id": "c",
+     "text": "A ajuda dos reis"
+    },
+    {
+     "id": "d",
+     "text": "Um acordo de paz"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "Sua destra e Seu braço santo lhe concederam a vitória",
+   "feedbackCorrect": "Deus vence sozinho.",
+   "feedbackWrong": {
+    "b": "Não é exército.",
+    "c": "Não são reis.",
+    "d": "Não é acordo."
+   },
+   "hint": "Pense na mão direita do Senhor.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (98:1).",
+   "evidence": [
+    "Salmos 98:1"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Salmos 98:4 na ordem do texto.",
+   "verseRef": "Salmos 98:4",
+   "options": [
+    {
+     "id": "a",
+     "text": "exultem, regozijem-se e cantem louvores"
+    },
+    {
+     "id": "b",
+     "text": "Celebrem com júbilo ao Senhor"
+    },
+    {
+     "id": "c",
+     "text": "todos os limites da terra"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "c",
+    "a"
+   ],
+   "evidenceSpan": "exultem, regozijem-se e cantem louvores",
+   "feedbackCorrect": "Convite universal.",
+   "feedbackWrong": {
+    "default": "Os louvores vêm por último."
+   },
+   "hint": "Repare no convite a toda a terra.",
+   "learningObjective": "Reconhecer a sequência do texto (98:4).",
+   "evidence": [
+    "Salmos 98:4"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Salmos 98:6: \"Com ___ e ao som de cornetas, exultai diante do SENHOR, que é Rei.\"",
+   "verseRef": "Salmos 98:6",
+   "options": [
+    {
+     "id": "a",
+     "text": "espadas"
+    },
+    {
+     "id": "b",
+     "text": "lágrimas"
+    },
+    {
+     "id": "c",
+     "text": "trombetas"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "Com trombetas e ao som de cornetas",
+   "feedbackCorrect": "Festa do Rei.",
+   "feedbackWrong": {
+    "a": "Espadas muda o sentido.",
+    "b": "Lágrimas muda o sentido."
+   },
+   "hint": "Lembre a música da festa do Rei.",
+   "learningObjective": "Lembrar a palavra exata do versículo (98:6).",
+   "evidence": [
+    "Salmos 98:6"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Salmos 98:3 mostra?",
+   "verseRef": "Salmos 98:3",
+   "passageA": {
+    "ref": "Salmos 98:3"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "Israel achava que Deus era só de um povo."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Só Israel viu a salvação"
+    },
+    {
+     "id": "b",
+     "text": "Ninguém viu a salvação"
+    },
+    {
+     "id": "c",
+     "text": "Todos os cantos da terra viram a salvação"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "todos os cantos da terra viram a salvação",
+   "feedbackCorrect": "A salvação é para o mundo.",
+   "feedbackWrong": {
+    "a": "Todos viram.",
+    "b": "Muitos viram."
+   },
+   "hint": "Veja quem viu a salvação.",
+   "learningObjective": "Ligar o versículo ao seu contexto (98:3).",
+   "evidence": [
+    "Salmos 98:3"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Salmos 98:2, Deus escondeu a sua justiça das nações.",
+   "verseRef": "Salmos 98:2",
+   "correctOptionId": "false",
+   "evidenceSpan": "revelou a sua justiça diante dos olhos das nações",
+   "feedbackCorrect": "Ele revelou.",
+   "feedbackWrong": {
+    "true": "Foi revelada."
+   },
+   "hint": "Repare no que Deus fez diante das nações.",
+   "learningObjective": "Julgar uma afirmação pelo texto (98:2).",
+   "evidence": [
+    "Salmos 98:2"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Salmos 98:3, toque a casa com quem Deus foi fiel.",
+   "verseRef": "Salmos 98:3",
+   "options": [
+    {
+     "id": "a",
+     "text": "terra"
+    },
+    {
+     "id": "b",
+     "text": "Israel"
+    },
+    {
+     "id": "c",
+     "text": "Deus"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "para com a casa de Israel",
+   "feedbackCorrect": "Deus cumpre a aliança.",
+   "feedbackWrong": {
+    "a": "\"Terra\" viu a salvação.",
+    "c": "\"Deus\" é quem salva."
+   },
+   "hint": "Veja a casa lembrada pela misericórdia.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (98:3).",
+   "evidence": [
+    "Salmos 98:3"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Em Salmos 98:3, do que Deus se lembrou?",
+   "verseRef": "Salmos 98:3",
+   "options": [
+    {
+     "id": "a",
+     "text": "Do seu amor fiel"
+    },
+    {
+     "id": "b",
+     "text": "Dos erros do povo"
+    },
+    {
+     "id": "c",
+     "text": "Das ofensas dos povos"
+    },
+    {
+     "id": "d",
+     "text": "Do ouro do templo"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "Lembrou-se da sua misericórdia",
+   "feedbackCorrect": "Deus é fiel.",
+   "feedbackWrong": {
+    "b": "Não dos erros.",
+    "c": "Não das ofensas.",
+    "d": "Não do ouro."
+   },
+   "hint": "Pense na casa de Israel.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (98:3).",
+   "evidence": [
+    "Salmos 98:3"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Salmos 98:1–2?",
+   "verseRef": "Salmos 98:1–2",
+   "options": [
+    {
+     "id": "a",
+     "text": "Deus fez maravilhas e venceu"
+    },
+    {
+     "id": "b",
+     "text": "Revelou a justiça às nações"
+    },
+    {
+     "id": "c",
+     "text": "Tornou conhecida a salvação"
+    }
+   ],
+   "correctOrder": [
+    "a",
+    "c",
+    "b"
+   ],
+   "evidenceSpan": "revelou a sua justiça",
+   "feedbackCorrect": "Vitória pública.",
+   "feedbackWrong": {
+    "default": "As nações vêm por último."
+   },
+   "hint": "Pense na vitória que se torna pública.",
+   "learningObjective": "Reconhecer a sequência do texto (98:1–2).",
+   "evidence": [
+    "Salmos 98:1–2"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Salmos 98:9: \"Perante o Senhor, pois Ele vem julgar a terra; julgará o mundo com ___ e as nações com equidade.\"",
+   "verseRef": "Salmos 98:9",
+   "options": [
+    {
+     "id": "a",
+     "text": "ódio"
+    },
+    {
+     "id": "b",
+     "text": "justiça"
+    },
+    {
+     "id": "c",
+     "text": "pressa"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "julgará o mundo com justiça",
+   "feedbackCorrect": "O juízo é reto.",
+   "feedbackWrong": {
+    "a": "Ódio muda o sentido.",
+    "c": "Pressa muda o sentido."
+   },
+   "hint": "Lembre a equidade com as nações.",
+   "learningObjective": "Lembrar a palavra exata do versículo (98:9).",
+   "evidence": [
+    "Salmos 98:9"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Salmos 98:3 a Lucas 2:30?",
+   "verseRef": "Salmos 98:3",
+   "passageA": {
+    "ref": "Salmos 98:3",
+    "text": "viram a salvação do nosso Deus"
+   },
+   "passageB": {
+    "ref": "Lucas 2:30"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Simeão não vê nada"
+    },
+    {
+     "id": "b",
+     "text": "Simeão vê a salvação"
+    },
+    {
+     "id": "c",
+     "text": "A salvação tarda"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "viram a salvação",
+   "feedbackCorrect": "Simeão vê em Jesus.",
+   "feedbackWrong": {
+    "a": "Ele viu.",
+    "c": "Chegou."
+   },
+   "hint": "Veja Simeão no templo.",
+   "learningObjective": "Ligar o versículo ao seu contexto (98:3).",
+   "evidence": [
+    "Salmos 98:3",
+    "Lucas 2:30"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Salmos 98:9, a criação se alegra porque o Juiz justo está vindo.",
+   "verseRef": "Salmos 98:9",
+   "correctOptionId": "true",
+   "evidenceSpan": "pois Ele vem julgar a terra",
+   "feedbackCorrect": "O juízo é esperança.",
+   "feedbackWrong": {
+    "false": "O verso diz isso."
+   },
+   "hint": "Repare no motivo da alegria.",
+   "learningObjective": "Julgar uma afirmação pelo texto (98:9).",
+   "evidence": [
+    "Salmos 98:9"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Salmos 98:8, toque o que bate palmas.",
+   "verseRef": "Salmos 98:8",
+   "options": [
+    {
+     "id": "a",
+     "text": "montes"
+    },
+    {
+     "id": "b",
+     "text": "alegria"
+    },
+    {
+     "id": "c",
+     "text": "rios"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "Os rios batam palmas de alegria",
+   "feedbackCorrect": "A criação celebra.",
+   "feedbackWrong": {
+    "a": "\"Montes\" se regozijam.",
+    "b": "\"Alegria\" é o motivo."
+   },
+   "hint": "Compare com os montes que se regozijam.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (98:8).",
+   "evidence": [
+    "Salmos 98:8"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura Salmos 98:8–9 sustenta?",
+   "verseRef": "Salmos 98:8–9",
+   "options": [
+    {
+     "id": "a",
+     "text": "A criação celebra porque o juízo de Deus é justo"
+    },
+    {
+     "id": "b",
+     "text": "A criação teme porque o juízo é injusto"
+    },
+    {
+     "id": "c",
+     "text": "Os montes choram a vinda do Senhor"
+    },
+    {
+     "id": "d",
+     "text": "Deus virá julgar apenas Israel e Judá"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "julgará o mundo com justiça",
+   "feedbackCorrect": "O juízo justo alegra.",
+   "feedbackWrong": {
+    "b": "É justo.",
+    "c": "Eles se alegram.",
+    "d": "Julga o mundo."
+   },
+   "hint": "Pense nos rios e no Juiz.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (98:8–9).",
+   "evidence": [
+    "Salmos 98:8–9"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de Salmos 98:5–6?",
+   "verseRef": "Salmos 98:5–6",
+   "options": [
+    {
+     "id": "a",
+     "text": "Exultam diante do Rei"
+    },
+    {
+     "id": "b",
+     "text": "Tocam trombetas e cornetas"
+    },
+    {
+     "id": "c",
+     "text": "Cantam com harpa e voz"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "b",
+    "a"
+   ],
+   "evidenceSpan": "exultai diante do SENHOR, que é Rei",
+   "feedbackCorrect": "Música e Rei.",
+   "feedbackWrong": {
+    "default": "O Rei vem por último."
+   },
+   "hint": "Pense na música que honra o Rei.",
+   "learningObjective": "Reconhecer a sequência do texto (98:5–6).",
+   "evidence": [
+    "Salmos 98:5–6"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Salmos 98:2: \"O Senhor tornou conhecida a sua ___ e revelou a sua justiça diante dos olhos das nações.\"",
+   "verseRef": "Salmos 98:2",
+   "options": [
+    {
+     "id": "a",
+     "text": "salvação"
+    },
+    {
+     "id": "b",
+     "text": "derrota"
+    },
+    {
+     "id": "c",
+     "text": "dívida"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "tornou conhecida a sua salvação",
+   "feedbackCorrect": "Deus salva em público.",
+   "feedbackWrong": {
+    "b": "Derrota inverte o sentido.",
+    "c": "Dívida muda o sentido."
+   },
+   "hint": "Lembre a vitória de 98:1.",
+   "learningObjective": "Lembrar a palavra exata do versículo (98:2).",
+   "evidence": [
+    "Salmos 98:2"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Salmos 98:1 a Apocalipse 5:9?",
+   "verseRef": "Salmos 98:1",
+   "passageA": {
+    "ref": "Salmos 98:1",
+    "text": "Cantai ao Senhor um cântico novo"
+   },
+   "passageB": {
+    "ref": "Apocalipse 5:9"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Silêncio no céu"
+    },
+    {
+     "id": "b",
+     "text": "Cântico novo ao Cordeiro"
+    },
+    {
+     "id": "c",
+     "text": "Cântico velho"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "um cântico novo",
+   "feedbackCorrect": "O céu canta novo.",
+   "feedbackWrong": {
+    "a": "Há canto.",
+    "c": "É novo."
+   },
+   "hint": "Veja o louvor ao Cordeiro.",
+   "learningObjective": "Ligar o versículo ao seu contexto (98:1).",
+   "evidence": [
+    "Salmos 98:1",
+    "Apocalipse 5:9"
+   ]
+  }
+ ]
 }

@@ -1,908 +1,935 @@
 {
-  "study": {
-    "passageRef": "Jeremias 37:1–6",
-    "passages": [
-      {
-        "ref": "Jeremias 37:1–6"
-      }
-    ],
-    "context": "Neste trecho, a palavra do Senhor alcança o povo com juízo e esperança. Observe o que o texto afirma antes de interpretar.",
-    "keyword": "Zedequias",
-    "keywordGloss": "Termo do trecho ligado ao sentido da cena.",
-    "focusQuestion": "O que este trecho pede de você diante do Senhor?",
-    "reflectionPrompts": [
-      "Ouvir a palavra",
-      "Confiar no Senhor",
-      "Responder com fé"
-    ],
-    "facts": [
-      {
-        "text": "Em Jeremias 37:1, o texto registra: Zedequias, filho de Josias, tornou-se rei na terra.",
-        "evidenceRef": "Jeremias 37:1",
-        "evidenceSpan": "Zedequias, filho de Josias, tornou-se rei na terra"
-      },
-      {
-        "text": "Em Jeremias 37:2, o texto registra: Porém, nem ele nem seus servos nem o.",
-        "evidenceRef": "Jeremias 37:2",
-        "evidenceSpan": "Porém, nem ele nem seus servos nem o"
-      },
-      {
-        "text": "Em Jeremias 37:3, o texto registra: Contudo, o rei Zedequias enviou Jucal, filho de.",
-        "evidenceRef": "Jeremias 37:3",
-        "evidenceSpan": "Contudo, o rei Zedequias enviou Jucal, filho de"
-      },
-      {
-        "text": "Em Jeremias 37:4, o texto registra: E Jeremias ia e vinha livremente entre o.",
-        "evidenceRef": "Jeremias 37:4",
-        "evidenceSpan": "E Jeremias ia e vinha livremente entre o"
-      },
-      {
-        "text": "Em Jeremias 37:5, o texto registra: E o exército do Faraó saiu do Egito;.",
-        "evidenceRef": "Jeremias 37:5",
-        "evidenceSpan": "E o exército do Faraó saiu do Egito;"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "Zedequias",
-        "gloss": "Termo do trecho ligado ao sentido da cena."
-      },
-      {
-        "term": "filho",
-        "gloss": "Termo do trecho ligado ao sentido da cena."
-      },
-      {
-        "term": "Josias",
-        "gloss": "Termo do trecho ligado ao sentido da cena."
-      }
-    ],
-    "structure": [
-      {
-        "label": "Zedequias filho Josias tornou-se",
-        "evidenceRef": "Jeremias 37:1"
-      },
-      {
-        "label": "Porém servos povo terra",
-        "evidenceRef": "Jeremias 37:2"
-      },
-      {
-        "label": "Contudo Zedequias enviou Jucal",
-        "evidenceRef": "Jeremias 37:3"
-      },
-      {
-        "label": "Jeremias vinha livremente entre",
-        "evidenceRef": "Jeremias 37:4"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "causa",
-        "text": "Relação de causa presente em Jeremias 37:4.",
-        "marker": "pois",
-        "evidenceRef": "Jeremias 37:4"
-      },
-      {
-        "kind": "contraste",
-        "text": "Relação de contraste presente em Jeremias 37:6.",
-        "marker": "Então",
-        "evidenceRef": "Jeremias 37:6"
-      },
-      {
-        "kind": "resultado",
-        "text": "Relação de resultado presente em Jeremias 37:3.",
-        "marker": null,
-        "evidenceRef": "Jeremias 37:3"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "Isaías 6:8",
-        "bridge": "Envio do profeta"
-      },
-      {
-        "ref": "Salmos 51:10",
-        "bridge": "Coração puro pedido"
-      },
-      {
-        "ref": "Deuteronômio 30:2",
-        "bridge": "Voltar ao Senhor"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O trecho não exige mudança concreta de vida.",
-        "why": "A palavra do Senhor chama a ouvir e agir."
-      },
-      {
-        "text": "A mensagem vale só para lideranças, nunca para o povo.",
-        "why": "O endereço do texto alcança o povo e a cidade."
-      },
-      {
-        "text": "O Senhor anuncia sem compromisso com o cumprimento.",
-        "why": "O texto liga a palavra de Deus ao que Ele faz."
-      }
-    ],
-    "centralInsight": "Mesmo na queda, Deus guarda e fala ao remanescente",
-    "anchorQuestion": "O que Jeremias 37:1 afirma de modo claro?"
+ "study": {
+  "passageRef": "Jeremias 40:1–6",
+  "passages": [
+   {
+    "ref": "Jeremias 40:1–6"
+   },
+   {
+    "ref": "Jeremias 37:1–6"
+   },
+   {
+    "ref": "Jeremias 37:7–10"
+   },
+   {
+    "ref": "Jeremias 38:4–9"
+   },
+   {
+    "ref": "Jeremias 38:10–13"
+   },
+   {
+    "ref": "Jeremias 39:1–6"
+   },
+   {
+    "ref": "Jeremias 39:7–10"
+   },
+   {
+    "ref": "Jeremias 41:1–6"
+   },
+   {
+    "ref": "Jeremias 41:7–10"
+   },
+   {
+    "ref": "Jeremias 42:1–6"
+   },
+   {
+    "ref": "Jeremias 42:7–12"
+   }
+  ],
+  "context": "Revisão da etapa: o falso alívio do Egito, a cisterna, a queda da cidade, Jeremias solto, o assassinato de Gedalias e o pedido do restante.",
+  "keyword": "remanescente",
+  "keywordGloss": "Os poucos que Deus guarda depois da queda.",
+  "focusQuestion": "Que palavra de Deus você precisa ouvir no meio da queda?",
+  "reflectionPrompts": [
+   "Cisterna e lama",
+   "A cidade cai",
+   "Livre para escolher"
+  ],
+  "facts": [
+   {
+    "text": "Zedequias pediu oração a Jeremias.",
+    "evidenceRef": "Jeremias 37:3",
+    "evidenceSpan": "Roga por nós ao Senhor"
+   },
+   {
+    "text": "Na cisterna não havia água, só lama.",
+    "evidenceRef": "Jeremias 38:6",
+    "evidenceSpan": "Na cisterna não havia água, senão lama"
+   },
+   {
+    "text": "Houve uma brecha na cidade.",
+    "evidenceRef": "Jeremias 39:2",
+    "evidenceSpan": "houve uma brecha na cidade"
+   },
+   {
+    "text": "Jeremias foi solto em Ramá.",
+    "evidenceRef": "Jeremias 40:1",
+    "evidenceSpan": "o libertou em Ramá"
+   },
+   {
+    "text": "Ismael matou Gedalias à espada.",
+    "evidenceRef": "Jeremias 41:2",
+    "evidenceSpan": "feriram a Gedalias"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "cisterna",
+    "gloss": "Poço de água da chuva; aqui, só lama."
+   },
+   {
+    "term": "Ribla",
+    "gloss": "Quartel de Nabucodonosor, onde Zedequias foi julgado."
+   },
+   {
+    "term": "Gedalias",
+    "gloss": "Governador posto por Babilônia."
+   }
+  ],
+  "structure": [
+   {
+    "label": "O falso alívio",
+    "evidenceRef": "Jeremias 37:1–6"
+   },
+   {
+    "label": "Na cisterna",
+    "evidenceRef": "Jeremias 38:4–9"
+   },
+   {
+    "label": "A queda",
+    "evidenceRef": "Jeremias 39:1–6"
+   },
+   {
+    "label": "Livre e com o povo",
+    "evidenceRef": "Jeremias 40:1–6"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "contraste",
+    "text": "O rei não ouve, contudo pede oração.",
+    "marker": "Contudo",
+    "evidenceRef": "Jeremias 37:3"
+   },
+   {
+    "kind": "contraste",
+    "text": "O rei fugiu, mas os caldeus o alcançaram.",
+    "marker": "Mas",
+    "evidenceRef": "Jeremias 39:5"
+   },
+   {
+    "kind": "causa",
+    "text": "Tudo aconteceu porque pecaram contra o Senhor.",
+    "marker": "porque",
+    "evidenceRef": "Jeremias 40:3"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "Salmos 40:2",
+    "bridge": "Tirou-me do poço de lama"
+   },
+   {
+    "ref": "2 Reis 25:7",
+    "bridge": "Os olhos de Zedequias cegados"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "Zedequias defendeu Jeremias.",
+    "why": "\"Ele está nas vossas mãos\" (38:5)."
+   },
+   {
+    "text": "Jeremias foi obrigado a ir à Babilônia.",
+    "why": "\"fica à vontade\" (40:4)."
+   },
+   {
+    "text": "Ismael veio em paz.",
+    "why": "Ele \"feriu a Gedalias\" (41:2)."
+   }
+  ],
+  "centralInsight": "Mesmo na queda, Deus guarda e fala ao remanescente",
+  "anchorQuestion": "Que escolha Jeremias fez quando foi solto em Ramá?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Jeremias 37:4, Jeremias ainda andava livre entre o povo.",
+   "verseRef": "Jeremias 37:4",
+   "correctOptionId": "true",
+   "evidenceSpan": "ia e vinha livremente entre o povo",
+   "feedbackCorrect": "Ele ainda não tinha sido preso.",
+   "feedbackWrong": {
+    "false": "O verso diz que ia e vinha."
+   },
+   "hint": "Veja se Jeremias estava preso.",
+   "learningObjective": "Julgar uma afirmação pelo texto (37:4).",
+   "evidence": [
+    "Jeremias 37:4"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Jeremias 38:7, toque o homem que ouviu o que fizeram a Jeremias.",
+   "verseRef": "Jeremias 38:7",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Em Jeremias 37:1, o versículo nega tudo o que ele próprio afirma.",
-      "verseRef": "Jeremias 37:1",
-      "correctOptionId": "false",
-      "evidenceSpan": "Zedequias, filho de Josias, tornou-se rei na terra de Judá",
-      "feedbackCorrect": "O versículo não sustenta essa negação total.",
-      "feedbackWrong": {
-        "true": "A afirmação contradiz o versículo."
-      },
-      "hint": "Compare a frase com o versículo.",
-      "learningObjective": "Avaliar a afirmação com Jeremias 37:1.",
-      "evidence": [
-        "Jeremias 37:1"
-      ]
+     "id": "a",
+     "text": "Ebed-Meleque"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Jeremias 37:2, toque a expressão pedida no versículo.",
-      "verseRef": "Jeremias 37:2",
-      "options": [
-        {
-          "id": "a",
-          "text": "Porém"
-        },
-        {
-          "id": "b",
-          "text": "servos"
-        },
-        {
-          "id": "c",
-          "text": "povo"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Porém, nem el",
-      "feedbackCorrect": "A expressão está no texto.",
-      "feedbackWrong": {
-        "b": "Não é o trecho pedido.",
-        "c": "Não é o trecho pedido."
-      },
-      "hint": "Procure no versículo a expressão que responde.",
-      "learningObjective": "Tocar a expressão em Jeremias 37:2.",
-      "evidence": [
-        "Jeremias 37:2"
-      ]
+     "id": "b",
+     "text": "Benjamim"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Jeremias 37:3, qual leitura o texto sustenta?",
-      "verseRef": "Jeremias 37:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "Contudo, o rei Zedequias enviou Jucal, filho"
-        },
-        {
-          "id": "b",
-          "text": "O Senhor permanece em silêncio absoluto"
-        },
-        {
-          "id": "c",
-          "text": "O povo já cumpriu tudo sem falha"
-        },
-        {
-          "id": "d",
-          "text": "Não há chamada prática no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Contudo, o rei Zedequias enviou Jucal, filho",
-      "feedbackCorrect": "Essa opção acompanha o que o versículo sustenta.",
-      "feedbackWrong": {
-        "b": "O texto mostra Deus falando e agindo.",
-        "c": "O trecho confronta falhas, não perfeição.",
-        "d": "Há exigência e conteúdo claros."
-      },
-      "hint": "Fique com o que o versículo realmente afirma.",
-      "learningObjective": "Escolher a leitura de Jeremias 37:3.",
-      "evidence": [
-        "Jeremias 37:3"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Ordene o movimento de Jeremias 37:4.",
-      "verseRef": "Jeremias 37:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "E Jeremias ia e vinha"
-        },
-        {
-          "id": "b",
-          "text": "livremente entre o povo, pois"
-        },
-        {
-          "id": "c",
-          "text": "ainda não o haviam encarcerado."
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "E Jeremias ia e vinha livremente entre o povo, poi",
-      "feedbackCorrect": "Essa é a ordem do trecho.",
-      "feedbackWrong": {
-        "default": "Releia e siga a sequência do texto."
-      },
-      "hint": "Siga a ordem das ideias no versículo.",
-      "learningObjective": "Ordenar Jeremias 37:4.",
-      "evidence": [
-        "Jeremias 37:4"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Jeremias 37:5, qual palavra completa o sentido do versículo?",
-      "verseRef": "Jeremias 37:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "exército"
-        },
-        {
-          "id": "b",
-          "text": "Faraó"
-        },
-        {
-          "id": "c",
-          "text": "saiu"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E o exército do Faraó",
-      "feedbackCorrect": "A palavra do texto é exército.",
-      "feedbackWrong": {
-        "b": "Não é a palavra retirada.",
-        "c": "Não é a palavra retirada."
-      },
-      "hint": "A palavra certa aparece no versículo.",
-      "learningObjective": "Completar Jeremias 37:5.",
-      "evidence": [
-        "Jeremias 37:5"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Jeremias 37:6 comunica que se liga a este contexto?",
-      "verseRef": "Jeremias 37:6",
-      "passageA": {
-        "ref": "Jeremias 37:6",
-        "text": "Então, veio a Jeremias, o profeta, a palavra do Senhor, que dizia:"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "O Senhor dirige a palavra ao seu povo neste trecho."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Palavra ao povo"
-        },
-        {
-          "id": "b",
-          "text": "Silêncio total"
-        },
-        {
-          "id": "c",
-          "text": "Sem chamado"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então, veio a Jeremias, o profeta, a palavra do Se",
-      "feedbackCorrect": "A ponte correta nomeia o tema comum.",
-      "feedbackWrong": {
-        "b": "Há ligação temática.",
-        "c": "A ponte descreve o tema compartilhado."
-      },
-      "hint": "Pense no tema compartilhado entre os lados.",
-      "learningObjective": "Conectar Jeremias 37:6.",
-      "evidence": [
-        "Jeremias 37:6"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Jeremias 37:1, toque a expressão pedida no versículo.",
-      "verseRef": "Jeremias 37:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Zedequias"
-        },
-        {
-          "id": "b",
-          "text": "filho"
-        },
-        {
-          "id": "c",
-          "text": "Josias"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Zedequias, filho",
-      "feedbackCorrect": "A expressão está no texto.",
-      "feedbackWrong": {
-        "b": "Não é o trecho pedido.",
-        "c": "Não é o trecho pedido."
-      },
-      "hint": "Procure no versículo a expressão que responde.",
-      "learningObjective": "Tocar a expressão em Jeremias 37:1.",
-      "evidence": [
-        "Jeremias 37:1"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Ordene o movimento de Jeremias 37:2.",
-      "verseRef": "Jeremias 37:2",
-      "options": [
-        {
-          "id": "a",
-          "text": "Porém, nem ele nem seus servos"
-        },
-        {
-          "id": "b",
-          "text": "nem o povo da terra prestaram atenção"
-        },
-        {
-          "id": "c",
-          "text": "às palavras do Senhor que falou"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Porém, nem ele nem seus servos nem o povo da terra",
-      "feedbackCorrect": "Essa é a ordem do trecho.",
-      "feedbackWrong": {
-        "default": "Releia e siga a sequência do texto."
-      },
-      "hint": "Siga a ordem das ideias no versículo.",
-      "learningObjective": "Ordenar Jeremias 37:2.",
-      "evidence": [
-        "Jeremias 37:2"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Jeremias 37:3, o texto inclui a ideia de Contudo, o rei Zedequias enviou Jucal,.",
-      "verseRef": "Jeremias 37:3",
-      "correctOptionId": "true",
-      "evidenceSpan": "Contudo, o rei Zedequias enviou Jucal, filho de Selemias, e",
-      "feedbackCorrect": "A afirmação acompanha o que o texto diz.",
-      "feedbackWrong": {
-        "false": "O versículo sustenta essa afirmação."
-      },
-      "hint": "Compare a frase com o versículo.",
-      "learningObjective": "Avaliar a afirmação com Jeremias 37:3.",
-      "evidence": [
-        "Jeremias 37:3"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Jeremias 37:4, toque a expressão pedida no versículo.",
-      "verseRef": "Jeremias 37:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "Jeremias"
-        },
-        {
-          "id": "b",
-          "text": "vinha"
-        },
-        {
-          "id": "c",
-          "text": "livremente"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E Jeremias ia e vi",
-      "feedbackCorrect": "A expressão está no texto.",
-      "feedbackWrong": {
-        "b": "Não é o trecho pedido.",
-        "c": "Não é o trecho pedido."
-      },
-      "hint": "Procure no versículo a expressão que responde.",
-      "learningObjective": "Tocar a expressão em Jeremias 37:4.",
-      "evidence": [
-        "Jeremias 37:4"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Segundo Jeremias 37:5, qual leitura o texto sustenta?",
-      "verseRef": "Jeremias 37:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "O Senhor age conforme a sua palavra neste trecho"
-        },
-        {
-          "id": "b",
-          "text": "O Senhor permanece em silêncio absoluto"
-        },
-        {
-          "id": "c",
-          "text": "O povo já cumpriu tudo sem falha"
-        },
-        {
-          "id": "d",
-          "text": "Não há chamada prática no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E o exército do Faraó saiu do Egito;",
-      "feedbackCorrect": "Essa opção acompanha o que o versículo sustenta.",
-      "feedbackWrong": {
-        "b": "O texto mostra Deus falando e agindo.",
-        "c": "O trecho confronta falhas, não perfeição.",
-        "d": "Há exigência e conteúdo claros."
-      },
-      "hint": "Fique com o que o versículo realmente afirma.",
-      "learningObjective": "Escolher a leitura de Jeremias 37:5.",
-      "evidence": [
-        "Jeremias 37:5"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Ordene o movimento de Jeremias 37:6.",
-      "verseRef": "Jeremias 37:6",
-      "options": [
-        {
-          "id": "a",
-          "text": "veio Jeremias"
-        },
-        {
-          "id": "b",
-          "text": "profeta palavra"
-        },
-        {
-          "id": "c",
-          "text": "Senhor dizia"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Então, veio a Jeremias, o profeta, a palavra do Se",
-      "feedbackCorrect": "Essa é a ordem do trecho.",
-      "feedbackWrong": {
-        "default": "Releia e siga a sequência do texto."
-      },
-      "hint": "Siga a ordem das ideias no versículo.",
-      "learningObjective": "Ordenar Jeremias 37:6.",
-      "evidence": [
-        "Jeremias 37:6"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Jeremias 37:1, qual palavra completa o sentido do versículo?",
-      "verseRef": "Jeremias 37:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "filho"
-        },
-        {
-          "id": "b",
-          "text": "Josias"
-        },
-        {
-          "id": "c",
-          "text": "tornou-se"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "edequias, filho de Josias",
-      "feedbackCorrect": "A palavra do texto é filho.",
-      "feedbackWrong": {
-        "b": "Não é a palavra retirada.",
-        "c": "Não é a palavra retirada."
-      },
-      "hint": "A palavra certa aparece no versículo.",
-      "learningObjective": "Completar Jeremias 37:1.",
-      "evidence": [
-        "Jeremias 37:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Jeremias 37:2 a Isaías 6:8?",
-      "verseRef": "Jeremias 37:2",
-      "passageA": {
-        "ref": "Jeremias 37:2",
-        "text": "Porém, nem ele nem seus servos nem o povo da terra prestaram atenção às palavras"
-      },
-      "passageB": {
-        "ref": "Isaías 6:8"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Envio do profeta"
-        },
-        {
-          "id": "b",
-          "text": "Nada em comum"
-        },
-        {
-          "id": "c",
-          "text": "Só coincidência"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Porém, nem ele nem seus servos nem o povo da terra",
-      "feedbackCorrect": "A ponte correta nomeia o tema comum.",
-      "feedbackWrong": {
-        "b": "Há ligação temática.",
-        "c": "A ponte descreve o tema compartilhado."
-      },
-      "hint": "Pense no tema compartilhado entre os lados.",
-      "learningObjective": "Conectar Jeremias 37:2.",
-      "evidence": [
-        "Jeremias 37:2"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Jeremias 37:3, toque a expressão pedida no versículo.",
-      "verseRef": "Jeremias 37:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "Contudo"
-        },
-        {
-          "id": "b",
-          "text": "enviou"
-        },
-        {
-          "id": "c",
-          "text": "Jucal"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Contudo, o rei",
-      "feedbackCorrect": "A expressão está no texto.",
-      "feedbackWrong": {
-        "b": "Não é o trecho pedido.",
-        "c": "Não é o trecho pedido."
-      },
-      "hint": "Procure no versículo a expressão que responde.",
-      "learningObjective": "Tocar a expressão em Jeremias 37:3.",
-      "evidence": [
-        "Jeremias 37:3"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Ordene as partes de Jeremias 37:4 no modo caminhada.",
-      "verseRef": "Jeremias 37:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "Jeremias vinha"
-        },
-        {
-          "id": "b",
-          "text": "livremente entre povo"
-        },
-        {
-          "id": "c",
-          "text": "haviam encarcerado"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "E Jeremias ia e vinha livremente entre o povo, poi",
-      "feedbackCorrect": "Essa é a ordem do trecho.",
-      "feedbackWrong": {
-        "default": "Releia e siga a sequência do texto."
-      },
-      "hint": "Siga a ordem das ideias no versículo.",
-      "learningObjective": "Ordenar Jeremias 37:4.",
-      "evidence": [
-        "Jeremias 37:4"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "Em Jeremias 37:5, o texto inclui a ideia de E o exército do Faraó saiu.",
-      "verseRef": "Jeremias 37:5",
-      "correctOptionId": "true",
-      "evidenceSpan": "E o exército do Faraó saiu do Egito; e, ao",
-      "feedbackCorrect": "A afirmação acompanha o que o texto diz.",
-      "feedbackWrong": {
-        "false": "O versículo sustenta essa afirmação."
-      },
-      "hint": "Compare a frase com o versículo.",
-      "learningObjective": "Avaliar a afirmação com Jeremias 37:5.",
-      "evidence": [
-        "Jeremias 37:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Jeremias 37:6, toque a expressão pedida no versículo.",
-      "verseRef": "Jeremias 37:6",
-      "options": [
-        {
-          "id": "a",
-          "text": "veio"
-        },
-        {
-          "id": "b",
-          "text": "profeta"
-        },
-        {
-          "id": "c",
-          "text": "palavra"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então, veio a Jerem",
-      "feedbackCorrect": "A expressão está no texto.",
-      "feedbackWrong": {
-        "b": "Não é o trecho pedido.",
-        "c": "Não é o trecho pedido."
-      },
-      "hint": "Procure no versículo a expressão que responde.",
-      "learningObjective": "Tocar a expressão em Jeremias 37:6.",
-      "evidence": [
-        "Jeremias 37:6"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Segundo Jeremias 37:1, qual leitura o texto sustenta?",
-      "verseRef": "Jeremias 37:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "O Senhor age conforme a sua palavra neste trecho"
-        },
-        {
-          "id": "b",
-          "text": "O Senhor permanece em silêncio absoluto"
-        },
-        {
-          "id": "c",
-          "text": "O povo já cumpriu tudo sem falha"
-        },
-        {
-          "id": "d",
-          "text": "Não há chamada prática no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Zedequias, filho de Josias, tornou-se rei na terra",
-      "feedbackCorrect": "Essa opção acompanha o que o versículo sustenta.",
-      "feedbackWrong": {
-        "b": "O texto mostra Deus falando e agindo.",
-        "c": "O trecho confronta falhas, não perfeição.",
-        "d": "Há exigência e conteúdo claros."
-      },
-      "hint": "Fique com o que o versículo realmente afirma.",
-      "learningObjective": "Escolher a leitura de Jeremias 37:1.",
-      "evidence": [
-        "Jeremias 37:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Ordene as partes de Jeremias 37:2 no modo profundezas.",
-      "verseRef": "Jeremias 37:2",
-      "options": [
-        {
-          "id": "a",
-          "text": "Porém servos"
-        },
-        {
-          "id": "b",
-          "text": "povo terra prestaram atenção"
-        },
-        {
-          "id": "c",
-          "text": "Senhor falou intermédio profeta"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Porém, nem ele nem seus servos nem o povo da terra",
-      "feedbackCorrect": "Essa é a ordem do trecho.",
-      "feedbackWrong": {
-        "default": "Releia e siga a sequência do texto."
-      },
-      "hint": "Siga a ordem das ideias no versículo.",
-      "learningObjective": "Ordenar Jeremias 37:2.",
-      "evidence": [
-        "Jeremias 37:2"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Jeremias 37:3, qual palavra completa o sentido do versículo?",
-      "verseRef": "Jeremias 37:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "enviou"
-        },
-        {
-          "id": "b",
-          "text": "Jucal"
-        },
-        {
-          "id": "c",
-          "text": "Selemias"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Zedequias enviou Jucal, fi",
-      "feedbackCorrect": "A palavra do texto é enviou.",
-      "feedbackWrong": {
-        "b": "Não é a palavra retirada.",
-        "c": "Não é a palavra retirada."
-      },
-      "hint": "A palavra certa aparece no versículo.",
-      "learningObjective": "Completar Jeremias 37:3.",
-      "evidence": [
-        "Jeremias 37:3"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Jeremias 37:4 a Salmos 51:10?",
-      "verseRef": "Jeremias 37:4",
-      "passageA": {
-        "ref": "Jeremias 37:4",
-        "text": "E Jeremias ia e vinha livremente entre o povo, pois ainda não o haviam encarcera"
-      },
-      "passageB": {
-        "ref": "Salmos 51:10"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Coração puro pedido"
-        },
-        {
-          "id": "b",
-          "text": "Nada em comum"
-        },
-        {
-          "id": "c",
-          "text": "Só coincidência"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E Jeremias ia e vinha livremente entre o povo, poi",
-      "feedbackCorrect": "A ponte correta nomeia o tema comum.",
-      "feedbackWrong": {
-        "b": "Há ligação temática.",
-        "c": "A ponte descreve o tema compartilhado."
-      },
-      "hint": "Pense no tema compartilhado entre os lados.",
-      "learningObjective": "Conectar Jeremias 37:4.",
-      "evidence": [
-        "Jeremias 37:4"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Jeremias 37:5, toque a expressão pedida no versículo.",
-      "verseRef": "Jeremias 37:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "Faraó"
-        },
-        {
-          "id": "b",
-          "text": "saiu"
-        },
-        {
-          "id": "c",
-          "text": "Egito"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "cito do Faraó saiu do",
-      "feedbackCorrect": "A expressão está no texto.",
-      "feedbackWrong": {
-        "b": "Não é o trecho pedido.",
-        "c": "Não é o trecho pedido."
-      },
-      "hint": "Procure no versículo a expressão que responde.",
-      "learningObjective": "Tocar a expressão em Jeremias 37:5.",
-      "evidence": [
-        "Jeremias 37:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Ordene as partes de Jeremias 37:6 no modo profundezas.",
-      "verseRef": "Jeremias 37:6",
-      "options": [
-        {
-          "id": "a",
-          "text": "veio Jeremias (1)"
-        },
-        {
-          "id": "b",
-          "text": "profeta palavra (2)"
-        },
-        {
-          "id": "c",
-          "text": "Senhor dizia (3)"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Então, veio a Jeremias, o profeta, a palavra do Se",
-      "feedbackCorrect": "Essa é a ordem do trecho.",
-      "feedbackWrong": {
-        "default": "Releia e siga a sequência do texto."
-      },
-      "hint": "Siga a ordem das ideias no versículo.",
-      "learningObjective": "Ordenar Jeremias 37:6.",
-      "evidence": [
-        "Jeremias 37:6"
-      ]
+     "id": "c",
+     "text": "rei"
     }
-  ]
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "ouvindo Ebed-Meleque, o etíope",
+   "feedbackCorrect": "Um estrangeiro age pelo profeta.",
+   "feedbackWrong": {
+    "b": "Benjamim é o nome da porta.",
+    "c": "O rei estava sentado."
+   },
+   "hint": "Veja quem ouviu.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (38:7).",
+   "evidence": [
+    "Jeremias 38:7"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Jeremias 40:5, o que o chefe da guarda deu a Jeremias?",
+   "verseRef": "Jeremias 40:5",
+   "options": [
+    {
+     "id": "a",
+     "text": "Uma espada e um cavalo"
+    },
+    {
+     "id": "b",
+     "text": "Um rolo e uma casa"
+    },
+    {
+     "id": "c",
+     "text": "Mantimento e um presente"
+    },
+    {
+     "id": "d",
+     "text": "Prata e um campo"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "lhe deu mantimento para a jornada e um presente",
+   "feedbackCorrect": "Jeremias é tratado com honra.",
+   "feedbackWrong": {
+    "a": "Espada não aparece.",
+    "b": "Rolo não aparece.",
+    "d": "Prata não aparece."
+   },
+   "hint": "Veja o que ele recebe para a viagem.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (40:5).",
+   "evidence": [
+    "Jeremias 40:5"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Jeremias 38:6 na ordem do texto.",
+   "verseRef": "Jeremias 38:6",
+   "options": [
+    {
+     "id": "a",
+     "text": "desceram Jeremias com cordas"
+    },
+    {
+     "id": "b",
+     "text": "Então pegaram Jeremias e o lançaram na cisterna de Malquias"
+    },
+    {
+     "id": "c",
+     "text": "e Jeremias se atolou na lama"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "a",
+    "c"
+   ],
+   "evidenceSpan": "desceram Jeremias com cordas",
+   "feedbackCorrect": "Lançar, descer e atolar.",
+   "feedbackWrong": {
+    "default": "O atoleiro vem por último."
+   },
+   "hint": "Pense no que aconteceu no fundo.",
+   "learningObjective": "Reconhecer a sequência do texto (38:6).",
+   "evidence": [
+    "Jeremias 38:6"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Jeremias 39:6: \"E o rei da Babilônia mandou matar os ___ de Zedequias em Ribla, à vista deste...\"",
+   "verseRef": "Jeremias 39:6",
+   "options": [
+    {
+     "id": "a",
+     "text": "soldados"
+    },
+    {
+     "id": "b",
+     "text": "servos"
+    },
+    {
+     "id": "c",
+     "text": "filhos"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "os filhos de Zedequias",
+   "feedbackCorrect": "O rei vê a morte da sua linhagem.",
+   "feedbackWrong": {
+    "a": "Soldados já tinham fugido.",
+    "b": "Servos não são o foco do verso."
+   },
+   "hint": "Pense no herdeiro do trono.",
+   "learningObjective": "Lembrar a palavra exata do versículo (39:6).",
+   "evidence": [
+    "Jeremias 39:6"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Jeremias 37:5 mostra?",
+   "verseRef": "Jeremias 37:5",
+   "passageA": {
+    "ref": "Jeremias 37:5"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "No cerco de 588 a.C., o faraó Hofra enviou tropas, e Babilônia suspendeu o cerco por pouco tempo."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "O Egito venceu Babilônia de vez"
+    },
+    {
+     "id": "b",
+     "text": "O alívio do cerco foi passageiro"
+    },
+    {
+     "id": "c",
+     "text": "Babilônia desistiu para sempre"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "retiraram-se dela",
+   "feedbackCorrect": "A esperança no Egito era curta.",
+   "feedbackWrong": {
+    "a": "O Egito voltou.",
+    "c": "Babilônia voltaria."
+   },
+   "hint": "Veja o que os caldeus fizeram.",
+   "learningObjective": "Ligar o versículo ao seu contexto (37:5).",
+   "evidence": [
+    "Jeremias 37:5"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Jeremias 40:1, toque a cidade onde Jeremias foi libertado.",
+   "verseRef": "Jeremias 40:1",
+   "options": [
+    {
+     "id": "a",
+     "text": "Jerusalém"
+    },
+    {
+     "id": "b",
+     "text": "Babilônia"
+    },
+    {
+     "id": "c",
+     "text": "Ramá"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "o libertou em Ramá",
+   "feedbackCorrect": "Ramá era o ponto de reunião dos cativos.",
+   "feedbackWrong": {
+    "a": "Jerusalém fora destruída.",
+    "b": "Babilônia era o destino."
+   },
+   "hint": "Veja onde ele foi solto.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (40:1).",
+   "evidence": [
+    "Jeremias 40:1"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Jeremias 41:2 na ordem do texto.",
+   "verseRef": "Jeremias 41:2",
+   "options": [
+    {
+     "id": "a",
+     "text": "dispuseram-se e feriram a Gedalias"
+    },
+    {
+     "id": "b",
+     "text": "Ismael, filho de Netanias, e os dez homens que estavam com ele"
+    },
+    {
+     "id": "c",
+     "text": "matando assim aquele que o rei da Babilônia havia designado"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "a",
+    "c"
+   ],
+   "evidenceSpan": "dispuseram-se e feriram a Gedalias",
+   "feedbackCorrect": "Quem, o golpe e a vítima.",
+   "feedbackWrong": {
+    "default": "A identidade da vítima vem por último."
+   },
+   "hint": "Pense em quem era Gedalias.",
+   "learningObjective": "Reconhecer a sequência do texto (41:2).",
+   "evidence": [
+    "Jeremias 41:2"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Jeremias 40:3, o chefe babilônio diz que o mal veio porque o povo pecou contra o Senhor.",
+   "verseRef": "Jeremias 40:3",
+   "correctOptionId": "true",
+   "evidenceSpan": "porque vocês pecaram contra o Senhor",
+   "feedbackCorrect": "Até o pagão vê a causa do juízo.",
+   "feedbackWrong": {
+    "false": "O verso dá esse motivo."
+   },
+   "hint": "Veja o motivo dado pelo capitão.",
+   "learningObjective": "Julgar uma afirmação pelo texto (40:3).",
+   "evidence": [
+    "Jeremias 40:3"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Jeremias 39:5, toque a palavra que mostra que a fuga falhou.",
+   "verseRef": "Jeremias 39:5",
+   "options": [
+    {
+     "id": "a",
+     "text": "Mas"
+    },
+    {
+     "id": "b",
+     "text": "sentença"
+    },
+    {
+     "id": "c",
+     "text": "Jericó"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "Mas o exército dos caldeus o perseguiu",
+   "feedbackCorrect": "A palavra vira a fuga em captura.",
+   "feedbackWrong": {
+    "b": "\"Sentença\" é o fim do julgamento.",
+    "c": "\"Jericó\" é o lugar."
+   },
+   "hint": "Veja onde a fuga muda.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (39:5).",
+   "evidence": [
+    "Jeremias 39:5"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Em Jeremias 38:5, como Zedequias reage à acusação contra Jeremias?",
+   "verseRef": "Jeremias 38:5",
+   "options": [
+    {
+     "id": "a",
+     "text": "Defende Jeremias com coragem"
+    },
+    {
+     "id": "b",
+     "text": "Entrega Jeremias aos príncipes"
+    },
+    {
+     "id": "c",
+     "text": "Manda prender os príncipes"
+    },
+    {
+     "id": "d",
+     "text": "Foge da cidade de noite"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "Ele está nas vossas mãos",
+   "feedbackCorrect": "O rei fraco cede à pressão.",
+   "feedbackWrong": {
+    "a": "Ele não defende.",
+    "c": "Ele cede.",
+    "d": "Não foge aqui."
+   },
+   "hint": "Veja a resposta do rei.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (38:5).",
+   "evidence": [
+    "Jeremias 38:5"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Jeremias 39:4–5?",
+   "verseRef": "Jeremias 39:4–5",
+   "options": [
+    {
+     "id": "a",
+     "text": "Zedequias foge de noite"
+    },
+    {
+     "id": "b",
+     "text": "É levado a Ribla"
+    },
+    {
+     "id": "c",
+     "text": "Os caldeus o alcançam em Jericó"
+    }
+   ],
+   "correctOrder": [
+    "a",
+    "c",
+    "b"
+   ],
+   "evidenceSpan": "o levaram a Ribla",
+   "feedbackCorrect": "Fuga, captura e julgamento.",
+   "feedbackWrong": {
+    "default": "O julgamento vem por último."
+   },
+   "hint": "Pense no fim da fuga.",
+   "learningObjective": "Reconhecer a sequência do texto (39:4–5).",
+   "evidence": [
+    "Jeremias 39:4–5"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Jeremias 42:3: \"Para que o SENHOR, nosso Deus, nos mostre o ___ que devemos percorrer e aquilo que devemos realizar.\"",
+   "verseRef": "Jeremias 42:3",
+   "options": [
+    {
+     "id": "a",
+     "text": "castigo"
+    },
+    {
+     "id": "b",
+     "text": "inimigo"
+    },
+    {
+     "id": "c",
+     "text": "caminho"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "nos mostre o caminho",
+   "feedbackCorrect": "O povo pede direção.",
+   "feedbackWrong": {
+    "a": "Castigo não se percorre.",
+    "b": "Inimigo não se percorre."
+   },
+   "hint": "Pense no que se percorre.",
+   "learningObjective": "Lembrar a palavra exata do versículo (42:3).",
+   "evidence": [
+    "Jeremias 42:3"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Jeremias 38:6 a Salmos 40:2?",
+   "verseRef": "Jeremias 38:6",
+   "passageA": {
+    "ref": "Jeremias 38:6",
+    "text": "o lançaram na cisterna"
+   },
+   "passageB": {
+    "ref": "Salmos 40:2"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "O salmista fica na lama"
+    },
+    {
+     "id": "b",
+     "text": "Deus afunda o justo"
+    },
+    {
+     "id": "c",
+     "text": "Deus tira do poço de lama"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "o lançaram na cisterna",
+   "feedbackCorrect": "O salmo canta quem foi tirado do lamaçal.",
+   "feedbackWrong": {
+    "a": "Ele é tirado.",
+    "b": "Deus levanta."
+   },
+   "hint": "Veja o que Deus fez em Salmos 40.",
+   "learningObjective": "Ligar o versículo ao seu contexto (38:6).",
+   "evidence": [
+    "Jeremias 38:6",
+    "Salmos 40:2"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Jeremias 41:6, toque o que Ismael fazia ao sair ao encontro dos peregrinos.",
+   "verseRef": "Jeremias 41:6",
+   "options": [
+    {
+     "id": "a",
+     "text": "Mizpá"
+    },
+    {
+     "id": "b",
+     "text": "chorando"
+    },
+    {
+     "id": "c",
+     "text": "Gedalias"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "e estava chorando",
+   "feedbackCorrect": "O choro fingido era armadilha.",
+   "feedbackWrong": {
+    "a": "\"Mizpá\" é de onde vinha.",
+    "c": "\"Gedalias\" é o nome usado como isca."
+   },
+   "hint": "Veja como Ismael os recebeu.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (41:6).",
+   "evidence": [
+    "Jeremias 41:6"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Jeremias 42:5–6?",
+   "verseRef": "Jeremias 42:5–6",
+   "options": [
+    {
+     "id": "a",
+     "text": "O povo chama Deus por testemunha"
+    },
+    {
+     "id": "b",
+     "text": "Espera que lhe suceda bem"
+    },
+    {
+     "id": "c",
+     "text": "Promete obedecer no bem ou no mal"
+    }
+   ],
+   "correctOrder": [
+    "a",
+    "c",
+    "b"
+   ],
+   "evidenceSpan": "para que nos suceda bem",
+   "feedbackCorrect": "Testemunha, promessa e esperança.",
+   "feedbackWrong": {
+    "default": "A esperança vem por último."
+   },
+   "hint": "Pense na promessa solene.",
+   "learningObjective": "Reconhecer a sequência do texto (42:5–6).",
+   "evidence": [
+    "Jeremias 42:5–6"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Jeremias 38:5, Zedequias defende Jeremias com coragem.",
+   "verseRef": "Jeremias 38:5",
+   "correctOptionId": "false",
+   "evidenceSpan": "Ele está nas vossas mãos",
+   "feedbackCorrect": "O rei entrega o profeta.",
+   "feedbackWrong": {
+    "true": "O verso mostra o rei cedendo."
+   },
+   "hint": "Veja a resposta do rei.",
+   "learningObjective": "Julgar uma afirmação pelo texto (38:5).",
+   "evidence": [
+    "Jeremias 38:5"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Jeremias 40:5, toque o presente dado além do mantimento.",
+   "verseRef": "Jeremias 40:5",
+   "options": [
+    {
+     "id": "a",
+     "text": "presente"
+    },
+    {
+     "id": "b",
+     "text": "jornada"
+    },
+    {
+     "id": "c",
+     "text": "Gedalias"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "e um presente",
+   "feedbackCorrect": "Jeremias é honrado pelo inimigo.",
+   "feedbackWrong": {
+    "b": "\"Jornada\" é a viagem.",
+    "c": "\"Gedalias\" é o governador."
+   },
+   "hint": "Veja o que acompanha o mantimento.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (40:5).",
+   "evidence": [
+    "Jeremias 40:5"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura Jeremias 40:6 sustenta?",
+   "verseRef": "Jeremias 40:6",
+   "options": [
+    {
+     "id": "a",
+     "text": "Jeremias busca o conforto da Babilônia"
+    },
+    {
+     "id": "b",
+     "text": "Jeremias escolhe ficar com o povo pobre"
+    },
+    {
+     "id": "c",
+     "text": "Jeremias abandona Judá de vez"
+    },
+    {
+     "id": "d",
+     "text": "Jeremias vai morar no palácio"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "habitou com ele no meio do povo que havia permanecido na terra",
+   "feedbackCorrect": "O profeta fica com os que restaram.",
+   "feedbackWrong": {
+    "a": "Ele fica em Judá.",
+    "c": "Ele fica.",
+    "d": "Ele vai a Mispa."
+   },
+   "hint": "Ligue a escolha ao \"no meio do povo\".",
+   "learningObjective": "Escolher a leitura que o texto sustenta (40:6).",
+   "evidence": [
+    "Jeremias 40:6"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de Jeremias 40:2–3?",
+   "verseRef": "Jeremias 40:2–3",
+   "options": [
+    {
+     "id": "a",
+     "text": "Tudo vem por causa do pecado"
+    },
+    {
+     "id": "b",
+     "text": "Deus anuncia o mal contra o lugar"
+    },
+    {
+     "id": "c",
+     "text": "Deus faz como havia dito"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "c",
+    "a"
+   ],
+   "evidenceSpan": "por isso tudo isso aconteceu com vocês",
+   "feedbackCorrect": "Anúncio, cumprimento e causa.",
+   "feedbackWrong": {
+    "default": "A causa resumida fecha a fala."
+   },
+   "hint": "Pense em como o juízo se cumpriu.",
+   "learningObjective": "Reconhecer a sequência do texto (40:2–3).",
+   "evidence": [
+    "Jeremias 40:2–3"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Jeremias 38:9: \"...no lugar onde se encontra, ele morrerá de ___, pois já não há pão na cidade.\"",
+   "verseRef": "Jeremias 38:9",
+   "options": [
+    {
+     "id": "a",
+     "text": "fome"
+    },
+    {
+     "id": "b",
+     "text": "frio"
+    },
+    {
+     "id": "c",
+     "text": "medo"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "ele morrerá de fome",
+   "feedbackCorrect": "A falta de pão ameaçava o profeta.",
+   "feedbackWrong": {
+    "b": "Frio não liga com pão.",
+    "c": "Medo não liga com pão."
+   },
+   "hint": "Pense no cerco sem pão.",
+   "learningObjective": "Lembrar a palavra exata do versículo (38:9).",
+   "evidence": [
+    "Jeremias 38:9"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Jeremias 39:5 a 2 Reis 25:7?",
+   "verseRef": "Jeremias 39:5",
+   "passageA": {
+    "ref": "Jeremias 39:5",
+    "text": "o levaram a Ribla"
+   },
+   "passageB": {
+    "ref": "2 Reis 25:7"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Zedequias escapou para o Egito"
+    },
+    {
+     "id": "b",
+     "text": "Reis conta o fim de Zedequias"
+    },
+    {
+     "id": "c",
+     "text": "Reis diz que venceu"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "o levaram a Ribla",
+   "feedbackCorrect": "2 Reis conta o rei cegado e levado.",
+   "feedbackWrong": {
+    "a": "Ele foi preso.",
+    "c": "Ele foi vencido."
+   },
+   "hint": "Veja o que aconteceu com Zedequias em 2 Reis.",
+   "learningObjective": "Ligar o versículo ao seu contexto (39:5).",
+   "evidence": [
+    "Jeremias 39:5",
+    "2 Reis 25:7"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Jeremias 39:4, toque quando Zedequias saiu da cidade.",
+   "verseRef": "Jeremias 39:4",
+   "options": [
+    {
+     "id": "a",
+     "text": "noite"
+    },
+    {
+     "id": "b",
+     "text": "jardim"
+    },
+    {
+     "id": "c",
+     "text": "campina"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "de noite, saíram da cidade",
+   "feedbackCorrect": "A fuga foi às escondidas.",
+   "feedbackWrong": {
+    "b": "\"Jardim\" é o caminho.",
+    "c": "\"Campina\" é a direção."
+   },
+   "hint": "Veja a hora da fuga.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (39:4).",
+   "evidence": [
+    "Jeremias 39:4"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de Jeremias 41:1–2?",
+   "verseRef": "Jeremias 41:1–2",
+   "options": [
+    {
+     "id": "a",
+     "text": "Comem pão com Gedalias"
+    },
+    {
+     "id": "b",
+     "text": "Ismael vem com dez homens"
+    },
+    {
+     "id": "c",
+     "text": "Ferem Gedalias à espada"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "a",
+    "c"
+   ],
+   "evidenceSpan": "feriram a Gedalias",
+   "feedbackCorrect": "Visita, mesa e traição.",
+   "feedbackWrong": {
+    "default": "A traição vem por último."
+   },
+   "hint": "Pense na traição à mesa.",
+   "learningObjective": "Reconhecer a sequência do texto (41:1–2).",
+   "evidence": [
+    "Jeremias 41:1–2"
+   ]
+  }
+ ]
 }

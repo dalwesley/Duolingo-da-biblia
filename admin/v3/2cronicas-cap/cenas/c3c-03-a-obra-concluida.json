@@ -489,11 +489,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Os tesouros substituem a arca no templo"
+          "text": "Os tesouros de Davi substituem a arca dentro do templo"
         },
         {
           "id": "b",
-          "text": "A arca sobe antes de a obra terminar"
+          "text": "A arca sobe para o templo antes de a obra terminar"
         },
         {
           "id": "c",
@@ -501,7 +501,7 @@
         },
         {
           "id": "d",
-          "text": "A obra concluída encerra qualquer reunião"
+          "text": "A obra concluída encerra qualquer reunião do povo em Sião"
         }
       ],
       "correctOptionId": "c",
@@ -570,35 +570,35 @@
       "difficulty": "caminhada",
       "type": "complete",
       "skill": "understand",
-      "question": "Em 2 Crônicas 5:6, que palavra abre o versículo do sacrifício?",
-      "prompt": "Em 2 Crônicas 5:6, que palavra abre o versículo do sacrifício?",
-      "cue": "Em 2 Crônicas 5:6, que palavra abre o versículo do sacrifício?",
+      "question": "Em 2 Crônicas 5:6: \"sacrificaram ovelhas e ___\"",
+      "prompt": "Em 2 Crônicas 5:6: \"sacrificaram ovelhas e ___\"",
+      "cue": "Em 2 Crônicas 5:6: \"sacrificaram ovelhas e ___\"",
       "verseRef": "2 Crônicas 5:6",
       "passageText": "Então o rei Salomão e toda a assembleia de Israel que se reunira diante da arca sacrificaram ovelhas e bois que eram tantos que não podiam ser contados.",
-      "template": "___ o rei Salomão e toda a assembleia de Israel que se reunira diante da arca sacrificaram ovelhas e bois que eram tantos que não podiam ser contados.",
+      "template": "Então o rei Salomão e toda a assembleia de Israel que se reunira diante da arca sacrificaram ovelhas e ___ que eram tantos que não podiam ser contados.",
       "options": [
         {
           "id": "a",
-          "text": "Então"
+          "text": "pombas"
         },
         {
           "id": "b",
-          "text": "Todavia"
+          "text": "bois"
         },
         {
           "id": "c",
-          "text": "Porém"
+          "text": "cabras"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Então o rei Salomão e toda a assembleia",
-      "feedbackCorrect": "\"Então\" marca a sequência do culto diante da arca.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "ovelhas e bois",
+      "feedbackCorrect": "Culto farto.",
       "feedbackWrong": {
-        "b": "Não é Todavia neste versículo.",
-        "c": "Não é Porém neste versículo."
+        "a": "Pombas muda o animal.",
+        "c": "Cabras muda o animal."
       },
-      "hint": "Veja a primeira palavra do versículo.",
+      "hint": "Lembre a multidão diante da arca.",
       "learningObjective": "Lembrar o marcador de sequência.",
       "evidence": [
         "2 Crônicas 5:6"
@@ -743,11 +743,11 @@
       "options": [
         {
           "id": "a",
-          "text": "A obra basta sem arca nem assembleia"
+          "text": "A obra basta sozinha, sem arca e sem assembleia"
         },
         {
           "id": "b",
-          "text": "Só o rei sacrifica sem o povo"
+          "text": "Só o rei oferece sacrifícios, sem a presença do povo"
         },
         {
           "id": "c",
@@ -755,7 +755,7 @@
         },
         {
           "id": "d",
-          "text": "A arca fica para sempre só em Sião"
+          "text": "A arca deve ficar para sempre na cidade de Sião"
         }
       ],
       "correctOptionId": "c",

@@ -193,34 +193,34 @@
       "difficulty": "semente",
       "type": "find_in_text",
       "skill": "observe",
-      "question": "Em 2 Reis 7:5, toque o que os leprosos perceberam no acampamento.",
-      "prompt": "Em 2 Reis 7:5, toque o que os leprosos perceberam no acampamento.",
-      "cue": "Em 2 Reis 7:5, toque o que os leprosos perceberam no acampamento.",
+      "question": "Em 2 Reis 7:5, toque quem os leprosos encontraram no acampamento.",
+      "prompt": "Em 2 Reis 7:5, toque quem os leprosos encontraram no acampamento.",
+      "cue": "Em 2 Reis 7:5, toque quem os leprosos encontraram no acampamento.",
       "verseRef": "2 Reis 7:5",
       "passageText": "Então, levantaram-se ao anoitecer para se encaminharem ao acampamento dos sírios e, ao chegarem à entrada do acampamento, perceberam que não havia ali ninguém.",
       "options": [
         {
           "id": "a",
-          "text": "encaminharem"
+          "text": "entrada"
         },
         {
           "id": "b",
-          "text": "ninguém"
+          "text": "anoitecer"
         },
         {
           "id": "c",
-          "text": "anoitecer"
+          "text": "ninguém"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "ninguém",
-      "feedbackCorrect": "Isso: \"ninguém\" é o que o versículo diz.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "não havia ali ninguém",
+      "feedbackCorrect": "Vazio.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
+        "a": "\"entrada\" é o lugar.",
+        "b": "\"anoitecer\" é a hora."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Pense no acampamento abandonado.",
       "learningObjective": "Identificar o acampamento vazio.",
       "evidence": [
         "2 Reis 7:5"
@@ -245,15 +245,15 @@
         },
         {
           "id": "b",
-          "text": "Mais um ano de cerco"
+          "text": "Mais um ano inteiro de cerco"
         },
         {
           "id": "c",
-          "text": "Fuga imediata do rei"
+          "text": "Fuga imediata do rei de Israel"
         },
         {
           "id": "d",
-          "text": "Chuva sobre a cidade"
+          "text": "Chuva forte sobre a cidade"
         }
       ],
       "correctOptionId": "a",
@@ -467,13 +467,13 @@
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
-      "evidenceSpan": "Porque",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
+      "evidenceSpan": "Porque o Senhor fez ouvir",
+      "feedbackCorrect": "Causa.",
       "feedbackWrong": {
-        "b": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
+        "b": "\"Senhor\" é quem agiu.",
+        "c": "\"ouvir\" é o que fez."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Pense na explicação do acampamento vazio.",
       "learningObjective": "Reconhecer o marcador de causa.",
       "evidence": [
         "2 Reis 7:6"
@@ -576,35 +576,35 @@
       "difficulty": "caminhada",
       "type": "complete",
       "skill": "understand",
-      "question": "Em 2 Reis 7:9, que palavra marca a decisão de ir anunciar?",
-      "prompt": "Em 2 Reis 7:9, que palavra marca a decisão de ir anunciar?",
-      "cue": "Em 2 Reis 7:9, que palavra marca a decisão de ir anunciar?",
+      "question": "Em 2 Reis 7:9: \"Se esperarmos até a luz da manhã, seremos considerados ___\"",
+      "prompt": "Em 2 Reis 7:9: \"Se esperarmos até a luz da manhã, seremos considerados ___\"",
+      "cue": "Em 2 Reis 7:9: \"Se esperarmos até a luz da manhã, seremos considerados ___\"",
       "verseRef": "2 Reis 7:9",
       "passageText": "Então disseram uns aos outros: Não fazemos o que é certo; este dia é dia de boas novas, e estamos em silêncio. Se esperarmos até a luz da manhã, seremos considerados culpados; agora, portanto, vamos e anunciemos à casa do rei.",
-      "template": "Então disseram uns aos outros: Não fazemos o que é certo; este dia é dia de boas novas, e estamos em silêncio. Se esperarmos até a luz da manhã, seremos considerados culpados; agora, ___, vamos e anunciemos à casa do rei.",
+      "template": "Então disseram uns aos outros: Não fazemos o que é certo; este dia é dia de boas novas, e estamos em silêncio. Se esperarmos até a luz da manhã, seremos considerados ___; agora, portanto, vamos e anunciemos à casa do rei.",
       "options": [
         {
           "id": "a",
-          "text": "portanto"
+          "text": "traidores"
         },
         {
           "id": "b",
-          "text": "talvez"
+          "text": "culpados"
         },
         {
           "id": "c",
-          "text": "nunca"
+          "text": "heróis"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "agora, portanto, vamos e anunciemos",
-      "feedbackCorrect": "\"Portanto\" amarra o risco do silêncio à decisão de anunciar.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "seremos considerados culpados",
+      "feedbackCorrect": "Urgência.",
       "feedbackWrong": {
-        "b": "Volte ao texto.",
-        "c": "Volte ao texto."
+        "a": "Traidores muda o sentido.",
+        "c": "Heróis muda o sentido."
       },
-      "hint": "Procure a palavra antes de \"vamos e anunciemos\".",
+      "hint": "Lembre o dia de boas novas.",
       "learningObjective": "Lembrar o marcador da decisão.",
       "evidence": [
         "2 Reis 7:9"
@@ -713,22 +713,22 @@
         },
         {
           "id": "b",
-          "text": "outros"
+          "text": "casa do rei"
         },
         {
           "id": "c",
-          "text": "fazemos"
+          "text": "luz da manhã"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
-      "evidenceSpan": "boas novas",
-      "feedbackCorrect": "Isso: \"boas novas\" é o que o versículo diz.",
+      "evidenceSpan": "dia de boas novas",
+      "feedbackCorrect": "Anúncio.",
       "feedbackWrong": {
-        "b": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
+        "b": "\"casa do rei\" é o destino.",
+        "c": "\"luz da manhã\" é o prazo."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Pense na mensagem que não podem guardar.",
       "learningObjective": "Sustentar a leitura das boas novas.",
       "evidence": [
         "2 Reis 7:9"

@@ -1,697 +1,703 @@
 {
-  "study": {
-    "passageRef": "2 Crônicas 35:16–24",
-    "passages": [
-      {
-        "ref": "2 Crônicas 35:16–24"
-      }
-    ],
-    "context": "Josias celebra uma grande Páscoa; depois, não ouve o aviso e cai em Megido. Ouvir também fora do culto",
-    "keyword": "serviço",
-    "keywordGloss": "É uma palavra central deste trecho: aparece no texto da cena.",
-    "focusQuestion": "O que este trecho pede de você diante de Deus?",
-    "reflectionPrompts": [
-      "Páscoa e queda",
-      "Ação do Senhor",
-      "Resposta do povo"
-    ],
-    "facts": [
-      {
-        "text": "O texto em 2 Crônicas 35:16 afirma: Assim, todo o serviço do Senhor foi estabelecido.",
-        "evidenceRef": "2 Crônicas 35:16",
-        "evidenceSpan": "Assim, todo o serviço do Senhor foi estabelecido"
-      },
-      {
-        "text": "O texto em 2 Crônicas 35:19 afirma: No décimo oitavo ano do reinado de Josias.",
-        "evidenceRef": "2 Crônicas 35:19",
-        "evidenceSpan": "No décimo oitavo ano do reinado de Josias"
-      },
-      {
-        "text": "O texto em 2 Crônicas 35:22 afirma: Mas Josias não se afastou dele.",
-        "evidenceRef": "2 Crônicas 35:22",
-        "evidenceSpan": "Mas Josias não se afastou dele"
-      },
-      {
-        "text": "O texto em 2 Crônicas 35:24 afirma: E seus servos o removeram do carro.",
-        "evidenceRef": "2 Crônicas 35:24",
-        "evidenceSpan": "E seus servos o removeram do carro"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "serviço",
-        "gloss": "Termo que aparece no trecho e carrega o sentido da cena."
-      },
-      {
-        "term": "Senhor",
-        "gloss": "Termo que aparece no trecho e carrega o sentido da cena."
-      },
-      {
-        "term": "estabelecido",
-        "gloss": "Termo que aparece no trecho e carrega o sentido da cena."
-      }
-    ],
-    "structure": [
-      {
-        "label": "A ação inicial se apresenta",
-        "evidenceRef": "2 Crônicas 35:16"
-      },
-      {
-        "label": "A decisão ou conflito avança",
-        "evidenceRef": "2 Crônicas 35:19"
-      },
-      {
-        "label": "O resultado fecha o trecho",
-        "evidenceRef": "2 Crônicas 35:24"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "causa",
-        "text": "O trecho liga ações e resultados em 2 Crônicas 35:22.",
-        "marker": null,
-        "evidenceRef": "2 Crônicas 35:22"
-      },
-      {
-        "kind": "resultado",
-        "text": "Há um desfecho registrado em 2 Crônicas 35:24.",
-        "marker": null,
-        "evidenceRef": "2 Crônicas 35:24"
-      },
-      {
-        "kind": "sequência",
-        "text": "A cena avança de 2 Crônicas 35:16 a 2 Crônicas 35:24.",
-        "marker": null,
-        "evidenceRef": "2 Crônicas 35:16"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "Salmos 23:1",
-        "bridge": "O Senhor é meu pastor"
-      },
-      {
-        "ref": "Salmos 46:1",
-        "bridge": "Deus é refúgio e força"
-      },
-      {
-        "ref": "Salmos 119:105",
-        "bridge": "Lâmpada para os pés"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O trecho não fala de Deus nem de responsabilidade humana.",
-        "why": "O texto registra ações de Deus e do povo."
-      },
-      {
-        "text": "Tudo no trecho é só metáfora sem fato histórico.",
-        "why": "O relato apresenta nomes, lugares e ações concretas."
-      },
-      {
-        "text": "Obediência e fé não importam neste capítulo.",
-        "why": "A cena gira em torno da resposta ao Senhor."
-      }
-    ],
-    "centralInsight": "Houve Páscoa como não se via desde Samuel; ainda assim, o rei não ouviu e foi ferido.",
-    "anchorQuestion": "O que 2 Crônicas 35:16–24 ensina sobre o Senhor e o povo?"
+ "study": {
+  "passageRef": "2 Crônicas 35:16–21",
+  "passages": [
+   {
+    "ref": "2 Crônicas 35:16–21"
+   },
+   {
+    "ref": "2 Crônicas 35:22–24"
+   }
+  ],
+  "context": "Josias celebra uma Páscoa como não se via desde Samuel. Depois, Neco, rei do Egito, sobe a Carquemis e avisa Josias da parte de Deus para não se opor. Josias não ouve, se disfarça, luta em Megido, é ferido por arqueiros e morre; todo Judá chora.",
+  "keyword": "Páscoa",
+  "keywordGloss": "Festa da libertação do Egito.",
+  "focusQuestion": "Você ouve a Deus também fora dos momentos de culto?",
+  "reflectionPrompts": [
+   "A grande Páscoa",
+   "O aviso de Neco",
+   "A morte de Josias"
+  ],
+  "facts": [
+   {
+    "text": "Nunca se celebrou.",
+    "evidenceRef": "2 Crônicas 35:18",
+    "evidenceSpan": "Nunca se celebrou uma Páscoa como esta"
+   },
+   {
+    "text": "Não te oponhas a Deus.",
+    "evidenceRef": "2 Crônicas 35:21",
+    "evidenceSpan": "Guarda-te de te opores a Deus"
+   },
+   {
+    "text": "Não se afastou.",
+    "evidenceRef": "2 Crônicas 35:22",
+    "evidenceSpan": "Josias não se afastou dele"
+   },
+   {
+    "text": "Gravemente ferido.",
+    "evidenceRef": "2 Crônicas 35:23",
+    "evidenceSpan": "estou gravemente ferido"
+   },
+   {
+    "text": "Prantearam.",
+    "evidenceRef": "2 Crônicas 35:24",
+    "evidenceSpan": "prantearam por Josias"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "ázimos",
+    "gloss": "Sem fermento."
+   },
+   {
+    "term": "Carquemis",
+    "gloss": "Cidade à beira do Eufrates."
+   },
+   {
+    "term": "arqueiros",
+    "gloss": "Atiradores de flechas."
+   }
+  ],
+  "structure": [
+   {
+    "label": "A grande Páscoa",
+    "evidenceRef": "2 Crônicas 35:16–19"
+   },
+   {
+    "label": "O aviso de Neco",
+    "evidenceRef": "2 Crônicas 35:20–22"
+   },
+   {
+    "label": "A morte de Josias",
+    "evidenceRef": "2 Crônicas 35:23–24"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "contraste",
+    "text": "Não vim contra ti, mas contra a casa que me faz guerra.",
+    "marker": "mas",
+    "evidenceRef": "2 Crônicas 35:21"
+   },
+   {
+    "kind": "contraste",
+    "text": "Mas Josias não se afastou dele.",
+    "marker": "Mas",
+    "evidenceRef": "2 Crônicas 35:22"
+   },
+   {
+    "kind": "causa",
+    "text": "Retirem-me, pois estou gravemente ferido.",
+    "marker": "pois",
+    "evidenceRef": "2 Crônicas 35:23"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "Provérbios 16:18",
+    "bridge": "Soberba antes da queda"
+   },
+   {
+    "ref": "1 Coríntios 5:7",
+    "bridge": "Cristo, nossa Páscoa"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "Culto bonito garante caminho certo.",
+    "why": "Depois da Páscoa, Josias não ouviu (35:22)."
+   },
+   {
+    "text": "Deus só fala por profetas de Israel.",
+    "why": "Neco falou \"da parte de Deus\" (35:22)."
+   },
+   {
+    "text": "Disfarce protege de qualquer flecha.",
+    "why": "\"os arqueiros dispararam contra o rei\" (35:23)."
+   }
+  ],
+  "centralInsight": "Houve Páscoa como não se via desde Samuel; ainda assim, o rei não ouviu e foi ferido.",
+  "anchorQuestion": "Onde você precisa ouvir a Deus mesmo fora do culto?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em 2 Crônicas 35:18, Páscoas iguais eram comuns em Israel.",
+   "verseRef": "2 Crônicas 35:18",
+   "correctOptionId": "false",
+   "evidenceSpan": "Nunca se celebrou uma Páscoa como esta",
+   "feedbackCorrect": "Festa única.",
+   "feedbackWrong": {
+    "true": "O verso diz que nunca houve outra igual."
+   },
+   "hint": "Repare na comparação com Samuel.",
+   "learningObjective": "Julgar uma afirmação pelo texto (35:18).",
+   "evidence": [
+    "2 Crônicas 35:18"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em 2 Crônicas 35:20, toque o rei do Egito que subiu para guerrear.",
+   "verseRef": "2 Crônicas 35:20",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Em 2 Crônicas 35:16 o nome todo está ausente do versículo",
-      "verseRef": "2 Crônicas 35:16",
-      "correctOptionId": "false",
-      "evidenceSpan": "todo",
-      "feedbackCorrect": "O versículo contém \"todo\".",
-      "feedbackWrong": {
-        "true": "Releia 2 Crônicas 35:16: \"todo\" aparece no texto."
-      },
-      "hint": "Compare a afirmação com o versículo.",
-      "learningObjective": "Conferir o fato no texto.",
-      "evidence": [
-        "2 Crônicas 35:16"
-      ]
+     "id": "a",
+     "text": "Josias"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em 2 Crônicas 35:16, toque quem ou o quê o texto destaca.",
-      "verseRef": "2 Crônicas 35:16",
-      "options": [
-        {
-          "id": "a",
-          "text": "todo"
-        },
-        {
-          "id": "b",
-          "text": "Senhor"
-        },
-        {
-          "id": "c",
-          "text": "foi"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "todo",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
-      "feedbackWrong": {
-        "b": "Não é esse o destaque.",
-        "c": "Não é esse o destaque."
-      },
-      "hint": "Procure no versículo o trecho pedido.",
-      "learningObjective": "Identificar no texto.",
-      "evidence": [
-        "2 Crônicas 35:16"
-      ]
+     "id": "b",
+     "text": "Neco"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo 2 Crônicas 35:19, o que o texto destaca?",
-      "verseRef": "2 Crônicas 35:19",
-      "options": [
-        {
-          "id": "a",
-          "text": "A presença de No décimo no relato"
-        },
-        {
-          "id": "b",
-          "text": "A ausência total de nomes"
-        },
-        {
-          "id": "c",
-          "text": "A proibição de orar"
-        },
-        {
-          "id": "d",
-          "text": "A destruição de toda a terra"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "No décimo oitavo ano do reinado de Josias",
-      "feedbackCorrect": "O versículo traz esse elemento no relato.",
-      "feedbackWrong": {
-        "b": "O texto nomeia pessoas e ações.",
-        "c": "Não há essa proibição aqui.",
-        "d": "Isso não é o que o versículo diz."
-      },
-      "hint": "Leia o que o versículo afirma.",
-      "learningObjective": "Identificar o fato do texto.",
-      "evidence": [
-        "2 Crônicas 35:19"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte 2 Crônicas 35:16 na ordem do texto.",
-      "verseRef": "2 Crônicas 35:16",
-      "options": [
-        {
-          "id": "a",
-          "text": "todo"
-        },
-        {
-          "id": "b",
-          "text": "serviço"
-        },
-        {
-          "id": "c",
-          "text": "Senhor"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "todo",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a ordem do texto."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Reconhecer a ordem do texto.",
-      "evidence": [
-        "2 Crônicas 35:16"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em 2 Crônicas 35:19, que palavra importante o texto usa?",
-      "verseRef": "2 Crônicas 35:19",
-      "options": [
-        {
-          "id": "a",
-          "text": "oitavo"
-        },
-        {
-          "id": "b",
-          "text": "décimo"
-        },
-        {
-          "id": "c",
-          "text": "reinado"
-        }
-      ],
-      "correctOptionId": "b",
-      "evidenceSpan": "No décimo oitavo ano do reinado de Josias",
-      "feedbackCorrect": "Essa é a palavra que o versículo usa.",
-      "feedbackWrong": {
-        "a": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Veja a palavra que falta no sentido do versículo.",
-      "learningObjective": "Lembrar a palavra do texto.",
-      "evidence": [
-        "2 Crônicas 35:19"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que 2 Crônicas 35:16 comunica que se liga a este contexto?",
-      "verseRef": "2 Crônicas 35:16",
-      "passageA": {
-        "ref": "2 Crônicas 35:16"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Josias celebra uma grande Páscoa; depois, não ouve o aviso e cai em Megido."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Tema da passagem"
-        },
-        {
-          "id": "b",
-          "text": "Negação total do texto"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de qualquer nome"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Assim, todo o serviço do Senhor foi",
-      "feedbackCorrect": "O versículo e o contexto da cena se encontram.",
-      "feedbackWrong": {
-        "b": "O texto afirma, não nega tudo.",
-        "c": "Há nomes e ações no trecho."
-      },
-      "hint": "Compare os dois textos com atenção.",
-      "learningObjective": "Ligar o versículo ao contexto.",
-      "evidence": [
-        "2 Crônicas 35:16"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em 2 Crônicas 35:22 o nome Josias está ausente do versículo",
-      "verseRef": "2 Crônicas 35:22",
-      "correctOptionId": "false",
-      "evidenceSpan": "Josias",
-      "feedbackCorrect": "O versículo contém \"Josias\".",
-      "feedbackWrong": {
-        "true": "Releia 2 Crônicas 35:22: \"Josias\" aparece no texto."
-      },
-      "hint": "Compare a afirmação com o versículo.",
-      "learningObjective": "Conferir o fato no texto.",
-      "evidence": [
-        "2 Crônicas 35:22"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em 2 Crônicas 35:16, toque a palavra que marca a relação no texto.",
-      "verseRef": "2 Crônicas 35:16",
-      "options": [
-        {
-          "id": "a",
-          "text": "Senhor"
-        },
-        {
-          "id": "b",
-          "text": "foi"
-        },
-        {
-          "id": "c",
-          "text": "estabelecido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Senhor",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
-      "feedbackWrong": {
-        "b": "Não é esse o destaque.",
-        "c": "Não é esse o destaque."
-      },
-      "hint": "Procure no versículo o trecho pedido.",
-      "learningObjective": "Reconhecer o marcador.",
-      "evidence": [
-        "2 Crônicas 35:16"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Como 2 Crônicas 35:22 se relaciona com o restante do trecho?",
-      "verseRef": "2 Crônicas 35:22",
-      "options": [
-        {
-          "id": "a",
-          "text": "Aprofunda a causa, o contraste ou o resultado da ação"
-        },
-        {
-          "id": "b",
-          "text": "Apaga tudo o que veio antes"
-        },
-        {
-          "id": "c",
-          "text": "Introduz um livro diferente da Bíblia"
-        },
-        {
-          "id": "d",
-          "text": "Nega que Deus age na história"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Mas Josias não se afastou dele",
-      "feedbackCorrect": "O versículo avança a lógica do trecho.",
-      "feedbackWrong": {
-        "b": "O texto continua a mesma cena.",
-        "c": "Continuamos no mesmo livro.",
-        "d": "O trecho registra a ação divina ou humana."
-      },
-      "hint": "Pense na função deste versículo no fluxo.",
-      "learningObjective": "Relacionar partes do texto.",
-      "evidence": [
-        "2 Crônicas 35:22"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Como avança o movimento deste trecho?",
-      "verseRef": "2 Crônicas 35:19",
-      "options": [
-        {
-          "id": "a",
-          "text": "A ação inicial se apresenta"
-        },
-        {
-          "id": "b",
-          "text": "A decisão ou conflito avança"
-        },
-        {
-          "id": "c",
-          "text": "O resultado fecha o trecho"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "No décimo oitavo ano do reinado de",
-      "feedbackCorrect": "Esse é o movimento do trecho.",
-      "feedbackWrong": {
-        "default": "Siga a ordem dos movimentos."
-      },
-      "hint": "Pense no começo, meio e fim.",
-      "learningObjective": "Compreender o movimento.",
-      "evidence": [
-        "2 Crônicas 35:19"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em 2 Crônicas 35:22, que palavra carrega a relação ou a ação?",
-      "verseRef": "2 Crônicas 35:22",
-      "options": [
-        {
-          "id": "a",
-          "text": "afastou"
-        },
-        {
-          "id": "b",
-          "text": "Josias"
-        },
-        {
-          "id": "c",
-          "text": "dele"
-        }
-      ],
-      "correctOptionId": "b",
-      "evidenceSpan": "Mas Josias não se afastou dele",
-      "feedbackCorrect": "Essa é a palavra que o versículo usa.",
-      "feedbackWrong": {
-        "a": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Veja a palavra que falta no sentido do versículo.",
-      "learningObjective": "Lembrar a palavra do texto.",
-      "evidence": [
-        "2 Crônicas 35:22"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga 2 Crônicas 35:19 a Salmos 23:1?",
-      "verseRef": "2 Crônicas 35:19",
-      "passageA": {
-        "ref": "2 Crônicas 35:19"
-      },
-      "passageB": {
-        "ref": "Salmos 23:1"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "O Senhor é meu pastor"
-        },
-        {
-          "id": "b",
-          "text": "Negação da fé bíblica"
-        },
-        {
-          "id": "c",
-          "text": "Fim de toda oração"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "No décimo oitavo ano do reinado de",
-      "feedbackCorrect": "Os dois textos se encontram nesse tema.",
-      "feedbackWrong": {
-        "b": "O vínculo é de fé, não de negação.",
-        "c": "Não é o fim da oração."
-      },
-      "hint": "Compare o tema dos dois textos.",
-      "learningObjective": "Relacionar ao texto cruzado.",
-      "evidence": [
-        "2 Crônicas 35:19",
-        "Salmos 23:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "Em 2 Crônicas 35:24 aparece a palavra servos",
-      "verseRef": "2 Crônicas 35:24",
-      "correctOptionId": "true",
-      "evidenceSpan": "E seus servos o removeram do carro",
-      "feedbackCorrect": "O versículo traz \"servos\" no texto.",
-      "feedbackWrong": {
-        "false": "Releia 2 Crônicas 35:24: a palavra está no versículo."
-      },
-      "hint": "Compare a afirmação com o versículo.",
-      "learningObjective": "Conferir o fato no texto.",
-      "evidence": [
-        "2 Crônicas 35:24"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em 2 Crônicas 35:24, toque o trecho que sustenta a leitura da cena.",
-      "verseRef": "2 Crônicas 35:24",
-      "options": [
-        {
-          "id": "a",
-          "text": "seus"
-        },
-        {
-          "id": "b",
-          "text": "servos"
-        },
-        {
-          "id": "c",
-          "text": "removeram"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "seus",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
-      "feedbackWrong": {
-        "b": "Não é esse o destaque.",
-        "c": "Não é esse o destaque."
-      },
-      "hint": "Procure no versículo o trecho pedido.",
-      "learningObjective": "Identificar no texto.",
-      "evidence": [
-        "2 Crônicas 35:24"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Que leitura o trecho sustenta?",
-      "verseRef": "2 Crônicas 35:24",
-      "options": [
-        {
-          "id": "a",
-          "text": "Houve Páscoa como não se via desde Samuel; ainda assim, o rei não ouviu e foi ferido."
-        },
-        {
-          "id": "b",
-          "text": "Deus nunca age na história deste povo"
-        },
-        {
-          "id": "c",
-          "text": "O texto elogia a idolatria como caminho"
-        },
-        {
-          "id": "d",
-          "text": "Não há pecado nem juízo em nenhuma linha"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E seus servos o removeram do carro",
-      "feedbackCorrect": "Essa leitura cabe no que o texto afirma.",
-      "feedbackWrong": {
-        "b": "O trecho registra a ação de Deus.",
-        "c": "O texto não elogia a idolatria.",
-        "d": "Há falhas e juízos no relato bíblico."
-      },
-      "hint": "Compare cada opção com o trecho.",
-      "learningObjective": "Escolher a interpretação sustentável.",
-      "evidence": [
-        "2 Crônicas 35:24"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência revela o sentido da cena?",
-      "verseRef": "2 Crônicas 35:24",
-      "options": [
-        {
-          "id": "a",
-          "text": "A promessa ou chamado se anuncia"
-        },
-        {
-          "id": "b",
-          "text": "A resposta humana se manifesta"
-        },
-        {
-          "id": "c",
-          "text": "O Senhor confirma o caminho"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "E seus servos o removeram do carro",
-      "feedbackCorrect": "Esse é o movimento do trecho.",
-      "feedbackWrong": {
-        "default": "Siga a ordem dos movimentos."
-      },
-      "hint": "Pense no começo, meio e fim.",
-      "learningObjective": "Compreender o movimento.",
-      "evidence": [
-        "2 Crônicas 35:24"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em 2 Crônicas 35:16, que termo carrega o sentido da cena?",
-      "verseRef": "2 Crônicas 35:16",
-      "options": [
-        {
-          "id": "a",
-          "text": "todo"
-        },
-        {
-          "id": "b",
-          "text": "serviço"
-        },
-        {
-          "id": "c",
-          "text": "Senhor"
-        }
-      ],
-      "correctOptionId": "b",
-      "evidenceSpan": "Assim, todo o serviço do Senhor foi estabelecido",
-      "feedbackCorrect": "O termo \"serviço\" carrega o sentido da cena.",
-      "feedbackWrong": {
-        "a": "Esse não é o termo central aqui.",
-        "c": "Esse não é o termo central aqui."
-      },
-      "hint": "Veja a palavra que nomeia a ideia da cena.",
-      "learningObjective": "Lembrar o termo teológico.",
-      "evidence": [
-        "2 Crônicas 35:16"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga 2 Crônicas 35:24 a Salmos 46:1?",
-      "verseRef": "2 Crônicas 35:24",
-      "passageA": {
-        "ref": "2 Crônicas 35:24"
-      },
-      "passageB": {
-        "ref": "Salmos 46:1"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Deus é refúgio e força"
-        },
-        {
-          "id": "b",
-          "text": "Recusa de toda esperança"
-        },
-        {
-          "id": "c",
-          "text": "Culto aos ídolos das nações"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E seus servos o removeram do carro",
-      "feedbackCorrect": "Os textos se encontram nesse tema de fé.",
-      "feedbackWrong": {
-        "b": "O vínculo aponta esperança, não recusa.",
-        "c": "Não é culto idólatra."
-      },
-      "hint": "Compare o tema dos dois textos.",
-      "learningObjective": "Ligar ao texto cruzado de cumprimento.",
-      "evidence": [
-        "2 Crônicas 35:24",
-        "Salmos 46:1"
-      ]
+     "id": "c",
+     "text": "Carquemis"
     }
-  ]
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "Neco, rei do Egito",
+   "feedbackCorrect": "Inimigo.",
+   "feedbackWrong": {
+    "a": "\"Josias\" é de Judá.",
+    "c": "\"Carquemis\" é o lugar."
+   },
+   "hint": "Pense no faraó.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (35:20).",
+   "evidence": [
+    "2 Crônicas 35:20"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo 2 Crônicas 35:17, o que os filhos de Israel celebraram?",
+   "verseRef": "2 Crônicas 35:17",
+   "options": [
+    {
+     "id": "a",
+     "text": "A festa das colheitas por quarenta dias"
+    },
+    {
+     "id": "b",
+     "text": "A dedicação de um novo altar em Betel"
+    },
+    {
+     "id": "c",
+     "text": "A Páscoa e os pães sem fermento por uma semana"
+    },
+    {
+     "id": "d",
+     "text": "A vitória de Josias contra os egípcios"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "celebraram a Páscoa naquele tempo",
+   "feedbackCorrect": "Festa.",
+   "feedbackWrong": {
+    "a": "Não é colheita.",
+    "b": "Não é Betel.",
+    "d": "Não houve vitória."
+   },
+   "hint": "Pense em sete dias.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (35:17).",
+   "evidence": [
+    "2 Crônicas 35:17"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte 2 Crônicas 35:16 na ordem do texto.",
+   "verseRef": "2 Crônicas 35:16",
+   "options": [
+    {
+     "id": "a",
+     "text": "conforme a determinação do rei Josias"
+    },
+    {
+     "id": "b",
+     "text": "para celebrar a Páscoa e oferecer holocaustos sobre o altar do Senhor"
+    },
+    {
+     "id": "c",
+     "text": "Assim, todo o serviço do Senhor foi estabelecido naquele dia"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "b",
+    "a"
+   ],
+   "evidenceSpan": "determinação do rei Josias",
+   "feedbackCorrect": "Ordem.",
+   "feedbackWrong": {
+    "default": "O rei vem no fim."
+   },
+   "hint": "Repare: serviço, propósito, ordem.",
+   "learningObjective": "Reconhecer a sequência do texto (35:16).",
+   "evidence": [
+    "2 Crônicas 35:16"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em 2 Crônicas 35:18: \"desde os dias do profeta ___\"",
+   "verseRef": "2 Crônicas 35:18",
+   "options": [
+    {
+     "id": "a",
+     "text": "Elias"
+    },
+    {
+     "id": "b",
+     "text": "Natã"
+    },
+    {
+     "id": "c",
+     "text": "Samuel"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "do profeta Samuel",
+   "feedbackCorrect": "Festa única.",
+   "feedbackWrong": {
+    "a": "Elias muda o nome.",
+    "b": "Natã muda o nome."
+   },
+   "hint": "Lembre a comparação com os reis.",
+   "learningObjective": "Lembrar a palavra exata do versículo (35:18).",
+   "evidence": [
+    "2 Crônicas 35:18"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que 2 Crônicas 35:18 mostra?",
+   "verseRef": "2 Crônicas 35:18",
+   "passageA": {
+    "ref": "2 Crônicas 35:18"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "Josias foi o rei que mais se dedicou à reforma do culto em Judá."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "A Páscoa era celebrada todo ano"
+    },
+    {
+     "id": "b",
+     "text": "Josias evitou o culto"
+    },
+    {
+     "id": "c",
+     "text": "A reforma culmina numa festa única"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "Nunca se celebrou uma Páscoa como esta",
+   "feedbackCorrect": "Ápice.",
+   "feedbackWrong": {
+    "a": "Festa única.",
+    "b": "Ele celebrou."
+   },
+   "hint": "Veja a comparação histórica.",
+   "learningObjective": "Ligar o versículo ao seu contexto (35:18).",
+   "evidence": [
+    "2 Crônicas 35:18"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em 2 Crônicas 35:22, Josias ouviu as palavras de Neco e voltou.",
+   "verseRef": "2 Crônicas 35:22",
+   "correctOptionId": "false",
+   "evidenceSpan": "Josias não se afastou dele",
+   "feedbackCorrect": "Teimosia.",
+   "feedbackWrong": {
+    "true": "O verso diz que ele não se afastou."
+   },
+   "hint": "Repare na reação de Josias.",
+   "learningObjective": "Julgar uma afirmação pelo texto (35:22).",
+   "evidence": [
+    "2 Crônicas 35:22"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em 2 Crônicas 35:22, toque o que Josias fez para lutar.",
+   "verseRef": "2 Crônicas 35:22",
+   "options": [
+    {
+     "id": "a",
+     "text": "afastou"
+    },
+    {
+     "id": "b",
+     "text": "Megido"
+    },
+    {
+     "id": "c",
+     "text": "disfarçou"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "se disfarçou para lutar",
+   "feedbackCorrect": "Disfarce.",
+   "feedbackWrong": {
+    "a": "\"afastou\" ele não fez.",
+    "b": "\"Megido\" é o vale."
+   },
+   "hint": "Pense em esconder quem era.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (35:22).",
+   "evidence": [
+    "2 Crônicas 35:22"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "O que Neco diz a Josias em 2 Crônicas 35:21?",
+   "verseRef": "2 Crônicas 35:21",
+   "options": [
+    {
+     "id": "a",
+     "text": "Que viera tomar Jerusalém de Josias"
+    },
+    {
+     "id": "b",
+     "text": "Que queria aliança contra a Assíria"
+    },
+    {
+     "id": "c",
+     "text": "Que exigia tributo de ouro de Judá"
+    },
+    {
+     "id": "d",
+     "text": "Que Deus o mandou contra outro inimigo"
+    }
+   ],
+   "correctOptionId": "d",
+   "evidenceSpan": "Não vim contra ti hoje",
+   "feedbackCorrect": "Aviso.",
+   "feedbackWrong": {
+    "a": "Não contra ti.",
+    "b": "Não pede aliança.",
+    "c": "Não pede tributo."
+   },
+   "hint": "Pense na casa que lhe faz guerra.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (35:21).",
+   "evidence": [
+    "2 Crônicas 35:21"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança 2 Crônicas 35:20–21?",
+   "verseRef": "2 Crônicas 35:20–21",
+   "options": [
+    {
+     "id": "a",
+     "text": "Josias sai ao seu encontro"
+    },
+    {
+     "id": "b",
+     "text": "Neco sobe para guerrear"
+    },
+    {
+     "id": "c",
+     "text": "Neco avisa para não se opor a Deus"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "a",
+    "c"
+   ],
+   "evidenceSpan": "Guarda-te de te opores a Deus",
+   "feedbackCorrect": "Aviso.",
+   "feedbackWrong": {
+    "default": "O aviso vem por último."
+   },
+   "hint": "Pense na marcha, no encontro e no recado.",
+   "learningObjective": "Reconhecer a sequência do texto (35:20–21).",
+   "evidence": [
+    "2 Crônicas 35:20–21"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em 2 Crônicas 35:20: \"contra Carquemis, à beira do ___\"",
+   "verseRef": "2 Crônicas 35:20",
+   "options": [
+    {
+     "id": "a",
+     "text": "Eufrates"
+    },
+    {
+     "id": "b",
+     "text": "Nilo"
+    },
+    {
+     "id": "c",
+     "text": "Jordão"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "à beira do Eufrates",
+   "feedbackCorrect": "Lugar.",
+   "feedbackWrong": {
+    "b": "Nilo muda o rio.",
+    "c": "Jordão muda o rio."
+   },
+   "hint": "Lembre a marcha de Neco.",
+   "learningObjective": "Lembrar a palavra exata do versículo (35:20).",
+   "evidence": [
+    "2 Crônicas 35:20"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga 2 Crônicas 35:22 a Provérbios 16:18?",
+   "verseRef": "2 Crônicas 35:22",
+   "passageA": {
+    "ref": "2 Crônicas 35:22",
+    "text": "desconsiderando as palavras que Neco lhe havia falado"
+   },
+   "passageB": {
+    "ref": "Provérbios 16:18"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "A soberba traz honra"
+    },
+    {
+     "id": "b",
+     "text": "A soberba precede a queda"
+    },
+    {
+     "id": "c",
+     "text": "Ouvir é fraqueza"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "desconsiderando",
+   "feedbackCorrect": "Provérbios ecoa.",
+   "feedbackWrong": {
+    "a": "Queda.",
+    "c": "Ouvir é sábio."
+   },
+   "hint": "Pense no espírito altivo.",
+   "learningObjective": "Ligar o versículo ao seu contexto (35:22).",
+   "evidence": [
+    "2 Crônicas 35:22",
+    "Provérbios 16:18"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em 2 Crônicas 35:24, todo Judá e Jerusalém prantearam por Josias.",
+   "verseRef": "2 Crônicas 35:24",
+   "correctOptionId": "true",
+   "evidenceSpan": "Todo Judá e Jerusalém prantearam por Josias",
+   "feedbackCorrect": "Luto.",
+   "feedbackWrong": {
+    "false": "O verso diz isso."
+   },
+   "hint": "Repare na reação do povo.",
+   "learningObjective": "Julgar uma afirmação pelo texto (35:24).",
+   "evidence": [
+    "2 Crônicas 35:24"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em 2 Crônicas 35:23, toque como Josias disse estar.",
+   "verseRef": "2 Crônicas 35:23",
+   "options": [
+    {
+     "id": "a",
+     "text": "gravemente ferido"
+    },
+    {
+     "id": "b",
+     "text": "servos"
+    },
+    {
+     "id": "c",
+     "text": "Retirem-me"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "estou gravemente ferido",
+   "feedbackCorrect": "Ferida.",
+   "feedbackWrong": {
+    "b": "\"servos\" o ouviram.",
+    "c": "\"Retirem-me\" é o pedido."
+   },
+   "hint": "Pense na flecha que o atingiu.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (35:23).",
+   "evidence": [
+    "2 Crônicas 35:23"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura 2 Crônicas 35:21–22 sustenta?",
+   "verseRef": "2 Crônicas 35:21–22",
+   "options": [
+    {
+     "id": "a",
+     "text": "Josias agiu bem ao rejeitar toda palavra de um estrangeiro"
+    },
+    {
+     "id": "b",
+     "text": "Deus pode falar por vias inesperadas, e ignorá-lo custa caro"
+    },
+    {
+     "id": "c",
+     "text": "Neco mentiu ao dizer que Deus o tinha enviado"
+    },
+    {
+     "id": "d",
+     "text": "A batalha em Megido foi ordenada pelo Senhor a Josias"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "da parte de Deus",
+   "feedbackCorrect": "Discernimento.",
+   "feedbackWrong": {
+    "a": "Não agiu bem.",
+    "c": "Não mentiu.",
+    "d": "Não foi ordem."
+   },
+   "hint": "Pense em quem falava por Neco.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (35:21–22).",
+   "evidence": [
+    "2 Crônicas 35:21–22"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de 2 Crônicas 35:23–24?",
+   "verseRef": "2 Crônicas 35:23–24",
+   "options": [
+    {
+     "id": "a",
+     "text": "Todo Judá chora por ele"
+    },
+    {
+     "id": "b",
+     "text": "Servos o levam a Jerusalém"
+    },
+    {
+     "id": "c",
+     "text": "Arqueiros ferem o rei"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "b",
+    "a"
+   ],
+   "evidenceSpan": "prantearam por Josias",
+   "feedbackCorrect": "Luto.",
+   "feedbackWrong": {
+    "default": "O choro vem por último."
+   },
+   "hint": "Pense na flecha, no carro e no luto.",
+   "learningObjective": "Reconhecer a sequência do texto (35:23–24).",
+   "evidence": [
+    "2 Crônicas 35:23–24"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em 2 Crônicas 35:22: \"foi enfrentar a batalha no vale de ___\"",
+   "verseRef": "2 Crônicas 35:22",
+   "options": [
+    {
+     "id": "a",
+     "text": "Megido"
+    },
+    {
+     "id": "b",
+     "text": "Hinom"
+    },
+    {
+     "id": "c",
+     "text": "Elá"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "vale de Megido",
+   "feedbackCorrect": "Batalha.",
+   "feedbackWrong": {
+    "b": "Hinom muda o vale.",
+    "c": "Elá muda o vale."
+   },
+   "hint": "Lembre onde Josias lutou.",
+   "learningObjective": "Lembrar a palavra exata do versículo (35:22).",
+   "evidence": [
+    "2 Crônicas 35:22"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga 2 Crônicas 35:18 a 1 Coríntios 5:7?",
+   "verseRef": "2 Crônicas 35:18",
+   "passageA": {
+    "ref": "2 Crônicas 35:18",
+    "text": "Nunca se celebrou uma Páscoa como esta"
+   },
+   "passageB": {
+    "ref": "1 Coríntios 5:7"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Cristo é a nossa Páscoa"
+    },
+    {
+     "id": "b",
+     "text": "A Páscoa perdeu o sentido"
+    },
+    {
+     "id": "c",
+     "text": "Páscoa é só festa antiga"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "Páscoa",
+   "feedbackCorrect": "Paulo ecoa.",
+   "feedbackWrong": {
+    "b": "Cristo.",
+    "c": "Cumprida."
+   },
+   "hint": "Pense no Cordeiro imolado.",
+   "learningObjective": "Ligar o versículo ao seu contexto (35:18).",
+   "evidence": [
+    "2 Crônicas 35:18",
+    "1 Coríntios 5:7"
+   ]
+  }
+ ]
 }

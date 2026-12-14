@@ -13,138 +13,121 @@
         "text": "Todos os cantores e instrumentistas saltarão de júbilo e entoarão: Em ti estão todas as minhas fontes."
       }
     ],
-    "context": "O Senhor ama as portas de Sião; deste e daquele se dirá: nasceu em Sião.",
-    "keyword": "Senhor",
-    "keywordGloss": "Palavra central neste trecho do salmo.",
-    "focusQuestion": "Como este salmo orienta a sua oração hoje?",
+    "context": "Sião é a cidade amada de Deus; até povos estrangeiros serão registrados como nascidos nela.",
+    "keyword": "registrar",
+    "keywordGloss": "Anotar no livro de nomes.",
+    "focusQuestion": "O que significa ter o nome escrito na cidade de Deus?",
     "reflectionPrompts": [
-      "Sião, mãe dos povos",
-      "Confiança",
-      "Oração"
+      "Portas de Sião",
+      "Nasceu lá",
+      "Todas as fontes"
     ],
     "facts": [
       {
-        "text": "O seu fundamento é estabelecido nos montes santos.",
+        "text": "O fundamento está nos montes santos.",
         "evidenceRef": "Salmos 87:1",
         "evidenceSpan": "O seu fundamento é estabelecido nos montes santos"
       },
       {
-        "text": "O Senhor ama as portas de Sião mais.",
+        "text": "O Senhor ama as portas de Sião.",
         "evidenceRef": "Salmos 87:2",
-        "evidenceSpan": "O Senhor ama as portas de Sião mais"
+        "evidenceSpan": "O Senhor ama as portas de Sião"
       },
       {
-        "text": "Coisas gloriosas têm sido ditas a teu respeito.",
+        "text": "Coisas gloriosas são ditas da cidade de Deus.",
         "evidenceRef": "Salmos 87:3",
         "evidenceSpan": "Coisas gloriosas têm sido ditas a teu respeito"
       },
       {
-        "text": "Farei menção de Raabe e da Babilônia àqueles.",
-        "evidenceRef": "Salmos 87:4",
-        "evidenceSpan": "Farei menção de Raabe e da Babilônia àqueles"
-      },
-      {
-        "text": "E a respeito de Sião se dirá.",
-        "evidenceRef": "Salmos 87:5",
-        "evidenceSpan": "E a respeito de Sião se dirá"
-      },
-      {
-        "text": "O Senhor, ao registrar os povos, dirá que aquele homem nasceu ali. (Selá)",
+        "text": "O Senhor registra os povos.",
         "evidenceRef": "Salmos 87:6",
-        "evidenceSpan": "O Senhor"
+        "evidenceSpan": "O Senhor, ao registrar os povos"
       }
     ],
     "keyTerms": [
       {
-        "term": "Senhor",
-        "gloss": "Palavra central neste trecho do salmo."
-      },
-      {
-        "term": "Deus",
-        "gloss": "Palavra central neste trecho do salmo."
+        "term": "Raabe",
+        "gloss": "Nome poético do Egito."
       },
       {
         "term": "fundamento",
-        "gloss": "Termo que carrega o sentido deste salmo."
+        "gloss": "Base."
+      },
+      {
+        "term": "fontes",
+        "gloss": "Origem da água; aqui, da vida."
       }
     ],
     "structure": [
       {
-        "label": "O seu fundamento é estabelecido nos",
-        "evidenceRef": "Salmos 87:1"
+        "label": "A cidade amada",
+        "evidenceRef": "Salmos 87:1–3"
       },
       {
-        "label": "O senhor ama as portas de",
-        "evidenceRef": "Salmos 87:2"
+        "label": "Povos nascidos em Sião",
+        "evidenceRef": "Salmos 87:4–6"
       },
       {
-        "label": "Coisas gloriosas têm sido ditas a",
-        "evidenceRef": "Salmos 87:3"
-      },
-      {
-        "label": "Farei menção de raabe e da",
-        "evidenceRef": "Salmos 87:4"
+        "label": "Fontes",
+        "evidenceRef": "Salmos 87:7"
       }
     ],
     "relations": [
       {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"se\".",
-        "marker": "se",
+        "kind": "contraste",
+        "text": "Ama Sião mais que todas as habitações.",
+        "marker": null,
+        "evidenceRef": "Salmos 87:2"
+      },
+      {
+        "kind": "resultado",
+        "text": "Povos estrangeiros serão contados como nascidos ali.",
+        "marker": null,
         "evidenceRef": "Salmos 87:4"
       },
       {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"se\".",
-        "marker": "se",
-        "evidenceRef": "Salmos 87:5"
+        "kind": "resultado",
+        "text": "Os cantores saltam de alegria.",
+        "marker": null,
+        "evidenceRef": "Salmos 87:7"
       }
     ],
     "crossRefs": [
       {
-        "ref": "Filipenses 4:6",
-        "bridge": "Oração com ações de graças",
-        "text": "Não estejam ansiosos por nada; em tudo, porém, apresentem suas petições a Deus, pela oração e pela súplica, com ações de graças."
+        "ref": "Gálatas 4:26",
+        "bridge": "Jerusalém de cima é mãe",
+        "text": "Mas a Jerusalém lá de cima é livre; ela é nossa mãe."
       },
       {
-        "ref": "Salmos 23:1",
-        "bridge": "O Senhor é pastor",
-        "text": "O Senhor é o meu pastor; nada me faltará."
-      },
-      {
-        "ref": "Salmos 51:10",
-        "bridge": "Coração puro",
-        "text": "Cria em mim, ó Deus, um coração puro e renova dentro de mim um espírito inabalável."
+        "ref": "Apocalipse 7:9",
+        "bridge": "Gente de todas as nações",
+        "text": "Depois dessas coisas, olhei, e eis uma grande multidão que ninguém podia enumerar, de todas as nações, tribos, povos e línguas, em pé diante do trono e diante do Cordeiro, trajando vestes brancas e segurando palmas nas mãos;"
       }
     ],
     "misreadings": [
       {
-        "text": "O salmo só fala de emoção humana, sem relação com Deus.",
-        "why": "O texto dirige-se a Deus e fala da sua ação."
+        "text": "Só israelitas pertencem a Sião.",
+        "why": "\"da Filístia, de Tiro e da Etiópia se dirá: Este homem nasceu lá\" (87:4)."
       },
       {
-        "text": "Tudo no trecho é ameaça sem esperança.",
-        "why": "Deus registra as nações em Sião: a cidade santa é mãe de muitos."
+        "text": "Sião foi fundada por homens.",
+        "why": "\"o Altíssimo a fundará\" (87:5)."
       },
       {
-        "text": "O texto permite qualquer leitura, sem apoiar-se nas palavras.",
-        "why": "As afirmações do salmo são concretas e verificáveis no versículo."
+        "text": "Sião é uma cidade esquecida.",
+        "why": "\"Coisas gloriosas têm sido ditas a teu respeito\" (87:3)."
       }
     ],
     "centralInsight": "Deus registra as nações em Sião: a cidade santa é mãe de muitos.",
-    "anchorQuestion": "O que Salmos 87:1 destaca neste salmo?",
+    "anchorQuestion": "Como você se sente sabendo que Deus registra estrangeiros em Sião?",
     "relatedVerses": [
       {
-        "reference": "Filipenses 4:6",
-        "reason": "Oração com ações de graças"
+        "reference": "Gálatas 4:26",
+        "reason": "Jerusalém de cima é mãe"
       },
       {
-        "reference": "Salmos 23:1",
-        "reason": "O Senhor é pastor"
-      },
-      {
-        "reference": "Salmos 51:10",
-        "reason": "Coração puro"
+        "reference": "Apocalipse 7:9",
+        "reason": "Gente de todas as nações"
       }
     ]
   },
@@ -156,11 +139,518 @@
       "difficulty": "semente",
       "type": "true_false",
       "skill": "observe",
-      "question": "Segundo Salmos 87:1, o seu fundamento é estabelecido nos montes santos.",
-      "prompt": "Segundo Salmos 87:1, o seu fundamento é estabelecido nos montes santos.",
-      "cue": "Segundo Salmos 87:1, o seu fundamento é estabelecido nos montes santos.",
+      "question": "Em Salmos 87:2, Deus ama mais as outras casas de Jacó do que Sião.",
+      "prompt": "Em Salmos 87:2, Deus ama mais as outras casas de Jacó do que Sião.",
+      "cue": "Em Salmos 87:2, Deus ama mais as outras casas de Jacó do que Sião.",
+      "verseRef": "Salmos 87:2",
+      "passageText": "O Senhor ama as portas de Sião mais do que todas as habitações de Jacó.",
+      "options": [
+        {
+          "id": "true",
+          "text": "Verdadeiro"
+        },
+        {
+          "id": "false",
+          "text": "Falso"
+        }
+      ],
+      "correctOptionId": "false",
+      "correctAnswer": "false",
+      "evidenceSpan": "O Senhor ama as portas de Sião mais do que todas as habitações de Jacó",
+      "feedbackCorrect": "Sião é a preferida.",
+      "feedbackWrong": {
+        "true": "Ele ama mais Sião."
+      },
+      "hint": "Repare no que Deus ama mais.",
+      "learningObjective": "Julgar uma afirmação pelo texto (87:2).",
+      "evidence": [
+        "Salmos 87:2"
+      ]
+    },
+    {
+      "id": "salmos-cap-sem-slc-85-siao-mae-dos-povos-02",
+      "trail": "salmos-cap",
+      "section": "slc-85-siao-mae-dos-povos",
+      "difficulty": "semente",
+      "type": "find_in_text",
+      "skill": "observe",
+      "question": "Em Salmos 87:1, toque onde está o fundamento.",
+      "prompt": "Em Salmos 87:1, toque onde está o fundamento.",
+      "cue": "Em Salmos 87:1, toque onde está o fundamento.",
       "verseRef": "Salmos 87:1",
       "passageText": "O seu fundamento é estabelecido nos montes santos.",
+      "options": [
+        {
+          "id": "a",
+          "text": "montes"
+        },
+        {
+          "id": "b",
+          "text": "fundamento"
+        },
+        {
+          "id": "c",
+          "text": "santos"
+        }
+      ],
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "nos montes santos",
+      "feedbackCorrect": "A cidade tem base firme.",
+      "feedbackWrong": {
+        "b": "\"Fundamento\" é a base.",
+        "c": "\"Santos\" descreve o lugar."
+      },
+      "hint": "Veja o lugar santo do alicerce.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (87:1).",
+      "evidence": [
+        "Salmos 87:1"
+      ]
+    },
+    {
+      "id": "salmos-cap-sem-slc-85-siao-mae-dos-povos-03",
+      "trail": "salmos-cap",
+      "section": "slc-85-siao-mae-dos-povos",
+      "difficulty": "semente",
+      "type": "choice",
+      "skill": "observe",
+      "question": "Segundo Salmos 87:3, o que tem sido dito da cidade de Deus?",
+      "prompt": "Segundo Salmos 87:3, o que tem sido dito da cidade de Deus?",
+      "cue": "Segundo Salmos 87:3, o que tem sido dito da cidade de Deus?",
+      "verseRef": "Salmos 87:3",
+      "passageText": "Coisas gloriosas têm sido ditas a teu respeito, ó cidade de Deus! (Selá)",
+      "options": [
+        {
+          "id": "a",
+          "text": "Que ninguém mora nela"
+        },
+        {
+          "id": "b",
+          "text": "Que ela vai cair logo"
+        },
+        {
+          "id": "c",
+          "text": "Coisas tristes e feias"
+        },
+        {
+          "id": "d",
+          "text": "Coisas cheias de glória"
+        }
+      ],
+      "correctOptionId": "d",
+      "correctAnswer": "d",
+      "evidenceSpan": "Coisas gloriosas têm sido ditas",
+      "feedbackCorrect": "Sião tem fama santa.",
+      "feedbackWrong": {
+        "a": "Há moradores.",
+        "b": "Não vai cair.",
+        "c": "Não são tristes."
+      },
+      "hint": "Pense na fama da cidade.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (87:3).",
+      "evidence": [
+        "Salmos 87:3"
+      ]
+    },
+    {
+      "id": "salmos-cap-sem-slc-85-siao-mae-dos-povos-04",
+      "trail": "salmos-cap",
+      "section": "slc-85-siao-mae-dos-povos",
+      "difficulty": "semente",
+      "type": "order",
+      "skill": "observe",
+      "question": "Monte Salmos 87:5 na ordem do texto.",
+      "prompt": "Monte Salmos 87:5 na ordem do texto.",
+      "cue": "Monte Salmos 87:5 na ordem do texto.",
+      "verseRef": "Salmos 87:5",
+      "passageText": "E a respeito de Sião se dirá: Este e aquele nasceram ali; e o Altíssimo a fundará.",
+      "options": [
+        {
+          "id": "a",
+          "text": "E a respeito de Sião se dirá"
+        },
+        {
+          "id": "b",
+          "text": "e o Altíssimo a fundará"
+        },
+        {
+          "id": "c",
+          "text": "Este e aquele nasceram ali"
+        }
+      ],
+      "correctOptionId": "a",
+      "correctOrder": [
+        "a",
+        "c",
+        "b"
+      ],
+      "correctAnswer": "a,c,b",
+      "evidenceSpan": "e o Altíssimo a fundará",
+      "feedbackCorrect": "Sião, nascidos e fundador.",
+      "feedbackWrong": {
+        "default": "O Altíssimo vem por último."
+      },
+      "hint": "Repare em quem fundará a cidade.",
+      "learningObjective": "Reconhecer a sequência do texto (87:5).",
+      "evidence": [
+        "Salmos 87:5"
+      ]
+    },
+    {
+      "id": "salmos-cap-sem-slc-85-siao-mae-dos-povos-05",
+      "trail": "salmos-cap",
+      "section": "slc-85-siao-mae-dos-povos",
+      "difficulty": "semente",
+      "type": "complete",
+      "skill": "observe",
+      "question": "Em Salmos 87:7: \"Todos os cantores e instrumentistas saltarão de júbilo e entoarão: Em ti estão todas as minhas ___.\"",
+      "prompt": "Em Salmos 87:7: \"Todos os cantores e instrumentistas saltarão de júbilo e entoarão: Em ti estão todas as minhas ___.\"",
+      "cue": "Em Salmos 87:7: \"Todos os cantores e instrumentistas saltarão de júbilo e entoarão: Em ti estão todas as minhas ___.\"",
+      "verseRef": "Salmos 87:7",
+      "passageText": "Todos os cantores e instrumentistas saltarão de júbilo e entoarão: Em ti estão todas as minhas fontes.",
+      "template": "Todos os cantores e instrumentistas saltarão de júbilo e entoarão: Em ti estão todas as minhas ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "dívidas"
+        },
+        {
+          "id": "b",
+          "text": "armas"
+        },
+        {
+          "id": "c",
+          "text": "fontes"
+        }
+      ],
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "Em ti estão todas as minhas fontes",
+      "feedbackCorrect": "Sião é fonte de vida.",
+      "feedbackWrong": {
+        "a": "Dívidas muda o sentido.",
+        "b": "Armas muda o sentido."
+      },
+      "hint": "Lembre a vida que nasce em Sião.",
+      "learningObjective": "Lembrar a palavra exata do versículo (87:7).",
+      "evidence": [
+        "Salmos 87:7"
+      ]
+    },
+    {
+      "id": "salmos-cap-sem-slc-85-siao-mae-dos-povos-06",
+      "trail": "salmos-cap",
+      "section": "slc-85-siao-mae-dos-povos",
+      "difficulty": "semente",
+      "type": "connect",
+      "skill": "observe",
+      "question": "Diante disso, o que Salmos 87:4 mostra?",
+      "prompt": "Diante disso, o que Salmos 87:4 mostra?",
+      "cue": "Diante disso, o que Salmos 87:4 mostra?",
+      "verseRef": "Salmos 87:4",
+      "passageText": "Farei menção de Raabe e da Babilônia àqueles que me conhecem; eis que da Filístia, de Tiro e da Etiópia se dirá: Este homem nasceu lá.",
+      "passageA": {
+        "ref": "Salmos 87:4",
+        "text": "Farei menção de Raabe e da Babilônia àqueles que me conhecem; eis que da Filístia, de Tiro e da Etiópia se dirá: Este homem nasceu lá."
+      },
+      "passageB": {
+        "ref": "Contexto",
+        "text": "Egito e Babilônia eram inimigos de Israel."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Eles serão apagados da memória"
+        },
+        {
+          "id": "b",
+          "text": "Eles nunca conhecerão Deus"
+        },
+        {
+          "id": "c",
+          "text": "Até eles serão contados entre os de Sião"
+        }
+      ],
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "Este homem nasceu lá",
+      "feedbackCorrect": "Deus inclui estrangeiros.",
+      "feedbackWrong": {
+        "a": "Serão lembrados.",
+        "b": "Conhecerão."
+      },
+      "hint": "Veja o que se dirá dos estrangeiros.",
+      "learningObjective": "Ligar o versículo ao seu contexto (87:4).",
+      "evidence": [
+        "Salmos 87:4"
+      ]
+    },
+    {
+      "id": "salmos-cap-cam-slc-85-siao-mae-dos-povos-01",
+      "trail": "salmos-cap",
+      "section": "slc-85-siao-mae-dos-povos",
+      "difficulty": "caminhada",
+      "type": "true_false",
+      "skill": "understand",
+      "question": "Em Salmos 87:6, o Senhor esquece de registrar os povos.",
+      "prompt": "Em Salmos 87:6, o Senhor esquece de registrar os povos.",
+      "cue": "Em Salmos 87:6, o Senhor esquece de registrar os povos.",
+      "verseRef": "Salmos 87:6",
+      "passageText": "O Senhor, ao registrar os povos, dirá que aquele homem nasceu ali. (Selá)",
+      "options": [
+        {
+          "id": "true",
+          "text": "Verdadeiro"
+        },
+        {
+          "id": "false",
+          "text": "Falso"
+        }
+      ],
+      "correctOptionId": "false",
+      "correctAnswer": "false",
+      "evidenceSpan": "O Senhor, ao registrar os povos",
+      "feedbackCorrect": "O Senhor registra.",
+      "feedbackWrong": {
+        "true": "Ele registra os povos."
+      },
+      "hint": "Repare no que o Senhor faz com os povos.",
+      "learningObjective": "Julgar uma afirmação pelo texto (87:6).",
+      "evidence": [
+        "Salmos 87:6"
+      ]
+    },
+    {
+      "id": "salmos-cap-cam-slc-85-siao-mae-dos-povos-02",
+      "trail": "salmos-cap",
+      "section": "slc-85-siao-mae-dos-povos",
+      "difficulty": "caminhada",
+      "type": "find_in_text",
+      "skill": "understand",
+      "question": "Em Salmos 87:4, toque o povo citado junto com a Babilônia.",
+      "prompt": "Em Salmos 87:4, toque o povo citado junto com a Babilônia.",
+      "cue": "Em Salmos 87:4, toque o povo citado junto com a Babilônia.",
+      "verseRef": "Salmos 87:4",
+      "passageText": "Farei menção de Raabe e da Babilônia àqueles que me conhecem; eis que da Filístia, de Tiro e da Etiópia se dirá: Este homem nasceu lá.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Filístia"
+        },
+        {
+          "id": "b",
+          "text": "Etiópia"
+        },
+        {
+          "id": "c",
+          "text": "Raabe"
+        }
+      ],
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "Farei menção de Raabe e da Babilônia",
+      "feedbackCorrect": "Até grandes inimigos são lembrados.",
+      "feedbackWrong": {
+        "a": "\"Filístia\" vem em outro grupo.",
+        "b": "\"Etiópia\" também."
+      },
+      "hint": "Veja a dupla mencionada aos que conhecem o Senhor.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (87:4).",
+      "evidence": [
+        "Salmos 87:4"
+      ]
+    },
+    {
+      "id": "salmos-cap-cam-slc-85-siao-mae-dos-povos-03",
+      "trail": "salmos-cap",
+      "section": "slc-85-siao-mae-dos-povos",
+      "difficulty": "caminhada",
+      "type": "choice",
+      "skill": "understand",
+      "question": "Em Salmos 87:2, o que o Senhor ama mais que as casas de Jacó?",
+      "prompt": "Em Salmos 87:2, o que o Senhor ama mais que as casas de Jacó?",
+      "cue": "Em Salmos 87:2, o que o Senhor ama mais que as casas de Jacó?",
+      "verseRef": "Salmos 87:2",
+      "passageText": "O Senhor ama as portas de Sião mais do que todas as habitações de Jacó.",
+      "options": [
+        {
+          "id": "a",
+          "text": "A entrada de Sião"
+        },
+        {
+          "id": "b",
+          "text": "Os campos de Judá"
+        },
+        {
+          "id": "c",
+          "text": "Os rios da Babilônia"
+        },
+        {
+          "id": "d",
+          "text": "As tendas do deserto"
+        }
+      ],
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "O Senhor ama as portas de Sião",
+      "feedbackCorrect": "Sião é amada.",
+      "feedbackWrong": {
+        "b": "Não são campos.",
+        "c": "Não é Babilônia.",
+        "d": "Não é o deserto."
+      },
+      "hint": "Pense na cidade escolhida.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (87:2).",
+      "evidence": [
+        "Salmos 87:2"
+      ]
+    },
+    {
+      "id": "salmos-cap-cam-slc-85-siao-mae-dos-povos-04",
+      "trail": "salmos-cap",
+      "section": "slc-85-siao-mae-dos-povos",
+      "difficulty": "caminhada",
+      "type": "order",
+      "skill": "understand",
+      "question": "Como avança Salmos 87:1–2?",
+      "prompt": "Como avança Salmos 87:1–2?",
+      "cue": "Como avança Salmos 87:1–2?",
+      "verseRef": "Salmos 87:1–2",
+      "passageText": "O seu fundamento é estabelecido nos montes santos. O Senhor ama as portas de Sião mais do que todas as habitações de Jacó.",
+      "options": [
+        {
+          "id": "a",
+          "text": "A cidade tem fundamento nos montes santos"
+        },
+        {
+          "id": "b",
+          "text": "Ama Sião mais que as casas de Jacó"
+        },
+        {
+          "id": "c",
+          "text": "O Senhor ama as suas portas"
+        }
+      ],
+      "correctOptionId": "a",
+      "correctOrder": [
+        "a",
+        "c",
+        "b"
+      ],
+      "correctAnswer": "a,c,b",
+      "evidenceSpan": "mais do que todas as habitações de Jacó",
+      "feedbackCorrect": "Base e amor.",
+      "feedbackWrong": {
+        "default": "As casas de Jacó vêm por último."
+      },
+      "hint": "Pense na base e no amor de Deus.",
+      "learningObjective": "Reconhecer a sequência do texto (87:1–2).",
+      "evidence": [
+        "Salmos 87:1–2"
+      ]
+    },
+    {
+      "id": "salmos-cap-cam-slc-85-siao-mae-dos-povos-05",
+      "trail": "salmos-cap",
+      "section": "slc-85-siao-mae-dos-povos",
+      "difficulty": "caminhada",
+      "type": "complete",
+      "skill": "understand",
+      "question": "Em Salmos 87:6: \"O Senhor, ao registrar os ___, dirá que aquele homem nasceu ali. (Selá)\"",
+      "prompt": "Em Salmos 87:6: \"O Senhor, ao registrar os ___, dirá que aquele homem nasceu ali. (Selá)\"",
+      "cue": "Em Salmos 87:6: \"O Senhor, ao registrar os ___, dirá que aquele homem nasceu ali. (Selá)\"",
+      "verseRef": "Salmos 87:6",
+      "passageText": "O Senhor, ao registrar os povos, dirá que aquele homem nasceu ali. (Selá)",
+      "template": "O Senhor, ao registrar os ___, dirá que aquele homem nasceu ali. (Selá)",
+      "options": [
+        {
+          "id": "a",
+          "text": "animais"
+        },
+        {
+          "id": "b",
+          "text": "pecados"
+        },
+        {
+          "id": "c",
+          "text": "povos"
+        }
+      ],
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "ao registrar os povos",
+      "feedbackCorrect": "Deus inclui as nações.",
+      "feedbackWrong": {
+        "a": "Animais muda o sentido.",
+        "b": "Pecados muda o sentido."
+      },
+      "hint": "Lembre os estrangeiros de 87:4.",
+      "learningObjective": "Lembrar a palavra exata do versículo (87:6).",
+      "evidence": [
+        "Salmos 87:6"
+      ]
+    },
+    {
+      "id": "salmos-cap-cam-slc-85-siao-mae-dos-povos-06",
+      "trail": "salmos-cap",
+      "section": "slc-85-siao-mae-dos-povos",
+      "difficulty": "caminhada",
+      "type": "connect",
+      "skill": "understand",
+      "question": "O que liga Salmos 87:5 a Gálatas 4:26?",
+      "prompt": "O que liga Salmos 87:5 a Gálatas 4:26?",
+      "cue": "O que liga Salmos 87:5 a Gálatas 4:26?",
+      "verseRef": "Salmos 87:5",
+      "passageText": "E a respeito de Sião se dirá: Este e aquele nasceram ali; e o Altíssimo a fundará.",
+      "passageA": {
+        "ref": "Salmos 87:5",
+        "text": "Este e aquele nasceram ali"
+      },
+      "passageB": {
+        "ref": "Gálatas 4:26",
+        "text": "Mas a Jerusalém lá de cima é livre; ela é nossa mãe."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Jerusalém não é mãe"
+        },
+        {
+          "id": "b",
+          "text": "Só a terra importa"
+        },
+        {
+          "id": "c",
+          "text": "A Jerusalém de cima é mãe"
+        }
+      ],
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "nasceram ali",
+      "feedbackCorrect": "Paulo fala da cidade do alto.",
+      "feedbackWrong": {
+        "a": "Ela é mãe.",
+        "b": "A do alto importa."
+      },
+      "hint": "Pense na cidade do alto que é livre.",
+      "learningObjective": "Ligar o versículo ao seu contexto (87:5).",
+      "evidence": [
+        "Salmos 87:5",
+        "Gálatas 4:26"
+      ]
+    },
+    {
+      "id": "salmos-cap-pro-slc-85-siao-mae-dos-povos-01",
+      "trail": "salmos-cap",
+      "section": "slc-85-siao-mae-dos-povos",
+      "difficulty": "profundezas",
+      "type": "true_false",
+      "skill": "interpret",
+      "question": "Em Salmos 87:5, é o próprio Deus quem estabelece Sião.",
+      "prompt": "Em Salmos 87:5, é o próprio Deus quem estabelece Sião.",
+      "cue": "Em Salmos 87:5, é o próprio Deus quem estabelece Sião.",
+      "verseRef": "Salmos 87:5",
+      "passageText": "E a respeito de Sião se dirá: Este e aquele nasceram ali; e o Altíssimo a fundará.",
       "options": [
         {
           "id": "true",
@@ -173,521 +663,15 @@
       ],
       "correctOptionId": "true",
       "correctAnswer": "true",
-      "evidenceSpan": "O seu fundamento é estabelecido nos montes santos",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
+      "evidenceSpan": "o Altíssimo a fundará",
+      "feedbackCorrect": "Deus funda a cidade.",
       "feedbackWrong": {
-        "false": "Releia o versículo: o texto aponta outra direção."
+        "false": "O verso diz isso."
       },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 87:1 afirma.",
+      "hint": "Repare em quem fundará.",
+      "learningObjective": "Julgar uma afirmação pelo texto (87:5).",
       "evidence": [
-        "Salmos 87:1"
-      ]
-    },
-    {
-      "id": "salmos-cap-sem-slc-85-siao-mae-dos-povos-02",
-      "trail": "salmos-cap",
-      "section": "slc-85-siao-mae-dos-povos",
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "skill": "observe",
-      "question": "Em Salmos 87:1, toque quem ou o quê o versículo destaca.",
-      "prompt": "Em Salmos 87:1, toque quem ou o quê o versículo destaca.",
-      "cue": "Em Salmos 87:1, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Salmos 87:1",
-      "passageText": "O seu fundamento é estabelecido nos montes santos.",
-      "options": [
-        {
-          "id": "a",
-          "text": "seu"
-        },
-        {
-          "id": "b",
-          "text": "fundamento"
-        },
-        {
-          "id": "c",
-          "text": "estabelecido"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "seu",
-      "feedbackCorrect": "O versículo destaca «seu».",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Salmos 87:1"
-      ]
-    },
-    {
-      "id": "salmos-cap-sem-slc-85-siao-mae-dos-povos-03",
-      "trail": "salmos-cap",
-      "section": "slc-85-siao-mae-dos-povos",
-      "difficulty": "semente",
-      "type": "choice",
-      "skill": "observe",
-      "question": "Segundo Salmos 87:3, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Salmos 87:3, o que o texto apresenta com clareza.",
-      "cue": "Segundo Salmos 87:3, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 87:3",
-      "passageText": "Coisas gloriosas têm sido ditas a teu respeito, ó cidade de Deus! (Selá)",
-      "options": [
-        {
-          "id": "a",
-          "text": "Coisas gloriosas têm sido ditas a teu respeito"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer orante no texto"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de louvar o Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Coisas gloriosas têm sido ditas a teu respeito",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Salmos 87:3"
-      ]
-    },
-    {
-      "id": "salmos-cap-sem-slc-85-siao-mae-dos-povos-04",
-      "trail": "salmos-cap",
-      "section": "slc-85-siao-mae-dos-povos",
-      "difficulty": "semente",
-      "type": "order",
-      "skill": "observe",
-      "question": "Monte Salmos 87:1 na ordem do texto.",
-      "prompt": "Monte Salmos 87:1 na ordem do texto.",
-      "cue": "Monte Salmos 87:1 na ordem do texto.",
-      "verseRef": "Salmos 87:1",
-      "passageText": "O seu fundamento é estabelecido nos montes santos.",
-      "options": [
-        {
-          "id": "a",
-          "text": "O seu"
-        },
-        {
-          "id": "b",
-          "text": "fundamento é"
-        },
-        {
-          "id": "c",
-          "text": "estabelecido nos montes santos"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "O seu",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Salmos 87:1"
-      ]
-    },
-    {
-      "id": "salmos-cap-sem-slc-85-siao-mae-dos-povos-05",
-      "trail": "salmos-cap",
-      "section": "slc-85-siao-mae-dos-povos",
-      "difficulty": "semente",
-      "type": "complete",
-      "skill": "observe",
-      "question": "Em Salmos 87:4, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Salmos 87:4, complete a palavra que o texto usa com peso.",
-      "cue": "Em Salmos 87:4, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 87:4",
-      "passageText": "Farei menção de Raabe e da Babilônia àqueles que me conhecem; eis que da Filístia, de Tiro e da Etiópia se dirá: Este homem nasceu lá.",
-      "template": "___ menção de Raabe e da Babilônia àqueles que me conhecem; eis que da Filístia, de Tiro e da Etiópia se dirá: Este homem nasceu lá.",
-      "options": [
-        {
-          "id": "a",
-          "text": "Farei"
-        },
-        {
-          "id": "b",
-          "text": "seu"
-        },
-        {
-          "id": "c",
-          "text": "fundamento"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Farei",
-      "feedbackCorrect": "A palavra do versículo é «Farei».",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Salmos 87:4"
-      ]
-    },
-    {
-      "id": "salmos-cap-sem-slc-85-siao-mae-dos-povos-06",
-      "trail": "salmos-cap",
-      "section": "slc-85-siao-mae-dos-povos",
-      "difficulty": "semente",
-      "type": "connect",
-      "skill": "observe",
-      "question": "O que Salmos 87:1 comunica que se liga a este contexto.",
-      "prompt": "O que Salmos 87:1 comunica que se liga a este contexto.",
-      "cue": "O que Salmos 87:1 comunica que se liga a este contexto.",
-      "verseRef": "Salmos 87:1",
-      "passageText": "O seu fundamento é estabelecido nos montes santos.",
-      "passageA": {
-        "ref": "Salmos 87:1",
-        "text": "O seu fundamento é estabelecido nos montes santos."
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "O Senhor ama as portas de Sião; deste e daquele se dirá: nasceu em Sião."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Oração ligada ao salmo"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda oração"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "O",
-      "feedbackCorrect": "O versículo conversa com o contexto do salmo.",
-      "feedbackWrong": {
-        "b": "O salmo chama à oração, não à fuga.",
-        "c": "O texto fala a Deus, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Salmos 87:1"
-      ]
-    },
-    {
-      "id": "salmos-cap-cam-slc-85-siao-mae-dos-povos-01",
-      "trail": "salmos-cap",
-      "section": "slc-85-siao-mae-dos-povos",
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "skill": "understand",
-      "question": "Em Salmos 87:4, o salmo trata as ideias como desconexas, sem qualquer ligação.",
-      "prompt": "Em Salmos 87:4, o salmo trata as ideias como desconexas, sem qualquer ligação.",
-      "cue": "Em Salmos 87:4, o salmo trata as ideias como desconexas, sem qualquer ligação.",
-      "verseRef": "Salmos 87:4",
-      "passageText": "Farei menção de Raabe e da Babilônia àqueles que me conhecem; eis que da Filístia, de Tiro e da Etiópia se dirá: Este homem nasceu lá.",
-      "options": [
-        {
-          "id": "true",
-          "text": "Verdadeiro"
-        },
-        {
-          "id": "false",
-          "text": "Falso"
-        }
-      ],
-      "correctOptionId": "false",
-      "correctAnswer": "false",
-      "evidenceSpan": "se",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
-      "feedbackWrong": {
-        "true": "Releia o versículo: o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 87:4 afirma.",
-      "evidence": [
-        "Salmos 87:4"
-      ]
-    },
-    {
-      "id": "salmos-cap-cam-slc-85-siao-mae-dos-povos-02",
-      "trail": "salmos-cap",
-      "section": "slc-85-siao-mae-dos-povos",
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "skill": "understand",
-      "question": "Em Salmos 87:4, toque a palavra que marca a relação no texto.",
-      "prompt": "Em Salmos 87:4, toque a palavra que marca a relação no texto.",
-      "cue": "Em Salmos 87:4, toque a palavra que marca a relação no texto.",
-      "verseRef": "Salmos 87:4",
-      "passageText": "Farei menção de Raabe e da Babilônia àqueles que me conhecem; eis que da Filístia, de Tiro e da Etiópia se dirá: Este homem nasceu lá.",
-      "options": [
-        {
-          "id": "a",
-          "text": "se"
-        },
-        {
-          "id": "b",
-          "text": "Farei"
-        },
-        {
-          "id": "c",
-          "text": "menção"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "se",
-      "feedbackCorrect": "O versículo destaca «se».",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Salmos 87:4"
-      ]
-    },
-    {
-      "id": "salmos-cap-cam-slc-85-siao-mae-dos-povos-03",
-      "trail": "salmos-cap",
-      "section": "slc-85-siao-mae-dos-povos",
-      "difficulty": "caminhada",
-      "type": "choice",
-      "skill": "understand",
-      "question": "Segundo Salmos 87:4, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Salmos 87:4, o que o texto apresenta com clareza.",
-      "cue": "Segundo Salmos 87:4, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 87:4",
-      "passageText": "Farei menção de Raabe e da Babilônia àqueles que me conhecem; eis que da Filístia, de Tiro e da Etiópia se dirá: Este homem nasceu lá.",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto liga a ação de Deus ao orante"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer orante no texto"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de louvar o Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Farei menção de Raabe e da Babilônia àqueles",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Salmos 87:4"
-      ]
-    },
-    {
-      "id": "salmos-cap-cam-slc-85-siao-mae-dos-povos-04",
-      "trail": "salmos-cap",
-      "section": "slc-85-siao-mae-dos-povos",
-      "difficulty": "caminhada",
-      "type": "order",
-      "skill": "understand",
-      "question": "O texto mostra avança o movimento deste salmo.",
-      "prompt": "O texto mostra avança o movimento deste salmo.",
-      "cue": "O texto mostra avança o movimento deste salmo.",
-      "verseRef": "Salmos 87:1",
-      "passageText": "O seu fundamento é estabelecido nos montes santos.",
-      "options": [
-        {
-          "id": "a",
-          "text": "O seu fundamento é estabelecido"
-        },
-        {
-          "id": "b",
-          "text": "O senhor ama as portas"
-        },
-        {
-          "id": "c",
-          "text": "Coisas gloriosas têm sido ditas"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "O",
-      "feedbackCorrect": "Os movimentos seguem a ordem do salmo.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do salmo.",
-      "evidence": [
-        "Salmos 87:1"
-      ]
-    },
-    {
-      "id": "salmos-cap-cam-slc-85-siao-mae-dos-povos-05",
-      "trail": "salmos-cap",
-      "section": "slc-85-siao-mae-dos-povos",
-      "difficulty": "caminhada",
-      "type": "complete",
-      "skill": "understand",
-      "question": "Em Salmos 87:3, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Salmos 87:3, complete a palavra que o texto usa com peso.",
-      "cue": "Em Salmos 87:3, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 87:3",
-      "passageText": "Coisas gloriosas têm sido ditas a teu respeito, ó cidade de Deus! (Selá)",
-      "template": "___ gloriosas têm sido ditas a teu respeito, ó cidade de Deus! (Selá)",
-      "options": [
-        {
-          "id": "a",
-          "text": "Coisas"
-        },
-        {
-          "id": "b",
-          "text": "seu"
-        },
-        {
-          "id": "c",
-          "text": "fundamento"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Coisas",
-      "feedbackCorrect": "A palavra do versículo é «Coisas».",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Salmos 87:3"
-      ]
-    },
-    {
-      "id": "salmos-cap-cam-slc-85-siao-mae-dos-povos-06",
-      "trail": "salmos-cap",
-      "section": "slc-85-siao-mae-dos-povos",
-      "difficulty": "caminhada",
-      "type": "connect",
-      "skill": "understand",
-      "question": "O que liga Salmos 87:1 a Filipenses 4:6.",
-      "prompt": "O que liga Salmos 87:1 a Filipenses 4:6.",
-      "cue": "O que liga Salmos 87:1 a Filipenses 4:6.",
-      "verseRef": "Salmos 87:1",
-      "passageText": "O seu fundamento é estabelecido nos montes santos.",
-      "passageA": {
-        "ref": "Salmos 87:1",
-        "text": "O seu fundamento é estabelecido nos montes santos."
-      },
-      "passageB": {
-        "ref": "Filipenses 4:6",
-        "text": "Não estejam ansiosos por nada; em tudo, porém, apresentem suas petições a Deus, pela oração e pela súplica, com ações de graças."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Oração com ações de graças"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de oração"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "O",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o salmo a outro texto.",
-      "evidence": [
-        "Salmos 87:1"
-      ]
-    },
-    {
-      "id": "salmos-cap-pro-slc-85-siao-mae-dos-povos-01",
-      "trail": "salmos-cap",
-      "section": "slc-85-siao-mae-dos-povos",
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "skill": "interpret",
-      "question": "O salmo permite concluir que Deus está ausente e indiferente ao orante.",
-      "prompt": "O salmo permite concluir que Deus está ausente e indiferente ao orante.",
-      "cue": "O salmo permite concluir que Deus está ausente e indiferente ao orante.",
-      "verseRef": "Salmos 87:7",
-      "passageText": "Todos os cantores e instrumentistas saltarão de júbilo e entoarão: Em ti estão todas as minhas fontes.",
-      "options": [
-        {
-          "id": "true",
-          "text": "Verdadeiro"
-        },
-        {
-          "id": "false",
-          "text": "Falso"
-        }
-      ],
-      "correctOptionId": "false",
-      "correctAnswer": "false",
-      "evidenceSpan": "Todos",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
-      "feedbackWrong": {
-        "true": "Releia o versículo: o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 87:7 afirma.",
-      "evidence": [
-        "Salmos 87:7"
+        "Salmos 87:5"
       ]
     },
     {
@@ -697,15 +681,15 @@
       "difficulty": "profundezas",
       "type": "find_in_text",
       "skill": "interpret",
-      "question": "Em Salmos 87:7, toque o trecho que sustenta a leitura do salmo.",
-      "prompt": "Em Salmos 87:7, toque o trecho que sustenta a leitura do salmo.",
-      "cue": "Em Salmos 87:7, toque o trecho que sustenta a leitura do salmo.",
+      "question": "Em Salmos 87:7, toque quem saltará de júbilo junto com os instrumentistas.",
+      "prompt": "Em Salmos 87:7, toque quem saltará de júbilo junto com os instrumentistas.",
+      "cue": "Em Salmos 87:7, toque quem saltará de júbilo junto com os instrumentistas.",
       "verseRef": "Salmos 87:7",
       "passageText": "Todos os cantores e instrumentistas saltarão de júbilo e entoarão: Em ti estão todas as minhas fontes.",
       "options": [
         {
           "id": "a",
-          "text": "Todos"
+          "text": "fontes"
         },
         {
           "id": "b",
@@ -713,19 +697,19 @@
         },
         {
           "id": "c",
-          "text": "instrumentistas"
+          "text": "júbilo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Todos",
-      "feedbackCorrect": "O versículo destaca «Todos».",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "Todos os cantores e instrumentistas saltarão",
+      "feedbackCorrect": "Sião é festa.",
       "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
+        "a": "\"Fontes\" estão em Sião.",
+        "c": "\"Júbilo\" é a alegria."
       },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
+      "hint": "Veja quem entoa a canção.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (87:7).",
       "evidence": [
         "Salmos 87:7"
       ]
@@ -737,42 +721,42 @@
       "difficulty": "profundezas",
       "type": "choice",
       "skill": "interpret",
-      "question": "Segundo Salmos 87:5, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Salmos 87:5, o que o texto apresenta com clareza.",
-      "cue": "Segundo Salmos 87:5, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 87:5",
-      "passageText": "E a respeito de Sião se dirá: Este e aquele nasceram ali; e o Altíssimo a fundará.",
+      "question": "Que leitura Salmos 87:4–5 sustenta?",
+      "prompt": "Que leitura Salmos 87:4–5 sustenta?",
+      "cue": "Que leitura Salmos 87:4–5 sustenta?",
+      "verseRef": "Salmos 87:4–5",
+      "passageText": "Farei menção de Raabe e da Babilônia àqueles que me conhecem; eis que da Filístia, de Tiro e da Etiópia se dirá: Este homem nasceu lá. E a respeito de Sião se dirá: Este e aquele nasceram ali; e o Altíssimo a fundará.",
       "options": [
         {
           "id": "a",
-          "text": "O texto liga a ação de Deus ao orante"
+          "text": "Sião fecha as portas a todo estrangeiro"
         },
         {
           "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
+          "text": "A Babilônia vai fundar a nova Sião"
         },
         {
           "id": "c",
-          "text": "A ausência de qualquer orante no texto"
+          "text": "Deus abre Sião a povos antes estrangeiros"
         },
         {
           "id": "d",
-          "text": "A proibição de louvar o Senhor"
+          "text": "Só os nascidos em Jacó contam em Sião"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "E a respeito de Sião se dirá",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "Este e aquele nasceram ali",
+      "feedbackCorrect": "Sião é mãe de muitos.",
       "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
+        "a": "Abre as portas.",
+        "b": "O Altíssimo funda.",
+        "d": "Estrangeiros contam."
       },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
+      "hint": "Pense em Raabe, Tiro e Etiópia.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (87:4–5).",
       "evidence": [
-        "Salmos 87:5"
+        "Salmos 87:4–5"
       ]
     },
     {
@@ -782,41 +766,41 @@
       "difficulty": "profundezas",
       "type": "order",
       "skill": "interpret",
-      "question": "Qual sequência mostra a lógica do salmo.",
-      "prompt": "Qual sequência mostra a lógica do salmo.",
-      "cue": "Qual sequência mostra a lógica do salmo.",
-      "verseRef": "Salmos 87:1",
-      "passageText": "O seu fundamento é estabelecido nos montes santos.",
+      "question": "Qual sequência mostra a lógica de Salmos 87:6–7?",
+      "prompt": "Qual sequência mostra a lógica de Salmos 87:6–7?",
+      "cue": "Qual sequência mostra a lógica de Salmos 87:6–7?",
+      "verseRef": "Salmos 87:6–7",
+      "passageText": "O Senhor, ao registrar os povos, dirá que aquele homem nasceu ali. (Selá) Todos os cantores e instrumentistas saltarão de júbilo e entoarão: Em ti estão todas as minhas fontes.",
       "options": [
         {
           "id": "a",
-          "text": "O orante apresenta sua situação a Deus"
+          "text": "Os cantores celebram as fontes"
         },
         {
           "id": "b",
-          "text": "O texto afirma a ação ou o caráter de Deus"
+          "text": "O Senhor registra os povos"
         },
         {
           "id": "c",
-          "text": "Surge confiança, louvor ou pedido final"
+          "text": "Diz que nasceram em Sião"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "b",
       "correctOrder": [
-        "a",
         "b",
-        "c"
+        "c",
+        "a"
       ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "O",
-      "feedbackCorrect": "A lógica vai da situação à resposta de fé.",
+      "correctAnswer": "b,c,a",
+      "evidenceSpan": "Em ti estão todas as minhas fontes",
+      "feedbackCorrect": "Registro e festa.",
       "feedbackWrong": {
-        "default": "Comece pela situação do orante."
+        "default": "A festa vem por último."
       },
-      "hint": "Do clamor à confiança.",
-      "learningObjective": "Ver o encadeamento do salmo.",
+      "hint": "Pense no registro que gera festa.",
+      "learningObjective": "Reconhecer a sequência do texto (87:6–7).",
       "evidence": [
-        "Salmos 87:1"
+        "Salmos 87:6–7"
       ]
     },
     {
@@ -826,38 +810,38 @@
       "difficulty": "profundezas",
       "type": "complete",
       "skill": "interpret",
-      "question": "Em Salmos 87:5, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Salmos 87:5, complete a palavra que o texto usa com peso.",
-      "cue": "Em Salmos 87:5, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 87:5",
-      "passageText": "E a respeito de Sião se dirá: Este e aquele nasceram ali; e o Altíssimo a fundará.",
-      "template": "E a ___ de Sião se dirá: Este e aquele nasceram ali; e o Altíssimo a fundará.",
+      "question": "Em Salmos 87:3: \"Coisas ___ têm sido ditas a teu respeito, ó cidade de Deus! (Selá)\"",
+      "prompt": "Em Salmos 87:3: \"Coisas ___ têm sido ditas a teu respeito, ó cidade de Deus! (Selá)\"",
+      "cue": "Em Salmos 87:3: \"Coisas ___ têm sido ditas a teu respeito, ó cidade de Deus! (Selá)\"",
+      "verseRef": "Salmos 87:3",
+      "passageText": "Coisas gloriosas têm sido ditas a teu respeito, ó cidade de Deus! (Selá)",
+      "template": "Coisas ___ têm sido ditas a teu respeito, ó cidade de Deus! (Selá)",
       "options": [
         {
           "id": "a",
-          "text": "respeito"
+          "text": "gloriosas"
         },
         {
           "id": "b",
-          "text": "seu"
+          "text": "vergonhosas"
         },
         {
           "id": "c",
-          "text": "fundamento"
+          "text": "pequenas"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
-      "evidenceSpan": "respeito",
-      "feedbackCorrect": "A palavra do versículo é «respeito».",
+      "evidenceSpan": "Coisas gloriosas têm sido ditas",
+      "feedbackCorrect": "Sião é honrada.",
       "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
+        "b": "Vergonhosas inverte o sentido.",
+        "c": "Pequenas muda o sentido."
       },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
+      "hint": "Lembre o amor de Deus por Sião em 87:2.",
+      "learningObjective": "Lembrar a palavra exata do versículo (87:3).",
       "evidence": [
-        "Salmos 87:5"
+        "Salmos 87:3"
       ]
     },
     {
@@ -867,45 +851,46 @@
       "difficulty": "profundezas",
       "type": "connect",
       "skill": "interpret",
-      "question": "O que liga Salmos 87:1 a Salmos 23:1.",
-      "prompt": "O que liga Salmos 87:1 a Salmos 23:1.",
-      "cue": "O que liga Salmos 87:1 a Salmos 23:1.",
-      "verseRef": "Salmos 87:1",
-      "passageText": "O seu fundamento é estabelecido nos montes santos.",
+      "question": "O que liga Salmos 87:4 a Apocalipse 7:9?",
+      "prompt": "O que liga Salmos 87:4 a Apocalipse 7:9?",
+      "cue": "O que liga Salmos 87:4 a Apocalipse 7:9?",
+      "verseRef": "Salmos 87:4",
+      "passageText": "Farei menção de Raabe e da Babilônia àqueles que me conhecem; eis que da Filístia, de Tiro e da Etiópia se dirá: Este homem nasceu lá.",
       "passageA": {
-        "ref": "Salmos 87:1",
-        "text": "O seu fundamento é estabelecido nos montes santos."
+        "ref": "Salmos 87:4",
+        "text": "Este homem nasceu lá"
       },
       "passageB": {
-        "ref": "Salmos 23:1",
-        "text": "O Senhor é o meu pastor; nada me faltará."
+        "ref": "Apocalipse 7:9",
+        "text": "Depois dessas coisas, olhei, e eis uma grande multidão que ninguém podia enumerar, de todas as nações, tribos, povos e línguas, em pé diante do trono e diante do Cordeiro, trajando vestes brancas e segurando palmas nas mãos;"
       },
       "options": [
         {
           "id": "a",
-          "text": "O Senhor é pastor"
+          "text": "Ninguém de fora"
         },
         {
           "id": "b",
-          "text": "Negação de Deus"
+          "text": "Gente de todas as nações"
         },
         {
           "id": "c",
-          "text": "Ausência de oração"
+          "text": "Só Israel diante do trono"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "O",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "nasceu lá",
+      "feedbackCorrect": "O fim mostra todos os povos.",
       "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
+        "a": "Muitos de fora.",
+        "c": "Todos os povos."
       },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o salmo a outro texto.",
+      "hint": "Veja a multidão de Apocalipse 7.",
+      "learningObjective": "Ligar o versículo ao seu contexto (87:4).",
       "evidence": [
-        "Salmos 87:1"
+        "Salmos 87:4",
+        "Apocalipse 7:9"
       ]
     }
   ]

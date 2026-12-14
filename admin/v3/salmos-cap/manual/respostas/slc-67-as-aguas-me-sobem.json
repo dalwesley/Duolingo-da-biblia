@@ -1,712 +1,702 @@
 {
-  "study": {
-    "passageRef": "Salmos 69:1–6",
-    "passages": [
-      {
-        "ref": "Salmos 69:1–6"
-      },
-      {
-        "ref": "Salmos 69:7–12"
-      }
-    ],
-    "context": "Salva-me, ó Deus, porque as águas me sobem até a alma; o zelo da tua casa me consumiu.",
-    "keyword": "Deus",
-    "keywordGloss": "Palavra central neste trecho do salmo.",
-    "focusQuestion": "Como este salmo orienta a sua oração hoje?",
-    "reflectionPrompts": [
-      "As águas me sobem",
-      "Confiança",
-      "Oração"
-    ],
-    "facts": [
-      {
-        "text": "Salva-me, ó Deus, porque as águas me sobem até à alma.",
-        "evidenceRef": "Salmos 69:1",
-        "evidenceSpan": "Salva-me"
-      },
-      {
-        "text": "Estou atolado em um profundo lamaçal.",
-        "evidenceRef": "Salmos 69:2",
-        "evidenceSpan": "Estou atolado em um profundo lamaçal"
-      },
-      {
-        "text": "Estou cansado de clamar.",
-        "evidenceRef": "Salmos 69:3",
-        "evidenceSpan": "Estou cansado de clamar"
-      },
-      {
-        "text": "Aqueles que me odeiam sem motivo são mais.",
-        "evidenceRef": "Salmos 69:4",
-        "evidenceSpan": "Aqueles que me odeiam sem motivo são mais"
-      },
-      {
-        "text": "Ó Deus, Tu bem conheces a minha estultice, e as minhas culpas não te são ocultas.",
-        "evidenceRef": "Salmos 69:5",
-        "evidenceSpan": "Ó Deus"
-      },
-      {
-        "text": "Não sejam envergonhados por minha causa aqueles que.",
-        "evidenceRef": "Salmos 69:6",
-        "evidenceSpan": "Não sejam envergonhados por minha causa aqueles que"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "Deus",
-        "gloss": "Palavra central neste trecho do salmo."
-      },
-      {
-        "term": "Senhor",
-        "gloss": "Palavra central neste trecho do salmo."
-      },
-      {
-        "term": "Salva-me",
-        "gloss": "Termo que carrega o sentido deste salmo."
-      }
-    ],
-    "structure": [
-      {
-        "label": "Salva-me ó deus porque as águas",
-        "evidenceRef": "Salmos 69:1"
-      },
-      {
-        "label": "Estou atolado em um profundo lamaçal",
-        "evidenceRef": "Salmos 69:2"
-      },
-      {
-        "label": "Estou cansado de clamar a minha",
-        "evidenceRef": "Salmos 69:3"
-      },
-      {
-        "label": "Aqueles que me odeiam sem motivo",
-        "evidenceRef": "Salmos 69:4"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "causa",
-        "text": "O texto liga as partes com \"porque\".",
-        "marker": "porque",
-        "evidenceRef": "Salmos 69:1"
-      },
-      {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"se\".",
-        "marker": "se",
-        "evidenceRef": "Salmos 69:3"
-      },
-      {
-        "kind": "resultado",
-        "text": "O texto liga as partes com \"por isso\".",
-        "marker": "por isso",
-        "evidenceRef": "Salmos 69:4"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "Filipenses 4:6",
-        "bridge": "Oração com ações de graças"
-      },
-      {
-        "ref": "Salmos 23:1",
-        "bridge": "O Senhor é pastor"
-      },
-      {
-        "ref": "Salmos 51:10",
-        "bridge": "Coração puro"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O salmo só fala de emoção humana, sem relação com Deus.",
-        "why": "O texto dirige-se a Deus e fala da sua ação."
-      },
-      {
-        "text": "Tudo no trecho é ameaça sem esperança.",
-        "why": "O sofredor inocente clama; o louvor agrada mais do que boi com chifres."
-      },
-      {
-        "text": "O texto permite qualquer leitura, sem apoiar-se nas palavras.",
-        "why": "As afirmações do salmo são concretas e verificáveis no versículo."
-      }
-    ],
-    "centralInsight": "O sofredor inocente clama; o louvor agrada mais do que boi com chifres.",
-    "anchorQuestion": "O que Salmos 69:1 destaca neste salmo?"
+ "study": {
+  "passageRef": "Salmos 69:1–6",
+  "passages": [
+   {
+    "ref": "Salmos 69:1–6"
+   },
+   {
+    "ref": "Salmos 69:7–12"
+   }
+  ],
+  "context": "O salmista afunda em águas e lama, odiado sem motivo; mesmo assim, sofre por amor a Deus e por zelo pela sua casa.",
+  "keyword": "zelo",
+  "keywordGloss": "Amor ardente que cuida e defende.",
+  "focusQuestion": "Você já sofreu por ser fiel a Deus?",
+  "reflectionPrompts": [
+   "Águas até a alma",
+   "Ódio sem motivo",
+   "Zelo pela casa"
+  ],
+  "facts": [
+   {
+    "text": "As águas sobem até a alma.",
+    "evidenceRef": "Salmos 69:1",
+    "evidenceSpan": "as águas me sobem até à alma"
+   },
+   {
+    "text": "O salmista está cansado de clamar.",
+    "evidenceRef": "Salmos 69:3",
+    "evidenceSpan": "Estou cansado de clamar"
+   },
+   {
+    "text": "Os que o odeiam sem motivo são numerosos.",
+    "evidenceRef": "Salmos 69:4",
+    "evidenceSpan": "Aqueles que me odeiam sem motivo"
+   },
+   {
+    "text": "O zelo pela casa de Deus o consumiu.",
+    "evidenceRef": "Salmos 69:9",
+    "evidenceSpan": "o zelo pela tua casa me consumiu"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "lamaçal",
+    "gloss": "Lugar de lama funda."
+   },
+   {
+    "term": "estultice",
+    "gloss": "Tolice, loucura."
+   },
+   {
+    "term": "escárnio",
+    "gloss": "Zombaria."
+   }
+  ],
+  "structure": [
+   {
+    "label": "Afogando",
+    "evidenceRef": "Salmos 69:1–3"
+   },
+   {
+    "label": "Odiado sem motivo",
+    "evidenceRef": "Salmos 69:4–6"
+   },
+   {
+    "label": "Afronta por amor de Deus",
+    "evidenceRef": "Salmos 69:7–9"
+   },
+   {
+    "label": "Zombado",
+    "evidenceRef": "Salmos 69:10–12"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "causa",
+    "text": "Pede salvação porque as águas sobem.",
+    "marker": "porque",
+    "evidenceRef": "Salmos 69:1"
+   },
+   {
+    "kind": "resultado",
+    "text": "Por isso restitui o que não roubou.",
+    "marker": "por isso",
+    "evidenceRef": "Salmos 69:4"
+   },
+   {
+    "kind": "causa",
+    "text": "Sofre afrontas por amor de Deus.",
+    "marker": "Porque",
+    "evidenceRef": "Salmos 69:7"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "João 2:17",
+    "bridge": "O zelo da tua casa"
+   },
+   {
+    "ref": "João 15:25",
+    "bridge": "Odiaram-me sem motivo"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "O salmista sofre por um crime que cometeu.",
+    "why": "\"sou obrigado a restituir o que não roubei\" (69:4)."
+   },
+   {
+    "text": "O salmista esconde as culpas de Deus.",
+    "why": "\"as minhas culpas não te são ocultas\" (69:5)."
+   },
+   {
+    "text": "A família apoia o salmista.",
+    "why": "\"Tornei-me estranho a meus irmãos\" (69:8)."
+   }
+  ],
+  "centralInsight": "O sofredor inocente clama; o louvor agrada mais do que boi com chifres.",
+  "anchorQuestion": "Por que o zelo por Deus às vezes traz afronta?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Salmos 69:3, o salmista clamou tanto que ficou com a garganta seca.",
+   "verseRef": "Salmos 69:3",
+   "correctOptionId": "true",
+   "evidenceSpan": "a minha garganta se secou",
+   "feedbackCorrect": "O clamor foi longo.",
+   "feedbackWrong": {
+    "false": "O verso diz isso."
+   },
+   "hint": "Repare no corpo cansado de clamar.",
+   "learningObjective": "Julgar uma afirmação pelo texto (69:3).",
+   "evidence": [
+    "Salmos 69:3"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Salmos 69:2, toque onde o salmista está atolado.",
+   "verseRef": "Salmos 69:2",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Segundo Salmos 69:1, salva-me.",
-      "verseRef": "Salmos 69:1",
-      "correctOptionId": "true",
-      "evidenceSpan": "Salva-me",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
-      "feedbackWrong": {
-        "false": "Releia o versículo: o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 69:1 afirma.",
-      "evidence": [
-        "Salmos 69:1"
-      ]
+     "id": "a",
+     "text": "águas"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Salmos 69:1, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Salmos 69:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Salva-me"
-        },
-        {
-          "id": "b",
-          "text": "Deus"
-        },
-        {
-          "id": "c",
-          "text": "águas"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Salva-me",
-      "feedbackCorrect": "O versículo destaca «Salva-me».",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Salmos 69:1"
-      ]
+     "id": "b",
+     "text": "lamaçal"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Salmos 69:3, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 69:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "Estou cansado de clamar"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer orante no texto"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de louvar o Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Estou cansado de clamar",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Salmos 69:3"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Salmos 69:1 na ordem do texto.",
-      "verseRef": "Salmos 69:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Salva-me"
-        },
-        {
-          "id": "b",
-          "text": "ó"
-        },
-        {
-          "id": "c",
-          "text": "as águas"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Salva-me",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Salmos 69:1"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Salmos 69:4, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 69:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "Aqueles"
-        },
-        {
-          "id": "b",
-          "text": "Salva-me"
-        },
-        {
-          "id": "c",
-          "text": "Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Aqueles",
-      "feedbackCorrect": "A palavra do versículo é «Aqueles».",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Salmos 69:4"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Salmos 69:1 comunica que se liga a este contexto.",
-      "verseRef": "Salmos 69:1",
-      "passageA": {
-        "ref": "Salmos 69:1"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Salva-me, ó Deus, porque as águas me sobem até a alma; o zelo da tua casa me consumiu."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Oração ligada ao salmo"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda oração"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Salva-me",
-      "feedbackCorrect": "O versículo conversa com o contexto do salmo.",
-      "feedbackWrong": {
-        "b": "O salmo chama à oração, não à fuga.",
-        "c": "O texto fala a Deus, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Salmos 69:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Salmos 69:1, o marcador porque une ideias no fluxo do texto.",
-      "verseRef": "Salmos 69:1",
-      "correctOptionId": "true",
-      "evidenceSpan": "porque",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
-      "feedbackWrong": {
-        "false": "Releia o versículo: o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 69:1 afirma.",
-      "evidence": [
-        "Salmos 69:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Salmos 69:1, toque a palavra que marca a relação no texto.",
-      "verseRef": "Salmos 69:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "porque"
-        },
-        {
-          "id": "b",
-          "text": "Salva-me"
-        },
-        {
-          "id": "c",
-          "text": "Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "porque",
-      "feedbackCorrect": "O versículo destaca «porque».",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Salmos 69:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Segundo Salmos 69:4, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 69:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto liga a ação de Deus ao orante"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer orante no texto"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de louvar o Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Aqueles que me odeiam sem motivo são mais",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Salmos 69:4"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "O texto mostra avança o movimento deste salmo.",
-      "verseRef": "Salmos 69:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Salva-me ó deus porque as águas"
-        },
-        {
-          "id": "b",
-          "text": "Estou atolado em um profundo lamaçal"
-        },
-        {
-          "id": "c",
-          "text": "Estou cansado de clamar a minha"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Salva-me",
-      "feedbackCorrect": "Os movimentos seguem a ordem do salmo.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do salmo.",
-      "evidence": [
-        "Salmos 69:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Salmos 69:3, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 69:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "Estou"
-        },
-        {
-          "id": "b",
-          "text": "Salva-me"
-        },
-        {
-          "id": "c",
-          "text": "Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Estou",
-      "feedbackCorrect": "A palavra do versículo é «Estou».",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Salmos 69:3"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Salmos 69:1 a Filipenses 4:6.",
-      "verseRef": "Salmos 69:1",
-      "passageA": {
-        "ref": "Salmos 69:1"
-      },
-      "passageB": {
-        "ref": "Filipenses 4:6"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Oração com ações de graças"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de oração"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Salva-me",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o salmo a outro texto.",
-      "evidence": [
-        "Salmos 69:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "O salmo permite concluir que Deus está ausente e indiferente ao orante.",
-      "verseRef": "Salmos 69:12",
-      "correctOptionId": "false",
-      "evidenceSpan": "Os",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
-      "feedbackWrong": {
-        "true": "Releia o versículo: o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 69:12 afirma.",
-      "evidence": [
-        "Salmos 69:12"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Salmos 69:12, toque o trecho que sustenta a leitura do salmo.",
-      "verseRef": "Salmos 69:12",
-      "options": [
-        {
-          "id": "a",
-          "text": "assentam"
-        },
-        {
-          "id": "b",
-          "text": "porta"
-        },
-        {
-          "id": "c",
-          "text": "tagarelam"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "assentam",
-      "feedbackCorrect": "O versículo destaca «assentam».",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Salmos 69:12"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Segundo Salmos 69:5, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 69:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto liga a ação de Deus ao orante"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer orante no texto"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de louvar o Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Ó Deus",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Salmos 69:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência mostra a lógica do salmo.",
-      "verseRef": "Salmos 69:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "O orante apresenta sua situação a Deus"
-        },
-        {
-          "id": "b",
-          "text": "O texto afirma a ação ou o caráter de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Surge confiança, louvor ou pedido final"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Salva-me",
-      "feedbackCorrect": "A lógica vai da situação à resposta de fé.",
-      "feedbackWrong": {
-        "default": "Comece pela situação do orante."
-      },
-      "hint": "Do clamor à confiança.",
-      "learningObjective": "Ver o encadeamento do salmo.",
-      "evidence": [
-        "Salmos 69:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Salmos 69:5, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 69:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "Deus"
-        },
-        {
-          "id": "b",
-          "text": "Salva-me"
-        },
-        {
-          "id": "c",
-          "text": "porque"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Deus",
-      "feedbackCorrect": "A palavra do versículo é «Deus».",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Salmos 69:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Salmos 69:1 a Salmos 23:1.",
-      "verseRef": "Salmos 69:1",
-      "passageA": {
-        "ref": "Salmos 69:1"
-      },
-      "passageB": {
-        "ref": "Salmos 23:1"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "O Senhor é pastor"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de oração"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Salva-me",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o salmo a outro texto.",
-      "evidence": [
-        "Salmos 69:1"
-      ]
+     "id": "c",
+     "text": "corrente"
     }
-  ]
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "Estou atolado em um profundo lamaçal",
+   "feedbackCorrect": "Ele não consegue sair.",
+   "feedbackWrong": {
+    "a": "\"Águas\" são as profundezas.",
+    "c": "\"Corrente\" o submerge."
+   },
+   "hint": "Veja onde ele não consegue se erguer.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (69:2).",
+   "evidence": [
+    "Salmos 69:2"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Salmos 69:4, quantos são os que o odeiam sem motivo?",
+   "verseRef": "Salmos 69:4",
+   "options": [
+    {
+     "id": "a",
+     "text": "Menos que os dedos da mão"
+    },
+    {
+     "id": "b",
+     "text": "Só um, o rei Saul"
+    },
+    {
+     "id": "c",
+     "text": "Mais que os cabelos da cabeça"
+    },
+    {
+     "id": "d",
+     "text": "Alguns poucos vizinhos"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "mais numerosos do que os fios de cabelo",
+   "feedbackCorrect": "São muitos.",
+   "feedbackWrong": {
+    "a": "São mais.",
+    "b": "Não é só um.",
+    "d": "Não são poucos."
+   },
+   "hint": "Pense numa conta impossível de fazer.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (69:4).",
+   "evidence": [
+    "Salmos 69:4"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Salmos 69:3 na ordem do texto.",
+   "verseRef": "Salmos 69:3",
+   "options": [
+    {
+     "id": "a",
+     "text": "Estou cansado de clamar"
+    },
+    {
+     "id": "b",
+     "text": "os meus olhos desfalecem de tanto esperar por meu Deus"
+    },
+    {
+     "id": "c",
+     "text": "a minha garganta se secou"
+    }
+   ],
+   "correctOrder": [
+    "a",
+    "c",
+    "b"
+   ],
+   "evidenceSpan": "os meus olhos desfalecem",
+   "feedbackCorrect": "Clamor, garganta e olhos.",
+   "feedbackWrong": {
+    "default": "Os olhos vêm por último."
+   },
+   "hint": "Repare no corpo inteiro cansado.",
+   "learningObjective": "Reconhecer a sequência do texto (69:3).",
+   "evidence": [
+    "Salmos 69:3"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Salmos 69:9: \"Pois o ___ pela tua casa me consumiu, e as injúrias dos que te ultrajam caem sobre mim.\"",
+   "verseRef": "Salmos 69:9",
+   "options": [
+    {
+     "id": "a",
+     "text": "medo"
+    },
+    {
+     "id": "b",
+     "text": "zelo"
+    },
+    {
+     "id": "c",
+     "text": "ódio"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "o zelo pela tua casa me consumiu",
+   "feedbackCorrect": "Ele ama a casa de Deus.",
+   "feedbackWrong": {
+    "a": "Medo muda o sentido.",
+    "c": "Ódio inverte o sentido."
+   },
+   "hint": "Lembre o que Jesus fez no templo em João 2.",
+   "learningObjective": "Lembrar a palavra exata do versículo (69:9).",
+   "evidence": [
+    "Salmos 69:9"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Salmos 69:8 mostra?",
+   "verseRef": "Salmos 69:8",
+   "passageA": {
+    "ref": "Salmos 69:8"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "Por ser fiel a Deus, o salmista perdeu o apoio de casa."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Os irmãos o defenderam"
+    },
+    {
+     "id": "b",
+     "text": "Ficou estranho aos próprios irmãos"
+    },
+    {
+     "id": "c",
+     "text": "A mãe o expulsou do templo"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "Tornei-me estranho a meus irmãos",
+   "feedbackCorrect": "A fé custou caro.",
+   "feedbackWrong": {
+    "a": "Não o defenderam.",
+    "c": "Não fala de templo."
+   },
+   "hint": "Veja como os filhos da mãe dele o tratam.",
+   "learningObjective": "Ligar o versículo ao seu contexto (69:8).",
+   "evidence": [
+    "Salmos 69:8"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Salmos 69:5, o salmista diz que Deus não conhece as suas culpas.",
+   "verseRef": "Salmos 69:5",
+   "correctOptionId": "false",
+   "evidenceSpan": "as minhas culpas não te são ocultas",
+   "feedbackCorrect": "Deus conhece tudo.",
+   "feedbackWrong": {
+    "true": "Elas não são ocultas a Deus."
+   },
+   "hint": "Repare no que Deus conhece.",
+   "learningObjective": "Julgar uma afirmação pelo texto (69:5).",
+   "evidence": [
+    "Salmos 69:5"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Salmos 69:11, toque a roupa que o salmista vestiu.",
+   "verseRef": "Salmos 69:11",
+   "options": [
+    {
+     "id": "a",
+     "text": "escárnio"
+    },
+    {
+     "id": "b",
+     "text": "saco"
+    },
+    {
+     "id": "c",
+     "text": "objeto"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "Vesti-me de pano de saco",
+   "feedbackCorrect": "Era sinal de luto.",
+   "feedbackWrong": {
+    "a": "\"Escárnio\" é o que virou.",
+    "c": "\"Objeto\" também."
+   },
+   "hint": "Veja o sinal de luto que ele usou.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (69:11).",
+   "evidence": [
+    "Salmos 69:11"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Em Salmos 69:6, o que o salmista pede pelos que esperam em Deus?",
+   "verseRef": "Salmos 69:6",
+   "options": [
+    {
+     "id": "a",
+     "text": "Que não passem vergonha por ele"
+    },
+    {
+     "id": "b",
+     "text": "Que fiquem ricos e bem famosos"
+    },
+    {
+     "id": "c",
+     "text": "Que o deixem sozinho no deserto"
+    },
+    {
+     "id": "d",
+     "text": "Que lutem contra os seus inimigos"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "Não sejam envergonhados por minha causa",
+   "feedbackCorrect": "Ele pensa nos outros.",
+   "feedbackWrong": {
+    "b": "Não é riqueza.",
+    "c": "Não é isso.",
+    "d": "Não é luta."
+   },
+   "hint": "Pense nos que buscam a Deus como ele.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (69:6).",
+   "evidence": [
+    "Salmos 69:6"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Salmos 69:7–8?",
+   "verseRef": "Salmos 69:7–8",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ele suporta afrontas por amor de Deus"
+    },
+    {
+     "id": "b",
+     "text": "Fica estranho para os irmãos"
+    },
+    {
+     "id": "c",
+     "text": "A vergonha cobre o seu rosto"
+    }
+   ],
+   "correctOrder": [
+    "a",
+    "c",
+    "b"
+   ],
+   "evidenceSpan": "Tornei-me estranho a meus irmãos",
+   "feedbackCorrect": "Afronta, vergonha e solidão.",
+   "feedbackWrong": {
+    "default": "Os irmãos vêm por último."
+   },
+   "hint": "Pense no preço crescente da fidelidade.",
+   "learningObjective": "Reconhecer a sequência do texto (69:7–8).",
+   "evidence": [
+    "Salmos 69:7–8"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Salmos 69:12: \"Os que se assentam à porta tagarelam sobre mim; sou motivo de canções para os ___.\"",
+   "verseRef": "Salmos 69:12",
+   "options": [
+    {
+     "id": "a",
+     "text": "sábios"
+    },
+    {
+     "id": "b",
+     "text": "bêbados"
+    },
+    {
+     "id": "c",
+     "text": "anjos"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "canções para os bêbados",
+   "feedbackCorrect": "Ele é zombado.",
+   "feedbackWrong": {
+    "a": "Sábios muda o sentido.",
+    "c": "Anjos muda o sentido."
+   },
+   "hint": "Lembre quem zomba dele nas rodas da cidade.",
+   "learningObjective": "Lembrar a palavra exata do versículo (69:12).",
+   "evidence": [
+    "Salmos 69:12"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Salmos 69:9 a João 2:17?",
+   "verseRef": "Salmos 69:9",
+   "passageA": {
+    "ref": "Salmos 69:9",
+    "text": "o zelo pela tua casa me consumiu"
+   },
+   "passageB": {
+    "ref": "João 2:17"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Jesus ignora o templo"
+    },
+    {
+     "id": "b",
+     "text": "Os discípulos lembram este salmo"
+    },
+    {
+     "id": "c",
+     "text": "O zelo é pecado"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "o zelo pela tua casa",
+   "feedbackCorrect": "Jesus cumpre o salmo.",
+   "feedbackWrong": {
+    "a": "Ele purifica o templo.",
+    "c": "O zelo é bom."
+   },
+   "hint": "Veja o que os discípulos lembraram no templo.",
+   "learningObjective": "Ligar o versículo ao seu contexto (69:9).",
+   "evidence": [
+    "Salmos 69:9",
+    "João 2:17"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Salmos 69:7, a vergonha do salmista vem de sua fidelidade a Deus.",
+   "verseRef": "Salmos 69:7",
+   "correctOptionId": "true",
+   "evidenceSpan": "por amor de Ti, tenho suportado afrontas",
+   "feedbackCorrect": "Ele sofre por Deus.",
+   "feedbackWrong": {
+    "false": "O verso diz isso."
+   },
+   "hint": "Repare no motivo das afrontas.",
+   "learningObjective": "Julgar uma afirmação pelo texto (69:7).",
+   "evidence": [
+    "Salmos 69:7"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Salmos 69:5, toque o que o salmista admite que Deus conhece.",
+   "verseRef": "Salmos 69:5",
+   "options": [
+    {
+     "id": "a",
+     "text": "Deus"
+    },
+    {
+     "id": "b",
+     "text": "estultice"
+    },
+    {
+     "id": "c",
+     "text": "conheces"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "Tu bem conheces a minha estultice",
+   "feedbackCorrect": "Ele não se finge perfeito.",
+   "feedbackWrong": {
+    "a": "\"Deus\" é quem conhece.",
+    "c": "\"Conheces\" é o verbo."
+   },
+   "hint": "Veja o que ele confessa sem esconder.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (69:5).",
+   "evidence": [
+    "Salmos 69:5"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura Salmos 69:9–10 sustenta?",
+   "verseRef": "Salmos 69:9–10",
+   "options": [
+    {
+     "id": "a",
+     "text": "O zelo pela casa de Deus traz fama e respeito"
+    },
+    {
+     "id": "b",
+     "text": "Quem ama a casa de Deus pode sofrer zombaria por isso"
+    },
+    {
+     "id": "c",
+     "text": "O jejum do salmista foi admirado por todos"
+    },
+    {
+     "id": "d",
+     "text": "O salmista sofre porque odeia a casa de Deus"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "isso se tornou para mim uma afronta",
+   "feedbackCorrect": "O zelo tem custo.",
+   "feedbackWrong": {
+    "a": "É o contrário.",
+    "c": "Virou afronta.",
+    "d": "Ele a ama."
+   },
+   "hint": "Pense no zelo e no jejum que viraram afronta.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (69:9–10).",
+   "evidence": [
+    "Salmos 69:9–10"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de Salmos 69:1–2?",
+   "verseRef": "Salmos 69:1–2",
+   "options": [
+    {
+     "id": "a",
+     "text": "As águas sobem até a alma"
+    },
+    {
+     "id": "b",
+     "text": "Ele pede que Deus o salve"
+    },
+    {
+     "id": "c",
+     "text": "Está atolado e a corrente o cobre"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "a",
+    "c"
+   ],
+   "evidenceSpan": "a corrente me submerge",
+   "feedbackCorrect": "Pedido e perigo crescente.",
+   "feedbackWrong": {
+    "default": "A corrente vem por último."
+   },
+   "hint": "Pense no pedido e no perigo que aumenta.",
+   "learningObjective": "Reconhecer a sequência do texto (69:1–2).",
+   "evidence": [
+    "Salmos 69:1–2"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Salmos 69:4: \"...são poderosos os que buscam me destruir, sendo injustamente meus inimigos; por isso, sou obrigado a ___ o que não roubei.\"",
+   "verseRef": "Salmos 69:4",
+   "options": [
+    {
+     "id": "a",
+     "text": "esconder"
+    },
+    {
+     "id": "b",
+     "text": "restituir"
+    },
+    {
+     "id": "c",
+     "text": "vender"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "sou obrigado a restituir o que não roubei",
+   "feedbackCorrect": "Ele paga sem culpa.",
+   "feedbackWrong": {
+    "a": "Esconder muda o sentido.",
+    "c": "Vender muda o sentido."
+   },
+   "hint": "Lembre a injustiça de pagar por um roubo que não houve.",
+   "learningObjective": "Lembrar a palavra exata do versículo (69:4).",
+   "evidence": [
+    "Salmos 69:4"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Salmos 69:4 a João 15:25?",
+   "verseRef": "Salmos 69:4",
+   "passageA": {
+    "ref": "Salmos 69:4",
+    "text": "Aqueles que me odeiam sem motivo"
+   },
+   "passageB": {
+    "ref": "João 15:25"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Jesus cita: odiaram sem motivo"
+    },
+    {
+     "id": "b",
+     "text": "Jesus foi amado por todos"
+    },
+    {
+     "id": "c",
+     "text": "O ódio tinha razão"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "me odeiam sem motivo",
+   "feedbackCorrect": "Jesus vive o salmo.",
+   "feedbackWrong": {
+    "b": "Ele foi odiado.",
+    "c": "Não tinha razão."
+   },
+   "hint": "Veja o que Jesus diz do ódio do mundo.",
+   "learningObjective": "Ligar o versículo ao seu contexto (69:4).",
+   "evidence": [
+    "Salmos 69:4",
+    "João 15:25"
+   ]
+  }
+ ]
 }

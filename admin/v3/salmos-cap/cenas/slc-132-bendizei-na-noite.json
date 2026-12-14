@@ -9,124 +9,126 @@
         "text": "Bendizei ao Senhor, vós todos, servos do Senhor, que assistis na Casa do Senhor nas horas da noite. Levantai as mãos para o santuário e bendizei ao Senhor. O Senhor, que criou os céus e a terra, te abençoe de Sião!"
       }
     ],
-    "context": "Eis: bendizei ao Senhor, todos os servos, na casa do Senhor, nas noites. O Senhor te abençoe desde Sião.",
-    "keyword": "Senhor",
-    "keywordGloss": "Palavra central neste trecho do salmo.",
-    "focusQuestion": "Como este salmo orienta a sua oração hoje?",
+    "context": "Os servos que ficam de plantão no templo à noite são chamados a erguer as mãos e bendizer; e recebem a bênção do Criador desde Sião.",
+    "keyword": "santuário",
+    "keywordGloss": "Lugar santo do templo.",
+    "focusQuestion": "Você louva a Deus também nas \"horas da noite\"?",
     "reflectionPrompts": [
-      "Bendizei na noite",
-      "Confiança",
-      "Oração"
+      "Servos da noite",
+      "Mãos levantadas",
+      "Bênção de Sião"
     ],
     "facts": [
       {
-        "text": "Bendizei ao Senhor.",
+        "text": "Servos na casa à noite.",
         "evidenceRef": "Salmos 134:1",
-        "evidenceSpan": "Bendizei ao Senhor"
+        "evidenceSpan": "que assistis na Casa do Senhor nas horas da noite"
       },
       {
-        "text": "Levantai as mãos para o santuário e bendizei.",
+        "text": "Bendizei ao Senhor.",
+        "evidenceRef": "Salmos 134:1",
+        "evidenceSpan": "Bendizei ao Senhor, vós todos, servos do Senhor"
+      },
+      {
+        "text": "Levantai as mãos.",
         "evidenceRef": "Salmos 134:2",
-        "evidenceSpan": "Levantai as mãos para o santuário e bendizei"
+        "evidenceSpan": "Levantai as mãos para o santuário"
       },
       {
-        "text": "O Senhor, que criou os céus e a terra, te abençoe de Sião!",
+        "text": "O Criador abençoa.",
         "evidenceRef": "Salmos 134:3",
-        "evidenceSpan": "O Senhor"
+        "evidenceSpan": "O Senhor, que criou os céus e a terra"
       },
       {
-        "text": "Bendizei ao Senhor.",
-        "evidenceRef": "Salmos 134:1",
-        "evidenceSpan": "Bendizei ao Senhor"
+        "text": "Bênção desde Sião.",
+        "evidenceRef": "Salmos 134:3",
+        "evidenceSpan": "te abençoe de Sião"
       }
     ],
     "keyTerms": [
       {
-        "term": "Senhor",
-        "gloss": "Palavra central neste trecho do salmo."
+        "term": "assistis",
+        "gloss": "Servis, estais de serviço."
       },
       {
-        "term": "Bendizei",
-        "gloss": "Termo que carrega o sentido deste salmo."
+        "term": "bendizei",
+        "gloss": "Louvai, falai bem."
       },
       {
-        "term": "todos",
-        "gloss": "Termo que carrega o sentido deste salmo."
+        "term": "criou",
+        "gloss": "Fez do nada."
       }
     ],
     "structure": [
       {
-        "label": "Bendizei ao senhor vós todos servos",
+        "label": "Chamado aos servos",
         "evidenceRef": "Salmos 134:1"
       },
       {
-        "label": "Levantai as mãos para o santuário",
+        "label": "Mãos erguidas",
         "evidenceRef": "Salmos 134:2"
       },
       {
-        "label": "O senhor que criou os céus",
+        "label": "Bênção de volta",
         "evidenceRef": "Salmos 134:3"
       }
     ],
     "relations": [
       {
         "kind": "sequência",
-        "text": "O salmo avança na oração e no argumento.",
+        "text": "Bendizem e são abençoados.",
         "marker": null,
-        "evidenceRef": "Salmos 134:1"
+        "evidenceRef": "Salmos 134:3"
       },
       {
-        "kind": "sequência",
-        "text": "O salmo avança na oração e no argumento.",
-        "marker": null,
+        "kind": "propósito",
+        "text": "Mãos erguidas para bendizer.",
+        "marker": "e",
         "evidenceRef": "Salmos 134:2"
+      },
+      {
+        "kind": "causa",
+        "text": "Abençoa quem criou céus e terra.",
+        "marker": null,
+        "evidenceRef": "Salmos 134:3"
       }
     ],
     "crossRefs": [
       {
-        "ref": "Salmos 139:14",
-        "bridge": "Feitos de modo admirável",
-        "text": "Eu te agradeço, pois me formaste de maneira assombrosamente maravilhosa; as tuas obras são admiráveis, e a minha alma o reconhece plenamente."
+        "ref": "Atos 16:25",
+        "bridge": "Paulo e Silas louvam à meia-noite",
+        "text": "Por volta da meia-noite, Paulo e Silas oravam e cantavam louvores a Deus, e os demais prisioneiros os escutavam."
       },
       {
-        "ref": "Hebreus 13:15",
-        "bridge": "Sacrifício de louvor",
-        "text": "Portanto, por meio de Jesus, ofereçamos a Deus, sempre, sacrifício de louvor, que é o fruto dos lábios que confessam o seu nome."
-      },
-      {
-        "ref": "João 10:11",
-        "bridge": "Bom Pastor",
-        "text": "Eu sou o bom Pastor; o bom Pastor entrega a sua vida pelas ovelhas."
+        "ref": "1 Timóteo 2:8",
+        "bridge": "Mãos santas levantadas",
+        "text": "Quero, portanto, que os homens orem em todos os lugares, levantando mãos santas, sem ira e sem animosidade."
       }
     ],
     "misreadings": [
       {
-        "text": "O salmo só fala de emoção humana, sem relação com Deus.",
-        "why": "O texto dirige-se a Deus e fala da sua ação."
+        "text": "O culto para à noite.",
+        "why": "\"nas horas da noite\" (134:1)."
       },
       {
-        "text": "Tudo no trecho é ameaça sem esperança.",
-        "why": "Louvor noturno e bênção desde Sião: o culto não dorme."
+        "text": "Só os sacerdotes abençoam.",
+        "why": "\"te abençoe de Sião\" (134:3)."
       },
       {
-        "text": "O texto permite qualquer leitura, sem apoiar-se nas palavras.",
-        "why": "As afirmações do salmo são concretas e verificáveis no versículo."
+        "text": "Louvor é só com palavras.",
+        "why": "\"Levantai as mãos\" (134:2)."
       }
     ],
     "centralInsight": "Louvor noturno e bênção desde Sião: o culto não dorme.",
-    "anchorQuestion": "O que Salmos 134:1 destaca neste salmo?",
+    "anchorQuestion": "Como você pode bendizer a Deus no turno mais difícil?",
     "relatedVerses": [
       {
-        "reference": "Salmos 139:14",
-        "reason": "Feitos de modo admirável"
+        "reference": "Atos 16:25",
+        "reason": "Paulo e Silas louvam à meia-noite"
       },
       {
-        "reference": "Hebreus 13:15",
-        "reason": "Sacrifício de louvor"
-      },
-      {
-        "reference": "João 10:11",
-        "reason": "Bom Pastor"
+        "reference": "1 Timóteo 2:8",
+        "reason": "Mãos santas levantadas"
       }
     ]
   },
@@ -138,9 +140,9 @@
       "difficulty": "semente",
       "type": "true_false",
       "skill": "observe",
-      "question": "Segundo Salmos 134:1, bendizei ao Senhor.",
-      "prompt": "Segundo Salmos 134:1, bendizei ao Senhor.",
-      "cue": "Segundo Salmos 134:1, bendizei ao Senhor.",
+      "question": "Em Salmos 134:1, os servos são chamados a bendizer só de dia.",
+      "prompt": "Em Salmos 134:1, os servos são chamados a bendizer só de dia.",
+      "cue": "Em Salmos 134:1, os servos são chamados a bendizer só de dia.",
       "verseRef": "Salmos 134:1",
       "passageText": "Bendizei ao Senhor, vós todos, servos do Senhor, que assistis na Casa do Senhor nas horas da noite.",
       "options": [
@@ -153,15 +155,15 @@
           "text": "Falso"
         }
       ],
-      "correctOptionId": "true",
-      "correctAnswer": "true",
-      "evidenceSpan": "Bendizei ao Senhor",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
+      "correctOptionId": "false",
+      "correctAnswer": "false",
+      "evidenceSpan": "nas horas da noite",
+      "feedbackCorrect": "Louvor noturno.",
       "feedbackWrong": {
-        "false": "Releia o versículo: o texto aponta outra direção."
+        "true": "É nas horas da noite."
       },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 134:1 afirma.",
+      "hint": "Repare na hora do serviço no templo.",
+      "learningObjective": "Julgar uma afirmação pelo texto (134:1).",
       "evidence": [
         "Salmos 134:1"
       ]
@@ -173,37 +175,37 @@
       "difficulty": "semente",
       "type": "find_in_text",
       "skill": "observe",
-      "question": "Em Salmos 134:1, toque quem ou o quê o versículo destaca.",
-      "prompt": "Em Salmos 134:1, toque quem ou o quê o versículo destaca.",
-      "cue": "Em Salmos 134:1, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Salmos 134:1",
-      "passageText": "Bendizei ao Senhor, vós todos, servos do Senhor, que assistis na Casa do Senhor nas horas da noite.",
+      "question": "Em Salmos 134:2, toque o que se levanta.",
+      "prompt": "Em Salmos 134:2, toque o que se levanta.",
+      "cue": "Em Salmos 134:2, toque o que se levanta.",
+      "verseRef": "Salmos 134:2",
+      "passageText": "Levantai as mãos para o santuário e bendizei ao Senhor.",
       "options": [
         {
           "id": "a",
-          "text": "Bendizei"
-        },
-        {
-          "id": "b",
           "text": "Senhor"
         },
         {
+          "id": "b",
+          "text": "mãos"
+        },
+        {
           "id": "c",
-          "text": "vós"
+          "text": "santuário"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Bendizei",
-      "feedbackCorrect": "O versículo destaca «Bendizei».",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "Levantai as mãos",
+      "feedbackCorrect": "Gesto de louvor.",
       "feedbackWrong": {
-        "b": "Não é o alvo.",
-        "c": "Não é o alvo."
+        "a": "\"Senhor\" é bendito.",
+        "c": "\"Santuário\" é a direção."
       },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
+      "hint": "Compare com o santuário para onde se olha.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (134:2).",
       "evidence": [
-        "Salmos 134:1"
+        "Salmos 134:2"
       ]
     },
     {
@@ -213,40 +215,40 @@
       "difficulty": "semente",
       "type": "choice",
       "skill": "observe",
-      "question": "Segundo Salmos 134:3, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Salmos 134:3, o que o texto apresenta com clareza.",
-      "cue": "Segundo Salmos 134:3, o que o texto apresenta com clareza.",
+      "question": "Segundo Salmos 134:3, de onde vem a bênção?",
+      "prompt": "Segundo Salmos 134:3, de onde vem a bênção?",
+      "cue": "Segundo Salmos 134:3, de onde vem a bênção?",
       "verseRef": "Salmos 134:3",
       "passageText": "O Senhor, que criou os céus e a terra, te abençoe de Sião!",
       "options": [
         {
           "id": "a",
-          "text": "O Senhor que criou os céus e a terra te abençoe"
+          "text": "Do monte Sião"
         },
         {
           "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
+          "text": "Das terras do Egito"
         },
         {
           "id": "c",
-          "text": "A ausência de qualquer orante no texto"
+          "text": "Do deserto seco"
         },
         {
           "id": "d",
-          "text": "A proibição de louvar o Senhor"
+          "text": "Do fundo do mar"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
-      "evidenceSpan": "O Senhor",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
+      "evidenceSpan": "te abençoe de Sião",
+      "feedbackCorrect": "Bênção do templo.",
       "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
+        "b": "Não Egito.",
+        "c": "Não deserto.",
+        "d": "Não mar."
       },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
+      "hint": "Pense no Criador dos céus e da terra.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (134:3).",
       "evidence": [
         "Salmos 134:3"
       ]
@@ -266,31 +268,31 @@
       "options": [
         {
           "id": "a",
-          "text": "Bendizei"
+          "text": "Bendizei ao Senhor, vós todos, servos do Senhor"
         },
         {
           "id": "b",
-          "text": "ao"
+          "text": "nas horas da noite"
         },
         {
           "id": "c",
-          "text": "Senhor"
+          "text": "que assistis na Casa do Senhor"
         }
       ],
       "correctOptionId": "a",
       "correctOrder": [
         "a",
-        "b",
-        "c"
+        "c",
+        "b"
       ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "Bendizei",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
+      "correctAnswer": "a,c,b",
+      "evidenceSpan": "nas horas da noite",
+      "feedbackCorrect": "Quem e quando.",
       "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
+        "default": "A noite vem por último."
       },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
+      "hint": "Repare em quem é chamado e quando.",
+      "learningObjective": "Reconhecer a sequência do texto (134:1).",
       "evidence": [
         "Salmos 134:1"
       ]
@@ -302,38 +304,38 @@
       "difficulty": "semente",
       "type": "complete",
       "skill": "observe",
-      "question": "Em Salmos 134:1, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Salmos 134:1, complete a palavra que o texto usa com peso.",
-      "cue": "Em Salmos 134:1, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 134:1",
-      "passageText": "Bendizei ao Senhor, vós todos, servos do Senhor, que assistis na Casa do Senhor nas horas da noite.",
-      "template": "Bendizei ao ___, vós todos, servos do Senhor, que assistis na Casa do Senhor nas horas da noite.",
+      "question": "Em Salmos 134:3: \"O Senhor, que criou os céus e a ___, te abençoe de Sião!\"",
+      "prompt": "Em Salmos 134:3: \"O Senhor, que criou os céus e a ___, te abençoe de Sião!\"",
+      "cue": "Em Salmos 134:3: \"O Senhor, que criou os céus e a ___, te abençoe de Sião!\"",
+      "verseRef": "Salmos 134:3",
+      "passageText": "O Senhor, que criou os céus e a terra, te abençoe de Sião!",
+      "template": "O Senhor, que criou os céus e a ___, te abençoe de Sião!",
       "options": [
         {
           "id": "a",
-          "text": "Senhor"
+          "text": "casa"
         },
         {
           "id": "b",
-          "text": "Bendizei"
+          "text": "noite"
         },
         {
           "id": "c",
-          "text": "vós"
+          "text": "terra"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Senhor",
-      "feedbackCorrect": "A palavra do versículo é «Senhor».",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "os céus e a terra",
+      "feedbackCorrect": "Criador.",
       "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
+        "a": "Casa muda o sentido.",
+        "b": "Noite muda o sentido."
       },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
+      "hint": "Lembre a bênção vinda de Sião.",
+      "learningObjective": "Lembrar a palavra exata do versículo (134:3).",
       "evidence": [
-        "Salmos 134:1"
+        "Salmos 134:3"
       ]
     },
     {
@@ -343,9 +345,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Salmos 134:1 comunica que se liga a este contexto.",
-      "prompt": "O que Salmos 134:1 comunica que se liga a este contexto.",
-      "cue": "O que Salmos 134:1 comunica que se liga a este contexto.",
+      "question": "Diante disso, o que Salmos 134:1 mostra?",
+      "prompt": "Diante disso, o que Salmos 134:1 mostra?",
+      "cue": "Diante disso, o que Salmos 134:1 mostra?",
       "verseRef": "Salmos 134:1",
       "passageText": "Bendizei ao Senhor, vós todos, servos do Senhor, que assistis na Casa do Senhor nas horas da noite.",
       "passageA": {
@@ -354,32 +356,32 @@
       },
       "passageB": {
         "ref": "Contexto",
-        "text": "Eis: bendizei ao Senhor, todos os servos, na casa do Senhor, nas noites. O Senhor te abençoe desde Sião."
+        "text": "Levitas faziam turnos de guarda no templo durante a noite."
       },
       "options": [
         {
           "id": "a",
-          "text": "Oração ligada ao salmo"
+          "text": "Os servos dormem no serviço"
         },
         {
           "id": "b",
-          "text": "Fuga de toda oração"
+          "text": "À noite o templo fica vazio"
         },
         {
           "id": "c",
-          "text": "Silêncio sem Deus"
+          "text": "Até no turno da noite há louvor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Bendizei",
-      "feedbackCorrect": "O versículo conversa com o contexto do salmo.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "nas horas da noite",
+      "feedbackCorrect": "Louvor sem pausa.",
       "feedbackWrong": {
-        "b": "O salmo chama à oração, não à fuga.",
-        "c": "O texto fala a Deus, não de silêncio vazio."
+        "a": "Bendizem.",
+        "b": "Há servos."
       },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
+      "hint": "Veja o que os servos fazem no plantão.",
+      "learningObjective": "Ligar o versículo ao seu contexto (134:1).",
       "evidence": [
         "Salmos 134:1"
       ]
@@ -391,11 +393,11 @@
       "difficulty": "caminhada",
       "type": "true_false",
       "skill": "understand",
-      "question": "Em Salmos 134:1, o salmo trata as ideias como desconexas, sem qualquer ligação.",
-      "prompt": "Em Salmos 134:1, o salmo trata as ideias como desconexas, sem qualquer ligação.",
-      "cue": "Em Salmos 134:1, o salmo trata as ideias como desconexas, sem qualquer ligação.",
-      "verseRef": "Salmos 134:1",
-      "passageText": "Bendizei ao Senhor, vós todos, servos do Senhor, que assistis na Casa do Senhor nas horas da noite.",
+      "question": "Em Salmos 134:2, os servos ficam de mãos baixas.",
+      "prompt": "Em Salmos 134:2, os servos ficam de mãos baixas.",
+      "cue": "Em Salmos 134:2, os servos ficam de mãos baixas.",
+      "verseRef": "Salmos 134:2",
+      "passageText": "Levantai as mãos para o santuário e bendizei ao Senhor.",
       "options": [
         {
           "id": "true",
@@ -408,15 +410,15 @@
       ],
       "correctOptionId": "false",
       "correctAnswer": "false",
-      "evidenceSpan": "Bendizei",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
+      "evidenceSpan": "Levantai as mãos para o santuário",
+      "feedbackCorrect": "Mãos erguidas.",
       "feedbackWrong": {
-        "true": "Releia o versículo: o texto aponta outra direção."
+        "true": "Levantam as mãos."
       },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 134:1 afirma.",
+      "hint": "Repare no gesto pedido.",
+      "learningObjective": "Julgar uma afirmação pelo texto (134:2).",
       "evidence": [
-        "Salmos 134:1"
+        "Salmos 134:2"
       ]
     },
     {
@@ -426,37 +428,37 @@
       "difficulty": "caminhada",
       "type": "find_in_text",
       "skill": "understand",
-      "question": "Em Salmos 134:3, toque quem ou o quê o versículo destaca.",
-      "prompt": "Em Salmos 134:3, toque quem ou o quê o versículo destaca.",
-      "cue": "Em Salmos 134:3, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Salmos 134:3",
-      "passageText": "O Senhor, que criou os céus e a terra, te abençoe de Sião!",
+      "question": "Em Salmos 134:1, toque quando os servos assistem.",
+      "prompt": "Em Salmos 134:1, toque quando os servos assistem.",
+      "cue": "Em Salmos 134:1, toque quando os servos assistem.",
+      "verseRef": "Salmos 134:1",
+      "passageText": "Bendizei ao Senhor, vós todos, servos do Senhor, que assistis na Casa do Senhor nas horas da noite.",
       "options": [
         {
           "id": "a",
-          "text": "que"
+          "text": "Casa"
         },
         {
           "id": "b",
-          "text": "O"
+          "text": "servos"
         },
         {
           "id": "c",
-          "text": "criou"
+          "text": "noite"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "que",
-      "feedbackCorrect": "O versículo destaca «criou».",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "nas horas da noite",
+      "feedbackCorrect": "Plantão.",
       "feedbackWrong": {
-        "b": "Não é o alvo.",
-        "c": "Não é o alvo."
+        "a": "\"Casa\" é o lugar.",
+        "b": "\"Servos\" assistem."
       },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
+      "hint": "Compare com a Casa do Senhor.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (134:1).",
       "evidence": [
-        "Salmos 134:3"
+        "Salmos 134:1"
       ]
     },
     {
@@ -466,42 +468,42 @@
       "difficulty": "caminhada",
       "type": "choice",
       "skill": "understand",
-      "question": "Segundo Salmos 134:3, o que o texto apresenta com clareza (cam).",
-      "prompt": "Segundo Salmos 134:3, o que o texto apresenta com clareza (cam).",
-      "cue": "Segundo Salmos 134:3, o que o texto apresenta com clareza (cam).",
-      "verseRef": "Salmos 134:3",
-      "passageText": "O Senhor, que criou os céus e a terra, te abençoe de Sião!",
+      "question": "Em Salmos 134:1, quem é chamado a bendizer?",
+      "prompt": "Em Salmos 134:1, quem é chamado a bendizer?",
+      "cue": "Em Salmos 134:1, quem é chamado a bendizer?",
+      "verseRef": "Salmos 134:1",
+      "passageText": "Bendizei ao Senhor, vós todos, servos do Senhor, que assistis na Casa do Senhor nas horas da noite.",
       "options": [
         {
           "id": "a",
-          "text": "O texto liga a ação de Deus ao orante"
+          "text": "Quem serve no templo"
         },
         {
           "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
+          "text": "Os mercadores"
         },
         {
           "id": "c",
-          "text": "A ausência de qualquer orante no texto"
+          "text": "Os soldados do rei"
         },
         {
           "id": "d",
-          "text": "A proibição de louvar o Senhor"
+          "text": "Os reis da terra"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
-      "evidenceSpan": "O Senhor",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
+      "evidenceSpan": "servos do Senhor, que assistis na Casa do Senhor",
+      "feedbackCorrect": "Servos do templo.",
       "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
+        "b": "Não mercadores.",
+        "c": "Não soldados.",
+        "d": "Não reis."
       },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
+      "hint": "Pense nas horas da noite.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (134:1).",
       "evidence": [
-        "Salmos 134:3"
+        "Salmos 134:1"
       ]
     },
     {
@@ -511,41 +513,41 @@
       "difficulty": "caminhada",
       "type": "order",
       "skill": "understand",
-      "question": "O texto mostra avança o movimento deste salmo.",
-      "prompt": "O texto mostra avança o movimento deste salmo.",
-      "cue": "O texto mostra avança o movimento deste salmo.",
-      "verseRef": "Salmos 134:1",
-      "passageText": "Bendizei ao Senhor, vós todos, servos do Senhor, que assistis na Casa do Senhor nas horas da noite.",
+      "question": "Como avança Salmos 134:1–2?",
+      "prompt": "Como avança Salmos 134:1–2?",
+      "cue": "Como avança Salmos 134:1–2?",
+      "verseRef": "Salmos 134:1–2",
+      "passageText": "Bendizei ao Senhor, vós todos, servos do Senhor, que assistis na Casa do Senhor nas horas da noite. Levantai as mãos para o santuário e bendizei ao Senhor.",
       "options": [
         {
           "id": "a",
-          "text": "Bendizei ao senhor vós todos servos"
+          "text": "Erguem as mãos ao santuário"
         },
         {
           "id": "b",
-          "text": "Levantai as mãos para o santuário"
+          "text": "Os servos são chamados a bendizer"
         },
         {
           "id": "c",
-          "text": "O senhor que criou os céus"
+          "text": "Servem à noite na casa"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "b",
       "correctOrder": [
-        "a",
         "b",
-        "c"
+        "c",
+        "a"
       ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "Bendizei",
-      "feedbackCorrect": "Os movimentos seguem a ordem do salmo.",
+      "correctAnswer": "b,c,a",
+      "evidenceSpan": "Levantai as mãos para o santuário",
+      "feedbackCorrect": "Chamado e gesto.",
       "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
+        "default": "As mãos vêm por último."
       },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do salmo.",
+      "hint": "Pense no chamado que vira gesto.",
+      "learningObjective": "Reconhecer a sequência do texto (134:1–2).",
       "evidence": [
-        "Salmos 134:1"
+        "Salmos 134:1–2"
       ]
     },
     {
@@ -555,36 +557,36 @@
       "difficulty": "caminhada",
       "type": "complete",
       "skill": "understand",
-      "question": "Em Salmos 134:2, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Salmos 134:2, complete a palavra que o texto usa com peso.",
-      "cue": "Em Salmos 134:2, complete a palavra que o texto usa com peso.",
+      "question": "Em Salmos 134:2: \"Levantai as mãos para o ___ e bendizei ao Senhor.\"",
+      "prompt": "Em Salmos 134:2: \"Levantai as mãos para o ___ e bendizei ao Senhor.\"",
+      "cue": "Em Salmos 134:2: \"Levantai as mãos para o ___ e bendizei ao Senhor.\"",
       "verseRef": "Salmos 134:2",
       "passageText": "Levantai as mãos para o santuário e bendizei ao Senhor.",
-      "template": "___ as mãos para o santuário e bendizei ao Senhor.",
+      "template": "Levantai as mãos para o ___ e bendizei ao Senhor.",
       "options": [
         {
           "id": "a",
-          "text": "Levantai"
+          "text": "santuário"
         },
         {
           "id": "b",
-          "text": "Bendizei"
+          "text": "mercado"
         },
         {
           "id": "c",
-          "text": "Senhor"
+          "text": "palácio"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
-      "evidenceSpan": "Levantai",
-      "feedbackCorrect": "A palavra do versículo é «Levantai».",
+      "evidenceSpan": "para o santuário",
+      "feedbackCorrect": "Lugar santo.",
       "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
+        "b": "Mercado muda o sentido.",
+        "c": "Palácio muda o sentido."
       },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
+      "hint": "Lembre o gesto de louvor.",
+      "learningObjective": "Lembrar a palavra exata do versículo (134:2).",
       "evidence": [
         "Salmos 134:2"
       ]
@@ -596,45 +598,46 @@
       "difficulty": "caminhada",
       "type": "connect",
       "skill": "understand",
-      "question": "O que liga Salmos 134:1 a Salmos 139:14.",
-      "prompt": "O que liga Salmos 134:1 a Salmos 139:14.",
-      "cue": "O que liga Salmos 134:1 a Salmos 139:14.",
+      "question": "O que liga Salmos 134:1 a Atos 16:25?",
+      "prompt": "O que liga Salmos 134:1 a Atos 16:25?",
+      "cue": "O que liga Salmos 134:1 a Atos 16:25?",
       "verseRef": "Salmos 134:1",
       "passageText": "Bendizei ao Senhor, vós todos, servos do Senhor, que assistis na Casa do Senhor nas horas da noite.",
       "passageA": {
         "ref": "Salmos 134:1",
-        "text": "Bendizei ao Senhor, vós todos, servos do Senhor, que assistis na Casa do Senhor nas horas da noite."
+        "text": "nas horas da noite"
       },
       "passageB": {
-        "ref": "Salmos 139:14",
-        "text": "Eu te agradeço, pois me formaste de maneira assombrosamente maravilhosa; as tuas obras são admiráveis, e a minha alma o reconhece plenamente."
+        "ref": "Atos 16:25",
+        "text": "Por volta da meia-noite, Paulo e Silas oravam e cantavam louvores a Deus, e os demais prisioneiros os escutavam."
       },
       "options": [
         {
           "id": "a",
-          "text": "Feitos de modo admirável"
+          "text": "Silas se cala"
         },
         {
           "id": "b",
-          "text": "Negação de Deus"
+          "text": "Paulo e Silas cantam à meia-noite"
         },
         {
           "id": "c",
-          "text": "Ausência de oração"
+          "text": "Paulo dorme na prisão"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Bendizei",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "nas horas da noite",
+      "feedbackCorrect": "Louvor noturno.",
       "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
+        "a": "Louvam.",
+        "c": "Cantam."
       },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o salmo a outro texto.",
+      "hint": "Pense na prisão em Filipos.",
+      "learningObjective": "Ligar o versículo ao seu contexto (134:1).",
       "evidence": [
-        "Salmos 134:1"
+        "Salmos 134:1",
+        "Atos 16:25"
       ]
     },
     {
@@ -644,9 +647,9 @@
       "difficulty": "profundezas",
       "type": "true_false",
       "skill": "interpret",
-      "question": "O salmo permite concluir que Deus está ausente e indiferente ao orante.",
-      "prompt": "O salmo permite concluir que Deus está ausente e indiferente ao orante.",
-      "cue": "O salmo permite concluir que Deus está ausente e indiferente ao orante.",
+      "question": "Em Salmos 134:3, quem bendiz é também abençoado pelo Senhor.",
+      "prompt": "Em Salmos 134:3, quem bendiz é também abençoado pelo Senhor.",
+      "cue": "Em Salmos 134:3, quem bendiz é também abençoado pelo Senhor.",
       "verseRef": "Salmos 134:3",
       "passageText": "O Senhor, que criou os céus e a terra, te abençoe de Sião!",
       "options": [
@@ -659,15 +662,15 @@
           "text": "Falso"
         }
       ],
-      "correctOptionId": "false",
-      "correctAnswer": "false",
-      "evidenceSpan": "O",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
+      "correctOptionId": "true",
+      "correctAnswer": "true",
+      "evidenceSpan": "te abençoe de Sião",
+      "feedbackCorrect": "Bênção que volta.",
       "feedbackWrong": {
-        "true": "Releia o versículo: o texto aponta outra direção."
+        "false": "O verso diz isso."
       },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 134:3 afirma.",
+      "hint": "Repare na bênção que volta.",
+      "learningObjective": "Julgar uma afirmação pelo texto (134:3).",
       "evidence": [
         "Salmos 134:3"
       ]
@@ -679,35 +682,35 @@
       "difficulty": "profundezas",
       "type": "find_in_text",
       "skill": "interpret",
-      "question": "Em Salmos 134:3, toque o trecho que sustenta a leitura do salmo.",
-      "prompt": "Em Salmos 134:3, toque o trecho que sustenta a leitura do salmo.",
-      "cue": "Em Salmos 134:3, toque o trecho que sustenta a leitura do salmo.",
+      "question": "Em Salmos 134:3, toque o que o Senhor criou além da terra.",
+      "prompt": "Em Salmos 134:3, toque o que o Senhor criou além da terra.",
+      "cue": "Em Salmos 134:3, toque o que o Senhor criou além da terra.",
       "verseRef": "Salmos 134:3",
       "passageText": "O Senhor, que criou os céus e a terra, te abençoe de Sião!",
       "options": [
         {
           "id": "a",
-          "text": "criou"
+          "text": "Senhor"
         },
         {
           "id": "b",
-          "text": "que"
+          "text": "Sião"
         },
         {
           "id": "c",
-          "text": "O"
+          "text": "céus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "criou",
-      "feedbackCorrect": "O versículo destaca «céus».",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "que criou os céus",
+      "feedbackCorrect": "Criação.",
       "feedbackWrong": {
-        "b": "Não é o alvo.",
-        "c": "Não é o alvo."
+        "a": "\"Senhor\" é o Criador.",
+        "b": "\"Sião\" é a origem da bênção."
       },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
+      "hint": "Compare com Sião, de onde vem a bênção.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (134:3).",
       "evidence": [
         "Salmos 134:3"
       ]
@@ -719,42 +722,42 @@
       "difficulty": "profundezas",
       "type": "choice",
       "skill": "interpret",
-      "question": "Segundo Salmos 134:3, o que o texto apresenta com clareza (pro).",
-      "prompt": "Segundo Salmos 134:3, o que o texto apresenta com clareza (pro).",
-      "cue": "Segundo Salmos 134:3, o que o texto apresenta com clareza (pro).",
-      "verseRef": "Salmos 134:3",
-      "passageText": "O Senhor, que criou os céus e a terra, te abençoe de Sião!",
+      "question": "Que leitura Salmos 134:2–3 sustenta?",
+      "prompt": "Que leitura Salmos 134:2–3 sustenta?",
+      "cue": "Que leitura Salmos 134:2–3 sustenta?",
+      "verseRef": "Salmos 134:2–3",
+      "passageText": "Levantai as mãos para o santuário e bendizei ao Senhor. O Senhor, que criou os céus e a terra, te abençoe de Sião!",
       "options": [
         {
           "id": "a",
-          "text": "O texto liga a ação de Deus ao orante"
+          "text": "O Criador não responde"
         },
         {
           "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
+          "text": "A bênção depende só dos servos"
         },
         {
           "id": "c",
-          "text": "A ausência de qualquer orante no texto"
+          "text": "As mãos erguidas são inúteis"
         },
         {
           "id": "d",
-          "text": "A proibição de louvar o Senhor"
+          "text": "O louvor sobe e a bênção desce"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "O Senhor",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
+      "evidenceSpan": "te abençoe de Sião",
+      "feedbackCorrect": "Troca de bênçãos.",
       "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
+        "a": "Responde.",
+        "b": "Vem de Deus.",
+        "c": "Têm valor."
       },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
+      "hint": "Pense nas mãos erguidas e em Sião.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (134:2–3).",
       "evidence": [
-        "Salmos 134:3"
+        "Salmos 134:2–3"
       ]
     },
     {
@@ -764,41 +767,41 @@
       "difficulty": "profundezas",
       "type": "order",
       "skill": "interpret",
-      "question": "Qual sequência mostra a lógica do salmo.",
-      "prompt": "Qual sequência mostra a lógica do salmo.",
-      "cue": "Qual sequência mostra a lógica do salmo.",
-      "verseRef": "Salmos 134:1",
-      "passageText": "Bendizei ao Senhor, vós todos, servos do Senhor, que assistis na Casa do Senhor nas horas da noite.",
+      "question": "Qual sequência mostra a lógica de Salmos 134:2–3?",
+      "prompt": "Qual sequência mostra a lógica de Salmos 134:2–3?",
+      "cue": "Qual sequência mostra a lógica de Salmos 134:2–3?",
+      "verseRef": "Salmos 134:2–3",
+      "passageText": "Levantai as mãos para o santuário e bendizei ao Senhor. O Senhor, que criou os céus e a terra, te abençoe de Sião!",
       "options": [
         {
           "id": "a",
-          "text": "O orante apresenta sua situação a Deus"
+          "text": "Os servos erguem as mãos"
         },
         {
           "id": "b",
-          "text": "O texto afirma a ação ou o caráter de Deus"
+          "text": "O Criador os abençoa"
         },
         {
           "id": "c",
-          "text": "Surge confiança, louvor ou pedido final"
+          "text": "Bendizem ao Senhor"
         }
       ],
       "correctOptionId": "a",
       "correctOrder": [
         "a",
-        "b",
-        "c"
+        "c",
+        "b"
       ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "Bendizei",
-      "feedbackCorrect": "A lógica vai da situação à resposta de fé.",
+      "correctAnswer": "a,c,b",
+      "evidenceSpan": "te abençoe de Sião",
+      "feedbackCorrect": "Louvor e resposta.",
       "feedbackWrong": {
-        "default": "Comece pela situação do orante."
+        "default": "A bênção vem por último."
       },
-      "hint": "Do clamor à confiança.",
-      "learningObjective": "Ver o encadeamento do salmo.",
+      "hint": "Pense no louvor que recebe resposta.",
+      "learningObjective": "Reconhecer a sequência do texto (134:2–3).",
       "evidence": [
-        "Salmos 134:1"
+        "Salmos 134:2–3"
       ]
     },
     {
@@ -808,38 +811,38 @@
       "difficulty": "profundezas",
       "type": "complete",
       "skill": "interpret",
-      "question": "Em Salmos 134:2, complete a palavra que o texto usa com peso (pro).",
-      "prompt": "Em Salmos 134:2, complete a palavra que o texto usa com peso (pro).",
-      "cue": "Em Salmos 134:2, complete a palavra que o texto usa com peso (pro).",
-      "verseRef": "Salmos 134:2",
-      "passageText": "Levantai as mãos para o santuário e bendizei ao Senhor.",
-      "template": "Levantai as ___ para o santuário e bendizei ao Senhor.",
+      "question": "Em Salmos 134:3: \"O Senhor, que criou os céus e a terra, te abençoe de ___!\"",
+      "prompt": "Em Salmos 134:3: \"O Senhor, que criou os céus e a terra, te abençoe de ___!\"",
+      "cue": "Em Salmos 134:3: \"O Senhor, que criou os céus e a terra, te abençoe de ___!\"",
+      "verseRef": "Salmos 134:3",
+      "passageText": "O Senhor, que criou os céus e a terra, te abençoe de Sião!",
+      "template": "O Senhor, que criou os céus e a terra, te abençoe de ___!",
       "options": [
         {
           "id": "a",
-          "text": "mãos"
+          "text": "Sião"
         },
         {
           "id": "b",
-          "text": "Bendizei"
+          "text": "Egito"
         },
         {
           "id": "c",
-          "text": "Senhor"
+          "text": "Babel"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
-      "evidenceSpan": "mãos",
-      "feedbackCorrect": "A palavra do versículo é «mãos».",
+      "evidenceSpan": "te abençoe de Sião",
+      "feedbackCorrect": "Origem da bênção.",
       "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
+        "b": "Egito muda o sentido.",
+        "c": "Babel muda o sentido."
       },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
+      "hint": "Lembre o Criador que abençoa.",
+      "learningObjective": "Lembrar a palavra exata do versículo (134:3).",
       "evidence": [
-        "Salmos 134:2"
+        "Salmos 134:3"
       ]
     },
     {
@@ -849,45 +852,46 @@
       "difficulty": "profundezas",
       "type": "connect",
       "skill": "interpret",
-      "question": "O que liga Salmos 134:1 a Hebreus 13:15.",
-      "prompt": "O que liga Salmos 134:1 a Hebreus 13:15.",
-      "cue": "O que liga Salmos 134:1 a Hebreus 13:15.",
-      "verseRef": "Salmos 134:1",
-      "passageText": "Bendizei ao Senhor, vós todos, servos do Senhor, que assistis na Casa do Senhor nas horas da noite.",
+      "question": "O que liga Salmos 134:2 a 1 Timóteo 2:8?",
+      "prompt": "O que liga Salmos 134:2 a 1 Timóteo 2:8?",
+      "cue": "O que liga Salmos 134:2 a 1 Timóteo 2:8?",
+      "verseRef": "Salmos 134:2",
+      "passageText": "Levantai as mãos para o santuário e bendizei ao Senhor.",
       "passageA": {
-        "ref": "Salmos 134:1",
-        "text": "Bendizei ao Senhor, vós todos, servos do Senhor, que assistis na Casa do Senhor nas horas da noite."
+        "ref": "Salmos 134:2",
+        "text": "Levantai as mãos"
       },
       "passageB": {
-        "ref": "Hebreus 13:15",
-        "text": "Portanto, por meio de Jesus, ofereçamos a Deus, sempre, sacrifício de louvor, que é o fruto dos lábios que confessam o seu nome."
+        "ref": "1 Timóteo 2:8",
+        "text": "Quero, portanto, que os homens orem em todos os lugares, levantando mãos santas, sem ira e sem animosidade."
       },
       "options": [
         {
           "id": "a",
-          "text": "Sacrifício de louvor"
+          "text": "Orar com raiva"
         },
         {
           "id": "b",
-          "text": "Negação de Deus"
+          "text": "Não orar"
         },
         {
           "id": "c",
-          "text": "Ausência de oração"
+          "text": "Orar com mãos santas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Bendizei",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "Levantai as mãos",
+      "feedbackCorrect": "Paulo ecoa.",
       "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
+        "a": "Mãos santas.",
+        "b": "Sem ira."
       },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o salmo a outro texto.",
+      "hint": "Pense na oração sem ira.",
+      "learningObjective": "Ligar o versículo ao seu contexto (134:2).",
       "evidence": [
-        "Salmos 134:1"
+        "Salmos 134:2",
+        "1 Timóteo 2:8"
       ]
     }
   ]

@@ -205,24 +205,24 @@
       "options": [
         {
           "id": "a",
-          "text": "cana quebrada"
-        },
-        {
-          "id": "b",
           "text": "mão"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Faraó"
+        },
+        {
+          "id": "c",
+          "text": "cana quebrada"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "bastão de cana quebrada, que é o Egito",
       "feedbackCorrect": "O Egito é bastão de cana quebrada.",
       "feedbackWrong": {
-        "b": "Mão é o que a cana fere; a imagem é cana quebrada.",
-        "c": "Faraó é o rei; a imagem é cana quebrada."
+        "a": "Mão é o que a cana fere; a imagem é cana quebrada.",
+        "b": "Faraó é o rei; a imagem é cana quebrada."
       },
       "hint": "Veja o bastão de…",
       "learningObjective": "Identificar a imagem do Egito.",
@@ -245,29 +245,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Que confiança é essa em que te firmas"
+          "text": "Quando o rei fará a páscoa no templo"
         },
         {
           "id": "b",
-          "text": "Quando fará a páscoa"
+          "text": "Quantos altares ainda restam em Judá"
         },
         {
           "id": "c",
-          "text": "Onde está o profeta Isaías"
+          "text": "Onde está escondido o profeta Isaías"
         },
         {
           "id": "d",
-          "text": "Quantos altares ainda restam"
+          "text": "Em que se apoia essa confiança de Ezequias"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Que confiança é essa em que te firmas",
       "feedbackCorrect": "A provocação mira a confiança.",
       "feedbackWrong": {
-        "b": "Não há pergunta sobre páscoa.",
-        "c": "Isaías não é citado aqui.",
-        "d": "Altares aparecem depois, na distorção."
+        "a": "Não há pergunta sobre páscoa.",
+        "b": "Altares aparecem depois, na distorção.",
+        "c": "Isaías não é citado aqui."
       },
       "hint": "Leia a pergunta do grande rei.",
       "learningObjective": "Notar a pergunta sobre confiança.",
@@ -335,7 +335,7 @@
       "options": [
         {
           "id": "a",
-          "text": "fuges"
+          "text": "confias"
         },
         {
           "id": "b",
@@ -343,16 +343,16 @@
         },
         {
           "id": "c",
-          "text": "confias"
+          "text": "fuges"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Em quem, pois, confias, para que te rebeles contra mim",
       "feedbackCorrect": "Confias é o verbo da provocação.",
       "feedbackWrong": {
-        "a": "Não é fuges.",
-        "b": "Não é calas."
+        "b": "Não é calas.",
+        "c": "Não é fuges."
       },
       "hint": "Veja o verbo depois de pois.",
       "learningObjective": "Lembrar o verbo da confiança.",
@@ -383,24 +383,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Elogio ao Egito"
+          "text": "Paz sem provocação"
         },
         {
           "id": "b",
-          "text": "Desafio à confiança"
+          "text": "Elogio ao Egito"
         },
         {
           "id": "c",
-          "text": "Paz sem provocação"
+          "text": "Desafio à confiança"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Em quem, pois, confias, para que te rebeles contra mim",
       "feedbackCorrect": "A pergunta resume a provocação da cena.",
       "feedbackWrong": {
-        "a": "O Egito é cana quebrada.",
-        "c": "Há grande provocação."
+        "a": "Há grande provocação.",
+        "b": "O Egito é cana quebrada."
       },
       "hint": "Veja a pergunta central.",
       "learningObjective": "Ligar a pergunta ao contexto.",
@@ -458,7 +458,7 @@
       "options": [
         {
           "id": "a",
-          "text": "guerra"
+          "text": "mas"
         },
         {
           "id": "b",
@@ -466,16 +466,16 @@
         },
         {
           "id": "c",
-          "text": "mas"
+          "text": "guerra"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "mas são apenas palavras de lábios",
       "feedbackCorrect": "mas introduz o contraste.",
       "feedbackWrong": {
-        "a": "Guerra é o tema, não o marcador.",
-        "b": "Conselho é o que se reivindica."
+        "b": "Conselho é o que se reivindica.",
+        "c": "Guerra é o tema, não o marcador."
       },
       "hint": "Está depois de guerra.",
       "learningObjective": "Tocar o marcador de contraste.",
@@ -498,29 +498,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O Egito é o refúgio seguro anunciado"
-        },
-        {
-          "id": "b",
-          "text": "Não há menção ao Egito"
-        },
-        {
-          "id": "c",
           "text": "Rabsaqué elogia a aliança egípcia"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Confiar no Egito é apoiar-se em cana quebrada"
+        },
+        {
+          "id": "c",
+          "text": "O Egito é o refúgio seguro anunciado"
+        },
+        {
+          "id": "d",
+          "text": "Não há menção ao Egito"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "bastão de cana quebrada, que é o Egito",
       "feedbackCorrect": "A pergunta em quem confias leva à imagem da cana quebrada.",
       "feedbackWrong": {
-        "a": "Cana quebrada fere quem se apoia.",
-        "b": "O Egito é nomeado.",
-        "c": "Há zombaria, não elogio."
+        "a": "Há zombaria, não elogio.",
+        "c": "Cana quebrada fere quem se apoia.",
+        "d": "O Egito é nomeado."
       },
       "hint": "Una a pergunta ao bastão.",
       "learningObjective": "Relacionar confiança e Egito.",
@@ -589,24 +589,24 @@
       "options": [
         {
           "id": "a",
-          "text": "dourada"
+          "text": "eterna"
         },
         {
           "id": "b",
-          "text": "quebrada"
+          "text": "dourada"
         },
         {
           "id": "c",
-          "text": "eterna"
+          "text": "quebrada"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "bastão de cana quebrada",
       "feedbackCorrect": "Quebrada é o adjetivo da cana.",
       "feedbackWrong": {
-        "a": "Não é dourada.",
-        "c": "Não é eterna."
+        "a": "Não é eterna.",
+        "b": "Não é dourada."
       },
       "hint": "Veja o adjetivo de cana.",
       "learningObjective": "Lembrar a imagem da cana.",
@@ -641,20 +641,20 @@
         },
         {
           "id": "b",
-          "text": "Perigo de confiar no Egito"
+          "text": "Silêncio sobre alianças"
         },
         {
           "id": "c",
-          "text": "Silêncio sobre alianças"
+          "text": "Perigo de confiar no Egito"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "bastão de cana quebrada, que é o Egito",
       "feedbackCorrect": "Os dois textos expõem a falência de buscar o Egito.",
       "feedbackWrong": {
         "a": "Há ai, não elogio.",
-        "c": "A aliança é o tema."
+        "b": "A aliança é o tema."
       },
       "hint": "Compare a busca do Egito.",
       "learningObjective": "Ligar Rabsaqué ao ai do Egito.",
@@ -753,19 +753,19 @@
       "options": [
         {
           "id": "a",
-          "text": "A Assíria só elogia a fé de Judá"
+          "text": "A Assíria só elogia a fé do povo de Judá"
         },
         {
           "id": "b",
-          "text": "Rabsaqué ataca a confiança e usa até o nome do Senhor"
+          "text": "Rabsaqué ataca a confiança e cita o nome do Senhor"
         },
         {
           "id": "c",
-          "text": "Não há desafio à confiança"
+          "text": "Não há nenhum desafio à confiança de Judá"
         },
         {
           "id": "d",
-          "text": "O Egito é o salvador seguro da cena"
+          "text": "O Egito é o salvador seguro de toda a cena"
         }
       ],
       "correctOptionId": "b",
@@ -893,24 +893,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Silêncio sobre confiança"
+          "text": "Confiança no Senhor"
         },
         {
           "id": "b",
-          "text": "Confiança só em carros"
+          "text": "Silêncio sobre confiança"
         },
         {
           "id": "c",
-          "text": "Confiança no Senhor"
+          "text": "Confiança só em carros"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Em quem, pois, confias, para que te rebeles contra mim",
       "feedbackCorrect": "A provocação ecoa o contraste entre carros e o nome do Senhor.",
       "feedbackWrong": {
-        "a": "Confiança é o tema.",
-        "b": "O Salmo aponta ao Senhor."
+        "b": "Confiança é o tema.",
+        "c": "O Salmo aponta ao Senhor."
       },
       "hint": "Compare em quem se confia.",
       "learningObjective": "Ligar a provocação ao Salmo.",

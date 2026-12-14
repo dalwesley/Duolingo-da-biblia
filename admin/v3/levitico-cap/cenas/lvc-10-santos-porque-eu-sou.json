@@ -13,144 +13,111 @@
         "text": "Para fazer a distinção entre o impuro e o puro e entre os animais que podem ser consumidos e os animais que não podem ser consumidos."
       }
     ],
-    "context": "Cena de Santos porque eu sou: o Senhor instrui Israel sobre culto, pureza e vida santa.",
-    "keyword": "SENHOR",
-    "keywordGloss": "Nome ou título central neste trecho.",
-    "focusQuestion": "O que esta cena pede de você diante de Deus?",
+    "context": "Depois de listar os animais limpos e imundos, a lei fecha o capítulo com o motivo de tudo: Deus é santo.",
+    "keyword": "Sereis santos",
+    "keywordGloss": "O povo deve viver separado para Deus, como ele é santo.",
+    "focusQuestion": "Em que escolha do dia a dia você pode refletir a santidade de Deus?",
     "reflectionPrompts": [
-      "Santos porque eu sou",
-      "Fidelidade",
-      "Decisão"
+      "Os rastejantes",
+      "Santos porque ele é santo",
+      "A distinção"
     ],
     "facts": [
       {
-        "text": "Todo réptil que se arrasta sobre a terra.",
+        "text": "Todo réptil que se arrasta era abominação.",
         "evidenceRef": "Levítico 11:41",
-        "evidenceSpan": "Todo réptil que se arrasta sobre a terra"
+        "evidenceSpan": "Todo réptil que se arrasta sobre a terra será abominação"
       },
       {
-        "text": "Não comereis nada que se rasteje pelo chão.",
-        "evidenceRef": "Levítico 11:42",
-        "evidenceSpan": "Não comereis nada que se rasteje pelo chão"
-      },
-      {
-        "text": "Não tornem suas almas abomináveis por causa de.",
-        "evidenceRef": "Levítico 11:43",
-        "evidenceSpan": "Não tornem suas almas abomináveis por causa de"
-      },
-      {
-        "text": "Eu.",
+        "text": "Deus manda o povo se consagrar e ser santo.",
         "evidenceRef": "Levítico 11:44",
-        "evidenceSpan": "Eu"
+        "evidenceSpan": "vós vos consagrareis e sereis santos"
       },
       {
-        "text": "Eu.",
+        "text": "Deus lembra que tirou o povo do Egito.",
         "evidenceRef": "Levítico 11:45",
-        "evidenceSpan": "Eu"
+        "evidenceSpan": "que vos tirei da terra do Egito"
       },
       {
-        "text": "Esta.",
-        "evidenceRef": "Levítico 11:46",
-        "evidenceSpan": "Esta"
+        "text": "A lei serve para distinguir o impuro do puro.",
+        "evidenceRef": "Levítico 11:47",
+        "evidenceSpan": "fazer a distinção entre o impuro e o puro"
       }
     ],
     "keyTerms": [
       {
-        "term": "SENHOR",
-        "gloss": "Nome ou título central neste trecho."
+        "term": "abominação",
+        "gloss": "Algo rejeitado, que não se deve comer."
       },
       {
-        "term": "Deus",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "santos",
-        "gloss": "Nome ou título central neste trecho."
+        "term": "consagrareis",
+        "gloss": "Separar-se para Deus."
       }
     ],
     "structure": [
       {
-        "label": "Todo réptil que se arrasta sobre",
-        "evidenceRef": "Levítico 11:41"
+        "label": "Os rastejantes",
+        "evidenceRef": "Levítico 11:41–43"
       },
       {
-        "label": "Não comereis nada que se rasteje",
-        "evidenceRef": "Levítico 11:42"
+        "label": "O motivo: Deus é santo",
+        "evidenceRef": "Levítico 11:44–45"
       },
       {
-        "label": "Não tornem suas almas abomináveis",
-        "evidenceRef": "Levítico 11:43"
-      },
-      {
-        "label": "Eu sou o senhor vosso deus",
-        "evidenceRef": "Levítico 11:44"
+        "label": "O resumo da lei",
+        "evidenceRef": "Levítico 11:46–47"
       }
     ],
     "relations": [
       {
         "kind": "causa",
-        "text": "O texto liga as partes com \"pois\".",
-        "marker": "pois",
-        "evidenceRef": "Levítico 11:42"
+        "text": "Sereis santos, porque eu sou santo.",
+        "marker": "porque",
+        "evidenceRef": "Levítico 11:45"
       },
       {
-        "kind": "contraste",
-        "text": "O texto liga as partes com \"nem\".",
-        "marker": "nem",
-        "evidenceRef": "Levítico 11:43"
-      },
-      {
-        "kind": "causa",
-        "text": "O texto liga as partes com \"pois\".",
-        "marker": "pois",
-        "evidenceRef": "Levítico 11:44"
+        "kind": "propósito",
+        "text": "A lei existe para fazer a distinção entre puro e impuro.",
+        "marker": "Para",
+        "evidenceRef": "Levítico 11:47"
       }
     ],
     "crossRefs": [
       {
-        "ref": "2 Coríntios 6:16",
-        "bridge": "Deus no meio do povo",
-        "text": "E que conexão pode existir entre o santuário de Deus e os ídolos? Pois vocês são o santuário do Deus vivente, conforme Deus declarou: “Habitarei neles e andarei entre eles; eu serei o seu Deus, e eles serão o meu povo.”"
+        "ref": "1 Pedro 1:16",
+        "bridge": "Sede santos, porque sou santo",
+        "text": "Sede santos, pois eu sou santo."
       },
       {
-        "ref": "Lucas 4:18",
-        "bridge": "Boa nova aos pobres",
-        "text": "O Espírito do Senhor está sobre mim, porque me ungiu para evangelizar os pobres; enviou-me para proclamar libertação aos cativos e restaurar a vista dos cegos, para pôr em liberdade os oprimidos."
-      },
-      {
-        "ref": "Hebreus 13:15",
-        "bridge": "Sacrifício de louvor",
-        "text": "Portanto, por meio de Jesus, ofereçamos a Deus, sempre, sacrifício de louvor, que é o fruto dos lábios que confessam o seu nome."
+        "ref": "Romanos 12:2",
+        "bridge": "Não vos conformeis com o mundo",
+        "text": "E não se conformem com este mundo, mas transformem-se pela renovação da sua mente, para que possam experimentar qual é a boa, agradável e perfeita vontade de Deus."
       }
     ],
     "misreadings": [
       {
-        "text": "O culto é só formalidade; o Senhor não se importa com o detalhe.",
-        "why": "O texto detalha oferta, sangue e altar com precisão."
+        "text": "A regra dos animais era só questão de gosto.",
+        "why": "O motivo dado é a santidade de Deus (11:44–45)."
       },
       {
-        "text": "Qualquer animal ou gesto serve, mesmo contra a regra do texto.",
-        "why": "Há exigências claras: sem defeito, lugar e rito definidos."
+        "text": "Deus pede santidade antes de salvar.",
+        "why": "Ele lembra que já tirou o povo do Egito (11:45)."
       },
       {
-        "text": "Santidade é só sentimento, sem distinção prática.",
-        "why": "O texto exige distinguir limpo e imundo, santo e profano."
+        "text": "Todos os animais podiam ser comidos.",
+        "why": "A lei distingue os que podem e os que não podem (11:47)."
       }
     ],
     "centralInsight": "Ser santo como o Senhor é também aprender a distinguir o limpo do impuro.",
-    "anchorQuestion": "O que Levítico 11:41 destaca neste trecho?",
+    "anchorQuestion": "Qual é o motivo que Deus dá para o povo ser santo?",
     "relatedVerses": [
       {
-        "reference": "2 Coríntios 6:16",
-        "reason": "Deus no meio do povo"
+        "reference": "1 Pedro 1:16",
+        "reason": "Sede santos, porque sou santo"
       },
       {
-        "reference": "Lucas 4:18",
-        "reason": "Boa nova aos pobres"
-      },
-      {
-        "reference": "Hebreus 13:15",
-        "reason": "Sacrifício de louvor"
+        "reference": "Romanos 12:2",
+        "reason": "Não vos conformeis com o mundo"
       }
     ]
   },
@@ -162,264 +129,11 @@
       "difficulty": "semente",
       "type": "true_false",
       "skill": "observe",
-      "question": "Em Levítico 11:41, o texto inclui Todo réptil que se arrasta sobre a terra.",
-      "prompt": "Em Levítico 11:41, o texto inclui Todo réptil que se arrasta sobre a terra.",
-      "cue": "Em Levítico 11:41, o texto inclui Todo réptil que se arrasta sobre a terra.",
+      "question": "Em Levítico 11:41, os répteis que se arrastam podiam ser comidos em tempo de fome.",
+      "prompt": "Em Levítico 11:41, os répteis que se arrastam podiam ser comidos em tempo de fome.",
+      "cue": "Em Levítico 11:41, os répteis que se arrastam podiam ser comidos em tempo de fome.",
       "verseRef": "Levítico 11:41",
       "passageText": "Todo réptil que se arrasta sobre a terra será abominação; não se comerá.",
-      "options": [
-        {
-          "id": "true",
-          "text": "Verdadeiro"
-        },
-        {
-          "id": "false",
-          "text": "Falso"
-        }
-      ],
-      "correctOptionId": "true",
-      "correctAnswer": "true",
-      "evidenceSpan": "Todo réptil que se arrasta sobre a terra",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Levítico 11:41 afirma.",
-      "evidence": [
-        "Levítico 11:41"
-      ]
-    },
-    {
-      "id": "levitico-cap-sem-lvc-10-santos-porque-eu-sou-02",
-      "trail": "levitico-cap",
-      "section": "lvc-10-santos-porque-eu-sou",
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "skill": "observe",
-      "question": "Em Levítico 11:41, toque quem ou o quê o versículo destaca.",
-      "prompt": "Em Levítico 11:41, toque quem ou o quê o versículo destaca.",
-      "cue": "Em Levítico 11:41, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Levítico 11:41",
-      "passageText": "Todo réptil que se arrasta sobre a terra será abominação; não se comerá.",
-      "options": [
-        {
-          "id": "a",
-          "text": "Todo"
-        },
-        {
-          "id": "b",
-          "text": "arrasta"
-        },
-        {
-          "id": "c",
-          "text": "réptil"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Todo",
-      "feedbackCorrect": "O versículo destaca Todo.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não é o alvo.",
-        "c": "Essa opção aparece no texto, mas não responde ao pedido."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Levítico 11:41"
-      ]
-    },
-    {
-      "id": "levitico-cap-sem-lvc-10-santos-porque-eu-sou-03",
-      "trail": "levitico-cap",
-      "section": "lvc-10-santos-porque-eu-sou",
-      "difficulty": "semente",
-      "type": "choice",
-      "skill": "observe",
-      "question": "Segundo Levítico 11:43, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Levítico 11:43, o que o texto apresenta com clareza.",
-      "cue": "Segundo Levítico 11:43, o que o texto apresenta com clareza.",
-      "verseRef": "Levítico 11:43",
-      "passageText": "Não tornem suas almas abomináveis por causa de nenhum ser rastejante nem se contaminem com ele, para não se tornarem imundos.",
-      "options": [
-        {
-          "id": "a",
-          "text": "A proibição de agir no relato"
-        },
-        {
-          "id": "b",
-          "text": "A ausência de qualquer personagem"
-        },
-        {
-          "id": "c",
-          "text": "O silêncio total sem nenhuma fala"
-        },
-        {
-          "id": "d",
-          "text": "O Senhor regula o culto aqui"
-        }
-      ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
-      "evidenceSpan": "Não tornem suas almas abomináveis por causa de",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "a": "O texto não sustenta essa leitura.",
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Levítico 11:43"
-      ]
-    },
-    {
-      "id": "levitico-cap-sem-lvc-10-santos-porque-eu-sou-04",
-      "trail": "levitico-cap",
-      "section": "lvc-10-santos-porque-eu-sou",
-      "difficulty": "semente",
-      "type": "order",
-      "skill": "observe",
-      "question": "Monte Levítico 11:42 na ordem do texto.",
-      "prompt": "Monte Levítico 11:42 na ordem do texto.",
-      "cue": "Monte Levítico 11:42 na ordem do texto.",
-      "verseRef": "Levítico 11:42",
-      "passageText": "Não comereis nada que se rasteje pelo chão, seja o que anda sobre o ventre, o que se move sobre quatro patas ou o que possui muitos pés, pois todos esses são considerados abominação.",
-      "options": [
-        {
-          "id": "a",
-          "text": "Não comereis nada"
-        },
-        {
-          "id": "b",
-          "text": "se rasteje pelo chão"
-        },
-        {
-          "id": "c",
-          "text": "seja o que anda sobre o ventre"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "Não comereis nada",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Levítico 11:42"
-      ]
-    },
-    {
-      "id": "levitico-cap-sem-lvc-10-santos-porque-eu-sou-05",
-      "trail": "levitico-cap",
-      "section": "lvc-10-santos-porque-eu-sou",
-      "difficulty": "semente",
-      "type": "complete",
-      "skill": "observe",
-      "question": "Em Levítico 11:44, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Levítico 11:44, complete a palavra que o texto usa com peso.",
-      "cue": "Em Levítico 11:44, complete a palavra que o texto usa com peso.",
-      "verseRef": "Levítico 11:44",
-      "passageText": "Eu sou o SENHOR, vosso Deus; portanto, vós vos consagrareis e sereis santos, pois eu sou santo; e não contaminareis as vossas almas por nenhum enxame de criaturas que se arrastam sobre a terra.",
-      "template": "Eu sou o ___, vosso Deus; portanto, vós vos consagrareis e sereis santos, pois eu sou santo; e não contaminareis as vossas almas por nenhum enxame de criaturas que se arrastam sobre a terra.",
-      "options": [
-        {
-          "id": "a",
-          "text": "Todo"
-        },
-        {
-          "id": "b",
-          "text": "réptil"
-        },
-        {
-          "id": "c",
-          "text": "SENHOR"
-        }
-      ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "SENHOR",
-      "feedbackCorrect": "A palavra do versículo é SENHOR.",
-      "feedbackWrong": {
-        "a": "Essa palavra não é a que o versículo usa aqui.",
-        "b": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Levítico 11:44"
-      ]
-    },
-    {
-      "id": "levitico-cap-sem-lvc-10-santos-porque-eu-sou-06",
-      "trail": "levitico-cap",
-      "section": "lvc-10-santos-porque-eu-sou",
-      "difficulty": "semente",
-      "type": "connect",
-      "skill": "observe",
-      "question": "O que Levítico 11:41 comunica que se liga a este contexto.",
-      "prompt": "O que Levítico 11:41 comunica que se liga a este contexto.",
-      "cue": "O que Levítico 11:41 comunica que se liga a este contexto.",
-      "verseRef": "Levítico 11:41",
-      "passageText": "Todo réptil que se arrasta sobre a terra será abominação; não se comerá.",
-      "passageA": {
-        "ref": "Levítico 11:41",
-        "text": "Todo réptil que se arrasta sobre a terra será abominação; não se comerá."
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Cena de Santos porque eu sou: o Senhor instrui Israel sobre culto, pureza e vida santa."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Silêncio sem Deus"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "Relato ligado ao contexto"
-        }
-      ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "Todo",
-      "feedbackCorrect": "O versículo conversa com o contexto da cena.",
-      "feedbackWrong": {
-        "a": "O texto fala no meio da história, não de silêncio vazio.",
-        "b": "O texto chama a enfrentar, não a fugir."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Levítico 11:41"
-      ]
-    },
-    {
-      "id": "levitico-cap-cam-lvc-10-santos-porque-eu-sou-01",
-      "trail": "levitico-cap",
-      "section": "lvc-10-santos-porque-eu-sou",
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "skill": "understand",
-      "question": "Em Levítico 11:42, o texto trata as ideias como desconexas, sem ligação.",
-      "prompt": "Em Levítico 11:42, o texto trata as ideias como desconexas, sem ligação.",
-      "cue": "Em Levítico 11:42, o texto trata as ideias como desconexas, sem ligação.",
-      "verseRef": "Levítico 11:42",
-      "passageText": "Não comereis nada que se rasteje pelo chão, seja o que anda sobre o ventre, o que se move sobre quatro patas ou o que possui muitos pés, pois todos esses são considerados abominação.",
       "options": [
         {
           "id": "true",
@@ -432,15 +146,268 @@
       ],
       "correctOptionId": "false",
       "correctAnswer": "false",
-      "evidenceSpan": "pois",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
+      "evidenceSpan": "não se comerá",
+      "feedbackCorrect": "O verso proíbe sem exceção.",
       "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
+        "true": "O verso diz que não se comerá."
       },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Levítico 11:42 afirma.",
+      "hint": "Veja o que o verso diz do réptil.",
+      "learningObjective": "Julgar uma afirmação pelo texto (11:41).",
+      "evidence": [
+        "Levítico 11:41"
+      ]
+    },
+    {
+      "id": "levitico-cap-sem-lvc-10-santos-porque-eu-sou-02",
+      "trail": "levitico-cap",
+      "section": "lvc-10-santos-porque-eu-sou",
+      "difficulty": "semente",
+      "type": "find_in_text",
+      "skill": "observe",
+      "question": "Em Levítico 11:42, toque sobre o que anda um dos rastejantes citados.",
+      "prompt": "Em Levítico 11:42, toque sobre o que anda um dos rastejantes citados.",
+      "cue": "Em Levítico 11:42, toque sobre o que anda um dos rastejantes citados.",
+      "verseRef": "Levítico 11:42",
+      "passageText": "Não comereis nada que se rasteje pelo chão, seja o que anda sobre o ventre, o que se move sobre quatro patas ou o que possui muitos pés, pois todos esses são considerados abominação.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ventre"
+        },
+        {
+          "id": "b",
+          "text": "patas"
+        },
+        {
+          "id": "c",
+          "text": "pés"
+        }
+      ],
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "seja o que anda sobre o ventre",
+      "feedbackCorrect": "O verso lista quem anda sobre o ventre, sobre quatro patas e com muitos pés.",
+      "feedbackWrong": {
+        "b": "\"Patas\" são de outro grupo do verso.",
+        "c": "\"Pés\" são do que tem muitos."
+      },
+      "hint": "Pense na cobra.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (11:42).",
       "evidence": [
         "Levítico 11:42"
+      ]
+    },
+    {
+      "id": "levitico-cap-sem-lvc-10-santos-porque-eu-sou-03",
+      "trail": "levitico-cap",
+      "section": "lvc-10-santos-porque-eu-sou",
+      "difficulty": "semente",
+      "type": "choice",
+      "skill": "observe",
+      "question": "Segundo Levítico 11:45, de onde o Senhor tirou o povo?",
+      "prompt": "Segundo Levítico 11:45, de onde o Senhor tirou o povo?",
+      "cue": "Segundo Levítico 11:45, de onde o Senhor tirou o povo?",
+      "verseRef": "Levítico 11:45",
+      "passageText": "Eu sou o SENHOR, que vos tirei da terra do Egito, para que eu seja o vosso Deus; portanto, sereis santos, porque eu sou santo.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Da terra do Egito"
+        },
+        {
+          "id": "b",
+          "text": "Da cidade de Ur"
+        },
+        {
+          "id": "c",
+          "text": "Do deserto de Sinai"
+        },
+        {
+          "id": "d",
+          "text": "Da terra de Canaã"
+        }
+      ],
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "que vos tirei da terra do Egito",
+      "feedbackCorrect": "A saída do Egito sustenta o chamado à santidade.",
+      "feedbackWrong": {
+        "b": "Ur é de Abraão.",
+        "c": "Eles estão no deserto agora.",
+        "d": "Canaã é para onde vão."
+      },
+      "hint": "Veja a terra da escravidão.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (11:45).",
+      "evidence": [
+        "Levítico 11:45"
+      ]
+    },
+    {
+      "id": "levitico-cap-sem-lvc-10-santos-porque-eu-sou-04",
+      "trail": "levitico-cap",
+      "section": "lvc-10-santos-porque-eu-sou",
+      "difficulty": "semente",
+      "type": "order",
+      "skill": "observe",
+      "question": "Monte Levítico 11:44 na ordem do texto.",
+      "prompt": "Monte Levítico 11:44 na ordem do texto.",
+      "cue": "Monte Levítico 11:44 na ordem do texto.",
+      "verseRef": "Levítico 11:44",
+      "passageText": "Eu sou o SENHOR, vosso Deus; portanto, vós vos consagrareis e sereis santos, pois eu sou santo; e não contaminareis as vossas almas por nenhum enxame de criaturas que se arrastam sobre a terra.",
+      "options": [
+        {
+          "id": "a",
+          "text": "portanto, vós vos consagrareis e sereis santos"
+        },
+        {
+          "id": "b",
+          "text": "pois eu sou santo"
+        },
+        {
+          "id": "c",
+          "text": "Eu sou o SENHOR, vosso Deus"
+        }
+      ],
+      "correctOptionId": "c",
+      "correctOrder": [
+        "c",
+        "a",
+        "b"
+      ],
+      "correctAnswer": "c,a,b",
+      "evidenceSpan": "vós vos consagrareis e sereis santos",
+      "feedbackCorrect": "Quem Deus é, o que o povo faz, o motivo.",
+      "feedbackWrong": {
+        "default": "O \"portanto\" depende de quem Deus é."
+      },
+      "hint": "Veja quem fala antes da ordem.",
+      "learningObjective": "Reconhecer a sequência do texto (11:44).",
+      "evidence": [
+        "Levítico 11:44"
+      ]
+    },
+    {
+      "id": "levitico-cap-sem-lvc-10-santos-porque-eu-sou-05",
+      "trail": "levitico-cap",
+      "section": "lvc-10-santos-porque-eu-sou",
+      "difficulty": "semente",
+      "type": "complete",
+      "skill": "observe",
+      "question": "Em Levítico 11:43, o que o povo não devia tornar abomináveis?",
+      "prompt": "Em Levítico 11:43, o que o povo não devia tornar abomináveis?",
+      "cue": "Em Levítico 11:43, o que o povo não devia tornar abomináveis?",
+      "verseRef": "Levítico 11:43",
+      "passageText": "Não tornem suas almas abomináveis por causa de nenhum ser rastejante nem se contaminem com ele, para não se tornarem imundos.",
+      "template": "Não tornem suas ___ abomináveis por causa de nenhum ser rastejante nem se contaminem com ele, para não se tornarem imundos.",
+      "options": [
+        {
+          "id": "a",
+          "text": "mãos"
+        },
+        {
+          "id": "b",
+          "text": "tendas"
+        },
+        {
+          "id": "c",
+          "text": "almas"
+        }
+      ],
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "Não tornem suas almas abomináveis",
+      "feedbackCorrect": "O que se come atinge a pessoa inteira.",
+      "feedbackWrong": {
+        "a": "O verso não fala das mãos.",
+        "b": "As tendas não são citadas."
+      },
+      "hint": "Veja que a contaminação vai além do prato.",
+      "learningObjective": "Lembrar a palavra exata do versículo (11:43).",
+      "evidence": [
+        "Levítico 11:43"
+      ]
+    },
+    {
+      "id": "levitico-cap-sem-lvc-10-santos-porque-eu-sou-06",
+      "trail": "levitico-cap",
+      "section": "lvc-10-santos-porque-eu-sou",
+      "difficulty": "semente",
+      "type": "connect",
+      "skill": "observe",
+      "question": "Diante disso, o que Levítico 11:44 mostra?",
+      "prompt": "Diante disso, o que Levítico 11:44 mostra?",
+      "cue": "Diante disso, o que Levítico 11:44 mostra?",
+      "verseRef": "Levítico 11:44",
+      "passageText": "Eu sou o SENHOR, vosso Deus; portanto, vós vos consagrareis e sereis santos, pois eu sou santo; e não contaminareis as vossas almas por nenhum enxame de criaturas que se arrastam sobre a terra.",
+      "passageA": {
+        "ref": "Levítico 11:44",
+        "text": "Eu sou o SENHOR, vosso Deus; portanto, vós vos consagrareis e sereis santos, pois eu sou santo; e não contaminareis as vossas almas por nenhum enxame de criaturas que se arrastam sobre a terra."
+      },
+      "passageB": {
+        "ref": "Contexto",
+        "text": "O capítulo 11 listou longamente animais limpos e imundos para comer."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "O motivo das regras é a santidade de Deus"
+        },
+        {
+          "id": "b",
+          "text": "As regras eram só para a saúde do povo"
+        },
+        {
+          "id": "c",
+          "text": "As regras valiam só para os sacerdotes"
+        }
+      ],
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "pois eu sou santo",
+      "feedbackCorrect": "A lista termina mostrando o porquê: Deus é santo.",
+      "feedbackWrong": {
+        "b": "O verso dá um motivo: Deus é santo.",
+        "c": "A lei é para todo o povo."
+      },
+      "hint": "Veja o que Deus diz de si mesmo ao dar a ordem.",
+      "learningObjective": "Ligar o versículo ao seu contexto (11:44).",
+      "evidence": [
+        "Levítico 11:44"
+      ]
+    },
+    {
+      "id": "levitico-cap-cam-lvc-10-santos-porque-eu-sou-01",
+      "trail": "levitico-cap",
+      "section": "lvc-10-santos-porque-eu-sou",
+      "difficulty": "caminhada",
+      "type": "true_false",
+      "skill": "understand",
+      "question": "Em Levítico 11:45, o chamado à santidade vem ligado à libertação do Egito.",
+      "prompt": "Em Levítico 11:45, o chamado à santidade vem ligado à libertação do Egito.",
+      "cue": "Em Levítico 11:45, o chamado à santidade vem ligado à libertação do Egito.",
+      "verseRef": "Levítico 11:45",
+      "passageText": "Eu sou o SENHOR, que vos tirei da terra do Egito, para que eu seja o vosso Deus; portanto, sereis santos, porque eu sou santo.",
+      "options": [
+        {
+          "id": "true",
+          "text": "Verdadeiro"
+        },
+        {
+          "id": "false",
+          "text": "Falso"
+        }
+      ],
+      "correctOptionId": "true",
+      "correctAnswer": "true",
+      "evidenceSpan": "que vos tirei da terra do Egito",
+      "feedbackCorrect": "Deus salva e depois chama à santidade.",
+      "feedbackWrong": {
+        "false": "O verso liga o Egito ao ser santos."
+      },
+      "hint": "Veja o que Deus lembra antes do \"portanto\".",
+      "learningObjective": "Julgar uma afirmação pelo texto (11:45).",
+      "evidence": [
+        "Levítico 11:45"
       ]
     },
     {
@@ -450,37 +417,37 @@
       "difficulty": "caminhada",
       "type": "find_in_text",
       "skill": "understand",
-      "question": "Em Levítico 11:42, toque a palavra que marca a relação no texto.",
-      "prompt": "Em Levítico 11:42, toque a palavra que marca a relação no texto.",
-      "cue": "Em Levítico 11:42, toque a palavra que marca a relação no texto.",
-      "verseRef": "Levítico 11:42",
-      "passageText": "Não comereis nada que se rasteje pelo chão, seja o que anda sobre o ventre, o que se move sobre quatro patas ou o que possui muitos pés, pois todos esses são considerados abominação.",
+      "question": "Em Levítico 11:44, toque o que o povo devia fazer consigo mesmo.",
+      "prompt": "Em Levítico 11:44, toque o que o povo devia fazer consigo mesmo.",
+      "cue": "Em Levítico 11:44, toque o que o povo devia fazer consigo mesmo.",
+      "verseRef": "Levítico 11:44",
+      "passageText": "Eu sou o SENHOR, vosso Deus; portanto, vós vos consagrareis e sereis santos, pois eu sou santo; e não contaminareis as vossas almas por nenhum enxame de criaturas que se arrastam sobre a terra.",
       "options": [
         {
           "id": "a",
-          "text": "pois"
+          "text": "contaminareis"
         },
         {
           "id": "b",
-          "text": "nada"
+          "text": "consagrareis"
         },
         {
           "id": "c",
-          "text": "comereis"
+          "text": "arrastam"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "pois",
-      "feedbackCorrect": "O versículo destaca pois.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "vós vos consagrareis",
+      "feedbackCorrect": "Consagrar-se é separar-se para Deus.",
       "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não é o alvo.",
-        "c": "Essa opção aparece no texto, mas não responde ao pedido."
+        "a": "\"Contaminareis\" é o que não devem fazer.",
+        "c": "\"Arrastam\" fala das criaturas."
       },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
+      "hint": "Veja o verbo que vem antes de \"sereis santos\".",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (11:44).",
       "evidence": [
-        "Levítico 11:42"
+        "Levítico 11:44"
       ]
     },
     {
@@ -490,42 +457,42 @@
       "difficulty": "caminhada",
       "type": "choice",
       "skill": "understand",
-      "question": "Segundo Levítico 11:44, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Levítico 11:44, o que o texto apresenta com clareza.",
-      "cue": "Segundo Levítico 11:44, o que o texto apresenta com clareza.",
-      "verseRef": "Levítico 11:44",
-      "passageText": "Eu sou o SENHOR, vosso Deus; portanto, vós vos consagrareis e sereis santos, pois eu sou santo; e não contaminareis as vossas almas por nenhum enxame de criaturas que se arrastam sobre a terra.",
+      "question": "Em Levítico 11:43–44, por que não se contaminar com os rastejantes?",
+      "prompt": "Em Levítico 11:43–44, por que não se contaminar com os rastejantes?",
+      "cue": "Em Levítico 11:43–44, por que não se contaminar com os rastejantes?",
+      "verseRef": "Levítico 11:43–44",
+      "passageText": "Não tornem suas almas abomináveis por causa de nenhum ser rastejante nem se contaminem com ele, para não se tornarem imundos. Eu sou o SENHOR, vosso Deus; portanto, vós vos consagrareis e sereis santos, pois eu sou santo; e não contaminareis as vossas almas por nenhum enxame de criaturas que se arrastam sobre a terra.",
       "options": [
         {
           "id": "a",
-          "text": "O texto apaga o nome de Deus da cena"
+          "text": "Porque o povo pertence ao Deus santo"
         },
         {
           "id": "b",
-          "text": "Os personagens fogem de toda decisão"
+          "text": "Porque esses animais eram caros demais"
         },
         {
           "id": "c",
-          "text": "Nada de concreto acontece no trecho"
+          "text": "Porque o Egito comia esses animais"
         },
         {
           "id": "d",
-          "text": "O relato mostra eu"
+          "text": "Porque os sacerdotes queriam a carne"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
-      "evidenceSpan": "Eu",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "pois eu sou santo",
+      "feedbackCorrect": "A pureza do povo reflete o seu Deus.",
       "feedbackWrong": {
-        "a": "O texto não sustenta essa leitura.",
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura."
+        "b": "O texto não fala de preço.",
+        "c": "O Egito não é citado aqui.",
+        "d": "Os sacerdotes não pedem a carne."
       },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
+      "hint": "Veja quem Deus diz que é.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (11:43–44).",
       "evidence": [
-        "Levítico 11:44"
+        "Levítico 11:43–44"
       ]
     },
     {
@@ -535,41 +502,41 @@
       "difficulty": "caminhada",
       "type": "order",
       "skill": "understand",
-      "question": "Como avança o movimento desta cena.",
-      "prompt": "Como avança o movimento desta cena.",
-      "cue": "Como avança o movimento desta cena.",
-      "verseRef": "Levítico 11:41",
-      "passageText": "Todo réptil que se arrasta sobre a terra será abominação; não se comerá.",
+      "question": "Como avança o resumo de Levítico 11:46–47?",
+      "prompt": "Como avança o resumo de Levítico 11:46–47?",
+      "cue": "Como avança o resumo de Levítico 11:46–47?",
+      "verseRef": "Levítico 11:46–47",
+      "passageText": "Esta é a lei dos animais, das aves e de toda alma vivente que se move nas águas, e de toda criatura que povoa a terra, Para fazer a distinção entre o impuro e o puro e entre os animais que podem ser consumidos e os animais que não podem ser consumidos.",
       "options": [
         {
           "id": "a",
-          "text": "Todo réptil que se arrasta sobre"
+          "text": "Ela distingue o impuro do puro"
         },
         {
           "id": "b",
-          "text": "Não comereis nada que se rasteje"
+          "text": "Ela separa o que pode e o que não pode ser comido"
         },
         {
           "id": "c",
-          "text": "Não tornem suas almas abomináveis"
+          "text": "A lei cobre animais, aves e criaturas das águas"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "c",
       "correctOrder": [
+        "c",
         "a",
-        "b",
-        "c"
+        "b"
       ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "Todo",
-      "feedbackCorrect": "Os movimentos seguem a ordem do texto.",
+      "correctAnswer": "c,a,b",
+      "evidenceSpan": "Para fazer a distinção entre o impuro e o puro",
+      "feedbackCorrect": "Alcance, distinção, aplicação.",
       "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
+        "default": "A aplicação à comida vem depois da distinção."
       },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do texto.",
+      "hint": "Veja para que serve a lei.",
+      "learningObjective": "Reconhecer a sequência do texto (11:46–47).",
       "evidence": [
-        "Levítico 11:41"
+        "Levítico 11:46–47"
       ]
     },
     {
@@ -579,38 +546,38 @@
       "difficulty": "caminhada",
       "type": "complete",
       "skill": "understand",
-      "question": "Em Levítico 11:43, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Levítico 11:43, complete a palavra que o texto usa com peso.",
-      "cue": "Em Levítico 11:43, complete a palavra que o texto usa com peso.",
-      "verseRef": "Levítico 11:43",
-      "passageText": "Não tornem suas almas abomináveis por causa de nenhum ser rastejante nem se contaminem com ele, para não se tornarem imundos.",
-      "template": "Não ___ suas almas abomináveis por causa de nenhum ser rastejante nem se contaminem com ele, para não se tornarem imundos.",
+      "question": "Em Levítico 11:42, quantas patas tem um dos rastejantes proibidos?",
+      "prompt": "Em Levítico 11:42, quantas patas tem um dos rastejantes proibidos?",
+      "cue": "Em Levítico 11:42, quantas patas tem um dos rastejantes proibidos?",
+      "verseRef": "Levítico 11:42",
+      "passageText": "Não comereis nada que se rasteje pelo chão, seja o que anda sobre o ventre, o que se move sobre quatro patas ou o que possui muitos pés, pois todos esses são considerados abominação.",
+      "template": "Não comereis nada que se rasteje pelo chão, seja o que anda sobre o ventre, o que se move sobre ___ patas ou o que possui muitos pés, pois todos esses são considerados abominação.",
       "options": [
         {
           "id": "a",
-          "text": "Todo"
+          "text": "seis"
         },
         {
           "id": "b",
-          "text": "réptil"
+          "text": "quatro"
         },
         {
           "id": "c",
-          "text": "tornem"
+          "text": "duas"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "tornem",
-      "feedbackCorrect": "A palavra do versículo é tornem.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "o que se move sobre quatro patas",
+      "feedbackCorrect": "O verso cita quem se move sobre quatro patas.",
       "feedbackWrong": {
-        "a": "Essa palavra não é a que o versículo usa aqui.",
-        "b": "Essa palavra não é a que o versículo usa aqui."
+        "a": "Seis não aparece no verso.",
+        "c": "Duas não aparece no verso."
       },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
+      "hint": "Veja os três modos de rastejar do verso.",
+      "learningObjective": "Lembrar a palavra exata do versículo (11:42).",
       "evidence": [
-        "Levítico 11:43"
+        "Levítico 11:42"
       ]
     },
     {
@@ -620,45 +587,46 @@
       "difficulty": "caminhada",
       "type": "connect",
       "skill": "understand",
-      "question": "O que liga Levítico 11:41 a 2 Coríntios 6:16.",
-      "prompt": "O que liga Levítico 11:41 a 2 Coríntios 6:16.",
-      "cue": "O que liga Levítico 11:41 a 2 Coríntios 6:16.",
-      "verseRef": "Levítico 11:41",
-      "passageText": "Todo réptil que se arrasta sobre a terra será abominação; não se comerá.",
+      "question": "O que liga Levítico 11:44 a 1 Pedro 1:16?",
+      "prompt": "O que liga Levítico 11:44 a 1 Pedro 1:16?",
+      "cue": "O que liga Levítico 11:44 a 1 Pedro 1:16?",
+      "verseRef": "Levítico 11:44",
+      "passageText": "Eu sou o SENHOR, vosso Deus; portanto, vós vos consagrareis e sereis santos, pois eu sou santo; e não contaminareis as vossas almas por nenhum enxame de criaturas que se arrastam sobre a terra.",
       "passageA": {
-        "ref": "Levítico 11:41",
-        "text": "Todo réptil que se arrasta sobre a terra será abominação; não se comerá."
+        "ref": "Levítico 11:44",
+        "text": "vós vos consagrareis e sereis santos"
       },
       "passageB": {
-        "ref": "2 Coríntios 6:16",
-        "text": "E que conexão pode existir entre o santuário de Deus e os ídolos? Pois vocês são o santuário do Deus vivente, conforme Deus declarou: “Habitarei neles e andarei entre eles; eu serei o seu Deus, e eles serão o meu povo.”"
+        "ref": "1 Pedro 1:16",
+        "text": "Sede santos, pois eu sou santo."
       },
       "options": [
         {
           "id": "a",
-          "text": "Negação de Deus"
+          "text": "Santidade só no passado"
         },
         {
           "id": "b",
-          "text": "Ausência de sentido"
+          "text": "Santidade sem relação com Deus"
         },
         {
           "id": "c",
-          "text": "Deus no meio do povo"
+          "text": "Santidade como a de Deus"
         }
       ],
       "correctOptionId": "c",
       "correctAnswer": "c",
-      "evidenceSpan": "Todo",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
+      "evidenceSpan": "sereis santos, pois eu sou santo",
+      "feedbackCorrect": "Pedro cita Levítico para chamar os cristãos à santidade.",
       "feedbackWrong": {
-        "a": "Os textos não sustentam essa ponte.",
-        "b": "Os textos não sustentam essa ponte."
+        "a": "Pedro aplica a ordem aos cristãos.",
+        "b": "Pedro dá o motivo: Deus é santo."
       },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
+      "hint": "Veja o motivo que Pedro repete.",
+      "learningObjective": "Ligar o versículo ao seu contexto (11:44).",
       "evidence": [
-        "Levítico 11:41"
+        "Levítico 11:44",
+        "1 Pedro 1:16"
       ]
     },
     {
@@ -668,9 +636,9 @@
       "difficulty": "profundezas",
       "type": "true_false",
       "skill": "interpret",
-      "question": "O texto permite concluir que Deus está ausente e indiferente.",
-      "prompt": "O texto permite concluir que Deus está ausente e indiferente.",
-      "cue": "O texto permite concluir que Deus está ausente e indiferente.",
+      "question": "Em Levítico 11:47, a lei não fazia diferença entre animais puros e impuros.",
+      "prompt": "Em Levítico 11:47, a lei não fazia diferença entre animais puros e impuros.",
+      "cue": "Em Levítico 11:47, a lei não fazia diferença entre animais puros e impuros.",
       "verseRef": "Levítico 11:47",
       "passageText": "Para fazer a distinção entre o impuro e o puro e entre os animais que podem ser consumidos e os animais que não podem ser consumidos.",
       "options": [
@@ -685,13 +653,13 @@
       ],
       "correctOptionId": "false",
       "correctAnswer": "false",
-      "evidenceSpan": "Para",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
+      "evidenceSpan": "fazer a distinção entre o impuro e o puro",
+      "feedbackCorrect": "A lei existe para distinguir.",
       "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
+        "true": "O verso diz que a lei faz distinção."
       },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Levítico 11:47 afirma.",
+      "hint": "Veja para que serve esta lei.",
+      "learningObjective": "Julgar uma afirmação pelo texto (11:47).",
       "evidence": [
         "Levítico 11:47"
       ]
@@ -703,15 +671,15 @@
       "difficulty": "profundezas",
       "type": "find_in_text",
       "skill": "interpret",
-      "question": "Em Levítico 11:46, toque o trecho que sustenta a leitura do texto.",
-      "prompt": "Em Levítico 11:46, toque o trecho que sustenta a leitura do texto.",
-      "cue": "Em Levítico 11:46, toque o trecho que sustenta a leitura do texto.",
-      "verseRef": "Levítico 11:46",
-      "passageText": "Esta é a lei dos animais, das aves e de toda alma vivente que se move nas águas, e de toda criatura que povoa a terra,",
+      "question": "Em Levítico 11:47, toque o que a lei faz entre o impuro e o puro.",
+      "prompt": "Em Levítico 11:47, toque o que a lei faz entre o impuro e o puro.",
+      "cue": "Em Levítico 11:47, toque o que a lei faz entre o impuro e o puro.",
+      "verseRef": "Levítico 11:47",
+      "passageText": "Para fazer a distinção entre o impuro e o puro e entre os animais que podem ser consumidos e os animais que não podem ser consumidos.",
       "options": [
         {
           "id": "a",
-          "text": "lei"
+          "text": "distinção"
         },
         {
           "id": "b",
@@ -719,21 +687,21 @@
         },
         {
           "id": "c",
-          "text": "Esta"
+          "text": "consumidos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "Esta",
-      "feedbackCorrect": "O versículo destaca Esta.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "fazer a distinção",
+      "feedbackCorrect": "A lei ensina a separar.",
       "feedbackWrong": {
-        "a": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "b": "Essa opção aparece no texto, mas não é o alvo."
+        "b": "Animais são o assunto.",
+        "c": "\"Consumidos\" fala do que se come."
       },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
+      "hint": "Veja o substantivo que nomeia a separação.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (11:47).",
       "evidence": [
-        "Levítico 11:46"
+        "Levítico 11:47"
       ]
     },
     {
@@ -743,40 +711,40 @@
       "difficulty": "profundezas",
       "type": "choice",
       "skill": "interpret",
-      "question": "Segundo Levítico 11:45, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Levítico 11:45, o que o texto apresenta com clareza.",
-      "cue": "Segundo Levítico 11:45, o que o texto apresenta com clareza.",
+      "question": "Que leitura Levítico 11:45 sustenta sobre a santidade?",
+      "prompt": "Que leitura Levítico 11:45 sustenta sobre a santidade?",
+      "cue": "Que leitura Levítico 11:45 sustenta sobre a santidade?",
       "verseRef": "Levítico 11:45",
       "passageText": "Eu sou o SENHOR, que vos tirei da terra do Egito, para que eu seja o vosso Deus; portanto, sereis santos, porque eu sou santo.",
       "options": [
         {
           "id": "a",
-          "text": "O relato mostra eu"
+          "text": "Ela é o preço para ser tirado do Egito"
         },
         {
           "id": "b",
-          "text": "O texto apaga o nome de Deus da cena"
+          "text": "Ela é tarefa só dos sacerdotes"
         },
         {
           "id": "c",
-          "text": "Nada de concreto acontece no trecho"
+          "text": "Ela responde ao Deus que salvou o povo"
         },
         {
           "id": "d",
-          "text": "Os personagens fogem de toda decisão"
+          "text": "Ela vale enquanto o povo está no deserto"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Eu",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "que vos tirei da terra do Egito",
+      "feedbackCorrect": "Primeiro a salvação, depois o chamado.",
       "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
+        "a": "A saída do Egito já aconteceu.",
+        "b": "O chamado é a todo o povo.",
+        "d": "O texto não põe prazo."
       },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
+      "hint": "Veja o que Deus já fez pelo povo.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (11:45).",
       "evidence": [
         "Levítico 11:45"
       ]
@@ -788,41 +756,41 @@
       "difficulty": "profundezas",
       "type": "order",
       "skill": "interpret",
-      "question": "Qual sequência mostra a lógica do texto.",
-      "prompt": "Qual sequência mostra a lógica do texto.",
-      "cue": "Qual sequência mostra a lógica do texto.",
-      "verseRef": "Levítico 11:41",
-      "passageText": "Todo réptil que se arrasta sobre a terra será abominação; não se comerá.",
+      "question": "Qual sequência mostra a lógica de Levítico 11:44–45?",
+      "prompt": "Qual sequência mostra a lógica de Levítico 11:44–45?",
+      "cue": "Qual sequência mostra a lógica de Levítico 11:44–45?",
+      "verseRef": "Levítico 11:44–45",
+      "passageText": "Eu sou o SENHOR, vosso Deus; portanto, vós vos consagrareis e sereis santos, pois eu sou santo; e não contaminareis as vossas almas por nenhum enxame de criaturas que se arrastam sobre a terra. Eu sou o SENHOR, que vos tirei da terra do Egito, para que eu seja o vosso Deus; portanto, sereis santos, porque eu sou santo.",
       "options": [
         {
           "id": "a",
-          "text": "A cena apresenta a situação"
+          "text": "Deus se apresenta como o Senhor do povo"
         },
         {
           "id": "b",
-          "text": "Alguém age ou decide no relato"
+          "text": "Por isso pede que sejam santos como ele"
         },
         {
           "id": "c",
-          "text": "O trecho chega ao desfecho"
+          "text": "Ele lembra que os tirou do Egito"
         }
       ],
       "correctOptionId": "a",
       "correctOrder": [
         "a",
-        "b",
-        "c"
+        "c",
+        "b"
       ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "Todo",
-      "feedbackCorrect": "A lógica vai da situação ao desfecho.",
+      "correctAnswer": "a,c,b",
+      "evidenceSpan": "sereis santos, porque eu sou santo",
+      "feedbackCorrect": "Identidade, salvação, chamado.",
       "feedbackWrong": {
-        "default": "Comece pela situação do relato."
+        "default": "O chamado vem como resposta ao que Deus fez."
       },
-      "hint": "Da situação ao desfecho.",
-      "learningObjective": "Ver o encadeamento do texto.",
+      "hint": "Pense no que vem antes do \"portanto\".",
+      "learningObjective": "Reconhecer a sequência do texto (11:44–45).",
       "evidence": [
-        "Levítico 11:41"
+        "Levítico 11:44–45"
       ]
     },
     {
@@ -832,38 +800,38 @@
       "difficulty": "profundezas",
       "type": "complete",
       "skill": "interpret",
-      "question": "Em Levítico 11:45, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Levítico 11:45, complete a palavra que o texto usa com peso.",
-      "cue": "Em Levítico 11:45, complete a palavra que o texto usa com peso.",
-      "verseRef": "Levítico 11:45",
-      "passageText": "Eu sou o SENHOR, que vos tirei da terra do Egito, para que eu seja o vosso Deus; portanto, sereis santos, porque eu sou santo.",
-      "template": "Eu sou o SENHOR, que vos ___ da terra do Egito, para que eu seja o vosso Deus; portanto, sereis santos, porque eu sou santo.",
+      "question": "Em Levítico 11:46, onde se move toda alma vivente citada na lei?",
+      "prompt": "Em Levítico 11:46, onde se move toda alma vivente citada na lei?",
+      "cue": "Em Levítico 11:46, onde se move toda alma vivente citada na lei?",
+      "verseRef": "Levítico 11:46",
+      "passageText": "Esta é a lei dos animais, das aves e de toda alma vivente que se move nas águas, e de toda criatura que povoa a terra,",
+      "template": "Esta é a lei dos animais, das aves e de toda alma vivente que se move nas ___, e de toda criatura que povoa a terra,",
       "options": [
         {
           "id": "a",
-          "text": "réptil"
+          "text": "águas"
         },
         {
           "id": "b",
-          "text": "Todo"
+          "text": "árvores"
         },
         {
           "id": "c",
-          "text": "tirei"
+          "text": "cavernas"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "tirei",
-      "feedbackCorrect": "A palavra do versículo é tirei.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "toda alma vivente que se move nas águas",
+      "feedbackCorrect": "A lei abrange terra, céu e águas.",
       "feedbackWrong": {
-        "a": "Essa palavra não é a que o versículo usa aqui.",
-        "b": "Essa palavra não é a que o versículo usa aqui."
+        "b": "Árvores não são citadas.",
+        "c": "O verso não fala de cavernas."
       },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
+      "hint": "Veja o lugar dos peixes.",
+      "learningObjective": "Lembrar a palavra exata do versículo (11:46).",
       "evidence": [
-        "Levítico 11:45"
+        "Levítico 11:46"
       ]
     },
     {
@@ -873,45 +841,46 @@
       "difficulty": "profundezas",
       "type": "connect",
       "skill": "interpret",
-      "question": "O que liga Levítico 11:41 a Lucas 4:18.",
-      "prompt": "O que liga Levítico 11:41 a Lucas 4:18.",
-      "cue": "O que liga Levítico 11:41 a Lucas 4:18.",
-      "verseRef": "Levítico 11:41",
-      "passageText": "Todo réptil que se arrasta sobre a terra será abominação; não se comerá.",
+      "question": "O que liga Levítico 11:44 a Romanos 12:2?",
+      "prompt": "O que liga Levítico 11:44 a Romanos 12:2?",
+      "cue": "O que liga Levítico 11:44 a Romanos 12:2?",
+      "verseRef": "Levítico 11:44",
+      "passageText": "Eu sou o SENHOR, vosso Deus; portanto, vós vos consagrareis e sereis santos, pois eu sou santo; e não contaminareis as vossas almas por nenhum enxame de criaturas que se arrastam sobre a terra.",
       "passageA": {
-        "ref": "Levítico 11:41",
-        "text": "Todo réptil que se arrasta sobre a terra será abominação; não se comerá."
+        "ref": "Levítico 11:44",
+        "text": "não contaminareis as vossas almas"
       },
       "passageB": {
-        "ref": "Lucas 4:18",
-        "text": "O Espírito do Senhor está sobre mim, porque me ungiu para evangelizar os pobres; enviou-me para proclamar libertação aos cativos e restaurar a vista dos cegos, para pôr em liberdade os oprimidos."
+        "ref": "Romanos 12:2",
+        "text": "E não se conformem com este mundo, mas transformem-se pela renovação da sua mente, para que possam experimentar qual é a boa, agradável e perfeita vontade de Deus."
       },
       "options": [
         {
           "id": "a",
-          "text": "Negação de Deus"
+          "text": "Vida transformada, não conformada"
         },
         {
           "id": "b",
-          "text": "Boa nova aos pobres"
+          "text": "Vida igual à de todos"
         },
         {
           "id": "c",
-          "text": "Ausência de sentido"
+          "text": "Santidade só exterior"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "Todo",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "não contaminareis as vossas almas",
+      "feedbackCorrect": "Paulo pede uma vida diferente, transformada por dentro.",
       "feedbackWrong": {
-        "a": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
+        "b": "Paulo diz não vos conformeis.",
+        "c": "Paulo fala de renovar a mente."
       },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
+      "hint": "Veja o que Paulo pede que se renove.",
+      "learningObjective": "Ligar o versículo ao seu contexto (11:44).",
       "evidence": [
-        "Levítico 11:41"
+        "Levítico 11:44",
+        "Romanos 12:2"
       ]
     }
   ]

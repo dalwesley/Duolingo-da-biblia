@@ -1,712 +1,701 @@
 {
-  "study": {
-    "passageRef": "Números 12:1–6",
-    "passages": [
-      {
-        "ref": "Números 12:1–6"
-      },
-      {
-        "ref": "Números 12:7–10"
-      }
-    ],
-    "context": "Cena de Contra Moisés: o Senhor instrui Israel sobre culto, pureza e vida santa.",
-    "keyword": "Senhor",
-    "keywordGloss": "Nome ou título central neste trecho.",
-    "focusQuestion": "O que esta cena pede de você diante de Deus?",
-    "reflectionPrompts": [
-      "Contra Moisés",
-      "Fidelidade",
-      "Decisão"
-    ],
-    "facts": [
-      {
-        "text": "E Miriã e Arão falaram contra Moisés por.",
-        "evidenceRef": "Números 12:1",
-        "evidenceSpan": "E Miriã e Arão falaram contra Moisés por"
-      },
-      {
-        "text": "E.",
-        "evidenceRef": "Números 12:2",
-        "evidenceSpan": "E"
-      },
-      {
-        "text": "E.",
-        "evidenceRef": "Números 12:3",
-        "evidenceSpan": "E"
-      },
-      {
-        "text": "Então.",
-        "evidenceRef": "Números 12:4",
-        "evidenceSpan": "Então"
-      },
-      {
-        "text": "Então o Senhor desceu na coluna de nuvem.",
-        "evidenceRef": "Números 12:5",
-        "evidenceSpan": "Então o Senhor desceu na coluna de nuvem"
-      },
-      {
-        "text": "E.",
-        "evidenceRef": "Números 12:6",
-        "evidenceSpan": "E"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "Senhor",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "Moisés",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "Arão",
-        "gloss": "Nome ou título central neste trecho."
-      }
-    ],
-    "structure": [
-      {
-        "label": "E miriã e arão falaram contra",
-        "evidenceRef": "Números 12:1"
-      },
-      {
-        "label": "E disseram será que o senhor",
-        "evidenceRef": "Números 12:2"
-      },
-      {
-        "label": "E moisés era um homem extremamente",
-        "evidenceRef": "Números 12:3"
-      },
-      {
-        "label": "Então o senhor disse a moisés",
-        "evidenceRef": "Números 12:4"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "causa",
-        "text": "O texto liga as partes com \"pois\".",
-        "marker": "pois",
-        "evidenceRef": "Números 12:1"
-      },
-      {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"também\".",
-        "marker": "também",
-        "evidenceRef": "Números 12:2"
-      },
-      {
-        "kind": "resultado",
-        "text": "O texto liga as partes com \"Então\".",
-        "marker": "Então",
-        "evidenceRef": "Números 12:4"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "Hebreus 9:13–14",
-        "bridge": "Purificação maior"
-      },
-      {
-        "ref": "Salmos 95:8–9",
-        "bridge": "Meribá e Massá"
-      },
-      {
-        "ref": "Hebreus 7:23–24",
-        "bridge": "Sacerdócio permanente"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O culto é só formalidade; o Senhor não se importa com o detalhe.",
-        "why": "O texto detalha oferta, sangue e altar com precisão."
-      },
-      {
-        "text": "Qualquer animal ou gesto serve, mesmo contra a regra do texto.",
-        "why": "Há exigências claras: sem defeito, lugar e rito definidos."
-      },
-      {
-        "text": "Santidade é só sentimento, sem distinção prática.",
-        "why": "O texto exige distinguir limpo e imundo, santo e profano."
-      }
-    ],
-    "centralInsight": "Deus defende o seu servo humilde; a lepra ensina a não falar contra ele.",
-    "anchorQuestion": "O que Números 12:1 destaca neste trecho?"
+ "study": {
+  "passageRef": "Números 12:1–6",
+  "passages": [
+   {
+    "ref": "Números 12:1–6"
+   },
+   {
+    "ref": "Números 12:7–10"
+   }
+  ],
+  "context": "Depois das queixas por comida, a crítica nasce dentro da própria família de Moisés. Miriã e Arão questionam a autoridade do irmão.",
+  "keyword": "Manso",
+  "keywordGloss": "Quem não se defende com força e deixa a causa nas mãos de Deus.",
+  "focusQuestion": "Quando você é criticado, deixa Deus defender a sua causa?",
+  "reflectionPrompts": [
+   "A crítica de Miriã e Arão",
+   "O servo manso",
+   "Deus defende Moisés"
+  ],
+  "facts": [
+   {
+    "text": "Miriã e Arão falaram contra Moisés por causa da mulher cuxita.",
+    "evidenceRef": "Números 12:1",
+    "evidenceSpan": "por causa da mulher cuxita"
+   },
+   {
+    "text": "Moisés era mais manso que todos os homens da terra.",
+    "evidenceRef": "Números 12:3",
+    "evidenceSpan": "um homem extremamente manso"
+   },
+   {
+    "text": "O Senhor desceu na coluna de nuvem.",
+    "evidenceRef": "Números 12:5",
+    "evidenceSpan": "desceu na coluna de nuvem"
+   },
+   {
+    "text": "Deus falava com Moisés boca a boca.",
+    "evidenceRef": "Números 12:8",
+    "evidenceSpan": "Falo com ele boca a boca"
+   },
+   {
+    "text": "Miriã ficou leprosa, branca como a neve.",
+    "evidenceRef": "Números 12:10",
+    "evidenceSpan": "Miriã ficou leprosa, branca como a neve"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "cuxita",
+    "gloss": "Mulher de Cuxe, terra estrangeira ao sul do Egito."
+   },
+   {
+    "term": "manso",
+    "gloss": "Humilde, que não se impõe nem revida."
+   },
+   {
+    "term": "enigmas",
+    "gloss": "Falas escuras, difíceis de entender."
+   }
+  ],
+  "structure": [
+   {
+    "label": "A crítica dos irmãos",
+    "evidenceRef": "Números 12:1–3"
+   },
+   {
+    "label": "O Senhor chama os três",
+    "evidenceRef": "Números 12:4–5"
+   },
+   {
+    "label": "Moisés, servo fiel",
+    "evidenceRef": "Números 12:6–8"
+   },
+   {
+    "label": "A lepra de Miriã",
+    "evidenceRef": "Números 12:9–10"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "contraste",
+    "text": "Aos profetas Deus fala em visões, mas com Moisés fala boca a boca.",
+    "marker": "Não é assim",
+    "evidenceRef": "Números 12:7"
+   },
+   {
+    "kind": "resultado",
+    "text": "Por terem falado contra o servo, a ira do Senhor se acende.",
+    "marker": "Assim",
+    "evidenceRef": "Números 12:9"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "Hebreus 3:5",
+    "bridge": "Moisés fiel em toda a casa"
+   },
+   {
+    "ref": "Mateus 5:5",
+    "bridge": "Os mansos herdarão a terra"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "Moisés se defendeu com força diante dos irmãos.",
+    "why": "O texto destaca que ele era manso (12:3)."
+   },
+   {
+    "text": "Miriã e Arão só queriam ajudar a liderança.",
+    "why": "Eles falaram contra Moisés (12:1)."
+   },
+   {
+    "text": "Deus fala do mesmo modo com todos os profetas.",
+    "why": "Com Moisés, fala boca a boca (12:8)."
+   }
+  ],
+  "centralInsight": "Deus defende o seu servo humilde; a lepra ensina a não falar contra ele.",
+  "anchorQuestion": "Como Deus diz que fala com Moisés?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Números 12:1, Arão e Josué falaram contra Moisés por causa da mulher cuxita.",
+   "verseRef": "Números 12:1",
+   "correctOptionId": "false",
+   "evidenceSpan": "E Miriã e Arão falaram contra Moisés",
+   "feedbackCorrect": "Foram Miriã e Arão, não Josué.",
+   "feedbackWrong": {
+    "true": "O verso cita Miriã e Arão."
+   },
+   "hint": "Veja os nomes de quem falou contra Moisés.",
+   "learningObjective": "Julgar uma afirmação pelo texto (12:1).",
+   "evidence": [
+    "Números 12:1"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Números 12:5, toque em que o Senhor desceu.",
+   "verseRef": "Números 12:5",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Em Números 12:1, o texto inclui E Miriã e Arão falaram contra Moisés por.",
-      "verseRef": "Números 12:1",
-      "correctOptionId": "true",
-      "evidenceSpan": "E Miriã e Arão falaram contra Moisés por",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Números 12:1 afirma.",
-      "evidence": [
-        "Números 12:1"
-      ]
+     "id": "a",
+     "text": "coluna de nuvem"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Números 12:1, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Números 12:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Miriã"
-        },
-        {
-          "id": "b",
-          "text": "Arão"
-        },
-        {
-          "id": "c",
-          "text": "falaram"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Miriã",
-      "feedbackCorrect": "O versículo destaca Miriã.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Números 12:1"
-      ]
+     "id": "b",
+     "text": "porta"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Números 12:3, o que o texto apresenta com clareza.",
-      "verseRef": "Números 12:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "E"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total sem nenhuma fala"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer personagem"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de agir no relato"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Números 12:3"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Números 12:2 na ordem do texto.",
-      "verseRef": "Números 12:2",
-      "options": [
-        {
-          "id": "a",
-          "text": "E disseram"
-        },
-        {
-          "id": "b",
-          "text": "o Senhor falou somente"
-        },
-        {
-          "id": "c",
-          "text": "por Moisés"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "E disseram",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Números 12:2"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Números 12:4, complete a palavra que o texto usa com peso.",
-      "verseRef": "Números 12:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "Então"
-        },
-        {
-          "id": "b",
-          "text": "Miriã"
-        },
-        {
-          "id": "c",
-          "text": "Arão"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "A palavra do versículo é Então.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Números 12:4"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Números 12:1 comunica que se liga a este contexto.",
-      "verseRef": "Números 12:1",
-      "passageA": {
-        "ref": "Números 12:1"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Cena de Contra Moisés: o Senhor instrui Israel sobre culto, pureza e vida santa."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Relato ligado ao contexto"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "O versículo conversa com o contexto da cena.",
-      "feedbackWrong": {
-        "b": "O texto chama a enfrentar, não a fugir.",
-        "c": "O texto fala no meio da história, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Números 12:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Números 12:1, o texto trata as ideias como desconexas, sem ligação.",
-      "verseRef": "Números 12:1",
-      "correctOptionId": "false",
-      "evidenceSpan": "pois",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Números 12:1 afirma.",
-      "evidence": [
-        "Números 12:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Números 12:1, toque a palavra que marca a relação no texto.",
-      "verseRef": "Números 12:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "pois"
-        },
-        {
-          "id": "b",
-          "text": "Miriã"
-        },
-        {
-          "id": "c",
-          "text": "Arão"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "pois",
-      "feedbackCorrect": "O versículo destaca pois.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Números 12:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Segundo Números 12:4, o que o texto apresenta com clareza.",
-      "verseRef": "Números 12:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto mostra: então o Senhor disse a Moisés, a Arão e a Miriã: \"Vocês"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então o Senhor disse a Moisés, a Arão e a Miriã: \"Vocês",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Números 12:4"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Como avança o movimento desta cena.",
-      "verseRef": "Números 12:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "E miriã e arão falaram contra"
-        },
-        {
-          "id": "b",
-          "text": "E disseram será que o senhor"
-        },
-        {
-          "id": "c",
-          "text": "E moisés era um homem extremamente"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "E",
-      "feedbackCorrect": "Os movimentos seguem a ordem do texto.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do texto.",
-      "evidence": [
-        "Números 12:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Números 12:3, complete a palavra que o texto usa com peso.",
-      "verseRef": "Números 12:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "Moisés"
-        },
-        {
-          "id": "b",
-          "text": "Miriã"
-        },
-        {
-          "id": "c",
-          "text": "Arão"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Moisés",
-      "feedbackCorrect": "A palavra do versículo é Moisés.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Números 12:3"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Números 12:1 a Hebreus 9:13–14.",
-      "verseRef": "Números 12:1",
-      "passageA": {
-        "ref": "Números 12:1"
-      },
-      "passageB": {
-        "ref": "Hebreus 9:13–14"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Purificação maior"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Números 12:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "O texto permite concluir que Deus está ausente e indiferente.",
-      "verseRef": "Números 12:10",
-      "correctOptionId": "false",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Números 12:10 afirma.",
-      "evidence": [
-        "Números 12:10"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Números 12:6, toque o trecho que sustenta a leitura do texto.",
-      "verseRef": "Números 12:6",
-      "options": [
-        {
-          "id": "a",
-          "text": "disse"
-        },
-        {
-          "id": "b",
-          "text": "Ouçam"
-        },
-        {
-          "id": "c",
-          "text": "agora"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "disse",
-      "feedbackCorrect": "O versículo destaca disse.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Números 12:6"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Segundo Números 12:5, o que o texto apresenta com clareza.",
-      "verseRef": "Números 12:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto afirma que então o Senhor desceu na coluna de nuvem e se pôs à porta da tenda"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Números 12:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência mostra a lógica do texto.",
-      "verseRef": "Números 12:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "A cena apresenta a situação"
-        },
-        {
-          "id": "b",
-          "text": "Alguém age ou decide no relato"
-        },
-        {
-          "id": "c",
-          "text": "O trecho chega ao desfecho"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "E",
-      "feedbackCorrect": "A lógica vai da situação ao desfecho.",
-      "feedbackWrong": {
-        "default": "Comece pela situação do relato."
-      },
-      "hint": "Da situação ao desfecho.",
-      "learningObjective": "Ver o encadeamento do texto.",
-      "evidence": [
-        "Números 12:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Números 12:5, complete a palavra que o texto usa com peso.",
-      "verseRef": "Números 12:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "Senhor"
-        },
-        {
-          "id": "b",
-          "text": "Miriã"
-        },
-        {
-          "id": "c",
-          "text": "Arão"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Senhor",
-      "feedbackCorrect": "A palavra do versículo é Senhor.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Números 12:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Números 12:1 a Salmos 95:8–9.",
-      "verseRef": "Números 12:1",
-      "passageA": {
-        "ref": "Números 12:1"
-      },
-      "passageB": {
-        "ref": "Salmos 95:8–9"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Meribá e Massá"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Números 12:1"
-      ]
+     "id": "c",
+     "text": "tenda"
     }
-  ]
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "desceu na coluna de nuvem",
+   "feedbackCorrect": "O Senhor desce na coluna de nuvem.",
+   "feedbackWrong": {
+    "b": "À porta ele se pôs.",
+    "c": "A tenda é o lugar do encontro."
+   },
+   "hint": "Veja o sinal da presença que desce.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (12:5).",
+   "evidence": [
+    "Números 12:5"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Números 12:4, para onde o Senhor manda os três irmãos?",
+   "verseRef": "Números 12:4",
+   "options": [
+    {
+     "id": "a",
+     "text": "Para o alto do monte Sinai"
+    },
+    {
+     "id": "b",
+     "text": "Para fora do acampamento"
+    },
+    {
+     "id": "c",
+     "text": "Para a tenda da congregação"
+    },
+    {
+     "id": "d",
+     "text": "Para a beira do mar Vermelho"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "saiam para a tenda da congregação",
+   "feedbackCorrect": "Deus chama os três para a tenda.",
+   "feedbackWrong": {
+    "a": "O Sinai ficou para trás.",
+    "b": "Fora do acampamento Miriã irá depois.",
+    "d": "O mar não aparece."
+   },
+   "hint": "Veja o lugar do encontro com Deus.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (12:4).",
+   "evidence": [
+    "Números 12:4"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Números 12:10 na ordem do texto.",
+   "verseRef": "Números 12:10",
+   "options": [
+    {
+     "id": "a",
+     "text": "E Arão olhou para Miriã"
+    },
+    {
+     "id": "b",
+     "text": "E a nuvem se retirou da tenda"
+    },
+    {
+     "id": "c",
+     "text": "e eis que Miriã ficou leprosa, branca como a neve"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "c",
+    "a"
+   ],
+   "evidenceSpan": "Miriã ficou leprosa",
+   "feedbackCorrect": "Nuvem sai, lepra aparece, Arão vê.",
+   "feedbackWrong": {
+    "default": "Arão olha depois que a lepra aparece."
+   },
+   "hint": "Pense no que acontece quando a presença se retira.",
+   "learningObjective": "Reconhecer a sequência do texto (12:10).",
+   "evidence": [
+    "Números 12:10"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Números 12:3: \"E Moisés era um homem extremamente ___, mais do que todos os outros homens que havia sobre a terra.\"",
+   "verseRef": "Números 12:3",
+   "options": [
+    {
+     "id": "a",
+     "text": "rico"
+    },
+    {
+     "id": "b",
+     "text": "manso"
+    },
+    {
+     "id": "c",
+     "text": "forte"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "extremamente manso",
+   "feedbackCorrect": "O texto destaca a humildade de Moisés.",
+   "feedbackWrong": {
+    "a": "Riqueza não é o ponto.",
+    "c": "Força não combina com a resposta de Moisés."
+   },
+   "hint": "Pense em como Moisés reage à crítica dos irmãos.",
+   "learningObjective": "Lembrar a palavra exata do versículo (12:3).",
+   "evidence": [
+    "Números 12:3"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Números 12:2 mostra?",
+   "verseRef": "Números 12:2",
+   "passageA": {
+    "ref": "Números 12:2"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "Miriã era profetisa, e Arão era o sumo sacerdote de Israel."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Eles se acham iguais a Moisés como porta-vozes"
+    },
+    {
+     "id": "b",
+     "text": "Eles defendem Moisés diante do povo"
+    },
+    {
+     "id": "c",
+     "text": "Eles pedem a Moisés que fale por eles"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "Não falou também por nós?",
+   "feedbackCorrect": "A pergunta revela que querem a mesma autoridade.",
+   "feedbackWrong": {
+    "b": "Eles falam contra Moisés.",
+    "c": "Eles se dizem porta-vozes também."
+   },
+   "hint": "Veja o que os dois perguntam.",
+   "learningObjective": "Ligar o versículo ao seu contexto (12:2).",
+   "evidence": [
+    "Números 12:2"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Números 12:7–8, Deus diz que fala com Moisés por enigmas, como fala com os outros profetas.",
+   "verseRef": "Números 12:7–8",
+   "correctOptionId": "false",
+   "evidenceSpan": "claramente e não por enigmas",
+   "feedbackCorrect": "Com Moisés, Deus fala claramente.",
+   "feedbackWrong": {
+    "true": "O verso nega os enigmas para Moisés."
+   },
+   "hint": "Compare o modo de falar com Moisés e com os profetas.",
+   "learningObjective": "Julgar uma afirmação pelo texto (12:7–8).",
+   "evidence": [
+    "Números 12:7–8"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Números 12:9, toque a palavra que liga a fala de Deus à ira contra os irmãos.",
+   "verseRef": "Números 12:9",
+   "options": [
+    {
+     "id": "a",
+     "text": "contra"
+    },
+    {
+     "id": "b",
+     "text": "afastou"
+    },
+    {
+     "id": "c",
+     "text": "Assim"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "Assim, a ira do Senhor se acendeu",
+   "feedbackCorrect": "\"Assim\" tira a consequência do que Deus disse.",
+   "feedbackWrong": {
+    "a": "\"Contra\" diz o alvo.",
+    "b": "\"Afastou\" é o que Deus faz depois."
+   },
+   "hint": "Busque a palavra que conclui a fala de Deus.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (12:9).",
+   "evidence": [
+    "Números 12:9"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Em Números 12:6–7, como Moisés se compara aos outros profetas?",
+   "verseRef": "Números 12:6–7",
+   "options": [
+    {
+     "id": "a",
+     "text": "Moisés recebe só sonhos, como os outros profetas"
+    },
+    {
+     "id": "b",
+     "text": "Os profetas veem mais de Deus do que Moisés"
+    },
+    {
+     "id": "c",
+     "text": "Deus fala a eles em visões, mas a Moisés de outro modo"
+    },
+    {
+     "id": "d",
+     "text": "Moisés é um profeta igual a Miriã e Arão"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "Não é assim com o meu servo Moisés",
+   "feedbackCorrect": "A relação de Deus com Moisés é única.",
+   "feedbackWrong": {
+    "a": "Sonhos são para os outros.",
+    "b": "Moisés vê a forma do Senhor.",
+    "d": "Deus o distingue."
+   },
+   "hint": "Repare no \"Não é assim\" do verso 7.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (12:6–7).",
+   "evidence": [
+    "Números 12:6–7"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Números 12:4–5?",
+   "verseRef": "Números 12:4–5",
+   "options": [
+    {
+     "id": "a",
+     "text": "Arão e Miriã são chamados à frente"
+    },
+    {
+     "id": "b",
+     "text": "O Senhor chama os três à tenda"
+    },
+    {
+     "id": "c",
+     "text": "O Senhor desce na nuvem à porta"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "c",
+    "a"
+   ],
+   "evidenceSpan": "chamou a Arão e a Miriã",
+   "feedbackCorrect": "Chamado, descida, confronto.",
+   "feedbackWrong": {
+    "default": "O confronto vem depois da descida."
+   },
+   "hint": "Pense em quem fica sozinho diante de Deus.",
+   "learningObjective": "Reconhecer a sequência do texto (12:4–5).",
+   "evidence": [
+    "Números 12:4–5"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Números 12:7: \"Não é assim com o meu servo Moisés, que é ___ em toda a minha casa.\"",
+   "verseRef": "Números 12:7",
+   "options": [
+    {
+     "id": "a",
+     "text": "novo"
+    },
+    {
+     "id": "b",
+     "text": "fiel"
+    },
+    {
+     "id": "c",
+     "text": "estranho"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "que é fiel em toda a minha casa",
+   "feedbackCorrect": "Deus elogia a fidelidade de Moisés.",
+   "feedbackWrong": {
+    "a": "\"Novo\" não faz sentido para Moisés.",
+    "c": "Estranho é o oposto de quem é da casa."
+   },
+   "hint": "Pense no que Hebreus repete sobre Moisés na casa de Deus.",
+   "learningObjective": "Lembrar a palavra exata do versículo (12:7).",
+   "evidence": [
+    "Números 12:7"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Números 12:7 a Hebreus 3:5?",
+   "verseRef": "Números 12:7",
+   "passageA": {
+    "ref": "Números 12:7",
+    "text": "que é fiel em toda a minha casa"
+   },
+   "passageB": {
+    "ref": "Hebreus 3:5"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Moisés dono da casa de Deus"
+    },
+    {
+     "id": "b",
+     "text": "Moisés fiel em toda a casa"
+    },
+    {
+     "id": "c",
+     "text": "Moisés infiel no deserto"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "fiel em toda a minha casa",
+   "feedbackCorrect": "Hebreus cita esta frase sobre Moisés.",
+   "feedbackWrong": {
+    "a": "Moisés é servo, não dono.",
+    "c": "Hebreus o chama de fiel."
+   },
+   "hint": "Veja como Hebreus descreve Moisés.",
+   "learningObjective": "Ligar o versículo ao seu contexto (12:7).",
+   "evidence": [
+    "Números 12:7",
+    "Hebreus 3:5"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Números 12:3, a mansidão de Moisés explica por que ele não precisa se defender e Deus age por ele.",
+   "verseRef": "Números 12:3",
+   "correctOptionId": "true",
+   "evidenceSpan": "um homem extremamente manso",
+   "feedbackCorrect": "O servo manso deixa a defesa com Deus.",
+   "feedbackWrong": {
+    "false": "O verso põe a mansidão no centro da cena."
+   },
+   "hint": "Veja como Moisés é descrito entre a crítica e a ação de Deus.",
+   "learningObjective": "Julgar uma afirmação pelo texto (12:3).",
+   "evidence": [
+    "Números 12:3"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Números 12:8, toque o que mostra a intimidade de Moisés com Deus.",
+   "verseRef": "Números 12:8",
+   "options": [
+    {
+     "id": "a",
+     "text": "boca a boca"
+    },
+    {
+     "id": "b",
+     "text": "enigmas"
+    },
+    {
+     "id": "c",
+     "text": "servo"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "Falo com ele boca a boca",
+   "feedbackCorrect": "Deus fala com Moisés de perto.",
+   "feedbackWrong": {
+    "b": "Enigmas é o que Moisés não recebe.",
+    "c": "\"Servo\" é o título, não o modo."
+   },
+   "hint": "Veja como Deus fala com Moisés.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (12:8).",
+   "evidence": [
+    "Números 12:8"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura Números 12:10 sustenta sobre a lepra de Miriã?",
+   "verseRef": "Números 12:10",
+   "options": [
+    {
+     "id": "a",
+     "text": "É doença comum, sem ligação com a cena"
+    },
+    {
+     "id": "b",
+     "text": "É castigo por ter falado com a cuxita"
+    },
+    {
+     "id": "c",
+     "text": "É juízo de Deus por falar contra o seu servo"
+    },
+    {
+     "id": "d",
+     "text": "É prova de que Moisés pediu vingança"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "eis que Miriã ficou leprosa",
+   "feedbackCorrect": "A lepra vem quando a nuvem se retira.",
+   "feedbackWrong": {
+    "a": "A cena liga a lepra à crítica.",
+    "b": "O juízo é pela fala contra Moisés.",
+    "d": "Moisés não pede nada."
+   },
+   "hint": "Repare no que acontece quando a nuvem se retira.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (12:10).",
+   "evidence": [
+    "Números 12:10"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de Números 12:8–9?",
+   "verseRef": "Números 12:8–9",
+   "options": [
+    {
+     "id": "a",
+     "text": "Os irmãos não temeram falar contra ele"
+    },
+    {
+     "id": "b",
+     "text": "A ira do Senhor se acende contra eles"
+    },
+    {
+     "id": "c",
+     "text": "Deus fala com Moisés de modo único"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "a",
+    "b"
+   ],
+   "evidenceSpan": "a ira do Senhor se acendeu contra eles",
+   "feedbackCorrect": "Privilégio, ofensa, juízo.",
+   "feedbackWrong": {
+    "default": "O juízo vem por último."
+   },
+   "hint": "Pense no que torna a crítica tão grave.",
+   "learningObjective": "Reconhecer a sequência do texto (12:8–9).",
+   "evidence": [
+    "Números 12:8–9"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Números 12:8: \"Falo com ele boca a boca, claramente e não por ___\"",
+   "verseRef": "Números 12:8",
+   "options": [
+    {
+     "id": "a",
+     "text": "enigmas"
+    },
+    {
+     "id": "b",
+     "text": "cartas"
+    },
+    {
+     "id": "c",
+     "text": "mensageiros"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "não por enigmas",
+   "feedbackCorrect": "Deus fala claro com Moisés.",
+   "feedbackWrong": {
+    "b": "Cartas não aparecem no texto.",
+    "c": "Mensageiros mudaria o sentido."
+   },
+   "hint": "Compare com as visões e sonhos dos outros profetas.",
+   "learningObjective": "Lembrar a palavra exata do versículo (12:8).",
+   "evidence": [
+    "Números 12:8"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Números 12:3 a Mateus 5:5?",
+   "verseRef": "Números 12:3",
+   "passageA": {
+    "ref": "Números 12:3",
+    "text": "um homem extremamente manso"
+   },
+   "passageB": {
+    "ref": "Mateus 5:5"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Os mansos herdarão a terra"
+    },
+    {
+     "id": "b",
+     "text": "Os fortes ganham a terra"
+    },
+    {
+     "id": "c",
+     "text": "Mansos ficam sem herança"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "extremamente manso",
+   "feedbackCorrect": "Jesus promete a terra aos mansos.",
+   "feedbackWrong": {
+    "b": "Jesus não exalta a força.",
+    "c": "A promessa é herança."
+   },
+   "hint": "Veja o que Jesus promete aos mansos.",
+   "learningObjective": "Ligar o versículo ao seu contexto (12:3).",
+   "evidence": [
+    "Números 12:3",
+    "Mateus 5:5"
+   ]
+  }
+ ]
 }

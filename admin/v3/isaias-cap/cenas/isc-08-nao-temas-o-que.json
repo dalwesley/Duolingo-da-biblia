@@ -209,11 +209,11 @@
         },
         {
           "id": "b",
-          "text": "laço"
+          "text": "armadilha"
         },
         {
           "id": "c",
-          "text": "armadilha"
+          "text": "laço"
         }
       ],
       "correctOptionId": "a",
@@ -221,8 +221,8 @@
       "evidenceSpan": "Ele será para vocês um santuário",
       "feedbackCorrect": "Para os que o santificam, Ele é santuário.",
       "feedbackWrong": {
-        "b": "Laço também pertence ao lado do tropeço.",
-        "c": "Armadilha é para Jerusalém no contraste."
+        "b": "Armadilha é para Jerusalém no contraste.",
+        "c": "Laço também pertence ao lado do tropeço."
       },
       "hint": "Leia o primeiro predicado.",
       "learningObjective": "Identificar o santuário.",
@@ -245,11 +245,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Santificar o Senhor"
+          "text": "Temer o que o povo teme"
         },
         {
           "id": "b",
-          "text": "Temer o que o povo teme"
+          "text": "Santificar o Senhor"
         },
         {
           "id": "c",
@@ -260,12 +260,12 @@
           "text": "Resguardar o testemunho"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "não temam o que eles temem nem fiquem com medo disso",
       "feedbackCorrect": "O temor do povo não deve ser o deles.",
       "feedbackWrong": {
-        "a": "Santificar é a ordem do v.13.",
+        "b": "Santificar é a ordem do v.13.",
         "c": "Esperar é a postura do v.17.",
         "d": "Resguardar é ordem do v.16."
       },
@@ -335,7 +335,7 @@
       "options": [
         {
           "id": "a",
-          "text": "testemunho"
+          "text": "santuário"
         },
         {
           "id": "b",
@@ -343,16 +343,16 @@
         },
         {
           "id": "c",
-          "text": "santuário"
+          "text": "testemunho"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Resguarda o testemunho, sela a lei entre os meus discípulos",
       "feedbackCorrect": "Testemunho e lei devem ser guardados.",
       "feedbackWrong": {
-        "b": "Caminho aparece na advertência do v.11.",
-        "c": "Santuário está no v.14."
+        "a": "Santuário está no v.14.",
+        "b": "Caminho aparece na advertência do v.11."
       },
       "hint": "O que deve ser resguardado?",
       "learningObjective": "Lembrar o que resguardar.",
@@ -383,24 +383,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Temor só ao Senhor"
-        },
-        {
-          "id": "b",
           "text": "Sem temor algum"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Temor ao povo"
+        },
+        {
+          "id": "c",
+          "text": "Temor só ao Senhor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "que Ele seja o vosso temor e o vosso espanto reverente",
       "feedbackCorrect": "O temor devido é transferido para o Senhor.",
       "feedbackWrong": {
-        "b": "Há temor: o espanto reverente a Ele.",
-        "c": "O v.12 manda não temer o que o povo teme."
+        "a": "Há temor: o espanto reverente a Ele.",
+        "b": "O v.12 manda não temer o que o povo teme."
       },
       "hint": "Veja quem deve ser o temor.",
       "learningObjective": "Ligar o temor ao contexto da advertência.",
@@ -458,11 +458,11 @@
       "options": [
         {
           "id": "a",
-          "text": "santuário"
+          "text": "Israel"
         },
         {
           "id": "b",
-          "text": "Israel"
+          "text": "santuário"
         },
         {
           "id": "c",
@@ -474,8 +474,8 @@
       "evidenceSpan": "um santuário; mas será uma pedra de tropeço",
       "feedbackCorrect": "\"Mas\" vira santuário em pedra de tropeço.",
       "feedbackWrong": {
-        "a": "Santuário é o primeiro lado; o marcador é mas.",
-        "b": "Israel recebe o tropeço; o marcador é mas."
+        "a": "Israel recebe o tropeço; o marcador é mas.",
+        "b": "Santuário é o primeiro lado; o marcador é mas."
       },
       "hint": "É a palavra curta do contraste.",
       "learningObjective": "Tocar o marcador de contraste.",
@@ -502,25 +502,25 @@
         },
         {
           "id": "b",
-          "text": "Não há temor devido a ninguém"
+          "text": "Temam o povo e ignorem o Senhor"
         },
         {
           "id": "c",
-          "text": "Não temam o que eles temem; santifiquem o Senhor"
+          "text": "Não há temor devido a ninguém"
         },
         {
           "id": "d",
-          "text": "Temam o povo e ignorem o Senhor"
+          "text": "Não temam o que eles temem; santifiquem o Senhor"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "não temam o que eles temem",
       "feedbackCorrect": "Há transferência: do medo coletivo ao temor santo.",
       "feedbackWrong": {
         "a": "O v.12 separa os temores.",
-        "b": "Há temor e espanto reverente a Ele.",
-        "d": "O texto inverte essa lógica."
+        "b": "O texto inverte essa lógica.",
+        "c": "Há temor e espanto reverente a Ele."
       },
       "hint": "Compare a proibição e a ordem.",
       "learningObjective": "Relacionar os dois temores.",
@@ -588,7 +588,7 @@
       "options": [
         {
           "id": "a",
-          "text": "tropeço"
+          "text": "sossego"
         },
         {
           "id": "b",
@@ -596,16 +596,16 @@
         },
         {
           "id": "c",
-          "text": "sossego"
+          "text": "tropeço"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "mas será uma pedra de tropeço",
       "feedbackCorrect": "Tropeço nomeia o lado oposto ao santuário.",
       "feedbackWrong": {
-        "b": "Caminho aparece na advertência do v.11.",
-        "c": "O texto não fala de sossego."
+        "a": "O texto não fala de sossego.",
+        "b": "Caminho aparece na advertência do v.11."
       },
       "hint": "É o substantivo depois de pedra de.",
       "learningObjective": "Lembrar a palavra do contraste.",
@@ -640,20 +640,20 @@
         },
         {
           "id": "b",
-          "text": "Sem ofensa alguma"
+          "text": "Pedra de tropeço"
         },
         {
           "id": "c",
-          "text": "Pedra de tropeço"
+          "text": "Sem ofensa alguma"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "mas será uma pedra de tropeço e uma rocha de ofensa",
       "feedbackCorrect": "Paulo cita a pedra de tropeço de Isaías.",
       "feedbackWrong": {
         "a": "Paulo destaca o tropeço.",
-        "b": "Há ofensa e tropeço nos dois."
+        "c": "Há ofensa e tropeço nos dois."
       },
       "hint": "Compare a pedra.",
       "learningObjective": "Ligar a pedra de Isaías a Romanos.",
@@ -712,24 +712,24 @@
       "options": [
         {
           "id": "a",
-          "text": "rocha de ofensa"
+          "text": "um santuário"
         },
         {
           "id": "b",
-          "text": "para vocês"
+          "text": "rocha de ofensa"
         },
         {
           "id": "c",
-          "text": "um santuário"
+          "text": "para vocês"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "uma pedra de tropeço e uma rocha de ofensa",
       "feedbackCorrect": "Rocha de ofensa nomeia o lado do tropeço.",
       "feedbackWrong": {
-        "b": "\"Para vocês\" introduz o santuário.",
-        "c": "Santuário é o outro lado do contraste."
+        "a": "Santuário é o outro lado do contraste.",
+        "c": "\"Para vocês\" introduz o santuário."
       },
       "hint": "Procure o paralelo de pedra de tropeço.",
       "learningObjective": "Sustentar a leitura de ofensa.",
@@ -752,29 +752,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Testemunho e lei podem ser abandonados"
-        },
-        {
-          "id": "b",
-          "text": "Santificar o Senhor redefine o temor e a espera"
-        },
-        {
-          "id": "c",
           "text": "Devem seguir o temor do povo"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "O Senhor nunca é santuário"
+        },
+        {
+          "id": "c",
+          "text": "Testemunho e lei podem ser abandonados"
+        },
+        {
+          "id": "d",
+          "text": "Santificar o Senhor redefine o temor e a espera"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Ao Senhor dos Exércitos, a Ele santifiquem",
       "feedbackCorrect": "A cena move do medo coletivo ao temor santo e à espera.",
       "feedbackWrong": {
-        "a": "O v.16 manda resguardar e selar.",
-        "c": "O v.12 proíbe esse temor.",
-        "d": "Ele será santuário para vocês."
+        "a": "O v.12 proíbe esse temor.",
+        "b": "Ele será santuário para vocês.",
+        "c": "O v.16 manda resguardar e selar."
       },
       "hint": "Una santificar, temor e espera.",
       "learningObjective": "Escolher a leitura do arco da cena.",
@@ -844,24 +844,24 @@
       "options": [
         {
           "id": "a",
-          "text": "temor"
+          "text": "caminho"
         },
         {
           "id": "b",
-          "text": "povo"
+          "text": "temor"
         },
         {
           "id": "c",
-          "text": "caminho"
+          "text": "povo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "que Ele seja o vosso temor e o vosso espanto reverente",
       "feedbackCorrect": "Temor é o termo teológico central da cena.",
       "feedbackWrong": {
-        "b": "Povo é quem teme errado no v.12.",
-        "c": "Caminho é o que não devem seguir no v.11."
+        "a": "Caminho é o que não devem seguir no v.11.",
+        "c": "Povo é quem teme errado no v.12."
       },
       "hint": "É o que Ele deve ser para vocês.",
       "learningObjective": "Lembrar o termo teológico do temor.",
@@ -892,7 +892,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Sem sinais em Israel"
+          "text": "Filhos abandonados"
         },
         {
           "id": "b",
@@ -900,7 +900,7 @@
         },
         {
           "id": "c",
-          "text": "Filhos abandonados"
+          "text": "Sem sinais em Israel"
         }
       ],
       "correctOptionId": "b",
@@ -908,8 +908,8 @@
       "evidenceSpan": "Aqui estou eu e os filhos que o Senhor me deu",
       "feedbackCorrect": "Hebreus cita Isaías sobre o Senhor e os filhos.",
       "feedbackWrong": {
-        "a": "São sinais e maravilhas.",
-        "c": "Os filhos são dados pelo Senhor."
+        "a": "Os filhos são dados pelo Senhor.",
+        "c": "São sinais e maravilhas."
       },
       "hint": "Compare a frase sobre os filhos.",
       "learningObjective": "Ligar Isaías 8:18 a Hebreus.",

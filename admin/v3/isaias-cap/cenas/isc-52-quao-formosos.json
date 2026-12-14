@@ -241,29 +241,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Só perante os vigias de Sião"
-        },
-        {
-          "id": "b",
           "text": "Apenas dentro das ruínas"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Perante os olhos de todas as nações"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Somente diante dos caldeus"
+        },
+        {
+          "id": "d",
+          "text": "Só perante os vigias de Sião"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "perante os olhos de todas as nações",
       "feedbackCorrect": "A salvação é pública: os confins da terra a verão.",
       "feedbackWrong": {
-        "a": "Os vigias veem o retorno, mas o braço se revela às nações.",
-        "b": "O alcance é todas as nações e os confins.",
-        "d": "O texto não limita o braço aos caldeus."
+        "a": "O alcance é todas as nações e os confins.",
+        "c": "O texto não limita o braço aos caldeus.",
+        "d": "Os vigias veem o retorno, mas o braço se revela às nações."
       },
       "hint": "Leia perante quem o braço é desnudado.",
       "learningObjective": "Observar o alcance público da salvação.",
@@ -309,7 +309,7 @@
       "feedbackWrong": {
         "default": "Comece pelos pés formosos; o reinado fecha."
       },
-      "hint": "O versículo começa com \"Quão formosos\".",
+      "hint": "Primeiro os pés nos montes, depois as boas-novas, por fim o rei.",
       "learningObjective": "Reconhecer a sequência de Isaías 52:7.",
       "evidence": [
         "Isaías 52:7"
@@ -379,7 +379,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Boas-novas: Deus reina"
+          "text": "Fuga sem qualquer mensagem"
         },
         {
           "id": "b",
@@ -387,16 +387,16 @@
         },
         {
           "id": "c",
-          "text": "Fuga sem qualquer mensagem"
+          "text": "Boas-novas: Deus reina"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "O teu Deus reina!",
       "feedbackCorrect": "Paz, bem e salvação se resumem nisto: Deus reina.",
       "feedbackWrong": {
-        "b": "A mensagem é anunciada em voz alta a Sião.",
-        "c": "Há mensageiro e boas-novas, não só fuga."
+        "a": "Há mensageiro e boas-novas, não só fuga.",
+        "b": "A mensagem é anunciada em voz alta a Sião."
       },
       "hint": "Veja a frase dita a Sião.",
       "learningObjective": "Ligar 52:7 ao anúncio do reinado.",
@@ -454,7 +454,7 @@
       "options": [
         {
           "id": "a",
-          "text": "uníssono"
+          "text": "porque"
         },
         {
           "id": "b",
@@ -462,18 +462,18 @@
         },
         {
           "id": "c",
-          "text": "porque"
+          "text": "uníssono"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "porque o Senhor consolou o seu povo e remiu a Jerusalém",
       "feedbackCorrect": "\"Porque\" dá a razão do júbilo: consolou e remiu.",
       "feedbackWrong": {
-        "a": "Isso descreve o modo do grito, não a causa.",
-        "b": "Isso nomeia quem grita, não a ligação causal."
+        "b": "Isso nomeia quem grita, não a ligação causal.",
+        "c": "Isso descreve o modo do grito, não a causa."
       },
-      "hint": "Procure a palavra antes de \"o Senhor consolou\".",
+      "hint": "Explica o motivo do canto das ruínas: Deus consolou o povo.",
       "learningObjective": "Reconhecer o marcador de causa em 52:9.",
       "evidence": [
         "Isaías 52:9"
@@ -494,29 +494,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Levar utensílios dispensa a pureza"
-        },
-        {
-          "id": "b",
-          "text": "O reinado se revela às nações e pede saída santa"
-        },
-        {
-          "id": "c",
           "text": "O braço santo fica oculto para sempre"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "Levar utensílios dispensa a pureza"
+        },
+        {
+          "id": "c",
           "text": "As nações nunca verão a salvação"
+        },
+        {
+          "id": "d",
+          "text": "O reinado se revela às nações e pede saída santa"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "todos os confins da terra verão a salvação do nosso Deus",
       "feedbackCorrect": "Deus reina em público; o povo sai purificado.",
       "feedbackWrong": {
-        "a": "Quem leva os utensílios deve purificar-se.",
-        "c": "O braço é desnudado perante todas as nações.",
-        "d": "Os confins da terra verão a salvação."
+        "a": "O braço é desnudado perante todas as nações.",
+        "b": "Quem leva os utensílios deve purificar-se.",
+        "c": "Os confins da terra verão a salvação."
       },
       "hint": "Una o braço revelado à ordem de sair.",
       "learningObjective": "Relacionar revelação pública e saída santa.",
@@ -584,7 +584,7 @@
       "options": [
         {
           "id": "a",
-          "text": "pressa"
+          "text": "imunda"
         },
         {
           "id": "b",
@@ -592,7 +592,7 @@
         },
         {
           "id": "c",
-          "text": "imunda"
+          "text": "pressa"
         }
       ],
       "correctOptionId": "b",
@@ -600,8 +600,8 @@
       "evidenceSpan": "os pés daquele que traz as boas-novas",
       "feedbackCorrect": "Boas-novas: paz, bem, salvação e o reinado de Deus.",
       "feedbackWrong": {
-        "a": "Pressa é negada na saída de 52:12.",
-        "c": "Imunda é o que se deve evitar ao sair."
+        "a": "Imunda é o que se deve evitar ao sair.",
+        "c": "Pressa é negada na saída de 52:12."
       },
       "hint": "Leia o que o mensageiro traz.",
       "learningObjective": "Compreender o termo central do anúncio.",
@@ -636,20 +636,20 @@
         },
         {
           "id": "b",
-          "text": "Pés formosos que anunciam"
+          "text": "Pés sem qualquer mensagem"
         },
         {
           "id": "c",
-          "text": "Pés sem qualquer mensagem"
+          "text": "Pés formosos que anunciam"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Quão formosos são sobre os montes os pés",
       "feedbackCorrect": "Paulo cita Isaías: formosos os pés dos que anunciam o bem.",
       "feedbackWrong": {
         "a": "Isaías fala de paz e salvação anunciadas.",
-        "c": "Os dois textos celebram o anúncio, não o silêncio."
+        "b": "Os dois textos celebram o anúncio, não o silêncio."
       },
       "hint": "Compare a imagem dos pés nos dois trechos.",
       "learningObjective": "Relacionar Isaías 52 à citação em Romanos.",
@@ -708,24 +708,24 @@
       "options": [
         {
           "id": "a",
-          "text": "utensílios"
+          "text": "coisa imunda"
         },
         {
           "id": "b",
-          "text": "Retirai-vos"
+          "text": "utensílios"
         },
         {
           "id": "c",
-          "text": "coisa imunda"
+          "text": "Retirai-vos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "não toqueis coisa imunda",
       "feedbackCorrect": "A saída é santa: não tocar o imundo e purificar-se.",
       "feedbackWrong": {
-        "a": "Utensílios são o que se leva; não o que se evita tocar.",
-        "b": "Isso é a ordem de sair, não o objeto proibido."
+        "b": "Utensílios são o que se leva; não o que se evita tocar.",
+        "c": "Isso é a ordem de sair, não o objeto proibido."
       },
       "hint": "Procure o objeto depois de \"não toqueis\".",
       "learningObjective": "Sustentar a exigência de pureza na saída.",
@@ -748,29 +748,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus reina, mas o povo foge sozinho"
-        },
-        {
-          "id": "b",
-          "text": "Deus reina; o povo sai puro e escoltado"
-        },
-        {
-          "id": "c",
           "text": "As nações nunca veem a salvação"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Boas-novas dispensam qualquer pureza"
+        },
+        {
+          "id": "c",
+          "text": "Deus reina, mas o povo foge sozinho"
+        },
+        {
+          "id": "d",
+          "text": "Deus reina; o povo sai puro e escoltado"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "O teu Deus reina!",
       "feedbackCorrect": "Anúncio do reinado, braço público e saída santa com escolta.",
       "feedbackWrong": {
-        "a": "52:12 nega a fuga e afirma a escolta divina.",
-        "c": "Os confins da terra verão a salvação.",
-        "d": "52:11 exige não tocar o imundo e purificar-se."
+        "a": "Os confins da terra verão a salvação.",
+        "b": "52:11 exige não tocar o imundo e purificar-se.",
+        "c": "52:12 nega a fuga e afirma a escolta divina."
       },
       "hint": "Una 52:7, 10 e 12.",
       "learningObjective": "Escolher a interpretação do arco da cena.",
@@ -844,20 +844,20 @@
         },
         {
           "id": "b",
-          "text": "apressado"
+          "text": "santo"
         },
         {
           "id": "c",
-          "text": "santo"
+          "text": "apressado"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "O Senhor desnudou o seu santo braço",
       "feedbackCorrect": "Braço santo: poder revelado em pureza perante as nações.",
       "feedbackWrong": {
         "a": "Imundo é o que o povo não deve tocar.",
-        "b": "Apressa-se quem foge; aqui o braço é santo."
+        "c": "Apressa-se quem foge; aqui o braço é santo."
       },
       "hint": "Leia o adjetivo antes de \"braço\".",
       "learningObjective": "Lembrar o termo que qualifica o braço revelado.",
@@ -888,23 +888,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Senhor à frente do povo"
+          "text": "Fuga sem proteção divina"
         },
         {
           "id": "b",
-          "text": "Fuga sem proteção divina"
+          "text": "Senhor à frente do povo"
         },
         {
           "id": "c",
           "text": "Povo sem qualquer guia"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o Senhor irá à frente de vós",
       "feedbackCorrect": "Como no êxodo, o Senhor guia a saída do seu povo.",
       "feedbackWrong": {
-        "b": "Isaías ainda afirma a retaguarda do Deus de Israel.",
+        "a": "Isaías ainda afirma a retaguarda do Deus de Israel.",
         "c": "Nos dois textos, Deus vai à frente."
       },
       "hint": "Compare quem vai à frente na saída.",

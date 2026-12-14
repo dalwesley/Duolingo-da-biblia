@@ -1,916 +1,968 @@
 {
-  "study": {
-    "passageRef": "Salmos 137:1–3",
-    "passages": [
-      {
-        "ref": "Salmos 137:1–3"
-      },
-      {
-        "ref": "Salmos 138:1–3"
-      },
-      {
-        "ref": "Salmos 139:1–3"
-      },
-      {
-        "ref": "Salmos 140:1–3"
-      },
-      {
-        "ref": "Salmos 141:1–3"
-      }
-    ],
-    "context": "Revise os salmos desta etapa (junto aos rios da babilônia, de todo o coração, tu me conheces…).",
-    "keyword": "Senhor",
-    "keywordGloss": "Palavra central neste trecho do salmo.",
-    "focusQuestion": "Como este salmo orienta a sua oração hoje?",
-    "reflectionPrompts": [
-      "Travessia: Livro V 137–146",
-      "Confiança",
-      "Oração"
-    ],
-    "facts": [
-      {
-        "text": "Às margens dos rios da Babilônia.",
-        "evidenceRef": "Salmos 137:1",
-        "evidenceSpan": "Às margens dos rios da Babilônia"
-      },
-      {
-        "text": "Pois lá, aqueles que nos levaram cativos nos pediam canções, e os nossos opressores nos exigiam ale…",
-        "evidenceRef": "Salmos 137:3",
-        "evidenceSpan": "Pois lá"
-      },
-      {
-        "text": "Render-te-ei graças.",
-        "evidenceRef": "Salmos 138:1",
-        "evidenceSpan": "Render-te-ei graças"
-      },
-      {
-        "text": "No dia em que clamei.",
-        "evidenceRef": "Salmos 138:3",
-        "evidenceSpan": "No dia em que clamei"
-      },
-      {
-        "text": "Senhor, tu me sondas e me conheces.",
-        "evidenceRef": "Salmos 139:1",
-        "evidenceSpan": "Senhor"
-      },
-      {
-        "text": "Tu esquadrinhas o meu andar e o meu.",
-        "evidenceRef": "Salmos 139:3",
-        "evidenceSpan": "Tu esquadrinhas o meu andar e o meu"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "Senhor",
-        "gloss": "Palavra central neste trecho do salmo."
-      },
-      {
-        "term": "margens",
-        "gloss": "Termo que carrega o sentido deste salmo."
-      },
-      {
-        "term": "rios",
-        "gloss": "Termo que carrega o sentido deste salmo."
-      }
-    ],
-    "structure": [
-      {
-        "label": "Às margens dos rios da babilônia",
-        "evidenceRef": "Salmos 137:1"
-      },
-      {
-        "label": "Pois lá aqueles que nos levaram",
-        "evidenceRef": "Salmos 137:3"
-      },
-      {
-        "label": "Render-te-ei graças senhor de todo o",
-        "evidenceRef": "Salmos 138:1"
-      },
-      {
-        "label": "No dia em que clamei tu",
-        "evidenceRef": "Salmos 138:3"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "causa",
-        "text": "O texto liga as partes com \"Pois\".",
-        "marker": "Pois",
-        "evidenceRef": "Salmos 137:3"
-      },
-      {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"quando\".",
-        "marker": "quando",
-        "evidenceRef": "Salmos 141:1"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "Hebreus 13:15",
-        "bridge": "Sacrifício de louvor"
-      },
-      {
-        "ref": "João 10:11",
-        "bridge": "Bom Pastor"
-      },
-      {
-        "ref": "2 Coríntios 1:3",
-        "bridge": "Deus de toda consolação"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O salmo só fala de emoção humana, sem relação com Deus.",
-        "why": "O texto dirige-se a Deus e fala da sua ação."
-      },
-      {
-        "text": "Tudo no trecho é ameaça sem esperança.",
-        "why": "Nesta fatia do saltério, a oração do povo segue firme diante de Deus"
-      },
-      {
-        "text": "O texto permite qualquer leitura, sem apoiar-se nas palavras.",
-        "why": "As afirmações do salmo são concretas e verificáveis no versículo."
-      }
-    ],
-    "centralInsight": "Deus sustenta a oração do povo nestes salmos: Junto aos rios da Babilônia, De todo o coração, Tu me conheces",
-    "anchorQuestion": "O que Salmos 137:1 destaca neste salmo?"
+ "study": {
+  "passageRef": "Salmos 139:1–4",
+  "passages": [
+   {
+    "ref": "Salmos 139:1–4"
+   },
+   {
+    "ref": "Salmos 137:1–6"
+   },
+   {
+    "ref": "Salmos 137:7–9"
+   },
+   {
+    "ref": "Salmos 138:1–6"
+   },
+   {
+    "ref": "Salmos 138:7–8"
+   },
+   {
+    "ref": "Salmos 139:5–10"
+   },
+   {
+    "ref": "Salmos 139:11–12"
+   },
+   {
+    "ref": "Salmos 140:1–6"
+   },
+   {
+    "ref": "Salmos 140:7–12"
+   },
+   {
+    "ref": "Salmos 141:1–6"
+   },
+   {
+    "ref": "Salmos 141:7–10"
+   },
+   {
+    "ref": "Salmos 142:1–6"
+   },
+   {
+    "ref": "Salmos 142:7"
+   },
+   {
+    "ref": "Salmos 143:1–6"
+   },
+   {
+    "ref": "Salmos 143:7–12"
+   },
+   {
+    "ref": "Salmos 144:1–6"
+   },
+   {
+    "ref": "Salmos 144:7–10"
+   },
+   {
+    "ref": "Salmos 145:1–6"
+   },
+   {
+    "ref": "Salmos 145:7–12"
+   },
+   {
+    "ref": "Salmos 145:13"
+   },
+   {
+    "ref": "Salmos 146:1–6"
+   },
+   {
+    "ref": "Salmos 146:7–10"
+   }
+  ],
+  "context": "Revisão dos salmos 137 a 146: o exílio junto aos rios, o louvor de todo o coração, o Deus que sonda, o livramento do violento, a oração como incenso, o clamor na caverna, a sede de Deus, o homem como sombra, a grandeza insondável e a esperança no Deus de Jacó.",
+  "keyword": "insondável",
+  "keywordGloss": "Impossível de medir.",
+  "focusQuestion": "Qual desses salmos você quer orar esta semana?",
+  "reflectionPrompts": [
+   "Harpas penduradas",
+   "Tu me sondas",
+   "Não em príncipes"
+  ],
+  "facts": [
+   {
+    "text": "Choravam lembrando Sião.",
+    "evidenceRef": "Salmos 137:1",
+    "evidenceSpan": "choramos lembrando-nos de Sião"
+   },
+   {
+    "text": "Graças de todo o coração.",
+    "evidenceRef": "Salmos 138:1",
+    "evidenceSpan": "de todo o meu coração"
+   },
+   {
+    "text": "Deus sonda e conhece.",
+    "evidenceRef": "Salmos 139:1",
+    "evidenceSpan": "tu me sondas e me conheces"
+   },
+   {
+    "text": "Oração como incenso.",
+    "evidenceRef": "Salmos 141:2",
+    "evidenceSpan": "como incenso"
+   },
+   {
+    "text": "Não confiar em príncipes.",
+    "evidenceRef": "Salmos 146:3",
+    "evidenceSpan": "Não confieis em príncipes"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "salgueiros",
+    "gloss": "Árvores junto à água."
+   },
+   {
+    "term": "vespertina",
+    "gloss": "Da tarde."
+   },
+   {
+    "term": "vaidade",
+    "gloss": "Sopro passageiro."
+   }
+  ],
+  "structure": [
+   {
+    "label": "Exílio",
+    "evidenceRef": "Salmos 137:1–4"
+   },
+   {
+    "label": "Deus que sonda",
+    "evidenceRef": "Salmos 139:1–4"
+   },
+   {
+    "label": "Caverna",
+    "evidenceRef": "Salmos 142:1–4"
+   },
+   {
+    "label": "Grandeza",
+    "evidenceRef": "Salmos 145:1–4"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "contraste",
+    "text": "Pedem canção, mas como cantar?",
+    "marker": "porém",
+    "evidenceRef": "Salmos 137:4"
+   },
+   {
+    "kind": "causa",
+    "text": "Não entre em juízo pois ninguém é justo.",
+    "marker": "pois",
+    "evidenceRef": "Salmos 143:2"
+   },
+   {
+    "kind": "causa",
+    "text": "Não confiar pois neles não há salvação.",
+    "marker": null,
+    "evidenceRef": "Salmos 146:3"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "Hebreus 4:13",
+    "bridge": "Tudo está descoberto"
+   },
+   {
+    "ref": "Apocalipse 5:8",
+    "bridge": "Orações como incenso"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "Deus não conhece os pensamentos.",
+    "why": "\"de longe penetras os meus pensamentos\" (139:2)."
+   },
+   {
+    "text": "O homem é eterno.",
+    "why": "\"seus dias são como a sombra que passa\" (144:4)."
+   },
+   {
+    "text": "Os príncipes salvam.",
+    "why": "\"nos quais não há salvação\" (146:3)."
+   }
+  ],
+  "centralInsight": "Nesta fatia do saltério, a oração do povo segue firme diante de Deus",
+  "anchorQuestion": "Qual verdade desta etapa mais te consola?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Salmos 142:4, muitos se interessaram por Davi na caverna.",
+   "verseRef": "Salmos 142:4",
+   "correctOptionId": "false",
+   "evidenceSpan": "ninguém se interessou por mim",
+   "feedbackCorrect": "Solidão.",
+   "feedbackWrong": {
+    "true": "Ninguém se interessou."
+   },
+   "hint": "Repare em quem se interessou por Davi.",
+   "learningObjective": "Julgar uma afirmação pelo texto (142:4).",
+   "evidence": [
+    "Salmos 142:4"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Salmos 137:2, toque onde penduravam as harpas.",
+   "verseRef": "Salmos 137:2",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Segundo Salmos 137:1, às margens dos rios da Babilônia.",
-      "verseRef": "Salmos 137:1",
-      "correctOptionId": "true",
-      "evidenceSpan": "Às margens dos rios da Babilônia",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
-      "feedbackWrong": {
-        "false": "Releia o versículo: o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 137:1 afirma.",
-      "evidence": [
-        "Salmos 137:1"
-      ]
+     "id": "a",
+     "text": "harpas"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Salmos 137:1, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Salmos 137:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "margens"
-        },
-        {
-          "id": "b",
-          "text": "dos"
-        },
-        {
-          "id": "c",
-          "text": "rios"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "margens",
-      "feedbackCorrect": "O versículo destaca «margens».",
-      "feedbackWrong": {
-        "b": "Não é o alvo.",
-        "c": "Não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Salmos 137:1"
-      ]
+     "id": "b",
+     "text": "ali"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Salmos 138:1, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 138:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Render-te-ei graças"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer orante no texto"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de louvar o Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Render-te-ei graças",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Salmos 138:1"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Salmos 137:1 na ordem do texto.",
-      "verseRef": "Salmos 137:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Às"
-        },
-        {
-          "id": "b",
-          "text": "margens"
-        },
-        {
-          "id": "c",
-          "text": "dos"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Às",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Salmos 137:1"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Salmos 138:3, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 138:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "clamei"
-        },
-        {
-          "id": "b",
-          "text": "margens"
-        },
-        {
-          "id": "c",
-          "text": "dos"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "clamei",
-      "feedbackCorrect": "A palavra do versículo é «clamei».",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Salmos 138:3"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Salmos 137:1 comunica que se liga a este contexto.",
-      "verseRef": "Salmos 137:1",
-      "passageA": {
-        "ref": "Salmos 137:1"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Revise os salmos desta etapa (junto aos rios da babilônia, de todo o coração, tu me conheces…)."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Oração ligada ao salmo"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda oração"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Às",
-      "feedbackCorrect": "O versículo conversa com o contexto do salmo.",
-      "feedbackWrong": {
-        "b": "O salmo chama à oração, não à fuga.",
-        "c": "O texto fala a Deus, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Salmos 137:1"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Salmos 140:1, toque outra palavra central do trecho.",
-      "verseRef": "Salmos 140:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Livra-me"
-        },
-        {
-          "id": "b",
-          "text": "Senhor"
-        },
-        {
-          "id": "c",
-          "text": "homem"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Livra-me",
-      "feedbackCorrect": "O trecho destaca «Livra-me».",
-      "feedbackWrong": {
-        "b": "Não é o alvo.",
-        "c": "Não é o alvo."
-      },
-      "hint": "Busque outra palavra forte no versículo.",
-      "learningObjective": "Identificar mais um trecho do bloco.",
-      "evidence": [
-        "Salmos 140:1"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Salmos 141:1 na ordem do texto.",
-      "verseRef": "Salmos 141:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Senhor"
-        },
-        {
-          "id": "b",
-          "text": "a"
-        },
-        {
-          "id": "c",
-          "text": "ti"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Senhor",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência do versículo."
-      },
-      "hint": "Comece pelo início.",
-      "learningObjective": "Ordenar outro trecho do bloco.",
-      "evidence": [
-        "Salmos 141:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Salmos 137:3, o salmo trata as ideias como desconexas, sem qualquer ligação.",
-      "verseRef": "Salmos 137:3",
-      "correctOptionId": "false",
-      "evidenceSpan": "Pois",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
-      "feedbackWrong": {
-        "true": "Releia o versículo: o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 137:3 afirma.",
-      "evidence": [
-        "Salmos 137:3"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Salmos 137:3, toque a palavra que marca a relação no texto.",
-      "verseRef": "Salmos 137:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "Pois"
-        },
-        {
-          "id": "b",
-          "text": "aqueles"
-        },
-        {
-          "id": "c",
-          "text": "nos"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Pois",
-      "feedbackCorrect": "O versículo destaca «Pois».",
-      "feedbackWrong": {
-        "b": "Não é o alvo.",
-        "c": "Não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Salmos 137:3"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Segundo Salmos 138:3, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 138:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto liga a ação de Deus ao orante"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer orante no texto"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de louvar o Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "No dia em que clamei",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Salmos 138:3"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "O texto mostra avança o movimento deste salmo.",
-      "verseRef": "Salmos 137:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Às margens dos rios da babilônia"
-        },
-        {
-          "id": "b",
-          "text": "Pois lá aqueles que nos levaram"
-        },
-        {
-          "id": "c",
-          "text": "Render-te-ei graças senhor de todo"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Às",
-      "feedbackCorrect": "Os movimentos seguem a ordem do salmo.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do salmo.",
-      "evidence": [
-        "Salmos 137:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Salmos 138:1, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 138:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Render-te-ei"
-        },
-        {
-          "id": "b",
-          "text": "margens"
-        },
-        {
-          "id": "c",
-          "text": "dos"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Render-te-ei",
-      "feedbackCorrect": "A palavra do versículo é «Render-te-ei».",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Salmos 138:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Salmos 137:1 a Hebreus 13:15.",
-      "verseRef": "Salmos 137:1",
-      "passageA": {
-        "ref": "Salmos 137:1"
-      },
-      "passageB": {
-        "ref": "Hebreus 13:15"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Sacrifício de louvor"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de oração"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Às",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o salmo a outro texto.",
-      "evidence": [
-        "Salmos 137:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Salmos 140:3, toque outra palavra central do trecho.",
-      "verseRef": "Salmos 140:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "Aguçam"
-        },
-        {
-          "id": "b",
-          "text": "línguas"
-        },
-        {
-          "id": "c",
-          "text": "como"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Aguçam",
-      "feedbackCorrect": "O trecho destaca «Aguçam».",
-      "feedbackWrong": {
-        "b": "Não é o alvo.",
-        "c": "Não é o alvo."
-      },
-      "hint": "Busque outra palavra forte no versículo.",
-      "learningObjective": "Identificar mais um trecho do bloco.",
-      "evidence": [
-        "Salmos 140:3"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Ordene o movimento deste trecho do bloco.",
-      "verseRef": "Salmos 141:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "Surge o clamor ou a cena do salmo"
-        },
-        {
-          "id": "b",
-          "text": "Deus é lembrado em seu caráter"
-        },
-        {
-          "id": "c",
-          "text": "O povo responde com fé ou louvor"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Senhor",
-      "feedbackCorrect": "O bloco caminha do clamor à resposta.",
-      "feedbackWrong": {
-        "default": "Comece pelo clamor."
-      },
-      "hint": "Do clamor ao louvor.",
-      "learningObjective": "Ordenar a lógica do bloco.",
-      "evidence": [
-        "Salmos 141:3"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "O salmo permite concluir que Deus está ausente e indiferente ao orante.",
-      "verseRef": "Salmos 141:3",
-      "correctOptionId": "false",
-      "evidenceSpan": "Senhor",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
-      "feedbackWrong": {
-        "true": "Releia o versículo: o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 141:3 afirma.",
-      "evidence": [
-        "Salmos 141:3"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Salmos 141:3, toque o trecho que sustenta a leitura do salmo.",
-      "verseRef": "Salmos 141:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "Senhor"
-        },
-        {
-          "id": "b",
-          "text": "estabelece"
-        },
-        {
-          "id": "c",
-          "text": "uma"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Senhor",
-      "feedbackCorrect": "O versículo destaca «Senhor».",
-      "feedbackWrong": {
-        "b": "Não é o alvo.",
-        "c": "Não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Salmos 141:3"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Segundo Salmos 139:1, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 139:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto liga a ação de Deus ao orante"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer orante no texto"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de louvar o Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Senhor",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Salmos 139:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência mostra a lógica do salmo.",
-      "verseRef": "Salmos 137:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "O orante apresenta sua situação a Deus"
-        },
-        {
-          "id": "b",
-          "text": "O texto afirma a ação ou o caráter de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Surge confiança, louvor ou pedido final"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Às",
-      "feedbackCorrect": "A lógica vai da situação à resposta de fé.",
-      "feedbackWrong": {
-        "default": "Comece pela situação do orante."
-      },
-      "hint": "Do clamor à confiança.",
-      "learningObjective": "Ver o encadeamento do salmo.",
-      "evidence": [
-        "Salmos 137:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Salmos 139:1, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 139:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "sondas"
-        },
-        {
-          "id": "b",
-          "text": "margens"
-        },
-        {
-          "id": "c",
-          "text": "dos"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "sondas",
-      "feedbackCorrect": "A palavra do versículo é «sondas».",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Salmos 139:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Salmos 137:1 a João 10:11.",
-      "verseRef": "Salmos 137:1",
-      "passageA": {
-        "ref": "Salmos 137:1"
-      },
-      "passageB": {
-        "ref": "João 10:11"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Bom Pastor"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de oração"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Às",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o salmo a outro texto.",
-      "evidence": [
-        "Salmos 137:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Salmos 141:1, toque outra palavra central do trecho.",
-      "verseRef": "Salmos 141:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "clamo"
-        },
-        {
-          "id": "b",
-          "text": "Senhor"
-        },
-        {
-          "id": "c",
-          "text": "apressa-te"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "clamo",
-      "feedbackCorrect": "O trecho destaca «clamo».",
-      "feedbackWrong": {
-        "b": "Não é o alvo.",
-        "c": "Não é o alvo."
-      },
-      "hint": "Busque outra palavra forte no versículo.",
-      "learningObjective": "Identificar mais um trecho do bloco.",
-      "evidence": [
-        "Salmos 141:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Ordene o movimento deste trecho do bloco (pro).",
-      "verseRef": "Salmos 142:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Surge o clamor ou a cena do salmo no salmo"
-        },
-        {
-          "id": "b",
-          "text": "Deus é lembrado em seu caráter no salmo"
-        },
-        {
-          "id": "c",
-          "text": "O povo responde com fé ou louvor no salmo"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Com",
-      "feedbackCorrect": "O bloco caminha do clamor à resposta.",
-      "feedbackWrong": {
-        "default": "Comece pelo clamor."
-      },
-      "hint": "Do clamor ao louvor.",
-      "learningObjective": "Ordenar a lógica do bloco.",
-      "evidence": [
-        "Salmos 142:1"
-      ]
+     "id": "c",
+     "text": "salgueiros"
     }
-  ]
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "Nos salgueiros",
+   "feedbackCorrect": "Árvores do rio.",
+   "feedbackWrong": {
+    "a": "\"Harpas\" foram penduradas.",
+    "b": "\"Ali\" é o lugar."
+   },
+   "hint": "Compare com as harpas caladas.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (137:2).",
+   "evidence": [
+    "Salmos 137:2"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Salmos 144:4, como são os dias do homem?",
+   "verseRef": "Salmos 144:4",
+   "options": [
+    {
+     "id": "a",
+     "text": "Duram mil anos"
+    },
+    {
+     "id": "b",
+     "text": "Nunca acabam"
+    },
+    {
+     "id": "c",
+     "text": "Passam depressa"
+    },
+    {
+     "id": "d",
+     "text": "São eternos"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "seus dias são como a sombra que passa",
+   "feedbackCorrect": "Brevidade.",
+   "feedbackWrong": {
+    "a": "Não mil anos.",
+    "b": "Acabam.",
+    "d": "Não eternos."
+   },
+   "hint": "Pense na vaidade do homem.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (144:4).",
+   "evidence": [
+    "Salmos 144:4"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Salmos 145:1 na ordem do texto.",
+   "verseRef": "Salmos 145:1",
+   "options": [
+    {
+     "id": "a",
+     "text": "para todo o sempre"
+    },
+    {
+     "id": "b",
+     "text": "bendirei o teu nome"
+    },
+    {
+     "id": "c",
+     "text": "Exaltarei-te, ó Deus meu e Rei"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "b",
+    "a"
+   ],
+   "evidenceSpan": "para todo o sempre",
+   "feedbackCorrect": "Rei e tempo.",
+   "feedbackWrong": {
+    "default": "O sempre vem por último."
+   },
+   "hint": "Repare no Rei e no tempo do louvor.",
+   "learningObjective": "Reconhecer a sequência do texto (145:1).",
+   "evidence": [
+    "Salmos 145:1"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Salmos 140:2: \"Que maquinam o mal no coração e vivem forjando ___.\"",
+   "verseRef": "Salmos 140:2",
+   "options": [
+    {
+     "id": "a",
+     "text": "alianças"
+    },
+    {
+     "id": "b",
+     "text": "contendas"
+    },
+    {
+     "id": "c",
+     "text": "orações"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "vivem forjando contendas",
+   "feedbackCorrect": "Brigas.",
+   "feedbackWrong": {
+    "a": "Alianças inverte o sentido.",
+    "c": "Orações muda o sentido."
+   },
+   "hint": "Lembre o mal no coração.",
+   "learningObjective": "Lembrar a palavra exata do versículo (140:2).",
+   "evidence": [
+    "Salmos 140:2"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Salmos 141:2 mostra?",
+   "verseRef": "Salmos 141:2",
+   "passageA": {
+    "ref": "Salmos 141:2"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "No templo, o incenso subia junto com as ofertas da tarde."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "O incenso substitui a oração"
+    },
+    {
+     "id": "b",
+     "text": "A oração fica sem resposta"
+    },
+    {
+     "id": "c",
+     "text": "A oração sobe a Deus como oferta"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "Que a minha oração se eleve a Ti como incenso",
+   "feedbackCorrect": "Oração é culto.",
+   "feedbackWrong": {
+    "a": "Não substitui.",
+    "b": "Sobe."
+   },
+   "hint": "Veja com que Davi compara a oração.",
+   "learningObjective": "Ligar o versículo ao seu contexto (141:2).",
+   "evidence": [
+    "Salmos 141:2"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Salmos 143:3, toque onde o inimigo o fez habitar.",
+   "verseRef": "Salmos 143:3",
+   "options": [
+    {
+     "id": "a",
+     "text": "escuridão"
+    },
+    {
+     "id": "b",
+     "text": "terra"
+    },
+    {
+     "id": "c",
+     "text": "alma"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "fez-me habitar na escuridão",
+   "feedbackCorrect": "Trevas.",
+   "feedbackWrong": {
+    "b": "\"Terra\" é onde foi atirado.",
+    "c": "\"Alma\" foi perseguida."
+   },
+   "hint": "Compare com a terra onde foi atirado.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (143:3).",
+   "evidence": [
+    "Salmos 143:3"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Salmos 138:3 na ordem do texto.",
+   "verseRef": "Salmos 138:3",
+   "options": [
+    {
+     "id": "a",
+     "text": "tu me ouviste"
+    },
+    {
+     "id": "b",
+     "text": "e fortaleceste a minha alma"
+    },
+    {
+     "id": "c",
+     "text": "No dia em que clamei"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "a",
+    "b"
+   ],
+   "evidenceSpan": "e fortaleceste a minha alma",
+   "feedbackCorrect": "Clamor e força.",
+   "feedbackWrong": {
+    "default": "A força vem por último."
+   },
+   "hint": "Repare no clamor e na força.",
+   "learningObjective": "Reconhecer a sequência do texto (138:3).",
+   "evidence": [
+    "Salmos 138:3"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Salmos 146:4, os planos dos príncipes duram depois da morte.",
+   "verseRef": "Salmos 146:4",
+   "correctOptionId": "false",
+   "evidenceSpan": "nesse mesmo dia, perecem todos os seus desígnios",
+   "feedbackCorrect": "Planos perecem.",
+   "feedbackWrong": {
+    "true": "Perecem."
+   },
+   "hint": "Repare no dia da morte do príncipe.",
+   "learningObjective": "Julgar uma afirmação pelo texto (146:4).",
+   "evidence": [
+    "Salmos 146:4"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Salmos 139:2, toque o que Deus penetra de longe.",
+   "verseRef": "Salmos 139:2",
+   "options": [
+    {
+     "id": "a",
+     "text": "pensamentos"
+    },
+    {
+     "id": "b",
+     "text": "sento"
+    },
+    {
+     "id": "c",
+     "text": "levanto"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "de longe penetras os meus pensamentos",
+   "feedbackCorrect": "Mente.",
+   "feedbackWrong": {
+    "b": "\"Sento\" é conhecido.",
+    "c": "\"Levanto\" também."
+   },
+   "hint": "Compare com o sentar e o levantar.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (139:2).",
+   "evidence": [
+    "Salmos 139:2"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Em Salmos 140:3, o que eles têm sob os lábios?",
+   "verseRef": "Salmos 140:3",
+   "options": [
+    {
+     "id": "a",
+     "text": "Mel e leite"
+    },
+    {
+     "id": "b",
+     "text": "Palavras doces"
+    },
+    {
+     "id": "c",
+     "text": "Veneno de cobra"
+    },
+    {
+     "id": "d",
+     "text": "Água fresca"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "sob os lábios têm veneno de áspide",
+   "feedbackCorrect": "Fala venenosa.",
+   "feedbackWrong": {
+    "a": "Não mel.",
+    "b": "Não doces.",
+    "d": "Não água."
+   },
+   "hint": "Pense nas línguas aguçadas.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (140:3).",
+   "evidence": [
+    "Salmos 140:3"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Salmos 138:1–2?",
+   "verseRef": "Salmos 138:1–2",
+   "options": [
+    {
+     "id": "a",
+     "text": "Canta diante dos poderosos"
+    },
+    {
+     "id": "b",
+     "text": "Prostra-se para o templo santo"
+    },
+    {
+     "id": "c",
+     "text": "Davi agradece de todo o coração"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "a",
+    "b"
+   ],
+   "evidenceSpan": "Prostrar-me-ei para o teu santo templo",
+   "feedbackCorrect": "Louvor e adoração.",
+   "feedbackWrong": {
+    "default": "O templo vem por último."
+   },
+   "hint": "Pense no louvor que vira adoração.",
+   "learningObjective": "Reconhecer a sequência do texto (138:1–2).",
+   "evidence": [
+    "Salmos 138:1–2"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Salmos 145:3: \"Grande é o Senhor e extremamente digno de ser louvado; a sua grandeza é ___.\"",
+   "verseRef": "Salmos 145:3",
+   "options": [
+    {
+     "id": "a",
+     "text": "pequena"
+    },
+    {
+     "id": "b",
+     "text": "comum"
+    },
+    {
+     "id": "c",
+     "text": "insondável"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "a sua grandeza é insondável",
+   "feedbackCorrect": "Sem medida.",
+   "feedbackWrong": {
+    "a": "Pequena inverte o sentido.",
+    "b": "Comum muda o sentido."
+   },
+   "hint": "Lembre a grandeza do Senhor.",
+   "learningObjective": "Lembrar a palavra exata do versículo (145:3).",
+   "evidence": [
+    "Salmos 145:3"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Salmos 139:4 a Hebreus 4:13?",
+   "verseRef": "Salmos 139:4",
+   "passageA": {
+    "ref": "Salmos 139:4",
+    "text": "já a conheces por completo"
+   },
+   "passageB": {
+    "ref": "Hebreus 4:13"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Algo se esconde de Deus"
+    },
+    {
+     "id": "b",
+     "text": "Deus não vê"
+    },
+    {
+     "id": "c",
+     "text": "Tudo está descoberto aos olhos"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "por completo",
+   "feedbackCorrect": "Hebreus ecoa.",
+   "feedbackWrong": {
+    "a": "Tudo.",
+    "b": "Vê."
+   },
+   "hint": "Pense na Palavra mais cortante que espada.",
+   "learningObjective": "Ligar o versículo ao seu contexto (139:4).",
+   "evidence": [
+    "Salmos 139:4",
+    "Hebreus 4:13"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Salmos 144:1, toque o que Deus treina para a guerra.",
+   "verseRef": "Salmos 144:1",
+   "options": [
+    {
+     "id": "a",
+     "text": "mãos"
+    },
+    {
+     "id": "b",
+     "text": "dedos"
+    },
+    {
+     "id": "c",
+     "text": "rocha"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "meus dedos para a guerra",
+   "feedbackCorrect": "Treino.",
+   "feedbackWrong": {
+    "a": "\"Mãos\" são para a batalha.",
+    "c": "\"Rocha\" é Deus."
+   },
+   "hint": "Compare com as mãos para a batalha.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (144:1).",
+   "evidence": [
+    "Salmos 144:1"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Salmos 141:3–4?",
+   "verseRef": "Salmos 141:3–4",
+   "options": [
+    {
+     "id": "a",
+     "text": "Pede guarda para a boca"
+    },
+    {
+     "id": "b",
+     "text": "Guarda o coração do mal"
+    },
+    {
+     "id": "c",
+     "text": "Vigia os lábios"
+    }
+   ],
+   "correctOrder": [
+    "a",
+    "c",
+    "b"
+   ],
+   "evidenceSpan": "Não permita que meu coração se incline para o mal",
+   "feedbackCorrect": "Da boca ao coração.",
+   "feedbackWrong": {
+    "default": "O coração vem por último."
+   },
+   "hint": "Pense na guarda que desce da boca ao coração.",
+   "learningObjective": "Reconhecer a sequência do texto (141:3–4).",
+   "evidence": [
+    "Salmos 141:3–4"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Salmos 143:2, Davi sabe que não pode se justificar diante de Deus.",
+   "verseRef": "Salmos 143:2",
+   "correctOptionId": "true",
+   "evidenceSpan": "diante de Ti não há justo nenhum",
+   "feedbackCorrect": "Humildade.",
+   "feedbackWrong": {
+    "false": "O verso diz isso."
+   },
+   "hint": "Repare no juízo que Davi evita.",
+   "learningObjective": "Julgar uma afirmação pelo texto (143:2).",
+   "evidence": [
+    "Salmos 143:2"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Salmos 146:3, toque o que não há nos príncipes.",
+   "verseRef": "Salmos 146:3",
+   "options": [
+    {
+     "id": "a",
+     "text": "filhos"
+    },
+    {
+     "id": "b",
+     "text": "salvação"
+    },
+    {
+     "id": "c",
+     "text": "homens"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "nos quais não há salvação",
+   "feedbackCorrect": "Sem poder de salvar.",
+   "feedbackWrong": {
+    "a": "\"Filhos\" de homens.",
+    "c": "\"Homens\" também falham."
+   },
+   "hint": "Compare com os filhos de homens.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (146:3).",
+   "evidence": [
+    "Salmos 146:3"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura Salmos 137:3–4 sustenta?",
+   "verseRef": "Salmos 137:3–4",
+   "options": [
+    {
+     "id": "a",
+     "text": "Os cativos cantam felizes"
+    },
+    {
+     "id": "b",
+     "text": "A Babilônia é terra santa"
+    },
+    {
+     "id": "c",
+     "text": "Os opressores choram"
+    },
+    {
+     "id": "d",
+     "text": "A dor do exílio cala o canto"
+    }
+   ],
+   "correctOptionId": "d",
+   "evidenceSpan": "Como, porém, poderemos entoar",
+   "feedbackCorrect": "Silêncio de luto.",
+   "feedbackWrong": {
+    "a": "Choram.",
+    "b": "Terra estranha.",
+    "c": "Zombam."
+   },
+   "hint": "Pense nas canções pedidas pelos opressores.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (137:3–4).",
+   "evidence": [
+    "Salmos 137:3–4"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de Salmos 143:3–4?",
+   "verseRef": "Salmos 143:3–4",
+   "options": [
+    {
+     "id": "a",
+     "text": "Lança Davi na escuridão"
+    },
+    {
+     "id": "b",
+     "text": "O inimigo persegue a alma"
+    },
+    {
+     "id": "c",
+     "text": "O coração fica perturbado"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "a",
+    "c"
+   ],
+   "evidenceSpan": "meu coração se vê perturbado",
+   "feedbackCorrect": "Peso interior.",
+   "feedbackWrong": {
+    "default": "O coração vem por último."
+   },
+   "hint": "Pense no peso que entra no coração.",
+   "learningObjective": "Reconhecer a sequência do texto (143:3–4).",
+   "evidence": [
+    "Salmos 143:3–4"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Salmos 142:1: \"Com a minha voz clamei ao Senhor; com a minha voz ___ ao Senhor.\"",
+   "verseRef": "Salmos 142:1",
+   "options": [
+    {
+     "id": "a",
+     "text": "minto"
+    },
+    {
+     "id": "b",
+     "text": "devo"
+    },
+    {
+     "id": "c",
+     "text": "suplico"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "com a minha voz suplico",
+   "feedbackCorrect": "Pedido.",
+   "feedbackWrong": {
+    "a": "Minto muda o sentido.",
+    "b": "Devo muda o sentido."
+   },
+   "hint": "Lembre a voz levantada na caverna.",
+   "learningObjective": "Lembrar a palavra exata do versículo (142:1).",
+   "evidence": [
+    "Salmos 142:1"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Salmos 141:2 a Apocalipse 5:8?",
+   "verseRef": "Salmos 141:2",
+   "passageA": {
+    "ref": "Salmos 141:2",
+    "text": "como incenso"
+   },
+   "passageB": {
+    "ref": "Apocalipse 5:8"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Incenso é enfeite"
+    },
+    {
+     "id": "b",
+     "text": "Orações se perdem"
+    },
+    {
+     "id": "c",
+     "text": "Incenso são as orações"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "como incenso",
+   "feedbackCorrect": "João vê.",
+   "feedbackWrong": {
+    "a": "Orações.",
+    "b": "Sobem."
+   },
+   "hint": "Pense nas taças diante do Cordeiro.",
+   "learningObjective": "Ligar o versículo ao seu contexto (141:2).",
+   "evidence": [
+    "Salmos 141:2",
+    "Apocalipse 5:8"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Salmos 140:4, toque o que os violentos querem desviar.",
+   "verseRef": "Salmos 140:4",
+   "options": [
+    {
+     "id": "a",
+     "text": "passos"
+    },
+    {
+     "id": "b",
+     "text": "mãos"
+    },
+    {
+     "id": "c",
+     "text": "homem"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "desviar os meus passos",
+   "feedbackCorrect": "Caminho.",
+   "feedbackWrong": {
+    "b": "\"Mãos\" são dos ímpios.",
+    "c": "\"Homem\" é violento."
+   },
+   "hint": "Compare com as mãos dos ímpios.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (140:4).",
+   "evidence": [
+    "Salmos 140:4"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de Salmos 146:1–2?",
+   "verseRef": "Salmos 146:1–2",
+   "options": [
+    {
+     "id": "a",
+     "text": "A alma é chamada a louvar"
+    },
+    {
+     "id": "b",
+     "text": "Canta enquanto viver"
+    },
+    {
+     "id": "c",
+     "text": "Louva por toda a vida"
+    }
+   ],
+   "correctOrder": [
+    "a",
+    "c",
+    "b"
+   ],
+   "evidenceSpan": "enquanto eu viver",
+   "feedbackCorrect": "Louvor da vida toda.",
+   "feedbackWrong": {
+    "default": "O viver vem por último."
+   },
+   "hint": "Pense no louvor que dura a vida.",
+   "learningObjective": "Reconhecer a sequência do texto (146:1–2).",
+   "evidence": [
+    "Salmos 146:1–2"
+   ]
+  }
+ ]
 }

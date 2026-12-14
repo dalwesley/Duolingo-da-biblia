@@ -1,712 +1,698 @@
 {
-  "study": {
-    "passageRef": "Deuteronômio 2:1–6",
-    "passages": [
-      {
-        "ref": "Deuteronômio 2:1–6"
-      },
-      {
-        "ref": "Deuteronômio 2:7"
-      }
-    ],
-    "context": "Cena de Passai por Edom: o Senhor instrui Israel sobre culto, pureza e vida santa.",
-    "keyword": "Senhor",
-    "keywordGloss": "Nome ou título central neste trecho.",
-    "focusQuestion": "O que esta cena pede de você diante de Deus?",
-    "reflectionPrompts": [
-      "Passai por Edom",
-      "Fidelidade",
-      "Decisão"
-    ],
-    "facts": [
-      {
-        "text": "Então nos viramos e seguimos para o deserto.",
-        "evidenceRef": "Deuteronômio 2:1",
-        "evidenceSpan": "Então nos viramos e seguimos para o deserto"
-      },
-      {
-        "text": "Então.",
-        "evidenceRef": "Deuteronômio 2:2",
-        "evidenceSpan": "Então"
-      },
-      {
-        "text": "É.",
-        "evidenceRef": "Deuteronômio 2:3",
-        "evidenceSpan": "É"
-      },
-      {
-        "text": "E.",
-        "evidenceRef": "Deuteronômio 2:4",
-        "evidenceSpan": "E"
-      },
-      {
-        "text": "Não.",
-        "evidenceRef": "Deuteronômio 2:5",
-        "evidenceSpan": "Não"
-      },
-      {
-        "text": "Comprareis.",
-        "evidenceRef": "Deuteronômio 2:6",
-        "evidenceSpan": "Comprareis"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "Senhor",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "Deus",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "terra",
-        "gloss": "Nome ou título central neste trecho."
-      }
-    ],
-    "structure": [
-      {
-        "label": "Então nos viramos e seguimos",
-        "evidenceRef": "Deuteronômio 2:1"
-      },
-      {
-        "label": "Então o senhor me falou dizendo",
-        "evidenceRef": "Deuteronômio 2:2"
-      },
-      {
-        "label": "É tempo de deixar esta montanha",
-        "evidenceRef": "Deuteronômio 2:3"
-      },
-      {
-        "label": "E ordena ao povo dizendo vocês",
-        "evidenceRef": "Deuteronômio 2:4"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "resultado",
-        "text": "O texto liga as partes com \"Então\".",
-        "marker": "Então",
-        "evidenceRef": "Deuteronômio 2:1"
-      },
-      {
-        "kind": "resultado",
-        "text": "O texto liga as partes com \"Então\".",
-        "marker": "Então",
-        "evidenceRef": "Deuteronômio 2:2"
-      },
-      {
-        "kind": "causa",
-        "text": "O texto liga as partes com \"pois\".",
-        "marker": "pois",
-        "evidenceRef": "Deuteronômio 2:5"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "Mateus 22:37",
-        "bridge": "Amar a Deus de todo o"
-      },
-      {
-        "ref": "Josué 1:7–8",
-        "bridge": "Meditar na lei"
-      },
-      {
-        "ref": "João 5:46",
-        "bridge": "Moisés escreveu de mim"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O culto é só formalidade; o Senhor não se importa com o detalhe.",
-        "why": "O texto detalha oferta, sangue e altar com precisão."
-      },
-      {
-        "text": "Qualquer animal ou gesto serve, mesmo contra a regra do texto.",
-        "why": "Há exigências claras: sem defeito, lugar e rito definidos."
-      },
-      {
-        "text": "Santidade é só sentimento, sem distinção prática.",
-        "why": "O texto exige distinguir limpo e imundo, santo e profano."
-      }
-    ],
-    "centralInsight": "Deus também deu terra a outros povos; Israel não toma o que não lhe cabe.",
-    "anchorQuestion": "O que Deuteronômio 2:1 destaca neste trecho?"
+ "study": {
+  "passageRef": "Deuteronômio 2:1–6",
+  "passages": [
+   {
+    "ref": "Deuteronômio 2:1–6"
+   },
+   {
+    "ref": "Deuteronômio 2:7"
+   }
+  ],
+  "context": "Depois de anos rodeando Seir, Deus manda Israel seguir para o norte, passando pela terra dos filhos de Esaú sem tomar nada deles.",
+  "keyword": "possessão",
+  "keywordGloss": "Terra que Deus dá a um povo como sua.",
+  "focusQuestion": "Onde você precisa respeitar o que Deus deu a outra pessoa?",
+  "reflectionPrompts": [
+   "Hora de deixar a montanha",
+   "Não provocar os irmãos",
+   "Comprar em vez de tomar"
+  ],
+  "facts": [
+   {
+    "text": "O povo rodeou a montanha de Seir por muitos dias.",
+    "evidenceRef": "Deuteronômio 2:1",
+    "evidenceSpan": "por muitos dias rodeamos a montanha de Seir"
+   },
+   {
+    "text": "Os filhos de Esaú teriam medo de Israel.",
+    "evidenceRef": "Deuteronômio 2:4",
+    "evidenceSpan": "eles terão medo de vocês"
+   },
+   {
+    "text": "Deus deu a Esaú as montanhas de Seir.",
+    "evidenceRef": "Deuteronômio 2:5",
+    "evidenceSpan": "dei a Esaú as montanhas de Seir"
+   },
+   {
+    "text": "Israel compraria comida e água com dinheiro.",
+    "evidenceRef": "Deuteronômio 2:6",
+    "evidenceSpan": "Comprareis deles, por dinheiro, comida"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "Seir",
+    "gloss": "Região montanhosa onde moravam os descendentes de Esaú."
+   },
+   {
+    "term": "Esaú",
+    "gloss": "Irmão de Jacó; seus filhos são chamados irmãos de Israel."
+   },
+   {
+    "term": "possessão",
+    "gloss": "Terra dada como posse duradoura."
+   }
+  ],
+  "structure": [
+   {
+    "label": "Ordem de virar para o norte",
+    "evidenceRef": "Deuteronômio 2:1–3"
+   },
+   {
+    "label": "Cuidado com os irmãos de Seir",
+    "evidenceRef": "Deuteronômio 2:4–5"
+   },
+   {
+    "label": "Comprar e lembrar a bênção",
+    "evidenceRef": "Deuteronômio 2:6–7"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "causa",
+    "text": "Israel não pode tomar a terra porque Deus a deu a Esaú.",
+    "marker": "porque",
+    "evidenceRef": "Deuteronômio 2:5"
+   },
+   {
+    "kind": "resultado",
+    "text": "Como eles terão medo, Israel deve cuidar para não provocar.",
+    "marker": "portanto",
+    "evidenceRef": "Deuteronômio 2:4"
+   },
+   {
+    "kind": "causa",
+    "text": "Israel pode pagar porque Deus abençoou o trabalho dele.",
+    "marker": "Pois",
+    "evidenceRef": "Deuteronômio 2:7"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "Gênesis 36:8",
+    "bridge": "Esaú habitou em Seir"
+   },
+   {
+    "ref": "Neemias 9:21",
+    "bridge": "Nada faltou no deserto"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "Israel podia tomar Seir porque Edom tinha medo.",
+    "why": "Deus manda \"cuidem para não os provocar\" (2:4)."
+   },
+   {
+    "text": "No deserto o povo passou falta de tudo.",
+    "why": "\"coisa nenhuma te faltou\" (2:7)."
+   },
+   {
+    "text": "Só Israel recebeu terra de Deus.",
+    "why": "Deus diz \"dei a Esaú as montanhas de Seir\" (2:5)."
+   }
+  ],
+  "centralInsight": "Deus também deu terra a outros povos; Israel não toma o que não lhe cabe.",
+  "anchorQuestion": "Por que Israel devia passar por Edom sem tomar nada?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Deuteronômio 2:1, Israel passou por Seir num único dia.",
+   "verseRef": "Deuteronômio 2:1",
+   "correctOptionId": "false",
+   "evidenceSpan": "por muitos dias rodeamos a montanha de Seir",
+   "feedbackCorrect": "O povo rodeou a montanha por muito tempo.",
+   "feedbackWrong": {
+    "true": "O verso fala de muitos dias ao redor da montanha."
+   },
+   "hint": "Veja quanto tempo o povo passou rodeando a montanha.",
+   "learningObjective": "Julgar uma afirmação pelo texto (2:1).",
+   "evidence": [
+    "Deuteronômio 2:1"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Deuteronômio 2:5, toque a quem o Senhor deu as montanhas de Seir.",
+   "verseRef": "Deuteronômio 2:5",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Em Deuteronômio 2:1, o texto inclui Então nos viramos e seguimos para o deserto.",
-      "verseRef": "Deuteronômio 2:1",
-      "correctOptionId": "true",
-      "evidenceSpan": "Então nos viramos e seguimos para o deserto",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Deuteronômio 2:1 afirma.",
-      "evidence": [
-        "Deuteronômio 2:1"
-      ]
+     "id": "a",
+     "text": "Seir"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Deuteronômio 2:1, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Deuteronômio 2:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Então"
-        },
-        {
-          "id": "b",
-          "text": "viramos"
-        },
-        {
-          "id": "c",
-          "text": "seguimos"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo destaca Então.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Deuteronômio 2:1"
-      ]
+     "id": "b",
+     "text": "Esaú"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Deuteronômio 2:3, o que o texto apresenta com clareza.",
-      "verseRef": "Deuteronômio 2:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "É"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total sem nenhuma fala"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer personagem"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de agir no relato"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "É",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Deuteronômio 2:3"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Deuteronômio 2:2 na ordem do texto.",
-      "verseRef": "Deuteronômio 2:2",
-      "options": [
-        {
-          "id": "a",
-          "text": "Então"
-        },
-        {
-          "id": "b",
-          "text": "Senhor me"
-        },
-        {
-          "id": "c",
-          "text": "falou"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Deuteronômio 2:2"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Deuteronômio 2:4, complete a palavra que o texto usa com peso.",
-      "verseRef": "Deuteronômio 2:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "ordena"
-        },
-        {
-          "id": "b",
-          "text": "Então"
-        },
-        {
-          "id": "c",
-          "text": "nos"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "ordena",
-      "feedbackCorrect": "A palavra do versículo é ordena.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Deuteronômio 2:4"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Deuteronômio 2:1 comunica que se liga a este contexto.",
-      "verseRef": "Deuteronômio 2:1",
-      "passageA": {
-        "ref": "Deuteronômio 2:1"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Cena de Passai por Edom: o Senhor instrui Israel sobre culto, pureza e vida santa."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Relato ligado ao contexto"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo conversa com o contexto da cena.",
-      "feedbackWrong": {
-        "b": "O texto chama a enfrentar, não a fugir.",
-        "c": "O texto fala no meio da história, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Deuteronômio 2:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Deuteronômio 2:1, o texto trata as ideias como desconexas, sem ligação.",
-      "verseRef": "Deuteronômio 2:1",
-      "correctOptionId": "false",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Deuteronômio 2:1 afirma.",
-      "evidence": [
-        "Deuteronômio 2:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Deuteronômio 2:1, toque a palavra que marca a relação no texto.",
-      "verseRef": "Deuteronômio 2:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "viramos"
-        },
-        {
-          "id": "b",
-          "text": "Então"
-        },
-        {
-          "id": "c",
-          "text": "seguimos"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "viramos",
-      "feedbackCorrect": "O versículo destaca viramos.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Deuteronômio 2:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Segundo Deuteronômio 2:4, o que o texto apresenta com clareza.",
-      "verseRef": "Deuteronômio 2:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto mostra: ordena ao povo, dizendo: Vocês passarão pelos limites"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E ordena ao povo, dizendo: Vocês passarão pelos limites",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Deuteronômio 2:4"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Como avança o movimento desta cena.",
-      "verseRef": "Deuteronômio 2:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Então nos viramos e seguimos"
-        },
-        {
-          "id": "b",
-          "text": "Então o senhor me falou dizendo"
-        },
-        {
-          "id": "c",
-          "text": "É tempo de deixar esta montanha"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "Os movimentos seguem a ordem do texto.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do texto.",
-      "evidence": [
-        "Deuteronômio 2:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Deuteronômio 2:3, complete a palavra que o texto usa com peso.",
-      "verseRef": "Deuteronômio 2:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "tempo"
-        },
-        {
-          "id": "b",
-          "text": "Então"
-        },
-        {
-          "id": "c",
-          "text": "nos"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "tempo",
-      "feedbackCorrect": "A palavra do versículo é tempo.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Deuteronômio 2:3"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Deuteronômio 2:1 a Mateus 22:37.",
-      "verseRef": "Deuteronômio 2:1",
-      "passageA": {
-        "ref": "Deuteronômio 2:1"
-      },
-      "passageB": {
-        "ref": "Mateus 22:37"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Amar a Deus de coração"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Deuteronômio 2:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "O texto permite concluir que Deus está ausente e indiferente.",
-      "verseRef": "Deuteronômio 2:7",
-      "correctOptionId": "false",
-      "evidenceSpan": "Pois",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Deuteronômio 2:7 afirma.",
-      "evidence": [
-        "Deuteronômio 2:7"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Deuteronômio 2:6, toque o trecho que sustenta a leitura do texto.",
-      "verseRef": "Deuteronômio 2:6",
-      "options": [
-        {
-          "id": "a",
-          "text": "Comprareis"
-        },
-        {
-          "id": "b",
-          "text": "deles"
-        },
-        {
-          "id": "c",
-          "text": "dinheiro"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Comprareis",
-      "feedbackCorrect": "O versículo destaca Comprareis.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Deuteronômio 2:6"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Segundo Deuteronômio 2:5, o que o texto apresenta com clareza.",
-      "verseRef": "Deuteronômio 2:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto mostra: não se envolvam com eles, pois não lhes darei da terra"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Não se envolvam com eles, pois não lhes darei da terra",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Deuteronômio 2:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência mostra a lógica do texto.",
-      "verseRef": "Deuteronômio 2:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "A cena apresenta a situação"
-        },
-        {
-          "id": "b",
-          "text": "Alguém age ou decide no relato"
-        },
-        {
-          "id": "c",
-          "text": "O trecho chega ao desfecho"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "A lógica vai da situação ao desfecho.",
-      "feedbackWrong": {
-        "default": "Comece pela situação do relato."
-      },
-      "hint": "Da situação ao desfecho.",
-      "learningObjective": "Ver o encadeamento do texto.",
-      "evidence": [
-        "Deuteronômio 2:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Deuteronômio 2:5, complete a palavra que o texto usa com peso.",
-      "verseRef": "Deuteronômio 2:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "envolvam"
-        },
-        {
-          "id": "b",
-          "text": "Então"
-        },
-        {
-          "id": "c",
-          "text": "nos"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "envolvam",
-      "feedbackCorrect": "A palavra do versículo é envolvam.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Deuteronômio 2:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Deuteronômio 2:1 a Josué 1:7–8.",
-      "verseRef": "Deuteronômio 2:1",
-      "passageA": {
-        "ref": "Deuteronômio 2:1"
-      },
-      "passageB": {
-        "ref": "Josué 1:7–8"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Meditar na lei"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Deuteronômio 2:1"
-      ]
+     "id": "c",
+     "text": "pé"
     }
-  ]
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "dei a Esaú as montanhas de Seir",
+   "feedbackCorrect": "Seir é possessão dada a Esaú.",
+   "feedbackWrong": {
+    "a": "Seir é o lugar dado.",
+    "c": "O pé mede o chão negado a Israel."
+   },
+   "hint": "Veja de quem o verso diz que é a possessão.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (2:5).",
+   "evidence": [
+    "Deuteronômio 2:5"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Deuteronômio 2:6, como Israel obteria comida e água em Edom?",
+   "verseRef": "Deuteronômio 2:6",
+   "options": [
+    {
+     "id": "a",
+     "text": "Tomando à força dos edomitas"
+    },
+    {
+     "id": "b",
+     "text": "Recebendo de graça dos vizinhos"
+    },
+    {
+     "id": "c",
+     "text": "Comprando tudo com dinheiro"
+    },
+    {
+     "id": "d",
+     "text": "Pedindo ao Senhor no deserto"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "Comprareis deles, por dinheiro",
+   "feedbackCorrect": "Israel devia pagar pelo que usasse.",
+   "feedbackWrong": {
+    "a": "O verso proíbe provocar, quanto mais tomar.",
+    "b": "Não há presente: há compra.",
+    "d": "O verso fala de compra aos edomitas."
+   },
+   "hint": "Veja o que Israel devia levar nas mãos para comer.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (2:6).",
+   "evidence": [
+    "Deuteronômio 2:6"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Deuteronômio 2:4 na ordem do texto.",
+   "verseRef": "Deuteronômio 2:4",
+   "options": [
+    {
+     "id": "a",
+     "text": "os filhos de Esaú, que habitam em Seir"
+    },
+    {
+     "id": "b",
+     "text": "eles terão medo de vocês"
+    },
+    {
+     "id": "c",
+     "text": "Vocês passarão pelos limites de seus irmãos"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "a",
+    "b"
+   ],
+   "evidenceSpan": "eles terão medo de vocês",
+   "feedbackCorrect": "Caminho, vizinhos e a reação deles.",
+   "feedbackWrong": {
+    "default": "O medo dos vizinhos vem por último."
+   },
+   "hint": "Pense no que o povo de Seir sentiria ao ver Israel.",
+   "learningObjective": "Reconhecer a sequência do texto (2:4).",
+   "evidence": [
+    "Deuteronômio 2:4"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Deuteronômio 2:7: \"Pois o Senhor, teu Deus, te abençoou em toda a obra de tuas mãos; Ele sabe que andas por este grande deserto; durante estes quarenta anos, o Senhor, teu Deus, esteve contigo; coisa nenhuma te ___.\"",
+   "verseRef": "Deuteronômio 2:7",
+   "options": [
+    {
+     "id": "a",
+     "text": "sobrou"
+    },
+    {
+     "id": "b",
+     "text": "faltou"
+    },
+    {
+     "id": "c",
+     "text": "pesou"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "coisa nenhuma te faltou",
+   "feedbackCorrect": "Deus supriu tudo no deserto.",
+   "feedbackWrong": {
+    "a": "\"Sobrou\" não combina com o cuidado diário de Deus.",
+    "c": "\"Pesou\" não fala de provisão."
+   },
+   "hint": "Veja o que o Senhor sabe sobre a caminhada no deserto.",
+   "learningObjective": "Lembrar a palavra exata do versículo (2:7).",
+   "evidence": [
+    "Deuteronômio 2:7"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Deuteronômio 2:5 mostra?",
+   "verseRef": "Deuteronômio 2:5",
+   "passageA": {
+    "ref": "Deuteronômio 2:5"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "Israel ia entrar numa terra prometida por Deus."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Israel podia tomar a terra de Esaú"
+    },
+    {
+     "id": "b",
+     "text": "Esaú tinha perdido a sua terra"
+    },
+    {
+     "id": "c",
+     "text": "Deus também deu terra a Esaú"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "dei a Esaú as montanhas de Seir",
+   "feedbackCorrect": "Seir também é dom de Deus, a outro povo.",
+   "feedbackWrong": {
+    "a": "Deus nega até o espaço de um pé.",
+    "b": "O verso diz que Esaú a possui."
+   },
+   "hint": "Veja o que Deus diz ter feito com as montanhas de Seir.",
+   "learningObjective": "Ligar o versículo ao seu contexto (2:5).",
+   "evidence": [
+    "Deuteronômio 2:5"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Deuteronômio 2:4, Israel devia aproveitar o medo de Edom para provocá-lo.",
+   "verseRef": "Deuteronômio 2:4",
+   "correctOptionId": "false",
+   "evidenceSpan": "cuidem para não os provocar",
+   "feedbackCorrect": "O medo deles pedia cuidado, não ataque.",
+   "feedbackWrong": {
+    "true": "O verso manda não provocar os irmãos."
+   },
+   "hint": "Veja o que Israel devia fazer diante do medo dos irmãos.",
+   "learningObjective": "Julgar uma afirmação pelo texto (2:4).",
+   "evidence": [
+    "Deuteronômio 2:4"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Deuteronômio 2:5, toque a menor medida de chão que Deus não daria a Israel em Edom.",
+   "verseRef": "Deuteronômio 2:5",
+   "options": [
+    {
+     "id": "a",
+     "text": "montanhas de Seir"
+    },
+    {
+     "id": "b",
+     "text": "terra"
+    },
+    {
+     "id": "c",
+     "text": "um pé"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "nem mesmo o espaço de um pé",
+   "feedbackCorrect": "Nem um passo de terra seria de Israel.",
+   "feedbackWrong": {
+    "a": "As montanhas são a terra toda de Esaú.",
+    "b": "\"Terra\" é o todo, não a menor medida."
+   },
+   "hint": "Pense no tamanho do chão que cabe sob uma pisada.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (2:5).",
+   "evidence": [
+    "Deuteronômio 2:5"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Em Deuteronômio 2:7, por que Israel podia pagar pelo que comesse?",
+   "verseRef": "Deuteronômio 2:7",
+   "options": [
+    {
+     "id": "a",
+     "text": "O Senhor abençoou a obra das suas mãos"
+    },
+    {
+     "id": "b",
+     "text": "Edom aceitou trocar comida por gado"
+    },
+    {
+     "id": "c",
+     "text": "Os espias acharam ouro em Seir"
+    },
+    {
+     "id": "d",
+     "text": "Moisés trouxe riquezas do Egito"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "te abençoou em toda a obra de tuas mãos",
+   "feedbackCorrect": "A bênção de Deus pagava a compra.",
+   "feedbackWrong": {
+    "b": "O verso não fala de troca por gado.",
+    "c": "Os espias não estão neste verso.",
+    "d": "O verso dá a bênção como motivo."
+   },
+   "hint": "Pense no trabalho das mãos que Deus abençoou.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (2:7).",
+   "evidence": [
+    "Deuteronômio 2:7"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Deuteronômio 2:4–5?",
+   "verseRef": "Deuteronômio 2:4–5",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ouve que Seir foi dada a Esaú"
+    },
+    {
+     "id": "b",
+     "text": "Israel passa pela terra dos irmãos"
+    },
+    {
+     "id": "c",
+     "text": "Recebe ordem de não provocá-los"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "c",
+    "a"
+   ],
+   "evidenceSpan": "porque dei a Esaú as montanhas de Seir",
+   "feedbackCorrect": "Passagem, cuidado e o motivo do cuidado.",
+   "feedbackWrong": {
+    "default": "A razão do cuidado vem por último."
+   },
+   "hint": "Pense em por que Deus protege a terra de Esaú.",
+   "learningObjective": "Reconhecer a sequência do texto (2:4–5).",
+   "evidence": [
+    "Deuteronômio 2:4–5"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Deuteronômio 2:3: \"É tempo de deixar esta montanha; voltem-se para o ___\"",
+   "verseRef": "Deuteronômio 2:3",
+   "options": [
+    {
+     "id": "a",
+     "text": "norte"
+    },
+    {
+     "id": "b",
+     "text": "sul"
+    },
+    {
+     "id": "c",
+     "text": "mar"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "voltem-se para o norte",
+   "feedbackCorrect": "Depois de rodear Seir, o rumo muda.",
+   "feedbackWrong": {
+    "b": "O sul não leva à terra prometida.",
+    "c": "O mar não é o rumo dado."
+   },
+   "hint": "Pense no rumo da terra prometida, saindo de Seir.",
+   "learningObjective": "Lembrar a palavra exata do versículo (2:3).",
+   "evidence": [
+    "Deuteronômio 2:3"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Deuteronômio 2:7 a Neemias 9:21?",
+   "verseRef": "Deuteronômio 2:7",
+   "passageA": {
+    "ref": "Deuteronômio 2:7",
+    "text": "o Senhor, teu Deus, esteve contigo; coisa nenhuma te faltou"
+   },
+   "passageB": {
+    "ref": "Neemias 9:21"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Deus sustentou o povo no deserto"
+    },
+    {
+     "id": "b",
+     "text": "O deserto tinha muita comida"
+    },
+    {
+     "id": "c",
+     "text": "O povo plantou no deserto"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "coisa nenhuma te faltou",
+   "feedbackCorrect": "Neemias lembra que nada faltou em quarenta anos.",
+   "feedbackWrong": {
+    "b": "O sustento vem de Deus, não do deserto.",
+    "c": "Não houve plantio no deserto."
+   },
+   "hint": "Veja o que Neemias diz dos quarenta anos.",
+   "learningObjective": "Ligar o versículo ao seu contexto (2:7).",
+   "evidence": [
+    "Deuteronômio 2:7",
+    "Neemias 9:21"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Deuteronômio 2:5, a terra de Edom fica fora do alcance de Israel porque o Senhor já a tinha dado a Esaú.",
+   "verseRef": "Deuteronômio 2:5",
+   "correctOptionId": "true",
+   "evidenceSpan": "porque dei a Esaú as montanhas de Seir",
+   "feedbackCorrect": "O limite vem do dom de Deus a outro povo.",
+   "feedbackWrong": {
+    "false": "O verso dá esse motivo com \"porque\"."
+   },
+   "hint": "Veja o motivo que o próprio Senhor dá.",
+   "learningObjective": "Julgar uma afirmação pelo texto (2:5).",
+   "evidence": [
+    "Deuteronômio 2:5"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Deuteronômio 2:7, toque a ação do povo que o Senhor conhece.",
+   "verseRef": "Deuteronômio 2:7",
+   "options": [
+    {
+     "id": "a",
+     "text": "abençoou"
+    },
+    {
+     "id": "b",
+     "text": "andas"
+    },
+    {
+     "id": "c",
+     "text": "faltou"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "Ele sabe que andas por este grande deserto",
+   "feedbackCorrect": "Deus conhece cada passo da caminhada.",
+   "feedbackWrong": {
+    "a": "\"Abençoou\" é ação de Deus.",
+    "c": "\"Faltou\" fala do que não houve."
+   },
+   "hint": "Veja o que Deus sabe sobre o grande deserto.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (2:7).",
+   "evidence": [
+    "Deuteronômio 2:7"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura Deuteronômio 2:5–6 sustenta?",
+   "verseRef": "Deuteronômio 2:5–6",
+   "options": [
+    {
+     "id": "a",
+     "text": "Israel podia tomar tudo o que quisesse"
+    },
+    {
+     "id": "b",
+     "text": "Confiar em Deus inclui não tomar o alheio"
+    },
+    {
+     "id": "c",
+     "text": "Edom não merecia nenhum respeito"
+    },
+    {
+     "id": "d",
+     "text": "Comprar comida mostrava falta de fé"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "Comprareis deles, por dinheiro",
+   "feedbackCorrect": "Quem confia em Deus paga e respeita o vizinho.",
+   "feedbackWrong": {
+    "a": "Deus nega até um pé de terra.",
+    "c": "Deus protege a terra deles.",
+    "d": "Comprar é a ordem de Deus."
+   },
+   "hint": "Compare o que Deus proíbe com o que ele manda fazer.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (2:5–6).",
+   "evidence": [
+    "Deuteronômio 2:5–6"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de Deuteronômio 2:6–7?",
+   "verseRef": "Deuteronômio 2:6–7",
+   "options": [
+    {
+     "id": "a",
+     "text": "Nada faltou nos quarenta anos"
+    },
+    {
+     "id": "b",
+     "text": "O dinheiro vem da bênção sobre o trabalho"
+    },
+    {
+     "id": "c",
+     "text": "Comprar comida e água com dinheiro"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "b",
+    "a"
+   ],
+   "evidenceSpan": "te abençoou em toda a obra de tuas mãos",
+   "feedbackCorrect": "Compra, bênção e cuidado contínuo.",
+   "feedbackWrong": {
+    "default": "O cuidado dos quarenta anos fecha a lógica."
+   },
+   "hint": "Pense no que tornava a compra possível.",
+   "learningObjective": "Reconhecer a sequência do texto (2:6–7).",
+   "evidence": [
+    "Deuteronômio 2:6–7"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Deuteronômio 2:4: \"E ordena ao povo, dizendo: Vocês passarão pelos limites de seus irmãos, os filhos de Esaú, que habitam em Seir; eles terão medo de vocês; portanto, cuidem para não os ___.\"",
+   "verseRef": "Deuteronômio 2:4",
+   "options": [
+    {
+     "id": "a",
+     "text": "provocar"
+    },
+    {
+     "id": "b",
+     "text": "proteger"
+    },
+    {
+     "id": "c",
+     "text": "visitar"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "cuidem para não os provocar",
+   "feedbackCorrect": "O medo deles pede cuidado de Israel.",
+   "feedbackWrong": {
+    "b": "Proteger não é algo a evitar.",
+    "c": "Visitar não é o perigo do verso."
+   },
+   "hint": "Veja o que Israel devia evitar com um povo assustado.",
+   "learningObjective": "Lembrar a palavra exata do versículo (2:4).",
+   "evidence": [
+    "Deuteronômio 2:4"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Deuteronômio 2:5 a Gênesis 36:8?",
+   "verseRef": "Deuteronômio 2:5",
+   "passageA": {
+    "ref": "Deuteronômio 2:5",
+    "text": "porque dei a Esaú as montanhas de Seir como possessão"
+   },
+   "passageB": {
+    "ref": "Gênesis 36:8"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Esaú vendeu Seir a Jacó"
+    },
+    {
+     "id": "b",
+     "text": "Seir era terra de ninguém"
+    },
+    {
+     "id": "c",
+     "text": "Seir era o lar de Esaú"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "dei a Esaú as montanhas de Seir",
+   "feedbackCorrect": "Gênesis mostra Esaú morando em Seir.",
+   "feedbackWrong": {
+    "a": "Não houve venda de Seir.",
+    "b": "Seir tinha dono: Esaú."
+   },
+   "hint": "Veja onde Gênesis diz que Esaú foi morar.",
+   "learningObjective": "Ligar o versículo ao seu contexto (2:5).",
+   "evidence": [
+    "Deuteronômio 2:5",
+    "Gênesis 36:8"
+   ]
+  }
+ ]
 }

@@ -1,712 +1,707 @@
 {
-  "study": {
-    "passageRef": "Salmos 60:1–6",
-    "passages": [
-      {
-        "ref": "Salmos 60:1–6"
-      },
-      {
-        "ref": "Salmos 60:7–12"
-      }
-    ],
-    "context": "Ó Deus, tu nos rejeitaste; dá-nos socorro na angústia, porque vão é o socorro humano.",
-    "keyword": "Deus",
-    "keywordGloss": "Palavra central neste trecho do salmo.",
-    "focusQuestion": "Como este salmo orienta a sua oração hoje?",
-    "reflectionPrompts": [
-      "Restaurados por Deus",
-      "Confiança",
-      "Oração"
-    ],
-    "facts": [
-      {
-        "text": "Ó Deus, tu nos rejeitaste e nos dispersaste; tens estado indignado; oh! Restabelece-nos!",
-        "evidenceRef": "Salmos 60:1",
-        "evidenceSpan": "Ó Deus"
-      },
-      {
-        "text": "Tu abalaste a terra e a fendeste.",
-        "evidenceRef": "Salmos 60:2",
-        "evidenceSpan": "Tu abalaste a terra e a fendeste"
-      },
-      {
-        "text": "Fizeste o teu povo experimentar reveses.",
-        "evidenceRef": "Salmos 60:3",
-        "evidenceSpan": "Fizeste o teu povo experimentar reveses"
-      },
-      {
-        "text": "Deste um estandarte aos que te temem.",
-        "evidenceRef": "Salmos 60:4",
-        "evidenceSpan": "Deste um estandarte aos que te temem"
-      },
-      {
-        "text": "Salva com a tua mão direita e responde-nos.",
-        "evidenceRef": "Salmos 60:5",
-        "evidenceSpan": "Salva com a tua mão direita e responde-nos"
-      },
-      {
-        "text": "Deus falou na sua santidade.",
-        "evidenceRef": "Salmos 60:6",
-        "evidenceSpan": "Deus falou na sua santidade"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "Deus",
-        "gloss": "Palavra central neste trecho do salmo."
-      },
-      {
-        "term": "rejeitaste",
-        "gloss": "Termo que carrega o sentido deste salmo."
-      },
-      {
-        "term": "dispersaste",
-        "gloss": "Termo que carrega o sentido deste salmo."
-      }
-    ],
-    "structure": [
-      {
-        "label": "Ó deus tu nos rejeitaste e",
-        "evidenceRef": "Salmos 60:1"
-      },
-      {
-        "label": "Tu abalaste a terra e a",
-        "evidenceRef": "Salmos 60:2"
-      },
-      {
-        "label": "Fizeste o teu povo experimentar reveses",
-        "evidenceRef": "Salmos 60:3"
-      },
-      {
-        "label": "Deste um estandarte aos que te",
-        "evidenceRef": "Salmos 60:4"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "causa",
-        "text": "O texto liga as partes com \"pois\".",
-        "marker": "pois",
-        "evidenceRef": "Salmos 60:2"
-      },
-      {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"para que\".",
-        "marker": "para que",
-        "evidenceRef": "Salmos 60:4"
-      },
-      {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"para que\".",
-        "marker": "para que",
-        "evidenceRef": "Salmos 60:5"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "Salmos 119:105",
-        "bridge": "Lâmpada para os pés"
-      },
-      {
-        "ref": "Isaías 40:31",
-        "bridge": "Renovam as forças"
-      },
-      {
-        "ref": "1 Pedro 5:7",
-        "bridge": "Lançar o cuidado"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O salmo só fala de emoção humana, sem relação com Deus.",
-        "why": "O texto dirige-se a Deus e fala da sua ação."
-      },
-      {
-        "text": "Tudo no trecho é ameaça sem esperança.",
-        "why": "Quando a terra treme, só Deus pisa os inimigos e firma o estandarte."
-      },
-      {
-        "text": "O texto permite qualquer leitura, sem apoiar-se nas palavras.",
-        "why": "As afirmações do salmo são concretas e verificáveis no versículo."
-      }
-    ],
-    "centralInsight": "Quando a terra treme, só Deus pisa os inimigos e firma o estandarte.",
-    "anchorQuestion": "O que Salmos 60:1 destaca neste salmo?"
+ "study": {
+  "passageRef": "Salmos 60:1–6",
+  "passages": [
+   {
+    "ref": "Salmos 60:1–6"
+   },
+   {
+    "ref": "Salmos 60:7–12"
+   }
+  ],
+  "context": "Depois de uma derrota, o povo se sente rejeitado; Davi pede restauração e lembra a promessa de Deus sobre a terra.",
+  "keyword": "estandarte",
+  "keywordGloss": "Bandeira que reúne o povo.",
+  "focusQuestion": "Quando tudo parece abalado, onde você busca socorro?",
+  "reflectionPrompts": [
+   "Terra fendida",
+   "Estandarte",
+   "Proezas em Deus"
+  ],
+  "facts": [
+   {
+    "text": "Deus abalou e fendeu a terra.",
+    "evidenceRef": "Salmos 60:2",
+    "evidenceSpan": "Tu abalaste a terra e a fendeste"
+   },
+   {
+    "text": "Deus deu um estandarte aos que o temem.",
+    "evidenceRef": "Salmos 60:4",
+    "evidenceSpan": "Deste um estandarte aos que te temem"
+   },
+   {
+    "text": "Judá é o cetro de Deus.",
+    "evidenceRef": "Salmos 60:7",
+    "evidenceSpan": "Judá é meu cetro"
+   },
+   {
+    "text": "A ajuda do homem é vã.",
+    "evidenceRef": "Salmos 60:11",
+    "evidenceSpan": "vã é a ajuda do homem"
+   },
+   {
+    "text": "Em Deus o povo fará proezas.",
+    "evidenceRef": "Salmos 60:12",
+    "evidenceSpan": "Em Deus realizaremos proezas"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "reveses",
+    "gloss": "Derrotas, desgraças."
+   },
+   {
+    "term": "cetro",
+    "gloss": "Bastão de quem governa."
+   },
+   {
+    "term": "proezas",
+    "gloss": "Feitos de coragem."
+   }
+  ],
+  "structure": [
+   {
+    "label": "Lamento",
+    "evidenceRef": "Salmos 60:1–3"
+   },
+   {
+    "label": "Estandarte e pedido",
+    "evidenceRef": "Salmos 60:4–5"
+   },
+   {
+    "label": "Deus fala",
+    "evidenceRef": "Salmos 60:6–8"
+   },
+   {
+    "label": "Socorro em Deus",
+    "evidenceRef": "Salmos 60:9–12"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "propósito",
+    "text": "Deus deu o estandarte para que fujam do arco.",
+    "marker": "para que",
+    "evidenceRef": "Salmos 60:4"
+   },
+   {
+    "kind": "causa",
+    "text": "Socorre-nos, pois a ajuda humana é vã.",
+    "marker": "pois",
+    "evidenceRef": "Salmos 60:11"
+   },
+   {
+    "kind": "causa",
+    "text": "Faremos proezas porque Deus pisa os adversários.",
+    "marker": "pois",
+    "evidenceRef": "Salmos 60:12"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "2 Samuel 8:13",
+    "bridge": "Davi vence Edom no vale"
+   },
+   {
+    "ref": "Romanos 8:37",
+    "bridge": "Mais que vencedores"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "O povo sempre venceu sem Deus.",
+    "why": "\"vã é a ajuda do homem\" (60:11)."
+   },
+   {
+    "text": "Deus falou com dúvida.",
+    "why": "\"Deus falou na sua santidade\" (60:6)."
+   },
+   {
+    "text": "Edom fica fora do plano de Deus.",
+    "why": "\"sobre Edom lançarei meu sapato\" (60:8)."
+   }
+  ],
+  "centralInsight": "Quando a terra treme, só Deus pisa os inimigos e firma o estandarte.",
+  "anchorQuestion": "Que proeza você precisa fazer em Deus, e não sozinho?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Salmos 60:2, a terra parece prestes a desabar.",
+   "verseRef": "Salmos 60:2",
+   "correctOptionId": "true",
+   "evidenceSpan": "ela está ameaçando ruir",
+   "feedbackCorrect": "A terra está quebrada.",
+   "feedbackWrong": {
+    "false": "O verso diz que ela ameaça ruir."
+   },
+   "hint": "Repare no estado da terra fendida.",
+   "learningObjective": "Julgar uma afirmação pelo texto (60:2).",
+   "evidence": [
+    "Salmos 60:2"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Salmos 60:7, toque o que Judá é para Deus.",
+   "verseRef": "Salmos 60:7",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Segundo Salmos 60:1, ó Deus.",
-      "verseRef": "Salmos 60:1",
-      "correctOptionId": "true",
-      "evidenceSpan": "Ó Deus",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
-      "feedbackWrong": {
-        "false": "Releia o versículo: o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 60:1 afirma.",
-      "evidence": [
-        "Salmos 60:1"
-      ]
+     "id": "a",
+     "text": "cabeça"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Salmos 60:1, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Salmos 60:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Deus"
-        },
-        {
-          "id": "b",
-          "text": "nos"
-        },
-        {
-          "id": "c",
-          "text": "rejeitaste"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Deus",
-      "feedbackCorrect": "O versículo destaca «Deus».",
-      "feedbackWrong": {
-        "b": "Não é o alvo.",
-        "c": "Não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Salmos 60:1"
-      ]
+     "id": "b",
+     "text": "cetro"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Salmos 60:3, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 60:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "Fizeste o teu povo experimentar reveses"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer orante no texto"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de louvar o Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Fizeste o teu povo experimentar reveses",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Salmos 60:3"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Salmos 60:1 na ordem do texto.",
-      "verseRef": "Salmos 60:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Ó"
-        },
-        {
-          "id": "b",
-          "text": "Deus"
-        },
-        {
-          "id": "c",
-          "text": "tu"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Ó",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Salmos 60:1"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Salmos 60:4, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 60:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "Deste"
-        },
-        {
-          "id": "b",
-          "text": "Deus"
-        },
-        {
-          "id": "c",
-          "text": "nos"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Deste",
-      "feedbackCorrect": "A palavra do versículo é «Deste».",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Salmos 60:4"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Salmos 60:1 comunica que se liga a este contexto.",
-      "verseRef": "Salmos 60:1",
-      "passageA": {
-        "ref": "Salmos 60:1"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Ó Deus, tu nos rejeitaste; dá-nos socorro na angústia, porque vão é o socorro humano."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Oração ligada ao salmo"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda oração"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Ó",
-      "feedbackCorrect": "O versículo conversa com o contexto do salmo.",
-      "feedbackWrong": {
-        "b": "O salmo chama à oração, não à fuga.",
-        "c": "O texto fala a Deus, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Salmos 60:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Salmos 60:2, o marcador pois une ideias no fluxo do texto.",
-      "verseRef": "Salmos 60:2",
-      "correctOptionId": "true",
-      "evidenceSpan": "pois",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
-      "feedbackWrong": {
-        "false": "Releia o versículo: o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 60:2 afirma.",
-      "evidence": [
-        "Salmos 60:2"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Salmos 60:2, toque a palavra que marca a relação no texto.",
-      "verseRef": "Salmos 60:2",
-      "options": [
-        {
-          "id": "a",
-          "text": "abalaste"
-        },
-        {
-          "id": "b",
-          "text": "terra"
-        },
-        {
-          "id": "c",
-          "text": "fendeste"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "abalaste",
-      "feedbackCorrect": "O versículo destaca «pois».",
-      "feedbackWrong": {
-        "b": "Não é o alvo.",
-        "c": "Não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Salmos 60:2"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Segundo Salmos 60:4, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 60:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto liga a ação de Deus ao orante"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer orante no texto"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de louvar o Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Deste um estandarte aos que te temem",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Salmos 60:4"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "O texto mostra avança o movimento deste salmo.",
-      "verseRef": "Salmos 60:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Ó deus tu nos rejeitaste"
-        },
-        {
-          "id": "b",
-          "text": "Tu abalaste a terra"
-        },
-        {
-          "id": "c",
-          "text": "Fizeste o teu povo experimentar reveses"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Ó",
-      "feedbackCorrect": "Os movimentos seguem a ordem do salmo.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do salmo.",
-      "evidence": [
-        "Salmos 60:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Salmos 60:3, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 60:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "Fizeste"
-        },
-        {
-          "id": "b",
-          "text": "Deus"
-        },
-        {
-          "id": "c",
-          "text": "nos"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Fizeste",
-      "feedbackCorrect": "A palavra do versículo é «Fizeste».",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Salmos 60:3"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Salmos 60:1 a Salmos 119:105.",
-      "verseRef": "Salmos 60:1",
-      "passageA": {
-        "ref": "Salmos 60:1"
-      },
-      "passageB": {
-        "ref": "Salmos 119:105"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Lâmpada para os pés"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de oração"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Ó",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o salmo a outro texto.",
-      "evidence": [
-        "Salmos 60:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "O salmo permite concluir que Deus está ausente e indiferente ao orante.",
-      "verseRef": "Salmos 60:12",
-      "correctOptionId": "false",
-      "evidenceSpan": "Em",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
-      "feedbackWrong": {
-        "true": "Releia o versículo: o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 60:12 afirma.",
-      "evidence": [
-        "Salmos 60:12"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Salmos 60:12, toque o trecho que sustenta a leitura do salmo.",
-      "verseRef": "Salmos 60:12",
-      "options": [
-        {
-          "id": "a",
-          "text": "realizaremos"
-        },
-        {
-          "id": "b",
-          "text": "Em"
-        },
-        {
-          "id": "c",
-          "text": "proezas"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "realizaremos",
-      "feedbackCorrect": "O versículo destaca «realizaremos».",
-      "feedbackWrong": {
-        "b": "Não é o alvo.",
-        "c": "Não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Salmos 60:12"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Segundo Salmos 60:5, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 60:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto liga a ação de Deus ao orante"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer orante no texto"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de louvar o Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Salva com a tua mão direita e responde-nos",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Salmos 60:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência mostra a lógica do salmo.",
-      "verseRef": "Salmos 60:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "O orante apresenta sua situação a Deus"
-        },
-        {
-          "id": "b",
-          "text": "O texto afirma a ação ou o caráter de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Surge confiança, louvor ou pedido final"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Ó",
-      "feedbackCorrect": "A lógica vai da situação à resposta de fé.",
-      "feedbackWrong": {
-        "default": "Comece pela situação do orante."
-      },
-      "hint": "Do clamor à confiança.",
-      "learningObjective": "Ver o encadeamento do salmo.",
-      "evidence": [
-        "Salmos 60:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Salmos 60:5, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 60:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "Salva"
-        },
-        {
-          "id": "b",
-          "text": "Deus"
-        },
-        {
-          "id": "c",
-          "text": "nos"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Salva",
-      "feedbackCorrect": "A palavra do versículo é «Salva».",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Salmos 60:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Salmos 60:1 a Isaías 40:31.",
-      "verseRef": "Salmos 60:1",
-      "passageA": {
-        "ref": "Salmos 60:1"
-      },
-      "passageB": {
-        "ref": "Isaías 40:31"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Renovam as forças"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de oração"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Ó",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o salmo a outro texto.",
-      "evidence": [
-        "Salmos 60:1"
-      ]
+     "id": "c",
+     "text": "defesa"
     }
-  ]
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "Judá é meu cetro",
+   "feedbackCorrect": "Judá governa.",
+   "feedbackWrong": {
+    "a": "\"Cabeça\" é o que Efraim protege.",
+    "c": "\"Defesa\" é o que Efraim é."
+   },
+   "hint": "Veja o que é dito da tribo de Davi.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (60:7).",
+   "evidence": [
+    "Salmos 60:7"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Salmos 60:3, o que Deus fez o povo beber?",
+   "verseRef": "Salmos 60:3",
+   "options": [
+    {
+     "id": "a",
+     "text": "A água da fonte viva"
+    },
+    {
+     "id": "b",
+     "text": "O leite das ovelhas"
+    },
+    {
+     "id": "c",
+     "text": "O mel das rochas altas"
+    },
+    {
+     "id": "d",
+     "text": "Um vinho que confunde"
+    }
+   ],
+   "correctOptionId": "d",
+   "evidenceSpan": "fizeste-nos beber o vinho da confusão",
+   "feedbackCorrect": "A derrota deixou o povo tonto.",
+   "feedbackWrong": {
+    "a": "Não é água.",
+    "b": "Não é leite.",
+    "c": "Não é mel."
+   },
+   "hint": "Pense nos reveses que deixaram o povo atordoado.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (60:3).",
+   "evidence": [
+    "Salmos 60:3"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Salmos 60:1 na ordem do texto.",
+   "verseRef": "Salmos 60:1",
+   "options": [
+    {
+     "id": "a",
+     "text": "tens estado indignado"
+    },
+    {
+     "id": "b",
+     "text": "Ó Deus, tu nos rejeitaste e nos dispersaste"
+    },
+    {
+     "id": "c",
+     "text": "oh! Restabelece-nos!"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "a",
+    "c"
+   ],
+   "evidenceSpan": "oh! Restabelece-nos!",
+   "feedbackCorrect": "Queixa e clamor.",
+   "feedbackWrong": {
+    "default": "O clamor vem por último."
+   },
+   "hint": "Repare no clamor que segue a queixa.",
+   "learningObjective": "Reconhecer a sequência do texto (60:1).",
+   "evidence": [
+    "Salmos 60:1"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Salmos 60:4: \"Deste um ___ aos que te temem, para que fujam diante do arco. (Selá)\"",
+   "verseRef": "Salmos 60:4",
+   "options": [
+    {
+     "id": "a",
+     "text": "banquete"
+    },
+    {
+     "id": "b",
+     "text": "castigo"
+    },
+    {
+     "id": "c",
+     "text": "estandarte"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "Deste um estandarte",
+   "feedbackCorrect": "Deus reúne os seus.",
+   "feedbackWrong": {
+    "a": "Banquete muda o sentido.",
+    "b": "Castigo inverte o sentido."
+   },
+   "hint": "Lembre o presente dado aos que temem a Deus.",
+   "learningObjective": "Lembrar a palavra exata do versículo (60:4).",
+   "evidence": [
+    "Salmos 60:4"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Salmos 60:11 mostra?",
+   "verseRef": "Salmos 60:11",
+   "passageA": {
+    "ref": "Salmos 60:11"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "O povo tinha perdido batalhas confiando em alianças humanas."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Davi diz que a ajuda do homem é vã"
+    },
+    {
+     "id": "b",
+     "text": "Davi pede mais soldados aos vizinhos"
+    },
+    {
+     "id": "c",
+     "text": "Davi confia no exército de Edom"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "vã é a ajuda do homem",
+   "feedbackCorrect": "Só Deus socorre.",
+   "feedbackWrong": {
+    "b": "Ele pede a Deus.",
+    "c": "Edom é inimigo."
+   },
+   "hint": "Veja o motivo do pedido de socorro.",
+   "learningObjective": "Ligar o versículo ao seu contexto (60:11).",
+   "evidence": [
+    "Salmos 60:11"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Salmos 60:6, Deus promete repartir Siquém com alegria.",
+   "verseRef": "Salmos 60:6",
+   "correctOptionId": "true",
+   "evidenceSpan": "Exultarei; repartirei a Siquém",
+   "feedbackCorrect": "Deus é dono da terra.",
+   "feedbackWrong": {
+    "false": "O verso diz isso."
+   },
+   "hint": "Repare no que Deus diz em santidade.",
+   "learningObjective": "Julgar uma afirmação pelo texto (60:6).",
+   "evidence": [
+    "Salmos 60:6"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Salmos 60:8, toque o que Moabe é para Deus.",
+   "verseRef": "Salmos 60:8",
+   "options": [
+    {
+     "id": "a",
+     "text": "sapato"
+    },
+    {
+     "id": "b",
+     "text": "bacia"
+    },
+    {
+     "id": "c",
+     "text": "Palestina"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "Moabe, porém, é a minha bacia de lavar",
+   "feedbackCorrect": "Moabe é humilhado.",
+   "feedbackWrong": {
+    "a": "\"Sapato\" é lançado sobre Edom.",
+    "c": "\"Palestina\" é outra terra."
+   },
+   "hint": "Veja o lugar humilde dado a Moabe.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (60:8).",
+   "evidence": [
+    "Salmos 60:8"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Em Salmos 60:9, o que Davi pergunta?",
+   "verseRef": "Salmos 60:9",
+   "options": [
+    {
+     "id": "a",
+     "text": "Quem lhe dará mais ouro"
+    },
+    {
+     "id": "b",
+     "text": "Quem ficará com Siquém"
+    },
+    {
+     "id": "c",
+     "text": "Quem cantará no templo"
+    },
+    {
+     "id": "d",
+     "text": "Quem o levará até Edom"
+    }
+   ],
+   "correctOptionId": "d",
+   "evidenceSpan": "Quem me guiará até Edom?",
+   "feedbackCorrect": "Davi precisa de guia.",
+   "feedbackWrong": {
+    "a": "Não é ouro.",
+    "b": "Não é Siquém.",
+    "c": "Não é o templo."
+   },
+   "hint": "Pense na cidade fortificada que precisa ser tomada.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (60:9).",
+   "evidence": [
+    "Salmos 60:9"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Salmos 60:6–7?",
+   "verseRef": "Salmos 60:6–7",
+   "options": [
+    {
+     "id": "a",
+     "text": "Deus fala na sua santidade"
+    },
+    {
+     "id": "b",
+     "text": "Declara que Gileade e Judá são seus"
+    },
+    {
+     "id": "c",
+     "text": "Promete repartir Siquém e Sucote"
+    }
+   ],
+   "correctOrder": [
+    "a",
+    "c",
+    "b"
+   ],
+   "evidenceSpan": "Judá é meu cetro",
+   "feedbackCorrect": "Fala, partilha e posse.",
+   "feedbackWrong": {
+    "default": "A posse vem por último."
+   },
+   "hint": "Pense na fala de Deus como dono da terra.",
+   "learningObjective": "Reconhecer a sequência do texto (60:6–7).",
+   "evidence": [
+    "Salmos 60:6–7"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Salmos 60:5: \"Salva com a tua mão ___ e responde-nos, para que os teus amados sejam libertos.\"",
+   "verseRef": "Salmos 60:5",
+   "options": [
+    {
+     "id": "a",
+     "text": "vazia"
+    },
+    {
+     "id": "b",
+     "text": "direita"
+    },
+    {
+     "id": "c",
+     "text": "fraca"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "Salva com a tua mão direita",
+   "feedbackCorrect": "A mão forte de Deus salva.",
+   "feedbackWrong": {
+    "a": "Vazia muda o sentido.",
+    "c": "Fraca inverte o sentido."
+   },
+   "hint": "Lembre por quem Davi pede: os amados de Deus.",
+   "learningObjective": "Lembrar a palavra exata do versículo (60:5).",
+   "evidence": [
+    "Salmos 60:5"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Salmos 60:12 a Romanos 8:37?",
+   "verseRef": "Salmos 60:12",
+   "passageA": {
+    "ref": "Salmos 60:12",
+    "text": "Ele mesmo calca aos pés nossos adversários"
+   },
+   "passageB": {
+    "ref": "Romanos 8:37"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Somos mais que vencedores"
+    },
+    {
+     "id": "b",
+     "text": "Vencemos por nossa força"
+    },
+    {
+     "id": "c",
+     "text": "Ninguém vence nada"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "calca aos pés nossos adversários",
+   "feedbackCorrect": "Paulo fala da vitória em Deus.",
+   "feedbackWrong": {
+    "b": "Não é força própria.",
+    "c": "Há vitória."
+   },
+   "hint": "Veja o que Paulo diz em Romanos 8:37.",
+   "learningObjective": "Ligar o versículo ao seu contexto (60:12).",
+   "evidence": [
+    "Salmos 60:12",
+    "Romanos 8:37"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Salmos 60:10, Davi diz que Deus sempre sai com os exércitos, sem falhar.",
+   "verseRef": "Salmos 60:10",
+   "correctOptionId": "false",
+   "evidenceSpan": "não estás saindo com os nossos exércitos",
+   "feedbackCorrect": "Davi sente a ausência de Deus.",
+   "feedbackWrong": {
+    "true": "Davi pergunta por que Deus não sai."
+   },
+   "hint": "Repare na pergunta de Davi.",
+   "learningObjective": "Julgar uma afirmação pelo texto (60:10).",
+   "evidence": [
+    "Salmos 60:10"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Salmos 60:12, toque o que o povo realizará em Deus.",
+   "verseRef": "Salmos 60:12",
+   "options": [
+    {
+     "id": "a",
+     "text": "proezas"
+    },
+    {
+     "id": "b",
+     "text": "adversários"
+    },
+    {
+     "id": "c",
+     "text": "pés"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "Em Deus realizaremos proezas",
+   "feedbackCorrect": "Com Deus há vitória.",
+   "feedbackWrong": {
+    "b": "\"Adversários\" são pisados.",
+    "c": "\"Pés\" é o que os pisa."
+   },
+   "hint": "Veja a promessa feita contando com Deus.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (60:12).",
+   "evidence": [
+    "Salmos 60:12"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura Salmos 60:11–12 sustenta?",
+   "verseRef": "Salmos 60:11–12",
+   "options": [
+    {
+     "id": "a",
+     "text": "A vitória vem de Deus, não da força humana"
+    },
+    {
+     "id": "b",
+     "text": "A força humana basta para vencer a guerra"
+    },
+    {
+     "id": "c",
+     "text": "Deus ajuda só quem tem um grande exército"
+    },
+    {
+     "id": "d",
+     "text": "O povo vence porque os inimigos são fracos"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "vã é a ajuda do homem",
+   "feedbackCorrect": "Só Deus dá a vitória.",
+   "feedbackWrong": {
+    "b": "É o contrário.",
+    "c": "Não depende do exército.",
+    "d": "Deus pisa os inimigos."
+   },
+   "hint": "Pense no socorro que Davi chama de vão.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (60:11–12).",
+   "evidence": [
+    "Salmos 60:11–12"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de Salmos 60:1–2?",
+   "verseRef": "Salmos 60:1–2",
+   "options": [
+    {
+     "id": "a",
+     "text": "A terra foi abalada e fendida"
+    },
+    {
+     "id": "b",
+     "text": "Deus rejeitou e dispersou o povo"
+    },
+    {
+     "id": "c",
+     "text": "Davi pede que Deus restaure as fendas"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "a",
+    "c"
+   ],
+   "evidenceSpan": "restaura suas fendas",
+   "feedbackCorrect": "Rejeição, abalo e pedido.",
+   "feedbackWrong": {
+    "default": "O pedido vem por último."
+   },
+   "hint": "Pense na queixa que vira pedido de cura.",
+   "learningObjective": "Reconhecer a sequência do texto (60:1–2).",
+   "evidence": [
+    "Salmos 60:1–2"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Salmos 60:10: \"Não serás Tu, ó Deus, quem nos ___? Não és Tu, ó Deus, que não estás saindo com os nossos exércitos?\"",
+   "verseRef": "Salmos 60:10",
+   "options": [
+    {
+     "id": "a",
+     "text": "abençoou"
+    },
+    {
+     "id": "b",
+     "text": "rejeitou"
+    },
+    {
+     "id": "c",
+     "text": "chamou"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "quem nos rejeitou",
+   "feedbackCorrect": "Davi lembra a rejeição.",
+   "feedbackWrong": {
+    "a": "Abençoou inverte o sentido.",
+    "c": "Chamou muda o sentido."
+   },
+   "hint": "Lembre a queixa de 60:1 sobre o povo.",
+   "learningObjective": "Lembrar a palavra exata do versículo (60:10).",
+   "evidence": [
+    "Salmos 60:10"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Salmos 60:8 a 2 Samuel 8:14?",
+   "verseRef": "Salmos 60:8",
+   "passageA": {
+    "ref": "Salmos 60:8",
+    "text": "sobre Edom lançarei meu sapato"
+   },
+   "passageB": {
+    "ref": "2 Samuel 8:14"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Edom vence Davi"
+    },
+    {
+     "id": "b",
+     "text": "Davi põe guarnições em Edom"
+    },
+    {
+     "id": "c",
+     "text": "Edom fica livre"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "sobre Edom lançarei meu sapato",
+   "feedbackCorrect": "A história cumpre a promessa.",
+   "feedbackWrong": {
+    "a": "Davi vence.",
+    "c": "Edom é dominado."
+   },
+   "hint": "Veja o que Davi fez em Edom em 2 Samuel 8.",
+   "learningObjective": "Ligar o versículo ao seu contexto (60:8).",
+   "evidence": [
+    "Salmos 60:8",
+    "2 Samuel 8:14"
+   ]
+  }
+ ]
 }

@@ -201,7 +201,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Sidom"
+          "text": "mulher"
         },
         {
           "id": "b",
@@ -214,13 +214,13 @@
       ],
       "correctOptionId": "c",
       "correctAnswer": "c",
-      "evidenceSpan": "vai a Sarepta, que pertence a Sidom",
-      "feedbackCorrect": "O destino é Sarepta, em território de Sidom.",
+      "evidenceSpan": "vai a Sarepta",
+      "feedbackCorrect": "Elias vai a Sarepta, terra de Sidom.",
       "feedbackWrong": {
-        "a": "Sidom é a região; a cidade é Sarepta.",
-        "b": "A viúva é quem o sustenta, não o lugar."
+        "a": "\"mulher\" é a mesma viúva.",
+        "b": "\"viúva\" é quem o sustentará."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Pense na cidade fora de Israel.",
       "learningObjective": "Identificar o destino de Elias.",
       "evidence": [
         "1 Reis 17:9"
@@ -467,13 +467,13 @@
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "porém",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
+      "evidenceSpan": "Ela, porém, respondeu",
+      "feedbackCorrect": "Porém mostra a objeção da viúva.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
+        "a": "\"respondeu\" é a ação.",
+        "c": "\"certo\" é do juramento."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Pense na viúva que só tinha um punhado de farinha.",
       "learningObjective": "Reconhecer o marcador de contraste.",
       "evidence": [
         "1 Reis 17:12"
@@ -494,29 +494,29 @@
       "options": [
         {
           "id": "a",
-          "text": "A promessa cancela o pedido do bolo"
+          "text": "A viúva inventa a promessa para se proteger"
         },
         {
           "id": "b",
-          "text": "Elias pede o bolo porque a chuva já caiu"
+          "text": "A promessa cancela o pedido do bolo"
         },
         {
           "id": "c",
-          "text": "A promessa do Senhor fundamenta o pedido ousado de Elias"
+          "text": "Elias pede o bolo porque já choveu"
         },
         {
           "id": "d",
-          "text": "A viúva inventa a promessa para se proteger"
+          "text": "A promessa do Senhor fundamenta o pedido de Elias"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Porque assim diz o SENHOR, Deus de Israel",
       "feedbackCorrect": "O \"Porque\" liga o pedido à palavra do Senhor sobre farinha e azeite.",
       "feedbackWrong": {
         "a": "Volte ao texto e compare as opções.",
         "b": "Volte ao texto e compare as opções.",
-        "d": "Volte ao texto e compare as opções."
+        "c": "Volte ao texto e compare as opções."
       },
       "hint": "Veja a palavra que abre o versículo 14.",
       "learningObjective": "Relacionar pedido e promessa.",
@@ -575,35 +575,35 @@
       "difficulty": "caminhada",
       "type": "complete",
       "skill": "understand",
-      "question": "Em 1 Reis 17:14, que palavra introduz a razão da promessa?",
-      "prompt": "Em 1 Reis 17:14, que palavra introduz a razão da promessa?",
-      "cue": "Em 1 Reis 17:14, que palavra introduz a razão da promessa?",
+      "question": "Em 1 Reis 17:14: \"A farinha da tua ___ não se acabará\".",
+      "prompt": "Em 1 Reis 17:14: \"A farinha da tua ___ não se acabará\".",
+      "cue": "Em 1 Reis 17:14: \"A farinha da tua ___ não se acabará\".",
       "verseRef": "1 Reis 17:14",
       "passageText": "Porque assim diz o SENHOR, Deus de Israel: A farinha da tua panela não se acabará, e o azeite da tua botija não faltará, até o dia em que o SENHOR fizer chover sobre a terra.",
-      "template": "___ assim diz o SENHOR, Deus de Israel: A farinha da tua panela não se acabará, e o azeite da tua botija não faltará, até o dia em que o SENHOR fizer chover sobre a terra.",
+      "template": "Porque assim diz o SENHOR, Deus de Israel: A farinha da tua ___ não se acabará, e o azeite da tua botija não faltará, até o dia em que o SENHOR fizer chover sobre a terra.",
       "options": [
         {
           "id": "a",
-          "text": "Porque"
+          "text": "casa"
         },
         {
           "id": "b",
-          "text": "Embora"
+          "text": "botija"
         },
         {
           "id": "c",
-          "text": "Depois"
+          "text": "panela"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Porque assim diz o SENHOR, Deus de Israel",
-      "feedbackCorrect": "\"Porque\" carrega a causa: a palavra do Senhor.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "A farinha da tua panela",
+      "feedbackCorrect": "A farinha da panela não acabaria.",
       "feedbackWrong": {
-        "b": "Volte ao texto e compare as opções.",
-        "c": "Volte ao texto e compare as opções."
+        "a": "Casa muda o sentido.",
+        "b": "Botija é do azeite."
       },
-      "hint": "É a primeira palavra do versículo.",
+      "hint": "Pense no pote onde ficava a farinha.",
       "learningObjective": "Lembrar o marcador de causa.",
       "evidence": [
         "1 Reis 17:14"
@@ -721,13 +721,13 @@
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "a farinha da panela não se esgotou",
-      "feedbackCorrect": "O verbo confirma: a farinha não se esgotou, conforme a palavra.",
+      "evidenceSpan": "não se esgotou",
+      "feedbackCorrect": "A farinha não se esgotou, como Deus disse.",
       "feedbackWrong": {
-        "a": "A panela é o lugar; a prova é que não se esgotou.",
-        "c": "A botija é o recipiente; a prova é o que não falhou."
+        "a": "\"panela\" guarda a farinha.",
+        "c": "\"botija\" guarda o azeite."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Pense no que aconteceu com a farinha.",
       "learningObjective": "Sustentar a leitura do cumprimento.",
       "evidence": [
         "1 Reis 17:16"
@@ -748,11 +748,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Ela confia na palavra, entrega o pouco e o Senhor sustenta"
+          "text": "A farinha acabou no dia seguinte"
         },
         {
           "id": "b",
-          "text": "Elias pede o bolo só depois que ela come"
+          "text": "Confia na palavra, entrega o pouco e é sustentada"
         },
         {
           "id": "c",
@@ -760,15 +760,15 @@
         },
         {
           "id": "d",
-          "text": "A farinha acabou no dia seguinte"
+          "text": "Elias pede o bolo só depois que ela come"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "ela foi e fez conforme a palavra de Elias",
       "feedbackCorrect": "Obediência à palavra e provisão contínua: farinha e azeite não falham.",
       "feedbackWrong": {
-        "b": "Volte ao texto e compare as opções.",
+        "a": "Volte ao texto e compare as opções.",
         "c": "Volte ao texto e compare as opções.",
         "d": "Volte ao texto e compare as opções."
       },

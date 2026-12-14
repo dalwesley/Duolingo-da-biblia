@@ -209,20 +209,20 @@
         },
         {
           "id": "b",
-          "text": "parede"
+          "text": "Senhor"
         },
         {
           "id": "c",
-          "text": "Senhor"
+          "text": "parede"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "virando o rosto para a parede",
       "feedbackCorrect": "Virou o rosto para a parede e orou.",
       "feedbackWrong": {
         "a": "Rosto é o que vira; o alvo é a parede.",
-        "c": "Senhor é a quem ora; o gesto é à parede."
+        "b": "Senhor é a quem ora; o gesto é à parede."
       },
       "hint": "Veja para a…",
       "learningObjective": "Identificar o gesto da oração.",
@@ -249,25 +249,25 @@
         },
         {
           "id": "b",
-          "text": "Quarenta anos"
+          "text": "Nenhum dia a mais"
         },
         {
           "id": "c",
-          "text": "Quinze anos"
+          "text": "Quarenta anos"
         },
         {
           "id": "d",
-          "text": "Nenhum dia a mais"
+          "text": "Quinze anos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "acrescentarei, pois, aos teus dias quinze anos",
       "feedbackCorrect": "São quinze anos acrescentados.",
       "feedbackWrong": {
         "a": "Não são sete dias.",
-        "b": "Não são quarenta.",
-        "d": "Há acréscimo explícito."
+        "b": "Há acréscimo explícito.",
+        "c": "Não são quarenta."
       },
       "hint": "Leia o número de anos.",
       "learningObjective": "Notar os quinze anos.",
@@ -339,11 +339,11 @@
         },
         {
           "id": "b",
-          "text": "muralhas"
+          "text": "cartas"
         },
         {
           "id": "c",
-          "text": "cartas"
+          "text": "muralhas"
         }
       ],
       "correctOptionId": "a",
@@ -351,8 +351,8 @@
       "evidenceSpan": "Ouvi a tua oração e vi as tuas lágrimas",
       "feedbackCorrect": "Lágrimas são o que o Senhor viu.",
       "feedbackWrong": {
-        "b": "Não são muralhas.",
-        "c": "Cartas são do capítulo 37."
+        "b": "Cartas são do capítulo 37.",
+        "c": "Não são muralhas."
       },
       "hint": "Veja o que Ele viu.",
       "learningObjective": "Lembrar as lágrimas ouvidas.",
@@ -458,7 +458,7 @@
       "options": [
         {
           "id": "a",
-          "text": "por isso"
+          "text": "Ezequias"
         },
         {
           "id": "b",
@@ -466,16 +466,16 @@
         },
         {
           "id": "c",
-          "text": "Ezequias"
+          "text": "por isso"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "por isso, acrescentarei, pois, aos teus dias quinze anos",
       "feedbackCorrect": "por isso marca o resultado.",
       "feedbackWrong": {
-        "b": "Davi é o pai citado.",
-        "c": "Ezequias é o destinatário."
+        "a": "Ezequias é o destinatário.",
+        "b": "Davi é o pai citado."
       },
       "hint": "Está entre lágrimas e acrescentarei.",
       "learningObjective": "Tocar o marcador de resultado.",
@@ -502,25 +502,25 @@
         },
         {
           "id": "b",
-          "text": "Só há livramento, sem anos a mais"
-        },
-        {
-          "id": "c",
           "text": "Além dos quinze anos, livra a ele e à cidade da Assíria"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Só há anos a mais, sem livramento da cidade"
+        },
+        {
+          "id": "d",
+          "text": "Só há livramento, sem anos a mais"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "te livrarei das mãos do rei da Assíria, a ti e a esta cidade",
       "feedbackCorrect": "Anos e livramento da cidade vêm juntos.",
       "feedbackWrong": {
         "a": "Há resposta clara.",
-        "b": "O v.5 dá quinze anos.",
-        "d": "O v.6 promete livramento."
+        "c": "O v.6 promete livramento.",
+        "d": "O v.5 dá quinze anos."
       },
       "hint": "Leia o v.5 e o v.6 em sequência.",
       "learningObjective": "Relacionar vida e livramento.",
@@ -589,7 +589,7 @@
       "options": [
         {
           "id": "a",
-          "text": "castigo"
+          "text": "silêncio"
         },
         {
           "id": "b",
@@ -597,7 +597,7 @@
         },
         {
           "id": "c",
-          "text": "silêncio"
+          "text": "castigo"
         }
       ],
       "correctOptionId": "b",
@@ -605,8 +605,8 @@
       "evidenceSpan": "Este será um sinal do SENHOR",
       "feedbackCorrect": "Sinal confirma a palavra.",
       "feedbackWrong": {
-        "a": "Não é castigo aqui.",
-        "c": "Não é silêncio."
+        "a": "Não é silêncio.",
+        "c": "Não é castigo aqui."
       },
       "hint": "Veja o que será do SENHOR.",
       "learningObjective": "Lembrar a palavra sinal.",
@@ -753,19 +753,19 @@
       "options": [
         {
           "id": "a",
-          "text": "O Senhor ouve a oração e responde com vida, livramento e sinal"
+          "text": "O Senhor ouve a oração e dá vida, livramento e sinal"
         },
         {
           "id": "b",
-          "text": "Ezequias ora, mas não é ouvido"
+          "text": "Não há sinal algum confirmando a palavra"
         },
         {
           "id": "c",
-          "text": "Não há sinal confirmando a palavra"
+          "text": "A sentença de morte nunca é revista por Deus"
         },
         {
           "id": "d",
-          "text": "A sentença de morte nunca é revista"
+          "text": "Ezequias ora, mas o Senhor não o ouve"
         }
       ],
       "correctOptionId": "a",
@@ -773,9 +773,9 @@
       "evidenceSpan": "Ouvi a tua oração e vi as tuas lágrimas",
       "feedbackCorrect": "Da sentença à resposta completa do Senhor.",
       "feedbackWrong": {
-        "b": "Ouvi a tua oração.",
-        "c": "Há sinal no relógio.",
-        "d": "Há quinze anos."
+        "b": "Há sinal no relógio.",
+        "c": "Há quinze anos.",
+        "d": "Ouvi a tua oração."
       },
       "hint": "Una oração, anos e sinal.",
       "learningObjective": "Escolher a leitura da resposta.",
@@ -836,35 +836,35 @@
       "difficulty": "profundezas",
       "type": "complete",
       "skill": "interpret",
-      "question": "Em Isaías 38:8, a sombra retrocede ___ graus.",
-      "prompt": "Em Isaías 38:8, a sombra retrocede ___ graus.",
-      "cue": "Em Isaías 38:8, a sombra retrocede ___ graus.",
+      "question": "Em Isaías 38:8, a sombra lançada pelos graus do relógio de ___.",
+      "prompt": "Em Isaías 38:8, a sombra lançada pelos graus do relógio de ___.",
+      "cue": "Em Isaías 38:8, a sombra lançada pelos graus do relógio de ___.",
       "verseRef": "Isaías 38:8",
       "passageText": "Eis que farei retroceder a sombra lançada pelos graus do relógio de Acaz, dez graus. Assim, o sol retrocedeu os dez graus que já havia declinado.",
-      "template": "Eis que farei retroceder a sombra lançada pelos graus do relógio de Acaz, ___ graus. Assim, o sol retrocedeu os dez graus que já havia declinado.",
+      "template": "Eis que farei retroceder a sombra lançada pelos graus do relógio de ___, dez graus. Assim, o sol retrocedeu os dez graus que já havia declinado.",
       "options": [
         {
           "id": "a",
-          "text": "dez"
+          "text": "Davi"
         },
         {
           "id": "b",
-          "text": "sete"
+          "text": "Acaz"
         },
         {
           "id": "c",
-          "text": "três"
+          "text": "Uzias"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "dez graus",
       "feedbackCorrect": "São dez graus de retrocesso.",
       "feedbackWrong": {
-        "b": "Não são sete.",
-        "c": "Não são três."
+        "a": "Não são três.",
+        "c": "Não são sete."
       },
-      "hint": "Veja o número de graus.",
+      "hint": "O relógio tinha o nome do pai de Ezequias.",
       "learningObjective": "Lembrar a medida do sinal.",
       "evidence": [
         "Isaías 38:8"

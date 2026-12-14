@@ -9,130 +9,126 @@
         "text": "Então o sumo sacerdote Hilquias disse ao escrivão Safã: “Achei o Livro da Lei na Casa do SENHOR.” Hilquias entregou o livro a Safã, e este o leu. Então, o escrivão Safã foi ao rei e lhe apresentou o relatório, dizendo: \"Teus servos contaram o dinheiro que foi encontrado na Casa e o entregaram nas mãos dos que estão a cargo da obra, responsáveis pela Casa do SENHOR.\" E Safã, o escrivão, relatou ao rei, dizendo: O sacerdote Hilquias me entregou um livro. E Safã o leu diante do rei. Quando o rei ouviu as palavras do livro da Lei, rasgou suas vestes. E o rei ordenou a Hilquias, o sacerdote, a Aicão filho de Safã, a Acbor filho de Micaías, a Safã, o escrivão, e a Asaías, servo do rei, dizendo: Vão e consultem ao Senhor por mim, pelo povo e por todo o Judá, sobre as palavras deste livro que foi encontrado; porque grande é a ira do Senhor que se acendeu contra nós, pois nossos pais não deram ouvidos às palavras deste livro, a fim de que fizessem conforme tudo o que nele está escrito."
       }
     ],
-    "context": "O sacerdote acha o livro da lei, e o rei rasga as vestes ao ouvi-lo. Ouvir a lei de novo",
-    "keyword": "sacerdote",
-    "keywordGloss": "É uma palavra central deste trecho: aparece no texto da cena.",
-    "focusQuestion": "O que este trecho pede de você diante de Deus?",
+    "context": "Na reforma do templo, o sumo sacerdote Hilquias acha o Livro da Lei e o entrega a Safã. O escrivão presta contas da obra e lê o livro ao rei. Josias rasga as vestes e manda consultar o Senhor, pois os pais não ouviram aquelas palavras.",
+    "keyword": "Livro da Lei",
+    "keywordGloss": "Escritos dados por Moisés.",
+    "focusQuestion": "A Palavra de Deus ainda abala você quando a lê?",
     "reflectionPrompts": [
       "O livro achado",
-      "Ação do Senhor",
-      "Resposta do povo"
+      "O rei ouve",
+      "Consultem o Senhor"
     ],
     "facts": [
       {
-        "text": "O texto em 2 Reis 22:8 afirma: Então o sumo sacerdote Hilquias disse ao escrivão.",
+        "text": "Achei o Livro.",
         "evidenceRef": "2 Reis 22:8",
-        "evidenceSpan": "Então o sumo sacerdote Hilquias disse ao escrivão"
+        "evidenceSpan": "Achei o Livro da Lei na Casa do SENHOR"
       },
       {
-        "text": "O texto em 2 Reis 22:10 afirma: E Safã, o escrivão, relatou ao rei, dizendo: O.",
+        "text": "Leu diante do rei.",
         "evidenceRef": "2 Reis 22:10",
-        "evidenceSpan": "E Safã, o escrivão, relatou ao rei, dizendo: O"
+        "evidenceSpan": "Safã o leu diante do rei"
       },
       {
-        "text": "O texto em 2 Reis 22:12 afirma: E o rei ordenou a Hilquias.",
-        "evidenceRef": "2 Reis 22:12",
-        "evidenceSpan": "E o rei ordenou a Hilquias"
+        "text": "Rasgou as vestes.",
+        "evidenceRef": "2 Reis 22:11",
+        "evidenceSpan": "rasgou suas vestes"
       },
       {
-        "text": "O texto em 2 Reis 22:13 afirma: Vão e consultem ao Senhor por mim.",
+        "text": "Consultem ao Senhor.",
         "evidenceRef": "2 Reis 22:13",
-        "evidenceSpan": "Vão e consultem ao Senhor por mim"
+        "evidenceSpan": "consultem ao Senhor por mim"
+      },
+      {
+        "text": "Grande é a ira.",
+        "evidenceRef": "2 Reis 22:13",
+        "evidenceSpan": "grande é a ira do Senhor"
       }
     ],
     "keyTerms": [
       {
-        "term": "sacerdote",
-        "gloss": "Termo que aparece no trecho e carrega o sentido da cena."
+        "term": "escrivão",
+        "gloss": "Secretário do rei."
       },
       {
-        "term": "Hilquias",
-        "gloss": "Termo que aparece no trecho e carrega o sentido da cena."
+        "term": "Safã",
+        "gloss": "Escrivão real."
       },
       {
-        "term": "disse",
-        "gloss": "Termo que aparece no trecho e carrega o sentido da cena."
+        "term": "Micaías",
+        "gloss": "Pai de Acbor."
       }
     ],
     "structure": [
       {
-        "label": "A ação inicial se apresenta",
-        "evidenceRef": "2 Reis 22:8"
+        "label": "O livro achado",
+        "evidenceRef": "2 Reis 22:8–10"
       },
       {
-        "label": "A decisão ou conflito avança",
-        "evidenceRef": "2 Reis 22:10"
+        "label": "O rei ouve",
+        "evidenceRef": "2 Reis 22:11"
       },
       {
-        "label": "O resultado fecha o trecho",
-        "evidenceRef": "2 Reis 22:13"
+        "label": "Consultem",
+        "evidenceRef": "2 Reis 22:12–13"
       }
     ],
     "relations": [
       {
-        "kind": "causa",
-        "text": "O trecho liga ações e resultados em 2 Reis 22:12.",
-        "marker": null,
-        "evidenceRef": "2 Reis 22:12"
+        "kind": "sequência",
+        "text": "Hilquias entregou o livro a Safã, e este o leu.",
+        "marker": "e",
+        "evidenceRef": "2 Reis 22:8"
       },
       {
         "kind": "resultado",
-        "text": "Há um desfecho registrado em 2 Reis 22:13.",
-        "marker": null,
-        "evidenceRef": "2 Reis 22:13"
+        "text": "Quando o rei ouviu as palavras, rasgou suas vestes.",
+        "marker": "Quando",
+        "evidenceRef": "2 Reis 22:11"
       },
       {
-        "kind": "sequência",
-        "text": "A cena avança de 2 Reis 22:8 a 2 Reis 22:13.",
-        "marker": null,
-        "evidenceRef": "2 Reis 22:8"
+        "kind": "causa",
+        "text": "Grande é a ira, pois os pais não deram ouvidos.",
+        "marker": "pois",
+        "evidenceRef": "2 Reis 22:13"
       }
     ],
     "crossRefs": [
       {
-        "ref": "Salmos 23:1",
-        "bridge": "O Senhor é meu pastor",
-        "text": "O Senhor é o meu pastor; nada me faltará."
+        "ref": "Isaías 66:2",
+        "bridge": "Treme da minha palavra",
+        "text": "Porque a minha mão fez todas essas coisas, e assim se tornaram a existir, diz o SENHOR; mas para aquele olharei: para o aflito e abatido de espírito, e que treme da minha palavra."
       },
       {
-        "ref": "Salmos 46:1",
-        "bridge": "Deus é refúgio e força",
-        "text": "Deus é nosso refúgio e fortaleza, socorro bem presente nas tribulações."
-      },
-      {
-        "ref": "Salmos 119:105",
-        "bridge": "Lâmpada para os pés",
-        "text": "A tua palavra é lâmpada para os meus pés e luz para o meu caminho"
+        "ref": "Tiago 1:22",
+        "bridge": "Praticantes da Palavra",
+        "text": "Sejam praticantes da palavra e não somente ouvintes, enganando-se a si mesmos."
       }
     ],
     "misreadings": [
       {
-        "text": "O trecho não fala de Deus nem de responsabilidade humana.",
-        "why": "O texto registra ações de Deus e do povo."
+        "text": "A Palavra pode ficar esquecida sem dano.",
+        "why": "\"grande é a ira do Senhor\" (22:13)."
       },
       {
-        "text": "Tudo no trecho é só metáfora sem fato histórico.",
-        "why": "O relato apresenta nomes, lugares e ações concretas."
+        "text": "Ouvir basta, sem mudar nada.",
+        "why": "\"a fim de que fizessem conforme tudo\" (22:13)."
       },
       {
-        "text": "Obediência e fé não importam neste capítulo.",
-        "why": "A cena gira em torno da resposta ao Senhor."
+        "text": "O pecado dos pais não pesa hoje.",
+        "why": "\"nossos pais não deram ouvidos\" (22:13)."
       }
     ],
     "centralInsight": "A palavra reencontrada abala o rei: Judá precisa ouvir o que estava perdido.",
-    "anchorQuestion": "O que 2 Reis 22:8–13 ensina sobre o Senhor e o povo?",
+    "anchorQuestion": "Que palavra da Bíblia precisa abalar você esta semana?",
     "relatedVerses": [
       {
-        "reference": "Salmos 23:1",
-        "reason": "O Senhor é meu pastor"
+        "reference": "Isaías 66:2",
+        "reason": "Treme da minha palavra"
       },
       {
-        "reference": "Salmos 46:1",
-        "reason": "Deus é refúgio e força"
-      },
-      {
-        "reference": "Salmos 119:105",
-        "reason": "Lâmpada para os pés"
+        "reference": "Tiago 1:22",
+        "reason": "Praticantes da Palavra"
       }
     ]
   },
@@ -144,11 +140,11 @@
       "difficulty": "semente",
       "type": "true_false",
       "skill": "observe",
-      "question": "Em 2 Reis 22 —8 o nome sumo está ausente do versículo",
-      "prompt": "Em 2 Reis 22 —8 o nome sumo está ausente do versículo",
-      "cue": "Em 2 Reis 22 —8 o nome sumo está ausente do versículo",
-      "verseRef": "2 Reis 22:8",
-      "passageText": "Então o sumo sacerdote Hilquias disse ao escrivão Safã: “Achei o Livro da Lei na Casa do SENHOR.” Hilquias entregou o livro a Safã, e este o leu.",
+      "question": "Em 2 Reis 22:11, o rei ouviu a Lei e ficou indiferente.",
+      "prompt": "Em 2 Reis 22:11, o rei ouviu a Lei e ficou indiferente.",
+      "cue": "Em 2 Reis 22:11, o rei ouviu a Lei e ficou indiferente.",
+      "verseRef": "2 Reis 22:11",
+      "passageText": "Quando o rei ouviu as palavras do livro da Lei, rasgou suas vestes.",
       "options": [
         {
           "id": "true",
@@ -161,15 +157,15 @@
       ],
       "correctOptionId": "false",
       "correctAnswer": "false",
-      "evidenceSpan": "sumo",
-      "feedbackCorrect": "O versículo contém \"sumo\".",
+      "evidenceSpan": "rasgou suas vestes",
+      "feedbackCorrect": "Quebranto.",
       "feedbackWrong": {
-        "true": "Releia o versículo com atenção."
+        "true": "O verso diz que ele rasgou as vestes."
       },
-      "hint": "Compare a afirmação com o versículo.",
-      "learningObjective": "Conferir o fato no texto.",
+      "hint": "Repare na reação do rei.",
+      "learningObjective": "Julgar uma afirmação pelo texto (22:11).",
       "evidence": [
-        "2 Reis 22:8"
+        "2 Reis 22:11"
       ]
     },
     {
@@ -179,35 +175,35 @@
       "difficulty": "semente",
       "type": "find_in_text",
       "skill": "observe",
-      "question": "Em 2 Reis 22:8, toque quem ou o quê o texto destaca.",
-      "prompt": "Em 2 Reis 22:8, toque quem ou o quê o texto destaca.",
-      "cue": "Em 2 Reis 22:8, toque quem ou o quê o texto destaca.",
+      "question": "Em 2 Reis 22:8, toque o sumo sacerdote que achou o livro.",
+      "prompt": "Em 2 Reis 22:8, toque o sumo sacerdote que achou o livro.",
+      "cue": "Em 2 Reis 22:8, toque o sumo sacerdote que achou o livro.",
       "verseRef": "2 Reis 22:8",
       "passageText": "Então o sumo sacerdote Hilquias disse ao escrivão Safã: “Achei o Livro da Lei na Casa do SENHOR.” Hilquias entregou o livro a Safã, e este o leu.",
       "options": [
         {
           "id": "a",
-          "text": "disse"
-        },
-        {
-          "id": "b",
           "text": "Hilquias"
         },
         {
+          "id": "b",
+          "text": "Safã"
+        },
+        {
           "id": "c",
-          "text": "sumo"
+          "text": "SENHOR"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "sumo",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "o sumo sacerdote Hilquias",
+      "feedbackCorrect": "Descoberta.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "b": "Essa opção não é o trecho pedido."
+        "b": "\"Safã\" recebeu.",
+        "c": "\"SENHOR\" é o dono da casa."
       },
-      "hint": "Procure no versículo o trecho pedido.",
-      "learningObjective": "Identificar no texto.",
+      "hint": "Pense no sacerdote da reforma.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (22:8).",
       "evidence": [
         "2 Reis 22:8"
       ]
@@ -219,42 +215,42 @@
       "difficulty": "semente",
       "type": "choice",
       "skill": "observe",
-      "question": "Segundo 2 Reis 22:10, o que o texto destaca?",
-      "prompt": "Segundo 2 Reis 22:10, o que o texto destaca?",
-      "cue": "Segundo 2 Reis 22:10, o que o texto destaca?",
-      "verseRef": "2 Reis 22:10",
-      "passageText": "E Safã, o escrivão, relatou ao rei, dizendo: O sacerdote Hilquias me entregou um livro. E Safã o leu diante do rei.",
+      "question": "Segundo 2 Reis 22:9, o que Safã relatou primeiro ao rei?",
+      "prompt": "Segundo 2 Reis 22:9, o que Safã relatou primeiro ao rei?",
+      "cue": "Segundo 2 Reis 22:9, o que Safã relatou primeiro ao rei?",
+      "verseRef": "2 Reis 22:9",
+      "passageText": "Então, o escrivão Safã foi ao rei e lhe apresentou o relatório, dizendo: \"Teus servos contaram o dinheiro que foi encontrado na Casa e o entregaram nas mãos dos que estão a cargo da obra, responsáveis pela Casa do SENHOR.\"",
       "options": [
         {
           "id": "a",
-          "text": "A proibição de orar"
+          "text": "Que Hilquias tinha fugido com o dinheiro"
         },
         {
           "id": "b",
-          "text": "A ausência total de nomes"
+          "text": "Que o templo estava sendo destruído pelos sírios"
         },
         {
           "id": "c",
-          "text": "A presença de E Safã no relato"
+          "text": "Que os servos se recusaram a trabalhar"
         },
         {
           "id": "d",
-          "text": "A destruição de toda a terra"
+          "text": "Que o dinheiro foi entregue aos chefes da obra"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "E Safã, o escrivão, relatou ao rei,",
-      "feedbackCorrect": "O versículo traz esse elemento no relato.",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
+      "evidenceSpan": "o entregaram nas mãos dos que estão a cargo da obra",
+      "feedbackCorrect": "Prestação de contas.",
       "feedbackWrong": {
-        "a": "Volte ao texto e compare as opções.",
-        "b": "Volte ao texto e compare as opções.",
-        "d": "Volte ao texto e compare as opções."
+        "a": "Não fugiu.",
+        "b": "Não é destruição.",
+        "c": "Não recusaram."
       },
-      "hint": "Leia o que o versículo afirma.",
-      "learningObjective": "Identificar o fato do texto.",
+      "hint": "Pense no dinheiro contado.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (22:9).",
       "evidence": [
-        "2 Reis 22:10"
+        "2 Reis 22:9"
       ]
     },
     {
@@ -264,41 +260,41 @@
       "difficulty": "semente",
       "type": "order",
       "skill": "observe",
-      "question": "Monte 2 Reis 22:8 na ordem do texto.",
-      "prompt": "Monte 2 Reis 22:8 na ordem do texto.",
-      "cue": "Monte 2 Reis 22:8 na ordem do texto.",
-      "verseRef": "2 Reis 22:8",
-      "passageText": "Então o sumo sacerdote Hilquias disse ao escrivão Safã: “Achei o Livro da Lei na Casa do SENHOR.” Hilquias entregou o livro a Safã, e este o leu.",
+      "question": "Monte 2 Reis 22:10 na ordem do texto.",
+      "prompt": "Monte 2 Reis 22:10 na ordem do texto.",
+      "cue": "Monte 2 Reis 22:10 na ordem do texto.",
+      "verseRef": "2 Reis 22:10",
+      "passageText": "E Safã, o escrivão, relatou ao rei, dizendo: O sacerdote Hilquias me entregou um livro. E Safã o leu diante do rei.",
       "options": [
         {
           "id": "a",
-          "text": "sumo"
+          "text": "E Safã, o escrivão, relatou ao rei, dizendo"
         },
         {
           "id": "b",
-          "text": "sacerdote"
+          "text": "E Safã o leu diante do rei"
         },
         {
           "id": "c",
-          "text": "Hilquias"
+          "text": "O sacerdote Hilquias me entregou um livro"
         }
       ],
       "correctOptionId": "a",
       "correctOrder": [
         "a",
-        "b",
-        "c"
+        "c",
+        "b"
       ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "sumo",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
+      "correctAnswer": "a,c,b",
+      "evidenceSpan": "o leu diante do rei",
+      "feedbackCorrect": "Leitura.",
       "feedbackWrong": {
-        "default": "Siga a ordem do texto."
+        "default": "A leitura vem no fim."
       },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Reconhecer a ordem do texto.",
+      "hint": "Repare: relato, entrega, leitura.",
+      "learningObjective": "Reconhecer a sequência do texto (22:10).",
       "evidence": [
-        "2 Reis 22:8"
+        "2 Reis 22:10"
       ]
     },
     {
@@ -308,38 +304,38 @@
       "difficulty": "semente",
       "type": "complete",
       "skill": "observe",
-      "question": "Em 2 Reis 22:10, que palavra importante o texto usa?",
-      "prompt": "Em 2 Reis 22:10, que palavra importante o texto usa?",
-      "cue": "Em 2 Reis 22:10, que palavra importante o texto usa?",
-      "verseRef": "2 Reis 22:10",
-      "passageText": "E Safã, o escrivão, relatou ao rei, dizendo: O sacerdote Hilquias me entregou um livro. E Safã o leu diante do rei.",
-      "template": "E ___, o escrivão, relatou ao rei, dizendo: O sacerdote Hilquias me entregou um livro. E Safã o leu diante do rei.",
+      "question": "Em 2 Reis 22:12: \"a ___ filho de Micaías\"",
+      "prompt": "Em 2 Reis 22:12: \"a ___ filho de Micaías\"",
+      "cue": "Em 2 Reis 22:12: \"a ___ filho de Micaías\"",
+      "verseRef": "2 Reis 22:12",
+      "passageText": "E o rei ordenou a Hilquias, o sacerdote, a Aicão filho de Safã, a Acbor filho de Micaías, a Safã, o escrivão, e a Asaías, servo do rei, dizendo:",
+      "template": "E o rei ordenou a Hilquias, o sacerdote, a Aicão filho de Safã, a ___ filho de Micaías, a Safã, o escrivão, e a Asaías, servo do rei, dizendo:",
       "options": [
         {
           "id": "a",
-          "text": "Safã"
+          "text": "Abdom"
         },
         {
           "id": "b",
-          "text": "escrivão"
+          "text": "Baruque"
         },
         {
           "id": "c",
-          "text": "relatou"
+          "text": "Acbor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "E Safã, o escrivão, relatou ao rei, dizendo: O",
-      "feedbackCorrect": "Essa é a palavra que o versículo usa.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "Acbor filho de Micaías",
+      "feedbackCorrect": "Comissão.",
       "feedbackWrong": {
-        "b": "Volte ao texto e compare as opções.",
-        "c": "Volte ao texto e compare as opções."
+        "a": "Abdom muda o nome.",
+        "b": "Baruque muda o nome."
       },
-      "hint": "Veja a palavra que falta no sentido do versículo.",
-      "learningObjective": "Lembrar a palavra do texto.",
+      "hint": "Lembre os enviados do rei.",
+      "learningObjective": "Lembrar a palavra exata do versículo (22:12).",
       "evidence": [
-        "2 Reis 22:10"
+        "2 Reis 22:12"
       ]
     },
     {
@@ -349,9 +345,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que 2 Reis 22:8 comunica que se liga a este contexto?",
-      "prompt": "O que 2 Reis 22:8 comunica que se liga a este contexto?",
-      "cue": "O que 2 Reis 22:8 comunica que se liga a este contexto?",
+      "question": "Diante disso, o que 2 Reis 22:8 mostra?",
+      "prompt": "Diante disso, o que 2 Reis 22:8 mostra?",
+      "cue": "Diante disso, o que 2 Reis 22:8 mostra?",
       "verseRef": "2 Reis 22:8",
       "passageText": "Então o sumo sacerdote Hilquias disse ao escrivão Safã: “Achei o Livro da Lei na Casa do SENHOR.” Hilquias entregou o livro a Safã, e este o leu.",
       "passageA": {
@@ -360,32 +356,32 @@
       },
       "passageB": {
         "ref": "Contexto",
-        "text": "O sacerdote acha o livro da lei, e o rei rasga as vestes ao ouvi-lo."
+        "text": "Josias estava reformando o templo quando o livro apareceu."
       },
       "options": [
         {
           "id": "a",
-          "text": "Ausência de qualquer nome"
+          "text": "A reforma leva à Palavra perdida"
         },
         {
           "id": "b",
-          "text": "Negação total do texto"
+          "text": "O livro era lido sempre"
         },
         {
           "id": "c",
-          "text": "Tema da passagem"
+          "text": "Josias escreveu o livro"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "Então o sumo sacerdote Hilquias disse",
-      "feedbackCorrect": "O versículo e o contexto da cena se encontram.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "Achei o Livro da Lei na Casa do SENHOR",
+      "feedbackCorrect": "Redescoberta.",
       "feedbackWrong": {
-        "a": "Volte ao texto e compare as opções.",
-        "b": "Volte ao texto e compare as opções."
+        "b": "Estava perdido.",
+        "c": "Foi achado."
       },
-      "hint": "Compare os dois textos com atenção.",
-      "learningObjective": "Ligar o versículo ao contexto.",
+      "hint": "Veja o que Hilquias achou.",
+      "learningObjective": "Ligar o versículo ao seu contexto (22:8).",
       "evidence": [
         "2 Reis 22:8"
       ]
@@ -397,11 +393,11 @@
       "difficulty": "caminhada",
       "type": "true_false",
       "skill": "understand",
-      "question": "Em 2 Reis 22 —12 o nome rei está ausente do versículo",
-      "prompt": "Em 2 Reis 22 —12 o nome rei está ausente do versículo",
-      "cue": "Em 2 Reis 22 —12 o nome rei está ausente do versículo",
-      "verseRef": "2 Reis 22:12",
-      "passageText": "E o rei ordenou a Hilquias, o sacerdote, a Aicão filho de Safã, a Acbor filho de Micaías, a Safã, o escrivão, e a Asaías, servo do rei, dizendo:",
+      "question": "Em 2 Reis 22:13, Josias diz que os pais obedeceram ao livro.",
+      "prompt": "Em 2 Reis 22:13, Josias diz que os pais obedeceram ao livro.",
+      "cue": "Em 2 Reis 22:13, Josias diz que os pais obedeceram ao livro.",
+      "verseRef": "2 Reis 22:13",
+      "passageText": "Vão e consultem ao Senhor por mim, pelo povo e por todo o Judá, sobre as palavras deste livro que foi encontrado; porque grande é a ira do Senhor que se acendeu contra nós, pois nossos pais não deram ouvidos às palavras deste livro, a fim de que fizessem conforme tudo o que nele está escrito.",
       "options": [
         {
           "id": "true",
@@ -414,15 +410,15 @@
       ],
       "correctOptionId": "false",
       "correctAnswer": "false",
-      "evidenceSpan": "rei",
-      "feedbackCorrect": "O versículo contém \"rei\".",
+      "evidenceSpan": "nossos pais não deram ouvidos às palavras deste livro",
+      "feedbackCorrect": "Culpa.",
       "feedbackWrong": {
-        "true": "Releia o versículo com atenção."
+        "true": "O verso diz que não deram ouvidos."
       },
-      "hint": "Compare a afirmação com o versículo.",
-      "learningObjective": "Conferir o fato no texto.",
+      "hint": "Repare no que os pais fizeram.",
+      "learningObjective": "Julgar uma afirmação pelo texto (22:13).",
       "evidence": [
-        "2 Reis 22:12"
+        "2 Reis 22:13"
       ]
     },
     {
@@ -432,37 +428,37 @@
       "difficulty": "caminhada",
       "type": "find_in_text",
       "skill": "understand",
-      "question": "Em 2 Reis 22:8, toque a palavra que marca a relação no texto.",
-      "prompt": "Em 2 Reis 22:8, toque a palavra que marca a relação no texto.",
-      "cue": "Em 2 Reis 22:8, toque a palavra que marca a relação no texto.",
-      "verseRef": "2 Reis 22:8",
-      "passageText": "Então o sumo sacerdote Hilquias disse ao escrivão Safã: “Achei o Livro da Lei na Casa do SENHOR.” Hilquias entregou o livro a Safã, e este o leu.",
+      "question": "Em 2 Reis 22:11, toque o que o rei fez com as vestes.",
+      "prompt": "Em 2 Reis 22:11, toque o que o rei fez com as vestes.",
+      "cue": "Em 2 Reis 22:11, toque o que o rei fez com as vestes.",
+      "verseRef": "2 Reis 22:11",
+      "passageText": "Quando o rei ouviu as palavras do livro da Lei, rasgou suas vestes.",
       "options": [
         {
           "id": "a",
-          "text": "Hilquias"
+          "text": "ouviu"
         },
         {
           "id": "b",
-          "text": "escrivão"
+          "text": "palavras"
         },
         {
           "id": "c",
-          "text": "disse"
+          "text": "rasgou"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Hilquias",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "rasgou suas vestes",
+      "feedbackCorrect": "Luto.",
       "feedbackWrong": {
-        "b": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
+        "a": "\"ouviu\" veio antes.",
+        "b": "\"palavras\" foram ouvidas."
       },
-      "hint": "Procure no versículo o trecho pedido.",
-      "learningObjective": "Reconhecer o marcador.",
+      "hint": "Pense em tecido partido.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (22:11).",
       "evidence": [
-        "2 Reis 22:8"
+        "2 Reis 22:11"
       ]
     },
     {
@@ -472,42 +468,42 @@
       "difficulty": "caminhada",
       "type": "choice",
       "skill": "understand",
-      "question": "Como 2 Reis 22:12 se relaciona com o restante do trecho?",
-      "prompt": "Como 2 Reis 22:12 se relaciona com o restante do trecho?",
-      "cue": "Como 2 Reis 22:12 se relaciona com o restante do trecho?",
-      "verseRef": "2 Reis 22:12",
-      "passageText": "E o rei ordenou a Hilquias, o sacerdote, a Aicão filho de Safã, a Acbor filho de Micaías, a Safã, o escrivão, e a Asaías, servo do rei, dizendo:",
+      "question": "O que o rei ordena em 2 Reis 22:12–13?",
+      "prompt": "O que o rei ordena em 2 Reis 22:12–13?",
+      "cue": "O que o rei ordena em 2 Reis 22:12–13?",
+      "verseRef": "2 Reis 22:12–13",
+      "passageText": "E o rei ordenou a Hilquias, o sacerdote, a Aicão filho de Safã, a Acbor filho de Micaías, a Safã, o escrivão, e a Asaías, servo do rei, dizendo: Vão e consultem ao Senhor por mim, pelo povo e por todo o Judá, sobre as palavras deste livro que foi encontrado; porque grande é a ira do Senhor que se acendeu contra nós, pois nossos pais não deram ouvidos às palavras deste livro, a fim de que fizessem conforme tudo o que nele está escrito.",
       "options": [
         {
           "id": "a",
-          "text": "Introduz um livro diferente da Bíblia"
+          "text": "Prender Hilquias por ter achado o livro"
         },
         {
           "id": "b",
-          "text": "Apaga tudo o que veio antes"
+          "text": "Consultar o Senhor sobre as palavras do livro"
         },
         {
           "id": "c",
-          "text": "Aprofunda a causa, o contraste ou o resultado da ação"
+          "text": "Queimar o livro para acalmar o povo"
         },
         {
           "id": "d",
-          "text": "Nega que Deus age na história"
+          "text": "Esconder o livro de novo no templo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "E o rei ordenou a Hilquias",
-      "feedbackCorrect": "O versículo avança a lógica do trecho.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "consultem ao Senhor por mim",
+      "feedbackCorrect": "Busca.",
       "feedbackWrong": {
-        "a": "Volte ao texto e compare as opções.",
-        "b": "Volte ao texto e compare as opções.",
-        "d": "Volte ao texto e compare as opções."
+        "a": "Não prender.",
+        "c": "Não queimar.",
+        "d": "Não esconder."
       },
-      "hint": "Pense na função deste versículo no fluxo.",
-      "learningObjective": "Relacionar partes do texto.",
+      "hint": "Pense na comissão.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (22:12–13).",
       "evidence": [
-        "2 Reis 22:12"
+        "2 Reis 22:12–13"
       ]
     },
     {
@@ -517,41 +513,41 @@
       "difficulty": "caminhada",
       "type": "order",
       "skill": "understand",
-      "question": "Como avança o movimento deste trecho?",
-      "prompt": "Como avança o movimento deste trecho?",
-      "cue": "Como avança o movimento deste trecho?",
-      "verseRef": "2 Reis 22:10",
-      "passageText": "E Safã, o escrivão, relatou ao rei, dizendo: O sacerdote Hilquias me entregou um livro. E Safã o leu diante do rei.",
+      "question": "Como avança 2 Reis 22:9–10?",
+      "prompt": "Como avança 2 Reis 22:9–10?",
+      "cue": "Como avança 2 Reis 22:9–10?",
+      "verseRef": "2 Reis 22:9–10",
+      "passageText": "Então, o escrivão Safã foi ao rei e lhe apresentou o relatório, dizendo: \"Teus servos contaram o dinheiro que foi encontrado na Casa e o entregaram nas mãos dos que estão a cargo da obra, responsáveis pela Casa do SENHOR.\" E Safã, o escrivão, relatou ao rei, dizendo: O sacerdote Hilquias me entregou um livro. E Safã o leu diante do rei.",
       "options": [
         {
           "id": "a",
-          "text": "A ação inicial se apresenta"
+          "text": "Safã presta contas da obra"
         },
         {
           "id": "b",
-          "text": "A decisão ou conflito avança"
+          "text": "Lê o livro diante do rei"
         },
         {
           "id": "c",
-          "text": "O resultado fecha o trecho"
+          "text": "Conta que recebeu um livro"
         }
       ],
       "correctOptionId": "a",
       "correctOrder": [
         "a",
-        "b",
-        "c"
+        "c",
+        "b"
       ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "E Safã, o escrivão, relatou ao rei,",
-      "feedbackCorrect": "Esse é o movimento do trecho.",
+      "correctAnswer": "a,c,b",
+      "evidenceSpan": "Safã o leu diante do rei",
+      "feedbackCorrect": "Leitura.",
       "feedbackWrong": {
-        "default": "Siga a ordem dos movimentos."
+        "default": "A leitura vem por último."
       },
-      "hint": "Pense no começo, meio e fim.",
-      "learningObjective": "Compreender o movimento.",
+      "hint": "Pense no relatório, na notícia e na leitura.",
+      "learningObjective": "Reconhecer a sequência do texto (22:9–10).",
       "evidence": [
-        "2 Reis 22:10"
+        "2 Reis 22:9–10"
       ]
     },
     {
@@ -561,38 +557,38 @@
       "difficulty": "caminhada",
       "type": "complete",
       "skill": "understand",
-      "question": "Em 2 Reis 22:12, que palavra carrega a relação ou a ação?",
-      "prompt": "Em 2 Reis 22:12, que palavra carrega a relação ou a ação?",
-      "cue": "Em 2 Reis 22:12, que palavra carrega a relação ou a ação?",
-      "verseRef": "2 Reis 22:12",
-      "passageText": "E o rei ordenou a Hilquias, o sacerdote, a Aicão filho de Safã, a Acbor filho de Micaías, a Safã, o escrivão, e a Asaías, servo do rei, dizendo:",
-      "template": "E o rei ___ a Hilquias, o sacerdote, a Aicão filho de Safã, a Acbor filho de Micaías, a Safã, o escrivão, e a Asaías, servo do rei, dizendo:",
+      "question": "Em 2 Reis 22:9: \"foi ao rei e lhe apresentou o ___\"",
+      "prompt": "Em 2 Reis 22:9: \"foi ao rei e lhe apresentou o ___\"",
+      "cue": "Em 2 Reis 22:9: \"foi ao rei e lhe apresentou o ___\"",
+      "verseRef": "2 Reis 22:9",
+      "passageText": "Então, o escrivão Safã foi ao rei e lhe apresentou o relatório, dizendo: \"Teus servos contaram o dinheiro que foi encontrado na Casa e o entregaram nas mãos dos que estão a cargo da obra, responsáveis pela Casa do SENHOR.\"",
+      "template": "Então, o escrivão Safã foi ao rei e lhe apresentou o ___, dizendo: \"Teus servos contaram o dinheiro que foi encontrado na Casa e o entregaram nas mãos dos que estão a cargo da obra, responsáveis pela Casa do SENHOR.\"",
       "options": [
         {
           "id": "a",
-          "text": "sacerdote"
+          "text": "relatório"
         },
         {
           "id": "b",
-          "text": "Hilquias"
+          "text": "presente"
         },
         {
           "id": "c",
-          "text": "ordenou"
+          "text": "pedido"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "E o rei ordenou a Hilquias",
-      "feedbackCorrect": "Essa é a palavra que o versículo usa.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "apresentou o relatório",
+      "feedbackCorrect": "Contas.",
       "feedbackWrong": {
-        "a": "Volte ao texto e compare as opções.",
-        "b": "Volte ao texto e compare as opções."
+        "b": "Presente muda a palavra.",
+        "c": "Pedido muda a palavra."
       },
-      "hint": "Veja a palavra que falta no sentido do versículo.",
-      "learningObjective": "Lembrar a palavra do texto.",
+      "hint": "Lembre o dinheiro contado.",
+      "learningObjective": "Lembrar a palavra exata do versículo (22:9).",
       "evidence": [
-        "2 Reis 22:12"
+        "2 Reis 22:9"
       ]
     },
     {
@@ -602,46 +598,46 @@
       "difficulty": "caminhada",
       "type": "connect",
       "skill": "understand",
-      "question": "O que liga 2 Reis 22:10 a Salmos 23:1?",
-      "prompt": "O que liga 2 Reis 22:10 a Salmos 23:1?",
-      "cue": "O que liga 2 Reis 22:10 a Salmos 23:1?",
-      "verseRef": "2 Reis 22:10",
-      "passageText": "E Safã, o escrivão, relatou ao rei, dizendo: O sacerdote Hilquias me entregou um livro. E Safã o leu diante do rei.",
+      "question": "O que liga 2 Reis 22:11 a Isaías 66:2?",
+      "prompt": "O que liga 2 Reis 22:11 a Isaías 66:2?",
+      "cue": "O que liga 2 Reis 22:11 a Isaías 66:2?",
+      "verseRef": "2 Reis 22:11",
+      "passageText": "Quando o rei ouviu as palavras do livro da Lei, rasgou suas vestes.",
       "passageA": {
-        "ref": "2 Reis 22:10",
-        "text": "E Safã, o escrivão, relatou ao rei, dizendo: O sacerdote Hilquias me entregou um livro. E Safã o leu diante do rei."
+        "ref": "2 Reis 22:11",
+        "text": "ouviu as palavras do livro da Lei, rasgou suas vestes"
       },
       "passageB": {
-        "ref": "Salmos 23:1",
-        "text": "O Senhor é o meu pastor; nada me faltará."
+        "ref": "Isaías 66:2",
+        "text": "Porque a minha mão fez todas essas coisas, e assim se tornaram a existir, diz o SENHOR; mas para aquele olharei: para o aflito e abatido de espírito, e que treme da minha palavra."
       },
       "options": [
         {
           "id": "a",
-          "text": "Fim de toda oração"
+          "text": "Deus ignora o quebrantado"
         },
         {
           "id": "b",
-          "text": "O Senhor é meu pastor"
+          "text": "Deus olha quem treme à Palavra"
         },
         {
           "id": "c",
-          "text": "Negação da fé bíblica"
+          "text": "A Palavra não pede resposta"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "E Safã, o escrivão, relatou ao rei,",
-      "feedbackCorrect": "Os dois textos se encontram nesse tema.",
+      "evidenceSpan": "rasgou",
+      "feedbackCorrect": "Isaías ecoa.",
       "feedbackWrong": {
-        "a": "Volte ao texto e compare as opções.",
-        "c": "Volte ao texto e compare as opções."
+        "a": "Olha.",
+        "c": "Pede."
       },
-      "hint": "Compare o tema dos dois textos.",
-      "learningObjective": "Relacionar ao texto cruzado.",
+      "hint": "Pense no contrito de espírito.",
+      "learningObjective": "Ligar o versículo ao seu contexto (22:11).",
       "evidence": [
-        "2 Reis 22:10",
-        "Salmos 23:1"
+        "2 Reis 22:11",
+        "Isaías 66:2"
       ]
     },
     {
@@ -651,9 +647,9 @@
       "difficulty": "profundezas",
       "type": "true_false",
       "skill": "interpret",
-      "question": "Em 2 Reis 22 —13 aparece a palavra consultem",
-      "prompt": "Em 2 Reis 22 —13 aparece a palavra consultem",
-      "cue": "Em 2 Reis 22 —13 aparece a palavra consultem",
+      "question": "Em 2 Reis 22:13, Josias diz que grande é a ira do Senhor.",
+      "prompt": "Em 2 Reis 22:13, Josias diz que grande é a ira do Senhor.",
+      "cue": "Em 2 Reis 22:13, Josias diz que grande é a ira do Senhor.",
       "verseRef": "2 Reis 22:13",
       "passageText": "Vão e consultem ao Senhor por mim, pelo povo e por todo o Judá, sobre as palavras deste livro que foi encontrado; porque grande é a ira do Senhor que se acendeu contra nós, pois nossos pais não deram ouvidos às palavras deste livro, a fim de que fizessem conforme tudo o que nele está escrito.",
       "options": [
@@ -668,13 +664,13 @@
       ],
       "correctOptionId": "true",
       "correctAnswer": "true",
-      "evidenceSpan": "Vão e consultem ao Senhor por mim",
-      "feedbackCorrect": "O versículo traz \"consultem\" no texto.",
+      "evidenceSpan": "grande é a ira do Senhor",
+      "feedbackCorrect": "Temor.",
       "feedbackWrong": {
-        "false": "Releia o versículo com atenção."
+        "false": "O verso diz isso."
       },
-      "hint": "Compare a afirmação com o versículo.",
-      "learningObjective": "Conferir o fato no texto.",
+      "hint": "Repare no tamanho da ira.",
+      "learningObjective": "Julgar uma afirmação pelo texto (22:13).",
       "evidence": [
         "2 Reis 22:13"
       ]
@@ -686,37 +682,37 @@
       "difficulty": "profundezas",
       "type": "find_in_text",
       "skill": "interpret",
-      "question": "Em 2 Reis 22:13, toque o trecho que sustenta a leitura da cena.",
-      "prompt": "Em 2 Reis 22:13, toque o trecho que sustenta a leitura da cena.",
-      "cue": "Em 2 Reis 22:13, toque o trecho que sustenta a leitura da cena.",
-      "verseRef": "2 Reis 22:13",
-      "passageText": "Vão e consultem ao Senhor por mim, pelo povo e por todo o Judá, sobre as palavras deste livro que foi encontrado; porque grande é a ira do Senhor que se acendeu contra nós, pois nossos pais não deram ouvidos às palavras deste livro, a fim de que fizessem conforme tudo o que nele está escrito.",
+      "question": "Em 2 Reis 22:12, toque o servo do rei enviado.",
+      "prompt": "Em 2 Reis 22:12, toque o servo do rei enviado.",
+      "cue": "Em 2 Reis 22:12, toque o servo do rei enviado.",
+      "verseRef": "2 Reis 22:12",
+      "passageText": "E o rei ordenou a Hilquias, o sacerdote, a Aicão filho de Safã, a Acbor filho de Micaías, a Safã, o escrivão, e a Asaías, servo do rei, dizendo:",
       "options": [
         {
           "id": "a",
-          "text": "povo"
+          "text": "Micaías"
         },
         {
           "id": "b",
-          "text": "consultem"
+          "text": "Asaías"
         },
         {
           "id": "c",
-          "text": "Senhor"
+          "text": "Aicão"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "consultem",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
+      "evidenceSpan": "Asaías, servo do rei",
+      "feedbackCorrect": "Comissão.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
+        "a": "\"Micaías\" é pai de Acbor.",
+        "c": "\"Aicão\" é filho de Safã."
       },
-      "hint": "Procure no versículo o trecho pedido.",
-      "learningObjective": "Identificar no texto.",
+      "hint": "Pense no último nome da lista.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (22:12).",
       "evidence": [
-        "2 Reis 22:13"
+        "2 Reis 22:12"
       ]
     },
     {
@@ -726,40 +722,40 @@
       "difficulty": "profundezas",
       "type": "choice",
       "skill": "interpret",
-      "question": "Que leitura o trecho sustenta?",
-      "prompt": "Que leitura o trecho sustenta?",
-      "cue": "Que leitura o trecho sustenta?",
+      "question": "Que leitura 2 Reis 22:13 sustenta?",
+      "prompt": "Que leitura 2 Reis 22:13 sustenta?",
+      "cue": "Que leitura 2 Reis 22:13 sustenta?",
       "verseRef": "2 Reis 22:13",
       "passageText": "Vão e consultem ao Senhor por mim, pelo povo e por todo o Judá, sobre as palavras deste livro que foi encontrado; porque grande é a ira do Senhor que se acendeu contra nós, pois nossos pais não deram ouvidos às palavras deste livro, a fim de que fizessem conforme tudo o que nele está escrito.",
       "options": [
         {
           "id": "a",
-          "text": "Deus nunca age na história deste povo"
+          "text": "O rei culpa só os sacerdotes pelo livro perdido"
         },
         {
           "id": "b",
-          "text": "O texto elogia a idolatria como caminho"
+          "text": "A ira do Senhor é pequena e logo vai passar"
         },
         {
           "id": "c",
-          "text": "Não há pecado nem juízo em nenhuma linha"
+          "text": "Ouvir a Palavra leva a reconhecer a culpa e buscar a Deus"
         },
         {
           "id": "d",
-          "text": "A palavra reencontrada abala o rei: Judá precisa ouvir o que estava perdido."
+          "text": "Os pais de Judá cumpriram tudo o que estava escrito"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
-      "evidenceSpan": "Vão e consultem ao Senhor por mim",
-      "feedbackCorrect": "Essa leitura cabe no que o texto afirma.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "porque grande é a ira do Senhor",
+      "feedbackCorrect": "Arrependimento.",
       "feedbackWrong": {
-        "a": "Volte ao texto e compare as opções.",
-        "b": "Volte ao texto e compare as opções.",
-        "c": "Volte ao texto e compare as opções."
+        "a": "Não culpa.",
+        "b": "É grande.",
+        "d": "Não cumpriram."
       },
-      "hint": "Compare cada opção com o trecho.",
-      "learningObjective": "Escolher a interpretação sustentável.",
+      "hint": "Pense na culpa reconhecida.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (22:13).",
       "evidence": [
         "2 Reis 22:13"
       ]
@@ -771,41 +767,41 @@
       "difficulty": "profundezas",
       "type": "order",
       "skill": "interpret",
-      "question": "Qual sequência revela o sentido da cena?",
-      "prompt": "Qual sequência revela o sentido da cena?",
-      "cue": "Qual sequência revela o sentido da cena?",
-      "verseRef": "2 Reis 22:13",
-      "passageText": "Vão e consultem ao Senhor por mim, pelo povo e por todo o Judá, sobre as palavras deste livro que foi encontrado; porque grande é a ira do Senhor que se acendeu contra nós, pois nossos pais não deram ouvidos às palavras deste livro, a fim de que fizessem conforme tudo o que nele está escrito.",
+      "question": "Qual sequência mostra a lógica de 2 Reis 22:11–12?",
+      "prompt": "Qual sequência mostra a lógica de 2 Reis 22:11–12?",
+      "cue": "Qual sequência mostra a lógica de 2 Reis 22:11–12?",
+      "verseRef": "2 Reis 22:11–12",
+      "passageText": "Quando o rei ouviu as palavras do livro da Lei, rasgou suas vestes. E o rei ordenou a Hilquias, o sacerdote, a Aicão filho de Safã, a Acbor filho de Micaías, a Safã, o escrivão, e a Asaías, servo do rei, dizendo:",
       "options": [
         {
           "id": "a",
-          "text": "A promessa ou chamado se anuncia"
+          "text": "Rasga as vestes"
         },
         {
           "id": "b",
-          "text": "A resposta humana se manifesta"
+          "text": "Envia uma comissão"
         },
         {
           "id": "c",
-          "text": "O Senhor confirma o caminho"
+          "text": "O rei ouve a Lei"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "c",
       "correctOrder": [
+        "c",
         "a",
-        "b",
-        "c"
+        "b"
       ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "Vão e consultem ao Senhor por mim",
-      "feedbackCorrect": "Esse é o movimento do trecho.",
+      "correctAnswer": "c,a,b",
+      "evidenceSpan": "o rei ordenou a Hilquias",
+      "feedbackCorrect": "Resposta.",
       "feedbackWrong": {
-        "default": "Siga a ordem dos movimentos."
+        "default": "A comissão vem por último."
       },
-      "hint": "Pense no começo, meio e fim.",
-      "learningObjective": "Compreender o movimento.",
+      "hint": "Pense na escuta, no luto e na ação.",
+      "learningObjective": "Reconhecer a sequência do texto (22:11–12).",
       "evidence": [
-        "2 Reis 22:13"
+        "2 Reis 22:11–12"
       ]
     },
     {
@@ -815,36 +811,36 @@
       "difficulty": "profundezas",
       "type": "complete",
       "skill": "interpret",
-      "question": "Em 2 Reis 22:8, que termo carrega o sentido da cena?",
-      "prompt": "Em 2 Reis 22:8, que termo carrega o sentido da cena?",
-      "cue": "Em 2 Reis 22:8, que termo carrega o sentido da cena?",
+      "question": "Em 2 Reis 22:8: \"___ o Livro da Lei na Casa do SENHOR\"",
+      "prompt": "Em 2 Reis 22:8: \"___ o Livro da Lei na Casa do SENHOR\"",
+      "cue": "Em 2 Reis 22:8: \"___ o Livro da Lei na Casa do SENHOR\"",
       "verseRef": "2 Reis 22:8",
       "passageText": "Então o sumo sacerdote Hilquias disse ao escrivão Safã: “Achei o Livro da Lei na Casa do SENHOR.” Hilquias entregou o livro a Safã, e este o leu.",
-      "template": "Então o sumo ___ Hilquias disse ao escrivão Safã: “Achei o Livro da Lei na Casa do SENHOR.” Hilquias entregou o livro a Safã, e este o leu.",
+      "template": "Então o sumo sacerdote Hilquias disse ao escrivão Safã: “___ o Livro da Lei na Casa do SENHOR.” Hilquias entregou o livro a Safã, e este o leu.",
       "options": [
         {
           "id": "a",
-          "text": "sumo"
+          "text": "Escrevi"
         },
         {
           "id": "b",
-          "text": "Hilquias"
+          "text": "Achei"
         },
         {
           "id": "c",
-          "text": "sacerdote"
+          "text": "Perdi"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "Então o sumo sacerdote Hilquias disse ao",
-      "feedbackCorrect": "O termo \"sacerdote\" carrega o sentido da cena.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "Achei o Livro da Lei",
+      "feedbackCorrect": "Descoberta.",
       "feedbackWrong": {
-        "a": "Volte ao texto e compare as opções.",
-        "b": "Volte ao texto e compare as opções."
+        "a": "Escrevi muda o sentido.",
+        "c": "Perdi muda o sentido."
       },
-      "hint": "Veja a palavra que nomeia a ideia da cena.",
-      "learningObjective": "Lembrar o termo teológico.",
+      "hint": "Lembre a fala de Hilquias.",
+      "learningObjective": "Lembrar a palavra exata do versículo (22:8).",
       "evidence": [
         "2 Reis 22:8"
       ]
@@ -856,46 +852,46 @@
       "difficulty": "profundezas",
       "type": "connect",
       "skill": "interpret",
-      "question": "O que liga 2 Reis 22:13 a Salmos 46:1?",
-      "prompt": "O que liga 2 Reis 22:13 a Salmos 46:1?",
-      "cue": "O que liga 2 Reis 22:13 a Salmos 46:1?",
+      "question": "O que liga 2 Reis 22:13 a Tiago 1:22?",
+      "prompt": "O que liga 2 Reis 22:13 a Tiago 1:22?",
+      "cue": "O que liga 2 Reis 22:13 a Tiago 1:22?",
       "verseRef": "2 Reis 22:13",
       "passageText": "Vão e consultem ao Senhor por mim, pelo povo e por todo o Judá, sobre as palavras deste livro que foi encontrado; porque grande é a ira do Senhor que se acendeu contra nós, pois nossos pais não deram ouvidos às palavras deste livro, a fim de que fizessem conforme tudo o que nele está escrito.",
       "passageA": {
         "ref": "2 Reis 22:13",
-        "text": "Vão e consultem ao Senhor por mim, pelo povo e por todo o Judá, sobre as palavras deste livro que foi encontrado; porque grande é a ira do Senhor que se acendeu contra nós, pois nossos pais não deram ouvidos às palavras deste livro, a fim de que fizessem conforme tudo o que nele está escrito."
+        "text": "a fim de que fizessem conforme tudo o que nele está escrito"
       },
       "passageB": {
-        "ref": "Salmos 46:1",
-        "text": "Deus é nosso refúgio e fortaleza, socorro bem presente nas tribulações."
+        "ref": "Tiago 1:22",
+        "text": "Sejam praticantes da palavra e não somente ouvintes, enganando-se a si mesmos."
       },
       "options": [
         {
           "id": "a",
-          "text": "Recusa de toda esperança"
+          "text": "A Palavra é só teoria"
         },
         {
           "id": "b",
-          "text": "Deus é refúgio e força"
+          "text": "Sejam praticantes da Palavra"
         },
         {
           "id": "c",
-          "text": "Culto aos ídolos das nações"
+          "text": "Basta ouvir a Palavra"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "Vão e consultem ao Senhor por mim",
-      "feedbackCorrect": "Os textos se encontram nesse tema de fé.",
+      "evidenceSpan": "escrito",
+      "feedbackCorrect": "Tiago ecoa.",
       "feedbackWrong": {
-        "a": "Volte ao texto e compare as opções.",
-        "c": "Volte ao texto e compare as opções."
+        "a": "Fazer.",
+        "c": "Praticar."
       },
-      "hint": "Compare o tema dos dois textos.",
-      "learningObjective": "Ligar ao texto cruzado de cumprimento.",
+      "hint": "Pense em ouvir e fazer.",
+      "learningObjective": "Ligar o versículo ao seu contexto (22:13).",
       "evidence": [
         "2 Reis 22:13",
-        "Salmos 46:1"
+        "Tiago 1:22"
       ]
     }
   ]

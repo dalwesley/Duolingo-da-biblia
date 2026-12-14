@@ -9,139 +9,126 @@
         "text": "O Senhor reina; está revestido de majestade; o Senhor se cingiu de poder. O mundo está firme e não vacila. O teu trono está firme desde a antiguidade; tu és desde a eternidade. Os rios rugem ó Deus os rios rugem com seu bramido, os rios se agitam em seu fragor. Mas o Senhor nas alturas é mais poderoso do que o bramido das grandes águas, do que os poderosos vagalhões do mar. Fidelíssimos são os teus testemunhos; à tua casa convém a santidade, Senhor, para todo o sempre."
       }
     ],
-    "context": "O Senhor reina; está vestido de majestade. Mais que a voz das muitas águas é o Senhor.",
-    "keyword": "Senhor",
-    "keywordGloss": "Palavra central neste trecho do salmo.",
-    "focusQuestion": "Como este salmo orienta a sua oração hoje?",
+    "context": "O Senhor reina vestido de majestade; os rios rugem, mas ele é mais forte que as grandes águas.",
+    "keyword": "majestade",
+    "keywordGloss": "Grandeza de rei.",
+    "focusQuestion": "O que parece rugir contra você hoje?",
     "reflectionPrompts": [
       "O Senhor reina",
-      "Confiança",
-      "Oração"
+      "Os rios rugem",
+      "Santidade na casa"
     ],
     "facts": [
       {
-        "text": "O Senhor reina; está revestido de majestade; o Senhor se cingiu de poder. O mundo está firme e não…",
+        "text": "O Senhor reina revestido de majestade.",
         "evidenceRef": "Salmos 93:1",
-        "evidenceSpan": "O Senhor reina"
+        "evidenceSpan": "O Senhor reina; está revestido de majestade"
       },
       {
-        "text": "O teu trono está firme desde a antiguidade.",
+        "text": "O trono está firme desde a antiguidade.",
         "evidenceRef": "Salmos 93:2",
         "evidenceSpan": "O teu trono está firme desde a antiguidade"
       },
       {
-        "text": "Os rios rugem ó Deus os rios rugem.",
+        "text": "Os rios rugem.",
         "evidenceRef": "Salmos 93:3",
-        "evidenceSpan": "Os rios rugem ó Deus os rios rugem"
+        "evidenceSpan": "os rios rugem com seu bramido"
       },
       {
-        "text": "Mas o Senhor nas alturas é mais poderoso.",
+        "text": "O Senhor é mais poderoso que as grandes águas.",
         "evidenceRef": "Salmos 93:4",
-        "evidenceSpan": "Mas o Senhor nas alturas é mais poderoso"
+        "evidenceSpan": "é mais poderoso do que o bramido das grandes águas"
       },
       {
-        "text": "Fidelíssimos são os teus testemunhos.",
+        "text": "À casa de Deus convém a santidade.",
         "evidenceRef": "Salmos 93:5",
-        "evidenceSpan": "Fidelíssimos são os teus testemunhos"
+        "evidenceSpan": "à tua casa convém a santidade"
       }
     ],
     "keyTerms": [
       {
-        "term": "Senhor",
-        "gloss": "Palavra central neste trecho do salmo."
+        "term": "cingiu",
+        "gloss": "Pôs em volta da cintura."
       },
       {
-        "term": "Deus",
-        "gloss": "Palavra central neste trecho do salmo."
+        "term": "fragor",
+        "gloss": "Barulho forte."
       },
       {
-        "term": "reina",
-        "gloss": "Termo que carrega o sentido deste salmo."
+        "term": "vagalhões",
+        "gloss": "Ondas enormes."
       }
     ],
     "structure": [
       {
-        "label": "O senhor reina está revestido de",
-        "evidenceRef": "Salmos 93:1"
+        "label": "O Rei vestido",
+        "evidenceRef": "Salmos 93:1–2"
       },
       {
-        "label": "O teu trono está firme desde",
-        "evidenceRef": "Salmos 93:2"
+        "label": "As águas rugem",
+        "evidenceRef": "Salmos 93:3–4"
       },
       {
-        "label": "Os rios rugem ó deus os",
-        "evidenceRef": "Salmos 93:3"
-      },
-      {
-        "label": "Mas o senhor nas alturas é",
-        "evidenceRef": "Salmos 93:4"
+        "label": "Testemunhos e santidade",
+        "evidenceRef": "Salmos 93:5"
       }
     ],
     "relations": [
       {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"Se\".",
+        "kind": "contraste",
+        "text": "Os rios rugem, mas o Senhor é mais poderoso.",
+        "marker": "Mas",
+        "evidenceRef": "Salmos 93:4"
+      },
+      {
+        "kind": "resultado",
+        "text": "O mundo está firme e não vacila.",
         "marker": null,
         "evidenceRef": "Salmos 93:1"
       },
       {
         "kind": "sequência",
-        "text": "O texto liga as partes com \"se\".",
-        "marker": "se",
-        "evidenceRef": "Salmos 93:3"
-      },
-      {
-        "kind": "contraste",
-        "text": "O texto liga as partes com \"Mas\".",
-        "marker": "Mas",
-        "evidenceRef": "Salmos 93:4"
+        "text": "O Senhor reina e se cinge de poder.",
+        "marker": null,
+        "evidenceRef": "Salmos 93:1"
       }
     ],
     "crossRefs": [
       {
-        "ref": "Salmos 51:10",
-        "bridge": "Coração puro",
-        "text": "Cria em mim, ó Deus, um coração puro e renova dentro de mim um espírito inabalável."
+        "ref": "Marcos 4:39",
+        "bridge": "Jesus acalma o mar",
+        "text": "E ele, despertando, repreendeu o vento e disse ao mar: \"Silencie! Acalma-te, emudece!\" E o vento se aquietou, e fez-se uma grande bonança."
       },
       {
-        "ref": "Salmos 119:105",
-        "bridge": "Lâmpada para os pés",
-        "text": "A tua palavra é lâmpada para os meus pés e luz para o meu caminho"
-      },
-      {
-        "ref": "Isaías 40:31",
-        "bridge": "Renovam as forças",
-        "text": "Mas os que esperam no Senhor renovam suas forças; sobem com asas como águias; correm e não se cansam; caminham e não se fatigam."
+        "ref": "Apocalipse 19:6",
+        "bridge": "O Senhor reina",
+        "text": "E ouvi como a voz de uma grande multidão, como a voz de muitas águas e como a voz de fortes trovões, dizendo: Aleluia! Pois o Senhor, nosso Deus, o Todo-Poderoso reina."
       }
     ],
     "misreadings": [
       {
-        "text": "O salmo só fala de emoção humana, sem relação com Deus.",
-        "why": "O texto dirige-se a Deus e fala da sua ação."
+        "text": "O mundo está fora de controle.",
+        "why": "\"O mundo está firme e não vacila\" (93:1)."
       },
       {
-        "text": "Tudo no trecho é ameaça sem esperança.",
-        "why": "Trono firme desde a antiguidade: a santidade ornamente a casa de Deus."
+        "text": "O trono de Deus é recente.",
+        "why": "\"desde a antiguidade\" (93:2)."
       },
       {
-        "text": "O texto permite qualquer leitura, sem apoiar-se nas palavras.",
-        "why": "As afirmações do salmo são concretas e verificáveis no versículo."
+        "text": "As águas vencem o Senhor.",
+        "why": "\"mais poderoso do que o bramido das grandes águas\" (93:4)."
       }
     ],
     "centralInsight": "Trono firme desde a antiguidade: a santidade ornamente a casa de Deus.",
-    "anchorQuestion": "O que Salmos 93:1 destaca neste salmo?",
+    "anchorQuestion": "Que barulho perde força quando você lembra que o Senhor reina?",
     "relatedVerses": [
       {
-        "reference": "Salmos 51:10",
-        "reason": "Coração puro"
+        "reference": "Marcos 4:39",
+        "reason": "Jesus acalma o mar"
       },
       {
-        "reference": "Salmos 119:105",
-        "reason": "Lâmpada para os pés"
-      },
-      {
-        "reference": "Isaías 40:31",
-        "reason": "Renovam as forças"
+        "reference": "Apocalipse 19:6",
+        "reason": "O Senhor reina"
       }
     ]
   },
@@ -153,9 +140,9 @@
       "difficulty": "semente",
       "type": "true_false",
       "skill": "observe",
-      "question": "Segundo Salmos 93:1, o Senhor reina.",
-      "prompt": "Segundo Salmos 93:1, o Senhor reina.",
-      "cue": "Segundo Salmos 93:1, o Senhor reina.",
+      "question": "Em Salmos 93:1, Deus está vestido de grandeza como um rei.",
+      "prompt": "Em Salmos 93:1, Deus está vestido de grandeza como um rei.",
+      "cue": "Em Salmos 93:1, Deus está vestido de grandeza como um rei.",
       "verseRef": "Salmos 93:1",
       "passageText": "O Senhor reina; está revestido de majestade; o Senhor se cingiu de poder. O mundo está firme e não vacila.",
       "options": [
@@ -170,13 +157,13 @@
       ],
       "correctOptionId": "true",
       "correctAnswer": "true",
-      "evidenceSpan": "O Senhor reina",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
+      "evidenceSpan": "está revestido de majestade",
+      "feedbackCorrect": "Ele é Rei.",
       "feedbackWrong": {
-        "false": "Releia o versículo: o texto aponta outra direção."
+        "false": "O verso diz isso."
       },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 93:1 afirma.",
+      "hint": "Repare na veste do Senhor.",
+      "learningObjective": "Julgar uma afirmação pelo texto (93:1).",
       "evidence": [
         "Salmos 93:1"
       ]
@@ -188,37 +175,37 @@
       "difficulty": "semente",
       "type": "find_in_text",
       "skill": "observe",
-      "question": "Em Salmos 93:1, toque quem ou o quê o versículo destaca.",
-      "prompt": "Em Salmos 93:1, toque quem ou o quê o versículo destaca.",
-      "cue": "Em Salmos 93:1, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Salmos 93:1",
-      "passageText": "O Senhor reina; está revestido de majestade; o Senhor se cingiu de poder. O mundo está firme e não vacila.",
+      "question": "Em Salmos 93:3, toque o que rugem.",
+      "prompt": "Em Salmos 93:3, toque o que rugem.",
+      "cue": "Em Salmos 93:3, toque o que rugem.",
+      "verseRef": "Salmos 93:3",
+      "passageText": "Os rios rugem ó Deus os rios rugem com seu bramido, os rios se agitam em seu fragor.",
       "options": [
         {
           "id": "a",
-          "text": "Senhor"
+          "text": "rios"
         },
         {
           "id": "b",
-          "text": "reina"
+          "text": "bramido"
         },
         {
           "id": "c",
-          "text": "está"
+          "text": "Deus"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
-      "evidenceSpan": "Senhor",
-      "feedbackCorrect": "O versículo destaca «Senhor».",
+      "evidenceSpan": "os rios rugem com seu bramido",
+      "feedbackCorrect": "As águas ameaçam.",
       "feedbackWrong": {
-        "b": "Não é o alvo.",
-        "c": "Não é o alvo."
+        "b": "\"Bramido\" é o som.",
+        "c": "\"Deus\" é a quem fala."
       },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
+      "hint": "Veja o que se agita com fragor.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (93:3).",
       "evidence": [
-        "Salmos 93:1"
+        "Salmos 93:3"
       ]
     },
     {
@@ -228,42 +215,42 @@
       "difficulty": "semente",
       "type": "choice",
       "skill": "observe",
-      "question": "Segundo Salmos 93:3, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Salmos 93:3, o que o texto apresenta com clareza.",
-      "cue": "Segundo Salmos 93:3, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 93:3",
-      "passageText": "Os rios rugem ó Deus os rios rugem com seu bramido, os rios se agitam em seu fragor.",
+      "question": "Segundo Salmos 93:2, desde quando o trono está firme?",
+      "prompt": "Segundo Salmos 93:2, desde quando o trono está firme?",
+      "cue": "Segundo Salmos 93:2, desde quando o trono está firme?",
+      "verseRef": "Salmos 93:2",
+      "passageText": "O teu trono está firme desde a antiguidade; tu és desde a eternidade.",
       "options": [
         {
           "id": "a",
-          "text": "Os rios rugem ó Deus os rios rugem"
+          "text": "Desde a vinda de Davi"
         },
         {
           "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
+          "text": "Desde os tempos antigos"
         },
         {
           "id": "c",
-          "text": "A ausência de qualquer orante no texto"
+          "text": "Desde a última guerra"
         },
         {
           "id": "d",
-          "text": "A proibição de louvar o Senhor"
+          "text": "Desde o ano passado"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Os rios rugem ó Deus os rios rugem",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "O teu trono está firme desde a antiguidade",
+      "feedbackCorrect": "O reino é antigo.",
       "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
+        "a": "Não é Davi.",
+        "c": "Não é guerra.",
+        "d": "Não é recente."
       },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
+      "hint": "Pense em quem é desde a eternidade.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (93:2).",
       "evidence": [
-        "Salmos 93:3"
+        "Salmos 93:2"
       ]
     },
     {
@@ -281,31 +268,31 @@
       "options": [
         {
           "id": "a",
-          "text": "O"
+          "text": "está revestido de majestade"
         },
         {
           "id": "b",
-          "text": "Senhor"
+          "text": "O Senhor reina"
         },
         {
           "id": "c",
-          "text": "reina"
+          "text": "o Senhor se cingiu de poder"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "b",
       "correctOrder": [
-        "a",
         "b",
+        "a",
         "c"
       ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "O",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
+      "correctAnswer": "b,a,c",
+      "evidenceSpan": "o Senhor se cingiu de poder",
+      "feedbackCorrect": "Rei e vestes.",
       "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
+        "default": "O poder vem por último."
       },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
+      "hint": "Repare no Rei e nas suas vestes.",
+      "learningObjective": "Reconhecer a sequência do texto (93:1).",
       "evidence": [
         "Salmos 93:1"
       ]
@@ -317,38 +304,38 @@
       "difficulty": "semente",
       "type": "complete",
       "skill": "observe",
-      "question": "Em Salmos 93:4, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Salmos 93:4, complete a palavra que o texto usa com peso.",
-      "cue": "Em Salmos 93:4, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 93:4",
-      "passageText": "Mas o Senhor nas alturas é mais poderoso do que o bramido das grandes águas, do que os poderosos vagalhões do mar.",
-      "template": "Mas o Senhor nas ___ é mais poderoso do que o bramido das grandes águas, do que os poderosos vagalhões do mar.",
+      "question": "Em Salmos 93:5: \"Fidelíssimos são os teus ___; à tua casa convém a santidade, Senhor, para todo o sempre.\"",
+      "prompt": "Em Salmos 93:5: \"Fidelíssimos são os teus ___; à tua casa convém a santidade, Senhor, para todo o sempre.\"",
+      "cue": "Em Salmos 93:5: \"Fidelíssimos são os teus ___; à tua casa convém a santidade, Senhor, para todo o sempre.\"",
+      "verseRef": "Salmos 93:5",
+      "passageText": "Fidelíssimos são os teus testemunhos; à tua casa convém a santidade, Senhor, para todo o sempre.",
+      "template": "Fidelíssimos são os teus ___; à tua casa convém a santidade, Senhor, para todo o sempre.",
       "options": [
         {
           "id": "a",
-          "text": "alturas"
+          "text": "testemunhos"
         },
         {
           "id": "b",
-          "text": "Senhor"
+          "text": "desejos"
         },
         {
           "id": "c",
-          "text": "reina"
+          "text": "inimigos"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
-      "evidenceSpan": "alturas",
-      "feedbackCorrect": "A palavra do versículo é «alturas».",
+      "evidenceSpan": "Fidelíssimos são os teus testemunhos",
+      "feedbackCorrect": "O que Deus diz é firme.",
       "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
+        "b": "Desejos muda o sentido.",
+        "c": "Inimigos muda o sentido."
       },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
+      "hint": "Lembre a casa santa para sempre.",
+      "learningObjective": "Lembrar a palavra exata do versículo (93:5).",
       "evidence": [
-        "Salmos 93:4"
+        "Salmos 93:5"
       ]
     },
     {
@@ -358,45 +345,45 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Salmos 93:1 comunica que se liga a este contexto.",
-      "prompt": "O que Salmos 93:1 comunica que se liga a este contexto.",
-      "cue": "O que Salmos 93:1 comunica que se liga a este contexto.",
-      "verseRef": "Salmos 93:1",
-      "passageText": "O Senhor reina; está revestido de majestade; o Senhor se cingiu de poder. O mundo está firme e não vacila.",
+      "question": "Diante disso, o que Salmos 93:4 mostra?",
+      "prompt": "Diante disso, o que Salmos 93:4 mostra?",
+      "cue": "Diante disso, o que Salmos 93:4 mostra?",
+      "verseRef": "Salmos 93:4",
+      "passageText": "Mas o Senhor nas alturas é mais poderoso do que o bramido das grandes águas, do que os poderosos vagalhões do mar.",
       "passageA": {
-        "ref": "Salmos 93:1",
-        "text": "O Senhor reina; está revestido de majestade; o Senhor se cingiu de poder. O mundo está firme e não vacila."
+        "ref": "Salmos 93:4",
+        "text": "Mas o Senhor nas alturas é mais poderoso do que o bramido das grandes águas, do que os poderosos vagalhões do mar."
       },
       "passageB": {
         "ref": "Contexto",
-        "text": "O Senhor reina; está vestido de majestade. Mais que a voz das muitas águas é o Senhor."
+        "text": "Para Israel, o mar era símbolo de caos e perigo."
       },
       "options": [
         {
           "id": "a",
-          "text": "Oração ligada ao salmo"
+          "text": "O Senhor é mais forte que o mar"
         },
         {
           "id": "b",
-          "text": "Fuga de toda oração"
+          "text": "Deus foge das ondas"
         },
         {
           "id": "c",
-          "text": "Silêncio sem Deus"
+          "text": "O mar é mais forte que Deus"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
-      "evidenceSpan": "O",
-      "feedbackCorrect": "O versículo conversa com o contexto do salmo.",
+      "evidenceSpan": "mais poderoso do que o bramido das grandes águas",
+      "feedbackCorrect": "Deus domina o caos.",
       "feedbackWrong": {
-        "b": "O salmo chama à oração, não à fuga.",
-        "c": "O texto fala a Deus, não de silêncio vazio."
+        "b": "Ele vence.",
+        "c": "É o contrário."
       },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
+      "hint": "Veja quem vence o bramido.",
+      "learningObjective": "Ligar o versículo ao seu contexto (93:4).",
       "evidence": [
-        "Salmos 93:1"
+        "Salmos 93:4"
       ]
     },
     {
@@ -406,11 +393,11 @@
       "difficulty": "caminhada",
       "type": "true_false",
       "skill": "understand",
-      "question": "Em Salmos 93:1, o marcador Se une ideias no fluxo do texto.",
-      "prompt": "Em Salmos 93:1, o marcador Se une ideias no fluxo do texto.",
-      "cue": "Em Salmos 93:1, o marcador Se une ideias no fluxo do texto.",
-      "verseRef": "Salmos 93:1",
-      "passageText": "O Senhor reina; está revestido de majestade; o Senhor se cingiu de poder. O mundo está firme e não vacila.",
+      "question": "Em Salmos 93:4, nenhuma onda supera o poder de Deus.",
+      "prompt": "Em Salmos 93:4, nenhuma onda supera o poder de Deus.",
+      "cue": "Em Salmos 93:4, nenhuma onda supera o poder de Deus.",
+      "verseRef": "Salmos 93:4",
+      "passageText": "Mas o Senhor nas alturas é mais poderoso do que o bramido das grandes águas, do que os poderosos vagalhões do mar.",
       "options": [
         {
           "id": "true",
@@ -423,15 +410,15 @@
       ],
       "correctOptionId": "true",
       "correctAnswer": "true",
-      "evidenceSpan": "Se",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
+      "evidenceSpan": "é mais poderoso do que o bramido das grandes águas",
+      "feedbackCorrect": "Deus é maior.",
       "feedbackWrong": {
-        "false": "Releia o versículo: o texto aponta outra direção."
+        "false": "O verso diz isso."
       },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 93:1 afirma.",
+      "hint": "Repare na comparação com o mar.",
+      "learningObjective": "Julgar uma afirmação pelo texto (93:4).",
       "evidence": [
-        "Salmos 93:1"
+        "Salmos 93:4"
       ]
     },
     {
@@ -441,35 +428,35 @@
       "difficulty": "caminhada",
       "type": "find_in_text",
       "skill": "understand",
-      "question": "Em Salmos 93:1, toque a palavra que marca a relação no texto.",
-      "prompt": "Em Salmos 93:1, toque a palavra que marca a relação no texto.",
-      "cue": "Em Salmos 93:1, toque a palavra que marca a relação no texto.",
+      "question": "Em Salmos 93:1, toque o que não vacila.",
+      "prompt": "Em Salmos 93:1, toque o que não vacila.",
+      "cue": "Em Salmos 93:1, toque o que não vacila.",
       "verseRef": "Salmos 93:1",
       "passageText": "O Senhor reina; está revestido de majestade; o Senhor se cingiu de poder. O mundo está firme e não vacila.",
       "options": [
         {
           "id": "a",
-          "text": "reina"
+          "text": "Senhor"
         },
         {
           "id": "b",
-          "text": "O"
+          "text": "mundo"
         },
         {
           "id": "c",
-          "text": "está"
+          "text": "poder"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "reina",
-      "feedbackCorrect": "O versículo destaca «Se».",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "O mundo está firme e não vacila",
+      "feedbackCorrect": "O Rei sustenta tudo.",
       "feedbackWrong": {
-        "b": "Não é o alvo.",
-        "c": "Não é o alvo."
+        "a": "\"Senhor\" é o Rei.",
+        "c": "\"Poder\" é a veste."
       },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
+      "hint": "Veja o que está firme.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (93:1).",
       "evidence": [
         "Salmos 93:1"
       ]
@@ -481,42 +468,42 @@
       "difficulty": "caminhada",
       "type": "choice",
       "skill": "understand",
-      "question": "Segundo Salmos 93:4, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Salmos 93:4, o que o texto apresenta com clareza.",
-      "cue": "Segundo Salmos 93:4, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 93:4",
-      "passageText": "Mas o Senhor nas alturas é mais poderoso do que o bramido das grandes águas, do que os poderosos vagalhões do mar.",
+      "question": "Em Salmos 93:5, o que convém à casa de Deus?",
+      "prompt": "Em Salmos 93:5, o que convém à casa de Deus?",
+      "cue": "Em Salmos 93:5, o que convém à casa de Deus?",
+      "verseRef": "Salmos 93:5",
+      "passageText": "Fidelíssimos são os teus testemunhos; à tua casa convém a santidade, Senhor, para todo o sempre.",
       "options": [
         {
           "id": "a",
-          "text": "O texto liga a ação de Deus ao orante"
+          "text": "Ser cheia de gente"
         },
         {
           "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
+          "text": "Ser rica em ouro"
         },
         {
           "id": "c",
-          "text": "A ausência de qualquer orante no texto"
+          "text": "Ser grande e alta"
         },
         {
           "id": "d",
-          "text": "A proibição de louvar o Senhor"
+          "text": "Ser santa para sempre"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Mas o Senhor nas alturas é mais poderoso",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
+      "evidenceSpan": "à tua casa convém a santidade",
+      "feedbackCorrect": "A casa reflete o Rei.",
       "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
+        "a": "Não é multidão.",
+        "b": "Não é ouro.",
+        "c": "Não é tamanho."
       },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
+      "hint": "Pense nos testemunhos fiéis.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (93:5).",
       "evidence": [
-        "Salmos 93:4"
+        "Salmos 93:5"
       ]
     },
     {
@@ -526,41 +513,41 @@
       "difficulty": "caminhada",
       "type": "order",
       "skill": "understand",
-      "question": "O texto mostra avança o movimento deste salmo.",
-      "prompt": "O texto mostra avança o movimento deste salmo.",
-      "cue": "O texto mostra avança o movimento deste salmo.",
-      "verseRef": "Salmos 93:1",
-      "passageText": "O Senhor reina; está revestido de majestade; o Senhor se cingiu de poder. O mundo está firme e não vacila.",
+      "question": "Como avança Salmos 93:3–4?",
+      "prompt": "Como avança Salmos 93:3–4?",
+      "cue": "Como avança Salmos 93:3–4?",
+      "verseRef": "Salmos 93:3–4",
+      "passageText": "Os rios rugem ó Deus os rios rugem com seu bramido, os rios se agitam em seu fragor. Mas o Senhor nas alturas é mais poderoso do que o bramido das grandes águas, do que os poderosos vagalhões do mar.",
       "options": [
         {
           "id": "a",
-          "text": "O senhor reina está revestido"
+          "text": "Mas o Senhor é mais poderoso"
         },
         {
           "id": "b",
-          "text": "O teu trono está firme desde"
+          "text": "Os rios se agitam com fragor"
         },
         {
           "id": "c",
-          "text": "Os rios rugem ó deus"
+          "text": "Os rios rugem"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "c",
       "correctOrder": [
-        "a",
+        "c",
         "b",
-        "c"
+        "a"
       ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "O",
-      "feedbackCorrect": "Os movimentos seguem a ordem do salmo.",
+      "correctAnswer": "c,b,a",
+      "evidenceSpan": "Mas o Senhor nas alturas é mais poderoso",
+      "feedbackCorrect": "Barulho e poder.",
       "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
+        "default": "O Senhor vem por último."
       },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do salmo.",
+      "hint": "Pense no barulho e em quem é maior.",
+      "learningObjective": "Reconhecer a sequência do texto (93:3–4).",
       "evidence": [
-        "Salmos 93:1"
+        "Salmos 93:3–4"
       ]
     },
     {
@@ -570,38 +557,38 @@
       "difficulty": "caminhada",
       "type": "complete",
       "skill": "understand",
-      "question": "Em Salmos 93:3, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Salmos 93:3, complete a palavra que o texto usa com peso.",
-      "cue": "Em Salmos 93:3, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 93:3",
-      "passageText": "Os rios rugem ó Deus os rios rugem com seu bramido, os rios se agitam em seu fragor.",
-      "template": "Os ___ rugem ó Deus os rios rugem com seu bramido, os rios se agitam em seu fragor.",
+      "question": "Em Salmos 93:2: \"O teu ___ está firme desde a antiguidade; tu és desde a eternidade.\"",
+      "prompt": "Em Salmos 93:2: \"O teu ___ está firme desde a antiguidade; tu és desde a eternidade.\"",
+      "cue": "Em Salmos 93:2: \"O teu ___ está firme desde a antiguidade; tu és desde a eternidade.\"",
+      "verseRef": "Salmos 93:2",
+      "passageText": "O teu trono está firme desde a antiguidade; tu és desde a eternidade.",
+      "template": "O teu ___ está firme desde a antiguidade; tu és desde a eternidade.",
       "options": [
         {
           "id": "a",
-          "text": "rios"
+          "text": "trono"
         },
         {
           "id": "b",
-          "text": "Senhor"
+          "text": "medo"
         },
         {
           "id": "c",
-          "text": "reina"
+          "text": "caminho"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
-      "evidenceSpan": "rios",
-      "feedbackCorrect": "A palavra do versículo é «rios».",
+      "evidenceSpan": "O teu trono está firme",
+      "feedbackCorrect": "O reino é firme.",
       "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
+        "b": "Medo muda o sentido.",
+        "c": "Caminho muda o sentido."
       },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
+      "hint": "Lembre o Senhor que reina.",
+      "learningObjective": "Lembrar a palavra exata do versículo (93:2).",
       "evidence": [
-        "Salmos 93:3"
+        "Salmos 93:2"
       ]
     },
     {
@@ -611,45 +598,46 @@
       "difficulty": "caminhada",
       "type": "connect",
       "skill": "understand",
-      "question": "O que liga Salmos 93:1 a Salmos 51:10.",
-      "prompt": "O que liga Salmos 93:1 a Salmos 51:10.",
-      "cue": "O que liga Salmos 93:1 a Salmos 51:10.",
-      "verseRef": "Salmos 93:1",
-      "passageText": "O Senhor reina; está revestido de majestade; o Senhor se cingiu de poder. O mundo está firme e não vacila.",
+      "question": "O que liga Salmos 93:4 a Marcos 4:39?",
+      "prompt": "O que liga Salmos 93:4 a Marcos 4:39?",
+      "cue": "O que liga Salmos 93:4 a Marcos 4:39?",
+      "verseRef": "Salmos 93:4",
+      "passageText": "Mas o Senhor nas alturas é mais poderoso do que o bramido das grandes águas, do que os poderosos vagalhões do mar.",
       "passageA": {
-        "ref": "Salmos 93:1",
-        "text": "O Senhor reina; está revestido de majestade; o Senhor se cingiu de poder. O mundo está firme e não vacila."
+        "ref": "Salmos 93:4",
+        "text": "mais poderoso do que o bramido das grandes águas"
       },
       "passageB": {
-        "ref": "Salmos 51:10",
-        "text": "Cria em mim, ó Deus, um coração puro e renova dentro de mim um espírito inabalável."
+        "ref": "Marcos 4:39",
+        "text": "E ele, despertando, repreendeu o vento e disse ao mar: \"Silencie! Acalma-te, emudece!\" E o vento se aquietou, e fez-se uma grande bonança."
       },
       "options": [
         {
           "id": "a",
-          "text": "Coração puro"
+          "text": "Jesus acalma o mar"
         },
         {
           "id": "b",
-          "text": "Negação de Deus"
+          "text": "O mar vence Jesus"
         },
         {
           "id": "c",
-          "text": "Ausência de oração"
+          "text": "Jesus teme o mar"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
-      "evidenceSpan": "O",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
+      "evidenceSpan": "mais poderoso",
+      "feedbackCorrect": "Jesus mostra o mesmo poder.",
       "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
+        "b": "Ele vence.",
+        "c": "Ele não teme."
       },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o salmo a outro texto.",
+      "hint": "Veja a tempestade no barco.",
+      "learningObjective": "Ligar o versículo ao seu contexto (93:4).",
       "evidence": [
-        "Salmos 93:1"
+        "Salmos 93:4",
+        "Marcos 4:39"
       ]
     },
     {
@@ -659,11 +647,11 @@
       "difficulty": "profundezas",
       "type": "true_false",
       "skill": "interpret",
-      "question": "O salmo permite concluir que Deus está ausente e indiferente ao orante.",
-      "prompt": "O salmo permite concluir que Deus está ausente e indiferente ao orante.",
-      "cue": "O salmo permite concluir que Deus está ausente e indiferente ao orante.",
-      "verseRef": "Salmos 93:5",
-      "passageText": "Fidelíssimos são os teus testemunhos; à tua casa convém a santidade, Senhor, para todo o sempre.",
+      "question": "Em Salmos 93:3, os rios estão calmos e silenciosos.",
+      "prompt": "Em Salmos 93:3, os rios estão calmos e silenciosos.",
+      "cue": "Em Salmos 93:3, os rios estão calmos e silenciosos.",
+      "verseRef": "Salmos 93:3",
+      "passageText": "Os rios rugem ó Deus os rios rugem com seu bramido, os rios se agitam em seu fragor.",
       "options": [
         {
           "id": "true",
@@ -676,15 +664,15 @@
       ],
       "correctOptionId": "false",
       "correctAnswer": "false",
-      "evidenceSpan": "Fidelíssimos",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
+      "evidenceSpan": "os rios rugem com seu bramido",
+      "feedbackCorrect": "As águas rugem.",
       "feedbackWrong": {
-        "true": "Releia o versículo: o texto aponta outra direção."
+        "true": "Eles rugem."
       },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 93:5 afirma.",
+      "hint": "Repare no som dos rios.",
+      "learningObjective": "Julgar uma afirmação pelo texto (93:3).",
       "evidence": [
-        "Salmos 93:5"
+        "Salmos 93:3"
       ]
     },
     {
@@ -694,37 +682,37 @@
       "difficulty": "profundezas",
       "type": "find_in_text",
       "skill": "interpret",
-      "question": "Em Salmos 93:5, toque o trecho que sustenta a leitura do salmo.",
-      "prompt": "Em Salmos 93:5, toque o trecho que sustenta a leitura do salmo.",
-      "cue": "Em Salmos 93:5, toque o trecho que sustenta a leitura do salmo.",
-      "verseRef": "Salmos 93:5",
-      "passageText": "Fidelíssimos são os teus testemunhos; à tua casa convém a santidade, Senhor, para todo o sempre.",
+      "question": "Em Salmos 93:4, toque as ondas enormes do mar.",
+      "prompt": "Em Salmos 93:4, toque as ondas enormes do mar.",
+      "cue": "Em Salmos 93:4, toque as ondas enormes do mar.",
+      "verseRef": "Salmos 93:4",
+      "passageText": "Mas o Senhor nas alturas é mais poderoso do que o bramido das grandes águas, do que os poderosos vagalhões do mar.",
       "options": [
         {
           "id": "a",
-          "text": "Fidelíssimos"
+          "text": "vagalhões"
         },
         {
           "id": "b",
-          "text": "são"
+          "text": "alturas"
         },
         {
           "id": "c",
-          "text": "teus"
+          "text": "águas"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
-      "evidenceSpan": "Fidelíssimos",
-      "feedbackCorrect": "O versículo destaca «Fidelíssimos».",
+      "evidenceSpan": "os poderosos vagalhões do mar",
+      "feedbackCorrect": "Nem as maiores ondas vencem.",
       "feedbackWrong": {
-        "b": "Não é o alvo.",
-        "c": "Não é o alvo."
+        "b": "\"Alturas\" é onde Deus está.",
+        "c": "\"Águas\" são grandes, mas não ondas."
       },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
+      "hint": "Compare com o bramido das grandes águas.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (93:4).",
       "evidence": [
-        "Salmos 93:5"
+        "Salmos 93:4"
       ]
     },
     {
@@ -734,42 +722,42 @@
       "difficulty": "profundezas",
       "type": "choice",
       "skill": "interpret",
-      "question": "Segundo Salmos 93:5, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Salmos 93:5, o que o texto apresenta com clareza.",
-      "cue": "Segundo Salmos 93:5, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 93:5",
-      "passageText": "Fidelíssimos são os teus testemunhos; à tua casa convém a santidade, Senhor, para todo o sempre.",
+      "question": "Que leitura Salmos 93:1–2 sustenta?",
+      "prompt": "Que leitura Salmos 93:1–2 sustenta?",
+      "cue": "Que leitura Salmos 93:1–2 sustenta?",
+      "verseRef": "Salmos 93:1–2",
+      "passageText": "O Senhor reina; está revestido de majestade; o Senhor se cingiu de poder. O mundo está firme e não vacila. O teu trono está firme desde a antiguidade; tu és desde a eternidade.",
       "options": [
         {
           "id": "a",
-          "text": "O texto liga a ação de Deus ao orante"
+          "text": "O trono de Deus depende do mundo"
         },
         {
           "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
+          "text": "Deus vestiu poder só por um dia"
         },
         {
           "id": "c",
-          "text": "A ausência de qualquer orante no texto"
+          "text": "O mundo vacila porque Deus é novo"
         },
         {
           "id": "d",
-          "text": "A proibição de louvar o Senhor"
+          "text": "O mundo é firme porque Deus reina sempre"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Fidelíssimos são os teus testemunhos",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
+      "evidenceSpan": "O teu trono está firme desde a antiguidade",
+      "feedbackCorrect": "O Rei eterno sustenta.",
       "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
+        "a": "É o contrário.",
+        "b": "É eterno.",
+        "c": "Não vacila."
       },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
+      "hint": "Pense no mundo firme e no trono antigo.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (93:1–2).",
       "evidence": [
-        "Salmos 93:5"
+        "Salmos 93:1–2"
       ]
     },
     {
@@ -779,41 +767,41 @@
       "difficulty": "profundezas",
       "type": "order",
       "skill": "interpret",
-      "question": "Qual sequência mostra a lógica do salmo.",
-      "prompt": "Qual sequência mostra a lógica do salmo.",
-      "cue": "Qual sequência mostra a lógica do salmo.",
-      "verseRef": "Salmos 93:1",
-      "passageText": "O Senhor reina; está revestido de majestade; o Senhor se cingiu de poder. O mundo está firme e não vacila.",
+      "question": "Qual sequência mostra a lógica de Salmos 93:4–5?",
+      "prompt": "Qual sequência mostra a lógica de Salmos 93:4–5?",
+      "cue": "Qual sequência mostra a lógica de Salmos 93:4–5?",
+      "verseRef": "Salmos 93:4–5",
+      "passageText": "Mas o Senhor nas alturas é mais poderoso do que o bramido das grandes águas, do que os poderosos vagalhões do mar. Fidelíssimos são os teus testemunhos; à tua casa convém a santidade, Senhor, para todo o sempre.",
       "options": [
         {
           "id": "a",
-          "text": "O orante apresenta sua situação a Deus"
+          "text": "Seus testemunhos são fiéis"
         },
         {
           "id": "b",
-          "text": "O texto afirma a ação ou o caráter de Deus"
+          "text": "Sua casa deve ser santa"
         },
         {
           "id": "c",
-          "text": "Surge confiança, louvor ou pedido final"
+          "text": "O Senhor vence as grandes águas"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "c",
       "correctOrder": [
+        "c",
         "a",
-        "b",
-        "c"
+        "b"
       ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "O",
-      "feedbackCorrect": "A lógica vai da situação à resposta de fé.",
+      "correctAnswer": "c,a,b",
+      "evidenceSpan": "à tua casa convém a santidade",
+      "feedbackCorrect": "Poder e santidade.",
       "feedbackWrong": {
-        "default": "Comece pela situação do orante."
+        "default": "A casa vem por último."
       },
-      "hint": "Do clamor à confiança.",
-      "learningObjective": "Ver o encadeamento do salmo.",
+      "hint": "Pense no poder que pede santidade.",
+      "learningObjective": "Reconhecer a sequência do texto (93:4–5).",
       "evidence": [
-        "Salmos 93:1"
+        "Salmos 93:4–5"
       ]
     },
     {
@@ -823,36 +811,36 @@
       "difficulty": "profundezas",
       "type": "complete",
       "skill": "interpret",
-      "question": "Em Salmos 93:1, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Salmos 93:1, complete a palavra que o texto usa com peso.",
-      "cue": "Em Salmos 93:1, complete a palavra que o texto usa com peso.",
+      "question": "Em Salmos 93:1: \"O Senhor reina; está revestido de majestade; o Senhor se cingiu de ___. O mundo está firme e não vacila.\"",
+      "prompt": "Em Salmos 93:1: \"O Senhor reina; está revestido de majestade; o Senhor se cingiu de ___. O mundo está firme e não vacila.\"",
+      "cue": "Em Salmos 93:1: \"O Senhor reina; está revestido de majestade; o Senhor se cingiu de ___. O mundo está firme e não vacila.\"",
       "verseRef": "Salmos 93:1",
       "passageText": "O Senhor reina; está revestido de majestade; o Senhor se cingiu de poder. O mundo está firme e não vacila.",
-      "template": "O Senhor reina; ___ revestido de majestade; o Senhor se cingiu de poder. O mundo está firme e não vacila.",
+      "template": "O Senhor reina; está revestido de majestade; o Senhor se cingiu de ___. O mundo está firme e não vacila.",
       "options": [
         {
           "id": "a",
-          "text": "está"
+          "text": "medo"
         },
         {
           "id": "b",
-          "text": "O"
+          "text": "pó"
         },
         {
           "id": "c",
-          "text": "Senhor"
+          "text": "poder"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "está",
-      "feedbackCorrect": "A palavra do versículo é «reina».",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "o Senhor se cingiu de poder",
+      "feedbackCorrect": "O Rei é forte.",
       "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
+        "a": "Medo inverte o sentido.",
+        "b": "Pó muda o sentido."
       },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
+      "hint": "Lembre a veste de rei.",
+      "learningObjective": "Lembrar a palavra exata do versículo (93:1).",
       "evidence": [
         "Salmos 93:1"
       ]
@@ -864,45 +852,46 @@
       "difficulty": "profundezas",
       "type": "connect",
       "skill": "interpret",
-      "question": "O que liga Salmos 93:1 a Salmos 119:105.",
-      "prompt": "O que liga Salmos 93:1 a Salmos 119:105.",
-      "cue": "O que liga Salmos 93:1 a Salmos 119:105.",
+      "question": "O que liga Salmos 93:1 a Apocalipse 19:6?",
+      "prompt": "O que liga Salmos 93:1 a Apocalipse 19:6?",
+      "cue": "O que liga Salmos 93:1 a Apocalipse 19:6?",
       "verseRef": "Salmos 93:1",
       "passageText": "O Senhor reina; está revestido de majestade; o Senhor se cingiu de poder. O mundo está firme e não vacila.",
       "passageA": {
         "ref": "Salmos 93:1",
-        "text": "O Senhor reina; está revestido de majestade; o Senhor se cingiu de poder. O mundo está firme e não vacila."
+        "text": "O Senhor reina"
       },
       "passageB": {
-        "ref": "Salmos 119:105",
-        "text": "A tua palavra é lâmpada para os meus pés e luz para o meu caminho"
+        "ref": "Apocalipse 19:6",
+        "text": "E ouvi como a voz de uma grande multidão, como a voz de muitas águas e como a voz de fortes trovões, dizendo: Aleluia! Pois o Senhor, nosso Deus, o Todo-Poderoso reina."
       },
       "options": [
         {
           "id": "a",
-          "text": "Lâmpada para os pés"
+          "text": "O Senhor deixou de reinar"
         },
         {
           "id": "b",
-          "text": "Negação de Deus"
+          "text": "Ninguém reina"
         },
         {
           "id": "c",
-          "text": "Ausência de oração"
+          "text": "O Senhor Deus reina"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "O",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "O Senhor reina",
+      "feedbackCorrect": "O céu repete o salmo.",
       "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
+        "a": "Ele reina.",
+        "b": "Ele reina."
       },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o salmo a outro texto.",
+      "hint": "Veja o aleluia da multidão.",
+      "learningObjective": "Ligar o versículo ao seu contexto (93:1).",
       "evidence": [
-        "Salmos 93:1"
+        "Salmos 93:1",
+        "Apocalipse 19:6"
       ]
     }
   ]

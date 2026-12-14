@@ -832,35 +832,35 @@
       "difficulty": "profundezas",
       "type": "complete",
       "skill": "interpret",
-      "question": "Em 2 Reis 17:6, complete: transportou Israel para a ___.",
-      "prompt": "Em 2 Reis 17:6, complete: transportou Israel para a ___.",
-      "cue": "Em 2 Reis 17:6, complete: transportou Israel para a ___.",
+      "question": "Em 2 Reis 17:6: \"junto ao rio ___\"",
+      "prompt": "Em 2 Reis 17:6: \"junto ao rio ___\"",
+      "cue": "Em 2 Reis 17:6: \"junto ao rio ___\"",
       "verseRef": "2 Reis 17:6",
       "passageText": "No nono ano de Oséias, o rei da Assíria tomou Samaria e transportou Israel para a Assíria; e os fez habitar em Halah, em Habor, junto ao rio Gozã e nas cidades dos medos.",
-      "template": "No nono ano de Oséias, o rei da ___ tomou Samaria e transportou Israel para a Assíria; e os fez habitar em Halah, em Habor, junto ao rio Gozã e nas cidades dos medos.",
+      "template": "No nono ano de Oséias, o rei da Assíria tomou Samaria e transportou Israel para a Assíria; e os fez habitar em Halah, em Habor, junto ao rio ___ e nas cidades dos medos.",
       "options": [
         {
           "id": "a",
-          "text": "Egito"
+          "text": "Eufrates"
         },
         {
           "id": "b",
-          "text": "Assíria"
+          "text": "Gozã"
         },
         {
           "id": "c",
-          "text": "Babilônia"
+          "text": "Jordão"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "transportou Israel para a Assíria",
-      "feedbackCorrect": "O texto diz que Israel foi transportado para a Assíria.",
+      "evidenceSpan": "junto ao rio Gozã",
+      "feedbackCorrect": "Exílio.",
       "feedbackWrong": {
-        "a": "O Egito aparece noutro ponto do capítulo, não neste destino.",
-        "c": "A Babilônia não é o destino deste versículo."
+        "a": "Eufrates muda o rio.",
+        "c": "Jordão muda o rio."
       },
-      "hint": "Veja para onde o rei leva Israel.",
+      "hint": "Lembre as cidades dos medos.",
       "learningObjective": "Lembrar Assíria.",
       "evidence": [
         "2 Reis 17:6"

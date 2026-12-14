@@ -1,907 +1,923 @@
 {
-  "study": {
-    "passageRef": "1 Reis 11:9–14",
-    "passages": [
-      {
-        "ref": "1 Reis 11:9–14"
-      },
-      {
-        "ref": "1 Reis 12:9–15"
-      },
-      {
-        "ref": "1 Reis 13:1–10"
-      },
-      {
-        "ref": "1 Reis 14:1–11"
-      }
-    ],
-    "context": "Revise o desvio de Salomão, Roboão, o altar de Betel e a palavra contra Jeroboão. Esta travessia revisa as cenas do bloco.",
-    "keyword": "Senhor",
-    "keywordGloss": "É uma palavra central deste trecho: aparece no texto da cena.",
-    "focusQuestion": "O que este trecho pede de você diante de Deus?",
-    "reflectionPrompts": [
-      "Travessia: Queda e divisão",
-      "Ação do Senhor",
-      "Resposta do povo"
-    ],
-    "facts": [
-      {
-        "text": "O texto em 1 Reis 11:9 afirma: E o Senhor se indignou contra Salomão.",
-        "evidenceRef": "1 Reis 11:9",
-        "evidenceSpan": "E o Senhor se indignou contra Salomão"
-      },
-      {
-        "text": "O texto em 1 Reis 12:11 afirma: Assim, se meu pai impôs a vocês um jugo pesado, eu.",
-        "evidenceRef": "1 Reis 12:11",
-        "evidenceSpan": "Assim, se meu pai impôs a vocês um jugo pesado, eu"
-      },
-      {
-        "text": "O texto em 1 Reis 13:4 afirma: O rei ouviu as palavras do homem de Deus que clamava.",
-        "evidenceRef": "1 Reis 13:4",
-        "evidenceSpan": "O rei ouviu as palavras do homem de Deus que clamava"
-      },
-      {
-        "text": "O texto em 1 Reis 13:10 afirma: E foi por outro caminho e não retornou pelo mesmo.",
-        "evidenceRef": "1 Reis 13:10",
-        "evidenceSpan": "E foi por outro caminho e não retornou pelo mesmo"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "Senhor",
-        "gloss": "Termo que aparece no trecho e carrega o sentido da cena."
-      },
-      {
-        "term": "indignou",
-        "gloss": "Termo que aparece no trecho e carrega o sentido da cena."
-      },
-      {
-        "term": "contra",
-        "gloss": "Termo que aparece no trecho e carrega o sentido da cena."
-      }
-    ],
-    "structure": [
-      {
-        "label": "A ação inicial se apresenta",
-        "evidenceRef": "1 Reis 11:9"
-      },
-      {
-        "label": "A decisão ou conflito avança",
-        "evidenceRef": "1 Reis 12:11"
-      },
-      {
-        "label": "O resultado fecha o trecho",
-        "evidenceRef": "1 Reis 13:10"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "causa",
-        "text": "O trecho liga ações e resultados em 1 Reis 13:4.",
-        "marker": null,
-        "evidenceRef": "1 Reis 13:4"
-      },
-      {
-        "kind": "resultado",
-        "text": "Há um desfecho registrado em 1 Reis 13:10.",
-        "marker": null,
-        "evidenceRef": "1 Reis 13:10"
-      },
-      {
-        "kind": "sequência",
-        "text": "A cena avança de 1 Reis 11:9 a 1 Reis 13:10.",
-        "marker": null,
-        "evidenceRef": "1 Reis 11:9"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "Salmos 23:1",
-        "bridge": "O Senhor é meu pastor"
-      },
-      {
-        "ref": "Salmos 46:1",
-        "bridge": "Deus é refúgio e força"
-      },
-      {
-        "ref": "Salmos 119:105",
-        "bridge": "Lâmpada para os pés"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O trecho não fala de Deus nem de responsabilidade humana.",
-        "why": "O texto registra ações de Deus e do povo."
-      },
-      {
-        "text": "Tudo no trecho é só metáfora sem fato histórico.",
-        "why": "O relato apresenta nomes, lugares e ações concretas."
-      },
-      {
-        "text": "Obediência e fé não importam neste capítulo.",
-        "why": "A cena gira em torno da resposta ao Senhor."
-      }
-    ],
-    "centralInsight": "Coração dividido e mau conselho rasgam o reino",
-    "anchorQuestion": "O que 1 Reis 11:9–14 ensina sobre o Senhor e o povo?"
+ "study": {
+  "passageRef": "1 Reis 11:9–14",
+  "passages": [
+   {
+    "ref": "1 Reis 11:9–14"
+   },
+   {
+    "ref": "1 Reis 12:9–14"
+   },
+   {
+    "ref": "1 Reis 12:15"
+   },
+   {
+    "ref": "1 Reis 13:1–6"
+   },
+   {
+    "ref": "1 Reis 13:7–10"
+   },
+   {
+    "ref": "1 Reis 14:1–6"
+   },
+   {
+    "ref": "1 Reis 14:7–11"
+   }
+  ],
+  "context": "Revisão da etapa: o coração dividido de Salomão faz Deus rasgar o reino; Roboão segue o mau conselho dos jovens; um homem de Deus clama contra o altar de Betel; e Ahias anuncia juízo à casa de Jeroboão.",
+  "keyword": "coração",
+  "keywordGloss": "Centro da vontade e do amor.",
+  "focusQuestion": "O que nesta etapa mostra o preço de um coração dividido?",
+  "reflectionPrompts": [
+   "Coração dividido",
+   "Mau conselho",
+   "Altar e juízo"
+  ],
+  "facts": [
+   {
+    "text": "Desviara o coração.",
+    "evidenceRef": "1 Reis 11:9",
+    "evidenceSpan": "desviara o seu coração do Senhor"
+   },
+   {
+    "text": "Uma tribo ao teu filho.",
+    "evidenceRef": "1 Reis 11:13",
+    "evidenceSpan": "darei uma tribo ao teu filho"
+   },
+   {
+    "text": "Desprezou o conselho.",
+    "evidenceRef": "1 Reis 12:13",
+    "evidenceSpan": "desprezou o conselho que os anciãos lhe haviam dado"
+   },
+   {
+    "text": "O altar se fendeu.",
+    "evidenceRef": "1 Reis 13:5",
+    "evidenceSpan": "o altar se fendeu"
+   },
+   {
+    "text": "Mensagem severa.",
+    "evidenceRef": "1 Reis 14:6",
+    "evidenceSpan": "uma mensagem severa"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "edomita",
+    "gloss": "De Edom."
+   },
+   {
+    "term": "jugo",
+    "gloss": "Peso posto sobre o povo."
+   },
+   {
+    "term": "silonita",
+    "gloss": "De Siló."
+   }
+  ],
+  "structure": [
+   {
+    "label": "Coração dividido",
+    "evidenceRef": "1 Reis 11:9–14"
+   },
+   {
+    "label": "Mau conselho",
+    "evidenceRef": "1 Reis 12:9–15"
+   },
+   {
+    "label": "O altar",
+    "evidenceRef": "1 Reis 13:1–10"
+   },
+   {
+    "label": "Juízo a Jeroboão",
+    "evidenceRef": "1 Reis 14:1–10"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "causa",
+    "text": "O Senhor se indignou, pois Salomão desviara o seu coração.",
+    "marker": "pois",
+    "evidenceRef": "1 Reis 11:9"
+   },
+   {
+    "kind": "contraste",
+    "text": "Não retirarei todo o reino; darei uma tribo ao teu filho.",
+    "marker": "Porém",
+    "evidenceRef": "1 Reis 11:13"
+   },
+   {
+    "kind": "causa",
+    "text": "O rei não atendeu ao povo, pois isso vinha do Senhor.",
+    "marker": "pois",
+    "evidenceRef": "1 Reis 12:15"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "Mateus 6:24",
+    "bridge": "Dois senhores"
+   },
+   {
+    "ref": "Deuteronômio 6:5",
+    "bridge": "Todo o coração"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "Um pouco de idolatria não pesa.",
+    "why": "\"certamente tirarei de ti este reino\" (11:11)."
+   },
+   {
+    "text": "Todo conselho de amigo é bom.",
+    "why": "Roboão seguiu os jovens e endureceu o jugo (12:14)."
+   },
+   {
+    "text": "Disfarce engana o profeta de Deus.",
+    "why": "\"por que você se disfarça assim?\" (14:6)."
+   }
+  ],
+  "centralInsight": "Coração dividido e mau conselho rasgam o reino",
+  "anchorQuestion": "Onde seu coração anda dividido hoje?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em 1 Reis 13:5, o altar se fendeu conforme o sinal do homem de Deus.",
+   "verseRef": "1 Reis 13:5",
+   "correctOptionId": "true",
+   "evidenceSpan": "o altar se fendeu",
+   "feedbackCorrect": "Sinal cumprido.",
+   "feedbackWrong": {
+    "false": "O verso diz isso."
+   },
+   "hint": "Repare no que aconteceu com o altar.",
+   "learningObjective": "Julgar uma afirmação pelo texto (13:5).",
+   "evidence": [
+    "1 Reis 13:5"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em 1 Reis 11:14, toque o adversário que o Senhor levantou contra Salomão.",
+   "verseRef": "1 Reis 11:14",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Em 1 Reis 11 —9 aparece a palavra Senhor",
-      "verseRef": "1 Reis 11:9",
-      "correctOptionId": "true",
-      "evidenceSpan": "E o Senhor se indignou contra Salomão",
-      "feedbackCorrect": "O versículo traz \"Senhor\" no texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo com atenção."
-      },
-      "hint": "Compare a afirmação com o versículo.",
-      "learningObjective": "Conferir o fato no texto.",
-      "evidence": [
-        "1 Reis 11:9"
-      ]
+     "id": "a",
+     "text": "Edom"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em 1 Reis 11:9, toque quem ou o quê o texto destaca.",
-      "verseRef": "1 Reis 11:9",
-      "options": [
-        {
-          "id": "a",
-          "text": "contra"
-        },
-        {
-          "id": "b",
-          "text": "indignou"
-        },
-        {
-          "id": "c",
-          "text": "Salomão"
-        }
-      ],
-      "correctOptionId": "b",
-      "evidenceSpan": "indignou",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
-      "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
-      },
-      "hint": "Procure no versículo o trecho pedido.",
-      "learningObjective": "Identificar no texto.",
-      "evidence": [
-        "1 Reis 11:9"
-      ]
+     "id": "b",
+     "text": "Salomão"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo 1 Reis 12:11, o que o texto destaca?",
-      "verseRef": "1 Reis 12:11",
-      "options": [
-        {
-          "id": "a",
-          "text": "A presença de se meu no relato"
-        },
-        {
-          "id": "b",
-          "text": "A ausência total de nomes"
-        },
-        {
-          "id": "c",
-          "text": "A proibição de orar"
-        },
-        {
-          "id": "d",
-          "text": "A destruição de toda a terra"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Assim, se meu pai impôs a vocês um jugo",
-      "feedbackCorrect": "O versículo traz esse elemento no relato.",
-      "feedbackWrong": {
-        "b": "Volte ao texto e compare as opções.",
-        "c": "Volte ao texto e compare as opções.",
-        "d": "Volte ao texto e compare as opções."
-      },
-      "hint": "Leia o que o versículo afirma.",
-      "learningObjective": "Identificar o fato do texto.",
-      "evidence": [
-        "1 Reis 12:11"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte 1 Reis 11:9 na ordem do texto.",
-      "verseRef": "1 Reis 11:9",
-      "options": [
-        {
-          "id": "a",
-          "text": "E o Senhor se indignou contra Salomão"
-        },
-        {
-          "id": "b",
-          "text": "pois desviara o seu coração do Senhor"
-        },
-        {
-          "id": "c",
-          "text": "Deus de Israel que lhe apareceu duas vezes"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "E o Senhor se indignou contra Salomão",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a ordem do texto."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Reconhecer a ordem do texto.",
-      "evidence": [
-        "1 Reis 11:9"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em 1 Reis 12:11, que palavra importante o texto usa?",
-      "verseRef": "1 Reis 12:11",
-      "options": [
-        {
-          "id": "a",
-          "text": "vocês"
-        },
-        {
-          "id": "b",
-          "text": "impôs"
-        },
-        {
-          "id": "c",
-          "text": "jugo"
-        }
-      ],
-      "correctOptionId": "b",
-      "evidenceSpan": "Assim, se meu pai impôs a vocês um jugo pesado, eu",
-      "feedbackCorrect": "Essa é a palavra que o versículo usa.",
-      "feedbackWrong": {
-        "a": "Volte ao texto e compare as opções.",
-        "c": "Volte ao texto e compare as opções."
-      },
-      "hint": "Veja a palavra que falta no sentido do versículo.",
-      "learningObjective": "Lembrar a palavra do texto.",
-      "evidence": [
-        "1 Reis 12:11"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que 1 Reis 11:9 comunica que se liga a este contexto?",
-      "verseRef": "1 Reis 11:9",
-      "passageA": {
-        "ref": "1 Reis 11:9"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Revise o desvio de Salomão, Roboão, o altar de Betel e a palavra contra Jeroboão."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Tema da passagem"
-        },
-        {
-          "id": "b",
-          "text": "Negação total do texto"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de qualquer nome"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E o Senhor se indignou contra Salomão",
-      "feedbackCorrect": "O versículo e o contexto da cena se encontram.",
-      "feedbackWrong": {
-        "b": "Volte ao texto e compare as opções.",
-        "c": "Volte ao texto e compare as opções."
-      },
-      "hint": "Compare os dois textos com atenção.",
-      "learningObjective": "Ligar o versículo ao contexto.",
-      "evidence": [
-        "1 Reis 11:9"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em 1 Reis 11:11, toque o trecho pedido na revisão.",
-      "verseRef": "1 Reis 11:11",
-      "options": [
-        {
-          "id": "a",
-          "text": "disse"
-        },
-        {
-          "id": "b",
-          "text": "Portanto"
-        },
-        {
-          "id": "c",
-          "text": "Salomão"
-        }
-      ],
-      "correctOptionId": "b",
-      "evidenceSpan": "Portanto",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
-      "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
-      },
-      "hint": "Procure no versículo o trecho pedido.",
-      "learningObjective": "Revisar o texto.",
-      "evidence": [
-        "1 Reis 11:11"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Reordene 1 Reis 11:9 conforme o texto.",
-      "verseRef": "1 Reis 11:9",
-      "options": [
-        {
-          "id": "a",
-          "text": "E o Senhor se indignou contra Salomão"
-        },
-        {
-          "id": "b",
-          "text": "pois desviara o seu coração do Senhor"
-        },
-        {
-          "id": "c",
-          "text": "Deus de Israel que lhe apareceu duas vezes"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "E o Senhor se indignou contra Salomão",
-      "feedbackCorrect": "Ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga o texto."
-      },
-      "hint": "Comece no início.",
-      "learningObjective": "Revisar a ordem.",
-      "evidence": [
-        "1 Reis 11:9"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em 1 Reis 13 —4 aparece a palavra ouviu",
-      "verseRef": "1 Reis 13:4",
-      "correctOptionId": "true",
-      "evidenceSpan": "O rei ouviu as palavras do homem de Deus que",
-      "feedbackCorrect": "O versículo traz \"ouviu\" no texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo com atenção."
-      },
-      "hint": "Compare a afirmação com o versículo.",
-      "learningObjective": "Conferir o fato no texto.",
-      "evidence": [
-        "1 Reis 13:4"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em 1 Reis 11:9, toque a palavra que marca a relação no texto.",
-      "verseRef": "1 Reis 11:9",
-      "options": [
-        {
-          "id": "a",
-          "text": "Salomão"
-        },
-        {
-          "id": "b",
-          "text": "contra"
-        },
-        {
-          "id": "c",
-          "text": "desviara"
-        }
-      ],
-      "correctOptionId": "b",
-      "evidenceSpan": "contra",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
-      "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
-      },
-      "hint": "Procure no versículo o trecho pedido.",
-      "learningObjective": "Reconhecer o marcador.",
-      "evidence": [
-        "1 Reis 11:9"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Como 1 Reis 13:4 se relaciona com o restante do trecho?",
-      "verseRef": "1 Reis 13:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "Aprofunda a causa, o contraste ou o resultado da ação"
-        },
-        {
-          "id": "b",
-          "text": "Apaga tudo o que veio antes"
-        },
-        {
-          "id": "c",
-          "text": "Introduz um livro diferente da Bíblia"
-        },
-        {
-          "id": "d",
-          "text": "Nega que Deus age na história"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "O rei ouviu as palavras do homem de Deus",
-      "feedbackCorrect": "O versículo avança a lógica do trecho.",
-      "feedbackWrong": {
-        "b": "Volte ao texto e compare as opções.",
-        "c": "Volte ao texto e compare as opções.",
-        "d": "Volte ao texto e compare as opções."
-      },
-      "hint": "Pense na função deste versículo no fluxo.",
-      "learningObjective": "Relacionar partes do texto.",
-      "evidence": [
-        "1 Reis 13:4"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Como avança o movimento deste trecho?",
-      "verseRef": "1 Reis 12:11",
-      "options": [
-        {
-          "id": "a",
-          "text": "A ação inicial se apresenta"
-        },
-        {
-          "id": "b",
-          "text": "A decisão ou conflito avança"
-        },
-        {
-          "id": "c",
-          "text": "O resultado fecha o trecho"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Assim, se meu pai impôs a vocês um",
-      "feedbackCorrect": "Esse é o movimento do trecho.",
-      "feedbackWrong": {
-        "default": "Siga a ordem dos movimentos."
-      },
-      "hint": "Pense no começo, meio e fim.",
-      "learningObjective": "Compreender o movimento.",
-      "evidence": [
-        "1 Reis 12:11"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em 1 Reis 13:4, que palavra carrega a relação ou a ação?",
-      "verseRef": "1 Reis 13:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "palavras"
-        },
-        {
-          "id": "b",
-          "text": "ouviu"
-        },
-        {
-          "id": "c",
-          "text": "homem"
-        }
-      ],
-      "correctOptionId": "b",
-      "evidenceSpan": "O rei ouviu as palavras do homem de Deus que clamava",
-      "feedbackCorrect": "Essa é a palavra que o versículo usa.",
-      "feedbackWrong": {
-        "a": "Volte ao texto e compare as opções.",
-        "c": "Volte ao texto e compare as opções."
-      },
-      "hint": "Veja a palavra que falta no sentido do versículo.",
-      "learningObjective": "Lembrar a palavra do texto.",
-      "evidence": [
-        "1 Reis 13:4"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga 1 Reis 12:11 a Salmos 23:1?",
-      "verseRef": "1 Reis 12:11",
-      "passageA": {
-        "ref": "1 Reis 12:11"
-      },
-      "passageB": {
-        "ref": "Salmos 23:1"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "O Senhor é meu pastor"
-        },
-        {
-          "id": "b",
-          "text": "Negação da fé bíblica"
-        },
-        {
-          "id": "c",
-          "text": "Fim de toda oração"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Assim, se meu pai impôs a vocês um",
-      "feedbackCorrect": "Os dois textos se encontram nesse tema.",
-      "feedbackWrong": {
-        "b": "Volte ao texto e compare as opções.",
-        "c": "Volte ao texto e compare as opções."
-      },
-      "hint": "Compare o tema dos dois textos.",
-      "learningObjective": "Relacionar ao texto cruzado.",
-      "evidence": [
-        "1 Reis 12:11",
-        "Salmos 23:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em 1 Reis 12:9, toque o trecho pedido na revisão.",
-      "verseRef": "1 Reis 12:9",
-      "options": [
-        {
-          "id": "a",
-          "text": "perguntou"
-        },
-        {
-          "id": "b",
-          "text": "lhes"
-        },
-        {
-          "id": "c",
-          "text": "conselho"
-        }
-      ],
-      "correctOptionId": "b",
-      "evidenceSpan": "lhes",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
-      "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
-      },
-      "hint": "Procure no versículo o trecho pedido.",
-      "learningObjective": "Revisar o texto.",
-      "evidence": [
-        "1 Reis 12:9"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Qual a ordem dos movimentos na revisão?",
-      "verseRef": "1 Reis 11:13",
-      "options": [
-        {
-          "id": "a",
-          "text": "Revisão: abertura em 13"
-        },
-        {
-          "id": "b",
-          "text": "Revisão: o conflito do bloco"
-        },
-        {
-          "id": "c",
-          "text": "Revisão: o desfecho do bloco"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Porém, não retirarei todo o reino;",
-      "feedbackCorrect": "Esse é o arco da revisão.",
-      "feedbackWrong": {
-        "default": "Siga a ordem."
-      },
-      "hint": "Pense no arco do bloco.",
-      "learningObjective": "Revisar o arco.",
-      "evidence": [
-        "1 Reis 11:13"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "Em 1 Reis 13 —10 o nome outro está ausente do versículo",
-      "verseRef": "1 Reis 13:10",
-      "correctOptionId": "false",
-      "evidenceSpan": "outro",
-      "feedbackCorrect": "O versículo contém \"outro\".",
-      "feedbackWrong": {
-        "true": "Releia o versículo com atenção."
-      },
-      "hint": "Compare a afirmação com o versículo.",
-      "learningObjective": "Conferir o fato no texto.",
-      "evidence": [
-        "1 Reis 13:10"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em 1 Reis 13:10, toque o trecho que sustenta a leitura da cena.",
-      "verseRef": "1 Reis 13:10",
-      "options": [
-        {
-          "id": "a",
-          "text": "caminho"
-        },
-        {
-          "id": "b",
-          "text": "outro"
-        },
-        {
-          "id": "c",
-          "text": "retornou"
-        }
-      ],
-      "correctOptionId": "b",
-      "evidenceSpan": "outro",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
-      "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
-      },
-      "hint": "Procure no versículo o trecho pedido.",
-      "learningObjective": "Identificar no texto.",
-      "evidence": [
-        "1 Reis 13:10"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Que leitura o trecho sustenta?",
-      "verseRef": "1 Reis 13:10",
-      "options": [
-        {
-          "id": "a",
-          "text": "Coração dividido e mau conselho rasgam o reino"
-        },
-        {
-          "id": "b",
-          "text": "Deus nunca age na história deste povo"
-        },
-        {
-          "id": "c",
-          "text": "O texto elogia a idolatria como caminho"
-        },
-        {
-          "id": "d",
-          "text": "Não há pecado nem juízo em nenhuma linha"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E foi por outro caminho e não retornou pelo",
-      "feedbackCorrect": "Essa leitura cabe no que o texto afirma.",
-      "feedbackWrong": {
-        "b": "Volte ao texto e compare as opções.",
-        "c": "Volte ao texto e compare as opções.",
-        "d": "Volte ao texto e compare as opções."
-      },
-      "hint": "Compare cada opção com o trecho.",
-      "learningObjective": "Escolher a interpretação sustentável.",
-      "evidence": [
-        "1 Reis 13:10"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência revela o sentido da cena?",
-      "verseRef": "1 Reis 13:10",
-      "options": [
-        {
-          "id": "a",
-          "text": "A promessa ou chamado se anuncia"
-        },
-        {
-          "id": "b",
-          "text": "A resposta humana se manifesta"
-        },
-        {
-          "id": "c",
-          "text": "O Senhor confirma o caminho"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "E foi por outro caminho e não retornou",
-      "feedbackCorrect": "Esse é o movimento do trecho.",
-      "feedbackWrong": {
-        "default": "Siga a ordem dos movimentos."
-      },
-      "hint": "Pense no começo, meio e fim.",
-      "learningObjective": "Compreender o movimento.",
-      "evidence": [
-        "1 Reis 13:10"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em 1 Reis 11:9, que termo carrega o sentido da cena?",
-      "verseRef": "1 Reis 11:9",
-      "options": [
-        {
-          "id": "a",
-          "text": "indignou"
-        },
-        {
-          "id": "b",
-          "text": "Senhor"
-        },
-        {
-          "id": "c",
-          "text": "contra"
-        }
-      ],
-      "correctOptionId": "b",
-      "evidenceSpan": "E o Senhor se indignou contra Salomão",
-      "feedbackCorrect": "O termo \"Senhor\" carrega o sentido da cena.",
-      "feedbackWrong": {
-        "a": "Volte ao texto e compare as opções.",
-        "c": "Volte ao texto e compare as opções."
-      },
-      "hint": "Veja a palavra que nomeia a ideia da cena.",
-      "learningObjective": "Lembrar o termo teológico.",
-      "evidence": [
-        "1 Reis 11:9"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga 1 Reis 13:10 a Salmos 46:1?",
-      "verseRef": "1 Reis 13:10",
-      "passageA": {
-        "ref": "1 Reis 13:10"
-      },
-      "passageB": {
-        "ref": "Salmos 46:1"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Deus é refúgio e força"
-        },
-        {
-          "id": "b",
-          "text": "Recusa de toda esperança"
-        },
-        {
-          "id": "c",
-          "text": "Culto aos ídolos das nações"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E foi por outro caminho e não retornou",
-      "feedbackCorrect": "Os textos se encontram nesse tema de fé.",
-      "feedbackWrong": {
-        "b": "Volte ao texto e compare as opções.",
-        "c": "Volte ao texto e compare as opções."
-      },
-      "hint": "Compare o tema dos dois textos.",
-      "learningObjective": "Ligar ao texto cruzado de cumprimento.",
-      "evidence": [
-        "1 Reis 13:10",
-        "Salmos 46:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em 1 Reis 12:13, toque o trecho pedido na revisão.",
-      "verseRef": "1 Reis 12:13",
-      "options": [
-        {
-          "id": "a",
-          "text": "povo"
-        },
-        {
-          "id": "b",
-          "text": "respondeu"
-        },
-        {
-          "id": "c",
-          "text": "maneira"
-        }
-      ],
-      "correctOptionId": "b",
-      "evidenceSpan": "respondeu",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
-      "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
-      },
-      "hint": "Procure no versículo o trecho pedido.",
-      "learningObjective": "Revisar o texto.",
-      "evidence": [
-        "1 Reis 12:13"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Como se encadeia o arco deste bloco?",
-      "verseRef": "1 Reis 12:11",
-      "options": [
-        {
-          "id": "a",
-          "text": "Chamado ou juízo do bloco"
-        },
-        {
-          "id": "b",
-          "text": "Resposta do povo no bloco"
-        },
-        {
-          "id": "c",
-          "text": "Confirmação do Senhor no bloco"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Assim, se meu pai impôs a vocês um",
-      "feedbackCorrect": "Esse é o arco da revisão.",
-      "feedbackWrong": {
-        "default": "Siga a ordem."
-      },
-      "hint": "Pense no arco do bloco.",
-      "learningObjective": "Revisar o arco.",
-      "evidence": [
-        "1 Reis 12:11"
-      ]
+     "id": "c",
+     "text": "Hadade"
     }
-  ]
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "Hadade, o edomita",
+   "feedbackCorrect": "Disciplina.",
+   "feedbackWrong": {
+    "a": "\"Edom\" é o reino.",
+    "b": "\"Salomão\" é o alvo."
+   },
+   "hint": "Edom é a terra; ache o nome do adversário.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (11:14).",
+   "evidence": [
+    "1 Reis 11:14"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo 1 Reis 11:11, por que o reino seria tirado de Salomão?",
+   "verseRef": "1 Reis 11:11",
+   "options": [
+    {
+     "id": "a",
+     "text": "Porque perdeu uma guerra contra o faraó do Egito"
+    },
+    {
+     "id": "b",
+     "text": "Porque o povo pediu um rei de outra família"
+    },
+    {
+     "id": "c",
+     "text": "Porque gastou demais na construção do templo"
+    },
+    {
+     "id": "d",
+     "text": "Porque não guardou a aliança e os estatutos de Deus"
+    }
+   ],
+   "correctOptionId": "d",
+   "evidenceSpan": "não guardaste a minha aliança",
+   "feedbackCorrect": "Infidelidade.",
+   "feedbackWrong": {
+    "a": "Não é guerra.",
+    "b": "Não é pedido do povo.",
+    "c": "Não é o templo."
+   },
+   "hint": "Leia o \"Visto que\" do v.11.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (11:11).",
+   "evidence": [
+    "1 Reis 11:11"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte 1 Reis 11:12 na ordem do texto.",
+   "verseRef": "1 Reis 11:12",
+   "options": [
+    {
+     "id": "a",
+     "text": "da mão de teu filho o retirarei"
+    },
+    {
+     "id": "b",
+     "text": "Todavia, nos teus dias não o farei"
+    },
+    {
+     "id": "c",
+     "text": "por amor de Davi, teu pai"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "c",
+    "a"
+   ],
+   "evidenceSpan": "da mão de teu filho o retirarei",
+   "feedbackCorrect": "Adiamento.",
+   "feedbackWrong": {
+    "default": "O filho vem no fim."
+   },
+   "hint": "Deus suaviza o juízo por amor a Davi, sem cancelá-lo.",
+   "learningObjective": "Reconhecer a sequência do texto (11:12).",
+   "evidence": [
+    "1 Reis 11:12"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em 1 Reis 11:13: \"darei uma ___ ao teu filho\"",
+   "verseRef": "1 Reis 11:13",
+   "options": [
+    {
+     "id": "a",
+     "text": "cidade"
+    },
+    {
+     "id": "b",
+     "text": "tribo"
+    },
+    {
+     "id": "c",
+     "text": "terra"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "uma tribo ao teu filho",
+   "feedbackCorrect": "Misericórdia.",
+   "feedbackWrong": {
+    "a": "Cidade muda a palavra.",
+    "c": "Terra muda a palavra."
+   },
+   "hint": "Lembre o amor por Davi.",
+   "learningObjective": "Lembrar a palavra exata do versículo (11:13).",
+   "evidence": [
+    "1 Reis 11:13"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que 1 Reis 11:13 mostra?",
+   "verseRef": "1 Reis 11:13",
+   "passageA": {
+    "ref": "1 Reis 11:13"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "Desde Davi, as doze tribos formavam um só reino em Israel."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "As tribos seguem sempre unidas"
+    },
+    {
+     "id": "b",
+     "text": "Davi perde o amor de Deus"
+    },
+    {
+     "id": "c",
+     "text": "O reino unido será rasgado"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "não retirarei todo o reino",
+   "feedbackCorrect": "Divisão.",
+   "feedbackWrong": {
+    "a": "Será rasgado.",
+    "b": "Por amor de Davi."
+   },
+   "hint": "Veja o que sobra ao filho.",
+   "learningObjective": "Ligar o versículo ao seu contexto (11:13).",
+   "evidence": [
+    "1 Reis 11:13"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em 1 Reis 14:2, toque a cidade onde estava o profeta.",
+   "verseRef": "1 Reis 14:2",
+   "options": [
+    {
+     "id": "a",
+     "text": "Jeroboão"
+    },
+    {
+     "id": "b",
+     "text": "Siló"
+    },
+    {
+     "id": "c",
+     "text": "Ahias"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "vá a Siló",
+   "feedbackCorrect": "Destino.",
+   "feedbackWrong": {
+    "a": "\"Jeroboão\" mandou.",
+    "c": "\"Ahias\" é o profeta."
+   },
+   "hint": "Jeroboão manda a mulher disfarçada; ache para onde ela vai.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (14:2).",
+   "evidence": [
+    "1 Reis 14:2"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte 1 Reis 13:9 na ordem do texto.",
+   "verseRef": "1 Reis 13:9",
+   "options": [
+    {
+     "id": "a",
+     "text": "Não comerás pão, nem beberás água"
+    },
+    {
+     "id": "b",
+     "text": "Pois assim me ordenou o Senhor pela Sua palavra, dizendo"
+    },
+    {
+     "id": "c",
+     "text": "e não voltarás pelo caminho por onde foste"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "a",
+    "c"
+   ],
+   "evidenceSpan": "não voltarás pelo caminho",
+   "feedbackCorrect": "Ordem.",
+   "feedbackWrong": {
+    "default": "O caminho vem no fim."
+   },
+   "hint": "A ordem impede qualquer laço do profeta com aquele lugar.",
+   "learningObjective": "Reconhecer a sequência do texto (13:9).",
+   "evidence": [
+    "1 Reis 13:9"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em 1 Reis 12:13, o rei desprezou o conselho dos anciãos.",
+   "verseRef": "1 Reis 12:13",
+   "correctOptionId": "true",
+   "evidenceSpan": "desprezou o conselho que os anciãos lhe haviam dado",
+   "feedbackCorrect": "Mau conselho.",
+   "feedbackWrong": {
+    "false": "O verso diz isso."
+   },
+   "hint": "Repare em qual conselho foi rejeitado.",
+   "learningObjective": "Julgar uma afirmação pelo texto (12:13).",
+   "evidence": [
+    "1 Reis 12:13"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em 1 Reis 13:2, toque o nome do filho da casa de Davi.",
+   "verseRef": "1 Reis 13:2",
+   "options": [
+    {
+     "id": "a",
+     "text": "Davi"
+    },
+    {
+     "id": "b",
+     "text": "altar"
+    },
+    {
+     "id": "c",
+     "text": "Josias"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "cujo nome será Josias",
+   "feedbackCorrect": "Profecia.",
+   "feedbackWrong": {
+    "a": "\"Davi\" é a casa.",
+    "b": "\"altar\" é o alvo."
+   },
+   "hint": "Davi é o ancestral e o altar, o alvo; ache o nome anunciado.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (13:2).",
+   "evidence": [
+    "1 Reis 13:2"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "O que os jovens aconselham em 1 Reis 12:10–11?",
+   "verseRef": "1 Reis 12:10–11",
+   "options": [
+    {
+     "id": "a",
+     "text": "Aliviar o jugo que Salomão impôs"
+    },
+    {
+     "id": "b",
+     "text": "Consultar os anciãos mais uma vez"
+    },
+    {
+     "id": "c",
+     "text": "Responder com mais peso e mais castigo"
+    },
+    {
+     "id": "d",
+     "text": "Entregar o reino a Jeroboão"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "eu ainda o aumentarei",
+   "feedbackCorrect": "Dureza.",
+   "feedbackWrong": {
+    "a": "Não aliviam.",
+    "b": "Não consultam.",
+    "d": "Não entregam."
+   },
+   "hint": "Leia o que os jovens mandam dizer sobre o dedo mínimo.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (12:10–11).",
+   "evidence": [
+    "1 Reis 12:10–11"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança 1 Reis 13:4–5?",
+   "verseRef": "1 Reis 13:4–5",
+   "options": [
+    {
+     "id": "a",
+     "text": "A mão do rei seca"
+    },
+    {
+     "id": "b",
+     "text": "O altar se fende"
+    },
+    {
+     "id": "c",
+     "text": "Jeroboão manda prender o profeta"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "a",
+    "b"
+   ],
+   "evidenceSpan": "o altar se fendeu",
+   "feedbackCorrect": "Sinal.",
+   "feedbackWrong": {
+    "default": "O altar vem por último."
+   },
+   "hint": "Quanto mais o rei resiste, mais a palavra se confirma.",
+   "learningObjective": "Reconhecer a sequência do texto (13:4–5).",
+   "evidence": [
+    "1 Reis 13:4–5"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em 1 Reis 13:3: \"e a ___ que está sobre ele se derramará\"",
+   "verseRef": "1 Reis 13:3",
+   "options": [
+    {
+     "id": "a",
+     "text": "gordura"
+    },
+    {
+     "id": "b",
+     "text": "lenha"
+    },
+    {
+     "id": "c",
+     "text": "cinza"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "a cinza que está sobre ele",
+   "feedbackCorrect": "Sinal.",
+   "feedbackWrong": {
+    "a": "Gordura muda a palavra.",
+    "b": "Lenha muda a palavra."
+   },
+   "hint": "Lembre o sinal do altar.",
+   "learningObjective": "Lembrar a palavra exata do versículo (13:3).",
+   "evidence": [
+    "1 Reis 13:3"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga 1 Reis 11:9 a Mateus 6:24?",
+   "verseRef": "1 Reis 11:9",
+   "passageA": {
+    "ref": "1 Reis 11:9",
+    "text": "desviara o seu coração do Senhor"
+   },
+   "passageB": {
+    "ref": "Mateus 6:24"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Pode-se servir a dois"
+    },
+    {
+     "id": "b",
+     "text": "Ninguém serve a dois senhores"
+    },
+    {
+     "id": "c",
+     "text": "Deus aceita coração dividido"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "coração",
+   "feedbackCorrect": "Jesus ecoa.",
+   "feedbackWrong": {
+    "a": "Não serve.",
+    "c": "Não aceita."
+   },
+   "hint": "Pense em Deus e Mamom.",
+   "learningObjective": "Ligar o versículo ao seu contexto (11:9).",
+   "evidence": [
+    "1 Reis 11:9",
+    "Mateus 6:24"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em 1 Reis 14:1, toque o filho de Jeroboão que adoeceu.",
+   "verseRef": "1 Reis 14:1",
+   "options": [
+    {
+     "id": "a",
+     "text": "Jeroboão"
+    },
+    {
+     "id": "b",
+     "text": "tempo"
+    },
+    {
+     "id": "c",
+     "text": "Abias"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "Abias, filho de Jeroboão",
+   "feedbackCorrect": "Doença.",
+   "feedbackWrong": {
+    "a": "\"Jeroboão\" é o pai.",
+    "b": "\"tempo\" é quando."
+   },
+   "hint": "Jeroboão é o pai; ache o nome do filho.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (14:1).",
+   "evidence": [
+    "1 Reis 14:1"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança 1 Reis 14:7–8?",
+   "verseRef": "1 Reis 14:7–8",
+   "options": [
+    {
+     "id": "a",
+     "text": "Jeroboão não age como Davi"
+    },
+    {
+     "id": "b",
+     "text": "Rasga o reino de Davi para ele"
+    },
+    {
+     "id": "c",
+     "text": "Deus levanta Jeroboão do povo"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "b",
+    "a"
+   ],
+   "evidenceSpan": "você não foi como meu servo Davi",
+   "feedbackCorrect": "Ingratidão.",
+   "feedbackWrong": {
+    "default": "A falha vem por último."
+   },
+   "hint": "Pense na escolha, no presente e na falha.",
+   "learningObjective": "Reconhecer a sequência do texto (14:7–8).",
+   "evidence": [
+    "1 Reis 14:7–8"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em 1 Reis 13:8, o homem de Deus aceitou ir à casa do rei.",
+   "verseRef": "1 Reis 13:8",
+   "correctOptionId": "false",
+   "evidenceSpan": "não iria contigo",
+   "feedbackCorrect": "Obediência.",
+   "feedbackWrong": {
+    "true": "O verso diz que ele recusou."
+   },
+   "hint": "Repare na resposta ao convite.",
+   "learningObjective": "Julgar uma afirmação pelo texto (13:8).",
+   "evidence": [
+    "1 Reis 13:8"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em 1 Reis 12:11, toque com que o novo rei diz que castigará.",
+   "verseRef": "1 Reis 12:11",
+   "options": [
+    {
+     "id": "a",
+     "text": "açoites"
+    },
+    {
+     "id": "b",
+     "text": "jugo"
+    },
+    {
+     "id": "c",
+     "text": "escorpiões"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "eu os castigarei com escorpiões",
+   "feedbackCorrect": "Dureza.",
+   "feedbackWrong": {
+    "a": "\"açoites\" eram do pai.",
+    "b": "\"jugo\" é o peso."
+   },
+   "hint": "O pai usava açoites; ache o que o filho promete usar.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (12:11).",
+   "evidence": [
+    "1 Reis 12:11"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura 1 Reis 12:15 sustenta para a etapa?",
+   "verseRef": "1 Reis 12:15",
+   "options": [
+    {
+     "id": "a",
+     "text": "O erro de Roboão frustrou o plano de Deus"
+    },
+    {
+     "id": "b",
+     "text": "Aías falou sem nenhuma ordem do Senhor"
+    },
+    {
+     "id": "c",
+     "text": "O povo foi culpado sozinho pela divisão"
+    },
+    {
+     "id": "d",
+     "text": "Deus cumpre sua palavra mesmo no erro do rei"
+    }
+   ],
+   "correctOptionId": "d",
+   "evidenceSpan": "esse acontecimento vinha do Senhor",
+   "feedbackCorrect": "Soberania.",
+   "feedbackWrong": {
+    "a": "Não frustrou.",
+    "b": "Veio do Senhor.",
+    "c": "Não é só o povo."
+   },
+   "hint": "Pense na palavra a Jeroboão.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (12:15).",
+   "evidence": [
+    "1 Reis 12:15"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de 1 Reis 14:9–10?",
+   "verseRef": "1 Reis 14:9–10",
+   "options": [
+    {
+     "id": "a",
+     "text": "Vem calamidade sobre sua casa"
+    },
+    {
+     "id": "b",
+     "text": "Jeroboão faz outros deuses"
+    },
+    {
+     "id": "c",
+     "text": "Provoca o Senhor à ira"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "c",
+    "a"
+   ],
+   "evidenceSpan": "trarei calamidade sobre a casa de Jeroboão",
+   "feedbackCorrect": "Juízo.",
+   "feedbackWrong": {
+    "default": "A calamidade vem por último."
+   },
+   "hint": "Pense no ídolo, na ira e no juízo.",
+   "learningObjective": "Reconhecer a sequência do texto (14:9–10).",
+   "evidence": [
+    "1 Reis 14:9–10"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em 1 Reis 14:10: \"como se lança fora o ___\"",
+   "verseRef": "1 Reis 14:10",
+   "options": [
+    {
+     "id": "a",
+     "text": "lixo"
+    },
+    {
+     "id": "b",
+     "text": "esterco"
+    },
+    {
+     "id": "c",
+     "text": "pó"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "como se lança fora o esterco",
+   "feedbackCorrect": "Juízo.",
+   "feedbackWrong": {
+    "a": "Lixo muda a palavra.",
+    "c": "Pó muda a palavra."
+   },
+   "hint": "Lembre a casa de Jeroboão.",
+   "learningObjective": "Lembrar a palavra exata do versículo (14:10).",
+   "evidence": [
+    "1 Reis 14:10"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga 1 Reis 14:8 a Deuteronômio 6:5?",
+   "verseRef": "1 Reis 14:8",
+   "passageA": {
+    "ref": "1 Reis 14:8",
+    "text": "andou diante de mim com todo o coração"
+   },
+   "passageB": {
+    "ref": "Deuteronômio 6:5"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Amar a Deus de todo coração"
+    },
+    {
+     "id": "b",
+     "text": "Amar a Deus pela metade"
+    },
+    {
+     "id": "c",
+     "text": "Deus pede só rituais"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "todo o coração",
+   "feedbackCorrect": "Deuteronômio ecoa.",
+   "feedbackWrong": {
+    "b": "Inteiro.",
+    "c": "Com amor."
+   },
+   "hint": "Pense no Shemá.",
+   "learningObjective": "Ligar o versículo ao seu contexto (14:8).",
+   "evidence": [
+    "1 Reis 14:8",
+    "Deuteronômio 6:5"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em 1 Reis 14:3, toque o que vinha na jarra.",
+   "verseRef": "1 Reis 14:3",
+   "options": [
+    {
+     "id": "a",
+     "text": "pães"
+    },
+    {
+     "id": "b",
+     "text": "mel"
+    },
+    {
+     "id": "c",
+     "text": "bolos"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "uma jarra de mel",
+   "feedbackCorrect": "Presente.",
+   "feedbackWrong": {
+    "a": "\"pães\" eram dez.",
+    "c": "\"bolos\" vinham soltos."
+   },
+   "hint": "Pães e bolos vão na mão; ache o que ia na jarra.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (14:3).",
+   "evidence": [
+    "1 Reis 14:3"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de 1 Reis 12:9–10?",
+   "verseRef": "1 Reis 12:9–10",
+   "options": [
+    {
+     "id": "a",
+     "text": "Roboão pede conselho"
+    },
+    {
+     "id": "b",
+     "text": "Mandam responder com dureza"
+    },
+    {
+     "id": "c",
+     "text": "Os jovens repetem o pedido do povo"
+    }
+   ],
+   "correctOrder": [
+    "a",
+    "c",
+    "b"
+   ],
+   "evidenceSpan": "Meu dedo mínimo é mais grosso",
+   "feedbackCorrect": "Conselho.",
+   "feedbackWrong": {
+    "default": "A dureza vem por último."
+   },
+   "hint": "Veja como os jovens transformam o pedido do povo em arrogância.",
+   "learningObjective": "Reconhecer a sequência do texto (12:9–10).",
+   "evidence": [
+    "1 Reis 12:9–10"
+   ]
+  }
+ ]
 }

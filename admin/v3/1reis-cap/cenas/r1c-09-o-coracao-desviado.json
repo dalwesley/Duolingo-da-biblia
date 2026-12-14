@@ -9,130 +9,126 @@
         "text": "E o Senhor se indignou contra Salomão, pois desviara o seu coração do Senhor Deus de Israel que lhe apareceu duas vezes. E acerca disso, o Senhor tinha ordenado que ele não seguisse outros deuses; no entanto, ele não guardou o que o Senhor lhe havia mandado. Portanto, o Senhor disse a Salomão: Visto que assim agiste e não guardaste a minha aliança, nem os meus estatutos que te mandei, certamente tirarei de ti este reino e o darei a teu servo. Todavia, nos teus dias não o farei por amor de Davi, teu pai; da mão de teu filho o retirarei. Porém, não retirarei todo o reino; darei uma tribo ao teu filho, por amor do meu servo Davi, e por amor de Jerusalém, que escolhi. Então o Senhor levantou um adversário contra Salomão: Hadade, o edomita, que pertencia à linhagem real de Edom."
       }
     ],
-    "context": "O Senhor se indignou contra Salomão, que não guardou a aliança. Guardar o coração",
-    "keyword": "Senhor",
-    "keywordGloss": "É uma palavra central deste trecho: aparece no texto da cena.",
-    "focusQuestion": "O que este trecho pede de você diante de Deus?",
+    "context": "Salomão, que viu Deus duas vezes, desviou o coração para outros deuses. Deus anuncia: tirarei o reino e o darei a teu servo. Mas, por amor de Davi, não nos teus dias, e uma tribo ficará. Logo surge um adversário.",
+    "keyword": "coração",
+    "keywordGloss": "Centro das escolhas e afetos.",
+    "focusQuestion": "O que tem disputado seu coração com Deus?",
     "reflectionPrompts": [
-      "O coração desviado",
-      "Ação do Senhor",
-      "Resposta do povo"
+      "Coração desviado",
+      "Reino rasgado",
+      "Uma tribo por amor"
     ],
     "facts": [
       {
-        "text": "O texto em 1 Reis 11:9 afirma: E o Senhor se indignou contra Salomão.",
+        "text": "Deus se indignou.",
         "evidenceRef": "1 Reis 11:9",
-        "evidenceSpan": "E o Senhor se indignou contra Salomão"
+        "evidenceSpan": "o Senhor se indignou contra Salomão"
       },
       {
-        "text": "O texto em 1 Reis 11:11 afirma: Portanto, o Senhor disse a Salomão: Visto que assim.",
+        "text": "Não guardou.",
+        "evidenceRef": "1 Reis 11:10",
+        "evidenceSpan": "ele não guardou o que o Senhor lhe havia mandado"
+      },
+      {
+        "text": "Tirarei o reino.",
         "evidenceRef": "1 Reis 11:11",
-        "evidenceSpan": "Portanto, o Senhor disse a Salomão: Visto que assim"
+        "evidenceSpan": "certamente tirarei de ti este reino"
       },
       {
-        "text": "O texto em 1 Reis 11:13 afirma: Porém, não retirarei todo o reino; darei uma tribo ao.",
-        "evidenceRef": "1 Reis 11:13",
-        "evidenceSpan": "Porém, não retirarei todo o reino; darei uma tribo ao"
+        "text": "Por amor de Davi.",
+        "evidenceRef": "1 Reis 11:12",
+        "evidenceSpan": "por amor de Davi, teu pai"
       },
       {
-        "text": "O texto em 1 Reis 11:14 afirma: Então o Senhor levantou um adversário contra Salomão:.",
+        "text": "Um adversário.",
         "evidenceRef": "1 Reis 11:14",
-        "evidenceSpan": "Então o Senhor levantou um adversário contra Salomão:"
+        "evidenceSpan": "o Senhor levantou um adversário contra Salomão"
       }
     ],
     "keyTerms": [
       {
-        "term": "Senhor",
-        "gloss": "Termo que aparece no trecho e carrega o sentido da cena."
-      },
-      {
         "term": "indignou",
-        "gloss": "Termo que aparece no trecho e carrega o sentido da cena."
+        "gloss": "Ficou irado com justiça."
       },
       {
-        "term": "contra",
-        "gloss": "Termo que aparece no trecho e carrega o sentido da cena."
+        "term": "linhagem",
+        "gloss": "Família de origem."
+      },
+      {
+        "term": "estatutos",
+        "gloss": "Leis e decretos."
       }
     ],
     "structure": [
       {
-        "label": "A ação inicial se apresenta",
-        "evidenceRef": "1 Reis 11:9"
+        "label": "O desvio",
+        "evidenceRef": "1 Reis 11:9–10"
       },
       {
-        "label": "A decisão ou conflito avança",
-        "evidenceRef": "1 Reis 11:11"
+        "label": "O juízo",
+        "evidenceRef": "1 Reis 11:11–13"
       },
       {
-        "label": "O resultado fecha o trecho",
+        "label": "O adversário",
         "evidenceRef": "1 Reis 11:14"
       }
     ],
     "relations": [
       {
         "kind": "causa",
-        "text": "O trecho liga ações e resultados em 1 Reis 11:13.",
-        "marker": null,
-        "evidenceRef": "1 Reis 11:13"
-      },
-      {
-        "kind": "resultado",
-        "text": "Há um desfecho registrado em 1 Reis 11:14.",
-        "marker": null,
-        "evidenceRef": "1 Reis 11:14"
-      },
-      {
-        "kind": "sequência",
-        "text": "A cena avança de 1 Reis 11:9 a 1 Reis 11:14.",
-        "marker": null,
+        "text": "Indignou-se, pois desviara o seu coração.",
+        "marker": "pois",
         "evidenceRef": "1 Reis 11:9"
+      },
+      {
+        "kind": "contraste",
+        "text": "Todavia, nos teus dias não o farei.",
+        "marker": "Todavia",
+        "evidenceRef": "1 Reis 11:12"
+      },
+      {
+        "kind": "contraste",
+        "text": "Porém, não retirarei todo o reino.",
+        "marker": "Porém",
+        "evidenceRef": "1 Reis 11:13"
       }
     ],
     "crossRefs": [
       {
-        "ref": "Salmos 23:1",
-        "bridge": "O Senhor é meu pastor",
-        "text": "O Senhor é o meu pastor; nada me faltará."
+        "ref": "Provérbios 4:23",
+        "bridge": "Guarda o teu coração",
+        "text": "Sobre tudo o que deve guardar, guarde o seu coração, porque dele procedem as fontes da vida."
       },
       {
-        "ref": "Salmos 46:1",
-        "bridge": "Deus é refúgio e força",
-        "text": "Deus é nosso refúgio e fortaleza, socorro bem presente nas tribulações."
-      },
-      {
-        "ref": "Salmos 119:105",
-        "bridge": "Lâmpada para os pés",
-        "text": "A tua palavra é lâmpada para os meus pés e luz para o meu caminho"
+        "ref": "1 Samuel 15:28",
+        "bridge": "O reino rasgado",
+        "text": "Então, Samuel disse a Saul: O Senhor rasgou hoje de ti o reino de Israel e o deu a alguém próximo, que é melhor do que você."
       }
     ],
     "misreadings": [
       {
-        "text": "O trecho não fala de Deus nem de responsabilidade humana.",
-        "why": "O texto registra ações de Deus e do povo."
+        "text": "Experiências com Deus protegem para sempre.",
+        "why": "Deus lhe apareceu duas vezes, e ainda assim desviou-se (11:9)."
       },
       {
-        "text": "Tudo no trecho é só metáfora sem fato histórico.",
-        "why": "O relato apresenta nomes, lugares e ações concretas."
+        "text": "Pecado de rei não tem consequência.",
+        "why": "\"tirarei de ti este reino\" (11:11)."
       },
       {
-        "text": "Obediência e fé não importam neste capítulo.",
-        "why": "A cena gira em torno da resposta ao Senhor."
+        "text": "Juízo de Deus é sem misericórdia.",
+        "why": "\"não retirarei todo o reino\" (11:13)."
       }
     ],
     "centralInsight": "Desviar o coração tem custo: o reino será rasgado, embora não no dia de Salomão.",
-    "anchorQuestion": "O que 1 Reis 11:9–14 ensina sobre o Senhor e o povo?",
+    "anchorQuestion": "Que passo você pode dar hoje para guardar o coração?",
     "relatedVerses": [
       {
-        "reference": "Salmos 23:1",
-        "reason": "O Senhor é meu pastor"
+        "reference": "Provérbios 4:23",
+        "reason": "Guarda o teu coração"
       },
       {
-        "reference": "Salmos 46:1",
-        "reason": "Deus é refúgio e força"
-      },
-      {
-        "reference": "Salmos 119:105",
-        "reason": "Lâmpada para os pés"
+        "reference": "1 Samuel 15:28",
+        "reason": "O reino rasgado"
       }
     ]
   },
@@ -144,9 +140,9 @@
       "difficulty": "semente",
       "type": "true_false",
       "skill": "observe",
-      "question": "Em 1 Reis 11 —9 aparece a palavra Senhor",
-      "prompt": "Em 1 Reis 11 —9 aparece a palavra Senhor",
-      "cue": "Em 1 Reis 11 —9 aparece a palavra Senhor",
+      "question": "Em 1 Reis 11:9, o Senhor se indignou contra Salomão.",
+      "prompt": "Em 1 Reis 11:9, o Senhor se indignou contra Salomão.",
+      "cue": "Em 1 Reis 11:9, o Senhor se indignou contra Salomão.",
       "verseRef": "1 Reis 11:9",
       "passageText": "E o Senhor se indignou contra Salomão, pois desviara o seu coração do Senhor Deus de Israel que lhe apareceu duas vezes.",
       "options": [
@@ -161,13 +157,13 @@
       ],
       "correctOptionId": "true",
       "correctAnswer": "true",
-      "evidenceSpan": "E o Senhor se indignou contra Salomão",
-      "feedbackCorrect": "O versículo traz \"Senhor\" no texto.",
+      "evidenceSpan": "o Senhor se indignou contra Salomão",
+      "feedbackCorrect": "Juízo.",
       "feedbackWrong": {
-        "false": "Releia o versículo com atenção."
+        "false": "O verso diz isso."
       },
-      "hint": "Compare a afirmação com o versículo.",
-      "learningObjective": "Conferir o fato no texto.",
+      "hint": "Repare na reação do Senhor.",
+      "learningObjective": "Julgar uma afirmação pelo texto (11:9).",
       "evidence": [
         "1 Reis 11:9"
       ]
@@ -179,37 +175,37 @@
       "difficulty": "semente",
       "type": "find_in_text",
       "skill": "observe",
-      "question": "Em 1 Reis 11:9, toque quem ou o quê o texto destaca.",
-      "prompt": "Em 1 Reis 11:9, toque quem ou o quê o texto destaca.",
-      "cue": "Em 1 Reis 11:9, toque quem ou o quê o texto destaca.",
-      "verseRef": "1 Reis 11:9",
-      "passageText": "E o Senhor se indignou contra Salomão, pois desviara o seu coração do Senhor Deus de Israel que lhe apareceu duas vezes.",
+      "question": "Em 1 Reis 11:14, toque o adversário levantado contra Salomão.",
+      "prompt": "Em 1 Reis 11:14, toque o adversário levantado contra Salomão.",
+      "cue": "Em 1 Reis 11:14, toque o adversário levantado contra Salomão.",
+      "verseRef": "1 Reis 11:14",
+      "passageText": "Então o Senhor levantou um adversário contra Salomão: Hadade, o edomita, que pertencia à linhagem real de Edom.",
       "options": [
         {
           "id": "a",
-          "text": "desviara"
+          "text": "Hadade"
         },
         {
           "id": "b",
-          "text": "contra"
+          "text": "Salomão"
         },
         {
           "id": "c",
-          "text": "Salomão"
+          "text": "Edom"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "contra",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "Hadade, o edomita",
+      "feedbackCorrect": "Adversário.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
+        "b": "Salomão é o alvo.",
+        "c": "\"Edom\" é a terra dele."
       },
-      "hint": "Procure no versículo o trecho pedido.",
-      "learningObjective": "Identificar no texto.",
+      "hint": "Pense no príncipe edomita.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (11:14).",
       "evidence": [
-        "1 Reis 11:9"
+        "1 Reis 11:14"
       ]
     },
     {
@@ -219,42 +215,42 @@
       "difficulty": "semente",
       "type": "choice",
       "skill": "observe",
-      "question": "Segundo 1 Reis 11:11, o que o texto destaca?",
-      "prompt": "Segundo 1 Reis 11:11, o que o texto destaca?",
-      "cue": "Segundo 1 Reis 11:11, o que o texto destaca?",
-      "verseRef": "1 Reis 11:11",
-      "passageText": "Portanto, o Senhor disse a Salomão: Visto que assim agiste e não guardaste a minha aliança, nem os meus estatutos que te mandei, certamente tirarei de ti este reino e o darei a teu servo.",
+      "question": "Segundo 1 Reis 11:9, por que o Senhor se indignou?",
+      "prompt": "Segundo 1 Reis 11:9, por que o Senhor se indignou?",
+      "cue": "Segundo 1 Reis 11:9, por que o Senhor se indignou?",
+      "verseRef": "1 Reis 11:9",
+      "passageText": "E o Senhor se indignou contra Salomão, pois desviara o seu coração do Senhor Deus de Israel que lhe apareceu duas vezes.",
       "options": [
         {
           "id": "a",
-          "text": "A presença de o Senhor no relato"
+          "text": "Salomão parou de julgar o povo"
         },
         {
           "id": "b",
-          "text": "A ausência total de nomes"
+          "text": "Salomão gastou demais com o templo"
         },
         {
           "id": "c",
-          "text": "A destruição de toda a terra"
+          "text": "Salomão perdeu uma guerra contra Edom"
         },
         {
           "id": "d",
-          "text": "A proibição de orar"
+          "text": "Salomão desviou o coração do Senhor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Portanto, o Senhor disse a Salomão: Visto",
-      "feedbackCorrect": "O versículo traz esse elemento no relato.",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
+      "evidenceSpan": "desviara o seu coração do Senhor",
+      "feedbackCorrect": "Desvio.",
       "feedbackWrong": {
-        "b": "Volte ao texto e compare as opções.",
-        "c": "Volte ao texto e compare as opções.",
-        "d": "Volte ao texto e compare as opções."
+        "a": "Não é julgar.",
+        "b": "Não é gasto.",
+        "c": "Não é guerra."
       },
-      "hint": "Leia o que o versículo afirma.",
-      "learningObjective": "Identificar o fato do texto.",
+      "hint": "Pense no coração de Salomão.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (11:9).",
       "evidence": [
-        "1 Reis 11:11"
+        "1 Reis 11:9"
       ]
     },
     {
@@ -264,41 +260,41 @@
       "difficulty": "semente",
       "type": "order",
       "skill": "observe",
-      "question": "Monte 1 Reis 11:9 na ordem do texto.",
-      "prompt": "Monte 1 Reis 11:9 na ordem do texto.",
-      "cue": "Monte 1 Reis 11:9 na ordem do texto.",
-      "verseRef": "1 Reis 11:9",
-      "passageText": "E o Senhor se indignou contra Salomão, pois desviara o seu coração do Senhor Deus de Israel que lhe apareceu duas vezes.",
+      "question": "Monte 1 Reis 11:13 na ordem do texto.",
+      "prompt": "Monte 1 Reis 11:13 na ordem do texto.",
+      "cue": "Monte 1 Reis 11:13 na ordem do texto.",
+      "verseRef": "1 Reis 11:13",
+      "passageText": "Porém, não retirarei todo o reino; darei uma tribo ao teu filho, por amor do meu servo Davi, e por amor de Jerusalém, que escolhi.",
       "options": [
         {
           "id": "a",
-          "text": "E o Senhor se indignou contra Salomão"
+          "text": "Porém, não retirarei todo o reino"
         },
         {
           "id": "b",
-          "text": "pois desviara o seu coração do Senhor"
+          "text": "e por amor de Jerusalém, que escolhi"
         },
         {
           "id": "c",
-          "text": "Deus de Israel que lhe apareceu duas vezes"
+          "text": "darei uma tribo ao teu filho, por amor do meu servo Davi"
         }
       ],
       "correctOptionId": "a",
       "correctOrder": [
         "a",
-        "b",
-        "c"
+        "c",
+        "b"
       ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "E o Senhor se indignou contra Salomão",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
+      "correctAnswer": "a,c,b",
+      "evidenceSpan": "Jerusalém, que escolhi",
+      "feedbackCorrect": "Misericórdia.",
       "feedbackWrong": {
-        "default": "Siga a ordem do texto."
+        "default": "Jerusalém vem no fim."
       },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Reconhecer a ordem do texto.",
+      "hint": "Repare: limite, tribo, cidade.",
+      "learningObjective": "Reconhecer a sequência do texto (11:13).",
       "evidence": [
-        "1 Reis 11:9"
+        "1 Reis 11:13"
       ]
     },
     {
@@ -308,38 +304,38 @@
       "difficulty": "semente",
       "type": "complete",
       "skill": "observe",
-      "question": "Em 1 Reis 11:11, que palavra importante o texto usa?",
-      "prompt": "Em 1 Reis 11:11, que palavra importante o texto usa?",
-      "cue": "Em 1 Reis 11:11, que palavra importante o texto usa?",
-      "verseRef": "1 Reis 11:11",
-      "passageText": "Portanto, o Senhor disse a Salomão: Visto que assim agiste e não guardaste a minha aliança, nem os meus estatutos que te mandei, certamente tirarei de ti este reino e o darei a teu servo.",
-      "template": "Portanto, o ___ disse a Salomão: Visto que assim agiste e não guardaste a minha aliança, nem os meus estatutos que te mandei, certamente tirarei de ti este reino e o darei a teu servo.",
+      "question": "Em 1 Reis 11:9: \"que lhe apareceu ___ vezes\"",
+      "prompt": "Em 1 Reis 11:9: \"que lhe apareceu ___ vezes\"",
+      "cue": "Em 1 Reis 11:9: \"que lhe apareceu ___ vezes\"",
+      "verseRef": "1 Reis 11:9",
+      "passageText": "E o Senhor se indignou contra Salomão, pois desviara o seu coração do Senhor Deus de Israel que lhe apareceu duas vezes.",
+      "template": "E o Senhor se indignou contra Salomão, pois desviara o seu coração do Senhor Deus de Israel que lhe apareceu ___ vezes.",
       "options": [
         {
           "id": "a",
-          "text": "disse"
+          "text": "sete"
         },
         {
           "id": "b",
-          "text": "Senhor"
+          "text": "três"
         },
         {
           "id": "c",
-          "text": "Salomão"
+          "text": "duas"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "Portanto, o Senhor disse a Salomão: Visto que assim",
-      "feedbackCorrect": "Essa é a palavra que o versículo usa.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "apareceu duas vezes",
+      "feedbackCorrect": "Privilégio.",
       "feedbackWrong": {
-        "a": "Volte ao texto e compare as opções.",
-        "c": "Volte ao texto e compare as opções."
+        "a": "Sete muda o número.",
+        "b": "Três muda o número."
       },
-      "hint": "Veja a palavra que falta no sentido do versículo.",
-      "learningObjective": "Lembrar a palavra do texto.",
+      "hint": "Lembre as visões de Salomão.",
+      "learningObjective": "Lembrar a palavra exata do versículo (11:9).",
       "evidence": [
-        "1 Reis 11:11"
+        "1 Reis 11:9"
       ]
     },
     {
@@ -349,9 +345,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que 1 Reis 11:9 comunica que se liga a este contexto?",
-      "prompt": "O que 1 Reis 11:9 comunica que se liga a este contexto?",
-      "cue": "O que 1 Reis 11:9 comunica que se liga a este contexto?",
+      "question": "Diante disso, o que 1 Reis 11:9 mostra?",
+      "prompt": "Diante disso, o que 1 Reis 11:9 mostra?",
+      "cue": "Diante disso, o que 1 Reis 11:9 mostra?",
       "verseRef": "1 Reis 11:9",
       "passageText": "E o Senhor se indignou contra Salomão, pois desviara o seu coração do Senhor Deus de Israel que lhe apareceu duas vezes.",
       "passageA": {
@@ -360,32 +356,32 @@
       },
       "passageB": {
         "ref": "Contexto",
-        "text": "O Senhor se indignou contra Salomão, que não guardou a aliança."
+        "text": "Salomão teve muitas esposas estrangeiras que trouxeram seus deuses."
       },
       "options": [
         {
           "id": "a",
-          "text": "Ausência de qualquer nome"
+          "text": "Salomão foi forçado por inimigos"
         },
         {
           "id": "b",
-          "text": "Tema da passagem"
+          "text": "Os deuses estrangeiros eram inofensivos"
         },
         {
           "id": "c",
-          "text": "Negação total do texto"
+          "text": "O coração se desviou por alianças erradas"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "E o Senhor se indignou contra Salomão",
-      "feedbackCorrect": "O versículo e o contexto da cena se encontram.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "desviara o seu coração",
+      "feedbackCorrect": "Desvio.",
       "feedbackWrong": {
-        "a": "Volte ao texto e compare as opções.",
-        "c": "Volte ao texto e compare as opções."
+        "a": "Foi escolha.",
+        "b": "Desviaram."
       },
-      "hint": "Compare os dois textos com atenção.",
-      "learningObjective": "Ligar o versículo ao contexto.",
+      "hint": "Veja para onde o coração foi.",
+      "learningObjective": "Ligar o versículo ao seu contexto (11:9).",
       "evidence": [
         "1 Reis 11:9"
       ]
@@ -397,11 +393,11 @@
       "difficulty": "caminhada",
       "type": "true_false",
       "skill": "understand",
-      "question": "Em 1 Reis 11 —13 aparece a palavra retirarei",
-      "prompt": "Em 1 Reis 11 —13 aparece a palavra retirarei",
-      "cue": "Em 1 Reis 11 —13 aparece a palavra retirarei",
-      "verseRef": "1 Reis 11:13",
-      "passageText": "Porém, não retirarei todo o reino; darei uma tribo ao teu filho, por amor do meu servo Davi, e por amor de Jerusalém, que escolhi.",
+      "question": "Em 1 Reis 11:12, Deus adia o juízo por amor de Davi.",
+      "prompt": "Em 1 Reis 11:12, Deus adia o juízo por amor de Davi.",
+      "cue": "Em 1 Reis 11:12, Deus adia o juízo por amor de Davi.",
+      "verseRef": "1 Reis 11:12",
+      "passageText": "Todavia, nos teus dias não o farei por amor de Davi, teu pai; da mão de teu filho o retirarei.",
       "options": [
         {
           "id": "true",
@@ -414,15 +410,15 @@
       ],
       "correctOptionId": "true",
       "correctAnswer": "true",
-      "evidenceSpan": "Porém, não retirarei todo o reino; darei uma",
-      "feedbackCorrect": "O versículo traz \"retirarei\" no texto.",
+      "evidenceSpan": "nos teus dias não o farei por amor de Davi",
+      "feedbackCorrect": "Misericórdia.",
       "feedbackWrong": {
-        "false": "Releia o versículo com atenção."
+        "false": "O verso diz isso."
       },
-      "hint": "Compare a afirmação com o versículo.",
-      "learningObjective": "Conferir o fato no texto.",
+      "hint": "Repare no motivo do adiamento.",
+      "learningObjective": "Julgar uma afirmação pelo texto (11:12).",
       "evidence": [
-        "1 Reis 11:13"
+        "1 Reis 11:12"
       ]
     },
     {
@@ -432,37 +428,37 @@
       "difficulty": "caminhada",
       "type": "find_in_text",
       "skill": "understand",
-      "question": "Em 1 Reis 11:9, toque a palavra que marca a relação no texto.",
-      "prompt": "Em 1 Reis 11:9, toque a palavra que marca a relação no texto.",
-      "cue": "Em 1 Reis 11:9, toque a palavra que marca a relação no texto.",
-      "verseRef": "1 Reis 11:9",
-      "passageText": "E o Senhor se indignou contra Salomão, pois desviara o seu coração do Senhor Deus de Israel que lhe apareceu duas vezes.",
+      "question": "Em 1 Reis 11:13, toque o que Deus deixaria ao filho de Salomão.",
+      "prompt": "Em 1 Reis 11:13, toque o que Deus deixaria ao filho de Salomão.",
+      "cue": "Em 1 Reis 11:13, toque o que Deus deixaria ao filho de Salomão.",
+      "verseRef": "1 Reis 11:13",
+      "passageText": "Porém, não retirarei todo o reino; darei uma tribo ao teu filho, por amor do meu servo Davi, e por amor de Jerusalém, que escolhi.",
       "options": [
         {
           "id": "a",
-          "text": "desviara"
+          "text": "tribo"
         },
         {
           "id": "b",
-          "text": "coração"
+          "text": "Jerusalém"
         },
         {
           "id": "c",
-          "text": "Salomão"
+          "text": "reino"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "Salomão",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "darei uma tribo ao teu filho",
+      "feedbackCorrect": "Restante.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "b": "Essa opção não é o trecho pedido."
+        "b": "\"Jerusalém\" é a cidade escolhida.",
+        "c": "\"reino\" não fica inteiro."
       },
-      "hint": "Procure no versículo o trecho pedido.",
-      "learningObjective": "Reconhecer o marcador.",
+      "hint": "Pense numa parte do povo.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (11:13).",
       "evidence": [
-        "1 Reis 11:9"
+        "1 Reis 11:13"
       ]
     },
     {
@@ -472,42 +468,42 @@
       "difficulty": "caminhada",
       "type": "choice",
       "skill": "understand",
-      "question": "Como 1 Reis 11:13 se relaciona com o restante do trecho?",
-      "prompt": "Como 1 Reis 11:13 se relaciona com o restante do trecho?",
-      "cue": "Como 1 Reis 11:13 se relaciona com o restante do trecho?",
-      "verseRef": "1 Reis 11:13",
-      "passageText": "Porém, não retirarei todo o reino; darei uma tribo ao teu filho, por amor do meu servo Davi, e por amor de Jerusalém, que escolhi.",
+      "question": "Por que o reino seria tirado em 1 Reis 11:10–11?",
+      "prompt": "Por que o reino seria tirado em 1 Reis 11:10–11?",
+      "cue": "Por que o reino seria tirado em 1 Reis 11:10–11?",
+      "verseRef": "1 Reis 11:10–11",
+      "passageText": "E acerca disso, o Senhor tinha ordenado que ele não seguisse outros deuses; no entanto, ele não guardou o que o Senhor lhe havia mandado. Portanto, o Senhor disse a Salomão: Visto que assim agiste e não guardaste a minha aliança, nem os meus estatutos que te mandei, certamente tirarei de ti este reino e o darei a teu servo.",
       "options": [
         {
           "id": "a",
-          "text": "Apaga tudo o que veio antes"
+          "text": "Os edomitas venceram Salomão em batalha"
         },
         {
           "id": "b",
-          "text": "Introduz um livro diferente da Bíblia"
+          "text": "Salomão não terminou de construir o templo"
         },
         {
           "id": "c",
-          "text": "Aprofunda a causa, o contraste ou o resultado da ação"
+          "text": "O povo pediu um novo rei a Deus"
         },
         {
           "id": "d",
-          "text": "Nega que Deus age na história"
+          "text": "Salomão seguiu outros deuses e quebrou a aliança"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "Porém, não retirarei todo o reino; darei",
-      "feedbackCorrect": "O versículo avança a lógica do trecho.",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
+      "evidenceSpan": "não guardaste a minha aliança",
+      "feedbackCorrect": "Aliança quebrada.",
       "feedbackWrong": {
-        "a": "Volte ao texto e compare as opções.",
-        "b": "Volte ao texto e compare as opções.",
-        "d": "Volte ao texto e compare as opções."
+        "a": "Não é guerra.",
+        "b": "O templo ficou pronto.",
+        "c": "Não é o povo."
       },
-      "hint": "Pense na função deste versículo no fluxo.",
-      "learningObjective": "Relacionar partes do texto.",
+      "hint": "Pense na ordem de não seguir deuses.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (11:10–11).",
       "evidence": [
-        "1 Reis 11:13"
+        "1 Reis 11:10–11"
       ]
     },
     {
@@ -517,41 +513,41 @@
       "difficulty": "caminhada",
       "type": "order",
       "skill": "understand",
-      "question": "Como avança o movimento deste trecho?",
-      "prompt": "Como avança o movimento deste trecho?",
-      "cue": "Como avança o movimento deste trecho?",
-      "verseRef": "1 Reis 11:11",
-      "passageText": "Portanto, o Senhor disse a Salomão: Visto que assim agiste e não guardaste a minha aliança, nem os meus estatutos que te mandei, certamente tirarei de ti este reino e o darei a teu servo.",
+      "question": "Como avança 1 Reis 11:12–13?",
+      "prompt": "Como avança 1 Reis 11:12–13?",
+      "cue": "Como avança 1 Reis 11:12–13?",
+      "verseRef": "1 Reis 11:12–13",
+      "passageText": "Todavia, nos teus dias não o farei por amor de Davi, teu pai; da mão de teu filho o retirarei. Porém, não retirarei todo o reino; darei uma tribo ao teu filho, por amor do meu servo Davi, e por amor de Jerusalém, que escolhi.",
       "options": [
         {
           "id": "a",
-          "text": "A ação inicial se apresenta"
+          "text": "O reino sai da mão do filho"
         },
         {
           "id": "b",
-          "text": "A decisão ou conflito avança"
+          "text": "Uma tribo fica por amor de Davi"
         },
         {
           "id": "c",
-          "text": "O resultado fecha o trecho"
+          "text": "Não nos dias de Salomão"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "c",
       "correctOrder": [
+        "c",
         "a",
-        "b",
-        "c"
+        "b"
       ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "Portanto, o Senhor disse a Salomão:",
-      "feedbackCorrect": "Esse é o movimento do trecho.",
+      "correctAnswer": "c,a,b",
+      "evidenceSpan": "darei uma tribo ao teu filho",
+      "feedbackCorrect": "Juízo e graça.",
       "feedbackWrong": {
-        "default": "Siga a ordem dos movimentos."
+        "default": "A tribo vem por último."
       },
-      "hint": "Pense no começo, meio e fim.",
-      "learningObjective": "Compreender o movimento.",
+      "hint": "Pense no adiamento, na perda e no restante.",
+      "learningObjective": "Reconhecer a sequência do texto (11:12–13).",
       "evidence": [
-        "1 Reis 11:11"
+        "1 Reis 11:12–13"
       ]
     },
     {
@@ -561,38 +557,38 @@
       "difficulty": "caminhada",
       "type": "complete",
       "skill": "understand",
-      "question": "Em 1 Reis 11:13, que palavra carrega a relação ou a ação?",
-      "prompt": "Em 1 Reis 11:13, que palavra carrega a relação ou a ação?",
-      "cue": "Em 1 Reis 11:13, que palavra carrega a relação ou a ação?",
-      "verseRef": "1 Reis 11:13",
-      "passageText": "Porém, não retirarei todo o reino; darei uma tribo ao teu filho, por amor do meu servo Davi, e por amor de Jerusalém, que escolhi.",
-      "template": "Porém, não ___ todo o reino; darei uma tribo ao teu filho, por amor do meu servo Davi, e por amor de Jerusalém, que escolhi.",
+      "question": "Em 1 Reis 11:14: \"Hadade, o ___\"",
+      "prompt": "Em 1 Reis 11:14: \"Hadade, o ___\"",
+      "cue": "Em 1 Reis 11:14: \"Hadade, o ___\"",
+      "verseRef": "1 Reis 11:14",
+      "passageText": "Então o Senhor levantou um adversário contra Salomão: Hadade, o edomita, que pertencia à linhagem real de Edom.",
+      "template": "Então o Senhor levantou um adversário contra Salomão: Hadade, o ___, que pertencia à linhagem real de Edom.",
       "options": [
         {
           "id": "a",
-          "text": "reino"
+          "text": "sírio"
         },
         {
           "id": "b",
-          "text": "todo"
+          "text": "edomita"
         },
         {
           "id": "c",
-          "text": "retirarei"
+          "text": "moabita"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "Porém, não retirarei todo o reino; darei uma tribo ao",
-      "feedbackCorrect": "Essa é a palavra que o versículo usa.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "Hadade, o edomita",
+      "feedbackCorrect": "Adversário.",
       "feedbackWrong": {
-        "a": "Volte ao texto e compare as opções.",
-        "b": "Volte ao texto e compare as opções."
+        "a": "Sírio muda o povo.",
+        "c": "Moabita muda o povo."
       },
-      "hint": "Veja a palavra que falta no sentido do versículo.",
-      "learningObjective": "Lembrar a palavra do texto.",
+      "hint": "Lembre a linhagem real de Edom.",
+      "learningObjective": "Lembrar a palavra exata do versículo (11:14).",
       "evidence": [
-        "1 Reis 11:13"
+        "1 Reis 11:14"
       ]
     },
     {
@@ -602,46 +598,46 @@
       "difficulty": "caminhada",
       "type": "connect",
       "skill": "understand",
-      "question": "O que liga 1 Reis 11:11 a Salmos 23:1?",
-      "prompt": "O que liga 1 Reis 11:11 a Salmos 23:1?",
-      "cue": "O que liga 1 Reis 11:11 a Salmos 23:1?",
-      "verseRef": "1 Reis 11:11",
-      "passageText": "Portanto, o Senhor disse a Salomão: Visto que assim agiste e não guardaste a minha aliança, nem os meus estatutos que te mandei, certamente tirarei de ti este reino e o darei a teu servo.",
+      "question": "O que liga 1 Reis 11:9 a Provérbios 4:23?",
+      "prompt": "O que liga 1 Reis 11:9 a Provérbios 4:23?",
+      "cue": "O que liga 1 Reis 11:9 a Provérbios 4:23?",
+      "verseRef": "1 Reis 11:9",
+      "passageText": "E o Senhor se indignou contra Salomão, pois desviara o seu coração do Senhor Deus de Israel que lhe apareceu duas vezes.",
       "passageA": {
-        "ref": "1 Reis 11:11",
-        "text": "Portanto, o Senhor disse a Salomão: Visto que assim agiste e não guardaste a minha aliança, nem os meus estatutos que te mandei, certamente tirarei de ti este reino e o darei a teu servo."
+        "ref": "1 Reis 11:9",
+        "text": "desviara o seu coração do Senhor"
       },
       "passageB": {
-        "ref": "Salmos 23:1",
-        "text": "O Senhor é o meu pastor; nada me faltará."
+        "ref": "Provérbios 4:23",
+        "text": "Sobre tudo o que deve guardar, guarde o seu coração, porque dele procedem as fontes da vida."
       },
       "options": [
         {
           "id": "a",
-          "text": "Fim de toda oração"
+          "text": "O coração não importa"
         },
         {
           "id": "b",
-          "text": "Negação da fé bíblica"
+          "text": "Seguir o coração sempre"
         },
         {
           "id": "c",
-          "text": "O Senhor é meu pastor"
+          "text": "Guardar o coração acima de tudo"
         }
       ],
       "correctOptionId": "c",
       "correctAnswer": "c",
-      "evidenceSpan": "Portanto, o Senhor disse a Salomão:",
-      "feedbackCorrect": "Os dois textos se encontram nesse tema.",
+      "evidenceSpan": "coração",
+      "feedbackCorrect": "Provérbios ecoa.",
       "feedbackWrong": {
-        "a": "Volte ao texto e compare as opções.",
-        "b": "Volte ao texto e compare as opções."
+        "a": "Importa.",
+        "b": "Guardar."
       },
-      "hint": "Compare o tema dos dois textos.",
-      "learningObjective": "Relacionar ao texto cruzado.",
+      "hint": "Pense na fonte da vida.",
+      "learningObjective": "Ligar o versículo ao seu contexto (11:9).",
       "evidence": [
-        "1 Reis 11:11",
-        "Salmos 23:1"
+        "1 Reis 11:9",
+        "Provérbios 4:23"
       ]
     },
     {
@@ -651,11 +647,11 @@
       "difficulty": "profundezas",
       "type": "true_false",
       "skill": "interpret",
-      "question": "Em 1 Reis 11 —14 o nome Senhor está ausente do versículo",
-      "prompt": "Em 1 Reis 11 —14 o nome Senhor está ausente do versículo",
-      "cue": "Em 1 Reis 11 —14 o nome Senhor está ausente do versículo",
-      "verseRef": "1 Reis 11:14",
-      "passageText": "Então o Senhor levantou um adversário contra Salomão: Hadade, o edomita, que pertencia à linhagem real de Edom.",
+      "question": "Em 1 Reis 11:11, Deus deixa Salomão manter todo o reino.",
+      "prompt": "Em 1 Reis 11:11, Deus deixa Salomão manter todo o reino.",
+      "cue": "Em 1 Reis 11:11, Deus deixa Salomão manter todo o reino.",
+      "verseRef": "1 Reis 11:11",
+      "passageText": "Portanto, o Senhor disse a Salomão: Visto que assim agiste e não guardaste a minha aliança, nem os meus estatutos que te mandei, certamente tirarei de ti este reino e o darei a teu servo.",
       "options": [
         {
           "id": "true",
@@ -668,15 +664,15 @@
       ],
       "correctOptionId": "false",
       "correctAnswer": "false",
-      "evidenceSpan": "Senhor",
-      "feedbackCorrect": "O versículo contém \"Senhor\".",
+      "evidenceSpan": "certamente tirarei de ti este reino",
+      "feedbackCorrect": "Juízo.",
       "feedbackWrong": {
-        "true": "Releia o versículo com atenção."
+        "true": "O verso diz que Deus tiraria o reino."
       },
-      "hint": "Compare a afirmação com o versículo.",
-      "learningObjective": "Conferir o fato no texto.",
+      "hint": "Repare no que Deus anuncia.",
+      "learningObjective": "Julgar uma afirmação pelo texto (11:11).",
       "evidence": [
-        "1 Reis 11:14"
+        "1 Reis 11:11"
       ]
     },
     {
@@ -686,37 +682,37 @@
       "difficulty": "profundezas",
       "type": "find_in_text",
       "skill": "interpret",
-      "question": "Em 1 Reis 11:14, toque o trecho que sustenta a leitura da cena.",
-      "prompt": "Em 1 Reis 11:14, toque o trecho que sustenta a leitura da cena.",
-      "cue": "Em 1 Reis 11:14, toque o trecho que sustenta a leitura da cena.",
-      "verseRef": "1 Reis 11:14",
-      "passageText": "Então o Senhor levantou um adversário contra Salomão: Hadade, o edomita, que pertencia à linhagem real de Edom.",
+      "question": "Em 1 Reis 11:10, toque o que Salomão não devia seguir.",
+      "prompt": "Em 1 Reis 11:10, toque o que Salomão não devia seguir.",
+      "cue": "Em 1 Reis 11:10, toque o que Salomão não devia seguir.",
+      "verseRef": "1 Reis 11:10",
+      "passageText": "E acerca disso, o Senhor tinha ordenado que ele não seguisse outros deuses; no entanto, ele não guardou o que o Senhor lhe havia mandado.",
       "options": [
         {
           "id": "a",
-          "text": "levantou"
+          "text": "mandado"
         },
         {
           "id": "b",
-          "text": "Hadade"
+          "text": "Senhor"
         },
         {
           "id": "c",
-          "text": "adversário"
+          "text": "outros deuses"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "levantou",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "não seguisse outros deuses",
+      "feedbackCorrect": "Proibição.",
       "feedbackWrong": {
-        "b": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
+        "a": "\"mandado\" é a ordem.",
+        "b": "O Senhor deu a ordem."
       },
-      "hint": "Procure no versículo o trecho pedido.",
-      "learningObjective": "Identificar no texto.",
+      "hint": "Pense nos ídolos das esposas.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (11:10).",
       "evidence": [
-        "1 Reis 11:14"
+        "1 Reis 11:10"
       ]
     },
     {
@@ -726,42 +722,42 @@
       "difficulty": "profundezas",
       "type": "choice",
       "skill": "interpret",
-      "question": "Que leitura o trecho sustenta?",
-      "prompt": "Que leitura o trecho sustenta?",
-      "cue": "Que leitura o trecho sustenta?",
-      "verseRef": "1 Reis 11:14",
-      "passageText": "Então o Senhor levantou um adversário contra Salomão: Hadade, o edomita, que pertencia à linhagem real de Edom.",
+      "question": "Que leitura 1 Reis 11:12–13 sustenta?",
+      "prompt": "Que leitura 1 Reis 11:12–13 sustenta?",
+      "cue": "Que leitura 1 Reis 11:12–13 sustenta?",
+      "verseRef": "1 Reis 11:12–13",
+      "passageText": "Todavia, nos teus dias não o farei por amor de Davi, teu pai; da mão de teu filho o retirarei. Porém, não retirarei todo o reino; darei uma tribo ao teu filho, por amor do meu servo Davi, e por amor de Jerusalém, que escolhi.",
       "options": [
         {
           "id": "a",
-          "text": "Desviar o coração tem custo: o reino será rasgado, embora não no dia de Salomão."
+          "text": "Deus esquece a promessa feita a Davi"
         },
         {
           "id": "b",
-          "text": "Deus nunca age na história deste povo"
+          "text": "Deus julga o pecado, mas guarda a promessa a Davi"
         },
         {
           "id": "c",
-          "text": "O texto elogia a idolatria como caminho"
+          "text": "Jerusalém perde a escolha de Deus"
         },
         {
           "id": "d",
-          "text": "Não há pecado nem juízo em nenhuma linha"
+          "text": "O pecado de Salomão não terá consequência"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Então o Senhor levantou um adversário",
-      "feedbackCorrect": "Essa leitura cabe no que o texto afirma.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "por amor do meu servo Davi",
+      "feedbackCorrect": "Fidelidade.",
       "feedbackWrong": {
-        "b": "Volte ao texto e compare as opções.",
-        "c": "Volte ao texto e compare as opções.",
-        "d": "Volte ao texto e compare as opções."
+        "a": "Ele guarda.",
+        "c": "Ele escolheu.",
+        "d": "Haverá perda."
       },
-      "hint": "Compare cada opção com o trecho.",
-      "learningObjective": "Escolher a interpretação sustentável.",
+      "hint": "Pense em juízo e amor por Davi.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (11:12–13).",
       "evidence": [
-        "1 Reis 11:14"
+        "1 Reis 11:12–13"
       ]
     },
     {
@@ -771,41 +767,41 @@
       "difficulty": "profundezas",
       "type": "order",
       "skill": "interpret",
-      "question": "Qual sequência revela o sentido da cena?",
-      "prompt": "Qual sequência revela o sentido da cena?",
-      "cue": "Qual sequência revela o sentido da cena?",
-      "verseRef": "1 Reis 11:14",
-      "passageText": "Então o Senhor levantou um adversário contra Salomão: Hadade, o edomita, que pertencia à linhagem real de Edom.",
+      "question": "Qual sequência mostra a lógica de 1 Reis 11:9–10?",
+      "prompt": "Qual sequência mostra a lógica de 1 Reis 11:9–10?",
+      "cue": "Qual sequência mostra a lógica de 1 Reis 11:9–10?",
+      "verseRef": "1 Reis 11:9–10",
+      "passageText": "E o Senhor se indignou contra Salomão, pois desviara o seu coração do Senhor Deus de Israel que lhe apareceu duas vezes. E acerca disso, o Senhor tinha ordenado que ele não seguisse outros deuses; no entanto, ele não guardou o que o Senhor lhe havia mandado.",
       "options": [
         {
           "id": "a",
-          "text": "A promessa ou chamado se anuncia"
+          "text": "Salomão desobedece"
         },
         {
           "id": "b",
-          "text": "A resposta humana se manifesta"
+          "text": "Deus aparece duas vezes"
         },
         {
           "id": "c",
-          "text": "O Senhor confirma o caminho"
+          "text": "Ordena não seguir deuses"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "b",
       "correctOrder": [
-        "a",
         "b",
-        "c"
+        "c",
+        "a"
       ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "Então o Senhor levantou um adversário",
-      "feedbackCorrect": "Esse é o movimento do trecho.",
+      "correctAnswer": "b,c,a",
+      "evidenceSpan": "ele não guardou o que o Senhor lhe havia mandado",
+      "feedbackCorrect": "Desvio.",
       "feedbackWrong": {
-        "default": "Siga a ordem dos movimentos."
+        "default": "A desobediência vem por último."
       },
-      "hint": "Pense no começo, meio e fim.",
-      "learningObjective": "Compreender o movimento.",
+      "hint": "Pense nas visões, na ordem e na falha.",
+      "learningObjective": "Reconhecer a sequência do texto (11:9–10).",
       "evidence": [
-        "1 Reis 11:14"
+        "1 Reis 11:9–10"
       ]
     },
     {
@@ -815,38 +811,38 @@
       "difficulty": "profundezas",
       "type": "complete",
       "skill": "interpret",
-      "question": "Em 1 Reis 11:9, que termo carrega o sentido da cena?",
-      "prompt": "Em 1 Reis 11:9, que termo carrega o sentido da cena?",
-      "cue": "Em 1 Reis 11:9, que termo carrega o sentido da cena?",
-      "verseRef": "1 Reis 11:9",
-      "passageText": "E o Senhor se indignou contra Salomão, pois desviara o seu coração do Senhor Deus de Israel que lhe apareceu duas vezes.",
-      "template": "E o Senhor se ___ contra Salomão, pois desviara o seu coração do Senhor Deus de Israel que lhe apareceu duas vezes.",
+      "question": "Em 1 Reis 11:13: \"e por amor de ___, que escolhi\"",
+      "prompt": "Em 1 Reis 11:13: \"e por amor de ___, que escolhi\"",
+      "cue": "Em 1 Reis 11:13: \"e por amor de ___, que escolhi\"",
+      "verseRef": "1 Reis 11:13",
+      "passageText": "Porém, não retirarei todo o reino; darei uma tribo ao teu filho, por amor do meu servo Davi, e por amor de Jerusalém, que escolhi.",
+      "template": "Porém, não retirarei todo o reino; darei uma tribo ao teu filho, por amor do meu servo Davi, e por amor de ___, que escolhi.",
       "options": [
         {
           "id": "a",
-          "text": "contra"
+          "text": "Hebrom"
         },
         {
           "id": "b",
-          "text": "indignou"
+          "text": "Siló"
         },
         {
           "id": "c",
-          "text": "Senhor"
+          "text": "Jerusalém"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "E o Senhor se indignou contra Salomão",
-      "feedbackCorrect": "O termo \"indignou\" carrega o sentido da cena.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "amor de Jerusalém",
+      "feedbackCorrect": "Escolha.",
       "feedbackWrong": {
-        "a": "Volte ao texto e compare as opções.",
-        "c": "Volte ao texto e compare as opções."
+        "a": "Hebrom muda a cidade.",
+        "b": "Siló muda a cidade."
       },
-      "hint": "Veja a palavra que nomeia a ideia da cena.",
-      "learningObjective": "Lembrar o termo teológico.",
+      "hint": "Lembre a tribo que fica.",
+      "learningObjective": "Lembrar a palavra exata do versículo (11:13).",
       "evidence": [
-        "1 Reis 11:9"
+        "1 Reis 11:13"
       ]
     },
     {
@@ -856,46 +852,46 @@
       "difficulty": "profundezas",
       "type": "connect",
       "skill": "interpret",
-      "question": "O que liga 1 Reis 11:14 a Salmos 46:1?",
-      "prompt": "O que liga 1 Reis 11:14 a Salmos 46:1?",
-      "cue": "O que liga 1 Reis 11:14 a Salmos 46:1?",
-      "verseRef": "1 Reis 11:14",
-      "passageText": "Então o Senhor levantou um adversário contra Salomão: Hadade, o edomita, que pertencia à linhagem real de Edom.",
+      "question": "O que liga 1 Reis 11:11 a 1 Samuel 15:28?",
+      "prompt": "O que liga 1 Reis 11:11 a 1 Samuel 15:28?",
+      "cue": "O que liga 1 Reis 11:11 a 1 Samuel 15:28?",
+      "verseRef": "1 Reis 11:11",
+      "passageText": "Portanto, o Senhor disse a Salomão: Visto que assim agiste e não guardaste a minha aliança, nem os meus estatutos que te mandei, certamente tirarei de ti este reino e o darei a teu servo.",
       "passageA": {
-        "ref": "1 Reis 11:14",
-        "text": "Então o Senhor levantou um adversário contra Salomão: Hadade, o edomita, que pertencia à linhagem real de Edom."
+        "ref": "1 Reis 11:11",
+        "text": "tirarei de ti este reino e o darei a teu servo"
       },
       "passageB": {
-        "ref": "Salmos 46:1",
-        "text": "Deus é nosso refúgio e fortaleza, socorro bem presente nas tribulações."
+        "ref": "1 Samuel 15:28",
+        "text": "Então, Samuel disse a Saul: O Senhor rasgou hoje de ti o reino de Israel e o deu a alguém próximo, que é melhor do que você."
       },
       "options": [
         {
           "id": "a",
-          "text": "Deus é refúgio e força"
+          "text": "Saul também perdeu o reino"
         },
         {
           "id": "b",
-          "text": "Culto aos ídolos das nações"
+          "text": "Davi perdeu o reino"
         },
         {
           "id": "c",
-          "text": "Recusa de toda esperança"
+          "text": "Saul manteve o reino"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
-      "evidenceSpan": "Então o Senhor levantou um adversário",
-      "feedbackCorrect": "Os textos se encontram nesse tema de fé.",
+      "evidenceSpan": "reino",
+      "feedbackCorrect": "Samuel ecoa.",
       "feedbackWrong": {
-        "b": "Volte ao texto e compare as opções.",
-        "c": "Volte ao texto e compare as opções."
+        "b": "Davi recebeu.",
+        "c": "Perdeu."
       },
-      "hint": "Compare o tema dos dois textos.",
-      "learningObjective": "Ligar ao texto cruzado de cumprimento.",
+      "hint": "Pense no manto rasgado.",
+      "learningObjective": "Ligar o versículo ao seu contexto (11:11).",
       "evidence": [
-        "1 Reis 11:14",
-        "Salmos 46:1"
+        "1 Reis 11:11",
+        "1 Samuel 15:28"
       ]
     }
   ]

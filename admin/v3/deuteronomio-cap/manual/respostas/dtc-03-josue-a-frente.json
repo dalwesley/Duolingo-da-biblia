@@ -1,712 +1,705 @@
 {
-  "study": {
-    "passageRef": "Deuteronômio 3:15–20",
-    "passages": [
-      {
-        "ref": "Deuteronômio 3:15–20"
-      },
-      {
-        "ref": "Deuteronômio 3:21–25"
-      }
-    ],
-    "context": "Cena de Josué à frente: o Senhor instrui Israel sobre culto, pureza e vida santa.",
-    "keyword": "Senhor",
-    "keywordGloss": "Nome ou título central neste trecho.",
-    "focusQuestion": "O que esta cena pede de você diante de Deus?",
-    "reflectionPrompts": [
-      "Josué à frente",
-      "Fidelidade",
-      "Decisão"
-    ],
-    "facts": [
-      {
-        "text": "E dei Gileade a Maquir.",
-        "evidenceRef": "Deuteronômio 3:15",
-        "evidenceSpan": "E dei Gileade a Maquir"
-      },
-      {
-        "text": "Mas aos rubenitas e gaditas dei desde Gileade.",
-        "evidenceRef": "Deuteronômio 3:16",
-        "evidenceSpan": "Mas aos rubenitas e gaditas dei desde Gileade"
-      },
-      {
-        "text": "A.",
-        "evidenceRef": "Deuteronômio 3:17",
-        "evidenceSpan": "A"
-      },
-      {
-        "text": "E ordenei a vocês na mesma época dizendo.",
-        "evidenceRef": "Deuteronômio 3:18",
-        "evidenceSpan": "E ordenei a vocês na mesma época dizendo"
-      },
-      {
-        "text": "Somente.",
-        "evidenceRef": "Deuteronômio 3:19",
-        "evidenceSpan": "Somente"
-      },
-      {
-        "text": "Até que o Senhor dê descanso a seus.",
-        "evidenceRef": "Deuteronômio 3:20",
-        "evidenceSpan": "Até que o Senhor dê descanso a seus"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "Senhor",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "Deus",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "terra",
-        "gloss": "Nome ou título central neste trecho."
-      }
-    ],
-    "structure": [
-      {
-        "label": "E dei gileade a maquir",
-        "evidenceRef": "Deuteronômio 3:15"
-      },
-      {
-        "label": "Mas aos rubenitas e gaditas dei",
-        "evidenceRef": "Deuteronômio 3:16"
-      },
-      {
-        "label": "A arabá o jordão",
-        "evidenceRef": "Deuteronômio 3:17"
-      },
-      {
-        "label": "E ordenei a vocês na mesma",
-        "evidenceRef": "Deuteronômio 3:18"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "contraste",
-        "text": "O texto liga as partes com \"Mas\".",
-        "marker": "Mas",
-        "evidenceRef": "Deuteronômio 3:16"
-      },
-      {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"para que\".",
-        "marker": "para que",
-        "evidenceRef": "Deuteronômio 3:18"
-      },
-      {
-        "kind": "causa",
-        "text": "O texto liga as partes com \"pois\".",
-        "marker": "pois",
-        "evidenceRef": "Deuteronômio 3:19"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "Hebreus 12:29",
-        "bridge": "Deus é fogo consumidor"
-      },
-      {
-        "ref": "Números 14:22–23",
-        "bridge": "Não entrarão na terra"
-      },
-      {
-        "ref": "Gálatas 3:10",
-        "bridge": "Sob a maldição da lei"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O culto é só formalidade; o Senhor não se importa com o detalhe.",
-        "why": "O texto detalha oferta, sangue e altar com precisão."
-      },
-      {
-        "text": "Qualquer animal ou gesto serve, mesmo contra a regra do texto.",
-        "why": "Há exigências claras: sem defeito, lugar e rito definidos."
-      },
-      {
-        "text": "Santidade é só sentimento, sem distinção prática.",
-        "why": "O texto exige distinguir limpo e imundo, santo e profano."
-      }
-    ],
-    "centralInsight": "O Senhor pelejará por vós: Josué herda a coragem da presença de Deus.",
-    "anchorQuestion": "O que Deuteronômio 3:15 destaca neste trecho?"
+ "study": {
+  "passageRef": "Deuteronômio 3:18–22",
+  "passages": [
+   {
+    "ref": "Deuteronômio 3:18–22"
+   },
+   {
+    "ref": "Deuteronômio 3:15–17"
+   },
+   {
+    "ref": "Deuteronômio 3:23–25"
+   }
+  ],
+  "context": "Moisés reparte a terra a leste do Jordão, manda os valentes irem à frente dos irmãos e anima Josué com o que o Senhor já fez.",
+  "keyword": "luta",
+  "keywordGloss": "O Senhor guerreia no lugar do seu povo.",
+  "focusQuestion": "Que vitória passada de Deus pode firmar a sua coragem hoje?",
+  "reflectionPrompts": [
+   "A terra dividida",
+   "Os valentes à frente",
+   "Josué não deve temer"
+  ],
+  "facts": [
+   {
+    "text": "Moisés deu Gileade a Maquir.",
+    "evidenceRef": "Deuteronômio 3:15",
+    "evidenceSpan": "E dei Gileade a Maquir"
+   },
+   {
+    "text": "Os homens valentes avançariam armados.",
+    "evidenceRef": "Deuteronômio 3:18",
+    "evidenceSpan": "avancem armados, todos os homens valentes"
+   },
+   {
+    "text": "As famílias e o gado ficariam nas cidades.",
+    "evidenceRef": "Deuteronômio 3:19",
+    "evidenceSpan": "permanecerão em suas cidades"
+   },
+   {
+    "text": "Moisés implorou ao Senhor.",
+    "evidenceRef": "Deuteronômio 3:23",
+    "evidenceSpan": "Também eu implorei ao Senhor"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "Gileade",
+    "gloss": "Região a leste do Jordão dada às tribos."
+   },
+   {
+    "term": "Arnom",
+    "gloss": "Ribeiro que marcava limite ao sul."
+   },
+   {
+    "term": "Pisga",
+    "gloss": "Monte de onde se via a terra."
+   }
+  ],
+  "structure": [
+   {
+    "label": "A terra a leste do Jordão",
+    "evidenceRef": "Deuteronômio 3:15–17"
+   },
+   {
+    "label": "Os valentes à frente",
+    "evidenceRef": "Deuteronômio 3:18–20"
+   },
+   {
+    "label": "Coragem para Josué",
+    "evidenceRef": "Deuteronômio 3:21–22"
+   },
+   {
+    "label": "A oração de Moisés",
+    "evidenceRef": "Deuteronômio 3:23–25"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "causa",
+    "text": "Josué não deve temer, pois o Senhor luta.",
+    "marker": "pois",
+    "evidenceRef": "Deuteronômio 3:22"
+   },
+   {
+    "kind": "propósito",
+    "text": "Os valentes ajudam para que os irmãos também ocupem a terra.",
+    "marker": "para que",
+    "evidenceRef": "Deuteronômio 3:20"
+   },
+   {
+    "kind": "propósito",
+    "text": "Moisés pede para passar, para que veja a boa terra.",
+    "marker": "para que",
+    "evidenceRef": "Deuteronômio 3:25"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "Êxodo 14:14",
+    "bridge": "O Senhor pelejará por vós"
+   },
+   {
+    "ref": "Êxodo 15:11",
+    "bridge": "Quem é como tu, Senhor?"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "Os valentes podiam ficar em casa, já com a terra.",
+    "why": "Deviam ir \"à frente de seus irmãos\" (3:18)."
+   },
+   {
+    "text": "Josué venceria pela força do exército.",
+    "why": "\"o Senhor... é quem luta por vocês\" (3:22)."
+   },
+   {
+    "text": "Moisés achava que já tinha visto tudo de Deus.",
+    "why": "\"Já começaste a revelar\" (3:24)."
+   }
+  ],
+  "centralInsight": "O Senhor pelejará por vós: Josué herda a coragem da presença de Deus.",
+  "anchorQuestion": "Por que Josué não precisava temer os reinos à frente?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Deuteronômio 3:19, as mulheres, os filhos e o gado ficariam nas cidades já recebidas.",
+   "verseRef": "Deuteronômio 3:19",
+   "correctOptionId": "true",
+   "evidenceSpan": "permanecerão em suas cidades",
+   "feedbackCorrect": "As famílias ficavam; os valentes iam.",
+   "feedbackWrong": {
+    "false": "O verso diz que eles permaneceriam nas cidades."
+   },
+   "hint": "Veja quem não ia à guerra com os homens armados.",
+   "learningObjective": "Julgar uma afirmação pelo texto (3:19).",
+   "evidence": [
+    "Deuteronômio 3:19"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Deuteronômio 3:16, toque o ribeiro cujo meio serve de limite.",
+   "verseRef": "Deuteronômio 3:16",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Em Deuteronômio 3:15, o texto inclui E dei Gileade a Maquir.",
-      "verseRef": "Deuteronômio 3:15",
-      "correctOptionId": "true",
-      "evidenceSpan": "E dei Gileade a Maquir",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Deuteronômio 3:15 afirma.",
-      "evidence": [
-        "Deuteronômio 3:15"
-      ]
+     "id": "a",
+     "text": "Jaboque"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Deuteronômio 3:15, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Deuteronômio 3:15",
-      "options": [
-        {
-          "id": "a",
-          "text": "dei"
-        },
-        {
-          "id": "b",
-          "text": "Gileade"
-        },
-        {
-          "id": "c",
-          "text": "Maquir"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "dei",
-      "feedbackCorrect": "O versículo destaca dei.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Deuteronômio 3:15"
-      ]
+     "id": "b",
+     "text": "Arnom"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Deuteronômio 3:17, o que o texto apresenta com clareza.",
-      "verseRef": "Deuteronômio 3:17",
-      "options": [
-        {
-          "id": "a",
-          "text": "A"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total sem nenhuma fala"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer personagem"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de agir no relato"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "A",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Deuteronômio 3:17"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Deuteronômio 3:16 na ordem do texto.",
-      "verseRef": "Deuteronômio 3:16",
-      "options": [
-        {
-          "id": "a",
-          "text": "Mas aos rubenitas"
-        },
-        {
-          "id": "b",
-          "text": "gaditas dei desde Gileade"
-        },
-        {
-          "id": "c",
-          "text": "até ao ribeiro de Arnom"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Mas aos rubenitas",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Deuteronômio 3:16"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Deuteronômio 3:18, complete a palavra que o texto usa com peso.",
-      "verseRef": "Deuteronômio 3:18",
-      "options": [
-        {
-          "id": "a",
-          "text": "ordenei"
-        },
-        {
-          "id": "b",
-          "text": "dei"
-        },
-        {
-          "id": "c",
-          "text": "Gileade"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "ordenei",
-      "feedbackCorrect": "A palavra do versículo é ordenei.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Deuteronômio 3:18"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Deuteronômio 3:15 comunica que se liga a este contexto.",
-      "verseRef": "Deuteronômio 3:15",
-      "passageA": {
-        "ref": "Deuteronômio 3:15"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Cena de Josué à frente: o Senhor instrui Israel sobre culto, pureza e vida santa."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Relato ligado ao contexto"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "O versículo conversa com o contexto da cena.",
-      "feedbackWrong": {
-        "b": "O texto chama a enfrentar, não a fugir.",
-        "c": "O texto fala no meio da história, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Deuteronômio 3:15"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Deuteronômio 3:16, a palavra Mas liga ideias no fluxo do texto.",
-      "verseRef": "Deuteronômio 3:16",
-      "correctOptionId": "true",
-      "evidenceSpan": "Mas",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Deuteronômio 3:16 afirma.",
-      "evidence": [
-        "Deuteronômio 3:16"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Deuteronômio 3:16, toque a palavra que marca a relação no texto.",
-      "verseRef": "Deuteronômio 3:16",
-      "options": [
-        {
-          "id": "a",
-          "text": "Mas"
-        },
-        {
-          "id": "b",
-          "text": "rubenitas"
-        },
-        {
-          "id": "c",
-          "text": "gaditas"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Mas",
-      "feedbackCorrect": "O versículo destaca Mas.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Deuteronômio 3:16"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Segundo Deuteronômio 3:18, o que o texto apresenta com clareza.",
-      "verseRef": "Deuteronômio 3:18",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto afirma que ordenei a vocês na mesma época dizendo: O Senhor, seu Deus, deu"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E ordenei a vocês na mesma época dizendo",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Deuteronômio 3:18"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Como avança o movimento desta cena.",
-      "verseRef": "Deuteronômio 3:15",
-      "options": [
-        {
-          "id": "a",
-          "text": "E dei gileade a maquir"
-        },
-        {
-          "id": "b",
-          "text": "Mas aos rubenitas e gaditas dei"
-        },
-        {
-          "id": "c",
-          "text": "A arabá o jordão"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "E",
-      "feedbackCorrect": "Os movimentos seguem a ordem do texto.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do texto.",
-      "evidence": [
-        "Deuteronômio 3:15"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Deuteronômio 3:17, complete a palavra que o texto usa com peso.",
-      "verseRef": "Deuteronômio 3:17",
-      "options": [
-        {
-          "id": "a",
-          "text": "Arabá"
-        },
-        {
-          "id": "b",
-          "text": "dei"
-        },
-        {
-          "id": "c",
-          "text": "Gileade"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Arabá",
-      "feedbackCorrect": "A palavra do versículo é Arabá.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Deuteronômio 3:17"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Deuteronômio 3:15 a Hebreus 12:29.",
-      "verseRef": "Deuteronômio 3:15",
-      "passageA": {
-        "ref": "Deuteronômio 3:15"
-      },
-      "passageB": {
-        "ref": "Hebreus 12:29"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Deus é fogo consumidor"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Deuteronômio 3:15"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "O texto permite concluir que Deus está ausente e indiferente.",
-      "verseRef": "Deuteronômio 3:25",
-      "correctOptionId": "false",
-      "evidenceSpan": "Rogo",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Deuteronômio 3:25 afirma.",
-      "evidence": [
-        "Deuteronômio 3:25"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Deuteronômio 3:20, toque o trecho que sustenta a leitura do texto.",
-      "verseRef": "Deuteronômio 3:20",
-      "options": [
-        {
-          "id": "a",
-          "text": "Senhor"
-        },
-        {
-          "id": "b",
-          "text": "descanso"
-        },
-        {
-          "id": "c",
-          "text": "seus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Senhor",
-      "feedbackCorrect": "O versículo destaca Senhor.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Deuteronômio 3:20"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Segundo Deuteronômio 3:19, o que o texto apresenta com clareza.",
-      "verseRef": "Deuteronômio 3:19",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto afirma que somente suas mulheres, seus filhos e seu gado (pois sei que vocês"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Somente",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Deuteronômio 3:19"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência mostra a lógica do texto.",
-      "verseRef": "Deuteronômio 3:15",
-      "options": [
-        {
-          "id": "a",
-          "text": "A cena apresenta a situação"
-        },
-        {
-          "id": "b",
-          "text": "Alguém age ou decide no relato"
-        },
-        {
-          "id": "c",
-          "text": "O trecho chega ao desfecho"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "E",
-      "feedbackCorrect": "A lógica vai da situação ao desfecho.",
-      "feedbackWrong": {
-        "default": "Comece pela situação do relato."
-      },
-      "hint": "Da situação ao desfecho.",
-      "learningObjective": "Ver o encadeamento do texto.",
-      "evidence": [
-        "Deuteronômio 3:15"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Deuteronômio 3:19, complete a palavra que o texto usa com peso.",
-      "verseRef": "Deuteronômio 3:19",
-      "options": [
-        {
-          "id": "a",
-          "text": "Somente"
-        },
-        {
-          "id": "b",
-          "text": "dei"
-        },
-        {
-          "id": "c",
-          "text": "Gileade"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Somente",
-      "feedbackCorrect": "A palavra do versículo é Somente.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Deuteronômio 3:19"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Deuteronômio 3:15 a Números 14:22–23.",
-      "verseRef": "Deuteronômio 3:15",
-      "passageA": {
-        "ref": "Deuteronômio 3:15"
-      },
-      "passageB": {
-        "ref": "Números 14:22–23"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Não entrarão na terra"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Deuteronômio 3:15"
-      ]
+     "id": "c",
+     "text": "Gileade"
     }
-  ]
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "ribeiro de Arnom, cujo meio serve de limite",
+   "feedbackCorrect": "O meio do Arnom era a divisa.",
+   "feedbackWrong": {
+    "a": "O Jaboque é limite de Amom, não pelo meio.",
+    "c": "Gileade é região, não ribeiro."
+   },
+   "hint": "Veja qual ribeiro é dividido ao meio.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (3:16).",
+   "evidence": [
+    "Deuteronômio 3:16"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Deuteronômio 3:18, onde os homens valentes deviam marchar?",
+   "verseRef": "Deuteronômio 3:18",
+   "options": [
+    {
+     "id": "a",
+     "text": "Atrás das mulheres e das crianças"
+    },
+    {
+     "id": "b",
+     "text": "À frente de seus irmãos de Israel"
+    },
+    {
+     "id": "c",
+     "text": "Ao lado do gado, nas cidades"
+    },
+    {
+     "id": "d",
+     "text": "Longe da terra além do Jordão"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "à frente de seus irmãos",
+   "feedbackCorrect": "Os valentes abriam caminho para os irmãos.",
+   "feedbackWrong": {
+    "a": "As famílias ficavam nas cidades.",
+    "c": "O gado ficava; os valentes iam.",
+    "d": "Eles iam rumo à terra."
+   },
+   "hint": "Veja a posição dos armados em relação aos irmãos.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (3:18).",
+   "evidence": [
+    "Deuteronômio 3:18"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Deuteronômio 3:21 na ordem do texto.",
+   "verseRef": "Deuteronômio 3:21",
+   "options": [
+    {
+     "id": "a",
+     "text": "assim fará o Senhor a todos os reinos que você passar"
+    },
+    {
+     "id": "b",
+     "text": "Seus olhos veem tudo o que o Senhor"
+    },
+    {
+     "id": "c",
+     "text": "Também dei ordens a Josué na mesma ocasião"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "b",
+    "a"
+   ],
+   "evidenceSpan": "assim fará o Senhor a todos os reinos",
+   "feedbackCorrect": "Ordem, lembrança e promessa.",
+   "feedbackWrong": {
+    "default": "A promessa sobre os reinos fecha o verso."
+   },
+   "hint": "Pense no que Josué já tinha visto antes da promessa.",
+   "learningObjective": "Reconhecer a sequência do texto (3:21).",
+   "evidence": [
+    "Deuteronômio 3:21"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Deuteronômio 3:22: \"Não os temam, pois o Senhor, o Deus de vocês, é quem ___ por vocês.\"",
+   "verseRef": "Deuteronômio 3:22",
+   "options": [
+    {
+     "id": "a",
+     "text": "ora"
+    },
+    {
+     "id": "b",
+     "text": "luta"
+    },
+    {
+     "id": "c",
+     "text": "chora"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "é quem luta por vocês",
+   "feedbackCorrect": "Deus é o guerreiro de Israel.",
+   "feedbackWrong": {
+    "a": "\"Ora\" não explica por que não temer os reis.",
+    "c": "\"Chora\" não dá coragem."
+   },
+   "hint": "Veja por que Josué não devia temer os reis.",
+   "learningObjective": "Lembrar a palavra exata do versículo (3:22).",
+   "evidence": [
+    "Deuteronômio 3:22"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Deuteronômio 3:24 mostra?",
+   "verseRef": "Deuteronômio 3:24",
+   "passageA": {
+    "ref": "Deuteronômio 3:24"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "Deus tinha vencido dois reis na frente de Moisés."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Moisés achava que Deus já mostrara tudo"
+    },
+    {
+     "id": "b",
+     "text": "A grandeza de Deus apenas começava a aparecer"
+    },
+    {
+     "id": "c",
+     "text": "Outros deuses fariam obras iguais"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "Já começaste a revelar",
+   "feedbackCorrect": "Moisés vê as vitórias como só o começo.",
+   "feedbackWrong": {
+    "a": "\"Começaste\" mostra que havia mais.",
+    "c": "Moisés diz que nenhum deus faz igual."
+   },
+   "hint": "Veja o verbo que Moisés usa para o que Deus mostrou.",
+   "learningObjective": "Ligar o versículo ao seu contexto (3:24).",
+   "evidence": [
+    "Deuteronômio 3:24"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Deuteronômio 3:20, as tribos do leste só voltariam para casa depois que os irmãos também tivessem descanso.",
+   "verseRef": "Deuteronômio 3:20",
+   "correctOptionId": "true",
+   "evidenceSpan": "Até que o Senhor dê descanso a seus irmãos",
+   "feedbackCorrect": "A volta esperava o descanso dos outros.",
+   "feedbackWrong": {
+    "false": "O verso põe o descanso dos irmãos como condição."
+   },
+   "hint": "Veja a condição para cada um voltar à sua possessão.",
+   "learningObjective": "Julgar uma afirmação pelo texto (3:20).",
+   "evidence": [
+    "Deuteronômio 3:20"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Deuteronômio 3:22, toque o que Josué não devia fazer.",
+   "verseRef": "Deuteronômio 3:22",
+   "options": [
+    {
+     "id": "a",
+     "text": "luta"
+    },
+    {
+     "id": "b",
+     "text": "Deus"
+    },
+    {
+     "id": "c",
+     "text": "temam"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "Não os temam",
+   "feedbackCorrect": "A ordem é não temer os reis.",
+   "feedbackWrong": {
+    "a": "\"Luta\" é o que Deus faz.",
+    "b": "\"Deus\" é quem age."
+   },
+   "hint": "Veja a ordem negativa dada a Josué.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (3:22).",
+   "evidence": [
+    "Deuteronômio 3:22"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Em Deuteronômio 3:19, por que o gado ficaria nas cidades?",
+   "verseRef": "Deuteronômio 3:19",
+   "options": [
+    {
+     "id": "a",
+     "text": "Porque o gado era impuro para a guerra"
+    },
+    {
+     "id": "b",
+     "text": "Porque o Jordão estava cheio demais"
+    },
+    {
+     "id": "c",
+     "text": "Porque as tribos tinham muitos animais"
+    },
+    {
+     "id": "d",
+     "text": "Porque os inimigos queriam o gado"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "vocês têm um grande número de animais",
+   "feedbackCorrect": "O rebanho grande ficava protegido.",
+   "feedbackWrong": {
+    "a": "O verso não fala de impureza.",
+    "b": "O Jordão não aparece no verso.",
+    "d": "Os inimigos não são citados."
+   },
+   "hint": "Veja o comentário que Moisés põe entre parênteses.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (3:19).",
+   "evidence": [
+    "Deuteronômio 3:19"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Deuteronômio 3:18–19?",
+   "verseRef": "Deuteronômio 3:18–19",
+   "options": [
+    {
+     "id": "a",
+     "text": "Mulheres, filhos e gado ficam nas cidades"
+    },
+    {
+     "id": "b",
+     "text": "Os valentes atravessam armados"
+    },
+    {
+     "id": "c",
+     "text": "Deus dá a terra às tribos do leste"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "b",
+    "a"
+   ],
+   "evidenceSpan": "avancem armados",
+   "feedbackCorrect": "Dom, dever e quem fica para trás.",
+   "feedbackWrong": {
+    "default": "Quem fica é dito depois de quem vai."
+   },
+   "hint": "Pense em quem ia e quem ficava.",
+   "learningObjective": "Reconhecer a sequência do texto (3:18–19).",
+   "evidence": [
+    "Deuteronômio 3:18–19"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Deuteronômio 3:20: \"Até que o Senhor dê descanso a seus irmãos como a vós outros, para que eles também ocupem a terra que o Senhor, seu Deus, lhes dará além do Jordão; então, cada um voltará à sua ___ que já lhes dei.\"",
+   "verseRef": "Deuteronômio 3:20",
+   "options": [
+    {
+     "id": "a",
+     "text": "batalha"
+    },
+    {
+     "id": "b",
+     "text": "prisão"
+    },
+    {
+     "id": "c",
+     "text": "possessão"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "cada um voltará à sua possessão",
+   "feedbackCorrect": "Cada tribo volta à terra que recebeu.",
+   "feedbackWrong": {
+    "a": "Ninguém volta a uma batalha para descansar.",
+    "b": "Prisão não é o que Moisés deu."
+   },
+   "hint": "Veja o que Moisés já tinha entregado às tribos.",
+   "learningObjective": "Lembrar a palavra exata do versículo (3:20).",
+   "evidence": [
+    "Deuteronômio 3:20"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Deuteronômio 3:22 a Êxodo 14:14?",
+   "verseRef": "Deuteronômio 3:22",
+   "passageA": {
+    "ref": "Deuteronômio 3:22",
+    "text": "o Senhor, o Deus de vocês, é quem luta por vocês"
+   },
+   "passageB": {
+    "ref": "Êxodo 14:14"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "O povo luta sozinho"
+    },
+    {
+     "id": "b",
+     "text": "Josué vence pela própria força"
+    },
+    {
+     "id": "c",
+     "text": "Deus luta pelo seu povo"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "é quem luta por vocês",
+   "feedbackCorrect": "No mar Vermelho, Deus já pelejou por Israel.",
+   "feedbackWrong": {
+    "a": "O verso diz que Deus luta.",
+    "b": "A vitória vem do Senhor."
+   },
+   "hint": "Veja o que Moisés diz no mar Vermelho.",
+   "learningObjective": "Ligar o versículo ao seu contexto (3:22).",
+   "evidence": [
+    "Deuteronômio 3:22",
+    "Êxodo 14:14"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Deuteronômio 3:21, Josué devia ter coragem porque nunca tinha visto o Senhor vencer reis.",
+   "verseRef": "Deuteronômio 3:21",
+   "correctOptionId": "false",
+   "evidenceSpan": "Seus olhos veem tudo o que o Senhor",
+   "feedbackCorrect": "Josué já tinha visto Deus vencer dois reis.",
+   "feedbackWrong": {
+    "true": "O verso diz que os olhos de Josué viram as vitórias."
+   },
+   "hint": "Veja o que os olhos de Josué já tinham visto.",
+   "learningObjective": "Julgar uma afirmação pelo texto (3:21).",
+   "evidence": [
+    "Deuteronômio 3:21"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Deuteronômio 3:24, toque o que nenhum outro deus pode fazer como o Senhor.",
+   "verseRef": "Deuteronômio 3:24",
+   "options": [
+    {
+     "id": "a",
+     "text": "servo"
+    },
+    {
+     "id": "b",
+     "text": "obras"
+    },
+    {
+     "id": "c",
+     "text": "terra"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "fazer conforme as tuas obras",
+   "feedbackCorrect": "As obras de Deus não têm igual.",
+   "feedbackWrong": {
+    "a": "\"Servo\" é Moisés.",
+    "c": "\"Terra\" é onde se procura outro deus."
+   },
+   "hint": "Pense no que Moisés compara entre Deus e os outros deuses.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (3:24).",
+   "evidence": [
+    "Deuteronômio 3:24"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura Deuteronômio 3:21–22 sustenta sobre a coragem de Josué?",
+   "verseRef": "Deuteronômio 3:21–22",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ela depende do tamanho do exército"
+    },
+    {
+     "id": "b",
+     "text": "Ela vem de Josué nunca ter temido"
+    },
+    {
+     "id": "c",
+     "text": "Ela nasce do que Deus já fez"
+    },
+    {
+     "id": "d",
+     "text": "Ela dispensa a ajuda das tribos"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "Seus olhos veem tudo o que o Senhor",
+   "feedbackCorrect": "O que Deus fez antes firma a coragem.",
+   "feedbackWrong": {
+    "a": "O exército não é citado.",
+    "b": "Josué precisa ouvir \"não temam\".",
+    "d": "As tribos vão juntas (3:18)."
+   },
+   "hint": "Ligue o que Josué viu à ordem de não temer.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (3:21–22).",
+   "evidence": [
+    "Deuteronômio 3:21–22"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de Deuteronômio 3:23–24?",
+   "verseRef": "Deuteronômio 3:23–24",
+   "options": [
+    {
+     "id": "a",
+     "text": "Diz que nenhum deus faz obras assim"
+    },
+    {
+     "id": "b",
+     "text": "Louva a grandeza que já viu"
+    },
+    {
+     "id": "c",
+     "text": "Moisés começa a implorar ao Senhor"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "b",
+    "a"
+   ],
+   "evidenceSpan": "que deus há, nos céus ou na terra",
+   "feedbackCorrect": "Oração, louvor e comparação.",
+   "feedbackWrong": {
+    "default": "A comparação com outros deuses fecha."
+   },
+   "hint": "Pense em como a oração começa pelo louvor.",
+   "learningObjective": "Reconhecer a sequência do texto (3:23–24).",
+   "evidence": [
+    "Deuteronômio 3:23–24"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Deuteronômio 3:25: \"Rogo-te que me deixes ___, para que eu veja esta boa terra que está além do Jordão, esta excelente região montanhosa e o Líbano.\"",
+   "verseRef": "Deuteronômio 3:25",
+   "options": [
+    {
+     "id": "a",
+     "text": "morrer"
+    },
+    {
+     "id": "b",
+     "text": "passar"
+    },
+    {
+     "id": "c",
+     "text": "descansar"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "me deixes passar",
+   "feedbackCorrect": "Moisés pede para atravessar o Jordão.",
+   "feedbackWrong": {
+    "a": "Morrer não leva a ver a terra.",
+    "c": "Descansar não leva além do Jordão."
+   },
+   "hint": "Veja o que Moisés quer ver além do Jordão.",
+   "learningObjective": "Lembrar a palavra exata do versículo (3:25).",
+   "evidence": [
+    "Deuteronômio 3:25"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Deuteronômio 3:24 a Êxodo 15:11?",
+   "verseRef": "Deuteronômio 3:24",
+   "passageA": {
+    "ref": "Deuteronômio 3:24",
+    "text": "que deus há, nos céus ou na terra"
+   },
+   "passageB": {
+    "ref": "Êxodo 15:11"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Há deuses tão fortes quanto ele"
+    },
+    {
+     "id": "b",
+     "text": "Moisés duvida do poder de Deus"
+    },
+    {
+     "id": "c",
+     "text": "Nenhum deus se compara ao Senhor"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "que deus há",
+   "feedbackCorrect": "O cântico do mar pergunta quem é como o Senhor.",
+   "feedbackWrong": {
+    "a": "A pergunta espera \"nenhum\".",
+    "b": "Moisés louva, não duvida."
+   },
+   "hint": "Veja a pergunta do cântico de Moisés no Êxodo.",
+   "learningObjective": "Ligar o versículo ao seu contexto (3:24).",
+   "evidence": [
+    "Deuteronômio 3:24",
+    "Êxodo 15:11"
+   ]
+  }
+ ]
 }

@@ -1,712 +1,705 @@
 {
-  "study": {
-    "passageRef": "Ester 5:1–6",
-    "passages": [
-      {
-        "ref": "Ester 5:1–6"
-      },
-      {
-        "ref": "Ester 5:7–8"
-      }
-    ],
-    "context": "Cena de O cetro de ouro: o texto acompanha personagens e decisões diante de Deus.",
-    "keyword": "Ester",
-    "keywordGloss": "Nome ou título central neste trecho.",
-    "focusQuestion": "O que esta cena pede de você diante de Deus?",
-    "reflectionPrompts": [
-      "O cetro de ouro",
-      "Fidelidade",
-      "Decisão"
-    ],
-    "facts": [
-      {
-        "text": "No.",
-        "evidenceRef": "Ester 5:1",
-        "evidenceSpan": "No"
-      },
-      {
-        "text": "E.",
-        "evidenceRef": "Ester 5:2",
-        "evidenceSpan": "E"
-      },
-      {
-        "text": "Então.",
-        "evidenceRef": "Ester 5:3",
-        "evidenceSpan": "Então"
-      },
-      {
-        "text": "E.",
-        "evidenceRef": "Ester 5:4",
-        "evidenceSpan": "E"
-      },
-      {
-        "text": "Então.",
-        "evidenceRef": "Ester 5:5",
-        "evidenceSpan": "Então"
-      },
-      {
-        "text": "Disse.",
-        "evidenceRef": "Ester 5:6",
-        "evidenceSpan": "Disse"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "Ester",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "Hamã",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "terceiro",
-        "gloss": "Termo que carrega o sentido desta cena."
-      }
-    ],
-    "structure": [
-      {
-        "label": "No terceiro dia ester se vestiu",
-        "evidenceRef": "Ester 5:1"
-      },
-      {
-        "label": "E aconteceu que ao ver",
-        "evidenceRef": "Ester 5:2"
-      },
-      {
-        "label": "Então o rei lhe disse",
-        "evidenceRef": "Ester 5:3"
-      },
-      {
-        "label": "E ester disse se parecer bem",
-        "evidenceRef": "Ester 5:4"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "resultado",
-        "text": "O texto liga as partes com \"então\".",
-        "marker": "então",
-        "evidenceRef": "Ester 5:2"
-      },
-      {
-        "kind": "resultado",
-        "text": "O texto liga as partes com \"Então\".",
-        "marker": "Então",
-        "evidenceRef": "Ester 5:3"
-      },
-      {
-        "kind": "resultado",
-        "text": "O texto liga as partes com \"Então\".",
-        "marker": "Então",
-        "evidenceRef": "Ester 5:5"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "Salmos 33:10",
-        "bridge": "Senhor frustra planos"
-      },
-      {
-        "ref": "Gênesis 50:20",
-        "bridge": "Mal tornado em bem"
-      },
-      {
-        "ref": "Salmos 121:7",
-        "bridge": "Senhor guarda do mal"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O trecho é só história humana, sem ação de Deus.",
-        "why": "O texto nomeia o Senhor e suas obras no meio do relato."
-      },
-      {
-        "text": "Os personagens agem sem risco nem escolha real.",
-        "why": "O relato mostra decisões custosas e consequências claras."
-      },
-      {
-        "text": "Qualquer leitura serve, mesmo contra as palavras do texto.",
-        "why": "As afirmações do texto são concretas e verificáveis no versículo."
-      }
-    ],
-    "centralInsight": "Ester alcança favor: o rei estende o cetro e aceita o banquete com Hamã.",
-    "anchorQuestion": "O que Ester 5:1 destaca neste trecho?"
+ "study": {
+  "passageRef": "Ester 5:1–6",
+  "passages": [
+   {
+    "ref": "Ester 5:1–6"
+   },
+   {
+    "ref": "Ester 5:7–8"
+   }
+  ],
+  "context": "Ester pediu que os judeus de Susã jejuassem por ela três dias. Depois iria ao rei sem ser chamada, ainda que isso lhe custasse a vida.",
+  "keyword": "Favor",
+  "keywordGloss": "Aceitação que Ester encontra aos olhos do rei quando entra sem ser chamada.",
+  "focusQuestion": "Que passo difícil você tem adiado e precisa dar com coragem e sabedoria?",
+  "reflectionPrompts": [
+   "Coragem no pátio",
+   "O cetro estendido",
+   "Esperar a hora certa"
+  ],
+  "facts": [
+   {
+    "text": "No terceiro dia, Ester vestiu seus trajes reais e foi ao pátio interior.",
+    "evidenceRef": "Ester 5:1",
+    "evidenceSpan": "Ester se vestiu com seus trajes reais"
+   },
+   {
+    "text": "Ester alcançou favor, e o rei lhe estendeu o cetro de ouro.",
+    "evidenceRef": "Ester 5:2",
+    "evidenceSpan": "o rei estendeu a Ester o cetro de ouro"
+   },
+   {
+    "text": "O rei ofereceu a Ester até a metade do reino.",
+    "evidenceRef": "Ester 5:3",
+    "evidenceSpan": "Até a metade do reino te será dada"
+   },
+   {
+    "text": "Ester convidou o rei e Hamã para um banquete.",
+    "evidenceRef": "Ester 5:4",
+    "evidenceSpan": "venha hoje, junto com Hamã, ao banquete que preparei"
+   },
+   {
+    "text": "No banquete, Ester convidou os dois para outro banquete no dia seguinte.",
+    "evidenceRef": "Ester 5:8",
+    "evidenceSpan": "ao banquete que eu prepararei amanhã"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "cetro de ouro",
+    "gloss": "Sinal de que o rei aceitava quem entrava sem ser chamado; tocar a ponta era receber esse favor."
+   },
+   {
+    "term": "petição",
+    "gloss": "Pedido formal ao rei; Ester adia dizê-lo, preparando a hora certa."
+   },
+   {
+    "term": "favor",
+    "gloss": "Aceitação aos olhos do rei, que Ester recebe e depois invoca ao fazer o pedido."
+   }
+  ],
+  "structure": [
+   {
+    "label": "Ester se apresenta no pátio",
+    "evidenceRef": "Ester 5:1"
+   },
+   {
+    "label": "O rei estende o cetro",
+    "evidenceRef": "Ester 5:2–3"
+   },
+   {
+    "label": "Primeiro banquete com Hamã",
+    "evidenceRef": "Ester 5:4–6"
+   },
+   {
+    "label": "Ester marca outro banquete",
+    "evidenceRef": "Ester 5:7–8"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "resultado",
+    "text": "Ester alcança favor, e então o rei estende o cetro.",
+    "marker": "então",
+    "evidenceRef": "Ester 5:2"
+   },
+   {
+    "kind": "propósito",
+    "text": "O rei apressa Hamã para que atenda ao desejo de Ester.",
+    "marker": "para que",
+    "evidenceRef": "Ester 5:5"
+   },
+   {
+    "kind": "sequência",
+    "text": "Se o rei vier ao segundo banquete, então Ester fará o pedido.",
+    "marker": "então",
+    "evidenceRef": "Ester 5:8"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "Hebreus 4:16",
+    "bridge": "Chegar com confiança ao trono"
+   },
+   {
+    "ref": "Provérbios 21:1",
+    "bridge": "Deus guia o coração do rei"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "Ester entra no pátio sem medo e sem risco.",
+    "why": "Entrar sem ser chamada podia significar a morte (4:11); o cetro é a exceção."
+   },
+   {
+    "text": "Ester adia o pedido por falta de coragem.",
+    "why": "Ela já arriscou a vida ao entrar; o adiamento prepara a hora do pedido."
+   },
+   {
+    "text": "O rei atende Ester só por causa da beleza dela.",
+    "why": "O texto diz apenas que ela alcançou favor aos olhos dele; não é preciso inventar o motivo."
+   }
+  ],
+  "centralInsight": "Ester alcança favor: o rei estende o cetro e aceita o banquete com Hamã.",
+  "anchorQuestion": "O que o rei fez quando viu Ester no pátio?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Ester 5:1, Ester foi ao pátio do rei no sétimo dia, vestida com trajes reais.",
+   "verseRef": "Ester 5:1",
+   "correctOptionId": "false",
+   "evidenceSpan": "No terceiro dia",
+   "feedbackCorrect": "Foi no terceiro dia, depois do jejum, que Ester se vestiu e foi ao pátio.",
+   "feedbackWrong": {
+    "true": "Releia 5:1: foi no terceiro dia que Ester se apresentou no pátio."
+   },
+   "hint": "Lembre o jejum que Ester pediu ao povo.",
+   "learningObjective": "Observar quando Ester se apresenta ao rei.",
+   "evidence": [
+    "Ester 5:1"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Ester 5:2, toque o que Ester tocou quando o rei a recebeu.",
+   "verseRef": "Ester 5:2",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Em Ester 5:1, o texto inclui No.",
-      "verseRef": "Ester 5:1",
-      "correctOptionId": "true",
-      "evidenceSpan": "No",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Ester 5:1 afirma.",
-      "evidence": [
-        "Ester 5:1"
-      ]
+     "id": "a",
+     "text": "pátio"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Ester 5:1, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Ester 5:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "terceiro"
-        },
-        {
-          "id": "b",
-          "text": "dia"
-        },
-        {
-          "id": "c",
-          "text": "Ester"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "terceiro",
-      "feedbackCorrect": "O versículo destaca terceiro.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Ester 5:1"
-      ]
+     "id": "b",
+     "text": "ponta do cetro"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Ester 5:3, o que o texto apresenta com clareza.",
-      "verseRef": "Ester 5:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "E"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total sem nenhuma fala"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer personagem"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de agir no relato"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Ester 5:3"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Ester 5:2 na ordem do texto.",
-      "verseRef": "Ester 5:2",
-      "options": [
-        {
-          "id": "a",
-          "text": "E aconteceu"
-        },
-        {
-          "id": "b",
-          "text": "ver o rei"
-        },
-        {
-          "id": "c",
-          "text": "rainha Ester parada no pátio"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "E aconteceu",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Ester 5:2"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Ester 5:4, complete a palavra que o texto usa com peso.",
-      "verseRef": "Ester 5:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "Ester"
-        },
-        {
-          "id": "b",
-          "text": "terceiro"
-        },
-        {
-          "id": "c",
-          "text": "dia"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Ester",
-      "feedbackCorrect": "A palavra do versículo é Ester.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Ester 5:4"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Ester 5:1 comunica que se liga a este contexto.",
-      "verseRef": "Ester 5:1",
-      "passageA": {
-        "ref": "Ester 5:1"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Cena de O cetro de ouro: o texto acompanha personagens e decisões diante de Deus."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Relato ligado ao contexto"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "No",
-      "feedbackCorrect": "O versículo conversa com o contexto da cena.",
-      "feedbackWrong": {
-        "b": "O texto chama a enfrentar, não a fugir.",
-        "c": "O texto fala no meio da história, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Ester 5:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Ester 5:2, o texto trata as ideias como desconexas, sem ligação.",
-      "verseRef": "Ester 5:2",
-      "correctOptionId": "false",
-      "evidenceSpan": "então",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Ester 5:2 afirma.",
-      "evidence": [
-        "Ester 5:2"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Ester 5:2, toque a palavra que marca a relação no texto.",
-      "verseRef": "Ester 5:2",
-      "options": [
-        {
-          "id": "a",
-          "text": "então"
-        },
-        {
-          "id": "b",
-          "text": "aconteceu"
-        },
-        {
-          "id": "c",
-          "text": "ver"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "então",
-      "feedbackCorrect": "O versículo destaca então.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Ester 5:2"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Segundo Ester 5:4, o que o texto apresenta com clareza.",
-      "verseRef": "Ester 5:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "O relato mostra uma decisão concreta"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Ester 5:4"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Como avança o movimento desta cena.",
-      "verseRef": "Ester 5:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "No terceiro dia ester se vestiu"
-        },
-        {
-          "id": "b",
-          "text": "E aconteceu que ao ver"
-        },
-        {
-          "id": "c",
-          "text": "Então o rei lhe disse"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "No",
-      "feedbackCorrect": "Os movimentos seguem a ordem do texto.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do texto.",
-      "evidence": [
-        "Ester 5:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Ester 5:3, complete a palavra que o texto usa com peso.",
-      "verseRef": "Ester 5:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "disse"
-        },
-        {
-          "id": "b",
-          "text": "terceiro"
-        },
-        {
-          "id": "c",
-          "text": "dia"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "disse",
-      "feedbackCorrect": "A palavra do versículo é disse.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Ester 5:3"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Ester 5:1 a Salmos 33:10.",
-      "verseRef": "Ester 5:1",
-      "passageA": {
-        "ref": "Ester 5:1"
-      },
-      "passageB": {
-        "ref": "Salmos 33:10"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Senhor frustra planos"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "No",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Ester 5:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "O texto permite concluir que Deus está ausente e indiferente.",
-      "verseRef": "Ester 5:8",
-      "correctOptionId": "false",
-      "evidenceSpan": "Se",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Ester 5:8 afirma.",
-      "evidence": [
-        "Ester 5:8"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Ester 5:6, toque o trecho que sustenta a leitura do texto.",
-      "verseRef": "Ester 5:6",
-      "options": [
-        {
-          "id": "a",
-          "text": "rei"
-        },
-        {
-          "id": "b",
-          "text": "Disse"
-        },
-        {
-          "id": "c",
-          "text": "Ester"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "rei",
-      "feedbackCorrect": "O versículo destaca rei.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Ester 5:6"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Segundo Ester 5:5, o que o texto apresenta com clareza.",
-      "verseRef": "Ester 5:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto aponta a ação dos personagens"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Ester 5:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência mostra a lógica do texto.",
-      "verseRef": "Ester 5:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "A cena apresenta a situação"
-        },
-        {
-          "id": "b",
-          "text": "Alguém age ou decide no relato"
-        },
-        {
-          "id": "c",
-          "text": "O trecho chega ao desfecho"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "No",
-      "feedbackCorrect": "A lógica vai da situação ao desfecho.",
-      "feedbackWrong": {
-        "default": "Comece pela situação do relato."
-      },
-      "hint": "Da situação ao desfecho.",
-      "learningObjective": "Ver o encadeamento do texto.",
-      "evidence": [
-        "Ester 5:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Ester 5:5, complete a palavra que o texto usa com peso.",
-      "verseRef": "Ester 5:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "Apressai"
-        },
-        {
-          "id": "b",
-          "text": "terceiro"
-        },
-        {
-          "id": "c",
-          "text": "dia"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Apressai",
-      "feedbackCorrect": "A palavra do versículo é Apressai.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Ester 5:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Ester 5:1 a Gênesis 50:20.",
-      "verseRef": "Ester 5:1",
-      "passageA": {
-        "ref": "Ester 5:1"
-      },
-      "passageB": {
-        "ref": "Gênesis 50:20"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Mal tornado em bem"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "No",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Ester 5:1"
-      ]
+     "id": "c",
+     "text": "favor"
     }
-  ]
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "Ester se aproximou e tocou a ponta do cetro",
+   "feedbackCorrect": "Ester toca a ponta do cetro: sinal de que o rei a recebeu e ela viverá.",
+   "feedbackWrong": {
+    "a": "Ester estava parada no pátio, mas não o tocou.",
+    "c": "O favor é o que ela alcançou, não algo que se toca."
+   },
+   "hint": "Veja o que Ester faz quando o rei a vê no pátio.",
+   "learningObjective": "Observar o gesto que confirma o favor do rei.",
+   "evidence": [
+    "Ester 5:2"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Ester 5:4, o que Ester pede ao rei na primeira vez?",
+   "verseRef": "Ester 5:4",
+   "options": [
+    {
+     "id": "a",
+     "text": "Que revogue o decreto contra os judeus"
+    },
+    {
+     "id": "b",
+     "text": "Que venha a um banquete, junto com Hamã"
+    },
+    {
+     "id": "c",
+     "text": "Que lhe conceda a metade de todo o reino"
+    },
+    {
+     "id": "d",
+     "text": "Que castigue Hamã diante dos príncipes"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "venha hoje, junto com Hamã, ao banquete que preparei para vocês",
+   "feedbackCorrect": "Ester não pede logo pelo povo: convida o rei e Hamã para um banquete.",
+   "feedbackWrong": {
+    "a": "O pedido pelo povo ainda não aparece; ela só faz um convite.",
+    "c": "O rei oferece a metade do reino, mas Ester não a pede.",
+    "d": "Ester convida Hamã; não o acusa ainda."
+   },
+   "hint": "Pense em como Ester prepara o terreno para o pedido.",
+   "learningObjective": "Observar o primeiro passo de Ester.",
+   "evidence": [
+    "Ester 5:4"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Ester 5:5 na ordem do texto.",
+   "verseRef": "Ester 5:5",
+   "options": [
+    {
+     "id": "a",
+     "text": "para que atenda ao que Ester deseja"
+    },
+    {
+     "id": "b",
+     "text": "Assim, o rei e Hamã foram ao banquete que Ester tinha preparado"
+    },
+    {
+     "id": "c",
+     "text": "Então, disse o rei: Apressai a Hamã"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "a",
+    "b"
+   ],
+   "evidenceSpan": "o rei e Hamã foram ao banquete",
+   "feedbackCorrect": "O rei manda chamar Hamã às pressas, e os dois vão ao banquete de Ester.",
+   "feedbackWrong": {
+    "default": "A ida ao banquete é o resultado da ordem do rei."
+   },
+   "hint": "Pense em por que Hamã precisava vir depressa.",
+   "learningObjective": "Reconhecer a sequência de Ester 5:5.",
+   "evidence": [
+    "Ester 5:5"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Ester 5:1, em que parte da casa do rei Ester se colocou?",
+   "verseRef": "Ester 5:1",
+   "options": [
+    {
+     "id": "a",
+     "text": "exterior"
+    },
+    {
+     "id": "b",
+     "text": "interior"
+    },
+    {
+     "id": "c",
+     "text": "secreto"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "se colocou no pátio interior da casa do rei",
+   "feedbackCorrect": "Ester vai ao pátio interior, justamente onde entrar sem ser chamada podia custar a vida.",
+   "feedbackWrong": {
+    "a": "O pátio exterior não era o lugar do risco; Ester foi ao interior.",
+    "c": "O texto não fala de lugar secreto; ela fica à vista do trono."
+   },
+   "hint": "Pense em onde Ester ficou para que o rei a visse do trono.",
+   "learningObjective": "Lembrar onde Ester se arrisca.",
+   "evidence": [
+    "Ester 5:1"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Ester 5:2 mostra?",
+   "verseRef": "Ester 5:2",
+   "passageA": {
+    "ref": "Ester 5:2"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "Quem entrava no pátio interior sem ser chamado era morto, salvo se o rei estendesse o cetro."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Ester é presa por entrar sem ser chamada"
+    },
+    {
+     "id": "b",
+     "text": "O rei aceita Ester e poupa a vida dela"
+    },
+    {
+     "id": "c",
+     "text": "O rei manda Ester sair do pátio"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "o rei estendeu a Ester o cetro de ouro",
+   "feedbackCorrect": "O cetro estendido significa vida: o rei aceita Ester no pátio.",
+   "feedbackWrong": {
+    "a": "O rei faz o contrário: estende o cetro, e ela se aproxima.",
+    "c": "Ela não sai: se aproxima e toca o cetro."
+   },
+   "hint": "Veja o que o rei faz ao ver Ester.",
+   "learningObjective": "Ligar o gesto do rei à lei do pátio.",
+   "evidence": [
+    "Ester 5:2"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Ester 5:6, o rei só pergunta pela petição de Ester depois do segundo banquete.",
+   "verseRef": "Ester 5:6",
+   "correctOptionId": "false",
+   "evidenceSpan": "Disse o rei a Ester, durante o banquete de vinho",
+   "feedbackCorrect": "O rei pergunta já no primeiro banquete, durante o vinho.",
+   "feedbackWrong": {
+    "true": "Releia 5:6: o rei pergunta durante o banquete de vinho, o primeiro."
+   },
+   "hint": "Veja em que banquete o rei pergunta.",
+   "learningObjective": "Compreender a sequência dos banquetes.",
+   "evidence": [
+    "Ester 5:6"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Ester 5:2, toque a palavra que liga o favor de Ester ao gesto do rei.",
+   "verseRef": "Ester 5:2",
+   "options": [
+    {
+     "id": "a",
+     "text": "ao ver"
+    },
+    {
+     "id": "b",
+     "text": "então"
+    },
+    {
+     "id": "c",
+     "text": "parada"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "então o rei estendeu a Ester o cetro",
+   "feedbackCorrect": "\"Então\" mostra o resultado: Ester alcança favor, e o rei estende o cetro.",
+   "feedbackWrong": {
+    "a": "\"Ao ver\" marca o momento em que o rei a vê, antes do favor.",
+    "c": "\"Parada\" descreve Ester no pátio, não a ligação."
+   },
+   "hint": "Note o efeito do favor de Ester no gesto do rei.",
+   "learningObjective": "Reconhecer o marcador de resultado.",
+   "evidence": [
+    "Ester 5:2"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Em Ester 5:7–8, como Ester responde à pergunta do rei sobre a petição?",
+   "verseRef": "Ester 5:7–8",
+   "options": [
+    {
+     "id": "a",
+     "text": "Pede logo ao rei a morte de Hamã"
+    },
+    {
+     "id": "b",
+     "text": "Adia o pedido e faz outro convite"
+    },
+    {
+     "id": "c",
+     "text": "Pede a metade do reino para o seu povo"
+    },
+    {
+     "id": "d",
+     "text": "Diz que não tem nenhum pedido a fazer"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "venha o rei com Hamã ao banquete que eu prepararei amanhã",
+   "feedbackCorrect": "Ester adia o pedido para o dia seguinte e promete falar no segundo banquete.",
+   "feedbackWrong": {
+    "a": "Hamã ainda não é acusado; Ester só o convida de novo.",
+    "c": "Ester não pede terras; e o pedido ainda vai esperar.",
+    "d": "Ela tem um pedido, mas promete fazê-lo no dia seguinte."
+   },
+   "hint": "Veja o que Ester promete fazer.",
+   "learningObjective": "Relacionar a pergunta do rei à resposta de Ester.",
+   "evidence": [
+    "Ester 5:7–8"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança o encontro em Ester 5:2–3?",
+   "verseRef": "Ester 5:2–3",
+   "options": [
+    {
+     "id": "a",
+     "text": "O rei pergunta qual é a petição dela"
+    },
+    {
+     "id": "b",
+     "text": "O rei vê Ester parada no pátio"
+    },
+    {
+     "id": "c",
+     "text": "Ele estende para ela o cetro de ouro"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "c",
+    "a"
+   ],
+   "evidenceSpan": "Qual é a sua petição?",
+   "feedbackCorrect": "O rei vê, aceita com o cetro e já abre espaço para o pedido.",
+   "feedbackWrong": {
+    "default": "A pergunta sobre a petição vem depois que o rei a recebe."
+   },
+   "hint": "Releia Ester 5:2–3 e pense na lógica que une as ideias.",
+   "learningObjective": "Compreender o movimento do encontro.",
+   "evidence": [
+    "Ester 5:2–3"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Ester 5:5, que ordem o rei dá a respeito de Hamã?",
+   "verseRef": "Ester 5:5",
+   "options": [
+    {
+     "id": "a",
+     "text": "Afastai"
+    },
+    {
+     "id": "b",
+     "text": "Apressai"
+    },
+    {
+     "id": "c",
+     "text": "Prendei"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "Apressai a Hamã, para que atenda ao que Ester deseja",
+   "feedbackCorrect": "O rei manda trazer Hamã depressa: quer atender logo ao desejo de Ester.",
+   "feedbackWrong": {
+    "a": "O rei quer Hamã no banquete, não longe dele.",
+    "c": "Hamã ainda está no favor do rei; ninguém o prende aqui."
+   },
+   "hint": "Veja para que o rei manda chamar Hamã.",
+   "learningObjective": "Compreender a resposta do rei ao convite.",
+   "evidence": [
+    "Ester 5:5"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Ester 5:2 a Provérbios 21:1?",
+   "verseRef": "Ester 5:2",
+   "passageA": {
+    "ref": "Ester 5:2",
+    "text": "ela alcançou favor aos seus olhos"
+   },
+   "passageB": {
+    "ref": "Provérbios 21:1"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "O rei age sempre com justiça"
+    },
+    {
+     "id": "b",
+     "text": "Deus guia o coração do rei"
+    },
+    {
+     "id": "c",
+     "text": "O coração do rei é imprevisível"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "ela alcançou favor aos seus olhos",
+   "feedbackCorrect": "O coração do rei se inclina a favor de Ester; Provérbios diz que o Senhor o inclina para onde quer.",
+   "feedbackWrong": {
+    "a": "Provérbios não elogia a justiça do rei; fala de quem guia o coração dele.",
+    "c": "Para Provérbios, o coração do rei está na mão do Senhor."
+   },
+   "hint": "Veja nas mãos de quem Provérbios põe o coração do rei.",
+   "learningObjective": "Relacionar o favor do rei ao governo de Deus.",
+   "evidence": [
+    "Ester 5:2"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Ester 5:8, Ester apoia o seu pedido no favor que encontrou aos olhos do rei.",
+   "verseRef": "Ester 5:8",
+   "correctOptionId": "true",
+   "evidenceSpan": "Se eu tiver encontrado favor aos olhos do rei",
+   "feedbackCorrect": "Ester volta ao favor recebido no pátio: é nele que apoia o pedido que vai fazer.",
+   "feedbackWrong": {
+    "false": "Releia 5:8: Ester começa dizendo \"se eu tiver encontrado favor aos olhos do rei\"."
+   },
+   "hint": "Veja em que Ester se apoia para pedir.",
+   "learningObjective": "Interpretar o favor como base do pedido de Ester.",
+   "evidence": [
+    "Ester 5:8"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Ester 5:3, toque o trecho que mostra a generosidade do rei com Ester.",
+   "verseRef": "Ester 5:3",
+   "options": [
+    {
+     "id": "a",
+     "text": "rainha Ester"
+    },
+    {
+     "id": "b",
+     "text": "metade do reino"
+    },
+    {
+     "id": "c",
+     "text": "sua petição"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "Até a metade do reino te será dada",
+   "feedbackCorrect": "O rei oferece até a metade do reino: sinal de grande disposição para ouvi-la.",
+   "feedbackWrong": {
+    "a": "\"Rainha Ester\" é como o rei a chama, não o que ele oferece.",
+    "c": "\"Sua petição\" é o pedido dela, não a oferta dele."
+   },
+   "hint": "Volte a Ester 5:3 e compare as três opções.",
+   "learningObjective": "Sustentar com o texto a disposição do rei.",
+   "evidence": [
+    "Ester 5:3"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura Ester 5:1–2 sustenta sobre a entrada de Ester?",
+   "verseRef": "Ester 5:1–2",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ela entra sem risco, pois era a rainha"
+    },
+    {
+     "id": "b",
+     "text": "Ela arrisca a vida e encontra um favor inesperado"
+    },
+    {
+     "id": "c",
+     "text": "Ela é chamada pelo rei depois de trinta dias"
+    },
+    {
+     "id": "d",
+     "text": "Ela conquista o rei só pela beleza"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "ela alcançou favor aos seus olhos",
+   "feedbackCorrect": "Ester entra no pátio sem ser chamada, arrisca a vida e encontra favor.",
+   "feedbackWrong": {
+    "a": "Nem a rainha podia entrar sem ser chamada (4:11).",
+    "c": "Ninguém a chama: ela se apresenta por conta própria.",
+    "d": "O texto fala de favor, sem explicar o motivo."
+   },
+   "hint": "Lembre o que a lei dizia de quem entrava sem ser chamado.",
+   "learningObjective": "Escolher a leitura que o texto sustenta sobre a coragem de Ester.",
+   "evidence": [
+    "Ester 5:1–2"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a estratégia de Ester em Ester 5:8?",
+   "verseRef": "Ester 5:8",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ela convida o rei e Hamã a outro banquete"
+    },
+    {
+     "id": "b",
+     "text": "Ela promete revelar o pedido no dia seguinte"
+    },
+    {
+     "id": "c",
+     "text": "Ester apela ao favor do rei"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "a",
+    "b"
+   ],
+   "evidenceSpan": "venha o rei com Hamã ao banquete que eu prepararei amanhã",
+   "feedbackCorrect": "Do favor ao convite e à promessa.",
+   "feedbackWrong": {
+    "default": "Ester pede favor, convida e adia o pedido."
+   },
+   "hint": "Pense em por que Ester ainda não revela o pedido.",
+   "learningObjective": "Ver a prudência de Ester diante do rei.",
+   "evidence": [
+    "Ester 5:8"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Ester 5:2, o que Ester alcançou aos olhos do rei?",
+   "verseRef": "Ester 5:2",
+   "options": [
+    {
+     "id": "a",
+     "text": "desprezo"
+    },
+    {
+     "id": "b",
+     "text": "favor"
+    },
+    {
+     "id": "c",
+     "text": "medo"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "ela alcançou favor aos seus olhos",
+   "feedbackCorrect": "Ester alcança favor: a entrada que podia ser morte vira aceitação.",
+   "feedbackWrong": {
+    "a": "É o contrário: o rei a acolhe e estende o cetro.",
+    "c": "O texto não fala de medo do rei; ele a acolhe."
+   },
+   "hint": "Veja o que fez o rei estender o cetro a Ester.",
+   "learningObjective": "Lembrar o termo que muda a cena.",
+   "evidence": [
+    "Ester 5:2"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Ester 5:2 a Hebreus 4:16?",
+   "verseRef": "Ester 5:2",
+   "passageA": {
+    "ref": "Ester 5:2",
+    "text": "então o rei estendeu a Ester o cetro de ouro"
+   },
+   "passageB": {
+    "ref": "Hebreus 4:16"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Trono fechado aos fracos"
+    },
+    {
+     "id": "b",
+     "text": "Chegar com confiança ao trono"
+    },
+    {
+     "id": "c",
+     "text": "Medo diante do rei"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "o rei estendeu a Ester o cetro de ouro",
+   "feedbackCorrect": "Ester entra com medo e encontra o cetro; Hebreus convida a chegar com confiança ao trono da graça.",
+   "feedbackWrong": {
+    "a": "Hebreus diz o contrário: o trono da graça está aberto.",
+    "c": "Hebreus convida à confiança, não ao medo."
+   },
+   "hint": "Veja como Hebreus convida a chegar ao trono.",
+   "learningObjective": "Ligar o favor do rei ao trono da graça.",
+   "evidence": [
+    "Ester 5:2"
+   ]
+  }
+ ]
 }

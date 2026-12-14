@@ -1,709 +1,685 @@
 {
-  "study": {
-    "passageRef": "Levítico 15:25–30",
-    "passages": [
-      {
-        "ref": "Levítico 15:25–30"
-      }
-    ],
-    "context": "Cena de Fluxo e oferta: o Senhor instrui Israel sobre culto, pureza e vida santa.",
-    "keyword": "SENHOR",
-    "keywordGloss": "Nome ou título central neste trecho.",
-    "focusQuestion": "O que esta cena pede de você diante de Deus?",
-    "reflectionPrompts": [
-      "Fluxo e oferta",
-      "Fidelidade",
-      "Decisão"
-    ],
-    "facts": [
-      {
-        "text": "Também a mulher que tiver fluxo de sangue.",
-        "evidenceRef": "Levítico 15:25",
-        "evidenceSpan": "Também a mulher que tiver fluxo de sangue"
-      },
-      {
-        "text": "Toda cama em que ela se deitar durante.",
-        "evidenceRef": "Levítico 15:26",
-        "evidenceSpan": "Toda cama em que ela se deitar durante"
-      },
-      {
-        "text": "E.",
-        "evidenceRef": "Levítico 15:27",
-        "evidenceSpan": "E"
-      },
-      {
-        "text": "Quando.",
-        "evidenceRef": "Levítico 15:28",
-        "evidenceSpan": "Quando"
-      },
-      {
-        "text": "No.",
-        "evidenceRef": "Levítico 15:29",
-        "evidenceSpan": "No"
-      },
-      {
-        "text": "Então.",
-        "evidenceRef": "Levítico 15:30",
-        "evidenceSpan": "Então"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "SENHOR",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "holocausto",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "sacerdote",
-        "gloss": "Nome ou título central neste trecho."
-      }
-    ],
-    "structure": [
-      {
-        "label": "Também a mulher que tiver fluxo",
-        "evidenceRef": "Levítico 15:25"
-      },
-      {
-        "label": "Toda cama em que ela se",
-        "evidenceRef": "Levítico 15:26"
-      },
-      {
-        "label": "E qualquer que a tocar ficará",
-        "evidenceRef": "Levítico 15:27"
-      },
-      {
-        "label": "Quando ela tiver cessado o fluxo",
-        "evidenceRef": "Levítico 15:28"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"Também\".",
-        "marker": "Também",
-        "evidenceRef": "Levítico 15:25"
-      },
-      {
-        "kind": "resultado",
-        "text": "O texto liga as partes com \"por isso\".",
-        "marker": "por isso",
-        "evidenceRef": "Levítico 15:27"
-      },
-      {
-        "kind": "resultado",
-        "text": "O texto liga as partes com \"então\".",
-        "marker": "então",
-        "evidenceRef": "Levítico 15:28"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "Hebreus 13:15",
-        "bridge": "Sacrifício de louvor"
-      },
-      {
-        "ref": "1 Pedro 1:16",
-        "bridge": "Sede santos como eu"
-      },
-      {
-        "ref": "2 Coríntios 6:16",
-        "bridge": "Deus no meio do povo"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O culto é só formalidade; o Senhor não se importa com o detalhe.",
-        "why": "O texto detalha oferta, sangue e altar com precisão."
-      },
-      {
-        "text": "Qualquer animal ou gesto serve, mesmo contra a regra do texto.",
-        "why": "Há exigências claras: sem defeito, lugar e rito definidos."
-      },
-      {
-        "text": "Santidade é só sentimento, sem distinção prática.",
-        "why": "O texto exige distinguir limpo e imundo, santo e profano."
-      }
-    ],
-    "centralInsight": "O Senhor cuida do corpo e abre caminho de volta ao culto para quem estava impuro.",
-    "anchorQuestion": "O que Levítico 15:25 destaca neste trecho?"
+ "study": {
+  "passageRef": "Levítico 15:25–30",
+  "passages": [
+   {
+    "ref": "Levítico 15:25–30"
+   }
+  ],
+  "context": "O capítulo 15 trata dos fluxos do corpo. Aqui, a mulher com fluxo de sangue fora do tempo.",
+  "keyword": "Limpa",
+  "keywordGloss": "Depois do fluxo e da espera, a mulher volta ao culto.",
+  "focusQuestion": "Que caminho de volta Deus abre para você?",
+  "reflectionPrompts": [
+   "O fluxo prolongado",
+   "A espera de sete dias",
+   "A oferta no oitavo dia"
+  ],
+  "facts": [
+   {
+    "text": "O fluxo fora do tempo tornava a mulher imunda.",
+    "evidenceRef": "Levítico 15:25",
+    "evidenceSpan": "será considerada imunda todos os dias do seu fluxo"
+   },
+   {
+    "text": "Quem a tocava lavava as vestes e se banhava.",
+    "evidenceRef": "Levítico 15:27",
+    "evidenceSpan": "lavará suas vestes, banhar-se-á em água"
+   },
+   {
+    "text": "Depois do fluxo, ela contava sete dias.",
+    "evidenceRef": "Levítico 15:28",
+    "evidenceSpan": "então contará sete dias"
+   },
+   {
+    "text": "No oitavo dia, trazia duas aves ao sacerdote.",
+    "evidenceRef": "Levítico 15:29",
+    "evidenceSpan": "tomará duas rolas ou dois pombinhos"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "fluxo",
+    "gloss": "Saída contínua de sangue do corpo."
+   },
+   {
+    "term": "expiação",
+    "gloss": "Cobertura do pecado e da impureza diante de Deus."
+   }
+  ],
+  "structure": [
+   {
+    "label": "O fluxo e a impureza",
+    "evidenceRef": "Levítico 15:25–27"
+   },
+   {
+    "label": "A espera",
+    "evidenceRef": "Levítico 15:28"
+   },
+   {
+    "label": "A oferta",
+    "evidenceRef": "Levítico 15:29–30"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "sequência",
+    "text": "Cessa o fluxo, ela conta sete dias e então é limpa.",
+    "marker": "então",
+    "evidenceRef": "Levítico 15:28"
+   },
+   {
+    "kind": "propósito",
+    "text": "Uma ave é oferecida para expiação, a outra para holocausto.",
+    "marker": "para",
+    "evidenceRef": "Levítico 15:30"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "Marcos 5:29",
+    "bridge": "Fluxo estancado por Jesus"
+   },
+   {
+    "ref": "Hebreus 10:22",
+    "bridge": "Corpo lavado com água pura"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "A mulher ficava impura para sempre.",
+    "why": "Depois de sete dias, era considerada limpa (15:28)."
+   },
+   {
+    "text": "A oferta era de animal grande.",
+    "why": "Duas rolas ou dois pombinhos bastavam (15:29)."
+   },
+   {
+    "text": "Tocar nela não tinha efeito.",
+    "why": "Quem a tocava ficava imundo até a tarde (15:27)."
+   }
+  ],
+  "centralInsight": "O Senhor cuida do corpo e abre caminho de volta ao culto para quem estava impuro.",
+  "anchorQuestion": "O que a mulher fazia no oitavo dia depois que o fluxo cessava?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Levítico 15:27, quem tocava na mulher continuava limpo.",
+   "verseRef": "Levítico 15:27",
+   "correctOptionId": "false",
+   "evidenceSpan": "qualquer que a tocar ficará imundo",
+   "feedbackCorrect": "O contato passava a impureza.",
+   "feedbackWrong": {
+    "true": "O verso diz que quem a toca fica imundo."
+   },
+   "hint": "Veja o que acontece com quem a toca.",
+   "learningObjective": "Julgar uma afirmação pelo texto (15:27).",
+   "evidence": [
+    "Levítico 15:27"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Levítico 15:26, toque o móvel que ficava imundo quando ela se deitava.",
+   "verseRef": "Levítico 15:26",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Em Levítico 15:25, o texto inclui Também a mulher que tiver fluxo de sangue.",
-      "verseRef": "Levítico 15:25",
-      "correctOptionId": "true",
-      "evidenceSpan": "Também a mulher que tiver fluxo de sangue",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Levítico 15:25 afirma.",
-      "evidence": [
-        "Levítico 15:25"
-      ]
+     "id": "a",
+     "text": "cama"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Levítico 15:25, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Levítico 15:25",
-      "options": [
-        {
-          "id": "a",
-          "text": "Também"
-        },
-        {
-          "id": "b",
-          "text": "mulher"
-        },
-        {
-          "id": "c",
-          "text": "tiver"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Também",
-      "feedbackCorrect": "O versículo destaca Também.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Levítico 15:25"
-      ]
+     "id": "b",
+     "text": "coisa"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Levítico 15:27, o que o texto apresenta com clareza.",
-      "verseRef": "Levítico 15:27",
-      "options": [
-        {
-          "id": "a",
-          "text": "E"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total sem nenhuma fala"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer personagem"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de agir no relato"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Levítico 15:27"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Levítico 15:26 na ordem do texto.",
-      "verseRef": "Levítico 15:26",
-      "options": [
-        {
-          "id": "a",
-          "text": "Toda cama em"
-        },
-        {
-          "id": "b",
-          "text": "ela se deitar durante"
-        },
-        {
-          "id": "c",
-          "text": "os dias do seu fluxo será considerada como a cama da sua menstruação"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Toda cama em",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Levítico 15:26"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Levítico 15:28, complete a palavra que o texto usa com peso.",
-      "verseRef": "Levítico 15:28",
-      "options": [
-        {
-          "id": "a",
-          "text": "tiver"
-        },
-        {
-          "id": "b",
-          "text": "Também"
-        },
-        {
-          "id": "c",
-          "text": "mulher"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "tiver",
-      "feedbackCorrect": "A palavra do versículo é tiver.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Levítico 15:28"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Levítico 15:25 comunica que se liga a este contexto.",
-      "verseRef": "Levítico 15:25",
-      "passageA": {
-        "ref": "Levítico 15:25"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Cena de Fluxo e oferta: o Senhor instrui Israel sobre culto, pureza e vida santa."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Relato ligado ao contexto"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Também",
-      "feedbackCorrect": "O versículo conversa com o contexto da cena.",
-      "feedbackWrong": {
-        "b": "O texto chama a enfrentar, não a fugir.",
-        "c": "O texto fala no meio da história, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Levítico 15:25"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Levítico 15:25, o texto trata as ideias como desconexas, sem ligação.",
-      "verseRef": "Levítico 15:25",
-      "correctOptionId": "false",
-      "evidenceSpan": "Também",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Levítico 15:25 afirma.",
-      "evidence": [
-        "Levítico 15:25"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Levítico 15:25, toque a palavra que marca a relação no texto.",
-      "verseRef": "Levítico 15:25",
-      "options": [
-        {
-          "id": "a",
-          "text": "mulher"
-        },
-        {
-          "id": "b",
-          "text": "Também"
-        },
-        {
-          "id": "c",
-          "text": "tiver"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "mulher",
-      "feedbackCorrect": "O versículo destaca mulher.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Levítico 15:25"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Segundo Levítico 15:28, o que o texto apresenta com clareza.",
-      "verseRef": "Levítico 15:28",
-      "options": [
-        {
-          "id": "a",
-          "text": "O relato mostra quando"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Quando",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Levítico 15:28"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Como avança o movimento desta cena.",
-      "verseRef": "Levítico 15:25",
-      "options": [
-        {
-          "id": "a",
-          "text": "Também a mulher que tiver fluxo"
-        },
-        {
-          "id": "b",
-          "text": "Toda cama em que ela se"
-        },
-        {
-          "id": "c",
-          "text": "E qualquer que a tocar ficará"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Também",
-      "feedbackCorrect": "Os movimentos seguem a ordem do texto.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do texto.",
-      "evidence": [
-        "Levítico 15:25"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Levítico 15:27, complete a palavra que o texto usa com peso.",
-      "verseRef": "Levítico 15:27",
-      "options": [
-        {
-          "id": "a",
-          "text": "qualquer"
-        },
-        {
-          "id": "b",
-          "text": "Também"
-        },
-        {
-          "id": "c",
-          "text": "mulher"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "qualquer",
-      "feedbackCorrect": "A palavra do versículo é qualquer.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Levítico 15:27"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Levítico 15:25 a Hebreus 13:15.",
-      "verseRef": "Levítico 15:25",
-      "passageA": {
-        "ref": "Levítico 15:25"
-      },
-      "passageB": {
-        "ref": "Hebreus 13:15"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Sacrifício de louvor"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Também",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Levítico 15:25"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "O texto permite concluir que Deus está ausente e indiferente.",
-      "verseRef": "Levítico 15:30",
-      "correctOptionId": "false",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Levítico 15:30 afirma.",
-      "evidence": [
-        "Levítico 15:30"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Levítico 15:30, toque o trecho que sustenta a leitura do texto.",
-      "verseRef": "Levítico 15:30",
-      "options": [
-        {
-          "id": "a",
-          "text": "Então"
-        },
-        {
-          "id": "b",
-          "text": "sacerdote"
-        },
-        {
-          "id": "c",
-          "text": "oferecerá"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo destaca Então.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Levítico 15:30"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Segundo Levítico 15:29, o que o texto apresenta com clareza.",
-      "verseRef": "Levítico 15:29",
-      "options": [
-        {
-          "id": "a",
-          "text": "O relato mostra no"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "No",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Levítico 15:29"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência mostra a lógica do texto.",
-      "verseRef": "Levítico 15:25",
-      "options": [
-        {
-          "id": "a",
-          "text": "A cena apresenta a situação"
-        },
-        {
-          "id": "b",
-          "text": "Alguém age ou decide no relato"
-        },
-        {
-          "id": "c",
-          "text": "O trecho chega ao desfecho"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Também",
-      "feedbackCorrect": "A lógica vai da situação ao desfecho.",
-      "feedbackWrong": {
-        "default": "Comece pela situação do relato."
-      },
-      "hint": "Da situação ao desfecho.",
-      "learningObjective": "Ver o encadeamento do texto.",
-      "evidence": [
-        "Levítico 15:25"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Levítico 15:29, complete a palavra que o texto usa com peso.",
-      "verseRef": "Levítico 15:29",
-      "options": [
-        {
-          "id": "a",
-          "text": "oitavo"
-        },
-        {
-          "id": "b",
-          "text": "Também"
-        },
-        {
-          "id": "c",
-          "text": "mulher"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "oitavo",
-      "feedbackCorrect": "A palavra do versículo é oitavo.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Levítico 15:29"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Levítico 15:25 a 1 Pedro 1:16.",
-      "verseRef": "Levítico 15:25",
-      "passageA": {
-        "ref": "Levítico 15:25"
-      },
-      "passageB": {
-        "ref": "1 Pedro 1:16"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Sede santos como eu"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Também",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Levítico 15:25"
-      ]
+     "id": "c",
+     "text": "fluxo"
     }
-  ]
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "Toda cama em que ela se deitar",
+   "feedbackCorrect": "A cama recebia a mesma impureza.",
+   "feedbackWrong": {
+    "b": "\"Coisa\" é o geral, não o móvel.",
+    "c": "O fluxo é a causa."
+   },
+   "hint": "Veja onde ela se deita.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (15:26).",
+   "evidence": [
+    "Levítico 15:26"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Levítico 15:28, o que ela fazia quando o fluxo cessava?",
+   "verseRef": "Levítico 15:28",
+   "options": [
+    {
+     "id": "a",
+     "text": "Contava sete dias e era limpa"
+    },
+    {
+     "id": "b",
+     "text": "Ia ao sacerdote no mesmo dia"
+    },
+    {
+     "id": "c",
+     "text": "Ficava fora do povo um mês"
+    },
+    {
+     "id": "d",
+     "text": "Lavava a casa toda com água"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "então contará sete dias",
+   "feedbackCorrect": "A espera antecede a volta.",
+   "feedbackWrong": {
+    "b": "Ela vai ao sacerdote no oitavo dia.",
+    "c": "O texto não fala de um mês.",
+    "d": "Lavar a casa não é citado."
+   },
+   "hint": "Veja o número de dias da espera.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (15:28).",
+   "evidence": [
+    "Levítico 15:28"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Levítico 15:27 na ordem do texto.",
+   "verseRef": "Levítico 15:27",
+   "options": [
+    {
+     "id": "a",
+     "text": "por isso, lavará suas vestes"
+    },
+    {
+     "id": "b",
+     "text": "banhar-se-á em água e será imundo até à tarde."
+    },
+    {
+     "id": "c",
+     "text": "E qualquer que a tocar ficará imundo"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "a",
+    "b"
+   ],
+   "evidenceSpan": "lavará suas vestes",
+   "feedbackCorrect": "Contato, vestes, banho.",
+   "feedbackWrong": {
+    "default": "O banho vem depois de lavar as vestes."
+   },
+   "hint": "Veja o que vem primeiro: vestes ou banho?",
+   "learningObjective": "Reconhecer a sequência do texto (15:27).",
+   "evidence": [
+    "Levítico 15:27"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Levítico 15:29, em que dia ela levava as aves ao sacerdote?",
+   "verseRef": "Levítico 15:29",
+   "options": [
+    {
+     "id": "a",
+     "text": "sétimo"
+    },
+    {
+     "id": "b",
+     "text": "terceiro"
+    },
+    {
+     "id": "c",
+     "text": "oitavo"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "No oitavo dia",
+   "feedbackCorrect": "Depois dos sete dias, vem a oferta.",
+   "feedbackWrong": {
+    "a": "O sétimo é o fim da contagem.",
+    "b": "Terceiro não é citado."
+   },
+   "hint": "Veja o dia que vem depois da contagem.",
+   "learningObjective": "Lembrar a palavra exata do versículo (15:29).",
+   "evidence": [
+    "Levítico 15:29"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Levítico 15:29 mostra?",
+   "verseRef": "Levítico 15:29",
+   "passageA": {
+    "ref": "Levítico 15:29"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "A mulher com fluxo ficava impura, e tudo em que tocava também."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Há um dia certo para ela voltar ao culto"
+    },
+    {
+     "id": "b",
+     "text": "Ela nunca mais pode chegar à tenda"
+    },
+    {
+     "id": "c",
+     "text": "Ela volta sem nenhuma oferta"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "e os trará ao sacerdote à porta da tenda da congregação",
+   "feedbackCorrect": "O caminho de volta tem data e oferta.",
+   "feedbackWrong": {
+    "b": "Ela vai à porta da tenda.",
+    "c": "Ela traz duas aves."
+   },
+   "hint": "Veja aonde ela leva as aves.",
+   "learningObjective": "Ligar o versículo ao seu contexto (15:29).",
+   "evidence": [
+    "Levítico 15:29"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Levítico 15:30, as duas aves tinham funções diferentes na oferta.",
+   "verseRef": "Levítico 15:30",
+   "correctOptionId": "true",
+   "evidenceSpan": "um, para expiação do pecado, e o outro, para holocausto",
+   "feedbackCorrect": "Uma para expiação, outra para holocausto.",
+   "feedbackWrong": {
+    "false": "O verso separa: uma para expiação, outra para holocausto."
+   },
+   "hint": "Veja o que se faz com cada ave.",
+   "learningObjective": "Julgar uma afirmação pelo texto (15:30).",
+   "evidence": [
+    "Levítico 15:30"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Levítico 15:30, toque uma das ofertas feitas com as aves.",
+   "verseRef": "Levítico 15:30",
+   "options": [
+    {
+     "id": "a",
+     "text": "sacerdote"
+    },
+    {
+     "id": "b",
+     "text": "impureza"
+    },
+    {
+     "id": "c",
+     "text": "holocausto"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "e o outro, para holocausto",
+   "feedbackCorrect": "Uma ave era holocausto.",
+   "feedbackWrong": {
+    "a": "O sacerdote é quem oferece.",
+    "b": "A impureza é o que se expia."
+   },
+   "hint": "Veja a oferta da segunda ave.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (15:30).",
+   "evidence": [
+    "Levítico 15:30"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Em Levítico 15:25, por que a mulher era considerada imunda?",
+   "verseRef": "Levítico 15:25",
+   "options": [
+    {
+     "id": "a",
+     "text": "Pelo fluxo de sangue fora do tempo"
+    },
+    {
+     "id": "b",
+     "text": "Por ter feito algo errado de propósito"
+    },
+    {
+     "id": "c",
+     "text": "Por ter tocado num morto"
+    },
+    {
+     "id": "d",
+     "text": "Por ter faltado ao culto"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "fluxo de sangue por muitos dias",
+   "feedbackCorrect": "A impureza vem da condição do corpo, não de culpa moral.",
+   "feedbackWrong": {
+    "b": "O texto não fala de culpa intencional.",
+    "c": "Morto não é citado.",
+    "d": "Faltar ao culto não é a causa."
+   },
+   "hint": "Veja do que o verso fala.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (15:25).",
+   "evidence": [
+    "Levítico 15:25"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Levítico 15:28–29?",
+   "verseRef": "Levítico 15:28–29",
+   "options": [
+    {
+     "id": "a",
+     "text": "No oitavo dia traz as aves"
+    },
+    {
+     "id": "b",
+     "text": "Ela conta sete dias"
+    },
+    {
+     "id": "c",
+     "text": "O fluxo cessa"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "b",
+    "a"
+   ],
+   "evidenceSpan": "No oitavo dia",
+   "feedbackCorrect": "Cessar, esperar, oferecer.",
+   "feedbackWrong": {
+    "default": "A oferta vem depois da contagem."
+   },
+   "hint": "Veja o que precisa terminar primeiro.",
+   "learningObjective": "Reconhecer a sequência do texto (15:28–29).",
+   "evidence": [
+    "Levítico 15:28–29"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Levítico 15:27, até quando ficava imundo quem a tocava?",
+   "verseRef": "Levítico 15:27",
+   "options": [
+    {
+     "id": "a",
+     "text": "noite"
+    },
+    {
+     "id": "b",
+     "text": "amanhã"
+    },
+    {
+     "id": "c",
+     "text": "tarde"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "será imundo até à tarde",
+   "feedbackCorrect": "A impureza do contato era curta.",
+   "feedbackWrong": {
+    "a": "O verso não diz noite.",
+    "b": "O verso não fala do dia seguinte."
+   },
+   "hint": "Veja o que acontece depois do banho.",
+   "learningObjective": "Lembrar a palavra exata do versículo (15:27).",
+   "evidence": [
+    "Levítico 15:27"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Levítico 15:25 a Marcos 5:29?",
+   "verseRef": "Levítico 15:25",
+   "passageA": {
+    "ref": "Levítico 15:25",
+    "text": "a mulher que tiver fluxo de sangue por muitos dias"
+   },
+   "passageB": {
+    "ref": "Marcos 5:29"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Jesus foge da mulher"
+    },
+    {
+     "id": "b",
+     "text": "Jesus estanca o fluxo"
+    },
+    {
+     "id": "c",
+     "text": "O fluxo continua"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "fluxo de sangue por muitos dias",
+   "feedbackCorrect": "A mulher toca Jesus e o fluxo para.",
+   "feedbackWrong": {
+    "a": "Jesus se volta para ela.",
+    "c": "O fluxo seca na hora."
+   },
+   "hint": "Veja o que acontece quando ela toca Jesus.",
+   "learningObjective": "Ligar o versículo ao seu contexto (15:25).",
+   "evidence": [
+    "Levítico 15:25",
+    "Marcos 5:29"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Levítico 15:28, ela era limpa no mesmo dia em que o fluxo parava.",
+   "verseRef": "Levítico 15:28",
+   "correctOptionId": "false",
+   "evidenceSpan": "então contará sete dias, e após isso será considerada limpa",
+   "feedbackCorrect": "Havia uma espera de sete dias.",
+   "feedbackWrong": {
+    "true": "O verso pede sete dias depois do fluxo."
+   },
+   "hint": "Veja o que ela conta.",
+   "learningObjective": "Julgar uma afirmação pelo texto (15:28).",
+   "evidence": [
+    "Levítico 15:28"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Levítico 15:25, toque o que define o tempo normal do fluxo.",
+   "verseRef": "Levítico 15:25",
+   "options": [
+    {
+     "id": "a",
+     "text": "dias"
+    },
+    {
+     "id": "b",
+     "text": "sangue"
+    },
+    {
+     "id": "c",
+     "text": "menstruação"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "fora do seu tempo de menstruação",
+   "feedbackCorrect": "O fluxo fora desse tempo era o caso da lei.",
+   "feedbackWrong": {
+    "a": "Dias é a contagem.",
+    "b": "Sangue é o fluxo."
+   },
+   "hint": "Veja com que tempo o fluxo é comparado.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (15:25).",
+   "evidence": [
+    "Levítico 15:25"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura Levítico 15:30 sustenta sobre a volta ao culto?",
+   "verseRef": "Levítico 15:30",
+   "options": [
+    {
+     "id": "a",
+     "text": "A mulher fica marcada para sempre como impura"
+    },
+    {
+     "id": "b",
+     "text": "A oferta serve só para o sacerdote comer"
+    },
+    {
+     "id": "c",
+     "text": "A impureza do corpo some sem nenhum rito"
+    },
+    {
+     "id": "d",
+     "text": "Deus abre caminho de volta para quem estava impuro"
+    }
+   ],
+   "correctOptionId": "d",
+   "evidenceSpan": "a expiação do fluxo da sua impureza perante o SENHOR",
+   "feedbackCorrect": "O rito restaura a mulher perante o Senhor.",
+   "feedbackWrong": {
+    "a": "Ela é declarada limpa.",
+    "b": "As aves são oferecidas.",
+    "c": "Há expiação diante do Senhor."
+   },
+   "hint": "Veja perante quem a expiação é feita.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (15:30).",
+   "evidence": [
+    "Levítico 15:30"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica da oferta em Levítico 15:29–30?",
+   "verseRef": "Levítico 15:29–30",
+   "options": [
+    {
+     "id": "a",
+     "text": "O sacerdote oferece uma pelo pecado"
+    },
+    {
+     "id": "b",
+     "text": "Ela traz duas aves à porta da tenda"
+    },
+    {
+     "id": "c",
+     "text": "A outra sobe como holocausto"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "a",
+    "c"
+   ],
+   "evidenceSpan": "o outro, para holocausto",
+   "feedbackCorrect": "Trazer, expiar, consagrar.",
+   "feedbackWrong": {
+    "default": "O holocausto vem junto com a expiação, pela segunda ave."
+   },
+   "hint": "Veja para que serve cada ave.",
+   "learningObjective": "Reconhecer a sequência do texto (15:29–30).",
+   "evidence": [
+    "Levítico 15:29–30"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Levítico 15:26, o que se tornava tudo em que ela tocasse?",
+   "verseRef": "Levítico 15:26",
+   "options": [
+    {
+     "id": "a",
+     "text": "santa"
+    },
+    {
+     "id": "b",
+     "text": "nova"
+    },
+    {
+     "id": "c",
+     "text": "imunda"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "toda coisa em que tocar será imunda",
+   "feedbackCorrect": "O contato espalhava a impureza.",
+   "feedbackWrong": {
+    "a": "O verso não fala de santidade.",
+    "b": "Nada se torna novo."
+   },
+   "hint": "Veja como a cama dela era considerada.",
+   "learningObjective": "Lembrar a palavra exata do versículo (15:26).",
+   "evidence": [
+    "Levítico 15:26"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Levítico 15:27 a Hebreus 10:22?",
+   "verseRef": "Levítico 15:27",
+   "passageA": {
+    "ref": "Levítico 15:27",
+    "text": "lavará suas vestes, banhar-se-á em água"
+   },
+   "passageB": {
+    "ref": "Hebreus 10:22"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Água que nada limpa"
+    },
+    {
+     "id": "b",
+     "text": "Lavagem que afasta de Deus"
+    },
+    {
+     "id": "c",
+     "text": "Corpo lavado com água pura"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "banhar-se-á em água",
+   "feedbackCorrect": "Hebreus usa a imagem da lavagem para quem se chega a Deus.",
+   "feedbackWrong": {
+    "a": "Hebreus fala de água pura.",
+    "b": "Hebreus chama a chegar perto."
+   },
+   "hint": "Veja para que Hebreus fala do corpo lavado.",
+   "learningObjective": "Ligar o versículo ao seu contexto (15:27).",
+   "evidence": [
+    "Levítico 15:27",
+    "Hebreus 10:22"
+   ]
+  }
+ ]
 }

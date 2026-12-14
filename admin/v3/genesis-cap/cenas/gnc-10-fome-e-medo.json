@@ -13,144 +13,135 @@
         "text": "E fez bem a Abrão por causa dela; e ele veio a ter ovelhas, bois, jumentos, servos e servas, jumentas e camelos. Por isso, o Senhor atingiu o faraó e sua casa com grandes pragas, por causa de Sarai, esposa de Abrão. Chamou, então, Faraó a Abrão e lhe perguntou: O que é isso que me fizeste? Por que não me disseste que ela era tua mulher? Por que você disse: “Ela é minha irmã”? Por isso, a tomei como minha mulher. Agora, aqui está a sua mulher; leve-a e vá. E o faraó deu ordens aos seus homens sobre ele; e o acompanhavam a ele, a sua mulher e a tudo o que possuía."
       }
     ],
-    "context": "Há fome em Canaã; Abrão desce ao Egito e pede que Sarai diga ser sua irmã.",
-    "keyword": "Senhor",
-    "keywordGloss": "Palavra que carrega o sentido desta cena.",
-    "focusQuestion": "O que este trecho pede de você diante de Deus?",
+    "context": "Deus tinha chamado Abrão para a terra de Canaã e prometido fazer dele uma grande nação. Pouco depois de chegar, a terra passou por uma fome.",
+    "keyword": "Minha irmã",
+    "keywordGloss": "A meia-verdade que Abrão manda Sarai dizer para se proteger no Egito.",
+    "focusQuestion": "Em que situação o medo tem levado você a esconder a verdade?",
     "reflectionPrompts": [
-      "Fome e medo",
-      "Confiança",
-      "Obediência"
+      "A fome e a descida",
+      "O plano do medo",
+      "O Senhor intervém"
     ],
     "facts": [
       {
-        "text": "Havia fome naquela terra abrão desceu.",
+        "text": "Abrão desceu ao Egito por causa da fome.",
         "evidenceRef": "Gênesis 12:10",
-        "evidenceSpan": "Abrão desceu ao Egito para lá permanecer"
+        "evidenceSpan": "Abrão desceu ao Egito"
       },
       {
-        "text": "Aconteceu aproximar egito quase entrar disse.",
-        "evidenceRef": "Gênesis 12:11",
-        "evidenceSpan": "Sei que você é uma mulher de formosa"
-      },
-      {
-        "text": "Acontecerá egípcios virem dirão mulher matarão.",
-        "evidenceRef": "Gênesis 12:12",
-        "evidenceSpan": "quando os egípcios te virem"
-      },
-      {
-        "text": "Diga portanto você irmã considerem causa.",
+        "text": "Abrão pediu a Sarai que dissesse ser sua irmã.",
         "evidenceRef": "Gênesis 12:13",
-        "evidenceSpan": "considerem por sua causa e para que minha"
+        "evidenceSpan": "Diga, portanto, que você é minha irmã"
       },
       {
-        "text": "Aconteceu abrão entrou egito egípcios viram.",
-        "evidenceRef": "Gênesis 12:14",
-        "evidenceSpan": "os egípcios viram que a mulher era sobremaneira"
-      },
-      {
-        "text": "Príncipes faraó viram enalteceram diante mulher.",
+        "text": "Sarai foi levada para a casa do Faraó.",
         "evidenceRef": "Gênesis 12:15",
-        "evidenceSpan": "príncipes do Faraó a viram e a enalteceram"
+        "evidenceSpan": "a mulher foi levada para a casa do Faraó"
+      },
+      {
+        "text": "O Senhor atingiu o faraó com grandes pragas por causa de Sarai.",
+        "evidenceRef": "Gênesis 12:17",
+        "evidenceSpan": "o Senhor atingiu o faraó e sua casa com grandes pragas"
+      },
+      {
+        "text": "Faraó devolveu Sarai e mandou Abrão embora.",
+        "evidenceRef": "Gênesis 12:19",
+        "evidenceSpan": "aqui está a sua mulher; leve-a e vá"
       }
     ],
     "keyTerms": [
       {
-        "term": "Senhor",
-        "gloss": "Palavra que carrega o sentido desta cena."
+        "term": "pragas",
+        "gloss": "Golpes que o Senhor manda sobre o faraó e a casa dele."
       },
       {
-        "term": "havia",
-        "gloss": "Termo literal do trecho desta cena."
-      },
-      {
-        "term": "fome",
-        "gloss": "Termo literal do trecho desta cena."
+        "term": "formosa",
+        "gloss": "Bonita; a beleza de Sarai é o que Abrão teme."
       }
     ],
     "structure": [
       {
-        "label": "Havia fome naquela terra abrão",
+        "label": "A fome leva Abrão ao Egito",
         "evidenceRef": "Gênesis 12:10"
       },
       {
-        "label": "Aconteceu aproximar egito quase entrar",
-        "evidenceRef": "Gênesis 12:11"
+        "label": "O plano de Abrão por medo",
+        "evidenceRef": "Gênesis 12:11–13"
       },
       {
-        "label": "Acontecerá egípcios virem dirão mulher",
-        "evidenceRef": "Gênesis 12:12"
+        "label": "Sarai é levada ao Faraó",
+        "evidenceRef": "Gênesis 12:14–16"
       },
       {
-        "label": "Diga portanto você irmã considerem",
-        "evidenceRef": "Gênesis 12:13"
+        "label": "O Senhor intervém e Faraó repreende",
+        "evidenceRef": "Gênesis 12:17–20"
       }
     ],
     "relations": [
       {
         "kind": "causa",
-        "text": "O marcador \"pois\" liga o fluxo do relato neste versículo.",
+        "text": "Abrão desce ao Egito porque a fome era grande.",
         "marker": "pois",
         "evidenceRef": "Gênesis 12:10"
       },
       {
-        "kind": "sequência",
-        "text": "O marcador \"se\" liga o fluxo do relato neste versículo.",
-        "marker": "se",
-        "evidenceRef": "Gênesis 12:11"
+        "kind": "propósito",
+        "text": "Abrão quer que Sarai diga ser irmã dele para salvar a própria vida.",
+        "marker": "para que",
+        "evidenceRef": "Gênesis 12:13"
       },
       {
-        "kind": "contraste",
-        "text": "O marcador \"mas\" liga o fluxo do relato neste versículo.",
-        "marker": "mas",
-        "evidenceRef": "Gênesis 12:12"
+        "kind": "causa",
+        "text": "O Senhor fere o faraó por causa de Sarai.",
+        "marker": "por causa de",
+        "evidenceRef": "Gênesis 12:17"
       }
     ],
     "crossRefs": [
       {
-        "ref": "Gênesis 12:2",
-        "bridge": "Promessa de nação",
-        "text": "Farei de você uma grande nação, e o abençoarei, engrandecendo o seu nome; você será uma bênção!"
+        "ref": "Salmo 105:14",
+        "bridge": "Deus repreende reis por eles",
+        "text": "Não permitiu que ninguém os oprimisse; antes, por amor deles, repreendeu reis, dizendo:"
       },
       {
-        "ref": "Gênesis 15:6",
-        "bridge": "Abraão creu",
-        "text": "E ele creu no Senhor, e isso lhe foi imputado como justiça."
+        "ref": "Provérbios 29:25",
+        "bridge": "O medo do homem é laço",
+        "text": "O temor do homem traz armadilhas, mas quem confia no Senhor estará protegido"
       },
       {
-        "ref": "Gênesis 9:11",
-        "bridge": "Aliança após o dilúvio",
-        "text": "Estabeleço com vocês a minha aliança: não será mais destruída toda carne pelas águas do dilúvio, nem haverá mais um dilúvio para devastar a terra."
+        "ref": "Hebreus 13:6",
+        "bridge": "O Senhor é meu ajudador",
+        "text": "Assim, podemos afirmar com confiança: O Senhor é o meu auxílio; não temerei. Que me fará o homem?"
       }
     ],
     "misreadings": [
       {
-        "text": "Deus está ausente e o texto só registra acaso humano.",
-        "why": "O relato nomeia a ação ou a palavra de Deus no trecho."
+        "text": "Abrão agiu bem ao mentir, porque deu certo.",
+        "why": "Faraó o repreende e o Senhor manda pragas (12:17–18)."
       },
       {
-        "text": "O trecho autoriza qualquer conduta sem juízo moral.",
-        "why": "As ações humanas são narradas com consequências claras."
+        "text": "Sarai foi salva pela esperteza de Abrão.",
+        "why": "Quem age é o Senhor, que atinge o faraó (12:17)."
       },
       {
-        "text": "A promessa de Deus falhou e o texto admite derrota final.",
-        "why": "O medo faz Abrão esconder a verdade, mas o Senhor guarda Sarai mesmo assim."
+        "text": "Faraó sabia que Sarai era casada.",
+        "why": "Ele pergunta: por que não me disseste que ela era tua mulher? (12:18)."
       }
     ],
     "centralInsight": "O medo faz Abrão esconder a verdade, mas o Senhor guarda Sarai mesmo assim.",
-    "anchorQuestion": "O que Gênesis 12:10 destaca nesta cena?",
+    "anchorQuestion": "Quem protegeu Sarai no Egito, e como?",
     "relatedVerses": [
       {
-        "reference": "Gênesis 12:2",
-        "reason": "Promessa de nação"
+        "reference": "Salmo 105:14",
+        "reason": "Deus repreende reis por eles"
       },
       {
-        "reference": "Gênesis 15:6",
-        "reason": "Abraão creu"
+        "reference": "Provérbios 29:25",
+        "reason": "O medo do homem é laço"
       },
       {
-        "reference": "Gênesis 9:11",
-        "reason": "Aliança após o dilúvio"
+        "reference": "Hebreus 13:6",
+        "reason": "O Senhor é meu ajudador"
       }
     ]
   },
@@ -162,11 +153,264 @@
       "difficulty": "semente",
       "type": "true_false",
       "skill": "observe",
-      "question": "Segundo Gênesis 12:10, abrão desceu ao Egito para lá permanecer.",
-      "prompt": "Segundo Gênesis 12:10, abrão desceu ao Egito para lá permanecer.",
-      "cue": "Segundo Gênesis 12:10, abrão desceu ao Egito para lá permanecer.",
+      "question": "Em Gênesis 12:16, Abrão ficou mais pobre no Egito por causa de Sarai.",
+      "prompt": "Em Gênesis 12:16, Abrão ficou mais pobre no Egito por causa de Sarai.",
+      "cue": "Em Gênesis 12:16, Abrão ficou mais pobre no Egito por causa de Sarai.",
+      "verseRef": "Gênesis 12:16",
+      "passageText": "E fez bem a Abrão por causa dela; e ele veio a ter ovelhas, bois, jumentos, servos e servas, jumentas e camelos.",
+      "options": [
+        {
+          "id": "true",
+          "text": "Verdadeiro"
+        },
+        {
+          "id": "false",
+          "text": "Falso"
+        }
+      ],
+      "correctOptionId": "false",
+      "correctAnswer": "false",
+      "evidenceSpan": "E fez bem a Abrão por causa dela",
+      "feedbackCorrect": "Abrão ganhou rebanhos e servos por causa dela.",
+      "feedbackWrong": {
+        "true": "O texto diz que o faraó fez bem a Abrão."
+      },
+      "hint": "Veja o que Abrão passou a ter.",
+      "learningObjective": "Julgar uma afirmação pelo texto (12:16).",
+      "evidence": [
+        "Gênesis 12:16"
+      ]
+    },
+    {
+      "id": "genesis-cap-sem-gnc-10-fome-e-medo-02",
+      "trail": "genesis-cap",
+      "section": "gnc-10-fome-e-medo",
+      "difficulty": "semente",
+      "type": "find_in_text",
+      "skill": "observe",
+      "question": "Em Gênesis 12:17, toque quem atingiu o faraó.",
+      "prompt": "Em Gênesis 12:17, toque quem atingiu o faraó.",
+      "cue": "Em Gênesis 12:17, toque quem atingiu o faraó.",
+      "verseRef": "Gênesis 12:17",
+      "passageText": "Por isso, o Senhor atingiu o faraó e sua casa com grandes pragas, por causa de Sarai, esposa de Abrão.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sarai"
+        },
+        {
+          "id": "b",
+          "text": "sua casa"
+        },
+        {
+          "id": "c",
+          "text": "o Senhor"
+        }
+      ],
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "o Senhor atingiu o faraó",
+      "feedbackCorrect": "O Senhor age para proteger Sarai.",
+      "feedbackWrong": {
+        "a": "Sarai é o motivo, não quem age.",
+        "b": "A casa do faraó foi atingida."
+      },
+      "hint": "Procure quem manda as pragas.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (12:17).",
+      "evidence": [
+        "Gênesis 12:17"
+      ]
+    },
+    {
+      "id": "genesis-cap-sem-gnc-10-fome-e-medo-03",
+      "trail": "genesis-cap",
+      "section": "gnc-10-fome-e-medo",
+      "difficulty": "semente",
+      "type": "choice",
+      "skill": "observe",
+      "question": "Segundo Gênesis 12:10, por que Abrão desceu ao Egito?",
+      "prompt": "Segundo Gênesis 12:10, por que Abrão desceu ao Egito?",
+      "cue": "Segundo Gênesis 12:10, por que Abrão desceu ao Egito?",
       "verseRef": "Gênesis 12:10",
       "passageText": "E havia fome naquela terra; por isso, Abrão desceu ao Egito para lá permanecer, pois a fome era grande na terra.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Porque havia uma fome grande na terra"
+        },
+        {
+          "id": "b",
+          "text": "Porque Ló quis morar no Egito"
+        },
+        {
+          "id": "c",
+          "text": "Porque Deus mandou que fosse ao Egito"
+        },
+        {
+          "id": "d",
+          "text": "Porque Faraó o chamou para servir"
+        }
+      ],
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "pois a fome era grande na terra",
+      "feedbackCorrect": "A fome empurra Abrão para o Egito.",
+      "feedbackWrong": {
+        "b": "Ló não é citado aqui.",
+        "c": "O texto não diz que Deus mandou.",
+        "d": "Faraó só aparece depois."
+      },
+      "hint": "Veja o que faltava na terra.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (12:10).",
+      "evidence": [
+        "Gênesis 12:10"
+      ]
+    },
+    {
+      "id": "genesis-cap-sem-gnc-10-fome-e-medo-04",
+      "trail": "genesis-cap",
+      "section": "gnc-10-fome-e-medo",
+      "difficulty": "semente",
+      "type": "order",
+      "skill": "observe",
+      "question": "Monte Gênesis 12:13 na ordem do texto.",
+      "prompt": "Monte Gênesis 12:13 na ordem do texto.",
+      "cue": "Monte Gênesis 12:13 na ordem do texto.",
+      "verseRef": "Gênesis 12:13",
+      "passageText": "Diga, portanto, que você é minha irmã, para que me considerem por sua causa e para que minha vida seja preservada.",
+      "options": [
+        {
+          "id": "a",
+          "text": "e para que minha vida seja preservada."
+        },
+        {
+          "id": "b",
+          "text": "para que me considerem por sua causa"
+        },
+        {
+          "id": "c",
+          "text": "Diga, portanto, que você é minha irmã"
+        }
+      ],
+      "correctOptionId": "c",
+      "correctOrder": [
+        "c",
+        "b",
+        "a"
+      ],
+      "correctAnswer": "c,b,a",
+      "evidenceSpan": "Diga, portanto, que você é minha irmã",
+      "feedbackCorrect": "Pedido, primeiro motivo, segundo motivo.",
+      "feedbackWrong": {
+        "default": "O pedido vem antes dos dois \"para que\"."
+      },
+      "hint": "Comece pelo que Abrão pede.",
+      "learningObjective": "Reconhecer a sequência do texto (12:13).",
+      "evidence": [
+        "Gênesis 12:13"
+      ]
+    },
+    {
+      "id": "genesis-cap-sem-gnc-10-fome-e-medo-05",
+      "trail": "genesis-cap",
+      "section": "gnc-10-fome-e-medo",
+      "difficulty": "semente",
+      "type": "complete",
+      "skill": "observe",
+      "question": "Em Gênesis 12:15, quem viu Sarai e a elogiou diante do Faraó?",
+      "prompt": "Em Gênesis 12:15, quem viu Sarai e a elogiou diante do Faraó?",
+      "cue": "Em Gênesis 12:15, quem viu Sarai e a elogiou diante do Faraó?",
+      "verseRef": "Gênesis 12:15",
+      "passageText": "E os príncipes do Faraó a viram e a enalteceram diante dele; e a mulher foi levada para a casa do Faraó.",
+      "template": "E os ___ do Faraó a viram e a enalteceram diante dele; e a mulher foi levada para a casa do Faraó.",
+      "options": [
+        {
+          "id": "a",
+          "text": "soldados"
+        },
+        {
+          "id": "b",
+          "text": "príncipes"
+        },
+        {
+          "id": "c",
+          "text": "sacerdotes"
+        }
+      ],
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "os príncipes do Faraó a viram",
+      "feedbackCorrect": "Os príncipes elogiam Sarai e ela é levada.",
+      "feedbackWrong": {
+        "a": "O texto fala de príncipes, não soldados.",
+        "c": "Não há sacerdotes no relato."
+      },
+      "hint": "Veja para onde a mulher foi levada depois dos elogios.",
+      "learningObjective": "Lembrar a palavra exata do versículo (12:15).",
+      "evidence": [
+        "Gênesis 12:15"
+      ]
+    },
+    {
+      "id": "genesis-cap-sem-gnc-10-fome-e-medo-06",
+      "trail": "genesis-cap",
+      "section": "gnc-10-fome-e-medo",
+      "difficulty": "semente",
+      "type": "connect",
+      "skill": "observe",
+      "question": "Diante disso, o que Gênesis 12:11 mostra?",
+      "prompt": "Diante disso, o que Gênesis 12:11 mostra?",
+      "cue": "Diante disso, o que Gênesis 12:11 mostra?",
+      "verseRef": "Gênesis 12:11",
+      "passageText": "E aconteceu que, ao se aproximar do Egito, quase ao entrar, disse a Sarai, sua esposa: Sei que você é uma mulher de formosa aparência, muito bela.",
+      "passageA": {
+        "ref": "Gênesis 12:11",
+        "text": "E aconteceu que, ao se aproximar do Egito, quase ao entrar, disse a Sarai, sua esposa: Sei que você é uma mulher de formosa aparência, muito bela."
+      },
+      "passageB": {
+        "ref": "Contexto",
+        "text": "Deus tinha prometido a Abrão: \"à tua descendência darei esta terra\"."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Abrão teme os egípcios pela beleza de Sarai"
+        },
+        {
+          "id": "b",
+          "text": "Abrão quer mostrar Sarai ao Faraó"
+        },
+        {
+          "id": "c",
+          "text": "Abrão confia que Deus vai proteger Sarai"
+        }
+      ],
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "Sei que você é uma mulher de formosa aparência",
+      "feedbackCorrect": "A beleza de Sarai vira motivo de medo.",
+      "feedbackWrong": {
+        "b": "Ele quer escondê-la como esposa, não exibi-la.",
+        "c": "O texto mostra medo, não confiança."
+      },
+      "hint": "Veja o que Abrão diz a Sarai antes de entrar.",
+      "learningObjective": "Ligar o versículo ao seu contexto (12:11).",
+      "evidence": [
+        "Gênesis 12:11"
+      ]
+    },
+    {
+      "id": "genesis-cap-cam-gnc-10-fome-e-medo-01",
+      "trail": "genesis-cap",
+      "section": "gnc-10-fome-e-medo",
+      "difficulty": "caminhada",
+      "type": "true_false",
+      "skill": "understand",
+      "question": "Em Gênesis 12:13, Abrão pede que Sarai se diga irmã para que a vida dele seja preservada.",
+      "prompt": "Em Gênesis 12:13, Abrão pede que Sarai se diga irmã para que a vida dele seja preservada.",
+      "cue": "Em Gênesis 12:13, Abrão pede que Sarai se diga irmã para que a vida dele seja preservada.",
+      "verseRef": "Gênesis 12:13",
+      "passageText": "Diga, portanto, que você é minha irmã, para que me considerem por sua causa e para que minha vida seja preservada.",
       "options": [
         {
           "id": "true",
@@ -179,268 +423,15 @@
       ],
       "correctOptionId": "true",
       "correctAnswer": "true",
-      "evidenceSpan": "Abrão desceu ao Egito para lá permanecer",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
+      "evidenceSpan": "para que minha vida seja preservada",
+      "feedbackCorrect": "O propósito é a segurança de Abrão.",
       "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
+        "false": "O \"para que\" mostra o motivo: preservar a vida de Abrão."
       },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Gênesis 12:10 afirma.",
+      "hint": "Procure o propósito do pedido.",
+      "learningObjective": "Julgar uma afirmação pelo texto (12:13).",
       "evidence": [
-        "Gênesis 12:10"
-      ]
-    },
-    {
-      "id": "genesis-cap-sem-gnc-10-fome-e-medo-02",
-      "trail": "genesis-cap",
-      "section": "gnc-10-fome-e-medo",
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "skill": "observe",
-      "question": "Em Gênesis 12:10, toque quem ou o quê o versículo destaca.",
-      "prompt": "Em Gênesis 12:10, toque quem ou o quê o versículo destaca.",
-      "cue": "Em Gênesis 12:10, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Gênesis 12:10",
-      "passageText": "E havia fome naquela terra; por isso, Abrão desceu ao Egito para lá permanecer, pois a fome era grande na terra.",
-      "options": [
-        {
-          "id": "a",
-          "text": "naquela"
-        },
-        {
-          "id": "b",
-          "text": "fome"
-        },
-        {
-          "id": "c",
-          "text": "havia"
-        }
-      ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "havia",
-      "feedbackCorrect": "O versículo destaca essa expressão no texto.",
-      "feedbackWrong": {
-        "a": "Essa opção aparece no texto, mas não é o alvo.",
-        "b": "Essa opção aparece no texto, mas não responde ao pedido."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Gênesis 12:10"
-      ]
-    },
-    {
-      "id": "genesis-cap-sem-gnc-10-fome-e-medo-03",
-      "trail": "genesis-cap",
-      "section": "gnc-10-fome-e-medo",
-      "difficulty": "semente",
-      "type": "choice",
-      "skill": "observe",
-      "question": "Segundo Gênesis 12:12, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Gênesis 12:12, o que o texto apresenta com clareza.",
-      "cue": "Segundo Gênesis 12:12, o que o texto apresenta com clareza.",
-      "verseRef": "Gênesis 12:12",
-      "passageText": "E acontecerá que, quando os egípcios te virem, dirão: Esta é a mulher dele. E me matarão, mas a ti deixarão viva.",
-      "options": [
-        {
-          "id": "a",
-          "text": "O relato omite qualquer personagem"
-        },
-        {
-          "id": "b",
-          "text": "Nada acontece neste versículo"
-        },
-        {
-          "id": "c",
-          "text": "Há acontecerá egípcios virem dirão no relato"
-        },
-        {
-          "id": "d",
-          "text": "O texto só lista números sem ação"
-        }
-      ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "Essa opção resume o que o versículo sustenta.",
-      "feedbackWrong": {
-        "a": "O texto não sustenta essa leitura.",
-        "b": "Releia o versículo, o relato diz outra coisa.",
-        "d": "Essa opção não encontra apoio no texto."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Gênesis 12:12"
-      ]
-    },
-    {
-      "id": "genesis-cap-sem-gnc-10-fome-e-medo-04",
-      "trail": "genesis-cap",
-      "section": "gnc-10-fome-e-medo",
-      "difficulty": "semente",
-      "type": "order",
-      "skill": "observe",
-      "question": "Monte Gênesis 12:10 na ordem do texto.",
-      "prompt": "Monte Gênesis 12:10 na ordem do texto.",
-      "cue": "Monte Gênesis 12:10 na ordem do texto.",
-      "verseRef": "Gênesis 12:10",
-      "passageText": "E havia fome naquela terra; por isso, Abrão desceu ao Egito para lá permanecer, pois a fome era grande na terra.",
-      "options": [
-        {
-          "id": "a",
-          "text": "E havia fome"
-        },
-        {
-          "id": "b",
-          "text": "naquela terra"
-        },
-        {
-          "id": "c",
-          "text": "por isso"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "E havia fome",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Gênesis 12:10"
-      ]
-    },
-    {
-      "id": "genesis-cap-sem-gnc-10-fome-e-medo-05",
-      "trail": "genesis-cap",
-      "section": "gnc-10-fome-e-medo",
-      "difficulty": "semente",
-      "type": "complete",
-      "skill": "observe",
-      "question": "Em Gênesis 12:10, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Gênesis 12:10, complete a palavra que o texto usa com peso.",
-      "cue": "Em Gênesis 12:10, complete a palavra que o texto usa com peso.",
-      "verseRef": "Gênesis 12:10",
-      "passageText": "E havia fome naquela terra; por isso, Abrão desceu ao Egito para lá permanecer, pois a fome era grande na terra.",
-      "template": "E havia ___ naquela terra; por isso, Abrão desceu ao Egito para lá permanecer, pois a fome era grande na terra.",
-      "options": [
-        {
-          "id": "a",
-          "text": "fome"
-        },
-        {
-          "id": "b",
-          "text": "havia"
-        },
-        {
-          "id": "c",
-          "text": "naquela"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "fome",
-      "feedbackCorrect": "Essa é a palavra que o versículo usa.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Gênesis 12:10"
-      ]
-    },
-    {
-      "id": "genesis-cap-sem-gnc-10-fome-e-medo-06",
-      "trail": "genesis-cap",
-      "section": "gnc-10-fome-e-medo",
-      "difficulty": "semente",
-      "type": "connect",
-      "skill": "observe",
-      "question": "O que Gênesis 12:10 comunica que se liga a este contexto.",
-      "prompt": "O que Gênesis 12:10 comunica que se liga a este contexto.",
-      "cue": "O que Gênesis 12:10 comunica que se liga a este contexto.",
-      "verseRef": "Gênesis 12:10",
-      "passageText": "E havia fome naquela terra; por isso, Abrão desceu ao Egito para lá permanecer, pois a fome era grande na terra.",
-      "passageA": {
-        "ref": "Gênesis 12:10",
-        "text": "E havia fome naquela terra; por isso, Abrão desceu ao Egito para lá permanecer, pois a fome era grande na terra."
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Há fome em Canaã; Abrão desce ao Egito e pede que Sarai diga ser sua irmã."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Silêncio sem Deus"
-        },
-        {
-          "id": "b",
-          "text": "Fato ligado ao relato"
-        },
-        {
-          "id": "c",
-          "text": "Fuga de toda oração"
-        }
-      ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "O versículo conversa com o contexto da cena.",
-      "feedbackWrong": {
-        "a": "O texto fala de Deus, não de silêncio vazio.",
-        "c": "O texto chama à confiança, não à fuga."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Gênesis 12:10"
-      ]
-    },
-    {
-      "id": "genesis-cap-cam-gnc-10-fome-e-medo-01",
-      "trail": "genesis-cap",
-      "section": "gnc-10-fome-e-medo",
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "skill": "understand",
-      "question": "Em Gênesis 12:10, o texto trata as ideias como desconexas, sem qualquer ligação.",
-      "prompt": "Em Gênesis 12:10, o texto trata as ideias como desconexas, sem qualquer ligação.",
-      "cue": "Em Gênesis 12:10, o texto trata as ideias como desconexas, sem qualquer ligação.",
-      "verseRef": "Gênesis 12:10",
-      "passageText": "E havia fome naquela terra; por isso, Abrão desceu ao Egito para lá permanecer, pois a fome era grande na terra.",
-      "options": [
-        {
-          "id": "true",
-          "text": "Verdadeiro"
-        },
-        {
-          "id": "false",
-          "text": "Falso"
-        }
-      ],
-      "correctOptionId": "false",
-      "correctAnswer": "false",
-      "evidenceSpan": "pois",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Gênesis 12:10 afirma.",
-      "evidence": [
-        "Gênesis 12:10"
+        "Gênesis 12:13"
       ]
     },
     {
@@ -450,37 +441,37 @@
       "difficulty": "caminhada",
       "type": "find_in_text",
       "skill": "understand",
-      "question": "Em Gênesis 12:10, toque a palavra que marca a relação no texto.",
-      "prompt": "Em Gênesis 12:10, toque a palavra que marca a relação no texto.",
-      "cue": "Em Gênesis 12:10, toque a palavra que marca a relação no texto.",
-      "verseRef": "Gênesis 12:10",
-      "passageText": "E havia fome naquela terra; por isso, Abrão desceu ao Egito para lá permanecer, pois a fome era grande na terra.",
+      "question": "Em Gênesis 12:17, toque as palavras que ligam as pragas ao que veio antes.",
+      "prompt": "Em Gênesis 12:17, toque as palavras que ligam as pragas ao que veio antes.",
+      "cue": "Em Gênesis 12:17, toque as palavras que ligam as pragas ao que veio antes.",
+      "verseRef": "Gênesis 12:17",
+      "passageText": "Por isso, o Senhor atingiu o faraó e sua casa com grandes pragas, por causa de Sarai, esposa de Abrão.",
       "options": [
         {
           "id": "a",
-          "text": "fome"
+          "text": "esposa de Abrão"
         },
         {
           "id": "b",
-          "text": "pois"
+          "text": "Por isso"
         },
         {
           "id": "c",
-          "text": "havia"
+          "text": "grandes pragas"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "pois",
-      "feedbackCorrect": "O versículo destaca essa expressão no texto.",
+      "evidenceSpan": "Por isso, o Senhor atingiu o faraó",
+      "feedbackCorrect": "\"Por isso\" liga as pragas à tomada de Sarai.",
       "feedbackWrong": {
-        "a": "Essa opção aparece no texto, mas não é o alvo.",
-        "c": "Essa opção aparece no texto, mas não responde ao pedido."
+        "a": "\"Esposa de Abrão\" diz quem é Sarai.",
+        "c": "\"Grandes pragas\" é o que veio, não a ligação."
       },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
+      "hint": "Ache a expressão que mostra consequência.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (12:17).",
       "evidence": [
-        "Gênesis 12:10"
+        "Gênesis 12:17"
       ]
     },
     {
@@ -490,42 +481,42 @@
       "difficulty": "caminhada",
       "type": "choice",
       "skill": "understand",
-      "question": "Segundo Gênesis 12:13, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Gênesis 12:13, o que o texto apresenta com clareza.",
-      "cue": "Segundo Gênesis 12:13, o que o texto apresenta com clareza.",
-      "verseRef": "Gênesis 12:13",
-      "passageText": "Diga, portanto, que você é minha irmã, para que me considerem por sua causa e para que minha vida seja preservada.",
+      "question": "Em Gênesis 12:16–17, como se relacionam os presentes e as pragas?",
+      "prompt": "Em Gênesis 12:16–17, como se relacionam os presentes e as pragas?",
+      "cue": "Em Gênesis 12:16–17, como se relacionam os presentes e as pragas?",
+      "verseRef": "Gênesis 12:16–17",
+      "passageText": "E fez bem a Abrão por causa dela; e ele veio a ter ovelhas, bois, jumentos, servos e servas, jumentas e camelos. Por isso, o Senhor atingiu o faraó e sua casa com grandes pragas, por causa de Sarai, esposa de Abrão.",
       "options": [
         {
           "id": "a",
-          "text": "As ideias ficam soltas sem relação"
+          "text": "Abrão é enriquecido, mas o Senhor fere o faraó por Sarai"
         },
         {
           "id": "b",
-          "text": "O texto só repete o mesmo ato"
+          "text": "Os presentes são o pagamento pelas pragas"
         },
         {
           "id": "c",
-          "text": "As partes do texto se ligam no fluxo do relato"
+          "text": "As pragas atingem Abrão por ter mentido"
         },
         {
           "id": "d",
-          "text": "Não há avanço entre as falas"
+          "text": "As pragas vêm porque Abrão recusou os presentes"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "Diga",
-      "feedbackCorrect": "Essa opção resume o que o versículo sustenta.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "o Senhor atingiu o faraó e sua casa",
+      "feedbackCorrect": "Enquanto Abrão recebe bens, Deus age para salvar Sarai.",
       "feedbackWrong": {
-        "a": "O texto não sustenta essa leitura.",
-        "b": "Releia o versículo, o relato diz outra coisa.",
-        "d": "Essa opção não encontra apoio no texto."
+        "b": "Não há troca; Deus age por Sarai.",
+        "c": "O texto diz que o faraó foi atingido.",
+        "d": "Abrão aceitou os presentes."
       },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
+      "hint": "Compare o que acontece com Abrão e com o faraó.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (12:16–17).",
       "evidence": [
-        "Gênesis 12:13"
+        "Gênesis 12:16–17"
       ]
     },
     {
@@ -535,41 +526,41 @@
       "difficulty": "caminhada",
       "type": "order",
       "skill": "understand",
-      "question": "Como avança o movimento desta cena.",
-      "prompt": "Como avança o movimento desta cena.",
-      "cue": "Como avança o movimento desta cena.",
-      "verseRef": "Gênesis 12:10",
-      "passageText": "E havia fome naquela terra; por isso, Abrão desceu ao Egito para lá permanecer, pois a fome era grande na terra.",
+      "question": "Como avança Gênesis 12:15–16?",
+      "prompt": "Como avança Gênesis 12:15–16?",
+      "cue": "Como avança Gênesis 12:15–16?",
+      "verseRef": "Gênesis 12:15–16",
+      "passageText": "E os príncipes do Faraó a viram e a enalteceram diante dele; e a mulher foi levada para a casa do Faraó. E fez bem a Abrão por causa dela; e ele veio a ter ovelhas, bois, jumentos, servos e servas, jumentas e camelos.",
       "options": [
         {
           "id": "a",
-          "text": "Havia fome naquela terra abrão"
+          "text": "Abrão recebe muitos bens"
         },
         {
           "id": "b",
-          "text": "Aconteceu aproximar egito quase entrar"
+          "text": "Os príncipes elogiam Sarai ao Faraó"
         },
         {
           "id": "c",
-          "text": "Acontecerá egípcios virem dirão mulher"
+          "text": "Sarai é levada ao palácio"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "b",
       "correctOrder": [
-        "a",
         "b",
-        "c"
+        "c",
+        "a"
       ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "Os movimentos seguem a ordem do texto.",
+      "correctAnswer": "b,c,a",
+      "evidenceSpan": "e ele veio a ter ovelhas, bois, jumentos",
+      "feedbackCorrect": "Elogio, Sarai levada, Abrão enriquecido.",
       "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
+        "default": "Os bens vêm por causa de Sarai, depois que ela é levada."
       },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do texto.",
+      "hint": "Pense em por que Abrão recebe presentes.",
+      "learningObjective": "Reconhecer a sequência do texto (12:15–16).",
       "evidence": [
-        "Gênesis 12:10"
+        "Gênesis 12:15–16"
       ]
     },
     {
@@ -579,38 +570,38 @@
       "difficulty": "caminhada",
       "type": "complete",
       "skill": "understand",
-      "question": "Em Gênesis 12:12, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Gênesis 12:12, complete a palavra que o texto usa com peso.",
-      "cue": "Em Gênesis 12:12, complete a palavra que o texto usa com peso.",
-      "verseRef": "Gênesis 12:12",
-      "passageText": "E acontecerá que, quando os egípcios te virem, dirão: Esta é a mulher dele. E me matarão, mas a ti deixarão viva.",
-      "template": "E ___ que, quando os egípcios te virem, dirão: Esta é a mulher dele. E me matarão, mas a ti deixarão viva.",
+      "question": "Em Gênesis 12:19, o que Faraó manda Abrão fazer com Sarai?",
+      "prompt": "Em Gênesis 12:19, o que Faraó manda Abrão fazer com Sarai?",
+      "cue": "Em Gênesis 12:19, o que Faraó manda Abrão fazer com Sarai?",
+      "verseRef": "Gênesis 12:19",
+      "passageText": "Por que você disse: “Ela é minha irmã”? Por isso, a tomei como minha mulher. Agora, aqui está a sua mulher; leve-a e vá.",
+      "template": "Por que você disse: “Ela é minha irmã”? Por isso, a tomei como minha mulher. Agora, aqui está a sua mulher; ___ e vá.",
       "options": [
         {
           "id": "a",
-          "text": "acontecerá"
+          "text": "venda-a"
         },
         {
           "id": "b",
-          "text": "havia"
+          "text": "leve-a"
         },
         {
           "id": "c",
-          "text": "fome"
+          "text": "esconda-a"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "acontecerá",
-      "feedbackCorrect": "Essa é a palavra que o versículo usa.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "leve-a e vá",
+      "feedbackCorrect": "Faraó devolve Sarai e manda Abrão partir.",
       "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
+        "a": "Faraó devolve a esposa.",
+        "c": "Não há esconder: tudo foi descoberto."
       },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
+      "hint": "Veja o que Faraó diz ao entregar Sarai.",
+      "learningObjective": "Lembrar a palavra exata do versículo (12:19).",
       "evidence": [
-        "Gênesis 12:12"
+        "Gênesis 12:19"
       ]
     },
     {
@@ -620,46 +611,46 @@
       "difficulty": "caminhada",
       "type": "connect",
       "skill": "understand",
-      "question": "O que liga Gênesis 12:10 a Gênesis 12:2.",
-      "prompt": "O que liga Gênesis 12:10 a Gênesis 12:2.",
-      "cue": "O que liga Gênesis 12:10 a Gênesis 12:2.",
-      "verseRef": "Gênesis 12:10",
-      "passageText": "E havia fome naquela terra; por isso, Abrão desceu ao Egito para lá permanecer, pois a fome era grande na terra.",
+      "question": "O que liga Gênesis 12:13 a Provérbios 29:25?",
+      "prompt": "O que liga Gênesis 12:13 a Provérbios 29:25?",
+      "cue": "O que liga Gênesis 12:13 a Provérbios 29:25?",
+      "verseRef": "Gênesis 12:13",
+      "passageText": "Diga, portanto, que você é minha irmã, para que me considerem por sua causa e para que minha vida seja preservada.",
       "passageA": {
-        "ref": "Gênesis 12:10",
-        "text": "E havia fome naquela terra; por isso, Abrão desceu ao Egito para lá permanecer, pois a fome era grande na terra."
+        "ref": "Gênesis 12:13",
+        "text": "Diga, portanto, que você é minha irmã"
       },
       "passageB": {
-        "ref": "Gênesis 12:2",
-        "text": "Farei de você uma grande nação, e o abençoarei, engrandecendo o seu nome; você será uma bênção!"
+        "ref": "Provérbios 29:25",
+        "text": "O temor do homem traz armadilhas, mas quem confia no Senhor estará protegido"
       },
       "options": [
         {
           "id": "a",
-          "text": "Contradição sem ponte"
+          "text": "O rei merece confiança"
         },
         {
           "id": "b",
-          "text": "Tema de guerra só"
+          "text": "O medo do homem prende"
         },
         {
           "id": "c",
-          "text": "Promessa de nação"
+          "text": "A esperteza sempre protege"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "Os textos se encontram nesse tema.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "Diga, portanto, que você é minha irmã",
+      "feedbackCorrect": "Provérbios diz que o medo do homem é laço; quem confia no Senhor fica seguro.",
       "feedbackWrong": {
-        "a": "Há ponte temática entre os textos.",
-        "b": "A ponte não é só guerra."
+        "a": "Provérbios põe a confiança no Senhor.",
+        "c": "Provérbios não elogia a esperteza."
       },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a um cruzamento bíblico.",
+      "hint": "Veja o que Provérbios diz do medo.",
+      "learningObjective": "Ligar o versículo ao seu contexto (12:13).",
       "evidence": [
-        "Gênesis 12:10",
-        "Gênesis 12:2"
+        "Gênesis 12:13",
+        "Provérbios 29:25"
       ]
     },
     {
@@ -669,11 +660,11 @@
       "difficulty": "profundezas",
       "type": "true_false",
       "skill": "interpret",
-      "question": "O texto permite concluir que Deus está ausente e indiferente nesta cena.",
-      "prompt": "O texto permite concluir que Deus está ausente e indiferente nesta cena.",
-      "cue": "O texto permite concluir que Deus está ausente e indiferente nesta cena.",
-      "verseRef": "Gênesis 12:20",
-      "passageText": "E o faraó deu ordens aos seus homens sobre ele; e o acompanhavam a ele, a sua mulher e a tudo o que possuía.",
+      "question": "Em Gênesis 12:17, Sarai é salva pela esperteza de Abrão.",
+      "prompt": "Em Gênesis 12:17, Sarai é salva pela esperteza de Abrão.",
+      "cue": "Em Gênesis 12:17, Sarai é salva pela esperteza de Abrão.",
+      "verseRef": "Gênesis 12:17",
+      "passageText": "Por isso, o Senhor atingiu o faraó e sua casa com grandes pragas, por causa de Sarai, esposa de Abrão.",
       "options": [
         {
           "id": "true",
@@ -686,15 +677,15 @@
       ],
       "correctOptionId": "false",
       "correctAnswer": "false",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
+      "evidenceSpan": "o Senhor atingiu o faraó",
+      "feedbackCorrect": "Quem salva Sarai é o Senhor, não o plano de Abrão.",
       "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
+        "true": "O texto diz que o Senhor atingiu o faraó."
       },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Gênesis 12:20 afirma.",
+      "hint": "Veja quem age para proteger Sarai.",
+      "learningObjective": "Julgar uma afirmação pelo texto (12:17).",
       "evidence": [
-        "Gênesis 12:20"
+        "Gênesis 12:17"
       ]
     },
     {
@@ -704,37 +695,37 @@
       "difficulty": "profundezas",
       "type": "find_in_text",
       "skill": "interpret",
-      "question": "Em Gênesis 12:14, toque o trecho que sustenta a leitura do texto.",
-      "prompt": "Em Gênesis 12:14, toque o trecho que sustenta a leitura do texto.",
-      "cue": "Em Gênesis 12:14, toque o trecho que sustenta a leitura do texto.",
-      "verseRef": "Gênesis 12:14",
-      "passageText": "E aconteceu que, quando Abrão entrou no Egito, os egípcios viram que a mulher era sobremaneira formosa.",
+      "question": "Em Gênesis 12:17, toque a mulher por quem o Senhor feriu o faraó.",
+      "prompt": "Em Gênesis 12:17, toque a mulher por quem o Senhor feriu o faraó.",
+      "cue": "Em Gênesis 12:17, toque a mulher por quem o Senhor feriu o faraó.",
+      "verseRef": "Gênesis 12:17",
+      "passageText": "Por isso, o Senhor atingiu o faraó e sua casa com grandes pragas, por causa de Sarai, esposa de Abrão.",
       "options": [
         {
           "id": "a",
-          "text": "Abrão"
+          "text": "sua casa"
         },
         {
           "id": "b",
-          "text": "aconteceu"
+          "text": "esposa de Abrão"
         },
         {
           "id": "c",
-          "text": "entrou"
+          "text": "grandes pragas"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "aconteceu",
-      "feedbackCorrect": "O versículo destaca essa expressão no texto.",
+      "evidenceSpan": "por causa de Sarai, esposa de Abrão",
+      "feedbackCorrect": "O Senhor age por Sarai, a esposa da promessa.",
       "feedbackWrong": {
-        "a": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
+        "a": "\"Sua casa\" foi atingida.",
+        "c": "\"Grandes pragas\" é o castigo."
       },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
+      "hint": "Procure por quem o Senhor agiu.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (12:17).",
       "evidence": [
-        "Gênesis 12:14"
+        "Gênesis 12:17"
       ]
     },
     {
@@ -744,42 +735,42 @@
       "difficulty": "profundezas",
       "type": "choice",
       "skill": "interpret",
-      "question": "Segundo Gênesis 12:14, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Gênesis 12:14, o que o texto apresenta com clareza.",
-      "cue": "Segundo Gênesis 12:14, o que o texto apresenta com clareza.",
-      "verseRef": "Gênesis 12:14",
-      "passageText": "E aconteceu que, quando Abrão entrou no Egito, os egípcios viram que a mulher era sobremaneira formosa.",
+      "question": "Que leitura Gênesis 12:18–19 sustenta?",
+      "prompt": "Que leitura Gênesis 12:18–19 sustenta?",
+      "cue": "Que leitura Gênesis 12:18–19 sustenta?",
+      "verseRef": "Gênesis 12:18–19",
+      "passageText": "Chamou, então, Faraó a Abrão e lhe perguntou: O que é isso que me fizeste? Por que não me disseste que ela era tua mulher? Por que você disse: “Ela é minha irmã”? Por isso, a tomei como minha mulher. Agora, aqui está a sua mulher; leve-a e vá.",
       "options": [
         {
           "id": "a",
-          "text": "O texto anula toda promessa anterior"
+          "text": "Faraó acha certo o que Abrão fez com Sarai"
         },
         {
           "id": "b",
-          "text": "A leitura firme segue o que o texto afirma"
+          "text": "Abrão explica a Faraó por que mentiu"
         },
         {
           "id": "c",
-          "text": "Deus some e o acaso governa a cena"
+          "text": "Faraó castiga Abrão tirando todos os bens"
         },
         {
           "id": "d",
-          "text": "Qualquer leitura vale igualmente"
+          "text": "Até um rei estrangeiro expõe o erro de Abrão"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "Essa opção resume o que o versículo sustenta.",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
+      "evidenceSpan": "O que é isso que me fizeste?",
+      "feedbackCorrect": "A pergunta de Faraó desmascara o medo de Abrão.",
       "feedbackWrong": {
-        "a": "Releia o versículo, o relato diz outra coisa.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "Essa opção não encontra apoio no texto."
+        "a": "Faraó repreende Abrão.",
+        "b": "Abrão fica calado no texto.",
+        "c": "Faraó manda acompanhá-lo com tudo o que tinha (12:20)."
       },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
+      "hint": "Pense em quem faz as perguntas e quem fica calado.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (12:18–19).",
       "evidence": [
-        "Gênesis 12:14"
+        "Gênesis 12:18–19"
       ]
     },
     {
@@ -789,41 +780,41 @@
       "difficulty": "profundezas",
       "type": "order",
       "skill": "interpret",
-      "question": "Qual sequência mostra a lógica do texto.",
-      "prompt": "Qual sequência mostra a lógica do texto.",
-      "cue": "Qual sequência mostra a lógica do texto.",
-      "verseRef": "Gênesis 12:10",
-      "passageText": "E havia fome naquela terra; por isso, Abrão desceu ao Egito para lá permanecer, pois a fome era grande na terra.",
+      "question": "Siga o encadeamento de Gênesis 12:17–18.",
+      "prompt": "Siga o encadeamento de Gênesis 12:17–18.",
+      "cue": "Siga o encadeamento de Gênesis 12:17–18.",
+      "verseRef": "Gênesis 12:17–18",
+      "passageText": "Por isso, o Senhor atingiu o faraó e sua casa com grandes pragas, por causa de Sarai, esposa de Abrão. Chamou, então, Faraó a Abrão e lhe perguntou: O que é isso que me fizeste? Por que não me disseste que ela era tua mulher?",
       "options": [
         {
           "id": "a",
-          "text": "A cena apresenta a situação dos personagens"
+          "text": "Faraó entende o que estava errado"
         },
         {
           "id": "b",
-          "text": "Deus ou o personagem age no relato"
+          "text": "O Senhor fere a casa do faraó"
         },
         {
           "id": "c",
-          "text": "O relato chega ao desfecho do trecho"
+          "text": "Faraó confronta Abrão"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "b",
       "correctOrder": [
-        "a",
         "b",
+        "a",
         "c"
       ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "A lógica vai da situação ao desfecho.",
+      "correctAnswer": "b,a,c",
+      "evidenceSpan": "Por que não me disseste que ela era tua mulher?",
+      "feedbackCorrect": "Intervenção de Deus, descoberta, confronto.",
       "feedbackWrong": {
-        "default": "Comece pela situação e avance ao fim."
+        "default": "O confronto só acontece depois das pragas."
       },
-      "hint": "Da situação ao desfecho.",
-      "learningObjective": "Ver o encadeamento do texto.",
+      "hint": "Pense no que fez Faraó chamar Abrão.",
+      "learningObjective": "Reconhecer a sequência do texto (12:17–18).",
       "evidence": [
-        "Gênesis 12:10"
+        "Gênesis 12:17–18"
       ]
     },
     {
@@ -833,38 +824,38 @@
       "difficulty": "profundezas",
       "type": "complete",
       "skill": "interpret",
-      "question": "Em Gênesis 12:14, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Gênesis 12:14, complete a palavra que o texto usa com peso.",
-      "cue": "Em Gênesis 12:14, complete a palavra que o texto usa com peso.",
-      "verseRef": "Gênesis 12:14",
-      "passageText": "E aconteceu que, quando Abrão entrou no Egito, os egípcios viram que a mulher era sobremaneira formosa.",
-      "template": "E aconteceu que, quando ___ entrou no Egito, os egípcios viram que a mulher era sobremaneira formosa.",
+      "question": "Em Gênesis 12:12, o que Abrão temia que os egípcios fizessem com ele?",
+      "prompt": "Em Gênesis 12:12, o que Abrão temia que os egípcios fizessem com ele?",
+      "cue": "Em Gênesis 12:12, o que Abrão temia que os egípcios fizessem com ele?",
+      "verseRef": "Gênesis 12:12",
+      "passageText": "E acontecerá que, quando os egípcios te virem, dirão: Esta é a mulher dele. E me matarão, mas a ti deixarão viva.",
+      "template": "E acontecerá que, quando os egípcios te virem, dirão: Esta é a mulher dele. E me ___, mas a ti deixarão viva.",
       "options": [
         {
           "id": "a",
-          "text": "fome"
+          "text": "prenderão"
         },
         {
           "id": "b",
-          "text": "havia"
+          "text": "matarão"
         },
         {
           "id": "c",
-          "text": "Abrão"
+          "text": "roubarão"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "Abrão",
-      "feedbackCorrect": "Essa é a palavra que o versículo usa.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "E me matarão",
+      "feedbackCorrect": "O medo da morte guia o plano de Abrão.",
       "feedbackWrong": {
-        "a": "Essa palavra não é a que o versículo usa aqui.",
-        "b": "Essa palavra não é a que o versículo usa aqui."
+        "a": "Não fala de prisão; fala de morte.",
+        "c": "Abrão não fala de roubo."
       },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
+      "hint": "Veja o que Abrão diz que aconteceria a ele, e não a Sarai.",
+      "learningObjective": "Lembrar a palavra exata do versículo (12:12).",
       "evidence": [
-        "Gênesis 12:14"
+        "Gênesis 12:12"
       ]
     },
     {
@@ -874,46 +865,46 @@
       "difficulty": "profundezas",
       "type": "connect",
       "skill": "interpret",
-      "question": "O que liga Gênesis 12:10 a Gênesis 15:6.",
-      "prompt": "O que liga Gênesis 12:10 a Gênesis 15:6.",
-      "cue": "O que liga Gênesis 12:10 a Gênesis 15:6.",
-      "verseRef": "Gênesis 12:10",
-      "passageText": "E havia fome naquela terra; por isso, Abrão desceu ao Egito para lá permanecer, pois a fome era grande na terra.",
+      "question": "O que liga Gênesis 12:17 a Salmo 105:14?",
+      "prompt": "O que liga Gênesis 12:17 a Salmo 105:14?",
+      "cue": "O que liga Gênesis 12:17 a Salmo 105:14?",
+      "verseRef": "Gênesis 12:17",
+      "passageText": "Por isso, o Senhor atingiu o faraó e sua casa com grandes pragas, por causa de Sarai, esposa de Abrão.",
       "passageA": {
-        "ref": "Gênesis 12:10",
-        "text": "E havia fome naquela terra; por isso, Abrão desceu ao Egito para lá permanecer, pois a fome era grande na terra."
+        "ref": "Gênesis 12:17",
+        "text": "o Senhor atingiu o faraó e sua casa com grandes pragas"
       },
       "passageB": {
-        "ref": "Gênesis 15:6",
-        "text": "E ele creu no Senhor, e isso lhe foi imputado como justiça."
+        "ref": "Salmo 105:14",
+        "text": "Não permitiu que ninguém os oprimisse; antes, por amor deles, repreendeu reis, dizendo:"
       },
       "options": [
         {
           "id": "a",
-          "text": "Tema de guerra só"
+          "text": "Deus defende os seus perante reis"
         },
         {
           "id": "b",
-          "text": "Abraão creu"
+          "text": "Os reis são sempre inimigos"
         },
         {
           "id": "c",
-          "text": "Contradição sem ponte"
+          "text": "Deus castiga quem é estrangeiro"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "Os textos se encontram nesse tema.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "o Senhor atingiu o faraó e sua casa",
+      "feedbackCorrect": "O salmo lembra que Deus repreendeu reis por amor aos patriarcas.",
       "feedbackWrong": {
-        "a": "A ponte não é só guerra.",
-        "c": "Há ponte temática entre os textos."
+        "b": "O salmo não diz que todo rei é inimigo.",
+        "c": "O salmo não fala de estrangeiros em geral."
       },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a um cruzamento bíblico.",
+      "hint": "Veja por quem Deus repreende reis no salmo.",
+      "learningObjective": "Ligar o versículo ao seu contexto (12:17).",
       "evidence": [
-        "Gênesis 12:10",
-        "Gênesis 15:6"
+        "Gênesis 12:17",
+        "Salmo 105:14"
       ]
     }
   ]

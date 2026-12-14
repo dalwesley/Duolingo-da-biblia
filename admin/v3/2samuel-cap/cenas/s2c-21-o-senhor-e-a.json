@@ -689,35 +689,35 @@
       "difficulty": "profundezas",
       "type": "find_in_text",
       "skill": "interpret",
-      "question": "Em 2 Samuel 22:7, toque o trecho que sustenta a leitura do episódio.",
-      "prompt": "Em 2 Samuel 22:7, toque o trecho que sustenta a leitura do episódio.",
-      "cue": "Em 2 Samuel 22:7, toque o trecho que sustenta a leitura do episódio.",
+      "question": "Em 2 Samuel 22:7, toque o que Deus fez quando Davi clamou na angústia.",
+      "prompt": "Em 2 Samuel 22:7, toque o que Deus fez quando Davi clamou na angústia.",
+      "cue": "Em 2 Samuel 22:7, toque o que Deus fez quando Davi clamou na angústia.",
       "verseRef": "2 Samuel 22:7",
       "passageText": "Na minha angústia, invoquei o Senhor e clamei ao meu Deus; do seu templo, ele ouviu a minha voz, e o meu clamor chegou até os seus ouvidos.",
       "options": [
         {
           "id": "a",
-          "text": "minha"
-        },
-        {
-          "id": "b",
           "text": "invoquei"
         },
         {
+          "id": "b",
+          "text": "templo"
+        },
+        {
           "id": "c",
-          "text": "angústia"
+          "text": "ouviu"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "minha",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "ouviu",
+      "feedbackCorrect": "Davi invocou na angústia e Deus, do seu templo, ouviu a sua voz.",
       "feedbackWrong": {
-        "b": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
+        "a": "Invocar é o que Davi fez; a pergunta é a resposta de Deus.",
+        "b": "O templo é de onde Deus ouviu, não o que ele fez."
       },
-      "hint": "Procure no versículo o trecho pedido.",
-      "learningObjective": "Localizar no texto.",
+      "hint": "Procure a ação de Deus, não a de Davi.",
+      "learningObjective": "Ver que Deus ouve quem clama na angústia.",
       "evidence": [
         "2 Samuel 22:7"
       ]

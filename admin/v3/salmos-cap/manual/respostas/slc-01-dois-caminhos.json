@@ -1,711 +1,704 @@
 {
-  "study": {
-    "passageRef": "Salmos 1:1–6",
-    "passages": [
-      {
-        "ref": "Salmos 1:1–6"
-      }
-    ],
-    "context": "O saltério abre com um contraste: o caminho do justo e o dos ímpios. Não é teoria — é escolha de conselho, de prazer e de fim.",
-    "keyword": "Bem-aventurado",
-    "keywordGloss": "Feliz de verdade: o homem que se afasta do conselho ímpio e fica na lei do Senhor.",
-    "focusQuestion": "Que conselho está formando o seu caminho nesta semana?",
-    "reflectionPrompts": [
-      "Dois caminhos",
-      "Prazer na lei",
-      "Árvore ou palha"
-    ],
-    "facts": [
-      {
-        "text": "Bem-aventurado é o homem que não anda conforme o conselho dos ímpios.",
-        "evidenceRef": "Salmos 1:1",
-        "evidenceSpan": "não anda conforme o conselho dos ímpios"
-      },
-      {
-        "text": "O prazer do justo está na lei do Senhor.",
-        "evidenceRef": "Salmos 1:2",
-        "evidenceSpan": "o seu prazer está na lei do Senhor"
-      },
-      {
-        "text": "Ele medita na lei de dia e de noite.",
-        "evidenceRef": "Salmos 1:2",
-        "evidenceSpan": "na sua lei medita de dia e de noite"
-      },
-      {
-        "text": "O justo será como uma árvore plantada junto a ribeiros de águas.",
-        "evidenceRef": "Salmos 1:3",
-        "evidenceSpan": "como uma árvore plantada junto a ribeiros de águas"
-      },
-      {
-        "text": "Os ímpios são como a palha que o vento dispersa.",
-        "evidenceRef": "Salmos 1:4",
-        "evidenceSpan": "como a palha que o vento dispersa"
-      },
-      {
-        "text": "O Senhor conhece o caminho dos justos.",
-        "evidenceRef": "Salmos 1:6",
-        "evidenceSpan": "o Senhor conhece o caminho dos justos"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "Bem-aventurado",
-        "gloss": "Feliz diante de Deus: o contraste abre o salmo."
-      },
-      {
-        "term": "lei do Senhor",
-        "gloss": "A palavra em que o justo encontra prazer e medita."
-      },
-      {
-        "term": "palha",
-        "gloss": "Imagem dos ímpios: leves e dispersos pelo vento."
-      }
-    ],
-    "structure": [
-      {
-        "label": "O justo se afasta do conselho ímpio",
-        "evidenceRef": "Salmos 1:1"
-      },
-      {
-        "label": "Seu prazer está na lei do Senhor",
-        "evidenceRef": "Salmos 1:2"
-      },
-      {
-        "label": "Frutifica como árvore junto à água",
-        "evidenceRef": "Salmos 1:3"
-      },
-      {
-        "label": "Os ímpios são palha e não se sustentam",
-        "evidenceRef": "Salmos 1:4–6"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "contraste",
-        "text": "Depois do prazer na lei, o texto opõe os ímpios: não são assim.",
-        "marker": "entretanto",
-        "evidenceRef": "Salmos 1:4"
-      },
-      {
-        "kind": "resultado",
-        "text": "Por isso os ímpios não se sustentam no juízo.",
-        "marker": "Por isso",
-        "evidenceRef": "Salmos 1:5"
-      },
-      {
-        "kind": "contraste",
-        "text": "O Senhor conhece o caminho dos justos, mas o dos ímpios será destruído.",
-        "marker": "mas",
-        "evidenceRef": "Salmos 1:6"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "Josué 1:8",
-        "bridge": "Meditar na lei dia e noite"
-      },
-      {
-        "ref": "Jeremias 17:7–8",
-        "bridge": "Árvore junto às águas"
-      },
-      {
-        "ref": "Mateus 7:13–14",
-        "bridge": "Dois caminhos e dois fins"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O salmo ensina que basta evitar pecadores sem amar a lei.",
-        "why": "O contraste positivo é o prazer e a meditação na lei do Senhor."
-      },
-      {
-        "text": "Os ímpios e os justos têm o mesmo fim diante de Deus.",
-        "why": "O Senhor conhece o caminho dos justos; o dos ímpios será destruído."
-      },
-      {
-        "text": "Ser árvore significa riqueza garantida sem juízo.",
-        "why": "A imagem fala de fruto no tempo certo e estabilidade; o juízo ainda separa os caminhos."
-      }
-    ],
-    "centralInsight": "O justo fica na lei; o ímpio é palha ao vento.",
-    "anchorQuestion": "Em que o justo encontra prazer, segundo Salmos 1:2?"
+ "study": {
+  "passageRef": "Salmos 1:1–6",
+  "passages": [
+   {
+    "ref": "Salmos 1:1–6"
+   }
+  ],
+  "context": "O Saltério abre com um portal: dois caminhos, o do justo e o do ímpio.",
+  "keyword": "bem-aventurado",
+  "keywordGloss": "Feliz de verdade, abençoado por Deus.",
+  "focusQuestion": "Em qual conselho você tem andado nesta semana?",
+  "reflectionPrompts": [
+   "Andar, deter-se, assentar",
+   "A árvore e a palha",
+   "O caminho que Deus conhece"
+  ],
+  "facts": [
+   {
+    "text": "O justo não anda no conselho dos ímpios.",
+    "evidenceRef": "Salmos 1:1",
+    "evidenceSpan": "não anda conforme o conselho dos ímpios"
+   },
+   {
+    "text": "O prazer do justo está na lei do Senhor.",
+    "evidenceRef": "Salmos 1:2",
+    "evidenceSpan": "o seu prazer está na lei do Senhor"
+   },
+   {
+    "text": "O justo é como árvore junto a ribeiros.",
+    "evidenceRef": "Salmos 1:3",
+    "evidenceSpan": "uma árvore plantada junto a ribeiros de águas"
+   },
+   {
+    "text": "Os ímpios são como palha.",
+    "evidenceRef": "Salmos 1:4",
+    "evidenceSpan": "como a palha que o vento dispersa"
+   },
+   {
+    "text": "O Senhor conhece o caminho dos justos.",
+    "evidenceRef": "Salmos 1:6",
+    "evidenceSpan": "o Senhor conhece o caminho dos justos"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "escarnecedores",
+    "gloss": "Os que zombam de Deus."
+   },
+   {
+    "term": "medita",
+    "gloss": "Pensa com atenção e repete."
+   },
+   {
+    "term": "palha",
+    "gloss": "Casca seca que o vento leva."
+   }
+  ],
+  "structure": [
+   {
+    "label": "O que o justo evita",
+    "evidenceRef": "Salmos 1:1"
+   },
+   {
+    "label": "O que o justo ama",
+    "evidenceRef": "Salmos 1:2–3"
+   },
+   {
+    "label": "O destino do ímpio",
+    "evidenceRef": "Salmos 1:4–5"
+   },
+   {
+    "label": "Os dois caminhos",
+    "evidenceRef": "Salmos 1:6"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "contraste",
+    "text": "O Senhor conhece o caminho dos justos, mas o dos ímpios será destruído.",
+    "marker": "mas",
+    "evidenceRef": "Salmos 1:6"
+   },
+   {
+    "kind": "resultado",
+    "text": "Por isso os ímpios não se sustentarão no juízo.",
+    "marker": "Por isso",
+    "evidenceRef": "Salmos 1:5"
+   },
+   {
+    "kind": "contraste",
+    "text": "Os ímpios não são assim; são como palha.",
+    "marker": "entretanto",
+    "evidenceRef": "Salmos 1:4"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "Jeremias 17:8",
+    "bridge": "Árvore firme junto às águas"
+   },
+   {
+    "ref": "Mateus 7:13",
+    "bridge": "Dois caminhos, duas portas"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "O justo nunca encontra ímpios.",
+    "why": "O texto fala de não andar \"conforme o conselho dos ímpios\" (1:1)."
+   },
+   {
+    "text": "Meditar é só ler de vez em quando.",
+    "why": "\"medita de dia e de noite\" (1:2)."
+   },
+   {
+    "text": "O ímpio é árvore sem fruto.",
+    "why": "\"como a palha que o vento dispersa\" (1:4)."
+   }
+  ],
+  "centralInsight": "O justo fica na lei; o ímpio é palha ao vento.",
+  "anchorQuestion": "Que imagens o salmo usa para o justo e o ímpio?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Salmos 1:2, o justo medita na lei do Senhor de dia e de noite.",
+   "verseRef": "Salmos 1:2",
+   "correctOptionId": "true",
+   "evidenceSpan": "na sua lei medita de dia e de noite",
+   "feedbackCorrect": "A lei ocupa o dia inteiro do justo.",
+   "feedbackWrong": {
+    "false": "O verso mostra a meditação constante."
+   },
+   "hint": "Veja quando o justo medita.",
+   "learningObjective": "Julgar uma afirmação pelo texto (1:2).",
+   "evidence": [
+    "Salmos 1:2"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Salmos 1:4, toque o que o vento dispersa.",
+   "verseRef": "Salmos 1:4",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Em Salmos 1:2, o prazer do homem bem-aventurado está na lei do Senhor.",
-      "verseRef": "Salmos 1:2",
-      "correctOptionId": "true",
-      "evidenceSpan": "o seu prazer está na lei do Senhor",
-      "feedbackCorrect": "O texto liga a bem-aventurança ao prazer na lei do Senhor.",
-      "feedbackWrong": {
-        "false": "Releia Salmos 1:2: o prazer está na lei do Senhor."
-      },
-      "hint": "Olhe o que vem depois de \"Antes\".",
-      "learningObjective": "Observar onde está o prazer do justo.",
-      "evidence": [
-        "Salmos 1:2"
-      ]
+     "id": "a",
+     "text": "ímpios"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Salmos 1:4, toque a imagem usada para os ímpios.",
-      "verseRef": "Salmos 1:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "a palha"
-        },
-        {
-          "id": "b",
-          "text": "uma árvore"
-        },
-        {
-          "id": "c",
-          "text": "ribeiros"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "como a palha que o vento dispersa",
-      "feedbackCorrect": "Os ímpios são comparados à palha que o vento dispersa.",
-      "feedbackWrong": {
-        "b": "A árvore descreve o justo em 1:3.",
-        "c": "Os ribeiros sustentam a árvore do justo."
-      },
-      "hint": "Procure a comparação depois de \"são, entretanto\".",
-      "learningObjective": "Identificar a imagem dos ímpios.",
-      "evidence": [
-        "Salmos 1:4"
-      ]
+     "id": "b",
+     "text": "palha"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Salmos 1:3, a que o justo é comparado?",
-      "verseRef": "Salmos 1:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "A uma árvore plantada junto a ribeiros"
-        },
-        {
-          "id": "b",
-          "text": "À palha que o vento dispersa"
-        },
-        {
-          "id": "c",
-          "text": "Aos escarnecedores na roda"
-        },
-        {
-          "id": "d",
-          "text": "Aos reis que se levantam"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "como uma árvore plantada junto a ribeiros de águas",
-      "feedbackCorrect": "O justo é árvore plantada junto a ribeiros, com fruto no tempo certo.",
-      "feedbackWrong": {
-        "b": "A palha descreve os ímpios.",
-        "c": "O justo não se assenta na roda dos escarnecedores.",
-        "d": "Isso não aparece neste salmo."
-      },
-      "hint": "Leia a comparação que começa com \"Pois será\".",
-      "learningObjective": "Observar a imagem do justo frutífero.",
-      "evidence": [
-        "Salmos 1:3"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Salmos 1:1 na ordem do texto.",
-      "verseRef": "Salmos 1:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "não anda conforme o conselho dos ímpios"
-        },
-        {
-          "id": "b",
-          "text": "nem se detém no caminho dos pecadores"
-        },
-        {
-          "id": "c",
-          "text": "nem se assenta na roda dos escarnecedores"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "não anda conforme o conselho dos ímpios",
-      "feedbackCorrect": "O texto avança: andar, deter-se e assentar-se.",
-      "feedbackWrong": {
-        "default": "Comece pelo conselho; a roda dos escarnecedores fecha."
-      },
-      "hint": "A progressão vai do andar ao assentar.",
-      "learningObjective": "Reconhecer a sequência de afastamento.",
-      "evidence": [
-        "Salmos 1:1"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Salmos 1:2, o justo medita na lei de dia e de ___.",
-      "verseRef": "Salmos 1:2",
-      "options": [
-        {
-          "id": "a",
-          "text": "noite"
-        },
-        {
-          "id": "b",
-          "text": "pressa"
-        },
-        {
-          "id": "c",
-          "text": "festa"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "medita de dia e de noite",
-      "feedbackCorrect": "A meditação cobre o dia inteiro: de dia e de noite.",
-      "feedbackWrong": {
-        "b": "O texto não fala de pressa.",
-        "c": "O texto não fala de festa."
-      },
-      "hint": "Complete o par com \"de dia e de\".",
-      "learningObjective": "Lembrar a constância da meditação.",
-      "evidence": [
-        "Salmos 1:2"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Salmos 1:6 comunica que se liga a este contexto?",
-      "verseRef": "Salmos 1:6",
-      "passageA": {
-        "ref": "Salmos 1:6"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Há dois caminhos, e só o dos justos o Senhor conhece para vida."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Dois fins distintos"
-        },
-        {
-          "id": "b",
-          "text": "Mesmo fim para todos"
-        },
-        {
-          "id": "c",
-          "text": "Ímpios sem juízo"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "o Senhor conhece o caminho dos justos, mas o caminho dos ímpios será destruído",
-      "feedbackCorrect": "O Senhor conhece o justo; o caminho ímpio será destruído.",
-      "feedbackWrong": {
-        "b": "O \"mas\" marca fins diferentes.",
-        "c": "O texto fala de juízo e destruição do caminho ímpio."
-      },
-      "hint": "Compare o que Deus faz com cada caminho.",
-      "learningObjective": "Ligar o versículo ao contraste dos fins.",
-      "evidence": [
-        "Salmos 1:6"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Salmos 1:4–5, o \"entretanto\" e o \"Por isso\" ligam a imagem da palha à falta de firmeza no juízo.",
-      "verseRef": "Salmos 1:4–5",
-      "correctOptionId": "true",
-      "evidenceSpan": "são, entretanto, como a palha que o vento dispersa",
-      "feedbackCorrect": "O contraste com o justo leva ao resultado: não se sustentam no juízo.",
-      "feedbackWrong": {
-        "false": "Leia 1:4–5: a palha explica por que não se sustentam."
-      },
-      "hint": "Siga a ligação entre 1:4 e 1:5.",
-      "learningObjective": "Ver a relação entre imagem e juízo.",
-      "evidence": [
-        "Salmos 1:4–5"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Salmos 1:4, toque a palavra que marca o contraste com o justo.",
-      "verseRef": "Salmos 1:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "entretanto"
-        },
-        {
-          "id": "b",
-          "text": "vento"
-        },
-        {
-          "id": "c",
-          "text": "ímpios"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "são, entretanto, como a palha",
-      "feedbackCorrect": "\"Entretanto\" vira a página: os ímpios não são como a árvore.",
-      "feedbackWrong": {
-        "b": "\"Vento\" completa a imagem, não marca o contraste.",
-        "c": "\"Ímpios\" nomeia o grupo; o marcador é \"entretanto\"."
-      },
-      "hint": "Procure a palavra entre vírgulas.",
-      "learningObjective": "Reconhecer o marcador de contraste.",
-      "evidence": [
-        "Salmos 1:4"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Como Salmos 1:2 se relaciona com Salmos 1:1?",
-      "verseRef": "Salmos 1:1–2",
-      "options": [
-        {
-          "id": "a",
-          "text": "Troca o afastamento negativo pelo prazer na lei"
-        },
-        {
-          "id": "b",
-          "text": "Repete o mesmo conselho dos ímpios"
-        },
-        {
-          "id": "c",
-          "text": "Mostra que a lei é só para os escarnecedores"
-        },
-        {
-          "id": "d",
-          "text": "Anula a bem-aventurança do versículo anterior"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Antes, o seu prazer está na lei do Senhor",
-      "feedbackCorrect": "\"Antes\" introduz o positivo: prazer e meditação na lei.",
-      "feedbackWrong": {
-        "b": "Ele se afasta desse conselho.",
-        "c": "A lei é o prazer do justo.",
-        "d": "A bem-aventurança continua e se explica."
-      },
-      "hint": "Note a palavra que abre o versículo 2.",
-      "learningObjective": "Relacionar o não e o sim do justo.",
-      "evidence": [
-        "Salmos 1:1–2"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Como avança a cena em Salmos 1?",
-      "verseRef": "Salmos 1:1–6",
-      "options": [
-        {
-          "id": "a",
-          "text": "O justo se afasta do conselho ímpio"
-        },
-        {
-          "id": "b",
-          "text": "Seu prazer está na lei do Senhor"
-        },
-        {
-          "id": "c",
-          "text": "Os ímpios são palha e não se sustentam"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "o seu prazer está na lei do Senhor",
-      "feedbackCorrect": "Afastamento, prazer na lei e contraste final com os ímpios.",
-      "feedbackWrong": {
-        "default": "Comece pelo afastamento; a palha fecha o contraste."
-      },
-      "hint": "O prazer na lei fica no meio do movimento.",
-      "learningObjective": "Ordenar os movimentos do salmo.",
-      "evidence": [
-        "Salmos 1:1",
-        "Salmos 1:6"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Salmos 1:5, os ímpios não se sustentarão no ___.",
-      "verseRef": "Salmos 1:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "juízo"
-        },
-        {
-          "id": "b",
-          "text": "campo"
-        },
-        {
-          "id": "c",
-          "text": "templo"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "não se sustentarão no juízo",
-      "feedbackCorrect": "O resultado da palha é não se sustentar no juízo.",
-      "feedbackWrong": {
-        "b": "O texto fala de juízo, não de campo.",
-        "c": "O texto fala de juízo, não de templo."
-      },
-      "hint": "É o lugar onde não se sustentam.",
-      "learningObjective": "Lembrar a palavra do resultado.",
-      "evidence": [
-        "Salmos 1:5"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Salmos 1:2 a Josué 1:8?",
-      "verseRef": "Salmos 1:2",
-      "passageA": {
-        "ref": "Salmos 1:2"
-      },
-      "passageB": {
-        "ref": "Josué 1:8"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Meditar na lei sempre"
-        },
-        {
-          "id": "b",
-          "text": "Fugir de toda lei"
-        },
-        {
-          "id": "c",
-          "text": "Confiar só na palha"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "na sua lei medita de dia e de noite",
-      "feedbackCorrect": "Nos dois textos, a lei acompanha o dia e a noite.",
-      "feedbackWrong": {
-        "b": "Os dois exaltam a meditação na lei.",
-        "c": "A palha é dos ímpios, não do justo."
-      },
-      "hint": "Compare o ritmo da meditação.",
-      "learningObjective": "Relacionar a meditação contínua nos dois textos.",
-      "evidence": [
-        "Salmos 1:2"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "Salmos 1 ensina que basta evitar pecadores, sem precisar de prazer na lei do Senhor.",
-      "verseRef": "Salmos 1:1–2",
-      "correctOptionId": "false",
-      "evidenceSpan": "o seu prazer está na lei do Senhor",
-      "feedbackCorrect": "O afastamento é incompleto sem o prazer e a meditação na lei.",
-      "feedbackWrong": {
-        "true": "Salmos 1:2 mostra o centro positivo: prazer na lei."
-      },
-      "hint": "Veja o que vem depois do afastamento.",
-      "learningObjective": "Rejeitar a leitura só negativa do salmo.",
-      "evidence": [
-        "Salmos 1:1–2"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Salmos 1:6, toque o trecho que sustenta o fim distinto dos ímpios.",
-      "verseRef": "Salmos 1:6",
-      "options": [
-        {
-          "id": "a",
-          "text": "será destruído"
-        },
-        {
-          "id": "b",
-          "text": "conhece"
-        },
-        {
-          "id": "c",
-          "text": "caminho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "o caminho dos ímpios será destruído",
-      "feedbackCorrect": "O fim do caminho ímpio é a destruição.",
-      "feedbackWrong": {
-        "b": "\"Conhece\" fala do cuidado com os justos.",
-        "c": "\"Caminho\" é comum aos dois; o fim está em \"será destruído\"."
-      },
-      "hint": "Procure o verbo no fim do versículo.",
-      "learningObjective": "Tocar o trecho do fim dos ímpios.",
-      "evidence": [
-        "Salmos 1:6"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Que leitura Salmos 1 sustenta melhor?",
-      "verseRef": "Salmos 1:6",
-      "options": [
-        {
-          "id": "a",
-          "text": "Há dois caminhos com fins distintos diante de Deus"
-        },
-        {
-          "id": "b",
-          "text": "Justos e ímpios têm o mesmo destino"
-        },
-        {
-          "id": "c",
-          "text": "A lei do Senhor é irrelevante para o justo"
-        },
-        {
-          "id": "d",
-          "text": "A palha descreve a estabilidade do justo"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "o Senhor conhece o caminho dos justos, mas o caminho dos ímpios será destruído",
-      "feedbackCorrect": "O Senhor conhece um caminho e destrói o outro.",
-      "feedbackWrong": {
-        "b": "O \"mas\" marca destinos diferentes.",
-        "c": "O prazer na lei é o centro do justo.",
-        "d": "A palha é dos ímpios."
-      },
-      "hint": "Pese o último versículo.",
-      "learningObjective": "Escolher a interpretação dos dois caminhos.",
-      "evidence": [
-        "Salmos 1:6"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência revela o contraste dos caminhos?",
-      "verseRef": "Salmos 1:1–6",
-      "options": [
-        {
-          "id": "a",
-          "text": "O justo medita e frutifica na lei"
-        },
-        {
-          "id": "b",
-          "text": "Os ímpios são palha ao vento"
-        },
-        {
-          "id": "c",
-          "text": "O Senhor conhece e o ímpio é destruído"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "o Senhor conhece o caminho dos justos",
-      "feedbackCorrect": "Do fruto à palha e ao juízo final de Deus.",
-      "feedbackWrong": {
-        "default": "Comece pelo justo; o conhecimento de Deus fecha."
-      },
-      "hint": "O Senhor conhece no fim da sequência.",
-      "learningObjective": "Ver o encadeamento do contraste.",
-      "evidence": [
-        "Salmos 1:3",
-        "Salmos 1:6"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Salmos 1:1, o homem bem-aventurado não anda conforme o ___ dos ímpios.",
-      "verseRef": "Salmos 1:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "conselho"
-        },
-        {
-          "id": "b",
-          "text": "louvor"
-        },
-        {
-          "id": "c",
-          "text": "templo"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "não anda conforme o conselho dos ímpios",
-      "feedbackCorrect": "O primeiro passo do contraste é rejeitar o conselho dos ímpios.",
-      "feedbackWrong": {
-        "b": "Não é louvor: é conselho.",
-        "c": "Não é templo: é conselho."
-      },
-      "hint": "É o que ele não segue no começo.",
-      "learningObjective": "Lembrar o termo do afastamento inicial.",
-      "evidence": [
-        "Salmos 1:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Salmos 1:3 a Jeremias 17:7–8?",
-      "verseRef": "Salmos 1:3",
-      "passageA": {
-        "ref": "Salmos 1:3"
-      },
-      "passageB": {
-        "ref": "Jeremias 17:7–8"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Árvore junto às águas"
-        },
-        {
-          "id": "b",
-          "text": "Palha no juízo"
-        },
-        {
-          "id": "c",
-          "text": "Conselho dos ímpios"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "árvore plantada junto a ribeiros de águas",
-      "feedbackCorrect": "Nos dois textos, quem confia/frutifica é árvore junto à água.",
-      "feedbackWrong": {
-        "b": "A palha é o contraste, não a ponte.",
-        "c": "O conselho ímpio é o que se evita."
-      },
-      "hint": "Compare a imagem da árvore.",
-      "learningObjective": "Ligar a árvore do justo à imagem de Jeremias.",
-      "evidence": [
-        "Salmos 1:3"
-      ]
+     "id": "c",
+     "text": "assim"
     }
-  ]
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "como a palha que o vento dispersa",
+   "feedbackCorrect": "A palha não tem raiz nem peso.",
+   "feedbackWrong": {
+    "a": "\"Ímpios\" são comparados à palha.",
+    "c": "\"Assim\" compara com o justo."
+   },
+   "hint": "Veja a imagem do que não tem raiz.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (1:4).",
+   "evidence": [
+    "Salmos 1:4"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Salmos 1:3, onde a árvore está plantada?",
+   "verseRef": "Salmos 1:3",
+   "options": [
+    {
+     "id": "a",
+     "text": "No alto de um monte seco"
+    },
+    {
+     "id": "b",
+     "text": "Junto a ribeiros de águas"
+    },
+    {
+     "id": "c",
+     "text": "No meio de um deserto"
+    },
+    {
+     "id": "d",
+     "text": "Dentro de um jardim fechado"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "plantada junto a ribeiros de águas",
+   "feedbackCorrect": "A água garante vida à árvore.",
+   "feedbackWrong": {
+    "a": "Não é monte seco.",
+    "c": "Não é deserto.",
+    "d": "Não é jardim fechado."
+   },
+   "hint": "Veja o que sustenta a árvore.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (1:3).",
+   "evidence": [
+    "Salmos 1:3"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Salmos 1:1 na ordem do texto.",
+   "verseRef": "Salmos 1:1",
+   "options": [
+    {
+     "id": "a",
+     "text": "não anda conforme o conselho dos ímpios"
+    },
+    {
+     "id": "b",
+     "text": "nem se assenta na roda dos escarnecedores"
+    },
+    {
+     "id": "c",
+     "text": "nem se detém no caminho dos pecadores"
+    }
+   ],
+   "correctOrder": [
+    "a",
+    "c",
+    "b"
+   ],
+   "evidenceSpan": "nem se detém no caminho dos pecadores",
+   "feedbackCorrect": "Andar, deter-se, assentar.",
+   "feedbackWrong": {
+    "default": "O assentar vem por último."
+   },
+   "hint": "Pense nos três passos que o justo evita.",
+   "learningObjective": "Reconhecer a sequência do texto (1:1).",
+   "evidence": [
+    "Salmos 1:1"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Salmos 1:2: \"Antes, o seu ___ está na lei do Senhor, e na sua lei medita de dia e de noite.\"",
+   "verseRef": "Salmos 1:2",
+   "options": [
+    {
+     "id": "a",
+     "text": "fardo"
+    },
+    {
+     "id": "b",
+     "text": "prazer"
+    },
+    {
+     "id": "c",
+     "text": "medo"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "o seu prazer está na lei",
+   "feedbackCorrect": "A lei é alegria para o justo.",
+   "feedbackWrong": {
+    "a": "Fardo inverte o sentido.",
+    "c": "Medo inverte o sentido."
+   },
+   "hint": "Pense em como o justo se sente diante da lei.",
+   "learningObjective": "Lembrar a palavra exata do versículo (1:2).",
+   "evidence": [
+    "Salmos 1:2"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Salmos 1:1 mostra?",
+   "verseRef": "Salmos 1:1",
+   "passageA": {
+    "ref": "Salmos 1:1"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "O livro dos Salmos começa descrevendo quem é feliz diante de Deus."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Feliz é quem anda com os escarnecedores"
+    },
+    {
+     "id": "b",
+     "text": "Feliz é quem não segue o conselho dos ímpios"
+    },
+    {
+     "id": "c",
+     "text": "Feliz é quem tem muitos bens"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "não anda conforme o conselho dos ímpios",
+   "feedbackCorrect": "A felicidade começa no que se evita.",
+   "feedbackWrong": {
+    "a": "Ele evita o mal.",
+    "c": "O texto não fala de bens."
+   },
+   "hint": "Veja o primeiro passo que o justo evita.",
+   "learningObjective": "Ligar o versículo ao seu contexto (1:1).",
+   "evidence": [
+    "Salmos 1:1"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Salmos 1:5, os ímpios não se sustentam no juízo, como consequência de serem palha.",
+   "verseRef": "Salmos 1:5",
+   "correctOptionId": "true",
+   "evidenceSpan": "Por isso, os ímpios não se sustentarão no juízo",
+   "feedbackCorrect": "A palha não fica de pé.",
+   "feedbackWrong": {
+    "false": "O verso liga a imagem ao juízo."
+   },
+   "hint": "Veja a conclusão tirada da palha.",
+   "learningObjective": "Julgar uma afirmação pelo texto (1:5).",
+   "evidence": [
+    "Salmos 1:5"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Salmos 1:6, toque a palavra que separa os dois caminhos.",
+   "verseRef": "Salmos 1:6",
+   "options": [
+    {
+     "id": "a",
+     "text": "Pois"
+    },
+    {
+     "id": "b",
+     "text": "mas"
+    },
+    {
+     "id": "c",
+     "text": "conhece"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "mas o caminho dos ímpios será destruído",
+   "feedbackCorrect": "A palavra marca o destino oposto.",
+   "feedbackWrong": {
+    "a": "\"Pois\" abre a razão.",
+    "c": "\"Conhece\" é o cuidado de Deus."
+   },
+   "hint": "Busque a virada entre justos e ímpios.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (1:6).",
+   "evidence": [
+    "Salmos 1:6"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Em Salmos 1:2–3, o que a árvore mostra sobre o justo?",
+   "verseRef": "Salmos 1:2–3",
+   "options": [
+    {
+     "id": "a",
+     "text": "Cresce rápido e logo seca"
+    },
+    {
+     "id": "b",
+     "text": "Dá fruto no tempo e não murcha"
+    },
+    {
+     "id": "c",
+     "text": "Dá muito fruto fora do tempo"
+    },
+    {
+     "id": "d",
+     "text": "Fica sem folhas no verão"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "cujas folhas não murcham",
+   "feedbackCorrect": "Quem medita na lei permanece vivo.",
+   "feedbackWrong": {
+    "a": "Não seca.",
+    "c": "Dá no tempo certo.",
+    "d": "As folhas ficam."
+   },
+   "hint": "Pense nas folhas da árvore.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (1:2–3).",
+   "evidence": [
+    "Salmos 1:2–3"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Salmos 1:4–5?",
+   "verseRef": "Salmos 1:4–5",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ficam fora da reunião dos justos"
+    },
+    {
+     "id": "b",
+     "text": "Os ímpios são como palha"
+    },
+    {
+     "id": "c",
+     "text": "Não se sustentam no juízo"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "c",
+    "a"
+   ],
+   "evidenceSpan": "nem os pecadores na reunião dos justos",
+   "feedbackCorrect": "Imagem, juízo e exclusão.",
+   "feedbackWrong": {
+    "default": "A exclusão vem por último."
+   },
+   "hint": "Pense no destino de quem não tem raiz.",
+   "learningObjective": "Reconhecer a sequência do texto (1:4–5).",
+   "evidence": [
+    "Salmos 1:4–5"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Salmos 1:3: \"Pois será como uma árvore plantada junto a ribeiros de águas, que, no tempo certo, dá o seu ___...\"",
+   "verseRef": "Salmos 1:3",
+   "options": [
+    {
+     "id": "a",
+     "text": "nome"
+    },
+    {
+     "id": "b",
+     "text": "grito"
+    },
+    {
+     "id": "c",
+     "text": "fruto"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "dá o seu fruto",
+   "feedbackCorrect": "A árvore regada produz.",
+   "feedbackWrong": {
+    "a": "Nome não é dado por árvore.",
+    "b": "Grito não combina."
+   },
+   "hint": "Pense no que se espera de uma árvore bem regada.",
+   "learningObjective": "Lembrar a palavra exata do versículo (1:3).",
+   "evidence": [
+    "Salmos 1:3"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Salmos 1:3 a Jeremias 17:8?",
+   "verseRef": "Salmos 1:3",
+   "passageA": {
+    "ref": "Salmos 1:3",
+    "text": "uma árvore plantada junto a ribeiros de águas"
+   },
+   "passageB": {
+    "ref": "Jeremias 17:8"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Árvore seca no deserto"
+    },
+    {
+     "id": "b",
+     "text": "Palha levada pelo vento"
+    },
+    {
+     "id": "c",
+     "text": "Árvore firme junto às águas"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "uma árvore plantada junto a ribeiros de águas",
+   "feedbackCorrect": "Jeremias usa a mesma imagem.",
+   "feedbackWrong": {
+    "a": "A árvore resiste.",
+    "b": "A palha é o ímpio."
+   },
+   "hint": "Veja a imagem de quem confia no Senhor em Jeremias.",
+   "learningObjective": "Ligar o versículo ao seu contexto (1:3).",
+   "evidence": [
+    "Salmos 1:3",
+    "Jeremias 17:8"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Salmos 1:1, o justo começa sentado com escarnecedores e depois se afasta.",
+   "verseRef": "Salmos 1:1",
+   "correctOptionId": "false",
+   "evidenceSpan": "nem se assenta na roda dos escarnecedores",
+   "feedbackCorrect": "O justo não se senta com eles.",
+   "feedbackWrong": {
+    "true": "O verso nega cada passo."
+   },
+   "hint": "Veja o último passo que o justo evita.",
+   "learningObjective": "Julgar uma afirmação pelo texto (1:1).",
+   "evidence": [
+    "Salmos 1:1"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Salmos 1:2, toque a palavra que abre o contraste com o verso 1.",
+   "verseRef": "Salmos 1:2",
+   "options": [
+    {
+     "id": "a",
+     "text": "prazer"
+    },
+    {
+     "id": "b",
+     "text": "noite"
+    },
+    {
+     "id": "c",
+     "text": "Antes"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "Antes, o seu prazer",
+   "feedbackCorrect": "A palavra troca o que se evita pelo que se ama.",
+   "feedbackWrong": {
+    "a": "\"Prazer\" é o que se ama.",
+    "b": "\"Noite\" marca o tempo."
+   },
+   "hint": "Busque onde o justo vira do que evita para o que ama.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (1:2).",
+   "evidence": [
+    "Salmos 1:2"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura Salmos 1:4–5 sustenta?",
+   "verseRef": "Salmos 1:4–5",
+   "options": [
+    {
+     "id": "a",
+     "text": "Os ímpios prosperam mais que os justos"
+    },
+    {
+     "id": "b",
+     "text": "O juízo é igual para todos, sem diferença"
+    },
+    {
+     "id": "c",
+     "text": "Quem não tem raiz não fica de pé no juízo"
+    },
+    {
+     "id": "d",
+     "text": "A palha é forte diante do vento"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "não se sustentarão no juízo",
+   "feedbackCorrect": "A falta de raiz se revela no juízo.",
+   "feedbackWrong": {
+    "a": "Eles não ficam.",
+    "b": "Há diferença.",
+    "d": "A palha é levada."
+   },
+   "hint": "Pense no que acontece com a palha.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (1:4–5).",
+   "evidence": [
+    "Salmos 1:4–5"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de Salmos 1:1–2?",
+   "verseRef": "Salmos 1:1–2",
+   "options": [
+    {
+     "id": "a",
+     "text": "Medita nela dia e noite"
+    },
+    {
+     "id": "b",
+     "text": "Ama a lei do Senhor"
+    },
+    {
+     "id": "c",
+     "text": "O justo evita o conselho ímpio"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "b",
+    "a"
+   ],
+   "evidenceSpan": "medita de dia e de noite",
+   "feedbackCorrect": "Recusa, amor e prática.",
+   "feedbackWrong": {
+    "default": "A prática vem por último."
+   },
+   "hint": "Pense em como o salmo troca o mal pelo bem.",
+   "learningObjective": "Reconhecer a sequência do texto (1:1–2).",
+   "evidence": [
+    "Salmos 1:1–2"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Salmos 1:1: \"...nem se detém no caminho dos pecadores, nem se assenta na roda dos ___.\"",
+   "verseRef": "Salmos 1:1",
+   "options": [
+    {
+     "id": "a",
+     "text": "sacerdotes"
+    },
+    {
+     "id": "b",
+     "text": "escarnecedores"
+    },
+    {
+     "id": "c",
+     "text": "anciãos"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "na roda dos escarnecedores",
+   "feedbackCorrect": "O último grupo zomba de Deus.",
+   "feedbackWrong": {
+    "a": "Sacerdotes não são o perigo.",
+    "c": "Anciãos não são o perigo."
+   },
+   "hint": "Pense no último grupo que o justo evita.",
+   "learningObjective": "Lembrar a palavra exata do versículo (1:1).",
+   "evidence": [
+    "Salmos 1:1"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Salmos 1:6 a Mateus 7:13?",
+   "verseRef": "Salmos 1:6",
+   "passageA": {
+    "ref": "Salmos 1:6",
+    "text": "o caminho dos ímpios será destruído"
+   },
+   "passageB": {
+    "ref": "Mateus 7:13"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Largo é o caminho da perdição"
+    },
+    {
+     "id": "b",
+     "text": "Todos os caminhos dão no céu"
+    },
+    {
+     "id": "c",
+     "text": "O caminho estreito é perdição"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "o caminho dos ímpios será destruído",
+   "feedbackCorrect": "Jesus também fala de dois caminhos.",
+   "feedbackWrong": {
+    "b": "Nem todo caminho salva.",
+    "c": "O estreito leva à vida."
+   },
+   "hint": "Veja que porta Jesus manda escolher.",
+   "learningObjective": "Ligar o versículo ao seu contexto (1:6).",
+   "evidence": [
+    "Salmos 1:6",
+    "Mateus 7:13"
+   ]
+  }
+ ]
 }

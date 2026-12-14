@@ -1,712 +1,698 @@
 {
-  "study": {
-    "passageRef": "Salmos 79:1–6",
-    "passages": [
-      {
-        "ref": "Salmos 79:1–6"
-      },
-      {
-        "ref": "Salmos 79:7–9"
-      }
-    ],
-    "context": "Ó Deus, as nações entraram na tua herança; até quando arderá o teu zelo? Nós, teu povo, te louvaremos.",
-    "keyword": "Deus",
-    "keywordGloss": "Palavra central neste trecho do salmo.",
-    "focusQuestion": "Como este salmo orienta a sua oração hoje?",
-    "reflectionPrompts": [
-      "As nações entraram",
-      "Confiança",
-      "Oração"
-    ],
-    "facts": [
-      {
-        "text": "Ó Deus, as nações invadiram a sua herança, profanaram o seu santo templo e reduziram Jerusalém a um…",
-        "evidenceRef": "Salmos 79:1",
-        "evidenceSpan": "Ó Deus"
-      },
-      {
-        "text": "Deram os cadáveres dos teus servos como alimento.",
-        "evidenceRef": "Salmos 79:2",
-        "evidenceSpan": "Deram os cadáveres dos teus servos como alimento"
-      },
-      {
-        "text": "Derramaram o sangue deles como água ao redor.",
-        "evidenceRef": "Salmos 79:3",
-        "evidenceSpan": "Derramaram o sangue deles como água ao redor"
-      },
-      {
-        "text": "Tornamo-nos opróbrio para os nossos vizinhos.",
-        "evidenceRef": "Salmos 79:4",
-        "evidenceSpan": "Tornamo-nos opróbrio para os nossos vizinhos"
-      },
-      {
-        "text": "Até quando, Senhor? Ficarás irado para sempre? O teu zelo queimará como fogo?",
-        "evidenceRef": "Salmos 79:5",
-        "evidenceSpan": "Até quando"
-      },
-      {
-        "text": "Derrama a tua ira sobre as nações que.",
-        "evidenceRef": "Salmos 79:6",
-        "evidenceSpan": "Derrama a tua ira sobre as nações que"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "Deus",
-        "gloss": "Palavra central neste trecho do salmo."
-      },
-      {
-        "term": "Senhor",
-        "gloss": "Palavra central neste trecho do salmo."
-      },
-      {
-        "term": "nações",
-        "gloss": "Termo que carrega o sentido deste salmo."
-      }
-    ],
-    "structure": [
-      {
-        "label": "Ó deus as nações invadiram a",
-        "evidenceRef": "Salmos 79:1"
-      },
-      {
-        "label": "Deram os cadáveres dos teus servos",
-        "evidenceRef": "Salmos 79:2"
-      },
-      {
-        "label": "Derramaram o sangue deles como água",
-        "evidenceRef": "Salmos 79:3"
-      },
-      {
-        "label": "Tornamo-nos opróbrio para os nossos vizinhos",
-        "evidenceRef": "Salmos 79:4"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"quando\".",
-        "marker": "quando",
-        "evidenceRef": "Salmos 79:5"
-      },
-      {
-        "kind": "causa",
-        "text": "O texto liga as partes com \"Porque\".",
-        "marker": "Porque",
-        "evidenceRef": "Salmos 79:7"
-      },
-      {
-        "kind": "causa",
-        "text": "O texto liga as partes com \"pois\".",
-        "marker": "pois",
-        "evidenceRef": "Salmos 79:8"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "Salmos 121:2",
-        "bridge": "Socorro vem do Senhor"
-      },
-      {
-        "ref": "Mateus 5:3",
-        "bridge": "Bem-aventurados os humildes"
-      },
-      {
-        "ref": "Romanos 8:31",
-        "bridge": "Se Deus é por nós"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O salmo só fala de emoção humana, sem relação com Deus.",
-        "why": "O texto dirige-se a Deus e fala da sua ação."
-      },
-      {
-        "text": "Tudo no trecho é ameaça sem esperança.",
-        "why": "Destruição e zombaria: o povo pede perdão e livramento pelo nome de Deus."
-      },
-      {
-        "text": "O texto permite qualquer leitura, sem apoiar-se nas palavras.",
-        "why": "As afirmações do salmo são concretas e verificáveis no versículo."
-      }
-    ],
-    "centralInsight": "Destruição e zombaria: o povo pede perdão e livramento pelo nome de Deus.",
-    "anchorQuestion": "O que Salmos 79:1 destaca neste salmo?"
+ "study": {
+  "passageRef": "Salmos 79:1–6",
+  "passages": [
+   {
+    "ref": "Salmos 79:1–6"
+   },
+   {
+    "ref": "Salmos 79:7–9"
+   }
+  ],
+  "context": "Jerusalém está em ruínas e o povo é zombado; Asafe pede que Deus perdoe e salve pela glória do seu nome.",
+  "keyword": "opróbrio",
+  "keywordGloss": "Vergonha pública.",
+  "focusQuestion": "Por que pedir ajuda \"pelo nome de Deus\"?",
+  "reflectionPrompts": [
+   "Templo profanado",
+   "Até quando?",
+   "Por amor do teu nome"
+  ],
+  "facts": [
+   {
+    "text": "As nações profanaram o templo.",
+    "evidenceRef": "Salmos 79:1",
+    "evidenceSpan": "profanaram o seu santo templo"
+   },
+   {
+    "text": "Não havia quem sepultasse os mortos.",
+    "evidenceRef": "Salmos 79:3",
+    "evidenceSpan": "não havia quem lhes desse sepultura"
+   },
+   {
+    "text": "O povo virou zombaria dos vizinhos.",
+    "evidenceRef": "Salmos 79:4",
+    "evidenceSpan": "escárnio e zombaria para aqueles que nos cercam"
+   },
+   {
+    "text": "Asafe pede perdão por amor do nome de Deus.",
+    "evidenceRef": "Salmos 79:9",
+    "evidenceSpan": "perdoa os nossos pecados, por amor do teu nome"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "profanaram",
+    "gloss": "Trataram o santo como coisa comum."
+   },
+   {
+    "term": "zelo",
+    "gloss": "Amor ardente; aqui, ciúme santo."
+   },
+   {
+    "term": "sobremodo",
+    "gloss": "Muito, demais."
+   }
+  ],
+  "structure": [
+   {
+    "label": "A destruição",
+    "evidenceRef": "Salmos 79:1–4"
+   },
+   {
+    "label": "Até quando?",
+    "evidenceRef": "Salmos 79:5–7"
+   },
+   {
+    "label": "Pedido de perdão",
+    "evidenceRef": "Salmos 79:8–9"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "causa",
+    "text": "Pede ira sobre as nações porque devoraram Jacó.",
+    "marker": "Porque",
+    "evidenceRef": "Salmos 79:7"
+   },
+   {
+    "kind": "causa",
+    "text": "Pede misericórdia pois estão abatidos.",
+    "marker": "pois",
+    "evidenceRef": "Salmos 79:8"
+   },
+   {
+    "kind": "propósito",
+    "text": "Pede ajuda pela glória do nome de Deus.",
+    "marker": null,
+    "evidenceRef": "Salmos 79:9"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "Lamentações 1:1",
+    "bridge": "Como jaz solitária a cidade"
+   },
+   {
+    "ref": "1 João 1:9",
+    "bridge": "Se confessarmos, ele perdoa"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "O povo pede ajuda por merecer.",
+    "why": "\"por amor do teu nome\" (79:9)."
+   },
+   {
+    "text": "Os mortos foram honrados.",
+    "why": "\"não havia quem lhes desse sepultura\" (79:3)."
+   },
+   {
+    "text": "Os vizinhos tiveram pena do povo.",
+    "why": "\"escárnio e zombaria para aqueles que nos cercam\" (79:4)."
+   }
+  ],
+  "centralInsight": "Destruição e zombaria: o povo pede perdão e livramento pelo nome de Deus.",
+  "anchorQuestion": "O que muda quando você ora pela glória do nome de Deus?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Salmos 79:3, os mortos ficaram sem sepultura em volta de Jerusalém.",
+   "verseRef": "Salmos 79:3",
+   "correctOptionId": "true",
+   "evidenceSpan": "não havia quem lhes desse sepultura",
+   "feedbackCorrect": "A tragédia foi total.",
+   "feedbackWrong": {
+    "false": "O verso diz isso."
+   },
+   "hint": "Repare no que faltou aos mortos.",
+   "learningObjective": "Julgar uma afirmação pelo texto (79:3).",
+   "evidence": [
+    "Salmos 79:3"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Salmos 79:2, toque quem recebeu os cadáveres dos servos.",
+   "verseRef": "Salmos 79:2",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Segundo Salmos 79:1, ó Deus.",
-      "verseRef": "Salmos 79:1",
-      "correctOptionId": "true",
-      "evidenceSpan": "Ó Deus",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
-      "feedbackWrong": {
-        "false": "Releia o versículo: o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 79:1 afirma.",
-      "evidence": [
-        "Salmos 79:1"
-      ]
+     "id": "a",
+     "text": "servos"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Salmos 79:1, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Salmos 79:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Deus"
-        },
-        {
-          "id": "b",
-          "text": "nações"
-        },
-        {
-          "id": "c",
-          "text": "invadiram"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Deus",
-      "feedbackCorrect": "O versículo destaca «Deus».",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Salmos 79:1"
-      ]
+     "id": "b",
+     "text": "céu"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Salmos 79:3, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 79:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "Derramaram o sangue deles como água ao redor"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer orante no texto"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de louvar o Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Derramaram o sangue deles como água ao redor",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Salmos 79:3"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Salmos 79:1 na ordem do texto.",
-      "verseRef": "Salmos 79:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Ó Deus"
-        },
-        {
-          "id": "b",
-          "text": "as nações"
-        },
-        {
-          "id": "c",
-          "text": "invadiram"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Ó Deus",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Salmos 79:1"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Salmos 79:4, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 79:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "Tornamo-nos"
-        },
-        {
-          "id": "b",
-          "text": "Deus"
-        },
-        {
-          "id": "c",
-          "text": "nações"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Tornamo-nos",
-      "feedbackCorrect": "A palavra do versículo é «Tornamo-nos».",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Salmos 79:4"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Salmos 79:1 comunica que se liga a este contexto.",
-      "verseRef": "Salmos 79:1",
-      "passageA": {
-        "ref": "Salmos 79:1"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Ó Deus, as nações entraram na tua herança; até quando arderá o teu zelo? Nós, teu povo, te louvaremos."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Oração ligada ao salmo"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda oração"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Ó",
-      "feedbackCorrect": "O versículo conversa com o contexto do salmo.",
-      "feedbackWrong": {
-        "b": "O salmo chama à oração, não à fuga.",
-        "c": "O texto fala a Deus, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Salmos 79:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Salmos 79:5, o marcador quando une ideias no fluxo do texto.",
-      "verseRef": "Salmos 79:5",
-      "correctOptionId": "true",
-      "evidenceSpan": "quando",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
-      "feedbackWrong": {
-        "false": "Releia o versículo: o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 79:5 afirma.",
-      "evidence": [
-        "Salmos 79:5"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Salmos 79:5, toque a palavra que marca a relação no texto.",
-      "verseRef": "Salmos 79:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "quando"
-        },
-        {
-          "id": "b",
-          "text": "Senhor"
-        },
-        {
-          "id": "c",
-          "text": "Ficarás"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "quando",
-      "feedbackCorrect": "O versículo destaca «quando».",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Salmos 79:5"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Segundo Salmos 79:4, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 79:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto liga a ação de Deus ao orante"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer orante no texto"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de louvar o Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Tornamo-nos opróbrio para os nossos vizinhos",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Salmos 79:4"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "O texto mostra avança o movimento deste salmo.",
-      "verseRef": "Salmos 79:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Ó deus as nações invadiram"
-        },
-        {
-          "id": "b",
-          "text": "Deram os cadáveres dos teus servos"
-        },
-        {
-          "id": "c",
-          "text": "Derramaram o sangue deles como água"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Ó",
-      "feedbackCorrect": "Os movimentos seguem a ordem do salmo.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do salmo.",
-      "evidence": [
-        "Salmos 79:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Salmos 79:3, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 79:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "Derramaram"
-        },
-        {
-          "id": "b",
-          "text": "Deus"
-        },
-        {
-          "id": "c",
-          "text": "nações"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Derramaram",
-      "feedbackCorrect": "A palavra do versículo é «Derramaram».",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Salmos 79:3"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Salmos 79:1 a Salmos 121:2.",
-      "verseRef": "Salmos 79:1",
-      "passageA": {
-        "ref": "Salmos 79:1"
-      },
-      "passageB": {
-        "ref": "Salmos 121:2"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Socorro vem do Senhor"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de oração"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Ó",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o salmo a outro texto.",
-      "evidence": [
-        "Salmos 79:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "O salmo permite concluir que Deus está ausente e indiferente ao orante.",
-      "verseRef": "Salmos 79:9",
-      "correctOptionId": "false",
-      "evidenceSpan": "Ajuda-nos",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
-      "feedbackWrong": {
-        "true": "Releia o versículo: o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 79:9 afirma.",
-      "evidence": [
-        "Salmos 79:9"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Salmos 79:9, toque o trecho que sustenta a leitura do salmo.",
-      "verseRef": "Salmos 79:9",
-      "options": [
-        {
-          "id": "a",
-          "text": "Ajuda-nos"
-        },
-        {
-          "id": "b",
-          "text": "Deus"
-        },
-        {
-          "id": "c",
-          "text": "Salvador"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Ajuda-nos",
-      "feedbackCorrect": "O versículo destaca «Ajuda-nos».",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Salmos 79:9"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Segundo Salmos 79:5, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 79:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto liga a ação de Deus ao orante"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer orante no texto"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de louvar o Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Até quando",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Salmos 79:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência mostra a lógica do salmo.",
-      "verseRef": "Salmos 79:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "O orante apresenta sua situação a Deus"
-        },
-        {
-          "id": "b",
-          "text": "O texto afirma a ação ou o caráter de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Surge confiança, louvor ou pedido final"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Ó",
-      "feedbackCorrect": "A lógica vai da situação à resposta de fé.",
-      "feedbackWrong": {
-        "default": "Comece pela situação do orante."
-      },
-      "hint": "Do clamor à confiança.",
-      "learningObjective": "Ver o encadeamento do salmo.",
-      "evidence": [
-        "Salmos 79:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Salmos 79:5, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 79:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "Senhor"
-        },
-        {
-          "id": "b",
-          "text": "Deus"
-        },
-        {
-          "id": "c",
-          "text": "nações"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Senhor",
-      "feedbackCorrect": "A palavra do versículo é «Senhor».",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Salmos 79:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Salmos 79:1 a Mateus 5:3.",
-      "verseRef": "Salmos 79:1",
-      "passageA": {
-        "ref": "Salmos 79:1"
-      },
-      "passageB": {
-        "ref": "Mateus 5:3"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Bem-aventurados os humildes"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de oração"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Ó",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o salmo a outro texto.",
-      "evidence": [
-        "Salmos 79:1"
-      ]
+     "id": "c",
+     "text": "aves"
     }
-  ]
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "como alimento às aves do céu",
+   "feedbackCorrect": "Os corpos ficaram expostos.",
+   "feedbackWrong": {
+    "a": "\"Servos\" são os mortos.",
+    "b": "\"Céu\" é de onde vêm as aves."
+   },
+   "hint": "Compare com as feras da terra no mesmo verso.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (79:2).",
+   "evidence": [
+    "Salmos 79:2"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Salmos 79:1, como ficou Jerusalém?",
+   "verseRef": "Salmos 79:1",
+   "options": [
+    {
+     "id": "a",
+     "text": "Cheia de festas e cânticos"
+    },
+    {
+     "id": "b",
+     "text": "Protegida por muros novos"
+    },
+    {
+     "id": "c",
+     "text": "Reduzida a um monte de ruínas"
+    },
+    {
+     "id": "d",
+     "text": "Vazia, mas inteira"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "reduziram Jerusalém a um montão de ruínas",
+   "feedbackCorrect": "A cidade caiu.",
+   "feedbackWrong": {
+    "a": "Não há festa.",
+    "b": "Não há muros.",
+    "d": "Não ficou inteira."
+   },
+   "hint": "Pense no que as nações fizeram com a herança.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (79:1).",
+   "evidence": [
+    "Salmos 79:1"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Salmos 79:9 na ordem do texto.",
+   "verseRef": "Salmos 79:9",
+   "options": [
+    {
+     "id": "a",
+     "text": "por amor do teu nome"
+    },
+    {
+     "id": "b",
+     "text": "Ajuda-nos, ó Deus e Salvador nosso, pela glória do teu nome"
+    },
+    {
+     "id": "c",
+     "text": "livra-nos e perdoa os nossos pecados"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "c",
+    "a"
+   ],
+   "evidenceSpan": "por amor do teu nome",
+   "feedbackCorrect": "Ajuda, perdão e motivo.",
+   "feedbackWrong": {
+    "default": "O motivo vem por último."
+   },
+   "hint": "Repare no nome de Deus repetido no pedido.",
+   "learningObjective": "Reconhecer a sequência do texto (79:9).",
+   "evidence": [
+    "Salmos 79:9"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Salmos 79:5: \"Até quando, Senhor? Ficarás irado para sempre? O teu ___ queimará como fogo?\"",
+   "verseRef": "Salmos 79:5",
+   "options": [
+    {
+     "id": "a",
+     "text": "zelo"
+    },
+    {
+     "id": "b",
+     "text": "trono"
+    },
+    {
+     "id": "c",
+     "text": "livro"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "O teu zelo queimará como fogo?",
+   "feedbackCorrect": "Deus tem ciúme santo.",
+   "feedbackWrong": {
+    "b": "Trono muda o sentido.",
+    "c": "Livro muda o sentido."
+   },
+   "hint": "Lembre a pergunta sobre a ira de Deus.",
+   "learningObjective": "Lembrar a palavra exata do versículo (79:5).",
+   "evidence": [
+    "Salmos 79:5"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Salmos 79:8 mostra?",
+   "verseRef": "Salmos 79:8",
+   "passageA": {
+    "ref": "Salmos 79:8"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "O povo sabia que os pais tinham pecado muito."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Pedem castigo pelos pais"
+    },
+    {
+     "id": "b",
+     "text": "Pedem que Deus não lembre a culpa dos pais"
+    },
+    {
+     "id": "c",
+     "text": "Dizem que os pais eram inocentes"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "Não te lembres das iniquidades de nossos pais",
+   "feedbackCorrect": "Pedem perdão pelo passado.",
+   "feedbackWrong": {
+    "a": "Pedem misericórdia.",
+    "c": "Os pais pecaram."
+   },
+   "hint": "Veja o pedido sobre o passado do povo.",
+   "learningObjective": "Ligar o versículo ao seu contexto (79:8).",
+   "evidence": [
+    "Salmos 79:8"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Salmos 79:6, Asafe pede juízo sobre os povos que não buscam a Deus.",
+   "verseRef": "Salmos 79:6",
+   "correctOptionId": "true",
+   "evidenceSpan": "sobre os reinos que não invocam o teu nome",
+   "feedbackCorrect": "O juízo é contra os que ignoram Deus.",
+   "feedbackWrong": {
+    "false": "O verso diz isso."
+   },
+   "hint": "Repare em quem não invoca o nome.",
+   "learningObjective": "Julgar uma afirmação pelo texto (79:6).",
+   "evidence": [
+    "Salmos 79:6"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Salmos 79:7, toque o que os inimigos arrasaram.",
+   "verseRef": "Salmos 79:7",
+   "options": [
+    {
+     "id": "a",
+     "text": "Jacó"
+    },
+    {
+     "id": "b",
+     "text": "devoraram"
+    },
+    {
+     "id": "c",
+     "text": "habitações"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "arrasaram suas habitações",
+   "feedbackCorrect": "O povo perdeu as casas.",
+   "feedbackWrong": {
+    "a": "\"Jacó\" foi devorado.",
+    "b": "\"Devoraram\" é o verbo."
+   },
+   "hint": "Veja o que restou das casas de Jacó.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (79:7).",
+   "evidence": [
+    "Salmos 79:7"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Em Salmos 79:8, por que o povo pede misericórdia depressa?",
+   "verseRef": "Salmos 79:8",
+   "options": [
+    {
+     "id": "a",
+     "text": "Porque querem ficar ricos"
+    },
+    {
+     "id": "b",
+     "text": "Porque o rei mandou orar"
+    },
+    {
+     "id": "c",
+     "text": "Porque estão muito abatidos"
+    },
+    {
+     "id": "d",
+     "text": "Porque venceram a guerra"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "pois estamos sobremodo abatidos",
+   "feedbackCorrect": "A necessidade é urgente.",
+   "feedbackWrong": {
+    "a": "Não é riqueza.",
+    "b": "Não é ordem do rei.",
+    "d": "Não venceram."
+   },
+   "hint": "Pense no estado em que o povo está.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (79:8).",
+   "evidence": [
+    "Salmos 79:8"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Salmos 79:1–2?",
+   "verseRef": "Salmos 79:1–2",
+   "options": [
+    {
+     "id": "a",
+     "text": "Os corpos dos servos ficam para as aves"
+    },
+    {
+     "id": "b",
+     "text": "Profanam o templo e arrasam Jerusalém"
+    },
+    {
+     "id": "c",
+     "text": "As nações invadem a herança"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "b",
+    "a"
+   ],
+   "evidenceSpan": "às aves do céu",
+   "feedbackCorrect": "Invasão, profanação e morte.",
+   "feedbackWrong": {
+    "default": "Os corpos vêm por último."
+   },
+   "hint": "Pense no ataque que chega aos mortos.",
+   "learningObjective": "Reconhecer a sequência do texto (79:1–2).",
+   "evidence": [
+    "Salmos 79:1–2"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Salmos 79:7: \"Porque devoraram a Jacó e ___ suas habitações\"",
+   "verseRef": "Salmos 79:7",
+   "options": [
+    {
+     "id": "a",
+     "text": "enfeitaram"
+    },
+    {
+     "id": "b",
+     "text": "visitaram"
+    },
+    {
+     "id": "c",
+     "text": "arrasaram"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "arrasaram suas habitações",
+   "feedbackCorrect": "Destruíram as casas.",
+   "feedbackWrong": {
+    "a": "Enfeitaram inverte o sentido.",
+    "b": "Visitaram muda o sentido."
+   },
+   "hint": "Lembre a destruição de Jerusalém em 79:1.",
+   "learningObjective": "Lembrar a palavra exata do versículo (79:7).",
+   "evidence": [
+    "Salmos 79:7"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Salmos 79:9 a 1 João 1:9?",
+   "verseRef": "Salmos 79:9",
+   "passageA": {
+    "ref": "Salmos 79:9",
+    "text": "livra-nos e perdoa os nossos pecados"
+   },
+   "passageB": {
+    "ref": "1 João 1:9"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Deus nunca perdoa"
+    },
+    {
+     "id": "b",
+     "text": "O perdão se compra"
+    },
+    {
+     "id": "c",
+     "text": "Deus perdoa quem confessa"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "perdoa os nossos pecados",
+   "feedbackCorrect": "João confirma o perdão.",
+   "feedbackWrong": {
+    "a": "Ele perdoa.",
+    "b": "É graça."
+   },
+   "hint": "Veja a promessa de João sobre confissão.",
+   "learningObjective": "Ligar o versículo ao seu contexto (79:9).",
+   "evidence": [
+    "Salmos 79:9",
+    "1 João 1:9"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Salmos 79:9, o povo pede ajuda com base nos próprios méritos.",
+   "verseRef": "Salmos 79:9",
+   "correctOptionId": "false",
+   "evidenceSpan": "por amor do teu nome",
+   "feedbackCorrect": "A base é o nome de Deus.",
+   "feedbackWrong": {
+    "true": "O pedido é por amor do nome de Deus."
+   },
+   "hint": "Repare na base do pedido.",
+   "learningObjective": "Julgar uma afirmação pelo texto (79:9).",
+   "evidence": [
+    "Salmos 79:9"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Salmos 79:5, toque como o zelo de Deus queimará.",
+   "verseRef": "Salmos 79:5",
+   "options": [
+    {
+     "id": "a",
+     "text": "irado"
+    },
+    {
+     "id": "b",
+     "text": "Senhor"
+    },
+    {
+     "id": "c",
+     "text": "fogo"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "queimará como fogo",
+   "feedbackCorrect": "O zelo de Deus arde.",
+   "feedbackWrong": {
+    "a": "\"Irado\" descreve Deus.",
+    "b": "\"Senhor\" é a quem se pergunta."
+   },
+   "hint": "Veja a pergunta sobre quanto dura a ira.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (79:5).",
+   "evidence": [
+    "Salmos 79:5"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura Salmos 79:8–9 sustenta?",
+   "verseRef": "Salmos 79:8–9",
+   "options": [
+    {
+     "id": "a",
+     "text": "O povo busca perdão confiando no caráter de Deus"
+    },
+    {
+     "id": "b",
+     "text": "O povo culpa só os pais e não pede perdão"
+    },
+    {
+     "id": "c",
+     "text": "O povo diz que não tem pecado algum"
+    },
+    {
+     "id": "d",
+     "text": "O povo pede ajuda por ter sido fiel"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "por amor do teu nome",
+   "feedbackCorrect": "O perdão vem do caráter de Deus.",
+   "feedbackWrong": {
+    "b": "Pede perdão.",
+    "c": "Confessa pecados.",
+    "d": "Apela ao nome."
+   },
+   "hint": "Pense nos pais, nos próprios pecados e no nome de Deus.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (79:8–9).",
+   "evidence": [
+    "Salmos 79:8–9"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de Salmos 79:5–6?",
+   "verseRef": "Salmos 79:5–6",
+   "options": [
+    {
+     "id": "a",
+     "text": "Pergunta se o zelo queimará como fogo"
+    },
+    {
+     "id": "b",
+     "text": "O povo pergunta até quando durará a ira"
+    },
+    {
+     "id": "c",
+     "text": "Pede que a ira caia sobre as nações"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "a",
+    "c"
+   ],
+   "evidenceSpan": "Derrama a tua ira sobre as nações",
+   "feedbackCorrect": "Queixa e pedido.",
+   "feedbackWrong": {
+    "default": "O pedido vem por último."
+   },
+   "hint": "Pense na queixa que vira pedido.",
+   "learningObjective": "Reconhecer a sequência do texto (79:5–6).",
+   "evidence": [
+    "Salmos 79:5–6"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Salmos 79:3: \"Derramaram o sangue deles como ___ ao redor de Jerusalém, e não havia quem lhes desse sepultura.\"",
+   "verseRef": "Salmos 79:3",
+   "options": [
+    {
+     "id": "a",
+     "text": "água"
+    },
+    {
+     "id": "b",
+     "text": "ouro"
+    },
+    {
+     "id": "c",
+     "text": "bênção"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "Derramaram o sangue deles como água",
+   "feedbackCorrect": "O massacre foi enorme.",
+   "feedbackWrong": {
+    "b": "Ouro muda o sentido.",
+    "c": "Bênção muda o sentido."
+   },
+   "hint": "Lembre a quantidade de mortos do verso.",
+   "learningObjective": "Lembrar a palavra exata do versículo (79:3).",
+   "evidence": [
+    "Salmos 79:3"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Salmos 79:1 a Lamentações 1:1?",
+   "verseRef": "Salmos 79:1",
+   "passageA": {
+    "ref": "Salmos 79:1",
+    "text": "reduziram Jerusalém a um montão de ruínas"
+   },
+   "passageB": {
+    "ref": "Lamentações 1:1"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "A cidade cheia ficou solitária"
+    },
+    {
+     "id": "b",
+     "text": "A cidade ficou mais cheia"
+    },
+    {
+     "id": "c",
+     "text": "Jerusalém nunca caiu"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "um montão de ruínas",
+   "feedbackCorrect": "Lamentações chora a mesma queda.",
+   "feedbackWrong": {
+    "b": "Ficou vazia.",
+    "c": "Ela caiu."
+   },
+   "hint": "Veja o começo de Lamentações.",
+   "learningObjective": "Ligar o versículo ao seu contexto (79:1).",
+   "evidence": [
+    "Salmos 79:1",
+    "Lamentações 1:1"
+   ]
+  }
+ ]
 }

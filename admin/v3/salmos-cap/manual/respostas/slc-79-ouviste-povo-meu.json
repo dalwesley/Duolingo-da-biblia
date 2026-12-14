@@ -1,712 +1,707 @@
 {
-  "study": {
-    "passageRef": "Salmos 81:1–6",
-    "passages": [
-      {
-        "ref": "Salmos 81:1–6"
-      },
-      {
-        "ref": "Salmos 81:7–12"
-      }
-    ],
-    "context": "Cantai a Deus, nossa força; ouviste, povo meu. Ah, se me ouvires, Israel!",
-    "keyword": "Deus",
-    "keywordGloss": "Palavra central neste trecho do salmo.",
-    "focusQuestion": "Como este salmo orienta a sua oração hoje?",
-    "reflectionPrompts": [
-      "Ouviste, povo meu",
-      "Confiança",
-      "Oração"
-    ],
-    "facts": [
-      {
-        "text": "Celebremos com alegria a Deus.",
-        "evidenceRef": "Salmos 81:1",
-        "evidenceSpan": "Celebremos com alegria a Deus"
-      },
-      {
-        "text": "Salmodiai e tocai o tamboril.",
-        "evidenceRef": "Salmos 81:2",
-        "evidenceSpan": "Salmodiai e tocai o tamboril"
-      },
-      {
-        "text": "Tocai a trombeta na Festa da Lua Nova.",
-        "evidenceRef": "Salmos 81:3",
-        "evidenceSpan": "Tocai a trombeta na Festa da Lua Nova"
-      },
-      {
-        "text": "Porque isto era uma ordem para Israel e.",
-        "evidenceRef": "Salmos 81:4",
-        "evidenceSpan": "Porque isto era uma ordem para Israel e"
-      },
-      {
-        "text": "Estabeleceu um decreto em José ao sair da.",
-        "evidenceRef": "Salmos 81:5",
-        "evidenceSpan": "Estabeleceu um decreto em José ao sair da"
-      },
-      {
-        "text": "Tirei do seu ombro o peso.",
-        "evidenceRef": "Salmos 81:6",
-        "evidenceSpan": "Tirei do seu ombro o peso"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "Deus",
-        "gloss": "Palavra central neste trecho do salmo."
-      },
-      {
-        "term": "Senhor",
-        "gloss": "Palavra central neste trecho do salmo."
-      },
-      {
-        "term": "Celebremos",
-        "gloss": "Termo que carrega o sentido deste salmo."
-      }
-    ],
-    "structure": [
-      {
-        "label": "Celebremos com alegria a deus nossa",
-        "evidenceRef": "Salmos 81:1"
-      },
-      {
-        "label": "Salmodiai e tocai o tamboril a",
-        "evidenceRef": "Salmos 81:2"
-      },
-      {
-        "label": "Tocai a trombeta na festa da",
-        "evidenceRef": "Salmos 81:3"
-      },
-      {
-        "label": "Porque isto era uma ordem para",
-        "evidenceRef": "Salmos 81:4"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "causa",
-        "text": "O texto liga as partes com \"Porque\".",
-        "marker": "Porque",
-        "evidenceRef": "Salmos 81:4"
-      },
-      {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"se\".",
-        "marker": "se",
-        "evidenceRef": "Salmos 81:8"
-      },
-      {
-        "kind": "contraste",
-        "text": "O texto liga as partes com \"nem\".",
-        "marker": "nem",
-        "evidenceRef": "Salmos 81:9"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "Isaías 40:31",
-        "bridge": "Renovam as forças"
-      },
-      {
-        "ref": "1 Pedro 5:7",
-        "bridge": "Lançar o cuidado"
-      },
-      {
-        "ref": "Filipenses 4:6",
-        "bridge": "Oração com ações de graças"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O salmo só fala de emoção humana, sem relação com Deus.",
-        "why": "O texto dirige-se a Deus e fala da sua ação."
-      },
-      {
-        "text": "Tudo no trecho é ameaça sem esperança.",
-        "why": "Deus livrou e pediu escuta; o povo quis o próprio conselho e perdeu a fartura."
-      },
-      {
-        "text": "O texto permite qualquer leitura, sem apoiar-se nas palavras.",
-        "why": "As afirmações do salmo são concretas e verificáveis no versículo."
-      }
-    ],
-    "centralInsight": "Deus livrou e pediu escuta; o povo quis o próprio conselho e perdeu a fartura.",
-    "anchorQuestion": "O que Salmos 81:1 destaca neste salmo?"
+ "study": {
+  "passageRef": "Salmos 81:1–6",
+  "passages": [
+   {
+    "ref": "Salmos 81:1–6"
+   },
+   {
+    "ref": "Salmos 81:7–12"
+   }
+  ],
+  "context": "Deus convida o povo à festa e lembra que o tirou do Egito; queria enchê-lo, mas o povo não quis ouvir.",
+  "keyword": "exortar",
+  "keywordGloss": "Aconselhar com firmeza.",
+  "focusQuestion": "Que conselho de Deus você tem resistido a ouvir?",
+  "reflectionPrompts": [
+   "Festa e trombeta",
+   "Peso tirado",
+   "Abre a boca"
+  ],
+  "facts": [
+   {
+    "text": "O povo celebra a Deus, sua força.",
+    "evidenceRef": "Salmos 81:1",
+    "evidenceSpan": "Celebremos com alegria a Deus, nossa força"
+   },
+   {
+    "text": "Deus tirou o peso do ombro do povo.",
+    "evidenceRef": "Salmos 81:6",
+    "evidenceSpan": "Tirei do seu ombro o peso"
+   },
+   {
+    "text": "Deus livrou o povo na angústia.",
+    "evidenceRef": "Salmos 81:7",
+    "evidenceSpan": "Clamaste na angústia, e eu te livrei"
+   },
+   {
+    "text": "Deus promete encher a boca aberta.",
+    "evidenceRef": "Salmos 81:10",
+    "evidenceSpan": "abre bem a tua boca, e a encherei"
+   },
+   {
+    "text": "O povo não quis escutar.",
+    "evidenceRef": "Salmos 81:11",
+    "evidenceSpan": "o meu povo não quis escutar a minha voz"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "tamboril",
+    "gloss": "Pequeno tambor."
+   },
+   {
+    "term": "recôndito",
+    "gloss": "Lugar escondido."
+   },
+   {
+    "term": "teimosia",
+    "gloss": "Insistência em não mudar."
+   }
+  ],
+  "structure": [
+   {
+    "label": "Chamado à festa",
+    "evidenceRef": "Salmos 81:1–5"
+   },
+   {
+    "label": "Deus livrou",
+    "evidenceRef": "Salmos 81:6–7"
+   },
+   {
+    "label": "Escuta-me",
+    "evidenceRef": "Salmos 81:8–10"
+   },
+   {
+    "label": "Não quiseram",
+    "evidenceRef": "Salmos 81:11–12"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "causa",
+    "text": "Celebram porque era ordem para Israel.",
+    "marker": "Porque",
+    "evidenceRef": "Salmos 81:4"
+   },
+   {
+    "kind": "contraste",
+    "text": "Deus livrou, mas o povo não quis ouvir.",
+    "marker": "Mas",
+    "evidenceRef": "Salmos 81:11"
+   },
+   {
+    "kind": "resultado",
+    "text": "Por isso Deus os deixou seguir a teimosia.",
+    "marker": "Por isso",
+    "evidenceRef": "Salmos 81:12"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "Êxodo 17:7",
+    "bridge": "Meribá, onde tentaram ao Senhor"
+   },
+   {
+    "ref": "Romanos 1:24",
+    "bridge": "Deus os entregou aos desejos"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "Deus obrigou o povo a ouvir.",
+    "why": "\"deixei-os seguir a teimosia de seus próprios corações\" (81:12)."
+   },
+   {
+    "text": "Deus promete pouco ao povo.",
+    "why": "\"abre bem a tua boca, e a encherei\" (81:10)."
+   },
+   {
+    "text": "O povo sempre escutou a Deus.",
+    "why": "\"Mas o meu povo não quis escutar a minha voz\" (81:11)."
+   }
+  ],
+  "centralInsight": "Deus livrou e pediu escuta; o povo quis o próprio conselho e perdeu a fartura.",
+  "anchorQuestion": "O que Deus quer encher em você se você abrir a boca?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Salmos 81:6, Deus aliviou o povo do trabalho pesado.",
+   "verseRef": "Salmos 81:6",
+   "correctOptionId": "true",
+   "evidenceSpan": "Tirei do seu ombro o peso",
+   "feedbackCorrect": "Deus libertou do Egito.",
+   "feedbackWrong": {
+    "false": "O verso diz isso."
+   },
+   "hint": "Repare no que saiu do ombro.",
+   "learningObjective": "Julgar uma afirmação pelo texto (81:6).",
+   "evidence": [
+    "Salmos 81:6"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Salmos 81:3, toque o instrumento tocado na Lua Nova.",
+   "verseRef": "Salmos 81:3",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Segundo Salmos 81:1, celebremos com alegria a Deus.",
-      "verseRef": "Salmos 81:1",
-      "correctOptionId": "true",
-      "evidenceSpan": "Celebremos com alegria a Deus",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
-      "feedbackWrong": {
-        "false": "Releia o versículo: o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 81:1 afirma.",
-      "evidence": [
-        "Salmos 81:1"
-      ]
+     "id": "a",
+     "text": "lua"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Salmos 81:1, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Salmos 81:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Celebremos"
-        },
-        {
-          "id": "b",
-          "text": "com"
-        },
-        {
-          "id": "c",
-          "text": "alegria"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Celebremos",
-      "feedbackCorrect": "O versículo destaca «Celebremos».",
-      "feedbackWrong": {
-        "b": "Não é o alvo.",
-        "c": "Não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Salmos 81:1"
-      ]
+     "id": "b",
+     "text": "trombeta"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Salmos 81:3, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 81:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "Tocai a trombeta na Festa da Lua Nova"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer orante no texto"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de louvar o Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Tocai a trombeta na Festa da Lua Nova",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Salmos 81:3"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Salmos 81:1 na ordem do texto.",
-      "verseRef": "Salmos 81:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Celebremos"
-        },
-        {
-          "id": "b",
-          "text": "com"
-        },
-        {
-          "id": "c",
-          "text": "alegria"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Celebremos",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Salmos 81:1"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Salmos 81:4, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 81:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "isto"
-        },
-        {
-          "id": "b",
-          "text": "Celebremos"
-        },
-        {
-          "id": "c",
-          "text": "com"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "isto",
-      "feedbackCorrect": "A palavra do versículo é «isto».",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Salmos 81:4"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Salmos 81:1 comunica que se liga a este contexto.",
-      "verseRef": "Salmos 81:1",
-      "passageA": {
-        "ref": "Salmos 81:1"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Cantai a Deus, nossa força; ouviste, povo meu. Ah, se me ouvires, Israel!"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Oração ligada ao salmo"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda oração"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Celebremos",
-      "feedbackCorrect": "O versículo conversa com o contexto do salmo.",
-      "feedbackWrong": {
-        "b": "O salmo chama à oração, não à fuga.",
-        "c": "O texto fala a Deus, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Salmos 81:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Salmos 81:4, o marcador Porque une ideias no fluxo do texto.",
-      "verseRef": "Salmos 81:4",
-      "correctOptionId": "true",
-      "evidenceSpan": "Porque",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
-      "feedbackWrong": {
-        "false": "Releia o versículo: o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 81:4 afirma.",
-      "evidence": [
-        "Salmos 81:4"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Salmos 81:4, toque a palavra que marca a relação no texto.",
-      "verseRef": "Salmos 81:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "Porque"
-        },
-        {
-          "id": "b",
-          "text": "isto"
-        },
-        {
-          "id": "c",
-          "text": "era"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Porque",
-      "feedbackCorrect": "O versículo destaca «Porque».",
-      "feedbackWrong": {
-        "b": "Não é o alvo.",
-        "c": "Não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Salmos 81:4"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Segundo Salmos 81:4, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 81:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto liga a ação de Deus ao orante"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer orante no texto"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de louvar o Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Porque isto era uma ordem para Israel e",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Salmos 81:4"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "O texto mostra avança o movimento deste salmo.",
-      "verseRef": "Salmos 81:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Celebremos com alegria a deus nossa"
-        },
-        {
-          "id": "b",
-          "text": "Salmodiai e tocai o tamboril"
-        },
-        {
-          "id": "c",
-          "text": "Tocai a trombeta na festa"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Celebremos",
-      "feedbackCorrect": "Os movimentos seguem a ordem do salmo.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do salmo.",
-      "evidence": [
-        "Salmos 81:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Salmos 81:3, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 81:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "Tocai"
-        },
-        {
-          "id": "b",
-          "text": "Celebremos"
-        },
-        {
-          "id": "c",
-          "text": "com"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Tocai",
-      "feedbackCorrect": "A palavra do versículo é «Tocai».",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Salmos 81:3"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Salmos 81:1 a Isaías 40:31.",
-      "verseRef": "Salmos 81:1",
-      "passageA": {
-        "ref": "Salmos 81:1"
-      },
-      "passageB": {
-        "ref": "Isaías 40:31"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Renovam as forças"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de oração"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Celebremos",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o salmo a outro texto.",
-      "evidence": [
-        "Salmos 81:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "O salmo permite concluir que Deus está ausente e indiferente ao orante.",
-      "verseRef": "Salmos 81:12",
-      "correctOptionId": "false",
-      "evidenceSpan": "Por",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
-      "feedbackWrong": {
-        "true": "Releia o versículo: o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 81:12 afirma.",
-      "evidence": [
-        "Salmos 81:12"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Salmos 81:12, toque o trecho que sustenta a leitura do salmo.",
-      "verseRef": "Salmos 81:12",
-      "options": [
-        {
-          "id": "a",
-          "text": "Por"
-        },
-        {
-          "id": "b",
-          "text": "isso"
-        },
-        {
-          "id": "c",
-          "text": "deixei-os"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Por",
-      "feedbackCorrect": "O versículo destaca «isso».",
-      "feedbackWrong": {
-        "b": "Não é o alvo.",
-        "c": "Não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Salmos 81:12"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Segundo Salmos 81:5, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 81:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto liga a ação de Deus ao orante"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer orante no texto"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de louvar o Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Estabeleceu um decreto em José ao sair da",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Salmos 81:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência mostra a lógica do salmo.",
-      "verseRef": "Salmos 81:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "O orante apresenta sua situação a Deus"
-        },
-        {
-          "id": "b",
-          "text": "O texto afirma a ação ou o caráter de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Surge confiança, louvor ou pedido final"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Celebremos",
-      "feedbackCorrect": "A lógica vai da situação à resposta de fé.",
-      "feedbackWrong": {
-        "default": "Comece pela situação do orante."
-      },
-      "hint": "Do clamor à confiança.",
-      "learningObjective": "Ver o encadeamento do salmo.",
-      "evidence": [
-        "Salmos 81:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Salmos 81:5, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 81:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "Estabeleceu"
-        },
-        {
-          "id": "b",
-          "text": "Celebremos"
-        },
-        {
-          "id": "c",
-          "text": "com"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Estabeleceu",
-      "feedbackCorrect": "A palavra do versículo é «Estabeleceu».",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Salmos 81:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Salmos 81:1 a 1 Pedro 5:7.",
-      "verseRef": "Salmos 81:1",
-      "passageA": {
-        "ref": "Salmos 81:1"
-      },
-      "passageB": {
-        "ref": "1 Pedro 5:7"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Lançar o cuidado"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de oração"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Celebremos",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o salmo a outro texto.",
-      "evidence": [
-        "Salmos 81:1"
-      ]
+     "id": "c",
+     "text": "festividade"
     }
-  ]
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "Tocai a trombeta na Festa da Lua Nova",
+   "feedbackCorrect": "A festa é anunciada.",
+   "feedbackWrong": {
+    "a": "\"Lua\" marca o dia.",
+    "c": "\"Festividade\" é a festa."
+   },
+   "hint": "Pense no som que anuncia a festa.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (81:3).",
+   "evidence": [
+    "Salmos 81:3"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Salmos 81:4, por que o povo fazia a festa?",
+   "verseRef": "Salmos 81:4",
+   "options": [
+    {
+     "id": "a",
+     "text": "Por ordem do Deus de Jacó"
+    },
+    {
+     "id": "b",
+     "text": "Por gosto dos sacerdotes"
+    },
+    {
+     "id": "c",
+     "text": "Por medo dos egípcios"
+    },
+    {
+     "id": "d",
+     "text": "Por costume dos vizinhos"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "uma determinação do Deus de Jacó",
+   "feedbackCorrect": "A festa obedece a Deus.",
+   "feedbackWrong": {
+    "b": "Não é gosto.",
+    "c": "Não é medo.",
+    "d": "Não é costume."
+   },
+   "hint": "Pense na determinação dada a Israel.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (81:4).",
+   "evidence": [
+    "Salmos 81:4"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Salmos 81:7 na ordem do texto.",
+   "verseRef": "Salmos 81:7",
+   "options": [
+    {
+     "id": "a",
+     "text": "respondi-te do recôndito dos trovões"
+    },
+    {
+     "id": "b",
+     "text": "experimentei-te junto às águas de Meribá"
+    },
+    {
+     "id": "c",
+     "text": "Clamaste na angústia, e eu te livrei"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "a",
+    "b"
+   ],
+   "evidenceSpan": "experimentei-te junto às águas de Meribá",
+   "feedbackCorrect": "Livrar, responder e provar.",
+   "feedbackWrong": {
+    "default": "Meribá vem por último."
+   },
+   "hint": "Repare em três ações de Deus no deserto.",
+   "learningObjective": "Reconhecer a sequência do texto (81:7).",
+   "evidence": [
+    "Salmos 81:7"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Salmos 81:1: \"Celebremos com alegria a Deus, nossa ___; exaltemos o Deus de Jacó.\"",
+   "verseRef": "Salmos 81:1",
+   "options": [
+    {
+     "id": "a",
+     "text": "dívida"
+    },
+    {
+     "id": "b",
+     "text": "fraqueza"
+    },
+    {
+     "id": "c",
+     "text": "força"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "a Deus, nossa força",
+   "feedbackCorrect": "Deus sustenta o povo.",
+   "feedbackWrong": {
+    "a": "Dívida muda o sentido.",
+    "b": "Fraqueza inverte o sentido."
+   },
+   "hint": "Lembre o Deus de Jacó exaltado.",
+   "learningObjective": "Lembrar a palavra exata do versículo (81:1).",
+   "evidence": [
+    "Salmos 81:1"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Salmos 81:11 mostra?",
+   "verseRef": "Salmos 81:11",
+   "passageA": {
+    "ref": "Salmos 81:11"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "Deus tinha feito muito pelo povo no deserto."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "O povo obedeceu em tudo"
+    },
+    {
+     "id": "b",
+     "text": "O povo voltou ao Egito feliz"
+    },
+    {
+     "id": "c",
+     "text": "Mesmo assim, o povo não quis escutar"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "o meu povo não quis escutar a minha voz",
+   "feedbackCorrect": "O povo foi ingrato.",
+   "feedbackWrong": {
+    "a": "Não obedeceu.",
+    "b": "Não fala disso."
+   },
+   "hint": "Veja a resposta do povo ao Deus que livrou.",
+   "learningObjective": "Ligar o versículo ao seu contexto (81:11).",
+   "evidence": [
+    "Salmos 81:11"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Salmos 81:9, Deus permite outros deuses ao lado dele.",
+   "verseRef": "Salmos 81:9",
+   "correctOptionId": "false",
+   "evidenceSpan": "Não haverá entre ti um deus estrangeiro",
+   "feedbackCorrect": "Só o Senhor é Deus.",
+   "feedbackWrong": {
+    "true": "Não pode haver deus estrangeiro."
+   },
+   "hint": "Repare no que não pode haver.",
+   "learningObjective": "Julgar uma afirmação pelo texto (81:9).",
+   "evidence": [
+    "Salmos 81:9"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Salmos 81:2, toque o instrumento chamado suave.",
+   "verseRef": "Salmos 81:2",
+   "options": [
+    {
+     "id": "a",
+     "text": "harpa"
+    },
+    {
+     "id": "b",
+     "text": "tamboril"
+    },
+    {
+     "id": "c",
+     "text": "alaúde"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "a suave harpa",
+   "feedbackCorrect": "O louvor é delicado.",
+   "feedbackWrong": {
+    "b": "\"Tamboril\" é outro.",
+    "c": "\"Alaúde\" também."
+   },
+   "hint": "Veja o adjetivo que acompanha um dos instrumentos.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (81:2).",
+   "evidence": [
+    "Salmos 81:2"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Em Salmos 81:6, de que as mãos do povo foram livres?",
+   "verseRef": "Salmos 81:6",
+   "options": [
+    {
+     "id": "a",
+     "text": "Das armas de guerra"
+    },
+    {
+     "id": "b",
+     "text": "Das correntes do rei"
+    },
+    {
+     "id": "c",
+     "text": "Das ferramentas do campo"
+    },
+    {
+     "id": "d",
+     "text": "Dos cestos de carga"
+    }
+   ],
+   "correctOptionId": "d",
+   "evidenceSpan": "suas mãos foram livres dos cestos",
+   "feedbackCorrect": "Fim da escravidão.",
+   "feedbackWrong": {
+    "a": "Não são armas.",
+    "b": "Não são correntes.",
+    "c": "Não são ferramentas."
+   },
+   "hint": "Pense na escravidão no Egito.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (81:6).",
+   "evidence": [
+    "Salmos 81:6"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Salmos 81:8–9?",
+   "verseRef": "Salmos 81:8–9",
+   "options": [
+    {
+     "id": "a",
+     "text": "Deseja que Israel o escute"
+    },
+    {
+     "id": "b",
+     "text": "Deus chama o povo a ouvir"
+    },
+    {
+     "id": "c",
+     "text": "Proíbe deuses estrangeiros"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "a",
+    "c"
+   ],
+   "evidenceSpan": "Não haverá entre ti um deus estrangeiro",
+   "feedbackCorrect": "Chamado e exigência.",
+   "feedbackWrong": {
+    "default": "A proibição vem por último."
+   },
+   "hint": "Pense no chamado e na sua primeira exigência.",
+   "learningObjective": "Reconhecer a sequência do texto (81:8–9).",
+   "evidence": [
+    "Salmos 81:8–9"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Salmos 81:12: \"Por isso, deixei-os seguir a ___ de seus próprios corações e caminhar segundo os seus próprios conselhos.\"",
+   "verseRef": "Salmos 81:12",
+   "options": [
+    {
+     "id": "a",
+     "text": "teimosia"
+    },
+    {
+     "id": "b",
+     "text": "sabedoria"
+    },
+    {
+     "id": "c",
+     "text": "alegria"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "seguir a teimosia",
+   "feedbackCorrect": "O povo escolheu o próprio caminho.",
+   "feedbackWrong": {
+    "b": "Sabedoria inverte o sentido.",
+    "c": "Alegria muda o sentido."
+   },
+   "hint": "Lembre que o povo não quis escutar.",
+   "learningObjective": "Lembrar a palavra exata do versículo (81:12).",
+   "evidence": [
+    "Salmos 81:12"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Salmos 81:7 a Êxodo 17:7?",
+   "verseRef": "Salmos 81:7",
+   "passageA": {
+    "ref": "Salmos 81:7",
+    "text": "experimentei-te junto às águas de Meribá"
+   },
+   "passageB": {
+    "ref": "Êxodo 17:7"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Ali o povo festejou"
+    },
+    {
+     "id": "b",
+     "text": "Ali não houve problema"
+    },
+    {
+     "id": "c",
+     "text": "Ali o povo tentou o Senhor"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "junto às águas de Meribá",
+   "feedbackCorrect": "Meribá foi prova.",
+   "feedbackWrong": {
+    "a": "Houve murmuração.",
+    "b": "Houve briga."
+   },
+   "hint": "Veja a história da água da rocha.",
+   "learningObjective": "Ligar o versículo ao seu contexto (81:7).",
+   "evidence": [
+    "Salmos 81:7",
+    "Êxodo 17:7"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Salmos 81:12, o juízo de Deus foi deixar o povo seguir o próprio caminho.",
+   "verseRef": "Salmos 81:12",
+   "correctOptionId": "true",
+   "evidenceSpan": "deixei-os seguir a teimosia de seus próprios corações",
+   "feedbackCorrect": "Deus respeitou a escolha.",
+   "feedbackWrong": {
+    "false": "O verso diz isso."
+   },
+   "hint": "Repare no que Deus deixou o povo fazer.",
+   "learningObjective": "Julgar uma afirmação pelo texto (81:12).",
+   "evidence": [
+    "Salmos 81:12"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Salmos 81:5, toque em quem Deus estabeleceu um decreto.",
+   "verseRef": "Salmos 81:5",
+   "options": [
+    {
+     "id": "a",
+     "text": "Egito"
+    },
+    {
+     "id": "b",
+     "text": "José"
+    },
+    {
+     "id": "c",
+     "text": "língua"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "Estabeleceu um decreto em José",
+   "feedbackCorrect": "Deus firmou a lei.",
+   "feedbackWrong": {
+    "a": "\"Egito\" é de onde saíram.",
+    "c": "\"Língua\" foi ouvida."
+   },
+   "hint": "Veja a tribo citada na saída.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (81:5).",
+   "evidence": [
+    "Salmos 81:5"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura Salmos 81:10–11 sustenta?",
+   "verseRef": "Salmos 81:10–11",
+   "options": [
+    {
+     "id": "a",
+     "text": "O povo pediu muito e Deus recusou dar"
+    },
+    {
+     "id": "b",
+     "text": "Deus queria encher, mas o povo não ouviu"
+    },
+    {
+     "id": "c",
+     "text": "Deus nunca tirou o povo do Egito"
+    },
+    {
+     "id": "d",
+     "text": "O povo ouviu e foi enchido de bens"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "Mas o meu povo não quis escutar",
+   "feedbackCorrect": "Deus oferece, o povo recusa.",
+   "feedbackWrong": {
+    "a": "Deus ofereceu.",
+    "c": "Ele tirou.",
+    "d": "Não ouviu."
+   },
+   "hint": "Pense na boca aberta e no ouvido fechado.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (81:10–11).",
+   "evidence": [
+    "Salmos 81:10–11"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de Salmos 81:11–12?",
+   "verseRef": "Salmos 81:11–12",
+   "options": [
+    {
+     "id": "a",
+     "text": "Israel não atendeu"
+    },
+    {
+     "id": "b",
+     "text": "O povo não quis escutar a voz de Deus"
+    },
+    {
+     "id": "c",
+     "text": "Deus os deixou seguir a própria teimosia"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "a",
+    "c"
+   ],
+   "evidenceSpan": "deixei-os seguir a teimosia",
+   "feedbackCorrect": "Recusa e consequência.",
+   "feedbackWrong": {
+    "default": "A consequência vem por último."
+   },
+   "hint": "Pense na recusa e na consequência.",
+   "learningObjective": "Reconhecer a sequência do texto (81:11–12).",
+   "evidence": [
+    "Salmos 81:11–12"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Salmos 81:10: \"Eu sou o Senhor, teu Deus, que te tirei da terra do Egito: abre bem a tua boca, e a ___\"",
+   "verseRef": "Salmos 81:10",
+   "options": [
+    {
+     "id": "a",
+     "text": "fecharei"
+    },
+    {
+     "id": "b",
+     "text": "encherei"
+    },
+    {
+     "id": "c",
+     "text": "esquecerei"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "abre bem a tua boca, e a encherei",
+   "feedbackCorrect": "Deus quer suprir.",
+   "feedbackWrong": {
+    "a": "Fecharei inverte o sentido.",
+    "c": "Esquecerei muda o sentido."
+   },
+   "hint": "Lembre o Deus que já tirou o povo do Egito.",
+   "learningObjective": "Lembrar a palavra exata do versículo (81:10).",
+   "evidence": [
+    "Salmos 81:10"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Salmos 81:12 a Romanos 1:24?",
+   "verseRef": "Salmos 81:12",
+   "passageA": {
+    "ref": "Salmos 81:12",
+    "text": "deixei-os seguir a teimosia"
+   },
+   "passageB": {
+    "ref": "Romanos 1:24"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Deus os entregou aos desejos"
+    },
+    {
+     "id": "b",
+     "text": "Deus os forçou a obedecer"
+    },
+    {
+     "id": "c",
+     "text": "Deus os premiou"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "deixei-os seguir",
+   "feedbackCorrect": "Paulo descreve o mesmo juízo.",
+   "feedbackWrong": {
+    "b": "Não forçou.",
+    "c": "Não premiou."
+   },
+   "hint": "Veja o que Paulo diz em Romanos 1.",
+   "learningObjective": "Ligar o versículo ao seu contexto (81:12).",
+   "evidence": [
+    "Salmos 81:12",
+    "Romanos 1:24"
+   ]
+  }
+ ]
 }

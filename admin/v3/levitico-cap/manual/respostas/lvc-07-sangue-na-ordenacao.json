@@ -1,712 +1,688 @@
 {
-  "study": {
-    "passageRef": "Levítico 8:14–19",
-    "passages": [
-      {
-        "ref": "Levítico 8:14–19"
-      },
-      {
-        "ref": "Levítico 8:20–21"
-      }
-    ],
-    "context": "Cena de Sangue na ordenação: o Senhor instrui Israel sobre culto, pureza e vida santa.",
-    "keyword": "Senhor",
-    "keywordGloss": "Nome ou título central neste trecho.",
-    "focusQuestion": "O que esta cena pede de você diante de Deus?",
-    "reflectionPrompts": [
-      "Sangue na ordenação",
-      "Fidelidade",
-      "Decisão"
-    ],
-    "facts": [
-      {
-        "text": "Então.",
-        "evidenceRef": "Levítico 8:14",
-        "evidenceSpan": "Então"
-      },
-      {
-        "text": "E.",
-        "evidenceRef": "Levítico 8:15",
-        "evidenceSpan": "E"
-      },
-      {
-        "text": "Tomou toda a gordura que estava sobre as.",
-        "evidenceRef": "Levítico 8:16",
-        "evidenceSpan": "Tomou toda a gordura que estava sobre as"
-      },
-      {
-        "text": "Porém.",
-        "evidenceRef": "Levítico 8:17",
-        "evidenceSpan": "Porém"
-      },
-      {
-        "text": "Depois.",
-        "evidenceRef": "Levítico 8:18",
-        "evidenceSpan": "Depois"
-      },
-      {
-        "text": "E.",
-        "evidenceRef": "Levítico 8:19",
-        "evidenceSpan": "E"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "Senhor",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "altar",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "holocausto",
-        "gloss": "Nome ou título central neste trecho."
-      }
-    ],
-    "structure": [
-      {
-        "label": "Então trouxe o novilho da oferta",
-        "evidenceRef": "Levítico 8:14"
-      },
-      {
-        "label": "E moisés o imolou pegou",
-        "evidenceRef": "Levítico 8:15"
-      },
-      {
-        "label": "Tomou toda a gordura que estava",
-        "evidenceRef": "Levítico 8:16"
-      },
-      {
-        "label": "Porém o novilho com sua pele",
-        "evidenceRef": "Levítico 8:17"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "resultado",
-        "text": "O texto liga as partes com \"Então\".",
-        "marker": "Então",
-        "evidenceRef": "Levítico 8:14"
-      },
-      {
-        "kind": "contraste",
-        "text": "O texto liga as partes com \"Porém\".",
-        "marker": "Porém",
-        "evidenceRef": "Levítico 8:17"
-      },
-      {
-        "kind": "resultado",
-        "text": "O texto liga as partes com \"então\".",
-        "marker": "então",
-        "evidenceRef": "Levítico 8:19"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "Hebreus 10:19",
-        "bridge": "Entrada pelo sangue"
-      },
-      {
-        "ref": "Isaías 61:1",
-        "bridge": "Liberdade aos cativos"
-      },
-      {
-        "ref": "Hebreus 9:14",
-        "bridge": "Sangue que purifica"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O culto é só formalidade; o Senhor não se importa com o detalhe.",
-        "why": "O texto detalha oferta, sangue e altar com precisão."
-      },
-      {
-        "text": "Qualquer animal ou gesto serve, mesmo contra a regra do texto.",
-        "why": "Há exigências claras: sem defeito, lugar e rito definidos."
-      },
-      {
-        "text": "Santidade é só sentimento, sem distinção prática.",
-        "why": "O texto exige distinguir limpo e imundo, santo e profano."
-      }
-    ],
-    "centralInsight": "Antes de servir, o sacerdote também precisa de sangue e de limpeza.",
-    "anchorQuestion": "O que Levítico 8:14 destaca neste trecho?"
+ "study": {
+  "passageRef": "Levítico 8:14–19",
+  "passages": [
+   {
+    "ref": "Levítico 8:14–19"
+   },
+   {
+    "ref": "Levítico 8:20–21"
+   }
+  ],
+  "context": "Moisés consagra Arão e seus filhos. Antes de servirem, eles mesmos precisam de oferta pelo pecado e de holocausto.",
+  "keyword": "Consagrou",
+  "keywordGloss": "Moisés separa o altar e os sacerdotes para o serviço do Senhor.",
+  "focusQuestion": "O que precisa ser limpo em você antes de servir?",
+  "reflectionPrompts": [
+   "O novilho pelo pecado",
+   "O carneiro do holocausto",
+   "Tudo como o Senhor ordenara"
+  ],
+  "facts": [
+   {
+    "text": "Arão e seus filhos impuseram as mãos sobre o novilho.",
+    "evidenceRef": "Levítico 8:14",
+    "evidenceSpan": "impuseram as mãos sobre a cabeça do novilho"
+   },
+   {
+    "text": "Moisés pôs sangue nos chifres do altar e o purificou.",
+    "evidenceRef": "Levítico 8:15",
+    "evidenceSpan": "e purificou o altar"
+   },
+   {
+    "text": "O novilho foi queimado fora do acampamento.",
+    "evidenceRef": "Levítico 8:17",
+    "evidenceSpan": "foi queimado fora do acampamento"
+   },
+   {
+    "text": "O carneiro inteiro foi queimado como holocausto.",
+    "evidenceRef": "Levítico 8:21",
+    "evidenceSpan": "queimou todo o carneiro sobre o altar"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "redenho",
+    "gloss": "Membrana de gordura que envolve o fígado."
+   },
+   {
+    "term": "holocausto",
+    "gloss": "Oferta queimada por inteiro no altar."
+   }
+  ],
+  "structure": [
+   {
+    "label": "O novilho pelo pecado",
+    "evidenceRef": "Levítico 8:14–15"
+   },
+   {
+    "label": "Gordura no altar, novilho fora",
+    "evidenceRef": "Levítico 8:16–17"
+   },
+   {
+    "label": "O carneiro do holocausto",
+    "evidenceRef": "Levítico 8:18–21"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "contraste",
+    "text": "A gordura vai ao altar, porém o novilho é queimado fora.",
+    "marker": "Porém",
+    "evidenceRef": "Levítico 8:17"
+   },
+   {
+    "kind": "sequência",
+    "text": "Depois do novilho, vem o carneiro do holocausto.",
+    "marker": "Depois",
+    "evidenceRef": "Levítico 8:18"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "Hebreus 7:27",
+    "bridge": "Sacerdote que oferecia por si"
+   },
+   {
+    "ref": "Hebreus 9:22",
+    "bridge": "Sem sangue não há perdão"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "Arão já estava pronto para servir sem oferta.",
+    "why": "Ele e os filhos impõem as mãos sobre o novilho pelo pecado (8:14)."
+   },
+   {
+    "text": "O sangue só foi usado nas pessoas.",
+    "why": "Moisés purificou o altar com o sangue (8:15)."
+   },
+   {
+    "text": "Moisés agiu do seu jeito.",
+    "why": "Tudo foi feito como o Senhor ordenara (8:17, 8:21)."
+   }
+  ],
+  "centralInsight": "Antes de servir, o sacerdote também precisa de sangue e de limpeza.",
+  "anchorQuestion": "Por que Arão e seus filhos precisaram de oferta antes de servir?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Levítico 8:17, o novilho do pecado foi queimado inteiro sobre o altar.",
+   "verseRef": "Levítico 8:17",
+   "correctOptionId": "false",
+   "evidenceSpan": "foi queimado fora do acampamento",
+   "feedbackCorrect": "Só a gordura foi ao altar; o novilho foi queimado fora.",
+   "feedbackWrong": {
+    "true": "O verso diz que o novilho foi queimado fora do acampamento."
+   },
+   "hint": "Veja onde o novilho, com pele e carne, foi queimado.",
+   "learningObjective": "Julgar uma afirmação pelo texto (8:17).",
+   "evidence": [
+    "Levítico 8:17"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Levítico 8:15, toque o que Moisés usou para pôr o sangue nos chifres.",
+   "verseRef": "Levítico 8:15",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Em Levítico 8:14, o texto inclui Então.",
-      "verseRef": "Levítico 8:14",
-      "correctOptionId": "true",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Levítico 8:14 afirma.",
-      "evidence": [
-        "Levítico 8:14"
-      ]
+     "id": "a",
+     "text": "dedo"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Levítico 8:14, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Levítico 8:14",
-      "options": [
-        {
-          "id": "a",
-          "text": "Então"
-        },
-        {
-          "id": "b",
-          "text": "trouxe"
-        },
-        {
-          "id": "c",
-          "text": "novilho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo destaca Então.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Levítico 8:14"
-      ]
+     "id": "b",
+     "text": "chifres"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Levítico 8:16, o que o texto apresenta com clareza.",
-      "verseRef": "Levítico 8:16",
-      "options": [
-        {
-          "id": "a",
-          "text": "O Senhor regula o culto aqui"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total sem nenhuma fala"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer personagem"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de agir no relato"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Tomou toda a gordura que estava sobre as",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Levítico 8:16"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Levítico 8:15 na ordem do texto.",
-      "verseRef": "Levítico 8:15",
-      "options": [
-        {
-          "id": "a",
-          "text": "E Moisés o imolou"
-        },
-        {
-          "id": "b",
-          "text": "pegou o sangue"
-        },
-        {
-          "id": "c",
-          "text": "com o dedo"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "E Moisés o imolou",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Levítico 8:15"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Levítico 8:17, complete a palavra que o texto usa com peso.",
-      "verseRef": "Levítico 8:17",
-      "options": [
-        {
-          "id": "a",
-          "text": "novilho"
-        },
-        {
-          "id": "b",
-          "text": "Então"
-        },
-        {
-          "id": "c",
-          "text": "trouxe"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "novilho",
-      "feedbackCorrect": "A palavra do versículo é novilho.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Levítico 8:17"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Levítico 8:14 comunica que se liga a este contexto.",
-      "verseRef": "Levítico 8:14",
-      "passageA": {
-        "ref": "Levítico 8:14"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Cena de Sangue na ordenação: o Senhor instrui Israel sobre culto, pureza e vida santa."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Relato ligado ao contexto"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo conversa com o contexto da cena.",
-      "feedbackWrong": {
-        "b": "O texto chama a enfrentar, não a fugir.",
-        "c": "O texto fala no meio da história, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Levítico 8:14"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Levítico 8:14, o texto trata as ideias como desconexas, sem ligação.",
-      "verseRef": "Levítico 8:14",
-      "correctOptionId": "false",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Levítico 8:14 afirma.",
-      "evidence": [
-        "Levítico 8:14"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Levítico 8:14, toque a palavra que marca a relação no texto.",
-      "verseRef": "Levítico 8:14",
-      "options": [
-        {
-          "id": "a",
-          "text": "trouxe"
-        },
-        {
-          "id": "b",
-          "text": "Então"
-        },
-        {
-          "id": "c",
-          "text": "novilho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "trouxe",
-      "feedbackCorrect": "O versículo destaca trouxe.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Levítico 8:14"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Segundo Levítico 8:17, o que o texto apresenta com clareza.",
-      "verseRef": "Levítico 8:17",
-      "options": [
-        {
-          "id": "a",
-          "text": "O relato mostra porém"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Porém",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Levítico 8:17"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Como avança o movimento desta cena.",
-      "verseRef": "Levítico 8:14",
-      "options": [
-        {
-          "id": "a",
-          "text": "Então trouxe o novilho da oferta"
-        },
-        {
-          "id": "b",
-          "text": "E moisés o imolou pegou"
-        },
-        {
-          "id": "c",
-          "text": "Tomou toda a gordura que estava"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "Os movimentos seguem a ordem do texto.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do texto.",
-      "evidence": [
-        "Levítico 8:14"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Levítico 8:16, complete a palavra que o texto usa com peso.",
-      "verseRef": "Levítico 8:16",
-      "options": [
-        {
-          "id": "a",
-          "text": "Tomou"
-        },
-        {
-          "id": "b",
-          "text": "Então"
-        },
-        {
-          "id": "c",
-          "text": "trouxe"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Tomou",
-      "feedbackCorrect": "A palavra do versículo é Tomou.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Levítico 8:16"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Levítico 8:14 a Hebreus 10:19.",
-      "verseRef": "Levítico 8:14",
-      "passageA": {
-        "ref": "Levítico 8:14"
-      },
-      "passageB": {
-        "ref": "Hebreus 10:19"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Entrada pelo sangue"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Levítico 8:14"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "O texto permite concluir que Deus está ausente e indiferente.",
-      "verseRef": "Levítico 8:21",
-      "correctOptionId": "false",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Levítico 8:21 afirma.",
-      "evidence": [
-        "Levítico 8:21"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Levítico 8:19, toque o trecho que sustenta a leitura do texto.",
-      "verseRef": "Levítico 8:19",
-      "options": [
-        {
-          "id": "a",
-          "text": "sacrificou"
-        },
-        {
-          "id": "b",
-          "text": "então"
-        },
-        {
-          "id": "c",
-          "text": "Moisés"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "sacrificou",
-      "feedbackCorrect": "O versículo destaca sacrificou.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Levítico 8:19"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Segundo Levítico 8:18, o que o texto apresenta com clareza.",
-      "verseRef": "Levítico 8:18",
-      "options": [
-        {
-          "id": "a",
-          "text": "O relato mostra depois"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Depois",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Levítico 8:18"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência mostra a lógica do texto.",
-      "verseRef": "Levítico 8:14",
-      "options": [
-        {
-          "id": "a",
-          "text": "A cena apresenta a situação"
-        },
-        {
-          "id": "b",
-          "text": "Alguém age ou decide no relato"
-        },
-        {
-          "id": "c",
-          "text": "O trecho chega ao desfecho"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "A lógica vai da situação ao desfecho.",
-      "feedbackWrong": {
-        "default": "Comece pela situação do relato."
-      },
-      "hint": "Da situação ao desfecho.",
-      "learningObjective": "Ver o encadeamento do texto.",
-      "evidence": [
-        "Levítico 8:14"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Levítico 8:18, complete a palavra que o texto usa com peso.",
-      "verseRef": "Levítico 8:18",
-      "options": [
-        {
-          "id": "a",
-          "text": "Depois"
-        },
-        {
-          "id": "b",
-          "text": "Então"
-        },
-        {
-          "id": "c",
-          "text": "trouxe"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Depois",
-      "feedbackCorrect": "A palavra do versículo é Depois.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Levítico 8:18"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Levítico 8:14 a Isaías 61:1.",
-      "verseRef": "Levítico 8:14",
-      "passageA": {
-        "ref": "Levítico 8:14"
-      },
-      "passageB": {
-        "ref": "Isaías 61:1"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Liberdade aos cativos"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Levítico 8:14"
-      ]
+     "id": "c",
+     "text": "base"
     }
-  ]
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "com o dedo, o colocou nos chifres do altar",
+   "feedbackCorrect": "O sangue era posto com o dedo.",
+   "feedbackWrong": {
+    "b": "Os chifres recebem o sangue.",
+    "c": "A base recebe o restante."
+   },
+   "hint": "Veja como Moisés aplicou o sangue.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (8:15).",
+   "evidence": [
+    "Levítico 8:15"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Levítico 8:18, que animal veio depois do novilho?",
+   "verseRef": "Levítico 8:18",
+   "options": [
+    {
+     "id": "a",
+     "text": "Um cordeiro de um ano"
+    },
+    {
+     "id": "b",
+     "text": "Um bode pelo povo"
+    },
+    {
+     "id": "c",
+     "text": "Duas rolas sem defeito"
+    },
+    {
+     "id": "d",
+     "text": "O carneiro do holocausto"
+    }
+   ],
+   "correctOptionId": "d",
+   "evidenceSpan": "fez chegar o carneiro do holocausto",
+   "feedbackCorrect": "O carneiro foi o segundo sacrifício.",
+   "feedbackWrong": {
+    "a": "Cordeiro não aparece aqui.",
+    "b": "O bode não é citado.",
+    "c": "Rolas não aparecem nesta cena."
+   },
+   "hint": "Veja o animal sobre o qual impuseram as mãos de novo.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (8:18).",
+   "evidence": [
+    "Levítico 8:18"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Levítico 8:15 na ordem do texto.",
+   "verseRef": "Levítico 8:15",
+   "options": [
+    {
+     "id": "a",
+     "text": "e purificou o altar"
+    },
+    {
+     "id": "b",
+     "text": "em seguida, derramou o restante do sangue na base do altar"
+    },
+    {
+     "id": "c",
+     "text": "E Moisés o imolou, pegou o sangue"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "a",
+    "b"
+   ],
+   "evidenceSpan": "derramou o restante do sangue na base do altar",
+   "feedbackCorrect": "Imolar, purificar, derramar o resto.",
+   "feedbackWrong": {
+    "default": "O restante do sangue desce depois da purificação."
+   },
+   "hint": "Veja o que Moisés faz com o sangue que sobra.",
+   "learningObjective": "Reconhecer a sequência do texto (8:15).",
+   "evidence": [
+    "Levítico 8:15"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Levítico 8:16, além da gordura e dos rins, o que Moisés tomou do fígado?",
+   "verseRef": "Levítico 8:16",
+   "options": [
+    {
+     "id": "a",
+     "text": "coração"
+    },
+    {
+     "id": "b",
+     "text": "sangue"
+    },
+    {
+     "id": "c",
+     "text": "redenho"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "o redenho do fígado",
+   "feedbackCorrect": "O redenho também era queimado no altar.",
+   "feedbackWrong": {
+    "a": "O coração não é citado.",
+    "b": "O sangue já tinha sido usado."
+   },
+   "hint": "Veja o que Moisés retira junto com a gordura das entranhas.",
+   "learningObjective": "Lembrar a palavra exata do versículo (8:16).",
+   "evidence": [
+    "Levítico 8:16"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Levítico 8:14 mostra?",
+   "verseRef": "Levítico 8:14",
+   "passageA": {
+    "ref": "Levítico 8:14"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "Arão e seus filhos estavam sendo separados para servir como sacerdotes."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Antes de servir, eles precisam de oferta pelo pecado"
+    },
+    {
+     "id": "b",
+     "text": "Eles já estavam limpos e não precisavam de nada"
+    },
+    {
+     "id": "c",
+     "text": "Só o povo precisava de oferta pelo pecado"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "o novilho da oferta pelo pecado",
+   "feedbackCorrect": "Os próprios sacerdotes começam com expiação.",
+   "feedbackWrong": {
+    "b": "O novilho é pela culpa deles.",
+    "c": "Arão e os filhos impõem as mãos."
+   },
+   "hint": "Veja sobre qual oferta Arão impõe as mãos.",
+   "learningObjective": "Ligar o versículo ao seu contexto (8:14).",
+   "evidence": [
+    "Levítico 8:14"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Levítico 8:21, o carneiro foi queimado de acordo com o que o Senhor ordenou.",
+   "verseRef": "Levítico 8:21",
+   "correctOptionId": "true",
+   "evidenceSpan": "como o Senhor ordenara a Moisés",
+   "feedbackCorrect": "A consagração segue a palavra do Senhor.",
+   "feedbackWrong": {
+    "false": "O verso diz: como o Senhor ordenara."
+   },
+   "hint": "Veja de quem vem a ordem.",
+   "learningObjective": "Julgar uma afirmação pelo texto (8:21).",
+   "evidence": [
+    "Levítico 8:21"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Levítico 8:17, toque onde o novilho foi queimado.",
+   "verseRef": "Levítico 8:17",
+   "options": [
+    {
+     "id": "a",
+     "text": "pele"
+    },
+    {
+     "id": "b",
+     "text": "excremento"
+    },
+    {
+     "id": "c",
+     "text": "acampamento"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "foi queimado fora do acampamento",
+   "feedbackCorrect": "O novilho do pecado sai do arraial.",
+   "feedbackWrong": {
+    "a": "A pele foi queimada junto.",
+    "b": "O excremento também foi queimado."
+   },
+   "hint": "Veja o lugar fora do qual o novilho foi levado.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (8:17).",
+   "evidence": [
+    "Levítico 8:17"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Em Levítico 8:15, para que serviu o sangue posto no altar?",
+   "verseRef": "Levítico 8:15",
+   "options": [
+    {
+     "id": "a",
+     "text": "Para enfeitar os chifres do altar"
+    },
+    {
+     "id": "b",
+     "text": "Para marcar o lugar do sacerdote"
+    },
+    {
+     "id": "c",
+     "text": "Para avisar o povo da oferta"
+    },
+    {
+     "id": "d",
+     "text": "Para purificar e consagrar o altar"
+    }
+   ],
+   "correctOptionId": "d",
+   "evidenceSpan": "e purificou o altar",
+   "feedbackCorrect": "O próprio altar precisava ser purificado.",
+   "feedbackWrong": {
+    "a": "Não se trata de enfeite.",
+    "b": "O sangue não marca lugar.",
+    "c": "O povo não aparece neste verso."
+   },
+   "hint": "Veja os dois verbos que Moisés aplica ao altar.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (8:15).",
+   "evidence": [
+    "Levítico 8:15"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Levítico 8:18–19?",
+   "verseRef": "Levítico 8:18–19",
+   "options": [
+    {
+     "id": "a",
+     "text": "O carneiro é trazido"
+    },
+    {
+     "id": "b",
+     "text": "Moisés o imola e asperge o sangue"
+    },
+    {
+     "id": "c",
+     "text": "Arão e os filhos impõem as mãos sobre ele"
+    }
+   ],
+   "correctOrder": [
+    "a",
+    "c",
+    "b"
+   ],
+   "evidenceSpan": "aspergiu o sangue em torno do altar",
+   "feedbackCorrect": "Trazer, impor as mãos, imolar.",
+   "feedbackWrong": {
+    "default": "O sangue só vem depois da imposição das mãos."
+   },
+   "hint": "Veja quando Arão toca o carneiro.",
+   "learningObjective": "Reconhecer a sequência do texto (8:18–19).",
+   "evidence": [
+    "Levítico 8:18–19"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Levítico 8:20, o que Moisés queimou junto com a cabeça e os pedaços?",
+   "verseRef": "Levítico 8:20",
+   "options": [
+    {
+     "id": "a",
+     "text": "pele"
+    },
+    {
+     "id": "b",
+     "text": "lã"
+    },
+    {
+     "id": "c",
+     "text": "gordura"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "Moisés queimou a cabeça, os pedaços e a gordura",
+   "feedbackCorrect": "Tudo do carneiro sobe ao altar.",
+   "feedbackWrong": {
+    "a": "A pele do carneiro não é citada aqui.",
+    "b": "O texto não fala de lã."
+   },
+   "hint": "Veja o que já tinha sido retirado das entranhas no novilho.",
+   "learningObjective": "Lembrar a palavra exata do versículo (8:20).",
+   "evidence": [
+    "Levítico 8:20"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Levítico 8:14 a Hebreus 7:27?",
+   "verseRef": "Levítico 8:14",
+   "passageA": {
+    "ref": "Levítico 8:14",
+    "text": "impuseram as mãos sobre a cabeça do novilho"
+   },
+   "passageB": {
+    "ref": "Hebreus 7:27"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Jesus não precisa oferecer por si"
+    },
+    {
+     "id": "b",
+     "text": "Jesus oferece todos os dias"
+    },
+    {
+     "id": "c",
+     "text": "O sacerdote antigo era sem pecado"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "impuseram as mãos sobre a cabeça do novilho",
+   "feedbackCorrect": "Arão ofereceu por si; Jesus, sem pecado, ofereceu-se uma vez.",
+   "feedbackWrong": {
+    "b": "Hebreus diz que foi uma vez.",
+    "c": "Arão precisou de oferta por si."
+   },
+   "hint": "Compare o sacerdote antigo com Jesus em Hebreus.",
+   "learningObjective": "Ligar o versículo ao seu contexto (8:14).",
+   "evidence": [
+    "Levítico 8:14",
+    "Hebreus 7:27"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Levítico 8:16, a gordura do novilho foi levada para fora com a carne.",
+   "verseRef": "Levítico 8:16",
+   "correctOptionId": "false",
+   "evidenceSpan": "e Moisés queimou isso sobre o altar",
+   "feedbackCorrect": "A gordura subiu no altar; a carne saiu.",
+   "feedbackWrong": {
+    "true": "O verso diz que a gordura foi queimada no altar."
+   },
+   "hint": "Veja o destino da gordura das entranhas.",
+   "learningObjective": "Julgar uma afirmação pelo texto (8:16).",
+   "evidence": [
+    "Levítico 8:16"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Levítico 8:21, toque o que Moisés usou para lavar as entranhas.",
+   "verseRef": "Levítico 8:21",
+   "options": [
+    {
+     "id": "a",
+     "text": "água"
+    },
+    {
+     "id": "b",
+     "text": "pernas"
+    },
+    {
+     "id": "c",
+     "text": "aroma"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "lavou as entranhas e as pernas com água",
+   "feedbackCorrect": "A água limpa o que vai ao altar.",
+   "feedbackWrong": {
+    "b": "As pernas foram lavadas, não usadas para lavar.",
+    "c": "O aroma é o que sobe."
+   },
+   "hint": "Veja o que limpa as entranhas e as pernas.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (8:21).",
+   "evidence": [
+    "Levítico 8:21"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura Levítico 8:14–15 sustenta sobre servir a Deus?",
+   "verseRef": "Levítico 8:14–15",
+   "options": [
+    {
+     "id": "a",
+     "text": "O cargo de sacerdote apaga o pecado sozinho"
+    },
+    {
+     "id": "b",
+     "text": "O altar é santo por si e não precisa de sangue"
+    },
+    {
+     "id": "c",
+     "text": "A consagração depende só da roupa do sacerdote"
+    },
+    {
+     "id": "d",
+     "text": "Quem serve também precisa de expiação antes de começar"
+    }
+   ],
+   "correctOptionId": "d",
+   "evidenceSpan": "para fazer expiação por ele",
+   "feedbackCorrect": "Altar e sacerdotes passam pelo sangue.",
+   "feedbackWrong": {
+    "a": "Arão impõe as mãos sobre o novilho pelo pecado.",
+    "b": "O altar é purificado com sangue.",
+    "c": "O texto fala de sangue, não de roupa."
+   },
+   "hint": "Veja sobre quem as mãos são impostas.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (8:14–15).",
+   "evidence": [
+    "Levítico 8:14–15"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica da oferta pelo pecado em Levítico 8:16–17?",
+   "verseRef": "Levítico 8:16–17",
+   "options": [
+    {
+     "id": "a",
+     "text": "O resto do novilho é queimado fora do acampamento"
+    },
+    {
+     "id": "b",
+     "text": "A gordura das entranhas é separada"
+    },
+    {
+     "id": "c",
+     "text": "Ela sobe em fogo no altar"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "c",
+    "a"
+   ],
+   "evidenceSpan": "conforme o Senhor havia ordenado a Moisés",
+   "feedbackCorrect": "Parte ao altar, parte fora do arraial.",
+   "feedbackWrong": {
+    "default": "O resto sai do acampamento depois de a gordura subir."
+   },
+   "hint": "Veja o que vai ao altar e o que vai para fora.",
+   "learningObjective": "Reconhecer a sequência do texto (8:16–17).",
+   "evidence": [
+    "Levítico 8:16–17"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Levítico 8:21, como era o aroma do holocausto do carneiro?",
+   "verseRef": "Levítico 8:21",
+   "options": [
+    {
+     "id": "a",
+     "text": "forte"
+    },
+    {
+     "id": "b",
+     "text": "agradável"
+    },
+    {
+     "id": "c",
+     "text": "amargo"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "era um holocausto de aroma agradável",
+   "feedbackCorrect": "O holocausto inteiro agrada ao Senhor.",
+   "feedbackWrong": {
+    "a": "O verso não fala de força do cheiro.",
+    "c": "Nada aqui é amargo."
+   },
+   "hint": "Veja como o Senhor recebe a oferta queimada.",
+   "learningObjective": "Lembrar a palavra exata do versículo (8:21).",
+   "evidence": [
+    "Levítico 8:21"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Levítico 8:15 a Hebreus 9:22?",
+   "verseRef": "Levítico 8:15",
+   "passageA": {
+    "ref": "Levítico 8:15",
+    "text": "pegou o sangue e, com o dedo, o colocou nos chifres do altar"
+   },
+   "passageB": {
+    "ref": "Hebreus 9:22"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "O sangue era só um costume"
+    },
+    {
+     "id": "b",
+     "text": "Purificação apenas com água"
+    },
+    {
+     "id": "c",
+     "text": "Sem sangue não há remissão"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "o colocou nos chifres do altar",
+   "feedbackCorrect": "Hebreus diz que quase tudo é purificado com sangue.",
+   "feedbackWrong": {
+    "a": "Hebreus diz que o sangue é necessário.",
+    "b": "Hebreus fala de sangue, não só de água."
+   },
+   "hint": "Veja o que Hebreus diz sem derramamento de sangue.",
+   "learningObjective": "Ligar o versículo ao seu contexto (8:15).",
+   "evidence": [
+    "Levítico 8:15",
+    "Hebreus 9:22"
+   ]
+  }
+ ]
 }

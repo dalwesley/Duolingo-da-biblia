@@ -205,24 +205,24 @@
       "options": [
         {
           "id": "a",
-          "text": "fruto"
+          "text": "justos"
         },
         {
           "id": "b",
-          "text": "ações"
+          "text": "fruto"
         },
         {
           "id": "c",
-          "text": "justos"
+          "text": "ações"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Dizei aos justos que lhes irá bem",
       "feedbackCorrect": "A palavra de ânimo é dirigida aos justos.",
       "feedbackWrong": {
-        "a": "Fruto é o resultado; o alvo da fala são os justos.",
-        "b": "Ações explicam o fruto; o destinatário são os justos."
+        "b": "Fruto é o resultado; o alvo da fala são os justos.",
+        "c": "Ações explicam o fruto; o destinatário são os justos."
       },
       "hint": "Veja a quem o verbo \"dizei\" se dirige.",
       "learningObjective": "Identificar o destinatário da promessa.",
@@ -245,11 +245,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Profetas fiéis"
+          "text": "Capitães de cinquenta"
         },
         {
           "id": "b",
-          "text": "Meninos"
+          "text": "Profetas fiéis"
         },
         {
           "id": "c",
@@ -257,17 +257,17 @@
         },
         {
           "id": "d",
-          "text": "Capitães de cinquenta"
+          "text": "Meninos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "lhes darei meninos como príncipes",
       "feedbackCorrect": "O juízo inclui líderes imaturos: meninos como príncipes.",
       "feedbackWrong": {
-        "a": "O profeta também está na lista removida.",
-        "c": "O ancião está entre os removidos (v.2).",
-        "d": "O capitão de cinquenta é removido (v.3)."
+        "a": "O capitão de cinquenta é removido (v.3).",
+        "b": "O profeta também está na lista removida.",
+        "c": "O ancião está entre os removidos (v.2)."
       },
       "hint": "Leia quem será dado como príncipe.",
       "learningObjective": "Notar a troca de liderança.",
@@ -313,7 +313,7 @@
       "feedbackWrong": {
         "default": "Comece pela opressão do povo."
       },
-      "hint": "O versículo começa com \"O povo\".",
+      "hint": "A desordem desce do povo todo para o vizinho e as idades.",
       "learningObjective": "Reconhecer a ordem da opressão.",
       "evidence": [
         "Isaías 3:5"
@@ -383,24 +383,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Abundância garantida"
+          "text": "Sustento humano removido"
         },
         {
           "id": "b",
-          "text": "Liderança reforçada"
+          "text": "Abundância garantida"
         },
         {
           "id": "c",
-          "text": "Sustento humano removido"
+          "text": "Liderança reforçada"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "removerá de Jerusalém e de Judá o sustento e o apoio",
       "feedbackCorrect": "A cena começa com a remoção do que sustenta a cidade.",
       "feedbackWrong": {
-        "a": "O texto fala de remoção, não de abundância.",
-        "b": "Os líderes estão na lista do que se remove."
+        "b": "O texto fala de remoção, não de abundância.",
+        "c": "Os líderes estão na lista do que se remove."
       },
       "hint": "Veja o que o Senhor remove.",
       "learningObjective": "Ligar a remoção ao contexto da ruína.",
@@ -458,7 +458,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Jerusalém"
+          "text": "gloriosa"
         },
         {
           "id": "b",
@@ -466,7 +466,7 @@
         },
         {
           "id": "c",
-          "text": "gloriosa"
+          "text": "Jerusalém"
         }
       ],
       "correctOptionId": "b",
@@ -474,8 +474,8 @@
       "evidenceSpan": "pois sua língua e suas obras estão contra o Senhor",
       "feedbackCorrect": "\"Pois\" liga a ruína à língua e às obras contra o Senhor.",
       "feedbackWrong": {
-        "a": "Nomeia a cidade; a causa vem depois.",
-        "c": "Descreve a presença; não marca a causa."
+        "a": "Descreve a presença; não marca a causa.",
+        "c": "Nomeia a cidade; a causa vem depois."
       },
       "hint": "É a conjunção antes de \"sua língua\".",
       "learningObjective": "Tocar o marcador de causa.",
@@ -498,29 +498,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Meninos príncipes trazem paz imediata"
+          "text": "Liderança imatura abre espaço à opressão mútua"
         },
         {
           "id": "b",
-          "text": "O idoso passa a governar com firmeza"
+          "text": "Meninos príncipes trazem paz imediata"
         },
         {
           "id": "c",
-          "text": "O povo deixa de se oprimir"
+          "text": "O idoso passa a governar com firmeza"
         },
         {
           "id": "d",
-          "text": "Liderança imatura abre espaço à opressão mútua"
+          "text": "O povo deixa de se oprimir"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "O povo oprimirá uns aos outros",
       "feedbackCorrect": "Depois de meninos como príncipes, o povo oprime uns aos outros.",
       "feedbackWrong": {
-        "a": "O texto segue com opressão, não com paz.",
-        "b": "O jovem se atreve contra o idoso.",
-        "c": "O versículo afirma a opressão mútua."
+        "b": "O texto segue com opressão, não com paz.",
+        "c": "O jovem se atreve contra o idoso.",
+        "d": "O versículo afirma a opressão mútua."
       },
       "hint": "Leia o que acontece depois dos meninos príncipes.",
       "learningObjective": "Relacionar liderança frágil e opressão.",
@@ -588,23 +588,23 @@
       "options": [
         {
           "id": "a",
-          "text": "fruto"
+          "text": "sustento"
         },
         {
           "id": "b",
-          "text": "sustento"
+          "text": "fruto"
         },
         {
           "id": "c",
           "text": "manto"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "pois comerão do fruto das suas ações",
       "feedbackCorrect": "O bem aos justos se explica pelo fruto das ações.",
       "feedbackWrong": {
-        "b": "Sustento é o que foi removido no início.",
+        "a": "Sustento é o que foi removido no início.",
         "c": "Manto aparece na cena da recusa de governar."
       },
       "hint": "Veja o que eles comerão.",
@@ -712,7 +712,7 @@
       "options": [
         {
           "id": "a",
-          "text": "rostos"
+          "text": "almas"
         },
         {
           "id": "b",
@@ -720,7 +720,7 @@
         },
         {
           "id": "c",
-          "text": "almas"
+          "text": "rostos"
         }
       ],
       "correctOptionId": "b",
@@ -728,8 +728,8 @@
       "evidenceSpan": "proclamam seus pecados como Sodoma",
       "feedbackCorrect": "O pecado é proclamado como Sodoma, sem encobrir.",
       "feedbackWrong": {
-        "a": "Rostos testificam; a comparação é com Sodoma.",
-        "c": "Almas recebem o ai; a comparação é Sodoma."
+        "a": "Almas recebem o ai; a comparação é Sodoma.",
+        "c": "Rostos testificam; a comparação é com Sodoma."
       },
       "hint": "É o nome próprio da comparação.",
       "learningObjective": "Tocar a comparação do pecado aberto.",
@@ -752,29 +752,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Não há diferença entre justo e quem peca como Sodoma"
+          "text": "Não há diferença entre o justo e quem peca como Sodoma"
         },
         {
           "id": "b",
-          "text": "Qualquer manto já resolve o governo da cidade"
+          "text": "A queda não tem ligação com a língua nem com as obras"
         },
         {
           "id": "c",
-          "text": "A queda não tem ligação com língua e obras"
+          "text": "O medo chega a quem governa, mas o justo ouve palavra boa"
         },
         {
           "id": "d",
-          "text": "A ruína assusta até quem é chamado a governar, mas o justo ainda ouve bem"
+          "text": "Qualquer manto já basta para governar a cidade toda"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "não me coloquem como príncipe do povo",
       "feedbackCorrect": "A recusa de governar mostra o peso da ruína; o v.10 ainda fala aos justos.",
       "feedbackWrong": {
         "a": "Há ai e há palavra de bem aos justos.",
-        "b": "O chamado é recusado por falta de pão e veste.",
-        "c": "O v.8 liga queda a língua e obras."
+        "b": "O v.8 liga queda a língua e obras.",
+        "d": "O chamado é recusado por falta de pão e veste."
       },
       "hint": "Compare a recusa do príncipe com o v.10.",
       "learningObjective": "Escolher a leitura que o trecho sustenta.",
@@ -844,24 +844,24 @@
       "options": [
         {
           "id": "a",
-          "text": "manto"
+          "text": "obras"
         },
         {
           "id": "b",
-          "text": "pão"
+          "text": "manto"
         },
         {
           "id": "c",
-          "text": "obras"
+          "text": "pão"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "sua língua e suas obras estão contra o Senhor",
       "feedbackCorrect": "O termo que carrega a acusação junto com a língua é obras.",
       "feedbackWrong": {
-        "a": "Manto aparece na cena do príncipe recusado.",
-        "b": "Pão é parte do sustento removido."
+        "b": "Manto aparece na cena do príncipe recusado.",
+        "c": "Pão é parte do sustento removido."
       },
       "hint": "O par com \"língua e suas\".",
       "learningObjective": "Lembrar o termo da acusação ética.",
@@ -892,24 +892,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Festa sem juízo"
+          "text": "Quebra do sustento de pão"
         },
         {
           "id": "b",
-          "text": "Abundância da aliança"
+          "text": "Festa sem juízo"
         },
         {
           "id": "c",
-          "text": "Quebra do sustento de pão"
+          "text": "Abundância da aliança"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "todo o sustento de pão",
       "feedbackCorrect": "A remoção do pão em Isaías ecoa a quebra do sustento na aliança.",
       "feedbackWrong": {
-        "a": "O tema aqui é sustento, não festa.",
-        "b": "Os dois textos falam de falta, não de fartura."
+        "b": "O tema aqui é sustento, não festa.",
+        "c": "Os dois textos falam de falta, não de fartura."
       },
       "hint": "Compare o pão removido.",
       "learningObjective": "Ligar o juízo de Isaías à aliança.",

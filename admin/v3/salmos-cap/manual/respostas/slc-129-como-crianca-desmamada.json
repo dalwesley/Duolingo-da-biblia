@@ -1,689 +1,700 @@
 {
-  "study": {
-    "passageRef": "Salmos 131:1–3",
-    "passages": [
-      {
-        "ref": "Salmos 131:1–3"
-      }
-    ],
-    "context": "Senhor, não é altivo o meu coração; aquietei a minh’alma como a criança desmamada.",
-    "keyword": "Senhor",
-    "keywordGloss": "Palavra central neste trecho do salmo.",
-    "focusQuestion": "Como este salmo orienta a sua oração hoje?",
-    "reflectionPrompts": [
-      "Como criança desmamada",
-      "Confiança",
-      "Oração"
-    ],
-    "facts": [
-      {
-        "text": "Senhor, meu coração não se exaltou nem meus olhos se elevaram; não me ocupo de grandes questões, ne…",
-        "evidenceRef": "Salmos 131:1",
-        "evidenceSpan": "Senhor"
-      },
-      {
-        "text": "Aquietei-me e sosseguei como uma criança desmamada nos.",
-        "evidenceRef": "Salmos 131:2",
-        "evidenceSpan": "Aquietei-me e sosseguei como uma criança desmamada nos"
-      },
-      {
-        "text": "Espere, ó Israel, no Senhor, desde agora e para sempre.",
-        "evidenceRef": "Salmos 131:3",
-        "evidenceSpan": "Espere"
-      },
-      {
-        "text": "Senhor, meu coração não se exaltou nem meus olhos se elevaram; não me ocupo de grandes questões, ne…",
-        "evidenceRef": "Salmos 131:1",
-        "evidenceSpan": "Senhor"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "Senhor",
-        "gloss": "Palavra central neste trecho do salmo."
-      },
-      {
-        "term": "coração",
-        "gloss": "Termo que carrega o sentido deste salmo."
-      },
-      {
-        "term": "exaltou",
-        "gloss": "Termo que carrega o sentido deste salmo."
-      }
-    ],
-    "structure": [
-      {
-        "label": "Senhor meu coração não se exaltou",
-        "evidenceRef": "Salmos 131:1"
-      },
-      {
-        "label": "Aquietei-me e sosseguei como uma criança",
-        "evidenceRef": "Salmos 131:2"
-      },
-      {
-        "label": "Espere ó israel no senhor desde",
-        "evidenceRef": "Salmos 131:3"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "contraste",
-        "text": "O texto liga as partes com \"nem\".",
-        "marker": "nem",
-        "evidenceRef": "Salmos 131:1"
-      },
-      {
-        "kind": "sequência",
-        "text": "O salmo avança na oração e no argumento.",
-        "marker": null,
-        "evidenceRef": "Salmos 131:2"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "Salmos 103:1",
-        "bridge": "Bendize a alma"
-      },
-      {
-        "ref": "Salmos 139:14",
-        "bridge": "Feitos de modo admirável"
-      },
-      {
-        "ref": "Hebreus 13:15",
-        "bridge": "Sacrifício de louvor"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O salmo só fala de emoção humana, sem relação com Deus.",
-        "why": "O texto dirige-se a Deus e fala da sua ação."
-      },
-      {
-        "text": "Tudo no trecho é ameaça sem esperança.",
-        "why": "Humildade e quietude: Israel espera no Senhor desde agora e para sempre."
-      },
-      {
-        "text": "O texto permite qualquer leitura, sem apoiar-se nas palavras.",
-        "why": "As afirmações do salmo são concretas e verificáveis no versículo."
-      }
-    ],
-    "centralInsight": "Humildade e quietude: Israel espera no Senhor desde agora e para sempre.",
-    "anchorQuestion": "O que Salmos 131:1 destaca neste salmo?"
+ "study": {
+  "passageRef": "Salmos 131:1–3",
+  "passages": [
+   {
+    "ref": "Salmos 131:1–3"
+   }
+  ],
+  "context": "Davi não se exalta nem busca o que é grande demais; aquietou a alma como criança desmamada no colo da mãe e chama Israel a esperar.",
+  "keyword": "desmamada",
+  "keywordGloss": "Que já não mama.",
+  "focusQuestion": "O que tem agitado sua alma?",
+  "reflectionPrompts": [
+   "Coração humilde",
+   "Alma quieta",
+   "Espere, ó Israel"
+  ],
+  "facts": [
+   {
+    "text": "O coração não se exaltou.",
+    "evidenceRef": "Salmos 131:1",
+    "evidenceSpan": "meu coração não se exaltou"
+   },
+   {
+    "text": "Não se ocupa do que é grande demais.",
+    "evidenceRef": "Salmos 131:1",
+    "evidenceSpan": "não me ocupo de grandes questões"
+   },
+   {
+    "text": "Aquietou-se como criança.",
+    "evidenceRef": "Salmos 131:2",
+    "evidenceSpan": "Aquietei-me e sosseguei como uma criança desmamada"
+   },
+   {
+    "text": "Nos braços da mãe.",
+    "evidenceRef": "Salmos 131:2",
+    "evidenceSpan": "nos braços de sua mãe"
+   },
+   {
+    "text": "Espere no Senhor.",
+    "evidenceRef": "Salmos 131:3",
+    "evidenceSpan": "Espere, ó Israel, no Senhor"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "exaltou",
+    "gloss": "Encheu-se de orgulho."
+   },
+   {
+    "term": "sosseguei",
+    "gloss": "Fiquei em paz."
+   },
+   {
+    "term": "maravilhosas",
+    "gloss": "Grandes e difíceis demais."
+   }
+  ],
+  "structure": [
+   {
+    "label": "Humildade",
+    "evidenceRef": "Salmos 131:1"
+   },
+   {
+    "label": "Quietude",
+    "evidenceRef": "Salmos 131:2"
+   },
+   {
+    "label": "Esperança",
+    "evidenceRef": "Salmos 131:3"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "contraste",
+    "text": "Não se ocupa do grande; aquieta-se.",
+    "marker": null,
+    "evidenceRef": "Salmos 131:2"
+   },
+   {
+    "kind": "resultado",
+    "text": "Assim é a minha alma.",
+    "marker": "assim",
+    "evidenceRef": "Salmos 131:2"
+   },
+   {
+    "kind": "propósito",
+    "text": "Espere para sempre.",
+    "marker": null,
+    "evidenceRef": "Salmos 131:3"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "Mateus 18:3",
+    "bridge": "Ser como criança"
+   },
+   {
+    "ref": "Filipenses 4:7",
+    "bridge": "Paz que guarda"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "Humildade é ser fraco.",
+    "why": "\"Aquietei-me e sosseguei\" (131:2)."
+   },
+   {
+    "text": "O salmista quer tudo entender.",
+    "why": "\"não me ocupo de grandes questões\" (131:1)."
+   },
+   {
+    "text": "A espera é só por hoje.",
+    "why": "\"desde agora e para sempre\" (131:3)."
+   }
+  ],
+  "centralInsight": "Humildade e quietude: Israel espera no Senhor desde agora e para sempre.",
+  "anchorQuestion": "Em que você precisa se aquietar hoje?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Salmos 131:2, a alma de Davi está quieta.",
+   "verseRef": "Salmos 131:2",
+   "correctOptionId": "true",
+   "evidenceSpan": "Aquietei-me e sosseguei",
+   "feedbackCorrect": "Paz interior.",
+   "feedbackWrong": {
+    "false": "O verso diz isso."
+   },
+   "hint": "Repare no estado da alma.",
+   "learningObjective": "Julgar uma afirmação pelo texto (131:2).",
+   "evidence": [
+    "Salmos 131:2"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Salmos 131:2, toque como é a criança.",
+   "verseRef": "Salmos 131:2",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Segundo Salmos 131:1, senhor.",
-      "verseRef": "Salmos 131:1",
-      "correctOptionId": "true",
-      "evidenceSpan": "Senhor",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
-      "feedbackWrong": {
-        "false": "Releia o versículo: o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 131:1 afirma.",
-      "evidence": [
-        "Salmos 131:1"
-      ]
+     "id": "a",
+     "text": "desmamada"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Salmos 131:1, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Salmos 131:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Senhor"
-        },
-        {
-          "id": "b",
-          "text": "meu"
-        },
-        {
-          "id": "c",
-          "text": "coração"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Senhor",
-      "feedbackCorrect": "O versículo destaca «Senhor».",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Salmos 131:1"
-      ]
+     "id": "b",
+     "text": "criança"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Salmos 131:3, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 131:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "Espere"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer orante no texto"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de louvar o Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Espere",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Salmos 131:3"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Salmos 131:1 na ordem do texto.",
-      "verseRef": "Salmos 131:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Senhor"
-        },
-        {
-          "id": "b",
-          "text": "coração não"
-        },
-        {
-          "id": "c",
-          "text": "se exaltou"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Senhor",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Salmos 131:1"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Salmos 131:1, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 131:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "coração"
-        },
-        {
-          "id": "b",
-          "text": "Senhor"
-        },
-        {
-          "id": "c",
-          "text": "meu"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "coração",
-      "feedbackCorrect": "A palavra do versículo é «coração».",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Salmos 131:1"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Salmos 131:1 comunica que se liga a este contexto.",
-      "verseRef": "Salmos 131:1",
-      "passageA": {
-        "ref": "Salmos 131:1"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Senhor, não é altivo o meu coração; aquietei a minh’alma como a criança desmamada."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Oração ligada ao salmo"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda oração"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Senhor",
-      "feedbackCorrect": "O versículo conversa com o contexto do salmo.",
-      "feedbackWrong": {
-        "b": "O salmo chama à oração, não à fuga.",
-        "c": "O texto fala a Deus, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Salmos 131:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Salmos 131:1, o marcador nem une ideias no fluxo do texto.",
-      "verseRef": "Salmos 131:1",
-      "correctOptionId": "true",
-      "evidenceSpan": "nem",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
-      "feedbackWrong": {
-        "false": "Releia o versículo: o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 131:1 afirma.",
-      "evidence": [
-        "Salmos 131:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Salmos 131:1, toque a palavra que marca a relação no texto.",
-      "verseRef": "Salmos 131:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "nem"
-        },
-        {
-          "id": "b",
-          "text": "Senhor"
-        },
-        {
-          "id": "c",
-          "text": "meu"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "nem",
-      "feedbackCorrect": "O versículo destaca «nem».",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Salmos 131:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Segundo Salmos 131:3, o que o texto apresenta com clareza (cam).",
-      "verseRef": "Salmos 131:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto liga a ação de Deus ao orante"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer orante no texto"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de louvar o Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Espere",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Salmos 131:3"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "O texto mostra avança o movimento deste salmo.",
-      "verseRef": "Salmos 131:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Senhor meu coração não se exaltou"
-        },
-        {
-          "id": "b",
-          "text": "Aquietei-me e sosseguei como uma criança"
-        },
-        {
-          "id": "c",
-          "text": "Espere ó israel no senhor desde"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Senhor",
-      "feedbackCorrect": "Os movimentos seguem a ordem do salmo.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do salmo.",
-      "evidence": [
-        "Salmos 131:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Salmos 131:3, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 131:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "Espere"
-        },
-        {
-          "id": "b",
-          "text": "Senhor"
-        },
-        {
-          "id": "c",
-          "text": "meu"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Espere",
-      "feedbackCorrect": "A palavra do versículo é «Espere».",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Salmos 131:3"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Salmos 131:1 a Salmos 103:1.",
-      "verseRef": "Salmos 131:1",
-      "passageA": {
-        "ref": "Salmos 131:1"
-      },
-      "passageB": {
-        "ref": "Salmos 103:1"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Bendize a alma"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de oração"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Senhor",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o salmo a outro texto.",
-      "evidence": [
-        "Salmos 131:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "O salmo permite concluir que Deus está ausente e indiferente ao orante.",
-      "verseRef": "Salmos 131:3",
-      "correctOptionId": "false",
-      "evidenceSpan": "Espere",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
-      "feedbackWrong": {
-        "true": "Releia o versículo: o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 131:3 afirma.",
-      "evidence": [
-        "Salmos 131:3"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Salmos 131:3, toque o trecho que sustenta a leitura do salmo.",
-      "verseRef": "Salmos 131:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "Israel"
-        },
-        {
-          "id": "b",
-          "text": "Espere"
-        },
-        {
-          "id": "c",
-          "text": "Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Israel",
-      "feedbackCorrect": "O versículo destaca «Israel».",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Salmos 131:3"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Segundo Salmos 131:3, o que o texto apresenta com clareza (pro).",
-      "verseRef": "Salmos 131:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto liga a ação de Deus ao orante"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer orante no texto"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de louvar o Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Senhor",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Salmos 131:3"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência mostra a lógica do salmo.",
-      "verseRef": "Salmos 131:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "O orante apresenta sua situação a Deus"
-        },
-        {
-          "id": "b",
-          "text": "O texto afirma a ação ou o caráter de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Surge confiança, louvor ou pedido final"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Senhor",
-      "feedbackCorrect": "A lógica vai da situação à resposta de fé.",
-      "feedbackWrong": {
-        "default": "Comece pela situação do orante."
-      },
-      "hint": "Do clamor à confiança.",
-      "learningObjective": "Ver o encadeamento do salmo.",
-      "evidence": [
-        "Salmos 131:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Salmos 131:2, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 131:2",
-      "options": [
-        {
-          "id": "a",
-          "text": "Aquietei-me"
-        },
-        {
-          "id": "b",
-          "text": "Senhor"
-        },
-        {
-          "id": "c",
-          "text": "meu"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Aquietei-me",
-      "feedbackCorrect": "A palavra do versículo é «Aquietei-me».",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Salmos 131:2"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Salmos 131:1 a Salmos 139:14.",
-      "verseRef": "Salmos 131:1",
-      "passageA": {
-        "ref": "Salmos 131:1"
-      },
-      "passageB": {
-        "ref": "Salmos 139:14"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Feitos de modo admirável"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de oração"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Senhor",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o salmo a outro texto.",
-      "evidence": [
-        "Salmos 131:1"
-      ]
+     "id": "c",
+     "text": "mãe"
     }
-  ]
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "uma criança desmamada",
+   "feedbackCorrect": "Descanso sem exigir.",
+   "feedbackWrong": {
+    "b": "\"Criança\" é a imagem.",
+    "c": "\"Mãe\" a segura."
+   },
+   "hint": "Compare com a mãe que a segura.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (131:2).",
+   "evidence": [
+    "Salmos 131:2"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Salmos 131:1, o que o coração não fez?",
+   "verseRef": "Salmos 131:1",
+   "options": [
+    {
+     "id": "a",
+     "text": "Não ficou triste"
+    },
+    {
+     "id": "b",
+     "text": "Não parou de orar"
+    },
+    {
+     "id": "c",
+     "text": "Não deixou de cantar"
+    },
+    {
+     "id": "d",
+     "text": "Não ficou orgulhoso"
+    }
+   ],
+   "correctOptionId": "d",
+   "evidenceSpan": "meu coração não se exaltou",
+   "feedbackCorrect": "Humildade.",
+   "feedbackWrong": {
+    "a": "Não é tristeza.",
+    "b": "Não é oração.",
+    "c": "Não é canto."
+   },
+   "hint": "Pense nos olhos que não se elevaram.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (131:1).",
+   "evidence": [
+    "Salmos 131:1"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Salmos 131:2 na ordem do texto.",
+   "verseRef": "Salmos 131:2",
+   "options": [
+    {
+     "id": "a",
+     "text": "Aquietei-me e sosseguei"
+    },
+    {
+     "id": "b",
+     "text": "assim é a minha alma para comigo"
+    },
+    {
+     "id": "c",
+     "text": "como uma criança desmamada nos braços de sua mãe"
+    }
+   ],
+   "correctOrder": [
+    "a",
+    "c",
+    "b"
+   ],
+   "evidenceSpan": "assim é a minha alma para comigo",
+   "feedbackCorrect": "Imagem do colo.",
+   "feedbackWrong": {
+    "default": "A alma vem por último."
+   },
+   "hint": "Repare na imagem do colo.",
+   "learningObjective": "Reconhecer a sequência do texto (131:2).",
+   "evidence": [
+    "Salmos 131:2"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Salmos 131:3: \"Espere, ó ___, no Senhor, desde agora e para sempre.\"",
+   "verseRef": "Salmos 131:3",
+   "options": [
+    {
+     "id": "a",
+     "text": "Egito"
+    },
+    {
+     "id": "b",
+     "text": "Israel"
+    },
+    {
+     "id": "c",
+     "text": "Babel"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "Espere, ó Israel",
+   "feedbackCorrect": "Povo chamado.",
+   "feedbackWrong": {
+    "a": "Egito muda o sentido.",
+    "c": "Babel muda o sentido."
+   },
+   "hint": "Lembre a espera que não acaba.",
+   "learningObjective": "Lembrar a palavra exata do versículo (131:3).",
+   "evidence": [
+    "Salmos 131:3"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Salmos 131:2 mostra?",
+   "verseRef": "Salmos 131:2",
+   "passageA": {
+    "ref": "Salmos 131:2"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "Uma criança desmamada já não chora pelo leite, só descansa com a mãe."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Davi chora sem parar"
+    },
+    {
+     "id": "b",
+     "text": "Davi exige tudo de Deus"
+    },
+    {
+     "id": "c",
+     "text": "Davi descansa em Deus sem exigir"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "como uma criança desmamada",
+   "feedbackCorrect": "Descanso confiante.",
+   "feedbackWrong": {
+    "a": "Descansa.",
+    "b": "Não exige."
+   },
+   "hint": "Veja o que a criança faz no colo.",
+   "learningObjective": "Ligar o versículo ao seu contexto (131:2).",
+   "evidence": [
+    "Salmos 131:2"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Salmos 131:1, Davi não busca coisas grandes demais para ele.",
+   "verseRef": "Salmos 131:1",
+   "correctOptionId": "true",
+   "evidenceSpan": "nem de coisas que são maravilhosas demais para mim",
+   "feedbackCorrect": "Limites aceitos.",
+   "feedbackWrong": {
+    "false": "O verso diz isso."
+   },
+   "hint": "Repare no limite que ele aceita.",
+   "learningObjective": "Julgar uma afirmação pelo texto (131:1).",
+   "evidence": [
+    "Salmos 131:1"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Salmos 131:1, toque o que não se elevou.",
+   "verseRef": "Salmos 131:1",
+   "options": [
+    {
+     "id": "a",
+     "text": "olhos"
+    },
+    {
+     "id": "b",
+     "text": "coração"
+    },
+    {
+     "id": "c",
+     "text": "questões"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "nem meus olhos se elevaram",
+   "feedbackCorrect": "Olhar humilde.",
+   "feedbackWrong": {
+    "b": "\"Coração\" não se exaltou.",
+    "c": "\"Questões\" não ocupam."
+   },
+   "hint": "Compare com o coração que não se exaltou.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (131:1).",
+   "evidence": [
+    "Salmos 131:1"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Em Salmos 131:3, por quanto tempo esperar?",
+   "verseRef": "Salmos 131:3",
+   "options": [
+    {
+     "id": "a",
+     "text": "Sem fim"
+    },
+    {
+     "id": "b",
+     "text": "Uma semana"
+    },
+    {
+     "id": "c",
+     "text": "Só hoje"
+    },
+    {
+     "id": "d",
+     "text": "Um ano"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "desde agora e para sempre",
+   "feedbackCorrect": "Espera contínua.",
+   "feedbackWrong": {
+    "b": "Não semana.",
+    "c": "Não só hoje.",
+    "d": "Não um ano."
+   },
+   "hint": "Pense na esperança de Israel.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (131:3).",
+   "evidence": [
+    "Salmos 131:3"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Salmos 131:1–2?",
+   "verseRef": "Salmos 131:1–2",
+   "options": [
+    {
+     "id": "a",
+     "text": "A alma se aquieta como criança"
+    },
+    {
+     "id": "b",
+     "text": "Não busca o grande demais"
+    },
+    {
+     "id": "c",
+     "text": "O coração não se exalta"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "b",
+    "a"
+   ],
+   "evidenceSpan": "Aquietei-me e sosseguei",
+   "feedbackCorrect": "Humildade e paz.",
+   "feedbackWrong": {
+    "default": "A paz vem por último."
+   },
+   "hint": "Pense na humildade que traz paz.",
+   "learningObjective": "Reconhecer a sequência do texto (131:1–2).",
+   "evidence": [
+    "Salmos 131:1–2"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Salmos 131:2: \"Aquietei-me e sosseguei como uma criança desmamada nos ___ de sua mãe; assim é a minha alma para comigo.\"",
+   "verseRef": "Salmos 131:2",
+   "options": [
+    {
+     "id": "a",
+     "text": "braços"
+    },
+    {
+     "id": "b",
+     "text": "campos"
+    },
+    {
+     "id": "c",
+     "text": "portões"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "nos braços de sua mãe",
+   "feedbackCorrect": "Colo.",
+   "feedbackWrong": {
+    "b": "Campos muda o sentido.",
+    "c": "Portões muda o sentido."
+   },
+   "hint": "Lembre a criança desmamada.",
+   "learningObjective": "Lembrar a palavra exata do versículo (131:2).",
+   "evidence": [
+    "Salmos 131:2"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Salmos 131:2 a Mateus 18:3?",
+   "verseRef": "Salmos 131:2",
+   "passageA": {
+    "ref": "Salmos 131:2",
+    "text": "como uma criança desmamada"
+   },
+   "passageB": {
+    "ref": "Mateus 18:3"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Ser adulto orgulhoso"
+    },
+    {
+     "id": "b",
+     "text": "Crianças ficam fora"
+    },
+    {
+     "id": "c",
+     "text": "Ser como criança para entrar"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "como uma criança",
+   "feedbackCorrect": "Jesus ensina.",
+   "feedbackWrong": {
+    "a": "Como criança.",
+    "b": "Entram."
+   },
+   "hint": "Pense no maior no Reino.",
+   "learningObjective": "Ligar o versículo ao seu contexto (131:2).",
+   "evidence": [
+    "Salmos 131:2",
+    "Mateus 18:3"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Salmos 131:3, a espera em Deus vale só para o presente.",
+   "verseRef": "Salmos 131:3",
+   "correctOptionId": "false",
+   "evidenceSpan": "desde agora e para sempre",
+   "feedbackCorrect": "Espera eterna.",
+   "feedbackWrong": {
+    "true": "É para sempre."
+   },
+   "hint": "Repare no alcance da espera.",
+   "learningObjective": "Julgar uma afirmação pelo texto (131:3).",
+   "evidence": [
+    "Salmos 131:3"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Salmos 131:1, toque do que ele não se ocupa.",
+   "verseRef": "Salmos 131:1",
+   "options": [
+    {
+     "id": "a",
+     "text": "coração"
+    },
+    {
+     "id": "b",
+     "text": "olhos"
+    },
+    {
+     "id": "c",
+     "text": "questões"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "não me ocupo de grandes questões",
+   "feedbackCorrect": "Limite humilde.",
+   "feedbackWrong": {
+    "a": "\"Coração\" não se exaltou.",
+    "b": "\"Olhos\" não se elevaram."
+   },
+   "hint": "Compare com as coisas maravilhosas demais.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (131:1).",
+   "evidence": [
+    "Salmos 131:1"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura Salmos 131:1–2 sustenta?",
+   "verseRef": "Salmos 131:1–2",
+   "options": [
+    {
+     "id": "a",
+     "text": "A humildade traz paz à alma"
+    },
+    {
+     "id": "b",
+     "text": "O orgulho traz descanso"
+    },
+    {
+     "id": "c",
+     "text": "A alma quieta é preguiçosa"
+    },
+    {
+     "id": "d",
+     "text": "Davi quer entender tudo"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "Aquietei-me e sosseguei",
+   "feedbackCorrect": "Humildade e paz.",
+   "feedbackWrong": {
+    "b": "Traz inquietação.",
+    "c": "É confiança.",
+    "d": "Não se ocupa."
+   },
+   "hint": "Pense no coração humilde e no colo.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (131:1–2).",
+   "evidence": [
+    "Salmos 131:1–2"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de Salmos 131:2–3?",
+   "verseRef": "Salmos 131:2–3",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ele convida Israel a esperar"
+    },
+    {
+     "id": "b",
+     "text": "A espera dura para sempre"
+    },
+    {
+     "id": "c",
+     "text": "A alma de Davi se aquieta"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "a",
+    "b"
+   ],
+   "evidenceSpan": "desde agora e para sempre",
+   "feedbackCorrect": "Paz que vira convite.",
+   "feedbackWrong": {
+    "default": "O para sempre vem por último."
+   },
+   "hint": "Pense na paz pessoal que vira convite.",
+   "learningObjective": "Reconhecer a sequência do texto (131:2–3).",
+   "evidence": [
+    "Salmos 131:2–3"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Salmos 131:2: \"Aquietei-me e sosseguei como uma criança desmamada nos braços de sua mãe; assim é a minha ___ para comigo.\"",
+   "verseRef": "Salmos 131:2",
+   "options": [
+    {
+     "id": "a",
+     "text": "casa"
+    },
+    {
+     "id": "b",
+     "text": "terra"
+    },
+    {
+     "id": "c",
+     "text": "alma"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "assim é a minha alma",
+   "feedbackCorrect": "Alma quieta.",
+   "feedbackWrong": {
+    "a": "Casa muda o sentido.",
+    "b": "Terra muda o sentido."
+   },
+   "hint": "Lembre o colo da mãe.",
+   "learningObjective": "Lembrar a palavra exata do versículo (131:2).",
+   "evidence": [
+    "Salmos 131:2"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Salmos 131:2 a Filipenses 4:7?",
+   "verseRef": "Salmos 131:2",
+   "passageA": {
+    "ref": "Salmos 131:2",
+    "text": "Aquietei-me e sosseguei"
+   },
+   "passageB": {
+    "ref": "Filipenses 4:7"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "A paz vem do esforço"
+    },
+    {
+     "id": "b",
+     "text": "Não existe paz"
+    },
+    {
+     "id": "c",
+     "text": "A paz de Deus guarda"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "Aquietei-me",
+   "feedbackCorrect": "Paulo ecoa.",
+   "feedbackWrong": {
+    "a": "Vem de Deus.",
+    "b": "Existe."
+   },
+   "hint": "Pense na oração sem ansiedade.",
+   "learningObjective": "Ligar o versículo ao seu contexto (131:2).",
+   "evidence": [
+    "Salmos 131:2",
+    "Filipenses 4:7"
+   ]
+  }
+ ]
 }

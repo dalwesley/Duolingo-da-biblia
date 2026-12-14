@@ -201,7 +201,7 @@
       "options": [
         {
           "id": "a",
-          "text": "ardente"
+          "text": "cruel"
         },
         {
           "id": "b",
@@ -209,16 +209,16 @@
         },
         {
           "id": "c",
-          "text": "cruel"
+          "text": "ardente"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "dia cruel, com indignação e fogo ardente",
       "feedbackCorrect": "O Dia é chamado cruel, com indignação e fogo.",
       "feedbackWrong": {
-        "a": "Ardente descreve o fogo, não o Dia em si.",
-        "b": "Terra é o alvo da devastação."
+        "b": "Terra é o alvo da devastação.",
+        "c": "Ardente descreve o fogo, não o Dia em si."
       },
       "hint": "Veja a palavra logo após \"dia\".",
       "learningObjective": "Identificar o caráter do Dia.",
@@ -241,29 +241,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O coração se alegra"
-        },
-        {
-          "id": "b",
-          "text": "Braços fortes e coração firme"
-        },
-        {
-          "id": "c",
           "text": "Só os braços se fortalecem"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Braços frouxos e coração derretido"
+        },
+        {
+          "id": "c",
+          "text": "O coração se alegra"
+        },
+        {
+          "id": "d",
+          "text": "Braços fortes e coração firme"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "todos os braços se tornarão frouxos e o coração de todos os homens se derreterá",
       "feedbackCorrect": "O juízo próximo enfraquece braços e derrete o coração.",
       "feedbackWrong": {
-        "a": "Há derretimento, não alegria.",
-        "b": "O texto fala de frouxos e derretido.",
-        "c": "Os braços se tornam frouxos."
+        "a": "Os braços se tornam frouxos.",
+        "c": "Há derretimento, não alegria.",
+        "d": "O texto fala de frouxos e derretido."
       },
       "hint": "Leia os dois efeitos no versículo.",
       "learningObjective": "Notar a reação física ao Dia.",
@@ -331,26 +331,26 @@
       "options": [
         {
           "id": "a",
-          "text": "colheita"
+          "text": "maldade"
         },
         {
           "id": "b",
-          "text": "humildade"
+          "text": "colheita"
         },
         {
           "id": "c",
-          "text": "maldade"
+          "text": "humildade"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "visitarei o mundo por causa da sua maldade",
       "feedbackCorrect": "A visita tem causa ética: a maldade do mundo.",
       "feedbackWrong": {
-        "a": "Não há colheita neste versículo.",
-        "b": "O alvo é a maldade, não a humildade."
+        "b": "Não há colheita neste versículo.",
+        "c": "O alvo é a maldade, não a humildade."
       },
-      "hint": "Veja o substantivo depois de \"por causa da sua\".",
+      "hint": "É o mal do mundo, depois vem a iniquidade dos ímpios.",
       "learningObjective": "Lembrar a causa da visita.",
       "evidence": [
         "Isaías 13:11"
@@ -454,23 +454,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Uivai"
+          "text": "pois"
         },
         {
           "id": "b",
-          "text": "pois"
+          "text": "Uivai"
         },
         {
           "id": "c",
           "text": "próximo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Uivai, pois o Dia do Senhor já está próximo",
       "feedbackCorrect": "\"Pois\" introduz a causa: o Dia já está próximo.",
       "feedbackWrong": {
-        "a": "Uivai é o comando, não o marcador.",
+        "b": "Uivai é o comando, não o marcador.",
         "c": "Próximo é o conteúdo da causa."
       },
       "hint": "Procure a palavra que introduz a razão do uivo.",
@@ -494,7 +494,7 @@
       "options": [
         {
           "id": "a",
-          "text": "A arrogância fica intocada pela visita"
+          "text": "A visita aumenta a soberba dos violentos"
         },
         {
           "id": "b",
@@ -502,7 +502,7 @@
         },
         {
           "id": "c",
-          "text": "A visita aumenta a soberba dos violentos"
+          "text": "A arrogância fica intocada pela visita"
         },
         {
           "id": "d",
@@ -514,8 +514,8 @@
       "evidenceSpan": "farei cessar a arrogância dos atrevidos e derrubarei a soberba dos violentos",
       "feedbackCorrect": "O juízo atinge maldade e derruba arrogância e soberba.",
       "feedbackWrong": {
-        "a": "A arrogância cessa.",
-        "c": "O texto faz cessar e derruba.",
+        "a": "O texto faz cessar e derruba.",
+        "c": "A arrogância cessa.",
         "d": "O alvo são ímpios e atrevidos."
       },
       "hint": "Leia o que o Senhor fará cessar.",
@@ -586,24 +586,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Eis que"
+          "text": "Por isso"
         },
         {
           "id": "b",
-          "text": "Pois"
+          "text": "Eis que"
         },
         {
           "id": "c",
-          "text": "Por isso"
+          "text": "Pois"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Por isso, todos os braços se tornarão frouxos",
       "feedbackCorrect": "\"Por isso\" marca o resultado sobre braços e coração.",
       "feedbackWrong": {
-        "a": "\"Eis que\" aparece no v.9.",
-        "b": "\"Pois\" está no v.6."
+        "b": "\"Eis que\" aparece no v.9.",
+        "c": "\"Pois\" está no v.6."
       },
       "hint": "São as duas primeiras palavras do versículo.",
       "learningObjective": "Lembrar o marcador de resultado.",
@@ -634,24 +634,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Lua sempre clara"
-        },
-        {
-          "id": "b",
           "text": "Dia do Senhor próximo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Dia sem juízo"
+        },
+        {
+          "id": "c",
+          "text": "Lua sempre clara"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "o Dia do Senhor já está próximo",
       "feedbackCorrect": "Os dois profetas anunciam o Dia do Senhor como próximo.",
       "feedbackWrong": {
-        "a": "Isaías fala de lua sem luz.",
-        "c": "Ambos falam de juízo."
+        "b": "Ambos falam de juízo.",
+        "c": "Isaías fala de lua sem luz."
       },
       "hint": "Compare o tema do Dia próximo.",
       "learningObjective": "Ligar Isaías a Joel.",
@@ -710,7 +710,7 @@
       "options": [
         {
           "id": "a",
-          "text": "mundo"
+          "text": "iniquidade"
         },
         {
           "id": "b",
@@ -718,7 +718,7 @@
         },
         {
           "id": "c",
-          "text": "iniquidade"
+          "text": "mundo"
         }
       ],
       "correctOptionId": "b",
@@ -726,10 +726,10 @@
       "evidenceSpan": "farei cessar a arrogância dos atrevidos",
       "feedbackCorrect": "Além de visitar a maldade, ele faz cessar a arrogância.",
       "feedbackWrong": {
-        "a": "O mundo é visitado, não cessado.",
-        "c": "Iniquidade é causa da visita aos ímpios."
+        "a": "Iniquidade é causa da visita aos ímpios.",
+        "c": "O mundo é visitado, não cessado."
       },
-      "hint": "Veja o objeto de \"farei cessar\".",
+      "hint": "É o orgulho dos atrevidos que o Senhor faz parar.",
       "learningObjective": "Tocar o alvo do juízo à arrogância.",
       "evidence": [
         "Isaías 13:11"
@@ -750,29 +750,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O Dia não toca a soberba humana"
+          "text": "O juízo abala céus e terra, não um canto só"
         },
         {
           "id": "b",
-          "text": "Só a lua muda; a terra fica intacta"
+          "text": "O Dia não toca a soberba dos homens"
         },
         {
           "id": "c",
-          "text": "O sol permanece brilhando normalmente"
+          "text": "O sol permanece brilhando como sempre"
         },
         {
           "id": "d",
-          "text": "O juízo abala céus e terra, não só um detalhe local"
+          "text": "Só a lua muda; a terra fica toda intacta"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Farei estremecer os céus, e a terra será sacudida do seu lugar",
       "feedbackCorrect": "Luz cósmica falha e céus e terra abalam pelo furor.",
       "feedbackWrong": {
-        "a": "A soberba dos violentos é derrubada.",
-        "b": "A terra também é sacudida.",
-        "c": "O sol se escurece."
+        "b": "A soberba dos violentos é derrubada.",
+        "c": "O sol se escurece.",
+        "d": "A terra também é sacudida."
       },
       "hint": "Una o escurecimento do v.10 ao tremor do v.13.",
       "learningObjective": "Escolher a leitura do alcance cósmico.",
@@ -818,7 +818,7 @@
       "feedbackWrong": {
         "default": "Comece por Isaías; depois Joel; enfim Mateus."
       },
-      "hint": "Siga a ordem da revelação.",
+      "hint": "Do profeta deste capítulo aos profetas menores e aos Evangelhos.",
       "learningObjective": "Encadear o tema do Dia.",
       "evidence": [
         "Isaías 13:6",
@@ -842,24 +842,24 @@
       "options": [
         {
           "id": "a",
-          "text": "profetas"
-        },
-        {
-          "id": "b",
           "text": "Exércitos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "vizinhos"
+        },
+        {
+          "id": "c",
+          "text": "oppressores"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "por causa da ira do Senhor dos Exércitos",
       "feedbackCorrect": "O tremor vem da ira do Senhor dos Exércitos.",
       "feedbackWrong": {
-        "a": "O texto diz Senhor dos Exércitos, não dos profetas.",
-        "c": "Não são vizinhos."
+        "b": "Não são vizinhos.",
+        "c": "Grafia e termo errados; o texto diz Exércitos."
       },
       "hint": "Complete o título depois de \"Senhor dos\".",
       "learningObjective": "Lembrar o título divino do juízo.",
@@ -894,20 +894,20 @@
         },
         {
           "id": "b",
-          "text": "Sol e lua sem luz"
+          "text": "Arrogância exaltada"
         },
         {
           "id": "c",
-          "text": "Arrogância exaltada"
+          "text": "Sol e lua sem luz"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o sol se escurecerá ao nascer, e a lua não irradiará sua luz",
       "feedbackCorrect": "Ambos descrevem escurecimento do sol e da lua no juízo.",
       "feedbackWrong": {
         "a": "O Dia em Isaías é devastação.",
-        "c": "A arrogância é derrubada."
+        "b": "A arrogância é derrubada."
       },
       "hint": "Compare as imagens do sol e da lua.",
       "learningObjective": "Ligar o oráculo ao discurso de Jesus.",

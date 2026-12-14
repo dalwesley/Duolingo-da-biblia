@@ -236,11 +236,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Salomão não soube responder nada"
+          "text": "Salomão não soube responder nada do que ela perguntou"
         },
         {
           "id": "b",
-          "text": "Ela se recusou a ver a casa"
+          "text": "Ela se recusou a ver a casa e os servos do rei"
         },
         {
           "id": "c",
@@ -248,7 +248,7 @@
         },
         {
           "id": "d",
-          "text": "A fama era exagerada demais"
+          "text": "A fama de Salomão era muito exagerada pelo povo"
         }
       ],
       "correctOptionId": "c",
@@ -317,35 +317,35 @@
       "difficulty": "semente",
       "type": "complete",
       "skill": "observe",
-      "question": "Em 2 Crônicas 9:8, bendito seja o _____, teu Deus.",
-      "prompt": "Em 2 Crônicas 9:8, bendito seja o _____, teu Deus.",
-      "cue": "Em 2 Crônicas 9:8, bendito seja o _____, teu Deus.",
+      "question": "Em 2 Crônicas 9:8: \"pois o SENHOR ama a ___ para o estabelecer\"",
+      "prompt": "Em 2 Crônicas 9:8: \"pois o SENHOR ama a ___ para o estabelecer\"",
+      "cue": "Em 2 Crônicas 9:8: \"pois o SENHOR ama a ___ para o estabelecer\"",
       "verseRef": "2 Crônicas 9:8",
       "passageText": "Bendito seja o SENHOR, teu Deus, que se agradou de ti para te colocar no seu trono como rei pelo SENHOR teu Deus; pois o SENHOR ama a Israel para o estabelecer para sempre; por isso, te constituiu rei sobre ele, para que executes juízo e justiça.",
-      "template": "Bendito seja o ___, teu Deus, que se agradou de ti para te colocar no seu trono como rei pelo SENHOR teu Deus; pois o SENHOR ama a Israel para o estabelecer para sempre; por isso, te constituiu rei sobre ele, para que executes juízo e justiça.",
+      "template": "Bendito seja o SENHOR, teu Deus, que se agradou de ti para te colocar no seu trono como rei pelo SENHOR teu Deus; pois o SENHOR ama a ___ para o estabelecer para sempre; por isso, te constituiu rei sobre ele, para que executes juízo e justiça.",
       "options": [
         {
           "id": "a",
-          "text": "SENHOR"
+          "text": "Israel"
         },
         {
           "id": "b",
-          "text": "Hirão"
+          "text": "Tiro"
         },
         {
           "id": "c",
-          "text": "Faraó"
+          "text": "Sabá"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
-      "evidenceSpan": "Bendito seja o SENHOR, teu Deus",
-      "feedbackCorrect": "Ela bendiz o SENHOR.",
+      "evidenceSpan": "o SENHOR ama a Israel",
+      "feedbackCorrect": "Amor de Deus.",
       "feedbackWrong": {
-        "b": "Não é Hirão.",
-        "c": "Não é Faraó."
+        "b": "Tiro muda o povo.",
+        "c": "Sabá muda o povo."
       },
-      "hint": "Veja a quem ela chama de bendito.",
+      "hint": "Lembre por que Deus firmou o rei.",
       "learningObjective": "Lembrar quem é bendito.",
       "evidence": [
         "2 Crônicas 9:8"
@@ -468,7 +468,7 @@
         "b": "É o meio da verificação.",
         "c": "É a medida da comparação."
       },
-      "hint": "Procure a primeira palavra do versículo.",
+      "hint": "Pense na virada entre ouvir falar e ver.",
       "learningObjective": "Reconhecer o marcador de contraste.",
       "evidence": [
         "2 Crônicas 9:6"
@@ -493,15 +493,15 @@
         },
         {
           "id": "b",
-          "text": "A fama cancela o louvor"
+          "text": "A fama de Salomão cancela qualquer louvor ao Deus de Israel"
         },
         {
           "id": "c",
-          "text": "O trono é creditado só à rainha"
+          "text": "O trono de Salomão é creditado só à visita da rainha"
         },
         {
           "id": "d",
-          "text": "A sabedoria substitui qualquer menção a Deus"
+          "text": "A sabedoria de Salomão substitui qualquer menção ao Senhor"
         }
       ],
       "correctOptionId": "a",
@@ -735,23 +735,23 @@
       "difficulty": "profundezas",
       "type": "choice",
       "skill": "interpret",
-      "question": "Que leitura 2 Crônicas 9:1–8 sustenta?",
-      "prompt": "Que leitura 2 Crônicas 9:1–8 sustenta?",
-      "cue": "Que leitura 2 Crônicas 9:1–8 sustenta?",
+      "question": "Que leitura 2 Crônicas 9:8 sustenta?",
+      "prompt": "Que leitura 2 Crônicas 9:8 sustenta?",
+      "cue": "Que leitura 2 Crônicas 9:8 sustenta?",
       "verseRef": "2 Crônicas 9:8",
       "passageText": "Bendito seja o SENHOR, teu Deus, que se agradou de ti para te colocar no seu trono como rei pelo SENHOR teu Deus; pois o SENHOR ama a Israel para o estabelecer para sempre; por isso, te constituiu rei sobre ele, para que executes juízo e justiça.",
       "options": [
         {
           "id": "a",
-          "text": "A rainha nega qualquer ação divina"
+          "text": "A rainha nega qualquer ação divina no reino de Salomão"
         },
         {
           "id": "b",
-          "text": "A fama basta sem ver nem louvar"
+          "text": "A fama de Salomão basta, sem precisar ver nem louvar a Deus"
         },
         {
           "id": "c",
-          "text": "O trono existe sem amor de Deus a Israel"
+          "text": "O trono de Israel existe sem o amor de Deus por Israel"
         },
         {
           "id": "d",

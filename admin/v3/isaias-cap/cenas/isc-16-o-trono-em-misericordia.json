@@ -133,7 +133,7 @@
         "why": "O oráculo pede esconder desterrados e ser abrigo."
       }
     ],
-    "centralInsight": "Em misericórdia se estabelecerá o trono; um juiz da tenda de Davi.",
+    "centralInsight": "Em misericórdia se estabelecerá o trono; um juíz da tenda de Davi.",
     "anchorQuestion": "Como Isaías 16:5 descreve o trono que se firmará?",
     "relatedVerses": [
       {
@@ -201,26 +201,26 @@
       "options": [
         {
           "id": "a",
-          "text": "trono"
+          "text": "juízo"
         },
         {
           "id": "b",
-          "text": "fidelidade"
+          "text": "trono"
         },
         {
           "id": "c",
-          "text": "juízo"
+          "text": "fidelidade"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "um trono se firmará em bondade",
       "feedbackCorrect": "É o trono que se firmará em bondade.",
       "feedbackWrong": {
-        "b": "Fidelidade descreve o modo de assentar-se.",
-        "c": "Juízo é o que o assentado busca."
+        "a": "Juízo é o que o assentado busca.",
+        "c": "Fidelidade descreve o modo de assentar-se."
       },
-      "hint": "Veja o sujeito de \"se firmará\".",
+      "hint": "É o assento de onde reinará um juiz fiel, no tabernáculo de Davi.",
       "learningObjective": "Identificar o que se firma.",
       "evidence": [
         "Isaías 16:5"
@@ -331,26 +331,26 @@
       "options": [
         {
           "id": "a",
-          "text": "tronos"
+          "text": "cordeiros"
         },
         {
           "id": "b",
-          "text": "cordeiros"
+          "text": "tronos"
         },
         {
           "id": "c",
           "text": "espadas"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Envie cordeiros ao dominador da terra",
       "feedbackCorrect": "O tributo pedido são cordeiros até Sião.",
       "feedbackWrong": {
-        "a": "O trono aparece no v.5.",
+        "b": "O trono aparece no v.5.",
         "c": "Não há espadas neste versículo."
       },
-      "hint": "Veja o objeto de \"Envie\".",
+      "hint": "Era o tributo de animais que Moabe pagava ao rei de Sião.",
       "learningObjective": "Lembrar o tributo pedido.",
       "evidence": [
         "Isaías 16:1"
@@ -379,7 +379,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Soberba como solução"
+          "text": "Trono firme em bondade"
         },
         {
           "id": "b",
@@ -387,16 +387,16 @@
         },
         {
           "id": "c",
-          "text": "Trono firme em bondade"
+          "text": "Soberba como solução"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "um trono se firmará em bondade",
       "feedbackCorrect": "No pedido de abrigo, a esperança é o trono firme em bondade.",
       "feedbackWrong": {
-        "a": "A soberba de Moabe é vã.",
-        "b": "O homem violento terá fim."
+        "b": "O homem violento terá fim.",
+        "c": "A soberba de Moabe é vã."
       },
       "hint": "Compare o trono com o pedido de abrigo.",
       "learningObjective": "Ligar o contexto ao trono.",
@@ -454,24 +454,24 @@
       "options": [
         {
           "id": "a",
-          "text": "abrigo"
-        },
-        {
-          "id": "b",
           "text": "pois"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "terra"
+        },
+        {
+          "id": "c",
+          "text": "abrigo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "pois o homem violento terá fim",
       "feedbackCorrect": "\"Pois\" liga o abrigo ao fim do homem violento.",
       "feedbackWrong": {
-        "a": "Abrigo é o pedido, não o marcador.",
-        "c": "Terra é o cenário do fim dos opressores."
+        "b": "Terra é o cenário do fim dos opressores.",
+        "c": "Abrigo é o pedido, não o marcador."
       },
       "hint": "É a conjunção antes de \"o homem violento\".",
       "learningObjective": "Reconhecer o marcador causal.",
@@ -494,29 +494,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O trono reforça a devastação permanente"
+          "text": "Não há ligação entre os dois versículos"
         },
         {
           "id": "b",
-          "text": "A violência continua sob o trono de Davi"
-        },
-        {
-          "id": "c",
           "text": "Com o violento no fim, o trono se firma em bondade"
         },
         {
+          "id": "c",
+          "text": "A violência continua sob o trono de Davi"
+        },
+        {
           "id": "d",
-          "text": "Não há ligação entre os dois versículos"
+          "text": "O trono reforça a devastação permanente"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Então, um trono se firmará em bondade",
       "feedbackCorrect": "\"Então\" segue o fim do violento com o trono em bondade.",
       "feedbackWrong": {
-        "a": "A devastação será desfeita.",
-        "b": "O assentado faz justiça.",
-        "d": "\"Então\" marca a sequência."
+        "a": "\"Então\" marca a sequência.",
+        "c": "O assentado faz justiça.",
+        "d": "A devastação será desfeita."
       },
       "hint": "Veja o \"Então\" que abre o v.5.",
       "learningObjective": "Relacionar fim da violência e trono.",
@@ -605,7 +605,7 @@
         "b": "\"Como\" aparece na imagem do pássaro.",
         "c": "\"Pois\" está no v.4."
       },
-      "hint": "É a primeira palavra do versículo.",
+      "hint": "Liga o fim do opressor no v.4 ao trono firmado em bondade.",
       "learningObjective": "Lembrar o marcador de sequência.",
       "evidence": [
         "Isaías 16:5"
@@ -638,20 +638,20 @@
         },
         {
           "id": "b",
-          "text": "Trono de Davi firme"
+          "text": "Fuga sem abrigo"
         },
         {
           "id": "c",
-          "text": "Fuga sem abrigo"
+          "text": "Trono de Davi firme"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "um trono se firmará em bondade",
       "feedbackCorrect": "Ambos apontam a firmeza do trono ligado a Davi.",
       "feedbackWrong": {
         "a": "A soberba é vã no v.6.",
-        "c": "O texto pede abrigo."
+        "b": "O texto pede abrigo."
       },
       "hint": "Compare o trono e a casa de Davi.",
       "learningObjective": "Ligar o trono à promessa davídica.",
@@ -711,7 +711,7 @@
       "options": [
         {
           "id": "a",
-          "text": "soberba"
+          "text": "vã"
         },
         {
           "id": "b",
@@ -719,16 +719,16 @@
         },
         {
           "id": "c",
-          "text": "vã"
+          "text": "soberba"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "a sua jactância é vã",
       "feedbackCorrect": "A jactância é julgada vã.",
       "feedbackWrong": {
-        "a": "Soberba é o tema, não a avaliação final.",
-        "b": "Fúria também é chamada vazia."
+        "b": "Fúria também é chamada vazia.",
+        "c": "Soberba é o tema, não a avaliação final."
       },
       "hint": "Veja o adjetivo no fim do versículo.",
       "learningObjective": "Tocar o veredito sobre a jactância.",
@@ -751,19 +751,19 @@
       "options": [
         {
           "id": "a",
-          "text": "O trono cancela o pedido de sombra"
+          "text": "Dar abrigo dispensa qualquer juízo futuro"
         },
         {
           "id": "b",
-          "text": "Abrigo dispensa qualquer juízo futuro"
+          "text": "Só a soberba de Moabe garante a justiça"
         },
         {
           "id": "c",
-          "text": "Só a soberba de Moabe garante justiça"
+          "text": "O trono cancela o pedido de sombra e refúgio"
         },
         {
           "id": "d",
-          "text": "Abrigo aos fugitivos antecipa o trono que faz justiça"
+          "text": "Abrigar os fugitivos aponta para o trono justo"
         }
       ],
       "correctOptionId": "d",
@@ -771,9 +771,9 @@
       "evidenceSpan": "seja para eles um abrigo contra o destruidor",
       "feedbackCorrect": "O pedido ético de abrigo aponta para o juiz de Davi.",
       "feedbackWrong": {
-        "a": "O trono firma bondade e justiça.",
-        "b": "O assentado busca o juízo.",
-        "c": "A soberba é vã."
+        "a": "O assentado busca o juízo.",
+        "b": "A soberba é vã.",
+        "c": "O trono firma bondade e justiça."
       },
       "hint": "Una o abrigo do v.4 ao trono do v.5.",
       "learningObjective": "Escolher a leitura abrigo–trono.",
@@ -843,26 +843,26 @@
       "options": [
         {
           "id": "a",
-          "text": "devastação"
+          "text": "justiça"
         },
         {
           "id": "b",
-          "text": "justiça"
+          "text": "devastação"
         },
         {
           "id": "c",
           "text": "soberba"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "não tarde em fazer justiça",
       "feedbackCorrect": "O juiz do tabernáculo de Davi faz justiça sem tardar.",
       "feedbackWrong": {
-        "a": "A devastação será desfeita.",
+        "b": "A devastação será desfeita.",
         "c": "Soberba é de Moabe e é vã."
       },
-      "hint": "Veja o objeto de \"fazer\".",
+      "hint": "Esse juiz não demora a agir com retidão.",
       "learningObjective": "Lembrar a ação do juiz.",
       "evidence": [
         "Isaías 16:5"
@@ -891,24 +891,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Abrigo negado por Deus"
-        },
-        {
-          "id": "b",
           "text": "Trono sem juízo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Soberba de Moabe"
+        },
+        {
+          "id": "c",
+          "text": "Abrigo negado por Deus"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Ouvimos sobre a soberba de Moabe",
       "feedbackCorrect": "Os dois profetas expõem a soberba de Moabe.",
       "feedbackWrong": {
-        "a": "O oráculo pede abrigo.",
-        "b": "O trono busca juízo."
+        "a": "O trono busca juízo.",
+        "c": "O oráculo pede abrigo."
       },
       "hint": "Compare o tema da soberba.",
       "learningObjective": "Ligar Isaías a Jeremias sobre Moabe.",

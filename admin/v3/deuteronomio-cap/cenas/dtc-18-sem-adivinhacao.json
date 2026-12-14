@@ -9,144 +9,121 @@
         "text": "Quando entrares na terra que o SENHOR, teu Deus, te dá, não aprenderás a realizar as abominações daquelas nações. Não se encontrará entre vocês quem faça passar pelo fogo seu filho ou sua filha, nem adivinhador, nem prognosticador, nem agoureiro, nem feiticeiro. nem encantador, nem necromante, nem mágico, nem quem consulte os mortos; Pois todo aquele que pratica tais coisas é abominação ao Senhor; e por essas abominações o Senhor, seu Deus, as afasta de diante de você. Você será perfeito diante do Senhor, seu Deus. Porque estas nações que você irá possuir escutam os adivinhos e os prognosticadores; mas a você, o Senhor, seu Deus, não permitiu isso."
       }
     ],
-    "context": "Cena de Sem adivinhação: o Senhor instrui Israel sobre culto, pureza e vida santa.",
-    "keyword": "Senhor",
-    "keywordGloss": "Nome ou título central neste trecho.",
-    "focusQuestion": "O que esta cena pede de você diante de Deus?",
+    "context": "Antes de entrar na terra, Moisés proíbe as práticas das nações: sacrifício de filhos, adivinhação, magia e consulta aos mortos. Israel deve ser íntegro com Deus.",
+    "keyword": "perfeito",
+    "keywordGloss": "Íntegro, inteiro diante de Deus, sem buscar outras vozes.",
+    "focusQuestion": "Que voz você procura quando o futuro te assusta?",
     "reflectionPrompts": [
-      "Sem adivinhação",
-      "Fidelidade",
-      "Decisão"
+      "As abominações das nações",
+      "A lista proibida",
+      "Inteiro diante de Deus"
     ],
     "facts": [
       {
-        "text": "Quando.",
+        "text": "Israel não devia aprender as abominações.",
         "evidenceRef": "Deuteronômio 18:9",
-        "evidenceSpan": "Quando"
+        "evidenceSpan": "não aprenderás a realizar as abominações"
       },
       {
-        "text": "Não se encontrará entre vocês quem faça passar.",
+        "text": "Não haveria adivinhador no povo.",
         "evidenceRef": "Deuteronômio 18:10",
-        "evidenceSpan": "Não se encontrará entre vocês quem faça passar"
+        "evidenceSpan": "nem adivinhador"
       },
       {
-        "text": "Nem.",
+        "text": "Ninguém devia consultar os mortos.",
         "evidenceRef": "Deuteronômio 18:11",
-        "evidenceSpan": "nem"
+        "evidenceSpan": "nem quem consulte os mortos"
       },
       {
-        "text": "Pois todo aquele que pratica tais coisas é.",
-        "evidenceRef": "Deuteronômio 18:12",
-        "evidenceSpan": "Pois todo aquele que pratica tais coisas é"
-      },
-      {
-        "text": "Você.",
-        "evidenceRef": "Deuteronômio 18:13",
-        "evidenceSpan": "Você"
-      },
-      {
-        "text": "Porque estas nações que você irá possuir escutam.",
+        "text": "As nações escutam adivinhos.",
         "evidenceRef": "Deuteronômio 18:14",
-        "evidenceSpan": "Porque estas nações que você irá possuir escutam"
+        "evidenceSpan": "escutam os adivinhos"
       }
     ],
     "keyTerms": [
       {
-        "term": "Senhor",
-        "gloss": "Nome ou título central neste trecho."
+        "term": "necromante",
+        "gloss": "Quem tenta falar com os mortos."
       },
       {
-        "term": "Deus",
-        "gloss": "Nome ou título central neste trecho."
+        "term": "agoureiro",
+        "gloss": "Quem lê sinais para prever o futuro."
       },
       {
-        "term": "terra",
-        "gloss": "Nome ou título central neste trecho."
+        "term": "abominação",
+        "gloss": "Prática que Deus detesta."
       }
     ],
     "structure": [
       {
-        "label": "Quando entrares na terra",
+        "label": "Não aprender as abominações",
         "evidenceRef": "Deuteronômio 18:9"
       },
       {
-        "label": "Não se encontrará entre vocês quem",
-        "evidenceRef": "Deuteronômio 18:10"
+        "label": "A lista proibida",
+        "evidenceRef": "Deuteronômio 18:10–11"
       },
       {
-        "label": "Nem encantador nem necromante nem mágico",
-        "evidenceRef": "Deuteronômio 18:11"
-      },
-      {
-        "label": "Pois todo aquele que pratica tais",
-        "evidenceRef": "Deuteronômio 18:12"
+        "label": "Abominação e integridade",
+        "evidenceRef": "Deuteronômio 18:12–14"
       }
     ],
     "relations": [
       {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"Quando\".",
-        "marker": "Quando",
-        "evidenceRef": "Deuteronômio 18:9"
+        "kind": "causa",
+        "text": "Essas práticas são proibidas, pois são abominação.",
+        "marker": "Pois",
+        "evidenceRef": "Deuteronômio 18:12"
       },
       {
         "kind": "contraste",
-        "text": "O texto liga as partes com \"nem\".",
-        "marker": "nem",
-        "evidenceRef": "Deuteronômio 18:10"
+        "text": "As nações escutam adivinhos, mas a Israel Deus não permitiu.",
+        "marker": "mas",
+        "evidenceRef": "Deuteronômio 18:14"
       },
       {
-        "kind": "contraste",
-        "text": "O texto liga as partes com \"nem\".",
-        "marker": "nem",
-        "evidenceRef": "Deuteronômio 18:11"
+        "kind": "resultado",
+        "text": "Por essas abominações, Deus afasta as nações.",
+        "marker": "por essas abominações",
+        "evidenceRef": "Deuteronômio 18:12"
       }
     ],
     "crossRefs": [
       {
-        "ref": "Mateus 4:4",
-        "bridge": "Nem só de pão",
-        "text": "Ele, porém, respondeu: Está escrito: Não só de pão viverá o homem, mas de toda palavra que procede da boca de Deus."
+        "ref": "Isaías 8:19",
+        "bridge": "Não consultará o povo a Deus?",
+        "text": "Quando, portanto, vos disserem: Consultai os adivinhos e os encantadores que sussurram com murmúrios, o povo não consultará ao seu Deus? Ou perguntará pelos mortos a favor dos vivos?"
       },
       {
-        "ref": "Hebreus 12:29",
-        "bridge": "Deus é fogo consumidor",
-        "text": "Porque o nosso Deus é fogo que consome."
-      },
-      {
-        "ref": "Números 14:22–23",
-        "bridge": "Não entrarão na terra",
-        "text": "E nenhum dos homens que viram a minha glória e os sinais que realizei no Egito e no deserto, me puseram à prova dez vezes e não obedeceram à minha voz; Não verão a terra que prometi por juramento a seus pais, e nenhum daqueles que me desprezaram a verá."
+        "ref": "Mateus 5:48",
+        "bridge": "Sede perfeitos",
+        "text": "Sejam perfeitos, assim como é perfeito o seu Pai que está no céu"
       }
     ],
     "misreadings": [
       {
-        "text": "O culto é só formalidade; o Senhor não se importa com o detalhe.",
-        "why": "O texto detalha oferta, sangue e altar com precisão."
+        "text": "Algumas formas de magia eram aceitas.",
+        "why": "A lista proíbe todas (18:10–11)."
       },
       {
-        "text": "Qualquer animal ou gesto serve, mesmo contra a regra do texto.",
-        "why": "Há exigências claras: sem defeito, lugar e rito definidos."
+        "text": "As nações caíram por serem fracas.",
+        "why": "Caíram \"por essas abominações\" (18:12)."
       },
       {
-        "text": "Santidade é só sentimento, sem distinção prática.",
-        "why": "O texto exige distinguir limpo e imundo, santo e profano."
+        "text": "Israel podia ouvir adivinhos como os vizinhos.",
+        "why": "\"a você... não permitiu isso\" (18:14)."
       }
     ],
     "centralInsight": "O Senhor abomina essas práticas; Israel deve ser íntegro com o seu Deus.",
-    "anchorQuestion": "O que Deuteronômio 18:9 destaca neste trecho?",
+    "anchorQuestion": "Por que Israel não podia buscar o futuro como as nações?",
     "relatedVerses": [
       {
-        "reference": "Mateus 4:4",
-        "reason": "Nem só de pão"
+        "reference": "Isaías 8:19",
+        "reason": "Não consultará o povo a Deus?"
       },
       {
-        "reference": "Hebreus 12:29",
-        "reason": "Deus é fogo consumidor"
-      },
-      {
-        "reference": "Números 14:22–23",
-        "reason": "Não entrarão na terra"
+        "reference": "Mateus 5:48",
+        "reason": "Sede perfeitos"
       }
     ]
   },
@@ -158,11 +135,518 @@
       "difficulty": "semente",
       "type": "true_false",
       "skill": "observe",
-      "question": "Em Deuteronômio 18:9, o texto inclui Quando.",
-      "prompt": "Em Deuteronômio 18:9, o texto inclui Quando.",
-      "cue": "Em Deuteronômio 18:9, o texto inclui Quando.",
+      "question": "Em Deuteronômio 18:10, o adivinhador podia viver em Israel desde que não fosse feiticeiro.",
+      "prompt": "Em Deuteronômio 18:10, o adivinhador podia viver em Israel desde que não fosse feiticeiro.",
+      "cue": "Em Deuteronômio 18:10, o adivinhador podia viver em Israel desde que não fosse feiticeiro.",
+      "verseRef": "Deuteronômio 18:10",
+      "passageText": "Não se encontrará entre vocês quem faça passar pelo fogo seu filho ou sua filha, nem adivinhador, nem prognosticador, nem agoureiro, nem feiticeiro.",
+      "options": [
+        {
+          "id": "true",
+          "text": "Verdadeiro"
+        },
+        {
+          "id": "false",
+          "text": "Falso"
+        }
+      ],
+      "correctOptionId": "false",
+      "correctAnswer": "false",
+      "evidenceSpan": "nem adivinhador",
+      "feedbackCorrect": "Nenhum deles devia existir no povo.",
+      "feedbackWrong": {
+        "true": "O verso proíbe os dois."
+      },
+      "hint": "Veja quem não se encontrará no meio do povo.",
+      "learningObjective": "Julgar uma afirmação pelo texto (18:10).",
+      "evidence": [
+        "Deuteronômio 18:10"
+      ]
+    },
+    {
+      "id": "deuteronomio-cap-sem-dtc-18-sem-adivinhacao-02",
+      "trail": "deuteronomio-cap",
+      "section": "dtc-18-sem-adivinhacao",
+      "difficulty": "semente",
+      "type": "find_in_text",
+      "skill": "observe",
+      "question": "Em Deuteronômio 18:9, toque o que Israel não devia aprender das nações.",
+      "prompt": "Em Deuteronômio 18:9, toque o que Israel não devia aprender das nações.",
+      "cue": "Em Deuteronômio 18:9, toque o que Israel não devia aprender das nações.",
       "verseRef": "Deuteronômio 18:9",
       "passageText": "Quando entrares na terra que o SENHOR, teu Deus, te dá, não aprenderás a realizar as abominações daquelas nações.",
+      "options": [
+        {
+          "id": "a",
+          "text": "SENHOR"
+        },
+        {
+          "id": "b",
+          "text": "abominações"
+        },
+        {
+          "id": "c",
+          "text": "terra"
+        }
+      ],
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "não aprenderás a realizar as abominações",
+      "feedbackCorrect": "As práticas das nações são proibidas.",
+      "feedbackWrong": {
+        "a": "O SENHOR é quem dá.",
+        "c": "A terra é o dom."
+      },
+      "hint": "Pense nas práticas que o SENHOR detesta.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (18:9).",
+      "evidence": [
+        "Deuteronômio 18:9"
+      ]
+    },
+    {
+      "id": "deuteronomio-cap-sem-dtc-18-sem-adivinhacao-03",
+      "trail": "deuteronomio-cap",
+      "section": "dtc-18-sem-adivinhacao",
+      "difficulty": "semente",
+      "type": "choice",
+      "skill": "observe",
+      "question": "Segundo Deuteronômio 18:10, o que as nações faziam com filhos e filhas?",
+      "prompt": "Segundo Deuteronômio 18:10, o que as nações faziam com filhos e filhas?",
+      "cue": "Segundo Deuteronômio 18:10, o que as nações faziam com filhos e filhas?",
+      "verseRef": "Deuteronômio 18:10",
+      "passageText": "Não se encontrará entre vocês quem faça passar pelo fogo seu filho ou sua filha, nem adivinhador, nem prognosticador, nem agoureiro, nem feiticeiro.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Faziam-nos passar pelo fogo"
+        },
+        {
+          "id": "b",
+          "text": "Vendiam-nos como servos"
+        },
+        {
+          "id": "c",
+          "text": "Davam-nos aos levitas"
+        },
+        {
+          "id": "d",
+          "text": "Mandavam-nos à guerra"
+        }
+      ],
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "faça passar pelo fogo seu filho",
+      "feedbackCorrect": "O sacrifício de filhos era abominação.",
+      "feedbackWrong": {
+        "b": "Venda não aparece.",
+        "c": "Levitas não aparecem.",
+        "d": "Guerra não é citada."
+      },
+      "hint": "Veja o que o verso diz do fogo.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (18:10).",
+      "evidence": [
+        "Deuteronômio 18:10"
+      ]
+    },
+    {
+      "id": "deuteronomio-cap-sem-dtc-18-sem-adivinhacao-04",
+      "trail": "deuteronomio-cap",
+      "section": "dtc-18-sem-adivinhacao",
+      "difficulty": "semente",
+      "type": "order",
+      "skill": "observe",
+      "question": "Monte Deuteronômio 18:12 na ordem do texto.",
+      "prompt": "Monte Deuteronômio 18:12 na ordem do texto.",
+      "cue": "Monte Deuteronômio 18:12 na ordem do texto.",
+      "verseRef": "Deuteronômio 18:12",
+      "passageText": "Pois todo aquele que pratica tais coisas é abominação ao Senhor; e por essas abominações o Senhor, seu Deus, as afasta de diante de você.",
+      "options": [
+        {
+          "id": "a",
+          "text": "as afasta de diante de você."
+        },
+        {
+          "id": "b",
+          "text": "e por essas abominações o Senhor, seu Deus"
+        },
+        {
+          "id": "c",
+          "text": "Pois todo aquele que pratica tais coisas é abominação ao Senhor"
+        }
+      ],
+      "correctOptionId": "c",
+      "correctOrder": [
+        "c",
+        "b",
+        "a"
+      ],
+      "correctAnswer": "c,b,a",
+      "evidenceSpan": "é abominação ao Senhor",
+      "feedbackCorrect": "Juízo, motivo e efeito.",
+      "feedbackWrong": {
+        "default": "O afastamento das nações fecha."
+      },
+      "hint": "Pense no motivo de Deus tirar as nações.",
+      "learningObjective": "Reconhecer a sequência do texto (18:12).",
+      "evidence": [
+        "Deuteronômio 18:12"
+      ]
+    },
+    {
+      "id": "deuteronomio-cap-sem-dtc-18-sem-adivinhacao-05",
+      "trail": "deuteronomio-cap",
+      "section": "dtc-18-sem-adivinhacao",
+      "difficulty": "semente",
+      "type": "complete",
+      "skill": "observe",
+      "question": "Em Deuteronômio 18:13: \"Você será ___ diante do Senhor, seu Deus.\"",
+      "prompt": "Em Deuteronômio 18:13: \"Você será ___ diante do Senhor, seu Deus.\"",
+      "cue": "Em Deuteronômio 18:13: \"Você será ___ diante do Senhor, seu Deus.\"",
+      "verseRef": "Deuteronômio 18:13",
+      "passageText": "Você será perfeito diante do Senhor, seu Deus.",
+      "template": "Você será ___ diante do Senhor, seu Deus.",
+      "options": [
+        {
+          "id": "a",
+          "text": "escondido"
+        },
+        {
+          "id": "b",
+          "text": "temido"
+        },
+        {
+          "id": "c",
+          "text": "perfeito"
+        }
+      ],
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "Você será perfeito",
+      "feedbackCorrect": "Israel deve ser íntegro.",
+      "feedbackWrong": {
+        "a": "Ninguém fica escondido diante de Deus.",
+        "b": "\"Temido\" muda quem teme."
+      },
+      "hint": "Pense no contraste com as práticas das nações.",
+      "learningObjective": "Lembrar a palavra exata do versículo (18:13).",
+      "evidence": [
+        "Deuteronômio 18:13"
+      ]
+    },
+    {
+      "id": "deuteronomio-cap-sem-dtc-18-sem-adivinhacao-06",
+      "trail": "deuteronomio-cap",
+      "section": "dtc-18-sem-adivinhacao",
+      "difficulty": "semente",
+      "type": "connect",
+      "skill": "observe",
+      "question": "Diante disso, o que Deuteronômio 18:14 mostra?",
+      "prompt": "Diante disso, o que Deuteronômio 18:14 mostra?",
+      "cue": "Diante disso, o que Deuteronômio 18:14 mostra?",
+      "verseRef": "Deuteronômio 18:14",
+      "passageText": "Porque estas nações que você irá possuir escutam os adivinhos e os prognosticadores; mas a você, o Senhor, seu Deus, não permitiu isso.",
+      "passageA": {
+        "ref": "Deuteronômio 18:14",
+        "text": "Porque estas nações que você irá possuir escutam os adivinhos e os prognosticadores; mas a você, o Senhor, seu Deus, não permitiu isso."
+      },
+      "passageB": {
+        "ref": "Contexto",
+        "text": "As nações da terra ouviam adivinhos."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Os adivinhos falavam por Deus"
+        },
+        {
+          "id": "b",
+          "text": "Israel podia ouvir só alguns adivinhos"
+        },
+        {
+          "id": "c",
+          "text": "Deus não permitiu isso a Israel"
+        }
+      ],
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "não permitiu isso",
+      "feedbackCorrect": "Israel é diferente.",
+      "feedbackWrong": {
+        "a": "Eles não falam por Deus.",
+        "b": "Não há exceção."
+      },
+      "hint": "Veja o que Deus fez com Israel nesse ponto.",
+      "learningObjective": "Ligar o versículo ao seu contexto (18:14).",
+      "evidence": [
+        "Deuteronômio 18:14"
+      ]
+    },
+    {
+      "id": "deuteronomio-cap-cam-dtc-18-sem-adivinhacao-01",
+      "trail": "deuteronomio-cap",
+      "section": "dtc-18-sem-adivinhacao",
+      "difficulty": "caminhada",
+      "type": "true_false",
+      "skill": "understand",
+      "question": "Em Deuteronômio 18:12, Deus afasta as nações por elas serem mais fortes que Israel.",
+      "prompt": "Em Deuteronômio 18:12, Deus afasta as nações por elas serem mais fortes que Israel.",
+      "cue": "Em Deuteronômio 18:12, Deus afasta as nações por elas serem mais fortes que Israel.",
+      "verseRef": "Deuteronômio 18:12",
+      "passageText": "Pois todo aquele que pratica tais coisas é abominação ao Senhor; e por essas abominações o Senhor, seu Deus, as afasta de diante de você.",
+      "options": [
+        {
+          "id": "true",
+          "text": "Verdadeiro"
+        },
+        {
+          "id": "false",
+          "text": "Falso"
+        }
+      ],
+      "correctOptionId": "false",
+      "correctAnswer": "false",
+      "evidenceSpan": "por essas abominações o Senhor",
+      "feedbackCorrect": "O motivo são as abominações.",
+      "feedbackWrong": {
+        "true": "O verso dá as práticas como causa."
+      },
+      "hint": "Veja por que o Senhor afasta as nações.",
+      "learningObjective": "Julgar uma afirmação pelo texto (18:12).",
+      "evidence": [
+        "Deuteronômio 18:12"
+      ]
+    },
+    {
+      "id": "deuteronomio-cap-cam-dtc-18-sem-adivinhacao-02",
+      "trail": "deuteronomio-cap",
+      "section": "dtc-18-sem-adivinhacao",
+      "difficulty": "caminhada",
+      "type": "find_in_text",
+      "skill": "understand",
+      "question": "Em Deuteronômio 18:14, toque quem as nações escutam.",
+      "prompt": "Em Deuteronômio 18:14, toque quem as nações escutam.",
+      "cue": "Em Deuteronômio 18:14, toque quem as nações escutam.",
+      "verseRef": "Deuteronômio 18:14",
+      "passageText": "Porque estas nações que você irá possuir escutam os adivinhos e os prognosticadores; mas a você, o Senhor, seu Deus, não permitiu isso.",
+      "options": [
+        {
+          "id": "a",
+          "text": "adivinhos"
+        },
+        {
+          "id": "b",
+          "text": "Senhor"
+        },
+        {
+          "id": "c",
+          "text": "nações"
+        }
+      ],
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "escutam os adivinhos",
+      "feedbackCorrect": "As nações buscam adivinhos.",
+      "feedbackWrong": {
+        "b": "O Senhor não permitiu.",
+        "c": "\"Nações\" é quem escuta."
+      },
+      "hint": "Pense em quem diz ver o futuro.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (18:14).",
+      "evidence": [
+        "Deuteronômio 18:14"
+      ]
+    },
+    {
+      "id": "deuteronomio-cap-cam-dtc-18-sem-adivinhacao-03",
+      "trail": "deuteronomio-cap",
+      "section": "dtc-18-sem-adivinhacao",
+      "difficulty": "caminhada",
+      "type": "choice",
+      "skill": "understand",
+      "question": "Em Deuteronômio 18:9, o que Israel não devia fazer ao entrar na terra?",
+      "prompt": "Em Deuteronômio 18:9, o que Israel não devia fazer ao entrar na terra?",
+      "cue": "Em Deuteronômio 18:9, o que Israel não devia fazer ao entrar na terra?",
+      "verseRef": "Deuteronômio 18:9",
+      "passageText": "Quando entrares na terra que o SENHOR, teu Deus, te dá, não aprenderás a realizar as abominações daquelas nações.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aprender as abominações das nações"
+        },
+        {
+          "id": "b",
+          "text": "Fazer aliança com o Senhor"
+        },
+        {
+          "id": "c",
+          "text": "Guardar os estatutos de Moisés"
+        },
+        {
+          "id": "d",
+          "text": "Construir casas e plantar vinhas"
+        }
+      ],
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "não aprenderás a realizar",
+      "feedbackCorrect": "O perigo é imitar.",
+      "feedbackWrong": {
+        "b": "A aliança é boa.",
+        "c": "Os estatutos são para guardar.",
+        "d": "Casas são permitidas."
+      },
+      "hint": "Veja o verbo \"aprenderás\" no verso.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (18:9).",
+      "evidence": [
+        "Deuteronômio 18:9"
+      ]
+    },
+    {
+      "id": "deuteronomio-cap-cam-dtc-18-sem-adivinhacao-04",
+      "trail": "deuteronomio-cap",
+      "section": "dtc-18-sem-adivinhacao",
+      "difficulty": "caminhada",
+      "type": "order",
+      "skill": "understand",
+      "question": "Como avança Deuteronômio 18:9–10?",
+      "prompt": "Como avança Deuteronômio 18:9–10?",
+      "cue": "Como avança Deuteronômio 18:9–10?",
+      "verseRef": "Deuteronômio 18:9–10",
+      "passageText": "Quando entrares na terra que o SENHOR, teu Deus, te dá, não aprenderás a realizar as abominações daquelas nações. Não se encontrará entre vocês quem faça passar pelo fogo seu filho ou sua filha, nem adivinhador, nem prognosticador, nem agoureiro, nem feiticeiro.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Israel entra na terra dada por Deus"
+        },
+        {
+          "id": "b",
+          "text": "Ninguém pratica adivinhação no povo"
+        },
+        {
+          "id": "c",
+          "text": "Não aprende as abominações das nações"
+        }
+      ],
+      "correctOptionId": "a",
+      "correctOrder": [
+        "a",
+        "c",
+        "b"
+      ],
+      "correctAnswer": "a,c,b",
+      "evidenceSpan": "nem adivinhador",
+      "feedbackCorrect": "Entrada, proibição e lista.",
+      "feedbackWrong": {
+        "default": "A lista vem depois."
+      },
+      "hint": "Pense no risco de copiar quem já morava ali.",
+      "learningObjective": "Reconhecer a sequência do texto (18:9–10).",
+      "evidence": [
+        "Deuteronômio 18:9–10"
+      ]
+    },
+    {
+      "id": "deuteronomio-cap-cam-dtc-18-sem-adivinhacao-05",
+      "trail": "deuteronomio-cap",
+      "section": "dtc-18-sem-adivinhacao",
+      "difficulty": "caminhada",
+      "type": "complete",
+      "skill": "understand",
+      "question": "Em Deuteronômio 18:14: \"Porque estas nações que você irá ___ escutam os adivinhos e os prognosticadores; mas a você, o Senhor, seu Deus, não permitiu isso.\"",
+      "prompt": "Em Deuteronômio 18:14: \"Porque estas nações que você irá ___ escutam os adivinhos e os prognosticadores; mas a você, o Senhor, seu Deus, não permitiu isso.\"",
+      "cue": "Em Deuteronômio 18:14: \"Porque estas nações que você irá ___ escutam os adivinhos e os prognosticadores; mas a você, o Senhor, seu Deus, não permitiu isso.\"",
+      "verseRef": "Deuteronômio 18:14",
+      "passageText": "Porque estas nações que você irá possuir escutam os adivinhos e os prognosticadores; mas a você, o Senhor, seu Deus, não permitiu isso.",
+      "template": "Porque estas nações que você irá ___ escutam os adivinhos e os prognosticadores; mas a você, o Senhor, seu Deus, não permitiu isso.",
+      "options": [
+        {
+          "id": "a",
+          "text": "visitar"
+        },
+        {
+          "id": "b",
+          "text": "servir"
+        },
+        {
+          "id": "c",
+          "text": "possuir"
+        }
+      ],
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "que você irá possuir",
+      "feedbackCorrect": "Israel herdará a terra delas.",
+      "feedbackWrong": {
+        "a": "Não é uma visita.",
+        "b": "Israel não vai servir às nações."
+      },
+      "hint": "Pense no que Israel fará com a terra dessas nações.",
+      "learningObjective": "Lembrar a palavra exata do versículo (18:14).",
+      "evidence": [
+        "Deuteronômio 18:14"
+      ]
+    },
+    {
+      "id": "deuteronomio-cap-cam-dtc-18-sem-adivinhacao-06",
+      "trail": "deuteronomio-cap",
+      "section": "dtc-18-sem-adivinhacao",
+      "difficulty": "caminhada",
+      "type": "connect",
+      "skill": "understand",
+      "question": "O que liga Deuteronômio 18:11 a Isaías 8:19?",
+      "prompt": "O que liga Deuteronômio 18:11 a Isaías 8:19?",
+      "cue": "O que liga Deuteronômio 18:11 a Isaías 8:19?",
+      "verseRef": "Deuteronômio 18:11",
+      "passageText": "nem encantador, nem necromante, nem mágico, nem quem consulte os mortos;",
+      "passageA": {
+        "ref": "Deuteronômio 18:11",
+        "text": "nem quem consulte os mortos"
+      },
+      "passageB": {
+        "ref": "Isaías 8:19",
+        "text": "Quando, portanto, vos disserem: Consultai os adivinhos e os encantadores que sussurram com murmúrios, o povo não consultará ao seu Deus? Ou perguntará pelos mortos a favor dos vivos?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Deus fala pelos necromantes"
+        },
+        {
+          "id": "b",
+          "text": "Os mortos ensinam o futuro"
+        },
+        {
+          "id": "c",
+          "text": "Consulta-se a Deus, não os mortos"
+        }
+      ],
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "consulte os mortos",
+      "feedbackCorrect": "Isaías pergunta: por que não consultar a Deus?",
+      "feedbackWrong": {
+        "a": "Deus os proíbe.",
+        "b": "Os mortos não guiam."
+      },
+      "hint": "Veja a pergunta de Isaías sobre os mortos.",
+      "learningObjective": "Ligar o versículo ao seu contexto (18:11).",
+      "evidence": [
+        "Deuteronômio 18:11",
+        "Isaías 8:19"
+      ]
+    },
+    {
+      "id": "deuteronomio-cap-pro-dtc-18-sem-adivinhacao-01",
+      "trail": "deuteronomio-cap",
+      "section": "dtc-18-sem-adivinhacao",
+      "difficulty": "profundezas",
+      "type": "true_false",
+      "skill": "interpret",
+      "question": "Em Deuteronômio 18:13–14, ser perfeito diante do Senhor inclui não ouvir adivinhos como as nações.",
+      "prompt": "Em Deuteronômio 18:13–14, ser perfeito diante do Senhor inclui não ouvir adivinhos como as nações.",
+      "cue": "Em Deuteronômio 18:13–14, ser perfeito diante do Senhor inclui não ouvir adivinhos como as nações.",
+      "verseRef": "Deuteronômio 18:13–14",
+      "passageText": "Você será perfeito diante do Senhor, seu Deus. Porque estas nações que você irá possuir escutam os adivinhos e os prognosticadores; mas a você, o Senhor, seu Deus, não permitiu isso.",
       "options": [
         {
           "id": "true",
@@ -175,521 +659,15 @@
       ],
       "correctOptionId": "true",
       "correctAnswer": "true",
-      "evidenceSpan": "Quando",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
+      "evidenceSpan": "Você será perfeito diante do Senhor",
+      "feedbackCorrect": "Integridade é ouvir só a Deus.",
       "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
+        "false": "Os versos ligam as duas coisas."
       },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Deuteronômio 18:9 afirma.",
+      "hint": "Ligue a ordem de 18:13 ao que as nações fazem.",
+      "learningObjective": "Julgar uma afirmação pelo texto (18:13–14).",
       "evidence": [
-        "Deuteronômio 18:9"
-      ]
-    },
-    {
-      "id": "deuteronomio-cap-sem-dtc-18-sem-adivinhacao-02",
-      "trail": "deuteronomio-cap",
-      "section": "dtc-18-sem-adivinhacao",
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "skill": "observe",
-      "question": "Em Deuteronômio 18:9, toque quem ou o quê o versículo destaca.",
-      "prompt": "Em Deuteronômio 18:9, toque quem ou o quê o versículo destaca.",
-      "cue": "Em Deuteronômio 18:9, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Deuteronômio 18:9",
-      "passageText": "Quando entrares na terra que o SENHOR, teu Deus, te dá, não aprenderás a realizar as abominações daquelas nações.",
-      "options": [
-        {
-          "id": "a",
-          "text": "SENHOR"
-        },
-        {
-          "id": "b",
-          "text": "terra"
-        },
-        {
-          "id": "c",
-          "text": "entrares"
-        }
-      ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "entrares",
-      "feedbackCorrect": "O versículo destaca entrares.",
-      "feedbackWrong": {
-        "a": "Essa opção aparece no texto, mas não é o alvo.",
-        "b": "Essa opção aparece no texto, mas não responde ao pedido."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Deuteronômio 18:9"
-      ]
-    },
-    {
-      "id": "deuteronomio-cap-sem-dtc-18-sem-adivinhacao-03",
-      "trail": "deuteronomio-cap",
-      "section": "dtc-18-sem-adivinhacao",
-      "difficulty": "semente",
-      "type": "choice",
-      "skill": "observe",
-      "question": "Segundo Deuteronômio 18:11, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Deuteronômio 18:11, o que o texto apresenta com clareza.",
-      "cue": "Segundo Deuteronômio 18:11, o que o texto apresenta com clareza.",
-      "verseRef": "Deuteronômio 18:11",
-      "passageText": "nem encantador, nem necromante, nem mágico, nem quem consulte os mortos;",
-      "options": [
-        {
-          "id": "a",
-          "text": "A ausência de qualquer personagem"
-        },
-        {
-          "id": "b",
-          "text": "A proibição de agir no relato"
-        },
-        {
-          "id": "c",
-          "text": "O silêncio total sem nenhuma fala"
-        },
-        {
-          "id": "d",
-          "text": "Nem"
-        }
-      ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
-      "evidenceSpan": "nem",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "a": "O texto não sustenta essa leitura.",
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Deuteronômio 18:11"
-      ]
-    },
-    {
-      "id": "deuteronomio-cap-sem-dtc-18-sem-adivinhacao-04",
-      "trail": "deuteronomio-cap",
-      "section": "dtc-18-sem-adivinhacao",
-      "difficulty": "semente",
-      "type": "order",
-      "skill": "observe",
-      "question": "Monte Deuteronômio 18:10 na ordem do texto.",
-      "prompt": "Monte Deuteronômio 18:10 na ordem do texto.",
-      "cue": "Monte Deuteronômio 18:10 na ordem do texto.",
-      "verseRef": "Deuteronômio 18:10",
-      "passageText": "Não se encontrará entre vocês quem faça passar pelo fogo seu filho ou sua filha, nem adivinhador, nem prognosticador, nem agoureiro, nem feiticeiro.",
-      "options": [
-        {
-          "id": "a",
-          "text": "Não se encontrará entre"
-        },
-        {
-          "id": "b",
-          "text": "vocês quem faça passar"
-        },
-        {
-          "id": "c",
-          "text": "pelo fogo seu filho ou sua filha"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "Não se encontrará entre",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Deuteronômio 18:10"
-      ]
-    },
-    {
-      "id": "deuteronomio-cap-sem-dtc-18-sem-adivinhacao-05",
-      "trail": "deuteronomio-cap",
-      "section": "dtc-18-sem-adivinhacao",
-      "difficulty": "semente",
-      "type": "complete",
-      "skill": "observe",
-      "question": "Em Deuteronômio 18:12, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Deuteronômio 18:12, complete a palavra que o texto usa com peso.",
-      "cue": "Em Deuteronômio 18:12, complete a palavra que o texto usa com peso.",
-      "verseRef": "Deuteronômio 18:12",
-      "passageText": "Pois todo aquele que pratica tais coisas é abominação ao Senhor; e por essas abominações o Senhor, seu Deus, as afasta de diante de você.",
-      "template": "Pois ___ aquele que pratica tais coisas é abominação ao Senhor; e por essas abominações o Senhor, seu Deus, as afasta de diante de você.",
-      "options": [
-        {
-          "id": "a",
-          "text": "Quando"
-        },
-        {
-          "id": "b",
-          "text": "entrares"
-        },
-        {
-          "id": "c",
-          "text": "todo"
-        }
-      ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "todo",
-      "feedbackCorrect": "A palavra do versículo é todo.",
-      "feedbackWrong": {
-        "a": "Essa palavra não é a que o versículo usa aqui.",
-        "b": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Deuteronômio 18:12"
-      ]
-    },
-    {
-      "id": "deuteronomio-cap-sem-dtc-18-sem-adivinhacao-06",
-      "trail": "deuteronomio-cap",
-      "section": "dtc-18-sem-adivinhacao",
-      "difficulty": "semente",
-      "type": "connect",
-      "skill": "observe",
-      "question": "O que Deuteronômio 18:9 comunica que se liga a este contexto.",
-      "prompt": "O que Deuteronômio 18:9 comunica que se liga a este contexto.",
-      "cue": "O que Deuteronômio 18:9 comunica que se liga a este contexto.",
-      "verseRef": "Deuteronômio 18:9",
-      "passageText": "Quando entrares na terra que o SENHOR, teu Deus, te dá, não aprenderás a realizar as abominações daquelas nações.",
-      "passageA": {
-        "ref": "Deuteronômio 18:9",
-        "text": "Quando entrares na terra que o SENHOR, teu Deus, te dá, não aprenderás a realizar as abominações daquelas nações."
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Cena de Sem adivinhação: o Senhor instrui Israel sobre culto, pureza e vida santa."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Silêncio sem Deus"
-        },
-        {
-          "id": "b",
-          "text": "Relato ligado ao contexto"
-        },
-        {
-          "id": "c",
-          "text": "Fuga de toda decisão"
-        }
-      ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "Quando",
-      "feedbackCorrect": "O versículo conversa com o contexto da cena.",
-      "feedbackWrong": {
-        "a": "O texto fala no meio da história, não de silêncio vazio.",
-        "c": "O texto chama a enfrentar, não a fugir."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Deuteronômio 18:9"
-      ]
-    },
-    {
-      "id": "deuteronomio-cap-cam-dtc-18-sem-adivinhacao-01",
-      "trail": "deuteronomio-cap",
-      "section": "dtc-18-sem-adivinhacao",
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "skill": "understand",
-      "question": "Em Deuteronômio 18:9, o texto trata as ideias como desconexas, sem ligação.",
-      "prompt": "Em Deuteronômio 18:9, o texto trata as ideias como desconexas, sem ligação.",
-      "cue": "Em Deuteronômio 18:9, o texto trata as ideias como desconexas, sem ligação.",
-      "verseRef": "Deuteronômio 18:9",
-      "passageText": "Quando entrares na terra que o SENHOR, teu Deus, te dá, não aprenderás a realizar as abominações daquelas nações.",
-      "options": [
-        {
-          "id": "true",
-          "text": "Verdadeiro"
-        },
-        {
-          "id": "false",
-          "text": "Falso"
-        }
-      ],
-      "correctOptionId": "false",
-      "correctAnswer": "false",
-      "evidenceSpan": "Quando",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Deuteronômio 18:9 afirma.",
-      "evidence": [
-        "Deuteronômio 18:9"
-      ]
-    },
-    {
-      "id": "deuteronomio-cap-cam-dtc-18-sem-adivinhacao-02",
-      "trail": "deuteronomio-cap",
-      "section": "dtc-18-sem-adivinhacao",
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "skill": "understand",
-      "question": "Em Deuteronômio 18:9, toque a palavra que marca a relação no texto.",
-      "prompt": "Em Deuteronômio 18:9, toque a palavra que marca a relação no texto.",
-      "cue": "Em Deuteronômio 18:9, toque a palavra que marca a relação no texto.",
-      "verseRef": "Deuteronômio 18:9",
-      "passageText": "Quando entrares na terra que o SENHOR, teu Deus, te dá, não aprenderás a realizar as abominações daquelas nações.",
-      "options": [
-        {
-          "id": "a",
-          "text": "terra"
-        },
-        {
-          "id": "b",
-          "text": "entrares"
-        },
-        {
-          "id": "c",
-          "text": "Quando"
-        }
-      ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "Quando",
-      "feedbackCorrect": "O versículo destaca Quando.",
-      "feedbackWrong": {
-        "a": "Essa opção aparece no texto, mas não é o alvo.",
-        "b": "Essa opção aparece no texto, mas não responde ao pedido."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Deuteronômio 18:9"
-      ]
-    },
-    {
-      "id": "deuteronomio-cap-cam-dtc-18-sem-adivinhacao-03",
-      "trail": "deuteronomio-cap",
-      "section": "dtc-18-sem-adivinhacao",
-      "difficulty": "caminhada",
-      "type": "choice",
-      "skill": "understand",
-      "question": "Segundo Deuteronômio 18:12, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Deuteronômio 18:12, o que o texto apresenta com clareza.",
-      "cue": "Segundo Deuteronômio 18:12, o que o texto apresenta com clareza.",
-      "verseRef": "Deuteronômio 18:12",
-      "passageText": "Pois todo aquele que pratica tais coisas é abominação ao Senhor; e por essas abominações o Senhor, seu Deus, as afasta de diante de você.",
-      "options": [
-        {
-          "id": "a",
-          "text": "Nada de concreto acontece no trecho"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "O texto afirma que pois todo aquele que pratica tais coisas é abominação ao Senhor"
-        }
-      ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
-      "evidenceSpan": "Pois todo aquele que pratica tais coisas é",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "a": "O texto não sustenta essa leitura.",
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Deuteronômio 18:12"
-      ]
-    },
-    {
-      "id": "deuteronomio-cap-cam-dtc-18-sem-adivinhacao-04",
-      "trail": "deuteronomio-cap",
-      "section": "dtc-18-sem-adivinhacao",
-      "difficulty": "caminhada",
-      "type": "order",
-      "skill": "understand",
-      "question": "Como avança o movimento desta cena.",
-      "prompt": "Como avança o movimento desta cena.",
-      "cue": "Como avança o movimento desta cena.",
-      "verseRef": "Deuteronômio 18:9",
-      "passageText": "Quando entrares na terra que o SENHOR, teu Deus, te dá, não aprenderás a realizar as abominações daquelas nações.",
-      "options": [
-        {
-          "id": "a",
-          "text": "Quando entrares na terra"
-        },
-        {
-          "id": "b",
-          "text": "Não se encontrará entre vocês quem"
-        },
-        {
-          "id": "c",
-          "text": "Nem encantador nem necromante nem mágico"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "Quando",
-      "feedbackCorrect": "Os movimentos seguem a ordem do texto.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do texto.",
-      "evidence": [
-        "Deuteronômio 18:9"
-      ]
-    },
-    {
-      "id": "deuteronomio-cap-cam-dtc-18-sem-adivinhacao-05",
-      "trail": "deuteronomio-cap",
-      "section": "dtc-18-sem-adivinhacao",
-      "difficulty": "caminhada",
-      "type": "complete",
-      "skill": "understand",
-      "question": "Em Deuteronômio 18:11, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Deuteronômio 18:11, complete a palavra que o texto usa com peso.",
-      "cue": "Em Deuteronômio 18:11, complete a palavra que o texto usa com peso.",
-      "verseRef": "Deuteronômio 18:11",
-      "passageText": "nem encantador, nem necromante, nem mágico, nem quem consulte os mortos;",
-      "template": "nem ___, nem necromante, nem mágico, nem quem consulte os mortos;",
-      "options": [
-        {
-          "id": "a",
-          "text": "entrares"
-        },
-        {
-          "id": "b",
-          "text": "encantador"
-        },
-        {
-          "id": "c",
-          "text": "Quando"
-        }
-      ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "encantador",
-      "feedbackCorrect": "A palavra do versículo é encantador.",
-      "feedbackWrong": {
-        "a": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Deuteronômio 18:11"
-      ]
-    },
-    {
-      "id": "deuteronomio-cap-cam-dtc-18-sem-adivinhacao-06",
-      "trail": "deuteronomio-cap",
-      "section": "dtc-18-sem-adivinhacao",
-      "difficulty": "caminhada",
-      "type": "connect",
-      "skill": "understand",
-      "question": "O que liga Deuteronômio 18:9 a Mateus 4:4.",
-      "prompt": "O que liga Deuteronômio 18:9 a Mateus 4:4.",
-      "cue": "O que liga Deuteronômio 18:9 a Mateus 4:4.",
-      "verseRef": "Deuteronômio 18:9",
-      "passageText": "Quando entrares na terra que o SENHOR, teu Deus, te dá, não aprenderás a realizar as abominações daquelas nações.",
-      "passageA": {
-        "ref": "Deuteronômio 18:9",
-        "text": "Quando entrares na terra que o SENHOR, teu Deus, te dá, não aprenderás a realizar as abominações daquelas nações."
-      },
-      "passageB": {
-        "ref": "Mateus 4:4",
-        "text": "Ele, porém, respondeu: Está escrito: Não só de pão viverá o homem, mas de toda palavra que procede da boca de Deus."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Ausência de sentido"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Nem só de pão"
-        }
-      ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "Quando",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "a": "Os textos não sustentam essa ponte.",
-        "b": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Deuteronômio 18:9"
-      ]
-    },
-    {
-      "id": "deuteronomio-cap-pro-dtc-18-sem-adivinhacao-01",
-      "trail": "deuteronomio-cap",
-      "section": "dtc-18-sem-adivinhacao",
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "skill": "interpret",
-      "question": "O texto permite concluir que Deus está ausente e indiferente.",
-      "prompt": "O texto permite concluir que Deus está ausente e indiferente.",
-      "cue": "O texto permite concluir que Deus está ausente e indiferente.",
-      "verseRef": "Deuteronômio 18:14",
-      "passageText": "Porque estas nações que você irá possuir escutam os adivinhos e os prognosticadores; mas a você, o Senhor, seu Deus, não permitiu isso.",
-      "options": [
-        {
-          "id": "true",
-          "text": "Verdadeiro"
-        },
-        {
-          "id": "false",
-          "text": "Falso"
-        }
-      ],
-      "correctOptionId": "false",
-      "correctAnswer": "false",
-      "evidenceSpan": "Porque",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Deuteronômio 18:14 afirma.",
-      "evidence": [
-        "Deuteronômio 18:14"
+        "Deuteronômio 18:13–14"
       ]
     },
     {
@@ -699,37 +677,37 @@
       "difficulty": "profundezas",
       "type": "find_in_text",
       "skill": "interpret",
-      "question": "Em Deuteronômio 18:14, toque o trecho que sustenta a leitura do texto.",
-      "prompt": "Em Deuteronômio 18:14, toque o trecho que sustenta a leitura do texto.",
-      "cue": "Em Deuteronômio 18:14, toque o trecho que sustenta a leitura do texto.",
-      "verseRef": "Deuteronômio 18:14",
-      "passageText": "Porque estas nações que você irá possuir escutam os adivinhos e os prognosticadores; mas a você, o Senhor, seu Deus, não permitiu isso.",
+      "question": "Em Deuteronômio 18:12, toque como o Senhor vê quem pratica essas coisas.",
+      "prompt": "Em Deuteronômio 18:12, toque como o Senhor vê quem pratica essas coisas.",
+      "cue": "Em Deuteronômio 18:12, toque como o Senhor vê quem pratica essas coisas.",
+      "verseRef": "Deuteronômio 18:12",
+      "passageText": "Pois todo aquele que pratica tais coisas é abominação ao Senhor; e por essas abominações o Senhor, seu Deus, as afasta de diante de você.",
       "options": [
         {
           "id": "a",
-          "text": "você"
+          "text": "pratica"
         },
         {
           "id": "b",
-          "text": "nações"
+          "text": "afasta"
         },
         {
           "id": "c",
-          "text": "estas"
+          "text": "abominação"
         }
       ],
       "correctOptionId": "c",
       "correctAnswer": "c",
-      "evidenceSpan": "estas",
-      "feedbackCorrect": "O versículo destaca estas.",
+      "evidenceSpan": "é abominação ao Senhor",
+      "feedbackCorrect": "Deus detesta essas práticas.",
       "feedbackWrong": {
-        "a": "Essa opção aparece no texto, mas não é o alvo.",
-        "b": "Essa opção aparece no texto, mas não responde ao pedido."
+        "a": "\"Pratica\" é a ação.",
+        "b": "\"Afasta\" é o efeito."
       },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
+      "hint": "Pense no peso dessas práticas para Deus.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (18:12).",
       "evidence": [
-        "Deuteronômio 18:14"
+        "Deuteronômio 18:12"
       ]
     },
     {
@@ -739,42 +717,42 @@
       "difficulty": "profundezas",
       "type": "choice",
       "skill": "interpret",
-      "question": "Segundo Deuteronômio 18:13, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Deuteronômio 18:13, o que o texto apresenta com clareza.",
-      "cue": "Segundo Deuteronômio 18:13, o que o texto apresenta com clareza.",
-      "verseRef": "Deuteronômio 18:13",
-      "passageText": "Você será perfeito diante do Senhor, seu Deus.",
+      "question": "Que leitura Deuteronômio 18:10–11 sustenta?",
+      "prompt": "Que leitura Deuteronômio 18:10–11 sustenta?",
+      "cue": "Que leitura Deuteronômio 18:10–11 sustenta?",
+      "verseRef": "Deuteronômio 18:10–11",
+      "passageText": "Não se encontrará entre vocês quem faça passar pelo fogo seu filho ou sua filha, nem adivinhador, nem prognosticador, nem agoureiro, nem feiticeiro. nem encantador, nem necromante, nem mágico, nem quem consulte os mortos;",
       "options": [
         {
           "id": "a",
-          "text": "O texto afirma que você será perfeito diante do Senhor, seu Deus"
+          "text": "Só o sacrifício de filhos é proibido"
         },
         {
           "id": "b",
-          "text": "Nada de concreto acontece no trecho"
+          "text": "Alguns tipos de magia são permitidos"
         },
         {
           "id": "c",
-          "text": "Os personagens fogem de toda decisão"
+          "text": "Consultar mortos ajuda a ouvir a Deus"
         },
         {
           "id": "d",
-          "text": "O texto apaga o nome de Deus da cena"
+          "text": "Buscar o futuro fora de Deus é proibido"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Você",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
+      "evidenceSpan": "nem quem consulte os mortos",
+      "feedbackCorrect": "Todas as vias ocultas são fechadas.",
       "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
+        "a": "A lista vai além.",
+        "b": "A lista é completa.",
+        "c": "É proibido."
       },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
+      "hint": "Veja quantas práticas a lista cobre.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (18:10–11).",
       "evidence": [
-        "Deuteronômio 18:13"
+        "Deuteronômio 18:10–11"
       ]
     },
     {
@@ -784,41 +762,41 @@
       "difficulty": "profundezas",
       "type": "order",
       "skill": "interpret",
-      "question": "Qual sequência mostra a lógica do texto.",
-      "prompt": "Qual sequência mostra a lógica do texto.",
-      "cue": "Qual sequência mostra a lógica do texto.",
-      "verseRef": "Deuteronômio 18:9",
-      "passageText": "Quando entrares na terra que o SENHOR, teu Deus, te dá, não aprenderás a realizar as abominações daquelas nações.",
+      "question": "Qual sequência mostra a lógica de Deuteronômio 18:12–13?",
+      "prompt": "Qual sequência mostra a lógica de Deuteronômio 18:12–13?",
+      "cue": "Qual sequência mostra a lógica de Deuteronômio 18:12–13?",
+      "verseRef": "Deuteronômio 18:12–13",
+      "passageText": "Pois todo aquele que pratica tais coisas é abominação ao Senhor; e por essas abominações o Senhor, seu Deus, as afasta de diante de você. Você será perfeito diante do Senhor, seu Deus.",
       "options": [
         {
           "id": "a",
-          "text": "A cena apresenta a situação"
+          "text": "Israel deve ser perfeito diante dele"
         },
         {
           "id": "b",
-          "text": "Alguém age ou decide no relato"
+          "text": "Por elas Deus afasta as nações"
         },
         {
           "id": "c",
-          "text": "O trecho chega ao desfecho"
+          "text": "Essas práticas são abominação"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "c",
       "correctOrder": [
-        "a",
+        "c",
         "b",
-        "c"
+        "a"
       ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "Quando",
-      "feedbackCorrect": "A lógica vai da situação ao desfecho.",
+      "correctAnswer": "c,b,a",
+      "evidenceSpan": "Você será perfeito",
+      "feedbackCorrect": "Juízo, queda e chamado.",
       "feedbackWrong": {
-        "default": "Comece pela situação do relato."
+        "default": "O chamado fecha."
       },
-      "hint": "Da situação ao desfecho.",
-      "learningObjective": "Ver o encadeamento do texto.",
+      "hint": "Pense no que Israel aprende com a queda das nações.",
+      "learningObjective": "Reconhecer a sequência do texto (18:12–13).",
       "evidence": [
-        "Deuteronômio 18:9"
+        "Deuteronômio 18:12–13"
       ]
     },
     {
@@ -828,38 +806,38 @@
       "difficulty": "profundezas",
       "type": "complete",
       "skill": "interpret",
-      "question": "Em Deuteronômio 18:13, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Deuteronômio 18:13, complete a palavra que o texto usa com peso.",
-      "cue": "Em Deuteronômio 18:13, complete a palavra que o texto usa com peso.",
-      "verseRef": "Deuteronômio 18:13",
-      "passageText": "Você será perfeito diante do Senhor, seu Deus.",
-      "template": "___ será perfeito diante do Senhor, seu Deus.",
+      "question": "Em Deuteronômio 18:9: \"Quando entrares na terra que o SENHOR, teu Deus, te dá, não ___ a realizar as abominações daquelas nações.\"",
+      "prompt": "Em Deuteronômio 18:9: \"Quando entrares na terra que o SENHOR, teu Deus, te dá, não ___ a realizar as abominações daquelas nações.\"",
+      "cue": "Em Deuteronômio 18:9: \"Quando entrares na terra que o SENHOR, teu Deus, te dá, não ___ a realizar as abominações daquelas nações.\"",
+      "verseRef": "Deuteronômio 18:9",
+      "passageText": "Quando entrares na terra que o SENHOR, teu Deus, te dá, não aprenderás a realizar as abominações daquelas nações.",
+      "template": "Quando entrares na terra que o SENHOR, teu Deus, te dá, não ___ a realizar as abominações daquelas nações.",
       "options": [
         {
           "id": "a",
-          "text": "entrares"
+          "text": "ensinarás"
         },
         {
           "id": "b",
-          "text": "Quando"
+          "text": "deixarás"
         },
         {
           "id": "c",
-          "text": "Você"
+          "text": "aprenderás"
         }
       ],
       "correctOptionId": "c",
       "correctAnswer": "c",
-      "evidenceSpan": "Você",
-      "feedbackCorrect": "A palavra do versículo é Você.",
+      "evidenceSpan": "não aprenderás",
+      "feedbackCorrect": "O perigo é aprender com os vizinhos.",
       "feedbackWrong": {
-        "a": "Essa palavra não é a que o versículo usa aqui.",
-        "b": "Essa palavra não é a que o versículo usa aqui."
+        "a": "Ensinar é outro sentido.",
+        "b": "\"Deixarás\" não fecha a frase."
       },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
+      "hint": "Pense no perigo de imitar os vizinhos.",
+      "learningObjective": "Lembrar a palavra exata do versículo (18:9).",
       "evidence": [
-        "Deuteronômio 18:13"
+        "Deuteronômio 18:9"
       ]
     },
     {
@@ -869,45 +847,46 @@
       "difficulty": "profundezas",
       "type": "connect",
       "skill": "interpret",
-      "question": "O que liga Deuteronômio 18:9 a Hebreus 12:29.",
-      "prompt": "O que liga Deuteronômio 18:9 a Hebreus 12:29.",
-      "cue": "O que liga Deuteronômio 18:9 a Hebreus 12:29.",
-      "verseRef": "Deuteronômio 18:9",
-      "passageText": "Quando entrares na terra que o SENHOR, teu Deus, te dá, não aprenderás a realizar as abominações daquelas nações.",
+      "question": "O que liga Deuteronômio 18:13 a Mateus 5:48?",
+      "prompt": "O que liga Deuteronômio 18:13 a Mateus 5:48?",
+      "cue": "O que liga Deuteronômio 18:13 a Mateus 5:48?",
+      "verseRef": "Deuteronômio 18:13",
+      "passageText": "Você será perfeito diante do Senhor, seu Deus.",
       "passageA": {
-        "ref": "Deuteronômio 18:9",
-        "text": "Quando entrares na terra que o SENHOR, teu Deus, te dá, não aprenderás a realizar as abominações daquelas nações."
+        "ref": "Deuteronômio 18:13",
+        "text": "Você será perfeito diante do Senhor"
       },
       "passageB": {
-        "ref": "Hebreus 12:29",
-        "text": "Porque o nosso Deus é fogo que consome."
+        "ref": "Mateus 5:48",
+        "text": "Sejam perfeitos, assim como é perfeito o seu Pai que está no céu"
       },
       "options": [
         {
           "id": "a",
-          "text": "Negação de Deus"
+          "text": "Jesus chama a ser perfeito"
         },
         {
           "id": "b",
-          "text": "Deus é fogo consumidor"
+          "text": "Perfeição vem da magia"
         },
         {
           "id": "c",
-          "text": "Ausência de sentido"
+          "text": "Jesus libera a adivinhação"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "Quando",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "Você será perfeito",
+      "feedbackCorrect": "Jesus repete o chamado.",
       "feedbackWrong": {
-        "a": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
+        "b": "Vem de Deus.",
+        "c": "Jesus não libera."
       },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
+      "hint": "Veja o chamado de Jesus no sermão do monte.",
+      "learningObjective": "Ligar o versículo ao seu contexto (18:13).",
       "evidence": [
-        "Deuteronômio 18:9"
+        "Deuteronômio 18:13",
+        "Mateus 5:48"
       ]
     }
   ]

@@ -1,712 +1,691 @@
 {
-  "study": {
-    "passageRef": "Levítico 25:8–13",
-    "passages": [
-      {
-        "ref": "Levítico 25:8–13"
-      },
-      {
-        "ref": "Levítico 25:14–17"
-      }
-    ],
-    "context": "Cena de Ano do jubileu: o Senhor instrui Israel sobre culto, pureza e vida santa.",
-    "keyword": "Senhor",
-    "keywordGloss": "Nome ou título central neste trecho.",
-    "focusQuestion": "O que esta cena pede de você diante de Deus?",
-    "reflectionPrompts": [
-      "Ano do jubileu",
-      "Fidelidade",
-      "Decisão"
-    ],
-    "facts": [
-      {
-        "text": "Contarás.",
-        "evidenceRef": "Levítico 25:8",
-        "evidenceSpan": "Contarás"
-      },
-      {
-        "text": "Então.",
-        "evidenceRef": "Levítico 25:9",
-        "evidenceSpan": "Então"
-      },
-      {
-        "text": "Santificareis o quinquagésimo ano e proclamareis liberdade na.",
-        "evidenceRef": "Levítico 25:10",
-        "evidenceSpan": "Santificareis o quinquagésimo ano e proclamareis liberdade na"
-      },
-      {
-        "text": "No.",
-        "evidenceRef": "Levítico 25:11",
-        "evidenceSpan": "No"
-      },
-      {
-        "text": "Porque.",
-        "evidenceRef": "Levítico 25:12",
-        "evidenceSpan": "Porque"
-      },
-      {
-        "text": "Neste.",
-        "evidenceRef": "Levítico 25:13",
-        "evidenceSpan": "Neste"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "Senhor",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "Deus",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "jubileu",
-        "gloss": "Nome ou título central neste trecho."
-      }
-    ],
-    "structure": [
-      {
-        "label": "Contarás sete semanas de anos sete",
-        "evidenceRef": "Levítico 25:8"
-      },
-      {
-        "label": "Então no mês sétimo no décimo",
-        "evidenceRef": "Levítico 25:9"
-      },
-      {
-        "label": "Santificareis o quinquagésimo ano e proclamareis",
-        "evidenceRef": "Levítico 25:10"
-      },
-      {
-        "label": "No quinquagésimo ano será para vós",
-        "evidenceRef": "Levítico 25:11"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "resultado",
-        "text": "O texto liga as partes com \"Então\".",
-        "marker": "Então",
-        "evidenceRef": "Levítico 25:9"
-      },
-      {
-        "kind": "contraste",
-        "text": "O texto liga as partes com \"nem\".",
-        "marker": "nem",
-        "evidenceRef": "Levítico 25:11"
-      },
-      {
-        "kind": "causa",
-        "text": "O texto liga as partes com \"Porque\".",
-        "marker": "Porque",
-        "evidenceRef": "Levítico 25:12"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "Mateus 22:39",
-        "bridge": "Amar o próximo"
-      },
-      {
-        "ref": "Hebreus 13:11",
-        "bridge": "Queima fora do acampamento"
-      },
-      {
-        "ref": "João 1:29",
-        "bridge": "Cordeiro que tira o pecado"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O culto é só formalidade; o Senhor não se importa com o detalhe.",
-        "why": "O texto detalha oferta, sangue e altar com precisão."
-      },
-      {
-        "text": "Qualquer animal ou gesto serve, mesmo contra a regra do texto.",
-        "why": "Há exigências claras: sem defeito, lugar e rito definidos."
-      },
-      {
-        "text": "Santidade é só sentimento, sem distinção prática.",
-        "why": "O texto exige distinguir limpo e imundo, santo e profano."
-      }
-    ],
-    "centralInsight": "A terra é do Senhor; o jubileu impede que a opressão dure para sempre.",
-    "anchorQuestion": "O que Levítico 25:8 destaca neste trecho?"
+ "study": {
+  "passageRef": "Levítico 25:9–14",
+  "passages": [
+   {
+    "ref": "Levítico 25:9–14"
+   },
+   {
+    "ref": "Levítico 25:8"
+   },
+   {
+    "ref": "Levítico 25:15–17"
+   }
+  ],
+  "context": "Depois dos anos sabáticos, Deus manda contar sete semanas de anos até o jubileu.",
+  "keyword": "Jubileu",
+  "keywordGloss": "Ano de liberdade a cada cinquenta anos.",
+  "focusQuestion": "Quem pode ser libertado se você não oprimir?",
+  "reflectionPrompts": [
+   "As sete semanas de anos",
+   "A liberdade na terra",
+   "O negócio sem opressão"
+  ],
+  "facts": [
+   {
+    "text": "Sete semanas de anos somavam quarenta e nove anos.",
+    "evidenceRef": "Levítico 25:8",
+    "evidenceSpan": "quarenta e nove anos"
+   },
+   {
+    "text": "A trombeta soava no Dia da Expiação.",
+    "evidenceRef": "Levítico 25:9",
+    "evidenceSpan": "no Dia da Expiação"
+   },
+   {
+    "text": "O quinquagésimo ano proclamava liberdade.",
+    "evidenceRef": "Levítico 25:10",
+    "evidenceSpan": "proclamareis liberdade na terra"
+   },
+   {
+    "text": "Ninguém devia oprimir o próximo.",
+    "evidenceRef": "Levítico 25:17",
+    "evidenceSpan": "Ninguém, portanto, oprima o seu próximo"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "jubileu",
+    "gloss": "Ano santo em que cada um volta à sua terra."
+   },
+   {
+    "term": "possessão",
+    "gloss": "Terra herdada pela família."
+   }
+  ],
+  "structure": [
+   {
+    "label": "A contagem dos anos",
+    "evidenceRef": "Levítico 25:8–9"
+   },
+   {
+    "label": "O ano de liberdade",
+    "evidenceRef": "Levítico 25:10–13"
+   },
+   {
+    "label": "O negócio justo",
+    "evidenceRef": "Levítico 25:14–17"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "causa",
+    "text": "Não semeiam porque o jubileu é sagrado.",
+    "marker": "Porque",
+    "evidenceRef": "Levítico 25:12"
+   },
+   {
+    "kind": "resultado",
+    "text": "O preço segue os anos, portanto ninguém oprima.",
+    "marker": "portanto",
+    "evidenceRef": "Levítico 25:17"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "Lucas 4:19",
+    "bridge": "O ano aceitável do Senhor"
+   },
+   {
+    "ref": "Tiago 5:4",
+    "bridge": "O salário retido clama"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "A terra era vendida para sempre.",
+    "why": "No jubileu cada um voltava à sua possessão (25:13)."
+   },
+   {
+    "text": "O preço podia ser qualquer um.",
+    "why": "O preço seguia os anos até o jubileu (25:15)."
+   },
+   {
+    "text": "No jubileu se plantava como sempre.",
+    "why": "Não se semeava nem segava (25:11)."
+   }
+  ],
+  "centralInsight": "A terra é do Senhor; o jubileu impede que a opressão dure para sempre.",
+  "anchorQuestion": "Como o jubileu impedia que a opressão durasse para sempre?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Levítico 25:10, o quinquagésimo ano era proclamado como ano de liberdade.",
+   "verseRef": "Levítico 25:10",
+   "correctOptionId": "true",
+   "evidenceSpan": "proclamareis liberdade na terra",
+   "feedbackCorrect": "O jubileu trazia liberdade.",
+   "feedbackWrong": {
+    "false": "O verso proclama liberdade."
+   },
+   "hint": "Veja o que se anuncia a todos os habitantes.",
+   "learningObjective": "Julgar uma afirmação pelo texto (25:10).",
+   "evidence": [
+    "Levítico 25:10"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Levítico 25:9, toque o instrumento tocado no Dia da Expiação.",
+   "verseRef": "Levítico 25:9",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Em Levítico 25:8, o texto inclui Contarás.",
-      "verseRef": "Levítico 25:8",
-      "correctOptionId": "true",
-      "evidenceSpan": "Contarás",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Levítico 25:8 afirma.",
-      "evidence": [
-        "Levítico 25:8"
-      ]
+     "id": "a",
+     "text": "mês"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Levítico 25:8, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Levítico 25:8",
-      "options": [
-        {
-          "id": "a",
-          "text": "Contarás"
-        },
-        {
-          "id": "b",
-          "text": "sete"
-        },
-        {
-          "id": "c",
-          "text": "semanas"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Contarás",
-      "feedbackCorrect": "O versículo destaca Contarás.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Levítico 25:8"
-      ]
+     "id": "b",
+     "text": "terra"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Levítico 25:10, o que o texto apresenta com clareza.",
-      "verseRef": "Levítico 25:10",
-      "options": [
-        {
-          "id": "a",
-          "text": "Santificareis o quinquagésimo ano e proclamareis liberdade na"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total sem nenhuma fala"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer personagem"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de agir no relato"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Santificareis o quinquagésimo ano e proclamareis liberdade na",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Levítico 25:10"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Levítico 25:9 na ordem do texto.",
-      "verseRef": "Levítico 25:9",
-      "options": [
-        {
-          "id": "a",
-          "text": "Então"
-        },
-        {
-          "id": "b",
-          "text": "no décimo dia"
-        },
-        {
-          "id": "c",
-          "text": "mês"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Levítico 25:9"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Levítico 25:11, complete a palavra que o texto usa com peso.",
-      "verseRef": "Levítico 25:11",
-      "options": [
-        {
-          "id": "a",
-          "text": "quinquagésimo"
-        },
-        {
-          "id": "b",
-          "text": "Contarás"
-        },
-        {
-          "id": "c",
-          "text": "sete"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "quinquagésimo",
-      "feedbackCorrect": "A palavra do versículo é quinquagésimo.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Levítico 25:11"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Levítico 25:8 comunica que se liga a este contexto.",
-      "verseRef": "Levítico 25:8",
-      "passageA": {
-        "ref": "Levítico 25:8"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Cena de Ano do jubileu: o Senhor instrui Israel sobre culto, pureza e vida santa."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Relato ligado ao contexto"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Contarás",
-      "feedbackCorrect": "O versículo conversa com o contexto da cena.",
-      "feedbackWrong": {
-        "b": "O texto chama a enfrentar, não a fugir.",
-        "c": "O texto fala no meio da história, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Levítico 25:8"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Levítico 25:9, o texto trata as ideias como desconexas, sem ligação.",
-      "verseRef": "Levítico 25:9",
-      "correctOptionId": "false",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Levítico 25:9 afirma.",
-      "evidence": [
-        "Levítico 25:9"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Levítico 25:9, toque a palavra que marca a relação no texto.",
-      "verseRef": "Levítico 25:9",
-      "options": [
-        {
-          "id": "a",
-          "text": "Então"
-        },
-        {
-          "id": "b",
-          "text": "mês"
-        },
-        {
-          "id": "c",
-          "text": "sétimo"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo destaca Então.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Levítico 25:9"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Segundo Levítico 25:11, o que o texto apresenta com clareza.",
-      "verseRef": "Levítico 25:11",
-      "options": [
-        {
-          "id": "a",
-          "text": "O relato mostra no"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "No",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Levítico 25:11"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Como avança o movimento desta cena.",
-      "verseRef": "Levítico 25:8",
-      "options": [
-        {
-          "id": "a",
-          "text": "Contarás sete semanas de anos sete"
-        },
-        {
-          "id": "b",
-          "text": "Então no mês sétimo no décimo"
-        },
-        {
-          "id": "c",
-          "text": "Santificareis o quinquagésimo ano e proclamareis"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Contarás",
-      "feedbackCorrect": "Os movimentos seguem a ordem do texto.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do texto.",
-      "evidence": [
-        "Levítico 25:8"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Levítico 25:10, complete a palavra que o texto usa com peso.",
-      "verseRef": "Levítico 25:10",
-      "options": [
-        {
-          "id": "a",
-          "text": "Santificareis"
-        },
-        {
-          "id": "b",
-          "text": "Contarás"
-        },
-        {
-          "id": "c",
-          "text": "sete"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Santificareis",
-      "feedbackCorrect": "A palavra do versículo é Santificareis.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Levítico 25:10"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Levítico 25:8 a Mateus 22:39.",
-      "verseRef": "Levítico 25:8",
-      "passageA": {
-        "ref": "Levítico 25:8"
-      },
-      "passageB": {
-        "ref": "Mateus 22:39"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Amar o próximo"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Contarás",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Levítico 25:8"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "O texto permite concluir que Deus está ausente e indiferente.",
-      "verseRef": "Levítico 25:17",
-      "correctOptionId": "false",
-      "evidenceSpan": "Ninguém",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Levítico 25:17 afirma.",
-      "evidence": [
-        "Levítico 25:17"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Levítico 25:13, toque o trecho que sustenta a leitura do texto.",
-      "verseRef": "Levítico 25:13",
-      "options": [
-        {
-          "id": "a",
-          "text": "Neste"
-        },
-        {
-          "id": "b",
-          "text": "ano"
-        },
-        {
-          "id": "c",
-          "text": "jubileu"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Neste",
-      "feedbackCorrect": "O versículo destaca Neste.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Levítico 25:13"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Segundo Levítico 25:12, o que o texto apresenta com clareza.",
-      "verseRef": "Levítico 25:12",
-      "options": [
-        {
-          "id": "a",
-          "text": "O relato mostra porque"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Porque",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Levítico 25:12"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência mostra a lógica do texto.",
-      "verseRef": "Levítico 25:8",
-      "options": [
-        {
-          "id": "a",
-          "text": "A cena apresenta a situação"
-        },
-        {
-          "id": "b",
-          "text": "Alguém age ou decide no relato"
-        },
-        {
-          "id": "c",
-          "text": "O trecho chega ao desfecho"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Contarás",
-      "feedbackCorrect": "A lógica vai da situação ao desfecho.",
-      "feedbackWrong": {
-        "default": "Comece pela situação do relato."
-      },
-      "hint": "Da situação ao desfecho.",
-      "learningObjective": "Ver o encadeamento do texto.",
-      "evidence": [
-        "Levítico 25:8"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Levítico 25:12, complete a palavra que o texto usa com peso.",
-      "verseRef": "Levítico 25:12",
-      "options": [
-        {
-          "id": "a",
-          "text": "jubileu"
-        },
-        {
-          "id": "b",
-          "text": "Contarás"
-        },
-        {
-          "id": "c",
-          "text": "sete"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "jubileu",
-      "feedbackCorrect": "A palavra do versículo é jubileu.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Levítico 25:12"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Levítico 25:8 a Hebreus 13:11.",
-      "verseRef": "Levítico 25:8",
-      "passageA": {
-        "ref": "Levítico 25:8"
-      },
-      "passageB": {
-        "ref": "Hebreus 13:11"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Queima fora do acampamento"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Contarás",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Levítico 25:8"
-      ]
+     "id": "c",
+     "text": "trombeta"
     }
-  ]
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "fareis soar a trombeta",
+   "feedbackCorrect": "O som anunciava o jubileu.",
+   "feedbackWrong": {
+    "a": "O mês é a data.",
+    "b": "A terra é onde o som chega."
+   },
+   "hint": "Veja o que soa por toda a terra.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (25:9).",
+   "evidence": [
+    "Levítico 25:9"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Levítico 25:8, quantos anos somavam as sete semanas de anos?",
+   "verseRef": "Levítico 25:8",
+   "options": [
+    {
+     "id": "a",
+     "text": "Sessenta e três anos"
+    },
+    {
+     "id": "b",
+     "text": "Quarenta e nove anos"
+    },
+    {
+     "id": "c",
+     "text": "Setenta e sete anos"
+    },
+    {
+     "id": "d",
+     "text": "Cinquenta e cinco anos"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "quarenta e nove anos",
+   "feedbackCorrect": "Sete vezes sete anos.",
+   "feedbackWrong": {
+    "a": "Sessenta e três é nove vezes sete.",
+    "c": "Setenta e sete não é a conta.",
+    "d": "Cinquenta e cinco não é a conta."
+   },
+   "hint": "Faça a conta de sete vezes sete.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (25:8).",
+   "evidence": [
+    "Levítico 25:8"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Levítico 25:10 na ordem do texto.",
+   "verseRef": "Levítico 25:10",
+   "options": [
+    {
+     "id": "a",
+     "text": "e proclamareis liberdade na terra a todos os seus habitantes"
+    },
+    {
+     "id": "b",
+     "text": "Santificareis o quinquagésimo ano"
+    },
+    {
+     "id": "c",
+     "text": "será um ano de jubileu."
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "a",
+    "c"
+   ],
+   "evidenceSpan": "será um ano de jubileu",
+   "feedbackCorrect": "Santificar, proclamar, nomear o ano.",
+   "feedbackWrong": {
+    "default": "O nome do ano vem depois do anúncio."
+   },
+   "hint": "Pense no que se faz com o quinquagésimo ano.",
+   "learningObjective": "Reconhecer a sequência do texto (25:10).",
+   "evidence": [
+    "Levítico 25:10"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Levítico 25:13, no ano do jubileu, cada um voltará à sua...",
+   "verseRef": "Levítico 25:13",
+   "options": [
+    {
+     "id": "a",
+     "text": "cidade"
+    },
+    {
+     "id": "b",
+     "text": "possessão"
+    },
+    {
+     "id": "c",
+     "text": "dívida"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "cada um voltará à sua possessão",
+   "feedbackCorrect": "A terra voltava à família.",
+   "feedbackWrong": {
+    "a": "Cidade não é o foco da lei.",
+    "c": "Dívida não é para onde se volta."
+   },
+   "hint": "Pense na terra herdada da família.",
+   "learningObjective": "Lembrar a palavra exata do versículo (25:13).",
+   "evidence": [
+    "Levítico 25:13"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Levítico 25:14 mostra?",
+   "verseRef": "Levítico 25:14",
+   "passageA": {
+    "ref": "Levítico 25:14"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "O jubileu devolvia a cada um a sua possessão."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Por isso, o comprador cobra o que quiser"
+    },
+    {
+     "id": "b",
+     "text": "Por isso, ninguém deve oprimir o irmão no negócio"
+    },
+    {
+     "id": "c",
+     "text": "Por isso, vender terras fica proibido"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "não oprimais o vosso irmão",
+   "feedbackCorrect": "O jubileu muda o jeito de negociar.",
+   "feedbackWrong": {
+    "a": "O verso proíbe oprimir.",
+    "c": "A venda continua permitida."
+   },
+   "hint": "Veja o que não se faz ao irmão.",
+   "learningObjective": "Ligar o versículo ao seu contexto (25:14).",
+   "evidence": [
+    "Levítico 25:14"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Levítico 25:11, no ano do jubileu o povo semeava e colhia normalmente.",
+   "verseRef": "Levítico 25:11",
+   "correctOptionId": "false",
+   "evidenceSpan": "não semeareis nem segareis",
+   "feedbackCorrect": "O ano do jubileu era de descanso.",
+   "feedbackWrong": {
+    "true": "O verso proíbe semear e segar."
+   },
+   "hint": "Veja o que não se faz no quinquagésimo ano.",
+   "learningObjective": "Julgar uma afirmação pelo texto (25:11).",
+   "evidence": [
+    "Levítico 25:11"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Levítico 25:16, toque o que aumenta conforme a quantidade de anos.",
+   "verseRef": "Levítico 25:16",
+   "options": [
+    {
+     "id": "a",
+     "text": "anos"
+    },
+    {
+     "id": "b",
+     "text": "colheitas"
+    },
+    {
+     "id": "c",
+     "text": "preço"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "tu aumentarás o preço",
+   "feedbackCorrect": "O valor segue o tempo até o jubileu.",
+   "feedbackWrong": {
+    "a": "Os anos são a medida.",
+    "b": "As colheitas são o que se vende."
+   },
+   "hint": "Veja o que se paga na compra.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (25:16).",
+   "evidence": [
+    "Levítico 25:16"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Em Levítico 25:15, o que definia o valor de uma compra de terra?",
+   "verseRef": "Levítico 25:15",
+   "options": [
+    {
+     "id": "a",
+     "text": "O tamanho da família do vendedor"
+    },
+    {
+     "id": "b",
+     "text": "O número de anos desde o Jubileu"
+    },
+    {
+     "id": "c",
+     "text": "A vontade do sacerdote da cidade"
+    },
+    {
+     "id": "d",
+     "text": "O peso do ouro da tenda"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "De acordo com o número dos anos desde o Jubileu",
+   "feedbackCorrect": "Comprava-se as colheitas até o jubileu.",
+   "feedbackWrong": {
+    "a": "A família não define o preço.",
+    "c": "O sacerdote não decide.",
+    "d": "Não há ouro aqui."
+   },
+   "hint": "Veja de que ano se conta.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (25:15).",
+   "evidence": [
+    "Levítico 25:15"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Levítico 25:9–10?",
+   "verseRef": "Levítico 25:9–10",
+   "options": [
+    {
+     "id": "a",
+     "text": "O quinquagésimo ano é santificado"
+    },
+    {
+     "id": "b",
+     "text": "Toca a trombeta no Dia da Expiação"
+    },
+    {
+     "id": "c",
+     "text": "Cada um volta à sua família"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "a",
+    "c"
+   ],
+   "evidenceSpan": "cada um voltará para sua família",
+   "feedbackCorrect": "Som, santificação, retorno.",
+   "feedbackWrong": {
+    "default": "O retorno vem depois do anúncio."
+   },
+   "hint": "Pense no que anuncia o ano.",
+   "learningObjective": "Reconhecer a sequência do texto (25:9–10).",
+   "evidence": [
+    "Levítico 25:9–10"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Levítico 25:12, sem plantar, o que o povo comeria? O fruto da...",
+   "verseRef": "Levítico 25:12",
+   "options": [
+    {
+     "id": "a",
+     "text": "cidade"
+    },
+    {
+     "id": "b",
+     "text": "terra"
+    },
+    {
+     "id": "c",
+     "text": "feira"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "o fruto da terra comereis",
+   "feedbackCorrect": "A terra dava sozinha.",
+   "feedbackWrong": {
+    "a": "A cidade não produz fruto.",
+    "c": "Não há feira no verso."
+   },
+   "hint": "Pense no que nasce sozinho no campo.",
+   "learningObjective": "Lembrar a palavra exata do versículo (25:12).",
+   "evidence": [
+    "Levítico 25:12"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Levítico 25:10 a Lucas 4:19?",
+   "verseRef": "Levítico 25:10",
+   "passageA": {
+    "ref": "Levítico 25:10",
+    "text": "proclamareis liberdade na terra"
+   },
+   "passageB": {
+    "ref": "Lucas 4:19"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Jesus fecha o ano da graça"
+    },
+    {
+     "id": "b",
+     "text": "Jesus anuncia só castigo"
+    },
+    {
+     "id": "c",
+     "text": "Jesus proclama o ano aceitável"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "proclamareis liberdade na terra",
+   "feedbackCorrect": "Jesus cumpre o anúncio de liberdade.",
+   "feedbackWrong": {
+    "a": "Jesus abre o ano da graça.",
+    "b": "Jesus anuncia boas novas."
+   },
+   "hint": "Veja o ano que Jesus proclama.",
+   "learningObjective": "Ligar o versículo ao seu contexto (25:10).",
+   "evidence": [
+    "Levítico 25:10",
+    "Lucas 4:19"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Levítico 25:17, a base para não oprimir o próximo era o medo da lei humana.",
+   "verseRef": "Levítico 25:17",
+   "correctOptionId": "false",
+   "evidenceSpan": "mas que cada um tema a seu Deus",
+   "feedbackCorrect": "A base é o temor de Deus.",
+   "feedbackWrong": {
+    "true": "O verso manda temer a Deus."
+   },
+   "hint": "Veja a quem cada um deve temer.",
+   "learningObjective": "Julgar uma afirmação pelo texto (25:17).",
+   "evidence": [
+    "Levítico 25:17"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Levítico 25:14, toque a palavra que mostra laço de família com quem negocia.",
+   "verseRef": "Levítico 25:14",
+   "options": [
+    {
+     "id": "a",
+     "text": "irmão"
+    },
+    {
+     "id": "b",
+     "text": "próximo"
+    },
+    {
+     "id": "c",
+     "text": "mão"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "não oprimais o vosso irmão",
+   "feedbackCorrect": "O comprador é tratado como irmão.",
+   "feedbackWrong": {
+    "b": "\"Próximo\" não indica família.",
+    "c": "\"Mão\" é parte do corpo."
+   },
+   "hint": "Veja quem não deve ser oprimido.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (25:14).",
+   "evidence": [
+    "Levítico 25:14"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura Levítico 25:17 sustenta sobre o negócio justo?",
+   "verseRef": "Levítico 25:17",
+   "options": [
+    {
+     "id": "a",
+     "text": "O lucro vale mais que o próximo"
+    },
+    {
+     "id": "b",
+     "text": "Temer a Deus muda o jeito de negociar"
+    },
+    {
+     "id": "c",
+     "text": "Só o comprador deve ser honesto"
+    },
+    {
+     "id": "d",
+     "text": "Deus não liga para o comércio"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "mas que cada um tema a seu Deus",
+   "feedbackCorrect": "Fé e comércio andam juntos.",
+   "feedbackWrong": {
+    "a": "O próximo vale mais.",
+    "c": "Os dois lados devem ser justos.",
+    "d": "Deus fala do comércio."
+   },
+   "hint": "Pense no motivo dado para não oprimir.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (25:17).",
+   "evidence": [
+    "Levítico 25:17"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de Levítico 25:16–17?",
+   "verseRef": "Levítico 25:16–17",
+   "options": [
+    {
+     "id": "a",
+     "text": "O preço segue os anos de colheita"
+    },
+    {
+     "id": "b",
+     "text": "O motivo é temer ao Senhor"
+    },
+    {
+     "id": "c",
+     "text": "Por isso, ninguém oprima o próximo"
+    }
+   ],
+   "correctOrder": [
+    "a",
+    "c",
+    "b"
+   ],
+   "evidenceSpan": "Ninguém, portanto, oprima o seu próximo",
+   "feedbackCorrect": "Regra, conclusão, razão.",
+   "feedbackWrong": {
+    "default": "A razão vem por último."
+   },
+   "hint": "Pense no que o preço justo protege.",
+   "learningObjective": "Reconhecer a sequência do texto (25:16–17).",
+   "evidence": [
+    "Levítico 25:16–17"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Levítico 25:16, ele te vende de acordo com o número das...",
+   "verseRef": "Levítico 25:16",
+   "options": [
+    {
+     "id": "a",
+     "text": "casas"
+    },
+    {
+     "id": "b",
+     "text": "ovelhas"
+    },
+    {
+     "id": "c",
+     "text": "colheitas"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "de acordo com o número das colheitas",
+   "feedbackCorrect": "O que se vende são as safras.",
+   "feedbackWrong": {
+    "a": "Casas não são o assunto.",
+    "b": "Ovelhas não aparecem."
+   },
+   "hint": "Pense no que a terra dá a cada ano.",
+   "learningObjective": "Lembrar a palavra exata do versículo (25:16).",
+   "evidence": [
+    "Levítico 25:16"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Levítico 25:14 a Tiago 5:4?",
+   "verseRef": "Levítico 25:14",
+   "passageA": {
+    "ref": "Levítico 25:14",
+    "text": "não oprimais o vosso irmão"
+   },
+   "passageB": {
+    "ref": "Tiago 5:4"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "O patrão injusto é louvado"
+    },
+    {
+     "id": "b",
+     "text": "O trabalhador não reclama"
+    },
+    {
+     "id": "c",
+     "text": "O salário retido clama"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "não oprimais o vosso irmão",
+   "feedbackCorrect": "Tiago denuncia quem oprime o trabalhador.",
+   "feedbackWrong": {
+    "a": "Tiago condena o patrão injusto.",
+    "b": "Tiago diz que o clamor chega a Deus."
+   },
+   "hint": "Veja o que clama em Tiago.",
+   "learningObjective": "Ligar o versículo ao seu contexto (25:14).",
+   "evidence": [
+    "Levítico 25:14",
+    "Tiago 5:4"
+   ]
+  }
+ ]
 }

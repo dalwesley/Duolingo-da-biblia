@@ -1,712 +1,703 @@
 {
-  "study": {
-    "passageRef": "Salmos 139:1–6",
-    "passages": [
-      {
-        "ref": "Salmos 139:1–6"
-      },
-      {
-        "ref": "Salmos 139:7–12"
-      }
-    ],
-    "context": "Senhor, tu me sondas e me conheces; para onde irei do teu Espírito? Sonda-me e conhece o meu coração.",
-    "keyword": "Senhor",
-    "keywordGloss": "Palavra central neste trecho do salmo.",
-    "focusQuestion": "Como este salmo orienta a sua oração hoje?",
-    "reflectionPrompts": [
-      "Tu me conheces",
-      "Confiança",
-      "Oração"
-    ],
-    "facts": [
-      {
-        "text": "Senhor, tu me sondas e me conheces.",
-        "evidenceRef": "Salmos 139:1",
-        "evidenceSpan": "Senhor"
-      },
-      {
-        "text": "Tu conheces quando me sento e quando me.",
-        "evidenceRef": "Salmos 139:2",
-        "evidenceSpan": "Tu conheces quando me sento e quando me"
-      },
-      {
-        "text": "Tu esquadrinhas o meu andar e o meu.",
-        "evidenceRef": "Salmos 139:3",
-        "evidenceSpan": "Tu esquadrinhas o meu andar e o meu"
-      },
-      {
-        "text": "Antes que qualquer palavra surja em minha língua.",
-        "evidenceRef": "Salmos 139:4",
-        "evidenceSpan": "Antes que qualquer palavra surja em minha língua"
-      },
-      {
-        "text": "Tu me cercas por trás e por diante.",
-        "evidenceRef": "Salmos 139:5",
-        "evidenceSpan": "Tu me cercas por trás e por diante"
-      },
-      {
-        "text": "Tal conhecimento é maravilhoso demais para mim.",
-        "evidenceRef": "Salmos 139:6",
-        "evidenceSpan": "Tal conhecimento é maravilhoso demais para mim"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "Senhor",
-        "gloss": "Palavra central neste trecho do salmo."
-      },
-      {
-        "term": "sondas",
-        "gloss": "Termo que carrega o sentido deste salmo."
-      },
-      {
-        "term": "conheces",
-        "gloss": "Termo que carrega o sentido deste salmo."
-      }
-    ],
-    "structure": [
-      {
-        "label": "Senhor tu me sondas e me",
-        "evidenceRef": "Salmos 139:1"
-      },
-      {
-        "label": "Tu conheces quando me sento e",
-        "evidenceRef": "Salmos 139:2"
-      },
-      {
-        "label": "Tu esquadrinhas o meu andar e",
-        "evidenceRef": "Salmos 139:3"
-      },
-      {
-        "label": "Antes que qualquer palavra surja em",
-        "evidenceRef": "Salmos 139:4"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"quando\".",
-        "marker": "quando",
-        "evidenceRef": "Salmos 139:2"
-      },
-      {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"Antes\".",
-        "marker": "Antes",
-        "evidenceRef": "Salmos 139:4"
-      },
-      {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"também\".",
-        "marker": "também",
-        "evidenceRef": "Salmos 139:8"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "Romanos 8:31",
-        "bridge": "Se Deus é por nós"
-      },
-      {
-        "ref": "Tiago 1:2",
-        "bridge": "Alegria na prova"
-      },
-      {
-        "ref": "Salmos 27:1",
-        "bridge": "Luz e salvação"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O salmo só fala de emoção humana, sem relação com Deus.",
-        "why": "O texto dirige-se a Deus e fala da sua ação."
-      },
-      {
-        "text": "Tudo no trecho é ameaça sem esperança.",
-        "why": "Onisciência e presença: somos temerosamente e maravilhosamente feitos."
-      },
-      {
-        "text": "O texto permite qualquer leitura, sem apoiar-se nas palavras.",
-        "why": "As afirmações do salmo são concretas e verificáveis no versículo."
-      }
-    ],
-    "centralInsight": "Onisciência e presença: somos temerosamente e maravilhosamente feitos.",
-    "anchorQuestion": "O que Salmos 139:1 destaca neste salmo?"
+ "study": {
+  "passageRef": "Salmos 139:1–6",
+  "passages": [
+   {
+    "ref": "Salmos 139:1–6"
+   },
+   {
+    "ref": "Salmos 139:7–12"
+   }
+  ],
+  "context": "Deus conhece Davi por inteiro: o sentar, o levantar, cada palavra antes de ser dita; não há lugar, nem nos céus nem no abismo, onde fugir da sua presença.",
+  "keyword": "sondas",
+  "keywordGloss": "Examinas a fundo.",
+  "focusQuestion": "Como é saber que Deus te conhece por completo?",
+  "reflectionPrompts": [
+   "Tu me sondas",
+   "Para onde fugir?",
+   "Trevas como luz"
+  ],
+  "facts": [
+   {
+    "text": "Deus sonda e conhece.",
+    "evidenceRef": "Salmos 139:1",
+    "evidenceSpan": "tu me sondas e me conheces"
+   },
+   {
+    "text": "Conhece cada palavra.",
+    "evidenceRef": "Salmos 139:4",
+    "evidenceSpan": "já a conheces por completo"
+   },
+   {
+    "text": "Conhecimento elevado.",
+    "evidenceRef": "Salmos 139:6",
+    "evidenceSpan": "Tal conhecimento é maravilhoso demais para mim"
+   },
+   {
+    "text": "Não há fuga do Espírito.",
+    "evidenceRef": "Salmos 139:7",
+    "evidenceSpan": "Para onde poderei fugir do teu Espírito?"
+   },
+   {
+    "text": "Trevas não escondem.",
+    "evidenceRef": "Salmos 139:12",
+    "evidenceSpan": "Nem as trevas podem me ocultar de ti"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "esquadrinhas",
+    "gloss": "Examinas cada detalhe."
+   },
+   {
+    "term": "alva",
+    "gloss": "Aurora."
+   },
+   {
+    "term": "destra",
+    "gloss": "Mão direita."
+   }
+  ],
+  "structure": [
+   {
+    "label": "Deus me conhece",
+    "evidenceRef": "Salmos 139:1–6"
+   },
+   {
+    "label": "Deus está em todo lugar",
+    "evidenceRef": "Salmos 139:7–10"
+   },
+   {
+    "label": "Trevas como luz",
+    "evidenceRef": "Salmos 139:11–12"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "contraste",
+    "text": "Mesmo nas trevas, a noite brilha.",
+    "marker": "Nem",
+    "evidenceRef": "Salmos 139:12"
+   },
+   {
+    "kind": "resultado",
+    "text": "Lá estás também.",
+    "marker": null,
+    "evidenceRef": "Salmos 139:8"
+   },
+   {
+    "kind": "causa",
+    "text": "Conhecimento maravilhoso demais.",
+    "marker": null,
+    "evidenceRef": "Salmos 139:6"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "Jeremias 23:24",
+    "bridge": "Deus enche céus e terra"
+   },
+   {
+    "ref": "Hebreus 4:13",
+    "bridge": "Tudo está descoberto"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "Deus conhece só o que fazemos.",
+    "why": "\"de longe penetras os meus pensamentos\" (139:2)."
+   },
+   {
+    "text": "Há lugar longe de Deus.",
+    "why": "\"Se eu subir aos céus, lá estás\" (139:8)."
+   },
+   {
+    "text": "A escuridão nos esconde.",
+    "why": "\"Nem as trevas podem me ocultar de ti\" (139:12)."
+   }
+  ],
+  "centralInsight": "Onisciência e presença: somos temerosamente e maravilhosamente feitos.",
+  "anchorQuestion": "Que parte da sua vida você quer deixar Deus sondar?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Salmos 139:4, Deus só sabe a palavra depois que é falada.",
+   "verseRef": "Salmos 139:4",
+   "correctOptionId": "false",
+   "evidenceSpan": "Antes que qualquer palavra surja em minha língua",
+   "feedbackCorrect": "Deus sabe antes.",
+   "feedbackWrong": {
+    "true": "Ele sabe antes."
+   },
+   "hint": "Repare no momento em que Deus conhece.",
+   "learningObjective": "Julgar uma afirmação pelo texto (139:4).",
+   "evidence": [
+    "Salmos 139:4"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Salmos 139:5, toque o que Deus põe sobre Davi.",
+   "verseRef": "Salmos 139:5",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Segundo Salmos 139:1, senhor.",
-      "verseRef": "Salmos 139:1",
-      "correctOptionId": "true",
-      "evidenceSpan": "Senhor",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
-      "feedbackWrong": {
-        "false": "Releia o versículo: o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 139:1 afirma.",
-      "evidence": [
-        "Salmos 139:1"
-      ]
+     "id": "a",
+     "text": "mão"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Salmos 139:1, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Salmos 139:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Senhor"
-        },
-        {
-          "id": "b",
-          "text": "sondas"
-        },
-        {
-          "id": "c",
-          "text": "conheces"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Senhor",
-      "feedbackCorrect": "O versículo destaca «Senhor».",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Salmos 139:1"
-      ]
+     "id": "b",
+     "text": "trás"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Salmos 139:3, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 139:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "Tu esquadrinhas o meu andar e o meu"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer orante no texto"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de louvar o Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Tu esquadrinhas o meu andar e o meu",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Salmos 139:3"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Salmos 139:1 na ordem do texto.",
-      "verseRef": "Salmos 139:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Senhor"
-        },
-        {
-          "id": "b",
-          "text": "me sondas"
-        },
-        {
-          "id": "c",
-          "text": "e me"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Senhor",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Salmos 139:1"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Salmos 139:4, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 139:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "Antes"
-        },
-        {
-          "id": "b",
-          "text": "Senhor"
-        },
-        {
-          "id": "c",
-          "text": "sondas"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Antes",
-      "feedbackCorrect": "A palavra do versículo é «Antes».",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Salmos 139:4"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Salmos 139:1 comunica que se liga a este contexto.",
-      "verseRef": "Salmos 139:1",
-      "passageA": {
-        "ref": "Salmos 139:1"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Senhor, tu me sondas e me conheces; para onde irei do teu Espírito? Sonda-me e conhece o meu coração."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Oração ligada ao salmo"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda oração"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Senhor",
-      "feedbackCorrect": "O versículo conversa com o contexto do salmo.",
-      "feedbackWrong": {
-        "b": "O salmo chama à oração, não à fuga.",
-        "c": "O texto fala a Deus, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Salmos 139:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Salmos 139:2, o salmo trata as ideias como desconexas, sem qualquer ligação.",
-      "verseRef": "Salmos 139:2",
-      "correctOptionId": "false",
-      "evidenceSpan": "quando",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
-      "feedbackWrong": {
-        "true": "Releia o versículo: o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 139:2 afirma.",
-      "evidence": [
-        "Salmos 139:2"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Salmos 139:2, toque a palavra que marca a relação no texto.",
-      "verseRef": "Salmos 139:2",
-      "options": [
-        {
-          "id": "a",
-          "text": "quando"
-        },
-        {
-          "id": "b",
-          "text": "conheces"
-        },
-        {
-          "id": "c",
-          "text": "sento"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "quando",
-      "feedbackCorrect": "O versículo destaca «quando».",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Salmos 139:2"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Segundo Salmos 139:4, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 139:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto liga a ação de Deus ao orante"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer orante no texto"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de louvar o Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Antes que qualquer palavra surja em minha língua",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Salmos 139:4"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "O texto mostra avança o movimento deste salmo.",
-      "verseRef": "Salmos 139:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Senhor tu me sondas e me"
-        },
-        {
-          "id": "b",
-          "text": "Tu conheces quando me sento"
-        },
-        {
-          "id": "c",
-          "text": "Tu esquadrinhas o meu andar"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Senhor",
-      "feedbackCorrect": "Os movimentos seguem a ordem do salmo.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do salmo.",
-      "evidence": [
-        "Salmos 139:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Salmos 139:3, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 139:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "esquadrinhas"
-        },
-        {
-          "id": "b",
-          "text": "Senhor"
-        },
-        {
-          "id": "c",
-          "text": "sondas"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "esquadrinhas",
-      "feedbackCorrect": "A palavra do versículo é «esquadrinhas».",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Salmos 139:3"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Salmos 139:1 a Romanos 8:31.",
-      "verseRef": "Salmos 139:1",
-      "passageA": {
-        "ref": "Salmos 139:1"
-      },
-      "passageB": {
-        "ref": "Romanos 8:31"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Se Deus é por nós"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de oração"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Senhor",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o salmo a outro texto.",
-      "evidence": [
-        "Salmos 139:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "O salmo permite concluir que Deus está ausente e indiferente ao orante.",
-      "verseRef": "Salmos 139:12",
-      "correctOptionId": "false",
-      "evidenceSpan": "Nem",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
-      "feedbackWrong": {
-        "true": "Releia o versículo: o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 139:12 afirma.",
-      "evidence": [
-        "Salmos 139:12"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Salmos 139:12, toque o trecho que sustenta a leitura do salmo.",
-      "verseRef": "Salmos 139:12",
-      "options": [
-        {
-          "id": "a",
-          "text": "Nem"
-        },
-        {
-          "id": "b",
-          "text": "trevas"
-        },
-        {
-          "id": "c",
-          "text": "podem"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Nem",
-      "feedbackCorrect": "O versículo destaca «Nem».",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Salmos 139:12"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Segundo Salmos 139:5, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 139:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto liga a ação de Deus ao orante"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer orante no texto"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de louvar o Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Tu me cercas por trás e por diante",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Salmos 139:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência mostra a lógica do salmo.",
-      "verseRef": "Salmos 139:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "O orante apresenta sua situação a Deus"
-        },
-        {
-          "id": "b",
-          "text": "O texto afirma a ação ou o caráter de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Surge confiança, louvor ou pedido final"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Senhor",
-      "feedbackCorrect": "A lógica vai da situação à resposta de fé.",
-      "feedbackWrong": {
-        "default": "Comece pela situação do orante."
-      },
-      "hint": "Do clamor à confiança.",
-      "learningObjective": "Ver o encadeamento do salmo.",
-      "evidence": [
-        "Salmos 139:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Salmos 139:5, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 139:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "cercas"
-        },
-        {
-          "id": "b",
-          "text": "Senhor"
-        },
-        {
-          "id": "c",
-          "text": "sondas"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "cercas",
-      "feedbackCorrect": "A palavra do versículo é «cercas».",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Salmos 139:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Salmos 139:1 a Tiago 1:2.",
-      "verseRef": "Salmos 139:1",
-      "passageA": {
-        "ref": "Salmos 139:1"
-      },
-      "passageB": {
-        "ref": "Tiago 1:2"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Alegria na prova"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de oração"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Senhor",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o salmo a outro texto.",
-      "evidence": [
-        "Salmos 139:1"
-      ]
+     "id": "c",
+     "text": "diante"
     }
-  ]
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "sobre mim pões a tua mão",
+   "feedbackCorrect": "Cuidado.",
+   "feedbackWrong": {
+    "b": "\"Trás\" é um lado do cerco.",
+    "c": "\"Diante\" é outro lado."
+   },
+   "hint": "Compare com o cerco por trás e por diante.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (139:5).",
+   "evidence": [
+    "Salmos 139:5"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Salmos 139:2, o que Deus penetra de longe?",
+   "verseRef": "Salmos 139:2",
+   "options": [
+    {
+     "id": "a",
+     "text": "O que ele pensa"
+    },
+    {
+     "id": "b",
+     "text": "As paredes da casa"
+    },
+    {
+     "id": "c",
+     "text": "O seu campo"
+    },
+    {
+     "id": "d",
+     "text": "A roupa que veste"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "de longe penetras os meus pensamentos",
+   "feedbackCorrect": "Mente conhecida.",
+   "feedbackWrong": {
+    "b": "Não paredes.",
+    "c": "Não campo.",
+    "d": "Não roupa."
+   },
+   "hint": "Pense no sentar e levantar.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (139:2).",
+   "evidence": [
+    "Salmos 139:2"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Salmos 139:8 na ordem do texto.",
+   "verseRef": "Salmos 139:8",
+   "options": [
+    {
+     "id": "a",
+     "text": "Se eu subir aos céus, lá estás"
+    },
+    {
+     "id": "b",
+     "text": "lá estás também"
+    },
+    {
+     "id": "c",
+     "text": "se eu fizer a minha cama no mais profundo abismo"
+    }
+   ],
+   "correctOrder": [
+    "a",
+    "c",
+    "b"
+   ],
+   "evidenceSpan": "lá estás também",
+   "feedbackCorrect": "Alto e fundo.",
+   "feedbackWrong": {
+    "default": "O \"também\" vem por último."
+   },
+   "hint": "Repare no alto e no fundo.",
+   "learningObjective": "Reconhecer a sequência do texto (139:8).",
+   "evidence": [
+    "Salmos 139:8"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Salmos 139:1: \"Senhor, tu me ___ e me conheces.\"",
+   "verseRef": "Salmos 139:1",
+   "options": [
+    {
+     "id": "a",
+     "text": "sondas"
+    },
+    {
+     "id": "b",
+     "text": "esqueces"
+    },
+    {
+     "id": "c",
+     "text": "evitas"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "tu me sondas",
+   "feedbackCorrect": "Exame.",
+   "feedbackWrong": {
+    "b": "Esqueces inverte o sentido.",
+    "c": "Evitas inverte o sentido."
+   },
+   "hint": "Lembre o Deus que conhece.",
+   "learningObjective": "Lembrar a palavra exata do versículo (139:1).",
+   "evidence": [
+    "Salmos 139:1"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Salmos 139:9 mostra?",
+   "verseRef": "Salmos 139:9",
+   "passageA": {
+    "ref": "Salmos 139:9"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "Para o povo antigo, o mar era o limite do mundo."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "O mar fica longe de Deus"
+    },
+    {
+     "id": "b",
+     "text": "Nem no fim do mundo Deus está ausente"
+    },
+    {
+     "id": "c",
+     "text": "Deus não vê o mar"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "nos confins do mar",
+   "feedbackCorrect": "Presença total.",
+   "feedbackWrong": {
+    "a": "Deus está lá.",
+    "c": "Deus vê."
+   },
+   "hint": "Veja até onde Davi imagina voar.",
+   "learningObjective": "Ligar o versículo ao seu contexto (139:9).",
+   "evidence": [
+    "Salmos 139:9"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Salmos 139:7, Davi encontra um lugar fora da presença de Deus.",
+   "verseRef": "Salmos 139:7",
+   "correctOptionId": "false",
+   "evidenceSpan": "Para onde me ausentarei da tua presença?",
+   "feedbackCorrect": "Sem fuga.",
+   "feedbackWrong": {
+    "true": "Não há lugar."
+   },
+   "hint": "Repare na pergunta sem resposta.",
+   "learningObjective": "Julgar uma afirmação pelo texto (139:7).",
+   "evidence": [
+    "Salmos 139:7"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Salmos 139:9, toque de quem são as asas.",
+   "verseRef": "Salmos 139:9",
+   "options": [
+    {
+     "id": "a",
+     "text": "alva"
+    },
+    {
+     "id": "b",
+     "text": "mar"
+    },
+    {
+     "id": "c",
+     "text": "confins"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "as asas da alva",
+   "feedbackCorrect": "Voo da aurora.",
+   "feedbackWrong": {
+    "b": "\"Mar\" tem confins.",
+    "c": "\"Confins\" são do mar."
+   },
+   "hint": "Compare com os confins do mar.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (139:9).",
+   "evidence": [
+    "Salmos 139:9"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Em Salmos 139:6, como Davi descreve o conhecimento de Deus?",
+   "verseRef": "Salmos 139:6",
+   "options": [
+    {
+     "id": "a",
+     "text": "Simples e fácil"
+    },
+    {
+     "id": "b",
+     "text": "Alto demais para ele"
+    },
+    {
+     "id": "c",
+     "text": "Pequeno e limitado"
+    },
+    {
+     "id": "d",
+     "text": "Igual ao humano"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "é tão elevado que não posso atingi-lo",
+   "feedbackCorrect": "Grandeza.",
+   "feedbackWrong": {
+    "a": "Não simples.",
+    "c": "Não pequeno.",
+    "d": "Não humano."
+   },
+   "hint": "Pense no que Davi não pode atingir.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (139:6).",
+   "evidence": [
+    "Salmos 139:6"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Salmos 139:2–3?",
+   "verseRef": "Salmos 139:2–3",
+   "options": [
+    {
+     "id": "a",
+     "text": "Conhece todos os caminhos"
+    },
+    {
+     "id": "b",
+     "text": "Deus vê o sentar e o levantar"
+    },
+    {
+     "id": "c",
+     "text": "Penetra os pensamentos"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "c",
+    "a"
+   ],
+   "evidenceSpan": "conheces todos os meus caminhos",
+   "feedbackCorrect": "Dia inteiro.",
+   "feedbackWrong": {
+    "default": "Os caminhos vêm por último."
+   },
+   "hint": "Pense no dia inteiro de Davi.",
+   "learningObjective": "Reconhecer a sequência do texto (139:2–3).",
+   "evidence": [
+    "Salmos 139:2–3"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Salmos 139:10: \"Até ali a tua mão me guiará e a tua ___ me sustentará\"",
+   "verseRef": "Salmos 139:10",
+   "options": [
+    {
+     "id": "a",
+     "text": "destra"
+    },
+    {
+     "id": "b",
+     "text": "espada"
+    },
+    {
+     "id": "c",
+     "text": "lei"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "a tua destra me sustentará",
+   "feedbackCorrect": "Sustento.",
+   "feedbackWrong": {
+    "b": "Espada muda o sentido.",
+    "c": "Lei muda o sentido."
+   },
+   "hint": "Lembre a mão que guia.",
+   "learningObjective": "Lembrar a palavra exata do versículo (139:10).",
+   "evidence": [
+    "Salmos 139:10"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Salmos 139:7 a Jeremias 23:24?",
+   "verseRef": "Salmos 139:7",
+   "passageA": {
+    "ref": "Salmos 139:7",
+    "text": "Para onde poderei fugir do teu Espírito?"
+   },
+   "passageB": {
+    "ref": "Jeremias 23:24"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Deus enche céus e terra"
+    },
+    {
+     "id": "b",
+     "text": "Deus mora num só lugar"
+    },
+    {
+     "id": "c",
+     "text": "Há esconderijo de Deus"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "fugir do teu Espírito",
+   "feedbackCorrect": "Jeremias ecoa.",
+   "feedbackWrong": {
+    "b": "Enche tudo.",
+    "c": "Não há."
+   },
+   "hint": "Pense no Deus de perto e de longe.",
+   "learningObjective": "Ligar o versículo ao seu contexto (139:7).",
+   "evidence": [
+    "Salmos 139:7",
+    "Jeremias 23:24"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Salmos 139:12, para Deus a noite brilha como o dia.",
+   "verseRef": "Salmos 139:12",
+   "correctOptionId": "true",
+   "evidenceSpan": "a noite resplandece como o dia",
+   "feedbackCorrect": "Luz total.",
+   "feedbackWrong": {
+    "false": "O verso diz isso."
+   },
+   "hint": "Repare na noite diante de Deus.",
+   "learningObjective": "Julgar uma afirmação pelo texto (139:12).",
+   "evidence": [
+    "Salmos 139:12"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Salmos 139:3, toque o que Deus esquadrinha junto com o deitar.",
+   "verseRef": "Salmos 139:3",
+   "options": [
+    {
+     "id": "a",
+     "text": "caminhos"
+    },
+    {
+     "id": "b",
+     "text": "andar"
+    },
+    {
+     "id": "c",
+     "text": "deitar"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "o meu andar e o meu deitar",
+   "feedbackCorrect": "Rotina conhecida.",
+   "feedbackWrong": {
+    "a": "\"Caminhos\" são conhecidos.",
+    "c": "\"Deitar\" vem junto."
+   },
+   "hint": "Compare com todos os caminhos conhecidos.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (139:3).",
+   "evidence": [
+    "Salmos 139:3"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura Salmos 139:11–12 sustenta?",
+   "verseRef": "Salmos 139:11–12",
+   "options": [
+    {
+     "id": "a",
+     "text": "Nenhuma escuridão esconde de Deus"
+    },
+    {
+     "id": "b",
+     "text": "As trevas escondem o pecado"
+    },
+    {
+     "id": "c",
+     "text": "Deus vê só durante o dia"
+    },
+    {
+     "id": "d",
+     "text": "A luz e as trevas confundem Deus"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "Nem as trevas podem me ocultar de ti",
+   "feedbackCorrect": "Visão total.",
+   "feedbackWrong": {
+    "b": "Não escondem.",
+    "c": "Vê sempre.",
+    "d": "São iguais."
+   },
+   "hint": "Pense no que Davi tenta dizer às trevas.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (139:11–12).",
+   "evidence": [
+    "Salmos 139:11–12"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de Salmos 139:7–8?",
+   "verseRef": "Salmos 139:7–8",
+   "options": [
+    {
+     "id": "a",
+     "text": "Se subir aos céus, Deus está"
+    },
+    {
+     "id": "b",
+     "text": "Davi pergunta para onde fugir"
+    },
+    {
+     "id": "c",
+     "text": "No abismo também está"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "a",
+    "c"
+   ],
+   "evidenceSpan": "lá estás também",
+   "feedbackCorrect": "Fuga impossível.",
+   "feedbackWrong": {
+    "default": "O abismo vem por último."
+   },
+   "hint": "Pense na fuga impossível.",
+   "learningObjective": "Reconhecer a sequência do texto (139:7–8).",
+   "evidence": [
+    "Salmos 139:7–8"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Salmos 139:6: \"Tal ___ é maravilhoso demais para mim; é tão elevado que não posso atingi-lo.\"",
+   "verseRef": "Salmos 139:6",
+   "options": [
+    {
+     "id": "a",
+     "text": "castigo"
+    },
+    {
+     "id": "b",
+     "text": "conhecimento"
+    },
+    {
+     "id": "c",
+     "text": "silêncio"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "Tal conhecimento",
+   "feedbackCorrect": "Saber de Deus.",
+   "feedbackWrong": {
+    "a": "Castigo muda o sentido.",
+    "c": "Silêncio muda o sentido."
+   },
+   "hint": "Lembre o Deus que sonda.",
+   "learningObjective": "Lembrar a palavra exata do versículo (139:6).",
+   "evidence": [
+    "Salmos 139:6"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Salmos 139:4 a Hebreus 4:13?",
+   "verseRef": "Salmos 139:4",
+   "passageA": {
+    "ref": "Salmos 139:4",
+    "text": "já a conheces por completo"
+   },
+   "passageB": {
+    "ref": "Hebreus 4:13"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Algo se esconde de Deus"
+    },
+    {
+     "id": "b",
+     "text": "Deus não vê"
+    },
+    {
+     "id": "c",
+     "text": "Tudo está descoberto aos olhos"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "por completo",
+   "feedbackCorrect": "Hebreus ecoa.",
+   "feedbackWrong": {
+    "a": "Tudo.",
+    "b": "Vê."
+   },
+   "hint": "Pense na Palavra viva e eficaz.",
+   "learningObjective": "Ligar o versículo ao seu contexto (139:4).",
+   "evidence": [
+    "Salmos 139:4",
+    "Hebreus 4:13"
+   ]
+  }
+ ]
 }

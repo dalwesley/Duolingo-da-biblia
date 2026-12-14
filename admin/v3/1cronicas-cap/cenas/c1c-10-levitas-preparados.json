@@ -184,19 +184,19 @@
       "difficulty": "semente",
       "type": "find_in_text",
       "skill": "observe",
-      "question": "Em 1 Crônicas 15:11, toque um dos sacerdotes convocados.",
-      "prompt": "Em 1 Crônicas 15:11, toque um dos sacerdotes convocados.",
-      "cue": "Em 1 Crônicas 15:11, toque um dos sacerdotes convocados.",
+      "question": "Em 1 Crônicas 15:11, toque o sacerdote citado junto com Abiatar.",
+      "prompt": "Em 1 Crônicas 15:11, toque o sacerdote citado junto com Abiatar.",
+      "cue": "Em 1 Crônicas 15:11, toque o sacerdote citado junto com Abiatar.",
       "verseRef": "1 Crônicas 15:11",
       "passageText": "Então Davi convocou os sacerdotes Zadoque e Abiatar e os levitas Uriel, Asaías, Joel, Semaías, Eliel e Aminadabe.",
       "options": [
         {
           "id": "a",
-          "text": "sacerdotes"
+          "text": "Uriel"
         },
         {
           "id": "b",
-          "text": "convocou"
+          "text": "Joel"
         },
         {
           "id": "c",
@@ -205,13 +205,13 @@
       ],
       "correctOptionId": "c",
       "correctAnswer": "c",
-      "evidenceSpan": "Zadoque",
-      "feedbackCorrect": "Isso: \"Zadoque\" é o que o versículo diz.",
+      "evidenceSpan": "os sacerdotes Zadoque e Abiatar",
+      "feedbackCorrect": "Zadoque é sacerdote.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "b": "Essa opção não é o trecho pedido."
+        "a": "Uriel é levita.",
+        "b": "Joel é levita."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Pense no sacerdote que serviria com Salomão.",
       "learningObjective": "Identificar Zadoque.",
       "evidence": [
         "1 Crônicas 15:11"
@@ -232,29 +232,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Para destruir o templo"
+          "text": "Para fugir dos filisteus em guerra"
         },
         {
           "id": "b",
-          "text": "Para trazer a arca do SENHOR ao lugar preparado"
+          "text": "Para ungir Saul de novo como rei"
         },
         {
           "id": "c",
-          "text": "Para ungir Saul de novo"
+          "text": "Para trazer a arca ao lugar preparado"
         },
         {
           "id": "d",
-          "text": "Para fugir dos filisteus"
+          "text": "Para destruir o templo dos filisteus"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "para trazer a arca do SENHOR ao lugar que Ele havia preparado",
       "feedbackCorrect": "O propósito é trazer a arca.",
       "feedbackWrong": {
-        "a": "Não há destruição.",
-        "c": "Não há unção de Saul aqui.",
-        "d": "Não é fuga."
+        "a": "Não é fuga.",
+        "b": "Não há unção de Saul aqui.",
+        "d": "Não há destruição."
       },
       "hint": "Leia o propósito da convocação.",
       "learningObjective": "Identificar o propósito.",
@@ -437,19 +437,19 @@
       "difficulty": "caminhada",
       "type": "find_in_text",
       "skill": "understand",
-      "question": "Em 1 Crônicas 15:3, toque a palavra que marca o propósito da convocação.",
-      "prompt": "Em 1 Crônicas 15:3, toque a palavra que marca o propósito da convocação.",
-      "cue": "Em 1 Crônicas 15:3, toque a palavra que marca o propósito da convocação.",
+      "question": "Em 1 Crônicas 15:3, toque as palavras que marcam o propósito da convocação.",
+      "prompt": "Em 1 Crônicas 15:3, toque as palavras que marcam o propósito da convocação.",
+      "cue": "Em 1 Crônicas 15:3, toque as palavras que marcam o propósito da convocação.",
       "verseRef": "1 Crônicas 15:3",
       "passageText": "E Davi convocou todo o Israel em Jerusalém, para trazer a arca do SENHOR ao lugar que Ele havia preparado.",
       "options": [
         {
           "id": "a",
-          "text": "Israel"
+          "text": "Jerusalém"
         },
         {
           "id": "b",
-          "text": "Jerusalém"
+          "text": "Israel"
         },
         {
           "id": "c",
@@ -458,13 +458,13 @@
       ],
       "correctOptionId": "c",
       "correctAnswer": "c",
-      "evidenceSpan": "para trazer",
-      "feedbackCorrect": "Isso: \"para trazer\" é o que o versículo diz.",
+      "evidenceSpan": "para trazer a arca do SENHOR",
+      "feedbackCorrect": "O povo é reunido para trazer a arca.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "b": "Essa opção não é o trecho pedido."
+        "a": "Jerusalém é o lugar.",
+        "b": "Israel é quem foi chamado."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Pense no objetivo: a arca no lugar preparado.",
       "learningObjective": "Reconhecer o marcador.",
       "evidence": [
         "1 Crônicas 15:3"
@@ -485,29 +485,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Cancela a convocação de Israel"
+          "text": "Cancela a convocação feita a Israel"
         },
         {
           "id": "b",
-          "text": "Depois de reunir as famílias, convoca sacerdotes e chefes"
+          "text": "Dispensa Arão e todos os levitas do serviço"
         },
         {
           "id": "c",
-          "text": "Substitui a arca por ídolos"
+          "text": "Após reunir famílias, convoca sacerdotes e chefes"
         },
         {
           "id": "d",
-          "text": "Dispensa Arão e os levitas"
+          "text": "Substitui a arca por ídolos de ouro"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "convocou os sacerdotes Zadoque e Abiatar",
       "feedbackCorrect": "A sequência vai da reunião geral à convocação nomeada.",
       "feedbackWrong": {
         "a": "Israel já fora convocado.",
-        "c": "O alvo é a arca.",
-        "d": "Ele os reúne e convoca."
+        "b": "Ele os reúne e convoca.",
+        "d": "O alvo é a arca."
       },
       "hint": "Veja o que Então introduz.",
       "learningObjective": "Relacionar reunião e convocação.",
@@ -566,35 +566,35 @@
       "difficulty": "caminhada",
       "type": "complete",
       "skill": "understand",
-      "question": "Em 1 Crônicas 15:11, a palavra _____ introduz a convocação dos sacerdotes.",
-      "prompt": "Em 1 Crônicas 15:11, a palavra _____ introduz a convocação dos sacerdotes.",
-      "cue": "Em 1 Crônicas 15:11, a palavra _____ introduz a convocação dos sacerdotes.",
+      "question": "Em 1 Crônicas 15:11, Davi convocou os ___ Zadoque e Abiatar.",
+      "prompt": "Em 1 Crônicas 15:11, Davi convocou os ___ Zadoque e Abiatar.",
+      "cue": "Em 1 Crônicas 15:11, Davi convocou os ___ Zadoque e Abiatar.",
       "verseRef": "1 Crônicas 15:11",
       "passageText": "Então Davi convocou os sacerdotes Zadoque e Abiatar e os levitas Uriel, Asaías, Joel, Semaías, Eliel e Aminadabe.",
-      "template": "___ Davi convocou os sacerdotes Zadoque e Abiatar e os levitas Uriel, Asaías, Joel, Semaías, Eliel e Aminadabe.",
+      "template": "Então Davi convocou os ___ Zadoque e Abiatar e os levitas Uriel, Asaías, Joel, Semaías, Eliel e Aminadabe.",
       "options": [
         {
           "id": "a",
-          "text": "Nunca"
+          "text": "sacerdotes"
         },
         {
           "id": "b",
-          "text": "Então"
+          "text": "príncipes"
         },
         {
           "id": "c",
-          "text": "Porém"
+          "text": "profetas"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "Então Davi convocou os sacerdotes",
-      "feedbackCorrect": "Então marca a sequência.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "os sacerdotes Zadoque e Abiatar",
+      "feedbackCorrect": "Zadoque e Abiatar eram sacerdotes.",
       "feedbackWrong": {
-        "a": "Não é Nunca.",
-        "c": "Não é Porém."
+        "b": "Príncipes muda o ofício.",
+        "c": "Profetas muda o ofício."
       },
-      "hint": "Veja a primeira palavra do versículo.",
+      "hint": "Pense no ofício de quem servia no altar.",
       "learningObjective": "Lembrar o marcador de sequência.",
       "evidence": [
         "1 Crônicas 15:11"
@@ -691,19 +691,19 @@
       "difficulty": "profundezas",
       "type": "find_in_text",
       "skill": "interpret",
-      "question": "Em 1 Crônicas 15:3, toque o trecho que sustenta o destino preparado da arca.",
-      "prompt": "Em 1 Crônicas 15:3, toque o trecho que sustenta o destino preparado da arca.",
-      "cue": "Em 1 Crônicas 15:3, toque o trecho que sustenta o destino preparado da arca.",
+      "question": "Em 1 Crônicas 15:3, toque a palavra que mostra que o lugar da arca já estava pronto.",
+      "prompt": "Em 1 Crônicas 15:3, toque a palavra que mostra que o lugar da arca já estava pronto.",
+      "cue": "Em 1 Crônicas 15:3, toque a palavra que mostra que o lugar da arca já estava pronto.",
       "verseRef": "1 Crônicas 15:3",
       "passageText": "E Davi convocou todo o Israel em Jerusalém, para trazer a arca do SENHOR ao lugar que Ele havia preparado.",
       "options": [
         {
           "id": "a",
-          "text": "Jerusalém"
+          "text": "Israel"
         },
         {
           "id": "b",
-          "text": "trazer"
+          "text": "Jerusalém"
         },
         {
           "id": "c",
@@ -712,13 +712,13 @@
       ],
       "correctOptionId": "c",
       "correctAnswer": "c",
-      "evidenceSpan": "preparado",
-      "feedbackCorrect": "Isso: \"preparado\" é o que o versículo diz.",
+      "evidenceSpan": "ao lugar que Ele havia preparado",
+      "feedbackCorrect": "O lugar foi preparado antes.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "b": "Essa opção não é o trecho pedido."
+        "a": "Israel é o povo.",
+        "b": "Jerusalém é a cidade."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Pense no cuidado de Davi antes de trazer a arca.",
       "learningObjective": "Sustentar o lugar preparado.",
       "evidence": [
         "1 Crônicas 15:3"
@@ -739,29 +739,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Qualquer um carrega a arca sem ordem"
+          "text": "Sacerdotes ficam dispensados do serviço"
         },
         {
           "id": "b",
-          "text": "A arca exige preparação com os escolhidos para o serviço"
+          "text": "Davi age sem reunir nenhum povo"
         },
         {
           "id": "c",
-          "text": "Sacerdotes são dispensados do transporte"
+          "text": "Qualquer um carrega a arca sem ordem"
         },
         {
           "id": "d",
-          "text": "Davi age sem reunir o povo"
+          "text": "A arca exige preparo e servos escolhidos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "reuniu os filhos de Arão e os levitas",
       "feedbackCorrect": "Convocação, famílias e sacerdotes formam a leitura.",
       "feedbackWrong": {
-        "a": "Há escolha explícita de Arão e levitas.",
-        "c": "Zadoque e Abiatar são convocados.",
-        "d": "Todo Israel é convocado."
+        "a": "Zadoque e Abiatar são convocados.",
+        "b": "Todo Israel é convocado.",
+        "c": "Há escolha explícita de Arão e levitas."
       },
       "hint": "Una convocação e nomes.",
       "learningObjective": "Escolher a interpretação sustentável.",

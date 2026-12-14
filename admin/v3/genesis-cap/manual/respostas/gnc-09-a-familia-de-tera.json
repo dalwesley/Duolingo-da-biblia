@@ -1,705 +1,698 @@
 {
-  "study": {
-    "passageRef": "Gênesis 11:27–32",
-    "passages": [
-      {
-        "ref": "Gênesis 11:27–32"
-      }
-    ],
-    "context": "A lista chega a Terá, Abrão, Sarai e Ló, a caminho de Canaã.",
-    "keyword": "Caldeus",
-    "keywordGloss": "Palavra que carrega o sentido desta cena.",
-    "focusQuestion": "O que este trecho pede de você diante de Deus?",
-    "reflectionPrompts": [
-      "A família de Terá",
-      "Confiança",
-      "Obediência"
-    ],
-    "facts": [
-      {
-        "text": "Geração terá terá gerou abrão naor.",
-        "evidenceRef": "Gênesis 11:27",
-        "evidenceSpan": "Esta é a geração de Terá"
-      },
-      {
-        "text": "Harã morreu terra nascimento ur caldeus.",
-        "evidenceRef": "Gênesis 11:28",
-        "evidenceSpan": "E Harã morreu na terra de seu nascimento"
-      },
-      {
-        "text": "Abrão naor tomaram si mulheres abrão.",
-        "evidenceRef": "Gênesis 11:29",
-        "evidenceSpan": "Abrão e Naor tomaram para si mulheres"
-      },
-      {
-        "text": "Sarai era estéril tinha filhos.",
-        "evidenceRef": "Gênesis 11:30",
-        "evidenceSpan": "Sarai era estéril e não tinha filhos"
-      },
-      {
-        "text": "Tera levou abrão filho ló filho.",
-        "evidenceRef": "Gênesis 11:31",
-        "evidenceSpan": "e saiu com eles de Ur dos caldeus"
-      },
-      {
-        "text": "Dias taré duzentos cinco anos morreu.",
-        "evidenceRef": "Gênesis 11:32",
-        "evidenceSpan": "os dias de Taré foram duzentos e cinco"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "Caldeus",
-        "gloss": "Palavra que carrega o sentido desta cena."
-      },
-      {
-        "term": "geração",
-        "gloss": "Termo literal do trecho desta cena."
-      },
-      {
-        "term": "Terá",
-        "gloss": "Termo literal do trecho desta cena."
-      }
-    ],
-    "structure": [
-      {
-        "label": "Geração terá terá gerou abrão",
-        "evidenceRef": "Gênesis 11:27"
-      },
-      {
-        "label": "Harã morreu terra nascimento ur",
-        "evidenceRef": "Gênesis 11:28"
-      },
-      {
-        "label": "Abrão naor tomaram si mulheres",
-        "evidenceRef": "Gênesis 11:29"
-      },
-      {
-        "label": "Sarai era estéril tinha filhos",
-        "evidenceRef": "Gênesis 11:30"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "sequência",
-        "text": "O marcador \"se\" liga o fluxo do relato neste versículo.",
-        "marker": "se",
-        "evidenceRef": "Gênesis 11:29"
-      },
-      {
-        "kind": "sequência",
-        "text": "O relato avança de um ato ao seguinte sem marcador explícito.",
-        "marker": null,
-        "evidenceRef": "Gênesis 11:28"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "Gênesis 12:2",
-        "bridge": "Promessa de nação"
-      },
-      {
-        "ref": "Gênesis 9:11",
-        "bridge": "Aliança após o dilúvio"
-      },
-      {
-        "ref": "Gênesis 15:6",
-        "bridge": "Abraão creu"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "Deus está ausente e o texto só registra acaso humano.",
-        "why": "O relato nomeia a ação ou a palavra de Deus no trecho."
-      },
-      {
-        "text": "O trecho autoriza qualquer conduta sem juízo moral.",
-        "why": "As ações humanas são narradas com consequências claras."
-      },
-      {
-        "text": "A promessa de Deus falhou e o texto admite derrota final.",
-        "why": "Deus prepara uma família comum para o próximo passo da promessa."
-      }
-    ],
-    "centralInsight": "Deus prepara uma família comum para o próximo passo da promessa.",
-    "anchorQuestion": "O que Gênesis 11:27 destaca nesta cena?"
+ "study": {
+  "passageRef": "Gênesis 11:27–32",
+  "passages": [
+   {
+    "ref": "Gênesis 11:27–32"
+   }
+  ],
+  "context": "Depois da torre de Babel, Gênesis segue a linhagem de Sem até chegar a uma família em Ur dos Caldeus.",
+  "keyword": "Geração de Terá",
+  "keywordGloss": "A família de Terá, de onde vem Abrão, por quem Deus vai seguir a promessa.",
+  "focusQuestion": "Que parte comum da sua história Deus pode estar usando para algo maior?",
+  "reflectionPrompts": [
+   "A família de Terá",
+   "Sarai estéril",
+   "A parada em Harã"
+  ],
+  "facts": [
+   {
+    "text": "Terá gerou Abrão, Naor e Harã.",
+    "evidenceRef": "Gênesis 11:27",
+    "evidenceSpan": "Terá gerou Abrão, Naor e Harã"
+   },
+   {
+    "text": "Harã morreu em Ur dos Caldeus, antes do pai.",
+    "evidenceRef": "Gênesis 11:28",
+    "evidenceSpan": "Harã morreu na terra de seu nascimento"
+   },
+   {
+    "text": "A mulher de Abrão chamava-se Sarai.",
+    "evidenceRef": "Gênesis 11:29",
+    "evidenceSpan": "a de Abrão chamava-se Sarai"
+   },
+   {
+    "text": "Sarai era estéril.",
+    "evidenceRef": "Gênesis 11:30",
+    "evidenceSpan": "Sarai era estéril e não tinha filhos"
+   },
+   {
+    "text": "Terá saiu de Ur rumo a Canaã, mas parou em Harã.",
+    "evidenceRef": "Gênesis 11:31",
+    "evidenceSpan": "chegaram até Harã, onde permaneceram"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "estéril",
+    "gloss": "Mulher que não consegue ter filhos."
+   },
+   {
+    "term": "Ur dos Caldeus",
+    "gloss": "Cidade antiga na Mesopotâmia, terra natal da família de Terá."
+   }
+  ],
+  "structure": [
+   {
+    "label": "Os filhos de Terá",
+    "evidenceRef": "Gênesis 11:27–28"
+   },
+   {
+    "label": "As esposas e a falta de filhos",
+    "evidenceRef": "Gênesis 11:29–30"
+   },
+   {
+    "label": "A saída de Ur",
+    "evidenceRef": "Gênesis 11:31"
+   },
+   {
+    "label": "A morte de Terá em Harã",
+    "evidenceRef": "Gênesis 11:32"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "contraste",
+    "text": "A família ia para Canaã, mas parou em Harã.",
+    "marker": "onde",
+    "evidenceRef": "Gênesis 11:31"
+   },
+   {
+    "kind": "propósito",
+    "text": "Terá saiu de Ur para ir à terra de Canaã.",
+    "marker": "para",
+    "evidenceRef": "Gênesis 11:31"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "Gênesis 12:1",
+    "bridge": "Deus chama Abrão a sair"
+   },
+   {
+    "ref": "Hebreus 11:8",
+    "bridge": "Abraão sai sem saber"
+   },
+   {
+    "ref": "Atos 7:2",
+    "bridge": "Deus aparece a Abraão"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "Abrão já tinha filhos quando saiu de Ur.",
+    "why": "O texto diz que Sarai era estéril e não tinha filhos (11:30)."
+   },
+   {
+    "text": "Terá chegou até Canaã.",
+    "why": "Eles chegaram até Harã e permaneceram lá (11:31)."
+   },
+   {
+    "text": "Harã é só o nome de uma cidade.",
+    "why": "Harã também é um filho de Terá, pai de Ló (11:27)."
+   }
+  ],
+  "centralInsight": "Deus prepara uma família comum para o próximo passo da promessa.",
+  "anchorQuestion": "Por que a família de Abrão parecia sem futuro em Gênesis 11:30?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Gênesis 11:31, Terá e a família chegaram até a terra de Canaã.",
+   "verseRef": "Gênesis 11:31",
+   "correctOptionId": "false",
+   "evidenceSpan": "chegaram até Harã, onde permaneceram",
+   "feedbackCorrect": "Iam para Canaã, mas pararam em Harã.",
+   "feedbackWrong": {
+    "true": "O texto diz que chegaram até Harã e lá permaneceram."
+   },
+   "hint": "Veja onde a viagem parou.",
+   "learningObjective": "Julgar uma afirmação pelo texto (11:31).",
+   "evidence": [
+    "Gênesis 11:31"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Gênesis 11:29, toque a mulher de Abrão.",
+   "verseRef": "Gênesis 11:29",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Segundo Gênesis 11:27, esta é a geração de Terá.",
-      "verseRef": "Gênesis 11:27",
-      "correctOptionId": "true",
-      "evidenceSpan": "Esta é a geração de Terá",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Gênesis 11:27 afirma.",
-      "evidence": [
-        "Gênesis 11:27"
-      ]
+     "id": "a",
+     "text": "Sarai"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Gênesis 11:27, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Gênesis 11:27",
-      "options": [
-        {
-          "id": "a",
-          "text": "geração"
-        },
-        {
-          "id": "b",
-          "text": "Terá"
-        },
-        {
-          "id": "c",
-          "text": "gerou"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "geração",
-      "feedbackCorrect": "O versículo destaca essa expressão no texto.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Gênesis 11:27"
-      ]
+     "id": "b",
+     "text": "Milca"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Gênesis 11:29, o que o texto apresenta com clareza.",
-      "verseRef": "Gênesis 11:29",
-      "options": [
-        {
-          "id": "a",
-          "text": "Há abrão naor tomaram si no relato"
-        },
-        {
-          "id": "b",
-          "text": "O relato omite qualquer personagem"
-        },
-        {
-          "id": "c",
-          "text": "Nada acontece neste versículo"
-        },
-        {
-          "id": "d",
-          "text": "O texto só lista números sem ação"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Abrão e Naor tomaram",
-      "feedbackCorrect": "Essa opção resume o que o versículo sustenta.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "Releia o versículo, o relato diz outra coisa.",
-        "d": "Essa opção não encontra apoio no texto."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Gênesis 11:29"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Gênesis 11:27 na ordem do texto.",
-      "verseRef": "Gênesis 11:27",
-      "options": [
-        {
-          "id": "a",
-          "text": "Esta é"
-        },
-        {
-          "id": "b",
-          "text": "a geração"
-        },
-        {
-          "id": "c",
-          "text": "de Terá"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Esta é",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Gênesis 11:27"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Gênesis 11:27, complete a palavra que o texto usa com peso.",
-      "verseRef": "Gênesis 11:27",
-      "options": [
-        {
-          "id": "a",
-          "text": "Terá"
-        },
-        {
-          "id": "b",
-          "text": "geração"
-        },
-        {
-          "id": "c",
-          "text": "gerou"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Terá",
-      "feedbackCorrect": "Essa é a palavra que o versículo usa.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Gênesis 11:27"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Gênesis 11:27 comunica que se liga a este contexto.",
-      "verseRef": "Gênesis 11:27",
-      "passageA": {
-        "ref": "Gênesis 11:27"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "A lista chega a Terá, Abrão, Sarai e Ló, a caminho de Canaã."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Fato ligado ao relato"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda oração"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Esta",
-      "feedbackCorrect": "O versículo conversa com o contexto da cena.",
-      "feedbackWrong": {
-        "b": "O texto chama à confiança, não à fuga.",
-        "c": "O texto fala de Deus, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Gênesis 11:27"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Gênesis 11:29, o texto trata as ideias como desconexas, sem qualquer ligação.",
-      "verseRef": "Gênesis 11:29",
-      "correctOptionId": "false",
-      "evidenceSpan": "se",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Gênesis 11:29 afirma.",
-      "evidence": [
-        "Gênesis 11:29"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Gênesis 11:29, toque a palavra que marca a relação no texto.",
-      "verseRef": "Gênesis 11:29",
-      "options": [
-        {
-          "id": "a",
-          "text": "se"
-        },
-        {
-          "id": "b",
-          "text": "Abrão"
-        },
-        {
-          "id": "c",
-          "text": "Naor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "se",
-      "feedbackCorrect": "O versículo destaca essa expressão no texto.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Gênesis 11:29"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Segundo Gênesis 11:30, o que o texto apresenta com clareza.",
-      "verseRef": "Gênesis 11:30",
-      "options": [
-        {
-          "id": "a",
-          "text": "As partes do texto se ligam no fluxo do relato"
-        },
-        {
-          "id": "b",
-          "text": "As ideias ficam soltas sem relação"
-        },
-        {
-          "id": "c",
-          "text": "O texto só repete o mesmo ato"
-        },
-        {
-          "id": "d",
-          "text": "Não há avanço entre as falas"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Sarai era estéril e",
-      "feedbackCorrect": "Essa opção resume o que o versículo sustenta.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "Releia o versículo, o relato diz outra coisa.",
-        "d": "Essa opção não encontra apoio no texto."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Gênesis 11:30"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Como avança o movimento desta cena.",
-      "verseRef": "Gênesis 11:27",
-      "options": [
-        {
-          "id": "a",
-          "text": "Geração terá terá gerou abrão"
-        },
-        {
-          "id": "b",
-          "text": "Harã morreu terra nascimento ur"
-        },
-        {
-          "id": "c",
-          "text": "Abrão naor tomaram si mulheres"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Esta",
-      "feedbackCorrect": "Os movimentos seguem a ordem do texto.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do texto.",
-      "evidence": [
-        "Gênesis 11:27"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Gênesis 11:29, complete a palavra que o texto usa com peso.",
-      "verseRef": "Gênesis 11:29",
-      "options": [
-        {
-          "id": "a",
-          "text": "Abrão"
-        },
-        {
-          "id": "b",
-          "text": "geração"
-        },
-        {
-          "id": "c",
-          "text": "Terá"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Abrão",
-      "feedbackCorrect": "Essa é a palavra que o versículo usa.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Gênesis 11:29"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Gênesis 11:27 a Gênesis 12:2.",
-      "verseRef": "Gênesis 11:27",
-      "passageA": {
-        "ref": "Gênesis 11:27"
-      },
-      "passageB": {
-        "ref": "Gênesis 12:2"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Promessa de nação"
-        },
-        {
-          "id": "b",
-          "text": "Contradição sem ponte"
-        },
-        {
-          "id": "c",
-          "text": "Tema de guerra só"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Esta",
-      "feedbackCorrect": "Os textos se encontram nesse tema.",
-      "feedbackWrong": {
-        "b": "Há ponte temática entre os textos.",
-        "c": "A ponte não é só guerra."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a um cruzamento bíblico.",
-      "evidence": [
-        "Gênesis 11:27",
-        "Gênesis 12:2"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "O texto permite concluir que Deus está ausente e indiferente nesta cena.",
-      "verseRef": "Gênesis 11:32",
-      "correctOptionId": "false",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Gênesis 11:32 afirma.",
-      "evidence": [
-        "Gênesis 11:32"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Gênesis 11:31, toque o trecho que sustenta a leitura do texto.",
-      "verseRef": "Gênesis 11:31",
-      "options": [
-        {
-          "id": "a",
-          "text": "Tera"
-        },
-        {
-          "id": "b",
-          "text": "levou"
-        },
-        {
-          "id": "c",
-          "text": "Abrão"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Tera",
-      "feedbackCorrect": "O versículo destaca essa expressão no texto.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Gênesis 11:31"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Segundo Gênesis 11:31, o que o texto apresenta com clareza.",
-      "verseRef": "Gênesis 11:31",
-      "options": [
-        {
-          "id": "a",
-          "text": "A leitura firme segue o que o texto afirma"
-        },
-        {
-          "id": "b",
-          "text": "Deus some e o acaso governa a cena"
-        },
-        {
-          "id": "c",
-          "text": "O texto anula toda promessa anterior"
-        },
-        {
-          "id": "d",
-          "text": "Qualquer leitura vale igualmente"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E Tera levou Abrão",
-      "feedbackCorrect": "Essa opção resume o que o versículo sustenta.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "Releia o versículo, o relato diz outra coisa.",
-        "d": "Essa opção não encontra apoio no texto."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Gênesis 11:31"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência mostra a lógica do texto.",
-      "verseRef": "Gênesis 11:27",
-      "options": [
-        {
-          "id": "a",
-          "text": "A cena apresenta a situação dos personagens"
-        },
-        {
-          "id": "b",
-          "text": "Deus ou o personagem age no relato"
-        },
-        {
-          "id": "c",
-          "text": "O relato chega ao desfecho do trecho"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Esta",
-      "feedbackCorrect": "A lógica vai da situação ao desfecho.",
-      "feedbackWrong": {
-        "default": "Comece pela situação e avance ao fim."
-      },
-      "hint": "Da situação ao desfecho.",
-      "learningObjective": "Ver o encadeamento do texto.",
-      "evidence": [
-        "Gênesis 11:27"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Gênesis 11:31, complete a palavra que o texto usa com peso.",
-      "verseRef": "Gênesis 11:31",
-      "options": [
-        {
-          "id": "a",
-          "text": "levou"
-        },
-        {
-          "id": "b",
-          "text": "geração"
-        },
-        {
-          "id": "c",
-          "text": "Terá"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "levou",
-      "feedbackCorrect": "Essa é a palavra que o versículo usa.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Gênesis 11:31"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Gênesis 11:27 a Gênesis 9:11.",
-      "verseRef": "Gênesis 11:27",
-      "passageA": {
-        "ref": "Gênesis 11:27"
-      },
-      "passageB": {
-        "ref": "Gênesis 9:11"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Aliança após o dilúvio"
-        },
-        {
-          "id": "b",
-          "text": "Contradição sem ponte"
-        },
-        {
-          "id": "c",
-          "text": "Tema de guerra só"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Esta",
-      "feedbackCorrect": "Os textos se encontram nesse tema.",
-      "feedbackWrong": {
-        "b": "Há ponte temática entre os textos.",
-        "c": "A ponte não é só guerra."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a um cruzamento bíblico.",
-      "evidence": [
-        "Gênesis 11:27",
-        "Gênesis 9:11"
-      ]
+     "id": "c",
+     "text": "Iscá"
     }
-  ]
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "a de Abrão chamava-se Sarai",
+   "feedbackCorrect": "Sarai é a mulher de Abrão.",
+   "feedbackWrong": {
+    "b": "Milca é a mulher de Naor.",
+    "c": "Iscá é filha de Harã."
+   },
+   "hint": "Procure o nome ligado a Abrão.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (11:29).",
+   "evidence": [
+    "Gênesis 11:29"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Gênesis 11:28, o que aconteceu com Harã?",
+   "verseRef": "Gênesis 11:28",
+   "options": [
+    {
+     "id": "a",
+     "text": "Partiu sozinho para a terra de Canaã"
+    },
+    {
+     "id": "b",
+     "text": "Morreu em Harã, depois do pai"
+    },
+    {
+     "id": "c",
+     "text": "Ficou em Ur quando a família saiu"
+    },
+    {
+     "id": "d",
+     "text": "Morreu em Ur, com o pai ainda vivo"
+    }
+   ],
+   "correctOptionId": "d",
+   "evidenceSpan": "Harã morreu na terra de seu nascimento",
+   "feedbackCorrect": "Harã morre antes de Terá, na terra natal.",
+   "feedbackWrong": {
+    "a": "Quem sai rumo a Canaã é Terá com a família.",
+    "b": "Quem morre em Harã é Terá (11:32).",
+    "c": "Ele morreu em Ur antes da saída."
+   },
+   "hint": "Veja onde e quando Harã morreu.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (11:28).",
+   "evidence": [
+    "Gênesis 11:28"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Gênesis 11:27 na ordem do texto.",
+   "verseRef": "Gênesis 11:27",
+   "options": [
+    {
+     "id": "a",
+     "text": "Terá gerou Abrão, Naor e Harã"
+    },
+    {
+     "id": "b",
+     "text": "Esta é a geração de Terá"
+    },
+    {
+     "id": "c",
+     "text": "e Harã gerou Ló."
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "a",
+    "c"
+   ],
+   "evidenceSpan": "Esta é a geração de Terá",
+   "feedbackCorrect": "A lista desce de Terá até o neto Ló.",
+   "feedbackWrong": {
+    "default": "O título vem antes; o neto, no fim."
+   },
+   "hint": "Comece pelo título da família.",
+   "learningObjective": "Reconhecer a sequência do texto (11:27).",
+   "evidence": [
+    "Gênesis 11:27"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Gênesis 11:30, como o texto descreve Sarai?",
+   "verseRef": "Gênesis 11:30",
+   "options": [
+    {
+     "id": "a",
+     "text": "idosa"
+    },
+    {
+     "id": "b",
+     "text": "doente"
+    },
+    {
+     "id": "c",
+     "text": "estéril"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "Sarai era estéril e não tinha filhos",
+   "feedbackCorrect": "Sarai não podia ter filhos: a família parece sem futuro.",
+   "feedbackWrong": {
+    "a": "O texto não fala da idade aqui.",
+    "b": "Não diz que estava doente."
+   },
+   "hint": "Veja por que essa informação sobre Sarai pesa na história de Abrão.",
+   "learningObjective": "Lembrar a palavra exata do versículo (11:30).",
+   "evidence": [
+    "Gênesis 11:30"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Gênesis 11:31 mostra?",
+   "verseRef": "Gênesis 11:31",
+   "passageA": {
+    "ref": "Gênesis 11:31"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "Depois de Babel, as nações se espalharam e Gênesis passa a seguir uma só família."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "A família funda uma nova cidade em Ur"
+    },
+    {
+     "id": "b",
+     "text": "A família parte para Canaã, mas para antes"
+    },
+    {
+     "id": "c",
+     "text": "A família volta para Babel e fica lá"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "chegaram até Harã, onde permaneceram",
+   "feedbackCorrect": "A viagem começa rumo a Canaã e para em Harã.",
+   "feedbackWrong": {
+    "a": "Eles saem de Ur, não fundam cidade lá.",
+    "c": "Não há volta a Babel no texto."
+   },
+   "hint": "Veja de onde saem e onde ficam.",
+   "learningObjective": "Ligar o versículo ao seu contexto (11:31).",
+   "evidence": [
+    "Gênesis 11:31"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Gênesis 11:31, Terá saiu de Ur com a família para ir à terra de Canaã.",
+   "verseRef": "Gênesis 11:31",
+   "correctOptionId": "true",
+   "evidenceSpan": "para ir à terra de Canaã",
+   "feedbackCorrect": "O destino era Canaã, a terra que depois seria prometida.",
+   "feedbackWrong": {
+    "false": "O texto diz o destino: a terra de Canaã."
+   },
+   "hint": "Veja o propósito da saída.",
+   "learningObjective": "Julgar uma afirmação pelo texto (11:31).",
+   "evidence": [
+    "Gênesis 11:31"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Gênesis 11:31, toque o lugar onde a família permaneceu.",
+   "verseRef": "Gênesis 11:31",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ur"
+    },
+    {
+     "id": "b",
+     "text": "Harã"
+    },
+    {
+     "id": "c",
+     "text": "Canaã"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "chegaram até Harã, onde permaneceram",
+   "feedbackCorrect": "Pararam em Harã, no meio do caminho.",
+   "feedbackWrong": {
+    "a": "Ur é de onde saíram.",
+    "c": "Canaã era o destino, não alcançado."
+   },
+   "hint": "Procure onde a família ficou.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (11:31).",
+   "evidence": [
+    "Gênesis 11:31"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Em Gênesis 11:30–31, como se relacionam a esterilidade de Sarai e a viagem?",
+   "verseRef": "Gênesis 11:30–31",
+   "options": [
+    {
+     "id": "a",
+     "text": "A família parte sem herdeiro, e a promessa parece sem futuro"
+    },
+    {
+     "id": "b",
+     "text": "A viagem acontece para curar a esterilidade de Sarai"
+    },
+    {
+     "id": "c",
+     "text": "Sarai fica em Ur porque não tinha filhos"
+    },
+    {
+     "id": "d",
+     "text": "A família espera um filho antes de partir"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "Sarai era estéril e não tinha filhos",
+   "feedbackCorrect": "A família segue sem herdeiro: só Deus pode abrir futuro.",
+   "feedbackWrong": {
+    "b": "O texto não liga a viagem a uma cura.",
+    "c": "Sarai sai com Terá (11:31).",
+    "d": "Eles partem sem filho algum."
+   },
+   "hint": "Veja quem vai na viagem e o que faltava.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (11:30–31).",
+   "evidence": [
+    "Gênesis 11:30–31"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Gênesis 11:31–32?",
+   "verseRef": "Gênesis 11:31–32",
+   "options": [
+    {
+     "id": "a",
+     "text": "A vida de Terá termina naquela cidade"
+    },
+    {
+     "id": "b",
+     "text": "A família se instala a meio caminho"
+    },
+    {
+     "id": "c",
+     "text": "Terá reúne o filho, o neto e a nora"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "b",
+    "a"
+   ],
+   "evidenceSpan": "e ele morreu em Harã",
+   "feedbackCorrect": "Reunião, parada e morte de Terá.",
+   "feedbackWrong": {
+    "default": "Terá só morre depois de a família se instalar."
+   },
+   "hint": "Pense no que precisa acontecer antes de alguém morrer numa cidade nova.",
+   "learningObjective": "Reconhecer a sequência do texto (11:31–32).",
+   "evidence": [
+    "Gênesis 11:31–32"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Gênesis 11:31, o que Terá fez com eles a partir de Ur dos caldeus?",
+   "verseRef": "Gênesis 11:31",
+   "options": [
+    {
+     "id": "a",
+     "text": "saiu"
+    },
+    {
+     "id": "b",
+     "text": "voltou"
+    },
+    {
+     "id": "c",
+     "text": "fugiu"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "e saiu com eles de Ur dos caldeus",
+   "feedbackCorrect": "Terá sai de Ur e começa a viagem.",
+   "feedbackWrong": {
+    "b": "Não voltaram; partiram.",
+    "c": "O texto não fala de fuga."
+   },
+   "hint": "Veja para onde Tera pretendia ir: a terra de Canaã.",
+   "learningObjective": "Lembrar a palavra exata do versículo (11:31).",
+   "evidence": [
+    "Gênesis 11:31"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Gênesis 11:30 a Hebreus 11:11?",
+   "verseRef": "Gênesis 11:30",
+   "passageA": {
+    "ref": "Gênesis 11:30",
+    "text": "Sarai era estéril e não tinha filhos"
+   },
+   "passageB": {
+    "ref": "Hebreus 11:11"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Sarai adota um filho"
+    },
+    {
+     "id": "b",
+     "text": "Deus dá filho à estéril"
+    },
+    {
+     "id": "c",
+     "text": "A família perde a promessa"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "Sarai era estéril e não tinha filhos",
+   "feedbackCorrect": "Hebreus mostra Sara recebendo força para conceber pela fé.",
+   "feedbackWrong": {
+    "a": "Hebreus fala de conceber, não de adotar.",
+    "c": "A promessa se cumpre em Sara."
+   },
+   "hint": "Veja o que Hebreus diz que Sara recebeu.",
+   "learningObjective": "Ligar o versículo ao seu contexto (11:30).",
+   "evidence": [
+    "Gênesis 11:30",
+    "Hebreus 11:11"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Gênesis 11:30, Abrão e Sarai já tinham um filho que herdaria a família.",
+   "verseRef": "Gênesis 11:30",
+   "correctOptionId": "false",
+   "evidenceSpan": "não tinha filhos",
+   "feedbackCorrect": "Não havia herdeiro: o futuro depende de Deus.",
+   "feedbackWrong": {
+    "true": "O texto diz que Sarai não tinha filhos."
+   },
+   "hint": "Veja o que o verso diz sobre filhos.",
+   "learningObjective": "Julgar uma afirmação pelo texto (11:30).",
+   "evidence": [
+    "Gênesis 11:30"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Gênesis 11:30, toque o trecho que mostra que a família não tinha futuro humano.",
+   "verseRef": "Gênesis 11:30",
+   "options": [
+    {
+     "id": "a",
+     "text": "não tinha filhos"
+    },
+    {
+     "id": "b",
+     "text": "Sarai"
+    },
+    {
+     "id": "c",
+     "text": "era"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "Sarai era estéril e não tinha filhos",
+   "feedbackCorrect": "Sem filhos, a linhagem pararia ali.",
+   "feedbackWrong": {
+    "b": "\"Sarai\" é a pessoa, não a falta.",
+    "c": "\"Era\" sozinho não diz o problema."
+   },
+   "hint": "Procure o que faltava a Sarai.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (11:30).",
+   "evidence": [
+    "Gênesis 11:30"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura Gênesis 11:30–31 sustenta?",
+   "verseRef": "Gênesis 11:30–31",
+   "options": [
+    {
+     "id": "a",
+     "text": "A família de Terá era mais forte que as outras nações"
+    },
+    {
+     "id": "b",
+     "text": "Abrão foi escolhido por já ter muitos filhos"
+    },
+    {
+     "id": "c",
+     "text": "A viagem a Canaã terminou como planejada"
+    },
+    {
+     "id": "d",
+     "text": "Deus vai agir numa família comum e sem herdeiro"
+    }
+   ],
+   "correctOptionId": "d",
+   "evidenceSpan": "Sarai era estéril e não tinha filhos",
+   "feedbackCorrect": "A promessa começa onde não há força humana.",
+   "feedbackWrong": {
+    "a": "O texto mostra perda e esterilidade, não força.",
+    "b": "Sarai não tinha filhos.",
+    "c": "A viagem parou em Harã."
+   },
+   "hint": "Pense no que faltava à família.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (11:30–31).",
+   "evidence": [
+    "Gênesis 11:30–31"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Siga o encadeamento de Gênesis 11:30–31.",
+   "verseRef": "Gênesis 11:30–31",
+   "options": [
+    {
+     "id": "a",
+     "text": "A família está sem herdeiro"
+    },
+    {
+     "id": "b",
+     "text": "A viagem para antes de chegar"
+    },
+    {
+     "id": "c",
+     "text": "Eles partem rumo a Canaã"
+    }
+   ],
+   "correctOrder": [
+    "a",
+    "c",
+    "b"
+   ],
+   "evidenceSpan": "onde permaneceram",
+   "feedbackCorrect": "Falta, partida, parada: a história espera a ação de Deus.",
+   "feedbackWrong": {
+    "default": "A parada vem depois da partida, e a falta de filhos é o pano de fundo."
+   },
+   "hint": "Pense no que já faltava antes de saírem.",
+   "learningObjective": "Reconhecer a sequência do texto (11:30–31).",
+   "evidence": [
+    "Gênesis 11:30–31"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Gênesis 11:31, que laço ligava Sarai a Terá?",
+   "verseRef": "Gênesis 11:31",
+   "options": [
+    {
+     "id": "a",
+     "text": "filha"
+    },
+    {
+     "id": "b",
+     "text": "irmã"
+    },
+    {
+     "id": "c",
+     "text": "nora"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "e Sarai, sua nora",
+   "feedbackCorrect": "Sarai entra na família pelo casamento com Abrão.",
+   "feedbackWrong": {
+    "a": "Sarai não é filha de Terá neste texto.",
+    "b": "O texto não a chama de irmã."
+   },
+   "hint": "Veja de quem Sarai era mulher: de Abrão, filho de Tera.",
+   "learningObjective": "Lembrar a palavra exata do versículo (11:31).",
+   "evidence": [
+    "Gênesis 11:31"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Gênesis 11:31 a Gênesis 12:1?",
+   "verseRef": "Gênesis 11:31",
+   "passageA": {
+    "ref": "Gênesis 11:31",
+    "text": "para ir à terra de Canaã"
+   },
+   "passageB": {
+    "ref": "Gênesis 12:1"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Terá recebe a promessa"
+    },
+    {
+     "id": "b",
+     "text": "Abrão volta para Ur"
+    },
+    {
+     "id": "c",
+     "text": "Deus chama Abrão a seguir"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "para ir à terra de Canaã",
+   "feedbackCorrect": "O caminho parado em Harã continua com o chamado de Deus a Abrão.",
+   "feedbackWrong": {
+    "a": "O chamado é dirigido a Abrão.",
+    "b": "Deus manda Abrão sair, não voltar."
+   },
+   "hint": "Veja a quem Deus fala em Gênesis 12:1.",
+   "learningObjective": "Ligar o versículo ao seu contexto (11:31).",
+   "evidence": [
+    "Gênesis 11:31",
+    "Gênesis 12:1"
+   ]
+  }
+ ]
 }

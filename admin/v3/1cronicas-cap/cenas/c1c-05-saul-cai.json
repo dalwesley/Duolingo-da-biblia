@@ -196,26 +196,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Saul"
+          "text": "armas"
         },
         {
           "id": "b",
-          "text": "Dagom"
+          "text": "Saul"
         },
         {
           "id": "c",
-          "text": "armas"
+          "text": "casa de Dagom"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "Dagom",
-      "feedbackCorrect": "Isso: \"Dagom\" é o que o versículo diz.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "penduraram sua cabeça na casa de Dagom",
+      "feedbackCorrect": "A cabeça foi exposta no templo do deus filisteu.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
+        "a": "As armas foram ao templo.",
+        "b": "Saul é o morto."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Pense no deus dos filisteus.",
       "learningObjective": "Identificar a casa de Dagom.",
       "evidence": [
         "1 Crônicas 10:10"
@@ -236,15 +236,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Reinaram em Hebrom"
+          "text": "Reinaram juntos em Hebrom"
         },
         {
           "id": "b",
-          "text": "Fugiram para o Egito"
+          "text": "Fugiram juntos para o Egito"
         },
         {
           "id": "c",
-          "text": "Venceram os filisteus"
+          "text": "Venceram os filisteus na batalha"
         },
         {
           "id": "d",
@@ -449,26 +449,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Senhor"
+          "text": "por isso"
         },
         {
           "id": "b",
-          "text": "matou"
+          "text": "Senhor"
         },
         {
           "id": "c",
-          "text": "por isso"
+          "text": "buscou"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "por isso",
-      "feedbackCorrect": "Isso: \"por isso\" é o que o versículo diz.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "por isso o Senhor o matou",
+      "feedbackCorrect": "Por isso liga a falta de busca ao juízo.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "b": "Essa opção não é o trecho pedido."
+        "b": "\"Senhor\" é quem age.",
+        "c": "\"buscou\" é a falha."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Pense no elo entre não buscar e morrer.",
       "learningObjective": "Reconhecer o marcador de resultado.",
       "evidence": [
         "1 Crônicas 10:14"
@@ -695,34 +695,34 @@
       "difficulty": "profundezas",
       "type": "find_in_text",
       "skill": "interpret",
-      "question": "Em 1 Crônicas 10:14, toque o trecho que sustenta a transferência do reino.",
-      "prompt": "Em 1 Crônicas 10:14, toque o trecho que sustenta a transferência do reino.",
-      "cue": "Em 1 Crônicas 10:14, toque o trecho que sustenta a transferência do reino.",
+      "question": "Em 1 Crônicas 10:14, toque o verbo que mostra o reino passando a Davi.",
+      "prompt": "Em 1 Crônicas 10:14, toque o verbo que mostra o reino passando a Davi.",
+      "cue": "Em 1 Crônicas 10:14, toque o verbo que mostra o reino passando a Davi.",
       "verseRef": "1 Crônicas 10:14",
       "passageText": "E não buscou ao Senhor, por isso o Senhor o matou e transferiu o reino a Davi, filho de Jessé.",
       "options": [
         {
           "id": "a",
-          "text": "Senhor"
-        },
-        {
-          "id": "b",
           "text": "matou"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "transferiu"
+        },
+        {
+          "id": "c",
+          "text": "buscou"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "transferiu",
-      "feedbackCorrect": "Isso: \"transferiu\" é o que o versículo diz.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "transferiu o reino a Davi",
+      "feedbackCorrect": "O reino muda de mãos.",
       "feedbackWrong": {
-        "a": "\"Senhor\" está no versículo, mas não responde à pergunta.",
-        "b": "Essa opção não é o trecho pedido."
+        "a": "\"matou\" é o juízo.",
+        "c": "\"buscou\" é a falha."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Pense no reino indo ao filho de Jessé.",
       "learningObjective": "Sustentar a transferência do reino.",
       "evidence": [
         "1 Crônicas 10:14"
@@ -743,29 +743,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Saul buscou o Senhor até o fim"
+          "text": "Saul buscou ao Senhor fielmente no fim"
         },
         {
           "id": "b",
-          "text": "Saul caiu só por azar militar"
+          "text": "Saul caiu só por azar militar na batalha"
         },
         {
           "id": "c",
-          "text": "O reino ficou com a casa de Saul"
+          "text": "Não guardar a palavra nem buscar o Senhor traz juízo"
         },
         {
           "id": "d",
-          "text": "Não guardar a palavra e não buscar o Senhor traz juízo"
+          "text": "O reino ficou com a casa de Saul para sempre"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Saul morreu por causa de sua transgressão contra o Senhor",
       "feedbackCorrect": "O trecho une morte, causas espirituais e reino a Davi.",
       "feedbackWrong": {
         "a": "10:14 diz que não buscou.",
         "b": "10:13–14 dão causas teológicas.",
-        "c": "O reino passou a Davi."
+        "d": "O reino passou a Davi."
       },
       "hint": "Una causa e resultado no fim do capítulo.",
       "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -811,7 +811,7 @@
       "feedbackWrong": {
         "default": "Comece pela falha de Saul; a unção de Davi fecha."
       },
-      "hint": "Siga a ordem da história bíblica.",
+      "hint": "Pense na necromante, no juízo e no filho de Jessé.",
       "learningObjective": "Encadear juízo e novo rei.",
       "evidence": [
         "1 Crônicas 10:13",

@@ -1,910 +1,932 @@
 {
-  "study": {
-    "passageRef": "1 Crônicas 10:6–14",
-    "passages": [
-      {
-        "ref": "1 Crônicas 10:6–14"
-      },
-      {
-        "ref": "1 Crônicas 11:1–9"
-      },
-      {
-        "ref": "1 Crônicas 12:16–22"
-      },
-      {
-        "ref": "1 Crônicas 13:7–14"
-      },
-      {
-        "ref": "1 Crônicas 14:8–17"
-      }
-    ],
-    "context": "Revise a queda de Saul, a unção de Davi, os que o ajudam, a arca e as consultas a Deus. Esta travessia revisa as cenas do bloco.",
-    "keyword": "morreram",
-    "keywordGloss": "É uma palavra central deste trecho: aparece no texto da cena.",
-    "focusQuestion": "O que este trecho pede de você diante de Deus?",
-    "reflectionPrompts": [
-      "Travessia: Davi sobe ao trono",
-      "Ação do Senhor",
-      "Resposta do povo"
-    ],
-    "facts": [
-      {
-        "text": "O texto em 1 Crônicas 10:6 afirma: Assim, morreram Saul e seus três filhos; e toda a sua.",
-        "evidenceRef": "1 Crônicas 10:6",
-        "evidenceSpan": "Assim, morreram Saul e seus três filhos; e toda a sua"
-      },
-      {
-        "text": "O texto em 1 Crônicas 11:4 afirma: Então Davi e todo Israel partiram para Jerusalém.",
-        "evidenceRef": "1 Crônicas 11:4",
-        "evidenceSpan": "Então Davi e todo Israel partiram para Jerusalém"
-      },
-      {
-        "text": "O texto em 1 Crônicas 12:22 afirma: Porque, naquela época, dia após dia, vinham a Davi.",
-        "evidenceRef": "1 Crônicas 12:22",
-        "evidenceSpan": "Porque, naquela época, dia após dia, vinham a Davi"
-      },
-      {
-        "text": "O texto em 1 Crônicas 14:8 afirma: Ouvindo, portanto, os filisteus que Davi fora ungido.",
-        "evidenceRef": "1 Crônicas 14:8",
-        "evidenceSpan": "Ouvindo, portanto, os filisteus que Davi fora ungido"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "morreram",
-        "gloss": "Termo que aparece no trecho e carrega o sentido da cena."
-      },
-      {
-        "term": "Saul",
-        "gloss": "Termo que aparece no trecho e carrega o sentido da cena."
-      },
-      {
-        "term": "filhos",
-        "gloss": "Termo que aparece no trecho e carrega o sentido da cena."
-      }
-    ],
-    "structure": [
-      {
-        "label": "A ação inicial se apresenta",
-        "evidenceRef": "1 Crônicas 10:6"
-      },
-      {
-        "label": "A decisão ou conflito avança",
-        "evidenceRef": "1 Crônicas 11:4"
-      },
-      {
-        "label": "O resultado fecha o trecho",
-        "evidenceRef": "1 Crônicas 14:8"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "causa",
-        "text": "O trecho liga ações e resultados em 1 Crônicas 12:22.",
-        "marker": null,
-        "evidenceRef": "1 Crônicas 11:4"
-      },
-      {
-        "kind": "resultado",
-        "text": "Há um desfecho registrado em 1 Crônicas 14:8.",
-        "marker": null,
-        "evidenceRef": "1 Crônicas 14:8"
-      },
-      {
-        "kind": "sequência",
-        "text": "A cena avança de 1 Crônicas 10:6 a 1 Crônicas 14:8.",
-        "marker": null,
-        "evidenceRef": "1 Crônicas 10:6"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "Salmos 23:1",
-        "bridge": "O Senhor é meu pastor"
-      },
-      {
-        "ref": "Salmos 46:1",
-        "bridge": "Deus é refúgio e força"
-      },
-      {
-        "ref": "Salmos 119:105",
-        "bridge": "Lâmpada para os pés"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O trecho não fala de Deus nem de responsabilidade humana.",
-        "why": "O texto registra ações de Deus e do povo."
-      },
-      {
-        "text": "Tudo no trecho é só metáfora sem fato histórico.",
-        "why": "O relato apresenta nomes, lugares e ações concretas."
-      },
-      {
-        "text": "Obediência e fé não importam neste capítulo.",
-        "why": "A cena gira em torno da resposta ao Senhor."
-      }
-    ],
-    "centralInsight": "O reino passa a quem busca o Senhor e o teme",
-    "anchorQuestion": "O que 1 Crônicas 10:6–14 ensina sobre o Senhor e o povo?"
+ "study": {
+  "passageRef": "1 Crônicas 11:1–6",
+  "passages": [
+   {
+    "ref": "1 Crônicas 11:1–6"
+   },
+   {
+    "ref": "1 Crônicas 10:6–11"
+   },
+   {
+    "ref": "1 Crônicas 10:12–14"
+   },
+   {
+    "ref": "1 Crônicas 11:7–9"
+   },
+   {
+    "ref": "1 Crônicas 12:16–21"
+   },
+   {
+    "ref": "1 Crônicas 12:22"
+   },
+   {
+    "ref": "1 Crônicas 13:7–12"
+   },
+   {
+    "ref": "1 Crônicas 13:13–14"
+   },
+   {
+    "ref": "1 Crônicas 14:8–13"
+   },
+   {
+    "ref": "1 Crônicas 14:14–17"
+   }
+  ],
+  "context": "Revisão da etapa: Saul cai por não buscar o Senhor, Israel reconhece Davi em Hebrom, homens valentes se unem a ele, a arca ensina temor e Davi aprende a consultar a Deus antes de cada batalha.",
+  "keyword": "consultar",
+  "keywordGloss": "Perguntar a Deus antes de agir.",
+  "focusQuestion": "O que você aprendeu nesta etapa sobre buscar a Deus antes de agir?",
+  "reflectionPrompts": [
+   "Saul cai",
+   "Davi em Hebrom",
+   "Consultar a Deus"
+  ],
+  "facts": [
+   {
+    "text": "Saul morreu.",
+    "evidenceRef": "1 Crônicas 10:13",
+    "evidenceSpan": "Saul morreu por causa de sua transgressão"
+   },
+   {
+    "text": "Teus ossos e tua carne.",
+    "evidenceRef": "1 Crônicas 11:1",
+    "evidenceSpan": "teus ossos e tua carne"
+   },
+   {
+    "text": "Exército de Deus.",
+    "evidenceRef": "1 Crônicas 12:22",
+    "evidenceSpan": "como um exército de Deus"
+   },
+   {
+    "text": "Davi temeu.",
+    "evidenceRef": "1 Crônicas 13:12",
+    "evidenceSpan": "Davi temeu a Deus"
+   },
+   {
+    "text": "Davi consultou.",
+    "evidenceRef": "1 Crônicas 14:10",
+    "evidenceSpan": "Davi consultou a Deus"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "necromante",
+    "gloss": "Quem consulta mortos."
+   },
+   {
+    "term": "jebuseus",
+    "gloss": "Moradores de Jebus."
+   },
+   {
+    "term": "amoreiras",
+    "gloss": "Árvores de amora."
+   }
+  ],
+  "structure": [
+   {
+    "label": "Saul cai",
+    "evidenceRef": "1 Crônicas 10:6–13"
+   },
+   {
+    "label": "Rei em Hebrom",
+    "evidenceRef": "1 Crônicas 11:1–8"
+   },
+   {
+    "label": "A arca",
+    "evidenceRef": "1 Crônicas 13:7–14"
+   },
+   {
+    "label": "Consultas",
+    "evidenceRef": "1 Crônicas 14:8–15"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "causa",
+    "text": "Saul morreu, pois não guardou a palavra do Senhor.",
+    "marker": "pois",
+    "evidenceRef": "1 Crônicas 10:13"
+   },
+   {
+    "kind": "resultado",
+    "text": "Davi habitou na fortaleza, por isso a chamaram Cidade de Davi.",
+    "marker": "por isso",
+    "evidenceRef": "1 Crônicas 11:7"
+   },
+   {
+    "kind": "causa",
+    "text": "Sobe, porque os entregarei nas tuas mãos.",
+    "marker": "porque",
+    "evidenceRef": "1 Crônicas 14:10"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "João 21:16",
+    "bridge": "Apascenta as ovelhas"
+   },
+   {
+    "ref": "Provérbios 3:6",
+    "bridge": "Reconhece-o nos caminhos"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "Saul caiu só por azar.",
+    "why": "\"morreu por causa de sua transgressão\" (10:13)."
+   },
+   {
+    "text": "Boas intenções bastam com as coisas santas.",
+    "why": "Uzá foi ferido ao tocar a arca (13:10)."
+   },
+   {
+    "text": "Uma vitória dispensa nova consulta.",
+    "why": "\"Davi voltou a consultar a Deus\" (14:14)."
+   }
+  ],
+  "centralInsight": "O reino passa a quem busca o Senhor e o teme",
+  "anchorQuestion": "Que decisão desta semana você vai levar a Deus antes?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em 1 Crônicas 11:3, Davi foi ungido rei segundo a palavra do SENHOR por Samuel.",
+   "verseRef": "1 Crônicas 11:3",
+   "correctOptionId": "true",
+   "evidenceSpan": "segundo a palavra do SENHOR por intermédio de Samuel",
+   "feedbackCorrect": "Promessa cumprida.",
+   "feedbackWrong": {
+    "false": "O verso diz isso."
+   },
+   "hint": "Repare em como Davi foi ungido.",
+   "learningObjective": "Julgar uma afirmação pelo texto (11:3).",
+   "evidence": [
+    "1 Crônicas 11:3"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em 1 Crônicas 10:13, toque quem Saul consultou.",
+   "verseRef": "1 Crônicas 10:13",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Em 1 Crônicas 10 —6 aparece a palavra morreram",
-      "verseRef": "1 Crônicas 10:6",
-      "correctOptionId": "true",
-      "evidenceSpan": "Assim, morreram Saul e seus três filhos; e toda",
-      "feedbackCorrect": "O versículo traz \"morreram\" no texto.",
-      "feedbackWrong": {
-        "false": "Releia 1 Crônicas 10:6: a palavra está no versículo."
-      },
-      "hint": "Compare a afirmação com o versículo.",
-      "learningObjective": "Conferir o fato no texto.",
-      "evidence": [
-        "1 Crônicas 10:6"
-      ]
+     "id": "a",
+     "text": "palavra"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em 1 Crônicas 10:6, toque quem ou o quê o texto destaca.",
-      "verseRef": "1 Crônicas 10:6",
-      "options": [
-        {
-          "id": "a",
-          "text": "três"
-        },
-        {
-          "id": "b",
-          "text": "morreram"
-        },
-        {
-          "id": "c",
-          "text": "filhos"
-        }
-      ],
-      "correctOptionId": "b",
-      "evidenceSpan": "morreram",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
-      "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
-      },
-      "hint": "Procure no versículo o trecho pedido.",
-      "learningObjective": "Identificar no texto.",
-      "evidence": [
-        "1 Crônicas 10:6"
-      ]
+     "id": "b",
+     "text": "transgressão"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo 1 Crônicas 11:4, o que o texto destaca?",
-      "verseRef": "1 Crônicas 11:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "A presença de Então Davi no relato"
-        },
-        {
-          "id": "b",
-          "text": "A ausência total de nomes"
-        },
-        {
-          "id": "c",
-          "text": "A proibição de orar"
-        },
-        {
-          "id": "d",
-          "text": "A destruição de toda a terra"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então Davi e todo Israel partiram para",
-      "feedbackCorrect": "O versículo traz esse elemento no relato.",
-      "feedbackWrong": {
-        "b": "O texto nomeia pessoas e ações.",
-        "c": "Não há essa proibição aqui.",
-        "d": "Isso não é o que o versículo diz."
-      },
-      "hint": "Leia o que o versículo afirma.",
-      "learningObjective": "Identificar o fato do texto.",
-      "evidence": [
-        "1 Crônicas 11:4"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte 1 Crônicas 10:6 na ordem do texto.",
-      "verseRef": "1 Crônicas 10:6",
-      "options": [
-        {
-          "id": "a",
-          "text": "Assim"
-        },
-        {
-          "id": "b",
-          "text": "morreram Saul e seus três filhos"
-        },
-        {
-          "id": "c",
-          "text": "e toda a sua casa pereceu juntamente com ele"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Assim",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a ordem do texto."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Reconhecer a ordem do texto.",
-      "evidence": [
-        "1 Crônicas 10:6"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em 1 Crônicas 11:4, que palavra importante o texto usa?",
-      "verseRef": "1 Crônicas 11:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "todo"
-        },
-        {
-          "id": "b",
-          "text": "Davi"
-        },
-        {
-          "id": "c",
-          "text": "Israel"
-        }
-      ],
-      "correctOptionId": "b",
-      "evidenceSpan": "Então Davi e todo Israel partiram para Jerusalém",
-      "feedbackCorrect": "A palavra do texto é \"Davi\".",
-      "feedbackWrong": {
-        "a": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Veja a palavra que falta no sentido do versículo.",
-      "learningObjective": "Lembrar a palavra do texto.",
-      "evidence": [
-        "1 Crônicas 11:4"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que 1 Crônicas 10:6 comunica que se liga a este contexto?",
-      "verseRef": "1 Crônicas 10:6",
-      "passageA": {
-        "ref": "1 Crônicas 10:6"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Revise a queda de Saul, a unção de Davi, os que o ajudam, a arca e as consultas a Deus."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Ideia central da cena"
-        },
-        {
-          "id": "b",
-          "text": "Negação total do texto"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de qualquer nome"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Assim, morreram Saul e seus três",
-      "feedbackCorrect": "O versículo e o contexto da cena se encontram.",
-      "feedbackWrong": {
-        "b": "O texto afirma, não nega tudo.",
-        "c": "Há nomes e ações no trecho."
-      },
-      "hint": "Compare os dois textos e a ponte entre eles.",
-      "learningObjective": "Ligar o versículo ao contexto.",
-      "evidence": [
-        "1 Crônicas 10:6"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em 1 Crônicas 10:9, toque o trecho pedido na revisão.",
-      "verseRef": "1 Crônicas 10:9",
-      "options": [
-        {
-          "id": "a",
-          "text": "cortaram"
-        },
-        {
-          "id": "b",
-          "text": "despojaram"
-        },
-        {
-          "id": "c",
-          "text": "cabeça"
-        }
-      ],
-      "correctOptionId": "b",
-      "evidenceSpan": "despojaram",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
-      "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
-      },
-      "hint": "Procure no versículo o trecho pedido.",
-      "learningObjective": "Revisar o texto.",
-      "evidence": [
-        "1 Crônicas 10:9"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Reordene 1 Crônicas 10:6 conforme o texto.",
-      "verseRef": "1 Crônicas 10:6",
-      "options": [
-        {
-          "id": "a",
-          "text": "Assim"
-        },
-        {
-          "id": "b",
-          "text": "morreram Saul e seus três filhos"
-        },
-        {
-          "id": "c",
-          "text": "e toda a sua casa pereceu juntamente com ele"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Assim",
-      "feedbackCorrect": "Ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga o texto."
-      },
-      "hint": "Comece no início.",
-      "learningObjective": "Revisar a ordem.",
-      "evidence": [
-        "1 Crônicas 10:6"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em 1 Crônicas 12 —22 aparece a palavra naquela",
-      "verseRef": "1 Crônicas 12:22",
-      "correctOptionId": "true",
-      "evidenceSpan": "Porque, naquela época, dia após dia, vinham a",
-      "feedbackCorrect": "O versículo traz \"naquela\" no texto.",
-      "feedbackWrong": {
-        "false": "Releia 1 Crônicas 12:22: a palavra está no versículo."
-      },
-      "hint": "Compare a afirmação com o versículo.",
-      "learningObjective": "Conferir o fato no texto.",
-      "evidence": [
-        "1 Crônicas 12:22"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em 1 Crônicas 11:4, toque a palavra que marca a relação no texto.",
-      "verseRef": "1 Crônicas 11:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "partiram"
-        },
-        {
-          "id": "b",
-          "text": "Israel"
-        },
-        {
-          "id": "c",
-          "text": "Jerusalém"
-        }
-      ],
-      "correctOptionId": "b",
-      "evidenceSpan": "Israel",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
-      "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
-      },
-      "hint": "Procure no versículo o trecho pedido.",
-      "learningObjective": "Reconhecer o marcador.",
-      "evidence": [
-        "1 Crônicas 11:4"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Como 1 Crônicas 12:22 se relaciona com o restante do trecho?",
-      "verseRef": "1 Crônicas 12:22",
-      "options": [
-        {
-          "id": "a",
-          "text": "Aprofunda a causa, o contraste ou o resultado da ação"
-        },
-        {
-          "id": "b",
-          "text": "Apaga tudo o que veio antes"
-        },
-        {
-          "id": "c",
-          "text": "Introduz um livro diferente da Bíblia"
-        },
-        {
-          "id": "d",
-          "text": "Nega que Deus age na história"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Porque, naquela época, dia após dia, vinham",
-      "feedbackCorrect": "O versículo avança a lógica do trecho.",
-      "feedbackWrong": {
-        "b": "O texto continua a mesma cena.",
-        "c": "Continuamos no mesmo livro.",
-        "d": "O trecho registra a ação divina ou humana."
-      },
-      "hint": "Pense na função deste versículo no fluxo.",
-      "learningObjective": "Relacionar partes do texto.",
-      "evidence": [
-        "1 Crônicas 12:22"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Como avança o movimento deste trecho?",
-      "verseRef": "1 Crônicas 11:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "A ação inicial se apresenta"
-        },
-        {
-          "id": "b",
-          "text": "A decisão ou conflito avança"
-        },
-        {
-          "id": "c",
-          "text": "O resultado fecha o trecho"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Então Davi e todo Israel partiram para",
-      "feedbackCorrect": "Esse é o movimento do trecho.",
-      "feedbackWrong": {
-        "default": "Siga a ordem dos movimentos."
-      },
-      "hint": "Pense no começo, meio e fim.",
-      "learningObjective": "Compreender o movimento.",
-      "evidence": [
-        "1 Crônicas 11:4"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em 1 Crônicas 12:22, que palavra carrega a relação ou a ação?",
-      "verseRef": "1 Crônicas 12:22",
-      "options": [
-        {
-          "id": "a",
-          "text": "época"
-        },
-        {
-          "id": "b",
-          "text": "naquela"
-        },
-        {
-          "id": "c",
-          "text": "após"
-        }
-      ],
-      "correctOptionId": "b",
-      "evidenceSpan": "Porque, naquela época, dia após dia, vinham a Davi",
-      "feedbackCorrect": "A palavra do texto é \"naquela\".",
-      "feedbackWrong": {
-        "a": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Veja a palavra que falta no sentido do versículo.",
-      "learningObjective": "Lembrar a palavra do texto.",
-      "evidence": [
-        "1 Crônicas 12:22"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga 1 Crônicas 11:4 a Salmos 23:1?",
-      "verseRef": "1 Crônicas 11:4",
-      "passageA": {
-        "ref": "1 Crônicas 11:4"
-      },
-      "passageB": {
-        "ref": "Salmos 23:1"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "O Senhor é meu pastor"
-        },
-        {
-          "id": "b",
-          "text": "Negação da fé bíblica"
-        },
-        {
-          "id": "c",
-          "text": "Fim de toda oração"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então Davi e todo Israel partiram para",
-      "feedbackCorrect": "Os dois textos se encontram nesse tema.",
-      "feedbackWrong": {
-        "b": "O vínculo é de fé, não de negação.",
-        "c": "Não é o fim da oração."
-      },
-      "hint": "Compare o tema dos dois textos.",
-      "learningObjective": "Relacionar ao texto cruzado.",
-      "evidence": [
-        "1 Crônicas 11:4",
-        "Salmos 23:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em 1 Crônicas 11:1, toque o trecho pedido na revisão.",
-      "verseRef": "1 Crônicas 11:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Hebrom"
-        },
-        {
-          "id": "b",
-          "text": "reuniu"
-        },
-        {
-          "id": "c",
-          "text": "dizendo"
-        }
-      ],
-      "correctOptionId": "b",
-      "evidenceSpan": "reuniu",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
-      "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
-      },
-      "hint": "Procure no versículo o trecho pedido.",
-      "learningObjective": "Revisar o texto.",
-      "evidence": [
-        "1 Crônicas 11:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Qual a ordem dos movimentos na revisão?",
-      "verseRef": "1 Crônicas 10:12",
-      "options": [
-        {
-          "id": "a",
-          "text": "Revisão: abertura em 12"
-        },
-        {
-          "id": "b",
-          "text": "Revisão: o conflito do bloco"
-        },
-        {
-          "id": "c",
-          "text": "Revisão: o desfecho do bloco"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Então, todos os valentes se",
-      "feedbackCorrect": "Esse é o arco da revisão.",
-      "feedbackWrong": {
-        "default": "Siga a ordem."
-      },
-      "hint": "Pense no arco do bloco.",
-      "learningObjective": "Revisar o arco.",
-      "evidence": [
-        "1 Crônicas 10:12"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "Em 1 Crônicas 14 —8 o nome Ouvindo está ausente do versículo",
-      "verseRef": "1 Crônicas 14:8",
-      "correctOptionId": "false",
-      "evidenceSpan": "Ouvindo",
-      "feedbackCorrect": "O versículo contém \"Ouvindo\".",
-      "feedbackWrong": {
-        "true": "Releia 1 Crônicas 14:8: \"Ouvindo\" aparece no texto."
-      },
-      "hint": "Compare a afirmação com o versículo.",
-      "learningObjective": "Conferir o fato no texto.",
-      "evidence": [
-        "1 Crônicas 14:8"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em 1 Crônicas 14:8, toque o trecho que sustenta a leitura da cena.",
-      "verseRef": "1 Crônicas 14:8",
-      "options": [
-        {
-          "id": "a",
-          "text": "portanto"
-        },
-        {
-          "id": "b",
-          "text": "Ouvindo"
-        },
-        {
-          "id": "c",
-          "text": "filisteus"
-        }
-      ],
-      "correctOptionId": "b",
-      "evidenceSpan": "Ouvindo",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
-      "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
-      },
-      "hint": "Procure no versículo o trecho pedido.",
-      "learningObjective": "Identificar no texto.",
-      "evidence": [
-        "1 Crônicas 14:8"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Que leitura o trecho sustenta?",
-      "verseRef": "1 Crônicas 14:8",
-      "options": [
-        {
-          "id": "a",
-          "text": "O reino passa a quem busca o Senhor e o teme"
-        },
-        {
-          "id": "b",
-          "text": "Deus nunca age na história deste povo"
-        },
-        {
-          "id": "c",
-          "text": "O texto elogia a idolatria como caminho"
-        },
-        {
-          "id": "d",
-          "text": "Não há pecado nem juízo em nenhuma linha"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Ouvindo, portanto, os filisteus que Davi",
-      "feedbackCorrect": "Essa leitura cabe no que o texto afirma.",
-      "feedbackWrong": {
-        "b": "O trecho registra a ação de Deus.",
-        "c": "O texto não elogia a idolatria.",
-        "d": "Há falhas e juízos no relato bíblico."
-      },
-      "hint": "Compare cada opção com o trecho.",
-      "learningObjective": "Escolher a interpretação sustentável.",
-      "evidence": [
-        "1 Crônicas 14:8"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência revela o sentido da cena?",
-      "verseRef": "1 Crônicas 14:8",
-      "options": [
-        {
-          "id": "a",
-          "text": "A promessa ou chamado se anuncia"
-        },
-        {
-          "id": "b",
-          "text": "A resposta humana se manifesta"
-        },
-        {
-          "id": "c",
-          "text": "O Senhor confirma o caminho"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Ouvindo, portanto, os filisteus que",
-      "feedbackCorrect": "Esse é o movimento do trecho.",
-      "feedbackWrong": {
-        "default": "Siga a ordem dos movimentos."
-      },
-      "hint": "Pense no começo, meio e fim.",
-      "learningObjective": "Compreender o movimento.",
-      "evidence": [
-        "1 Crônicas 14:8"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em 1 Crônicas 10:6, que termo carrega o sentido da cena?",
-      "verseRef": "1 Crônicas 10:6",
-      "options": [
-        {
-          "id": "a",
-          "text": "morreram"
-        },
-        {
-          "id": "b",
-          "text": "Saul"
-        },
-        {
-          "id": "c",
-          "text": "três"
-        }
-      ],
-      "correctOptionId": "b",
-      "evidenceSpan": "Assim, morreram Saul e seus três filhos; e toda",
-      "feedbackCorrect": "O termo \"Saul\" carrega o sentido da cena.",
-      "feedbackWrong": {
-        "a": "Esse não é o termo central aqui.",
-        "c": "Esse não é o termo central aqui."
-      },
-      "hint": "Veja a palavra que nomeia a ideia da cena.",
-      "learningObjective": "Lembrar o termo teológico.",
-      "evidence": [
-        "1 Crônicas 10:6"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga 1 Crônicas 14:8 a Salmos 46:1?",
-      "verseRef": "1 Crônicas 14:8",
-      "passageA": {
-        "ref": "1 Crônicas 14:8"
-      },
-      "passageB": {
-        "ref": "Salmos 46:1"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Deus é refúgio e força"
-        },
-        {
-          "id": "b",
-          "text": "Recusa de toda esperança"
-        },
-        {
-          "id": "c",
-          "text": "Culto aos ídolos das nações"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Ouvindo, portanto, os filisteus que",
-      "feedbackCorrect": "Os textos se encontram nesse tema de fé.",
-      "feedbackWrong": {
-        "b": "O vínculo aponta esperança, não recusa.",
-        "c": "Não é culto idólatra."
-      },
-      "hint": "Compare o tema dos dois textos.",
-      "learningObjective": "Ligar ao texto cruzado de cumprimento.",
-      "evidence": [
-        "1 Crônicas 14:8",
-        "Salmos 46:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em 1 Crônicas 11:7, toque o trecho pedido na revisão.",
-      "verseRef": "1 Crônicas 11:7",
-      "options": [
-        {
-          "id": "a",
-          "text": "fortaleza"
-        },
-        {
-          "id": "b",
-          "text": "habitou"
-        },
-        {
-          "id": "c",
-          "text": "isso"
-        }
-      ],
-      "correctOptionId": "b",
-      "evidenceSpan": "habitou",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
-      "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
-      },
-      "hint": "Procure no versículo o trecho pedido.",
-      "learningObjective": "Revisar o texto.",
-      "evidence": [
-        "1 Crônicas 11:7"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Como se encadeia o arco deste bloco?",
-      "verseRef": "1 Crônicas 11:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "Chamado ou juízo do bloco"
-        },
-        {
-          "id": "b",
-          "text": "Resposta do povo no bloco"
-        },
-        {
-          "id": "c",
-          "text": "Confirmação do Senhor no bloco"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Então Davi e todo Israel partiram para",
-      "feedbackCorrect": "Esse é o arco da revisão.",
-      "feedbackWrong": {
-        "default": "Siga a ordem."
-      },
-      "hint": "Pense no arco do bloco.",
-      "learningObjective": "Revisar o arco.",
-      "evidence": [
-        "1 Crônicas 11:4"
-      ]
+     "id": "c",
+     "text": "necromante"
     }
-  ]
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "consultou uma necromante",
+   "feedbackCorrect": "Desvio.",
+   "feedbackWrong": {
+    "a": "\"palavra\" ele não guardou.",
+    "b": "\"transgressão\" é a causa geral."
+   },
+   "hint": "Palavra é o que Saul não guardou; ache quem ele procurou.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (10:13).",
+   "evidence": [
+    "1 Crônicas 10:13"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo 1 Crônicas 11:1, o que Israel diz a Davi em Hebrom?",
+   "verseRef": "1 Crônicas 11:1",
+   "options": [
+    {
+     "id": "a",
+     "text": "Que Saul ainda deve ser o rei deles"
+    },
+    {
+     "id": "b",
+     "text": "Que são do mesmo povo, osso e carne"
+    },
+    {
+     "id": "c",
+     "text": "Que vão voltar para o Egito juntos"
+    },
+    {
+     "id": "d",
+     "text": "Que preferem um rei dos filisteus"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "teus ossos e tua carne",
+   "feedbackCorrect": "Unidade.",
+   "feedbackWrong": {
+    "a": "Saul morreu.",
+    "c": "Não é Egito.",
+    "d": "Querem Davi."
+   },
+   "hint": "Leia as palavras ditas em Hebrom.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (11:1).",
+   "evidence": [
+    "1 Crônicas 11:1"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte 1 Crônicas 13:13 na ordem do texto.",
+   "verseRef": "1 Crônicas 13:13",
+   "options": [
+    {
+     "id": "a",
+     "text": "Por isso, Davi não trouxe a arca para si"
+    },
+    {
+     "id": "b",
+     "text": "mas a fez levar para a casa de Obede-Edom, o geteu"
+    },
+    {
+     "id": "c",
+     "text": "para a Cidade de Davi"
+    }
+   ],
+   "correctOrder": [
+    "a",
+    "c",
+    "b"
+   ],
+   "evidenceSpan": "casa de Obede-Edom",
+   "feedbackCorrect": "Pausa.",
+   "feedbackWrong": {
+    "default": "Obede-Edom vem no fim."
+   },
+   "hint": "Davi muda o rumo da arca por temor.",
+   "learningObjective": "Reconhecer a sequência do texto (13:13).",
+   "evidence": [
+    "1 Crônicas 13:13"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em 1 Crônicas 10:12: \"e jejuaram ___ dias\"",
+   "verseRef": "1 Crônicas 10:12",
+   "options": [
+    {
+     "id": "a",
+     "text": "sete"
+    },
+    {
+     "id": "b",
+     "text": "três"
+    },
+    {
+     "id": "c",
+     "text": "dez"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "jejuaram sete dias",
+   "feedbackCorrect": "Luto.",
+   "feedbackWrong": {
+    "b": "Três muda o número.",
+    "c": "Dez muda o número."
+   },
+   "hint": "Lembre os valentes de Jabes.",
+   "learningObjective": "Lembrar a palavra exata do versículo (10:12).",
+   "evidence": [
+    "1 Crônicas 10:12"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que 1 Crônicas 10:12 mostra?",
+   "verseRef": "1 Crônicas 10:12",
+   "passageA": {
+    "ref": "1 Crônicas 10:12"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "Saul tinha livrado Jabes de Gileade dos amonitas no início do reinado."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Jabes zomba do rei morto"
+    },
+    {
+     "id": "b",
+     "text": "Jabes honra quem a livrou"
+    },
+    {
+     "id": "c",
+     "text": "Jabes apoia os filisteus"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "sepultaram os seus ossos",
+   "feedbackCorrect": "Gratidão.",
+   "feedbackWrong": {
+    "a": "Honra.",
+    "c": "Enfrenta."
+   },
+   "hint": "Veja o que os valentes fazem.",
+   "learningObjective": "Ligar o versículo ao seu contexto (10:12).",
+   "evidence": [
+    "1 Crônicas 10:12"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em 1 Crônicas 14:12, toque o que Davi ordenou fazer com os deuses abandonados.",
+   "verseRef": "1 Crônicas 14:12",
+   "options": [
+    {
+     "id": "a",
+     "text": "deuses"
+    },
+    {
+     "id": "b",
+     "text": "ali"
+    },
+    {
+     "id": "c",
+     "text": "queimados"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "que fossem queimados",
+   "feedbackCorrect": "Pureza.",
+   "feedbackWrong": {
+    "a": "\"deuses\" são o objeto.",
+    "b": "\"ali\" é o lugar."
+   },
+   "hint": "Os deuses foram largados pelos filisteus; ache o destino que Davi deu.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (14:12).",
+   "evidence": [
+    "1 Crônicas 14:12"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte 1 Crônicas 12:21 na ordem do texto.",
+   "verseRef": "1 Crônicas 12:21",
+   "options": [
+    {
+     "id": "a",
+     "text": "pois todos eram valentes homens"
+    },
+    {
+     "id": "b",
+     "text": "e capitães das tropas"
+    },
+    {
+     "id": "c",
+     "text": "E estes ajudaram Davi contra aquele exército"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "a",
+    "b"
+   ],
+   "evidenceSpan": "capitães das tropas",
+   "feedbackCorrect": "Reforço.",
+   "feedbackWrong": {
+    "default": "Os capitães vêm no fim."
+   },
+   "hint": "O \"pois\" explica por que esses homens foram úteis a Davi.",
+   "learningObjective": "Reconhecer a sequência do texto (12:21).",
+   "evidence": [
+    "1 Crônicas 12:21"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em 1 Crônicas 13:14, o Senhor abençoou a casa de Obede-Edom.",
+   "verseRef": "1 Crônicas 13:14",
+   "correctOptionId": "true",
+   "evidenceSpan": "o Senhor abençoou a casa de Obede-Edom",
+   "feedbackCorrect": "Bênção.",
+   "feedbackWrong": {
+    "false": "O verso diz isso."
+   },
+   "hint": "Repare no que houve na casa com a arca.",
+   "learningObjective": "Julgar uma afirmação pelo texto (13:14).",
+   "evidence": [
+    "1 Crônicas 13:14"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em 1 Crônicas 11:6, toque quem subiu contra os jebuseus e virou chefe.",
+   "verseRef": "1 Crônicas 11:6",
+   "options": [
+    {
+     "id": "a",
+     "text": "jebuseus"
+    },
+    {
+     "id": "b",
+     "text": "Joabe"
+    },
+    {
+     "id": "c",
+     "text": "Zeruia"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "Joabe, filho de Zeruia, subiu primeiro",
+   "feedbackCorrect": "Coragem.",
+   "feedbackWrong": {
+    "a": "\"jebuseus\" são o inimigo.",
+    "c": "Zeruia é a mãe."
+   },
+   "hint": "Zeruia é a mãe citada; ache quem subiu primeiro.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (11:6).",
+   "evidence": [
+    "1 Crônicas 11:6"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Como 1 Crônicas 13:12–13 mostra a reação de Davi?",
+   "verseRef": "1 Crônicas 13:12–13",
+   "options": [
+    {
+     "id": "a",
+     "text": "Teme a Deus e deixa a arca com Obede-Edom"
+    },
+    {
+     "id": "b",
+     "text": "Fica alegre e leva a arca para casa"
+    },
+    {
+     "id": "c",
+     "text": "Culpa os bois e segue a festa"
+    },
+    {
+     "id": "d",
+     "text": "Devolve a arca aos filisteus"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "Davi temeu a Deus",
+   "feedbackCorrect": "Temor.",
+   "feedbackWrong": {
+    "b": "Teme.",
+    "c": "Para a festa.",
+    "d": "Não devolve."
+   },
+   "hint": "Leia a pergunta de Davi no v.12.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (13:12–13).",
+   "evidence": [
+    "1 Crônicas 13:12–13"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança 1 Crônicas 11:4–5?",
+   "verseRef": "1 Crônicas 11:4–5",
+   "options": [
+    {
+     "id": "a",
+     "text": "Davi toma a fortaleza de Sião"
+    },
+    {
+     "id": "b",
+     "text": "Os jebuseus o desafiam"
+    },
+    {
+     "id": "c",
+     "text": "Davi parte para Jebus"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "b",
+    "a"
+   ],
+   "evidenceSpan": "conquistou a fortaleza de Sião",
+   "feedbackCorrect": "Conquista.",
+   "feedbackWrong": {
+    "default": "Sião vem por último."
+   },
+   "hint": "Pense na marcha, no desafio e na vitória.",
+   "learningObjective": "Reconhecer a sequência do texto (11:4–5).",
+   "evidence": [
+    "1 Crônicas 11:4–5"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em 1 Crônicas 14:9: \"avançaram contra ele no vale dos ___\"",
+   "verseRef": "1 Crônicas 14:9",
+   "options": [
+    {
+     "id": "a",
+     "text": "Cedrom"
+    },
+    {
+     "id": "b",
+     "text": "Refains"
+    },
+    {
+     "id": "c",
+     "text": "Hinom"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "vale dos Refains",
+   "feedbackCorrect": "Batalha.",
+   "feedbackWrong": {
+    "a": "Cedrom muda o vale.",
+    "c": "Hinom muda o vale."
+   },
+   "hint": "Lembre os filisteus que avançaram.",
+   "learningObjective": "Lembrar a palavra exata do versículo (14:9).",
+   "evidence": [
+    "1 Crônicas 14:9"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga 1 Crônicas 11:2 a João 21:16?",
+   "verseRef": "1 Crônicas 11:2",
+   "passageA": {
+    "ref": "1 Crônicas 11:2",
+    "text": "Você apascentará o meu povo de Israel"
+   },
+   "passageB": {
+    "ref": "João 21:16"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Jesus despede Pedro"
+    },
+    {
+     "id": "b",
+     "text": "Jesus manda Pedro pastorear"
+    },
+    {
+     "id": "c",
+     "text": "Pedro rejeita o rebanho"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "apascentará",
+   "feedbackCorrect": "João ecoa.",
+   "feedbackWrong": {
+    "a": "Ele chama.",
+    "c": "Ele aceita."
+   },
+   "hint": "Pense na praia depois da ressurreição.",
+   "learningObjective": "Ligar o versículo ao seu contexto (11:2).",
+   "evidence": [
+    "1 Crônicas 11:2",
+    "João 21:16"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em 1 Crônicas 13:8, toque um instrumento da festa diante de Deus.",
+   "verseRef": "1 Crônicas 13:8",
+   "options": [
+    {
+     "id": "a",
+     "text": "harpas"
+    },
+    {
+     "id": "b",
+     "text": "empenho"
+    },
+    {
+     "id": "c",
+     "text": "Deus"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "harpas",
+   "feedbackCorrect": "Alegria.",
+   "feedbackWrong": {
+    "b": "\"empenho\" é a atitude.",
+    "c": "Deus é diante de quem."
+   },
+   "hint": "Empenho é atitude; ache um dos sons da festa.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (13:8).",
+   "evidence": [
+    "1 Crônicas 13:8"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança 1 Crônicas 14:14–15?",
+   "verseRef": "1 Crônicas 14:14–15",
+   "options": [
+    {
+     "id": "a",
+     "text": "Deve rodear perto das amoreiras"
+    },
+    {
+     "id": "b",
+     "text": "Deus vai adiante ao som da marcha"
+    },
+    {
+     "id": "c",
+     "text": "Davi consulta outra vez"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "a",
+    "b"
+   ],
+   "evidenceSpan": "Deus irá adiante de você",
+   "feedbackCorrect": "Obediência.",
+   "feedbackWrong": {
+    "default": "Deus adiante vem por último."
+   },
+   "hint": "Pense na consulta, no cerco e no sinal.",
+   "learningObjective": "Reconhecer a sequência do texto (14:14–15).",
+   "evidence": [
+    "1 Crônicas 14:14–15"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em 1 Crônicas 10:13, Saul morreu sem culpa, por azar da guerra.",
+   "verseRef": "1 Crônicas 10:13",
+   "correctOptionId": "false",
+   "evidenceSpan": "morreu por causa de sua transgressão",
+   "feedbackCorrect": "Causa.",
+   "feedbackWrong": {
+    "true": "O verso diz que morreu por sua transgressão."
+   },
+   "hint": "Repare no motivo da morte.",
+   "learningObjective": "Julgar uma afirmação pelo texto (10:13).",
+   "evidence": [
+    "1 Crônicas 10:13"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em 1 Crônicas 12:18, toque o que Amasai deseja a Davi.",
+   "verseRef": "1 Crônicas 12:18",
+   "options": [
+    {
+     "id": "a",
+     "text": "paz"
+    },
+    {
+     "id": "b",
+     "text": "trinta"
+    },
+    {
+     "id": "c",
+     "text": "Jessé"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "Que a paz esteja contigo",
+   "feedbackCorrect": "Lealdade.",
+   "feedbackWrong": {
+    "b": "\"trinta\" é o grupo.",
+    "c": "Jessé é o pai."
+   },
+   "hint": "Amasai é chefe dos trinta e Davi, filho de Jessé; ache o que ele deseja.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (12:18).",
+   "evidence": [
+    "1 Crônicas 12:18"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura 1 Crônicas 10:13 sustenta para a etapa?",
+   "verseRef": "1 Crônicas 10:13",
+   "options": [
+    {
+     "id": "a",
+     "text": "Rejeitar a palavra e buscar outra voz leva à queda"
+    },
+    {
+     "id": "b",
+     "text": "Saul caiu porque os filisteus eram mais fortes"
+    },
+    {
+     "id": "c",
+     "text": "Consultar mortos é um caminho aceito por Deus"
+    },
+    {
+     "id": "d",
+     "text": "Saul guardou a palavra, mas teve azar no fim"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "não guardou a palavra do Senhor",
+   "feedbackCorrect": "Causa da queda.",
+   "feedbackWrong": {
+    "b": "É transgressão.",
+    "c": "Condenado.",
+    "d": "Não guardou."
+   },
+   "hint": "Pense nas duas falhas de Saul.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (10:13).",
+   "evidence": [
+    "1 Crônicas 10:13"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de 1 Crônicas 13:9–10?",
+   "verseRef": "1 Crônicas 13:9–10",
+   "options": [
+    {
+     "id": "a",
+     "text": "A ira do Senhor o fere"
+    },
+    {
+     "id": "b",
+     "text": "Uzá toca a arca"
+    },
+    {
+     "id": "c",
+     "text": "Os bois tropeçam"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "b",
+    "a"
+   ],
+   "evidenceSpan": "e morreu ali diante de Deus",
+   "feedbackCorrect": "Santidade.",
+   "feedbackWrong": {
+    "default": "A morte vem por último."
+   },
+   "hint": "Um gesto bem-intencionado não anula a ordem de Deus sobre a arca.",
+   "learningObjective": "Reconhecer a sequência do texto (13:9–10).",
+   "evidence": [
+    "1 Crônicas 13:9–10"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em 1 Crônicas 14:11: \"como se rompe ___\"",
+   "verseRef": "1 Crônicas 14:11",
+   "options": [
+    {
+     "id": "a",
+     "text": "águas"
+    },
+    {
+     "id": "b",
+     "text": "muros"
+    },
+    {
+     "id": "c",
+     "text": "ramos"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "como se rompe águas",
+   "feedbackCorrect": "Vitória.",
+   "feedbackWrong": {
+    "b": "Muros muda o sentido.",
+    "c": "Ramos muda o sentido."
+   },
+   "hint": "Lembre Baal-Perazim.",
+   "learningObjective": "Lembrar a palavra exata do versículo (14:11).",
+   "evidence": [
+    "1 Crônicas 14:11"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga 1 Crônicas 14:10 a Provérbios 3:6?",
+   "verseRef": "1 Crônicas 14:10",
+   "passageA": {
+    "ref": "1 Crônicas 14:10",
+    "text": "Então Davi consultou a Deus"
+   },
+   "passageB": {
+    "ref": "Provérbios 3:6"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Seguir o próprio entendimento"
+    },
+    {
+     "id": "b",
+     "text": "Decidir sem orar"
+    },
+    {
+     "id": "c",
+     "text": "Reconhecer a Deus endireita o caminho"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "consultou",
+   "feedbackCorrect": "Provérbios ecoa.",
+   "feedbackWrong": {
+    "a": "Não o próprio.",
+    "b": "Orar antes."
+   },
+   "hint": "Davi consultou antes de subir; Provérbios mostra o fruto disso.",
+   "learningObjective": "Ligar o versículo ao seu contexto (14:10).",
+   "evidence": [
+    "1 Crônicas 14:10",
+    "Provérbios 3:6"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em 1 Crônicas 14:15, toque o sinal que Davi deveria ouvir.",
+   "verseRef": "1 Crônicas 14:15",
+   "options": [
+    {
+     "id": "a",
+     "text": "copas"
+    },
+    {
+     "id": "b",
+     "text": "estrondo"
+    },
+    {
+     "id": "c",
+     "text": "batalha"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "um estrondo de marcha",
+   "feedbackCorrect": "Sinal.",
+   "feedbackWrong": {
+    "a": "\"copas\" são o lugar.",
+    "c": "\"batalha\" vem depois."
+   },
+   "hint": "Pense num som de passos no alto.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (14:15).",
+   "evidence": [
+    "1 Crônicas 14:15"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de 1 Crônicas 12:16–17?",
+   "verseRef": "1 Crônicas 12:16–17",
+   "options": [
+    {
+     "id": "a",
+     "text": "Davi entrega a Deus a traição"
+    },
+    {
+     "id": "b",
+     "text": "Benjamim e Judá chegam à fortaleza"
+    },
+    {
+     "id": "c",
+     "text": "Davi pergunta se vêm em paz"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "c",
+    "a"
+   ],
+   "evidenceSpan": "que o Deus de nossos pais o veja",
+   "feedbackCorrect": "Discernimento.",
+   "feedbackWrong": {
+    "default": "O juízo de Deus vem por último."
+   },
+   "hint": "Davi abre a porta com cautela e confia o resto a Deus.",
+   "learningObjective": "Reconhecer a sequência do texto (12:16–17).",
+   "evidence": [
+    "1 Crônicas 12:16–17"
+   ]
+  }
+ ]
 }

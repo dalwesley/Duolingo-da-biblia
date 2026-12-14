@@ -695,35 +695,35 @@
       "difficulty": "profundezas",
       "type": "find_in_text",
       "skill": "interpret",
-      "question": "Em 2 Samuel 24:13, toque o trecho que sustenta a leitura do episódio.",
-      "prompt": "Em 2 Samuel 24:13, toque o trecho que sustenta a leitura do episódio.",
-      "cue": "Em 2 Samuel 24:13, toque o trecho que sustenta a leitura do episódio.",
+      "question": "Em 2 Samuel 24:13, toque o castigo que duraria três dias.",
+      "prompt": "Em 2 Samuel 24:13, toque o castigo que duraria três dias.",
+      "cue": "Em 2 Samuel 24:13, toque o castigo que duraria três dias.",
       "verseRef": "2 Samuel 24:13",
       "passageText": "Veio, pois, Gad a Davi e lhe disse: Você prefere que sete anos de fome venham à sua terra, ou que, por três meses, você fuja diante de seus inimigos, sendo perseguido por eles, ou que haja peste em sua terra por três dias? Delibere agora e veja que resposta devo dar àquele que me enviou.",
       "options": [
         {
           "id": "a",
-          "text": "Davi"
+          "text": "fome"
         },
         {
           "id": "b",
-          "text": "Veio"
+          "text": "peste"
         },
         {
           "id": "c",
-          "text": "disse"
+          "text": "inimigos"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "Veio",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
+      "evidenceSpan": "peste",
+      "feedbackCorrect": "Gade oferece três castigos; a peste é o que duraria três dias.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
+        "a": "A fome duraria sete anos, não três dias.",
+        "c": "A fuga dos inimigos duraria três meses."
       },
-      "hint": "Procure no versículo o trecho pedido.",
-      "learningObjective": "Localizar no texto.",
+      "hint": "Ligue cada castigo ao seu tempo.",
+      "learningObjective": "Distinguir os três castigos oferecidos a Davi.",
       "evidence": [
         "2 Samuel 24:13"
       ]

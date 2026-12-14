@@ -1,919 +1,926 @@
 {
-  "study": {
-    "passageRef": "Deuteronômio 1:19–20",
-    "passages": [
-      {
-        "ref": "Deuteronômio 1:19–20"
-      },
-      {
-        "ref": "Deuteronômio 2:1–4"
-      },
-      {
-        "ref": "Deuteronômio 3:15–20"
-      },
-      {
-        "ref": "Deuteronômio 4:32–36"
-      }
-    ],
-    "context": "Cena de Travessia: Recordar a jornada: o Senhor instrui Israel sobre culto, pureza e vida santa.",
-    "keyword": "Senhor",
-    "keywordGloss": "Nome ou título central neste trecho.",
-    "focusQuestion": "O que esta cena pede de você diante de Deus?",
-    "reflectionPrompts": [
-      "Travessia: Recordar a",
-      "Fidelidade",
-      "Decisão"
-    ],
-    "facts": [
-      {
-        "text": "Então.",
-        "evidenceRef": "Deuteronômio 1:19",
-        "evidenceSpan": "Então"
-      },
-      {
-        "text": "E.",
-        "evidenceRef": "Deuteronômio 1:24",
-        "evidenceSpan": "E"
-      },
-      {
-        "text": "Então nos viramos e seguimos para o deserto.",
-        "evidenceRef": "Deuteronômio 2:1",
-        "evidenceSpan": "Então nos viramos e seguimos para o deserto"
-      },
-      {
-        "text": "E.",
-        "evidenceRef": "Deuteronômio 2:4",
-        "evidenceSpan": "E"
-      },
-      {
-        "text": "E dei Gileade a Maquir.",
-        "evidenceRef": "Deuteronômio 3:15",
-        "evidenceSpan": "E dei Gileade a Maquir"
-      },
-      {
-        "text": "Até que o Senhor dê descanso a seus.",
-        "evidenceRef": "Deuteronômio 3:20",
-        "evidenceSpan": "Até que o Senhor dê descanso a seus"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "Senhor",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "Deus",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "terra",
-        "gloss": "Nome ou título central neste trecho."
-      }
-    ],
-    "structure": [
-      {
-        "label": "Então partimos de horebe e caminhamos",
-        "evidenceRef": "Deuteronômio 1:19"
-      },
-      {
-        "label": "E foram se subiram à região",
-        "evidenceRef": "Deuteronômio 1:24"
-      },
-      {
-        "label": "Então nos viramos e seguimos",
-        "evidenceRef": "Deuteronômio 2:1"
-      },
-      {
-        "label": "E ordena ao povo dizendo vocês",
-        "evidenceRef": "Deuteronômio 2:4"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "resultado",
-        "text": "O texto liga as partes com \"Então\".",
-        "marker": "Então",
-        "evidenceRef": "Deuteronômio 1:19"
-      },
-      {
-        "kind": "resultado",
-        "text": "O texto liga as partes com \"Então\".",
-        "marker": "Então",
-        "evidenceRef": "Deuteronômio 2:1"
-      },
-      {
-        "kind": "resultado",
-        "text": "O texto liga as partes com \"então\".",
-        "marker": "então",
-        "evidenceRef": "Deuteronômio 3:20"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "Salmos 119:11",
-        "bridge": "Palavra no coração"
-      },
-      {
-        "ref": "Atos 3:22",
-        "bridge": "Profeta como Moisés"
-      },
-      {
-        "ref": "Êxodo 20:2–3",
-        "bridge": "Eu sou o Senhor"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O culto é só formalidade; o Senhor não se importa com o detalhe.",
-        "why": "O texto detalha oferta, sangue e altar com precisão."
-      },
-      {
-        "text": "Qualquer animal ou gesto serve, mesmo contra a regra do texto.",
-        "why": "Há exigências claras: sem defeito, lugar e rito definidos."
-      },
-      {
-        "text": "Santidade é só sentimento, sem distinção prática.",
-        "why": "O texto exige distinguir limpo e imundo, santo e profano."
-      }
-    ],
-    "centralInsight": "Lembrar a jornada fortalece a fé no único Deus",
-    "anchorQuestion": "O que Deuteronômio 1:19 destaca neste trecho?"
+ "study": {
+  "passageRef": "Deuteronômio 1:19–24",
+  "passages": [
+   {
+    "ref": "Deuteronômio 1:19–24"
+   },
+   {
+    "ref": "Deuteronômio 1:25–28"
+   },
+   {
+    "ref": "Deuteronômio 2:1–6"
+   },
+   {
+    "ref": "Deuteronômio 2:7"
+   },
+   {
+    "ref": "Deuteronômio 3:15–20"
+   },
+   {
+    "ref": "Deuteronômio 3:21–25"
+   },
+   {
+    "ref": "Deuteronômio 4:32–37"
+   },
+   {
+    "ref": "Deuteronômio 4:38–40"
+   }
+  ],
+  "context": "Esta travessia revê os quatro primeiros capítulos: o medo em Cades, a passagem por Edom, as tribos do leste e o Deus que não tem igual.",
+  "keyword": "lembrança",
+  "keywordGloss": "Recordar o caminho para não repetir o medo.",
+  "focusQuestion": "Que parte da sua história com Deus você precisa recordar hoje?",
+  "reflectionPrompts": [
+   "Medo em Cades",
+   "Respeito em Edom",
+   "Coragem e um só Deus"
+  ],
+  "facts": [
+   {
+    "text": "O povo cruzou um deserto grande e terrível.",
+    "evidenceRef": "Deuteronômio 1:19",
+    "evidenceSpan": "grande e terrível deserto"
+   },
+   {
+    "text": "O povo se recusou a subir.",
+    "evidenceRef": "Deuteronômio 1:26",
+    "evidenceSpan": "vocês não quiseram subir"
+   },
+   {
+    "text": "Deus deu Seir a Esaú.",
+    "evidenceRef": "Deuteronômio 2:5",
+    "evidenceSpan": "dei a Esaú as montanhas de Seir"
+   },
+   {
+    "text": "O Senhor luta por Israel.",
+    "evidenceRef": "Deuteronômio 3:22",
+    "evidenceSpan": "é quem luta por vocês"
+   },
+   {
+    "text": "Só o Senhor é Deus.",
+    "evidenceRef": "Deuteronômio 4:39",
+    "evidenceSpan": "só o Senhor é Deus"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "amorreus",
+    "gloss": "Povo dos montes que Israel temia."
+   },
+   {
+    "term": "Seir",
+    "gloss": "Terra de Esaú que Israel não podia tomar."
+   },
+   {
+    "term": "herança",
+    "gloss": "A terra dada por Deus como posse."
+   }
+  ],
+  "structure": [
+   {
+    "label": "Medo em Cades",
+    "evidenceRef": "Deuteronômio 1:26–28"
+   },
+   {
+    "label": "Passagem por Edom",
+    "evidenceRef": "Deuteronômio 2:4–7"
+   },
+   {
+    "label": "Coragem para Josué",
+    "evidenceRef": "Deuteronômio 3:21–22"
+   },
+   {
+    "label": "Não há outro",
+    "evidenceRef": "Deuteronômio 4:39–40"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "contraste",
+    "text": "A terra é boa, porém o povo não quer subir.",
+    "marker": "Porém",
+    "evidenceRef": "Deuteronômio 1:26"
+   },
+   {
+    "kind": "causa",
+    "text": "Israel não toma Seir porque Deus a deu a Esaú.",
+    "marker": "porque",
+    "evidenceRef": "Deuteronômio 2:5"
+   },
+   {
+    "kind": "causa",
+    "text": "Josué não deve temer, pois Deus luta.",
+    "marker": "pois",
+    "evidenceRef": "Deuteronômio 3:22"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "Gênesis 36:8",
+    "bridge": "Esaú habitou em Seir"
+   },
+   {
+    "ref": "Hebreus 3:19",
+    "bridge": "Não entraram por incredulidade"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "O povo não subiu por falta de notícias.",
+    "why": "Os espias disseram que a terra era boa (1:25)."
+   },
+   {
+    "text": "Israel podia tomar qualquer terra.",
+    "why": "Deus negou até um pé em Seir (2:5)."
+   },
+   {
+    "text": "A vitória viria da força dos valentes.",
+    "why": "\"o Senhor... é quem luta por vocês\" (3:22)."
+   }
+  ],
+  "centralInsight": "Lembrar a jornada fortalece a fé no único Deus",
+  "anchorQuestion": "O que muda quando o povo se lembra do que Deus já fez?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Deuteronômio 1:19, a ida de Horebe a Cades passou por um deserto grande e terrível.",
+   "verseRef": "Deuteronômio 1:19",
+   "correctOptionId": "true",
+   "evidenceSpan": "todo aquele grande e terrível deserto",
+   "feedbackCorrect": "O caminho foi duro, mas guiado por Deus.",
+   "feedbackWrong": {
+    "false": "O verso descreve o deserto assim."
+   },
+   "hint": "Veja como Moisés descreve o deserto.",
+   "learningObjective": "Julgar uma afirmação pelo texto (1:19).",
+   "evidence": [
+    "Deuteronômio 1:19"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Deuteronômio 1:20, toque o povo dono da região montanhosa onde Israel chegou.",
+   "verseRef": "Deuteronômio 1:20",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Em Deuteronômio 1:19, o texto inclui Então.",
-      "verseRef": "Deuteronômio 1:19",
-      "correctOptionId": "true",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Deuteronômio 1:19 afirma.",
-      "evidence": [
-        "Deuteronômio 1:19"
-      ]
+     "id": "a",
+     "text": "amorreus"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Deuteronômio 1:19, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Deuteronômio 1:19",
-      "options": [
-        {
-          "id": "a",
-          "text": "Então"
-        },
-        {
-          "id": "b",
-          "text": "partimos"
-        },
-        {
-          "id": "c",
-          "text": "Horebe"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo destaca Então.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Deuteronômio 1:19"
-      ]
+     "id": "b",
+     "text": "SENHOR"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Deuteronômio 2:1, o que o texto apresenta com clareza.",
-      "verseRef": "Deuteronômio 2:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "E"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total sem nenhuma fala"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer personagem"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de agir no relato"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Deuteronômio 2:1"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Deuteronômio 1:24 na ordem do texto.",
-      "verseRef": "Deuteronômio 1:24",
-      "options": [
-        {
-          "id": "a",
-          "text": "E foram"
-        },
-        {
-          "id": "b",
-          "text": "à região montanhosa"
-        },
-        {
-          "id": "c",
-          "text": "espiando a terra"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "E foram",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Deuteronômio 1:24"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Deuteronômio 2:4, complete a palavra que o texto usa com peso.",
-      "verseRef": "Deuteronômio 2:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "ordena"
-        },
-        {
-          "id": "b",
-          "text": "Então"
-        },
-        {
-          "id": "c",
-          "text": "partimos"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "ordena",
-      "feedbackCorrect": "A palavra do versículo é ordena.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Deuteronômio 2:4"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Deuteronômio 1:19 comunica que se liga a este contexto.",
-      "verseRef": "Deuteronômio 1:19",
-      "passageA": {
-        "ref": "Deuteronômio 1:19"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Cena de Travessia: Recordar a jornada: o Senhor instrui Israel sobre culto, pureza e vida santa."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Relato ligado ao contexto"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo conversa com o contexto da cena.",
-      "feedbackWrong": {
-        "b": "O texto chama a enfrentar, não a fugir.",
-        "c": "O texto fala no meio da história, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Deuteronômio 1:19"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Deuteronômio 4:32, toque outra palavra central do trecho.",
-      "verseRef": "Deuteronômio 4:32",
-      "options": [
-        {
-          "id": "a",
-          "text": "Pergunta"
-        },
-        {
-          "id": "b",
-          "text": "pois"
-        },
-        {
-          "id": "c",
-          "text": "agora"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Pergunta",
-      "feedbackCorrect": "O trecho destaca Pergunta.",
-      "feedbackWrong": {
-        "b": "Não é o alvo deste toque.",
-        "c": "Não é o alvo deste toque."
-      },
-      "hint": "Busque outra palavra forte no versículo.",
-      "learningObjective": "Identificar mais um trecho do bloco.",
-      "evidence": [
-        "Deuteronômio 4:32"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Deuteronômio 1:19 na ordem do texto.",
-      "verseRef": "Deuteronômio 1:19",
-      "options": [
-        {
-          "id": "a",
-          "text": "Então"
-        },
-        {
-          "id": "b",
-          "text": "e caminhamos por todo"
-        },
-        {
-          "id": "c",
-          "text": "aquele grande e terrível deserto que vistes pela estrada da região"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência do versículo."
-      },
-      "hint": "Comece pelo início.",
-      "learningObjective": "Ordenar outro trecho do bloco.",
-      "evidence": [
-        "Deuteronômio 1:19"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Deuteronômio 1:19, a palavra Então liga ideias no fluxo do texto.",
-      "verseRef": "Deuteronômio 1:19",
-      "correctOptionId": "true",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Deuteronômio 1:19 afirma.",
-      "evidence": [
-        "Deuteronômio 1:19"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Deuteronômio 1:19, toque a palavra que marca a relação no texto.",
-      "verseRef": "Deuteronômio 1:19",
-      "options": [
-        {
-          "id": "a",
-          "text": "partimos"
-        },
-        {
-          "id": "b",
-          "text": "Então"
-        },
-        {
-          "id": "c",
-          "text": "Horebe"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "partimos",
-      "feedbackCorrect": "O versículo destaca partimos.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Deuteronômio 1:19"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Segundo Deuteronômio 2:4, o que o texto apresenta com clareza.",
-      "verseRef": "Deuteronômio 2:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto mostra: ordena ao povo, dizendo: Vocês passarão pelos limites"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E ordena ao povo, dizendo: Vocês passarão pelos limites",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Deuteronômio 2:4"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Como avança o movimento desta cena.",
-      "verseRef": "Deuteronômio 1:19",
-      "options": [
-        {
-          "id": "a",
-          "text": "Então partimos de horebe e caminhamos"
-        },
-        {
-          "id": "b",
-          "text": "E foram se subiram à região"
-        },
-        {
-          "id": "c",
-          "text": "Então nos viramos e seguimos"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "Os movimentos seguem a ordem do texto.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do texto.",
-      "evidence": [
-        "Deuteronômio 1:19"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Deuteronômio 2:1, complete a palavra que o texto usa com peso.",
-      "verseRef": "Deuteronômio 2:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "viramos"
-        },
-        {
-          "id": "b",
-          "text": "Então"
-        },
-        {
-          "id": "c",
-          "text": "partimos"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "viramos",
-      "feedbackCorrect": "A palavra do versículo é viramos.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Deuteronômio 2:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Deuteronômio 1:19 a Salmos 119:11.",
-      "verseRef": "Deuteronômio 1:19",
-      "passageA": {
-        "ref": "Deuteronômio 1:19"
-      },
-      "passageB": {
-        "ref": "Salmos 119:11"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Palavra no coração"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Deuteronômio 1:19"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Deuteronômio 4:36, toque outra palavra central do trecho.",
-      "verseRef": "Deuteronômio 4:36",
-      "options": [
-        {
-          "id": "a",
-          "text": "céus"
-        },
-        {
-          "id": "b",
-          "text": "Dos"
-        },
-        {
-          "id": "c",
-          "text": "ele"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "céus",
-      "feedbackCorrect": "O trecho destaca céus.",
-      "feedbackWrong": {
-        "b": "Não é o alvo deste toque.",
-        "c": "Não é o alvo deste toque."
-      },
-      "hint": "Busque outra palavra forte no versículo.",
-      "learningObjective": "Identificar mais um trecho do bloco.",
-      "evidence": [
-        "Deuteronômio 4:36"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Ordene o movimento deste trecho do bloco.",
-      "verseRef": "Deuteronômio 1:20",
-      "options": [
-        {
-          "id": "a",
-          "text": "Surge a tensão do bloco caminhada"
-        },
-        {
-          "id": "b",
-          "text": "Alguém age com decisão em caminhada"
-        },
-        {
-          "id": "c",
-          "text": "O bloco chega ao desfecho em caminhada"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O bloco caminha da tensão ao desfecho.",
-      "feedbackWrong": {
-        "default": "Comece pela tensão do bloco."
-      },
-      "hint": "Da tensão ao desfecho.",
-      "learningObjective": "Ordenar a lógica do bloco.",
-      "evidence": [
-        "Deuteronômio 1:20"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "O texto permite concluir que Deus está ausente e indiferente.",
-      "verseRef": "Deuteronômio 1:20",
-      "correctOptionId": "false",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Deuteronômio 1:20 afirma.",
-      "evidence": [
-        "Deuteronômio 1:20"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Deuteronômio 3:20, toque o trecho que sustenta a leitura do texto.",
-      "verseRef": "Deuteronômio 3:20",
-      "options": [
-        {
-          "id": "a",
-          "text": "Senhor"
-        },
-        {
-          "id": "b",
-          "text": "descanso"
-        },
-        {
-          "id": "c",
-          "text": "seus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Senhor",
-      "feedbackCorrect": "O versículo destaca Senhor.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Deuteronômio 3:20"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Segundo Deuteronômio 3:15, o que o texto apresenta com clareza.",
-      "verseRef": "Deuteronômio 3:15",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto mostra: dei Gileade a Maquir"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E dei Gileade a Maquir.",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Deuteronômio 3:15"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência mostra a lógica do texto.",
-      "verseRef": "Deuteronômio 1:19",
-      "options": [
-        {
-          "id": "a",
-          "text": "A cena apresenta a situação"
-        },
-        {
-          "id": "b",
-          "text": "Alguém age ou decide no relato"
-        },
-        {
-          "id": "c",
-          "text": "O trecho chega ao desfecho"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "A lógica vai da situação ao desfecho.",
-      "feedbackWrong": {
-        "default": "Comece pela situação do relato."
-      },
-      "hint": "Da situação ao desfecho.",
-      "learningObjective": "Ver o encadeamento do texto.",
-      "evidence": [
-        "Deuteronômio 1:19"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Deuteronômio 3:15, complete a palavra que o texto usa com peso.",
-      "verseRef": "Deuteronômio 3:15",
-      "options": [
-        {
-          "id": "a",
-          "text": "Gileade"
-        },
-        {
-          "id": "b",
-          "text": "Então"
-        },
-        {
-          "id": "c",
-          "text": "partimos"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Gileade",
-      "feedbackCorrect": "A palavra do versículo é Gileade.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Deuteronômio 3:15"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Deuteronômio 1:19 a Atos 3:22.",
-      "verseRef": "Deuteronômio 1:19",
-      "passageA": {
-        "ref": "Deuteronômio 1:19"
-      },
-      "passageB": {
-        "ref": "Atos 3:22"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Profeta como Moisés"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Deuteronômio 1:19"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Deuteronômio 1:19, toque outra palavra central do trecho.",
-      "verseRef": "Deuteronômio 1:19",
-      "options": [
-        {
-          "id": "a",
-          "text": "Horebe"
-        },
-        {
-          "id": "b",
-          "text": "Então"
-        },
-        {
-          "id": "c",
-          "text": "partimos"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Horebe",
-      "feedbackCorrect": "O trecho destaca Horebe.",
-      "feedbackWrong": {
-        "b": "Não é o alvo deste toque.",
-        "c": "Não é o alvo deste toque."
-      },
-      "hint": "Busque outra palavra forte no versículo.",
-      "learningObjective": "Identificar mais um trecho do bloco.",
-      "evidence": [
-        "Deuteronômio 1:19"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Ordene o encadeamento ligado a Deuteronômio 1:21.",
-      "verseRef": "Deuteronômio 1:21",
-      "options": [
-        {
-          "id": "a",
-          "text": "Surge a tensão do bloco profundezas"
-        },
-        {
-          "id": "b",
-          "text": "Alguém age com decisão em profundezas"
-        },
-        {
-          "id": "c",
-          "text": "O bloco chega ao desfecho em profundezas"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Eis",
-      "feedbackCorrect": "O bloco caminha da tensão ao desfecho.",
-      "feedbackWrong": {
-        "default": "Comece pela tensão do bloco."
-      },
-      "hint": "Da tensão ao desfecho.",
-      "learningObjective": "Ordenar a lógica do bloco.",
-      "evidence": [
-        "Deuteronômio 1:21"
-      ]
+     "id": "c",
+     "text": "Deus"
     }
-  ]
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "região montanhosa dos amorreus",
+   "feedbackCorrect": "Os montes eram dos amorreus.",
+   "feedbackWrong": {
+    "b": "O SENHOR é quem dá a terra.",
+    "c": "Deus não é o povo da região."
+   },
+   "hint": "Pense em quem morava nos montes de Cades.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (1:20).",
+   "evidence": [
+    "Deuteronômio 1:20"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Deuteronômio 2:1, por que caminho Israel seguiu para o deserto?",
+   "verseRef": "Deuteronômio 2:1",
+   "options": [
+    {
+     "id": "a",
+     "text": "Pelo caminho do Mar Vermelho"
+    },
+    {
+     "id": "b",
+     "text": "Pela estrada dos amorreus"
+    },
+    {
+     "id": "c",
+     "text": "Pelo vale de Escol"
+    },
+    {
+     "id": "d",
+     "text": "Pelo ribeiro de Arnom"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "pelo caminho do Mar Vermelho",
+   "feedbackCorrect": "O povo voltou rumo ao Mar Vermelho.",
+   "feedbackWrong": {
+    "b": "A estrada dos amorreus é de 1:19.",
+    "c": "Escol é o vale dos espias.",
+    "d": "Arnom é limite das tribos."
+   },
+   "hint": "Veja o mar citado na volta ao deserto.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (2:1).",
+   "evidence": [
+    "Deuteronômio 2:1"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Deuteronômio 3:16 na ordem do texto.",
+   "verseRef": "Deuteronômio 3:16",
+   "options": [
+    {
+     "id": "a",
+     "text": "cujo meio serve de limite"
+    },
+    {
+     "id": "b",
+     "text": "e até ao ribeiro de Jaboque"
+    },
+    {
+     "id": "c",
+     "text": "Mas aos rubenitas e gaditas dei desde Gileade até ao ribeiro de Arnom"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "a",
+    "b"
+   ],
+   "evidenceSpan": "cujo meio serve de limite",
+   "feedbackCorrect": "Tribos, divisa e o outro ribeiro.",
+   "feedbackWrong": {
+    "default": "O Jaboque vem por último."
+   },
+   "hint": "Pense nas tribos que receberam essa faixa.",
+   "learningObjective": "Reconhecer a sequência do texto (3:16).",
+   "evidence": [
+    "Deuteronômio 3:16"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Deuteronômio 3:17: \"A Arabá, o Jordão e a região que se estende desde Quinerete até o mar da Arabá, que é o mar ___, ao pé de Pisga, para o oriente.\"",
+   "verseRef": "Deuteronômio 3:17",
+   "options": [
+    {
+     "id": "a",
+     "text": "Vermelho"
+    },
+    {
+     "id": "b",
+     "text": "Salgado"
+    },
+    {
+     "id": "c",
+     "text": "Grande"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "que é o mar Salgado",
+   "feedbackCorrect": "O mar da Arabá é o mar Salgado.",
+   "feedbackWrong": {
+    "a": "O Vermelho fica longe da Arabá.",
+    "c": "O Grande é o mar do oeste."
+   },
+   "hint": "Veja que mar fica no fim da Arabá, junto a Pisga.",
+   "learningObjective": "Lembrar a palavra exata do versículo (3:17).",
+   "evidence": [
+    "Deuteronômio 3:17"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Deuteronômio 4:34 mostra?",
+   "verseRef": "Deuteronômio 4:34",
+   "passageA": {
+    "ref": "Deuteronômio 4:34"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "O povo tinha medo dos amorreus em Cades."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Deus já tinha vencido o Egito diante deles"
+    },
+    {
+     "id": "b",
+     "text": "Os amorreus eram mais fortes que o Egito"
+    },
+    {
+     "id": "c",
+     "text": "Deus nunca lutou por Israel antes"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "vos fez no Egito, diante de vossos olhos",
+   "feedbackCorrect": "O Egito mostrava que Deus vence.",
+   "feedbackWrong": {
+    "b": "O verso não compara os dois povos.",
+    "c": "Deus lutou com mão poderosa."
+   },
+   "hint": "Lembre o que o povo viu no Egito.",
+   "learningObjective": "Ligar o versículo ao seu contexto (4:34).",
+   "evidence": [
+    "Deuteronômio 4:34"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Deuteronômio 2:6, toque o que Israel compraria para beber.",
+   "verseRef": "Deuteronômio 2:6",
+   "options": [
+    {
+     "id": "a",
+     "text": "comida"
+    },
+    {
+     "id": "b",
+     "text": "água"
+    },
+    {
+     "id": "c",
+     "text": "dinheiro"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "também água que podereis beber",
+   "feedbackCorrect": "A água também seria comprada.",
+   "feedbackWrong": {
+    "a": "A comida é para comer.",
+    "c": "O dinheiro é o pagamento."
+   },
+   "hint": "Pense na sede do povo ao passar por Edom.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (2:6).",
+   "evidence": [
+    "Deuteronômio 2:6"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Deuteronômio 4:33 na ordem do texto.",
+   "verseRef": "Deuteronômio 4:33",
+   "options": [
+    {
+     "id": "a",
+     "text": "falando do meio do fogo"
+    },
+    {
+     "id": "b",
+     "text": "como tu ouviste e ainda assim permaneceste vivo?"
+    },
+    {
+     "id": "c",
+     "text": "Ou algum povo ouviu a voz de Deus"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "a",
+    "b"
+   ],
+   "evidenceSpan": "permaneceste vivo",
+   "feedbackCorrect": "Voz, fogo e vida.",
+   "feedbackWrong": {
+    "default": "A vida preservada fecha a pergunta."
+   },
+   "hint": "Pense no milagre de quem ouve e não morre.",
+   "learningObjective": "Reconhecer a sequência do texto (4:33).",
+   "evidence": [
+    "Deuteronômio 4:33"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Deuteronômio 2:7, nada ter faltado nos quarenta anos é sinal de que Deus estava com o povo.",
+   "verseRef": "Deuteronômio 2:7",
+   "correctOptionId": "true",
+   "evidenceSpan": "esteve contigo; coisa nenhuma te faltou",
+   "feedbackCorrect": "A provisão mostra a presença de Deus.",
+   "feedbackWrong": {
+    "false": "O verso liga a presença à falta de nada."
+   },
+   "hint": "Veja o que o povo teve durante os quarenta anos.",
+   "learningObjective": "Julgar uma afirmação pelo texto (2:7).",
+   "evidence": [
+    "Deuteronômio 2:7"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Deuteronômio 1:23, toque como Moisés avaliou o pedido de mandar espias.",
+   "verseRef": "Deuteronômio 1:23",
+   "options": [
+    {
+     "id": "a",
+     "text": "doze homens"
+    },
+    {
+     "id": "b",
+     "text": "bom plano"
+    },
+    {
+     "id": "c",
+     "text": "tribo"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "isso era um bom plano",
+   "feedbackCorrect": "Moisés aprovou a ideia.",
+   "feedbackWrong": {
+    "a": "Doze homens é o que ele fez depois.",
+    "c": "\"Tribo\" é de onde vinha cada um."
+   },
+   "hint": "Veja o que pareceu a Moisés a ideia do povo.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (1:23).",
+   "evidence": [
+    "Deuteronômio 1:23"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Em Deuteronômio 3:20, até quando os homens do leste ajudariam os irmãos?",
+   "verseRef": "Deuteronômio 3:20",
+   "options": [
+    {
+     "id": "a",
+     "text": "Até o fim dos quarenta anos no deserto"
+    },
+    {
+     "id": "b",
+     "text": "Até o Senhor dar descanso aos irmãos"
+    },
+    {
+     "id": "c",
+     "text": "Até Moisés entrar na terra prometida"
+    },
+    {
+     "id": "d",
+     "text": "Até os anaquins pedirem a paz"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "Até que o Senhor dê descanso a seus irmãos",
+   "feedbackCorrect": "O descanso dos irmãos marca o fim.",
+   "feedbackWrong": {
+    "a": "O deserto já tinha passado.",
+    "c": "Moisés não é a condição.",
+    "d": "Os anaquins não aparecem."
+   },
+   "hint": "Veja o que os irmãos precisavam receber primeiro.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (3:20).",
+   "evidence": [
+    "Deuteronômio 3:20"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Deuteronômio 1:26–27?",
+   "verseRef": "Deuteronômio 1:26–27",
+   "options": [
+    {
+     "id": "a",
+     "text": "Murmura nas tendas"
+    },
+    {
+     "id": "b",
+     "text": "Acusa o Senhor de odiá-lo"
+    },
+    {
+     "id": "c",
+     "text": "O povo se recusa a subir"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "a",
+    "b"
+   ],
+   "evidenceSpan": "O SENHOR nos odeia",
+   "feedbackCorrect": "Recusa, queixa e acusação.",
+   "feedbackWrong": {
+    "default": "A acusação vem com a murmuração."
+   },
+   "hint": "Pense em como a recusa vira queixa contra Deus.",
+   "learningObjective": "Reconhecer a sequência do texto (1:26–27).",
+   "evidence": [
+    "Deuteronômio 1:26–27"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Deuteronômio 4:37: \"E, por ter amado teus pais e escolhido a sua ___ depois deles, Ele te tirou do Egito, diante de si, com sua grande força.\"",
+   "verseRef": "Deuteronômio 4:37",
+   "options": [
+    {
+     "id": "a",
+     "text": "lei"
+    },
+    {
+     "id": "b",
+     "text": "guerra"
+    },
+    {
+     "id": "c",
+     "text": "descendência"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "escolhido a sua descendência",
+   "feedbackCorrect": "Deus escolheu os filhos dos pais.",
+   "feedbackWrong": {
+    "a": "Lei não se escolhe \"depois deles\".",
+    "b": "Guerra não é o que Deus escolhe."
+   },
+   "hint": "Pense em quem Deus escolheu junto com os pais.",
+   "learningObjective": "Lembrar a palavra exata do versículo (4:37).",
+   "evidence": [
+    "Deuteronômio 4:37"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Deuteronômio 2:5 a Gênesis 36:8?",
+   "verseRef": "Deuteronômio 2:5",
+   "passageA": {
+    "ref": "Deuteronômio 2:5",
+    "text": "não lhes darei da terra deles"
+   },
+   "passageB": {
+    "ref": "Gênesis 36:8"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Seir estava vazia"
+    },
+    {
+     "id": "b",
+     "text": "Seir pertencia a Esaú"
+    },
+    {
+     "id": "c",
+     "text": "Esaú deu Seir a Israel"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "dei a Esaú as montanhas de Seir",
+   "feedbackCorrect": "Gênesis mostra Esaú em Seir.",
+   "feedbackWrong": {
+    "a": "Seir tinha dono.",
+    "c": "Não houve doação a Israel."
+   },
+   "hint": "Veja onde Esaú foi morar em Gênesis.",
+   "learningObjective": "Ligar o versículo ao seu contexto (2:5).",
+   "evidence": [
+    "Deuteronômio 2:5",
+    "Gênesis 36:8"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Deuteronômio 3:18, toque como deviam avançar os homens valentes.",
+   "verseRef": "Deuteronômio 3:18",
+   "options": [
+    {
+     "id": "a",
+     "text": "armados"
+    },
+    {
+     "id": "b",
+     "text": "irmãos"
+    },
+    {
+     "id": "c",
+     "text": "terra"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "avancem armados",
+   "feedbackCorrect": "Iam prontos para a guerra.",
+   "feedbackWrong": {
+    "b": "\"Irmãos\" é quem eles protegem.",
+    "c": "\"Terra\" é o dom."
+   },
+   "hint": "Veja como os valentes iriam à frente.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (3:18).",
+   "evidence": [
+    "Deuteronômio 3:18"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Deuteronômio 4:38–39?",
+   "verseRef": "Deuteronômio 4:38–39",
+   "options": [
+    {
+     "id": "a",
+     "text": "Dá a terra como herança"
+    },
+    {
+     "id": "b",
+     "text": "Israel deve saber que só ele é Deus"
+    },
+    {
+     "id": "c",
+     "text": "Deus expulsa nações maiores"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "a",
+    "b"
+   ],
+   "evidenceSpan": "só o Senhor é Deus",
+   "feedbackCorrect": "Vitória, herança e conhecimento.",
+   "feedbackWrong": {
+    "default": "O conhecimento vem por último."
+   },
+   "hint": "Pense no que a herança devia ensinar.",
+   "learningObjective": "Reconhecer a sequência do texto (4:38–39).",
+   "evidence": [
+    "Deuteronômio 4:38–39"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Deuteronômio 3:22, Josué venceria porque o seu exército era maior.",
+   "verseRef": "Deuteronômio 3:22",
+   "correctOptionId": "false",
+   "evidenceSpan": "o Senhor, o Deus de vocês, é quem luta por vocês",
+   "feedbackCorrect": "A vitória vem de Deus.",
+   "feedbackWrong": {
+    "true": "O verso diz que é o Senhor quem luta."
+   },
+   "hint": "Veja quem luta por Israel.",
+   "learningObjective": "Julgar uma afirmação pelo texto (3:22).",
+   "evidence": [
+    "Deuteronômio 3:22"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Deuteronômio 1:28, toque o exagero que mostra o tamanho do medo.",
+   "verseRef": "Deuteronômio 1:28",
+   "options": [
+    {
+     "id": "a",
+     "text": "até os céus"
+    },
+    {
+     "id": "b",
+     "text": "fortificadas"
+    },
+    {
+     "id": "c",
+     "text": "anaquins"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "fortificadas até os céus",
+   "feedbackCorrect": "O medo faz as muralhas tocarem o céu.",
+   "feedbackWrong": {
+    "b": "\"Fortificadas\" é um dado, não o exagero.",
+    "c": "Os anaquins são povo."
+   },
+   "hint": "Pense em quão altas o povo diz que eram as muralhas.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (1:28).",
+   "evidence": [
+    "Deuteronômio 1:28"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura Deuteronômio 4:35 sustenta?",
+   "verseRef": "Deuteronômio 4:35",
+   "options": [
+    {
+     "id": "a",
+     "text": "Deus age só para castigar os povos"
+    },
+    {
+     "id": "b",
+     "text": "Deus age para mostrar que há vários deuses"
+    },
+    {
+     "id": "c",
+     "text": "Deus age para ser conhecido como único"
+    },
+    {
+     "id": "d",
+     "text": "Deus age sem nenhum propósito"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "para que soubesses",
+   "feedbackCorrect": "O alvo é Israel saber quem é Deus.",
+   "feedbackWrong": {
+    "a": "Castigo não é o alvo dado.",
+    "b": "O verso diz \"não há outro\".",
+    "d": "O verso dá um \"para que\"."
+   },
+   "hint": "Pense no que Israel devia aprender com as provas.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (4:35).",
+   "evidence": [
+    "Deuteronômio 4:35"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de Deuteronômio 3:21–22?",
+   "verseRef": "Deuteronômio 3:21–22",
+   "options": [
+    {
+     "id": "a",
+     "text": "Por isso Josué não deve temer"
+    },
+    {
+     "id": "b",
+     "text": "Josué viu Deus vencer dois reis"
+    },
+    {
+     "id": "c",
+     "text": "O mesmo será feito a todos os reinos"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "c",
+    "a"
+   ],
+   "evidenceSpan": "Não os temam",
+   "feedbackCorrect": "Passado, promessa e coragem.",
+   "feedbackWrong": {
+    "default": "A coragem vem depois da promessa."
+   },
+   "hint": "Pense no que o passado garante para o futuro.",
+   "learningObjective": "Reconhecer a sequência do texto (3:21–22).",
+   "evidence": [
+    "Deuteronômio 3:21–22"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Deuteronômio 1:21: \"Eis que o SENHOR, teu Deus, te colocou esta terra diante de ti: sobe, possui-a, conforme te falou o SENHOR, Deus de teus pais: Não temas, nem te ___.\"",
+   "verseRef": "Deuteronômio 1:21",
+   "options": [
+    {
+     "id": "a",
+     "text": "assustes"
+    },
+    {
+     "id": "b",
+     "text": "alegres"
+    },
+    {
+     "id": "c",
+     "text": "apresses"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "nem te assustes",
+   "feedbackCorrect": "Deus tira o medo antes da subida.",
+   "feedbackWrong": {
+    "b": "\"Alegres\" não é algo a proibir aqui.",
+    "c": "\"Apresses\" muda a ordem de subir já."
+   },
+   "hint": "Pense no medo que Deus tira antes da subida.",
+   "learningObjective": "Lembrar a palavra exata do versículo (1:21).",
+   "evidence": [
+    "Deuteronômio 1:21"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Deuteronômio 1:26 a Hebreus 3:19?",
+   "verseRef": "Deuteronômio 1:26",
+   "passageA": {
+    "ref": "Deuteronômio 1:26",
+    "text": "vocês não quiseram subir"
+   },
+   "passageB": {
+    "ref": "Hebreus 3:19"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "A terra era ruim"
+    },
+    {
+     "id": "b",
+     "text": "Moisés proibiu a subida"
+    },
+    {
+     "id": "c",
+     "text": "Faltou fé para entrar"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "vocês não quiseram subir",
+   "feedbackCorrect": "Hebreus aponta a incredulidade.",
+   "feedbackWrong": {
+    "a": "Os espias disseram que era boa.",
+    "b": "Moisés mandou subir."
+   },
+   "hint": "Veja o motivo que Hebreus dá.",
+   "learningObjective": "Ligar o versículo ao seu contexto (1:26).",
+   "evidence": [
+    "Deuteronômio 1:26",
+    "Hebreus 3:19"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Deuteronômio 2:7, toque o tempo em que Deus esteve com o povo.",
+   "verseRef": "Deuteronômio 2:7",
+   "options": [
+    {
+     "id": "a",
+     "text": "deserto"
+    },
+    {
+     "id": "b",
+     "text": "quarenta anos"
+    },
+    {
+     "id": "c",
+     "text": "obra"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "durante estes quarenta anos",
+   "feedbackCorrect": "Quatro décadas de cuidado.",
+   "feedbackWrong": {
+    "a": "O deserto é o lugar.",
+    "c": "A obra é o trabalho abençoado."
+   },
+   "hint": "Pense em quanto durou a caminhada.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (2:7).",
+   "evidence": [
+    "Deuteronômio 2:7"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de Deuteronômio 4:39–40?",
+   "verseRef": "Deuteronômio 4:39–40",
+   "options": [
+    {
+     "id": "a",
+     "text": "Vive bem e muito na terra"
+    },
+    {
+     "id": "b",
+     "text": "Guarda os estatutos dele"
+    },
+    {
+     "id": "c",
+     "text": "Israel reconhece que só o Senhor é Deus"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "b",
+    "a"
+   ],
+   "evidenceSpan": "prolongues os dias na terra",
+   "feedbackCorrect": "Saber, guardar e viver.",
+   "feedbackWrong": {
+    "default": "A vida longa é o fruto."
+   },
+   "hint": "Pense no que vem de conhecer a Deus.",
+   "learningObjective": "Reconhecer a sequência do texto (4:39–40).",
+   "evidence": [
+    "Deuteronômio 4:39–40"
+   ]
+  }
+ ]
 }

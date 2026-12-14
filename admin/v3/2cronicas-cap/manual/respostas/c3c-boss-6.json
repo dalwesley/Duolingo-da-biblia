@@ -1,907 +1,926 @@
 {
-  "study": {
-    "passageRef": "2 Crônicas 33:10–16",
-    "passages": [
-      {
-        "ref": "2 Crônicas 33:10–16"
-      },
-      {
-        "ref": "2 Crônicas 34:14–21"
-      },
-      {
-        "ref": "2 Crônicas 35:16–24"
-      },
-      {
-        "ref": "2 Crônicas 36:15–23"
-      }
-    ],
-    "context": "Revise a volta de Manassés, o Livro achado, a Páscoa de Josias e o caminho até Ciro. Esta travessia revisa as cenas do bloco.",
-    "keyword": "Senhor",
-    "keywordGloss": "É uma palavra central deste trecho: aparece no texto da cena.",
-    "focusQuestion": "O que este trecho pede de você diante de Deus?",
-    "reflectionPrompts": [
-      "Travessia: Até o exílio",
-      "Ação do Senhor",
-      "Resposta do povo"
-    ],
-    "facts": [
-      {
-        "text": "O texto em 2 Crônicas 33:10 afirma: E o Senhor falou a Manassés e ao seu povo.",
-        "evidenceRef": "2 Crônicas 33:10",
-        "evidenceSpan": "E o Senhor falou a Manassés e ao seu povo"
-      },
-      {
-        "text": "O texto em 2 Crônicas 34:15 afirma: E Hilquias disse ao escrivão Safã: Encontrei o Livro.",
-        "evidenceRef": "2 Crônicas 34:15",
-        "evidenceSpan": "E Hilquias disse ao escrivão Safã: Encontrei o Livro"
-      },
-      {
-        "text": "O texto em 2 Crônicas 35:17 afirma: E os filhos de Israel que estavam presentes.",
-        "evidenceRef": "2 Crônicas 35:17",
-        "evidenceSpan": "E os filhos de Israel que estavam presentes"
-      },
-      {
-        "text": "O texto em 2 Crônicas 35:23 afirma: E os arqueiros dispararam contra o rei Josias.",
-        "evidenceRef": "2 Crônicas 35:23",
-        "evidenceSpan": "E os arqueiros dispararam contra o rei Josias"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "Senhor",
-        "gloss": "Termo que aparece no trecho e carrega o sentido da cena."
-      },
-      {
-        "term": "falou",
-        "gloss": "Termo que aparece no trecho e carrega o sentido da cena."
-      },
-      {
-        "term": "Manassés",
-        "gloss": "Termo que aparece no trecho e carrega o sentido da cena."
-      }
-    ],
-    "structure": [
-      {
-        "label": "A ação inicial se apresenta",
-        "evidenceRef": "2 Crônicas 33:10"
-      },
-      {
-        "label": "A decisão ou conflito avança",
-        "evidenceRef": "2 Crônicas 34:15"
-      },
-      {
-        "label": "O resultado fecha o trecho",
-        "evidenceRef": "2 Crônicas 35:23"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "causa",
-        "text": "O trecho liga ações e resultados em 2 Crônicas 35:17.",
-        "marker": null,
-        "evidenceRef": "2 Crônicas 35:17"
-      },
-      {
-        "kind": "resultado",
-        "text": "Há um desfecho registrado em 2 Crônicas 35:23.",
-        "marker": null,
-        "evidenceRef": "2 Crônicas 35:23"
-      },
-      {
-        "kind": "sequência",
-        "text": "A cena avança de 2 Crônicas 33:10 a 2 Crônicas 35:23.",
-        "marker": null,
-        "evidenceRef": "2 Crônicas 33:10"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "Salmos 23:1",
-        "bridge": "O Senhor é meu pastor"
-      },
-      {
-        "ref": "Salmos 46:1",
-        "bridge": "Deus é refúgio e força"
-      },
-      {
-        "ref": "Salmos 119:105",
-        "bridge": "Lâmpada para os pés"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O trecho não fala de Deus nem de responsabilidade humana.",
-        "why": "O texto registra ações de Deus e do povo."
-      },
-      {
-        "text": "Tudo no trecho é só metáfora sem fato histórico.",
-        "why": "O relato apresenta nomes, lugares e ações concretas."
-      },
-      {
-        "text": "Obediência e fé não importam neste capítulo.",
-        "why": "A cena gira em torno da resposta ao Senhor."
-      }
-    ],
-    "centralInsight": "Mesmo no juízo, o Senhor guarda a palavra e abre porta de volta",
-    "anchorQuestion": "O que 2 Crônicas 33:10–16 ensina sobre o Senhor e o povo?"
+ "study": {
+  "passageRef": "2 Crônicas 33:10–15",
+  "passages": [
+   {
+    "ref": "2 Crônicas 33:10–15"
+   },
+   {
+    "ref": "2 Crônicas 33:16"
+   },
+   {
+    "ref": "2 Crônicas 34:14–19"
+   },
+   {
+    "ref": "2 Crônicas 34:20–21"
+   },
+   {
+    "ref": "2 Crônicas 35:16–21"
+   },
+   {
+    "ref": "2 Crônicas 35:22–24"
+   },
+   {
+    "ref": "2 Crônicas 36:15–20"
+   },
+   {
+    "ref": "2 Crônicas 36:21–23"
+   }
+  ],
+  "context": "Revisão da etapa: Manassés se humilha no cativeiro e volta; Josias ouve o Livro da Lei e celebra uma Páscoa única, mas morre ao ignorar o aviso de Neco; Judá zomba dos profetas e vai ao exílio; e o Senhor desperta Ciro para a volta.",
+  "keyword": "palavra",
+  "keywordGloss": "O que Deus disse.",
+  "focusQuestion": "O que nesta etapa mostra que Deus guarda a palavra mesmo no juízo?",
+  "reflectionPrompts": [
+   "Manassés volta",
+   "Lei e Páscoa",
+   "Exílio e Ciro"
+  ],
+  "facts": [
+   {
+    "text": "Deus se tornou favorável.",
+    "evidenceRef": "2 Crônicas 33:13",
+    "evidenceSpan": "Deus se tornou favorável a ele"
+   },
+   {
+    "text": "Rasgou as vestes.",
+    "evidenceRef": "2 Crônicas 34:19",
+    "evidenceSpan": "rasgou suas vestes"
+   },
+   {
+    "text": "Não se afastou.",
+    "evidenceRef": "2 Crônicas 35:22",
+    "evidenceSpan": "Josias não se afastou dele"
+   },
+   {
+    "text": "Não havia remédio.",
+    "evidenceRef": "2 Crônicas 36:16",
+    "evidenceSpan": "já não havia mais remédio"
+   },
+   {
+    "text": "Despertou Ciro.",
+    "evidenceRef": "2 Crônicas 36:22",
+    "evidenceSpan": "o Senhor despertou o espírito de Ciro"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "ganchos",
+    "gloss": "Pontas de ferro."
+   },
+   {
+    "term": "escrivão",
+    "gloss": "Secretário do rei."
+   },
+   {
+    "term": "pregão",
+    "gloss": "Anúncio público."
+   }
+  ],
+  "structure": [
+   {
+    "label": "Manassés",
+    "evidenceRef": "2 Crônicas 33:10–16"
+   },
+   {
+    "label": "O Livro",
+    "evidenceRef": "2 Crônicas 34:14–21"
+   },
+   {
+    "label": "Josias",
+    "evidenceRef": "2 Crônicas 35:16–24"
+   },
+   {
+    "label": "Exílio e Ciro",
+    "evidenceRef": "2 Crônicas 36:15–23"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "causa",
+    "text": "Por causa disso, o Senhor trouxe a Assíria sobre eles.",
+    "marker": "Por causa disso",
+    "evidenceRef": "2 Crônicas 33:11"
+   },
+   {
+    "kind": "contraste",
+    "text": "Mas Josias não se afastou dele.",
+    "marker": "Mas",
+    "evidenceRef": "2 Crônicas 35:22"
+   },
+   {
+    "kind": "propósito",
+    "text": "Despertou Ciro para que se cumprisse a palavra.",
+    "marker": "para que",
+    "evidenceRef": "2 Crônicas 36:22"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "Lucas 15:20",
+    "bridge": "O filho volta"
+   },
+   {
+    "ref": "Provérbios 16:18",
+    "bridge": "Soberba antes da queda"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "Há quem esteja longe demais para voltar.",
+    "why": "Manassés foi ouvido e trazido de volta (33:13)."
+   },
+   {
+    "text": "Uma grande festa garante obediência.",
+    "why": "Depois da Páscoa, Josias não ouviu (35:22)."
+   },
+   {
+    "text": "O exílio cancela a promessa.",
+    "why": "\"o Senhor despertou o espírito de Ciro\" (36:22)."
+   }
+  ],
+  "centralInsight": "Mesmo no juízo, o Senhor guarda a palavra e abre porta de volta",
+  "anchorQuestion": "Que palavra de Deus você precisa ouvir antes que seja tarde?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em 2 Crônicas 33:10, Manassés e o povo ouviram logo o Senhor.",
+   "verseRef": "2 Crônicas 33:10",
+   "correctOptionId": "false",
+   "evidenceSpan": "eles não deram ouvidos",
+   "feedbackCorrect": "Surdez.",
+   "feedbackWrong": {
+    "true": "O verso diz que não deram ouvidos."
+   },
+   "hint": "Repare na resposta à fala do Senhor.",
+   "learningObjective": "Julgar uma afirmação pelo texto (33:10).",
+   "evidence": [
+    "2 Crônicas 33:10"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em 2 Crônicas 34:15, toque a quem Hilquias entregou o livro.",
+   "verseRef": "2 Crônicas 34:15",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Em 2 Crônicas 33:10 o nome Senhor está ausente do versículo",
-      "verseRef": "2 Crônicas 33:10",
-      "correctOptionId": "false",
-      "evidenceSpan": "Senhor",
-      "feedbackCorrect": "O versículo contém \"Senhor\".",
-      "feedbackWrong": {
-        "true": "Releia 2 Crônicas 33:10: \"Senhor\" aparece no texto."
-      },
-      "hint": "Compare a afirmação com o versículo.",
-      "learningObjective": "Conferir o fato no texto.",
-      "evidence": [
-        "2 Crônicas 33:10"
-      ]
+     "id": "a",
+     "text": "Safã"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em 2 Crônicas 33:10, toque quem ou o quê o texto destaca.",
-      "verseRef": "2 Crônicas 33:10",
-      "options": [
-        {
-          "id": "a",
-          "text": "falou"
-        },
-        {
-          "id": "b",
-          "text": "Manassés"
-        },
-        {
-          "id": "c",
-          "text": "seu"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "falou",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
-      "feedbackWrong": {
-        "b": "Não é esse o destaque.",
-        "c": "Não é esse o destaque."
-      },
-      "hint": "Procure no versículo o trecho pedido.",
-      "learningObjective": "Identificar no texto.",
-      "evidence": [
-        "2 Crônicas 33:10"
-      ]
+     "id": "b",
+     "text": "Hilquias"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo 2 Crônicas 34:15, o que o texto destaca?",
-      "verseRef": "2 Crônicas 34:15",
-      "options": [
-        {
-          "id": "a",
-          "text": "A presença de E Hilquias no relato"
-        },
-        {
-          "id": "b",
-          "text": "A ausência total de nomes"
-        },
-        {
-          "id": "c",
-          "text": "A proibição de orar"
-        },
-        {
-          "id": "d",
-          "text": "A destruição de toda a terra"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E Hilquias disse ao escrivão Safã:",
-      "feedbackCorrect": "O versículo traz esse elemento no relato.",
-      "feedbackWrong": {
-        "b": "O texto nomeia pessoas e ações.",
-        "c": "Não há essa proibição aqui.",
-        "d": "Isso não é o que o versículo diz."
-      },
-      "hint": "Leia o que o versículo afirma.",
-      "learningObjective": "Identificar o fato do texto.",
-      "evidence": [
-        "2 Crônicas 34:15"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte 2 Crônicas 33:10 na ordem do texto.",
-      "verseRef": "2 Crônicas 33:10",
-      "options": [
-        {
-          "id": "a",
-          "text": "E o Senhor falou"
-        },
-        {
-          "id": "b",
-          "text": "Manassés e ao seu povo"
-        },
-        {
-          "id": "c",
-          "text": "mas eles não deram ouvidos"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "E o Senhor falou a",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a ordem do texto."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Reconhecer a ordem do texto.",
-      "evidence": [
-        "2 Crônicas 33:10"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em 2 Crônicas 34:15, que palavra importante o texto usa?",
-      "verseRef": "2 Crônicas 34:15",
-      "options": [
-        {
-          "id": "a",
-          "text": "disse"
-        },
-        {
-          "id": "b",
-          "text": "Hilquias"
-        },
-        {
-          "id": "c",
-          "text": "escrivão"
-        }
-      ],
-      "correctOptionId": "b",
-      "evidenceSpan": "E Hilquias disse ao escrivão Safã: Encontrei o Livro",
-      "feedbackCorrect": "Essa é a palavra que o versículo usa.",
-      "feedbackWrong": {
-        "a": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Veja a palavra que falta no sentido do versículo.",
-      "learningObjective": "Lembrar a palavra do texto.",
-      "evidence": [
-        "2 Crônicas 34:15"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que 2 Crônicas 33:10 comunica que se liga a este contexto?",
-      "verseRef": "2 Crônicas 33:10",
-      "passageA": {
-        "ref": "2 Crônicas 33:10"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Revise a volta de Manassés, o Livro achado, a Páscoa de Josias e o caminho até Ciro."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Tema da passagem"
-        },
-        {
-          "id": "b",
-          "text": "Negação total do texto"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de qualquer nome"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E o Senhor falou a Manassés e ao seu",
-      "feedbackCorrect": "O versículo e o contexto da cena se encontram.",
-      "feedbackWrong": {
-        "b": "O texto afirma, não nega tudo.",
-        "c": "Há nomes e ações no trecho."
-      },
-      "hint": "Compare os dois textos com atenção.",
-      "learningObjective": "Ligar o versículo ao contexto.",
-      "evidence": [
-        "2 Crônicas 33:10"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em 2 Crônicas 33:12, toque o trecho pedido na revisão.",
-      "verseRef": "2 Crônicas 33:12",
-      "options": [
-        {
-          "id": "a",
-          "text": "ele"
-        },
-        {
-          "id": "b",
-          "text": "angustiado"
-        },
-        {
-          "id": "c",
-          "text": "suplicou"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "ele",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
-      "feedbackWrong": {
-        "b": "Não é esse o destaque.",
-        "c": "Não é esse o destaque."
-      },
-      "hint": "Procure no versículo o trecho pedido.",
-      "learningObjective": "Revisar o texto.",
-      "evidence": [
-        "2 Crônicas 33:12"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Reordene 2 Crônicas 33:10 conforme o texto.",
-      "verseRef": "2 Crônicas 33:10",
-      "options": [
-        {
-          "id": "a",
-          "text": "E o Senhor falou"
-        },
-        {
-          "id": "b",
-          "text": "Manassés e ao seu povo"
-        },
-        {
-          "id": "c",
-          "text": "mas eles não deram ouvidos"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "E o Senhor falou a",
-      "feedbackCorrect": "Ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga o texto."
-      },
-      "hint": "Comece no início.",
-      "learningObjective": "Revisar a ordem.",
-      "evidence": [
-        "2 Crônicas 33:10"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em 2 Crônicas 35:17 o nome filhos está ausente do versículo",
-      "verseRef": "2 Crônicas 35:17",
-      "correctOptionId": "false",
-      "evidenceSpan": "filhos",
-      "feedbackCorrect": "O versículo contém \"filhos\".",
-      "feedbackWrong": {
-        "true": "Releia 2 Crônicas 35:17: \"filhos\" aparece no texto."
-      },
-      "hint": "Compare a afirmação com o versículo.",
-      "learningObjective": "Conferir o fato no texto.",
-      "evidence": [
-        "2 Crônicas 35:17"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em 2 Crônicas 33:10, toque a palavra que marca a relação no texto.",
-      "verseRef": "2 Crônicas 33:10",
-      "options": [
-        {
-          "id": "a",
-          "text": "Manassés"
-        },
-        {
-          "id": "b",
-          "text": "seu"
-        },
-        {
-          "id": "c",
-          "text": "povo"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Manassés",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
-      "feedbackWrong": {
-        "b": "Não é esse o destaque.",
-        "c": "Não é esse o destaque."
-      },
-      "hint": "Procure no versículo o trecho pedido.",
-      "learningObjective": "Reconhecer o marcador.",
-      "evidence": [
-        "2 Crônicas 33:10"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Como 2 Crônicas 35:17 se relaciona com o restante do trecho?",
-      "verseRef": "2 Crônicas 35:17",
-      "options": [
-        {
-          "id": "a",
-          "text": "Aprofunda a causa, o contraste ou o resultado da ação"
-        },
-        {
-          "id": "b",
-          "text": "Apaga tudo o que veio antes"
-        },
-        {
-          "id": "c",
-          "text": "Introduz um livro diferente da Bíblia"
-        },
-        {
-          "id": "d",
-          "text": "Nega que Deus age na história"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E os filhos de Israel que estavam presentes",
-      "feedbackCorrect": "O versículo avança a lógica do trecho.",
-      "feedbackWrong": {
-        "b": "O texto continua a mesma cena.",
-        "c": "Continuamos no mesmo livro.",
-        "d": "O trecho registra a ação divina ou humana."
-      },
-      "hint": "Pense na função deste versículo no fluxo.",
-      "learningObjective": "Relacionar partes do texto.",
-      "evidence": [
-        "2 Crônicas 35:17"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Como avança o movimento deste trecho?",
-      "verseRef": "2 Crônicas 34:15",
-      "options": [
-        {
-          "id": "a",
-          "text": "A ação inicial se apresenta"
-        },
-        {
-          "id": "b",
-          "text": "A decisão ou conflito avança"
-        },
-        {
-          "id": "c",
-          "text": "O resultado fecha o trecho"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "E Hilquias disse ao escrivão Safã:",
-      "feedbackCorrect": "Esse é o movimento do trecho.",
-      "feedbackWrong": {
-        "default": "Siga a ordem dos movimentos."
-      },
-      "hint": "Pense no começo, meio e fim.",
-      "learningObjective": "Compreender o movimento.",
-      "evidence": [
-        "2 Crônicas 34:15"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em 2 Crônicas 35:17, que palavra carrega a relação ou a ação?",
-      "verseRef": "2 Crônicas 35:17",
-      "options": [
-        {
-          "id": "a",
-          "text": "Israel"
-        },
-        {
-          "id": "b",
-          "text": "filhos"
-        },
-        {
-          "id": "c",
-          "text": "estavam"
-        }
-      ],
-      "correctOptionId": "b",
-      "evidenceSpan": "E os filhos de Israel que estavam presentes",
-      "feedbackCorrect": "Essa é a palavra que o versículo usa.",
-      "feedbackWrong": {
-        "a": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Veja a palavra que falta no sentido do versículo.",
-      "learningObjective": "Lembrar a palavra do texto.",
-      "evidence": [
-        "2 Crônicas 35:17"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga 2 Crônicas 34:15 a Salmos 23:1?",
-      "verseRef": "2 Crônicas 34:15",
-      "passageA": {
-        "ref": "2 Crônicas 34:15"
-      },
-      "passageB": {
-        "ref": "Salmos 23:1"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "O Senhor é meu pastor"
-        },
-        {
-          "id": "b",
-          "text": "Negação da fé bíblica"
-        },
-        {
-          "id": "c",
-          "text": "Fim de toda oração"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E Hilquias disse ao escrivão Safã:",
-      "feedbackCorrect": "Os dois textos se encontram nesse tema.",
-      "feedbackWrong": {
-        "b": "O vínculo é de fé, não de negação.",
-        "c": "Não é o fim da oração."
-      },
-      "hint": "Compare o tema dos dois textos.",
-      "learningObjective": "Relacionar ao texto cruzado.",
-      "evidence": [
-        "2 Crônicas 34:15",
-        "Salmos 23:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em 2 Crônicas 33:16, toque o trecho pedido na revisão.",
-      "verseRef": "2 Crônicas 33:16",
-      "options": [
-        {
-          "id": "a",
-          "text": "Restaurou"
-        },
-        {
-          "id": "b",
-          "text": "altar"
-        },
-        {
-          "id": "c",
-          "text": "ofereceu"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Restaurou",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
-      "feedbackWrong": {
-        "b": "Não é esse o destaque.",
-        "c": "Não é esse o destaque."
-      },
-      "hint": "Procure no versículo o trecho pedido.",
-      "learningObjective": "Revisar o texto.",
-      "evidence": [
-        "2 Crônicas 33:16"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Qual a ordem dos movimentos na revisão?",
-      "verseRef": "2 Crônicas 33:14",
-      "options": [
-        {
-          "id": "a",
-          "text": "Revisão: abertura em 14"
-        },
-        {
-          "id": "b",
-          "text": "Revisão: o conflito do bloco"
-        },
-        {
-          "id": "c",
-          "text": "Revisão: o desfecho do bloco"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Depois disso",
-      "feedbackCorrect": "Esse é o arco da revisão.",
-      "feedbackWrong": {
-        "default": "Siga a ordem."
-      },
-      "hint": "Pense no arco do bloco.",
-      "learningObjective": "Revisar o arco.",
-      "evidence": [
-        "2 Crônicas 33:14"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "Em 2 Crônicas 35:23 aparece a palavra arqueiros",
-      "verseRef": "2 Crônicas 35:23",
-      "correctOptionId": "true",
-      "evidenceSpan": "E os arqueiros dispararam contra o rei Josias",
-      "feedbackCorrect": "O versículo traz \"arqueiros\" no texto.",
-      "feedbackWrong": {
-        "false": "Releia 2 Crônicas 35:23: a palavra está no versículo."
-      },
-      "hint": "Compare a afirmação com o versículo.",
-      "learningObjective": "Conferir o fato no texto.",
-      "evidence": [
-        "2 Crônicas 35:23"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em 2 Crônicas 35:23, toque o trecho que sustenta a leitura da cena.",
-      "verseRef": "2 Crônicas 35:23",
-      "options": [
-        {
-          "id": "a",
-          "text": "arqueiros"
-        },
-        {
-          "id": "b",
-          "text": "dispararam"
-        },
-        {
-          "id": "c",
-          "text": "contra"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "arqueiros",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
-      "feedbackWrong": {
-        "b": "Não é esse o destaque.",
-        "c": "Não é esse o destaque."
-      },
-      "hint": "Procure no versículo o trecho pedido.",
-      "learningObjective": "Identificar no texto.",
-      "evidence": [
-        "2 Crônicas 35:23"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Que leitura o trecho sustenta?",
-      "verseRef": "2 Crônicas 35:23",
-      "options": [
-        {
-          "id": "a",
-          "text": "Mesmo no juízo, o Senhor guarda a palavra e abre porta de volta"
-        },
-        {
-          "id": "b",
-          "text": "Deus nunca age na história deste povo"
-        },
-        {
-          "id": "c",
-          "text": "O texto elogia a idolatria como caminho"
-        },
-        {
-          "id": "d",
-          "text": "Não há pecado nem juízo em nenhuma linha"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E os arqueiros dispararam contra o rei Josias",
-      "feedbackCorrect": "Essa leitura cabe no que o texto afirma.",
-      "feedbackWrong": {
-        "b": "O trecho registra a ação de Deus.",
-        "c": "O texto não elogia a idolatria.",
-        "d": "Há falhas e juízos no relato bíblico."
-      },
-      "hint": "Compare cada opção com o trecho.",
-      "learningObjective": "Escolher a interpretação sustentável.",
-      "evidence": [
-        "2 Crônicas 35:23"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência revela o sentido da cena?",
-      "verseRef": "2 Crônicas 35:23",
-      "options": [
-        {
-          "id": "a",
-          "text": "A promessa ou chamado se anuncia"
-        },
-        {
-          "id": "b",
-          "text": "A resposta humana se manifesta"
-        },
-        {
-          "id": "c",
-          "text": "O Senhor confirma o caminho"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "E os arqueiros dispararam contra o rei",
-      "feedbackCorrect": "Esse é o movimento do trecho.",
-      "feedbackWrong": {
-        "default": "Siga a ordem dos movimentos."
-      },
-      "hint": "Pense no começo, meio e fim.",
-      "learningObjective": "Compreender o movimento.",
-      "evidence": [
-        "2 Crônicas 35:23"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em 2 Crônicas 33:10, que termo carrega o sentido da cena?",
-      "verseRef": "2 Crônicas 33:10",
-      "options": [
-        {
-          "id": "a",
-          "text": "falou"
-        },
-        {
-          "id": "b",
-          "text": "Senhor"
-        },
-        {
-          "id": "c",
-          "text": "Manassés"
-        }
-      ],
-      "correctOptionId": "b",
-      "evidenceSpan": "E o Senhor falou a Manassés e ao seu povo",
-      "feedbackCorrect": "O termo \"Senhor\" carrega o sentido da cena.",
-      "feedbackWrong": {
-        "a": "Esse não é o termo central aqui.",
-        "c": "Esse não é o termo central aqui."
-      },
-      "hint": "Veja a palavra que nomeia a ideia da cena.",
-      "learningObjective": "Lembrar o termo teológico.",
-      "evidence": [
-        "2 Crônicas 33:10"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga 2 Crônicas 35:23 a Salmos 46:1?",
-      "verseRef": "2 Crônicas 35:23",
-      "passageA": {
-        "ref": "2 Crônicas 35:23"
-      },
-      "passageB": {
-        "ref": "Salmos 46:1"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Deus é refúgio e força"
-        },
-        {
-          "id": "b",
-          "text": "Recusa de toda esperança"
-        },
-        {
-          "id": "c",
-          "text": "Culto aos ídolos das nações"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E os arqueiros dispararam contra o rei",
-      "feedbackCorrect": "Os textos se encontram nesse tema de fé.",
-      "feedbackWrong": {
-        "b": "O vínculo aponta esperança, não recusa.",
-        "c": "Não é culto idólatra."
-      },
-      "hint": "Compare o tema dos dois textos.",
-      "learningObjective": "Ligar ao texto cruzado de cumprimento.",
-      "evidence": [
-        "2 Crônicas 35:23",
-        "Salmos 46:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em 2 Crônicas 34:17, toque o trecho pedido na revisão.",
-      "verseRef": "2 Crônicas 34:17",
-      "options": [
-        {
-          "id": "a",
-          "text": "Juntaram"
-        },
-        {
-          "id": "b",
-          "text": "dinheiro"
-        },
-        {
-          "id": "c",
-          "text": "que"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Juntaram",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
-      "feedbackWrong": {
-        "b": "Não é esse o destaque.",
-        "c": "Não é esse o destaque."
-      },
-      "hint": "Procure no versículo o trecho pedido.",
-      "learningObjective": "Revisar o texto.",
-      "evidence": [
-        "2 Crônicas 34:17"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Como se encadeia o arco deste bloco?",
-      "verseRef": "2 Crônicas 34:15",
-      "options": [
-        {
-          "id": "a",
-          "text": "Chamado ou juízo do bloco"
-        },
-        {
-          "id": "b",
-          "text": "Resposta do povo no bloco"
-        },
-        {
-          "id": "c",
-          "text": "Confirmação do Senhor no bloco"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "E Hilquias disse ao escrivão Safã:",
-      "feedbackCorrect": "Esse é o arco da revisão.",
-      "feedbackWrong": {
-        "default": "Siga a ordem."
-      },
-      "hint": "Pense no arco do bloco.",
-      "learningObjective": "Revisar o arco.",
-      "evidence": [
-        "2 Crônicas 34:15"
-      ]
+     "id": "c",
+     "text": "Senhor"
     }
-  ]
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "entregou o livro a Safã",
+   "feedbackCorrect": "Entrega.",
+   "feedbackWrong": {
+    "b": "\"Hilquias\" achou.",
+    "c": "\"Senhor\" é o dono da Lei."
+   },
+   "hint": "Hilquias achou o livro; ache quem o recebeu das mãos dele.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (34:15).",
+   "evidence": [
+    "2 Crônicas 34:15"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo 2 Crônicas 33:13, o que Manassés reconheceu?",
+   "verseRef": "2 Crônicas 33:13",
+   "options": [
+    {
+     "id": "a",
+     "text": "Que o Senhor era o verdadeiro Deus"
+    },
+    {
+     "id": "b",
+     "text": "Que a Babilônia era invencível"
+    },
+    {
+     "id": "c",
+     "text": "Que os ídolos o tinham salvado"
+    },
+    {
+     "id": "d",
+     "text": "Que seu reino estava perdido"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "Manassés reconheceu que o Senhor era Deus",
+   "feedbackCorrect": "Conversão.",
+   "feedbackWrong": {
+    "b": "Não é Babilônia.",
+    "c": "Não foram ídolos.",
+    "d": "Voltou ao reino."
+   },
+   "hint": "Pense no fim da volta.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (33:13).",
+   "evidence": [
+    "2 Crônicas 33:13"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte 2 Crônicas 33:16 na ordem do texto.",
+   "verseRef": "2 Crônicas 33:16",
+   "options": [
+    {
+     "id": "a",
+     "text": "Restaurou o altar do Senhor"
+    },
+    {
+     "id": "b",
+     "text": "e ordenou a Judá que servisse ao Senhor, Deus de Israel"
+    },
+    {
+     "id": "c",
+     "text": "ofereceu sobre ele ofertas pacíficas e de agradecimento"
+    }
+   ],
+   "correctOrder": [
+    "a",
+    "c",
+    "b"
+   ],
+   "evidenceSpan": "servisse ao Senhor",
+   "feedbackCorrect": "Reforma.",
+   "feedbackWrong": {
+    "default": "A ordem a Judá vem no fim."
+   },
+   "hint": "O rei restaurado não guarda a fé para si: ele envolve Judá.",
+   "learningObjective": "Reconhecer a sequência do texto (33:16).",
+   "evidence": [
+    "2 Crônicas 33:16"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em 2 Crônicas 33:11: \"e o levaram à ___\"",
+   "verseRef": "2 Crônicas 33:11",
+   "options": [
+    {
+     "id": "a",
+     "text": "Babilônia"
+    },
+    {
+     "id": "b",
+     "text": "Assíria"
+    },
+    {
+     "id": "c",
+     "text": "Nínive"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "o levaram à Babilônia",
+   "feedbackCorrect": "Cativeiro.",
+   "feedbackWrong": {
+    "b": "Assíria muda o lugar.",
+    "c": "Nínive muda o lugar."
+   },
+   "hint": "Lembre os ganchos e cadeias.",
+   "learningObjective": "Lembrar a palavra exata do versículo (33:11).",
+   "evidence": [
+    "2 Crônicas 33:11"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que 2 Crônicas 34:14 mostra?",
+   "verseRef": "2 Crônicas 34:14",
+   "passageA": {
+    "ref": "2 Crônicas 34:14"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "Nos reinados de Manassés e Amom, a Lei ficou esquecida em Judá."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "A Lei sempre foi lida no templo"
+    },
+    {
+     "id": "b",
+     "text": "A Palavra esquecida é reencontrada"
+    },
+    {
+     "id": "c",
+     "text": "O livro era uma novidade"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "encontrou o Livro da Lei do Senhor",
+   "feedbackCorrect": "Redescoberta.",
+   "feedbackWrong": {
+    "a": "Estava perdida.",
+    "c": "Era de Moisés."
+   },
+   "hint": "Veja o que Hilquias achou.",
+   "learningObjective": "Ligar o versículo ao seu contexto (34:14).",
+   "evidence": [
+    "2 Crônicas 34:14"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em 2 Crônicas 36:22, toque o rei cujo espírito o Senhor despertou.",
+   "verseRef": "2 Crônicas 36:22",
+   "options": [
+    {
+     "id": "a",
+     "text": "Pérsia"
+    },
+    {
+     "id": "b",
+     "text": "Ciro"
+    },
+    {
+     "id": "c",
+     "text": "Jeremias"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "o espírito de Ciro",
+   "feedbackCorrect": "Restauração.",
+   "feedbackWrong": {
+    "a": "\"Pérsia\" é o reino.",
+    "c": "\"Jeremias\" é o profeta."
+   },
+   "hint": "Jeremias anunciou; ache o rei que cumpriu a palavra, não o país dele.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (36:22).",
+   "evidence": [
+    "2 Crônicas 36:22"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte 2 Crônicas 36:15 na ordem do texto.",
+   "verseRef": "2 Crônicas 36:15",
+   "options": [
+    {
+     "id": "a",
+     "text": "porque se compadeceu de Seu povo e de Sua própria morada"
+    },
+    {
+     "id": "b",
+     "text": "falou-lhes de madrugada, por meio de Seus mensageiros"
+    },
+    {
+     "id": "c",
+     "text": "E o Senhor, Deus de seus pais"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "b",
+    "a"
+   ],
+   "evidenceSpan": "Sua própria morada",
+   "feedbackCorrect": "Compaixão.",
+   "feedbackWrong": {
+    "default": "A morada vem no fim."
+   },
+   "hint": "Os mensageiros enviados cedo mostram o motivo no coração de Deus.",
+   "learningObjective": "Reconhecer a sequência do texto (36:15).",
+   "evidence": [
+    "2 Crônicas 36:15"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em 2 Crônicas 35:22, Josias ouviu as palavras de Neco e voltou.",
+   "verseRef": "2 Crônicas 35:22",
+   "correctOptionId": "false",
+   "evidenceSpan": "Josias não se afastou dele",
+   "feedbackCorrect": "Teimosia.",
+   "feedbackWrong": {
+    "true": "O verso diz que ele não se afastou."
+   },
+   "hint": "Repare na reação de Josias.",
+   "learningObjective": "Julgar uma afirmação pelo texto (35:22).",
+   "evidence": [
+    "2 Crônicas 35:22"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em 2 Crônicas 33:12, toque o estado de Manassés ao suplicar.",
+   "verseRef": "2 Crônicas 33:12",
+   "options": [
+    {
+     "id": "a",
+     "text": "Deus"
+    },
+    {
+     "id": "b",
+     "text": "pais"
+    },
+    {
+     "id": "c",
+     "text": "angustiado"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "E ele, angustiado",
+   "feedbackCorrect": "Aflição.",
+   "feedbackWrong": {
+    "a": "\"Deus\" ouve.",
+    "b": "\"pais\" é o Deus deles."
+   },
+   "hint": "Antes de se humilhar, ache o estado em que a prisão o deixou.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (33:12).",
+   "evidence": [
+    "2 Crônicas 33:12"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Por que a ira do Senhor se derramou, segundo 2 Crônicas 34:21?",
+   "verseRef": "2 Crônicas 34:21",
+   "options": [
+    {
+     "id": "a",
+     "text": "Porque o templo estava sem dinheiro guardado"
+    },
+    {
+     "id": "b",
+     "text": "Porque Josias demorou a ler o livro achado"
+    },
+    {
+     "id": "c",
+     "text": "Porque Safã escondeu o livro dos sacerdotes"
+    },
+    {
+     "id": "d",
+     "text": "Porque os antepassados desobedeceram à palavra"
+    }
+   ],
+   "correctOptionId": "d",
+   "evidenceSpan": "nossos pais não guardaram as palavras do Senhor",
+   "feedbackCorrect": "Causa.",
+   "feedbackWrong": {
+    "a": "Não é dinheiro.",
+    "b": "Não é demora.",
+    "c": "Não escondeu."
+   },
+   "hint": "Josias explica a ira com um \"porque\" no v.21.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (34:21).",
+   "evidence": [
+    "2 Crônicas 34:21"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança 2 Crônicas 36:16–17?",
+   "verseRef": "2 Crônicas 36:16–17",
+   "options": [
+    {
+     "id": "a",
+     "text": "Os caldeus sobem contra eles"
+    },
+    {
+     "id": "b",
+     "text": "Zombam dos mensageiros"
+    },
+    {
+     "id": "c",
+     "text": "A ira se levanta sem remédio"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "c",
+    "a"
+   ],
+   "evidenceSpan": "fez subir contra eles o rei dos caldeus",
+   "feedbackCorrect": "Juízo.",
+   "feedbackWrong": {
+    "default": "Os caldeus vêm por último."
+   },
+   "hint": "Pense no desprezo, na ira e na invasão.",
+   "learningObjective": "Reconhecer a sequência do texto (36:16–17).",
+   "evidence": [
+    "2 Crônicas 36:16–17"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em 2 Crônicas 35:18: \"desde os dias do profeta ___\"",
+   "verseRef": "2 Crônicas 35:18",
+   "options": [
+    {
+     "id": "a",
+     "text": "Elias"
+    },
+    {
+     "id": "b",
+     "text": "Samuel"
+    },
+    {
+     "id": "c",
+     "text": "Natã"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "do profeta Samuel",
+   "feedbackCorrect": "Festa única.",
+   "feedbackWrong": {
+    "a": "Elias muda o nome.",
+    "c": "Natã muda o nome."
+   },
+   "hint": "Lembre a comparação com os reis.",
+   "learningObjective": "Lembrar a palavra exata do versículo (35:18).",
+   "evidence": [
+    "2 Crônicas 35:18"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga 2 Crônicas 35:22 a Provérbios 16:18?",
+   "verseRef": "2 Crônicas 35:22",
+   "passageA": {
+    "ref": "2 Crônicas 35:22",
+    "text": "desconsiderando as palavras que Neco lhe havia falado"
+   },
+   "passageB": {
+    "ref": "Provérbios 16:18"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "A soberba traz honra"
+    },
+    {
+     "id": "b",
+     "text": "Ouvir é fraqueza"
+    },
+    {
+     "id": "c",
+     "text": "A soberba precede a queda"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "desconsiderando",
+   "feedbackCorrect": "Provérbios ecoa.",
+   "feedbackWrong": {
+    "a": "Queda.",
+    "b": "Ouvir é sábio."
+   },
+   "hint": "Josias não quis ouvir Neco e caiu em Megido; Provérbios explica.",
+   "learningObjective": "Ligar o versículo ao seu contexto (35:22).",
+   "evidence": [
+    "2 Crônicas 35:22",
+    "Provérbios 16:18"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em 2 Crônicas 35:20, toque o rei do Egito que subiu para guerrear.",
+   "verseRef": "2 Crônicas 35:20",
+   "options": [
+    {
+     "id": "a",
+     "text": "Josias"
+    },
+    {
+     "id": "b",
+     "text": "Neco"
+    },
+    {
+     "id": "c",
+     "text": "Carquemis"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "Neco, rei do Egito",
+   "feedbackCorrect": "Inimigo.",
+   "feedbackWrong": {
+    "a": "\"Josias\" é de Judá.",
+    "c": "\"Carquemis\" é o lugar."
+   },
+   "hint": "Carquemis é o alvo e Josias saiu ao encontro; ache quem subiu do Egito.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (35:20).",
+   "evidence": [
+    "2 Crônicas 35:20"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança 2 Crônicas 33:11–12?",
+   "verseRef": "2 Crônicas 33:11–12",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ele suplica angustiado"
+    },
+    {
+     "id": "b",
+     "text": "Os assírios prendem Manassés"
+    },
+    {
+     "id": "c",
+     "text": "Levam-no ao exílio"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "c",
+    "a"
+   ],
+   "evidenceSpan": "suplicou deveras ao Senhor",
+   "feedbackCorrect": "Virada.",
+   "feedbackWrong": {
+    "default": "A súplica vem por último."
+   },
+   "hint": "Pense na prisão, no exílio e na oração.",
+   "learningObjective": "Reconhecer a sequência do texto (33:11–12).",
+   "evidence": [
+    "2 Crônicas 33:11–12"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em 2 Crônicas 36:22, o Senhor despertou o espírito de Ciro.",
+   "verseRef": "2 Crônicas 36:22",
+   "correctOptionId": "true",
+   "evidenceSpan": "o Senhor despertou o espírito de Ciro",
+   "feedbackCorrect": "Restauração.",
+   "feedbackWrong": {
+    "false": "O verso diz isso."
+   },
+   "hint": "Repare no que Deus fez com o rei persa.",
+   "learningObjective": "Julgar uma afirmação pelo texto (36:22).",
+   "evidence": [
+    "2 Crônicas 36:22"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em 2 Crônicas 34:19, toque o que o rei fez com as vestes.",
+   "verseRef": "2 Crônicas 34:19",
+   "options": [
+    {
+     "id": "a",
+     "text": "ouvir"
+    },
+    {
+     "id": "b",
+     "text": "palavras"
+    },
+    {
+     "id": "c",
+     "text": "rasgou"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "rasgou suas vestes",
+   "feedbackCorrect": "Luto.",
+   "feedbackWrong": {
+    "a": "\"ouvir\" veio antes.",
+    "b": "\"palavras\" foram ouvidas."
+   },
+   "hint": "Ouvir as palavras causou uma reação; ache o verbo dessa reação.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (34:19).",
+   "evidence": [
+    "2 Crônicas 34:19"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura 2 Crônicas 36:21–22 sustenta para a etapa?",
+   "verseRef": "2 Crônicas 36:21–22",
+   "options": [
+    {
+     "id": "a",
+     "text": "O exílio prova que a palavra de Jeremias falhou"
+    },
+    {
+     "id": "b",
+     "text": "Ciro age sem nenhuma relação com o Senhor"
+    },
+    {
+     "id": "c",
+     "text": "A palavra de Deus vale tanto no exílio quanto na volta"
+    },
+    {
+     "id": "d",
+     "text": "A terra nunca descansou durante a desolação"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "para que se cumprisse a palavra do Senhor",
+   "feedbackCorrect": "Fidelidade.",
+   "feedbackWrong": {
+    "a": "Não falhou.",
+    "b": "Deus o despertou.",
+    "d": "Descansou."
+   },
+   "hint": "Pense em Jeremias nos dois versos.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (36:21–22).",
+   "evidence": [
+    "2 Crônicas 36:21–22"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de 2 Crônicas 34:14–15?",
+   "verseRef": "2 Crônicas 34:14–15",
+   "options": [
+    {
+     "id": "a",
+     "text": "Anuncia o achado ao escrivão"
+    },
+    {
+     "id": "b",
+     "text": "Hilquias acha o livro no templo"
+    },
+    {
+     "id": "c",
+     "text": "Entrega o livro a Safã"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "a",
+    "c"
+   ],
+   "evidenceSpan": "ele entregou o livro a Safã",
+   "feedbackCorrect": "Descoberta.",
+   "feedbackWrong": {
+    "default": "A entrega vem por último."
+   },
+   "hint": "Pense no que Hilquias faz para que o achado chegue ao rei.",
+   "learningObjective": "Reconhecer a sequência do texto (34:14–15).",
+   "evidence": [
+    "2 Crônicas 34:14–15"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em 2 Crônicas 36:15: \"falou-lhes de ___, por meio de Seus mensageiros\"",
+   "verseRef": "2 Crônicas 36:15",
+   "options": [
+    {
+     "id": "a",
+     "text": "madrugada"
+    },
+    {
+     "id": "b",
+     "text": "noite"
+    },
+    {
+     "id": "c",
+     "text": "longe"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "de madrugada",
+   "feedbackCorrect": "Insistência.",
+   "feedbackWrong": {
+    "b": "Noite muda a palavra.",
+    "c": "Longe muda a palavra."
+   },
+   "hint": "Lembre a compaixão de Deus.",
+   "learningObjective": "Lembrar a palavra exata do versículo (36:15).",
+   "evidence": [
+    "2 Crônicas 36:15"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga 2 Crônicas 33:13 a Lucas 15:20?",
+   "verseRef": "2 Crônicas 33:13",
+   "passageA": {
+    "ref": "2 Crônicas 33:13",
+    "text": "o trouxe de volta a Jerusalém"
+   },
+   "passageB": {
+    "ref": "Lucas 15:20"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "O Pai rejeita o filho"
+    },
+    {
+     "id": "b",
+     "text": "O filho nunca volta"
+    },
+    {
+     "id": "c",
+     "text": "O Pai acolhe quem volta"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "de volta",
+   "feedbackCorrect": "Lucas ecoa.",
+   "feedbackWrong": {
+    "a": "Acolhe.",
+    "b": "Ele volta."
+   },
+   "hint": "Pense no filho pródigo.",
+   "learningObjective": "Ligar o versículo ao seu contexto (33:13).",
+   "evidence": [
+    "2 Crônicas 33:13",
+    "Lucas 15:20"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em 2 Crônicas 36:17, toque o povo do rei que o SENHOR fez subir.",
+   "verseRef": "2 Crônicas 36:17",
+   "options": [
+    {
+     "id": "a",
+     "text": "caldeus"
+    },
+    {
+     "id": "b",
+     "text": "jovens"
+    },
+    {
+     "id": "c",
+     "text": "templo"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "o rei dos caldeus",
+   "feedbackCorrect": "Juízo.",
+   "feedbackWrong": {
+    "b": "\"jovens\" foram mortos.",
+    "c": "\"templo\" foi o lugar."
+   },
+   "hint": "Jovens foram vítimas e o templo, o lugar; ache o povo do rei inimigo.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (36:17).",
+   "evidence": [
+    "2 Crônicas 36:17"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de 2 Crônicas 35:23–24?",
+   "verseRef": "2 Crônicas 35:23–24",
+   "options": [
+    {
+     "id": "a",
+     "text": "Todo Judá chora por ele"
+    },
+    {
+     "id": "b",
+     "text": "Arqueiros ferem o rei"
+    },
+    {
+     "id": "c",
+     "text": "Servos o levam a Jerusalém"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "c",
+    "a"
+   ],
+   "evidenceSpan": "prantearam por Josias",
+   "feedbackCorrect": "Luto.",
+   "feedbackWrong": {
+    "default": "O choro vem por último."
+   },
+   "hint": "Pense na flecha, no carro e no luto.",
+   "learningObjective": "Reconhecer a sequência do texto (35:23–24).",
+   "evidence": [
+    "2 Crônicas 35:23–24"
+   ]
+  }
+ ]
 }

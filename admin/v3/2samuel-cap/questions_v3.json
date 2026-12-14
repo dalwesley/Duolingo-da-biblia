@@ -7404,35 +7404,35 @@
     "difficulty": "profundezas",
     "type": "find_in_text",
     "skill": "interpret",
-    "question": "Em 2 Samuel 11:3, toque o trecho que sustenta a leitura do episódio.",
-    "prompt": "Em 2 Samuel 11:3, toque o trecho que sustenta a leitura do episódio.",
-    "cue": "Em 2 Samuel 11:3, toque o trecho que sustenta a leitura do episódio.",
+    "question": "Em 2 Samuel 11:3, toque o que Davi ficou sabendo sobre Bate-Seba e devia tê-lo feito parar.",
+    "prompt": "Em 2 Samuel 11:3, toque o que Davi ficou sabendo sobre Bate-Seba e devia tê-lo feito parar.",
+    "cue": "Em 2 Samuel 11:3, toque o que Davi ficou sabendo sobre Bate-Seba e devia tê-lo feito parar.",
     "verseRef": "2 Samuel 11:3",
     "passageText": "E Davi enviou mensageiros para perguntar quem era aquela mulher; disseram-lhe: \"É Bate-Seba, filha de Eliã e mulher de Urias, o heteu.\"",
     "options": [
       {
         "id": "a",
-        "text": "enviou"
+        "text": "filha de Eliã"
       },
       {
         "id": "b",
-        "text": "perguntar"
+        "text": "mulher de Urias"
       },
       {
         "id": "c",
-        "text": "quem"
+        "text": "mensageiros"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
-    "evidenceSpan": "enviou",
-    "feedbackCorrect": "O texto aponta para esse trecho.",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
+    "evidenceSpan": "mulher de Urias",
+    "feedbackCorrect": "Davi soube que ela era mulher de Urias e, mesmo assim, seguiu adiante.",
     "feedbackWrong": {
-      "b": "Essa opção não é o trecho pedido.",
-      "c": "Essa opção não é o trecho pedido."
+      "a": "Ser filha de Eliã não era o impedimento; o peso está no casamento.",
+      "c": "Os mensageiros só levam a pergunta; a resposta traz o impedimento."
     },
-    "hint": "Procure no versículo o trecho pedido.",
-    "learningObjective": "Localizar no texto.",
+    "hint": "Que informação deveria ter feito Davi parar?",
+    "learningObjective": "Ver que Davi pecou sabendo que Bate-Seba era casada.",
     "evidence": [
       "2 Samuel 11:3"
     ]
@@ -8165,35 +8165,35 @@
     "difficulty": "profundezas",
     "type": "find_in_text",
     "skill": "interpret",
-    "question": "Em 2 Samuel 12:4, toque o trecho que sustenta a leitura do episódio.",
-    "prompt": "Em 2 Samuel 12:4, toque o trecho que sustenta a leitura do episódio.",
-    "cue": "Em 2 Samuel 12:4, toque o trecho que sustenta a leitura do episódio.",
+    "question": "Em 2 Samuel 12:4, toque o que o rico tomou em vez de usar o que era seu.",
+    "prompt": "Em 2 Samuel 12:4, toque o que o rico tomou em vez de usar o que era seu.",
+    "cue": "Em 2 Samuel 12:4, toque o que o rico tomou em vez de usar o que era seu.",
     "verseRef": "2 Samuel 12:4",
     "passageText": "E, quando um viajante chegou à casa do homem rico, ele não quis usar de suas ovelhas e do gado para preparar um banquete para ele; mas, pelo contrário, tomou a cordeirinha do homem pobre e a preparou para o viajante.",
     "options": [
       {
         "id": "a",
-        "text": "homem"
+        "text": "suas ovelhas"
       },
       {
         "id": "b",
-        "text": "viajante"
+        "text": "banquete"
       },
       {
         "id": "c",
-        "text": "chegou"
+        "text": "cordeirinha"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
-    "evidenceSpan": "viajante",
-    "feedbackCorrect": "O texto aponta para esse trecho.",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "evidenceSpan": "cordeirinha",
+    "feedbackCorrect": "O rico poupou o próprio rebanho e tomou a cordeirinha do pobre, como Davi fez com Urias.",
     "feedbackWrong": {
-      "a": "Essa opção não é o trecho pedido.",
-      "c": "Essa opção não é o trecho pedido."
+      "a": "As ovelhas eram do rico, e ele não quis usá-las.",
+      "b": "O banquete é o motivo; a pergunta é o que ele tomou."
     },
-    "hint": "Procure no versículo o trecho pedido.",
-    "learningObjective": "Localizar no texto.",
+    "hint": "Compare o que o rico tinha com o que ele pegou.",
+    "learningObjective": "Ligar a parábola de Natã ao pecado de Davi.",
     "evidence": [
       "2 Samuel 12:4"
     ]
@@ -8926,15 +8926,15 @@
     "difficulty": "profundezas",
     "type": "find_in_text",
     "skill": "interpret",
-    "question": "Em 2 Samuel 13:21, toque o trecho que sustenta a leitura do episódio.",
-    "prompt": "Em 2 Samuel 13:21, toque o trecho que sustenta a leitura do episódio.",
-    "cue": "Em 2 Samuel 13:21, toque o trecho que sustenta a leitura do episódio.",
+    "question": "Em 2 Samuel 13:21, toque a reação de Davi ao saber do crime de Amnom.",
+    "prompt": "Em 2 Samuel 13:21, toque a reação de Davi ao saber do crime de Amnom.",
+    "cue": "Em 2 Samuel 13:21, toque a reação de Davi ao saber do crime de Amnom.",
     "verseRef": "2 Samuel 13:21",
     "passageText": "E, ao ouvir o rei Davi todas essas coisas, acendeu-se grandemente a sua ira.",
     "options": [
       {
         "id": "a",
-        "text": "Davi"
+        "text": "ira"
       },
       {
         "id": "b",
@@ -8942,19 +8942,19 @@
       },
       {
         "id": "c",
-        "text": "essas"
+        "text": "grandemente"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
-    "evidenceSpan": "ouvir",
-    "feedbackCorrect": "O texto aponta para esse trecho.",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "evidenceSpan": "ira",
+    "feedbackCorrect": "Davi sente grande ira, mas o relato não mostra nenhuma ação contra Amnom.",
     "feedbackWrong": {
-      "a": "Essa opção não é o trecho pedido.",
-      "c": "Essa opção não é o trecho pedido."
+      "b": "Ouvir é como ele soube; a pergunta é o que ele sentiu.",
+      "c": "Grandemente diz o tamanho; toque o que ele sentiu."
     },
-    "hint": "Procure no versículo o trecho pedido.",
-    "learningObjective": "Localizar no texto.",
+    "hint": "Procure o sentimento do rei, não como ele soube.",
+    "learningObjective": "Notar a ira de Davi sem ação contra Amnom.",
     "evidence": [
       "2 Samuel 13:21"
     ]
@@ -10449,35 +10449,35 @@
     "difficulty": "profundezas",
     "type": "find_in_text",
     "skill": "interpret",
-    "question": "Em 2 Samuel 15:15, toque o trecho que sustenta a leitura do episódio.",
-    "prompt": "Em 2 Samuel 15:15, toque o trecho que sustenta a leitura do episódio.",
-    "cue": "Em 2 Samuel 15:15, toque o trecho que sustenta a leitura do episódio.",
+    "question": "Em 2 Samuel 15:15, toque a palavra que mostra a lealdade dos servos a Davi na fuga.",
+    "prompt": "Em 2 Samuel 15:15, toque a palavra que mostra a lealdade dos servos a Davi na fuga.",
+    "cue": "Em 2 Samuel 15:15, toque a palavra que mostra a lealdade dos servos a Davi na fuga.",
     "verseRef": "2 Samuel 15:15",
     "passageText": "Os servos do rei disseram ao rei: Aqui estão os teus servos, prontos para realizar tudo o que o rei, nosso senhor, determinar.",
     "options": [
       {
         "id": "a",
-        "text": "Aqui"
-      },
-      {
-        "id": "b",
         "text": "disseram"
       },
       {
+        "id": "b",
+        "text": "prontos"
+      },
+      {
         "id": "c",
-        "text": "servos"
+        "text": "determinar"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
-    "evidenceSpan": "servos",
-    "feedbackCorrect": "O texto aponta para esse trecho.",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
+    "evidenceSpan": "prontos",
+    "feedbackCorrect": "Na fuga, os servos se dizem prontos para tudo o que o rei determinar.",
     "feedbackWrong": {
-      "a": "Essa opção não é o trecho pedido.",
-      "b": "Essa opção não é o trecho pedido."
+      "a": "Disseram só abre a fala; a lealdade está no que eles dizem.",
+      "c": "Determinar é o que o rei faz; a palavra dos servos é outra."
     },
-    "hint": "Procure no versículo o trecho pedido.",
-    "learningObjective": "Localizar no texto.",
+    "hint": "Procure como os servos se descrevem.",
+    "learningObjective": "Ver a lealdade dos servos a Davi na hora da fuga.",
     "evidence": [
       "2 Samuel 15:15"
     ]
@@ -11210,35 +11210,35 @@
     "difficulty": "profundezas",
     "type": "find_in_text",
     "skill": "interpret",
-    "question": "Em 2 Samuel 16:8, toque o trecho que sustenta a leitura do episódio.",
-    "prompt": "Em 2 Samuel 16:8, toque o trecho que sustenta a leitura do episódio.",
-    "cue": "Em 2 Samuel 16:8, toque o trecho que sustenta a leitura do episódio.",
+    "question": "Em 2 Samuel 16:8, toque como Simei chama Davi.",
+    "prompt": "Em 2 Samuel 16:8, toque como Simei chama Davi.",
+    "cue": "Em 2 Samuel 16:8, toque como Simei chama Davi.",
     "verseRef": "2 Samuel 16:8",
     "passageText": "O Senhor agora te retribuiu por todo o sangue da casa de Saul, cujo lugar usurpaste; o Senhor entregou o reino nas mãos de Absalão, teu filho. Eis-te agora em tua desgraça, pois és um homem de sangue.",
     "options": [
       {
         "id": "a",
-        "text": "agora"
+        "text": "casa de Saul"
       },
       {
         "id": "b",
-        "text": "Senhor"
+        "text": "teu filho"
       },
       {
         "id": "c",
-        "text": "retribuiu"
+        "text": "homem de sangue"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
-    "evidenceSpan": "Senhor",
-    "feedbackCorrect": "O texto aponta para esse trecho.",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "evidenceSpan": "homem de sangue",
+    "feedbackCorrect": "Simei acusa Davi de ser homem de sangue e o culpa pela queda da casa de Saul.",
     "feedbackWrong": {
-      "a": "Essa opção não é o trecho pedido.",
-      "c": "Essa opção não é o trecho pedido."
+      "a": "A casa de Saul é quem Simei diz que Davi feriu, não o nome que dá a Davi.",
+      "b": "Teu filho é Absalão, a quem o reino foi entregue."
     },
-    "hint": "Procure no versículo o trecho pedido.",
-    "learningObjective": "Localizar no texto.",
+    "hint": "Procure a acusação feita contra o próprio Davi.",
+    "learningObjective": "Reconhecer a acusação de Simei contra Davi.",
     "evidence": [
       "2 Samuel 16:8"
     ]
@@ -11971,35 +11971,35 @@
     "difficulty": "profundezas",
     "type": "find_in_text",
     "skill": "interpret",
-    "question": "Em 2 Samuel 17:8, toque o trecho que sustenta a leitura do episódio.",
-    "prompt": "Em 2 Samuel 17:8, toque o trecho que sustenta a leitura do episódio.",
-    "cue": "Em 2 Samuel 17:8, toque o trecho que sustenta a leitura do episódio.",
+    "question": "Em 2 Samuel 17:8, toque a imagem que Husai usa para frear o ataque de Absalão.",
+    "prompt": "Em 2 Samuel 17:8, toque a imagem que Husai usa para frear o ataque de Absalão.",
+    "cue": "Em 2 Samuel 17:8, toque a imagem que Husai usa para frear o ataque de Absalão.",
     "verseRef": "2 Samuel 17:8",
     "passageText": "Disse ainda Husai: Você conhece bem seu pai e seus homens, que são valentes e estão enfurecidos como uma ursa no campo, que teve seus filhotes roubados; e também seu pai é um homem de guerra e não passará a noite com o povo.",
     "options": [
       {
         "id": "a",
-        "text": "Você"
+        "text": "ursa"
       },
       {
         "id": "b",
-        "text": "ainda"
+        "text": "valentes"
       },
       {
         "id": "c",
-        "text": "Husai"
+        "text": "homem de guerra"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
-    "evidenceSpan": "ainda",
-    "feedbackCorrect": "O texto aponta para esse trecho.",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "evidenceSpan": "ursa",
+    "feedbackCorrect": "Husai compara Davi e seus homens a uma ursa sem filhotes para assustar Absalão.",
     "feedbackWrong": {
-      "a": "Essa opção não é o trecho pedido.",
-      "c": "Essa opção não é o trecho pedido."
+      "b": "Valentes descreve os homens; a imagem é uma comparação.",
+      "c": "Homem de guerra descreve Davi sem comparação; procure a imagem."
     },
-    "hint": "Procure no versículo o trecho pedido.",
-    "learningObjective": "Localizar no texto.",
+    "hint": "Procure a comparação que Husai faz.",
+    "learningObjective": "Ver como o conselho de Husai usa o medo para salvar Davi.",
     "evidence": [
       "2 Samuel 17:8"
     ]
@@ -12732,35 +12732,35 @@
     "difficulty": "profundezas",
     "type": "find_in_text",
     "skill": "interpret",
-    "question": "Em 2 Samuel 18:13, toque o trecho que sustenta a leitura do episódio.",
-    "prompt": "Em 2 Samuel 18:13, toque o trecho que sustenta a leitura do episódio.",
-    "cue": "Em 2 Samuel 18:13, toque o trecho que sustenta a leitura do episódio.",
+    "question": "Em 2 Samuel 18:13, toque por que o soldado não quis matar Absalão.",
+    "prompt": "Em 2 Samuel 18:13, toque por que o soldado não quis matar Absalão.",
+    "cue": "Em 2 Samuel 18:13, toque por que o soldado não quis matar Absalão.",
     "verseRef": "2 Samuel 18:13",
     "passageText": "Se eu tivesse agido traiçoeiramente contra a vida dele, nada disso ficaria oculto ao rei, e você mesmo se oporia a isso.",
     "options": [
       {
         "id": "a",
-        "text": "agido"
+        "text": "traiçoeiramente"
       },
       {
         "id": "b",
-        "text": "contra"
+        "text": "oculto ao rei"
       },
       {
         "id": "c",
-        "text": "traiçoeiramente"
+        "text": "contra a vida"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
-    "evidenceSpan": "agido",
-    "feedbackCorrect": "O texto aponta para esse trecho.",
+    "correctOptionId": "b",
+    "correctAnswer": "b",
+    "evidenceSpan": "oculto ao rei",
+    "feedbackCorrect": "Ele sabia que nada ficaria oculto ao rei, que tinha pedido para poupar Absalão.",
     "feedbackWrong": {
-      "b": "Essa opção não é o trecho pedido.",
-      "c": "Essa opção não é o trecho pedido."
+      "a": "Traiçoeiramente descreve o ato que ele recusou, não o motivo.",
+      "c": "Contra a vida diz o que seria o ato; o motivo vem depois."
     },
-    "hint": "Procure no versículo o trecho pedido.",
-    "learningObjective": "Localizar no texto.",
+    "hint": "Procure o que aconteceria se ele agisse.",
+    "learningObjective": "Ver que a ordem do rei pesava sobre os soldados.",
     "evidence": [
       "2 Samuel 18:13"
     ]
@@ -13493,35 +13493,35 @@
     "difficulty": "profundezas",
     "type": "find_in_text",
     "skill": "interpret",
-    "question": "Em 2 Samuel 19:6, toque o trecho que sustenta a leitura do episódio.",
-    "prompt": "Em 2 Samuel 19:6, toque o trecho que sustenta a leitura do episódio.",
-    "cue": "Em 2 Samuel 19:6, toque o trecho que sustenta a leitura do episódio.",
+    "question": "Em 2 Samuel 19:6, toque quem Davi ama, segundo Joabe.",
+    "prompt": "Em 2 Samuel 19:6, toque quem Davi ama, segundo Joabe.",
+    "cue": "Em 2 Samuel 19:6, toque quem Davi ama, segundo Joabe.",
     "verseRef": "2 Samuel 19:6",
     "passageText": "Amando os que te odeiam e odiando os que te amam; hoje tu dás a entender que tanto príncipes quanto servos não valem nada para ti; porque percebo que, se Absalão estivesse vivo e todos nós mortos, isso te agradaria.",
     "options": [
       {
         "id": "a",
-        "text": "odeiam"
+        "text": "te amam"
       },
       {
         "id": "b",
-        "text": "odiando"
+        "text": "príncipes"
       },
       {
         "id": "c",
-        "text": "Amando"
+        "text": "te odeiam"
       }
     ],
     "correctOptionId": "c",
     "correctAnswer": "c",
-    "evidenceSpan": "Amando",
-    "feedbackCorrect": "O texto aponta para esse trecho.",
+    "evidenceSpan": "te odeiam",
+    "feedbackCorrect": "Joabe acusa Davi de amar os que o odeiam, chorando Absalão e esquecendo os fiéis.",
     "feedbackWrong": {
-      "a": "Essa opção não é o trecho pedido.",
-      "b": "Essa opção não é o trecho pedido."
+      "a": "Os que o amam são os que Davi odeia, diz Joabe.",
+      "b": "Príncipes e servos são os que Davi faz parecer sem valor."
     },
-    "hint": "Procure no versículo o trecho pedido.",
-    "learningObjective": "Localizar no texto.",
+    "hint": "Joabe vira o amor de Davi do avesso.",
+    "learningObjective": "Entender a repreensão de Joabe após a morte de Absalão.",
     "evidence": [
       "2 Samuel 19:6"
     ]
@@ -14254,35 +14254,35 @@
     "difficulty": "profundezas",
     "type": "find_in_text",
     "skill": "interpret",
-    "question": "Em 2 Samuel 20:4, toque o trecho que sustenta a leitura do episódio.",
-    "prompt": "Em 2 Samuel 20:4, toque o trecho que sustenta a leitura do episódio.",
-    "cue": "Em 2 Samuel 20:4, toque o trecho que sustenta a leitura do episódio.",
+    "question": "Em 2 Samuel 20:4, toque o prazo que o rei dá a Amasa.",
+    "prompt": "Em 2 Samuel 20:4, toque o prazo que o rei dá a Amasa.",
+    "cue": "Em 2 Samuel 20:4, toque o prazo que o rei dá a Amasa.",
     "verseRef": "2 Samuel 20:4",
     "passageText": "Disse ainda o rei a Amasa: \"Convoca-me os homens de Judá dentro de três dias e, então, apresenta-te aqui.\"",
     "options": [
       {
         "id": "a",
-        "text": "Disse"
+        "text": "três dias"
       },
       {
         "id": "b",
-        "text": "Convoca"
+        "text": "homens de Judá"
       },
       {
         "id": "c",
-        "text": "ainda"
+        "text": "Amasa"
       }
     ],
     "correctOptionId": "a",
     "correctAnswer": "a",
-    "evidenceSpan": "Disse",
-    "feedbackCorrect": "O texto aponta para esse trecho.",
+    "evidenceSpan": "três dias",
+    "feedbackCorrect": "Davi dá a Amasa só três dias; a demora dele vai custar caro.",
     "feedbackWrong": {
-      "b": "Essa opção não é o trecho pedido.",
-      "c": "Essa opção não é o trecho pedido."
+      "b": "Os homens de Judá são quem Amasa deve convocar, não o prazo.",
+      "c": "Amasa recebe a ordem; o prazo está na fala do rei."
     },
-    "hint": "Procure no versículo o trecho pedido.",
-    "learningObjective": "Localizar no texto.",
+    "hint": "Procure o limite de tempo na ordem.",
+    "learningObjective": "Notar a urgência da ordem de Davi a Amasa.",
     "evidence": [
       "2 Samuel 20:4"
     ]
@@ -15015,35 +15015,35 @@
     "difficulty": "profundezas",
     "type": "find_in_text",
     "skill": "interpret",
-    "question": "Em 2 Samuel 21:5, toque o trecho que sustenta a leitura do episódio.",
-    "prompt": "Em 2 Samuel 21:5, toque o trecho que sustenta a leitura do episódio.",
-    "cue": "Em 2 Samuel 21:5, toque o trecho que sustenta a leitura do episódio.",
+    "question": "Em 2 Samuel 21:5, toque o que os gibeonitas dizem que Saul fez com eles.",
+    "prompt": "Em 2 Samuel 21:5, toque o que os gibeonitas dizem que Saul fez com eles.",
+    "cue": "Em 2 Samuel 21:5, toque o que os gibeonitas dizem que Saul fez com eles.",
     "verseRef": "2 Samuel 21:5",
     "passageText": "E disseram ao rei: Quanto ao homem que nos destruiu e intentou nos fazer perecer, de modo que não pudéssemos subsistir em nenhuma parte de Israel.",
     "options": [
       {
         "id": "a",
-        "text": "homem"
+        "text": "disseram"
       },
       {
         "id": "b",
-        "text": "Quanto"
+        "text": "nos destruiu"
       },
       {
         "id": "c",
-        "text": "destruiu"
+        "text": "Israel"
       }
     ],
     "correctOptionId": "b",
     "correctAnswer": "b",
-    "evidenceSpan": "Quanto",
-    "feedbackCorrect": "O texto aponta para esse trecho.",
+    "evidenceSpan": "nos destruiu",
+    "feedbackCorrect": "Os gibeonitas lembram que Saul os destruiu e quis fazê-los perecer.",
     "feedbackWrong": {
-      "a": "Essa opção não é o trecho pedido.",
-      "c": "Essa opção não é o trecho pedido."
+      "a": "Disseram só abre a fala; o crime de Saul está nela.",
+      "c": "Israel é onde eles queriam viver, não o que Saul fez."
     },
-    "hint": "Procure no versículo o trecho pedido.",
-    "learningObjective": "Localizar no texto.",
+    "hint": "Procure o verbo da acusação contra Saul.",
+    "learningObjective": "Ver a causa da fome: o mal de Saul contra os gibeonitas.",
     "evidence": [
       "2 Samuel 21:5"
     ]
@@ -15776,35 +15776,35 @@
     "difficulty": "profundezas",
     "type": "find_in_text",
     "skill": "interpret",
-    "question": "Em 2 Samuel 22:7, toque o trecho que sustenta a leitura do episódio.",
-    "prompt": "Em 2 Samuel 22:7, toque o trecho que sustenta a leitura do episódio.",
-    "cue": "Em 2 Samuel 22:7, toque o trecho que sustenta a leitura do episódio.",
+    "question": "Em 2 Samuel 22:7, toque o que Deus fez quando Davi clamou na angústia.",
+    "prompt": "Em 2 Samuel 22:7, toque o que Deus fez quando Davi clamou na angústia.",
+    "cue": "Em 2 Samuel 22:7, toque o que Deus fez quando Davi clamou na angústia.",
     "verseRef": "2 Samuel 22:7",
     "passageText": "Na minha angústia, invoquei o Senhor e clamei ao meu Deus; do seu templo, ele ouviu a minha voz, e o meu clamor chegou até os seus ouvidos.",
     "options": [
       {
         "id": "a",
-        "text": "minha"
-      },
-      {
-        "id": "b",
         "text": "invoquei"
       },
       {
+        "id": "b",
+        "text": "templo"
+      },
+      {
         "id": "c",
-        "text": "angústia"
+        "text": "ouviu"
       }
     ],
-    "correctOptionId": "a",
-    "correctAnswer": "a",
-    "evidenceSpan": "minha",
-    "feedbackCorrect": "O texto aponta para esse trecho.",
+    "correctOptionId": "c",
+    "correctAnswer": "c",
+    "evidenceSpan": "ouviu",
+    "feedbackCorrect": "Davi invocou na angústia e Deus, do seu templo, ouviu a sua voz.",
     "feedbackWrong": {
-      "b": "Essa opção não é o trecho pedido.",
-      "c": "Essa opção não é o trecho pedido."
+      "a": "Invocar é o que Davi fez; a pergunta é a resposta de Deus.",
+      "b": "O templo é de onde Deus ouviu, não o que ele fez."
     },
-    "hint": "Procure no versículo o trecho pedido.",
-    "learningObjective": "Localizar no texto.",
+    "hint": "Procure a ação de Deus, não a de Davi.",
+    "learningObjective": "Ver que Deus ouve quem clama na angústia.",
     "evidence": [
       "2 Samuel 22:7"
     ]
@@ -16537,35 +16537,35 @@
     "difficulty": "profundezas",
     "type": "find_in_text",
     "skill": "interpret",
-    "question": "Em 2 Samuel 23:7, toque o trecho que sustenta a leitura do episódio.",
-    "prompt": "Em 2 Samuel 23:7, toque o trecho que sustenta a leitura do episódio.",
-    "cue": "Em 2 Samuel 23:7, toque o trecho que sustenta a leitura do episódio.",
+    "question": "Em 2 Samuel 23:7, toque o fim dos ímpios nas últimas palavras de Davi.",
+    "prompt": "Em 2 Samuel 23:7, toque o fim dos ímpios nas últimas palavras de Davi.",
+    "cue": "Em 2 Samuel 23:7, toque o fim dos ímpios nas últimas palavras de Davi.",
     "verseRef": "2 Samuel 23:7",
     "passageText": "Mas quem os tocar se armará de ferro e da haste de uma lança; e a fogo será totalmente queimado no seu lugar.",
     "options": [
       {
         "id": "a",
-        "text": "tocar"
+        "text": "queimado"
       },
       {
         "id": "b",
-        "text": "armará"
+        "text": "ferro"
       },
       {
         "id": "c",
-        "text": "quem"
+        "text": "lança"
       }
     ],
-    "correctOptionId": "c",
-    "correctAnswer": "c",
-    "evidenceSpan": "quem",
-    "feedbackCorrect": "O texto aponta para esse trecho.",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "evidenceSpan": "queimado",
+    "feedbackCorrect": "Os ímpios, como espinhos, acabam queimados no fogo.",
     "feedbackWrong": {
-      "a": "Essa opção não é o trecho pedido.",
-      "b": "Essa opção não é o trecho pedido."
+      "b": "O ferro é a ferramenta de quem os toca, não o fim deles.",
+      "c": "A haste da lança é ferramenta, não o fim dos ímpios."
     },
-    "hint": "Procure no versículo o trecho pedido.",
-    "learningObjective": "Localizar no texto.",
+    "hint": "Os espinhos do verso anterior terminam como?",
+    "learningObjective": "Ver o destino dos ímpios nas últimas palavras de Davi.",
     "evidence": [
       "2 Samuel 23:7"
     ]
@@ -17298,35 +17298,35 @@
     "difficulty": "profundezas",
     "type": "find_in_text",
     "skill": "interpret",
-    "question": "Em 2 Samuel 24:13, toque o trecho que sustenta a leitura do episódio.",
-    "prompt": "Em 2 Samuel 24:13, toque o trecho que sustenta a leitura do episódio.",
-    "cue": "Em 2 Samuel 24:13, toque o trecho que sustenta a leitura do episódio.",
+    "question": "Em 2 Samuel 24:13, toque o castigo que duraria três dias.",
+    "prompt": "Em 2 Samuel 24:13, toque o castigo que duraria três dias.",
+    "cue": "Em 2 Samuel 24:13, toque o castigo que duraria três dias.",
     "verseRef": "2 Samuel 24:13",
     "passageText": "Veio, pois, Gad a Davi e lhe disse: Você prefere que sete anos de fome venham à sua terra, ou que, por três meses, você fuja diante de seus inimigos, sendo perseguido por eles, ou que haja peste em sua terra por três dias? Delibere agora e veja que resposta devo dar àquele que me enviou.",
     "options": [
       {
         "id": "a",
-        "text": "Davi"
+        "text": "fome"
       },
       {
         "id": "b",
-        "text": "Veio"
+        "text": "peste"
       },
       {
         "id": "c",
-        "text": "disse"
+        "text": "inimigos"
       }
     ],
     "correctOptionId": "b",
     "correctAnswer": "b",
-    "evidenceSpan": "Veio",
-    "feedbackCorrect": "O texto aponta para esse trecho.",
+    "evidenceSpan": "peste",
+    "feedbackCorrect": "Gade oferece três castigos; a peste é o que duraria três dias.",
     "feedbackWrong": {
-      "a": "Essa opção não é o trecho pedido.",
-      "c": "Essa opção não é o trecho pedido."
+      "a": "A fome duraria sete anos, não três dias.",
+      "c": "A fuga dos inimigos duraria três meses."
     },
-    "hint": "Procure no versículo o trecho pedido.",
-    "learningObjective": "Localizar no texto.",
+    "hint": "Ligue cada castigo ao seu tempo.",
+    "learningObjective": "Distinguir os três castigos oferecidos a Davi.",
     "evidence": [
       "2 Samuel 24:13"
     ]
@@ -19241,35 +19241,35 @@
     "difficulty": "profundezas",
     "type": "find_in_text",
     "skill": "interpret",
-    "question": "Em 2 Samuel 9:1, toque o trecho que sustenta a leitura do episódio.",
-    "prompt": "Em 2 Samuel 9:1, toque o trecho que sustenta a leitura do episódio.",
-    "cue": "Em 2 Samuel 9:1, toque o trecho que sustenta a leitura do episódio.",
+    "question": "Em 2 Samuel 9:1, toque por amor a quem Davi quer fazer o bem.",
+    "prompt": "Em 2 Samuel 9:1, toque por amor a quem Davi quer fazer o bem.",
+    "cue": "Em 2 Samuel 9:1, toque por amor a quem Davi quer fazer o bem.",
     "verseRef": "2 Samuel 9:1",
     "passageText": "E Davi perguntou: Resta ainda alguém da casa de Saul, para que eu possa fazer um benefício a ele, por amor a Jônatas?",
     "options": [
       {
         "id": "a",
-        "text": "ainda"
+        "text": "Saul"
       },
       {
         "id": "b",
-        "text": "Resta"
+        "text": "Davi"
       },
       {
         "id": "c",
-        "text": "Davi"
+        "text": "Jônatas"
       }
     ],
     "correctOptionId": "c",
     "correctAnswer": "c",
-    "evidenceSpan": "Davi",
-    "feedbackCorrect": "O texto aponta para esse trecho.",
+    "evidenceSpan": "Jônatas",
+    "feedbackCorrect": "Davi procura alguém da casa de Saul por amor a Jônatas, honrando a aliança com o amigo.",
     "feedbackWrong": {
-      "a": "Essa opção não é o trecho pedido.",
-      "b": "Essa opção não é o trecho pedido."
+      "a": "A casa de Saul é onde Davi procura; o amor é a outro.",
+      "b": "Davi é quem faz o bem, não o motivo dele."
     },
-    "hint": "Procure no versículo o trecho pedido.",
-    "learningObjective": "Localizar no texto.",
+    "hint": "Leia o fim da pergunta de Davi.",
+    "learningObjective": "Ver a bondade de Davi nascida da aliança com Jônatas.",
     "evidence": [
       "2 Samuel 9:1"
     ]
@@ -19460,35 +19460,35 @@
     "difficulty": "profundezas",
     "type": "find_in_text",
     "skill": "interpret",
-    "question": "Em 2 Samuel 9:6, toque o trecho que sustenta a leitura do episódio.",
-    "prompt": "Em 2 Samuel 9:6, toque o trecho que sustenta a leitura do episódio.",
-    "cue": "Em 2 Samuel 9:6, toque o trecho que sustenta a leitura do episódio.",
+    "question": "Em 2 Samuel 9:6, toque como Mefibosete se apresenta a Davi.",
+    "prompt": "Em 2 Samuel 9:6, toque como Mefibosete se apresenta a Davi.",
+    "cue": "Em 2 Samuel 9:6, toque como Mefibosete se apresenta a Davi.",
     "verseRef": "2 Samuel 9:6",
     "passageText": "Entrando Mefibosete, filho de Jônatas, filho de Saul, diante de Davi, prostrou-se com o rosto em terra. Davi disse: Mefibosete! Ele respondeu: Aqui está teu servo.",
     "options": [
       {
         "id": "a",
-        "text": "filho"
+        "text": "teu servo"
       },
       {
         "id": "b",
-        "text": "Entrando"
+        "text": "filho de Jônatas"
       },
       {
         "id": "c",
         "text": "Mefibosete"
       }
     ],
-    "correctOptionId": "b",
-    "correctAnswer": "b",
-    "evidenceSpan": "Entrando",
-    "feedbackCorrect": "O texto aponta para esse trecho.",
+    "correctOptionId": "a",
+    "correctAnswer": "a",
+    "evidenceSpan": "teu servo",
+    "feedbackCorrect": "Neto de Saul, Mefibosete se prostra e se chama servo de Davi.",
     "feedbackWrong": {
-      "a": "Essa opção não é o trecho pedido.",
-      "c": "Essa opção não é o trecho pedido."
+      "b": "Filho de Jônatas é como o narrador o apresenta, não como ele se chama.",
+      "c": "Mefibosete é como Davi o chama; ele responde de outro jeito."
     },
-    "hint": "Procure no versículo o trecho pedido.",
-    "learningObjective": "Localizar no texto.",
+    "hint": "Procure a resposta dele a Davi.",
+    "learningObjective": "Ver a humildade de Mefibosete diante do rei.",
     "evidence": [
       "2 Samuel 9:6"
     ]

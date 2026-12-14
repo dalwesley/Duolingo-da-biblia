@@ -13,138 +13,124 @@
         "text": "Este vos será o limite do norte: desde o mar Grande marcareis até o monte Hor. Desde o monte Hor, marcareis até à entrada de Hamate; e os limites deste território se estenderão até Zedade. E este limite se estenderá até Zifrom, e suas saídas serão em Hazar-Enã; este será o limite de vocês ao norte. E, por limite do lado oriental, marcareis a fronteira desde Hazar-Enã até Sefã. E este limite descerá de Sefã até Ribla, para o lado oriental de Aim; depois, descerá ao longo da borda do mar de Quinerete, para o lado oriental. E descerá este limite ao longo do Jordão, e suas extremidades serão no mar Salgado; esta será a terra de vocês, segundo os limites de seu contorno."
       }
     ],
-    "context": "Cena de Os limites da terra: o Senhor instrui Israel sobre culto, pureza e vida santa.",
-    "keyword": "Senhor",
-    "keywordGloss": "Nome ou título central neste trecho.",
-    "focusQuestion": "O que esta cena pede de você diante de Deus?",
+    "context": "Antes da travessia, Deus traça a Moisés os limites de Canaã: sul, oeste, norte e leste.",
+    "keyword": "Limite",
+    "keywordGloss": "A linha que Deus marca para a herança.",
+    "focusQuestion": "Você aceita os limites que Deus traça?",
     "reflectionPrompts": [
-      "Os limites da terra",
-      "Fidelidade",
-      "Decisão"
+      "O sul",
+      "O mar e o norte",
+      "O leste e o Jordão"
     ],
     "facts": [
       {
-        "text": "O Senhor disse a Moisés.",
-        "evidenceRef": "Números 34:1",
-        "evidenceSpan": "O Senhor disse a Moisés"
-      },
-      {
-        "text": "Dê ordem aos filhos de Israel e diga.",
+        "text": "A herança era a terra de Canaã.",
         "evidenceRef": "Números 34:2",
-        "evidenceSpan": "Dê ordem aos filhos de Israel e diga"
+        "evidenceSpan": "a terra de Canaã"
       },
       {
-        "text": "A região sul vos será desde o deserto.",
+        "text": "O sul começava no deserto de Zin.",
         "evidenceRef": "Números 34:3",
-        "evidenceSpan": "A região sul vos será desde o deserto"
+        "evidenceSpan": "desde o deserto de Zin"
       },
       {
-        "text": "E esta fronteira irá ao redor do sul.",
-        "evidenceRef": "Números 34:4",
-        "evidenceSpan": "E esta fronteira irá ao redor do sul"
-      },
-      {
-        "text": "Rodeará este limite de Azmom até o ribeiro.",
-        "evidenceRef": "Números 34:5",
-        "evidenceSpan": "Rodeará este limite de Azmom até o ribeiro"
-      },
-      {
-        "text": "O mar Grande será o vosso limite ocidental.",
+        "text": "O mar Grande era o limite ocidental.",
         "evidenceRef": "Números 34:6",
         "evidenceSpan": "O mar Grande será o vosso limite ocidental"
+      },
+      {
+        "text": "O norte ia até o monte Hor.",
+        "evidenceRef": "Números 34:7",
+        "evidenceSpan": "até o monte Hor"
+      },
+      {
+        "text": "O leste descia pelo Jordão ao mar Salgado.",
+        "evidenceRef": "Números 34:12",
+        "evidenceSpan": "suas extremidades serão no mar Salgado"
       }
     ],
     "keyTerms": [
       {
-        "term": "Senhor",
-        "gloss": "Nome ou título central neste trecho."
+        "term": "Zin",
+        "gloss": "Deserto ao sul."
       },
       {
-        "term": "Moisés",
-        "gloss": "Nome ou título central neste trecho."
+        "term": "mar Grande",
+        "gloss": "O Mediterrâneo."
       },
       {
-        "term": "terra",
-        "gloss": "Nome ou título central neste trecho."
+        "term": "Quinerete",
+        "gloss": "O mar da Galileia."
       }
     ],
     "structure": [
       {
-        "label": "O senhor disse a moisés",
-        "evidenceRef": "Números 34:1"
+        "label": "A ordem",
+        "evidenceRef": "Números 34:1–2"
       },
       {
-        "label": "Dê ordem aos filhos de israel",
-        "evidenceRef": "Números 34:2"
+        "label": "O sul e o oeste",
+        "evidenceRef": "Números 34:3–6"
       },
       {
-        "label": "A região sul vos será desde",
-        "evidenceRef": "Números 34:3"
+        "label": "O norte",
+        "evidenceRef": "Números 34:7–9"
       },
       {
-        "label": "E esta fronteira irá ao redor",
-        "evidenceRef": "Números 34:4"
+        "label": "O leste",
+        "evidenceRef": "Números 34:10–12"
       }
     ],
     "relations": [
       {
         "kind": "sequência",
-        "text": "O texto liga as partes com \"Quando\".",
-        "marker": "Quando",
-        "evidenceRef": "Números 34:2"
+        "text": "Depois de Aim, o limite desce pela borda de Quinerete.",
+        "marker": "depois",
+        "evidenceRef": "Números 34:11"
       },
       {
-        "kind": "sequência",
-        "text": "O relato avança de um gesto ao seguinte.",
-        "marker": null,
-        "evidenceRef": "Números 34:2"
+        "kind": "resultado",
+        "text": "Com o contorno fechado, esta é a terra deles.",
+        "marker": "esta será a terra de vocês",
+        "evidenceRef": "Números 34:12"
       }
     ],
     "crossRefs": [
       {
-        "ref": "Salmos 95:8–9",
-        "bridge": "Meribá e Massá",
-        "text": "Não endureçam os seus corações como em Meribá no dia da provocação e da tentação, no deserto. Quando seus pais me tentaram, puseram-me à prova, apesar de terem visto as minhas obras."
+        "ref": "Gênesis 15:18",
+        "bridge": "A terra prometida a Abrão",
+        "text": "Naquele dia, o Senhor estabeleceu um pacto com Abrão, dizendo: À tua descendência dei esta terra, desde o rio do Egito até o grande rio Eufrates."
       },
       {
-        "ref": "Hebreus 7:23–24",
-        "bridge": "Sacerdócio permanente",
-        "text": "E, na verdade, aqueles foram feitos sacerdotes em maior número, pois a morte os impedia de continuar. Mas este, porque permanece para sempre, possui um sacerdócio que não muda."
-      },
-      {
-        "ref": "Hebreus 3:7–8",
-        "bridge": "Não endureçam o coração",
-        "text": "Assim, portanto, como diz o Espírito Santo: Hoje, se ouvirdes a voz dEle, Não endureçais os vossos corações, como ocorreu na provocação, no dia da tentação no deserto."
+        "ref": "Josué 21:43",
+        "bridge": "Deus deu toda a terra",
+        "text": "Assim, o Senhor concedeu a Israel toda a terra que prometeu dar a seus pais; e eles tomaram posse dela e habitaram nela."
       }
     ],
     "misreadings": [
       {
-        "text": "O culto é só formalidade; o Senhor não se importa com o detalhe.",
-        "why": "O texto detalha oferta, sangue e altar com precisão."
+        "text": "Os limites foram escolhidos pelo povo.",
+        "why": "O Senhor os dá a Moisés (34:1-2)."
       },
       {
-        "text": "Qualquer animal ou gesto serve, mesmo contra a regra do texto.",
-        "why": "Há exigências claras: sem defeito, lugar e rito definidos."
+        "text": "O limite ocidental era o Jordão.",
+        "why": "Era o mar Grande (34:6)."
       },
       {
-        "text": "Santidade é só sentimento, sem distinção prática.",
-        "why": "O texto exige distinguir limpo e imundo, santo e profano."
+        "text": "A terra não tinha fronteira ao norte.",
+        "why": "Ia a Hazar-Enã (34:9)."
       }
     ],
     "centralInsight": "A herança tem limites dados por Deus, não inventados pelo povo.",
-    "anchorQuestion": "O que Números 34:1 destaca neste trecho?",
+    "anchorQuestion": "Qual era o limite ocidental da terra?",
     "relatedVerses": [
       {
-        "reference": "Salmos 95:8–9",
-        "reason": "Meribá e Massá"
+        "reference": "Gênesis 15:18",
+        "reason": "A terra prometida a Abrão"
       },
       {
-        "reference": "Hebreus 7:23–24",
-        "reason": "Sacerdócio permanente"
-      },
-      {
-        "reference": "Hebreus 3:7–8",
-        "reason": "Não endureçam o coração"
+        "reference": "Josué 21:43",
+        "reason": "Deus deu toda a terra"
       }
     ]
   },
@@ -156,11 +142,11 @@
       "difficulty": "semente",
       "type": "true_false",
       "skill": "observe",
-      "question": "Em Números 34:1, o texto inclui O Senhor disse a Moisés.",
-      "prompt": "Em Números 34:1, o texto inclui O Senhor disse a Moisés.",
-      "cue": "Em Números 34:1, o texto inclui O Senhor disse a Moisés.",
-      "verseRef": "Números 34:1",
-      "passageText": "O Senhor disse a Moisés:",
+      "question": "Em Números 34:6, o mar Grande seria o limite ocidental da terra.",
+      "prompt": "Em Números 34:6, o mar Grande seria o limite ocidental da terra.",
+      "cue": "Em Números 34:6, o mar Grande seria o limite ocidental da terra.",
+      "verseRef": "Números 34:6",
+      "passageText": "O mar Grande será o vosso limite ocidental; este será a fronteira do ocidente.",
       "options": [
         {
           "id": "true",
@@ -173,15 +159,15 @@
       ],
       "correctOptionId": "true",
       "correctAnswer": "true",
-      "evidenceSpan": "O Senhor disse a Moisés",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
+      "evidenceSpan": "O mar Grande será o vosso limite ocidental",
+      "feedbackCorrect": "O oeste era o mar.",
       "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
+        "false": "O verso cita o mar Grande."
       },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Números 34:1 afirma.",
+      "hint": "Veja o limite do ocidente.",
+      "learningObjective": "Julgar uma afirmação pelo texto (34:6).",
       "evidence": [
-        "Números 34:1"
+        "Números 34:6"
       ]
     },
     {
@@ -191,37 +177,37 @@
       "difficulty": "semente",
       "type": "find_in_text",
       "skill": "observe",
-      "question": "Em Números 34:1, toque quem ou o quê o versículo destaca.",
-      "prompt": "Em Números 34:1, toque quem ou o quê o versículo destaca.",
-      "cue": "Em Números 34:1, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Números 34:1",
-      "passageText": "O Senhor disse a Moisés:",
+      "question": "Em Números 34:3, toque o deserto onde começava a região sul.",
+      "prompt": "Em Números 34:3, toque o deserto onde começava a região sul.",
+      "cue": "Em Números 34:3, toque o deserto onde começava a região sul.",
+      "verseRef": "Números 34:3",
+      "passageText": "A região sul vos será desde o deserto de Zin até aos limites de Edom; e o limite do sul vos será desde a extremidade do mar Morto em direção ao oriente.",
       "options": [
         {
           "id": "a",
-          "text": "Moisés"
+          "text": "Edom"
         },
         {
           "id": "b",
-          "text": "Senhor"
+          "text": "Zin"
         },
         {
           "id": "c",
-          "text": "disse"
+          "text": "Morto"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "Senhor",
-      "feedbackCorrect": "O versículo destaca Senhor.",
+      "evidenceSpan": "desde o deserto de Zin",
+      "feedbackCorrect": "O sul parte de Zin.",
       "feedbackWrong": {
-        "a": "Essa opção aparece no texto, mas não é o alvo.",
-        "c": "Essa opção aparece no texto, mas não responde ao pedido."
+        "a": "Edom é o vizinho.",
+        "c": "Morto é o mar."
       },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
+      "hint": "Procure o nome do deserto.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (34:3).",
       "evidence": [
-        "Números 34:1"
+        "Números 34:3"
       ]
     },
     {
@@ -231,42 +217,42 @@
       "difficulty": "semente",
       "type": "choice",
       "skill": "observe",
-      "question": "Segundo Números 34:3, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Números 34:3, o que o texto apresenta com clareza.",
-      "cue": "Segundo Números 34:3, o que o texto apresenta com clareza.",
-      "verseRef": "Números 34:3",
-      "passageText": "A região sul vos será desde o deserto de Zin até aos limites de Edom; e o limite do sul vos será desde a extremidade do mar Morto em direção ao oriente.",
+      "question": "Segundo Números 34:7, para onde ia o limite norte desde o mar Grande?",
+      "prompt": "Segundo Números 34:7, para onde ia o limite norte desde o mar Grande?",
+      "cue": "Segundo Números 34:7, para onde ia o limite norte desde o mar Grande?",
+      "verseRef": "Números 34:7",
+      "passageText": "Este vos será o limite do norte: desde o mar Grande marcareis até o monte Hor.",
       "options": [
         {
           "id": "a",
-          "text": "O texto deixa claro: a região sul vos será desde o deserto de Zin até aos limites"
+          "text": "Ao monte Nebo"
         },
         {
           "id": "b",
-          "text": "O silêncio total sem nenhuma fala"
+          "text": "Ao monte Sinai"
         },
         {
           "id": "c",
-          "text": "A ausência de qualquer personagem"
+          "text": "Ao mar Morto"
         },
         {
           "id": "d",
-          "text": "A proibição de agir no relato"
+          "text": "Ao monte Hor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "A região sul vos será desde o deserto",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
+      "evidenceSpan": "marcareis até o monte Hor",
+      "feedbackCorrect": "O norte vai ao monte Hor.",
       "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
+        "a": "Nebo não é citado.",
+        "b": "O Sinai é ao sul.",
+        "c": "O mar Morto é ao sul."
       },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
+      "hint": "Veja o monte citado.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (34:7).",
       "evidence": [
-        "Números 34:3"
+        "Números 34:7"
       ]
     },
     {
@@ -276,41 +262,41 @@
       "difficulty": "semente",
       "type": "order",
       "skill": "observe",
-      "question": "Monte Números 34:2 na ordem do texto.",
-      "prompt": "Monte Números 34:2 na ordem do texto.",
-      "cue": "Monte Números 34:2 na ordem do texto.",
-      "verseRef": "Números 34:2",
-      "passageText": "Dê ordem aos filhos de Israel e diga-lhes: Quando vocês entrarem na terra de Canaã, esta será a herança que receberão: a terra de Canaã, de acordo com os seus limites.",
+      "question": "Monte Números 34:12 na ordem do texto.",
+      "prompt": "Monte Números 34:12 na ordem do texto.",
+      "cue": "Monte Números 34:12 na ordem do texto.",
+      "verseRef": "Números 34:12",
+      "passageText": "E descerá este limite ao longo do Jordão, e suas extremidades serão no mar Salgado; esta será a terra de vocês, segundo os limites de seu contorno.",
       "options": [
         {
           "id": "a",
-          "text": "Dê ordem aos filhos"
+          "text": "esta será a terra de vocês, segundo os limites de seu contorno."
         },
         {
           "id": "b",
-          "text": "de Israel e diga"
+          "text": "E descerá este limite ao longo do Jordão"
         },
         {
           "id": "c",
-          "text": "lhes"
+          "text": "e suas extremidades serão no mar Salgado"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "b",
       "correctOrder": [
-        "a",
         "b",
-        "c"
+        "c",
+        "a"
       ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "Dê ordem aos filhos",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
+      "correctAnswer": "b,c,a",
+      "evidenceSpan": "ao longo do Jordão",
+      "feedbackCorrect": "Rio, mar, conclusão.",
       "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
+        "default": "A conclusão fecha o verso."
       },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
+      "hint": "Pense no rio que desce ao mar.",
+      "learningObjective": "Reconhecer a sequência do texto (34:12).",
       "evidence": [
-        "Números 34:2"
+        "Números 34:12"
       ]
     },
     {
@@ -320,38 +306,38 @@
       "difficulty": "semente",
       "type": "complete",
       "skill": "observe",
-      "question": "Em Números 34:4, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Números 34:4, complete a palavra que o texto usa com peso.",
-      "cue": "Em Números 34:4, complete a palavra que o texto usa com peso.",
-      "verseRef": "Números 34:4",
-      "passageText": "E esta fronteira irá ao redor do sul até a subida de Acrabim, e se estenderá até Zin; suas saídas serão ao sul de Cades-Barnéia, e seguirá até Hazar-Adar, passando por Azmon.",
-      "template": "E ___ fronteira irá ao redor do sul até a subida de Acrabim, e se estenderá até Zin; suas saídas serão ao sul de Cades-Barnéia, e seguirá até Hazar-Adar, passando por Azmon.",
+      "question": "Em Números 34:5: \"Rodeará este limite de Azmom até o ribeiro do ___\"",
+      "prompt": "Em Números 34:5: \"Rodeará este limite de Azmom até o ribeiro do ___\"",
+      "cue": "Em Números 34:5: \"Rodeará este limite de Azmom até o ribeiro do ___\"",
+      "verseRef": "Números 34:5",
+      "passageText": "Rodeará este limite de Azmom até o ribeiro do Egito; e as suas saídas serão para o lado do mar.",
+      "template": "Rodeará este limite de Azmom até o ribeiro do ___; e as suas saídas serão para o lado do mar.",
       "options": [
         {
           "id": "a",
-          "text": "Senhor"
+          "text": "Egito"
         },
         {
           "id": "b",
-          "text": "disse"
+          "text": "Arnom"
         },
         {
           "id": "c",
-          "text": "esta"
+          "text": "Jordão"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "esta",
-      "feedbackCorrect": "A palavra do versículo é esta.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "o ribeiro do Egito",
+      "feedbackCorrect": "O sul toca o ribeiro do Egito.",
       "feedbackWrong": {
-        "a": "Essa palavra não é a que o versículo usa aqui.",
-        "b": "Essa palavra não é a que o versículo usa aqui."
+        "b": "O Arnom é de Moabe.",
+        "c": "O Jordão é ao leste."
       },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
+      "hint": "Pense no ribeiro da fronteira sudoeste.",
+      "learningObjective": "Lembrar a palavra exata do versículo (34:5).",
       "evidence": [
-        "Números 34:4"
+        "Números 34:5"
       ]
     },
     {
@@ -361,45 +347,45 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Números 34:1 comunica que se liga a este contexto.",
-      "prompt": "O que Números 34:1 comunica que se liga a este contexto.",
-      "cue": "O que Números 34:1 comunica que se liga a este contexto.",
-      "verseRef": "Números 34:1",
-      "passageText": "O Senhor disse a Moisés:",
+      "question": "Diante disso, o que Números 34:2 mostra?",
+      "prompt": "Diante disso, o que Números 34:2 mostra?",
+      "cue": "Diante disso, o que Números 34:2 mostra?",
+      "verseRef": "Números 34:2",
+      "passageText": "Dê ordem aos filhos de Israel e diga-lhes: Quando vocês entrarem na terra de Canaã, esta será a herança que receberão: a terra de Canaã, de acordo com os seus limites.",
       "passageA": {
-        "ref": "Números 34:1",
-        "text": "O Senhor disse a Moisés:"
+        "ref": "Números 34:2",
+        "text": "Dê ordem aos filhos de Israel e diga-lhes: Quando vocês entrarem na terra de Canaã, esta será a herança que receberão: a terra de Canaã, de acordo com os seus limites."
       },
       "passageB": {
         "ref": "Contexto",
-        "text": "Cena de Os limites da terra: o Senhor instrui Israel sobre culto, pureza e vida santa."
+        "text": "Israel ainda estava nas campinas de Moabe, sem terra alguma."
       },
       "options": [
         {
           "id": "a",
-          "text": "Fuga de toda decisão"
+          "text": "Deus define a herança antes da conquista"
         },
         {
           "id": "b",
-          "text": "Silêncio sem Deus"
+          "text": "O povo escolhe sua própria terra"
         },
         {
           "id": "c",
-          "text": "Relato ligado ao contexto"
+          "text": "Moisés recusa dividir a terra"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "O",
-      "feedbackCorrect": "O versículo conversa com o contexto da cena.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "esta será a herança que receberão",
+      "feedbackCorrect": "A herança vem antes da posse.",
       "feedbackWrong": {
-        "a": "O texto chama a enfrentar, não a fugir.",
-        "b": "O texto fala no meio da história, não de silêncio vazio."
+        "b": "Deus escolhe.",
+        "c": "Moisés transmite."
       },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
+      "hint": "Veja quem define a herança.",
+      "learningObjective": "Ligar o versículo ao seu contexto (34:2).",
       "evidence": [
-        "Números 34:1"
+        "Números 34:2"
       ]
     },
     {
@@ -409,9 +395,9 @@
       "difficulty": "caminhada",
       "type": "true_false",
       "skill": "understand",
-      "question": "Em Números 34:2, a palavra Quando liga ideias no fluxo do texto.",
-      "prompt": "Em Números 34:2, a palavra Quando liga ideias no fluxo do texto.",
-      "cue": "Em Números 34:2, a palavra Quando liga ideias no fluxo do texto.",
+      "question": "Em Números 34:2, a herança recebida é a terra de Canaã de acordo com os seus limites.",
+      "prompt": "Em Números 34:2, a herança recebida é a terra de Canaã de acordo com os seus limites.",
+      "cue": "Em Números 34:2, a herança recebida é a terra de Canaã de acordo com os seus limites.",
       "verseRef": "Números 34:2",
       "passageText": "Dê ordem aos filhos de Israel e diga-lhes: Quando vocês entrarem na terra de Canaã, esta será a herança que receberão: a terra de Canaã, de acordo com os seus limites.",
       "options": [
@@ -426,13 +412,13 @@
       ],
       "correctOptionId": "true",
       "correctAnswer": "true",
-      "evidenceSpan": "Quando",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
+      "evidenceSpan": "de acordo com os seus limites",
+      "feedbackCorrect": "A herança tem limites.",
       "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
+        "false": "O verso fala de limites."
       },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Números 34:2 afirma.",
+      "hint": "Veja como a terra é descrita.",
+      "learningObjective": "Julgar uma afirmação pelo texto (34:2).",
       "evidence": [
         "Números 34:2"
       ]
@@ -444,37 +430,37 @@
       "difficulty": "caminhada",
       "type": "find_in_text",
       "skill": "understand",
-      "question": "Em Números 34:2, toque a palavra que marca a relação no texto.",
-      "prompt": "Em Números 34:2, toque a palavra que marca a relação no texto.",
-      "cue": "Em Números 34:2, toque a palavra que marca a relação no texto.",
-      "verseRef": "Números 34:2",
-      "passageText": "Dê ordem aos filhos de Israel e diga-lhes: Quando vocês entrarem na terra de Canaã, esta será a herança que receberão: a terra de Canaã, de acordo com os seus limites.",
+      "question": "Em Números 34:11, toque a palavra que marca a sequência do limite leste.",
+      "prompt": "Em Números 34:11, toque a palavra que marca a sequência do limite leste.",
+      "cue": "Em Números 34:11, toque a palavra que marca a sequência do limite leste.",
+      "verseRef": "Números 34:11",
+      "passageText": "E este limite descerá de Sefã até Ribla, para o lado oriental de Aim; depois, descerá ao longo da borda do mar de Quinerete, para o lado oriental.",
       "options": [
         {
           "id": "a",
-          "text": "ordem"
+          "text": "depois"
         },
         {
           "id": "b",
-          "text": "filhos"
+          "text": "borda"
         },
         {
           "id": "c",
-          "text": "Quando"
+          "text": "descerá"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "Quando",
-      "feedbackCorrect": "O versículo destaca Quando.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "depois, descerá",
+      "feedbackCorrect": "\"Depois\" marca a sequência.",
       "feedbackWrong": {
-        "a": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "b": "Essa opção aparece no texto, mas não é o alvo."
+        "b": "\"Borda\" é o lugar.",
+        "c": "\"Descerá\" é o movimento."
       },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
+      "hint": "Procure a palavra de tempo.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (34:11).",
       "evidence": [
-        "Números 34:2"
+        "Números 34:11"
       ]
     },
     {
@@ -484,42 +470,42 @@
       "difficulty": "caminhada",
       "type": "choice",
       "skill": "understand",
-      "question": "Segundo Números 34:4, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Números 34:4, o que o texto apresenta com clareza.",
-      "cue": "Segundo Números 34:4, o que o texto apresenta com clareza.",
-      "verseRef": "Números 34:4",
-      "passageText": "E esta fronteira irá ao redor do sul até a subida de Acrabim, e se estenderá até Zin; suas saídas serão ao sul de Cades-Barnéia, e seguirá até Hazar-Adar, passando por Azmon.",
+      "question": "Em Números 34:6–7, como o mar Grande se liga a dois limites?",
+      "prompt": "Em Números 34:6–7, como o mar Grande se liga a dois limites?",
+      "cue": "Em Números 34:6–7, como o mar Grande se liga a dois limites?",
+      "verseRef": "Números 34:6–7",
+      "passageText": "O mar Grande será o vosso limite ocidental; este será a fronteira do ocidente. Este vos será o limite do norte: desde o mar Grande marcareis até o monte Hor.",
       "options": [
         {
           "id": "a",
-          "text": "Nada de concreto acontece no trecho"
+          "text": "É somente o limite norte da terra"
         },
         {
           "id": "b",
-          "text": "Os personagens fogem de toda decisão"
+          "text": "É o limite sul e também o fim do leste"
         },
         {
           "id": "c",
-          "text": "O trecho registra o fato central com clareza"
+          "text": "Não marca limite algum da terra"
         },
         {
           "id": "d",
-          "text": "O texto apaga o nome de Deus da cena"
+          "text": "É o limite oeste e o começo do norte"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "E esta fronteira irá ao redor do sul",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
+      "evidenceSpan": "desde o mar Grande marcareis",
+      "feedbackCorrect": "O mar fecha o oeste e abre o norte.",
       "feedbackWrong": {
-        "a": "O texto não sustenta essa leitura.",
-        "b": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
+        "a": "É também o oeste.",
+        "b": "O sul é Zin.",
+        "c": "Ele marca dois."
       },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
+      "hint": "Compare os dois versos.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (34:6–7).",
       "evidence": [
-        "Números 34:4"
+        "Números 34:6–7"
       ]
     },
     {
@@ -529,41 +515,41 @@
       "difficulty": "caminhada",
       "type": "order",
       "skill": "understand",
-      "question": "Como avança o movimento desta cena.",
-      "prompt": "Como avança o movimento desta cena.",
-      "cue": "Como avança o movimento desta cena.",
-      "verseRef": "Números 34:1",
-      "passageText": "O Senhor disse a Moisés:",
+      "question": "Como avança Números 34:3–4?",
+      "prompt": "Como avança Números 34:3–4?",
+      "cue": "Como avança Números 34:3–4?",
+      "verseRef": "Números 34:3–4",
+      "passageText": "A região sul vos será desde o deserto de Zin até aos limites de Edom; e o limite do sul vos será desde a extremidade do mar Morto em direção ao oriente. E esta fronteira irá ao redor do sul até a subida de Acrabim, e se estenderá até Zin; suas saídas serão ao sul de Cades-Barnéia, e seguirá até Hazar-Adar, passando por Azmon.",
       "options": [
         {
           "id": "a",
-          "text": "O senhor disse a moisés"
+          "text": "Segue rumo à subida de Acrabim"
         },
         {
           "id": "b",
-          "text": "Dê ordem aos filhos de israel"
+          "text": "Sai ao sul de Cades-Barnéia"
         },
         {
           "id": "c",
-          "text": "A região sul vos será desde"
+          "text": "A região sul parte do deserto de Zin"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "c",
       "correctOrder": [
+        "c",
         "a",
-        "b",
-        "c"
+        "b"
       ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "O",
-      "feedbackCorrect": "Os movimentos seguem a ordem do texto.",
+      "correctAnswer": "c,a,b",
+      "evidenceSpan": "ao sul de Cades-Barnéia",
+      "feedbackCorrect": "Partida, subida, saída.",
       "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
+        "default": "Cades fica no fim do trecho."
       },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do texto.",
+      "hint": "Siga o traçado do sul.",
+      "learningObjective": "Reconhecer a sequência do texto (34:3–4).",
       "evidence": [
-        "Números 34:1"
+        "Números 34:3–4"
       ]
     },
     {
@@ -573,38 +559,38 @@
       "difficulty": "caminhada",
       "type": "complete",
       "skill": "understand",
-      "question": "Em Números 34:3, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Números 34:3, complete a palavra que o texto usa com peso.",
-      "cue": "Em Números 34:3, complete a palavra que o texto usa com peso.",
-      "verseRef": "Números 34:3",
-      "passageText": "A região sul vos será desde o deserto de Zin até aos limites de Edom; e o limite do sul vos será desde a extremidade do mar Morto em direção ao oriente.",
-      "template": "A ___ sul vos será desde o deserto de Zin até aos limites de Edom; e o limite do sul vos será desde a extremidade do mar Morto em direção ao oriente.",
+      "question": "Em Números 34:10: \"marcareis a fronteira desde Hazar-Enã até ___.\"",
+      "prompt": "Em Números 34:10: \"marcareis a fronteira desde Hazar-Enã até ___.\"",
+      "cue": "Em Números 34:10: \"marcareis a fronteira desde Hazar-Enã até ___.\"",
+      "verseRef": "Números 34:10",
+      "passageText": "E, por limite do lado oriental, marcareis a fronteira desde Hazar-Enã até Sefã.",
+      "template": "E, por limite do lado oriental, marcareis a fronteira desde Hazar-Enã até ___.",
       "options": [
         {
           "id": "a",
-          "text": "região"
+          "text": "Sefã"
         },
         {
           "id": "b",
-          "text": "Senhor"
+          "text": "Ribla"
         },
         {
           "id": "c",
-          "text": "disse"
+          "text": "Aim"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
-      "evidenceSpan": "região",
-      "feedbackCorrect": "A palavra do versículo é região.",
+      "evidenceSpan": "até Sefã",
+      "feedbackCorrect": "O leste parte rumo a Sefã.",
       "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
+        "b": "Ribla vem depois.",
+        "c": "Aim vem depois."
       },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
+      "hint": "Pense no ponto que abre a descida do leste.",
+      "learningObjective": "Lembrar a palavra exata do versículo (34:10).",
       "evidence": [
-        "Números 34:3"
+        "Números 34:10"
       ]
     },
     {
@@ -614,45 +600,46 @@
       "difficulty": "caminhada",
       "type": "connect",
       "skill": "understand",
-      "question": "O que liga Números 34:1 a Salmos 95:8–9.",
-      "prompt": "O que liga Números 34:1 a Salmos 95:8–9.",
-      "cue": "O que liga Números 34:1 a Salmos 95:8–9.",
-      "verseRef": "Números 34:1",
-      "passageText": "O Senhor disse a Moisés:",
+      "question": "O que liga Números 34:2 a Gênesis 15:18?",
+      "prompt": "O que liga Números 34:2 a Gênesis 15:18?",
+      "cue": "O que liga Números 34:2 a Gênesis 15:18?",
+      "verseRef": "Números 34:2",
+      "passageText": "Dê ordem aos filhos de Israel e diga-lhes: Quando vocês entrarem na terra de Canaã, esta será a herança que receberão: a terra de Canaã, de acordo com os seus limites.",
       "passageA": {
-        "ref": "Números 34:1",
-        "text": "O Senhor disse a Moisés:"
+        "ref": "Números 34:2",
+        "text": "a terra de Canaã"
       },
       "passageB": {
-        "ref": "Salmos 95:8–9",
-        "text": "Não endureçam os seus corações como em Meribá no dia da provocação e da tentação, no deserto. Quando seus pais me tentaram, puseram-me à prova, apesar de terem visto as minhas obras."
+        "ref": "Gênesis 15:18",
+        "text": "Naquele dia, o Senhor estabeleceu um pacto com Abrão, dizendo: À tua descendência dei esta terra, desde o rio do Egito até o grande rio Eufrates."
       },
       "options": [
         {
           "id": "a",
-          "text": "Negação de Deus"
+          "text": "A terra prometida a Abrão"
         },
         {
           "id": "b",
-          "text": "Ausência de sentido"
+          "text": "A terra comprada de Moabe"
         },
         {
           "id": "c",
-          "text": "Meribá e Massá"
+          "text": "A terra tomada do Egito"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "O",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "a terra de Canaã",
+      "feedbackCorrect": "Os limites cumprem a promessa.",
       "feedbackWrong": {
-        "a": "Os textos não sustentam essa ponte.",
-        "b": "Os textos não sustentam essa ponte."
+        "b": "Não foi comprada.",
+        "c": "Não é o Egito."
       },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
+      "hint": "Lembre a promessa a Abrão.",
+      "learningObjective": "Ligar o versículo ao seu contexto (34:2).",
       "evidence": [
-        "Números 34:1"
+        "Números 34:2",
+        "Gênesis 15:18"
       ]
     },
     {
@@ -662,11 +649,11 @@
       "difficulty": "profundezas",
       "type": "true_false",
       "skill": "interpret",
-      "question": "O texto permite concluir que Deus está ausente e indiferente.",
-      "prompt": "O texto permite concluir que Deus está ausente e indiferente.",
-      "cue": "O texto permite concluir que Deus está ausente e indiferente.",
-      "verseRef": "Números 34:12",
-      "passageText": "E descerá este limite ao longo do Jordão, e suas extremidades serão no mar Salgado; esta será a terra de vocês, segundo os limites de seu contorno.",
+      "question": "Em Números 34:2, Israel podia decidir sozinho onde ficariam as fronteiras da herança.",
+      "prompt": "Em Números 34:2, Israel podia decidir sozinho onde ficariam as fronteiras da herança.",
+      "cue": "Em Números 34:2, Israel podia decidir sozinho onde ficariam as fronteiras da herança.",
+      "verseRef": "Números 34:2",
+      "passageText": "Dê ordem aos filhos de Israel e diga-lhes: Quando vocês entrarem na terra de Canaã, esta será a herança que receberão: a terra de Canaã, de acordo com os seus limites.",
       "options": [
         {
           "id": "true",
@@ -679,15 +666,15 @@
       ],
       "correctOptionId": "false",
       "correctAnswer": "false",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
+      "evidenceSpan": "de acordo com os seus limites",
+      "feedbackCorrect": "Deus dá os limites.",
       "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
+        "true": "O povo recebe."
       },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Números 34:12 afirma.",
+      "hint": "Veja quem dá a ordem.",
+      "learningObjective": "Julgar uma afirmação pelo texto (34:2).",
       "evidence": [
-        "Números 34:12"
+        "Números 34:2"
       ]
     },
     {
@@ -697,37 +684,37 @@
       "difficulty": "profundezas",
       "type": "find_in_text",
       "skill": "interpret",
-      "question": "Em Números 34:6, toque o trecho que sustenta a leitura do texto.",
-      "prompt": "Em Números 34:6, toque o trecho que sustenta a leitura do texto.",
-      "cue": "Em Números 34:6, toque o trecho que sustenta a leitura do texto.",
-      "verseRef": "Números 34:6",
-      "passageText": "O mar Grande será o vosso limite ocidental; este será a fronteira do ocidente.",
+      "question": "Em Números 34:12, toque a palavra que mostra que a terra tinha forma definida.",
+      "prompt": "Em Números 34:12, toque a palavra que mostra que a terra tinha forma definida.",
+      "cue": "Em Números 34:12, toque a palavra que mostra que a terra tinha forma definida.",
+      "verseRef": "Números 34:12",
+      "passageText": "E descerá este limite ao longo do Jordão, e suas extremidades serão no mar Salgado; esta será a terra de vocês, segundo os limites de seu contorno.",
       "options": [
         {
           "id": "a",
-          "text": "vosso"
+          "text": "Jordão"
         },
         {
           "id": "b",
-          "text": "mar"
+          "text": "contorno"
         },
         {
           "id": "c",
-          "text": "Grande"
+          "text": "Salgado"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "mar",
-      "feedbackCorrect": "O versículo destaca mar.",
+      "evidenceSpan": "segundo os limites de seu contorno",
+      "feedbackCorrect": "A terra tem contorno.",
       "feedbackWrong": {
-        "a": "Essa opção aparece no texto, mas não é o alvo.",
-        "c": "Essa opção aparece no texto, mas não responde ao pedido."
+        "a": "Jordão é o rio.",
+        "c": "Salgado é o mar."
       },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
+      "hint": "Veja a última palavra do traçado.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (34:12).",
       "evidence": [
-        "Números 34:6"
+        "Números 34:12"
       ]
     },
     {
@@ -737,42 +724,42 @@
       "difficulty": "profundezas",
       "type": "choice",
       "skill": "interpret",
-      "question": "Segundo Números 34:5, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Números 34:5, o que o texto apresenta com clareza.",
-      "cue": "Segundo Números 34:5, o que o texto apresenta com clareza.",
-      "verseRef": "Números 34:5",
-      "passageText": "Rodeará este limite de Azmom até o ribeiro do Egito; e as suas saídas serão para o lado do mar.",
+      "question": "Que leitura Números 34:2 sustenta?",
+      "prompt": "Que leitura Números 34:2 sustenta?",
+      "cue": "Que leitura Números 34:2 sustenta?",
+      "verseRef": "Números 34:2",
+      "passageText": "Dê ordem aos filhos de Israel e diga-lhes: Quando vocês entrarem na terra de Canaã, esta será a herança que receberão: a terra de Canaã, de acordo com os seus limites.",
       "options": [
         {
           "id": "a",
-          "text": "Os personagens fogem de toda decisão"
+          "text": "Canaã não tinha fronteiras definidas"
         },
         {
           "id": "b",
-          "text": "O texto afirma que rodeará este limite de Azmom até o ribeiro do Egito"
+          "text": "O povo traça a terra conforme a força"
         },
         {
           "id": "c",
-          "text": "Nada de concreto acontece no trecho"
+          "text": "Os limites eram só uma sugestão de Moisés"
         },
         {
           "id": "d",
-          "text": "O texto apaga o nome de Deus da cena"
+          "text": "A herança é dom de Deus, com limites dele"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "Rodeará este limite de Azmom até o ribeiro",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
+      "evidenceSpan": "esta será a herança que receberão",
+      "feedbackCorrect": "A terra é recebida.",
       "feedbackWrong": {
-        "a": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
+        "a": "Tem limites.",
+        "b": "Não é pela força.",
+        "c": "É ordem do Senhor."
       },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
+      "hint": "Veja quem dá a ordem.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (34:2).",
       "evidence": [
-        "Números 34:5"
+        "Números 34:2"
       ]
     },
     {
@@ -782,41 +769,41 @@
       "difficulty": "profundezas",
       "type": "order",
       "skill": "interpret",
-      "question": "Qual sequência mostra a lógica do texto.",
-      "prompt": "Qual sequência mostra a lógica do texto.",
-      "cue": "Qual sequência mostra a lógica do texto.",
-      "verseRef": "Números 34:1",
-      "passageText": "O Senhor disse a Moisés:",
+      "question": "Qual sequência mostra a lógica de Números 34:8–9?",
+      "prompt": "Qual sequência mostra a lógica de Números 34:8–9?",
+      "cue": "Qual sequência mostra a lógica de Números 34:8–9?",
+      "verseRef": "Números 34:8–9",
+      "passageText": "Desde o monte Hor, marcareis até à entrada de Hamate; e os limites deste território se estenderão até Zedade. E este limite se estenderá até Zifrom, e suas saídas serão em Hazar-Enã; este será o limite de vocês ao norte.",
       "options": [
         {
           "id": "a",
-          "text": "A cena apresenta a situação"
+          "text": "Fecha o norte em Hazar-Enã"
         },
         {
           "id": "b",
-          "text": "Alguém age ou decide no relato"
+          "text": "Desde o monte Hor o limite segue"
         },
         {
           "id": "c",
-          "text": "O trecho chega ao desfecho"
+          "text": "Passa por Hamate, Zedade e Zifrom"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "b",
       "correctOrder": [
-        "a",
         "b",
-        "c"
+        "c",
+        "a"
       ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "O",
-      "feedbackCorrect": "A lógica vai da situação ao desfecho.",
+      "correctAnswer": "b,c,a",
+      "evidenceSpan": "ao norte",
+      "feedbackCorrect": "Partida, passagem, fechamento.",
       "feedbackWrong": {
-        "default": "Comece pela situação do relato."
+        "default": "O norte se fecha."
       },
-      "hint": "Da situação ao desfecho.",
-      "learningObjective": "Ver o encadeamento do texto.",
+      "hint": "Siga o traçado do norte.",
+      "learningObjective": "Reconhecer a sequência do texto (34:8–9).",
       "evidence": [
-        "Números 34:1"
+        "Números 34:8–9"
       ]
     },
     {
@@ -826,38 +813,38 @@
       "difficulty": "profundezas",
       "type": "complete",
       "skill": "interpret",
-      "question": "Em Números 34:5, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Números 34:5, complete a palavra que o texto usa com peso.",
-      "cue": "Em Números 34:5, complete a palavra que o texto usa com peso.",
-      "verseRef": "Números 34:5",
-      "passageText": "Rodeará este limite de Azmom até o ribeiro do Egito; e as suas saídas serão para o lado do mar.",
-      "template": "___ este limite de Azmom até o ribeiro do Egito; e as suas saídas serão para o lado do mar.",
+      "question": "Em Números 34:9: \"este será o limite de vocês ao ___.\"",
+      "prompt": "Em Números 34:9: \"este será o limite de vocês ao ___.\"",
+      "cue": "Em Números 34:9: \"este será o limite de vocês ao ___.\"",
+      "verseRef": "Números 34:9",
+      "passageText": "E este limite se estenderá até Zifrom, e suas saídas serão em Hazar-Enã; este será o limite de vocês ao norte.",
+      "template": "E este limite se estenderá até Zifrom, e suas saídas serão em Hazar-Enã; este será o limite de vocês ao ___.",
       "options": [
         {
           "id": "a",
-          "text": "Rodeará"
+          "text": "sul"
         },
         {
           "id": "b",
-          "text": "disse"
+          "text": "norte"
         },
         {
           "id": "c",
-          "text": "Senhor"
+          "text": "leste"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Rodeará",
-      "feedbackCorrect": "A palavra do versículo é Rodeará.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "ao norte",
+      "feedbackCorrect": "Fecha o limite norte.",
       "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
+        "a": "O sul é Zin.",
+        "c": "O leste vem depois."
       },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
+      "hint": "Lembre do monte Hor e de Hamate.",
+      "learningObjective": "Lembrar a palavra exata do versículo (34:9).",
       "evidence": [
-        "Números 34:5"
+        "Números 34:9"
       ]
     },
     {
@@ -867,45 +854,46 @@
       "difficulty": "profundezas",
       "type": "connect",
       "skill": "interpret",
-      "question": "O que liga Números 34:1 a Hebreus 7:23–24.",
-      "prompt": "O que liga Números 34:1 a Hebreus 7:23–24.",
-      "cue": "O que liga Números 34:1 a Hebreus 7:23–24.",
-      "verseRef": "Números 34:1",
-      "passageText": "O Senhor disse a Moisés:",
+      "question": "O que liga Números 34:12 a Josué 21:43?",
+      "prompt": "O que liga Números 34:12 a Josué 21:43?",
+      "cue": "O que liga Números 34:12 a Josué 21:43?",
+      "verseRef": "Números 34:12",
+      "passageText": "E descerá este limite ao longo do Jordão, e suas extremidades serão no mar Salgado; esta será a terra de vocês, segundo os limites de seu contorno.",
       "passageA": {
-        "ref": "Números 34:1",
-        "text": "O Senhor disse a Moisés:"
+        "ref": "Números 34:12",
+        "text": "esta será a terra de vocês"
       },
       "passageB": {
-        "ref": "Hebreus 7:23–24",
-        "text": "E, na verdade, aqueles foram feitos sacerdotes em maior número, pois a morte os impedia de continuar. Mas este, porque permanece para sempre, possui um sacerdócio que não muda."
+        "ref": "Josué 21:43",
+        "text": "Assim, o Senhor concedeu a Israel toda a terra que prometeu dar a seus pais; e eles tomaram posse dela e habitaram nela."
       },
       "options": [
         {
           "id": "a",
-          "text": "Sacerdócio permanente"
+          "text": "O povo tomou só o Egito"
         },
         {
           "id": "b",
-          "text": "Ausência de sentido"
+          "text": "A terra nunca foi dada"
         },
         {
           "id": "c",
-          "text": "Negação de Deus"
+          "text": "Deus deu toda a terra"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "O",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "esta será a terra",
+      "feedbackCorrect": "Josué mostra a promessa cumprida.",
       "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
+        "a": "Não é o Egito.",
+        "b": "Foi dada."
       },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
+      "hint": "Veja o que Josué diz da terra.",
+      "learningObjective": "Ligar o versículo ao seu contexto (34:12).",
       "evidence": [
-        "Números 34:1"
+        "Números 34:12",
+        "Josué 21:43"
       ]
     }
   ]

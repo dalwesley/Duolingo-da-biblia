@@ -1,712 +1,707 @@
 {
-  "study": {
-    "passageRef": "Salmos 147:1–6",
-    "passages": [
-      {
-        "ref": "Salmos 147:1–6"
-      },
-      {
-        "ref": "Salmos 147:7–12"
-      }
-    ],
-    "context": "Louvai ao Senhor; ele sara os quebrantados e conta o número das estrelas. Ele não se deleita na força do cavalo.",
-    "keyword": "Senhor",
-    "keywordGloss": "Palavra central neste trecho do salmo.",
-    "focusQuestion": "Como este salmo orienta a sua oração hoje?",
-    "reflectionPrompts": [
-      "Ele sara os quebrantados",
-      "Confiança",
-      "Oração"
-    ],
-    "facts": [
-      {
-        "text": "Louvai ao Senhor.",
-        "evidenceRef": "Salmos 147:1",
-        "evidenceSpan": "Louvai ao Senhor"
-      },
-      {
-        "text": "O Senhor edifica Jerusalém e congrega os dispersos.",
-        "evidenceRef": "Salmos 147:2",
-        "evidenceSpan": "O Senhor edifica Jerusalém e congrega os dispersos"
-      },
-      {
-        "text": "Sara os que têm o coração quebrantado e.",
-        "evidenceRef": "Salmos 147:3",
-        "evidenceSpan": "Sara os que têm o coração quebrantado e"
-      },
-      {
-        "text": "Conta o número das estrelas e as nomeia.",
-        "evidenceRef": "Salmos 147:4",
-        "evidenceSpan": "Conta o número das estrelas e as nomeia"
-      },
-      {
-        "text": "Grande é o nosso Senhor e grandioso em.",
-        "evidenceRef": "Salmos 147:5",
-        "evidenceSpan": "Grande é o nosso Senhor e grandioso em"
-      },
-      {
-        "text": "O Senhor sustenta os humildes e derruba os.",
-        "evidenceRef": "Salmos 147:6",
-        "evidenceSpan": "O Senhor sustenta os humildes e derruba os"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "Senhor",
-        "gloss": "Palavra central neste trecho do salmo."
-      },
-      {
-        "term": "Deus",
-        "gloss": "Palavra central neste trecho do salmo."
-      },
-      {
-        "term": "Louvai",
-        "gloss": "Termo que carrega o sentido deste salmo."
-      }
-    ],
-    "structure": [
-      {
-        "label": "Louvai ao senhor porque é bom",
-        "evidenceRef": "Salmos 147:1"
-      },
-      {
-        "label": "O senhor edifica jerusalém e congrega",
-        "evidenceRef": "Salmos 147:2"
-      },
-      {
-        "label": "Sara os que têm o coração",
-        "evidenceRef": "Salmos 147:3"
-      },
-      {
-        "label": "Conta o número das estrelas e",
-        "evidenceRef": "Salmos 147:4"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "causa",
-        "text": "O texto liga as partes com \"porque\".",
-        "marker": "porque",
-        "evidenceRef": "Salmos 147:1"
-      },
-      {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"quando\".",
-        "marker": "quando",
-        "evidenceRef": "Salmos 147:9"
-      },
-      {
-        "kind": "contraste",
-        "text": "O texto liga as partes com \"nem\".",
-        "marker": "nem",
-        "evidenceRef": "Salmos 147:10"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "Salmos 51:10",
-        "bridge": "Coração puro"
-      },
-      {
-        "ref": "Salmos 119:105",
-        "bridge": "Lâmpada para os pés"
-      },
-      {
-        "ref": "Isaías 40:31",
-        "bridge": "Renovam as forças"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O salmo só fala de emoção humana, sem relação com Deus.",
-        "why": "O texto dirige-se a Deus e fala da sua ação."
-      },
-      {
-        "text": "Tudo no trecho é ameaça sem esperança.",
-        "why": "Cuidado com o ferido e governo das estrelas: o temor dele é o que agrada."
-      },
-      {
-        "text": "O texto permite qualquer leitura, sem apoiar-se nas palavras.",
-        "why": "As afirmações do salmo são concretas e verificáveis no versículo."
-      }
-    ],
-    "centralInsight": "Cuidado com o ferido e governo das estrelas: o temor dele é o que agrada.",
-    "anchorQuestion": "O que Salmos 147:1 destaca neste salmo?"
+ "study": {
+  "passageRef": "Salmos 147:1–6",
+  "passages": [
+   {
+    "ref": "Salmos 147:1–6"
+   },
+   {
+    "ref": "Salmos 147:7–12"
+   }
+  ],
+  "context": "O Deus que conta e nomeia as estrelas é o mesmo que reúne os dispersos, sara os quebrantados e sustenta os humildes; ele se alegra com quem o teme.",
+  "keyword": "quebrantado",
+  "keywordGloss": "Partido, ferido por dentro.",
+  "focusQuestion": "Que ferida sua você pode entregar ao Deus que conta as estrelas?",
+  "reflectionPrompts": [
+   "Sara os quebrantados",
+   "Conta as estrelas",
+   "Alegra-se com quem teme"
+  ],
+  "facts": [
+   {
+    "text": "Deus edifica Jerusalém.",
+    "evidenceRef": "Salmos 147:2",
+    "evidenceSpan": "O Senhor edifica Jerusalém"
+   },
+   {
+    "text": "Sara os quebrantados.",
+    "evidenceRef": "Salmos 147:3",
+    "evidenceSpan": "Sara os que têm o coração quebrantado"
+   },
+   {
+    "text": "Conta as estrelas.",
+    "evidenceRef": "Salmos 147:4",
+    "evidenceSpan": "Conta o número das estrelas"
+   },
+   {
+    "text": "Sustenta os humildes.",
+    "evidenceRef": "Salmos 147:6",
+    "evidenceSpan": "O Senhor sustenta os humildes"
+   },
+   {
+    "text": "Alegra-se com quem teme.",
+    "evidenceRef": "Salmos 147:11",
+    "evidenceSpan": "O Senhor se alegra com os que o temem"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "dispersos",
+    "gloss": "Espalhados."
+   },
+   {
+    "term": "compraz",
+    "gloss": "Tem prazer."
+   },
+   {
+    "term": "erva",
+    "gloss": "Capim, planta pequena."
+   }
+  ],
+  "structure": [
+   {
+    "label": "Louvor e cura",
+    "evidenceRef": "Salmos 147:1–3"
+   },
+   {
+    "label": "Grandeza",
+    "evidenceRef": "Salmos 147:4–6"
+   },
+   {
+    "label": "Cuidado com a criação",
+    "evidenceRef": "Salmos 147:7–9"
+   },
+   {
+    "label": "O que agrada a Deus",
+    "evidenceRef": "Salmos 147:10–12"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "causa",
+    "text": "Louvai porque é bom cantar.",
+    "marker": "porque",
+    "evidenceRef": "Salmos 147:1"
+   },
+   {
+    "kind": "contraste",
+    "text": "Sustenta os humildes e derruba os ímpios.",
+    "marker": "e",
+    "evidenceRef": "Salmos 147:6"
+   },
+   {
+    "kind": "contraste",
+    "text": "Não se agrada da força; alegra-se com quem teme.",
+    "marker": null,
+    "evidenceRef": "Salmos 147:11"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "Isaías 61:1",
+    "bridge": "Curar os quebrantados"
+   },
+   {
+    "ref": "Mateus 6:26",
+    "bridge": "O Pai alimenta as aves"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "Deus é grande demais para cuidar de feridas.",
+    "why": "\"lhes cura suas feridas\" (147:3)."
+   },
+   {
+    "text": "Deus se impressiona com força.",
+    "why": "\"Não se agrada da força do cavalo\" (147:10)."
+   },
+   {
+    "text": "As estrelas não têm dono.",
+    "why": "\"as nomeia uma por uma\" (147:4)."
+   }
+  ],
+  "centralInsight": "Cuidado com o ferido e governo das estrelas: o temor dele é o que agrada.",
+  "anchorQuestion": "Como confiar na misericórdia em vez da própria força?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Salmos 147:3, Deus cuida dos que têm o coração ferido.",
+   "verseRef": "Salmos 147:3",
+   "correctOptionId": "true",
+   "evidenceSpan": "Sara os que têm o coração quebrantado",
+   "feedbackCorrect": "Cura.",
+   "feedbackWrong": {
+    "false": "O verso diz isso."
+   },
+   "hint": "Repare no coração quebrantado.",
+   "learningObjective": "Julgar uma afirmação pelo texto (147:3).",
+   "evidence": [
+    "Salmos 147:3"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Salmos 147:9, toque os filhotes de que ave.",
+   "verseRef": "Salmos 147:9",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Segundo Salmos 147:1, louvai ao Senhor.",
-      "verseRef": "Salmos 147:1",
-      "correctOptionId": "true",
-      "evidenceSpan": "Louvai ao Senhor",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
-      "feedbackWrong": {
-        "false": "Releia o versículo: o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 147:1 afirma.",
-      "evidence": [
-        "Salmos 147:1"
-      ]
+     "id": "a",
+     "text": "corvos"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Salmos 147:1, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Salmos 147:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Louvai"
-        },
-        {
-          "id": "b",
-          "text": "Senhor"
-        },
-        {
-          "id": "c",
-          "text": "porque"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Louvai",
-      "feedbackCorrect": "O versículo destaca «Louvai».",
-      "feedbackWrong": {
-        "b": "Não é o alvo.",
-        "c": "Não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Salmos 147:1"
-      ]
+     "id": "b",
+     "text": "animais"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Salmos 147:3, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 147:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "Sara os que têm o coração quebrantado"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer orante no texto"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de louvar o Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Sara os que têm o coração quebrantado e",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Salmos 147:3"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Salmos 147:1 na ordem do texto.",
-      "verseRef": "Salmos 147:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Louvai"
-        },
-        {
-          "id": "b",
-          "text": "ao"
-        },
-        {
-          "id": "c",
-          "text": "Senhor"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Louvai",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Salmos 147:1"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Salmos 147:4, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 147:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "Conta"
-        },
-        {
-          "id": "b",
-          "text": "Louvai"
-        },
-        {
-          "id": "c",
-          "text": "Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Conta",
-      "feedbackCorrect": "A palavra do versículo é «Conta».",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Salmos 147:4"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Salmos 147:1 comunica que se liga a este contexto.",
-      "verseRef": "Salmos 147:1",
-      "passageA": {
-        "ref": "Salmos 147:1"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Louvai ao Senhor; ele sara os quebrantados e conta o número das estrelas. Ele não se deleita na força do cavalo."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Oração ligada ao salmo"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda oração"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Louvai",
-      "feedbackCorrect": "O versículo conversa com o contexto do salmo.",
-      "feedbackWrong": {
-        "b": "O salmo chama à oração, não à fuga.",
-        "c": "O texto fala a Deus, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Salmos 147:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Salmos 147:1, o marcador porque une ideias no fluxo do texto.",
-      "verseRef": "Salmos 147:1",
-      "correctOptionId": "true",
-      "evidenceSpan": "porque",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
-      "feedbackWrong": {
-        "false": "Releia o versículo: o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 147:1 afirma.",
-      "evidence": [
-        "Salmos 147:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Salmos 147:1, toque a palavra que marca a relação no texto.",
-      "verseRef": "Salmos 147:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Senhor"
-        },
-        {
-          "id": "b",
-          "text": "Louvai"
-        },
-        {
-          "id": "c",
-          "text": "porque"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Senhor",
-      "feedbackCorrect": "O versículo destaca «porque».",
-      "feedbackWrong": {
-        "b": "Não é o alvo.",
-        "c": "Não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Salmos 147:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Segundo Salmos 147:4, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 147:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto liga a ação de Deus ao orante"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer orante no texto"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de louvar o Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Conta o número das estrelas e as nomeia",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Salmos 147:4"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "O texto mostra avança o movimento deste salmo.",
-      "verseRef": "Salmos 147:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Louvai ao senhor porque é bom"
-        },
-        {
-          "id": "b",
-          "text": "O senhor edifica jerusalém e congrega"
-        },
-        {
-          "id": "c",
-          "text": "Sara os que têm o coração"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Louvai",
-      "feedbackCorrect": "Os movimentos seguem a ordem do salmo.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do salmo.",
-      "evidence": [
-        "Salmos 147:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Salmos 147:3, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 147:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "Sara"
-        },
-        {
-          "id": "b",
-          "text": "Louvai"
-        },
-        {
-          "id": "c",
-          "text": "Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Sara",
-      "feedbackCorrect": "A palavra do versículo é «Sara».",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Salmos 147:3"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Salmos 147:1 a Salmos 51:10.",
-      "verseRef": "Salmos 147:1",
-      "passageA": {
-        "ref": "Salmos 147:1"
-      },
-      "passageB": {
-        "ref": "Salmos 51:10"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Coração puro"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de oração"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Louvai",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o salmo a outro texto.",
-      "evidence": [
-        "Salmos 147:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "O salmo permite concluir que Deus está ausente e indiferente ao orante.",
-      "verseRef": "Salmos 147:12",
-      "correctOptionId": "false",
-      "evidenceSpan": "Louva",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
-      "feedbackWrong": {
-        "true": "Releia o versículo: o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 147:12 afirma.",
-      "evidence": [
-        "Salmos 147:12"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Salmos 147:12, toque o trecho que sustenta a leitura do salmo.",
-      "verseRef": "Salmos 147:12",
-      "options": [
-        {
-          "id": "a",
-          "text": "Louva"
-        },
-        {
-          "id": "b",
-          "text": "Jerusalém"
-        },
-        {
-          "id": "c",
-          "text": "Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Louva",
-      "feedbackCorrect": "O versículo destaca «Louva».",
-      "feedbackWrong": {
-        "b": "Não é o alvo.",
-        "c": "Não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Salmos 147:12"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Segundo Salmos 147:5, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 147:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto liga a ação de Deus ao orante"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer orante no texto"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de louvar o Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Grande é o nosso Senhor e grandioso em",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Salmos 147:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência mostra a lógica do salmo.",
-      "verseRef": "Salmos 147:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "O orante apresenta sua situação a Deus"
-        },
-        {
-          "id": "b",
-          "text": "O texto afirma a ação ou o caráter de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Surge confiança, louvor ou pedido final"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Louvai",
-      "feedbackCorrect": "A lógica vai da situação à resposta de fé.",
-      "feedbackWrong": {
-        "default": "Comece pela situação do orante."
-      },
-      "hint": "Do clamor à confiança.",
-      "learningObjective": "Ver o encadeamento do salmo.",
-      "evidence": [
-        "Salmos 147:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Salmos 147:5, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 147:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "Grande"
-        },
-        {
-          "id": "b",
-          "text": "Louvai"
-        },
-        {
-          "id": "c",
-          "text": "Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Grande",
-      "feedbackCorrect": "A palavra do versículo é «Grande».",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Salmos 147:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Salmos 147:1 a Salmos 119:105.",
-      "verseRef": "Salmos 147:1",
-      "passageA": {
-        "ref": "Salmos 147:1"
-      },
-      "passageB": {
-        "ref": "Salmos 119:105"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Lâmpada para os pés"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de oração"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Louvai",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o salmo a outro texto.",
-      "evidence": [
-        "Salmos 147:1"
-      ]
+     "id": "c",
+     "text": "filhotes"
     }
-  ]
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "filhotes dos corvos",
+   "feedbackCorrect": "Cuidado com aves.",
+   "feedbackWrong": {
+    "b": "\"Animais\" recebem alimento.",
+    "c": "\"Filhotes\" clamam."
+   },
+   "hint": "Compare com os animais alimentados.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (147:9).",
+   "evidence": [
+    "Salmos 147:9"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Salmos 147:4, o que Deus faz com as estrelas?",
+   "verseRef": "Salmos 147:4",
+   "options": [
+    {
+     "id": "a",
+     "text": "Apaga as mais fracas"
+    },
+    {
+     "id": "b",
+     "text": "Esconde nas nuvens"
+    },
+    {
+     "id": "c",
+     "text": "Dá nome a cada uma"
+    },
+    {
+     "id": "d",
+     "text": "Deixa sem governo"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "as nomeia uma por uma",
+   "feedbackCorrect": "Conhecimento.",
+   "feedbackWrong": {
+    "a": "Não apaga.",
+    "b": "Não esconde.",
+    "d": "Governa."
+   },
+   "hint": "Pense no número contado.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (147:4).",
+   "evidence": [
+    "Salmos 147:4"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Salmos 147:8 na ordem do texto.",
+   "verseRef": "Salmos 147:8",
+   "options": [
+    {
+     "id": "a",
+     "text": "e faz brotar a erva nos montes"
+    },
+    {
+     "id": "b",
+     "text": "É Ele quem cobre os céus de nuvens"
+    },
+    {
+     "id": "c",
+     "text": "prepara a chuva para a terra"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "c",
+    "a"
+   ],
+   "evidenceSpan": "e faz brotar a erva nos montes",
+   "feedbackCorrect": "Céu, chuva, montes.",
+   "feedbackWrong": {
+    "default": "A erva vem por último."
+   },
+   "hint": "Repare no céu, na chuva e nos montes.",
+   "learningObjective": "Reconhecer a sequência do texto (147:8).",
+   "evidence": [
+    "Salmos 147:8"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Salmos 147:2: \"O Senhor edifica Jerusalém e congrega os ___ de Israel;\"",
+   "verseRef": "Salmos 147:2",
+   "options": [
+    {
+     "id": "a",
+     "text": "dispersos"
+    },
+    {
+     "id": "b",
+     "text": "inimigos"
+    },
+    {
+     "id": "c",
+     "text": "ricos"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "congrega os dispersos",
+   "feedbackCorrect": "Reunião.",
+   "feedbackWrong": {
+    "b": "Inimigos muda o sentido.",
+    "c": "Ricos muda o sentido."
+   },
+   "hint": "Lembre a cidade edificada.",
+   "learningObjective": "Lembrar a palavra exata do versículo (147:2).",
+   "evidence": [
+    "Salmos 147:2"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Salmos 147:10 mostra?",
+   "verseRef": "Salmos 147:10",
+   "passageA": {
+    "ref": "Salmos 147:10"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "Na guerra antiga, cavalos e soldados fortes decidiam batalhas."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Deus ama os cavalos fortes"
+    },
+    {
+     "id": "b",
+     "text": "Vence quem tem mais músculos"
+    },
+    {
+     "id": "c",
+     "text": "Deus não se impressiona com força"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "Não se agrada da força do cavalo",
+   "feedbackCorrect": "Outra medida.",
+   "feedbackWrong": {
+    "a": "Não se agrada.",
+    "b": "Deus decide."
+   },
+   "hint": "Veja do que Deus não se agrada.",
+   "learningObjective": "Ligar o versículo ao seu contexto (147:10).",
+   "evidence": [
+    "Salmos 147:10"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Salmos 147:5, o entendimento de Deus não tem medida.",
+   "verseRef": "Salmos 147:5",
+   "correctOptionId": "true",
+   "evidenceSpan": "o seu entendimento não pode ser medido",
+   "feedbackCorrect": "Sabedoria infinita.",
+   "feedbackWrong": {
+    "false": "O verso diz isso."
+   },
+   "hint": "Repare no entendimento do Senhor.",
+   "learningObjective": "Julgar uma afirmação pelo texto (147:5).",
+   "evidence": [
+    "Salmos 147:5"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Salmos 147:7, toque o instrumento citado.",
+   "verseRef": "Salmos 147:7",
+   "options": [
+    {
+     "id": "a",
+     "text": "som"
+    },
+    {
+     "id": "b",
+     "text": "graças"
+    },
+    {
+     "id": "c",
+     "text": "harpa"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "com o som da harpa",
+   "feedbackCorrect": "Música.",
+   "feedbackWrong": {
+    "a": "\"Som\" é da harpa.",
+    "b": "\"Graças\" são ações."
+   },
+   "hint": "Compare com as ações de graças.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (147:7).",
+   "evidence": [
+    "Salmos 147:7"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Em Salmos 147:6, o que Deus faz com os ímpios?",
+   "verseRef": "Salmos 147:6",
+   "options": [
+    {
+     "id": "a",
+     "text": "Exalta-os"
+    },
+    {
+     "id": "b",
+     "text": "Sustenta-os"
+    },
+    {
+     "id": "c",
+     "text": "Derruba-os"
+    },
+    {
+     "id": "d",
+     "text": "Esquece-os"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "derruba os ímpios na terra",
+   "feedbackCorrect": "Juízo.",
+   "feedbackWrong": {
+    "a": "Não exalta.",
+    "b": "Sustenta os humildes.",
+    "d": "Não esquece."
+   },
+   "hint": "Pense nos humildes sustentados.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (147:6).",
+   "evidence": [
+    "Salmos 147:6"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Salmos 147:2–3?",
+   "verseRef": "Salmos 147:2–3",
+   "options": [
+    {
+     "id": "a",
+     "text": "Cura os corações feridos"
+    },
+    {
+     "id": "b",
+     "text": "Reúne os espalhados"
+    },
+    {
+     "id": "c",
+     "text": "Deus edifica Jerusalém"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "b",
+    "a"
+   ],
+   "evidenceSpan": "lhes cura suas feridas",
+   "feedbackCorrect": "Restauração.",
+   "feedbackWrong": {
+    "default": "A cura vem por último."
+   },
+   "hint": "Pense na cidade e nas pessoas restauradas.",
+   "learningObjective": "Reconhecer a sequência do texto (147:2–3).",
+   "evidence": [
+    "Salmos 147:2–3"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Salmos 147:11: \"O Senhor se alegra com os que o temem e com os que confiam em sua ___.\"",
+   "verseRef": "Salmos 147:11",
+   "options": [
+    {
+     "id": "a",
+     "text": "misericórdia"
+    },
+    {
+     "id": "b",
+     "text": "força"
+    },
+    {
+     "id": "c",
+     "text": "riqueza"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "confiam em sua misericórdia",
+   "feedbackCorrect": "Confiança.",
+   "feedbackWrong": {
+    "b": "Força muda o sentido.",
+    "c": "Riqueza muda o sentido."
+   },
+   "hint": "Lembre o cavalo que não agrada.",
+   "learningObjective": "Lembrar a palavra exata do versículo (147:11).",
+   "evidence": [
+    "Salmos 147:11"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Salmos 147:3 a Isaías 61:1?",
+   "verseRef": "Salmos 147:3",
+   "passageA": {
+    "ref": "Salmos 147:3",
+    "text": "Sara os que têm o coração quebrantado"
+   },
+   "passageB": {
+    "ref": "Isaías 61:1"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Enviado a julgar os fracos"
+    },
+    {
+     "id": "b",
+     "text": "Enviado a curar os quebrantados"
+    },
+    {
+     "id": "c",
+     "text": "Ninguém cura"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "coração quebrantado",
+   "feedbackCorrect": "Isaías ecoa.",
+   "feedbackWrong": {
+    "a": "Curar.",
+    "c": "Há cura."
+   },
+   "hint": "Pense no Ungido que Jesus leu.",
+   "learningObjective": "Ligar o versículo ao seu contexto (147:3).",
+   "evidence": [
+    "Salmos 147:3",
+    "Isaías 61:1"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Salmos 147:10, Deus se impressiona com a força do cavalo.",
+   "verseRef": "Salmos 147:10",
+   "correctOptionId": "false",
+   "evidenceSpan": "Não se agrada da força do cavalo",
+   "feedbackCorrect": "Não se agrada.",
+   "feedbackWrong": {
+    "true": "Não se agrada."
+   },
+   "hint": "Repare nos músculos do homem.",
+   "learningObjective": "Julgar uma afirmação pelo texto (147:10).",
+   "evidence": [
+    "Salmos 147:10"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Salmos 147:12, toque quem, além de Jerusalém, deve louvar.",
+   "verseRef": "Salmos 147:12",
+   "options": [
+    {
+     "id": "a",
+     "text": "Sião"
+    },
+    {
+     "id": "b",
+     "text": "Jerusalém"
+    },
+    {
+     "id": "c",
+     "text": "Deus"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "louva, ó Sião",
+   "feedbackCorrect": "Povo de Deus.",
+   "feedbackWrong": {
+    "b": "\"Jerusalém\" é chamada antes.",
+    "c": "\"Deus\" é louvado."
+   },
+   "hint": "Compare com Jerusalém chamada.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (147:12).",
+   "evidence": [
+    "Salmos 147:12"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura Salmos 147:10–11 sustenta?",
+   "verseRef": "Salmos 147:10–11",
+   "options": [
+    {
+     "id": "a",
+     "text": "Confiança vale mais que força"
+    },
+    {
+     "id": "b",
+     "text": "Deus prefere os mais fortes"
+    },
+    {
+     "id": "c",
+     "text": "Músculos agradam ao Senhor"
+    },
+    {
+     "id": "d",
+     "text": "Temer a Deus é inútil"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "O Senhor se alegra com os que o temem",
+   "feedbackCorrect": "Valores de Deus.",
+   "feedbackWrong": {
+    "b": "Prefere quem teme.",
+    "c": "Não agradam.",
+    "d": "Agrada."
+   },
+   "hint": "Pense no cavalo e na misericórdia.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (147:10–11).",
+   "evidence": [
+    "Salmos 147:10–11"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de Salmos 147:4–5?",
+   "verseRef": "Salmos 147:4–5",
+   "options": [
+    {
+     "id": "a",
+     "text": "Dá nome a cada uma"
+    },
+    {
+     "id": "b",
+     "text": "Seu entendimento não tem medida"
+    },
+    {
+     "id": "c",
+     "text": "Deus conta as estrelas"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "a",
+    "b"
+   ],
+   "evidenceSpan": "o seu entendimento não pode ser medido",
+   "feedbackCorrect": "Grandeza que conhece.",
+   "feedbackWrong": {
+    "default": "O entendimento vem por último."
+   },
+   "hint": "Pense na grandeza que conhece cada detalhe.",
+   "learningObjective": "Reconhecer a sequência do texto (147:4–5).",
+   "evidence": [
+    "Salmos 147:4–5"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Salmos 147:3: \"Sara os que têm o coração quebrantado e lhes cura suas ___.\"",
+   "verseRef": "Salmos 147:3",
+   "options": [
+    {
+     "id": "a",
+     "text": "feridas"
+    },
+    {
+     "id": "b",
+     "text": "dívidas"
+    },
+    {
+     "id": "c",
+     "text": "terras"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "cura suas feridas",
+   "feedbackCorrect": "Cura.",
+   "feedbackWrong": {
+    "b": "Dívidas muda o sentido.",
+    "c": "Terras muda o sentido."
+   },
+   "hint": "Lembre o coração quebrantado.",
+   "learningObjective": "Lembrar a palavra exata do versículo (147:3).",
+   "evidence": [
+    "Salmos 147:3"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Salmos 147:9 a Mateus 6:26?",
+   "verseRef": "Salmos 147:9",
+   "passageA": {
+    "ref": "Salmos 147:9",
+    "text": "sustento aos filhotes dos corvos"
+   },
+   "passageB": {
+    "ref": "Mateus 6:26"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "As aves passam fome"
+    },
+    {
+     "id": "b",
+     "text": "O Pai alimenta as aves"
+    },
+    {
+     "id": "c",
+     "text": "Deus esquece as aves"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "filhotes dos corvos",
+   "feedbackCorrect": "Jesus ecoa.",
+   "feedbackWrong": {
+    "a": "Alimenta.",
+    "c": "Lembra."
+   },
+   "hint": "Pense nos lírios e na ansiedade.",
+   "learningObjective": "Ligar o versículo ao seu contexto (147:9).",
+   "evidence": [
+    "Salmos 147:9",
+    "Mateus 6:26"
+   ]
+  }
+ ]
 }

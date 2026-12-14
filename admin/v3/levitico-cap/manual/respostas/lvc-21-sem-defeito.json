@@ -1,712 +1,695 @@
 {
-  "study": {
-    "passageRef": "Levítico 22:17–22",
-    "passages": [
-      {
-        "ref": "Levítico 22:17–22"
-      },
-      {
-        "ref": "Levítico 22:23–25"
-      }
-    ],
-    "context": "Cena de Sem defeito: o Senhor instrui Israel sobre culto, pureza e vida santa.",
-    "keyword": "Senhor",
-    "keywordGloss": "Nome ou título central neste trecho.",
-    "focusQuestion": "O que esta cena pede de você diante de Deus?",
-    "reflectionPrompts": [
-      "Sem defeito",
-      "Fidelidade",
-      "Decisão"
-    ],
-    "facts": [
-      {
-        "text": "Disse ainda o Senhor a Moisés.",
-        "evidenceRef": "Levítico 22:17",
-        "evidenceSpan": "Disse ainda o Senhor a Moisés"
-      },
-      {
-        "text": "Fala.",
-        "evidenceRef": "Levítico 22:18",
-        "evidenceSpan": "Fala"
-      },
-      {
-        "text": "Para.",
-        "evidenceRef": "Levítico 22:19",
-        "evidenceSpan": "Para"
-      },
-      {
-        "text": "Nenhum.",
-        "evidenceRef": "Levítico 22:20",
-        "evidenceSpan": "Nenhum"
-      },
-      {
-        "text": "E quando alguém oferecer um sacrifício pacífico ao.",
-        "evidenceRef": "Levítico 22:21",
-        "evidenceSpan": "E quando alguém oferecer um sacrifício pacífico ao"
-      },
-      {
-        "text": "Nenhum.",
-        "evidenceRef": "Levítico 22:22",
-        "evidenceSpan": "Nenhum"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "Senhor",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "Deus",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "altar",
-        "gloss": "Nome ou título central neste trecho."
-      }
-    ],
-    "structure": [
-      {
-        "label": "Disse ainda o senhor a moisés",
-        "evidenceRef": "Levítico 22:17"
-      },
-      {
-        "label": "Fala a arão a seus filhos",
-        "evidenceRef": "Levítico 22:18"
-      },
-      {
-        "label": "Para que seja aceitável oferecerá um",
-        "evidenceRef": "Levítico 22:19"
-      },
-      {
-        "label": "Nenhum animal que tenha defeito será",
-        "evidenceRef": "Levítico 22:20"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"Para que\".",
-        "marker": "Para que",
-        "evidenceRef": "Levítico 22:19"
-      },
-      {
-        "kind": "causa",
-        "text": "O texto liga as partes com \"pois\".",
-        "marker": "pois",
-        "evidenceRef": "Levítico 22:20"
-      },
-      {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"quando\".",
-        "marker": "quando",
-        "evidenceRef": "Levítico 22:21"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "Lucas 4:18",
-        "bridge": "Boa nova aos pobres"
-      },
-      {
-        "ref": "Hebreus 13:15",
-        "bridge": "Sacrifício de louvor"
-      },
-      {
-        "ref": "1 Pedro 1:16",
-        "bridge": "Sede santos como eu"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O culto é só formalidade; o Senhor não se importa com o detalhe.",
-        "why": "O texto detalha oferta, sangue e altar com precisão."
-      },
-      {
-        "text": "Qualquer animal ou gesto serve, mesmo contra a regra do texto.",
-        "why": "Há exigências claras: sem defeito, lugar e rito definidos."
-      },
-      {
-        "text": "Santidade é só sentimento, sem distinção prática.",
-        "why": "O texto exige distinguir limpo e imundo, santo e profano."
-      }
-    ],
-    "centralInsight": "O que se oferece ao Senhor deve ser o melhor, não o que sobra.",
-    "anchorQuestion": "O que Levítico 22:17 destaca neste trecho?"
+ "study": {
+  "passageRef": "Levítico 22:18–23",
+  "passages": [
+   {
+    "ref": "Levítico 22:18–23"
+   },
+   {
+    "ref": "Levítico 22:17"
+   },
+   {
+    "ref": "Levítico 22:24–25"
+   }
+  ],
+  "context": "Depois das regras dos sacerdotes, Deus fala dos animais oferecidos: precisam ser sem defeito.",
+  "keyword": "Sem defeito",
+  "keywordGloss": "Animal inteiro e saudável, o melhor do rebanho.",
+  "focusQuestion": "Você oferece a Deus o melhor ou o que sobra?",
+  "reflectionPrompts": [
+   "O macho sem defeito",
+   "Os defeitos que impedem",
+   "A exceção da oferta voluntária"
+  ],
+  "facts": [
+   {
+    "text": "A oferta valia para israelitas e estrangeiros.",
+    "evidenceRef": "Levítico 22:18",
+    "evidenceSpan": "ou dos estrangeiros que estão em Israel"
+   },
+   {
+    "text": "Para ser aceitável, o animal devia ser sem defeito.",
+    "evidenceRef": "Levítico 22:19",
+    "evidenceSpan": "oferecerá um macho sem defeito"
+   },
+   {
+    "text": "Animal cego ou aleijado não era oferecido.",
+    "evidenceRef": "Levítico 22:22",
+    "evidenceSpan": "Nenhum animal cego, quebrado, aleijado"
+   },
+   {
+    "text": "Animal desproporcionado podia ser oferta voluntária.",
+    "evidenceRef": "Levítico 22:23",
+    "evidenceSpan": "como oferta voluntária"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "impigens",
+    "gloss": "Manchas e feridas na pele."
+   },
+   {
+    "term": "desproporcionados",
+    "gloss": "Com partes do corpo fora da medida normal."
+   }
+  ],
+  "structure": [
+   {
+    "label": "Quem oferece",
+    "evidenceRef": "Levítico 22:17–18"
+   },
+   {
+    "label": "O animal sem defeito",
+    "evidenceRef": "Levítico 22:19–21"
+   },
+   {
+    "label": "Os defeitos",
+    "evidenceRef": "Levítico 22:22–24"
+   },
+   {
+    "label": "A mão do estrangeiro",
+    "evidenceRef": "Levítico 22:25"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "propósito",
+    "text": "O animal deve ser sem defeito para que seja aceito.",
+    "marker": "para que",
+    "evidenceRef": "Levítico 22:21"
+   },
+   {
+    "kind": "contraste",
+    "text": "O desproporcionado serve como voluntária, mas não por voto.",
+    "marker": "mas",
+    "evidenceRef": "Levítico 22:23"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "Malaquias 1:8",
+    "bridge": "Oferecer o animal cego"
+   },
+   {
+    "ref": "1 Pedro 1:19",
+    "bridge": "Cordeiro sem defeito"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "Qualquer animal servia.",
+    "why": "Era preciso macho sem defeito (22:19)."
+   },
+   {
+    "text": "O defeito não fazia diferença.",
+    "why": "O animal com defeito não seria aceito (22:20)."
+   },
+   {
+    "text": "Não havia exceção nenhuma.",
+    "why": "O desproporcionado servia como oferta voluntária (22:23)."
+   }
+  ],
+  "centralInsight": "O que se oferece ao Senhor deve ser o melhor, não o que sobra.",
+  "anchorQuestion": "Por que o animal oferecido devia ser sem defeito?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Levítico 22:19, a oferta aceitável era um macho sem defeito.",
+   "verseRef": "Levítico 22:19",
+   "correctOptionId": "true",
+   "evidenceSpan": "oferecerá um macho sem defeito",
+   "feedbackCorrect": "O melhor do rebanho é que agrada.",
+   "feedbackWrong": {
+    "false": "O verso pede um macho sem defeito."
+   },
+   "hint": "Veja o que torna a oferta aceitável.",
+   "learningObjective": "Julgar uma afirmação pelo texto (22:19).",
+   "evidence": [
+    "Levítico 22:19"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Levítico 22:22, toque o defeito ligado à pele do animal.",
+   "verseRef": "Levítico 22:22",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Em Levítico 22:17, o texto inclui Disse ainda o Senhor a Moisés.",
-      "verseRef": "Levítico 22:17",
-      "correctOptionId": "true",
-      "evidenceSpan": "Disse ainda o Senhor a Moisés",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Levítico 22:17 afirma.",
-      "evidence": [
-        "Levítico 22:17"
-      ]
+     "id": "a",
+     "text": "cego"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Levítico 22:17, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Levítico 22:17",
-      "options": [
-        {
-          "id": "a",
-          "text": "Disse"
-        },
-        {
-          "id": "b",
-          "text": "ainda"
-        },
-        {
-          "id": "c",
-          "text": "Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Disse",
-      "feedbackCorrect": "O versículo destaca Disse.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Levítico 22:17"
-      ]
+     "id": "b",
+     "text": "aleijado"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Levítico 22:19, o que o texto apresenta com clareza.",
-      "verseRef": "Levítico 22:19",
-      "options": [
-        {
-          "id": "a",
-          "text": "Para"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total sem nenhuma fala"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer personagem"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de agir no relato"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Para",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Levítico 22:19"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Levítico 22:18 na ordem do texto.",
-      "verseRef": "Levítico 22:18",
-      "options": [
-        {
-          "id": "a",
-          "text": "Fala a Arão"
-        },
-        {
-          "id": "b",
-          "text": "seus filhos"
-        },
-        {
-          "id": "c",
-          "text": "todos os filhos de Israel e diz"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Fala a Arão",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Levítico 22:18"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Levítico 22:20, complete a palavra que o texto usa com peso.",
-      "verseRef": "Levítico 22:20",
-      "options": [
-        {
-          "id": "a",
-          "text": "Nenhum"
-        },
-        {
-          "id": "b",
-          "text": "Disse"
-        },
-        {
-          "id": "c",
-          "text": "ainda"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Nenhum",
-      "feedbackCorrect": "A palavra do versículo é Nenhum.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Levítico 22:20"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Levítico 22:17 comunica que se liga a este contexto.",
-      "verseRef": "Levítico 22:17",
-      "passageA": {
-        "ref": "Levítico 22:17"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Cena de Sem defeito: o Senhor instrui Israel sobre culto, pureza e vida santa."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Relato ligado ao contexto"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Disse",
-      "feedbackCorrect": "O versículo conversa com o contexto da cena.",
-      "feedbackWrong": {
-        "b": "O texto chama a enfrentar, não a fugir.",
-        "c": "O texto fala no meio da história, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Levítico 22:17"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Levítico 22:19, a palavra Para que liga ideias no fluxo do texto.",
-      "verseRef": "Levítico 22:19",
-      "correctOptionId": "true",
-      "evidenceSpan": "Para que",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Levítico 22:19 afirma.",
-      "evidence": [
-        "Levítico 22:19"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Levítico 22:19, toque a palavra que marca a relação no texto.",
-      "verseRef": "Levítico 22:19",
-      "options": [
-        {
-          "id": "a",
-          "text": "Para que"
-        },
-        {
-          "id": "b",
-          "text": "seja"
-        },
-        {
-          "id": "c",
-          "text": "aceitável"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Para que",
-      "feedbackCorrect": "O versículo destaca Para que.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Levítico 22:19"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Segundo Levítico 22:20, o que o texto apresenta com clareza.",
-      "verseRef": "Levítico 22:20",
-      "options": [
-        {
-          "id": "a",
-          "text": "O relato mostra nenhum"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Nenhum",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Levítico 22:20"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Como avança o movimento desta cena.",
-      "verseRef": "Levítico 22:17",
-      "options": [
-        {
-          "id": "a",
-          "text": "Disse ainda o senhor a moisés"
-        },
-        {
-          "id": "b",
-          "text": "Fala a arão a seus filhos"
-        },
-        {
-          "id": "c",
-          "text": "Para que seja aceitável oferecerá um"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Disse",
-      "feedbackCorrect": "Os movimentos seguem a ordem do texto.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do texto.",
-      "evidence": [
-        "Levítico 22:17"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Levítico 22:21, complete a palavra que o texto usa com peso.",
-      "verseRef": "Levítico 22:21",
-      "options": [
-        {
-          "id": "a",
-          "text": "alguém"
-        },
-        {
-          "id": "b",
-          "text": "Disse"
-        },
-        {
-          "id": "c",
-          "text": "ainda"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "alguém",
-      "feedbackCorrect": "A palavra do versículo é alguém.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Levítico 22:21"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Levítico 22:17 a Lucas 4:18.",
-      "verseRef": "Levítico 22:17",
-      "passageA": {
-        "ref": "Levítico 22:17"
-      },
-      "passageB": {
-        "ref": "Lucas 4:18"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Boa nova aos pobres"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Disse",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Levítico 22:17"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "O texto permite concluir que Deus está ausente e indiferente.",
-      "verseRef": "Levítico 22:25",
-      "correctOptionId": "false",
-      "evidenceSpan": "Nem",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Levítico 22:25 afirma.",
-      "evidence": [
-        "Levítico 22:25"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Levítico 22:22, toque o trecho que sustenta a leitura do texto.",
-      "verseRef": "Levítico 22:22",
-      "options": [
-        {
-          "id": "a",
-          "text": "animal"
-        },
-        {
-          "id": "b",
-          "text": "Nenhum"
-        },
-        {
-          "id": "c",
-          "text": "cego"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "animal",
-      "feedbackCorrect": "O versículo destaca animal.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Levítico 22:22"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Segundo Levítico 22:21, o que o texto apresenta com clareza.",
-      "verseRef": "Levítico 22:21",
-      "options": [
-        {
-          "id": "a",
-          "text": "O relato mostra e quando alguém oferecer um"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E quando alguém oferecer um sacrifício pacífico ao",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Levítico 22:21"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência mostra a lógica do texto.",
-      "verseRef": "Levítico 22:17",
-      "options": [
-        {
-          "id": "a",
-          "text": "A cena apresenta a situação"
-        },
-        {
-          "id": "b",
-          "text": "Alguém age ou decide no relato"
-        },
-        {
-          "id": "c",
-          "text": "O trecho chega ao desfecho"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Disse",
-      "feedbackCorrect": "A lógica vai da situação ao desfecho.",
-      "feedbackWrong": {
-        "default": "Comece pela situação do relato."
-      },
-      "hint": "Da situação ao desfecho.",
-      "learningObjective": "Ver o encadeamento do texto.",
-      "evidence": [
-        "Levítico 22:17"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Levítico 22:21, complete a palavra-chave na Interpretação.",
-      "verseRef": "Levítico 22:21",
-      "options": [
-        {
-          "id": "a",
-          "text": "oferecer"
-        },
-        {
-          "id": "b",
-          "text": "Disse"
-        },
-        {
-          "id": "c",
-          "text": "ainda"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "oferecer",
-      "feedbackCorrect": "A palavra do versículo é oferecer.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Levítico 22:21"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Levítico 22:17 a Hebreus 13:15.",
-      "verseRef": "Levítico 22:17",
-      "passageA": {
-        "ref": "Levítico 22:17"
-      },
-      "passageB": {
-        "ref": "Hebreus 13:15"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Sacrifício de louvor"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Disse",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Levítico 22:17"
-      ]
+     "id": "c",
+     "text": "sarnoso"
     }
-  ]
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "ulceroso, sarnoso ou cheio de impigens",
+   "feedbackCorrect": "Sarna é doença de pele.",
+   "feedbackWrong": {
+    "a": "Cego é defeito dos olhos.",
+    "b": "Aleijado é defeito das pernas."
+   },
+   "hint": "Veja o defeito que coça e descasca.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (22:22).",
+   "evidence": [
+    "Levítico 22:22"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Levítico 22:18, quem podia apresentar oferta?",
+   "verseRef": "Levítico 22:18",
+   "options": [
+    {
+     "id": "a",
+     "text": "Só os sacerdotes filhos de Arão"
+    },
+    {
+     "id": "b",
+     "text": "Só os chefes das doze tribos"
+    },
+    {
+     "id": "c",
+     "text": "Israelitas e estrangeiros em Israel"
+    },
+    {
+     "id": "d",
+     "text": "Só quem nasceu no Egito antigo"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "ou dos estrangeiros que estão em Israel",
+   "feedbackCorrect": "A oferta está aberta a quem vive em Israel.",
+   "feedbackWrong": {
+    "a": "Os sacerdotes não são os únicos.",
+    "b": "Os chefes não são citados.",
+    "d": "O Egito não é citado."
+   },
+   "hint": "Veja quem vive em Israel sem ser israelita.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (22:18).",
+   "evidence": [
+    "Levítico 22:18"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Levítico 22:20 na ordem do texto.",
+   "verseRef": "Levítico 22:20",
+   "options": [
+    {
+     "id": "a",
+     "text": "pois não será aceito a favor de vocês."
+    },
+    {
+     "id": "b",
+     "text": "será oferecido"
+    },
+    {
+     "id": "c",
+     "text": "Nenhum animal que tenha defeito"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "b",
+    "a"
+   ],
+   "evidenceSpan": "não será aceito a favor de vocês",
+   "feedbackCorrect": "Regra, ação, motivo.",
+   "feedbackWrong": {
+    "default": "O motivo vem depois da proibição."
+   },
+   "hint": "Veja o que acontece com a oferta defeituosa.",
+   "learningObjective": "Reconhecer a sequência do texto (22:20).",
+   "evidence": [
+    "Levítico 22:20"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Levítico 22:19, dentre que animais vinha o macho, além dos bois e cordeiros?",
+   "verseRef": "Levítico 22:19",
+   "options": [
+    {
+     "id": "a",
+     "text": "camelos"
+    },
+    {
+     "id": "b",
+     "text": "pombas"
+    },
+    {
+     "id": "c",
+     "text": "cabras"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "os cordeiros ou as cabras",
+   "feedbackCorrect": "Bois, cordeiros e cabras eram os animais do holocausto.",
+   "feedbackWrong": {
+    "a": "Camelo não era oferecido.",
+    "b": "Pombas não são citadas aqui."
+   },
+   "hint": "Veja o terceiro animal do rebanho.",
+   "learningObjective": "Lembrar a palavra exata do versículo (22:19).",
+   "evidence": [
+    "Levítico 22:19"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Levítico 22:20 mostra?",
+   "verseRef": "Levítico 22:20",
+   "passageA": {
+    "ref": "Levítico 22:20"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "Em Levítico 21, os sacerdotes tinham regras próprias de santidade."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Agora qualquer animal doente serve ao altar"
+    },
+    {
+     "id": "b",
+     "text": "Agora o povo não precisa mais oferecer"
+    },
+    {
+     "id": "c",
+     "text": "Agora o próprio animal oferecido precisa ser sem defeito"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "Nenhum animal que tenha defeito será oferecido",
+   "feedbackCorrect": "A santidade chega até a oferta.",
+   "feedbackWrong": {
+    "a": "O verso proíbe o defeito.",
+    "b": "A oferta continua."
+   },
+   "hint": "Veja o que acontece com o animal com defeito.",
+   "learningObjective": "Ligar o versículo ao seu contexto (22:20).",
+   "evidence": [
+    "Levítico 22:20"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Levítico 22:25, animais defeituosos vindos da mão do estrangeiro podiam ser aceitos.",
+   "verseRef": "Levítico 22:25",
+   "correctOptionId": "false",
+   "evidenceSpan": "não serão aceitos a vosso favor",
+   "feedbackCorrect": "O defeito impede a oferta de qualquer origem.",
+   "feedbackWrong": {
+    "true": "O verso diz que não serão aceitos."
+   },
+   "hint": "Veja o que há nesses animais.",
+   "learningObjective": "Julgar uma afirmação pelo texto (22:25).",
+   "evidence": [
+    "Levítico 22:25"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Levítico 22:23, toque o tipo de oferta em que o animal desproporcionado era aceito.",
+   "verseRef": "Levítico 22:23",
+   "options": [
+    {
+     "id": "a",
+     "text": "voto"
+    },
+    {
+     "id": "b",
+     "text": "voluntária"
+    },
+    {
+     "id": "c",
+     "text": "novilho"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "como oferta voluntária",
+   "feedbackCorrect": "A exceção vale só para a voluntária.",
+   "feedbackWrong": {
+    "a": "Por voto não era aceito.",
+    "c": "Novilho é o animal."
+   },
+   "hint": "Veja a oferta feita por vontade própria.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (22:23).",
+   "evidence": [
+    "Levítico 22:23"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Em Levítico 22:21, para que o sacrifício pacífico devia ser sem defeito?",
+   "verseRef": "Levítico 22:21",
+   "options": [
+    {
+     "id": "a",
+     "text": "Para que fosse aceito pelo Senhor"
+    },
+    {
+     "id": "b",
+     "text": "Para que a carne ficasse mais saborosa"
+    },
+    {
+     "id": "c",
+     "text": "Para que o sacerdote pudesse vendê-lo"
+    },
+    {
+     "id": "d",
+     "text": "Para que o povo admirasse o animal"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "que seja sem defeito para que seja aceito",
+   "feedbackCorrect": "A aceitação depende da oferta inteira.",
+   "feedbackWrong": {
+    "b": "O sabor não é o motivo.",
+    "c": "Não há venda.",
+    "d": "O povo não é o alvo."
+   },
+   "hint": "Veja o que a oferta sem defeito alcança.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (22:21).",
+   "evidence": [
+    "Levítico 22:21"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Levítico 22:22–23?",
+   "verseRef": "Levítico 22:22–23",
+   "options": [
+    {
+     "id": "a",
+     "text": "Por voto, a exceção não vale"
+    },
+    {
+     "id": "b",
+     "text": "Animais com defeito não vão ao altar"
+    },
+    {
+     "id": "c",
+     "text": "Mas há uma exceção para a oferta voluntária"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "c",
+    "a"
+   ],
+   "evidenceSpan": "mas não será aceito se forem por voto",
+   "feedbackCorrect": "Regra, exceção, limite da exceção.",
+   "feedbackWrong": {
+    "default": "O limite fecha o trecho."
+   },
+   "hint": "Veja o que muda entre voto e oferta voluntária.",
+   "learningObjective": "Reconhecer a sequência do texto (22:22–23).",
+   "evidence": [
+    "Levítico 22:22–23"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Levítico 22:22, onde o animal com defeito não seria apresentado?",
+   "verseRef": "Levítico 22:22",
+   "options": [
+    {
+     "id": "a",
+     "text": "altar"
+    },
+    {
+     "id": "b",
+     "text": "campo"
+    },
+    {
+     "id": "c",
+     "text": "mercado"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "uma oferta queimada ao Senhor sobre o altar",
+   "feedbackCorrect": "O defeito o afasta do altar.",
+   "feedbackWrong": {
+    "b": "O campo não é o assunto.",
+    "c": "O mercado não aparece."
+   },
+   "hint": "Veja onde a oferta queimada sobe.",
+   "learningObjective": "Lembrar a palavra exata do versículo (22:22).",
+   "evidence": [
+    "Levítico 22:22"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Levítico 22:19 a 1 Pedro 1:19?",
+   "verseRef": "Levítico 22:19",
+   "passageA": {
+    "ref": "Levítico 22:19",
+    "text": "oferecerá um macho sem defeito"
+   },
+   "passageB": {
+    "ref": "1 Pedro 1:19"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Cordeiro com mancha"
+    },
+    {
+     "id": "b",
+     "text": "Resgate com prata"
+    },
+    {
+     "id": "c",
+     "text": "Cristo, cordeiro sem defeito"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "oferecerá um macho sem defeito",
+   "feedbackCorrect": "Pedro diz que fomos resgatados pelo sangue de Cristo, cordeiro sem defeito.",
+   "feedbackWrong": {
+    "a": "Pedro diz sem mancha.",
+    "b": "Pedro diz que não foi com prata."
+   },
+   "hint": "Veja com que Pedro diz que fomos resgatados.",
+   "learningObjective": "Ligar o versículo ao seu contexto (22:19).",
+   "evidence": [
+    "Levítico 22:19",
+    "1 Pedro 1:19"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Levítico 22:21, a oferta pacífica também precisava ser sem defeito.",
+   "verseRef": "Levítico 22:21",
+   "correctOptionId": "true",
+   "evidenceSpan": "não haverá nenhum defeito nele",
+   "feedbackCorrect": "A exigência vale para a oferta pacífica.",
+   "feedbackWrong": {
+    "false": "O verso pede que não haja defeito nele."
+   },
+   "hint": "Veja o que se diz da oferta pacífica.",
+   "learningObjective": "Julgar uma afirmação pelo texto (22:21).",
+   "evidence": [
+    "Levítico 22:21"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Levítico 22:25, toque o que estava nos animais do estrangeiro.",
+   "verseRef": "Levítico 22:25",
+   "options": [
+    {
+     "id": "a",
+     "text": "corrupção"
+    },
+    {
+     "id": "b",
+     "text": "Deus"
+    },
+    {
+     "id": "c",
+     "text": "favor"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "pois a corrupção está neles",
+   "feedbackCorrect": "O defeito vem da corrupção.",
+   "feedbackWrong": {
+    "b": "Deus é a quem se oferece.",
+    "c": "\"Favor\" é o que não terão."
+   },
+   "hint": "Veja o que há nesses animais.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (22:25).",
+   "evidence": [
+    "Levítico 22:25"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura Levítico 22:20 sustenta sobre a oferta?",
+   "verseRef": "Levítico 22:20",
+   "options": [
+    {
+     "id": "a",
+     "text": "Deus aceita o que ninguém quer"
+    },
+    {
+     "id": "b",
+     "text": "Deus merece o melhor, não o que sobra"
+    },
+    {
+     "id": "c",
+     "text": "O defeito do animal não importa"
+    },
+    {
+     "id": "d",
+     "text": "Só a intenção conta, não a oferta"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "pois não será aceito a favor de vocês",
+   "feedbackCorrect": "Oferecer o pior é desprezar a Deus.",
+   "feedbackWrong": {
+    "a": "O verso recusa o defeito.",
+    "c": "O defeito impede a aceitação.",
+    "d": "O verso olha para a oferta."
+   },
+   "hint": "Veja o que acontece com a oferta defeituosa.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (22:20).",
+   "evidence": [
+    "Levítico 22:20"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de Levítico 22:19–20?",
+   "verseRef": "Levítico 22:19–20",
+   "options": [
+    {
+     "id": "a",
+     "text": "Deus quer a oferta aceitável"
+    },
+    {
+     "id": "b",
+     "text": "Com defeito, a oferta é recusada"
+    },
+    {
+     "id": "c",
+     "text": "Para isso, o macho deve ser sem defeito"
+    }
+   ],
+   "correctOrder": [
+    "a",
+    "c",
+    "b"
+   ],
+   "evidenceSpan": "Nenhum animal que tenha defeito será oferecido",
+   "feedbackCorrect": "Alvo, condição, recusa.",
+   "feedbackWrong": {
+    "default": "A recusa mostra o outro lado da condição."
+   },
+   "hint": "Pense no que torna a oferta aceitável.",
+   "learningObjective": "Reconhecer a sequência do texto (22:19–20).",
+   "evidence": [
+    "Levítico 22:19–20"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Levítico 22:24, além de não oferecer, onde o povo não devia mutilar animais?",
+   "verseRef": "Levítico 22:24",
+   "options": [
+    {
+     "id": "a",
+     "text": "casa"
+    },
+    {
+     "id": "b",
+     "text": "tenda"
+    },
+    {
+     "id": "c",
+     "text": "terra"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "nem farão isso em sua terra",
+   "feedbackCorrect": "A regra vai além do altar.",
+   "feedbackWrong": {
+    "a": "A casa não é citada.",
+    "b": "A tenda não aparece."
+   },
+   "hint": "Veja o lugar maior que o altar.",
+   "learningObjective": "Lembrar a palavra exata do versículo (22:24).",
+   "evidence": [
+    "Levítico 22:24"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Levítico 22:22 a Malaquias 1:8?",
+   "verseRef": "Levítico 22:22",
+   "passageA": {
+    "ref": "Levítico 22:22",
+    "text": "Nenhum animal cego, quebrado, aleijado"
+   },
+   "passageB": {
+    "ref": "Malaquias 1:8"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "O cego é a melhor oferta"
+    },
+    {
+     "id": "b",
+     "text": "O governador aceitaria"
+    },
+    {
+     "id": "c",
+     "text": "Oferecer o cego é desprezo"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "Nenhum animal cego",
+   "feedbackCorrect": "Malaquias denuncia quem oferecia animais cegos e doentes.",
+   "feedbackWrong": {
+    "a": "Malaquias chama isso de mal.",
+    "b": "Malaquias pergunta se nem o governador aceitaria."
+   },
+   "hint": "Veja o que Malaquias pergunta sobre o governador.",
+   "learningObjective": "Ligar o versículo ao seu contexto (22:22).",
+   "evidence": [
+    "Levítico 22:22",
+    "Malaquias 1:8"
+   ]
+  }
+ ]
 }

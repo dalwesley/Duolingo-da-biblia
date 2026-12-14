@@ -201,23 +201,23 @@
       "options": [
         {
           "id": "a",
-          "text": "caminho"
+          "text": "esquerda"
         },
         {
           "id": "b",
-          "text": "esquerda"
+          "text": "caminho"
         },
         {
           "id": "c",
           "text": "ouvidos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Este é o caminho, anda por ele",
       "feedbackCorrect": "A voz aponta: este é o caminho, anda por ele.",
       "feedbackWrong": {
-        "b": "Esquerda é o que se deve evitar; o centro é o caminho.",
+        "a": "Esquerda é o que se deve evitar; o centro é o caminho.",
         "c": "Os ouvidos ouvem; o que a voz nomeia é o caminho."
       },
       "hint": "Leia a palavra que a voz declara.",
@@ -331,7 +331,7 @@
       "options": [
         {
           "id": "a",
-          "text": "cavalos"
+          "text": "misericórdia"
         },
         {
           "id": "b",
@@ -339,16 +339,16 @@
         },
         {
           "id": "c",
-          "text": "misericórdia"
+          "text": "cavalos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "o Senhor aguardará para ter misericórdia de vós",
       "feedbackCorrect": "Ele aguarda para ter misericórdia e se compadecer.",
       "feedbackWrong": {
-        "a": "Cavalos são a escolha do povo, não o que o Senhor aguarda dar.",
-        "b": "A fuga é juízo; Ele aguarda para ter misericórdia."
+        "b": "A fuga é juízo; Ele aguarda para ter misericórdia.",
+        "c": "Cavalos são a escolha do povo, não o que o Senhor aguarda dar."
       },
       "hint": "O que Ele aguarda para ter?",
       "learningObjective": "Lembrar a misericórdia que o Senhor aguarda mostrar.",
@@ -379,23 +379,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Força na fuga"
+          "text": "Força na quietação"
         },
         {
           "id": "b",
-          "text": "Força na quietação"
+          "text": "Força na fuga"
         },
         {
           "id": "c",
           "text": "Salvação nos perseguidores"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "na tranquilidade e na confiança, está a vossa força",
       "feedbackCorrect": "A força está na tranquilidade e na confiança, não na fuga.",
       "feedbackWrong": {
-        "a": "A fuga é o que eles escolheram e o juízo que virá.",
+        "b": "A fuga é o que eles escolheram e o juízo que virá.",
         "c": "Os perseguidores serão velozes; não são salvação."
       },
       "hint": "Compare a oferta do Senhor com a escolha do povo.",
@@ -433,7 +433,7 @@
       "feedbackWrong": {
         "false": "Releia: \"por isso, fugireis\" responde ao plano de fugir."
       },
-      "hint": "Procure a expressão \"por isso\".",
+      "hint": "O que eles escolhem para fugir vira a própria sentença.",
       "learningObjective": "Compreender o resultado da escolha pela fuga.",
       "evidence": [
         "Isaías 30:16"
@@ -454,11 +454,11 @@
       "options": [
         {
           "id": "a",
-          "text": "cavalos"
+          "text": "ligeiros"
         },
         {
           "id": "b",
-          "text": "ligeiros"
+          "text": "cavalos"
         },
         {
           "id": "c",
@@ -470,8 +470,8 @@
       "evidenceSpan": "por isso, fugireis",
       "feedbackCorrect": "\"Por isso\" liga o plano de fuga ao juízo da fuga.",
       "feedbackWrong": {
-        "a": "Cavalos são o meio escolhido; o marcador do resultado é \"por isso\".",
-        "b": "\"Ligeiros\" descreve os cavalos; o resultado vem em \"por isso\"."
+        "a": "\"Ligeiros\" descreve os cavalos; o resultado vem em \"por isso\".",
+        "b": "Cavalos são o meio escolhido; o marcador do resultado é \"por isso\"."
       },
       "hint": "É a expressão que introduz \"fugireis\".",
       "learningObjective": "Reconhecer o marcador de resultado em 30:16.",
@@ -494,11 +494,11 @@
       "options": [
         {
           "id": "a",
-          "text": "A rejeição cancela qualquer misericórdia futura"
+          "text": "O Senhor elogia a fuga a cavalo"
         },
         {
           "id": "b",
-          "text": "O Senhor elogia a fuga a cavalo"
+          "text": "Mesmo rejeitado, o Senhor aguarda para ter misericórdia"
         },
         {
           "id": "c",
@@ -506,17 +506,17 @@
         },
         {
           "id": "d",
-          "text": "Mesmo rejeitado, o Senhor aguarda para ter misericórdia"
+          "text": "A rejeição cancela qualquer misericórdia futura"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o Senhor aguardará para ter misericórdia de vós",
       "feedbackCorrect": "Depois do \"não quisestes\", Ele ainda aguarda para se compadecer.",
       "feedbackWrong": {
-        "a": "O texto afirma que Ele aguardará para ter misericórdia.",
-        "b": "A fuga é juízo, não elogio.",
-        "c": "Ele é Deus de justiça e, por isso, se compadece dos que esperam nele."
+        "a": "A fuga é juízo, não elogio.",
+        "c": "Ele é Deus de justiça e, por isso, se compadece dos que esperam nele.",
+        "d": "O texto afirma que Ele aguardará para ter misericórdia."
       },
       "hint": "Leia o que o Senhor faz em 30:18.",
       "learningObjective": "Relacionar rejeição e misericórdia que aguarda.",
@@ -584,23 +584,23 @@
       "options": [
         {
           "id": "a",
-          "text": "justiça"
+          "text": "cavalo"
         },
         {
           "id": "b",
-          "text": "cavalo"
+          "text": "justiça"
         },
         {
           "id": "c",
           "text": "fuga"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o Senhor é um Deus de justiça",
       "feedbackCorrect": "Porque é Deus de justiça, Ele se compadece e abençoa quem espera nele.",
       "feedbackWrong": {
-        "b": "Cavalo é a escolha humana rejeitada.",
+        "a": "Cavalo é a escolha humana rejeitada.",
         "c": "Fuga descreve o juízo do povo, não o caráter de Deus aqui."
       },
       "hint": "Deus de quê?",
@@ -636,11 +636,11 @@
         },
         {
           "id": "b",
-          "text": "Confiai na velocidade"
+          "text": "Fugi nos cavalos"
         },
         {
           "id": "c",
-          "text": "Fugi nos cavalos"
+          "text": "Confiai na velocidade"
         }
       ],
       "correctOptionId": "a",
@@ -648,8 +648,8 @@
       "evidenceSpan": "Em vos converterdes e em sossegardes, está a vossa salvação",
       "feedbackCorrect": "Nos dois textos, aquietar-se diante de Deus é o caminho.",
       "feedbackWrong": {
-        "b": "A força está na tranquilidade, não na velocidade.",
-        "c": "A fuga é a escolha rejeitada em Isaías."
+        "b": "A fuga é a escolha rejeitada em Isaías.",
+        "c": "A força está na tranquilidade, não na velocidade."
       },
       "hint": "Compare a quietação nos dois textos.",
       "learningObjective": "Relacionar a quietação de Isaías ao Salmo.",
@@ -748,28 +748,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Misericórdia impossível após qualquer rejeição"
+          "text": "Salvação pela velocidade dos cavalos"
         },
         {
           "id": "b",
-          "text": "Quietação no Senhor e voz que guia o caminho"
+          "text": "Misericórdia impossível após qualquer rejeição"
         },
         {
           "id": "c",
-          "text": "Salvação pela velocidade dos cavalos"
+          "text": "Quietação no Senhor e voz que guia o caminho"
         },
         {
           "id": "d",
           "text": "Caminho livre para qualquer desvio"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Em vos converterdes e em sossegardes, está a vossa salvação",
       "feedbackCorrect": "Salvação na quietação e voz que diz: este é o caminho.",
       "feedbackWrong": {
-        "a": "Ele aguarda para ter misericórdia.",
-        "c": "A fuga a cavalo é juízo, não salvação.",
+        "a": "A fuga a cavalo é juízo, não salvação.",
+        "b": "Ele aguarda para ter misericórdia.",
         "d": "A voz veda desvio à direita ou à esquerda."
       },
       "hint": "Una 30:15 e 30:21.",
@@ -844,11 +844,11 @@
         },
         {
           "id": "b",
-          "text": "pânico"
+          "text": "fuga"
         },
         {
           "id": "c",
-          "text": "fuga"
+          "text": "pânico"
         }
       ],
       "correctOptionId": "a",
@@ -856,8 +856,8 @@
       "evidenceSpan": "na tranquilidade e na confiança, está a vossa força",
       "feedbackCorrect": "A força está na tranquilidade e na confiança.",
       "feedbackWrong": {
-        "b": "O pânico descreve o juízo da fuga em 30:17.",
-        "c": "A fuga é a escolha rejeitada."
+        "b": "A fuga é a escolha rejeitada.",
+        "c": "O pânico descreve o juízo da fuga em 30:17."
       },
       "hint": "O que está na tranquilidade e na confiança?",
       "learningObjective": "Lembrar o termo que carrega a força do povo.",
@@ -888,23 +888,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Caminho sem direção"
+          "text": "Ovelhas ouvem a voz"
         },
         {
           "id": "b",
-          "text": "Ovelhas ouvem a voz"
+          "text": "Caminho sem direção"
         },
         {
           "id": "c",
           "text": "Voz que se cala"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "os teus ouvidos ouvirão atrás de ti a palavra",
       "feedbackCorrect": "Nos dois textos, o povo de Deus ouve a voz que guia.",
       "feedbackWrong": {
-        "a": "A voz define o caminho sem desvio.",
+        "b": "A voz define o caminho sem desvio.",
         "c": "A voz fala e indica o caminho."
       },
       "hint": "Compare quem ouve a voz.",

@@ -1,712 +1,698 @@
 {
-  "study": {
-    "passageRef": "Deuteronômio 13:1–6",
-    "passages": [
-      {
-        "ref": "Deuteronômio 13:1–6"
-      },
-      {
-        "ref": "Deuteronômio 13:7–8"
-      }
-    ],
-    "context": "Cena de Profeta que desvia: o Senhor instrui Israel sobre culto, pureza e vida santa.",
-    "keyword": "Senhor",
-    "keywordGloss": "Nome ou título central neste trecho.",
-    "focusQuestion": "O que esta cena pede de você diante de Deus?",
-    "reflectionPrompts": [
-      "Profeta que desvia",
-      "Fidelidade",
-      "Decisão"
-    ],
-    "facts": [
-      {
-        "text": "Se surgir entre você um profeta ou sonhador.",
-        "evidenceRef": "Deuteronômio 13:1",
-        "evidenceSpan": "Se surgir entre você um profeta ou sonhador"
-      },
-      {
-        "text": "E.",
-        "evidenceRef": "Deuteronômio 13:2",
-        "evidenceSpan": "E"
-      },
-      {
-        "text": "Não ouvireis as palavras daquele profeta ou sonhador.",
-        "evidenceRef": "Deuteronômio 13:3",
-        "evidenceSpan": "Não ouvireis as palavras daquele profeta ou sonhador"
-      },
-      {
-        "text": "Segui.",
-        "evidenceRef": "Deuteronômio 13:4",
-        "evidenceSpan": "Segui"
-      },
-      {
-        "text": "E aquele profeta ou sonhador de sonhos deverá.",
-        "evidenceRef": "Deuteronômio 13:5",
-        "evidenceSpan": "E aquele profeta ou sonhador de sonhos deverá"
-      },
-      {
-        "text": "Se.",
-        "evidenceRef": "Deuteronômio 13:6",
-        "evidenceSpan": "Se"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "Senhor",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "Deus",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "terra",
-        "gloss": "Nome ou título central neste trecho."
-      }
-    ],
-    "structure": [
-      {
-        "label": "Se surgir entre você um profeta",
-        "evidenceRef": "Deuteronômio 13:1"
-      },
-      {
-        "label": "E acontecerá que se surgir entre",
-        "evidenceRef": "Deuteronômio 13:2"
-      },
-      {
-        "label": "Não ouvireis as palavras daquele profeta",
-        "evidenceRef": "Deuteronômio 13:3"
-      },
-      {
-        "label": "Segui o senhor vosso deus temei",
-        "evidenceRef": "Deuteronômio 13:4"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "causa",
-        "text": "O texto liga as partes com \"pois\".",
-        "marker": "pois",
-        "evidenceRef": "Deuteronômio 13:3"
-      },
-      {
-        "kind": "causa",
-        "text": "O texto liga as partes com \"pois\".",
-        "marker": "pois",
-        "evidenceRef": "Deuteronômio 13:5"
-      },
-      {
-        "kind": "contraste",
-        "text": "O texto liga as partes com \"nem\".",
-        "marker": "nem",
-        "evidenceRef": "Deuteronômio 13:6"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "Êxodo 20:2–3",
-        "bridge": "Eu sou o Senhor"
-      },
-      {
-        "ref": "Romanos 10:6–8",
-        "bridge": "A palavra está perto"
-      },
-      {
-        "ref": "Salmos 119:11",
-        "bridge": "Palavra no coração"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O culto é só formalidade; o Senhor não se importa com o detalhe.",
-        "why": "O texto detalha oferta, sangue e altar com precisão."
-      },
-      {
-        "text": "Qualquer animal ou gesto serve, mesmo contra a regra do texto.",
-        "why": "Há exigências claras: sem defeito, lugar e rito definidos."
-      },
-      {
-        "text": "Santidade é só sentimento, sem distinção prática.",
-        "why": "O texto exige distinguir limpo e imundo, santo e profano."
-      }
-    ],
-    "centralInsight": "O teste final é a fidelidade ao Senhor, não só o milagre.",
-    "anchorQuestion": "O que Deuteronômio 13:1 destaca neste trecho?"
+ "study": {
+  "passageRef": "Deuteronômio 13:1–5",
+  "passages": [
+   {
+    "ref": "Deuteronômio 13:1–5"
+   },
+   {
+    "ref": "Deuteronômio 13:6–8"
+   }
+  ],
+  "context": "Moisés avisa: um profeta pode fazer um sinal que acontece, ou alguém querido pode convidar em segredo; se a meta é outros deuses, não se deve ouvir.",
+  "keyword": "prova",
+  "keywordGloss": "Teste em que Deus vê se o povo o ama de verdade.",
+  "focusQuestion": "Que voz querida pode estar te puxando para longe de Deus?",
+  "reflectionPrompts": [
+   "Sinal que engana",
+   "O teste do amor",
+   "Até o mais querido"
+  ],
+  "facts": [
+   {
+    "text": "Um profeta pode anunciar sinal ou prodígio.",
+    "evidenceRef": "Deuteronômio 13:1",
+    "evidenceSpan": "um sinal ou prodígio"
+   },
+   {
+    "text": "Deus prova o povo pelo falso profeta.",
+    "evidenceRef": "Deuteronômio 13:3",
+    "evidenceSpan": "vos prova para saber"
+   },
+   {
+    "text": "O profeta que desvia deve morrer.",
+    "evidenceRef": "Deuteronômio 13:5",
+    "evidenceSpan": "deverá ser morto"
+   },
+   {
+    "text": "Até um parente pode incitar em segredo.",
+    "evidenceRef": "Deuteronômio 13:6",
+    "evidenceSpan": "te incitar em segredo"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "prodígio",
+    "gloss": "Fato espantoso que parece milagre."
+   },
+   {
+    "term": "incitar",
+    "gloss": "Empurrar alguém a fazer algo."
+   },
+   {
+    "term": "sonhador",
+    "gloss": "Quem diz receber recado em sonhos."
+   }
+  ],
+  "structure": [
+   {
+    "label": "O profeta e o sinal",
+    "evidenceRef": "Deuteronômio 13:1–3"
+   },
+   {
+    "label": "Seguir só ao Senhor",
+    "evidenceRef": "Deuteronômio 13:4–5"
+   },
+   {
+    "label": "O convite em segredo",
+    "evidenceRef": "Deuteronômio 13:6–8"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "causa",
+    "text": "Não se ouve o profeta, pois Deus está provando o povo.",
+    "marker": "pois",
+    "evidenceRef": "Deuteronômio 13:3"
+   },
+   {
+    "kind": "causa",
+    "text": "O profeta morre, pois falou rebeldia.",
+    "marker": "pois",
+    "evidenceRef": "Deuteronômio 13:5"
+   },
+   {
+    "kind": "propósito",
+    "text": "O mal é tirado para que o povo ande no caminho.",
+    "marker": "a fim de que",
+    "evidenceRef": "Deuteronômio 13:5"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "João 10:27",
+    "bridge": "Minhas ovelhas ouvem minha voz"
+   },
+   {
+    "ref": "Mateus 24:24",
+    "bridge": "Falsos profetas com sinais"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "Se o sinal acontece, o profeta é de Deus.",
+    "why": "Mesmo com sinal, \"Não ouvireis\" (13:3)."
+   },
+   {
+    "text": "Família nunca tenta ninguém.",
+    "why": "O irmão ou o amigo podem incitar (13:6)."
+   },
+   {
+    "text": "A tentação sempre vem às claras.",
+    "why": "Pode vir \"em segredo\" (13:6)."
+   }
+  ],
+  "centralInsight": "O teste final é a fidelidade ao Senhor, não só o milagre.",
+  "anchorQuestion": "Por que o sinal não basta para provar um profeta?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Deuteronômio 13:1, só um sacerdote podia anunciar sinais e prodígios.",
+   "verseRef": "Deuteronômio 13:1",
+   "correctOptionId": "false",
+   "evidenceSpan": "um profeta ou sonhador",
+   "feedbackCorrect": "O aviso é sobre profeta ou sonhador.",
+   "feedbackWrong": {
+    "true": "O verso fala de profeta ou sonhador."
+   },
+   "hint": "Veja quem surge anunciando um sinal.",
+   "learningObjective": "Julgar uma afirmação pelo texto (13:1).",
+   "evidence": [
+    "Deuteronômio 13:1"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Deuteronômio 13:2, toque o que o falso profeta propõe seguir.",
+   "verseRef": "Deuteronômio 13:2",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Em Deuteronômio 13:1, o texto inclui Se surgir entre você um profeta ou sonhador.",
-      "verseRef": "Deuteronômio 13:1",
-      "correctOptionId": "true",
-      "evidenceSpan": "Se surgir entre você um profeta ou sonhador",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Deuteronômio 13:1 afirma.",
-      "evidence": [
-        "Deuteronômio 13:1"
-      ]
+     "id": "a",
+     "text": "outros deuses"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Deuteronômio 13:1, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Deuteronômio 13:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "surgir"
-        },
-        {
-          "id": "b",
-          "text": "você"
-        },
-        {
-          "id": "c",
-          "text": "profeta"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "surgir",
-      "feedbackCorrect": "O versículo destaca surgir.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Deuteronômio 13:1"
-      ]
+     "id": "b",
+     "text": "sinal"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Deuteronômio 13:3, o que o texto apresenta com clareza.",
-      "verseRef": "Deuteronômio 13:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto deixa claro: não ouvireis as palavras daquele profeta ou sonhador de sonhos"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total sem nenhuma fala"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer personagem"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de agir no relato"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Não ouvireis as palavras daquele profeta ou sonhador",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Deuteronômio 13:3"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Deuteronômio 13:2 na ordem do texto.",
-      "verseRef": "Deuteronômio 13:2",
-      "options": [
-        {
-          "id": "a",
-          "text": "E acontecerá"
-        },
-        {
-          "id": "b",
-          "text": "surgir entre vocês um"
-        },
-        {
-          "id": "c",
-          "text": "sinal ou prodígio do qual lhes falei"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "E acontecerá",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Deuteronômio 13:2"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Deuteronômio 13:4, complete a palavra que o texto usa com peso.",
-      "verseRef": "Deuteronômio 13:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "Segui"
-        },
-        {
-          "id": "b",
-          "text": "surgir"
-        },
-        {
-          "id": "c",
-          "text": "entre"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Segui",
-      "feedbackCorrect": "A palavra do versículo é Segui.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Deuteronômio 13:4"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Deuteronômio 13:1 comunica que se liga a este contexto.",
-      "verseRef": "Deuteronômio 13:1",
-      "passageA": {
-        "ref": "Deuteronômio 13:1"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Cena de Profeta que desvia: o Senhor instrui Israel sobre culto, pureza e vida santa."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Relato ligado ao contexto"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Se",
-      "feedbackCorrect": "O versículo conversa com o contexto da cena.",
-      "feedbackWrong": {
-        "b": "O texto chama a enfrentar, não a fugir.",
-        "c": "O texto fala no meio da história, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Deuteronômio 13:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Deuteronômio 13:3, o texto trata as ideias como desconexas, sem ligação.",
-      "verseRef": "Deuteronômio 13:3",
-      "correctOptionId": "false",
-      "evidenceSpan": "pois",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Deuteronômio 13:3 afirma.",
-      "evidence": [
-        "Deuteronômio 13:3"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Deuteronômio 13:3, toque a palavra que marca a relação no texto.",
-      "verseRef": "Deuteronômio 13:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "pois"
-        },
-        {
-          "id": "b",
-          "text": "ouvireis"
-        },
-        {
-          "id": "c",
-          "text": "palavras"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "pois",
-      "feedbackCorrect": "O versículo destaca pois.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Deuteronômio 13:3"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Segundo Deuteronômio 13:4, o que o texto apresenta com clareza.",
-      "verseRef": "Deuteronômio 13:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto afirma que segui o Senhor, vosso Deus"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Segui",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Deuteronômio 13:4"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Como avança o movimento desta cena.",
-      "verseRef": "Deuteronômio 13:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Se surgir entre você um profeta"
-        },
-        {
-          "id": "b",
-          "text": "E acontecerá que se surgir entre"
-        },
-        {
-          "id": "c",
-          "text": "Não ouvireis as palavras daquele profeta"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Se",
-      "feedbackCorrect": "Os movimentos seguem a ordem do texto.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do texto.",
-      "evidence": [
-        "Deuteronômio 13:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Deuteronômio 13:5, complete a palavra que o texto usa com peso.",
-      "verseRef": "Deuteronômio 13:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "aquele"
-        },
-        {
-          "id": "b",
-          "text": "surgir"
-        },
-        {
-          "id": "c",
-          "text": "entre"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "aquele",
-      "feedbackCorrect": "A palavra do versículo é aquele.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Deuteronômio 13:5"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Deuteronômio 13:1 a Êxodo 20:2–3.",
-      "verseRef": "Deuteronômio 13:1",
-      "passageA": {
-        "ref": "Deuteronômio 13:1"
-      },
-      "passageB": {
-        "ref": "Êxodo 20:2–3"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Eu sou o Senhor"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Se",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Deuteronômio 13:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "O texto permite concluir que Deus está ausente e indiferente.",
-      "verseRef": "Deuteronômio 13:8",
-      "correctOptionId": "false",
-      "evidenceSpan": "Não",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Deuteronômio 13:8 afirma.",
-      "evidence": [
-        "Deuteronômio 13:8"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Deuteronômio 13:6, toque o trecho que sustenta a leitura do texto.",
-      "verseRef": "Deuteronômio 13:6",
-      "options": [
-        {
-          "id": "a",
-          "text": "teu"
-        },
-        {
-          "id": "b",
-          "text": "irmão"
-        },
-        {
-          "id": "c",
-          "text": "filho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "teu",
-      "feedbackCorrect": "O versículo destaca teu.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Deuteronômio 13:6"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Segundo Deuteronômio 13:5, o que o texto apresenta com clareza.",
-      "verseRef": "Deuteronômio 13:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto afirma que aquele profeta ou sonhador de sonhos deverá ser morto, pois falou"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E aquele profeta ou sonhador de sonhos deverá",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Deuteronômio 13:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência mostra a lógica do texto.",
-      "verseRef": "Deuteronômio 13:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "A cena apresenta a situação"
-        },
-        {
-          "id": "b",
-          "text": "Alguém age ou decide no relato"
-        },
-        {
-          "id": "c",
-          "text": "O trecho chega ao desfecho"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Se",
-      "feedbackCorrect": "A lógica vai da situação ao desfecho.",
-      "feedbackWrong": {
-        "default": "Comece pela situação do relato."
-      },
-      "hint": "Da situação ao desfecho.",
-      "learningObjective": "Ver o encadeamento do texto.",
-      "evidence": [
-        "Deuteronômio 13:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Deuteronômio 13:5, qual palavra completa o sentido do trecho.",
-      "verseRef": "Deuteronômio 13:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "profeta"
-        },
-        {
-          "id": "b",
-          "text": "surgir"
-        },
-        {
-          "id": "c",
-          "text": "entre"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "profeta",
-      "feedbackCorrect": "A palavra do versículo é profeta.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Deuteronômio 13:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Deuteronômio 13:1 a Romanos 10:6–8.",
-      "verseRef": "Deuteronômio 13:1",
-      "passageA": {
-        "ref": "Deuteronômio 13:1"
-      },
-      "passageB": {
-        "ref": "Romanos 10:6–8"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "A palavra está perto"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Se",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Deuteronômio 13:1"
-      ]
+     "id": "c",
+     "text": "prodígio"
     }
-  ]
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "Vamos seguir outros deuses",
+   "feedbackCorrect": "O convite é para outros deuses.",
+   "feedbackWrong": {
+    "b": "O sinal é a isca.",
+    "c": "O prodígio também."
+   },
+   "hint": "Veja o convite feito depois do sinal.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (13:2).",
+   "evidence": [
+    "Deuteronômio 13:2"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Deuteronômio 13:6, quem poderia incitar em segredo?",
+   "verseRef": "Deuteronômio 13:6",
+   "options": [
+    {
+     "id": "a",
+     "text": "Só um estrangeiro de outra terra"
+    },
+    {
+     "id": "b",
+     "text": "Só um sacerdote de outro deus"
+    },
+    {
+     "id": "c",
+     "text": "Até um irmão, filho ou amigo querido"
+    },
+    {
+     "id": "d",
+     "text": "Só um rei de povo vizinho"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "Se teu irmão, filho de tua mãe",
+   "feedbackCorrect": "A tentação pode vir de perto.",
+   "feedbackWrong": {
+    "a": "O verso lista gente da casa.",
+    "b": "Sacerdotes não são citados.",
+    "d": "Reis não aparecem."
+   },
+   "hint": "Veja a lista de pessoas próximas.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (13:6).",
+   "evidence": [
+    "Deuteronômio 13:6"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Deuteronômio 13:4 na ordem do texto.",
+   "verseRef": "Deuteronômio 13:4",
+   "options": [
+    {
+     "id": "a",
+     "text": "guardai os Seus mandamentos, ouvindo a Sua voz"
+    },
+    {
+     "id": "b",
+     "text": "Segui o Senhor, vosso Deus; temei-O"
+    },
+    {
+     "id": "c",
+     "text": "servi-O e a Ele vos chegareis."
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "a",
+    "c"
+   ],
+   "evidenceSpan": "ouvindo a Sua voz",
+   "feedbackCorrect": "Seguir, guardar, servir.",
+   "feedbackWrong": {
+    "default": "Chegar-se a ele fecha."
+   },
+   "hint": "Pense nos passos de quem permanece fiel.",
+   "learningObjective": "Reconhecer a sequência do texto (13:4).",
+   "evidence": [
+    "Deuteronômio 13:4"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Deuteronômio 13:8: \"Não concordarás com ele, nem o ___; não olharás com piedade, não o pouparás nem o esconderás.\"",
+   "verseRef": "Deuteronômio 13:8",
+   "options": [
+    {
+     "id": "a",
+     "text": "vestirás"
+    },
+    {
+     "id": "b",
+     "text": "pagarás"
+    },
+    {
+     "id": "c",
+     "text": "ouvirás"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "nem o ouvirás",
+   "feedbackCorrect": "Nem dar ouvidos ao convite.",
+   "feedbackWrong": {
+    "a": "Vestir não cabe na recusa.",
+    "b": "Pagar não tem a ver com o convite."
+   },
+   "hint": "Veja o que se recusa à fala do incitador.",
+   "learningObjective": "Lembrar a palavra exata do versículo (13:8).",
+   "evidence": [
+    "Deuteronômio 13:8"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Deuteronômio 13:3 mostra?",
+   "verseRef": "Deuteronômio 13:3",
+   "passageA": {
+    "ref": "Deuteronômio 13:3"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "Um profeta faz um sinal que acontece de verdade."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Então ele deve ser seguido"
+    },
+    {
+     "id": "b",
+     "text": "O sinal prova que fala por Deus"
+    },
+    {
+     "id": "c",
+     "text": "Mesmo assim, não se deve ouvi-lo"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "Não ouvireis as palavras daquele profeta",
+   "feedbackCorrect": "A mensagem pesa mais que o sinal.",
+   "feedbackWrong": {
+    "a": "O verso proíbe ouvi-lo.",
+    "b": "O sinal é prova do povo."
+   },
+   "hint": "Veja o que Deus manda fazer com as palavras dele.",
+   "learningObjective": "Ligar o versículo ao seu contexto (13:3).",
+   "evidence": [
+    "Deuteronômio 13:3"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Deuteronômio 13:5, o profeta que desvia é perdoado porque fez um sinal verdadeiro.",
+   "verseRef": "Deuteronômio 13:5",
+   "correctOptionId": "false",
+   "evidenceSpan": "deverá ser morto",
+   "feedbackCorrect": "O desvio é grave.",
+   "feedbackWrong": {
+    "true": "O verso diz que ele deve morrer."
+   },
+   "hint": "Veja o fim do profeta que fala rebeldia.",
+   "learningObjective": "Julgar uma afirmação pelo texto (13:5).",
+   "evidence": [
+    "Deuteronômio 13:5"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Deuteronômio 13:3, toque o que o Senhor faz com o povo por meio do falso profeta.",
+   "verseRef": "Deuteronômio 13:3",
+   "options": [
+    {
+     "id": "a",
+     "text": "prova"
+    },
+    {
+     "id": "b",
+     "text": "ouvireis"
+    },
+    {
+     "id": "c",
+     "text": "amais"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "vos prova para saber",
+   "feedbackCorrect": "Deus usa o teste.",
+   "feedbackWrong": {
+    "b": "\"Ouvireis\" é o que não fazer.",
+    "c": "\"Amais\" é o que se testa."
+   },
+   "hint": "Pense no motivo de Deus deixar o sinal acontecer.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (13:3).",
+   "evidence": [
+    "Deuteronômio 13:3"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Em Deuteronômio 13:5, por que o profeta devia morrer?",
+   "verseRef": "Deuteronômio 13:5",
+   "options": [
+    {
+     "id": "a",
+     "text": "Errou a data de uma festa santa"
+    },
+    {
+     "id": "b",
+     "text": "Fez um sinal que nunca aconteceu"
+    },
+    {
+     "id": "c",
+     "text": "Falou rebeldia para desviar do caminho"
+    },
+    {
+     "id": "d",
+     "text": "Era estrangeiro e não tinha herança"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "pois falou rebeldia",
+   "feedbackCorrect": "Desviar o povo é rebeldia.",
+   "feedbackWrong": {
+    "a": "Festas não são citadas.",
+    "b": "O sinal pode ter acontecido.",
+    "d": "Origem não é o motivo."
+   },
+   "hint": "Veja o \"pois\" que explica a pena.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (13:5).",
+   "evidence": [
+    "Deuteronômio 13:5"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Deuteronômio 13:6–7?",
+   "verseRef": "Deuteronômio 13:6–7",
+   "options": [
+    {
+     "id": "a",
+     "text": "Alguém querido incita em segredo"
+    },
+    {
+     "id": "b",
+     "text": "Deuses de povos perto ou longe"
+    },
+    {
+     "id": "c",
+     "text": "Convida a servir outros deuses"
+    }
+   ],
+   "correctOrder": [
+    "a",
+    "c",
+    "b"
+   ],
+   "evidenceSpan": "Vamos e sirvamos a outros deuses",
+   "feedbackCorrect": "Quem, o quê e de onde.",
+   "feedbackWrong": {
+    "default": "De onde vêm os deuses fecha."
+   },
+   "hint": "Pense em quem convida e para onde.",
+   "learningObjective": "Reconhecer a sequência do texto (13:6–7).",
+   "evidence": [
+    "Deuteronômio 13:6–7"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Deuteronômio 13:3: \"Não ouvireis as palavras daquele profeta ou sonhador de sonhos, pois o Senhor, vosso Deus, vos prova para saber se amais o Senhor, vosso Deus, de todo o coração e de toda a ___.\"",
+   "verseRef": "Deuteronômio 13:3",
+   "options": [
+    {
+     "id": "a",
+     "text": "terra"
+    },
+    {
+     "id": "b",
+     "text": "alma"
+    },
+    {
+     "id": "c",
+     "text": "casa"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "de toda a alma",
+   "feedbackCorrect": "Deus quer o amor inteiro.",
+   "feedbackWrong": {
+    "a": "\"Toda a terra\" muda o sentido.",
+    "c": "\"Toda a casa\" não é o amor pedido."
+   },
+   "hint": "Pense no amor inteiro que Deus quer.",
+   "learningObjective": "Lembrar a palavra exata do versículo (13:3).",
+   "evidence": [
+    "Deuteronômio 13:3"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Deuteronômio 13:4 a João 10:27?",
+   "verseRef": "Deuteronômio 13:4",
+   "passageA": {
+    "ref": "Deuteronômio 13:4",
+    "text": "Segui o Senhor, vosso Deus"
+   },
+   "passageB": {
+    "ref": "João 10:27"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "As ovelhas seguem estranhos"
+    },
+    {
+     "id": "b",
+     "text": "O pastor segue as ovelhas"
+    },
+    {
+     "id": "c",
+     "text": "As ovelhas ouvem e seguem"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "Segui o Senhor",
+   "feedbackCorrect": "Jesus diz que suas ovelhas o seguem.",
+   "feedbackWrong": {
+    "a": "Elas não seguem estranhos.",
+    "b": "É o contrário."
+   },
+   "hint": "Veja o que as ovelhas fazem em João 10.",
+   "learningObjective": "Ligar o versículo ao seu contexto (13:4).",
+   "evidence": [
+    "Deuteronômio 13:4",
+    "João 10:27"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Deuteronômio 13:3, o falso profeta vira ocasião para Deus provar o amor do povo.",
+   "verseRef": "Deuteronômio 13:3",
+   "correctOptionId": "true",
+   "evidenceSpan": "vos prova para saber se amais",
+   "feedbackCorrect": "O teste revela o coração.",
+   "feedbackWrong": {
+    "false": "O verso diz que Deus prova o povo."
+   },
+   "hint": "Veja o que Deus quer saber.",
+   "learningObjective": "Julgar uma afirmação pelo texto (13:3).",
+   "evidence": [
+    "Deuteronômio 13:3"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Deuteronômio 13:6, toque como o incitador age para não ser visto.",
+   "verseRef": "Deuteronômio 13:6",
+   "options": [
+    {
+     "id": "a",
+     "text": "irmão"
+    },
+    {
+     "id": "b",
+     "text": "em segredo"
+    },
+    {
+     "id": "c",
+     "text": "amigo"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "te incitar em segredo",
+   "feedbackCorrect": "A tentação vem escondida.",
+   "feedbackWrong": {
+    "a": "Irmão é quem incita.",
+    "c": "Amigo também."
+   },
+   "hint": "Pense em como a tentação se esconde.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (13:6).",
+   "evidence": [
+    "Deuteronômio 13:6"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura Deuteronômio 13:2–3 sustenta?",
+   "verseRef": "Deuteronômio 13:2–3",
+   "options": [
+    {
+     "id": "a",
+     "text": "Todo sinal vem sempre de Deus"
+    },
+    {
+     "id": "b",
+     "text": "O milagre prova a verdade da mensagem"
+    },
+    {
+     "id": "c",
+     "text": "Sonhos devem ser obedecidos sempre"
+    },
+    {
+     "id": "d",
+     "text": "Um sinal não vale se leva a outros deuses"
+    }
+   ],
+   "correctOptionId": "d",
+   "evidenceSpan": "Não ouvireis",
+   "feedbackCorrect": "A mensagem testa o sinal.",
+   "feedbackWrong": {
+    "a": "Nem todo sinal é de Deus.",
+    "b": "O verso nega isso.",
+    "c": "O sonhador não deve ser ouvido."
+   },
+   "hint": "Ligue o convite de 13:2 à ordem de 13:3.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (13:2–3).",
+   "evidence": [
+    "Deuteronômio 13:2–3"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de Deuteronômio 13:5?",
+   "verseRef": "Deuteronômio 13:5",
+   "options": [
+    {
+     "id": "a",
+     "text": "O mal é tirado do meio do povo"
+    },
+    {
+     "id": "b",
+     "text": "O profeta fala rebeldia contra o Senhor"
+    },
+    {
+     "id": "c",
+     "text": "Quer desviar o povo do caminho"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "c",
+    "a"
+   ],
+   "evidenceSpan": "eliminará o mal do meio de você",
+   "feedbackCorrect": "Rebeldia, desvio, remoção.",
+   "feedbackWrong": {
+    "default": "A remoção do mal fecha."
+   },
+   "hint": "Pense no que o povo ganha ao tirar o mal.",
+   "learningObjective": "Reconhecer a sequência do texto (13:5).",
+   "evidence": [
+    "Deuteronômio 13:5"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Deuteronômio 13:7: \"Entre os deuses dos povos que estão ao teu redor, perto ou ___ de uma extremidade da terra a outra;\"",
+   "verseRef": "Deuteronômio 13:7",
+   "options": [
+    {
+     "id": "a",
+     "text": "longe"
+    },
+    {
+     "id": "b",
+     "text": "alto"
+    },
+    {
+     "id": "c",
+     "text": "dentro"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "perto ou longe",
+   "feedbackCorrect": "Os deuses podem vir de qualquer canto.",
+   "feedbackWrong": {
+    "b": "\"Alto\" quebra o par.",
+    "c": "\"Dentro\" não fala de distância."
+   },
+   "hint": "Pense em povos de todos os cantos.",
+   "learningObjective": "Lembrar a palavra exata do versículo (13:7).",
+   "evidence": [
+    "Deuteronômio 13:7"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Deuteronômio 13:2 a Mateus 24:24?",
+   "verseRef": "Deuteronômio 13:2",
+   "passageA": {
+    "ref": "Deuteronômio 13:2",
+    "text": "um sinal ou prodígio"
+   },
+   "passageB": {
+    "ref": "Mateus 24:24"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Todo sinal é de Deus"
+    },
+    {
+     "id": "b",
+     "text": "Sinais podem enganar"
+    },
+    {
+     "id": "c",
+     "text": "Profetas nunca erram"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "um sinal ou prodígio",
+   "feedbackCorrect": "Jesus avisa de falsos profetas com sinais.",
+   "feedbackWrong": {
+    "a": "Nem todo sinal é dele.",
+    "c": "Há falsos profetas."
+   },
+   "hint": "Veja o aviso de Jesus sobre sinais.",
+   "learningObjective": "Ligar o versículo ao seu contexto (13:2).",
+   "evidence": [
+    "Deuteronômio 13:2",
+    "Mateus 24:24"
+   ]
+  }
+ ]
 }

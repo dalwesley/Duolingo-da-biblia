@@ -221,24 +221,24 @@
       "options": [
         {
           "id": "a",
-          "text": "retidão"
+          "text": "justiça"
         },
         {
           "id": "b",
-          "text": "príncipes"
+          "text": "retidão"
         },
         {
           "id": "c",
-          "text": "justiça"
+          "text": "príncipes"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "um Rei reinará com justiça",
       "feedbackCorrect": "O Rei reinará com justiça.",
       "feedbackWrong": {
-        "a": "Retidão é dos príncipes.",
-        "b": "Príncipes governam depois."
+        "b": "Retidão é dos príncipes.",
+        "c": "Príncipes governam depois."
       },
       "hint": "Veja com o que o Rei reinará.",
       "learningObjective": "Identificar a justiça do Rei.",
@@ -261,31 +261,31 @@
       "options": [
         {
           "id": "a",
-          "text": "Os carros do Egito"
-        },
-        {
-          "id": "b",
           "text": "O temor do Senhor"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "A cana quebrada"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "O despojo das nações"
+        },
+        {
+          "id": "d",
+          "text": "Os carros do Egito"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "o temor do Senhor será o teu tesouro",
       "feedbackCorrect": "O temor do Senhor é o tesouro.",
       "feedbackWrong": {
-        "a": "Carros são rejeitados no ai.",
-        "c": "Cana quebrada é o Egito.",
-        "d": "Despojo não é o tesouro."
+        "b": "Cana quebrada é o Egito.",
+        "c": "Despojo não é o tesouro.",
+        "d": "Carros são rejeitados no ai."
       },
-      "hint": "Veja o fim do versículo.",
+      "hint": "Não são riquezas: é a reverência a Deus o bem mais precioso.",
       "learningObjective": "Notar o tesouro do temor.",
       "evidence": [
         "Isaías 33:6"
@@ -351,24 +351,24 @@
       "options": [
         {
           "id": "a",
-          "text": "florescerá"
+          "text": "secará"
         },
         {
           "id": "b",
-          "text": "cairá"
+          "text": "florescerá"
         },
         {
           "id": "c",
-          "text": "secará"
+          "text": "cairá"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o ermo exultará e florescerá como o narciso",
       "feedbackCorrect": "Florescerá é o verbo da restauração.",
       "feedbackWrong": {
-        "b": "Não cairá.",
-        "c": "Não secará."
+        "a": "Não secará.",
+        "c": "Não cairá."
       },
       "hint": "Veja o verbo com o narciso.",
       "learningObjective": "Lembrar o florescimento.",
@@ -403,11 +403,11 @@
         },
         {
           "id": "b",
-          "text": "Paz sem provocação"
+          "text": "Elogio ao Egito"
         },
         {
           "id": "c",
-          "text": "Elogio ao Egito"
+          "text": "Paz sem provocação"
         }
       ],
       "correctOptionId": "a",
@@ -415,8 +415,8 @@
       "evidenceSpan": "Em quem, pois, confias, para que te rebeles contra mim",
       "feedbackCorrect": "A pergunta resume o fio da confiança no bloco.",
       "feedbackWrong": {
-        "b": "Há provocação.",
-        "c": "O Egito é cana quebrada."
+        "b": "O Egito é cana quebrada.",
+        "c": "Há provocação."
       },
       "hint": "Veja a pergunta de Rabsaqué.",
       "learningObjective": "Ligar a provocação ao contexto.",
@@ -439,23 +439,23 @@
       "options": [
         {
           "id": "a",
-          "text": "furor"
+          "text": "indignação"
         },
         {
           "id": "b",
-          "text": "indignação"
+          "text": "furor"
         },
         {
           "id": "c",
           "text": "exército"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "a indignação do Senhor está contra todas as nações",
       "feedbackCorrect": "A indignação do Senhor está contra as nações.",
       "feedbackWrong": {
-        "a": "Furor também está contra o exército; a pergunta pede a indignação.",
+        "b": "Furor também está contra o exército; a pergunta pede a indignação.",
         "c": "Exército é o alvo do furor."
       },
       "hint": "Veja o sujeito da frase.",
@@ -598,19 +598,19 @@
       "options": [
         {
           "id": "a",
-          "text": "Não há crítica ao Egito neste bloco"
+          "text": "O Egito é o verdadeiro tesouro de Sião"
         },
         {
           "id": "b",
-          "text": "O Egito é o tesouro de Sião"
+          "text": "Não há crítica alguma ao Egito no bloco"
         },
         {
           "id": "c",
-          "text": "Rabsaqué elogia a aliança egípcia"
+          "text": "Rabsaqué elogia a aliança com o Egito"
         },
         {
           "id": "d",
-          "text": "Buscar o Egito é ai e cana quebrada, não socorro seguro"
+          "text": "Buscar o Egito traz ai: é cana quebrada"
         }
       ],
       "correctOptionId": "d",
@@ -618,8 +618,8 @@
       "evidenceSpan": "Ai dos que descem ao Egito em busca de socorro",
       "feedbackCorrect": "O ai e a cana quebrada formam o mesmo aviso.",
       "feedbackWrong": {
-        "a": "Há ai e cana quebrada.",
-        "b": "O tesouro é o temor.",
+        "a": "O tesouro é o temor.",
+        "b": "Há ai e cana quebrada.",
         "c": "Há zombaria."
       },
       "hint": "Una o ai à cana quebrada.",
@@ -690,23 +690,23 @@
       "options": [
         {
           "id": "a",
-          "text": "tesouro"
+          "text": "tumulto"
         },
         {
           "id": "b",
-          "text": "tumulto"
+          "text": "tesouro"
         },
         {
           "id": "c",
           "text": "exército"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o temor do Senhor será o teu tesouro",
       "feedbackCorrect": "Tesouro nomeia o temor.",
       "feedbackWrong": {
-        "b": "Tumulto faz povos fugirem.",
+        "a": "Tumulto faz povos fugirem.",
         "c": "Exército é alvo da indignação."
       },
       "hint": "Veja a última palavra.",
@@ -738,11 +738,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Tesouro do Egito"
+          "text": "Confiança em carros"
         },
         {
           "id": "b",
-          "text": "Confiança em carros"
+          "text": "Tesouro do Egito"
         },
         {
           "id": "c",
@@ -754,8 +754,8 @@
       "evidenceSpan": "o temor do Senhor será o teu tesouro",
       "feedbackCorrect": "Nos dois textos o temor se liga à sabedoria.",
       "feedbackWrong": {
-        "a": "O tesouro é o temor.",
-        "b": "Carros são rejeitados."
+        "a": "Carros são rejeitados.",
+        "b": "O tesouro é o temor."
       },
       "hint": "Compare temor do Senhor.",
       "learningObjective": "Ligar o tesouro a Provérbios.",
@@ -779,24 +779,24 @@
       "options": [
         {
           "id": "a",
-          "text": "exército"
+          "text": "matança"
         },
         {
           "id": "b",
-          "text": "Porque"
+          "text": "exército"
         },
         {
           "id": "c",
-          "text": "matança"
+          "text": "Porque"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Porque a indignação do Senhor está contra todas as nações",
       "feedbackCorrect": "Porque marca a causa.",
       "feedbackWrong": {
-        "a": "Exército é o alvo.",
-        "c": "Matança é o destino."
+        "a": "Matança é o destino.",
+        "b": "Exército é o alvo."
       },
       "hint": "É a primeira palavra.",
       "learningObjective": "Tocar o marcador de causa.",
@@ -900,7 +900,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Exércitos"
+          "text": "amparará Jerusalém"
         },
         {
           "id": "b",
@@ -908,16 +908,16 @@
         },
         {
           "id": "c",
-          "text": "amparará Jerusalém"
+          "text": "Exércitos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "o Senhor dos Exércitos amparará Jerusalém",
       "feedbackCorrect": "Ele amparará, protegerá, salvará e livrará.",
       "feedbackWrong": {
-        "a": "Exércitos é o título do Senhor.",
-        "b": "Aves são a comparação."
+        "b": "Aves são a comparação.",
+        "c": "Exércitos é o título do Senhor."
       },
       "hint": "Veja o verbo sobre Jerusalém.",
       "learningObjective": "Sustentar a leitura do amparo.",
@@ -940,29 +940,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Confiar no Senhor vale mais que Egito, carros ou provocação"
+          "text": "Não há juízo algum sobre as nações aqui"
         },
         {
           "id": "b",
-          "text": "O Egito é o tesouro estável de Sião"
+          "text": "O Egito é o tesouro estável de Sião no fim"
         },
         {
           "id": "c",
-          "text": "Não há juízo sobre as nações"
+          "text": "Rabsaqué confirma a fé de Judá sem desafio"
         },
         {
           "id": "d",
-          "text": "Rabsaqué confirma a fé sem desafio"
+          "text": "Confiar no Senhor vale mais que Egito ou carros"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "Em quem, pois, confias, para que te rebeles contra mim",
       "feedbackCorrect": "Ai, temor, juízo, florescimento e provocação apontam à confiança no Senhor.",
       "feedbackWrong": {
+        "a": "Há indignação.",
         "b": "O tesouro é o temor.",
-        "c": "Há indignação.",
-        "d": "Há zombaria."
+        "c": "Há zombaria."
       },
       "hint": "Una ai, tesouro e Rabsaqué.",
       "learningObjective": "Escolher a leitura do bloco.",
@@ -1032,24 +1032,24 @@
       "options": [
         {
           "id": "a",
-          "text": "muralha"
+          "text": "colheita"
         },
         {
           "id": "b",
-          "text": "confiança"
+          "text": "muralha"
         },
         {
           "id": "c",
-          "text": "colheita"
+          "text": "confiança"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Que confiança é essa em que te firmas",
       "feedbackCorrect": "Confiança é a palavra da provocação.",
       "feedbackWrong": {
-        "a": "Não é muralha.",
-        "c": "Não é colheita."
+        "a": "Não é colheita.",
+        "b": "Não é muralha."
       },
       "hint": "Veja a pergunta do grande rei.",
       "learningObjective": "Lembrar o termo da provocação.",
@@ -1080,24 +1080,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Cegos veem, coxos andam"
-        },
-        {
-          "id": "b",
           "text": "Deserto sem água"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Confiança no Egito"
+        },
+        {
+          "id": "c",
+          "text": "Cegos veem, coxos andam"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "os olhos dos cegos se abrirão",
       "feedbackCorrect": "Jesus ecoa as curas anunciadas em Isaías 35.",
       "feedbackWrong": {
-        "b": "Isaías também promete águas.",
-        "c": "O Egito é rejeitado."
+        "a": "Isaías também promete águas.",
+        "b": "O Egito é rejeitado."
       },
       "hint": "Compare as curas.",
       "learningObjective": "Ligar as curas a Mateus.",
@@ -1125,11 +1125,11 @@
         },
         {
           "id": "b",
-          "text": "tempestade"
+          "text": "rocha"
         },
         {
           "id": "c",
-          "text": "rocha"
+          "text": "tempestade"
         }
       ],
       "correctOptionId": "a",
@@ -1137,8 +1137,8 @@
       "evidenceSpan": "como um abrigo contra o vento",
       "feedbackCorrect": "Ele será como um abrigo contra o vento.",
       "feedbackWrong": {
-        "b": "Tempestade é o perigo.",
-        "c": "Rocha dá sombra; contra o vento é abrigo."
+        "b": "Rocha dá sombra; contra o vento é abrigo.",
+        "c": "Tempestade é o perigo."
       },
       "hint": "Procure a primeira comparação.",
       "learningObjective": "Identificar o abrigo do Rei.",

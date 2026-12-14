@@ -1,907 +1,926 @@
 {
-  "study": {
-    "passageRef": "2 Crônicas 29:3–11",
-    "passages": [
-      {
-        "ref": "2 Crônicas 29:3–11"
-      },
-      {
-        "ref": "2 Crônicas 30:6–13"
-      },
-      {
-        "ref": "2 Crônicas 31:2–10"
-      },
-      {
-        "ref": "2 Crônicas 32:20–26"
-      }
-    ],
-    "context": "Revise a abertura do templo, o convite à Páscoa, as ofertas e o livramento da Assíria. Esta travessia revisa as cenas do bloco.",
-    "keyword": "primeiro",
-    "keywordGloss": "É uma palavra central deste trecho: aparece no texto da cena.",
-    "focusQuestion": "O que este trecho pede de você diante de Deus?",
-    "reflectionPrompts": [
-      "Travessia: Ezequias reforma",
-      "Ação do Senhor",
-      "Resposta do povo"
-    ],
-    "facts": [
-      {
-        "text": "O texto em 2 Crônicas 29:3 afirma: No primeiro ano do seu reinado.",
-        "evidenceRef": "2 Crônicas 29:3",
-        "evidenceSpan": "No primeiro ano do seu reinado"
-      },
-      {
-        "text": "O texto em 2 Crônicas 29:11 afirma: Filhos meus.",
-        "evidenceRef": "2 Crônicas 29:11",
-        "evidenceSpan": "Filhos meus"
-      },
-      {
-        "text": "O texto em 2 Crônicas 30:13 afirma: E juntou-se em Jerusalém um grande povo para celebrar.",
-        "evidenceRef": "2 Crônicas 30:13",
-        "evidenceSpan": "E juntou-se em Jerusalém um grande povo para celebrar"
-      },
-      {
-        "text": "O texto em 2 Crônicas 31:7 afirma: No terceiro mês.",
-        "evidenceRef": "2 Crônicas 31:7",
-        "evidenceSpan": "No terceiro mês"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "primeiro",
-        "gloss": "Termo que aparece no trecho e carrega o sentido da cena."
-      },
-      {
-        "term": "reinado",
-        "gloss": "Termo que aparece no trecho e carrega o sentido da cena."
-      },
-      {
-        "term": "abriu",
-        "gloss": "Termo que aparece no trecho e carrega o sentido da cena."
-      }
-    ],
-    "structure": [
-      {
-        "label": "A ação inicial se apresenta",
-        "evidenceRef": "2 Crônicas 29:3"
-      },
-      {
-        "label": "A decisão ou conflito avança",
-        "evidenceRef": "2 Crônicas 29:11"
-      },
-      {
-        "label": "O resultado fecha o trecho",
-        "evidenceRef": "2 Crônicas 31:7"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "causa",
-        "text": "O trecho liga ações e resultados em 2 Crônicas 30:13.",
-        "marker": null,
-        "evidenceRef": "2 Crônicas 30:13"
-      },
-      {
-        "kind": "resultado",
-        "text": "Há um desfecho registrado em 2 Crônicas 31:7.",
-        "marker": null,
-        "evidenceRef": "2 Crônicas 31:7"
-      },
-      {
-        "kind": "sequência",
-        "text": "A cena avança de 2 Crônicas 29:3 a 2 Crônicas 31:7.",
-        "marker": null,
-        "evidenceRef": "2 Crônicas 29:3"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "Salmos 23:1",
-        "bridge": "O Senhor é meu pastor"
-      },
-      {
-        "ref": "Salmos 46:1",
-        "bridge": "Deus é refúgio e força"
-      },
-      {
-        "ref": "Salmos 119:105",
-        "bridge": "Lâmpada para os pés"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O trecho não fala de Deus nem de responsabilidade humana.",
-        "why": "O texto registra ações de Deus e do povo."
-      },
-      {
-        "text": "Tudo no trecho é só metáfora sem fato histórico.",
-        "why": "O relato apresenta nomes, lugares e ações concretas."
-      },
-      {
-        "text": "Obediência e fé não importam neste capítulo.",
-        "why": "A cena gira em torno da resposta ao Senhor."
-      }
-    ],
-    "centralInsight": "Quem reabre o culto e se humilha vê o Senhor sarar e livrar",
-    "anchorQuestion": "O que 2 Crônicas 29:3–11 ensina sobre o Senhor e o povo?"
+ "study": {
+  "passageRef": "2 Crônicas 29:3–8",
+  "passages": [
+   {
+    "ref": "2 Crônicas 29:3–8"
+   },
+   {
+    "ref": "2 Crônicas 29:9–11"
+   },
+   {
+    "ref": "2 Crônicas 30:6–11"
+   },
+   {
+    "ref": "2 Crônicas 30:12–13"
+   },
+   {
+    "ref": "2 Crônicas 31:2–7"
+   },
+   {
+    "ref": "2 Crônicas 31:8–10"
+   },
+   {
+    "ref": "2 Crônicas 32:20–25"
+   },
+   {
+    "ref": "2 Crônicas 32:26"
+   }
+  ],
+  "context": "Revisão da etapa: Ezequias reabre o templo e chama os levitas à santidade; convida Israel e Judá para a Páscoa; organiza turnos e ofertas que geram fartura; ora com Isaías e vê o anjo livrar Jerusalém; e, depois da soberba, se humilha.",
+  "keyword": "santuário",
+  "keywordGloss": "Lugar santo.",
+  "focusQuestion": "O que nesta etapa mostra o fruto de reabrir o culto a Deus?",
+  "reflectionPrompts": [
+   "Portas abertas",
+   "Convite e ofertas",
+   "Livramento e humildade"
+  ],
+  "facts": [
+   {
+    "text": "Abriu as portas.",
+    "evidenceRef": "2 Crônicas 29:3",
+    "evidenceSpan": "ele abriu as portas da Casa do Senhor"
+   },
+   {
+    "text": "Voltem-se.",
+    "evidenceRef": "2 Crônicas 30:6",
+    "evidenceSpan": "voltem-se para o SENHOR"
+   },
+   {
+    "text": "Em abundância.",
+    "evidenceRef": "2 Crônicas 31:5",
+    "evidenceSpan": "trouxeram em abundância"
+   },
+   {
+    "text": "O Senhor livrou.",
+    "evidenceRef": "2 Crônicas 32:22",
+    "evidenceSpan": "o Senhor livrou Ezequias"
+   },
+   {
+    "text": "Se humilhou.",
+    "evidenceRef": "2 Crônicas 32:26",
+    "evidenceSpan": "Ezequias, porém, se humilhou"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "pórtico",
+    "gloss": "Entrada coberta do templo."
+   },
+   {
+    "term": "primícias",
+    "gloss": "Primeiros frutos."
+   },
+   {
+    "term": "arraial",
+    "gloss": "Acampamento militar."
+   }
+  ],
+  "structure": [
+   {
+    "label": "Portas abertas",
+    "evidenceRef": "2 Crônicas 29:3–11"
+   },
+   {
+    "label": "O convite",
+    "evidenceRef": "2 Crônicas 30:6–13"
+   },
+   {
+    "label": "As ofertas",
+    "evidenceRef": "2 Crônicas 31:2–10"
+   },
+   {
+    "label": "Livramento",
+    "evidenceRef": "2 Crônicas 32:20–26"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "causa",
+    "text": "Santifiquem-se, porque nossos pais transgrediram.",
+    "marker": "Porque",
+    "evidenceRef": "2 Crônicas 29:6"
+   },
+   {
+    "kind": "contraste",
+    "text": "Muitos riram; todavia, alguns se humilharam.",
+    "marker": "Todavia",
+    "evidenceRef": "2 Crônicas 30:11"
+   },
+   {
+    "kind": "causa",
+    "text": "Há sobra, porque o Senhor abençoou o seu povo.",
+    "marker": "porque",
+    "evidenceRef": "2 Crônicas 31:10"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "Joel 2:13",
+    "bridge": "Rasgai o coração"
+   },
+   {
+    "ref": "1 Pedro 2:9",
+    "bridge": "Sacerdócio real"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "Reforma é obra só do rei.",
+    "why": "\"a mão de Deus veio sobre Judá\" (30:12)."
+   },
+   {
+    "text": "Dar a Deus traz falta.",
+    "why": "\"ainda há sobra em abundância\" (31:10)."
+   },
+   {
+    "text": "O reformador não precisa mais se humilhar.",
+    "why": "\"Ezequias, porém, se humilhou\" (32:26)."
+   }
+  ],
+  "centralInsight": "Quem reabre o culto e se humilha vê o Senhor sarar e livrar",
+  "anchorQuestion": "Que porta do culto você quer reabrir nesta semana?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em 2 Crônicas 29:3, Ezequias abriu as portas da Casa do Senhor no primeiro ano.",
+   "verseRef": "2 Crônicas 29:3",
+   "correctOptionId": "true",
+   "evidenceSpan": "ele abriu as portas da Casa do Senhor",
+   "feedbackCorrect": "Prioridade.",
+   "feedbackWrong": {
+    "false": "O verso diz isso."
+   },
+   "hint": "Repare no primeiro ato do reinado.",
+   "learningObjective": "Julgar uma afirmação pelo texto (29:3).",
+   "evidence": [
+    "2 Crônicas 29:3"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em 2 Crônicas 29:4, toque onde Ezequias reuniu sacerdotes e levitas.",
+   "verseRef": "2 Crônicas 29:4",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Em 2 Crônicas 29:3 aparece a palavra primeiro",
-      "verseRef": "2 Crônicas 29:3",
-      "correctOptionId": "true",
-      "evidenceSpan": "No primeiro ano do seu reinado",
-      "feedbackCorrect": "O versículo traz \"primeiro\" no texto.",
-      "feedbackWrong": {
-        "false": "Releia 2 Crônicas 29:3: a palavra está no versículo."
-      },
-      "hint": "Compare a afirmação com o versículo.",
-      "learningObjective": "Conferir o fato no texto.",
-      "evidence": [
-        "2 Crônicas 29:3"
-      ]
+     "id": "a",
+     "text": "praça oriental"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em 2 Crônicas 29:3, toque quem ou o quê o texto destaca.",
-      "verseRef": "2 Crônicas 29:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "ano"
-        },
-        {
-          "id": "b",
-          "text": "seu"
-        },
-        {
-          "id": "c",
-          "text": "reinado"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "ano",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
-      "feedbackWrong": {
-        "b": "Não é esse o destaque.",
-        "c": "Não é esse o destaque."
-      },
-      "hint": "Procure no versículo o trecho pedido.",
-      "learningObjective": "Identificar no texto.",
-      "evidence": [
-        "2 Crônicas 29:3"
-      ]
+     "id": "b",
+     "text": "sacerdotes"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo 2 Crônicas 29:11, o que o texto destaca?",
-      "verseRef": "2 Crônicas 29:11",
-      "options": [
-        {
-          "id": "a",
-          "text": "A presença de Filhos no relato"
-        },
-        {
-          "id": "b",
-          "text": "A ausência total de nomes"
-        },
-        {
-          "id": "c",
-          "text": "A proibição de orar"
-        },
-        {
-          "id": "d",
-          "text": "A destruição de toda a terra"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Filhos meus",
-      "feedbackCorrect": "O versículo traz esse elemento no relato.",
-      "feedbackWrong": {
-        "b": "O texto nomeia pessoas e ações.",
-        "c": "Não há essa proibição aqui.",
-        "d": "Isso não é o que o versículo diz."
-      },
-      "hint": "Leia o que o versículo afirma.",
-      "learningObjective": "Identificar o fato do texto.",
-      "evidence": [
-        "2 Crônicas 29:11"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte 2 Crônicas 29:3 na ordem do texto.",
-      "verseRef": "2 Crônicas 29:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "No primeiro ano do seu reinado"
-        },
-        {
-          "id": "b",
-          "text": "no primeiro mês"
-        },
-        {
-          "id": "c",
-          "text": "ele abriu as portas da Casa do Senhor e as reparou"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "No primeiro ano do seu reinado",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a ordem do texto."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Reconhecer a ordem do texto.",
-      "evidence": [
-        "2 Crônicas 29:3"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em 2 Crônicas 29:11, que palavra importante o texto usa?",
-      "verseRef": "2 Crônicas 29:11",
-      "options": [
-        {
-          "id": "a",
-          "text": "meus"
-        },
-        {
-          "id": "b",
-          "text": "Filhos"
-        },
-        {
-          "id": "c",
-          "text": "sejais"
-        }
-      ],
-      "correctOptionId": "b",
-      "evidenceSpan": "Filhos meus",
-      "feedbackCorrect": "Essa é a palavra que o versículo usa.",
-      "feedbackWrong": {
-        "a": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Veja a palavra que falta no sentido do versículo.",
-      "learningObjective": "Lembrar a palavra do texto.",
-      "evidence": [
-        "2 Crônicas 29:11"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que 2 Crônicas 29:3 comunica que se liga a este contexto?",
-      "verseRef": "2 Crônicas 29:3",
-      "passageA": {
-        "ref": "2 Crônicas 29:3"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Revise a abertura do templo, o convite à Páscoa, as ofertas e o livramento da Assíria."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Tema da passagem"
-        },
-        {
-          "id": "b",
-          "text": "Negação total do texto"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de qualquer nome"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "No primeiro ano do seu reinado",
-      "feedbackCorrect": "O versículo e o contexto da cena se encontram.",
-      "feedbackWrong": {
-        "b": "O texto afirma, não nega tudo.",
-        "c": "Há nomes e ações no trecho."
-      },
-      "hint": "Compare os dois textos com atenção.",
-      "learningObjective": "Ligar o versículo ao contexto.",
-      "evidence": [
-        "2 Crônicas 29:3"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em 2 Crônicas 29:5, toque o trecho pedido na revisão.",
-      "verseRef": "2 Crônicas 29:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "lhes"
-        },
-        {
-          "id": "b",
-          "text": "Ouçam"
-        },
-        {
-          "id": "c",
-          "text": "levitas"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "lhes",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
-      "feedbackWrong": {
-        "b": "Não é esse o destaque.",
-        "c": "Não é esse o destaque."
-      },
-      "hint": "Procure no versículo o trecho pedido.",
-      "learningObjective": "Revisar o texto.",
-      "evidence": [
-        "2 Crônicas 29:5"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Reordene 2 Crônicas 29:3 conforme o texto.",
-      "verseRef": "2 Crônicas 29:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "No primeiro ano do seu reinado"
-        },
-        {
-          "id": "b",
-          "text": "no primeiro mês"
-        },
-        {
-          "id": "c",
-          "text": "ele abriu as portas da Casa do Senhor e as reparou"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "No primeiro ano do seu reinado",
-      "feedbackCorrect": "Ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga o texto."
-      },
-      "hint": "Comece no início.",
-      "learningObjective": "Revisar a ordem.",
-      "evidence": [
-        "2 Crônicas 29:3"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em 2 Crônicas 30:13 aparece a palavra juntou",
-      "verseRef": "2 Crônicas 30:13",
-      "correctOptionId": "true",
-      "evidenceSpan": "E juntou-se em Jerusalém um grande povo para",
-      "feedbackCorrect": "O versículo traz \"juntou\" no texto.",
-      "feedbackWrong": {
-        "false": "Releia 2 Crônicas 30:13: a palavra está no versículo."
-      },
-      "hint": "Compare a afirmação com o versículo.",
-      "learningObjective": "Conferir o fato no texto.",
-      "evidence": [
-        "2 Crônicas 30:13"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em 2 Crônicas 29:11, toque a palavra que marca a relação no texto.",
-      "verseRef": "2 Crônicas 29:11",
-      "options": [
-        {
-          "id": "a",
-          "text": "meus"
-        },
-        {
-          "id": "b",
-          "text": "não"
-        },
-        {
-          "id": "c",
-          "text": "sejais"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "meus",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
-      "feedbackWrong": {
-        "b": "Não é esse o destaque.",
-        "c": "Não é esse o destaque."
-      },
-      "hint": "Procure no versículo o trecho pedido.",
-      "learningObjective": "Reconhecer o marcador.",
-      "evidence": [
-        "2 Crônicas 29:11"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Como 2 Crônicas 30:13 se relaciona com o restante do trecho?",
-      "verseRef": "2 Crônicas 30:13",
-      "options": [
-        {
-          "id": "a",
-          "text": "Aprofunda a causa, o contraste ou o resultado da ação"
-        },
-        {
-          "id": "b",
-          "text": "Apaga tudo o que veio antes"
-        },
-        {
-          "id": "c",
-          "text": "Introduz um livro diferente da Bíblia"
-        },
-        {
-          "id": "d",
-          "text": "Nega que Deus age na história"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E juntou-se em Jerusalém um grande povo",
-      "feedbackCorrect": "O versículo avança a lógica do trecho.",
-      "feedbackWrong": {
-        "b": "O texto continua a mesma cena.",
-        "c": "Continuamos no mesmo livro.",
-        "d": "O trecho registra a ação divina ou humana."
-      },
-      "hint": "Pense na função deste versículo no fluxo.",
-      "learningObjective": "Relacionar partes do texto.",
-      "evidence": [
-        "2 Crônicas 30:13"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Como avança o movimento deste trecho?",
-      "verseRef": "2 Crônicas 29:11",
-      "options": [
-        {
-          "id": "a",
-          "text": "A ação inicial se apresenta"
-        },
-        {
-          "id": "b",
-          "text": "A decisão ou conflito avança"
-        },
-        {
-          "id": "c",
-          "text": "O resultado fecha o trecho"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Filhos meus",
-      "feedbackCorrect": "Esse é o movimento do trecho.",
-      "feedbackWrong": {
-        "default": "Siga a ordem dos movimentos."
-      },
-      "hint": "Pense no começo, meio e fim.",
-      "learningObjective": "Compreender o movimento.",
-      "evidence": [
-        "2 Crônicas 29:11"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em 2 Crônicas 30:13, que palavra carrega a relação ou a ação?",
-      "verseRef": "2 Crônicas 30:13",
-      "options": [
-        {
-          "id": "a",
-          "text": "Jerusalém"
-        },
-        {
-          "id": "b",
-          "text": "juntou"
-        },
-        {
-          "id": "c",
-          "text": "grande"
-        }
-      ],
-      "correctOptionId": "b",
-      "evidenceSpan": "E juntou-se em Jerusalém um grande povo para celebrar",
-      "feedbackCorrect": "Essa é a palavra que o versículo usa.",
-      "feedbackWrong": {
-        "a": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Veja a palavra que falta no sentido do versículo.",
-      "learningObjective": "Lembrar a palavra do texto.",
-      "evidence": [
-        "2 Crônicas 30:13"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga 2 Crônicas 29:11 a Salmos 23:1?",
-      "verseRef": "2 Crônicas 29:11",
-      "passageA": {
-        "ref": "2 Crônicas 29:11"
-      },
-      "passageB": {
-        "ref": "Salmos 23:1"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "O Senhor é meu pastor"
-        },
-        {
-          "id": "b",
-          "text": "Negação da fé bíblica"
-        },
-        {
-          "id": "c",
-          "text": "Fim de toda oração"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Filhos meus",
-      "feedbackCorrect": "Os dois textos se encontram nesse tema.",
-      "feedbackWrong": {
-        "b": "O vínculo é de fé, não de negação.",
-        "c": "Não é o fim da oração."
-      },
-      "hint": "Compare o tema dos dois textos.",
-      "learningObjective": "Relacionar ao texto cruzado.",
-      "evidence": [
-        "2 Crônicas 29:11",
-        "Salmos 23:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em 2 Crônicas 29:9, toque o trecho pedido na revisão.",
-      "verseRef": "2 Crônicas 29:9",
-      "options": [
-        {
-          "id": "a",
-          "text": "nossos"
-        },
-        {
-          "id": "b",
-          "text": "pais"
-        },
-        {
-          "id": "c",
-          "text": "caíram"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "nossos",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
-      "feedbackWrong": {
-        "b": "Não é esse o destaque.",
-        "c": "Não é esse o destaque."
-      },
-      "hint": "Procure no versículo o trecho pedido.",
-      "learningObjective": "Revisar o texto.",
-      "evidence": [
-        "2 Crônicas 29:9"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Qual a ordem dos movimentos na revisão?",
-      "verseRef": "2 Crônicas 29:7",
-      "options": [
-        {
-          "id": "a",
-          "text": "Revisão: abertura em 7"
-        },
-        {
-          "id": "b",
-          "text": "Revisão: o conflito do bloco"
-        },
-        {
-          "id": "c",
-          "text": "Revisão: o desfecho do bloco"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Também fecharam as portas do pórtico",
-      "feedbackCorrect": "Esse é o arco da revisão.",
-      "feedbackWrong": {
-        "default": "Siga a ordem."
-      },
-      "hint": "Pense no arco do bloco.",
-      "learningObjective": "Revisar o arco.",
-      "evidence": [
-        "2 Crônicas 29:7"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "Em 2 Crônicas 31:7 o nome terceiro está ausente do versículo",
-      "verseRef": "2 Crônicas 31:7",
-      "correctOptionId": "false",
-      "evidenceSpan": "terceiro",
-      "feedbackCorrect": "O versículo contém \"terceiro\".",
-      "feedbackWrong": {
-        "true": "Releia 2 Crônicas 31:7: \"terceiro\" aparece no texto."
-      },
-      "hint": "Compare a afirmação com o versículo.",
-      "learningObjective": "Conferir o fato no texto.",
-      "evidence": [
-        "2 Crônicas 31:7"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em 2 Crônicas 31:7, toque o trecho que sustenta a leitura da cena.",
-      "verseRef": "2 Crônicas 31:7",
-      "options": [
-        {
-          "id": "a",
-          "text": "terceiro"
-        },
-        {
-          "id": "b",
-          "text": "mês"
-        },
-        {
-          "id": "c",
-          "text": "começaram"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "terceiro",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
-      "feedbackWrong": {
-        "b": "Não é esse o destaque.",
-        "c": "Não é esse o destaque."
-      },
-      "hint": "Procure no versículo o trecho pedido.",
-      "learningObjective": "Identificar no texto.",
-      "evidence": [
-        "2 Crônicas 31:7"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Que leitura o trecho sustenta?",
-      "verseRef": "2 Crônicas 31:7",
-      "options": [
-        {
-          "id": "a",
-          "text": "Quem reabre o culto e se humilha vê o Senhor sarar e livrar"
-        },
-        {
-          "id": "b",
-          "text": "Deus nunca age na história deste povo"
-        },
-        {
-          "id": "c",
-          "text": "O texto elogia a idolatria como caminho"
-        },
-        {
-          "id": "d",
-          "text": "Não há pecado nem juízo em nenhuma linha"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "No terceiro mês",
-      "feedbackCorrect": "Essa leitura cabe no que o texto afirma.",
-      "feedbackWrong": {
-        "b": "O trecho registra a ação de Deus.",
-        "c": "O texto não elogia a idolatria.",
-        "d": "Há falhas e juízos no relato bíblico."
-      },
-      "hint": "Compare cada opção com o trecho.",
-      "learningObjective": "Escolher a interpretação sustentável.",
-      "evidence": [
-        "2 Crônicas 31:7"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência revela o sentido da cena?",
-      "verseRef": "2 Crônicas 31:7",
-      "options": [
-        {
-          "id": "a",
-          "text": "A promessa ou chamado se anuncia"
-        },
-        {
-          "id": "b",
-          "text": "A resposta humana se manifesta"
-        },
-        {
-          "id": "c",
-          "text": "O Senhor confirma o caminho"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "No terceiro mês",
-      "feedbackCorrect": "Esse é o movimento do trecho.",
-      "feedbackWrong": {
-        "default": "Siga a ordem dos movimentos."
-      },
-      "hint": "Pense no começo, meio e fim.",
-      "learningObjective": "Compreender o movimento.",
-      "evidence": [
-        "2 Crônicas 31:7"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em 2 Crônicas 29:3, que termo carrega o sentido da cena?",
-      "verseRef": "2 Crônicas 29:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "reinado"
-        },
-        {
-          "id": "b",
-          "text": "primeiro"
-        },
-        {
-          "id": "c",
-          "text": "abriu"
-        }
-      ],
-      "correctOptionId": "b",
-      "evidenceSpan": "No primeiro ano do seu reinado",
-      "feedbackCorrect": "O termo \"primeiro\" carrega o sentido da cena.",
-      "feedbackWrong": {
-        "a": "Esse não é o termo central aqui.",
-        "c": "Esse não é o termo central aqui."
-      },
-      "hint": "Veja a palavra que nomeia a ideia da cena.",
-      "learningObjective": "Lembrar o termo teológico.",
-      "evidence": [
-        "2 Crônicas 29:3"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga 2 Crônicas 31:7 a Salmos 46:1?",
-      "verseRef": "2 Crônicas 31:7",
-      "passageA": {
-        "ref": "2 Crônicas 31:7"
-      },
-      "passageB": {
-        "ref": "Salmos 46:1"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Deus é refúgio e força"
-        },
-        {
-          "id": "b",
-          "text": "Recusa de toda esperança"
-        },
-        {
-          "id": "c",
-          "text": "Culto aos ídolos das nações"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "No terceiro mês",
-      "feedbackCorrect": "Os textos se encontram nesse tema de fé.",
-      "feedbackWrong": {
-        "b": "O vínculo aponta esperança, não recusa.",
-        "c": "Não é culto idólatra."
-      },
-      "hint": "Compare o tema dos dois textos.",
-      "learningObjective": "Ligar ao texto cruzado de cumprimento.",
-      "evidence": [
-        "2 Crônicas 31:7",
-        "Salmos 46:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em 2 Crônicas 30:7, toque o trecho pedido na revisão.",
-      "verseRef": "2 Crônicas 30:7",
-      "options": [
-        {
-          "id": "a",
-          "text": "não"
-        },
-        {
-          "id": "b",
-          "text": "sejam"
-        },
-        {
-          "id": "c",
-          "text": "seus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "não",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
-      "feedbackWrong": {
-        "b": "Não é esse o destaque.",
-        "c": "Não é esse o destaque."
-      },
-      "hint": "Procure no versículo o trecho pedido.",
-      "learningObjective": "Revisar o texto.",
-      "evidence": [
-        "2 Crônicas 30:7"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Como se encadeia o arco deste bloco?",
-      "verseRef": "2 Crônicas 29:11",
-      "options": [
-        {
-          "id": "a",
-          "text": "Chamado ou juízo do bloco"
-        },
-        {
-          "id": "b",
-          "text": "Resposta do povo no bloco"
-        },
-        {
-          "id": "c",
-          "text": "Confirmação do Senhor no bloco"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Filhos meus",
-      "feedbackCorrect": "Esse é o arco da revisão.",
-      "feedbackWrong": {
-        "default": "Siga a ordem."
-      },
-      "hint": "Pense no arco do bloco.",
-      "learningObjective": "Revisar o arco.",
-      "evidence": [
-        "2 Crônicas 29:11"
-      ]
+     "id": "c",
+     "text": "levitas"
     }
-  ]
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "na praça oriental",
+   "feedbackCorrect": "Reunião.",
+   "feedbackWrong": {
+    "b": "\"sacerdotes\" foram reunidos.",
+    "c": "\"levitas\" também."
+   },
+   "hint": "Pense no lado do nascer do sol.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (29:4).",
+   "evidence": [
+    "2 Crônicas 29:4"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo 2 Crônicas 30:9, por que vale a pena voltar ao SENHOR?",
+   "verseRef": "2 Crônicas 30:9",
+   "options": [
+    {
+     "id": "a",
+     "text": "Porque Ele é compassivo e não vira o rosto"
+    },
+    {
+     "id": "b",
+     "text": "Porque a Assíria vai embora sozinha"
+    },
+    {
+     "id": "c",
+     "text": "Porque o rei dará terras a quem voltar"
+    },
+    {
+     "id": "d",
+     "text": "Porque a festa terá comida de graça"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "é misericordioso e compassivo",
+   "feedbackCorrect": "Promessa.",
+   "feedbackWrong": {
+    "b": "Não é a Assíria.",
+    "c": "Não é terra.",
+    "d": "Não é comida."
+   },
+   "hint": "Leia como o v.9 descreve o caráter do Senhor.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (30:9).",
+   "evidence": [
+    "2 Crônicas 30:9"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte 2 Crônicas 30:10 na ordem do texto.",
+   "verseRef": "2 Crônicas 30:10",
+   "options": [
+    {
+     "id": "a",
+     "text": "contudo, riram-se e zombaram deles"
+    },
+    {
+     "id": "b",
+     "text": "E os correios foram passando de cidade em cidade"
+    },
+    {
+     "id": "c",
+     "text": "pela terra de Efraim e Manassés até Zebulom"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "c",
+    "a"
+   ],
+   "evidenceSpan": "riram-se e zombaram deles",
+   "feedbackCorrect": "Rejeição.",
+   "feedbackWrong": {
+    "default": "O riso vem no fim."
+   },
+   "hint": "Os correios cumprem o caminho, mas encontram desprezo.",
+   "learningObjective": "Reconhecer a sequência do texto (30:10).",
+   "evidence": [
+    "2 Crônicas 30:10"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em 2 Crônicas 30:8: \"Não endureçam agora a sua ___\"",
+   "verseRef": "2 Crônicas 30:8",
+   "options": [
+    {
+     "id": "a",
+     "text": "cerviz"
+    },
+    {
+     "id": "b",
+     "text": "mão"
+    },
+    {
+     "id": "c",
+     "text": "face"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "a sua cerviz",
+   "feedbackCorrect": "Teimosia.",
+   "feedbackWrong": {
+    "b": "Mão muda a palavra.",
+    "c": "Face muda a palavra."
+   },
+   "hint": "Lembre o que fizeram os pais.",
+   "learningObjective": "Lembrar a palavra exata do versículo (30:8).",
+   "evidence": [
+    "2 Crônicas 30:8"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que 2 Crônicas 29:3 mostra?",
+   "verseRef": "2 Crônicas 29:3",
+   "passageA": {
+    "ref": "2 Crônicas 29:3"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "Ezequias assumiu logo depois de Acaz, que tinha fechado o templo."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "O filho reabre o que o pai fechou"
+    },
+    {
+     "id": "b",
+     "text": "O templo seguiu fechado"
+    },
+    {
+     "id": "c",
+     "text": "Acaz reabriu o templo"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "ele abriu as portas da Casa do Senhor",
+   "feedbackCorrect": "Reforma.",
+   "feedbackWrong": {
+    "b": "Ele reabre.",
+    "c": "Foi o filho."
+   },
+   "hint": "Veja o primeiro ato de Ezequias.",
+   "learningObjective": "Ligar o versículo ao seu contexto (29:3).",
+   "evidence": [
+    "2 Crônicas 29:3"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em 2 Crônicas 31:7, toque quando os montões ficaram prontos.",
+   "verseRef": "2 Crônicas 31:7",
+   "options": [
+    {
+     "id": "a",
+     "text": "sétimo mês"
+    },
+    {
+     "id": "b",
+     "text": "montões"
+    },
+    {
+     "id": "c",
+     "text": "primeiros"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "no sétimo mês, acabaram",
+   "feedbackCorrect": "Tempo.",
+   "feedbackWrong": {
+    "b": "\"montões\" é o que fizeram.",
+    "c": "\"primeiros\" foi o começo."
+   },
+   "hint": "O terceiro mês marca outra etapa; procure a data que conclui o trabalho.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (31:7).",
+   "evidence": [
+    "2 Crônicas 31:7"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte 2 Crônicas 31:8 na ordem do texto.",
+   "verseRef": "2 Crônicas 31:8",
+   "options": [
+    {
+     "id": "a",
+     "text": "glorificaram o SENHOR e o seu povo de Israel"
+    },
+    {
+     "id": "b",
+     "text": "Vindo, pois, Ezequias e os príncipes"
+    },
+    {
+     "id": "c",
+     "text": "e vendo aqueles montões"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "c",
+    "a"
+   ],
+   "evidenceSpan": "glorificaram o SENHOR",
+   "feedbackCorrect": "Louvor.",
+   "feedbackWrong": {
+    "default": "O louvor vem no fim."
+   },
+   "hint": "O louvor nasce do que o rei viu com os próprios olhos.",
+   "learningObjective": "Reconhecer a sequência do texto (31:8).",
+   "evidence": [
+    "2 Crônicas 31:8"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em 2 Crônicas 32:22, o Senhor livrou Ezequias das mãos de Senaqueribe.",
+   "verseRef": "2 Crônicas 32:22",
+   "correctOptionId": "true",
+   "evidenceSpan": "o Senhor livrou Ezequias",
+   "feedbackCorrect": "Livramento.",
+   "feedbackWrong": {
+    "false": "O verso diz isso."
+   },
+   "hint": "Repare em quem livrou Jerusalém.",
+   "learningObjective": "Julgar uma afirmação pelo texto (32:22).",
+   "evidence": [
+    "2 Crônicas 32:22"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em 2 Crônicas 32:20, toque o pai do profeta Isaías.",
+   "verseRef": "2 Crônicas 32:20",
+   "options": [
+    {
+     "id": "a",
+     "text": "Isaías"
+    },
+    {
+     "id": "b",
+     "text": "Amoz"
+    },
+    {
+     "id": "c",
+     "text": "Ezequias"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "Isaías, filho de Amoz",
+   "feedbackCorrect": "Família.",
+   "feedbackWrong": {
+    "a": "\"Isaías\" é o filho.",
+    "c": "\"Ezequias\" é o rei."
+   },
+   "hint": "Ezequias e Isaías oram juntos; o nome que falta é de outra geração.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (32:20).",
+   "evidence": [
+    "2 Crônicas 32:20"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "O que Ezequias decide em 2 Crônicas 29:10?",
+   "verseRef": "2 Crônicas 29:10",
+   "options": [
+    {
+     "id": "a",
+     "text": "Fazer aliança com a Assíria contra os inimigos"
+    },
+    {
+     "id": "b",
+     "text": "Fechar o templo até a ira passar de vez"
+    },
+    {
+     "id": "c",
+     "text": "Fazer aliança com o Senhor para desviar a ira"
+    },
+    {
+     "id": "d",
+     "text": "Mandar os levitas de volta às suas cidades"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "façamos uma aliança com o Senhor",
+   "feedbackCorrect": "Decisão.",
+   "feedbackWrong": {
+    "a": "Não é Assíria.",
+    "b": "Não fecha.",
+    "d": "Não manda embora."
+   },
+   "hint": "Pense no ardor da ira.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (29:10).",
+   "evidence": [
+    "2 Crônicas 29:10"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança 2 Crônicas 29:7–8?",
+   "verseRef": "2 Crônicas 29:7–8",
+   "options": [
+    {
+     "id": "a",
+     "text": "A ira cai sobre Judá"
+    },
+    {
+     "id": "b",
+     "text": "Os pais apagam as lâmpadas"
+    },
+    {
+     "id": "c",
+     "text": "O povo vira motivo de espanto"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "a",
+    "c"
+   ],
+   "evidenceSpan": "ao espanto e aos assobios",
+   "feedbackCorrect": "Consequência.",
+   "feedbackWrong": {
+    "default": "O espanto vem por último."
+   },
+   "hint": "Veja como o abandono do culto trouxe consequências sobre Judá.",
+   "learningObjective": "Reconhecer a sequência do texto (29:7–8).",
+   "evidence": [
+    "2 Crônicas 29:7–8"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em 2 Crônicas 31:5: \"do vinho, do azeite, do ___\"",
+   "verseRef": "2 Crônicas 31:5",
+   "options": [
+    {
+     "id": "a",
+     "text": "leite"
+    },
+    {
+     "id": "b",
+     "text": "mel"
+    },
+    {
+     "id": "c",
+     "text": "trigo"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "do mel",
+   "feedbackCorrect": "Primícias.",
+   "feedbackWrong": {
+    "a": "Leite muda a palavra.",
+    "c": "Trigo muda a palavra."
+   },
+   "hint": "Lembre os produtos do campo.",
+   "learningObjective": "Lembrar a palavra exata do versículo (31:5).",
+   "evidence": [
+    "2 Crônicas 31:5"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga 2 Crônicas 30:9 a Joel 2:13?",
+   "verseRef": "2 Crônicas 30:9",
+   "passageA": {
+    "ref": "2 Crônicas 30:9",
+    "text": "é misericordioso e compassivo"
+   },
+   "passageB": {
+    "ref": "Joel 2:13"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Deus é lento em perdoar"
+    },
+    {
+     "id": "b",
+     "text": "Basta rasgar as vestes"
+    },
+    {
+     "id": "c",
+     "text": "Rasguem o coração e voltem"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "compassivo",
+   "feedbackCorrect": "Joel ecoa.",
+   "feedbackWrong": {
+    "a": "Coração.",
+    "b": "Ele perdoa."
+   },
+   "hint": "Ezequias fala de um Deus compassivo; Joel chama de volta com o mesmo motivo.",
+   "learningObjective": "Ligar o versículo ao seu contexto (30:9).",
+   "evidence": [
+    "2 Crônicas 30:9",
+    "Joel 2:13"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em 2 Crônicas 29:7, toque o que os pais apagaram.",
+   "verseRef": "2 Crônicas 29:7",
+   "options": [
+    {
+     "id": "a",
+     "text": "portas"
+    },
+    {
+     "id": "b",
+     "text": "incenso"
+    },
+    {
+     "id": "c",
+     "text": "lâmpadas"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "apagaram as lâmpadas",
+   "feedbackCorrect": "Culto apagado.",
+   "feedbackWrong": {
+    "a": "\"portas\" foram fechadas.",
+    "b": "\"incenso\" não queimaram."
+   },
+   "hint": "Ache o objeto ligado ao verbo da pergunta, não a fechar nem a queimar.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (29:7).",
+   "evidence": [
+    "2 Crônicas 29:7"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança 2 Crônicas 31:9–10?",
+   "verseRef": "2 Crônicas 31:9–10",
+   "options": [
+    {
+     "id": "a",
+     "text": "O sumo sacerdote responde"
+    },
+    {
+     "id": "b",
+     "text": "Ezequias pergunta pelos montões"
+    },
+    {
+     "id": "c",
+     "text": "A sobra vem da bênção"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "a",
+    "c"
+   ],
+   "evidenceSpan": "o Senhor abençoou o seu povo",
+   "feedbackCorrect": "Fartura.",
+   "feedbackWrong": {
+    "default": "A bênção vem por último."
+   },
+   "hint": "Veja como a resposta de Azarias explica a origem da fartura.",
+   "learningObjective": "Reconhecer a sequência do texto (31:9–10).",
+   "evidence": [
+    "2 Crônicas 31:9–10"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em 2 Crônicas 32:25, Ezequias retribuiu o benefício que recebeu.",
+   "verseRef": "2 Crônicas 32:25",
+   "correctOptionId": "false",
+   "evidenceSpan": "Ezequias não retribuiu o benefício",
+   "feedbackCorrect": "Ingratidão.",
+   "feedbackWrong": {
+    "true": "O verso diz que ele não retribuiu."
+   },
+   "hint": "Repare no coração do rei.",
+   "learningObjective": "Julgar uma afirmação pelo texto (32:25).",
+   "evidence": [
+    "2 Crônicas 32:25"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em 2 Crônicas 31:10, toque de que casa era o sumo sacerdote.",
+   "verseRef": "2 Crônicas 31:10",
+   "options": [
+    {
+     "id": "a",
+     "text": "Azarias"
+    },
+    {
+     "id": "b",
+     "text": "Senhor"
+    },
+    {
+     "id": "c",
+     "text": "Zadoque"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "da casa de Zadoque",
+   "feedbackCorrect": "Linhagem.",
+   "feedbackWrong": {
+    "a": "\"Azarias\" é o nome dele.",
+    "b": "\"Senhor\" abençoou."
+   },
+   "hint": "Azarias é o nome do sumo sacerdote; ache a família dele.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (31:10).",
+   "evidence": [
+    "2 Crônicas 31:10"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura 2 Crônicas 32:25–26 sustenta para a etapa?",
+   "verseRef": "2 Crônicas 32:25–26",
+   "options": [
+    {
+     "id": "a",
+     "text": "A reforma tornou Ezequias imune à soberba"
+    },
+    {
+     "id": "b",
+     "text": "A ira caiu sobre Judá nos dias de Ezequias"
+    },
+    {
+     "id": "c",
+     "text": "Só o povo precisou se humilhar, não o rei"
+    },
+    {
+     "id": "d",
+     "text": "Mesmo o rei reformador precisa se humilhar de novo"
+    }
+   ],
+   "correctOptionId": "d",
+   "evidenceSpan": "Ezequias, porém, se humilhou",
+   "feedbackCorrect": "Humildade.",
+   "feedbackWrong": {
+    "a": "Não ficou imune.",
+    "b": "Não caiu.",
+    "c": "O rei também."
+   },
+   "hint": "Pense no \"porém\".",
+   "learningObjective": "Escolher a leitura que o texto sustenta (32:25–26).",
+   "evidence": [
+    "2 Crônicas 32:25–26"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de 2 Crônicas 30:12–13?",
+   "verseRef": "2 Crônicas 30:12–13",
+   "options": [
+    {
+     "id": "a",
+     "text": "O povo obedece ao rei"
+    },
+    {
+     "id": "b",
+     "text": "Grande congregação celebra"
+    },
+    {
+     "id": "c",
+     "text": "Deus dá a Judá unidade"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "a",
+    "b"
+   ],
+   "evidenceSpan": "uma congregação muito grande",
+   "feedbackCorrect": "Festa.",
+   "feedbackWrong": {
+    "default": "A festa vem por último."
+   },
+   "hint": "Pense na graça, na obediência e na celebração.",
+   "learningObjective": "Reconhecer a sequência do texto (30:12–13).",
+   "evidence": [
+    "2 Crônicas 30:12–13"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em 2 Crônicas 32:21: \"o Senhor enviou um ___\"",
+   "verseRef": "2 Crônicas 32:21",
+   "options": [
+    {
+     "id": "a",
+     "text": "anjo"
+    },
+    {
+     "id": "b",
+     "text": "profeta"
+    },
+    {
+     "id": "c",
+     "text": "exército"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "enviou um anjo",
+   "feedbackCorrect": "Livramento.",
+   "feedbackWrong": {
+    "b": "Profeta muda a palavra.",
+    "c": "Exército muda a palavra."
+   },
+   "hint": "Lembre o arraial assírio.",
+   "learningObjective": "Lembrar a palavra exata do versículo (32:21).",
+   "evidence": [
+    "2 Crônicas 32:21"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga 2 Crônicas 29:11 a 1 Pedro 2:9?",
+   "verseRef": "2 Crônicas 29:11",
+   "passageA": {
+    "ref": "2 Crônicas 29:11",
+    "text": "o Senhor vos escolheu para estardes diante d'Ele"
+   },
+   "passageB": {
+    "ref": "1 Pedro 2:9"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Só os levitas servem a Deus"
+    },
+    {
+     "id": "b",
+     "text": "Povo escolhido como sacerdócio real"
+    },
+    {
+     "id": "c",
+     "text": "Deus rejeita os seus servos"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "escolheu",
+   "feedbackCorrect": "Pedro ecoa.",
+   "feedbackWrong": {
+    "a": "Escolhidos.",
+    "c": "Ele chama."
+   },
+   "hint": "Ezequias lembra aos levitas que foram escolhidos; Pedro amplia a escolha.",
+   "learningObjective": "Ligar o versículo ao seu contexto (29:11).",
+   "evidence": [
+    "2 Crônicas 29:11",
+    "1 Pedro 2:9"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em 2 Crônicas 32:23, toque diante de quem Ezequias foi exaltado.",
+   "verseRef": "2 Crônicas 32:23",
+   "options": [
+    {
+     "id": "a",
+     "text": "presentes"
+    },
+    {
+     "id": "b",
+     "text": "Jerusalém"
+    },
+    {
+     "id": "c",
+     "text": "nações"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "diante de todas as nações",
+   "feedbackCorrect": "Fama.",
+   "feedbackWrong": {
+    "a": "\"presentes\" foram trazidos.",
+    "b": "\"Jerusalém\" recebeu."
+   },
+   "hint": "Presentes vieram a Jerusalém; ache o alcance da fama de Ezequias.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (32:23).",
+   "evidence": [
+    "2 Crônicas 32:23"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de 2 Crônicas 31:4–5?",
+   "verseRef": "2 Crônicas 31:4–5",
+   "options": [
+    {
+     "id": "a",
+     "text": "O anúncio se espalha"
+    },
+    {
+     "id": "b",
+     "text": "O povo traz as primícias"
+    },
+    {
+     "id": "c",
+     "text": "O rei ordena a parte dos levitas"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "a",
+    "b"
+   ],
+   "evidenceSpan": "trouxeram em abundância as primícias",
+   "feedbackCorrect": "Generosidade.",
+   "feedbackWrong": {
+    "default": "As primícias vêm por último."
+   },
+   "hint": "Pense na ordem, no anúncio e na oferta.",
+   "learningObjective": "Reconhecer a sequência do texto (31:4–5).",
+   "evidence": [
+    "2 Crônicas 31:4–5"
+   ]
+  }
+ ]
 }

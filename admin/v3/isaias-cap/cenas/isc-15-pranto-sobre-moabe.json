@@ -201,7 +201,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Zoar"
+          "text": "Horonaim"
         },
         {
           "id": "b",
@@ -209,16 +209,16 @@
         },
         {
           "id": "c",
-          "text": "Horonaim"
+          "text": "Zoar"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "seus fugitivos fogem para Zoar",
       "feedbackCorrect": "Os fugitivos fogem para Zoar.",
       "feedbackWrong": {
-        "b": "Luíte é a subida do caminho choroso.",
-        "c": "Horonaim é onde se ouve o grito."
+        "a": "Horonaim é onde se ouve o grito.",
+        "b": "Luíte é a subida do caminho choroso."
       },
       "hint": "Veja o destino depois de \"fogem para\".",
       "learningObjective": "Identificar o destino da fuga.",
@@ -245,11 +245,11 @@
         },
         {
           "id": "b",
-          "text": "Coroas"
+          "text": "Armaduras"
         },
         {
           "id": "c",
-          "text": "Armaduras"
+          "text": "Coroas"
         },
         {
           "id": "d",
@@ -262,10 +262,10 @@
       "feedbackCorrect": "O luto público usa pano de saco nas ruas.",
       "feedbackWrong": {
         "a": "Há uivo e choro, não festa.",
-        "b": "Há calvas, não coroas.",
-        "c": "O texto fala de saco."
+        "b": "O texto fala de saco.",
+        "c": "Há calvas, não coroas."
       },
-      "hint": "Leia o início do versículo.",
+      "hint": "É a roupa áspera do luto em Moabe.",
       "learningObjective": "Notar o sinal de luto.",
       "evidence": [
         "Isaías 15:3"
@@ -350,7 +350,7 @@
         "a": "Não há colheita; o pasto secou.",
         "b": "O quadro é de luto."
       },
-      "hint": "Veja o substantivo depois de \"tornaram uma\".",
+      "hint": "O pasto secou e a erva murchou junto com essas águas.",
       "learningObjective": "Lembrar o estado de Nimrim.",
       "evidence": [
         "Isaías 15:6"
@@ -379,24 +379,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Alegria sem pranto"
+          "text": "Compaixão no juízo"
         },
         {
           "id": "b",
-          "text": "Fuga sem choro"
+          "text": "Alegria sem pranto"
         },
         {
           "id": "c",
-          "text": "Compaixão no juízo"
+          "text": "Fuga sem choro"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Meu coração clama por Moabe",
       "feedbackCorrect": "No juízo, o coração do profeta ainda clama por Moabe.",
       "feedbackWrong": {
-        "a": "Há pranto e uivo.",
-        "b": "Vão chorando pela subida."
+        "b": "Há pranto e uivo.",
+        "c": "Vão chorando pela subida."
       },
       "hint": "Compare o clamor com a ruína anunciada.",
       "learningObjective": "Ligar o juízo à compaixão.",
@@ -494,29 +494,29 @@
       "options": [
         {
           "id": "a",
-          "text": "A fuga traz verdor imediato a Nimrim"
+          "text": "Fugitivos choram enquanto as águas viram deserto"
         },
         {
           "id": "b",
-          "text": "Fugitivos choram enquanto as águas viram desolação"
+          "text": "Só a terra chora; ninguém foge de Moabe"
         },
         {
           "id": "c",
-          "text": "Há júbilo na subida de Luíte"
+          "text": "A fuga traz verdor imediato às águas de Nimrim"
         },
         {
           "id": "d",
-          "text": "Só a terra chora; ninguém foge"
+          "text": "Há júbilo e festa na subida de Luíte"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "vão chorando pela subida de Luíte",
       "feedbackCorrect": "Choro na fuga e desolação das águas formam o quadro.",
       "feedbackWrong": {
-        "a": "O pasto secou.",
-        "c": "Há grito de desespero.",
-        "d": "Há fugitivos."
+        "b": "Há fugitivos.",
+        "c": "O pasto secou.",
+        "d": "Há grito de desespero."
       },
       "hint": "Una a fuga do v.5 à desolação do v.6.",
       "learningObjective": "Relacionar fuga e desolação.",
@@ -586,26 +586,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Portanto"
+          "text": "Pois"
         },
         {
           "id": "b",
-          "text": "Assim"
+          "text": "Portanto"
         },
         {
           "id": "c",
-          "text": "Pois"
+          "text": "Assim"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Portanto, o que pouparam e o que ganharam levaram",
       "feedbackCorrect": "\"Portanto\" introduz a consequência da desolação.",
       "feedbackWrong": {
-        "b": "\"Assim\" abre o v.4.",
-        "c": "\"Pois\" aparece no v.9."
+        "a": "\"Pois\" aparece no v.9.",
+        "c": "\"Assim\" abre o v.4."
       },
-      "hint": "É a primeira palavra do versículo.",
+      "hint": "Conclui o luto: levam o que juntaram para longe.",
       "learningObjective": "Lembrar o marcador de consequência.",
       "evidence": [
         "Isaías 15:7"
@@ -638,20 +638,20 @@
         },
         {
           "id": "b",
-          "text": "Águas sempre verdes"
+          "text": "Clamo por Moabe"
         },
         {
           "id": "c",
-          "text": "Clamo por Moabe"
+          "text": "Águas sempre verdes"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Meu coração clama por Moabe",
       "feedbackCorrect": "Os dois profetas clamam por Moabe sob juízo.",
       "feedbackWrong": {
         "a": "Há pranto, não festa.",
-        "b": "Nimrim está em desolação."
+        "c": "Nimrim está em desolação."
       },
       "hint": "Compare o clamor nos dois textos.",
       "learningObjective": "Ligar Isaías a Jeremias sobre Moabe.",
@@ -758,11 +758,11 @@
         },
         {
           "id": "c",
-          "text": "Moabe cai sem nenhum sinal de pranto"
+          "text": "Só há fuga alegre sem luto"
         },
         {
           "id": "d",
-          "text": "Só há fuga alegre sem luto"
+          "text": "Moabe cai sem nenhum sinal de pranto"
         }
       ],
       "correctOptionId": "a",
@@ -771,8 +771,8 @@
       "feedbackCorrect": "A ruína noturna convive com a compaixão do profeta.",
       "feedbackWrong": {
         "b": "O coração clama.",
-        "c": "Há calvas, saco e uivo.",
-        "d": "Vão chorando."
+        "c": "Vão chorando.",
+        "d": "Há calvas, saco e uivo."
       },
       "hint": "Una a queda do v.1 ao clamor do v.5.",
       "learningObjective": "Escolher a leitura do tom.",
@@ -843,24 +843,24 @@
       "options": [
         {
           "id": "a",
-          "text": "trono"
-        },
-        {
-          "id": "b",
           "text": "altares"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "limites"
+        },
+        {
+          "id": "c",
+          "text": "trono"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "O pranto cercará os limites de Moabe",
       "feedbackCorrect": "O pranto cerca toda a extensão de Moabe.",
       "feedbackWrong": {
-        "a": "Não há trono neste versículo.",
-        "b": "Não fala de altares aqui."
+        "a": "Não fala de altares aqui.",
+        "c": "Não há trono neste versículo."
       },
       "hint": "Veja o que o pranto cercará.",
       "learningObjective": "Lembrar o alcance do pranto.",
@@ -895,20 +895,20 @@
         },
         {
           "id": "b",
-          "text": "Juízo sobre Moabe"
+          "text": "Aliança com Moabe"
         },
         {
           "id": "c",
-          "text": "Aliança com Moabe"
+          "text": "Juízo sobre Moabe"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Profecia sobre Moabe",
       "feedbackCorrect": "Ambos anunciam juízo sobre Moabe.",
       "feedbackWrong": {
         "a": "Nimrim está em desolação.",
-        "c": "Não há aliança neste oráculo."
+        "b": "Não há aliança neste oráculo."
       },
       "hint": "Compare o alvo dos dois oráculos.",
       "learningObjective": "Ligar Isaías a Amós sobre Moabe.",

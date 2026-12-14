@@ -1,922 +1,933 @@
 {
-  "study": {
-    "passageRef": "Deuteronômio 28:1–4",
-    "passages": [
-      {
-        "ref": "Deuteronômio 28:1–4"
-      },
-      {
-        "ref": "Deuteronômio 29:10–13"
-      },
-      {
-        "ref": "Deuteronômio 30:1–4"
-      },
-      {
-        "ref": "Deuteronômio 31:12–15"
-      },
-      {
-        "ref": "Deuteronômio 32:7–10"
-      }
-    ],
-    "context": "Cena de Travessia: Vida ou morte: o Senhor instrui Israel sobre culto, pureza e vida santa.",
-    "keyword": "Senhor",
-    "keywordGloss": "Nome ou título central neste trecho.",
-    "focusQuestion": "O que esta cena pede de você diante de Deus?",
-    "reflectionPrompts": [
-      "Travessia: Vida ou morte",
-      "Fidelidade",
-      "Decisão"
-    ],
-    "facts": [
-      {
-        "text": "Se.",
-        "evidenceRef": "Deuteronômio 28:1",
-        "evidenceSpan": "Se"
-      },
-      {
-        "text": "Bendito.",
-        "evidenceRef": "Deuteronômio 28:4",
-        "evidenceSpan": "Bendito"
-      },
-      {
-        "text": "Vocês.",
-        "evidenceRef": "Deuteronômio 29:10",
-        "evidenceSpan": "Vocês"
-      },
-      {
-        "text": "Para que hoje ele te estabeleça como seu.",
-        "evidenceRef": "Deuteronômio 29:13",
-        "evidenceSpan": "Para que hoje ele te estabeleça como seu"
-      },
-      {
-        "text": "E.",
-        "evidenceRef": "Deuteronômio 30:1",
-        "evidenceSpan": "E"
-      },
-      {
-        "text": "Ainda que os teus desterrados estejam aos confins.",
-        "evidenceRef": "Deuteronômio 30:4",
-        "evidenceSpan": "Ainda que os teus desterrados estejam aos confins"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "Senhor",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "Deus",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "terra",
-        "gloss": "Nome ou título central neste trecho."
-      }
-    ],
-    "structure": [
-      {
-        "label": "Se atentamente ouvires a voz",
-        "evidenceRef": "Deuteronômio 28:1"
-      },
-      {
-        "label": "Bendito o fruto do teu ventre",
-        "evidenceRef": "Deuteronômio 28:4"
-      },
-      {
-        "label": "Vocês estão hoje todos diante",
-        "evidenceRef": "Deuteronômio 29:10"
-      },
-      {
-        "label": "Para que hoje ele te estabeleça",
-        "evidenceRef": "Deuteronômio 29:13"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"Para que\".",
-        "marker": "Para que",
-        "evidenceRef": "Deuteronômio 29:13"
-      },
-      {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"quando\".",
-        "marker": "quando",
-        "evidenceRef": "Deuteronômio 30:1"
-      },
-      {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"para que\".",
-        "marker": "para que",
-        "evidenceRef": "Deuteronômio 31:12"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "Romanos 10:6–8",
-        "bridge": "A palavra está perto"
-      },
-      {
-        "ref": "Salmos 119:11",
-        "bridge": "Palavra no coração"
-      },
-      {
-        "ref": "Atos 3:22",
-        "bridge": "Profeta como Moisés"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O culto é só formalidade; o Senhor não se importa com o detalhe.",
-        "why": "O texto detalha oferta, sangue e altar com precisão."
-      },
-      {
-        "text": "Qualquer animal ou gesto serve, mesmo contra a regra do texto.",
-        "why": "Há exigências claras: sem defeito, lugar e rito definidos."
-      },
-      {
-        "text": "Santidade é só sentimento, sem distinção prática.",
-        "why": "O texto exige distinguir limpo e imundo, santo e profano."
-      }
-    ],
-    "centralInsight": "Escolher o Senhor é vida até o limiar da terra",
-    "anchorQuestion": "O que Deuteronômio 28:1 destaca neste trecho?"
+ "study": {
+  "passageRef": "Deuteronômio 28:1–6",
+  "passages": [
+   {
+    "ref": "Deuteronômio 28:1–6"
+   },
+   {
+    "ref": "Deuteronômio 28:7–10"
+   },
+   {
+    "ref": "Deuteronômio 29:10–15"
+   },
+   {
+    "ref": "Deuteronômio 29:16–18"
+   },
+   {
+    "ref": "Deuteronômio 30:1–6"
+   },
+   {
+    "ref": "Deuteronômio 30:7–8"
+   },
+   {
+    "ref": "Deuteronômio 31:12–17"
+   },
+   {
+    "ref": "Deuteronômio 31:18–23"
+   },
+   {
+    "ref": "Deuteronômio 32:7–12"
+   },
+   {
+    "ref": "Deuteronômio 32:13–14"
+   },
+   {
+    "ref": "Deuteronômio 34:1–6"
+   },
+   {
+    "ref": "Deuteronômio 34:7"
+   }
+  ],
+  "context": "Esta travessia junta os capítulos 28 a 34: bênçãos para quem ouve, a aliança para todos, a volta do coração, a lei lida, o cuidado da águia e a terra vista do Nebo.",
+  "keyword": "aliança",
+  "keywordGloss": "O laço que une Deus e o povo até a terra.",
+  "focusQuestion": "O que você escolhe hoje: a voz de Deus ou outra?",
+  "reflectionPrompts": [
+   "Ouvir e ser abençoado",
+   "Voltar e ser reunido",
+   "Ver a promessa"
+  ],
+  "facts": [
+   {
+    "text": "As bênçãos alcançam quem ouve.",
+    "evidenceRef": "Deuteronômio 28:2",
+    "evidenceSpan": "te alcançarão"
+   },
+   {
+    "text": "A aliança inclui os ausentes.",
+    "evidenceRef": "Deuteronômio 29:15",
+    "evidenceSpan": "aquele que hoje não está conosco"
+   },
+   {
+    "text": "Deus circuncida o coração.",
+    "evidenceRef": "Deuteronômio 30:6",
+    "evidenceSpan": "circuncidará o teu coração"
+   },
+   {
+    "text": "Deus mostra a terra a Moisés.",
+    "evidenceRef": "Deuteronômio 34:1",
+    "evidenceSpan": "o Senhor lhe mostrou toda a terra"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "aliança",
+    "gloss": "Pacto."
+   },
+   {
+    "term": "coração",
+    "gloss": "Centro da vontade."
+   },
+   {
+    "term": "tenda",
+    "gloss": "Lugar do encontro."
+   }
+  ],
+  "structure": [
+   {
+    "label": "Bênção e aliança",
+    "evidenceRef": "Deuteronômio 28:1–6"
+   },
+   {
+    "label": "Volta e lei",
+    "evidenceRef": "Deuteronômio 30:1–6"
+   },
+   {
+    "label": "Cuidado de Deus",
+    "evidenceRef": "Deuteronômio 32:7–12"
+   },
+   {
+    "label": "A terra vista",
+    "evidenceRef": "Deuteronômio 34:1–6"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "causa",
+    "text": "As bênçãos vêm se o povo ouvir.",
+    "marker": "se",
+    "evidenceRef": "Deuteronômio 28:2"
+   },
+   {
+    "kind": "propósito",
+    "text": "Deus muda o coração para que o povo ame.",
+    "marker": "para que",
+    "evidenceRef": "Deuteronômio 30:6"
+   },
+   {
+    "kind": "contraste",
+    "text": "Moisés vê a terra, porém não entra.",
+    "marker": "porém",
+    "evidenceRef": "Deuteronômio 34:4"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "Salmos 17:8",
+    "bridge": "Guarda-me como a menina dos olhos"
+   },
+   {
+    "ref": "Josué 1:9",
+    "bridge": "Sê forte e corajoso"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "A bênção vem sem ouvir.",
+    "why": "\"se você ouvir\" (28:2)."
+   },
+   {
+    "text": "A aliança é só dos presentes.",
+    "why": "\"não está conosco\" (29:15)."
+   },
+   {
+    "text": "Moisés entrou na terra.",
+    "why": "\"não irás para lá\" (34:4)."
+   }
+  ],
+  "centralInsight": "Escolher o Senhor é vida até o limiar da terra",
+  "anchorQuestion": "Como estes capítulos mostram que escolher o Senhor é vida?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Deuteronômio 28:4, a bênção alcançaria a família, mas não os rebanhos.",
+   "verseRef": "Deuteronômio 28:4",
+   "correctOptionId": "false",
+   "evidenceSpan": "os rebanhos das tuas ovelhas",
+   "feedbackCorrect": "Os animais entram.",
+   "feedbackWrong": {
+    "true": "O verso cita os rebanhos."
+   },
+   "hint": "Veja se os animais entram na bênção.",
+   "learningObjective": "Julgar uma afirmação pelo texto (28:4).",
+   "evidence": [
+    "Deuteronômio 28:4"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Deuteronômio 29:11, toque quem, de fora do povo, também está presente.",
+   "verseRef": "Deuteronômio 29:11",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Em Deuteronômio 28:1, o texto inclui Se.",
-      "verseRef": "Deuteronômio 28:1",
-      "correctOptionId": "true",
-      "evidenceSpan": "Se",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Deuteronômio 28:1 afirma.",
-      "evidence": [
-        "Deuteronômio 28:1"
-      ]
+     "id": "a",
+     "text": "mulheres"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Deuteronômio 28:1, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Deuteronômio 28:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "atentamente"
-        },
-        {
-          "id": "b",
-          "text": "ouvires"
-        },
-        {
-          "id": "c",
-          "text": "voz"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "atentamente",
-      "feedbackCorrect": "O versículo destaca atentamente.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Deuteronômio 28:1"
-      ]
+     "id": "b",
+     "text": "filhos"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Deuteronômio 29:10, o que o texto apresenta com clareza.",
-      "verseRef": "Deuteronômio 29:10",
-      "options": [
-        {
-          "id": "a",
-          "text": "Vocês"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total sem nenhuma fala"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer personagem"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de agir no relato"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Vocês",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Deuteronômio 29:10"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Deuteronômio 28:4 na ordem do texto.",
-      "verseRef": "Deuteronômio 28:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "Bendito o fruto"
-        },
-        {
-          "id": "b",
-          "text": "teu ventre"
-        },
-        {
-          "id": "c",
-          "text": "da tua terra"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Bendito o fruto",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Deuteronômio 28:4"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Deuteronômio 29:13, complete a palavra que o texto usa com peso.",
-      "verseRef": "Deuteronômio 29:13",
-      "options": [
-        {
-          "id": "a",
-          "text": "hoje"
-        },
-        {
-          "id": "b",
-          "text": "atentamente"
-        },
-        {
-          "id": "c",
-          "text": "ouvires"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "hoje",
-      "feedbackCorrect": "A palavra do versículo é hoje.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Deuteronômio 29:13"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Deuteronômio 28:1 comunica que se liga a este contexto.",
-      "verseRef": "Deuteronômio 28:1",
-      "passageA": {
-        "ref": "Deuteronômio 28:1"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Cena de Travessia: Vida ou morte: o Senhor instrui Israel sobre culto, pureza e vida santa."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Relato ligado ao contexto"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Se",
-      "feedbackCorrect": "O versículo conversa com o contexto da cena.",
-      "feedbackWrong": {
-        "b": "O texto chama a enfrentar, não a fugir.",
-        "c": "O texto fala no meio da história, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Deuteronômio 28:1"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Deuteronômio 31:12, toque outra palavra central do trecho.",
-      "verseRef": "Deuteronômio 31:12",
-      "options": [
-        {
-          "id": "a",
-          "text": "Ajunte"
-        },
-        {
-          "id": "b",
-          "text": "o"
-        },
-        {
-          "id": "c",
-          "text": "povo"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Ajunte",
-      "feedbackCorrect": "O trecho destaca Ajunte.",
-      "feedbackWrong": {
-        "b": "Não é o alvo deste toque.",
-        "c": "Não é o alvo deste toque."
-      },
-      "hint": "Busque outra palavra forte no versículo.",
-      "learningObjective": "Identificar mais um trecho do bloco.",
-      "evidence": [
-        "Deuteronômio 31:12"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Deuteronômio 32:7 na ordem do texto.",
-      "verseRef": "Deuteronômio 32:7",
-      "options": [
-        {
-          "id": "a",
-          "text": "Lembra"
-        },
-        {
-          "id": "b",
-          "text": "antigos"
-        },
-        {
-          "id": "c",
-          "text": "anos de gerações e gerações"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Lembra",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência do versículo."
-      },
-      "hint": "Comece pelo início.",
-      "learningObjective": "Ordenar outro trecho do bloco.",
-      "evidence": [
-        "Deuteronômio 32:7"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Deuteronômio 29:13, o texto trata as ideias como desconexas, sem ligação.",
-      "verseRef": "Deuteronômio 29:13",
-      "correctOptionId": "false",
-      "evidenceSpan": "Para que",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Deuteronômio 29:13 afirma.",
-      "evidence": [
-        "Deuteronômio 29:13"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Deuteronômio 29:13, toque a palavra que marca a relação no texto.",
-      "verseRef": "Deuteronômio 29:13",
-      "options": [
-        {
-          "id": "a",
-          "text": "Para que"
-        },
-        {
-          "id": "b",
-          "text": "hoje"
-        },
-        {
-          "id": "c",
-          "text": "ele"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Para que",
-      "feedbackCorrect": "O versículo destaca Para que.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Deuteronômio 29:13"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Segundo Deuteronômio 29:13, o que o texto apresenta com clareza.",
-      "verseRef": "Deuteronômio 29:13",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto afirma que para que hoje ele te estabeleça como seu povo, e ele te seja o teu"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Para que hoje ele te estabeleça como seu",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Deuteronômio 29:13"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Como avança o movimento desta cena.",
-      "verseRef": "Deuteronômio 28:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Se atentamente ouvires a voz"
-        },
-        {
-          "id": "b",
-          "text": "Bendito o fruto do teu ventre"
-        },
-        {
-          "id": "c",
-          "text": "Vocês estão hoje todos diante"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Se",
-      "feedbackCorrect": "Os movimentos seguem a ordem do texto.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do texto.",
-      "evidence": [
-        "Deuteronômio 28:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Deuteronômio 29:10, complete a palavra que o texto usa com peso.",
-      "verseRef": "Deuteronômio 29:10",
-      "options": [
-        {
-          "id": "a",
-          "text": "Vocês"
-        },
-        {
-          "id": "b",
-          "text": "atentamente"
-        },
-        {
-          "id": "c",
-          "text": "ouvires"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Vocês",
-      "feedbackCorrect": "A palavra do versículo é Vocês.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Deuteronômio 29:10"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Deuteronômio 28:1 a Romanos 10:6–8.",
-      "verseRef": "Deuteronômio 28:1",
-      "passageA": {
-        "ref": "Deuteronômio 28:1"
-      },
-      "passageB": {
-        "ref": "Romanos 10:6–8"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "A palavra está perto"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Se",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Deuteronômio 28:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Deuteronômio 31:15, toque outra palavra central do trecho.",
-      "verseRef": "Deuteronômio 31:15",
-      "options": [
-        {
-          "id": "a",
-          "text": "Então"
-        },
-        {
-          "id": "b",
-          "text": "o"
-        },
-        {
-          "id": "c",
-          "text": "Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O trecho destaca Então.",
-      "feedbackWrong": {
-        "b": "Não é o alvo deste toque.",
-        "c": "Não é o alvo deste toque."
-      },
-      "hint": "Busque outra palavra forte no versículo.",
-      "learningObjective": "Identificar mais um trecho do bloco.",
-      "evidence": [
-        "Deuteronômio 31:15"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Ordene o movimento deste trecho do bloco.",
-      "verseRef": "Deuteronômio 32:10",
-      "options": [
-        {
-          "id": "a",
-          "text": "Surge a tensão do bloco caminhada"
-        },
-        {
-          "id": "b",
-          "text": "Alguém age com decisão em caminhada"
-        },
-        {
-          "id": "c",
-          "text": "O bloco chega ao desfecho em caminhada"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Achou",
-      "feedbackCorrect": "O bloco caminha da tensão ao desfecho.",
-      "feedbackWrong": {
-        "default": "Comece pela tensão do bloco."
-      },
-      "hint": "Da tensão ao desfecho.",
-      "learningObjective": "Ordenar a lógica do bloco.",
-      "evidence": [
-        "Deuteronômio 32:10"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "O texto permite concluir que Deus está ausente e indiferente.",
-      "verseRef": "Deuteronômio 32:10",
-      "correctOptionId": "false",
-      "evidenceSpan": "Achou",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Deuteronômio 32:10 afirma.",
-      "evidence": [
-        "Deuteronômio 32:10"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Deuteronômio 30:4, toque o trecho que sustenta a leitura do texto.",
-      "verseRef": "Deuteronômio 30:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "Ainda"
-        },
-        {
-          "id": "b",
-          "text": "teus"
-        },
-        {
-          "id": "c",
-          "text": "desterrados"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Ainda",
-      "feedbackCorrect": "O versículo destaca Ainda.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Deuteronômio 30:4"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Segundo Deuteronômio 30:1, o que o texto apresenta com clareza.",
-      "verseRef": "Deuteronômio 30:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto mostra: será que, quando todas essas coisas te sobrevierem, a bênção"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E será que, quando todas essas coisas te sobrevierem",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Deuteronômio 30:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência mostra a lógica do texto.",
-      "verseRef": "Deuteronômio 28:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "A cena apresenta a situação"
-        },
-        {
-          "id": "b",
-          "text": "Alguém age ou decide no relato"
-        },
-        {
-          "id": "c",
-          "text": "O trecho chega ao desfecho"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Se",
-      "feedbackCorrect": "A lógica vai da situação ao desfecho.",
-      "feedbackWrong": {
-        "default": "Comece pela situação do relato."
-      },
-      "hint": "Da situação ao desfecho.",
-      "learningObjective": "Ver o encadeamento do texto.",
-      "evidence": [
-        "Deuteronômio 28:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Deuteronômio 30:1, complete a palavra que o texto usa com peso.",
-      "verseRef": "Deuteronômio 30:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "todas"
-        },
-        {
-          "id": "b",
-          "text": "atentamente"
-        },
-        {
-          "id": "c",
-          "text": "ouvires"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "todas",
-      "feedbackCorrect": "A palavra do versículo é todas.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Deuteronômio 30:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Deuteronômio 28:1 a Salmos 119:11.",
-      "verseRef": "Deuteronômio 28:1",
-      "passageA": {
-        "ref": "Deuteronômio 28:1"
-      },
-      "passageB": {
-        "ref": "Salmos 119:11"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Palavra no coração"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Se",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Deuteronômio 28:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Deuteronômio 32:7, toque outra palavra central do trecho.",
-      "verseRef": "Deuteronômio 32:7",
-      "options": [
-        {
-          "id": "a",
-          "text": "Lembra"
-        },
-        {
-          "id": "b",
-          "text": "te"
-        },
-        {
-          "id": "c",
-          "text": "dos"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Lembra",
-      "feedbackCorrect": "O trecho destaca Lembra.",
-      "feedbackWrong": {
-        "b": "Não é o alvo deste toque.",
-        "c": "Não é o alvo deste toque."
-      },
-      "hint": "Busque outra palavra forte no versículo.",
-      "learningObjective": "Identificar mais um trecho do bloco.",
-      "evidence": [
-        "Deuteronômio 32:7"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Ordene o encadeamento ligado a Deuteronômio 34:1.",
-      "verseRef": "Deuteronômio 34:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Surge a tensão do bloco profundezas"
-        },
-        {
-          "id": "b",
-          "text": "Alguém age com decisão em profundezas"
-        },
-        {
-          "id": "c",
-          "text": "O bloco chega ao desfecho em profundezas"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O bloco caminha da tensão ao desfecho.",
-      "feedbackWrong": {
-        "default": "Comece pela tensão do bloco."
-      },
-      "hint": "Da tensão ao desfecho.",
-      "learningObjective": "Ordenar a lógica do bloco.",
-      "evidence": [
-        "Deuteronômio 34:1"
-      ]
+     "id": "c",
+     "text": "estrangeiro"
     }
-  ]
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "o estrangeiro",
+   "feedbackCorrect": "Ninguém fica de fora.",
+   "feedbackWrong": {
+    "a": "Mulheres são do povo.",
+    "b": "Filhos também."
+   },
+   "hint": "Pense em quem mora no acampamento sem ser israelita.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (29:11).",
+   "evidence": [
+    "Deuteronômio 29:11"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Deuteronômio 30:4, de onde Deus reuniria os desterrados?",
+   "verseRef": "Deuteronômio 30:4",
+   "options": [
+    {
+     "id": "a",
+     "text": "Do fundo do mar"
+    },
+    {
+     "id": "b",
+     "text": "Do alto do Sinai"
+    },
+    {
+     "id": "c",
+     "text": "Dos confins dos céus"
+    },
+    {
+     "id": "d",
+     "text": "Das cidades de Moabe"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "aos confins dos céus",
+   "feedbackCorrect": "Nenhuma distância detém Deus.",
+   "feedbackWrong": {
+    "a": "Mar não.",
+    "b": "Sinai não.",
+    "d": "Moabe não."
+   },
+   "hint": "Veja até onde vai a busca.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (30:4).",
+   "evidence": [
+    "Deuteronômio 30:4"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Deuteronômio 31:15 na ordem do texto.",
+   "verseRef": "Deuteronômio 31:15",
+   "options": [
+    {
+     "id": "a",
+     "text": "que se deteve sobre a entrada da tenda."
+    },
+    {
+     "id": "b",
+     "text": "na coluna de nuvem"
+    },
+    {
+     "id": "c",
+     "text": "Então, o Senhor apareceu na tenda"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "b",
+    "a"
+   ],
+   "evidenceSpan": "na coluna de nuvem",
+   "feedbackCorrect": "Aparição, nuvem e parada.",
+   "feedbackWrong": {
+    "default": "A entrada fecha."
+   },
+   "hint": "Pense no sinal da presença na tenda.",
+   "learningObjective": "Reconhecer a sequência do texto (31:15).",
+   "evidence": [
+    "Deuteronômio 31:15"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Deuteronômio 32:7: \"Lembra-te dos dias antigos, atenta para os anos de gerações e gerações; pergunta a teu ___, e ele te informará; aos teus anciãos, e eles te contarão.\"",
+   "verseRef": "Deuteronômio 32:7",
+   "options": [
+    {
+     "id": "a",
+     "text": "pai"
+    },
+    {
+     "id": "b",
+     "text": "rei"
+    },
+    {
+     "id": "c",
+     "text": "servo"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "pergunta a teu pai",
+   "feedbackCorrect": "A memória passa em casa.",
+   "feedbackWrong": {
+    "b": "Rei não informa a família.",
+    "c": "Servo não."
+   },
+   "hint": "Pense em quem conta a história em casa.",
+   "learningObjective": "Lembrar a palavra exata do versículo (32:7).",
+   "evidence": [
+    "Deuteronômio 32:7"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Deuteronômio 34:4 mostra?",
+   "verseRef": "Deuteronômio 34:4",
+   "passageA": {
+    "ref": "Deuteronômio 34:4"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "Moisés estava no alto do Nebo."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Deus mostra a terra, mas ele não entra"
+    },
+    {
+     "id": "b",
+     "text": "Deus o leva para dentro da terra"
+    },
+    {
+     "id": "c",
+     "text": "Deus esconde a terra de seus olhos"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "porém não irás para lá",
+   "feedbackCorrect": "Ele vê, não entra.",
+   "feedbackWrong": {
+    "b": "Não entra.",
+    "c": "Ele vê."
+   },
+   "hint": "Veja o que Deus diz a Moisés.",
+   "learningObjective": "Ligar o versículo ao seu contexto (34:4).",
+   "evidence": [
+    "Deuteronômio 34:4"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Deuteronômio 32:9, toque o nome dado à parte da herança do Senhor.",
+   "verseRef": "Deuteronômio 32:9",
+   "options": [
+    {
+     "id": "a",
+     "text": "Jacó"
+    },
+    {
+     "id": "b",
+     "text": "porção"
+    },
+    {
+     "id": "c",
+     "text": "SENHOR"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "Jacó é a parte",
+   "feedbackCorrect": "Jacó representa o povo.",
+   "feedbackWrong": {
+    "b": "Porção é o termo.",
+    "c": "SENHOR é o dono."
+   },
+   "hint": "Pense no patriarca que representa o povo.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (32:9).",
+   "evidence": [
+    "Deuteronômio 32:9"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Deuteronômio 30:5 na ordem do texto.",
+   "verseRef": "Deuteronômio 30:5",
+   "options": [
+    {
+     "id": "a",
+     "text": "E o SENHOR, teu Deus, te introduzirá na terra que teus pais possuíram"
+    },
+    {
+     "id": "b",
+     "text": "Ele te fará bem e te multiplicará ainda mais do que a teus pais."
+    },
+    {
+     "id": "c",
+     "text": "e a possuirás"
+    }
+   ],
+   "correctOrder": [
+    "a",
+    "c",
+    "b"
+   ],
+   "evidenceSpan": "te multiplicará",
+   "feedbackCorrect": "Entrada, posse e crescimento.",
+   "feedbackWrong": {
+    "default": "O crescimento fecha."
+   },
+   "hint": "Pense no retorno que vira crescimento.",
+   "learningObjective": "Reconhecer a sequência do texto (30:5).",
+   "evidence": [
+    "Deuteronômio 30:5"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Deuteronômio 31:17, quando os males viessem, o povo diria que Deus estava no meio dele.",
+   "verseRef": "Deuteronômio 31:17",
+   "correctOptionId": "false",
+   "evidenceSpan": "por não estar o nosso Deus no meio de nós",
+   "feedbackCorrect": "O povo sentiria a ausência.",
+   "feedbackWrong": {
+    "true": "O verso diz o contrário."
+   },
+   "hint": "Veja a pergunta que o povo faria.",
+   "learningObjective": "Julgar uma afirmação pelo texto (31:17).",
+   "evidence": [
+    "Deuteronômio 31:17"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Deuteronômio 34:6, toque o lugar defronte do qual Moisés foi sepultado.",
+   "verseRef": "Deuteronômio 34:6",
+   "options": [
+    {
+     "id": "a",
+     "text": "Moabe"
+    },
+    {
+     "id": "b",
+     "text": "Bete-Peor"
+    },
+    {
+     "id": "c",
+     "text": "vale"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "defronte de Bete-Peor",
+   "feedbackCorrect": "É o ponto de referência.",
+   "feedbackWrong": {
+    "a": "Moabe é a terra.",
+    "c": "Vale é onde."
+   },
+   "hint": "Pense no ponto de referência do vale.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (34:6).",
+   "evidence": [
+    "Deuteronômio 34:6"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Em Deuteronômio 28:2, o que fariam as bênçãos?",
+   "verseRef": "Deuteronômio 28:2",
+   "options": [
+    {
+     "id": "a",
+     "text": "Viriam e alcançariam o povo"
+    },
+    {
+     "id": "b",
+     "text": "Fugiriam por sete caminhos"
+    },
+    {
+     "id": "c",
+     "text": "Ficariam guardadas no templo"
+    },
+    {
+     "id": "d",
+     "text": "Cairiam só sobre os reis"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "te alcançarão",
+   "feedbackCorrect": "As bênçãos perseguem o fiel.",
+   "feedbackWrong": {
+    "b": "Quem foge é o inimigo.",
+    "c": "Templo não.",
+    "d": "Reis não."
+   },
+   "hint": "Veja o verbo das bênçãos.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (28:2).",
+   "evidence": [
+    "Deuteronômio 28:2"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Deuteronômio 31:12–13?",
+   "verseRef": "Deuteronômio 31:12–13",
+   "options": [
+    {
+     "id": "a",
+     "text": "O povo é reunido para ouvir"
+    },
+    {
+     "id": "b",
+     "text": "Os filhos também aprendem"
+    },
+    {
+     "id": "c",
+     "text": "Aprende a temer ao Senhor"
+    }
+   ],
+   "correctOrder": [
+    "a",
+    "c",
+    "b"
+   ],
+   "evidenceSpan": "seus filhos",
+   "feedbackCorrect": "Reunião, temor e gerações.",
+   "feedbackWrong": {
+    "default": "Os filhos fecham."
+   },
+   "hint": "Pense em como a lei passa às gerações.",
+   "learningObjective": "Reconhecer a sequência do texto (31:12–13).",
+   "evidence": [
+    "Deuteronômio 31:12–13"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Deuteronômio 29:10: \"Vocês estão, hoje, todos diante do Senhor, seu Deus, os líderes de suas ___, seus anciãos e seus oficiais, todos os homens de Israel;\"",
+   "verseRef": "Deuteronômio 29:10",
+   "options": [
+    {
+     "id": "a",
+     "text": "tribos"
+    },
+    {
+     "id": "b",
+     "text": "vinhas"
+    },
+    {
+     "id": "c",
+     "text": "guerras"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "líderes de suas tribos",
+   "feedbackCorrect": "O povo inteiro.",
+   "feedbackWrong": {
+    "b": "Vinhas não têm líderes.",
+    "c": "Guerras não."
+   },
+   "hint": "Pense nas doze partes de Israel.",
+   "learningObjective": "Lembrar a palavra exata do versículo (29:10).",
+   "evidence": [
+    "Deuteronômio 29:10"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Deuteronômio 32:10 a Salmos 17:8?",
+   "verseRef": "Deuteronômio 32:10",
+   "passageA": {
+    "ref": "Deuteronômio 32:10",
+    "text": "guardou-o como a menina dos olhos"
+   },
+   "passageB": {
+    "ref": "Salmos 17:8"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "O salmista pede esse cuidado"
+    },
+    {
+     "id": "b",
+     "text": "O salmista teme ser guardado"
+    },
+    {
+     "id": "c",
+     "text": "Deus guarda só os anjos"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "como a menina dos olhos",
+   "feedbackCorrect": "Davi pede a mesma guarda.",
+   "feedbackWrong": {
+    "b": "Ele quer.",
+    "c": "Guarda o povo."
+   },
+   "hint": "Veja o pedido do salmo.",
+   "learningObjective": "Ligar o versículo ao seu contexto (32:10).",
+   "evidence": [
+    "Deuteronômio 32:10",
+    "Salmos 17:8"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Deuteronômio 31:14, toque o lugar onde Moisés e Josué se apresentaram.",
+   "verseRef": "Deuteronômio 31:14",
+   "options": [
+    {
+     "id": "a",
+     "text": "tenda da congregação"
+    },
+    {
+     "id": "b",
+     "text": "ordens"
+    },
+    {
+     "id": "c",
+     "text": "dias"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "na tenda da congregação",
+   "feedbackCorrect": "Deus fala na tenda.",
+   "feedbackWrong": {
+    "b": "Ordens é o que Deus dará.",
+    "c": "Dias são o tempo."
+   },
+   "hint": "Pense no lugar onde Deus falava com Moisés.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (31:14).",
+   "evidence": [
+    "Deuteronômio 31:14"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Deuteronômio 32:11–12?",
+   "verseRef": "Deuteronômio 32:11–12",
+   "options": [
+    {
+     "id": "a",
+     "text": "Assim o Senhor guia Israel"
+    },
+    {
+     "id": "b",
+     "text": "Toma os filhotes nas asas"
+    },
+    {
+     "id": "c",
+     "text": "A águia desperta a ninhada"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "b",
+    "a"
+   ],
+   "evidenceSpan": "o Senhor o guiou",
+   "feedbackCorrect": "Imagem e sentido.",
+   "feedbackWrong": {
+    "default": "O sentido fecha."
+   },
+   "hint": "Pense na imagem que explica o guia de Deus.",
+   "learningObjective": "Reconhecer a sequência do texto (32:11–12).",
+   "evidence": [
+    "Deuteronômio 32:11–12"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Deuteronômio 30:6, a vida do povo depende de amar a Deus de todo o coração.",
+   "verseRef": "Deuteronômio 30:6",
+   "correctOptionId": "true",
+   "evidenceSpan": "a fim de que vivas",
+   "feedbackCorrect": "O amor é vida.",
+   "feedbackWrong": {
+    "false": "O verso diz isso."
+   },
+   "hint": "Veja o propósito do amor pedido.",
+   "learningObjective": "Julgar uma afirmação pelo texto (30:6).",
+   "evidence": [
+    "Deuteronômio 30:6"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Deuteronômio 31:16, toque o que o povo faria com a aliança.",
+   "verseRef": "Deuteronômio 31:16",
+   "options": [
+    {
+     "id": "a",
+     "text": "levantará"
+    },
+    {
+     "id": "b",
+     "text": "abandonará"
+    },
+    {
+     "id": "c",
+     "text": "anulando"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "anulando a aliança",
+   "feedbackCorrect": "O povo rompe o pacto.",
+   "feedbackWrong": {
+    "a": "Levantar é o começo.",
+    "b": "Abandonar mira Deus."
+   },
+   "hint": "Pense em romper um acordo.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (31:16).",
+   "evidence": [
+    "Deuteronômio 31:16"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura Deuteronômio 30:1–2 sustenta?",
+   "verseRef": "Deuteronômio 30:1–2",
+   "options": [
+    {
+     "id": "a",
+     "text": "O exílio apaga a lembrança da lei"
+    },
+    {
+     "id": "b",
+     "text": "Só os pais precisam voltar"
+    },
+    {
+     "id": "c",
+     "text": "A volta é parcial, sem o coração"
+    },
+    {
+     "id": "d",
+     "text": "A lembrança no exílio leva a Deus"
+    }
+   ],
+   "correctOptionId": "d",
+   "evidenceSpan": "te converterás",
+   "feedbackCorrect": "A memória gera conversão.",
+   "feedbackWrong": {
+    "a": "Ele lembra.",
+    "b": "Os filhos também.",
+    "c": "É de todo o coração."
+   },
+   "hint": "Ligue o lembrar ao voltar.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (30:1–2).",
+   "evidence": [
+    "Deuteronômio 30:1–2"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de Deuteronômio 28:1–2?",
+   "verseRef": "Deuteronômio 28:1–2",
+   "options": [
+    {
+     "id": "a",
+     "text": "O povo ouve e guarda"
+    },
+    {
+     "id": "b",
+     "text": "As bênçãos o alcançam"
+    },
+    {
+     "id": "c",
+     "text": "Deus o exalta sobre as nações"
+    }
+   ],
+   "correctOrder": [
+    "a",
+    "c",
+    "b"
+   ],
+   "evidenceSpan": "te alcançarão",
+   "feedbackCorrect": "Escuta, exaltação e bênção.",
+   "feedbackWrong": {
+    "default": "As bênçãos fecham."
+   },
+   "hint": "Pense no que a escuta põe em marcha.",
+   "learningObjective": "Reconhecer a sequência do texto (28:1–2).",
+   "evidence": [
+    "Deuteronômio 28:1–2"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Deuteronômio 32:12: \"Assim, o Senhor o ___, e não havia com ele deus estranho.\"",
+   "verseRef": "Deuteronômio 32:12",
+   "options": [
+    {
+     "id": "a",
+     "text": "vendeu"
+    },
+    {
+     "id": "b",
+     "text": "guiou"
+    },
+    {
+     "id": "c",
+     "text": "deixou"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "o Senhor o guiou",
+   "feedbackCorrect": "Deus conduz sozinho.",
+   "feedbackWrong": {
+    "a": "Vender não cabe.",
+    "c": "Deixar contradiz 32:11."
+   },
+   "hint": "Pense na águia que leva os filhotes em 32:11.",
+   "learningObjective": "Lembrar a palavra exata do versículo (32:12).",
+   "evidence": [
+    "Deuteronômio 32:12"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Deuteronômio 31:14 a Josué 1:9?",
+   "verseRef": "Deuteronômio 31:14",
+   "passageA": {
+    "ref": "Deuteronômio 31:14",
+    "text": "Chama Josué"
+   },
+   "passageB": {
+    "ref": "Josué 1:9"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Deus diz a Josué: sê forte"
+    },
+    {
+     "id": "b",
+     "text": "Josué é deixado sem ordens"
+    },
+    {
+     "id": "c",
+     "text": "Moisés continua no comando"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "Chama Josué",
+   "feedbackCorrect": "Josué recebe a mesma ordem.",
+   "feedbackWrong": {
+    "b": "Ele recebe ordens.",
+    "c": "Moisés morre."
+   },
+   "hint": "Veja a ordem a Josué.",
+   "learningObjective": "Ligar o versículo ao seu contexto (31:14).",
+   "evidence": [
+    "Deuteronômio 31:14",
+    "Josué 1:9"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Deuteronômio 34:2, toque a tribo citada junto com Manassés.",
+   "verseRef": "Deuteronômio 34:2",
+   "options": [
+    {
+     "id": "a",
+     "text": "Naftali"
+    },
+    {
+     "id": "b",
+     "text": "Judá"
+    },
+    {
+     "id": "c",
+     "text": "Efraim"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "a terra de Efraim",
+   "feedbackCorrect": "Efraim e Manassés andam juntos.",
+   "feedbackWrong": {
+    "a": "Naftali vem antes.",
+    "b": "Judá vem depois."
+   },
+   "hint": "Pense no irmão de Manassés.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (34:2).",
+   "evidence": [
+    "Deuteronômio 34:2"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de Deuteronômio 29:14–15?",
+   "verseRef": "Deuteronômio 29:14–15",
+   "options": [
+    {
+     "id": "a",
+     "text": "A aliança não é só dos presentes"
+    },
+    {
+     "id": "b",
+     "text": "Alcança quem ainda não está"
+    },
+    {
+     "id": "c",
+     "text": "Inclui quem está ali hoje"
+    }
+   ],
+   "correctOrder": [
+    "a",
+    "c",
+    "b"
+   ],
+   "evidenceSpan": "não está conosco",
+   "feedbackCorrect": "Alcance que cresce.",
+   "feedbackWrong": {
+    "default": "Os ausentes fecham."
+   },
+   "hint": "Pense no alcance crescente da aliança.",
+   "learningObjective": "Reconhecer a sequência do texto (29:14–15).",
+   "evidence": [
+    "Deuteronômio 29:14–15"
+   ]
+  }
+ ]
 }

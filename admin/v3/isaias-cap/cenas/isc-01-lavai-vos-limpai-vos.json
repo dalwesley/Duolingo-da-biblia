@@ -204,7 +204,7 @@
       "options": [
         {
           "id": "a",
-          "text": "justiça"
+          "text": "opressor"
         },
         {
           "id": "b",
@@ -212,16 +212,16 @@
         },
         {
           "id": "c",
-          "text": "opressor"
+          "text": "justiça"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "busquem a justiça",
       "feedbackCorrect": "Depois de aprender o bem, o texto manda buscar a justiça.",
       "feedbackWrong": {
-        "b": "As viúvas são a causa a pleitear, não o que se busca.",
-        "c": "O opressor é quem deve ser repreendido, não buscado."
+        "a": "O opressor é quem deve ser repreendido, não buscado.",
+        "b": "As viúvas são a causa a pleitear, não o que se busca."
       },
       "hint": "Veja o verbo \"busquem\".",
       "learningObjective": "Identificar o objeto do comando buscar.",
@@ -244,29 +244,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Porque faltam mais holocaustos"
-        },
-        {
-          "id": "b",
-          "text": "Porque as mãos estão cheias de sangue"
-        },
-        {
-          "id": "c",
           "text": "Porque o povo ora em silêncio"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Porque as festas ainda são poucas"
+        },
+        {
+          "id": "c",
+          "text": "Porque as mãos estão cheias de sangue"
+        },
+        {
+          "id": "d",
+          "text": "Porque faltam mais holocaustos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "pois as suas mãos estão cheias de sangue",
       "feedbackCorrect": "A causa é ética: mãos cheias de sangue impedem a escuta.",
       "feedbackWrong": {
-        "a": "O Senhor já está farto dos holocaustos (v.11).",
-        "c": "O texto fala de orações multiplicadas, não de silêncio.",
-        "d": "As festas o aborrecem quando vêm com iniquidade."
+        "a": "O texto fala de orações multiplicadas, não de silêncio.",
+        "b": "As festas o aborrecem quando vêm com iniquidade.",
+        "d": "O Senhor já está farto dos holocaustos (v.11)."
       },
       "hint": "Olhe a cláusula com \"pois\".",
       "learningObjective": "Ligar oração rejeitada às mãos sujas.",
@@ -334,24 +334,24 @@
       "options": [
         {
           "id": "a",
-          "text": "melhor"
-        },
-        {
-          "id": "b",
           "text": "espada"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "incenso"
+        },
+        {
+          "id": "c",
+          "text": "melhor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "comerão o melhor desta terra",
       "feedbackCorrect": "Ouvir abre o caminho para comer o melhor da terra.",
       "feedbackWrong": {
-        "b": "A espada é a ameaça aos rebeldes no versículo seguinte.",
-        "c": "O incenso já foi chamado de abominável."
+        "a": "A espada é a ameaça aos rebeldes no versículo seguinte.",
+        "b": "O incenso já foi chamado de abominável."
       },
       "hint": "O que vem depois de \"comerão o\".",
       "learningObjective": "Lembrar a promessa ligada à obediência.",
@@ -386,11 +386,11 @@
         },
         {
           "id": "b",
-          "text": "Mais holocaustos resolvem"
+          "text": "Ignorar órfão e viúva"
         },
         {
           "id": "c",
-          "text": "Ignorar órfão e viúva"
+          "text": "Mais holocaustos resolvem"
         }
       ],
       "correctOptionId": "a",
@@ -398,8 +398,8 @@
       "evidenceSpan": "Aprendam a fazer o bem; busquem a justiça",
       "feedbackCorrect": "O remédio ao culto rejeitado é aprender o bem e buscar justiça.",
       "feedbackWrong": {
-        "b": "O Senhor já está farto dos holocaustos.",
-        "c": "O texto manda defender órfão e viúva."
+        "b": "O texto manda defender órfão e viúva.",
+        "c": "O Senhor já está farto dos holocaustos."
       },
       "hint": "Compare o comando com a rejeição das ofertas.",
       "learningObjective": "Ligar o chamado ético ao problema do culto.",
@@ -457,26 +457,26 @@
       "options": [
         {
           "id": "a",
-          "text": "espada"
-        },
-        {
-          "id": "b",
           "text": "boca"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Mas"
+        },
+        {
+          "id": "c",
+          "text": "espada"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Mas, se vocês se recusarem",
       "feedbackCorrect": "\"Mas\" vira a página: ouvir traz bem; recusar traz espada.",
       "feedbackWrong": {
-        "a": "Espada é o resultado, não o marcador do contraste.",
-        "b": "Boca afirma a sentença; o contraste começa no \"Mas\"."
+        "a": "Boca afirma a sentença; o contraste começa no \"Mas\".",
+        "c": "Espada é o resultado, não o marcador do contraste."
       },
-      "hint": "É a primeira palavra do versículo.",
+      "hint": "Abre a ameaça a quem recusa, oposta à promessa do v.19.",
       "learningObjective": "Reconhecer o marcador de contraste.",
       "evidence": [
         "Isaías 1:20"
@@ -497,28 +497,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Ouvir traz o melhor da terra; recusar traz espada"
+          "text": "Só os sacrifícios decidem o destino"
         },
         {
           "id": "b",
-          "text": "Ouvir e rebelar-se levam ao mesmo fim"
+          "text": "Ouvir traz o melhor da terra; recusar traz espada"
         },
         {
           "id": "c",
-          "text": "Só os sacrifícios decidem o destino"
+          "text": "Ouvir e rebelar-se levam ao mesmo fim"
         },
         {
           "id": "d",
           "text": "Rebelar-se ainda permite comer o melhor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Se quiserem e me ouvirem, comerão o melhor desta terra",
       "feedbackCorrect": "Os dois versículos montam um contraste de caminhos e resultados.",
       "feedbackWrong": {
-        "b": "Os fins são opostos: melhor da terra versus espada.",
-        "c": "Aqui o eixo é ouvir ou rebelar-se, não o ritual.",
+        "a": "Aqui o eixo é ouvir ou rebelar-se, não o ritual.",
+        "c": "Os fins são opostos: melhor da terra versus espada.",
         "d": "A recusa leva à destruição à espada."
       },
       "hint": "Compare a promessa do 19 com o \"Mas\" do 20.",
@@ -587,24 +587,24 @@
       "options": [
         {
           "id": "a",
-          "text": "ainda"
+          "text": "quando"
         },
         {
           "id": "b",
-          "text": "pois"
+          "text": "ainda"
         },
         {
           "id": "c",
-          "text": "quando"
+          "text": "pois"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "pois as suas mãos estão cheias de sangue",
       "feedbackCorrect": "\"Pois\" liga a recusa às mãos cheias de sangue.",
       "feedbackWrong": {
-        "a": "\"Ainda\" não aparece como marcador dessa causa.",
-        "c": "\"Quando\" marca o momento das mãos e das orações, não a causa final."
+        "a": "\"Quando\" marca o momento das mãos e das orações, não a causa final.",
+        "b": "\"Ainda\" não aparece como marcador dessa causa."
       },
       "hint": "É a conjunção antes de \"as suas mãos\".",
       "learningObjective": "Lembrar o marcador de causa no versículo.",
@@ -635,24 +635,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Mais holocaustos pedem"
+          "text": "Fazer o bem e justiça"
         },
         {
           "id": "b",
-          "text": "Culto sem ética basta"
+          "text": "Mais holocaustos pedem"
         },
         {
           "id": "c",
-          "text": "Fazer o bem e justiça"
+          "text": "Culto sem ética basta"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Aprendam a fazer o bem; busquem a justiça",
       "feedbackCorrect": "Os dois textos pedem justiça e o bem no lugar do ritual vazio.",
       "feedbackWrong": {
-        "a": "Nenhum dos textos resolve o problema com mais sacrifício.",
-        "b": "Ambos exigem ética concreta."
+        "b": "Nenhum dos textos resolve o problema com mais sacrifício.",
+        "c": "Ambos exigem ética concreta."
       },
       "hint": "Compare o que Deus exige do povo.",
       "learningObjective": "Ligar Isaías ao chamado ético de Miqueias.",
@@ -711,24 +711,24 @@
       "options": [
         {
           "id": "a",
-          "text": "neve"
+          "text": "lã"
         },
         {
           "id": "b",
-          "text": "escarlata"
+          "text": "neve"
         },
         {
           "id": "c",
-          "text": "lã"
+          "text": "escarlata"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "ainda que os seus pecados sejam como a escarlata",
       "feedbackCorrect": "Escarlata nomeia o pecado gritante que pode tornar-se branco.",
       "feedbackWrong": {
-        "a": "Neve é o resultado da limpeza, não a imagem do pecado.",
-        "c": "Lã também descreve o resultado, não o pecado."
+        "a": "Lã também descreve o resultado, não o pecado.",
+        "b": "Neve é o resultado da limpeza, não a imagem do pecado."
       },
       "hint": "É a cor comparada aos pecados.",
       "learningObjective": "Tocar a imagem do pecado perdoável.",
@@ -751,11 +751,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Só mais holocaustos alvejam o pecado"
+          "text": "O convite ao branco vem com cessar o mal e fazer o bem"
         },
         {
           "id": "b",
-          "text": "O convite ao branco vem com cessar o mal e fazer o bem"
+          "text": "O Senhor nunca deliberaria com pecadores"
         },
         {
           "id": "c",
@@ -763,17 +763,17 @@
         },
         {
           "id": "d",
-          "text": "O Senhor nunca deliberaria com pecadores"
+          "text": "Só mais holocaustos alvejam o pecado"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Lavem-se, purifiquem-se",
       "feedbackCorrect": "O convite \"venham deliberar\" segue o chamado a limpar-se e fazer o bem.",
       "feedbackWrong": {
-        "a": "Os holocaustos já foram rejeitados como vazios.",
+        "b": "O Senhor mesmo diz: venham e vamos deliberar.",
         "c": "Antes do branco como neve vem cessar o mal.",
-        "d": "O Senhor mesmo diz: venham e vamos deliberar."
+        "d": "Os holocaustos já foram rejeitados como vazios."
       },
       "hint": "Veja a ordem: limpeza, bem, depois deliberar.",
       "learningObjective": "Escolher a leitura que o texto sustenta sobre perdão.",
@@ -890,24 +890,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Louvor sempre aceito"
-        },
-        {
-          "id": "b",
           "text": "Festas sem ética agradam"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Culto rejeitado sem justiça"
+        },
+        {
+          "id": "c",
+          "text": "Louvor sempre aceito"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Não me tragam mais ofertas vãs",
       "feedbackCorrect": "Nos dois profetas o Senhor rejeita culto desligado da justiça.",
       "feedbackWrong": {
-        "a": "Ambos mostram rejeição do culto vazio.",
-        "b": "O texto une ajuntamento e iniquidade como insuportáveis."
+        "a": "O texto une ajuntamento e iniquidade como insuportáveis.",
+        "c": "Ambos mostram rejeição do culto vazio."
       },
       "hint": "Compare a rejeição das festas nos dois textos.",
       "learningObjective": "Ligar Isaías a Amós no tema culto e justiça.",

@@ -192,26 +192,26 @@
       "options": [
         {
           "id": "a",
-          "text": "habitantes"
+          "text": "sacerdotes"
         },
         {
           "id": "b",
-          "text": "voltaram"
+          "text": "cidades"
         },
         {
           "id": "c",
-          "text": "levitas"
+          "text": "habitantes"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "levitas",
-      "feedbackCorrect": "Isso: \"levitas\" é o que o versículo diz.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "os sacerdotes, os levitas",
+      "feedbackCorrect": "Sacerdotes estão na lista dos que voltaram.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "b": "Essa opção não é o trecho pedido."
+        "b": "\"cidades\" é o lugar.",
+        "c": "\"habitantes\" é o termo geral."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Habitantes e cidades são termos gerais; ache um dos grupos da lista.",
       "learningObjective": "Identificar os primeiros que voltaram.",
       "evidence": [
         "1 Crônicas 9:2"
@@ -445,26 +445,26 @@
       "options": [
         {
           "id": "a",
-          "text": "registrado"
-        },
-        {
-          "id": "b",
           "text": "por causa"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "genealogias"
+        },
+        {
+          "id": "c",
+          "text": "registrado"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "por causa",
-      "feedbackCorrect": "Isso: \"por causa\" é o que o versículo diz.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "por causa de suas transgressões",
+      "feedbackCorrect": "O exílio veio pelas transgressões.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
+        "b": "\"genealogias\" é o registro.",
+        "c": "\"registrado\" fala do censo."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Pense no motivo de Judá ir à Babilônia.",
       "learningObjective": "Reconhecer o marcador de causa.",
       "evidence": [
         "1 Crônicas 9:1"
@@ -566,35 +566,35 @@
       "difficulty": "caminhada",
       "type": "complete",
       "skill": "understand",
-      "question": "Em 1 Crônicas 9:1, que expressão introduz a causa do exílio?",
-      "prompt": "Em 1 Crônicas 9:1, que expressão introduz a causa do exílio?",
-      "cue": "Em 1 Crônicas 9:1, que expressão introduz a causa do exílio?",
+      "question": "Em 1 Crônicas 9:1, complete: \"estão inscritos no Livro dos ___ de Israel\".",
+      "prompt": "Em 1 Crônicas 9:1, complete: \"estão inscritos no Livro dos ___ de Israel\".",
+      "cue": "Em 1 Crônicas 9:1, complete: \"estão inscritos no Livro dos ___ de Israel\".",
       "verseRef": "1 Crônicas 9:1",
       "passageText": "Todo o Israel foi registrado por genealogias, e estão inscritos no Livro dos Reis de Israel. Os de Judá foram levados ao exílio na Babilônia, por causa de suas transgressões.",
-      "template": "Todo o Israel foi registrado por genealogias, e estão inscritos no Livro dos Reis de Israel. Os de Judá foram levados ao exílio na Babilônia, por ___ de suas transgressões.",
+      "template": "Todo o Israel foi registrado por genealogias, e estão inscritos no Livro dos ___ de Israel. Os de Judá foram levados ao exílio na Babilônia, por causa de suas transgressões.",
       "options": [
         {
           "id": "a",
-          "text": "Então"
+          "text": "Juízes"
         },
         {
           "id": "b",
-          "text": "Todavia"
+          "text": "Profetas"
         },
         {
           "id": "c",
-          "text": "causa"
+          "text": "Reis"
         }
       ],
       "correctOptionId": "c",
       "correctAnswer": "c",
-      "evidenceSpan": "por causa de suas transgressões",
-      "feedbackCorrect": "\"Causa\" está na expressão que explica o exílio.",
+      "evidenceSpan": "Livro dos Reis de Israel",
+      "feedbackCorrect": "O registro estava no Livro dos Reis de Israel.",
       "feedbackWrong": {
-        "a": "\"Então\" não introduz a razão em 9:1.",
-        "b": "Não é \"Todavia\" que marca a causa aqui."
+        "a": "Juízes muda o livro.",
+        "b": "Profetas muda o livro."
       },
-      "hint": "Olhe a expressão que explica o exílio no fim do versículo.",
+      "hint": "Pense no livro da história da monarquia.",
       "learningObjective": "Lembrar o marcador causal do versículo.",
       "evidence": [
         "1 Crônicas 9:1"
@@ -699,7 +699,7 @@
       "options": [
         {
           "id": "a",
-          "text": "morar"
+          "text": "servos"
         },
         {
           "id": "b",
@@ -712,13 +712,13 @@
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "voltaram",
-      "feedbackCorrect": "Isso: \"voltaram\" é o que o versículo diz.",
+      "evidenceSpan": "que voltaram a morar",
+      "feedbackCorrect": "Voltaram às suas possessões.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "c": "\"habitantes\" está no versículo, mas não responde à pergunta."
+        "a": "\"servos\" é um grupo.",
+        "c": "\"habitantes\" é quem."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Pense no verbo do regresso às possessões.",
       "learningObjective": "Sustentar com o texto o retorno.",
       "evidence": [
         "1 Crônicas 9:2"
@@ -739,29 +739,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Ninguém voltou às cidades"
+          "text": "Ninguém voltou às suas cidades de origem"
         },
         {
           "id": "b",
-          "text": "O exílio não tem causa no texto"
+          "text": "O exílio não tem causa nenhuma no texto"
         },
         {
           "id": "c",
-          "text": "Transgressão leva ao exílio; Deus ainda traz quem habite"
+          "text": "Só Judá habita; as outras tribos somem"
         },
         {
           "id": "d",
-          "text": "Só Judá habita; as outras tribos somem"
+          "text": "Transgressão leva ao exílio; Deus traz de volta"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "por causa de suas transgressões",
       "feedbackCorrect": "O trecho une juízo por transgressão e retorno do remanescente.",
       "feedbackWrong": {
         "a": "9:2 fala dos que voltaram.",
         "b": "9:1 dá a causa: transgressões.",
-        "d": "9:3 inclui Benjamim, Efraim e Manassés."
+        "c": "9:3 inclui Benjamim, Efraim e Manassés."
       },
       "hint": "Una a causa do exílio e o retorno.",
       "learningObjective": "Escolher a interpretação que o texto sustenta.",
@@ -807,7 +807,7 @@
       "feedbackWrong": {
         "default": "Comece pelo exílio; o retorno fecha."
       },
-      "hint": "Siga juízo, promessa e cumprimento.",
+      "hint": "Veja como o castigo não é a palavra final sobre Judá.",
       "learningObjective": "Encadear exílio, promessa e retorno.",
       "evidence": [
         "1 Crônicas 9:1",

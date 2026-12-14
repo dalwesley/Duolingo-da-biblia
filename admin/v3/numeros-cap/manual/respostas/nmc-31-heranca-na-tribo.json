@@ -1,712 +1,697 @@
 {
-  "study": {
-    "passageRef": "Números 36:1–6",
-    "passages": [
-      {
-        "ref": "Números 36:1–6"
-      },
-      {
-        "ref": "Números 36:7–9"
-      }
-    ],
-    "context": "Cena de Herança na tribo: o Senhor instrui Israel sobre culto, pureza e vida santa.",
-    "keyword": "Senhor",
-    "keywordGloss": "Nome ou título central neste trecho.",
-    "focusQuestion": "O que esta cena pede de você diante de Deus?",
-    "reflectionPrompts": [
-      "Herança na tribo",
-      "Fidelidade",
-      "Decisão"
-    ],
-    "facts": [
-      {
-        "text": "Então chegaram os cabeças das casas paternas das.",
-        "evidenceRef": "Números 36:1",
-        "evidenceSpan": "Então chegaram os cabeças das casas paternas das"
-      },
-      {
-        "text": "E.",
-        "evidenceRef": "Números 36:2",
-        "evidenceSpan": "E"
-      },
-      {
-        "text": "E se elas se casarem com algum dos.",
-        "evidenceRef": "Números 36:3",
-        "evidenceSpan": "E se elas se casarem com algum dos"
-      },
-      {
-        "text": "Quando chegar o ano do jubileu dos filhos.",
-        "evidenceRef": "Números 36:4",
-        "evidenceSpan": "Quando chegar o ano do jubileu dos filhos"
-      },
-      {
-        "text": "Então.",
-        "evidenceRef": "Números 36:5",
-        "evidenceSpan": "Então"
-      },
-      {
-        "text": "Esta é a palavra que o Senhor mandou.",
-        "evidenceRef": "Números 36:6",
-        "evidenceSpan": "Esta é a palavra que o Senhor mandou"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "Senhor",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "Moisés",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "terra",
-        "gloss": "Nome ou título central neste trecho."
-      }
-    ],
-    "structure": [
-      {
-        "label": "Então chegaram os cabeças das casas",
-        "evidenceRef": "Números 36:1"
-      },
-      {
-        "label": "E disseram o senhor ordenou",
-        "evidenceRef": "Números 36:2"
-      },
-      {
-        "label": "E se elas se casarem",
-        "evidenceRef": "Números 36:3"
-      },
-      {
-        "label": "Quando chegar o ano do jubileu",
-        "evidenceRef": "Números 36:4"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "resultado",
-        "text": "O texto liga as partes com \"Então\".",
-        "marker": "Então",
-        "evidenceRef": "Números 36:1"
-      },
-      {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"Quando\".",
-        "marker": "Quando",
-        "evidenceRef": "Números 36:4"
-      },
-      {
-        "kind": "resultado",
-        "text": "O texto liga as partes com \"Então\".",
-        "marker": "Então",
-        "evidenceRef": "Números 36:5"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "Apocalipse 2:14",
-        "bridge": "Doutrina de Balaão"
-      },
-      {
-        "ref": "Josué 20:2–3",
-        "bridge": "Cidades de refúgio"
-      },
-      {
-        "ref": "Deuteronômio 10:8",
-        "bridge": "Levi separado para servir"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O culto é só formalidade; o Senhor não se importa com o detalhe.",
-        "why": "O texto detalha oferta, sangue e altar com precisão."
-      },
-      {
-        "text": "Qualquer animal ou gesto serve, mesmo contra a regra do texto.",
-        "why": "Há exigências claras: sem defeito, lugar e rito definidos."
-      },
-      {
-        "text": "Santidade é só sentimento, sem distinção prática.",
-        "why": "O texto exige distinguir limpo e imundo, santo e profano."
-      }
-    ],
-    "centralInsight": "A herança permanece na tribo: justiça às filhas sem perder a ordem da terra.",
-    "anchorQuestion": "O que Números 36:1 destaca neste trecho?"
+ "study": {
+  "passageRef": "Números 36:5–9",
+  "passages": [
+   {
+    "ref": "Números 36:5–9"
+   },
+   {
+    "ref": "Números 36:1–4"
+   }
+  ],
+  "context": "A família de Zelofeade recebeu herança. Agora os chefes de Gileade temem que a terra passe a outra tribo pelo casamento.",
+  "keyword": "Herança da tribo",
+  "keywordGloss": "A terra que cada tribo guarda.",
+  "focusQuestion": "Você guarda o que Deus confiou à sua casa?",
+  "reflectionPrompts": [
+   "O temor dos chefes",
+   "A resposta do Senhor",
+   "A terra fica na tribo"
+  ],
+  "facts": [
+   {
+    "text": "Os chefes eram dos filhos de Gileade, de Manassés.",
+    "evidenceRef": "Números 36:1",
+    "evidenceSpan": "filhos de Gileade, filho de Maquir, filho de Manassés"
+   },
+   {
+    "text": "A herança de Zelofeade fora dada às filhas.",
+    "evidenceRef": "Números 36:2",
+    "evidenceSpan": "fosse concedida a suas filhas"
+   },
+   {
+    "text": "Moisés disse que a tribo de José falava o que é justo.",
+    "evidenceRef": "Números 36:5",
+    "evidenceSpan": "fala o que é justo"
+   },
+   {
+    "text": "As filhas casariam dentro da tribo do pai.",
+    "evidenceRef": "Números 36:6",
+    "evidenceSpan": "contanto que se unam à família da tribo de seu pai"
+   },
+   {
+    "text": "A herança não passaria de uma tribo para outra.",
+    "evidenceRef": "Números 36:9",
+    "evidenceSpan": "a herança não passará de uma tribo para outra"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "jubileu",
+    "gloss": "Ano de restituição em Israel."
+   },
+   {
+    "term": "porção",
+    "gloss": "Parte da herança."
+   },
+   {
+    "term": "aprouver",
+    "gloss": "Agradar."
+   }
+  ],
+  "structure": [
+   {
+    "label": "A queixa dos chefes",
+    "evidenceRef": "Números 36:1–4"
+   },
+   {
+    "label": "A resposta de Moisés",
+    "evidenceRef": "Números 36:5–6"
+   },
+   {
+    "label": "A regra para todos",
+    "evidenceRef": "Números 36:7–9"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "propósito",
+    "text": "A filha casa na tribo para que cada um possua a herança dos pais.",
+    "marker": "para que",
+    "evidenceRef": "Números 36:8"
+   },
+   {
+    "kind": "causa",
+    "text": "A herança não passa porque cada tribo se vincula à sua.",
+    "marker": "pois",
+    "evidenceRef": "Números 36:9"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "Josué 17:4",
+    "bridge": "As filhas recebem a herança"
+   },
+   {
+    "ref": "1 Reis 21:3",
+    "bridge": "Nabote guarda a herança dos pais"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "Moisés tirou a herança das filhas.",
+    "why": "A herança fica com elas (36:6)."
+   },
+   {
+    "text": "As filhas não podiam casar.",
+    "why": "Casam com quem quiserem na tribo (36:6)."
+   },
+   {
+    "text": "A herança podia mudar de tribo.",
+    "why": "Não passará de uma tribo para outra (36:9)."
+   }
+  ],
+  "centralInsight": "A herança permanece na tribo: justiça às filhas sem perder a ordem da terra.",
+  "anchorQuestion": "Com quem as filhas de Zelofeade deviam se casar?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Números 36:5, Moisés diz que a tribo dos filhos de José fala o que é justo.",
+   "verseRef": "Números 36:5",
+   "correctOptionId": "true",
+   "evidenceSpan": "fala o que é justo",
+   "feedbackCorrect": "Moisés aprova a queixa.",
+   "feedbackWrong": {
+    "false": "O verso chama a fala de justa."
+   },
+   "hint": "Veja como Moisés avalia a fala.",
+   "learningObjective": "Julgar uma afirmação pelo texto (36:5).",
+   "evidence": [
+    "Números 36:5"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Números 36:4, toque o ano em que a herança se somaria à da outra tribo.",
+   "verseRef": "Números 36:4",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Em Números 36:1, o texto inclui Então chegaram os cabeças das casas paternas das.",
-      "verseRef": "Números 36:1",
-      "correctOptionId": "true",
-      "evidenceSpan": "Então chegaram os cabeças das casas paternas das",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Números 36:1 afirma.",
-      "evidence": [
-        "Números 36:1"
-      ]
+     "id": "a",
+     "text": "herança"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Números 36:1, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Números 36:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Então"
-        },
-        {
-          "id": "b",
-          "text": "chegaram"
-        },
-        {
-          "id": "c",
-          "text": "cabeças"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo destaca Então.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Números 36:1"
-      ]
+     "id": "b",
+     "text": "jubileu"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Números 36:3, o que o texto apresenta com clareza.",
-      "verseRef": "Números 36:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "E"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total sem nenhuma fala"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer personagem"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de agir no relato"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Números 36:3"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Números 36:2 na ordem do texto.",
-      "verseRef": "Números 36:2",
-      "options": [
-        {
-          "id": "a",
-          "text": "E disseram"
-        },
-        {
-          "id": "b",
-          "text": "ordenou que esta terra"
-        },
-        {
-          "id": "c",
-          "text": "fosse dada ao meu senhor por sorte"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "E disseram",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Números 36:2"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Números 36:4, complete a palavra que o texto usa com peso.",
-      "verseRef": "Números 36:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "chegar"
-        },
-        {
-          "id": "b",
-          "text": "Então"
-        },
-        {
-          "id": "c",
-          "text": "voltar"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "chegar",
-      "feedbackCorrect": "A palavra do versículo é chegar.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Números 36:4"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Números 36:1 comunica que se liga a este contexto.",
-      "verseRef": "Números 36:1",
-      "passageA": {
-        "ref": "Números 36:1"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Cena de Herança na tribo: o Senhor instrui Israel sobre culto, pureza e vida santa."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Relato ligado ao contexto"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo conversa com o contexto da cena.",
-      "feedbackWrong": {
-        "b": "O texto chama a enfrentar, não a fugir.",
-        "c": "O texto fala no meio da história, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Números 36:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Números 36:1, a palavra Então liga ideias no fluxo do texto.",
-      "verseRef": "Números 36:1",
-      "correctOptionId": "true",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Números 36:1 afirma.",
-      "evidence": [
-        "Números 36:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Números 36:1, toque a palavra que marca a relação no texto.",
-      "verseRef": "Números 36:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "chegaram"
-        },
-        {
-          "id": "b",
-          "text": "Então"
-        },
-        {
-          "id": "c",
-          "text": "cabeças"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "chegaram",
-      "feedbackCorrect": "O versículo destaca chegaram.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Números 36:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Segundo Números 36:4, o que o texto apresenta com clareza.",
-      "verseRef": "Números 36:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "O trecho registra o fato central com clareza"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Quando chegar o ano do jubileu dos filhos",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Números 36:4"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Como avança o movimento desta cena.",
-      "verseRef": "Números 36:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Então chegaram os cabeças das casas"
-        },
-        {
-          "id": "b",
-          "text": "E disseram o senhor ordenou"
-        },
-        {
-          "id": "c",
-          "text": "E se elas se casarem"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "Os movimentos seguem a ordem do texto.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do texto.",
-      "evidence": [
-        "Números 36:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Números 36:3, complete a palavra que o texto usa com peso.",
-      "verseRef": "Números 36:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "elas"
-        },
-        {
-          "id": "b",
-          "text": "Então"
-        },
-        {
-          "id": "c",
-          "text": "chegaram"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "elas",
-      "feedbackCorrect": "A palavra do versículo é elas.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Números 36:3"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Números 36:1 a Apocalipse 2:14.",
-      "verseRef": "Números 36:1",
-      "passageA": {
-        "ref": "Números 36:1"
-      },
-      "passageB": {
-        "ref": "Apocalipse 2:14"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Doutrina de Balaão"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Números 36:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "O texto permite concluir que Deus está ausente e indiferente.",
-      "verseRef": "Números 36:9",
-      "correctOptionId": "false",
-      "evidenceSpan": "Assim",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Números 36:9 afirma.",
-      "evidence": [
-        "Números 36:9"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Números 36:6, toque o trecho que sustenta a leitura do texto.",
-      "verseRef": "Números 36:6",
-      "options": [
-        {
-          "id": "a",
-          "text": "Esta"
-        },
-        {
-          "id": "b",
-          "text": "palavra"
-        },
-        {
-          "id": "c",
-          "text": "Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Esta",
-      "feedbackCorrect": "O versículo destaca Esta.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Números 36:6"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Segundo Números 36:5, o que o texto apresenta com clareza.",
-      "verseRef": "Números 36:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto afirma que então, Moisés deu ordem aos filhos de Israel, conforme"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Números 36:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência mostra a lógica do texto.",
-      "verseRef": "Números 36:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "A cena apresenta a situação"
-        },
-        {
-          "id": "b",
-          "text": "Alguém age ou decide no relato"
-        },
-        {
-          "id": "c",
-          "text": "O trecho chega ao desfecho"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "A lógica vai da situação ao desfecho.",
-      "feedbackWrong": {
-        "default": "Comece pela situação do relato."
-      },
-      "hint": "Da situação ao desfecho.",
-      "learningObjective": "Ver o encadeamento do texto.",
-      "evidence": [
-        "Números 36:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Números 36:5, complete a palavra que o texto usa com peso.",
-      "verseRef": "Números 36:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "Moisés"
-        },
-        {
-          "id": "b",
-          "text": "Então"
-        },
-        {
-          "id": "c",
-          "text": "chegaram"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Moisés",
-      "feedbackCorrect": "A palavra do versículo é Moisés.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Números 36:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Números 36:1 a Josué 20:2–3.",
-      "verseRef": "Números 36:1",
-      "passageA": {
-        "ref": "Números 36:1"
-      },
-      "passageB": {
-        "ref": "Josué 20:2–3"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Cidades de refúgio"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Números 36:1"
-      ]
+     "id": "c",
+     "text": "tribo"
     }
-  ]
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "o ano do jubileu",
+   "feedbackCorrect": "É o ano do jubileu.",
+   "feedbackWrong": {
+    "a": "Herança é o que se soma.",
+    "c": "Tribo é o destino."
+   },
+   "hint": "Procure o nome do ano.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (36:4).",
+   "evidence": [
+    "Números 36:4"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Números 36:1, de que família eram os chefes que falaram?",
+   "verseRef": "Números 36:1",
+   "options": [
+    {
+     "id": "a",
+     "text": "Dos filhos de Rúben e de Gade"
+    },
+    {
+     "id": "b",
+     "text": "Dos filhos de Gileade, de Manassés"
+    },
+    {
+     "id": "c",
+     "text": "Dos filhos de Levi, os sacerdotes"
+    },
+    {
+     "id": "d",
+     "text": "Dos filhos de Judá, de Calebe"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "filhos de Gileade, filho de Maquir",
+   "feedbackCorrect": "São parentes de Zelofeade.",
+   "feedbackWrong": {
+    "a": "Rúben e Gade são outro caso.",
+    "c": "Levi não herda terra.",
+    "d": "Judá não é citado."
+   },
+   "hint": "Veja a família citada.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (36:1).",
+   "evidence": [
+    "Números 36:1"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Números 36:8 na ordem do texto.",
+   "verseRef": "Números 36:8",
+   "options": [
+    {
+     "id": "a",
+     "text": "se casará com alguém da família da tribo de seu pai"
+    },
+    {
+     "id": "b",
+     "text": "E qualquer filha que herdar alguma herança"
+    },
+    {
+     "id": "c",
+     "text": "das tribos dos filhos de Israel"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "c",
+    "a"
+   ],
+   "evidenceSpan": "se casará com alguém",
+   "feedbackCorrect": "Herdeira, origem, casamento.",
+   "feedbackWrong": {
+    "default": "O casamento vem depois da herança."
+   },
+   "hint": "Pense em quem a regra atinge.",
+   "learningObjective": "Reconhecer a sequência do texto (36:8).",
+   "evidence": [
+    "Números 36:8"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Números 36:3: \"e será acrescentada à herança da tribo a que pertencerem; assim, será retirada da nossa ___.\"",
+   "verseRef": "Números 36:3",
+   "options": [
+    {
+     "id": "a",
+     "text": "casa"
+    },
+    {
+     "id": "b",
+     "text": "porção"
+    },
+    {
+     "id": "c",
+     "text": "cidade"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "da nossa porção",
+   "feedbackCorrect": "A tribo perderia terra.",
+   "feedbackWrong": {
+    "a": "Casa não é o termo.",
+    "c": "Cidade não é o termo."
+   },
+   "hint": "Ligue ao medo dos chefes de perder terra.",
+   "learningObjective": "Lembrar a palavra exata do versículo (36:3).",
+   "evidence": [
+    "Números 36:3"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Números 36:2 mostra?",
+   "verseRef": "Números 36:2",
+   "passageA": {
+    "ref": "Números 36:2"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "Deus já tinha mandado dar às filhas de Zelofeade a herança do pai."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Os chefes temem perder terra pelo casamento"
+    },
+    {
+     "id": "b",
+     "text": "Os chefes querem tirar a terra das filhas"
+    },
+    {
+     "id": "c",
+     "text": "Os chefes pedem mais terra para si"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "fosse concedida a suas filhas",
+   "feedbackCorrect": "A dúvida nasce da lei anterior.",
+   "feedbackWrong": {
+    "b": "Eles aceitam a herança.",
+    "c": "Eles não pedem mais."
+   },
+   "hint": "Veja o que os preocupa.",
+   "learningObjective": "Ligar o versículo ao seu contexto (36:2).",
+   "evidence": [
+    "Números 36:2"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Números 36:7, a regra faz a herança não passar de uma tribo para outra.",
+   "verseRef": "Números 36:7",
+   "correctOptionId": "true",
+   "evidenceSpan": "não passará de uma tribo em tribo",
+   "feedbackCorrect": "A herança fica na tribo.",
+   "feedbackWrong": {
+    "false": "O verso diz que não passa."
+   },
+   "hint": "Veja o efeito da regra.",
+   "learningObjective": "Julgar uma afirmação pelo texto (36:7).",
+   "evidence": [
+    "Números 36:7"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Números 36:8, toque o que abre o propósito da regra.",
+   "verseRef": "Números 36:8",
+   "options": [
+    {
+     "id": "a",
+     "text": "qualquer"
+    },
+    {
+     "id": "b",
+     "text": "para que"
+    },
+    {
+     "id": "c",
+     "text": "alguém"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "para que os filhos de Israel possuam",
+   "feedbackCorrect": "\"Para que\" dá o propósito.",
+   "feedbackWrong": {
+    "a": "\"Qualquer\" é quem.",
+    "c": "\"Alguém\" é com quem."
+   },
+   "hint": "Procure a ligação de finalidade.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (36:8).",
+   "evidence": [
+    "Números 36:8"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Em Números 36:3–4, como o casamento se liga à perda de herança?",
+   "verseRef": "Números 36:3–4",
+   "options": [
+    {
+     "id": "a",
+     "text": "Casar fora faz a terra somar-se à outra tribo"
+    },
+    {
+     "id": "b",
+     "text": "Casar fora faz a terra voltar ao rei"
+    },
+    {
+     "id": "c",
+     "text": "Casar dentro faz a terra ser vendida"
+    },
+    {
+     "id": "d",
+     "text": "Casar não tem efeito algum na herança"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "será acrescentada à herança da tribo",
+   "feedbackCorrect": "A terra mudaria de tribo.",
+   "feedbackWrong": {
+    "b": "Não há rei.",
+    "c": "Não há venda.",
+    "d": "Tem efeito."
+   },
+   "hint": "Veja o que se soma.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (36:3–4).",
+   "evidence": [
+    "Números 36:3–4"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Números 36:5–6?",
+   "verseRef": "Números 36:5–6",
+   "options": [
+    {
+     "id": "a",
+     "text": "Deixa as filhas casarem na tribo do pai"
+    },
+    {
+     "id": "b",
+     "text": "Reconhece que a tribo de José fala bem"
+    },
+    {
+     "id": "c",
+     "text": "Moisés fala segundo a ordem do Senhor"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "b",
+    "a"
+   ],
+   "evidenceSpan": "contanto que se unam",
+   "feedbackCorrect": "Ordem, aprovação, solução.",
+   "feedbackWrong": {
+    "default": "A solução vem com condição."
+   },
+   "hint": "Pense na condição dada às filhas.",
+   "learningObjective": "Reconhecer a sequência do texto (36:5–6).",
+   "evidence": [
+    "Números 36:5–6"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Números 36:6: \"Elas poderão se casar com quem lhes ___, contanto que se unam à família\"",
+   "verseRef": "Números 36:6",
+   "options": [
+    {
+     "id": "a",
+     "text": "aprouver"
+    },
+    {
+     "id": "b",
+     "text": "faltar"
+    },
+    {
+     "id": "c",
+     "text": "custar"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "quem lhes aprouver",
+   "feedbackCorrect": "Elas escolhem com liberdade.",
+   "feedbackWrong": {
+    "b": "Faltar não cabe.",
+    "c": "Custar não cabe."
+   },
+   "hint": "Pense na liberdade dada às filhas.",
+   "learningObjective": "Lembrar a palavra exata do versículo (36:6).",
+   "evidence": [
+    "Números 36:6"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Números 36:7 a 1 Reis 21:3?",
+   "verseRef": "Números 36:7",
+   "passageA": {
+    "ref": "Números 36:7",
+    "text": "à herança da tribo de seus pais"
+   },
+   "passageB": {
+    "ref": "1 Reis 21:3"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Nabote vende a vinha ao rei"
+    },
+    {
+     "id": "b",
+     "text": "Nabote guarda a herança dos pais"
+    },
+    {
+     "id": "c",
+     "text": "Nabote troca a terra por prata"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "herança da tribo de seus pais",
+   "feedbackCorrect": "Nabote recusa entregar a herança.",
+   "feedbackWrong": {
+    "a": "Ele não vende.",
+    "c": "Ele não troca."
+   },
+   "hint": "Veja a resposta de Nabote ao rei.",
+   "learningObjective": "Ligar o versículo ao seu contexto (36:7).",
+   "evidence": [
+    "Números 36:7",
+    "1 Reis 21:3"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Números 36:6, o Senhor anula a herança das filhas para proteger a tribo.",
+   "verseRef": "Números 36:6",
+   "correctOptionId": "false",
+   "evidenceSpan": "a respeito das filhas de Zelofeade",
+   "feedbackCorrect": "A herança fica com elas.",
+   "feedbackWrong": {
+    "true": "Só o casamento tem regra."
+   },
+   "hint": "Veja o que o Senhor manda.",
+   "learningObjective": "Julgar uma afirmação pelo texto (36:6).",
+   "evidence": [
+    "Números 36:6"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Números 36:9, toque a palavra que dá a razão final da regra.",
+   "verseRef": "Números 36:9",
+   "options": [
+    {
+     "id": "a",
+     "text": "Assim"
+    },
+    {
+     "id": "b",
+     "text": "pois"
+    },
+    {
+     "id": "c",
+     "text": "tribos"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "pois as tribos",
+   "feedbackCorrect": "\"Pois\" dá a razão.",
+   "feedbackWrong": {
+    "a": "\"Assim\" conclui.",
+    "c": "\"Tribos\" é o sujeito."
+   },
+   "hint": "Procure a palavra que explica.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (36:9).",
+   "evidence": [
+    "Números 36:9"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura Números 36:5–6 sustenta?",
+   "verseRef": "Números 36:5–6",
+   "options": [
+    {
+     "id": "a",
+     "text": "Deus prefere a tribo e esquece as filhas"
+    },
+    {
+     "id": "b",
+     "text": "Deus dá às filhas tudo sem condição"
+    },
+    {
+     "id": "c",
+     "text": "Moisés decide sem consultar o Senhor"
+    },
+    {
+     "id": "d",
+     "text": "Deus une justiça às filhas e ordem da terra"
+    }
+   ],
+   "correctOptionId": "d",
+   "evidenceSpan": "conforme o que o Senhor havia mandado",
+   "feedbackCorrect": "As duas partes são atendidas.",
+   "feedbackWrong": {
+    "a": "As filhas ficam com a terra.",
+    "b": "Há condição.",
+    "c": "Ele segue o Senhor."
+   },
+   "hint": "Pense nas duas partes atendidas.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (36:5–6).",
+   "evidence": [
+    "Números 36:5–6"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de Números 36:8–9?",
+   "verseRef": "Números 36:8–9",
+   "options": [
+    {
+     "id": "a",
+     "text": "A terra não muda de tribo"
+    },
+    {
+     "id": "b",
+     "text": "Cada família guarda a herança dos pais"
+    },
+    {
+     "id": "c",
+     "text": "A filha herdeira casa na tribo do pai"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "b",
+    "a"
+   ],
+   "evidenceSpan": "não passará de uma tribo para outra",
+   "feedbackCorrect": "Regra, efeito, resultado.",
+   "feedbackWrong": {
+    "default": "O resultado fecha a lei."
+   },
+   "hint": "Pense no que a regra garante.",
+   "learningObjective": "Reconhecer a sequência do texto (36:8–9).",
+   "evidence": [
+    "Números 36:8–9"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Números 36:2: \"O Senhor ordenou que esta terra fosse dada ao meu senhor por ___\"",
+   "verseRef": "Números 36:2",
+   "options": [
+    {
+     "id": "a",
+     "text": "sorte"
+    },
+    {
+     "id": "b",
+     "text": "compra"
+    },
+    {
+     "id": "c",
+     "text": "força"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "por sorte",
+   "feedbackCorrect": "A terra era repartida por sorte.",
+   "feedbackWrong": {
+    "b": "Não foi comprada.",
+    "c": "Não foi pela força."
+   },
+   "hint": "Lembre como a terra era repartida.",
+   "learningObjective": "Lembrar a palavra exata do versículo (36:2).",
+   "evidence": [
+    "Números 36:2"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Números 36:2 a Josué 17:4?",
+   "verseRef": "Números 36:2",
+   "passageA": {
+    "ref": "Números 36:2",
+    "text": "a herança do nosso irmão Zelofeade"
+   },
+   "passageB": {
+    "ref": "Josué 17:4"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "As filhas perdem a herança"
+    },
+    {
+     "id": "b",
+     "text": "Os tios ficam com a terra"
+    },
+    {
+     "id": "c",
+     "text": "As filhas recebem a herança"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "herança do nosso irmão Zelofeade",
+   "feedbackCorrect": "Josué cumpre a promessa.",
+   "feedbackWrong": {
+    "a": "Elas recebem.",
+    "b": "Elas herdam."
+   },
+   "hint": "Veja o que Josué dá às filhas.",
+   "learningObjective": "Ligar o versículo ao seu contexto (36:2).",
+   "evidence": [
+    "Números 36:2",
+    "Josué 17:4"
+   ]
+  }
+ ]
 }

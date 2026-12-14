@@ -1,703 +1,698 @@
 {
-  "study": {
-    "passageRef": "Números 6:22–27",
-    "passages": [
-      {
-        "ref": "Números 6:22–27"
-      }
-    ],
-    "context": "Cena de A bênção de Áarão: o Senhor instrui Israel sobre culto, pureza e vida santa.",
-    "keyword": "Senhor",
-    "keywordGloss": "Nome ou título central neste trecho.",
-    "focusQuestion": "O que esta cena pede de você diante de Deus?",
-    "reflectionPrompts": [
-      "A bênção de Áarão",
-      "Fidelidade",
-      "Decisão"
-    ],
-    "facts": [
-      {
-        "text": "E o Senhor disse a Moisés.",
-        "evidenceRef": "Números 6:22",
-        "evidenceSpan": "E o Senhor disse a Moisés"
-      },
-      {
-        "text": "Fale.",
-        "evidenceRef": "Números 6:23",
-        "evidenceSpan": "Fale"
-      },
-      {
-        "text": "O Senhor te abençoe e te guarde.",
-        "evidenceRef": "Números 6:24",
-        "evidenceSpan": "O Senhor te abençoe e te guarde"
-      },
-      {
-        "text": "O Senhor faça resplandecer o seu rosto sobre.",
-        "evidenceRef": "Números 6:25",
-        "evidenceSpan": "O Senhor faça resplandecer o seu rosto sobre"
-      },
-      {
-        "text": "O Senhor sobre ti levante o seu rosto.",
-        "evidenceRef": "Números 6:26",
-        "evidenceSpan": "O Senhor sobre ti levante o seu rosto"
-      },
-      {
-        "text": "Assim.",
-        "evidenceRef": "Números 6:27",
-        "evidenceSpan": "Assim"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "Senhor",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "Moisés",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "Arão",
-        "gloss": "Nome ou título central neste trecho."
-      }
-    ],
-    "structure": [
-      {
-        "label": "E o senhor disse a moisés",
-        "evidenceRef": "Números 6:22"
-      },
-      {
-        "label": "Fale a arão e a seus",
-        "evidenceRef": "Números 6:23"
-      },
-      {
-        "label": "O senhor te abençoe e te",
-        "evidenceRef": "Números 6:24"
-      },
-      {
-        "label": "O senhor faça resplandecer o seu",
-        "evidenceRef": "Números 6:25"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "sequência",
-        "text": "O relato avança de um gesto ao seguinte.",
-        "marker": null,
-        "evidenceRef": "Números 6:22"
-      },
-      {
-        "kind": "sequência",
-        "text": "O relato avança de um gesto ao seguinte.",
-        "marker": null,
-        "evidenceRef": "Números 6:23"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "1 Coríntios 10:9",
-        "bridge": "Não tentem o Senhor"
-      },
-      {
-        "ref": "2 Pedro 2:15",
-        "bridge": "Caminho de Balaão"
-      },
-      {
-        "ref": "Deuteronômio 18:18",
-        "bridge": "Profeta como Moisés"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O culto é só formalidade; o Senhor não se importa com o detalhe.",
-        "why": "O texto detalha oferta, sangue e altar com precisão."
-      },
-      {
-        "text": "Qualquer animal ou gesto serve, mesmo contra a regra do texto.",
-        "why": "Há exigências claras: sem defeito, lugar e rito definidos."
-      },
-      {
-        "text": "Santidade é só sentimento, sem distinção prática.",
-        "why": "O texto exige distinguir limpo e imundo, santo e profano."
-      }
-    ],
-    "centralInsight": "O Senhor abençoa e guarda; faz resplandecer o rosto e dá a paz.",
-    "anchorQuestion": "O que Números 6:22 destaca neste trecho?"
+ "study": {
+  "passageRef": "Números 6:22–27",
+  "passages": [
+   {
+    "ref": "Números 6:22–27"
+   }
+  ],
+  "context": "Depois das leis do acampamento e do voto de nazireu, o Senhor dá aos sacerdotes as palavras com que deviam abençoar o povo.",
+  "keyword": "Abençoar",
+  "keywordGloss": "Pôr sobre o povo o nome do Senhor, que é a fonte do bem.",
+  "focusQuestion": "Que parte dessa bênção você precisa ouvir de Deus hoje?",
+  "reflectionPrompts": [
+   "O Senhor guarda",
+   "O rosto que brilha",
+   "O nome sobre o povo"
+  ],
+  "facts": [
+   {
+    "text": "O Senhor manda Moisés falar a Arão e a seus filhos.",
+    "evidenceRef": "Números 6:23",
+    "evidenceSpan": "Fale a Arão e a seus filhos"
+   },
+   {
+    "text": "A bênção pede que o Senhor abençoe e guarde.",
+    "evidenceRef": "Números 6:24",
+    "evidenceSpan": "O Senhor te abençoe e te guarde"
+   },
+   {
+    "text": "A bênção pede que o Senhor faça resplandecer o rosto.",
+    "evidenceRef": "Números 6:25",
+    "evidenceSpan": "faça resplandecer o seu rosto sobre ti"
+   },
+   {
+    "text": "A bênção termina pedindo a paz.",
+    "evidenceRef": "Números 6:26",
+    "evidenceSpan": "te conceda a paz"
+   },
+   {
+    "text": "Os sacerdotes colocam o nome do Senhor sobre Israel.",
+    "evidenceRef": "Números 6:27",
+    "evidenceSpan": "colocarão o meu nome sobre os filhos de Israel"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "resplandecer",
+    "gloss": "Brilhar; o rosto de Deus voltado com favor para o povo."
+   },
+   {
+    "term": "misericórdia",
+    "gloss": "Bondade de Deus que alcança quem não merece."
+   },
+   {
+    "term": "nome",
+    "gloss": "O próprio Senhor, que se dá a conhecer ao povo."
+   }
+  ],
+  "structure": [
+   {
+    "label": "Ordem dada aos sacerdotes",
+    "evidenceRef": "Números 6:22–23"
+   },
+   {
+    "label": "Guarda e graça",
+    "evidenceRef": "Números 6:24–25"
+   },
+   {
+    "label": "Rosto e paz",
+    "evidenceRef": "Números 6:26"
+   },
+   {
+    "label": "O nome e a promessa",
+    "evidenceRef": "Números 6:27"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "propósito",
+    "text": "Os sacerdotes falam para que o nome do Senhor fique sobre o povo.",
+    "marker": "Assim",
+    "evidenceRef": "Números 6:27"
+   },
+   {
+    "kind": "resultado",
+    "text": "Quando o nome é posto, o próprio Senhor abençoa.",
+    "marker": null,
+    "evidenceRef": "Números 6:27"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "Salmos 121:7",
+    "bridge": "O Senhor guarda o seu povo"
+   },
+   {
+    "ref": "2 Coríntios 4:6",
+    "bridge": "A luz de Deus no rosto"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "A bênção vem do poder do sacerdote.",
+    "why": "É o Senhor quem abençoa: \"eu os abençoarei\" (6:27)."
+   },
+   {
+    "text": "A bênção é só para os sacerdotes.",
+    "why": "Ela é dita sobre \"os filhos de Israel\" (6:23)."
+   },
+   {
+    "text": "O rosto de Deus aqui traz medo.",
+    "why": "O rosto brilha com misericórdia e paz (6:25–26)."
+   }
+  ],
+  "centralInsight": "O Senhor abençoa e guarda; faz resplandecer o rosto e dá a paz.",
+  "anchorQuestion": "Quem de fato abençoa o povo quando os sacerdotes falam?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Números 6:26, a bênção termina pedindo que o Senhor dê vitória sobre os inimigos.",
+   "verseRef": "Números 6:26",
+   "correctOptionId": "false",
+   "evidenceSpan": "te conceda a paz",
+   "feedbackCorrect": "O pedido final da bênção é a paz.",
+   "feedbackWrong": {
+    "true": "O verso pede paz, não vitória."
+   },
+   "hint": "Veja o que o Senhor concede no verso 26.",
+   "learningObjective": "Julgar uma afirmação pelo texto (6:26).",
+   "evidence": [
+    "Números 6:26"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Números 6:24, toque o que o Senhor faz além de abençoar.",
+   "verseRef": "Números 6:24",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Em Números 6:22, o texto inclui E o Senhor disse a Moisés.",
-      "verseRef": "Números 6:22",
-      "correctOptionId": "true",
-      "evidenceSpan": "E o Senhor disse a Moisés",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Números 6:22 afirma.",
-      "evidence": [
-        "Números 6:22"
-      ]
+     "id": "a",
+     "text": "Senhor"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Números 6:22, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Números 6:22",
-      "options": [
-        {
-          "id": "a",
-          "text": "Senhor"
-        },
-        {
-          "id": "b",
-          "text": "disse"
-        },
-        {
-          "id": "c",
-          "text": "Moisés"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Senhor",
-      "feedbackCorrect": "O versículo destaca Senhor.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Números 6:22"
-      ]
+     "id": "b",
+     "text": "guarde"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Números 6:24, o que o texto apresenta com clareza.",
-      "verseRef": "Números 6:24",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto deixa claro: o Deus te abençoe e te guarde;"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total sem nenhuma fala"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer personagem"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de agir no relato"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "O Senhor te abençoe e te guarde",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Números 6:24"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Números 6:23 na ordem do texto.",
-      "verseRef": "Números 6:23",
-      "options": [
-        {
-          "id": "a",
-          "text": "Fale a Arão"
-        },
-        {
-          "id": "b",
-          "text": "a seus filhos"
-        },
-        {
-          "id": "c",
-          "text": "Assim vocês abençoarão os filhos de Israel e lhes dirão"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Fale a Arão",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Números 6:23"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Números 6:25, complete a palavra que o texto usa com peso.",
-      "verseRef": "Números 6:25",
-      "options": [
-        {
-          "id": "a",
-          "text": "faça"
-        },
-        {
-          "id": "b",
-          "text": "Senhor"
-        },
-        {
-          "id": "c",
-          "text": "disse"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "faça",
-      "feedbackCorrect": "A palavra do versículo é faça.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Números 6:25"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Números 6:22 comunica que se liga a este contexto.",
-      "verseRef": "Números 6:22",
-      "passageA": {
-        "ref": "Números 6:22"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Cena de A bênção de Áarão: o Senhor instrui Israel sobre culto, pureza e vida santa."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Relato ligado ao contexto"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "O versículo conversa com o contexto da cena.",
-      "feedbackWrong": {
-        "b": "O texto chama a enfrentar, não a fugir.",
-        "c": "O texto fala no meio da história, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Números 6:22"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Números 6:22, o texto trata as ideias como desconexas, sem ligação.",
-      "verseRef": "Números 6:22",
-      "correctOptionId": "false",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Números 6:22 afirma.",
-      "evidence": [
-        "Números 6:22"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Números 6:23, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Números 6:23",
-      "options": [
-        {
-          "id": "a",
-          "text": "Fale"
-        },
-        {
-          "id": "b",
-          "text": "Arão"
-        },
-        {
-          "id": "c",
-          "text": "seus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Fale",
-      "feedbackCorrect": "O versículo destaca Fale.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Números 6:23"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Segundo Números 6:25, o que o texto apresenta com clareza.",
-      "verseRef": "Números 6:25",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto mostra: o Senhor faça resplandecer o seu rosto sobre ti e tenha"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "O Senhor faça resplandecer o seu rosto sobre",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Números 6:25"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Como avança o movimento desta cena.",
-      "verseRef": "Números 6:22",
-      "options": [
-        {
-          "id": "a",
-          "text": "E o senhor disse a moisés"
-        },
-        {
-          "id": "b",
-          "text": "Fale a arão e a seus"
-        },
-        {
-          "id": "c",
-          "text": "O senhor te abençoe e te"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "E",
-      "feedbackCorrect": "Os movimentos seguem a ordem do texto.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do texto.",
-      "evidence": [
-        "Números 6:22"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Números 6:24, complete a palavra que o texto usa com peso.",
-      "verseRef": "Números 6:24",
-      "options": [
-        {
-          "id": "a",
-          "text": "abençoe"
-        },
-        {
-          "id": "b",
-          "text": "Senhor"
-        },
-        {
-          "id": "c",
-          "text": "disse"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "abençoe",
-      "feedbackCorrect": "A palavra do versículo é abençoe.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Números 6:24"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Números 6:22 a 1 Coríntios 10:9.",
-      "verseRef": "Números 6:22",
-      "passageA": {
-        "ref": "Números 6:22"
-      },
-      "passageB": {
-        "ref": "1 Coríntios 10:9"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Não tentem o Senhor"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Números 6:22"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "O texto permite concluir que Deus está ausente e indiferente.",
-      "verseRef": "Números 6:27",
-      "correctOptionId": "false",
-      "evidenceSpan": "Assim",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Números 6:27 afirma.",
-      "evidence": [
-        "Números 6:27"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Números 6:27, toque o trecho que sustenta a leitura do texto.",
-      "verseRef": "Números 6:27",
-      "options": [
-        {
-          "id": "a",
-          "text": "Assim"
-        },
-        {
-          "id": "b",
-          "text": "colocarão"
-        },
-        {
-          "id": "c",
-          "text": "meu"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Assim",
-      "feedbackCorrect": "O versículo destaca Assim.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Números 6:27"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Segundo Números 6:26, o que o texto apresenta com clareza.",
-      "verseRef": "Números 6:26",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto afirma que o Senhor sobre ti levante o seu rosto e te conceda a paz"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "O Senhor sobre ti levante o seu rosto",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Números 6:26"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência mostra a lógica do texto.",
-      "verseRef": "Números 6:22",
-      "options": [
-        {
-          "id": "a",
-          "text": "A cena apresenta a situação"
-        },
-        {
-          "id": "b",
-          "text": "Alguém age ou decide no relato"
-        },
-        {
-          "id": "c",
-          "text": "O trecho chega ao desfecho"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "E",
-      "feedbackCorrect": "A lógica vai da situação ao desfecho.",
-      "feedbackWrong": {
-        "default": "Comece pela situação do relato."
-      },
-      "hint": "Da situação ao desfecho.",
-      "learningObjective": "Ver o encadeamento do texto.",
-      "evidence": [
-        "Números 6:22"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Números 6:26, complete a palavra que o texto usa com peso.",
-      "verseRef": "Números 6:26",
-      "options": [
-        {
-          "id": "a",
-          "text": "levante"
-        },
-        {
-          "id": "b",
-          "text": "Senhor"
-        },
-        {
-          "id": "c",
-          "text": "disse"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "levante",
-      "feedbackCorrect": "A palavra do versículo é levante.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Números 6:26"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Números 6:22 a 2 Pedro 2:15.",
-      "verseRef": "Números 6:22",
-      "passageA": {
-        "ref": "Números 6:22"
-      },
-      "passageB": {
-        "ref": "2 Pedro 2:15"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Caminho de Balaão"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Números 6:22"
-      ]
+     "id": "c",
+     "text": "abençoe"
     }
-  ]
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "te guarde",
+   "feedbackCorrect": "A bênção pede proteção: que o Senhor guarde.",
+   "feedbackWrong": {
+    "a": "\"Senhor\" é quem age, não a ação pedida.",
+    "c": "\"Abençoe\" é a ação que a pergunta já exclui."
+   },
+   "hint": "Repare nos dois pedidos que o verso 24 junta.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (6:24).",
+   "evidence": [
+    "Números 6:24"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Números 6:25, o que o Senhor faz com quem recebe a bênção?",
+   "verseRef": "Números 6:25",
+   "options": [
+    {
+     "id": "a",
+     "text": "Esconde dele o rosto"
+    },
+    {
+     "id": "b",
+     "text": "Cobra dele uma oferta"
+    },
+    {
+     "id": "c",
+     "text": "Manda-o para longe"
+    },
+    {
+     "id": "d",
+     "text": "Tem misericórdia dele"
+    }
+   ],
+   "correctOptionId": "d",
+   "evidenceSpan": "tenha misericórdia de ti",
+   "feedbackCorrect": "O rosto que brilha vem junto com misericórdia.",
+   "feedbackWrong": {
+    "a": "O rosto brilha sobre ele, não se esconde.",
+    "b": "Nenhuma oferta é cobrada aqui.",
+    "c": "A bênção aproxima, não afasta."
+   },
+   "hint": "Veja o que acompanha o rosto que brilha.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (6:25).",
+   "evidence": [
+    "Números 6:25"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Números 6:27 na ordem do texto.",
+   "verseRef": "Números 6:27",
+   "options": [
+    {
+     "id": "a",
+     "text": "e eu os abençoarei."
+    },
+    {
+     "id": "b",
+     "text": "sobre os filhos de Israel"
+    },
+    {
+     "id": "c",
+     "text": "Assim, colocarão o meu nome"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "b",
+    "a"
+   ],
+   "evidenceSpan": "e eu os abençoarei",
+   "feedbackCorrect": "O nome é posto sobre Israel, e Deus abençoa.",
+   "feedbackWrong": {
+    "default": "A promessa de Deus fecha o verso."
+   },
+   "hint": "Pense no que os sacerdotes fazem e no que Deus responde.",
+   "learningObjective": "Reconhecer a sequência do texto (6:27).",
+   "evidence": [
+    "Números 6:27"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Números 6:26: \"O Senhor sobre ti levante o seu ___ e te conceda a paz.\"",
+   "verseRef": "Números 6:26",
+   "options": [
+    {
+     "id": "a",
+     "text": "rosto"
+    },
+    {
+     "id": "b",
+     "text": "braço"
+    },
+    {
+     "id": "c",
+     "text": "cajado"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "levante o seu rosto",
+   "feedbackCorrect": "Levantar o rosto é olhar com favor.",
+   "feedbackWrong": {
+    "b": "O braço não é citado nesta linha.",
+    "c": "Cajado não aparece na bênção."
+   },
+   "hint": "Lembre a mesma imagem de favor que o verso 25 usa.",
+   "learningObjective": "Lembrar a palavra exata do versículo (6:26).",
+   "evidence": [
+    "Números 6:26"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Números 6:23 mostra?",
+   "verseRef": "Números 6:23",
+   "passageA": {
+    "ref": "Números 6:23"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "Israel acabava de ser organizado ao redor do tabernáculo, com sacerdotes e levitas."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Cada família devia inventar a própria bênção"
+    },
+    {
+     "id": "b",
+     "text": "Os sacerdotes deviam abençoar o povo com palavras dadas"
+    },
+    {
+     "id": "c",
+     "text": "Só Moisés podia falar a bênção ao povo"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "Assim vocês abençoarão os filhos de Israel",
+   "feedbackCorrect": "A bênção tem palavras certas, dadas pelo Senhor.",
+   "feedbackWrong": {
+    "a": "O texto dá as palavras; ninguém as inventa.",
+    "c": "Arão e seus filhos falam, não só Moisés."
+   },
+   "hint": "Veja quem recebe a ordem e o que ela traz.",
+   "learningObjective": "Ligar o versículo ao seu contexto (6:23).",
+   "evidence": [
+    "Números 6:23"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Números 6:23, o Senhor dá as palavras para que Arão e seus filhos abençoem os filhos de Israel.",
+   "verseRef": "Números 6:23",
+   "correctOptionId": "true",
+   "evidenceSpan": "Assim vocês abençoarão os filhos de Israel",
+   "feedbackCorrect": "As palavras servem para os sacerdotes abençoarem o povo.",
+   "feedbackWrong": {
+    "false": "O verso dá esse propósito às palavras."
+   },
+   "hint": "Veja para que as palavras são entregues a Arão.",
+   "learningObjective": "Julgar uma afirmação pelo texto (6:23).",
+   "evidence": [
+    "Números 6:23"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Números 6:27, toque a palavra que liga a fala dos sacerdotes ao nome posto sobre Israel.",
+   "verseRef": "Números 6:27",
+   "options": [
+    {
+     "id": "a",
+     "text": "sobre"
+    },
+    {
+     "id": "b",
+     "text": "Assim"
+    },
+    {
+     "id": "c",
+     "text": "filhos"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "Assim, colocarão o meu nome",
+   "feedbackCorrect": "\"Assim\" retoma a bênção e diz o que ela faz.",
+   "feedbackWrong": {
+    "a": "\"Sobre\" diz onde o nome fica.",
+    "c": "\"Filhos\" é quem recebe."
+   },
+   "hint": "Busque a palavra que retoma tudo o que foi dito.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (6:27).",
+   "evidence": [
+    "Números 6:27"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Em Números 6:24–25, como os pedidos da bênção se relacionam?",
+   "verseRef": "Números 6:24–25",
+   "options": [
+    {
+     "id": "a",
+     "text": "Cada pedido cobra antes uma obra do povo"
+    },
+    {
+     "id": "b",
+     "text": "Os pedidos se opõem: um guarda, outro julga"
+    },
+    {
+     "id": "c",
+     "text": "Cada pedido mostra o Senhor agindo pelo povo"
+    },
+    {
+     "id": "d",
+     "text": "Os pedidos tratam só de Arão e seus filhos"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "O Senhor te abençoe e te guarde",
+   "feedbackCorrect": "Todo pedido tem o Senhor como sujeito.",
+   "feedbackWrong": {
+    "a": "O povo não precisa fazer nada antes.",
+    "b": "Não há juízo nesta bênção.",
+    "d": "A bênção é sobre o povo."
+   },
+   "hint": "Repare quem é o sujeito de cada pedido.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (6:24–25).",
+   "evidence": [
+    "Números 6:24–25"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Números 6:22–23?",
+   "verseRef": "Números 6:22–23",
+   "options": [
+    {
+     "id": "a",
+     "text": "Moisés deve passar a ordem aos sacerdotes"
+    },
+    {
+     "id": "b",
+     "text": "O Senhor fala a Moisés"
+    },
+    {
+     "id": "c",
+     "text": "Os sacerdotes recebem as palavras da bênção"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "a",
+    "c"
+   ],
+   "evidenceSpan": "Assim vocês abençoarão",
+   "feedbackCorrect": "O Senhor fala, Moisés repassa, os sacerdotes abençoam.",
+   "feedbackWrong": {
+    "default": "A fala começa no Senhor e chega aos sacerdotes."
+   },
+   "hint": "Pense em por quantas bocas a bênção passa.",
+   "learningObjective": "Reconhecer a sequência do texto (6:22–23).",
+   "evidence": [
+    "Números 6:22–23"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Números 6:25: \"O Senhor faça ___ o seu rosto sobre ti e tenha misericórdia de ti.\"",
+   "verseRef": "Números 6:25",
+   "options": [
+    {
+     "id": "a",
+     "text": "resplandecer"
+    },
+    {
+     "id": "b",
+     "text": "esconder"
+    },
+    {
+     "id": "c",
+     "text": "cobrir"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "faça resplandecer o seu rosto",
+   "feedbackCorrect": "O rosto que brilha mostra favor.",
+   "feedbackWrong": {
+    "b": "Esconder o rosto seria o oposto da bênção.",
+    "c": "Cobrir o rosto não traz misericórdia."
+   },
+   "hint": "Ligue o rosto à misericórdia na mesma frase.",
+   "learningObjective": "Lembrar a palavra exata do versículo (6:25).",
+   "evidence": [
+    "Números 6:25"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Números 6:24 a Salmos 121:7?",
+   "verseRef": "Números 6:24",
+   "passageA": {
+    "ref": "Números 6:24",
+    "text": "O Senhor te abençoe e te guarde"
+   },
+   "passageB": {
+    "ref": "Salmos 121:7"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "O povo guarda o Senhor"
+    },
+    {
+     "id": "b",
+     "text": "Guardar a lei para ser abençoado"
+    },
+    {
+     "id": "c",
+     "text": "O Senhor guarda o seu povo"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "te guarde",
+   "feedbackCorrect": "O salmo repete a promessa de que o Senhor guarda.",
+   "feedbackWrong": {
+    "a": "O Senhor é quem guarda, não o contrário.",
+    "b": "A ponte é a guarda de Deus, não a lei."
+   },
+   "hint": "Veja quem guarda no salmo.",
+   "learningObjective": "Ligar o versículo ao seu contexto (6:24).",
+   "evidence": [
+    "Números 6:24",
+    "Salmos 121:7"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Números 6:27, a força da bênção está nos sacerdotes que a pronunciam.",
+   "verseRef": "Números 6:27",
+   "correctOptionId": "false",
+   "evidenceSpan": "e eu os abençoarei",
+   "feedbackCorrect": "Os sacerdotes falam; quem abençoa é o Senhor.",
+   "feedbackWrong": {
+    "true": "O Senhor diz \"eu os abençoarei\"."
+   },
+   "hint": "Veja quem promete agir no verso 27.",
+   "learningObjective": "Julgar uma afirmação pelo texto (6:27).",
+   "evidence": [
+    "Números 6:27"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Números 6:25, toque o que mostra que a bênção não é paga.",
+   "verseRef": "Números 6:25",
+   "options": [
+    {
+     "id": "a",
+     "text": "rosto"
+    },
+    {
+     "id": "b",
+     "text": "resplandecer"
+    },
+    {
+     "id": "c",
+     "text": "misericórdia"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "tenha misericórdia de ti",
+   "feedbackCorrect": "Misericórdia é favor para quem não merece.",
+   "feedbackWrong": {
+    "a": "O rosto é a imagem do favor, não a prova de graça.",
+    "b": "Resplandecer é o brilho do rosto."
+   },
+   "hint": "Veja o que o Senhor tem de quem nada pagou.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (6:25).",
+   "evidence": [
+    "Números 6:25"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura Números 6:26 sustenta sobre a paz?",
+   "verseRef": "Números 6:26",
+   "options": [
+    {
+     "id": "a",
+     "text": "A paz é prêmio por boa conduta"
+    },
+    {
+     "id": "b",
+     "text": "A paz vem da força do exército"
+    },
+    {
+     "id": "c",
+     "text": "A paz depende só dos sacerdotes"
+    },
+    {
+     "id": "d",
+     "text": "A paz é dom que o Senhor concede"
+    }
+   ],
+   "correctOptionId": "d",
+   "evidenceSpan": "te conceda a paz",
+   "feedbackCorrect": "\"Conceda\" mostra a paz como presente de Deus.",
+   "feedbackWrong": {
+    "a": "O verso não fala de conduta.",
+    "b": "Não há exército na bênção.",
+    "c": "Os sacerdotes só falam a bênção."
+   },
+   "hint": "Repare no verbo que vem com a paz.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (6:26).",
+   "evidence": [
+    "Números 6:26"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de Números 6:26–27?",
+   "verseRef": "Números 6:26–27",
+   "options": [
+    {
+     "id": "a",
+     "text": "Os sacerdotes põem o nome sobre Israel"
+    },
+    {
+     "id": "b",
+     "text": "A bênção pede rosto voltado e paz"
+    },
+    {
+     "id": "c",
+     "text": "O Senhor promete abençoar ele mesmo"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "a",
+    "c"
+   ],
+   "evidenceSpan": "eu os abençoarei",
+   "feedbackCorrect": "A fala dos sacerdotes termina na ação do próprio Deus.",
+   "feedbackWrong": {
+    "default": "Quem fecha a lógica é o Senhor, não o sacerdote."
+   },
+   "hint": "Pense em quem garante que a bênção aconteça.",
+   "learningObjective": "Reconhecer a sequência do texto (6:26–27).",
+   "evidence": [
+    "Números 6:26–27"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Números 6:27: \"Assim, colocarão o meu ___ sobre os filhos de Israel, e eu os abençoarei.\"",
+   "verseRef": "Números 6:27",
+   "options": [
+    {
+     "id": "a",
+     "text": "manto"
+    },
+    {
+     "id": "b",
+     "text": "jugo"
+    },
+    {
+     "id": "c",
+     "text": "nome"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "colocarão o meu nome",
+   "feedbackCorrect": "Levar o nome do Senhor é pertencer a ele.",
+   "feedbackWrong": {
+    "a": "Manto não é o que se põe na bênção.",
+    "b": "Jugo seria peso, não bênção."
+   },
+   "hint": "Pense no que Deus chama de “meu” neste verso.",
+   "learningObjective": "Lembrar a palavra exata do versículo (6:27).",
+   "evidence": [
+    "Números 6:27"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Números 6:25 a 2 Coríntios 4:6?",
+   "verseRef": "Números 6:25",
+   "passageA": {
+    "ref": "Números 6:25",
+    "text": "O Senhor faça resplandecer o seu rosto sobre ti"
+   },
+   "passageB": {
+    "ref": "2 Coríntios 4:6"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "O rosto de Moisés coberto"
+    },
+    {
+     "id": "b",
+     "text": "Luz que vem do sacerdote"
+    },
+    {
+     "id": "c",
+     "text": "A luz de Deus no rosto"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "faça resplandecer o seu rosto",
+   "feedbackCorrect": "Paulo fala da glória de Deus na face de Cristo.",
+   "feedbackWrong": {
+    "a": "Paulo fala do rosto de Cristo, não do véu.",
+    "b": "A luz vem de Deus."
+   },
+   "hint": "Veja onde Paulo vê a glória de Deus brilhar.",
+   "learningObjective": "Ligar o versículo ao seu contexto (6:25).",
+   "evidence": [
+    "Números 6:25",
+    "2 Coríntios 4:6"
+   ]
+  }
+ ]
 }

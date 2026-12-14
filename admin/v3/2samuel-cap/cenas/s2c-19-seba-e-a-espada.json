@@ -695,35 +695,35 @@
       "difficulty": "profundezas",
       "type": "find_in_text",
       "skill": "interpret",
-      "question": "Em 2 Samuel 20:4, toque o trecho que sustenta a leitura do episódio.",
-      "prompt": "Em 2 Samuel 20:4, toque o trecho que sustenta a leitura do episódio.",
-      "cue": "Em 2 Samuel 20:4, toque o trecho que sustenta a leitura do episódio.",
+      "question": "Em 2 Samuel 20:4, toque o prazo que o rei dá a Amasa.",
+      "prompt": "Em 2 Samuel 20:4, toque o prazo que o rei dá a Amasa.",
+      "cue": "Em 2 Samuel 20:4, toque o prazo que o rei dá a Amasa.",
       "verseRef": "2 Samuel 20:4",
       "passageText": "Disse ainda o rei a Amasa: \"Convoca-me os homens de Judá dentro de três dias e, então, apresenta-te aqui.\"",
       "options": [
         {
           "id": "a",
-          "text": "Disse"
+          "text": "três dias"
         },
         {
           "id": "b",
-          "text": "Convoca"
+          "text": "homens de Judá"
         },
         {
           "id": "c",
-          "text": "ainda"
+          "text": "Amasa"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
-      "evidenceSpan": "Disse",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
+      "evidenceSpan": "três dias",
+      "feedbackCorrect": "Davi dá a Amasa só três dias; a demora dele vai custar caro.",
       "feedbackWrong": {
-        "b": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
+        "b": "Os homens de Judá são quem Amasa deve convocar, não o prazo.",
+        "c": "Amasa recebe a ordem; o prazo está na fala do rei."
       },
-      "hint": "Procure no versículo o trecho pedido.",
-      "learningObjective": "Localizar no texto.",
+      "hint": "Procure o limite de tempo na ordem.",
+      "learningObjective": "Notar a urgência da ordem de Davi a Amasa.",
       "evidence": [
         "2 Samuel 20:4"
       ]

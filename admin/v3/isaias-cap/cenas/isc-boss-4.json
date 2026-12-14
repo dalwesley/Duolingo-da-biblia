@@ -31,7 +31,7 @@
     ],
     "context": "Esta Travessia revisa Egito e a cidade: bênção às nações, sinal descalço, sentinela, festa no lugar do choro, pranto sobre Tiro e terra contaminada.",
     "keyword": "bênção",
-    "keywordGloss": "Fio do bloco: o Senhor julga soberba e ainda guarda bênção para as nações.",
+    "keywordGloss": "Fio do bloco: o Senhor juíza soberba e ainda guarda bênção para as nações.",
     "focusQuestion": "Onde você ainda troca o olhar ao Senhor por alianças, muros ou festa cínica?",
     "reflectionPrompts": [
       "Bênção às nações",
@@ -152,7 +152,7 @@
         "why": "O Contudo opõe alegria e festa ao cilício convocado."
       }
     ],
-    "centralInsight": "O Senhor julga soberba e guarda bênção para as nações",
+    "centralInsight": "O Senhor juíza soberba e guarda bênção para as nações",
     "anchorQuestion": "O que Isaías 19:24 diz que Israel será com egípcios e assírios?",
     "relatedVerses": [
       {
@@ -260,7 +260,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Um altar só em Jerusalém"
+          "text": "Um cetro para o rei da Assíria"
         },
         {
           "id": "b",
@@ -272,7 +272,7 @@
         },
         {
           "id": "d",
-          "text": "Um cetro para o rei da Assíria"
+          "text": "Um altar só em Jerusalém"
         }
       ],
       "correctOptionId": "c",
@@ -280,9 +280,9 @@
       "evidenceSpan": "coloca uma sentinela e que ela relate o que vê",
       "feedbackCorrect": "A ordem é sentinela e relato.",
       "feedbackWrong": {
-        "a": "O altar no Egito está em 19:19.",
+        "a": "A Assíria é ameaça, não recebe cetro aqui.",
         "b": "A festa rebelde é condenada em 22:13.",
-        "d": "A Assíria é ameaça, não recebe cetro aqui."
+        "d": "O altar no Egito está em 19:19."
       },
       "hint": "Leia o comando do Senhor.",
       "learningObjective": "Reconhecer a ordem da sentinela.",
@@ -350,7 +350,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Sião"
+          "text": "Társis"
         },
         {
           "id": "b",
@@ -358,16 +358,16 @@
         },
         {
           "id": "c",
-          "text": "Társis"
+          "text": "Sião"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Uivai, navios de Társis",
       "feedbackCorrect": "Os navios de Társis são chamados a uivar.",
       "feedbackWrong": {
-        "a": "Sião não abre este uivo.",
-        "b": "Asdode aparece no sinal de Isaías 20."
+        "b": "Asdode aparece no sinal de Isaías 20.",
+        "c": "Sião não abre este uivo."
       },
       "hint": "O nome depois de navios de.",
       "learningObjective": "Lembrar quem deve uivar.",
@@ -402,11 +402,11 @@
         },
         {
           "id": "b",
-          "text": "Bênção sem juízo"
+          "text": "Esperança no Egito segura"
         },
         {
           "id": "c",
-          "text": "Esperança no Egito segura"
+          "text": "Bênção sem juízo"
         }
       ],
       "correctOptionId": "a",
@@ -414,8 +414,8 @@
       "evidenceSpan": "A terra está contaminada por causa de seus habitantes",
       "feedbackCorrect": "No fio do bloco, a terra sofre pela aliança quebrada.",
       "feedbackWrong": {
-        "b": "Há juízo e bênção no bloco.",
-        "c": "A esperança no Egito é envergonhada."
+        "b": "A esperança no Egito é envergonhada.",
+        "c": "Há juízo e bênção no bloco."
       },
       "hint": "Veja a causa da contaminação.",
       "learningObjective": "Ligar o contexto à aliança.",
@@ -438,24 +438,24 @@
       "options": [
         {
           "id": "a",
-          "text": "altar"
-        },
-        {
-          "id": "b",
           "text": "coluna"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "fronteira"
+        },
+        {
+          "id": "c",
+          "text": "altar"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "um altar no meio da terra do Egito",
       "feedbackCorrect": "O sinal começa com altar no meio do Egito.",
       "feedbackWrong": {
-        "b": "Coluna é erguida na fronteira, não no meio.",
-        "c": "Fronteira é onde fica a coluna."
+        "a": "Coluna é erguida na fronteira, não no meio.",
+        "b": "Fronteira é onde fica a coluna."
       },
       "hint": "O que estará no meio da terra.",
       "learningObjective": "Identificar o altar no Egito.",
@@ -557,26 +557,26 @@
       "options": [
         {
           "id": "a",
-          "text": "vinho"
-        },
-        {
-          "id": "b",
           "text": "Contudo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "touros"
+        },
+        {
+          "id": "c",
+          "text": "vinho"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Contudo, há apenas alegria e festa",
       "feedbackCorrect": "\"Contudo\" vira do chamado ao choro para a festa.",
       "feedbackWrong": {
-        "a": "Vinho também é da festa.",
-        "c": "Touros são da festa."
+        "b": "Touros são da festa.",
+        "c": "Vinho também é da festa."
       },
-      "hint": "É a primeira palavra do versículo.",
+      "hint": "Vira do choro pedido pelo Senhor para a festa do povo.",
       "learningObjective": "Tocar o marcador de contraste.",
       "evidence": [
         "Isaías 22:13"
@@ -597,11 +597,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Confiar no Egito sempre livra da Assíria"
+          "text": "A cura prometida ao Egito cancela todo juízo"
         },
         {
           "id": "b",
-          "text": "A cura do Egito cancela todo juízo"
+          "text": "O Senhor pode curar o Egito, mas confiar nele envergonha"
         },
         {
           "id": "c",
@@ -609,17 +609,17 @@
         },
         {
           "id": "d",
-          "text": "O Senhor pode curar o Egito, mas a esperança nele envergonha"
+          "text": "Confiar no Egito sempre livra o povo da Assíria"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "mas também os curará",
       "feedbackCorrect": "Há graça futura ao Egito e, ao mesmo tempo, vergonha de nele confiar agora.",
       "feedbackWrong": {
-        "a": "O sinal descalço envergonha essa confiança.",
-        "b": "Há ferir e curar, e também juízo no bloco.",
-        "c": "O altar no Egito é promessa do Senhor."
+        "a": "Há ferir e curar, e também juízo no bloco.",
+        "c": "O altar no Egito é promessa do Senhor.",
+        "d": "O sinal descalço envergonha essa confiança."
       },
       "hint": "Una cura prometida e esperança envergonhada.",
       "learningObjective": "Relacionar graça e confiança falha.",
@@ -681,35 +681,35 @@
       "difficulty": "caminhada",
       "type": "complete",
       "skill": "understand",
-      "question": "Em Isaías 24:6, complete: ___, a maldição consome a terra.",
-      "prompt": "Em Isaías 24:6, complete: ___, a maldição consome a terra.",
-      "cue": "Em Isaías 24:6, complete: ___, a maldição consome a terra.",
+      "question": "Em Isaías 24:6, os que habitam a terra se tornam ___.",
+      "prompt": "Em Isaías 24:6, os que habitam a terra se tornam ___.",
+      "cue": "Em Isaías 24:6, os que habitam a terra se tornam ___.",
       "verseRef": "Isaías 24:6",
       "passageText": "Por isso, a maldição consome a terra, e os que nela habitam se tornam culpados; por isso, os habitantes da terra serão queimados pelo fogo, e poucos homens restarão.",
-      "template": "___, a maldição consome a terra, e os que nela habitam se tornam culpados; por isso, os habitantes da terra serão queimados pelo fogo, e poucos homens restarão.",
+      "template": "Por isso, a maldição consome a terra, e os que nela habitam se tornam ___; por isso, os habitantes da terra serão queimados pelo fogo, e poucos homens restarão.",
       "options": [
         {
           "id": "a",
-          "text": "Contudo"
+          "text": "felizes"
         },
         {
           "id": "b",
-          "text": "Jamais"
+          "text": "culpados"
         },
         {
           "id": "c",
-          "text": "Por isso"
+          "text": "livres"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Por isso, a maldição consome a terra",
       "feedbackCorrect": "\"Por isso\" marca o resultado da culpa.",
       "feedbackWrong": {
         "a": "Contudo marca a festa em 22:13.",
-        "b": "Jamais não abre este versículo."
+        "c": "Jamais não abre este versículo."
       },
-      "hint": "A abertura do versículo.",
+      "hint": "É o estado dos moradores que quebraram a aliança eterna.",
       "learningObjective": "Lembrar o marcador de resultado.",
       "evidence": [
         "Isaías 24:6"
@@ -742,11 +742,11 @@
         },
         {
           "id": "b",
-          "text": "Esperança no Egito segura"
+          "text": "Altar rejeitado"
         },
         {
           "id": "c",
-          "text": "Altar rejeitado"
+          "text": "Esperança no Egito segura"
         }
       ],
       "correctOptionId": "a",
@@ -754,8 +754,8 @@
       "evidenceSpan": "como uma bênção no coração da terra",
       "feedbackCorrect": "A bênção tripla ecoa a promessa às nações.",
       "feedbackWrong": {
-        "b": "A esperança no Egito é envergonhada.",
-        "c": "Há altar no Egito."
+        "b": "Há altar no Egito.",
+        "c": "A esperança no Egito é envergonhada."
       },
       "hint": "Compare o tema da bênção.",
       "learningObjective": "Ligar a bênção a Abraão.",
@@ -900,7 +900,7 @@
       "options": [
         {
           "id": "a",
-          "text": "habitantes"
+          "text": "terra"
         },
         {
           "id": "b",
@@ -908,7 +908,7 @@
         },
         {
           "id": "c",
-          "text": "terra"
+          "text": "habitantes"
         }
       ],
       "correctOptionId": "b",
@@ -916,8 +916,8 @@
       "evidenceSpan": "quebram a aliança eterna",
       "feedbackCorrect": "Quebrar a aliança sustenta a contaminação.",
       "feedbackWrong": {
-        "a": "Habitantes são os agentes.",
-        "c": "Terra é o objeto contaminado."
+        "a": "Terra é o objeto contaminado.",
+        "c": "Habitantes são os agentes."
       },
       "hint": "O fim da lista depois de pois.",
       "learningObjective": "Tocar a causa ética.",
@@ -940,29 +940,29 @@
       "options": [
         {
           "id": "a",
-          "text": "A festa responde bem ao chamado ao choro"
+          "text": "A bênção às nações cancela todo e qualquer juízo"
         },
         {
           "id": "b",
-          "text": "A bênção às nações cancela todo juízo"
+          "text": "Confiar no Egito basta contra a força da Assíria"
         },
         {
           "id": "c",
-          "text": "Confiar no Egito basta contra a Assíria"
+          "text": "O Senhor julga a soberba e guarda bênção às nações"
         },
         {
           "id": "d",
-          "text": "O Senhor julga soberba e guarda bênção para as nações"
+          "text": "A festa responde bem ao chamado do Senhor ao choro"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "como uma bênção no coração da terra",
       "feedbackCorrect": "Bênção e juízo caminham juntos no bloco.",
       "feedbackWrong": {
-        "a": "O Contudo opõe festa ao choro.",
-        "b": "Há sentinela, festa condenada e terra contaminada.",
-        "c": "O sinal descalço envergonha essa confiança."
+        "a": "Há sentinela, festa condenada e terra contaminada.",
+        "b": "O sinal descalço envergonha essa confiança.",
+        "d": "O Contudo opõe festa ao choro."
       },
       "hint": "Una bênção e juízo do bloco.",
       "learningObjective": "Escolher a leitura do arco.",
@@ -1032,24 +1032,24 @@
       "options": [
         {
           "id": "a",
-          "text": "humana"
-        },
-        {
-          "id": "b",
           "text": "breve"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "eterna"
+        },
+        {
+          "id": "c",
+          "text": "humana"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "quebram a aliança eterna",
       "feedbackCorrect": "O termo teológico é aliança eterna.",
       "feedbackWrong": {
-        "a": "Humana não qualifica a aliança aqui.",
-        "b": "O texto diz eterna, não breve."
+        "a": "O texto diz eterna, não breve.",
+        "c": "Humana não qualifica a aliança aqui."
       },
       "hint": "O adjetivo depois de aliança.",
       "learningObjective": "Lembrar o termo da aliança.",
@@ -1125,20 +1125,20 @@
         },
         {
           "id": "b",
-          "text": "Assíria"
+          "text": "para vergonha"
         },
         {
           "id": "c",
-          "text": "para vergonha"
+          "text": "Assíria"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "para vergonha do Egito",
       "feedbackCorrect": "O fim do cativeiro anunciado é a vergonha do Egito.",
       "feedbackWrong": {
         "a": "Jovens descreve quem é levado.",
-        "b": "Assíria é o agente."
+        "c": "Assíria é o agente."
       },
       "hint": "A finalidade no fim do versículo.",
       "learningObjective": "Tocar a vergonha do Egito.",

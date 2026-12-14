@@ -1,697 +1,703 @@
 {
-  "study": {
-    "passageRef": "2 Crônicas 33:10–16",
-    "passages": [
-      {
-        "ref": "2 Crônicas 33:10–16"
-      }
-    ],
-    "context": "Levado a Babilônia, Manassés se humilha e o Senhor o restaura. Humilhar-se mesmo tarde",
-    "keyword": "Senhor",
-    "keywordGloss": "É uma palavra central deste trecho: aparece no texto da cena.",
-    "focusQuestion": "O que este trecho pede de você diante de Deus?",
-    "reflectionPrompts": [
-      "Manassés se volta",
-      "Ação do Senhor",
-      "Resposta do povo"
-    ],
-    "facts": [
-      {
-        "text": "O texto em 2 Crônicas 33:10 afirma: E o Senhor falou a Manassés e ao seu povo.",
-        "evidenceRef": "2 Crônicas 33:10",
-        "evidenceSpan": "E o Senhor falou a Manassés e ao seu povo"
-      },
-      {
-        "text": "O texto em 2 Crônicas 33:12 afirma: E ele, angustiado, suplicou deveras ao Senhor, seu.",
-        "evidenceRef": "2 Crônicas 33:12",
-        "evidenceSpan": "E ele, angustiado, suplicou deveras ao Senhor, seu"
-      },
-      {
-        "text": "O texto em 2 Crônicas 33:14 afirma: Depois disso.",
-        "evidenceRef": "2 Crônicas 33:14",
-        "evidenceSpan": "Depois disso"
-      },
-      {
-        "text": "O texto em 2 Crônicas 33:16 afirma: Restaurou o altar do Senhor.",
-        "evidenceRef": "2 Crônicas 33:16",
-        "evidenceSpan": "Restaurou o altar do Senhor"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "Senhor",
-        "gloss": "Termo que aparece no trecho e carrega o sentido da cena."
-      },
-      {
-        "term": "falou",
-        "gloss": "Termo que aparece no trecho e carrega o sentido da cena."
-      },
-      {
-        "term": "Manassés",
-        "gloss": "Termo que aparece no trecho e carrega o sentido da cena."
-      }
-    ],
-    "structure": [
-      {
-        "label": "A ação inicial se apresenta",
-        "evidenceRef": "2 Crônicas 33:10"
-      },
-      {
-        "label": "A decisão ou conflito avança",
-        "evidenceRef": "2 Crônicas 33:12"
-      },
-      {
-        "label": "O resultado fecha o trecho",
-        "evidenceRef": "2 Crônicas 33:16"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "causa",
-        "text": "O trecho liga ações e resultados em 2 Crônicas 33:14.",
-        "marker": null,
-        "evidenceRef": "2 Crônicas 33:14"
-      },
-      {
-        "kind": "resultado",
-        "text": "Há um desfecho registrado em 2 Crônicas 33:16.",
-        "marker": null,
-        "evidenceRef": "2 Crônicas 33:16"
-      },
-      {
-        "kind": "sequência",
-        "text": "A cena avança de 2 Crônicas 33:10 a 2 Crônicas 33:16.",
-        "marker": null,
-        "evidenceRef": "2 Crônicas 33:10"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "Salmos 23:1",
-        "bridge": "O Senhor é meu pastor"
-      },
-      {
-        "ref": "Salmos 46:1",
-        "bridge": "Deus é refúgio e força"
-      },
-      {
-        "ref": "Salmos 119:105",
-        "bridge": "Lâmpada para os pés"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O trecho não fala de Deus nem de responsabilidade humana.",
-        "why": "O texto registra ações de Deus e do povo."
-      },
-      {
-        "text": "Tudo no trecho é só metáfora sem fato histórico.",
-        "why": "O relato apresenta nomes, lugares e ações concretas."
-      },
-      {
-        "text": "Obediência e fé não importam neste capítulo.",
-        "why": "A cena gira em torno da resposta ao Senhor."
-      }
-    ],
-    "centralInsight": "Angustiado, ele suplicou ao Senhor; Deus se deixou achar e o trouxe de volta a Jerusalém.",
-    "anchorQuestion": "O que 2 Crônicas 33:10–16 ensina sobre o Senhor e o povo?"
+ "study": {
+  "passageRef": "2 Crônicas 33:10–15",
+  "passages": [
+   {
+    "ref": "2 Crônicas 33:10–15"
+   },
+   {
+    "ref": "2 Crônicas 33:16"
+   }
+  ],
+  "context": "Manassés e o povo não dão ouvidos ao Senhor, e os assírios o levam preso à Babilônia. Na angústia, ele se humilha e suplica; Deus o ouve e o traz de volta. Manassés reconhece o Senhor, reforça Jerusalém, remove os ídolos e restaura o altar.",
+  "keyword": "súplica",
+  "keywordGloss": "Pedido humilde.",
+  "focusQuestion": "Você acha que é tarde demais para voltar a Deus?",
+  "reflectionPrompts": [
+   "Cativeiro",
+   "Súplica",
+   "Reforma"
+  ],
+  "facts": [
+   {
+    "text": "Não deram ouvidos.",
+    "evidenceRef": "2 Crônicas 33:10",
+    "evidenceSpan": "eles não deram ouvidos"
+   },
+   {
+    "text": "Angustiado, suplicou.",
+    "evidenceRef": "2 Crônicas 33:12",
+    "evidenceSpan": "angustiado, suplicou deveras ao Senhor"
+   },
+   {
+    "text": "Ouvindo sua súplica.",
+    "evidenceRef": "2 Crônicas 33:13",
+    "evidenceSpan": "ouvindo sua súplica"
+   },
+   {
+    "text": "Reconheceu o Senhor.",
+    "evidenceRef": "2 Crônicas 33:13",
+    "evidenceSpan": "Manassés reconheceu que o Senhor era Deus"
+   },
+   {
+    "text": "Restaurou o altar.",
+    "evidenceRef": "2 Crônicas 33:16",
+    "evidenceSpan": "Restaurou o altar do Senhor"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "ganchos",
+    "gloss": "Pontas de ferro."
+   },
+   {
+    "term": "Giom",
+    "gloss": "Fonte de Jerusalém."
+   },
+   {
+    "term": "Ofel",
+    "gloss": "Colina de Jerusalém."
+   }
+  ],
+  "structure": [
+   {
+    "label": "Cativeiro",
+    "evidenceRef": "2 Crônicas 33:10–11"
+   },
+   {
+    "label": "Súplica",
+    "evidenceRef": "2 Crônicas 33:12–13"
+   },
+   {
+    "label": "Reforma",
+    "evidenceRef": "2 Crônicas 33:14–16"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "causa",
+    "text": "Por causa disso, o Senhor trouxe a Assíria sobre eles.",
+    "marker": "Por causa disso",
+    "evidenceRef": "2 Crônicas 33:11"
+   },
+   {
+    "kind": "resultado",
+    "text": "Fez oração, e Deus o trouxe de volta a Jerusalém.",
+    "marker": "e",
+    "evidenceRef": "2 Crônicas 33:13"
+   },
+   {
+    "kind": "sequência",
+    "text": "Depois disso, edificou o muro externo.",
+    "marker": "Depois disso",
+    "evidenceRef": "2 Crônicas 33:14"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "Lucas 15:20",
+    "bridge": "O filho volta"
+   },
+   {
+    "ref": "2 Coríntios 7:10",
+    "bridge": "Tristeza segundo Deus"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "Há pecadores longe demais de Deus.",
+    "why": "\"Deus se tornou favorável a ele\" (33:13)."
+   },
+   {
+    "text": "Arrependimento é só sentimento.",
+    "why": "\"removeu… os deuses estranhos\" (33:15)."
+   },
+   {
+    "text": "Deus fala uma vez e desiste.",
+    "why": "\"o Senhor falou a Manassés\" e depois o trouxe de volta (33:10-13)."
+   }
+  ],
+  "centralInsight": "Angustiado, ele suplicou ao Senhor; Deus se deixou achar e o trouxe de volta a Jerusalém.",
+  "anchorQuestion": "Que área da sua vida precisa de uma volta humilde a Deus hoje?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em 2 Crônicas 33:10, Manassés e o povo ouviram logo o Senhor.",
+   "verseRef": "2 Crônicas 33:10",
+   "correctOptionId": "false",
+   "evidenceSpan": "eles não deram ouvidos",
+   "feedbackCorrect": "Surdez.",
+   "feedbackWrong": {
+    "true": "O verso diz que não deram ouvidos."
+   },
+   "hint": "Repare na resposta à fala do Senhor.",
+   "learningObjective": "Julgar uma afirmação pelo texto (33:10).",
+   "evidence": [
+    "2 Crônicas 33:10"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em 2 Crônicas 33:11, toque com que amarraram Manassés.",
+   "verseRef": "2 Crônicas 33:11",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Em 2 Crônicas 33:10 o nome Senhor está ausente do versículo",
-      "verseRef": "2 Crônicas 33:10",
-      "correctOptionId": "false",
-      "evidenceSpan": "Senhor",
-      "feedbackCorrect": "O versículo contém \"Senhor\".",
-      "feedbackWrong": {
-        "true": "Releia 2 Crônicas 33:10: \"Senhor\" aparece no texto."
-      },
-      "hint": "Compare a afirmação com o versículo.",
-      "learningObjective": "Conferir o fato no texto.",
-      "evidence": [
-        "2 Crônicas 33:10"
-      ]
+     "id": "a",
+     "text": "exército"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em 2 Crônicas 33:10, toque quem ou o quê o texto destaca.",
-      "verseRef": "2 Crônicas 33:10",
-      "options": [
-        {
-          "id": "a",
-          "text": "falou"
-        },
-        {
-          "id": "b",
-          "text": "Manassés"
-        },
-        {
-          "id": "c",
-          "text": "seu"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "falou",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
-      "feedbackWrong": {
-        "b": "Não é esse o destaque.",
-        "c": "Não é esse o destaque."
-      },
-      "hint": "Procure no versículo o trecho pedido.",
-      "learningObjective": "Identificar no texto.",
-      "evidence": [
-        "2 Crônicas 33:10"
-      ]
+     "id": "b",
+     "text": "cadeias"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo 2 Crônicas 33:12, o que o texto destaca?",
-      "verseRef": "2 Crônicas 33:12",
-      "options": [
-        {
-          "id": "a",
-          "text": "A presença de E ele no relato"
-        },
-        {
-          "id": "b",
-          "text": "A ausência total de nomes"
-        },
-        {
-          "id": "c",
-          "text": "A proibição de orar"
-        },
-        {
-          "id": "d",
-          "text": "A destruição de toda a terra"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E ele, angustiado, suplicou deveras ao",
-      "feedbackCorrect": "O versículo traz esse elemento no relato.",
-      "feedbackWrong": {
-        "b": "O texto nomeia pessoas e ações.",
-        "c": "Não há essa proibição aqui.",
-        "d": "Isso não é o que o versículo diz."
-      },
-      "hint": "Leia o que o versículo afirma.",
-      "learningObjective": "Identificar o fato do texto.",
-      "evidence": [
-        "2 Crônicas 33:12"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte 2 Crônicas 33:10 na ordem do texto.",
-      "verseRef": "2 Crônicas 33:10",
-      "options": [
-        {
-          "id": "a",
-          "text": "E o Senhor falou"
-        },
-        {
-          "id": "b",
-          "text": "Manassés e ao seu povo"
-        },
-        {
-          "id": "c",
-          "text": "mas eles não deram ouvidos"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "E o Senhor falou a",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a ordem do texto."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Reconhecer a ordem do texto.",
-      "evidence": [
-        "2 Crônicas 33:10"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em 2 Crônicas 33:12, que palavra importante o texto usa?",
-      "verseRef": "2 Crônicas 33:12",
-      "options": [
-        {
-          "id": "a",
-          "text": "suplicou"
-        },
-        {
-          "id": "b",
-          "text": "angustiado"
-        },
-        {
-          "id": "c",
-          "text": "deveras"
-        }
-      ],
-      "correctOptionId": "b",
-      "evidenceSpan": "E ele, angustiado, suplicou deveras ao Senhor, seu",
-      "feedbackCorrect": "Essa é a palavra que o versículo usa.",
-      "feedbackWrong": {
-        "a": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Veja a palavra que falta no sentido do versículo.",
-      "learningObjective": "Lembrar a palavra do texto.",
-      "evidence": [
-        "2 Crônicas 33:12"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que 2 Crônicas 33:10 comunica que se liga a este contexto?",
-      "verseRef": "2 Crônicas 33:10",
-      "passageA": {
-        "ref": "2 Crônicas 33:10"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Levado a Babilônia, Manassés se humilha e o Senhor o restaura."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Tema da passagem"
-        },
-        {
-          "id": "b",
-          "text": "Negação total do texto"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de qualquer nome"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E o Senhor falou a Manassés e ao seu",
-      "feedbackCorrect": "O versículo e o contexto da cena se encontram.",
-      "feedbackWrong": {
-        "b": "O texto afirma, não nega tudo.",
-        "c": "Há nomes e ações no trecho."
-      },
-      "hint": "Compare os dois textos com atenção.",
-      "learningObjective": "Ligar o versículo ao contexto.",
-      "evidence": [
-        "2 Crônicas 33:10"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em 2 Crônicas 33:14 o nome Depois está ausente do versículo",
-      "verseRef": "2 Crônicas 33:14",
-      "correctOptionId": "false",
-      "evidenceSpan": "Depois",
-      "feedbackCorrect": "O versículo contém \"Depois\".",
-      "feedbackWrong": {
-        "true": "Releia 2 Crônicas 33:14: \"Depois\" aparece no texto."
-      },
-      "hint": "Compare a afirmação com o versículo.",
-      "learningObjective": "Conferir o fato no texto.",
-      "evidence": [
-        "2 Crônicas 33:14"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em 2 Crônicas 33:10, toque a palavra que marca a relação no texto.",
-      "verseRef": "2 Crônicas 33:10",
-      "options": [
-        {
-          "id": "a",
-          "text": "Manassés"
-        },
-        {
-          "id": "b",
-          "text": "seu"
-        },
-        {
-          "id": "c",
-          "text": "povo"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Manassés",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
-      "feedbackWrong": {
-        "b": "Não é esse o destaque.",
-        "c": "Não é esse o destaque."
-      },
-      "hint": "Procure no versículo o trecho pedido.",
-      "learningObjective": "Reconhecer o marcador.",
-      "evidence": [
-        "2 Crônicas 33:10"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Como 2 Crônicas 33:14 se relaciona com o restante do trecho?",
-      "verseRef": "2 Crônicas 33:14",
-      "options": [
-        {
-          "id": "a",
-          "text": "Aprofunda a causa, o contraste ou o resultado da ação"
-        },
-        {
-          "id": "b",
-          "text": "Apaga tudo o que veio antes"
-        },
-        {
-          "id": "c",
-          "text": "Introduz um livro diferente da Bíblia"
-        },
-        {
-          "id": "d",
-          "text": "Nega que Deus age na história"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Depois disso",
-      "feedbackCorrect": "O versículo avança a lógica do trecho.",
-      "feedbackWrong": {
-        "b": "O texto continua a mesma cena.",
-        "c": "Continuamos no mesmo livro.",
-        "d": "O trecho registra a ação divina ou humana."
-      },
-      "hint": "Pense na função deste versículo no fluxo.",
-      "learningObjective": "Relacionar partes do texto.",
-      "evidence": [
-        "2 Crônicas 33:14"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Como avança o movimento deste trecho?",
-      "verseRef": "2 Crônicas 33:12",
-      "options": [
-        {
-          "id": "a",
-          "text": "A ação inicial se apresenta"
-        },
-        {
-          "id": "b",
-          "text": "A decisão ou conflito avança"
-        },
-        {
-          "id": "c",
-          "text": "O resultado fecha o trecho"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "E ele, angustiado, suplicou deveras ao",
-      "feedbackCorrect": "Esse é o movimento do trecho.",
-      "feedbackWrong": {
-        "default": "Siga a ordem dos movimentos."
-      },
-      "hint": "Pense no começo, meio e fim.",
-      "learningObjective": "Compreender o movimento.",
-      "evidence": [
-        "2 Crônicas 33:12"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em 2 Crônicas 33:14, que palavra carrega a relação ou a ação?",
-      "verseRef": "2 Crônicas 33:14",
-      "options": [
-        {
-          "id": "a",
-          "text": "disso"
-        },
-        {
-          "id": "b",
-          "text": "Depois"
-        },
-        {
-          "id": "c",
-          "text": "edificou"
-        }
-      ],
-      "correctOptionId": "b",
-      "evidenceSpan": "Depois disso",
-      "feedbackCorrect": "Essa é a palavra que o versículo usa.",
-      "feedbackWrong": {
-        "a": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Veja a palavra que falta no sentido do versículo.",
-      "learningObjective": "Lembrar a palavra do texto.",
-      "evidence": [
-        "2 Crônicas 33:14"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga 2 Crônicas 33:12 a Salmos 23:1?",
-      "verseRef": "2 Crônicas 33:12",
-      "passageA": {
-        "ref": "2 Crônicas 33:12"
-      },
-      "passageB": {
-        "ref": "Salmos 23:1"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "O Senhor é meu pastor"
-        },
-        {
-          "id": "b",
-          "text": "Negação da fé bíblica"
-        },
-        {
-          "id": "c",
-          "text": "Fim de toda oração"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E ele, angustiado, suplicou deveras ao",
-      "feedbackCorrect": "Os dois textos se encontram nesse tema.",
-      "feedbackWrong": {
-        "b": "O vínculo é de fé, não de negação.",
-        "c": "Não é o fim da oração."
-      },
-      "hint": "Compare o tema dos dois textos.",
-      "learningObjective": "Relacionar ao texto cruzado.",
-      "evidence": [
-        "2 Crônicas 33:12",
-        "Salmos 23:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "Em 2 Crônicas 33:16 aparece a palavra Restaurou",
-      "verseRef": "2 Crônicas 33:16",
-      "correctOptionId": "true",
-      "evidenceSpan": "Restaurou o altar do Senhor",
-      "feedbackCorrect": "O versículo traz \"Restaurou\" no texto.",
-      "feedbackWrong": {
-        "false": "Releia 2 Crônicas 33:16: a palavra está no versículo."
-      },
-      "hint": "Compare a afirmação com o versículo.",
-      "learningObjective": "Conferir o fato no texto.",
-      "evidence": [
-        "2 Crônicas 33:16"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em 2 Crônicas 33:16, toque o trecho que sustenta a leitura da cena.",
-      "verseRef": "2 Crônicas 33:16",
-      "options": [
-        {
-          "id": "a",
-          "text": "Restaurou"
-        },
-        {
-          "id": "b",
-          "text": "altar"
-        },
-        {
-          "id": "c",
-          "text": "ofereceu"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Restaurou",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
-      "feedbackWrong": {
-        "b": "Não é esse o destaque.",
-        "c": "Não é esse o destaque."
-      },
-      "hint": "Procure no versículo o trecho pedido.",
-      "learningObjective": "Identificar no texto.",
-      "evidence": [
-        "2 Crônicas 33:16"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Que leitura o trecho sustenta?",
-      "verseRef": "2 Crônicas 33:16",
-      "options": [
-        {
-          "id": "a",
-          "text": "Angustiado, ele suplicou ao Senhor; Deus se deixou achar e o trouxe de volta a Jerusa"
-        },
-        {
-          "id": "b",
-          "text": "Deus nunca age na história deste povo"
-        },
-        {
-          "id": "c",
-          "text": "O texto elogia a idolatria como caminho"
-        },
-        {
-          "id": "d",
-          "text": "Não há pecado nem juízo em nenhuma linha"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Restaurou o altar do Senhor",
-      "feedbackCorrect": "Essa leitura cabe no que o texto afirma.",
-      "feedbackWrong": {
-        "b": "O trecho registra a ação de Deus.",
-        "c": "O texto não elogia a idolatria.",
-        "d": "Há falhas e juízos no relato bíblico."
-      },
-      "hint": "Compare cada opção com o trecho.",
-      "learningObjective": "Escolher a interpretação sustentável.",
-      "evidence": [
-        "2 Crônicas 33:16"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência revela o sentido da cena?",
-      "verseRef": "2 Crônicas 33:16",
-      "options": [
-        {
-          "id": "a",
-          "text": "A promessa ou chamado se anuncia"
-        },
-        {
-          "id": "b",
-          "text": "A resposta humana se manifesta"
-        },
-        {
-          "id": "c",
-          "text": "O Senhor confirma o caminho"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Restaurou o altar do Senhor",
-      "feedbackCorrect": "Esse é o movimento do trecho.",
-      "feedbackWrong": {
-        "default": "Siga a ordem dos movimentos."
-      },
-      "hint": "Pense no começo, meio e fim.",
-      "learningObjective": "Compreender o movimento.",
-      "evidence": [
-        "2 Crônicas 33:16"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em 2 Crônicas 33:10, que termo carrega o sentido da cena?",
-      "verseRef": "2 Crônicas 33:10",
-      "options": [
-        {
-          "id": "a",
-          "text": "falou"
-        },
-        {
-          "id": "b",
-          "text": "Senhor"
-        },
-        {
-          "id": "c",
-          "text": "Manassés"
-        }
-      ],
-      "correctOptionId": "b",
-      "evidenceSpan": "E o Senhor falou a Manassés e ao seu povo",
-      "feedbackCorrect": "O termo \"Senhor\" carrega o sentido da cena.",
-      "feedbackWrong": {
-        "a": "Esse não é o termo central aqui.",
-        "c": "Esse não é o termo central aqui."
-      },
-      "hint": "Veja a palavra que nomeia a ideia da cena.",
-      "learningObjective": "Lembrar o termo teológico.",
-      "evidence": [
-        "2 Crônicas 33:10"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga 2 Crônicas 33:16 a Salmos 46:1?",
-      "verseRef": "2 Crônicas 33:16",
-      "passageA": {
-        "ref": "2 Crônicas 33:16"
-      },
-      "passageB": {
-        "ref": "Salmos 46:1"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Deus é refúgio e força"
-        },
-        {
-          "id": "b",
-          "text": "Recusa de toda esperança"
-        },
-        {
-          "id": "c",
-          "text": "Culto aos ídolos das nações"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Restaurou o altar do Senhor",
-      "feedbackCorrect": "Os textos se encontram nesse tema de fé.",
-      "feedbackWrong": {
-        "b": "O vínculo aponta esperança, não recusa.",
-        "c": "Não é culto idólatra."
-      },
-      "hint": "Compare o tema dos dois textos.",
-      "learningObjective": "Ligar ao texto cruzado de cumprimento.",
-      "evidence": [
-        "2 Crônicas 33:16",
-        "Salmos 46:1"
-      ]
+     "id": "c",
+     "text": "Babilônia"
     }
-  ]
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "amarraram-no com cadeias",
+   "feedbackCorrect": "Cativeiro.",
+   "feedbackWrong": {
+    "a": "\"exército\" o prendeu.",
+    "c": "\"Babilônia\" foi o destino."
+   },
+   "hint": "Os ganchos serviram para prender; o verbo amarrar pede outro instrumento.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (33:11).",
+   "evidence": [
+    "2 Crônicas 33:11"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo 2 Crônicas 33:13, o que Manassés reconheceu?",
+   "verseRef": "2 Crônicas 33:13",
+   "options": [
+    {
+     "id": "a",
+     "text": "Que a Babilônia era invencível"
+    },
+    {
+     "id": "b",
+     "text": "Que os ídolos o tinham salvado"
+    },
+    {
+     "id": "c",
+     "text": "Que seu reino estava perdido"
+    },
+    {
+     "id": "d",
+     "text": "Que o Senhor era o verdadeiro Deus"
+    }
+   ],
+   "correctOptionId": "d",
+   "evidenceSpan": "Manassés reconheceu que o Senhor era Deus",
+   "feedbackCorrect": "Conversão.",
+   "feedbackWrong": {
+    "a": "Não é Babilônia.",
+    "b": "Não foram ídolos.",
+    "c": "Voltou ao reino."
+   },
+   "hint": "Pense no fim da volta.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (33:13).",
+   "evidence": [
+    "2 Crônicas 33:13"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte 2 Crônicas 33:16 na ordem do texto.",
+   "verseRef": "2 Crônicas 33:16",
+   "options": [
+    {
+     "id": "a",
+     "text": "e ordenou a Judá que servisse ao Senhor, Deus de Israel"
+    },
+    {
+     "id": "b",
+     "text": "Restaurou o altar do Senhor"
+    },
+    {
+     "id": "c",
+     "text": "ofereceu sobre ele ofertas pacíficas e de agradecimento"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "c",
+    "a"
+   ],
+   "evidenceSpan": "servisse ao Senhor",
+   "feedbackCorrect": "Reforma.",
+   "feedbackWrong": {
+    "default": "A ordem a Judá vem no fim."
+   },
+   "hint": "Veja o arrependimento de Manassés passar da vida dele para a vida de Judá.",
+   "learningObjective": "Reconhecer a sequência do texto (33:16).",
+   "evidence": [
+    "2 Crônicas 33:16"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em 2 Crônicas 33:11: \"e o levaram à ___\"",
+   "verseRef": "2 Crônicas 33:11",
+   "options": [
+    {
+     "id": "a",
+     "text": "Babilônia"
+    },
+    {
+     "id": "b",
+     "text": "Assíria"
+    },
+    {
+     "id": "c",
+     "text": "Nínive"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "o levaram à Babilônia",
+   "feedbackCorrect": "Cativeiro.",
+   "feedbackWrong": {
+    "b": "Assíria muda o lugar.",
+    "c": "Nínive muda o lugar."
+   },
+   "hint": "Lembre os príncipes do exército.",
+   "learningObjective": "Lembrar a palavra exata do versículo (33:11).",
+   "evidence": [
+    "2 Crônicas 33:11"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que 2 Crônicas 33:13 mostra?",
+   "verseRef": "2 Crônicas 33:13",
+   "passageA": {
+    "ref": "2 Crônicas 33:13"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "Manassés foi o rei mais idólatra de Judá e encheu o templo de ídolos."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Nenhum pecador está longe demais"
+    },
+    {
+     "id": "b",
+     "text": "Manassés não precisava de perdão"
+    },
+    {
+     "id": "c",
+     "text": "Deus rejeita reis idólatras"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "Deus se tornou favorável a ele",
+   "feedbackCorrect": "Graça.",
+   "feedbackWrong": {
+    "b": "Precisava.",
+    "c": "Deus o ouviu."
+   },
+   "hint": "Veja como Deus responde.",
+   "learningObjective": "Ligar o versículo ao seu contexto (33:13).",
+   "evidence": [
+    "2 Crônicas 33:13"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em 2 Crônicas 33:15, Manassés deixou os ídolos na casa do Senhor.",
+   "verseRef": "2 Crônicas 33:15",
+   "correctOptionId": "false",
+   "evidenceSpan": "removeu da casa do Senhor os deuses estranhos",
+   "feedbackCorrect": "Reforma.",
+   "feedbackWrong": {
+    "true": "O verso diz que ele os removeu."
+   },
+   "hint": "Repare no que saiu da casa do Senhor.",
+   "learningObjective": "Julgar uma afirmação pelo texto (33:15).",
+   "evidence": [
+    "2 Crônicas 33:15"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em 2 Crônicas 33:12, toque o estado de Manassés ao suplicar.",
+   "verseRef": "2 Crônicas 33:12",
+   "options": [
+    {
+     "id": "a",
+     "text": "angustiado"
+    },
+    {
+     "id": "b",
+     "text": "Deus"
+    },
+    {
+     "id": "c",
+     "text": "pais"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "E ele, angustiado",
+   "feedbackCorrect": "Aflição.",
+   "feedbackWrong": {
+    "b": "\"Deus\" ouve.",
+    "c": "\"pais\" é o Deus deles."
+   },
+   "hint": "Preso com ganchos na Babilônia, ache como ele estava quando orou.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (33:12).",
+   "evidence": [
+    "2 Crônicas 33:12"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Por que os assírios prenderam Manassés em 2 Crônicas 33:10–11?",
+   "verseRef": "2 Crônicas 33:10–11",
+   "options": [
+    {
+     "id": "a",
+     "text": "Porque ele e o povo não ouviram o Senhor"
+    },
+    {
+     "id": "b",
+     "text": "Porque ele atacou a Assíria sem motivo"
+    },
+    {
+     "id": "c",
+     "text": "Porque deixou de pagar tributo à Babilônia"
+    },
+    {
+     "id": "d",
+     "text": "Porque o profeta pediu que fosse preso"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "Por causa disso",
+   "feedbackCorrect": "Disciplina.",
+   "feedbackWrong": {
+    "b": "Não atacou.",
+    "c": "Não é tributo.",
+    "d": "Não houve pedido."
+   },
+   "hint": "Pense na fala ignorada.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (33:10–11).",
+   "evidence": [
+    "2 Crônicas 33:10–11"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança 2 Crônicas 33:12–13?",
+   "verseRef": "2 Crônicas 33:12–13",
+   "options": [
+    {
+     "id": "a",
+     "text": "Deus ouve e o traz de volta"
+    },
+    {
+     "id": "b",
+     "text": "Manassés reconhece o Senhor"
+    },
+    {
+     "id": "c",
+     "text": "Manassés se humilha e suplica"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "a",
+    "b"
+   ],
+   "evidenceSpan": "o Senhor era Deus",
+   "feedbackCorrect": "Conversão.",
+   "feedbackWrong": {
+    "default": "O reconhecimento vem por último."
+   },
+   "hint": "Pense na súplica, na resposta e na fé.",
+   "learningObjective": "Reconhecer a sequência do texto (33:12–13).",
+   "evidence": [
+    "2 Crônicas 33:12–13"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em 2 Crônicas 33:14: \"à entrada da Porta do ___\"",
+   "verseRef": "2 Crônicas 33:14",
+   "options": [
+    {
+     "id": "a",
+     "text": "Gado"
+    },
+    {
+     "id": "b",
+     "text": "Leste"
+    },
+    {
+     "id": "c",
+     "text": "Peixe"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "Porta do Peixe",
+   "feedbackCorrect": "Defesa.",
+   "feedbackWrong": {
+    "a": "Gado muda o nome.",
+    "b": "Leste muda o nome."
+   },
+   "hint": "Lembre o muro externo.",
+   "learningObjective": "Lembrar a palavra exata do versículo (33:14).",
+   "evidence": [
+    "2 Crônicas 33:14"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga 2 Crônicas 33:13 a Lucas 15:20?",
+   "verseRef": "2 Crônicas 33:13",
+   "passageA": {
+    "ref": "2 Crônicas 33:13",
+    "text": "o trouxe de volta a Jerusalém"
+   },
+   "passageB": {
+    "ref": "Lucas 15:20"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "O Pai acolhe quem volta"
+    },
+    {
+     "id": "b",
+     "text": "O Pai rejeita o filho"
+    },
+    {
+     "id": "c",
+     "text": "O filho nunca volta"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "de volta",
+   "feedbackCorrect": "Lucas ecoa.",
+   "feedbackWrong": {
+    "b": "Recebe.",
+    "c": "Ele volta."
+   },
+   "hint": "Pense no filho pródigo.",
+   "learningObjective": "Ligar o versículo ao seu contexto (33:13).",
+   "evidence": [
+    "2 Crônicas 33:13",
+    "Lucas 15:20"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em 2 Crônicas 33:13, Deus ouviu a súplica de Manassés e o trouxe de volta.",
+   "verseRef": "2 Crônicas 33:13",
+   "correctOptionId": "true",
+   "evidenceSpan": "ouvindo sua súplica, e o trouxe de volta",
+   "feedbackCorrect": "Graça.",
+   "feedbackWrong": {
+    "false": "O verso diz isso."
+   },
+   "hint": "Repare na resposta de Deus.",
+   "learningObjective": "Julgar uma afirmação pelo texto (33:13).",
+   "evidence": [
+    "2 Crônicas 33:13"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em 2 Crônicas 33:16, toque o que Manassés restaurou.",
+   "verseRef": "2 Crônicas 33:16",
+   "options": [
+    {
+     "id": "a",
+     "text": "altar"
+    },
+    {
+     "id": "b",
+     "text": "ofertas"
+    },
+    {
+     "id": "c",
+     "text": "Judá"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "Restaurou o altar do Senhor",
+   "feedbackCorrect": "Culto.",
+   "feedbackWrong": {
+    "b": "\"ofertas\" foram oferecidas.",
+    "c": "\"Judá\" recebeu a ordem."
+   },
+   "hint": "As ofertas foram feitas sobre algo que ele precisou consertar antes.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (33:16).",
+   "evidence": [
+    "2 Crônicas 33:16"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura 2 Crônicas 33:15–16 sustenta?",
+   "verseRef": "2 Crônicas 33:15–16",
+   "options": [
+    {
+     "id": "a",
+     "text": "A conversão de Manassés ficou só nas palavras"
+    },
+    {
+     "id": "b",
+     "text": "A conversão real aparece em mudança concreta no culto"
+    },
+    {
+     "id": "c",
+     "text": "Manassés manteve os altares no monte da casa"
+    },
+    {
+     "id": "d",
+     "text": "O povo foi proibido de servir ao Senhor"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "removeu da casa do Senhor os deuses estranhos",
+   "feedbackCorrect": "Fruto.",
+   "feedbackWrong": {
+    "a": "Não só palavras.",
+    "c": "Removeu.",
+    "d": "Ordenou servir."
+   },
+   "hint": "Pense em ídolos fora e altar restaurado.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (33:15–16).",
+   "evidence": [
+    "2 Crônicas 33:15–16"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de 2 Crônicas 33:14–15?",
+   "verseRef": "2 Crônicas 33:14–15",
+   "options": [
+    {
+     "id": "a",
+     "text": "Remove os deuses estranhos"
+    },
+    {
+     "id": "b",
+     "text": "Põe comandantes nas cidades"
+    },
+    {
+     "id": "c",
+     "text": "Edifica o muro externo"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "b",
+    "a"
+   ],
+   "evidenceSpan": "os lançou para fora da cidade",
+   "feedbackCorrect": "Reforma.",
+   "feedbackWrong": {
+    "default": "Os ídolos vêm por último."
+   },
+   "hint": "Pense no muro, nos chefes e na limpeza.",
+   "learningObjective": "Reconhecer a sequência do texto (33:14–15).",
+   "evidence": [
+    "2 Crônicas 33:14–15"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em 2 Crônicas 33:16: \"ofertas pacíficas e de ___\"",
+   "verseRef": "2 Crônicas 33:16",
+   "options": [
+    {
+     "id": "a",
+     "text": "purificação"
+    },
+    {
+     "id": "b",
+     "text": "agradecimento"
+    },
+    {
+     "id": "c",
+     "text": "expiação"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "de agradecimento",
+   "feedbackCorrect": "Gratidão.",
+   "feedbackWrong": {
+    "a": "Purificação muda a palavra.",
+    "c": "Expiação muda a palavra."
+   },
+   "hint": "Lembre o altar restaurado.",
+   "learningObjective": "Lembrar a palavra exata do versículo (33:16).",
+   "evidence": [
+    "2 Crônicas 33:16"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga 2 Crônicas 33:13 a 2 Coríntios 7:10?",
+   "verseRef": "2 Crônicas 33:13",
+   "passageA": {
+    "ref": "2 Crônicas 33:13",
+    "text": "Manassés reconheceu que o Senhor era Deus"
+   },
+   "passageB": {
+    "ref": "2 Coríntios 7:10"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Tristeza não muda o coração"
+    },
+    {
+     "id": "b",
+     "text": "Arrependimento é impossível"
+    },
+    {
+     "id": "c",
+     "text": "Tristeza segundo Deus gera arrependimento"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "reconheceu",
+   "feedbackCorrect": "Paulo ecoa.",
+   "feedbackWrong": {
+    "a": "Gera.",
+    "b": "É possível."
+   },
+   "hint": "A angústia de Manassés virou súplica; Paulo fala dessa virada.",
+   "learningObjective": "Ligar o versículo ao seu contexto (33:13).",
+   "evidence": [
+    "2 Crônicas 33:13",
+    "2 Coríntios 7:10"
+   ]
+  }
+ ]
 }

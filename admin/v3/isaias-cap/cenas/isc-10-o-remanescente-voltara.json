@@ -205,11 +205,11 @@
       "options": [
         {
           "id": "a",
-          "text": "pescoço"
+          "text": "ombro"
         },
         {
           "id": "b",
-          "text": "ombro"
+          "text": "pescoço"
         },
         {
           "id": "c",
@@ -221,10 +221,10 @@
       "evidenceSpan": "o jugo será despedaçado por causa da unção",
       "feedbackCorrect": "A unção é a causa anunciada.",
       "feedbackWrong": {
-        "a": "Pescoço leva o jugo; a causa é a unção.",
-        "b": "Ombro recebe o peso removido."
+        "a": "Ombro recebe o peso removido.",
+        "b": "Pescoço leva o jugo; a causa é a unção."
       },
-      "hint": "Leia o \"por causa da\".",
+      "hint": "O jugo não cai por força do povo, mas pelo óleo de Deus.",
       "learningObjective": "Identificar a causa do jugo quebrado.",
       "evidence": [
         "Isaías 10:27"
@@ -245,11 +245,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Para a Assíria"
+          "text": "Para o Egito"
         },
         {
           "id": "b",
-          "text": "Para o Egito"
+          "text": "Para o Deus forte"
         },
         {
           "id": "c",
@@ -257,19 +257,19 @@
         },
         {
           "id": "d",
-          "text": "Para o Deus forte"
+          "text": "Para a Assíria"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "os remanescentes de Jacó para o Deus forte",
       "feedbackCorrect": "O retorno é ao Deus forte.",
       "feedbackWrong": {
-        "a": "A Assíria é a ameaça, não o destino.",
-        "b": "Egito é comparação do passado no v.24.",
-        "c": "Eles deixam de apoiar-se no algoz."
+        "a": "Egito é comparação do passado no v.24.",
+        "c": "Eles deixam de apoiar-se no algoz.",
+        "d": "A Assíria é a ameaça, não o destino."
       },
-      "hint": "Veja o fim do versículo.",
+      "hint": "Os que se apoiavam no agressor voltam para o Deus de Jacó.",
       "learningObjective": "Notar o destino da volta.",
       "evidence": [
         "Isaías 10:21"
@@ -335,7 +335,7 @@
       "options": [
         {
           "id": "a",
-          "text": "flagelo"
+          "text": "restante"
         },
         {
           "id": "b",
@@ -343,16 +343,16 @@
         },
         {
           "id": "c",
-          "text": "restante"
+          "text": "flagelo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "o restante se converterá",
       "feedbackCorrect": "Nem todos; o restante se converterá.",
       "feedbackWrong": {
-        "a": "Flagelo é o juízo contra a Assíria.",
-        "b": "Bastão é a vara da Assíria."
+        "b": "Bastão é a vara da Assíria.",
+        "c": "Flagelo é o juízo contra a Assíria."
       },
       "hint": "Quem se converterá apesar da multidão?",
       "learningObjective": "Lembrar o restante que se converte.",
@@ -383,7 +383,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Apoio no Santo"
+          "text": "Apoio no algoz"
         },
         {
           "id": "b",
@@ -391,16 +391,16 @@
         },
         {
           "id": "c",
-          "text": "Apoio no algoz"
+          "text": "Apoio no Santo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "se apoiarão no Senhor, o Santo de Israel",
       "feedbackCorrect": "O novo apoio é o Santo de Israel.",
       "feedbackWrong": {
-        "b": "Há apoio explícito no Senhor.",
-        "c": "Eles não se apoiarão mais no que os feriu."
+        "a": "Eles não se apoiarão mais no que os feriu.",
+        "b": "Há apoio explícito no Senhor."
       },
       "hint": "Veja em quem se apoiarão.",
       "learningObjective": "Ligar o apoio ao contexto do remanescente.",
@@ -498,29 +498,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Só a Assíria recebe o remanescente"
-        },
-        {
-          "id": "b",
           "text": "Deixam o algoz e se voltam ao Deus forte"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "A volta dispensa qualquer apoio"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Continuam no apoio de quem os feriu"
+        },
+        {
+          "id": "d",
+          "text": "Só a Assíria recebe o remanescente"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "os remanescentes de Jacó para o Deus forte",
       "feedbackCorrect": "Troca de apoio e volta andam juntas.",
       "feedbackWrong": {
-        "a": "A Assíria é a ameaça.",
-        "c": "Há apoio no Santo.",
-        "d": "O texto diz que não se apoiarão mais nele."
+        "b": "Há apoio no Santo.",
+        "c": "O texto diz que não se apoiarão mais nele.",
+        "d": "A Assíria é a ameaça."
       },
       "hint": "Una o v.20 ao v.21.",
       "learningObjective": "Relacionar apoio e volta.",
@@ -607,7 +607,7 @@
         "a": "\"Logo\" não é a palavra do texto.",
         "c": "O versículo começa com Porque."
       },
-      "hint": "É a primeira palavra do versículo.",
+      "hint": "Explica por que só um resto voltará, mesmo sendo povo numeroso.",
       "learningObjective": "Lembrar o marcador causal.",
       "evidence": [
         "Isaías 10:22"
@@ -712,7 +712,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Naquele dia"
+          "text": "Santo de Israel"
         },
         {
           "id": "b",
@@ -720,16 +720,16 @@
         },
         {
           "id": "c",
-          "text": "Santo de Israel"
+          "text": "Naquele dia"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "se apoiarão no Senhor, o Santo de Israel",
       "feedbackCorrect": "O Santo de Israel é o novo apoio.",
       "feedbackWrong": {
-        "a": "Naquele dia marca o tempo.",
-        "b": "Quem feriu é o apoio abandonado."
+        "b": "Quem feriu é o apoio abandonado.",
+        "c": "Naquele dia marca o tempo."
       },
       "hint": "Veja o título no fim do apoio.",
       "learningObjective": "Sustentar o apoio no Santo.",
@@ -752,29 +752,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O restante volta ao Santo e o jugo cai pela unção"
-        },
-        {
-          "id": "b",
-          "text": "A Assíria nunca será julgada"
-        },
-        {
-          "id": "c",
           "text": "Não há esperança para Sião"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Todo o povo numeroso permanece no algoz"
+        },
+        {
+          "id": "c",
+          "text": "O restante volta ao Santo e o jugo cai pela unção"
+        },
+        {
+          "id": "d",
+          "text": "A Assíria nunca será julgada"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o jugo será despedaçado por causa da unção",
       "feedbackCorrect": "Remanescente, Santo e unção resumem a cena.",
       "feedbackWrong": {
-        "b": "Há flagelo contra ela.",
-        "c": "Há \"Não temas\" e jugo quebrado.",
-        "d": "Há restante que se converte e troca o apoio."
+        "a": "Há \"Não temas\" e jugo quebrado.",
+        "b": "Há restante que se converte e troca o apoio.",
+        "d": "Há flagelo contra ela."
       },
       "hint": "Una volta e unção.",
       "learningObjective": "Escolher a leitura do arco.",
@@ -835,35 +835,35 @@
       "difficulty": "profundezas",
       "type": "complete",
       "skill": "interpret",
-      "question": "Em Isaías 10:27, o ___ será despedaçado por causa da unção.",
-      "prompt": "Em Isaías 10:27, o ___ será despedaçado por causa da unção.",
-      "cue": "Em Isaías 10:27, o ___ será despedaçado por causa da unção.",
+      "question": "Em Isaías 10:27, o ___ será removido do teu ombro.",
+      "prompt": "Em Isaías 10:27, o ___ será removido do teu ombro.",
+      "cue": "Em Isaías 10:27, o ___ será removido do teu ombro.",
       "verseRef": "Isaías 10:27",
       "passageText": "E acontecerá, nesse dia, que o peso será removido do teu ombro, e o jugo do teu pescoço; o jugo será despedaçado por causa da unção.",
-      "template": "E acontecerá, nesse dia, que o peso será removido do teu ombro, e o ___ do teu pescoço; o jugo será despedaçado por causa da unção.",
+      "template": "E acontecerá, nesse dia, que o ___ será removido do teu ombro, e o jugo do teu pescoço; o jugo será despedaçado por causa da unção.",
       "options": [
         {
           "id": "a",
-          "text": "areia"
-        },
-        {
-          "id": "b",
           "text": "restante"
         },
         {
+          "id": "b",
+          "text": "peso"
+        },
+        {
           "id": "c",
-          "text": "jugo"
+          "text": "areia"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o jugo será despedaçado por causa da unção",
       "feedbackCorrect": "Jugo é o termo da opressão quebrada.",
       "feedbackWrong": {
-        "a": "Areia compara a multidão de Israel.",
-        "b": "Restante é quem se converte."
+        "a": "Restante é quem se converte.",
+        "c": "Areia compara a multidão de Israel."
       },
-      "hint": "O que será despedaçado?",
+      "hint": "É o fardo que o opressor punha sobre o ombro de Israel.",
       "learningObjective": "Lembrar o termo teológico da libertação.",
       "evidence": [
         "Isaías 10:27"
@@ -896,20 +896,20 @@
         },
         {
           "id": "b",
-          "text": "Jugo eterno"
+          "text": "Unção do Senhor"
         },
         {
           "id": "c",
-          "text": "Unção do Senhor"
+          "text": "Jugo eterno"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o jugo será despedaçado por causa da unção",
       "feedbackCorrect": "A unção liga libertação e resposta do Senhor.",
       "feedbackWrong": {
         "a": "Há livramento pela unção.",
-        "b": "O jugo é despedaçado."
+        "c": "O jugo é despedaçado."
       },
       "hint": "Compare a unção.",
       "learningObjective": "Ligar a unção aos Salmos.",

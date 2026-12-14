@@ -1,712 +1,701 @@
 {
-  "study": {
-    "passageRef": "Números 18:1–6",
-    "passages": [
-      {
-        "ref": "Números 18:1–6"
-      },
-      {
-        "ref": "Números 18:7"
-      }
-    ],
-    "context": "Cena de Levai a iniquidade: o Senhor instrui Israel sobre culto, pureza e vida santa.",
-    "keyword": "Senhor",
-    "keywordGloss": "Nome ou título central neste trecho.",
-    "focusQuestion": "O que esta cena pede de você diante de Deus?",
-    "reflectionPrompts": [
-      "Levai a iniquidade",
-      "Fidelidade",
-      "Decisão"
-    ],
-    "facts": [
-      {
-        "text": "Então.",
-        "evidenceRef": "Números 18:1",
-        "evidenceSpan": "Então"
-      },
-      {
-        "text": "E.",
-        "evidenceRef": "Números 18:2",
-        "evidenceSpan": "E"
-      },
-      {
-        "text": "Eles farão o serviço que lhes é devido.",
-        "evidenceRef": "Números 18:3",
-        "evidenceSpan": "Eles farão o serviço que lhes é devido"
-      },
-      {
-        "text": "Eles se ajuntarão a você e farão todo.",
-        "evidenceRef": "Números 18:4",
-        "evidenceSpan": "Eles se ajuntarão a você e farão todo"
-      },
-      {
-        "text": "Portanto.",
-        "evidenceRef": "Números 18:5",
-        "evidenceSpan": "Portanto"
-      },
-      {
-        "text": "Eis.",
-        "evidenceRef": "Números 18:6",
-        "evidenceSpan": "Eis"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "Senhor",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "levitas",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "Israel",
-        "gloss": "Nome ou título central neste trecho."
-      }
-    ],
-    "structure": [
-      {
-        "label": "Então o senhor disse a aarão",
-        "evidenceRef": "Números 18:1"
-      },
-      {
-        "label": "E também levarás contigo os teus",
-        "evidenceRef": "Números 18:2"
-      },
-      {
-        "label": "Eles farão o serviço que lhes",
-        "evidenceRef": "Números 18:3"
-      },
-      {
-        "label": "Eles se ajuntarão a você",
-        "evidenceRef": "Números 18:4"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "resultado",
-        "text": "O texto liga as partes com \"Então\".",
-        "marker": "Então",
-        "evidenceRef": "Números 18:1"
-      },
-      {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"também\".",
-        "marker": "também",
-        "evidenceRef": "Números 18:2"
-      },
-      {
-        "kind": "contraste",
-        "text": "O texto liga as partes com \"porém\".",
-        "marker": "porém",
-        "evidenceRef": "Números 18:3"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "2 Pedro 2:15",
-        "bridge": "Caminho de Balaão"
-      },
-      {
-        "ref": "Deuteronômio 18:18",
-        "bridge": "Profeta como Moisés"
-      },
-      {
-        "ref": "Êxodo 32:26",
-        "bridge": "Levi se põe com o Senhor"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O culto é só formalidade; o Senhor não se importa com o detalhe.",
-        "why": "O texto detalha oferta, sangue e altar com precisão."
-      },
-      {
-        "text": "Qualquer animal ou gesto serve, mesmo contra a regra do texto.",
-        "why": "Há exigências claras: sem defeito, lugar e rito definidos."
-      },
-      {
-        "text": "Santidade é só sentimento, sem distinção prática.",
-        "why": "O texto exige distinguir limpo e imundo, santo e profano."
-      }
-    ],
-    "centralInsight": "O serviço santo é dádiva e peso: só quem foi chamado se chega ao altar.",
-    "anchorQuestion": "O que Números 18:1 destaca neste trecho?"
+ "study": {
+  "passageRef": "Números 18:1–6",
+  "passages": [
+   {
+    "ref": "Números 18:1–6"
+   },
+   {
+    "ref": "Números 18:7"
+   }
+  ],
+  "context": "Depois da vara de Arão, o povo tem medo de se aproximar da tenda. O Senhor explica a Arão o peso e a dádiva do sacerdócio.",
+  "keyword": "Dádiva",
+  "keywordGloss": "Presente dado por Deus; aqui, o próprio sacerdócio.",
+  "focusQuestion": "Você vê o seu serviço a Deus como peso ou como presente?",
+  "reflectionPrompts": [
+   "O peso da iniquidade",
+   "Levitas ajudam",
+   "Sacerdócio como dádiva"
+  ],
+  "facts": [
+   {
+    "text": "Arão e seus filhos levariam a iniquidade do santuário.",
+    "evidenceRef": "Números 18:1",
+    "evidenceSpan": "levarão sobre vocês a iniquidade relacionada ao santuário"
+   },
+   {
+    "text": "Os levitas se juntariam a Arão para servir.",
+    "evidenceRef": "Números 18:2",
+    "evidenceSpan": "para que se ajuntem a ti e te sirvam"
+   },
+   {
+    "text": "Os levitas não podiam tocar os utensílios do santuário.",
+    "evidenceRef": "Números 18:3",
+    "evidenceSpan": "não se aproximarão dos utensílios do santuário"
+   },
+   {
+    "text": "O serviço evitava nova ira sobre Israel.",
+    "evidenceRef": "Números 18:5",
+    "evidenceSpan": "para que não haja novamente ira"
+   },
+   {
+    "text": "O sacerdócio foi dado como dádiva.",
+    "evidenceRef": "Números 18:7",
+    "evidenceSpan": "Eu vos entreguei o sacerdócio como uma dádiva"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "iniquidade",
+    "gloss": "Culpa ligada ao pecado."
+   },
+   {
+    "term": "véu",
+    "gloss": "Cortina que separava o lugar santíssimo."
+   },
+   {
+    "term": "dádiva",
+    "gloss": "Presente de Deus."
+   }
+  ],
+  "structure": [
+   {
+    "label": "O peso dos sacerdotes",
+    "evidenceRef": "Números 18:1"
+   },
+   {
+    "label": "Os levitas ajudam",
+    "evidenceRef": "Números 18:2–4"
+   },
+   {
+    "label": "Para não haver ira",
+    "evidenceRef": "Números 18:5–6"
+   },
+   {
+    "label": "A dádiva do sacerdócio",
+    "evidenceRef": "Números 18:7"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "propósito",
+    "text": "Os sacerdotes servem para que não haja ira contra Israel.",
+    "marker": "para que",
+    "evidenceRef": "Números 18:5"
+   },
+   {
+    "kind": "contraste",
+    "text": "Os levitas servem na tenda, porém não tocam o altar.",
+    "marker": "porém",
+    "evidenceRef": "Números 18:3"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "Hebreus 7:27",
+    "bridge": "Cristo oferece a si mesmo"
+   },
+   {
+    "ref": "1 Pedro 2:9",
+    "bridge": "Sacerdócio real do povo de Deus"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "O sacerdócio era só honra, sem peso.",
+    "why": "Eles levavam a iniquidade do santuário (18:1)."
+   },
+   {
+    "text": "Os levitas podiam servir no altar.",
+    "why": "Não se aproximariam do altar (18:3)."
+   },
+   {
+    "text": "O sacerdócio era conquista de Arão.",
+    "why": "Deus o entregou como dádiva (18:7)."
+   }
+  ],
+  "centralInsight": "O serviço santo é dádiva e peso: só quem foi chamado se chega ao altar.",
+  "anchorQuestion": "Como o Senhor descreve o sacerdócio no verso 7?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Números 18:6, o Senhor diz que tomou os levitas do meio de Israel para servir na tenda da congregação.",
+   "verseRef": "Números 18:6",
+   "correctOptionId": "true",
+   "evidenceSpan": "eu tomei vossos irmãos, os levitas",
+   "feedbackCorrect": "Os levitas são dados para o serviço da tenda.",
+   "feedbackWrong": {
+    "false": "O verso diz que Deus os tomou."
+   },
+   "hint": "Veja quem tomou os levitas e para quê.",
+   "learningObjective": "Julgar uma afirmação pelo texto (18:6).",
+   "evidence": [
+    "Números 18:6"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Números 18:7, toque a cortina por trás da qual os sacerdotes serviam.",
+   "verseRef": "Números 18:7",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Em Números 18:1, o texto inclui Então.",
-      "verseRef": "Números 18:1",
-      "correctOptionId": "true",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Números 18:1 afirma.",
-      "evidence": [
-        "Números 18:1"
-      ]
+     "id": "a",
+     "text": "véu"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Números 18:1, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Números 18:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Então"
-        },
-        {
-          "id": "b",
-          "text": "Senhor"
-        },
-        {
-          "id": "c",
-          "text": "disse"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo destaca Então.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Números 18:1"
-      ]
+     "id": "b",
+     "text": "altar"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Números 18:3, o que o texto apresenta com clareza.",
-      "verseRef": "Números 18:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "E"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total sem nenhuma fala"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer personagem"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de agir no relato"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Números 18:3"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Números 18:2 na ordem do texto.",
-      "verseRef": "Números 18:2",
-      "options": [
-        {
-          "id": "a",
-          "text": "E também levarás contigo"
-        },
-        {
-          "id": "b",
-          "text": "os teus irmãos"
-        },
-        {
-          "id": "c",
-          "text": "tribo de Levi"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "E também levarás contigo",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Números 18:2"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Números 18:4, complete a palavra que o texto usa com peso.",
-      "verseRef": "Números 18:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "Eles"
-        },
-        {
-          "id": "b",
-          "text": "Então"
-        },
-        {
-          "id": "c",
-          "text": "Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Eles",
-      "feedbackCorrect": "A palavra do versículo é Eles.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Números 18:4"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Números 18:1 comunica que se liga a este contexto.",
-      "verseRef": "Números 18:1",
-      "passageA": {
-        "ref": "Números 18:1"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Cena de Levai a iniquidade: o Senhor instrui Israel sobre culto, pureza e vida santa."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Relato ligado ao contexto"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo conversa com o contexto da cena.",
-      "feedbackWrong": {
-        "b": "O texto chama a enfrentar, não a fugir.",
-        "c": "O texto fala no meio da história, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Números 18:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Números 18:1, a palavra Então liga ideias no fluxo do texto.",
-      "verseRef": "Números 18:1",
-      "correctOptionId": "true",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Números 18:1 afirma.",
-      "evidence": [
-        "Números 18:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Números 18:1, toque a palavra que marca a relação no texto.",
-      "verseRef": "Números 18:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Senhor"
-        },
-        {
-          "id": "b",
-          "text": "Então"
-        },
-        {
-          "id": "c",
-          "text": "disse"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Senhor",
-      "feedbackCorrect": "O versículo destaca Senhor.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Números 18:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Segundo Números 18:4, o que o texto apresenta com clareza.",
-      "verseRef": "Números 18:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto afirma que eles se ajuntarão a você e farão todo o trabalho da tenda"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Eles se ajuntarão a você e farão todo",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Números 18:4"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Como avança o movimento desta cena.",
-      "verseRef": "Números 18:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Então o senhor disse a aarão"
-        },
-        {
-          "id": "b",
-          "text": "E também levarás contigo os teus"
-        },
-        {
-          "id": "c",
-          "text": "Eles farão o serviço que lhes"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "Os movimentos seguem a ordem do texto.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do texto.",
-      "evidence": [
-        "Números 18:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Números 18:3, complete a palavra que o texto usa com peso.",
-      "verseRef": "Números 18:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "farão"
-        },
-        {
-          "id": "b",
-          "text": "Então"
-        },
-        {
-          "id": "c",
-          "text": "Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "farão",
-      "feedbackCorrect": "A palavra do versículo é farão.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Números 18:3"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Números 18:1 a 2 Pedro 2:15.",
-      "verseRef": "Números 18:1",
-      "passageA": {
-        "ref": "Números 18:1"
-      },
-      "passageB": {
-        "ref": "2 Pedro 2:15"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Caminho de Balaão"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Números 18:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "O texto permite concluir que Deus está ausente e indiferente.",
-      "verseRef": "Números 18:7",
-      "correctOptionId": "false",
-      "evidenceSpan": "Mas",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Números 18:7 afirma.",
-      "evidence": [
-        "Números 18:7"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Números 18:6, toque o trecho que sustenta a leitura do texto.",
-      "verseRef": "Números 18:6",
-      "options": [
-        {
-          "id": "a",
-          "text": "Eis"
-        },
-        {
-          "id": "b",
-          "text": "tomei"
-        },
-        {
-          "id": "c",
-          "text": "vossos"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Eis",
-      "feedbackCorrect": "O versículo destaca Eis.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Números 18:6"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Segundo Números 18:5, o que o texto apresenta com clareza.",
-      "verseRef": "Números 18:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "O trecho registra o que o Senhor fala e faz"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Portanto",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Números 18:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência mostra a lógica do texto.",
-      "verseRef": "Números 18:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "A cena apresenta a situação"
-        },
-        {
-          "id": "b",
-          "text": "Alguém age ou decide no relato"
-        },
-        {
-          "id": "c",
-          "text": "O trecho chega ao desfecho"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "A lógica vai da situação ao desfecho.",
-      "feedbackWrong": {
-        "default": "Comece pela situação do relato."
-      },
-      "hint": "Da situação ao desfecho.",
-      "learningObjective": "Ver o encadeamento do texto.",
-      "evidence": [
-        "Números 18:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Números 18:5, complete a palavra que o texto usa com peso.",
-      "verseRef": "Números 18:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "Portanto"
-        },
-        {
-          "id": "b",
-          "text": "Então"
-        },
-        {
-          "id": "c",
-          "text": "Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Portanto",
-      "feedbackCorrect": "A palavra do versículo é Portanto.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Números 18:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Números 18:1 a Deuteronômio 18:18.",
-      "verseRef": "Números 18:1",
-      "passageA": {
-        "ref": "Números 18:1"
-      },
-      "passageB": {
-        "ref": "Deuteronômio 18:18"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Profeta como Moisés"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Números 18:1"
-      ]
+     "id": "c",
+     "text": "serviço"
     }
-  ]
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "ao que estiver por trás do véu",
+   "feedbackCorrect": "O véu separava o lugar mais santo.",
+   "feedbackWrong": {
+    "b": "O altar ficava diante do véu.",
+    "c": "\"Serviço\" é a tarefa."
+   },
+   "hint": "Veja o que fica entre o altar e o lugar mais santo.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (18:7).",
+   "evidence": [
+    "Números 18:7"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Números 18:3, do que os levitas não podiam se aproximar?",
+   "verseRef": "Números 18:3",
+   "options": [
+    {
+     "id": "a",
+     "text": "Do altar e dos utensílios santos"
+    },
+    {
+     "id": "b",
+     "text": "Das tendas dos filhos de Arão"
+    },
+    {
+     "id": "c",
+     "text": "Do trabalho da tenda da reunião"
+    },
+    {
+     "id": "d",
+     "text": "Do acampamento das outras tribos"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "não se aproximarão dos utensílios do santuário, nem do altar",
+   "feedbackCorrect": "O altar e os utensílios eram só dos sacerdotes.",
+   "feedbackWrong": {
+    "b": "O texto não proíbe as tendas.",
+    "c": "O trabalho da tenda era deles.",
+    "d": "Eles viviam no acampamento."
+   },
+   "hint": "Veja o limite posto aos levitas.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (18:3).",
+   "evidence": [
+    "Números 18:3"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Números 18:2 na ordem do texto.",
+   "verseRef": "Números 18:2",
+   "options": [
+    {
+     "id": "a",
+     "text": "a tribo de Levi, a tribo de teu pai"
+    },
+    {
+     "id": "b",
+     "text": "para que se ajuntem a ti e te sirvam"
+    },
+    {
+     "id": "c",
+     "text": "E também levarás contigo os teus irmãos"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "a",
+    "b"
+   ],
+   "evidenceSpan": "para que se ajuntem a ti",
+   "feedbackCorrect": "Irmãos, tribo, propósito.",
+   "feedbackWrong": {
+    "default": "O propósito vem depois de nomear a tribo."
+   },
+   "hint": "Pense em quem vem com Arão e para quê.",
+   "learningObjective": "Reconhecer a sequência do texto (18:2).",
+   "evidence": [
+    "Números 18:2"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Números 18:4: \"Eles se ajuntarão a você e farão todo o ___ da tenda da congregação\"",
+   "verseRef": "Números 18:4",
+   "options": [
+    {
+     "id": "a",
+     "text": "trabalho"
+    },
+    {
+     "id": "b",
+     "text": "muro"
+    },
+    {
+     "id": "c",
+     "text": "jardim"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "farão todo o trabalho da tenda",
+   "feedbackCorrect": "Os levitas cuidavam do trabalho da tenda.",
+   "feedbackWrong": {
+    "b": "A tenda não tinha muro.",
+    "c": "Não havia jardim."
+   },
+   "hint": "Pense no que os levitas faziam na tenda, longe do altar.",
+   "learningObjective": "Lembrar a palavra exata do versículo (18:4).",
+   "evidence": [
+    "Números 18:4"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Números 18:1 mostra?",
+   "verseRef": "Números 18:1",
+   "passageA": {
+    "ref": "Números 18:1"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "Depois da revolta de Corá, o povo tinha medo de morrer ao chegar perto da tenda."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Arão e seus filhos levam o peso do santuário"
+    },
+    {
+     "id": "b",
+     "text": "Cada israelita cuida do santuário sozinho"
+    },
+    {
+     "id": "c",
+     "text": "O santuário fica sem ninguém responsável"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "levarão sobre vocês a iniquidade relacionada ao santuário",
+   "feedbackCorrect": "Deus põe a responsabilidade sobre os sacerdotes.",
+   "feedbackWrong": {
+    "b": "O povo não cuida sozinho.",
+    "c": "Arão é o responsável."
+   },
+   "hint": "Veja sobre quem cai o peso do santuário.",
+   "learningObjective": "Ligar o versículo ao seu contexto (18:1).",
+   "evidence": [
+    "Números 18:1"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Números 18:5, o serviço dos sacerdotes no altar serve para que não haja de novo ira contra Israel.",
+   "verseRef": "Números 18:5",
+   "correctOptionId": "true",
+   "evidenceSpan": "para que não haja novamente ira",
+   "feedbackCorrect": "O serviço certo protege o povo.",
+   "feedbackWrong": {
+    "false": "O verso dá esse propósito."
+   },
+   "hint": "Veja a finalidade do serviço do altar.",
+   "learningObjective": "Julgar uma afirmação pelo texto (18:5).",
+   "evidence": [
+    "Números 18:5"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Números 18:3, toque a palavra que limita o serviço dos levitas.",
+   "verseRef": "Números 18:3",
+   "options": [
+    {
+     "id": "a",
+     "text": "serviço"
+    },
+    {
+     "id": "b",
+     "text": "porém"
+    },
+    {
+     "id": "c",
+     "text": "tenda"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "porém não se aproximarão",
+   "feedbackCorrect": "\"Porém\" marca o limite dos levitas.",
+   "feedbackWrong": {
+    "a": "\"Serviço\" é o que fazem.",
+    "c": "\"Tenda\" é onde servem."
+   },
+   "hint": "Procure a palavra que vira do permitido para o proibido.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (18:3).",
+   "evidence": [
+    "Números 18:3"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Em Números 18:4–5, por que o estranho não podia se aproximar?",
+   "verseRef": "Números 18:4–5",
+   "options": [
+    {
+     "id": "a",
+     "text": "Porque o estranho era sempre inimigo"
+    },
+    {
+     "id": "b",
+     "text": "Para que os levitas descansassem mais"
+    },
+    {
+     "id": "c",
+     "text": "Porque a tenda estava cheia de ouro"
+    },
+    {
+     "id": "d",
+     "text": "Para que a ira não caísse sobre Israel"
+    }
+   ],
+   "correctOptionId": "d",
+   "evidenceSpan": "para que não haja novamente ira",
+   "feedbackCorrect": "O limite protege o povo do juízo.",
+   "feedbackWrong": {
+    "a": "\"Estranho\" é quem não é levita.",
+    "b": "Descanso não é o motivo.",
+    "c": "O ouro não é citado."
+   },
+   "hint": "Ligue o limite ao propósito do verso 5.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (18:4–5).",
+   "evidence": [
+    "Números 18:4–5"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Números 18:6–7?",
+   "verseRef": "Números 18:6–7",
+   "options": [
+    {
+     "id": "a",
+     "text": "O estrangeiro que se aproxima morre"
+    },
+    {
+     "id": "b",
+     "text": "Os levitas são dados para o serviço da tenda"
+    },
+    {
+     "id": "c",
+     "text": "Arão e seus filhos cuidam do altar e do véu"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "c",
+    "a"
+   ],
+   "evidenceSpan": "o estrangeiro que se aproximar morrerá",
+   "feedbackCorrect": "Ajuda, sacerdócio, limite.",
+   "feedbackWrong": {
+    "default": "O limite fecha a ordem."
+   },
+   "hint": "Pense em quem serve, em quem oficia e em quem fica longe.",
+   "learningObjective": "Reconhecer a sequência do texto (18:6–7).",
+   "evidence": [
+    "Números 18:6–7"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Números 18:5: \"Portanto, vocês realizarão o serviço do santuário e do altar, para que não haja novamente ___ contra os filhos de Israel.\"",
+   "verseRef": "Números 18:5",
+   "options": [
+    {
+     "id": "a",
+     "text": "fome"
+    },
+    {
+     "id": "b",
+     "text": "guerra"
+    },
+    {
+     "id": "c",
+     "text": "ira"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "novamente ira",
+   "feedbackCorrect": "O serviço certo evitava o juízo.",
+   "feedbackWrong": {
+    "a": "Fome não é o perigo.",
+    "b": "Guerra não é o perigo."
+   },
+   "hint": "Lembre o que caiu sobre o povo na revolta de Corá.",
+   "learningObjective": "Lembrar a palavra exata do versículo (18:5).",
+   "evidence": [
+    "Números 18:5"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Números 18:7 a 1 Pedro 2:9?",
+   "verseRef": "Números 18:7",
+   "passageA": {
+    "ref": "Números 18:7",
+    "text": "Eu vos entreguei o sacerdócio como uma dádiva"
+   },
+   "passageB": {
+    "ref": "1 Pedro 2:9"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Sacerdócio só de uma família"
+    },
+    {
+     "id": "b",
+     "text": "Sacerdócio ganho por mérito"
+    },
+    {
+     "id": "c",
+     "text": "Sacerdócio real do povo de Deus"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "como uma dádiva",
+   "feedbackCorrect": "Pedro estende o sacerdócio ao povo de Deus.",
+   "feedbackWrong": {
+    "a": "Pedro fala de todo o povo.",
+    "b": "É dom, não mérito."
+   },
+   "hint": "Veja como Pedro chama o povo.",
+   "learningObjective": "Ligar o versículo ao seu contexto (18:7).",
+   "evidence": [
+    "Números 18:7",
+    "1 Pedro 2:9"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Números 18:7, o sacerdócio é apresentado como conquista pessoal de Arão.",
+   "verseRef": "Números 18:7",
+   "correctOptionId": "false",
+   "evidenceSpan": "Eu vos entreguei o sacerdócio como uma dádiva",
+   "feedbackCorrect": "Deus o entregou como presente.",
+   "feedbackWrong": {
+    "true": "O verso diz \"dádiva\"."
+   },
+   "hint": "Veja quem entregou o sacerdócio.",
+   "learningObjective": "Julgar uma afirmação pelo texto (18:7).",
+   "evidence": [
+    "Números 18:7"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Números 18:1, toque o que Arão e seus filhos levariam sobre si.",
+   "verseRef": "Números 18:1",
+   "options": [
+    {
+     "id": "a",
+     "text": "santuário"
+    },
+    {
+     "id": "b",
+     "text": "casa"
+    },
+    {
+     "id": "c",
+     "text": "iniquidade"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "levarão sobre vocês a iniquidade",
+   "feedbackCorrect": "O sacerdote carrega a culpa ligada ao santuário.",
+   "feedbackWrong": {
+    "a": "O santuário é o lugar.",
+    "b": "\"Casa\" é a família."
+   },
+   "hint": "Veja o peso que o sacerdócio traz.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (18:1).",
+   "evidence": [
+    "Números 18:1"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura Números 18:7 sustenta sobre o sacerdócio?",
+   "verseRef": "Números 18:7",
+   "options": [
+    {
+     "id": "a",
+     "text": "É direito de quem tiver coragem"
+    },
+    {
+     "id": "b",
+     "text": "É cargo aberto a qualquer estrangeiro"
+    },
+    {
+     "id": "c",
+     "text": "É prêmio pela vitória sobre Corá"
+    },
+    {
+     "id": "d",
+     "text": "É presente de Deus, com limites sérios"
+    }
+   ],
+   "correctOptionId": "d",
+   "evidenceSpan": "como uma dádiva, mas o estrangeiro que se aproximar morrerá",
+   "feedbackCorrect": "Dádiva e limite andam juntos.",
+   "feedbackWrong": {
+    "a": "Coragem não dá o direito.",
+    "b": "O estrangeiro morre.",
+    "c": "Não é prêmio."
+   },
+   "hint": "Compare \"dádiva\" com o aviso ao estrangeiro.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (18:7).",
+   "evidence": [
+    "Números 18:7"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de Números 18:1–2?",
+   "verseRef": "Números 18:1–2",
+   "options": [
+    {
+     "id": "a",
+     "text": "A tribo de Levi é dada para ajudá-lo"
+    },
+    {
+     "id": "b",
+     "text": "Os levitas servem diante da tenda"
+    },
+    {
+     "id": "c",
+     "text": "Arão recebe o peso do santuário"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "a",
+    "b"
+   ],
+   "evidenceSpan": "te sirvam",
+   "feedbackCorrect": "Peso, ajuda, serviço.",
+   "feedbackWrong": {
+    "default": "A ajuda alivia o peso."
+   },
+   "hint": "Pense em por que Arão precisa de ajuda.",
+   "learningObjective": "Reconhecer a sequência do texto (18:1–2).",
+   "evidence": [
+    "Números 18:1–2"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Números 18:7: \"Eu vos entreguei o sacerdócio como uma ___, mas o estrangeiro que se aproximar morrerá.\"",
+   "verseRef": "Números 18:7",
+   "options": [
+    {
+     "id": "a",
+     "text": "dádiva"
+    },
+    {
+     "id": "b",
+     "text": "dívida"
+    },
+    {
+     "id": "c",
+     "text": "punição"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "como uma dádiva",
+   "feedbackCorrect": "O sacerdócio é presente de Deus.",
+   "feedbackWrong": {
+    "b": "Dívida inverte o sentido.",
+    "c": "Punição não combina com \"entreguei\"."
+   },
+   "hint": "Ligue ao \"Eu vos entreguei\" que abre a frase.",
+   "learningObjective": "Lembrar a palavra exata do versículo (18:7).",
+   "evidence": [
+    "Números 18:7"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Números 18:5 a Hebreus 7:27?",
+   "verseRef": "Números 18:5",
+   "passageA": {
+    "ref": "Números 18:5",
+    "text": "realizarão o serviço do santuário e do altar"
+   },
+   "passageB": {
+    "ref": "Hebreus 7:27"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Sacerdote que peca sem fim"
+    },
+    {
+     "id": "b",
+     "text": "Sacrifícios que nunca acabam"
+    },
+    {
+     "id": "c",
+     "text": "Cristo oferece a si mesmo"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "o serviço do santuário e do altar",
+   "feedbackCorrect": "Hebreus mostra Cristo como sacrifício único.",
+   "feedbackWrong": {
+    "a": "Cristo não tem pecado.",
+    "b": "O sacrifício de Cristo é uma vez."
+   },
+   "hint": "Veja o que Cristo ofereceu.",
+   "learningObjective": "Ligar o versículo ao seu contexto (18:5).",
+   "evidence": [
+    "Números 18:5",
+    "Hebreus 7:27"
+   ]
+  }
+ ]
 }

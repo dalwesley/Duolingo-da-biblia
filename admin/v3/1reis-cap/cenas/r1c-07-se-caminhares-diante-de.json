@@ -224,7 +224,7 @@
         "b": "A oração é o que ele ouviu.",
         "c": "A súplica também foi ouvida."
       },
-      "hint": "Quem fala a Salomão?",
+      "hint": "Oração e súplica foram feitas por Salomão; ache quem as ouviu.",
       "learningObjective": "Identificar o que foi santificado.",
       "evidence": [
         "1 Reis 9:3"
@@ -313,7 +313,7 @@
       "feedbackWrong": {
         "default": "Comece por Ouvi a tua oração."
       },
-      "hint": "O que o Senhor ouviu primeiro?",
+      "hint": "Deus responde à oração do cap. 8 e vai além do pedido.",
       "learningObjective": "Seguir a ordem do verso 3.",
       "evidence": [
         "1 Reis 9:3"
@@ -326,35 +326,35 @@
       "difficulty": "semente",
       "type": "complete",
       "skill": "observe",
-      "question": "Em 1 Reis 9:5, complete: confirmarei o ___ de teu reino.",
-      "prompt": "Em 1 Reis 9:5, complete: confirmarei o ___ de teu reino.",
-      "cue": "Em 1 Reis 9:5, complete: confirmarei o ___ de teu reino.",
+      "question": "Em 1 Reis 9:5, complete: \"como falei acerca de ___, teu pai\".",
+      "prompt": "Em 1 Reis 9:5, complete: \"como falei acerca de ___, teu pai\".",
+      "cue": "Em 1 Reis 9:5, complete: \"como falei acerca de ___, teu pai\".",
       "verseRef": "1 Reis 9:5",
       "passageText": "Então, confirmarei o trono de teu reino sobre Israel para sempre, como falei acerca de Davi, teu pai, dizendo: Não te faltará sucessor sobre o trono de Israel.",
-      "template": "Então, confirmarei o ___ de teu reino sobre Israel para sempre, como falei acerca de Davi, teu pai, dizendo: Não te faltará sucessor sobre o trono de Israel.",
+      "template": "Então, confirmarei o trono de teu reino sobre Israel para sempre, como falei acerca de ___, teu pai, dizendo: Não te faltará sucessor sobre o trono de Israel.",
       "options": [
         {
           "id": "a",
-          "text": "templo"
+          "text": "Salomão"
         },
         {
           "id": "b",
-          "text": "exército"
+          "text": "Moisés"
         },
         {
           "id": "c",
-          "text": "trono"
+          "text": "Davi"
         }
       ],
       "correctOptionId": "c",
       "correctAnswer": "c",
-      "evidenceSpan": "confirmarei o trono de teu reino",
-      "feedbackCorrect": "Trono.",
+      "evidenceSpan": "como falei acerca de Davi",
+      "feedbackCorrect": "A promessa a Davi é lembrada.",
       "feedbackWrong": {
-        "a": "Volte ao texto e compare as opções.",
-        "b": "Volte ao texto e compare as opções."
+        "a": "Salomão é o filho.",
+        "b": "Moisés muda o nome."
       },
-      "hint": "O que será confirmado.",
+      "hint": "A promessa do sucessor foi feita antes ao rei anterior.",
       "learningObjective": "Lembrar o objeto da confirmação.",
       "evidence": [
         "1 Reis 9:5"
@@ -402,7 +402,7 @@
         "b": "Volte ao texto e compare as opções.",
         "c": "Volte ao texto e compare as opções."
       },
-      "hint": "O que o Senhor faz de novo?",
+      "hint": "Lembre que Deus já tinha aparecido a Salomão em Gibeom.",
       "learningObjective": "Ligar verso e contexto.",
       "evidence": [
         "1 Reis 9:2"
@@ -471,13 +471,13 @@
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "Entretanto",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
+      "evidenceSpan": "Entretanto, se vocês",
+      "feedbackCorrect": "Entretanto abre o aviso depois da promessa.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
+        "a": "\"vocês\" é quem é avisado.",
+        "c": "\"filhos\" também."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Pense na virada da bênção para o aviso.",
       "learningObjective": "Tocar o marcador de contraste.",
       "evidence": [
         "1 Reis 9:6"
@@ -566,7 +566,7 @@
       "feedbackWrong": {
         "default": "Comece pela aparição."
       },
-      "hint": "O que vem antes da santificação?",
+      "hint": "A resposta de Deus traz bênção, mas também um aviso sério.",
       "learningObjective": "Ordenar a estrutura da cena.",
       "evidence": [
         "1 Reis 9:2",
@@ -705,9 +705,9 @@
       "difficulty": "profundezas",
       "type": "find_in_text",
       "skill": "interpret",
-      "question": "Em 1 Reis 9:4, toque o trecho que sustenta a condição da fidelidade.",
-      "prompt": "Em 1 Reis 9:4, toque o trecho que sustenta a condição da fidelidade.",
-      "cue": "Em 1 Reis 9:4, toque o trecho que sustenta a condição da fidelidade.",
+      "question": "Em 1 Reis 9:4, toque o verbo da condição de fidelidade.",
+      "prompt": "Em 1 Reis 9:4, toque o verbo da condição de fidelidade.",
+      "cue": "Em 1 Reis 9:4, toque o verbo da condição de fidelidade.",
       "verseRef": "1 Reis 9:4",
       "passageText": "E se tu caminhares diante de mim como Davi, teu pai, com integridade de coração e sinceridade, para cumprires tudo o que eu te ordenei e observares os meus estatutos e os meus juízos,",
       "options": [
@@ -726,13 +726,13 @@
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "caminhares",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
+      "evidenceSpan": "se tu caminhares diante de mim",
+      "feedbackCorrect": "A promessa depende de caminhar diante de Deus.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
+        "a": "\"diante\" é a posição.",
+        "c": "Davi é o exemplo."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Davi é o modelo e diante, a posição; ache o verbo do \"se\".",
       "learningObjective": "Tocar o termo da condição.",
       "evidence": [
         "1 Reis 9:4"
@@ -753,31 +753,31 @@
       "options": [
         {
           "id": "a",
-          "text": "A casa fica santa, mas a fidelidade decide o trono"
+          "text": "Outros deuses não afetam o reino"
         },
         {
           "id": "b",
-          "text": "Santidade da casa basta sem caminhar"
+          "text": "Santidade da casa basta sem obediência"
         },
         {
           "id": "c",
-          "text": "O Senhor nunca santificou a casa"
+          "text": "A casa é santa, mas a fidelidade firma o trono"
         },
         {
           "id": "d",
-          "text": "Outros deuses não afetam o reino"
+          "text": "O Senhor nunca santificou aquela casa"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "E se tu caminhares diante de mim como Davi",
       "feedbackCorrect": "Santidade e condição andam juntas.",
       "feedbackWrong": {
+        "a": "Volte ao texto e compare as opções.",
         "b": "Volte ao texto e compare as opções.",
-        "c": "Volte ao texto e compare as opções.",
         "d": "Volte ao texto e compare as opções."
       },
-      "hint": "Una o verso 3 e o 4.",
+      "hint": "Pense na casa santificada e no \"se tu caminhares\".",
       "learningObjective": "Escolher a leitura sustentável.",
       "evidence": [
         "1 Reis 9:4"
@@ -821,7 +821,7 @@
       "feedbackWrong": {
         "default": "Comece pela santificação."
       },
-      "hint": "O que vem antes do se?",
+      "hint": "A casa já é santa; o futuro do trono depende de uma escolha.",
       "learningObjective": "Encadear a lógica do aviso.",
       "evidence": [
         "1 Reis 9:3",

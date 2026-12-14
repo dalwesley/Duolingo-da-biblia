@@ -205,7 +205,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Santo"
+          "text": "glória"
         },
         {
           "id": "b",
@@ -213,16 +213,16 @@
         },
         {
           "id": "c",
-          "text": "glória"
+          "text": "Santo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Santo, santo, santo é o SENHOR dos Exércitos",
       "feedbackCorrect": "O anúncio abre com o triplo Santo.",
       "feedbackWrong": {
-        "b": "Terra recebe a glória; o anúncio é Santo.",
-        "c": "Glória enche a terra; a proclamação é Santo."
+        "a": "Glória enche a terra; a proclamação é Santo.",
+        "b": "Terra recebe a glória; o anúncio é Santo."
       },
       "hint": "É a palavra repetida três vezes.",
       "learningObjective": "Identificar a proclamação dos serafins.",
@@ -245,29 +245,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Que é homem de lábios impuros"
-        },
-        {
-          "id": "b",
-          "text": "Que o trono está vazio"
-        },
-        {
-          "id": "c",
           "text": "Que já está pronto para o envio"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Que os serafins estão impuros"
+        },
+        {
+          "id": "c",
+          "text": "Que é homem de lábios impuros"
+        },
+        {
+          "id": "d",
+          "text": "Que o trono está vazio"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Pois sou homem de lábios impuros",
       "feedbackCorrect": "A confissão é clara: lábios impuros diante do Rei.",
       "feedbackWrong": {
-        "b": "Ele viu o Senhor no trono.",
-        "c": "O envio vem só depois da limpeza.",
-        "d": "Quem se confessa impuro é Isaías."
+        "a": "O envio vem só depois da limpeza.",
+        "b": "Quem se confessa impuro é Isaías.",
+        "d": "Ele viu o Senhor no trono."
       },
       "hint": "Leia o que ele diz de si mesmo.",
       "learningObjective": "Notar a confissão de Isaías.",
@@ -387,20 +387,20 @@
         },
         {
           "id": "b",
-          "text": "Ignora a voz"
+          "text": "Disponível ao chamado"
         },
         {
           "id": "c",
-          "text": "Disponível ao chamado"
+          "text": "Ignora a voz"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Eis-me aqui, envia-me a mim",
       "feedbackCorrect": "A resposta é oferta imediata: envia-me.",
       "feedbackWrong": {
         "a": "Ele diz envia-me, não se esquiva.",
-        "b": "Ele ouviu e respondeu."
+        "c": "Ele ouviu e respondeu."
       },
       "hint": "Veja a resposta de Isaías.",
       "learningObjective": "Ligar a oferta ao contexto do chamado.",
@@ -437,7 +437,7 @@
       "feedbackWrong": {
         "true": "O versículo começa com \"Então\": resultado da visão."
       },
-      "hint": "Veja a primeira palavra do versículo.",
+      "hint": "Ele confessa porque seus olhos viram o Rei.",
       "learningObjective": "Compreender a confissão como resultado da visão.",
       "evidence": [
         "Isaías 6:5"
@@ -458,26 +458,26 @@
       "options": [
         {
           "id": "a",
-          "text": "povo"
+          "text": "Então"
         },
         {
           "id": "b",
-          "text": "impuros"
+          "text": "povo"
         },
         {
           "id": "c",
-          "text": "Então"
+          "text": "impuros"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Então eu disse: Ai de mim!",
       "feedbackCorrect": "\"Então\" introduz o que a visão produz nele.",
       "feedbackWrong": {
-        "a": "Povo é o contexto; o marcador abre a fala.",
-        "b": "Impuros descreve os lábios; o marcador é Então."
+        "b": "Povo é o contexto; o marcador abre a fala.",
+        "c": "Impuros descreve os lábios; o marcador é Então."
       },
-      "hint": "É a primeira palavra do versículo.",
+      "hint": "Marca a reação de Isaías logo após a visão do trono.",
       "learningObjective": "Tocar o marcador de resultado.",
       "evidence": [
         "Isaías 6:5"
@@ -498,29 +498,29 @@
       "options": [
         {
           "id": "a",
-          "text": "A limpeza dispensa qualquer chamado"
+          "text": "O envio acontece antes da brasa"
         },
         {
           "id": "b",
-          "text": "A oferta vem depois do perdão dos lábios"
-        },
-        {
-          "id": "c",
           "text": "Isaías se oferece e só depois é limpo"
         },
         {
+          "id": "c",
+          "text": "A oferta vem depois do perdão dos lábios"
+        },
+        {
           "id": "d",
-          "text": "O envio acontece antes da brasa"
+          "text": "A limpeza dispensa qualquer chamado"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Depois disso, ouvi a voz do Senhor",
       "feedbackCorrect": "\"Depois disso\" coloca o chamado após a limpeza.",
       "feedbackWrong": {
-        "a": "Há chamado explícito no v.8.",
-        "c": "A ordem do texto é limpeza e depois oferta.",
-        "d": "A brasa e o perdão vêm nos vv.6–7."
+        "a": "A brasa e o perdão vêm nos vv.6–7.",
+        "b": "A ordem do texto é limpeza e depois oferta.",
+        "d": "Há chamado explícito no v.8."
       },
       "hint": "Veja a expressão que abre o v.8.",
       "learningObjective": "Relacionar limpeza e disponibilidade.",
@@ -588,24 +588,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Depois"
+          "text": "Antes"
         },
         {
           "id": "b",
-          "text": "Sempre"
+          "text": "Depois"
         },
         {
           "id": "c",
-          "text": "Antes"
+          "text": "Sempre"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Depois disso, ouvi a voz do Senhor",
       "feedbackCorrect": "\"Depois\" ordena o chamado após a limpeza.",
       "feedbackWrong": {
-        "b": "Não é Sempre; é Depois disso.",
-        "c": "O texto não diz Antes; diz Depois."
+        "a": "O texto não diz Antes; diz Depois.",
+        "c": "Não é Sempre; é Depois disso."
       },
       "hint": "É a palavra que abre o versículo.",
       "learningObjective": "Lembrar o marcador de sequência do envio.",
@@ -636,24 +636,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Sem proclamação alguma"
-        },
-        {
-          "id": "b",
           "text": "Santo, santo, santo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Trono vazio no céu"
+        },
+        {
+          "id": "c",
+          "text": "Sem proclamação alguma"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Santo, santo, santo é o SENHOR dos Exércitos",
       "feedbackCorrect": "O triplo Santo ecoa do templo à visão celestial.",
       "feedbackWrong": {
-        "a": "Há proclamação explícita nos dois.",
-        "c": "Nos dois textos há trono e proclamação."
+        "b": "Nos dois textos há trono e proclamação.",
+        "c": "Há proclamação explícita nos dois."
       },
       "hint": "Compare a tríplice proclamação.",
       "learningObjective": "Ligar o Santo de Isaías ao de Apocalipse.",
@@ -712,24 +712,24 @@
       "options": [
         {
           "id": "a",
-          "text": "teus lábios"
+          "text": "pecado foi perdoado"
         },
         {
           "id": "b",
-          "text": "tocou a minha"
+          "text": "teus lábios"
         },
         {
           "id": "c",
-          "text": "pecado foi perdoado"
+          "text": "tocou a minha"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "a tua iniquidade foi removida, e o teu pecado foi perdoado",
       "feedbackCorrect": "O anúncio fecha com pecado perdoado.",
       "feedbackWrong": {
-        "a": "Lábios são o lugar do toque; o resultado é o perdão.",
-        "b": "O toque é o meio; o resultado é o perdão."
+        "b": "Lábios são o lugar do toque; o resultado é o perdão.",
+        "c": "O toque é o meio; o resultado é o perdão."
       },
       "hint": "Veja o fim da fala do serafim.",
       "learningObjective": "Sustentar o perdão com o texto.",
@@ -752,29 +752,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Disponibilidade nasce depois de ver, confessar e ser limpo"
+          "text": "Basta entusiasmo, sem visão nem limpeza alguma"
         },
         {
           "id": "b",
-          "text": "Basta entusiasmo, sem visão nem limpeza"
+          "text": "Ele se oferece após ver, confessar e ser limpo"
         },
         {
           "id": "c",
-          "text": "O envio dispensa qualquer confissão"
+          "text": "A santidade de Deus não afeta em nada o profeta"
         },
         {
           "id": "d",
-          "text": "A santidade de Deus não afeta o profeta"
+          "text": "O envio dispensa qualquer confissão de pecado"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Eis-me aqui, envia-me a mim",
       "feedbackCorrect": "A cena inteira prepara o \"Eis-me aqui\".",
       "feedbackWrong": {
-        "b": "Há visão, confissão e brasa antes da oferta.",
-        "c": "A confissão e o perdão vêm antes.",
-        "d": "Isaías se sente perdido diante do Rei."
+        "a": "Há visão, confissão e brasa antes da oferta.",
+        "c": "Isaías se sente perdido diante do Rei.",
+        "d": "A confissão e o perdão vêm antes."
       },
       "hint": "Siga a ordem da cena até o v.8.",
       "learningObjective": "Escolher a leitura do arco do chamado.",
@@ -848,20 +848,20 @@
         },
         {
           "id": "b",
-          "text": "iniquidade"
+          "text": "fumaça"
         },
         {
           "id": "c",
-          "text": "fumaça"
+          "text": "iniquidade"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "a tua iniquidade foi removida, e o teu pecado foi perdoado",
       "feedbackCorrect": "Iniquidade removida e pecado perdoado: o efeito da brasa.",
       "feedbackWrong": {
         "a": "Tenaz aparece no v.6; o removido é a iniquidade.",
-        "c": "Fumaça enche a casa no v.4; aqui é iniquidade."
+        "b": "Fumaça enche a casa no v.4; aqui é iniquidade."
       },
       "hint": "O que foi removido junto com o perdão?",
       "learningObjective": "Lembrar o termo do perdão anunciado.",

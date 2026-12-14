@@ -1,712 +1,704 @@
 {
-  "study": {
-    "passageRef": "Ester 4:5–10",
-    "passages": [
-      {
-        "ref": "Ester 4:5–10"
-      },
-      {
-        "ref": "Ester 4:11–15"
-      }
-    ],
-    "context": "Cena de Para esta ocasião: o texto acompanha personagens e decisões diante de Deus.",
-    "keyword": "Ester",
-    "keywordGloss": "Nome ou título central neste trecho.",
-    "focusQuestion": "O que esta cena pede de você diante de Deus?",
-    "reflectionPrompts": [
-      "Para esta ocasião",
-      "Fidelidade",
-      "Decisão"
-    ],
-    "facts": [
-      {
-        "text": "Então.",
-        "evidenceRef": "Ester 4:5",
-        "evidenceSpan": "Então"
-      },
-      {
-        "text": "E Hathach saiu à praça da cidade para.",
-        "evidenceRef": "Ester 4:6",
-        "evidenceSpan": "E Hathach saiu à praça da cidade para"
-      },
-      {
-        "text": "Mardoqueu lhe relatou tudo o que lhe havia.",
-        "evidenceRef": "Ester 4:7",
-        "evidenceSpan": "Mardoqueu lhe relatou tudo o que lhe havia"
-      },
-      {
-        "text": "E também lhe deu uma cópia do decreto.",
-        "evidenceRef": "Ester 4:8",
-        "evidenceSpan": "E também lhe deu uma cópia do decreto"
-      },
-      {
-        "text": "Hataque.",
-        "evidenceRef": "Ester 4:9",
-        "evidenceSpan": "Hataque"
-      },
-      {
-        "text": "Então.",
-        "evidenceRef": "Ester 4:10",
-        "evidenceSpan": "Então"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "Ester",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "Mardoqueu",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "Hamã",
-        "gloss": "Nome ou título central neste trecho."
-      }
-    ],
-    "structure": [
-      {
-        "label": "Então ester chamou hataque um",
-        "evidenceRef": "Ester 4:5"
-      },
-      {
-        "label": "E hathach saiu à praça",
-        "evidenceRef": "Ester 4:6"
-      },
-      {
-        "label": "Mardoqueu lhe relatou tudo",
-        "evidenceRef": "Ester 4:7"
-      },
-      {
-        "label": "E também lhe deu uma cópia",
-        "evidenceRef": "Ester 4:8"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "resultado",
-        "text": "O texto liga as partes com \"Então\".",
-        "marker": "Então",
-        "evidenceRef": "Ester 4:5"
-      },
-      {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"também\".",
-        "marker": "também",
-        "evidenceRef": "Ester 4:8"
-      },
-      {
-        "kind": "resultado",
-        "text": "O texto liga as partes com \"Então\".",
-        "marker": "Então",
-        "evidenceRef": "Ester 4:10"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "Isaías 54:17",
-        "bridge": "Nenhuma arma prosperará"
-      },
-      {
-        "ref": "Provérbios 21:1",
-        "bridge": "Coração do rei na mão"
-      },
-      {
-        "ref": "Salmos 7:15",
-        "bridge": "Cai na cova que abriu"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O trecho é só história humana, sem ação de Deus.",
-        "why": "O texto nomeia o Senhor e suas obras no meio do relato."
-      },
-      {
-        "text": "Os personagens agem sem risco nem escolha real.",
-        "why": "O relato mostra decisões custosas e consequências claras."
-      },
-      {
-        "text": "Qualquer leitura serve, mesmo contra as palavras do texto.",
-        "why": "As afirmações do texto são concretas e verificáveis no versículo."
-      }
-    ],
-    "centralInsight": "Se Ester se calar, o livramento virá de outro lugar; quem sabe foi para esta ocasião.",
-    "anchorQuestion": "O que Ester 4:5 destaca neste trecho?"
+ "study": {
+  "passageRef": "Ester 4:10–15",
+  "passages": [
+   {
+    "ref": "Ester 4:10–15"
+   },
+   {
+    "ref": "Ester 4:5–9"
+   }
+  ],
+  "context": "Hamã conseguiu do rei um decreto para destruir os judeus num só dia. Ao saber disso, Mardoqueu rasgou as vestes e se cobriu de pano de saco em frente à porta do rei.",
+  "keyword": "Ocasião",
+  "keywordGloss": "O momento preciso em que Ester, por estar no palácio, pode agir em favor do seu povo.",
+  "focusQuestion": "Que lugar você recebeu em que Deus pode estar chamando você a falar?",
+  "reflectionPrompts": [
+   "O risco de falar",
+   "O perigo de se calar",
+   "Um lugar com propósito"
+  ],
+  "facts": [
+   {
+    "text": "Ester mandou Hataque saber de Mardoqueu o que estava acontecendo.",
+    "evidenceRef": "Ester 4:5",
+    "evidenceSpan": "lhe ordenou que fosse a Mardoqueu para saber o que estava acontecendo"
+   },
+   {
+    "text": "Mardoqueu mandou a Ester uma cópia do decreto de destruição.",
+    "evidenceRef": "Ester 4:8",
+    "evidenceSpan": "uma cópia do decreto escrito"
+   },
+   {
+    "text": "Quem entrasse no pátio interior sem ser chamado era morto, salvo se o rei estendesse o cetro.",
+    "evidenceRef": "Ester 4:11",
+    "evidenceSpan": "não há senão uma sentença, a de morte"
+   },
+   {
+    "text": "Fazia trinta dias que Ester não era chamada para ver o rei.",
+    "evidenceRef": "Ester 4:11",
+    "evidenceSpan": "nestes trinta dias, não fui chamada para entrar ao rei"
+   },
+   {
+    "text": "Mardoqueu diz que, se Ester se calar, o livramento virá de outro lugar.",
+    "evidenceRef": "Ester 4:14",
+    "evidenceSpan": "de outro lugar surgirá socorro e livramento para os judeus"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "cetro de ouro",
+    "gloss": "Sinal do favor do rei: só quem o recebia podia entrar sem ser chamado e viver."
+   },
+   {
+    "term": "livramento",
+    "gloss": "Salvação do povo diante da morte; Mardoqueu tem certeza de que ele virá."
+   },
+   {
+    "term": "ocasião",
+    "gloss": "Momento certo; Mardoqueu sugere que Ester chegou a rainha para esse momento."
+   }
+  ],
+  "structure": [
+   {
+    "label": "Ester busca saber o que acontece",
+    "evidenceRef": "Ester 4:5–6"
+   },
+   {
+    "label": "Mardoqueu envia a cópia do decreto",
+    "evidenceRef": "Ester 4:7–9"
+   },
+   {
+    "label": "Ester explica o risco de entrar",
+    "evidenceRef": "Ester 4:10–12"
+   },
+   {
+    "label": "Mardoqueu a desafia a não se calar",
+    "evidenceRef": "Ester 4:13–14"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "propósito",
+    "text": "Mardoqueu envia o decreto para que Ester vá ao rei interceder pelo povo.",
+    "marker": "para que",
+    "evidenceRef": "Ester 4:8"
+   },
+   {
+    "kind": "contraste",
+    "text": "A sentença é de morte, salvo se o rei estender o cetro de ouro.",
+    "marker": "salvo se",
+    "evidenceRef": "Ester 4:11"
+   },
+   {
+    "kind": "contraste",
+    "text": "Se Ester se calar, virá livramento de outro lugar, mas ela e a casa do pai perecerão.",
+    "marker": "mas",
+    "evidenceRef": "Ester 4:14"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "Provérbios 31:8–9",
+    "bridge": "Defender quem não pode falar"
+   },
+   {
+    "ref": "Gênesis 50:20",
+    "bridge": "Deus transforma o mal em bem"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "Mardoqueu ameaça Ester para obrigá-la a ir.",
+    "why": "Ele alerta para o perigo de se calar e aponta um propósito para o lugar dela."
+   },
+   {
+    "text": "Se Ester não agir, os judeus estão perdidos.",
+    "why": "Mardoqueu afirma que o livramento virá de outro lugar; o que está em jogo é a parte dela."
+   },
+   {
+    "text": "Ser rainha deixaria Ester a salvo do decreto.",
+    "why": "Mardoqueu diz que ela não escapará mais do que os outros judeus."
+   }
+  ],
+  "centralInsight": "Se Ester se calar, o livramento virá de outro lugar; quem sabe foi para esta ocasião.",
+  "anchorQuestion": "O que Mardoqueu diz que aconteceria se Ester se calasse?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Ester 4:11, Ester diz que fazia trinta dias que não era chamada para ver o rei.",
+   "verseRef": "Ester 4:11",
+   "correctOptionId": "true",
+   "evidenceSpan": "nestes trinta dias, não fui chamada para entrar ao rei",
+   "feedbackCorrect": "Ester explica a dificuldade: havia trinta dias que o rei não a chamava.",
+   "feedbackWrong": {
+    "false": "Releia 4:11: Ester diz que, nestes trinta dias, não foi chamada ao rei."
+   },
+   "hint": "Veja o que Ester diz sobre a própria situação.",
+   "learningObjective": "Observar a dificuldade que Ester enfrenta.",
+   "evidence": [
+    "Ester 4:11"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Ester 4:7, toque o que Hamã prometera pagar aos tesouros do rei.",
+   "verseRef": "Ester 4:7",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Em Ester 4:5, o texto inclui Então.",
-      "verseRef": "Ester 4:5",
-      "correctOptionId": "true",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Ester 4:5 afirma.",
-      "evidence": [
-        "Ester 4:5"
-      ]
+     "id": "a",
+     "text": "judeus"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Ester 4:5, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Ester 4:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "Então"
-        },
-        {
-          "id": "b",
-          "text": "Ester"
-        },
-        {
-          "id": "c",
-          "text": "chamou"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo destaca Então.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Ester 4:5"
-      ]
+     "id": "b",
+     "text": "prata"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Ester 4:7, o que o texto apresenta com clareza.",
-      "verseRef": "Ester 4:7",
-      "options": [
-        {
-          "id": "a",
-          "text": "Mardoqueu lhe relatou tudo o que lhe havia"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total sem nenhuma fala"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer personagem"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de agir no relato"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Mardoqueu lhe relatou tudo o que lhe havia",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Ester 4:7"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Ester 4:6 na ordem do texto.",
-      "verseRef": "Ester 4:6",
-      "options": [
-        {
-          "id": "a",
-          "text": "E Hathach saiu"
-        },
-        {
-          "id": "b",
-          "text": "praça da cidade"
-        },
-        {
-          "id": "c",
-          "text": "se encontrar com Mardoqueu que estava em frente à porta do rei"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "E",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Ester 4:6"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Ester 4:8, complete a palavra que o texto usa com peso.",
-      "verseRef": "Ester 4:8",
-      "options": [
-        {
-          "id": "a",
-          "text": "também"
-        },
-        {
-          "id": "b",
-          "text": "Então"
-        },
-        {
-          "id": "c",
-          "text": "Ester"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "também",
-      "feedbackCorrect": "A palavra do versículo é também.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Ester 4:8"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Ester 4:5 comunica que se liga a este contexto.",
-      "verseRef": "Ester 4:5",
-      "passageA": {
-        "ref": "Ester 4:5"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Cena de Para esta ocasião: o texto acompanha personagens e decisões diante de Deus."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Relato ligado ao contexto"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo conversa com o contexto da cena.",
-      "feedbackWrong": {
-        "b": "O texto chama a enfrentar, não a fugir.",
-        "c": "O texto fala no meio da história, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Ester 4:5"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Ester 4:5, a palavra Então liga ideias no fluxo do texto.",
-      "verseRef": "Ester 4:5",
-      "correctOptionId": "true",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Ester 4:5 afirma.",
-      "evidence": [
-        "Ester 4:5"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Ester 4:5, toque a palavra que marca a relação no texto.",
-      "verseRef": "Ester 4:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "Ester"
-        },
-        {
-          "id": "b",
-          "text": "Então"
-        },
-        {
-          "id": "c",
-          "text": "chamou"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Ester",
-      "feedbackCorrect": "O versículo destaca Ester.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Ester 4:5"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Segundo Ester 4:8, o que o texto apresenta com clareza.",
-      "verseRef": "Ester 4:8",
-      "options": [
-        {
-          "id": "a",
-          "text": "O relato mostra uma decisão concreta"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E também lhe deu uma cópia do decreto",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Ester 4:8"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Como avança o movimento desta cena.",
-      "verseRef": "Ester 4:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "Então ester chamou hataque um"
-        },
-        {
-          "id": "b",
-          "text": "E hathach saiu à praça"
-        },
-        {
-          "id": "c",
-          "text": "Mardoqueu lhe relatou tudo"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "Os movimentos seguem a ordem do texto.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do texto.",
-      "evidence": [
-        "Ester 4:5"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Ester 4:7, complete a palavra que o texto usa com peso.",
-      "verseRef": "Ester 4:7",
-      "options": [
-        {
-          "id": "a",
-          "text": "Mardoqueu"
-        },
-        {
-          "id": "b",
-          "text": "Então"
-        },
-        {
-          "id": "c",
-          "text": "Ester"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Mardoqueu",
-      "feedbackCorrect": "A palavra do versículo é Mardoqueu.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Ester 4:7"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Ester 4:5 a Isaías 54:17.",
-      "verseRef": "Ester 4:5",
-      "passageA": {
-        "ref": "Ester 4:5"
-      },
-      "passageB": {
-        "ref": "Isaías 54:17"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Nenhuma arma prosperará"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Ester 4:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "O texto permite concluir que Deus está ausente e indiferente.",
-      "verseRef": "Ester 4:15",
-      "correctOptionId": "false",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Ester 4:15 afirma.",
-      "evidence": [
-        "Ester 4:15"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Ester 4:10, toque o trecho que sustenta a leitura do texto.",
-      "verseRef": "Ester 4:10",
-      "options": [
-        {
-          "id": "a",
-          "text": "respondeu"
-        },
-        {
-          "id": "b",
-          "text": "Então"
-        },
-        {
-          "id": "c",
-          "text": "Ester"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "respondeu",
-      "feedbackCorrect": "O versículo destaca respondeu.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Ester 4:10"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Segundo Ester 4:9, o que o texto apresenta com clareza.",
-      "verseRef": "Ester 4:9",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto aponta a ação dos personagens"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Hataque",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Ester 4:9"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência mostra a lógica do texto.",
-      "verseRef": "Ester 4:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "A cena apresenta a situação"
-        },
-        {
-          "id": "b",
-          "text": "Alguém age ou decide no relato"
-        },
-        {
-          "id": "c",
-          "text": "O trecho chega ao desfecho"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "A lógica vai da situação ao desfecho.",
-      "feedbackWrong": {
-        "default": "Comece pela situação do relato."
-      },
-      "hint": "Da situação ao desfecho.",
-      "learningObjective": "Ver o encadeamento do texto.",
-      "evidence": [
-        "Ester 4:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Ester 4:9, complete a palavra que o texto usa com peso.",
-      "verseRef": "Ester 4:9",
-      "options": [
-        {
-          "id": "a",
-          "text": "Hataque"
-        },
-        {
-          "id": "b",
-          "text": "Então"
-        },
-        {
-          "id": "c",
-          "text": "Ester"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Hataque",
-      "feedbackCorrect": "A palavra do versículo é Hataque.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Ester 4:9"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Ester 4:5 a Provérbios 21:1.",
-      "verseRef": "Ester 4:5",
-      "passageA": {
-        "ref": "Ester 4:5"
-      },
-      "passageB": {
-        "ref": "Provérbios 21:1"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Coração do rei na mão"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Ester 4:5"
-      ]
+     "id": "c",
+     "text": "tesouros"
     }
-  ]
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "a quantia exata de prata que Hamã prometera pagar",
+   "feedbackCorrect": "Hamã prometeu prata ao rei para comprar a destruição dos judeus.",
+   "feedbackWrong": {
+    "a": "Os judeus são o alvo do plano, não o pagamento.",
+    "c": "Os tesouros do rei receberiam o pagamento; não são o pagamento."
+   },
+   "hint": "Releia Ester 4:7 e veja o que Hamã prometeu pagar.",
+   "learningObjective": "Observar o preço que Hamã ofereceu.",
+   "evidence": [
+    "Ester 4:7"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Ester 4:14, o que aconteceria a Ester e à casa de seu pai se ela ficasse quieta?",
+   "verseRef": "Ester 4:14",
+   "options": [
+    {
+     "id": "a",
+     "text": "Seriam honradas pelo rei"
+    },
+    {
+     "id": "b",
+     "text": "Fugiriam para outra província"
+    },
+    {
+     "id": "c",
+     "text": "Pereceriam, mesmo vindo livramento"
+    },
+    {
+     "id": "d",
+     "text": "Seriam salvas com o povo"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "mas você e a casa de seu pai perecerão",
+   "feedbackCorrect": "O povo seria socorrido de outro lugar, mas Ester e a casa do pai pereceriam.",
+   "feedbackWrong": {
+    "a": "Nada fala de honra; Mardoqueu fala de perigo.",
+    "b": "Não há fuga no texto; ele diz que pereceriam.",
+    "d": "O socorro viria ao povo, mas não a ela e à casa do pai."
+   },
+   "hint": "Veja o contraste entre o destino dos judeus e o de Ester.",
+   "learningObjective": "Observar o alerta de Mardoqueu.",
+   "evidence": [
+    "Ester 4:14"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Ester 4:8 na ordem do texto.",
+   "verseRef": "Ester 4:8",
+   "options": [
+    {
+     "id": "a",
+     "text": "para que ela fosse ter com o rei"
+    },
+    {
+     "id": "b",
+     "text": "E também lhe deu uma cópia do decreto escrito"
+    },
+    {
+     "id": "c",
+     "text": "que seria proclamado em Susã para a destruição"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "c",
+    "a"
+   ],
+   "evidenceSpan": "uma cópia do decreto escrito",
+   "feedbackCorrect": "Mardoqueu envia o decreto, explica o que ele faria e pede que Ester vá ao rei.",
+   "feedbackWrong": {
+    "default": "O pedido para Ester ir ao rei é o objetivo; o decreto vem antes dele."
+   },
+   "hint": "Pense no papel que Ester devia ler e no que ele pedia dela.",
+   "learningObjective": "Reconhecer a sequência de Ester 4:8.",
+   "evidence": [
+    "Ester 4:8"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Ester 4:6, aonde Hataque foi para encontrar Mardoqueu?",
+   "verseRef": "Ester 4:6",
+   "options": [
+    {
+     "id": "a",
+     "text": "muralha"
+    },
+    {
+     "id": "b",
+     "text": "praça"
+    },
+    {
+     "id": "c",
+     "text": "prisão"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "saiu à praça da cidade",
+   "feedbackCorrect": "Hataque vai à praça da cidade, em frente à porta do rei, onde Mardoqueu estava.",
+   "feedbackWrong": {
+    "a": "Não se fala de muralha; Mardoqueu estava na praça.",
+    "c": "Mardoqueu não estava preso; estava na praça, diante da porta do rei."
+   },
+   "hint": "Veja por onde Hataque passa para chegar à porta do rei.",
+   "learningObjective": "Lembrar onde Mardoqueu estava.",
+   "evidence": [
+    "Ester 4:6"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Ester 4:5 mostra?",
+   "verseRef": "Ester 4:5",
+   "passageA": {
+    "ref": "Ester 4:5"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "Mardoqueu estava vestido de pano de saco, e ninguém podia entrar assim pela porta do rei."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Ester vai pessoalmente até Mardoqueu na praça"
+    },
+    {
+     "id": "b",
+     "text": "Ester precisa de alguém para levar e trazer notícias"
+    },
+    {
+     "id": "c",
+     "text": "Ester já sabia tudo o que estava acontecendo"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "Ester chamou Hataque",
+   "feedbackCorrect": "Mardoqueu não pode entrar, e Ester não pode sair: Hataque leva e traz as mensagens.",
+   "feedbackWrong": {
+    "a": "Ela não sai do palácio; manda Hataque.",
+    "c": "Ester manda perguntar justamente porque não sabia."
+   },
+   "hint": "Veja quem Ester envia e para quê.",
+   "learningObjective": "Ligar o uso de um mensageiro à situação de Mardoqueu.",
+   "evidence": [
+    "Ester 4:5"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Ester 4:8, Mardoqueu envia o decreto só para Ester saber da notícia, sem pedir nada a ela.",
+   "verseRef": "Ester 4:8",
+   "correctOptionId": "false",
+   "evidenceSpan": "para que ela fosse ter com o rei, pedindo e suplicando em favor do seu povo",
+   "feedbackCorrect": "O decreto tem um propósito: que Ester vá ao rei suplicar pelo seu povo.",
+   "feedbackWrong": {
+    "true": "Releia 4:8: Mardoqueu pede que ela vá ao rei suplicar pelo povo."
+   },
+   "hint": "Veja para que Mardoqueu envia a cópia.",
+   "learningObjective": "Compreender o propósito do envio do decreto.",
+   "evidence": [
+    "Ester 4:8"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Ester 4:11, toque a expressão que abre a única exceção à sentença de morte.",
+   "verseRef": "Ester 4:11",
+   "options": [
+    {
+     "id": "a",
+     "text": "sem ser chamado"
+    },
+    {
+     "id": "b",
+     "text": "salvo se"
+    },
+    {
+     "id": "c",
+     "text": "nestes trinta dias"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "salvo se o rei estender para ele o cetro de ouro",
+   "feedbackCorrect": "\"Salvo se\" abre a única saída: o rei estender o cetro de ouro.",
+   "feedbackWrong": {
+    "a": "\"Sem ser chamado\" descreve quem corre o risco, não a exceção.",
+    "c": "\"Nestes trinta dias\" fala do tempo de Ester, não da exceção."
+   },
+   "hint": "Veja o que o cetro de ouro podia mudar na sentença.",
+   "learningObjective": "Reconhecer o marcador da exceção.",
+   "evidence": [
+    "Ester 4:11"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Em Ester 4:10–11, por que Ester hesita em ir ao rei?",
+   "verseRef": "Ester 4:10–11",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ela não acreditava no decreto de Hamã"
+    },
+    {
+     "id": "b",
+     "text": "Entrar sem ser chamada podia lhe custar a vida"
+    },
+    {
+     "id": "c",
+     "text": "O rei tinha proibido que ela falasse dos judeus"
+    },
+    {
+     "id": "d",
+     "text": "Ela estava doente havia trinta dias"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "não há senão uma sentença, a de morte",
+   "feedbackCorrect": "Ir ao rei sem ser chamada podia ser a morte, e fazia trinta dias que ele não a chamava.",
+   "feedbackWrong": {
+    "a": "Ela não duvida do decreto; teme a lei do pátio.",
+    "c": "O texto não fala dessa proibição; fala da lei para quem entra.",
+    "d": "Os trinta dias são sem ser chamada, não de doença."
+   },
+   "hint": "Veja o que todos os servos do rei sabiam sobre o pátio interior.",
+   "learningObjective": "Relacionar a hesitação de Ester à lei do palácio.",
+   "evidence": [
+    "Ester 4:10–11"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança o relato de Mardoqueu em Ester 4:7–8?",
+   "verseRef": "Ester 4:7–8",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ele revela a prata prometida por Hamã"
+    },
+    {
+     "id": "b",
+     "text": "Ele envia a Ester a cópia do decreto"
+    },
+    {
+     "id": "c",
+     "text": "Mardoqueu conta tudo o que aconteceu"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "a",
+    "b"
+   ],
+   "evidenceSpan": "Mardoqueu lhe relatou tudo",
+   "feedbackCorrect": "Mardoqueu relata, dá o detalhe do dinheiro e entrega a prova escrita.",
+   "feedbackWrong": {
+    "default": "A cópia do decreto é a prova que fecha o relato."
+   },
+   "hint": "Pense no que é relato falado e no que é prova escrita.",
+   "learningObjective": "Compreender como Mardoqueu informa Ester.",
+   "evidence": [
+    "Ester 4:7–8"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Ester 4:13, o que Mardoqueu diz que Ester não fará por estar na casa do rei?",
+   "verseRef": "Ester 4:13",
+   "options": [
+    {
+     "id": "a",
+     "text": "sofrerás"
+    },
+    {
+     "id": "b",
+     "text": "escaparás"
+    },
+    {
+     "id": "c",
+     "text": "pagarás"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "por estares na casa do rei, escaparás mais do que todos os outros judeus",
+   "feedbackCorrect": "O palácio não protege Ester: ela não escapará mais do que os outros judeus.",
+   "feedbackWrong": {
+    "a": "Mardoqueu não fala de sofrer mais; fala de não escapar.",
+    "c": "Ele não fala de pagar; fala de escapar do decreto."
+   },
+   "hint": "Compare Ester, no palácio, com os outros judeus.",
+   "learningObjective": "Compreender o alerta de Mardoqueu.",
+   "evidence": [
+    "Ester 4:13"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Ester 4:8 a Provérbios 31:8–9?",
+   "verseRef": "Ester 4:8",
+   "passageA": {
+    "ref": "Ester 4:8",
+    "text": "pedindo e suplicando em favor do seu povo"
+   },
+   "passageB": {
+    "ref": "Provérbios 31:8–9"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Obedecer às ordens do rei"
+    },
+    {
+     "id": "b",
+     "text": "Defender quem não pode falar"
+    },
+    {
+     "id": "c",
+     "text": "Fugir do perigo em silêncio"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "pedindo e suplicando em favor do seu povo",
+   "feedbackCorrect": "Mardoqueu pede que Ester fale pelo povo condenado, como Provérbios manda defender os desamparados.",
+   "feedbackWrong": {
+    "a": "O pedido é falar pelo povo, mesmo contra a lei do pátio.",
+    "c": "Os dois textos pedem o contrário de ficar em silêncio."
+   },
+   "hint": "Veja o que Provérbios manda fazer pelos desamparados.",
+   "learningObjective": "Relacionar o pedido de Mardoqueu ao chamado de Provérbios.",
+   "evidence": [
+    "Ester 4:8"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Ester 4:14, Mardoqueu confia que o livramento virá, mesmo que Ester fique quieta.",
+   "verseRef": "Ester 4:14",
+   "correctOptionId": "true",
+   "evidenceSpan": "de outro lugar surgirá socorro e livramento para os judeus",
+   "feedbackCorrect": "Mardoqueu não duvida do livramento; o que está em jogo é se Ester terá parte nele.",
+   "feedbackWrong": {
+    "false": "Releia 4:14: de outro lugar surgirá socorro e livramento para os judeus."
+   },
+   "hint": "Veja o que Mardoqueu diz sobre o povo, além de Ester.",
+   "learningObjective": "Interpretar a confiança de Mardoqueu no livramento.",
+   "evidence": [
+    "Ester 4:14"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Ester 4:14, toque o trecho que sugere um propósito para Ester ter se tornado rainha.",
+   "verseRef": "Ester 4:14",
+   "options": [
+    {
+     "id": "a",
+     "text": "outro lugar"
+    },
+    {
+     "id": "b",
+     "text": "seu pai"
+    },
+    {
+     "id": "c",
+     "text": "ocasião como esta"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "para uma ocasião como esta que você chegou a rainha",
+   "feedbackCorrect": "Mardoqueu sugere que Ester chegou a rainha para esta ocasião: o lugar dela tem propósito.",
+   "feedbackWrong": {
+    "a": "\"Outro lugar\" diz de onde viria o socorro, não por que Ester é rainha.",
+    "b": "\"Seu pai\" se refere à casa que pereceria, não ao propósito."
+   },
+   "hint": "Veja a pergunta que Mardoqueu deixa no ar para Ester.",
+   "learningObjective": "Sustentar com o texto que o lugar de Ester tem propósito.",
+   "evidence": [
+    "Ester 4:14"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura Ester 4:13–14 sustenta sobre o papel de Ester?",
+   "verseRef": "Ester 4:13–14",
+   "options": [
+    {
+     "id": "a",
+     "text": "Sem Ester, os judeus não teriam como ser salvos"
+    },
+    {
+     "id": "b",
+     "text": "Ela recebeu um lugar que agora traz uma responsabilidade"
+    },
+    {
+     "id": "c",
+     "text": "Como rainha, ela está protegida do decreto"
+    },
+    {
+     "id": "d",
+     "text": "Mardoqueu a obriga com ameaças a obedecer"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "quem sabe se não foi para uma ocasião como esta que você chegou a rainha?",
+   "feedbackCorrect": "O livramento virá; Ester é chamada a usar o lugar que recebeu.",
+   "feedbackWrong": {
+    "a": "Mardoqueu diz que o socorro virá de outro lugar, se ela se calar.",
+    "c": "Mardoqueu diz que ela não escapará por estar no palácio.",
+    "d": "Ele alerta e aponta um propósito; não ameaça."
+   },
+   "hint": "Compare o que Mardoqueu diz do povo e o que diz de Ester.",
+   "learningObjective": "Escolher a leitura que o texto sustenta sobre Ester.",
+   "evidence": [
+    "Ester 4:13–14"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra o argumento de Mardoqueu em Ester 4:13–14?",
+   "verseRef": "Ester 4:13–14",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ester pode ter chegado a rainha para isso"
+    },
+    {
+     "id": "b",
+     "text": "O palácio não livrará Ester do perigo"
+    },
+    {
+     "id": "c",
+     "text": "O livramento virá de outro lugar"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "c",
+    "a"
+   ],
+   "evidenceSpan": "socorro e livramento para os judeus",
+   "feedbackCorrect": "Do perigo ao livramento e ao propósito.",
+   "feedbackWrong": {
+    "default": "Mardoqueu tira a falsa segurança e aponta um propósito."
+   },
+   "hint": "Veja por que Mardoqueu diz que calar não protegeria Ester.",
+   "learningObjective": "Ver a providência no apelo de Mardoqueu.",
+   "evidence": [
+    "Ester 4:13–14"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Ester 4:11, o que o rei precisava estender para que a pessoa vivesse?",
+   "verseRef": "Ester 4:11",
+   "options": [
+    {
+     "id": "a",
+     "text": "anel"
+    },
+    {
+     "id": "b",
+     "text": "manto"
+    },
+    {
+     "id": "c",
+     "text": "cetro"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "salvo se o rei estender para ele o cetro de ouro",
+   "feedbackCorrect": "O cetro de ouro estendido era a única saída para quem entrava sem ser chamado.",
+   "feedbackWrong": {
+    "a": "O anel selava decretos; aqui o sinal de vida é outro.",
+    "b": "O manto não aparece nesta lei; o sinal era o cetro."
+   },
+   "hint": "Veja que gesto do rei salvava quem entrava sem ser chamado.",
+   "learningObjective": "Lembrar o sinal do favor do rei.",
+   "evidence": [
+    "Ester 4:11"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Ester 4:14 a Gênesis 50:20?",
+   "verseRef": "Ester 4:13–14",
+   "passageA": {
+    "ref": "Ester 4:14"
+   },
+   "passageB": {
+    "ref": "Gênesis 50:20"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "O mal sempre vence no fim"
+    },
+    {
+     "id": "b",
+     "text": "Deus transforma o mal em bem"
+    },
+    {
+     "id": "c",
+     "text": "Cada um salva a si mesmo"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "de outro lugar surgirá socorro e livramento",
+   "feedbackCorrect": "Mardoqueu confia num livramento que vem de outro lugar; José vê Deus mudando o mal em bem.",
+   "feedbackWrong": {
+    "a": "Os dois textos dizem o contrário: o mal planejado não tem a última palavra.",
+    "c": "José e Mardoqueu falam de muitos sendo salvos, não de cada um por si."
+   },
+   "hint": "Veja o que José diz sobre o mal que os irmãos planejaram.",
+   "learningObjective": "Ligar a confiança de Mardoqueu ao cuidado de Deus na história de José.",
+   "evidence": [
+    "Ester 4:13–14"
+   ]
+  }
+ ]
 }

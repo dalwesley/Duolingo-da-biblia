@@ -197,34 +197,34 @@
       "difficulty": "semente",
       "type": "find_in_text",
       "skill": "observe",
-      "question": "Em 2 Reis 3:11, toque quem Josafá quer consultar.",
-      "prompt": "Em 2 Reis 3:11, toque quem Josafá quer consultar.",
-      "cue": "Em 2 Reis 3:11, toque quem Josafá quer consultar.",
+      "question": "Em 2 Reis 3:11, toque o profeta que o servo indica.",
+      "prompt": "Em 2 Reis 3:11, toque o profeta que o servo indica.",
+      "cue": "Em 2 Reis 3:11, toque o profeta que o servo indica.",
       "verseRef": "2 Reis 3:11",
       "passageText": "Então, Josafá perguntou: \"Não há aqui algum profeta do SENHOR para que possamos consultar o SENHOR por meio dele?\" Um dos servos do rei de Israel respondeu: \"Aqui está Eliseu, filho de Safate, que servia a Elias.\"",
       "options": [
         {
           "id": "a",
-          "text": "SENHOR"
+          "text": "Safate"
         },
         {
           "id": "b",
-          "text": "aqui"
+          "text": "Eliseu"
         },
         {
           "id": "c",
-          "text": "perguntou"
+          "text": "Elias"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "SENHOR",
-      "feedbackCorrect": "Isso: \"SENHOR\" é o que o versículo diz.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "Aqui está Eliseu, filho de Safate",
+      "feedbackCorrect": "Profeta.",
       "feedbackWrong": {
-        "b": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
+        "a": "\"Safate\" é o pai.",
+        "c": "\"Elias\" era o mestre."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Pense em quem servia a Elias.",
       "learningObjective": "Identificar a busca pelo profeta.",
       "evidence": [
         "2 Reis 3:11"
@@ -326,35 +326,35 @@
       "difficulty": "semente",
       "type": "complete",
       "skill": "observe",
-      "question": "Em 2 Reis 3:16, complete: façam neste vale ___ e mais covas.",
-      "prompt": "Em 2 Reis 3:16, complete: façam neste vale ___ e mais covas.",
-      "cue": "Em 2 Reis 3:16, complete: façam neste vale ___ e mais covas.",
+      "question": "Em 2 Reis 3:16: \"Façam neste ___ covas e mais covas\"",
+      "prompt": "Em 2 Reis 3:16: \"Façam neste ___ covas e mais covas\"",
+      "cue": "Em 2 Reis 3:16: \"Façam neste ___ covas e mais covas\"",
       "verseRef": "2 Reis 3:16",
       "passageText": "E disse: Assim diz o SENHOR: Façam neste vale covas e mais covas.",
-      "template": "E disse: Assim diz o SENHOR: Façam neste vale ___ e mais covas.",
+      "template": "E disse: Assim diz o SENHOR: Façam neste ___ covas e mais covas.",
       "options": [
         {
           "id": "a",
-          "text": "covas"
+          "text": "campo"
         },
         {
           "id": "b",
-          "text": "muros"
+          "text": "monte"
         },
         {
           "id": "c",
-          "text": "tendas"
+          "text": "vale"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Façam neste vale covas e mais covas",
-      "feedbackCorrect": "Covas preparadas para a água que virá.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "Façam neste vale covas",
+      "feedbackCorrect": "Ordem estranha.",
       "feedbackWrong": {
-        "b": "Volte ao texto e compare as opções.",
-        "c": "Volte ao texto e compare as opções."
+        "a": "Campo muda o lugar.",
+        "b": "Monte muda o lugar."
       },
-      "hint": "O que repetir no vale?",
+      "hint": "Lembre a palavra do SENHOR na seca.",
       "learningObjective": "Lembrar as covas.",
       "evidence": [
         "2 Reis 3:16"
@@ -458,26 +458,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Senhor"
+          "text": "Porque"
         },
         {
           "id": "b",
-          "text": "contudo"
+          "text": "Vocês"
         },
         {
           "id": "c",
-          "text": "Vocês"
+          "text": "contudo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "contudo",
-      "feedbackCorrect": "Isso: \"contudo\" é o que o versículo diz.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "contudo, este vale se encherá",
+      "feedbackCorrect": "Virada.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
+        "a": "\"Porque\" abre a explicação.",
+        "b": "\"Vocês\" é a quem fala."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Pense na virada entre seca e água.",
       "learningObjective": "Tocar o marcador de contraste.",
       "evidence": [
         "2 Reis 3:17"
@@ -705,34 +705,34 @@
       "difficulty": "profundezas",
       "type": "find_in_text",
       "skill": "interpret",
-      "question": "Em 2 Reis 3:18, toque o que o Senhor também entregará.",
-      "prompt": "Em 2 Reis 3:18, toque o que o Senhor também entregará.",
-      "cue": "Em 2 Reis 3:18, toque o que o Senhor também entregará.",
+      "question": "Em 2 Reis 3:18, toque quem o Senhor também entregará.",
+      "prompt": "Em 2 Reis 3:18, toque quem o Senhor também entregará.",
+      "cue": "Em 2 Reis 3:18, toque quem o Senhor também entregará.",
       "verseRef": "2 Reis 3:18",
       "passageText": "E ainda isto é pouco aos olhos do Senhor; de maneira que também entregará os moabitas em suas mãos.",
       "options": [
         {
           "id": "a",
-          "text": "pouco"
+          "text": "moabitas"
         },
         {
           "id": "b",
-          "text": "isto"
+          "text": "mãos"
         },
         {
           "id": "c",
-          "text": "moabitas"
+          "text": "olhos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "moabitas",
-      "feedbackCorrect": "Isso: \"moabitas\" é o que o versículo diz.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "entregará os moabitas em suas mãos",
+      "feedbackCorrect": "Vitória.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "b": "Essa opção não é o trecho pedido."
+        "b": "\"mãos\" recebem.",
+        "c": "\"olhos\" são do Senhor."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Pense no povo inimigo da campanha.",
       "learningObjective": "Sustentar a leitura da vitória.",
       "evidence": [
         "2 Reis 3:18"

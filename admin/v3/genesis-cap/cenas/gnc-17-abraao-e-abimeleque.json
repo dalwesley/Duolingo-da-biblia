@@ -13,144 +13,139 @@
         "text": "Agora, portanto, restitua a mulher ao seu marido, pois ele é profeta e intercederá por você, para que você viva; mas, se não a restituir, saiba que certamente morrerá, você e tudo o que lhe pertence."
       }
     ],
-    "context": "Abraão diz de novo que Sara é irmã; Deus fala a Abimeleque em sonho.",
-    "keyword": "Senhor",
-    "keywordGloss": "Palavra que carrega o sentido desta cena.",
-    "focusQuestion": "O que este trecho pede de você diante de Deus?",
+    "context": "Abraão já tinha dito no Egito que Sara era sua irmã. Agora, peregrino em Gerar, repete o mesmo medo diante de outro rei.",
+    "keyword": "Profeta",
+    "keywordGloss": "Abraão, apesar da falha, é chamado por Deus de profeta que intercede.",
+    "focusQuestion": "Que velho medo você repete, mesmo depois de ver Deus agir?",
     "reflectionPrompts": [
-      "Abraão e Abimeleque",
-      "Confiança",
-      "Obediência"
+      "A mesma mentira",
+      "O sonho do rei",
+      "Abraão intercede"
     ],
     "facts": [
       {
-        "text": "Abraão partiu lá direção terra neguebe.",
+        "text": "Abraão residiu como peregrino em Gerar.",
         "evidenceRef": "Gênesis 20:1",
-        "evidenceSpan": "E Abraão partiu de lá em direção à"
+        "evidenceSpan": "residiu como peregrino em Gerar"
       },
       {
-        "text": "Abraão disse sara mulher irmã abimeleque.",
+        "text": "Abraão disse que Sara era sua irmã.",
         "evidenceRef": "Gênesis 20:2",
-        "evidenceSpan": "E Abraão disse de Sara"
+        "evidenceSpan": "Ela é minha irmã"
       },
       {
-        "text": "Deus apareceu abimeleque sonhos durante noite.",
+        "text": "Deus apareceu a Abimeleque em sonhos.",
         "evidenceRef": "Gênesis 20:3",
-        "evidenceSpan": "apareceu a Abimeleque em sonhos durante a noite"
+        "evidenceSpan": "Deus, porém, apareceu a Abimeleque em sonhos"
       },
       {
-        "text": "Abimeleque tinha aproximado disse senhor exterminarás.",
+        "text": "Abimeleque ainda não tinha se aproximado de Sara.",
         "evidenceRef": "Gênesis 20:4",
-        "evidenceSpan": "Mas Abimeleque ainda não se tinha aproximado dela"
+        "evidenceSpan": "Abimeleque ainda não se tinha aproximado dela"
       },
       {
-        "text": "Disse irmã afirmou irmão sinceridade coração.",
-        "evidenceRef": "Gênesis 20:5",
-        "evidenceSpan": "Com sinceridade de coração e na minha inocência"
-      },
-      {
-        "text": "Deus falou sonhos bem sei sinceridade.",
+        "text": "Deus impediu Abimeleque de pecar.",
         "evidenceRef": "Gênesis 20:6",
-        "evidenceSpan": "e eu o impedi de pecar contra mim"
+        "evidenceSpan": "eu o impedi de pecar contra mim"
       }
     ],
     "keyTerms": [
       {
-        "term": "Senhor",
-        "gloss": "Palavra que carrega o sentido desta cena."
+        "term": "peregrino",
+        "gloss": "Estrangeiro que mora em terra alheia."
       },
       {
-        "term": "Deus",
-        "gloss": "Palavra que carrega o sentido desta cena."
+        "term": "sinceridade",
+        "gloss": "Pureza de intenção: o rei agiu sem saber."
       },
       {
-        "term": "Abraão",
-        "gloss": "Termo literal do trecho desta cena."
+        "term": "profeta",
+        "gloss": "Quem fala da parte de Deus e intercede pelos outros."
       }
     ],
     "structure": [
       {
-        "label": "Abraão partiu lá direção terra",
-        "evidenceRef": "Gênesis 20:1"
+        "label": "Abraão repete a mentira em Gerar",
+        "evidenceRef": "Gênesis 20:1–2"
       },
       {
-        "label": "Abraão disse sara mulher irmã",
-        "evidenceRef": "Gênesis 20:2"
+        "label": "Deus avisa o rei em sonho",
+        "evidenceRef": "Gênesis 20:3–4"
       },
       {
-        "label": "Deus apareceu abimeleque sonhos durante",
-        "evidenceRef": "Gênesis 20:3"
+        "label": "O rei se defende e Deus responde",
+        "evidenceRef": "Gênesis 20:5–6"
       },
       {
-        "label": "Abimeleque tinha aproximado disse senhor",
-        "evidenceRef": "Gênesis 20:4"
+        "label": "Deus manda devolver Sara",
+        "evidenceRef": "Gênesis 20:7"
       }
     ],
     "relations": [
       {
         "kind": "contraste",
-        "text": "O marcador \"porém\" liga o fluxo do relato neste versículo.",
+        "text": "Abraão mente, porém Deus aparece ao rei.",
         "marker": "porém",
         "evidenceRef": "Gênesis 20:3"
       },
       {
-        "kind": "contraste",
-        "text": "O marcador \"Mas\" liga o fluxo do relato neste versículo.",
-        "marker": "Mas",
-        "evidenceRef": "Gênesis 20:4"
+        "kind": "causa",
+        "text": "Deus não permitiu que Abimeleque tocasse Sara para impedi-lo de pecar.",
+        "marker": "por isso",
+        "evidenceRef": "Gênesis 20:6"
       },
       {
-        "kind": "sequência",
-        "text": "O marcador \"também\" liga o fluxo do relato neste versículo.",
-        "marker": "também",
-        "evidenceRef": "Gênesis 20:5"
+        "kind": "propósito",
+        "text": "Abraão intercederá para que o rei viva.",
+        "marker": "para que",
+        "evidenceRef": "Gênesis 20:7"
       }
     ],
     "crossRefs": [
       {
-        "ref": "Gênesis 22:8",
-        "bridge": "Deus proverá",
-        "text": "E Abraão respondeu: Deus proverá para si, meu filho, o cordeiro para o holocausto. E assim, ambos continuaram a caminhar juntos."
+        "ref": "Salmo 105:15",
+        "bridge": "Não toqueis nos meus ungidos",
+        "text": "Não toquem nos meus ungidos, nem maltratem os meus profetas."
       },
       {
-        "ref": "Gênesis 17:7",
-        "bridge": "Aliança perpetua",
-        "text": "Estabelecerei a minha aliança entre mim e você, e a sua descendência após você, ao longo das gerações, como uma aliança perpétua, para ser o seu Deus e o Deus da sua descendência."
+        "ref": "Tiago 5:16",
+        "bridge": "A oração do justo",
+        "text": "Confessem as suas transgressões uns aos outros e orem uns pelos outros, para que sejam curados. A súplica do justo é muito poderosa em sua eficácia."
       },
       {
-        "ref": "Gênesis 15:6",
-        "bridge": "Abraão creu",
-        "text": "E ele creu no Senhor, e isso lhe foi imputado como justiça."
+        "ref": "Gênesis 12:13",
+        "bridge": "O mesmo medo no Egito",
+        "text": "Diga, portanto, que você é minha irmã, para que me considerem por sua causa e para que minha vida seja preservada."
       }
     ],
     "misreadings": [
       {
-        "text": "Deus está ausente e o texto só registra acaso humano.",
-        "why": "O relato nomeia a ação ou a palavra de Deus no trecho."
+        "text": "Abraão nunca mais repetiu o erro do Egito.",
+        "why": "Ele diz de novo que Sara é irmã (20:2)."
       },
       {
-        "text": "O trecho autoriza qualquer conduta sem juízo moral.",
-        "why": "As ações humanas são narradas com consequências claras."
+        "text": "Abimeleque já tinha pecado com Sara.",
+        "why": "Ele ainda não tinha se aproximado dela (20:4)."
       },
       {
-        "text": "A promessa de Deus falhou e o texto admite derrota final.",
-        "why": "Deus protege Sara e confronta o rei: Abraão é profeta, apesar do medo."
+        "text": "Deus abandonou Abraão por causa do medo.",
+        "why": "Deus o chama de profeta que intercede (20:7)."
       }
     ],
     "centralInsight": "Deus protege Sara e confronta o rei: Abraão é profeta, apesar do medo.",
-    "anchorQuestion": "O que Gênesis 20:1 destaca nesta cena?",
+    "anchorQuestion": "Como Deus protegeu Sara em Gerar?",
     "relatedVerses": [
       {
-        "reference": "Gênesis 22:8",
-        "reason": "Deus proverá"
+        "reference": "Salmo 105:15",
+        "reason": "Não toqueis nos meus ungidos"
       },
       {
-        "reference": "Gênesis 17:7",
-        "reason": "Aliança perpetua"
+        "reference": "Tiago 5:16",
+        "reason": "A oração do justo"
       },
       {
-        "reference": "Gênesis 15:6",
-        "reason": "Abraão creu"
+        "reference": "Gênesis 12:13",
+        "reason": "O mesmo medo no Egito"
       }
     ]
   },
@@ -162,11 +157,11 @@
       "difficulty": "semente",
       "type": "true_false",
       "skill": "observe",
-      "question": "Segundo Gênesis 20:1, e Abraão partiu de lá em direção à.",
-      "prompt": "Segundo Gênesis 20:1, e Abraão partiu de lá em direção à.",
-      "cue": "Segundo Gênesis 20:1, e Abraão partiu de lá em direção à.",
-      "verseRef": "Gênesis 20:1",
-      "passageText": "E Abraão partiu de lá em direção à terra do Neguebe, habitou entre Cades e Sur e residiu como peregrino em Gerar.",
+      "question": "Em Gênesis 20:4, Abimeleque já tinha se aproximado de Sara.",
+      "prompt": "Em Gênesis 20:4, Abimeleque já tinha se aproximado de Sara.",
+      "cue": "Em Gênesis 20:4, Abimeleque já tinha se aproximado de Sara.",
+      "verseRef": "Gênesis 20:4",
+      "passageText": "Mas Abimeleque ainda não se tinha aproximado dela; por isso, disse: Senhor, exterminarás também uma nação inocente?",
       "options": [
         {
           "id": "true",
@@ -177,17 +172,17 @@
           "text": "Falso"
         }
       ],
-      "correctOptionId": "true",
-      "correctAnswer": "true",
-      "evidenceSpan": "E Abraão partiu de lá em direção à",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
+      "correctOptionId": "false",
+      "correctAnswer": "false",
+      "evidenceSpan": "Abimeleque ainda não se tinha aproximado dela",
+      "feedbackCorrect": "Deus agiu antes que o rei tocasse Sara.",
       "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
+        "true": "O texto diz que ainda não tinha se aproximado."
       },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Gênesis 20:1 afirma.",
+      "hint": "Veja o que o rei ainda não tinha feito.",
+      "learningObjective": "Julgar uma afirmação pelo texto (20:4).",
       "evidence": [
-        "Gênesis 20:1"
+        "Gênesis 20:4"
       ]
     },
     {
@@ -197,37 +192,37 @@
       "difficulty": "semente",
       "type": "find_in_text",
       "skill": "observe",
-      "question": "Em Gênesis 20:1, toque quem ou o quê o versículo destaca.",
-      "prompt": "Em Gênesis 20:1, toque quem ou o quê o versículo destaca.",
-      "cue": "Em Gênesis 20:1, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Gênesis 20:1",
-      "passageText": "E Abraão partiu de lá em direção à terra do Neguebe, habitou entre Cades e Sur e residiu como peregrino em Gerar.",
+      "question": "Em Gênesis 20:2, toque o rei que mandou buscar Sara.",
+      "prompt": "Em Gênesis 20:2, toque o rei que mandou buscar Sara.",
+      "cue": "Em Gênesis 20:2, toque o rei que mandou buscar Sara.",
+      "verseRef": "Gênesis 20:2",
+      "passageText": "E Abraão disse de Sara, sua mulher: \"Ela é minha irmã.\" Assim, Abimeleque, rei de Gerar, a enviou buscar.",
       "options": [
         {
           "id": "a",
-          "text": "direção"
+          "text": "Sara"
         },
         {
           "id": "b",
-          "text": "partiu"
+          "text": "Abraão"
         },
         {
           "id": "c",
-          "text": "Abraão"
+          "text": "Abimeleque"
         }
       ],
       "correctOptionId": "c",
       "correctAnswer": "c",
-      "evidenceSpan": "Abraão",
-      "feedbackCorrect": "O versículo destaca essa expressão no texto.",
+      "evidenceSpan": "Abimeleque, rei de Gerar, a enviou buscar",
+      "feedbackCorrect": "Abimeleque manda buscar Sara.",
       "feedbackWrong": {
-        "a": "Essa opção aparece no texto, mas não é o alvo.",
-        "b": "Essa opção aparece no texto, mas não responde ao pedido."
+        "a": "Sara é quem é levada.",
+        "b": "Abraão é quem mente."
       },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
+      "hint": "Procure o rei de Gerar.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (20:2).",
       "evidence": [
-        "Gênesis 20:1"
+        "Gênesis 20:2"
       ]
     },
     {
@@ -237,40 +232,40 @@
       "difficulty": "semente",
       "type": "choice",
       "skill": "observe",
-      "question": "Segundo Gênesis 20:3, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Gênesis 20:3, o que o texto apresenta com clareza.",
-      "cue": "Segundo Gênesis 20:3, o que o texto apresenta com clareza.",
+      "question": "Segundo Gênesis 20:3, como Deus avisou Abimeleque?",
+      "prompt": "Segundo Gênesis 20:3, como Deus avisou Abimeleque?",
+      "cue": "Segundo Gênesis 20:3, como Deus avisou Abimeleque?",
       "verseRef": "Gênesis 20:3",
       "passageText": "Deus, porém, apareceu a Abimeleque em sonhos durante a noite e lhe disse: Eis que você está destinado à morte por causa da mulher que tomou, pois ela é casada.",
       "options": [
         {
           "id": "a",
-          "text": "O relato omite qualquer personagem"
+          "text": "Por uma praga sobre os campos"
         },
         {
           "id": "b",
-          "text": "Há deus apareceu abimeleque sonhos no relato"
+          "text": "Por uma voz no meio do dia"
         },
         {
           "id": "c",
-          "text": "O texto só lista números sem ação"
+          "text": "Por um profeta enviado ao palácio"
         },
         {
           "id": "d",
-          "text": "Nada acontece neste versículo"
+          "text": "Num sonho durante a noite"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "Deus",
-      "feedbackCorrect": "Essa opção resume o que o versículo sustenta.",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
+      "evidenceSpan": "apareceu a Abimeleque em sonhos durante a noite",
+      "feedbackCorrect": "Deus fala ao rei em sonho, à noite.",
       "feedbackWrong": {
-        "a": "O texto não sustenta essa leitura.",
-        "c": "Essa opção não encontra apoio no texto.",
-        "d": "Releia o versículo, o relato diz outra coisa."
+        "a": "Não há praga neste verso.",
+        "b": "Foi de noite, em sonho.",
+        "c": "Abraão não foi enviado ao rei."
       },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
+      "hint": "Veja quando e como Deus apareceu.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (20:3).",
       "evidence": [
         "Gênesis 20:3"
       ]
@@ -294,27 +289,27 @@
         },
         {
           "id": "b",
-          "text": "habitou entre Cades e Sur"
+          "text": "e residiu como peregrino em Gerar."
         },
         {
           "id": "c",
-          "text": "e residiu como peregrino em Gerar"
+          "text": "habitou entre Cades e Sur"
         }
       ],
       "correctOptionId": "a",
       "correctOrder": [
         "a",
-        "b",
-        "c"
+        "c",
+        "b"
       ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "E Abraão partiu de lá em direção à terra do Neguebe",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
+      "correctAnswer": "a,c,b",
+      "evidenceSpan": "residiu como peregrino em Gerar",
+      "feedbackCorrect": "Partida, morada, Gerar.",
       "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
+        "default": "Gerar é o último lugar citado."
       },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
+      "hint": "Comece pela partida.",
+      "learningObjective": "Reconhecer a sequência do texto (20:1).",
       "evidence": [
         "Gênesis 20:1"
       ]
@@ -326,36 +321,36 @@
       "difficulty": "semente",
       "type": "complete",
       "skill": "observe",
-      "question": "Em Gênesis 20:1, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Gênesis 20:1, complete a palavra que o texto usa com peso.",
-      "cue": "Em Gênesis 20:1, complete a palavra que o texto usa com peso.",
+      "question": "Em Gênesis 20:1, como Abraão residiu em Gerar?",
+      "prompt": "Em Gênesis 20:1, como Abraão residiu em Gerar?",
+      "cue": "Em Gênesis 20:1, como Abraão residiu em Gerar?",
       "verseRef": "Gênesis 20:1",
       "passageText": "E Abraão partiu de lá em direção à terra do Neguebe, habitou entre Cades e Sur e residiu como peregrino em Gerar.",
-      "template": "E Abraão ___ de lá em direção à terra do Neguebe, habitou entre Cades e Sur e residiu como peregrino em Gerar.",
+      "template": "E Abraão partiu de lá em direção à terra do Neguebe, habitou entre Cades e Sur e residiu como ___ em Gerar.",
       "options": [
         {
           "id": "a",
-          "text": "Abraão"
+          "text": "rei"
         },
         {
           "id": "b",
-          "text": "partiu"
+          "text": "peregrino"
         },
         {
           "id": "c",
-          "text": "direção"
+          "text": "servo"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "partiu",
-      "feedbackCorrect": "Essa é a palavra que o versículo usa.",
+      "evidenceSpan": "residiu como peregrino em Gerar",
+      "feedbackCorrect": "Abraão vive como estrangeiro.",
       "feedbackWrong": {
-        "a": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
+        "a": "Ele não é rei ali.",
+        "c": "O texto não o chama de servo."
       },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
+      "hint": "Veja por onde Abraão andava antes de chegar a Gerar.",
+      "learningObjective": "Lembrar a palavra exata do versículo (20:1).",
       "evidence": [
         "Gênesis 20:1"
       ]
@@ -367,45 +362,45 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Gênesis 20:1 comunica que se liga a este contexto.",
-      "prompt": "O que Gênesis 20:1 comunica que se liga a este contexto.",
-      "cue": "O que Gênesis 20:1 comunica que se liga a este contexto.",
-      "verseRef": "Gênesis 20:1",
-      "passageText": "E Abraão partiu de lá em direção à terra do Neguebe, habitou entre Cades e Sur e residiu como peregrino em Gerar.",
+      "question": "Diante disso, o que Gênesis 20:2 mostra?",
+      "prompt": "Diante disso, o que Gênesis 20:2 mostra?",
+      "cue": "Diante disso, o que Gênesis 20:2 mostra?",
+      "verseRef": "Gênesis 20:2",
+      "passageText": "E Abraão disse de Sara, sua mulher: \"Ela é minha irmã.\" Assim, Abimeleque, rei de Gerar, a enviou buscar.",
       "passageA": {
-        "ref": "Gênesis 20:1",
-        "text": "E Abraão partiu de lá em direção à terra do Neguebe, habitou entre Cades e Sur e residiu como peregrino em Gerar."
+        "ref": "Gênesis 20:2",
+        "text": "E Abraão disse de Sara, sua mulher: \"Ela é minha irmã.\" Assim, Abimeleque, rei de Gerar, a enviou buscar."
       },
       "passageB": {
         "ref": "Contexto",
-        "text": "Abraão diz de novo que Sara é irmã; Deus fala a Abimeleque em sonho."
+        "text": "Anos antes, no Egito, Abraão tinha dito que Sara era sua irmã por medo de morrer."
       },
       "options": [
         {
           "id": "a",
-          "text": "Silêncio sem Deus"
+          "text": "Abraão repete o mesmo medo em Gerar"
         },
         {
           "id": "b",
-          "text": "Fato ligado ao relato"
+          "text": "Sara se recusa a ir com o rei"
         },
         {
           "id": "c",
-          "text": "Fuga de toda oração"
+          "text": "Abraão conta toda a verdade ao rei"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "O versículo conversa com o contexto da cena.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "\"Ela é minha irmã.\"",
+      "feedbackCorrect": "A mesma frase aparece de novo.",
       "feedbackWrong": {
-        "a": "O texto fala de Deus, não de silêncio vazio.",
-        "c": "O texto chama à confiança, não à fuga."
+        "b": "O texto não mostra recusa de Sara.",
+        "c": "Ele repete a meia-verdade."
       },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
+      "hint": "Veja o que Abraão diz de Sara.",
+      "learningObjective": "Ligar o versículo ao seu contexto (20:2).",
       "evidence": [
-        "Gênesis 20:1"
+        "Gênesis 20:2"
       ]
     },
     {
@@ -415,11 +410,11 @@
       "difficulty": "caminhada",
       "type": "true_false",
       "skill": "understand",
-      "question": "Em Gênesis 20:3, o texto trata as ideias como desconexas, sem qualquer ligação.",
-      "prompt": "Em Gênesis 20:3, o texto trata as ideias como desconexas, sem qualquer ligação.",
-      "cue": "Em Gênesis 20:3, o texto trata as ideias como desconexas, sem qualquer ligação.",
-      "verseRef": "Gênesis 20:3",
-      "passageText": "Deus, porém, apareceu a Abimeleque em sonhos durante a noite e lhe disse: Eis que você está destinado à morte por causa da mulher que tomou, pois ela é casada.",
+      "question": "Em Gênesis 20:6, Deus impediu Abimeleque de pecar e por isso não permitiu que tocasse Sara.",
+      "prompt": "Em Gênesis 20:6, Deus impediu Abimeleque de pecar e por isso não permitiu que tocasse Sara.",
+      "cue": "Em Gênesis 20:6, Deus impediu Abimeleque de pecar e por isso não permitiu que tocasse Sara.",
+      "verseRef": "Gênesis 20:6",
+      "passageText": "E Deus lhe falou em sonhos: Bem sei que, com sinceridade de coração, você agiu dessa maneira; e eu o impedi de pecar contra mim, por isso não permiti que a tocasse.",
       "options": [
         {
           "id": "true",
@@ -430,17 +425,17 @@
           "text": "Falso"
         }
       ],
-      "correctOptionId": "false",
-      "correctAnswer": "false",
-      "evidenceSpan": "porém",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
+      "correctOptionId": "true",
+      "correctAnswer": "true",
+      "evidenceSpan": "por isso não permiti que a tocasse",
+      "feedbackCorrect": "Deus guarda o rei e a promessa ao mesmo tempo.",
       "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
+        "false": "O texto diz que Deus impediu e não permitiu."
       },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Gênesis 20:3 afirma.",
+      "hint": "Veja o \"por isso\" do verso.",
+      "learningObjective": "Julgar uma afirmação pelo texto (20:6).",
       "evidence": [
-        "Gênesis 20:3"
+        "Gênesis 20:6"
       ]
     },
     {
@@ -450,35 +445,35 @@
       "difficulty": "caminhada",
       "type": "find_in_text",
       "skill": "understand",
-      "question": "Em Gênesis 20:3, toque a palavra que marca a relação no texto.",
-      "prompt": "Em Gênesis 20:3, toque a palavra que marca a relação no texto.",
-      "cue": "Em Gênesis 20:3, toque a palavra que marca a relação no texto.",
+      "question": "Em Gênesis 20:3, toque a palavra que vira a cena da mentira para a ação de Deus.",
+      "prompt": "Em Gênesis 20:3, toque a palavra que vira a cena da mentira para a ação de Deus.",
+      "cue": "Em Gênesis 20:3, toque a palavra que vira a cena da mentira para a ação de Deus.",
       "verseRef": "Gênesis 20:3",
       "passageText": "Deus, porém, apareceu a Abimeleque em sonhos durante a noite e lhe disse: Eis que você está destinado à morte por causa da mulher que tomou, pois ela é casada.",
       "options": [
         {
           "id": "a",
-          "text": "apareceu"
+          "text": "casada"
         },
         {
           "id": "b",
-          "text": "Deus"
+          "text": "porém"
         },
         {
           "id": "c",
-          "text": "porém"
+          "text": "noite"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "porém",
-      "feedbackCorrect": "O versículo destaca essa expressão no texto.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "Deus, porém, apareceu a Abimeleque",
+      "feedbackCorrect": "\"Porém\" mostra Deus entrando na história.",
       "feedbackWrong": {
-        "a": "Essa opção aparece no texto, mas não é o alvo.",
-        "b": "Essa opção aparece no texto, mas não responde ao pedido."
+        "a": "\"Casada\" é o motivo do aviso.",
+        "c": "\"Noite\" é o tempo."
       },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
+      "hint": "Veja o que muda quando Deus aparece ao rei de Gerar.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (20:3).",
       "evidence": [
         "Gênesis 20:3"
       ]
@@ -490,42 +485,42 @@
       "difficulty": "caminhada",
       "type": "choice",
       "skill": "understand",
-      "question": "Segundo Gênesis 20:4, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Gênesis 20:4, o que o texto apresenta com clareza.",
-      "cue": "Segundo Gênesis 20:4, o que o texto apresenta com clareza.",
-      "verseRef": "Gênesis 20:4",
-      "passageText": "Mas Abimeleque ainda não se tinha aproximado dela; por isso, disse: Senhor, exterminarás também uma nação inocente?",
+      "question": "Em Gênesis 20:4–5, como Abimeleque se defende?",
+      "prompt": "Em Gênesis 20:4–5, como Abimeleque se defende?",
+      "cue": "Em Gênesis 20:4–5, como Abimeleque se defende?",
+      "verseRef": "Gênesis 20:4–5",
+      "passageText": "Mas Abimeleque ainda não se tinha aproximado dela; por isso, disse: Senhor, exterminarás também uma nação inocente? Disse ele: \"Ela é minha irmã?\" E ela também afirmou: \"Ele é meu irmão.\" Com sinceridade de coração e na minha inocência, fiz isso.",
       "options": [
         {
           "id": "a",
-          "text": "As ideias ficam soltas sem relação"
+          "text": "Diz que foi Deus quem o mandou tomar Sara"
         },
         {
           "id": "b",
-          "text": "Não há avanço entre as falas"
+          "text": "Diz que sabia, mas que um rei pode fazer tudo"
         },
         {
           "id": "c",
-          "text": "O texto só repete o mesmo ato"
+          "text": "Diz que agiu com sinceridade, enganado pelos dois"
         },
         {
           "id": "d",
-          "text": "As partes do texto se ligam no fluxo do relato"
+          "text": "Diz que Sara mentiu sozinha, sem ajuda de Abraão"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
-      "evidenceSpan": "Mas Abimeleque ainda não",
-      "feedbackCorrect": "Essa opção resume o que o versículo sustenta.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "Com sinceridade de coração e na minha inocência",
+      "feedbackCorrect": "O rei alega inocência: os dois disseram ser irmãos.",
       "feedbackWrong": {
-        "a": "O texto não sustenta essa leitura.",
-        "b": "Essa opção não encontra apoio no texto.",
-        "c": "Releia o versículo, o relato diz outra coisa."
+        "a": "Ele não culpa Deus.",
+        "b": "Ele alega não saber.",
+        "d": "Os dois disseram ser irmãos."
       },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
+      "hint": "Veja de onde vem a defesa do rei.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (20:4–5).",
       "evidence": [
-        "Gênesis 20:4"
+        "Gênesis 20:4–5"
       ]
     },
     {
@@ -535,41 +530,41 @@
       "difficulty": "caminhada",
       "type": "order",
       "skill": "understand",
-      "question": "Como avança o movimento desta cena.",
-      "prompt": "Como avança o movimento desta cena.",
-      "cue": "Como avança o movimento desta cena.",
-      "verseRef": "Gênesis 20:1",
-      "passageText": "E Abraão partiu de lá em direção à terra do Neguebe, habitou entre Cades e Sur e residiu como peregrino em Gerar.",
+      "question": "Como avança Gênesis 20:5–6?",
+      "prompt": "Como avança Gênesis 20:5–6?",
+      "cue": "Como avança Gênesis 20:5–6?",
+      "verseRef": "Gênesis 20:5–6",
+      "passageText": "Disse ele: \"Ela é minha irmã?\" E ela também afirmou: \"Ele é meu irmão.\" Com sinceridade de coração e na minha inocência, fiz isso. E Deus lhe falou em sonhos: Bem sei que, com sinceridade de coração, você agiu dessa maneira; e eu o impedi de pecar contra mim, por isso não permiti que a tocasse.",
       "options": [
         {
           "id": "a",
-          "text": "Abraão partiu lá direção terra"
+          "text": "Deus confirma e diz que o impediu"
         },
         {
           "id": "b",
-          "text": "Abraão disse sara mulher irmã"
+          "text": "O rei diz que foi enganado"
         },
         {
           "id": "c",
-          "text": "Deus apareceu abimeleque sonhos durante"
+          "text": "O rei alega sinceridade"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "b",
       "correctOrder": [
-        "a",
         "b",
-        "c"
+        "c",
+        "a"
       ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "Os movimentos seguem a ordem do texto.",
+      "correctAnswer": "b,c,a",
+      "evidenceSpan": "eu o impedi de pecar contra mim",
+      "feedbackCorrect": "Defesa, alegação, resposta de Deus.",
       "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
+        "default": "Deus responde depois da defesa do rei."
       },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do texto.",
+      "hint": "Pense em quem fala primeiro.",
+      "learningObjective": "Reconhecer a sequência do texto (20:5–6).",
       "evidence": [
-        "Gênesis 20:1"
+        "Gênesis 20:5–6"
       ]
     },
     {
@@ -579,36 +574,36 @@
       "difficulty": "caminhada",
       "type": "complete",
       "skill": "understand",
-      "question": "Em Gênesis 20:3, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Gênesis 20:3, complete a palavra que o texto usa com peso.",
-      "cue": "Em Gênesis 20:3, complete a palavra que o texto usa com peso.",
+      "question": "Em Gênesis 20:3, por que o rei estava destinado à morte?",
+      "prompt": "Em Gênesis 20:3, por que o rei estava destinado à morte?",
+      "cue": "Em Gênesis 20:3, por que o rei estava destinado à morte?",
       "verseRef": "Gênesis 20:3",
       "passageText": "Deus, porém, apareceu a Abimeleque em sonhos durante a noite e lhe disse: Eis que você está destinado à morte por causa da mulher que tomou, pois ela é casada.",
-      "template": "___, porém, apareceu a Abimeleque em sonhos durante a noite e lhe disse: Eis que você está destinado à morte por causa da mulher que tomou, pois ela é casada.",
+      "template": "Deus, porém, apareceu a Abimeleque em sonhos durante a noite e lhe disse: Eis que você está destinado à morte por causa da mulher que tomou, pois ela é ___.",
       "options": [
         {
           "id": "a",
-          "text": "Abraão"
+          "text": "estrangeira"
         },
         {
           "id": "b",
-          "text": "Deus"
+          "text": "casada"
         },
         {
           "id": "c",
-          "text": "partiu"
+          "text": "escrava"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "Deus",
-      "feedbackCorrect": "Essa é a palavra que o versículo usa.",
+      "evidenceSpan": "pois ela é casada",
+      "feedbackCorrect": "Sara já tinha marido; o rei corria perigo.",
       "feedbackWrong": {
-        "a": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
+        "a": "Ser estrangeira não é o motivo.",
+        "c": "Sara não era escrava."
       },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
+      "hint": "Veja o que Deus revela em sonho a Abimeleque sobre a mulher que ele tomou.",
+      "learningObjective": "Lembrar a palavra exata do versículo (20:3).",
       "evidence": [
         "Gênesis 20:3"
       ]
@@ -620,46 +615,46 @@
       "difficulty": "caminhada",
       "type": "connect",
       "skill": "understand",
-      "question": "O que liga Gênesis 20:1 a Gênesis 22:8.",
-      "prompt": "O que liga Gênesis 20:1 a Gênesis 22:8.",
-      "cue": "O que liga Gênesis 20:1 a Gênesis 22:8.",
-      "verseRef": "Gênesis 20:1",
-      "passageText": "E Abraão partiu de lá em direção à terra do Neguebe, habitou entre Cades e Sur e residiu como peregrino em Gerar.",
+      "question": "O que liga Gênesis 20:6 a Salmo 105:15?",
+      "prompt": "O que liga Gênesis 20:6 a Salmo 105:15?",
+      "cue": "O que liga Gênesis 20:6 a Salmo 105:15?",
+      "verseRef": "Gênesis 20:6",
+      "passageText": "E Deus lhe falou em sonhos: Bem sei que, com sinceridade de coração, você agiu dessa maneira; e eu o impedi de pecar contra mim, por isso não permiti que a tocasse.",
       "passageA": {
-        "ref": "Gênesis 20:1",
-        "text": "E Abraão partiu de lá em direção à terra do Neguebe, habitou entre Cades e Sur e residiu como peregrino em Gerar."
+        "ref": "Gênesis 20:6",
+        "text": "eu o impedi de pecar contra mim"
       },
       "passageB": {
-        "ref": "Gênesis 22:8",
-        "text": "E Abraão respondeu: Deus proverá para si, meu filho, o cordeiro para o holocausto. E assim, ambos continuaram a caminhar juntos."
+        "ref": "Salmo 105:15",
+        "text": "Não toquem nos meus ungidos, nem maltratem os meus profetas."
       },
       "options": [
         {
           "id": "a",
-          "text": "Tema de guerra só"
+          "text": "Deus guarda os seus ungidos"
         },
         {
           "id": "b",
-          "text": "Contradição sem ponte"
+          "text": "Reis podem tomar tudo"
         },
         {
           "id": "c",
-          "text": "Deus proverá"
+          "text": "Profetas castigam reis"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "Os textos se encontram nesse tema.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "eu o impedi de pecar contra mim",
+      "feedbackCorrect": "O salmo diz que Deus repreendeu reis: não toqueis nos meus ungidos.",
       "feedbackWrong": {
-        "a": "A ponte não é só guerra.",
-        "b": "Há ponte temática entre os textos."
+        "b": "O salmo limita os reis.",
+        "c": "O salmo fala de Deus protegendo."
       },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a um cruzamento bíblico.",
+      "hint": "Veja o que Deus manda aos reis no salmo.",
+      "learningObjective": "Ligar o versículo ao seu contexto (20:6).",
       "evidence": [
-        "Gênesis 20:1",
-        "Gênesis 22:8"
+        "Gênesis 20:6",
+        "Salmo 105:15"
       ]
     },
     {
@@ -669,9 +664,9 @@
       "difficulty": "profundezas",
       "type": "true_false",
       "skill": "interpret",
-      "question": "O texto permite concluir que Deus está ausente e indiferente nesta cena.",
-      "prompt": "O texto permite concluir que Deus está ausente e indiferente nesta cena.",
-      "cue": "O texto permite concluir que Deus está ausente e indiferente nesta cena.",
+      "question": "Em Gênesis 20:7, Deus rejeita Abraão como profeta por causa da mentira.",
+      "prompt": "Em Gênesis 20:7, Deus rejeita Abraão como profeta por causa da mentira.",
+      "cue": "Em Gênesis 20:7, Deus rejeita Abraão como profeta por causa da mentira.",
       "verseRef": "Gênesis 20:7",
       "passageText": "Agora, portanto, restitua a mulher ao seu marido, pois ele é profeta e intercederá por você, para que você viva; mas, se não a restituir, saiba que certamente morrerá, você e tudo o que lhe pertence.",
       "options": [
@@ -686,13 +681,13 @@
       ],
       "correctOptionId": "false",
       "correctAnswer": "false",
-      "evidenceSpan": "Agora",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
+      "evidenceSpan": "pois ele é profeta e intercederá por você",
+      "feedbackCorrect": "Deus ainda chama Abraão de profeta.",
       "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
+        "true": "O texto diz que ele é profeta e intercederá."
       },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Gênesis 20:7 afirma.",
+      "hint": "Veja como Deus chama Abraão.",
+      "learningObjective": "Julgar uma afirmação pelo texto (20:7).",
       "evidence": [
         "Gênesis 20:7"
       ]
@@ -704,37 +699,37 @@
       "difficulty": "profundezas",
       "type": "find_in_text",
       "skill": "interpret",
-      "question": "Em Gênesis 20:5, toque o trecho que sustenta a leitura do texto.",
-      "prompt": "Em Gênesis 20:5, toque o trecho que sustenta a leitura do texto.",
-      "cue": "Em Gênesis 20:5, toque o trecho que sustenta a leitura do texto.",
-      "verseRef": "Gênesis 20:5",
-      "passageText": "Disse ele: \"Ela é minha irmã?\" E ela também afirmou: \"Ele é meu irmão.\" Com sinceridade de coração e na minha inocência, fiz isso.",
+      "question": "Em Gênesis 20:7, toque o que Abraão fará pelo rei.",
+      "prompt": "Em Gênesis 20:7, toque o que Abraão fará pelo rei.",
+      "cue": "Em Gênesis 20:7, toque o que Abraão fará pelo rei.",
+      "verseRef": "Gênesis 20:7",
+      "passageText": "Agora, portanto, restitua a mulher ao seu marido, pois ele é profeta e intercederá por você, para que você viva; mas, se não a restituir, saiba que certamente morrerá, você e tudo o que lhe pertence.",
       "options": [
         {
           "id": "a",
-          "text": "afirmou"
+          "text": "morrerá"
         },
         {
           "id": "b",
-          "text": "irmã"
+          "text": "intercederá"
         },
         {
           "id": "c",
-          "text": "Disse"
+          "text": "restitua"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "Disse",
-      "feedbackCorrect": "O versículo destaca essa expressão no texto.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "ele é profeta e intercederá por você",
+      "feedbackCorrect": "Abraão vai orar pelo rei.",
       "feedbackWrong": {
-        "a": "Essa opção aparece no texto, mas não é o alvo.",
-        "b": "Essa opção aparece no texto, mas não responde ao pedido."
+        "a": "\"Morrerá\" é o aviso.",
+        "c": "\"Restitua\" é o que o rei deve fazer."
       },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
+      "hint": "Procure a ação de Abraão.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (20:7).",
       "evidence": [
-        "Gênesis 20:5"
+        "Gênesis 20:7"
       ]
     },
     {
@@ -744,42 +739,42 @@
       "difficulty": "profundezas",
       "type": "choice",
       "skill": "interpret",
-      "question": "Segundo Gênesis 20:5, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Gênesis 20:5, o que o texto apresenta com clareza.",
-      "cue": "Segundo Gênesis 20:5, o que o texto apresenta com clareza.",
-      "verseRef": "Gênesis 20:5",
-      "passageText": "Disse ele: \"Ela é minha irmã?\" E ela também afirmou: \"Ele é meu irmão.\" Com sinceridade de coração e na minha inocência, fiz isso.",
+      "question": "Que leitura Gênesis 20:6–7 sustenta?",
+      "prompt": "Que leitura Gênesis 20:6–7 sustenta?",
+      "cue": "Que leitura Gênesis 20:6–7 sustenta?",
+      "verseRef": "Gênesis 20:6–7",
+      "passageText": "E Deus lhe falou em sonhos: Bem sei que, com sinceridade de coração, você agiu dessa maneira; e eu o impedi de pecar contra mim, por isso não permiti que a tocasse. Agora, portanto, restitua a mulher ao seu marido, pois ele é profeta e intercederá por você, para que você viva; mas, se não a restituir, saiba que certamente morrerá, você e tudo o que lhe pertence.",
       "options": [
         {
           "id": "a",
-          "text": "O texto anula toda promessa anterior"
+          "text": "Deus guarda a promessa apesar do medo de Abraão"
         },
         {
           "id": "b",
-          "text": "A leitura firme segue o que o texto afirma"
+          "text": "Sara é culpada por ter dito a mentira"
         },
         {
           "id": "c",
-          "text": "Deus some e o acaso governa a cena"
+          "text": "Abimeleque é castigado mesmo sendo inocente"
         },
         {
           "id": "d",
-          "text": "Qualquer leitura vale igualmente"
+          "text": "Deus aprova a mentira de Abraão"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "Disse",
-      "feedbackCorrect": "Essa opção resume o que o versículo sustenta.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "eu o impedi de pecar contra mim",
+      "feedbackCorrect": "Deus age para guardar Sara e a promessa.",
       "feedbackWrong": {
-        "a": "Releia o versículo, o relato diz outra coisa.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "Essa opção não encontra apoio no texto."
+        "b": "O texto não culpa Sara.",
+        "c": "Deus reconhece a sinceridade do rei.",
+        "d": "Deus não elogia a mentira."
       },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
+      "hint": "Pense em quem age para guardar Sara.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (20:6–7).",
       "evidence": [
-        "Gênesis 20:5"
+        "Gênesis 20:6–7"
       ]
     },
     {
@@ -789,41 +784,41 @@
       "difficulty": "profundezas",
       "type": "order",
       "skill": "interpret",
-      "question": "Qual sequência mostra a lógica do texto.",
-      "prompt": "Qual sequência mostra a lógica do texto.",
-      "cue": "Qual sequência mostra a lógica do texto.",
-      "verseRef": "Gênesis 20:1",
-      "passageText": "E Abraão partiu de lá em direção à terra do Neguebe, habitou entre Cades e Sur e residiu como peregrino em Gerar.",
+      "question": "Siga o encadeamento de Gênesis 20:2–3.",
+      "prompt": "Siga o encadeamento de Gênesis 20:2–3.",
+      "cue": "Siga o encadeamento de Gênesis 20:2–3.",
+      "verseRef": "Gênesis 20:2–3",
+      "passageText": "E Abraão disse de Sara, sua mulher: \"Ela é minha irmã.\" Assim, Abimeleque, rei de Gerar, a enviou buscar. Deus, porém, apareceu a Abimeleque em sonhos durante a noite e lhe disse: Eis que você está destinado à morte por causa da mulher que tomou, pois ela é casada.",
       "options": [
         {
           "id": "a",
-          "text": "A cena apresenta a situação dos personagens"
+          "text": "Abraão chama Sara de irmã"
         },
         {
           "id": "b",
-          "text": "Deus ou o personagem age no relato"
+          "text": "Deus aparece ao rei e o avisa"
         },
         {
           "id": "c",
-          "text": "O relato chega ao desfecho do trecho"
+          "text": "O rei manda buscá-la"
         }
       ],
       "correctOptionId": "a",
       "correctOrder": [
         "a",
-        "b",
-        "c"
+        "c",
+        "b"
       ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "A lógica vai da situação ao desfecho.",
+      "correctAnswer": "a,c,b",
+      "evidenceSpan": "Deus, porém, apareceu a Abimeleque em sonhos",
+      "feedbackCorrect": "Mentira, risco, intervenção.",
       "feedbackWrong": {
-        "default": "Comece pela situação e avance ao fim."
+        "default": "Deus age depois que o rei toma Sara."
       },
-      "hint": "Da situação ao desfecho.",
-      "learningObjective": "Ver o encadeamento do texto.",
+      "hint": "Pense no que fez Deus aparecer em sonho.",
+      "learningObjective": "Reconhecer a sequência do texto (20:2–3).",
       "evidence": [
-        "Gênesis 20:1"
+        "Gênesis 20:2–3"
       ]
     },
     {
@@ -833,36 +828,36 @@
       "difficulty": "profundezas",
       "type": "complete",
       "skill": "interpret",
-      "question": "Em Gênesis 20:5, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Gênesis 20:5, complete a palavra que o texto usa com peso.",
-      "cue": "Em Gênesis 20:5, complete a palavra que o texto usa com peso.",
+      "question": "Em Gênesis 20:5, com que coração o rei diz que agiu?",
+      "prompt": "Em Gênesis 20:5, com que coração o rei diz que agiu?",
+      "cue": "Em Gênesis 20:5, com que coração o rei diz que agiu?",
       "verseRef": "Gênesis 20:5",
       "passageText": "Disse ele: \"Ela é minha irmã?\" E ela também afirmou: \"Ele é meu irmão.\" Com sinceridade de coração e na minha inocência, fiz isso.",
-      "template": "Disse ele: \"Ela é minha ___?\" E ela também afirmou: \"Ele é meu irmão.\" Com sinceridade de coração e na minha inocência, fiz isso.",
+      "template": "Disse ele: \"Ela é minha irmã?\" E ela também afirmou: \"Ele é meu irmão.\" Com ___ de coração e na minha inocência, fiz isso.",
       "options": [
         {
           "id": "a",
-          "text": "Abraão"
+          "text": "esperteza"
         },
         {
           "id": "b",
-          "text": "partiu"
+          "text": "malícia"
         },
         {
           "id": "c",
-          "text": "irmã"
+          "text": "sinceridade"
         }
       ],
       "correctOptionId": "c",
       "correctAnswer": "c",
-      "evidenceSpan": "irmã",
-      "feedbackCorrect": "Essa é a palavra que o versículo usa.",
+      "evidenceSpan": "Com sinceridade de coração",
+      "feedbackCorrect": "Ele agiu sem saber, de coração sincero.",
       "feedbackWrong": {
-        "a": "Essa palavra não é a que o versículo usa aqui.",
-        "b": "Essa palavra não é a que o versículo usa aqui."
+        "a": "Não é esperteza; é inocência.",
+        "b": "Malícia é o contrário do que ele diz."
       },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
+      "hint": "Veja o que o rei põe lado a lado: o coração e a inocência.",
+      "learningObjective": "Lembrar a palavra exata do versículo (20:5).",
       "evidence": [
         "Gênesis 20:5"
       ]
@@ -874,46 +869,46 @@
       "difficulty": "profundezas",
       "type": "connect",
       "skill": "interpret",
-      "question": "O que liga Gênesis 20:1 a Gênesis 17:7.",
-      "prompt": "O que liga Gênesis 20:1 a Gênesis 17:7.",
-      "cue": "O que liga Gênesis 20:1 a Gênesis 17:7.",
-      "verseRef": "Gênesis 20:1",
-      "passageText": "E Abraão partiu de lá em direção à terra do Neguebe, habitou entre Cades e Sur e residiu como peregrino em Gerar.",
+      "question": "O que liga Gênesis 20:7 a Tiago 5:16?",
+      "prompt": "O que liga Gênesis 20:7 a Tiago 5:16?",
+      "cue": "O que liga Gênesis 20:7 a Tiago 5:16?",
+      "verseRef": "Gênesis 20:7",
+      "passageText": "Agora, portanto, restitua a mulher ao seu marido, pois ele é profeta e intercederá por você, para que você viva; mas, se não a restituir, saiba que certamente morrerá, você e tudo o que lhe pertence.",
       "passageA": {
-        "ref": "Gênesis 20:1",
-        "text": "E Abraão partiu de lá em direção à terra do Neguebe, habitou entre Cades e Sur e residiu como peregrino em Gerar."
+        "ref": "Gênesis 20:7",
+        "text": "ele é profeta e intercederá por você"
       },
       "passageB": {
-        "ref": "Gênesis 17:7",
-        "text": "Estabelecerei a minha aliança entre mim e você, e a sua descendência após você, ao longo das gerações, como uma aliança perpétua, para ser o seu Deus e o Deus da sua descendência."
+        "ref": "Tiago 5:16",
+        "text": "Confessem as suas transgressões uns aos outros e orem uns pelos outros, para que sejam curados. A súplica do justo é muito poderosa em sua eficácia."
       },
       "options": [
         {
           "id": "a",
-          "text": "Contradição sem ponte"
+          "text": "Oração do justo tem poder"
         },
         {
           "id": "b",
-          "text": "Tema de guerra só"
+          "text": "Profetas não oram"
         },
         {
           "id": "c",
-          "text": "Aliança perpetua"
+          "text": "Só reis intercedem"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "Os textos se encontram nesse tema.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "intercederá por você",
+      "feedbackCorrect": "Tiago diz que a oração do justo pode muito.",
       "feedbackWrong": {
-        "a": "Há ponte temática entre os textos.",
-        "b": "A ponte não é só guerra."
+        "b": "Abraão é profeta que ora.",
+        "c": "Tiago fala de todo justo."
       },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a um cruzamento bíblico.",
+      "hint": "Veja o que Tiago diz da oração.",
+      "learningObjective": "Ligar o versículo ao seu contexto (20:7).",
       "evidence": [
-        "Gênesis 20:1",
-        "Gênesis 17:7"
+        "Gênesis 20:7",
+        "Tiago 5:16"
       ]
     }
   ]

@@ -1,908 +1,932 @@
 {
-  "study": {
-    "passageRef": "Jeremias 43:1–6",
-    "passages": [
-      {
-        "ref": "Jeremias 43:1–6"
-      }
-    ],
-    "context": "Neste trecho, a palavra do Senhor alcança o povo com juízo e esperança. Observe o que o texto afirma antes de interpretar.",
-    "keyword": "aconteceu",
-    "keywordGloss": "Termo do trecho ligado ao sentido da cena.",
-    "focusQuestion": "O que este trecho pede de você diante do Senhor?",
-    "reflectionPrompts": [
-      "Ouvir a palavra",
-      "Confiar no Senhor",
-      "Responder com fé"
-    ],
-    "facts": [
-      {
-        "text": "Em Jeremias 43:1, o texto registra: E aconteceu que, após Jeremias ter acabado de.",
-        "evidenceRef": "Jeremias 43:1",
-        "evidenceSpan": "E aconteceu que, após Jeremias ter acabado de"
-      },
-      {
-        "text": "Em Jeremias 43:2, o texto registra: Azarias, filho de Hosaías, e Joanã, filho de.",
-        "evidenceRef": "Jeremias 43:2",
-        "evidenceSpan": "Azarias, filho de Hosaías, e Joanã, filho de"
-      },
-      {
-        "text": "Em Jeremias 43:3, o texto registra: Antes, Baruque, filho de Nerias, o incita contra.",
-        "evidenceRef": "Jeremias 43:3",
-        "evidenceSpan": "Antes, Baruque, filho de Nerias, o incita contra"
-      },
-      {
-        "text": "Em Jeremias 43:4, o texto registra: Joanã, filho de Careá, e todos os capitães.",
-        "evidenceRef": "Jeremias 43:4",
-        "evidenceSpan": "Joanã, filho de Careá, e todos os capitães"
-      },
-      {
-        "text": "Em Jeremias 43:5, o texto registra: Então, Joanã, filho de Careá, e todos os.",
-        "evidenceRef": "Jeremias 43:5",
-        "evidenceSpan": "Então, Joanã, filho de Careá, e todos os"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "aconteceu",
-        "gloss": "Termo do trecho ligado ao sentido da cena."
-      },
-      {
-        "term": "após",
-        "gloss": "Termo do trecho ligado ao sentido da cena."
-      },
-      {
-        "term": "Jeremias",
-        "gloss": "Termo do trecho ligado ao sentido da cena."
-      }
-    ],
-    "structure": [
-      {
-        "label": "aconteceu após Jeremias acabado",
-        "evidenceRef": "Jeremias 43:1"
-      },
-      {
-        "label": "Azarias filho Hosaías Joanã",
-        "evidenceRef": "Jeremias 43:2"
-      },
-      {
-        "label": "Antes Baruque filho Nerias",
-        "evidenceRef": "Jeremias 43:3"
-      },
-      {
-        "label": "Joanã filho Careá todos",
-        "evidenceRef": "Jeremias 43:4"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "causa",
-        "text": "Relação de causa presente em Jeremias 43:5.",
-        "marker": "Então",
-        "evidenceRef": "Jeremias 43:5"
-      },
-      {
-        "kind": "contraste",
-        "text": "Relação de contraste presente em Jeremias 43:2.",
-        "marker": null,
-        "evidenceRef": "Jeremias 43:2"
-      },
-      {
-        "kind": "resultado",
-        "text": "Relação de resultado presente em Jeremias 43:3.",
-        "marker": null,
-        "evidenceRef": "Jeremias 43:3"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "Isaías 6:8",
-        "bridge": "Envio do profeta"
-      },
-      {
-        "ref": "Salmos 51:10",
-        "bridge": "Coração puro pedido"
-      },
-      {
-        "ref": "Deuteronômio 30:2",
-        "bridge": "Voltar ao Senhor"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O trecho não exige mudança concreta de vida.",
-        "why": "A palavra do Senhor chama a ouvir e agir."
-      },
-      {
-        "text": "A mensagem vale só para lideranças, nunca para o povo.",
-        "why": "O endereço do texto alcança o povo e a cidade."
-      },
-      {
-        "text": "O Senhor anuncia sem compromisso com o cumprimento.",
-        "why": "O texto liga a palavra de Deus ao que Ele faz."
-      }
-    ],
-    "centralInsight": "Desobedecer leva ao juízo; as nações também respondem a Deus",
-    "anchorQuestion": "O que Jeremias 43:1 afirma de modo claro?"
+ "study": {
+  "passageRef": "Jeremias 43:2–7",
+  "passages": [
+   {
+    "ref": "Jeremias 43:2–7"
+   },
+   {
+    "ref": "Jeremias 43:1"
+   },
+   {
+    "ref": "Jeremias 44:1–6"
+   },
+   {
+    "ref": "Jeremias 44:7–10"
+   },
+   {
+    "ref": "Jeremias 46:1–6"
+   },
+   {
+    "ref": "Jeremias 46:7–10"
+   },
+   {
+    "ref": "Jeremias 47:1–6"
+   },
+   {
+    "ref": "Jeremias 47:7"
+   },
+   {
+    "ref": "Jeremias 48:1–6"
+   },
+   {
+    "ref": "Jeremias 48:7–10"
+   }
+  ],
+  "context": "Revisão da etapa: a fuga ao Egito, a idolatria lá, Carquemis, os filisteus e Moabe.",
+  "keyword": "desobediência",
+  "keywordGloss": "Recusar a voz de Deus, como o povo que foi ao Egito.",
+  "focusQuestion": "Que palavra de Deus você tem chamado de \"mentira\" por não gostar dela?",
+  "reflectionPrompts": [
+   "Não ouviram",
+   "Repetiram o mal",
+   "As nações respondem"
+  ],
+  "facts": [
+   {
+    "text": "Os soberbos chamaram Jeremias de mentiroso.",
+    "evidenceRef": "Jeremias 43:2",
+    "evidenceSpan": "É mentira isso que você diz"
+   },
+   {
+    "text": "Chegaram até Tafnes.",
+    "evidenceRef": "Jeremias 43:7",
+    "evidenceSpan": "chegaram até Tafnes"
+   },
+   {
+    "text": "No Egito queimavam incenso a outros deuses.",
+    "evidenceRef": "Jeremias 44:8",
+    "evidenceSpan": "queimando incenso a outros deuses estranhos"
+   },
+   {
+    "text": "O Egito se levanta como o Nilo.",
+    "evidenceRef": "Jeremias 46:8",
+    "evidenceSpan": "O Egito se levanta como o Nilo"
+   },
+   {
+    "text": "A espada do Senhor não tem repouso.",
+    "evidenceRef": "Jeremias 47:6",
+    "evidenceSpan": "até quando permanecerás sem repouso"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "Tafnes",
+    "gloss": "Cidade do Egito onde o grupo chegou."
+   },
+   {
+    "term": "Carquemis",
+    "gloss": "Cidade onde Babilônia venceu o Egito."
+   },
+   {
+    "term": "Quemos",
+    "gloss": "Deus de Moabe, levado cativo."
+   }
+  ],
+  "structure": [
+   {
+    "label": "Rumo ao Egito",
+    "evidenceRef": "Jeremias 43:2–7"
+   },
+   {
+    "label": "A idolatria repetida",
+    "evidenceRef": "Jeremias 44:1–8"
+   },
+   {
+    "label": "O Egito em Carquemis",
+    "evidenceRef": "Jeremias 46:1–8"
+   },
+   {
+    "label": "Filisteus e Moabe",
+    "evidenceRef": "Jeremias 47:1–7"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "causa",
+    "text": "Entraram no Egito porque não obedeceram.",
+    "marker": "porque",
+    "evidenceRef": "Jeremias 43:7"
+   },
+   {
+    "kind": "contraste",
+    "text": "Deus avisou; contudo, não ouviram.",
+    "marker": "Contudo",
+    "evidenceRef": "Jeremias 44:5"
+   },
+   {
+    "kind": "causa",
+    "text": "Moabe será tomado por confiar nos tesouros.",
+    "marker": "Por causa",
+    "evidenceRef": "Jeremias 48:7"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "Deuteronômio 17:16",
+    "bridge": "Não voltar ao Egito"
+   },
+   {
+    "ref": "Salmos 20:7",
+    "bridge": "Uns confiam em carros"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "Jeremias ficou em Judá.",
+    "why": "Levaram \"o profeta Jeremias\" (43:6)."
+   },
+   {
+    "text": "O Egito venceria Babilônia.",
+    "why": "\"tropeçaram e caíram\" (46:6)."
+   },
+   {
+    "text": "Quemos salvaria Moabe.",
+    "why": "\"Quemos irá para o cativeiro\" (48:7)."
+   }
+  ],
+  "centralInsight": "Desobedecer leva ao juízo; as nações também respondem a Deus",
+  "anchorQuestion": "Por que o povo entrou no Egito, segundo Jeremias 43:7?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Jeremias 43:7, o grupo chegou até Tafnes, no Egito.",
+   "verseRef": "Jeremias 43:7",
+   "correctOptionId": "true",
+   "evidenceSpan": "chegaram até Tafnes",
+   "feedbackCorrect": "O povo desobediente foi até o Egito.",
+   "feedbackWrong": {
+    "false": "O verso cita Tafnes."
+   },
+   "hint": "Veja até onde chegaram.",
+   "learningObjective": "Julgar uma afirmação pelo texto (43:7).",
+   "evidence": [
+    "Jeremias 43:7"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Jeremias 46:2, toque a cidade junto ao Eufrates onde o Egito foi ferido.",
+   "verseRef": "Jeremias 46:2",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Em Jeremias 43:1, o texto inclui a ideia de E aconteceu que, após Jeremias ter.",
-      "verseRef": "Jeremias 43:1",
-      "correctOptionId": "true",
-      "evidenceSpan": "E aconteceu que, após Jeremias ter acabado de falar a",
-      "feedbackCorrect": "A afirmação acompanha o que o texto diz.",
-      "feedbackWrong": {
-        "false": "O versículo sustenta essa afirmação."
-      },
-      "hint": "Compare a frase com o versículo.",
-      "learningObjective": "Avaliar a afirmação com Jeremias 43:1.",
-      "evidence": [
-        "Jeremias 43:1"
-      ]
+     "id": "a",
+     "text": "Carquemis"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Jeremias 43:2, toque a expressão pedida no versículo.",
-      "verseRef": "Jeremias 43:2",
-      "options": [
-        {
-          "id": "a",
-          "text": "Azarias"
-        },
-        {
-          "id": "b",
-          "text": "filho"
-        },
-        {
-          "id": "c",
-          "text": "Hosaías"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Azarias, filho",
-      "feedbackCorrect": "A expressão está no texto.",
-      "feedbackWrong": {
-        "b": "Não é o trecho pedido.",
-        "c": "Não é o trecho pedido."
-      },
-      "hint": "Procure no versículo a expressão que responde.",
-      "learningObjective": "Tocar a expressão em Jeremias 43:2.",
-      "evidence": [
-        "Jeremias 43:2"
-      ]
+     "id": "b",
+     "text": "Eufrates"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Jeremias 43:3, qual leitura o texto sustenta?",
-      "verseRef": "Jeremias 43:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "Antes, Baruque, filho de Nerias, o incita"
-        },
-        {
-          "id": "b",
-          "text": "O Senhor permanece em silêncio absoluto"
-        },
-        {
-          "id": "c",
-          "text": "O povo já cumpriu tudo sem falha"
-        },
-        {
-          "id": "d",
-          "text": "Não há chamada prática no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Antes, Baruque, filho de Nerias, o incita",
-      "feedbackCorrect": "Essa opção acompanha o que o versículo sustenta.",
-      "feedbackWrong": {
-        "b": "O texto mostra Deus falando e agindo.",
-        "c": "O trecho confronta falhas, não perfeição.",
-        "d": "Há exigência e conteúdo claros."
-      },
-      "hint": "Fique com o que o versículo realmente afirma.",
-      "learningObjective": "Escolher a leitura de Jeremias 43:3.",
-      "evidence": [
-        "Jeremias 43:3"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Ordene o movimento de Jeremias 43:4.",
-      "verseRef": "Jeremias 43:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "Joanã, filho de Careá, e todos os capitães dos exércitos"
-        },
-        {
-          "id": "b",
-          "text": "assim como todo o povo não obedeceram à voz do SENHOR"
-        },
-        {
-          "id": "c",
-          "text": "para permanecerem na terra de Judá."
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Joanã, filho de Careá, e todos os capitães dos exé",
-      "feedbackCorrect": "Essa é a ordem do trecho.",
-      "feedbackWrong": {
-        "default": "Releia e siga a sequência do texto."
-      },
-      "hint": "Siga a ordem das ideias no versículo.",
-      "learningObjective": "Ordenar Jeremias 43:4.",
-      "evidence": [
-        "Jeremias 43:4"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Jeremias 43:5, qual palavra completa o sentido do versículo?",
-      "verseRef": "Jeremias 43:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "Joanã"
-        },
-        {
-          "id": "b",
-          "text": "filho"
-        },
-        {
-          "id": "c",
-          "text": "Careá"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então, Joanã, filho de",
-      "feedbackCorrect": "A palavra do texto é Joanã.",
-      "feedbackWrong": {
-        "b": "Não é a palavra retirada.",
-        "c": "Não é a palavra retirada."
-      },
-      "hint": "A palavra certa aparece no versículo.",
-      "learningObjective": "Completar Jeremias 43:5.",
-      "evidence": [
-        "Jeremias 43:5"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Jeremias 43:6 comunica que se liga a este contexto?",
-      "verseRef": "Jeremias 43:6",
-      "passageA": {
-        "ref": "Jeremias 43:6",
-        "text": "Tomaram os homens, as mulheres, os meninos, as filhas do rei e a todos que Nebuz"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "O Senhor dirige a palavra ao seu povo neste trecho."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Palavra ao povo"
-        },
-        {
-          "id": "b",
-          "text": "Silêncio total"
-        },
-        {
-          "id": "c",
-          "text": "Sem chamado"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Tomaram os homens, as mulheres, os meninos, as fil",
-      "feedbackCorrect": "A ponte correta nomeia o tema comum.",
-      "feedbackWrong": {
-        "b": "Há ligação temática.",
-        "c": "A ponte descreve o tema compartilhado."
-      },
-      "hint": "Pense no tema compartilhado entre os lados.",
-      "learningObjective": "Conectar Jeremias 43:6.",
-      "evidence": [
-        "Jeremias 43:6"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Jeremias 43:1, toque a expressão pedida no versículo.",
-      "verseRef": "Jeremias 43:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "aconteceu"
-        },
-        {
-          "id": "b",
-          "text": "após"
-        },
-        {
-          "id": "c",
-          "text": "Jeremias"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E aconteceu que, ap",
-      "feedbackCorrect": "A expressão está no texto.",
-      "feedbackWrong": {
-        "b": "Não é o trecho pedido.",
-        "c": "Não é o trecho pedido."
-      },
-      "hint": "Procure no versículo a expressão que responde.",
-      "learningObjective": "Tocar a expressão em Jeremias 43:1.",
-      "evidence": [
-        "Jeremias 43:1"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Ordene o movimento de Jeremias 43:2.",
-      "verseRef": "Jeremias 43:2",
-      "options": [
-        {
-          "id": "a",
-          "text": "Azarias, filho de Hosaías"
-        },
-        {
-          "id": "b",
-          "text": "e Joanã, filho de Careá, e todos os homens soberbos disseram a Jeremia"
-        },
-        {
-          "id": "c",
-          "text": "para morar.'\""
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Azarias, filho de Hosaías, e Joanã, filho de Careá",
-      "feedbackCorrect": "Essa é a ordem do trecho.",
-      "feedbackWrong": {
-        "default": "Releia e siga a sequência do texto."
-      },
-      "hint": "Siga a ordem das ideias no versículo.",
-      "learningObjective": "Ordenar Jeremias 43:2.",
-      "evidence": [
-        "Jeremias 43:2"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Jeremias 43:3, o versículo nega tudo o que ele próprio afirma.",
-      "verseRef": "Jeremias 43:3",
-      "correctOptionId": "false",
-      "evidenceSpan": "Antes, Baruque, filho de Nerias, o incita contra nós, para",
-      "feedbackCorrect": "O versículo não sustenta essa negação total.",
-      "feedbackWrong": {
-        "true": "A afirmação contradiz o versículo."
-      },
-      "hint": "Compare a frase com o versículo.",
-      "learningObjective": "Avaliar a afirmação com Jeremias 43:3.",
-      "evidence": [
-        "Jeremias 43:3"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Jeremias 43:4, toque a expressão pedida no versículo.",
-      "verseRef": "Jeremias 43:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "filho"
-        },
-        {
-          "id": "b",
-          "text": "Careá"
-        },
-        {
-          "id": "c",
-          "text": "todos"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Joanã, filho de Care",
-      "feedbackCorrect": "A expressão está no texto.",
-      "feedbackWrong": {
-        "b": "Não é o trecho pedido.",
-        "c": "Não é o trecho pedido."
-      },
-      "hint": "Procure no versículo a expressão que responde.",
-      "learningObjective": "Tocar a expressão em Jeremias 43:4.",
-      "evidence": [
-        "Jeremias 43:4"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Segundo Jeremias 43:5, qual leitura o texto sustenta?",
-      "verseRef": "Jeremias 43:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "O Senhor age conforme a sua palavra neste trecho"
-        },
-        {
-          "id": "b",
-          "text": "O Senhor permanece em silêncio absoluto"
-        },
-        {
-          "id": "c",
-          "text": "O povo já cumpriu tudo sem falha"
-        },
-        {
-          "id": "d",
-          "text": "Não há chamada prática no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então, Joanã, filho de Careá, e todos os",
-      "feedbackCorrect": "Essa opção acompanha o que o versículo sustenta.",
-      "feedbackWrong": {
-        "b": "O texto mostra Deus falando e agindo.",
-        "c": "O trecho confronta falhas, não perfeição.",
-        "d": "Há exigência e conteúdo claros."
-      },
-      "hint": "Fique com o que o versículo realmente afirma.",
-      "learningObjective": "Escolher a leitura de Jeremias 43:5.",
-      "evidence": [
-        "Jeremias 43:5"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Ordene o movimento de Jeremias 43:6.",
-      "verseRef": "Jeremias 43:6",
-      "options": [
-        {
-          "id": "a",
-          "text": "Tomaram homens mulheres"
-        },
-        {
-          "id": "b",
-          "text": "meninos filhas todos Nebuzaradã"
-        },
-        {
-          "id": "c",
-          "text": "chefe guarda havia deixado"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Tomaram os homens, as mulheres, os meninos, as fil",
-      "feedbackCorrect": "Essa é a ordem do trecho.",
-      "feedbackWrong": {
-        "default": "Releia e siga a sequência do texto."
-      },
-      "hint": "Siga a ordem das ideias no versículo.",
-      "learningObjective": "Ordenar Jeremias 43:6.",
-      "evidence": [
-        "Jeremias 43:6"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Jeremias 43:1, qual palavra completa o sentido do versículo?",
-      "verseRef": "Jeremias 43:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "após"
-        },
-        {
-          "id": "b",
-          "text": "Jeremias"
-        },
-        {
-          "id": "c",
-          "text": "acabado"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "eceu que, após Jeremias",
-      "feedbackCorrect": "A palavra do texto é após.",
-      "feedbackWrong": {
-        "b": "Não é a palavra retirada.",
-        "c": "Não é a palavra retirada."
-      },
-      "hint": "A palavra certa aparece no versículo.",
-      "learningObjective": "Completar Jeremias 43:1.",
-      "evidence": [
-        "Jeremias 43:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Jeremias 43:2 a Isaías 6:8?",
-      "verseRef": "Jeremias 43:2",
-      "passageA": {
-        "ref": "Jeremias 43:2",
-        "text": "Azarias, filho de Hosaías, e Joanã, filho de Careá, e todos os homens soberbos d"
-      },
-      "passageB": {
-        "ref": "Isaías 6:8"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Envio do profeta"
-        },
-        {
-          "id": "b",
-          "text": "Nada em comum"
-        },
-        {
-          "id": "c",
-          "text": "Só coincidência"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Azarias, filho de Hosaías, e Joanã, filho de Careá",
-      "feedbackCorrect": "A ponte correta nomeia o tema comum.",
-      "feedbackWrong": {
-        "b": "Há ligação temática.",
-        "c": "A ponte descreve o tema compartilhado."
-      },
-      "hint": "Pense no tema compartilhado entre os lados.",
-      "learningObjective": "Conectar Jeremias 43:2.",
-      "evidence": [
-        "Jeremias 43:2"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Jeremias 43:3, toque a expressão pedida no versículo.",
-      "verseRef": "Jeremias 43:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "Antes"
-        },
-        {
-          "id": "b",
-          "text": "Baruque"
-        },
-        {
-          "id": "c",
-          "text": "Nerias"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Antes, Baruqu",
-      "feedbackCorrect": "A expressão está no texto.",
-      "feedbackWrong": {
-        "b": "Não é o trecho pedido.",
-        "c": "Não é o trecho pedido."
-      },
-      "hint": "Procure no versículo a expressão que responde.",
-      "learningObjective": "Tocar a expressão em Jeremias 43:3.",
-      "evidence": [
-        "Jeremias 43:3"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Ordene as partes de Jeremias 43:4 no modo caminhada.",
-      "verseRef": "Jeremias 43:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "Joanã filho Careá todos"
-        },
-        {
-          "id": "b",
-          "text": "todo povo obedeceram SENHOR"
-        },
-        {
-          "id": "c",
-          "text": "permanecerem terra Judá"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Joanã, filho de Careá, e todos os capitães dos exé",
-      "feedbackCorrect": "Essa é a ordem do trecho.",
-      "feedbackWrong": {
-        "default": "Releia e siga a sequência do texto."
-      },
-      "hint": "Siga a ordem das ideias no versículo.",
-      "learningObjective": "Ordenar Jeremias 43:4.",
-      "evidence": [
-        "Jeremias 43:4"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "Em Jeremias 43:5, o texto inclui a ideia de Então, Joanã, filho de Careá, e.",
-      "verseRef": "Jeremias 43:5",
-      "correctOptionId": "true",
-      "evidenceSpan": "Então, Joanã, filho de Careá, e todos os capitães dos",
-      "feedbackCorrect": "A afirmação acompanha o que o texto diz.",
-      "feedbackWrong": {
-        "false": "O versículo sustenta essa afirmação."
-      },
-      "hint": "Compare a frase com o versículo.",
-      "learningObjective": "Avaliar a afirmação com Jeremias 43:5.",
-      "evidence": [
-        "Jeremias 43:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Jeremias 43:6, toque a expressão pedida no versículo.",
-      "verseRef": "Jeremias 43:6",
-      "options": [
-        {
-          "id": "a",
-          "text": "Tomaram"
-        },
-        {
-          "id": "b",
-          "text": "homens"
-        },
-        {
-          "id": "c",
-          "text": "mulheres"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Tomaram os home",
-      "feedbackCorrect": "A expressão está no texto.",
-      "feedbackWrong": {
-        "b": "Não é o trecho pedido.",
-        "c": "Não é o trecho pedido."
-      },
-      "hint": "Procure no versículo a expressão que responde.",
-      "learningObjective": "Tocar a expressão em Jeremias 43:6.",
-      "evidence": [
-        "Jeremias 43:6"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Segundo Jeremias 43:1, qual leitura o texto sustenta?",
-      "verseRef": "Jeremias 43:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "O Senhor age conforme a sua palavra neste trecho"
-        },
-        {
-          "id": "b",
-          "text": "O Senhor permanece em silêncio absoluto"
-        },
-        {
-          "id": "c",
-          "text": "O povo já cumpriu tudo sem falha"
-        },
-        {
-          "id": "d",
-          "text": "Não há chamada prática no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E aconteceu que, após Jeremias ter acabado de",
-      "feedbackCorrect": "Essa opção acompanha o que o versículo sustenta.",
-      "feedbackWrong": {
-        "b": "O texto mostra Deus falando e agindo.",
-        "c": "O trecho confronta falhas, não perfeição.",
-        "d": "Há exigência e conteúdo claros."
-      },
-      "hint": "Fique com o que o versículo realmente afirma.",
-      "learningObjective": "Escolher a leitura de Jeremias 43:1.",
-      "evidence": [
-        "Jeremias 43:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Ordene as partes de Jeremias 43:2 no modo profundezas.",
-      "verseRef": "Jeremias 43:2",
-      "options": [
-        {
-          "id": "a",
-          "text": "Azarias filho Hosaías"
-        },
-        {
-          "id": "b",
-          "text": "Joanã filho Careá todos (2)"
-        },
-        {
-          "id": "c",
-          "text": "morar"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Azarias, filho de Hosaías, e Joanã, filho de Careá",
-      "feedbackCorrect": "Essa é a ordem do trecho.",
-      "feedbackWrong": {
-        "default": "Releia e siga a sequência do texto."
-      },
-      "hint": "Siga a ordem das ideias no versículo.",
-      "learningObjective": "Ordenar Jeremias 43:2.",
-      "evidence": [
-        "Jeremias 43:2"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Jeremias 43:3, qual palavra completa o sentido do versículo?",
-      "verseRef": "Jeremias 43:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "Baruque"
-        },
-        {
-          "id": "b",
-          "text": "Nerias"
-        },
-        {
-          "id": "c",
-          "text": "incita"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Antes, Baruque, filho de",
-      "feedbackCorrect": "A palavra do texto é Baruque.",
-      "feedbackWrong": {
-        "b": "Não é a palavra retirada.",
-        "c": "Não é a palavra retirada."
-      },
-      "hint": "A palavra certa aparece no versículo.",
-      "learningObjective": "Completar Jeremias 43:3.",
-      "evidence": [
-        "Jeremias 43:3"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Jeremias 43:4 a Salmos 51:10?",
-      "verseRef": "Jeremias 43:4",
-      "passageA": {
-        "ref": "Jeremias 43:4",
-        "text": "Joanã, filho de Careá, e todos os capitães dos exércitos, assim como todo o povo"
-      },
-      "passageB": {
-        "ref": "Salmos 51:10"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Coração puro pedido"
-        },
-        {
-          "id": "b",
-          "text": "Nada em comum"
-        },
-        {
-          "id": "c",
-          "text": "Só coincidência"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Joanã, filho de Careá, e todos os capitães dos exé",
-      "feedbackCorrect": "A ponte correta nomeia o tema comum.",
-      "feedbackWrong": {
-        "b": "Há ligação temática.",
-        "c": "A ponte descreve o tema compartilhado."
-      },
-      "hint": "Pense no tema compartilhado entre os lados.",
-      "learningObjective": "Conectar Jeremias 43:4.",
-      "evidence": [
-        "Jeremias 43:4"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Jeremias 43:5, toque a expressão pedida no versículo.",
-      "verseRef": "Jeremias 43:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "Careá"
-        },
-        {
-          "id": "b",
-          "text": "todos"
-        },
-        {
-          "id": "c",
-          "text": "capitães"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "ilho de Careá, e todo",
-      "feedbackCorrect": "A expressão está no texto.",
-      "feedbackWrong": {
-        "b": "Não é o trecho pedido.",
-        "c": "Não é o trecho pedido."
-      },
-      "hint": "Procure no versículo a expressão que responde.",
-      "learningObjective": "Tocar a expressão em Jeremias 43:5.",
-      "evidence": [
-        "Jeremias 43:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Ordene as partes de Jeremias 43:6 no modo profundezas.",
-      "verseRef": "Jeremias 43:6",
-      "options": [
-        {
-          "id": "a",
-          "text": "Tomaram homens mulheres (1)"
-        },
-        {
-          "id": "b",
-          "text": "meninos filhas todos Nebuzaradã (2)"
-        },
-        {
-          "id": "c",
-          "text": "chefe guarda havia deixado (3)"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Tomaram os homens, as mulheres, os meninos, as fil",
-      "feedbackCorrect": "Essa é a ordem do trecho.",
-      "feedbackWrong": {
-        "default": "Releia e siga a sequência do texto."
-      },
-      "hint": "Siga a ordem das ideias no versículo.",
-      "learningObjective": "Ordenar Jeremias 43:6.",
-      "evidence": [
-        "Jeremias 43:6"
-      ]
+     "id": "c",
+     "text": "Egito"
     }
-  ]
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "em Carquemis",
+   "feedbackCorrect": "A batalha decisiva foi ali.",
+   "feedbackWrong": {
+    "b": "\"Eufrates\" é o rio.",
+    "c": "\"Egito\" é o povo derrotado."
+   },
+   "hint": "Veja o nome da cidade.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (46:2).",
+   "evidence": [
+    "Jeremias 46:2"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Jeremias 43:3, quem eles acusam de incitar Jeremias?",
+   "verseRef": "Jeremias 43:3",
+   "options": [
+    {
+     "id": "a",
+     "text": "Joanã, filho de Careá"
+    },
+    {
+     "id": "b",
+     "text": "Gedalias, filho de Aicão"
+    },
+    {
+     "id": "c",
+     "text": "Baruque, filho de Nerias"
+    },
+    {
+     "id": "d",
+     "text": "Ismael, filho de Netanias"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "Baruque, filho de Nerias, o incita contra nós",
+   "feedbackCorrect": "O escriba vira alvo da culpa.",
+   "feedbackWrong": {
+    "a": "Joanã é um dos acusadores.",
+    "b": "Gedalias já morreu.",
+    "d": "Ismael fugiu."
+   },
+   "hint": "Veja quem eles culpam.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (43:3).",
+   "evidence": [
+    "Jeremias 43:3"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Jeremias 44:7 na ordem do texto.",
+   "verseRef": "Jeremias 44:7",
+   "options": [
+    {
+     "id": "a",
+     "text": "eliminando homens, mulheres, crianças e os que ainda mamam"
+    },
+    {
+     "id": "b",
+     "text": "para que não fique nenhum restante"
+    },
+    {
+     "id": "c",
+     "text": "Por que vocês cometem tamanho mal contra vocês mesmos"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "a",
+    "b"
+   ],
+   "evidenceSpan": "eliminando homens, mulheres, crianças e os que ainda mamam",
+   "feedbackCorrect": "Pergunta, vítimas e fim.",
+   "feedbackWrong": {
+    "default": "O fim do restante vem por último."
+   },
+   "hint": "Pense no resultado da idolatria.",
+   "learningObjective": "Reconhecer a sequência do texto (44:7).",
+   "evidence": [
+    "Jeremias 44:7"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Jeremias 47:6: \"Ah! espada do Senhor, até quando permanecerás sem repouso? Retorna para a tua ___, descansa e aquieta-te.\"",
+   "verseRef": "Jeremias 47:6",
+   "options": [
+    {
+     "id": "a",
+     "text": "casa"
+    },
+    {
+     "id": "b",
+     "text": "bainha"
+    },
+    {
+     "id": "c",
+     "text": "cidade"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "Retorna para a tua bainha",
+   "feedbackCorrect": "A espada volta ao estojo.",
+   "feedbackWrong": {
+    "a": "Casa não guarda espada.",
+    "c": "Cidade não guarda espada."
+   },
+   "hint": "Pense onde se guarda a espada.",
+   "learningObjective": "Lembrar a palavra exata do versículo (47:6).",
+   "evidence": [
+    "Jeremias 47:6"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Jeremias 46:2 mostra?",
+   "verseRef": "Jeremias 46:2",
+   "passageA": {
+    "ref": "Jeremias 46:2"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "Em 605 a.C., Nabucodonosor venceu Faraó-Neco em Carquemis, e o Egito perdeu seu domínio na região."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "O Egito venceu em Carquemis"
+    },
+    {
+     "id": "b",
+     "text": "Não houve batalha alguma"
+    },
+    {
+     "id": "c",
+     "text": "Babilônia passa a dominar a região"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "o qual Nabucodonosor, rei da Babilônia, feriu",
+   "feedbackCorrect": "Carquemis mudou o poder do mundo.",
+   "feedbackWrong": {
+    "a": "Babilônia venceu.",
+    "b": "Houve batalha."
+   },
+   "hint": "Veja quem feriu o Egito.",
+   "learningObjective": "Ligar o versículo ao seu contexto (46:2).",
+   "evidence": [
+    "Jeremias 46:2"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Jeremias 48:1, toque a cidade destruída citada primeiro.",
+   "verseRef": "Jeremias 48:1",
+   "options": [
+    {
+     "id": "a",
+     "text": "Quiriateim"
+    },
+    {
+     "id": "b",
+     "text": "Nebo"
+    },
+    {
+     "id": "c",
+     "text": "Moabe"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "Ai de Nebo, porque foi destruído",
+   "feedbackCorrect": "A lista de ruínas começa por Nebo.",
+   "feedbackWrong": {
+    "a": "Quiriateim vem depois.",
+    "c": "Moabe é o país."
+   },
+   "hint": "Veja a primeira cidade.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (48:1).",
+   "evidence": [
+    "Jeremias 48:1"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Jeremias 46:4 na ordem do texto.",
+   "verseRef": "Jeremias 46:4",
+   "options": [
+    {
+     "id": "a",
+     "text": "Aparelhem os cavalos, e montem, ó cavaleiros"
+    },
+    {
+     "id": "b",
+     "text": "afiem as lanças, e vistam-se de couraças"
+    },
+    {
+     "id": "c",
+     "text": "e apresentem-se com elmos"
+    }
+   ],
+   "correctOrder": [
+    "a",
+    "c",
+    "b"
+   ],
+   "evidenceSpan": "e apresentem-se com elmos",
+   "feedbackCorrect": "Cavalos, elmos e lanças.",
+   "feedbackWrong": {
+    "default": "As couraças vêm por último."
+   },
+   "hint": "Pense no preparo dos cavaleiros.",
+   "learningObjective": "Reconhecer a sequência do texto (46:4).",
+   "evidence": [
+    "Jeremias 46:4"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Jeremias 44:5, mesmo avisados pelos profetas, eles não ouviram nem se converteram.",
+   "verseRef": "Jeremias 44:5",
+   "correctOptionId": "true",
+   "evidenceSpan": "Contudo, não ouviram",
+   "feedbackCorrect": "A surdez veio depois do aviso.",
+   "feedbackWrong": {
+    "false": "O verso traz o contraste."
+   },
+   "hint": "Veja a resposta ao aviso.",
+   "learningObjective": "Julgar uma afirmação pelo texto (44:5).",
+   "evidence": [
+    "Jeremias 44:5"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Jeremias 43:2, toque como são chamados os homens que acusam Jeremias.",
+   "verseRef": "Jeremias 43:2",
+   "options": [
+    {
+     "id": "a",
+     "text": "soberbos"
+    },
+    {
+     "id": "b",
+     "text": "homens"
+    },
+    {
+     "id": "c",
+     "text": "Egito"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "todos os homens soberbos",
+   "feedbackCorrect": "O orgulho rejeita a palavra.",
+   "feedbackWrong": {
+    "b": "\"Homens\" é o substantivo comum.",
+    "c": "\"Egito\" é o destino."
+   },
+   "hint": "Veja o adjetivo dos acusadores.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (43:2).",
+   "evidence": [
+    "Jeremias 43:2"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Em Jeremias 46:8, o que o Egito dizia que faria?",
+   "verseRef": "Jeremias 46:8",
+   "options": [
+    {
+     "id": "a",
+     "text": "Fazer paz com Babilônia"
+    },
+    {
+     "id": "b",
+     "text": "Voltar para casa em silêncio"
+    },
+    {
+     "id": "c",
+     "text": "Cobrir a terra e destruir a cidade"
+    },
+    {
+     "id": "d",
+     "text": "Pedir ajuda a Judá"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "Subirei, cobrirei a terra, destruirei a cidade",
+   "feedbackCorrect": "O Egito se gaba.",
+   "feedbackWrong": {
+    "a": "Não fala de paz.",
+    "b": "Não fala de voltar.",
+    "d": "Não pede ajuda."
+   },
+   "hint": "Veja o que o Egito diz.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (46:8).",
+   "evidence": [
+    "Jeremias 46:8"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Jeremias 43:4–5?",
+   "verseRef": "Jeremias 43:4–5",
+   "options": [
+    {
+     "id": "a",
+     "text": "O povo não obedece à voz de Deus"
+    },
+    {
+     "id": "b",
+     "text": "Os capitães tomam todos"
+    },
+    {
+     "id": "c",
+     "text": "Joanã reúne o restante de Judá"
+    }
+   ],
+   "correctOrder": [
+    "a",
+    "c",
+    "b"
+   ],
+   "evidenceSpan": "reuniram todo o resto de Judá",
+   "feedbackCorrect": "Desobediência, reunião e partida.",
+   "feedbackWrong": {
+    "default": "A reunião vem depois da recusa."
+   },
+   "hint": "Pense no efeito da desobediência.",
+   "learningObjective": "Reconhecer a sequência do texto (43:4–5).",
+   "evidence": [
+    "Jeremias 43:4–5"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Jeremias 48:4: \"Moabe já foi destruído, seus ___ estão clamando em alta voz.\"",
+   "verseRef": "Jeremias 48:4",
+   "options": [
+    {
+     "id": "a",
+     "text": "reis"
+    },
+    {
+     "id": "b",
+     "text": "pequenos"
+    },
+    {
+     "id": "c",
+     "text": "deuses"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "seus pequenos estão clamando",
+   "feedbackCorrect": "Até as crianças clamam.",
+   "feedbackWrong": {
+    "a": "Reis não é o termo do verso.",
+    "c": "Deuses não clamam."
+   },
+   "hint": "Pense nos mais frágeis.",
+   "learningObjective": "Lembrar a palavra exata do versículo (48:4).",
+   "evidence": [
+    "Jeremias 48:4"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Jeremias 43:7 a Deuteronômio 17:16?",
+   "verseRef": "Jeremias 43:7",
+   "passageA": {
+    "ref": "Jeremias 43:7",
+    "text": "E entraram na terra do Egito"
+   },
+   "passageB": {
+    "ref": "Deuteronômio 17:16"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Deus mandou voltar ao Egito"
+    },
+    {
+     "id": "b",
+     "text": "Deus proibiu voltar ao Egito"
+    },
+    {
+     "id": "c",
+     "text": "O Egito era terra prometida"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "entraram na terra do Egito",
+   "feedbackCorrect": "A lei já dizia: não voltem por esse caminho.",
+   "feedbackWrong": {
+    "a": "Deus proibiu.",
+    "c": "Canaã era a terra."
+   },
+   "hint": "Veja o que a lei diz do Egito.",
+   "learningObjective": "Ligar o versículo ao seu contexto (43:7).",
+   "evidence": [
+    "Jeremias 43:7",
+    "Deuteronômio 17:16"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Jeremias 47:7, toque a palavra que responde ao pedido de descanso da espada.",
+   "verseRef": "Jeremias 47:7",
+   "options": [
+    {
+     "id": "a",
+     "text": "ordens"
+    },
+    {
+     "id": "b",
+     "text": "Mas"
+    },
+    {
+     "id": "c",
+     "text": "Ascalom"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "Mas como podes ficar em silêncio",
+   "feedbackCorrect": "A palavra mostra que não há descanso.",
+   "feedbackWrong": {
+    "a": "\"Ordens\" é o motivo.",
+    "c": "\"Ascalom\" é o alvo."
+   },
+   "hint": "Veja a resposta ao pedido.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (47:7).",
+   "evidence": [
+    "Jeremias 47:7"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Jeremias 46:5–6?",
+   "verseRef": "Jeremias 46:5–6",
+   "options": [
+    {
+     "id": "a",
+     "text": "Tropeçam e caem junto ao Eufrates"
+    },
+    {
+     "id": "b",
+     "text": "Os medrosos voltam as costas"
+    },
+    {
+     "id": "c",
+     "text": "Os valentes fogem"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "c",
+    "a"
+   ],
+   "evidenceSpan": "tropeçaram e caíram",
+   "feedbackCorrect": "Medo, fuga e queda.",
+   "feedbackWrong": {
+    "default": "A queda vem por último."
+   },
+   "hint": "Pense no fim do exército.",
+   "learningObjective": "Reconhecer a sequência do texto (46:5–6).",
+   "evidence": [
+    "Jeremias 46:5–6"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Jeremias 43:6, Jeremias e Baruque ficaram em Judá.",
+   "verseRef": "Jeremias 43:6",
+   "correctOptionId": "false",
+   "evidenceSpan": "assim como o profeta Jeremias e Baruque",
+   "feedbackCorrect": "O profeta foi levado junto.",
+   "feedbackWrong": {
+    "true": "O verso cita os dois entre os levados."
+   },
+   "hint": "Veja quem foi levado.",
+   "learningObjective": "Julgar uma afirmação pelo texto (43:6).",
+   "evidence": [
+    "Jeremias 43:6"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Jeremias 48:7, toque o deus de Moabe que iria para o cativeiro.",
+   "verseRef": "Jeremias 48:7",
+   "options": [
+    {
+     "id": "a",
+     "text": "sacerdotes"
+    },
+    {
+     "id": "b",
+     "text": "príncipes"
+    },
+    {
+     "id": "c",
+     "text": "Quemos"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "Quemos irá para o cativeiro",
+   "feedbackCorrect": "Nem o ídolo escapa.",
+   "feedbackWrong": {
+    "a": "Os sacerdotes vão com ele.",
+    "b": "Os príncipes também."
+   },
+   "hint": "Veja quem vai cativo.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (48:7).",
+   "evidence": [
+    "Jeremias 48:7"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura Jeremias 43:2–3 sustenta?",
+   "verseRef": "Jeremias 43:2–3",
+   "options": [
+    {
+     "id": "a",
+     "text": "Os líderes tinham boas provas contra Jeremias"
+    },
+    {
+     "id": "b",
+     "text": "O orgulho inventa motivos para rejeitar a palavra"
+    },
+    {
+     "id": "c",
+     "text": "Baruque de fato traía o povo"
+    },
+    {
+     "id": "d",
+     "text": "Deus mudou a ordem sobre o Egito"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "É mentira isso que você diz",
+   "feedbackCorrect": "A acusação nasce do orgulho.",
+   "feedbackWrong": {
+    "a": "Não há provas.",
+    "c": "É acusação sem base.",
+    "d": "Deus não mudou."
+   },
+   "hint": "Ligue os \"soberbos\" à acusação.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (43:2–3).",
+   "evidence": [
+    "Jeremias 43:2–3"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de Jeremias 44:2–3?",
+   "verseRef": "Jeremias 44:2–3",
+   "options": [
+    {
+     "id": "a",
+     "text": "Tudo veio pelas maldades"
+    },
+    {
+     "id": "b",
+     "text": "As cidades estão desoladas"
+    },
+    {
+     "id": "c",
+     "text": "Vocês viram o mal sobre Jerusalém"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "b",
+    "a"
+   ],
+   "evidenceSpan": "Por causa das maldades",
+   "feedbackCorrect": "Fato, ruína e causa.",
+   "feedbackWrong": {
+    "default": "A causa vem por último."
+   },
+   "hint": "Pense na explicação da ruína.",
+   "learningObjective": "Reconhecer a sequência do texto (44:2–3).",
+   "evidence": [
+    "Jeremias 44:2–3"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Jeremias 43:7: \"E entraram na terra do Egito, porque não ___ à voz do SENHOR, e chegaram até Tafnes.\"",
+   "verseRef": "Jeremias 43:7",
+   "options": [
+    {
+     "id": "a",
+     "text": "cantaram"
+    },
+    {
+     "id": "b",
+     "text": "pagaram"
+    },
+    {
+     "id": "c",
+     "text": "obedeceram"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "porque não obedeceram à voz do SENHOR",
+   "feedbackCorrect": "A desobediência explica a viagem.",
+   "feedbackWrong": {
+    "a": "Cantar não se faz \"à voz\".",
+    "b": "Pagar não se faz \"à voz\"."
+   },
+   "hint": "Pense na voz que não ouviram.",
+   "learningObjective": "Lembrar a palavra exata do versículo (43:7).",
+   "evidence": [
+    "Jeremias 43:7"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Jeremias 46:8 a Salmos 20:7?",
+   "verseRef": "Jeremias 46:8",
+   "passageA": {
+    "ref": "Jeremias 46:8",
+    "text": "O Egito se levanta como o Nilo"
+   },
+   "passageB": {
+    "ref": "Salmos 20:7"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Carros garantem a vitória"
+    },
+    {
+     "id": "b",
+     "text": "Confiar em Deus, não em carros"
+    },
+    {
+     "id": "c",
+     "text": "O salmo exalta cavalos"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "O Egito se levanta",
+   "feedbackCorrect": "O salmo diz: uns confiam em carros, nós no Senhor.",
+   "feedbackWrong": {
+    "a": "Confiamos em Deus.",
+    "c": "O salmo não exalta."
+   },
+   "hint": "Veja em que uns confiam no salmo.",
+   "learningObjective": "Ligar o versículo ao seu contexto (46:8).",
+   "evidence": [
+    "Jeremias 46:8",
+    "Salmos 20:7"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Jeremias 47:2, toque de onde vêm as águas que inundam a terra.",
+   "verseRef": "Jeremias 47:2",
+   "options": [
+    {
+     "id": "a",
+     "text": "Norte"
+    },
+    {
+     "id": "b",
+     "text": "terra"
+    },
+    {
+     "id": "c",
+     "text": "cidade"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "as águas do Norte",
+   "feedbackCorrect": "O invasor vem do norte, Babilônia.",
+   "feedbackWrong": {
+    "b": "\"Terra\" é o que inundam.",
+    "c": "\"Cidade\" é o alvo."
+   },
+   "hint": "Veja a direção das águas.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (47:2).",
+   "evidence": [
+    "Jeremias 47:2"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de Jeremias 43:6–7?",
+   "verseRef": "Jeremias 43:6–7",
+   "options": [
+    {
+     "id": "a",
+     "text": "Tomam homens, mulheres e meninos"
+    },
+    {
+     "id": "b",
+     "text": "Entram no Egito até Tafnes"
+    },
+    {
+     "id": "c",
+     "text": "Levam Jeremias e Baruque"
+    }
+   ],
+   "correctOrder": [
+    "a",
+    "c",
+    "b"
+   ],
+   "evidenceSpan": "e chegaram até Tafnes",
+   "feedbackCorrect": "Povo, profeta e destino.",
+   "feedbackWrong": {
+    "default": "Tafnes vem por último."
+   },
+   "hint": "Pense no fim da desobediência.",
+   "learningObjective": "Reconhecer a sequência do texto (43:6–7).",
+   "evidence": [
+    "Jeremias 43:6–7"
+   ]
+  }
+ ]
 }

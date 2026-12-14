@@ -1,712 +1,688 @@
 {
-  "study": {
-    "passageRef": "Levítico 16:15–20",
-    "passages": [
-      {
-        "ref": "Levítico 16:15–20"
-      },
-      {
-        "ref": "Levítico 16:21–22"
-      }
-    ],
-    "context": "Cena de Sangue e bode: o Senhor instrui Israel sobre culto, pureza e vida santa.",
-    "keyword": "Senhor",
-    "keywordGloss": "Nome ou título central neste trecho.",
-    "focusQuestion": "O que esta cena pede de você diante de Deus?",
-    "reflectionPrompts": [
-      "Sangue e bode",
-      "Fidelidade",
-      "Decisão"
-    ],
-    "facts": [
-      {
-        "text": "Então.",
-        "evidenceRef": "Levítico 16:15",
-        "evidenceSpan": "Então"
-      },
-      {
-        "text": "Assim.",
-        "evidenceRef": "Levítico 16:16",
-        "evidenceSpan": "Assim"
-      },
-      {
-        "text": "E ninguém estará na tenda da congregação quando.",
-        "evidenceRef": "Levítico 16:17",
-        "evidenceSpan": "E ninguém estará na tenda da congregação quando"
-      },
-      {
-        "text": "Então.",
-        "evidenceRef": "Levítico 16:18",
-        "evidenceSpan": "Então"
-      },
-      {
-        "text": "E com esse sangue aspergirá sobre o altar.",
-        "evidenceRef": "Levítico 16:19",
-        "evidenceSpan": "E com esse sangue aspergirá sobre o altar"
-      },
-      {
-        "text": "Então.",
-        "evidenceRef": "Levítico 16:20",
-        "evidenceSpan": "Então"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "Senhor",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "altar",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "expiação",
-        "gloss": "Nome ou título central neste trecho."
-      }
-    ],
-    "structure": [
-      {
-        "label": "Então degolará o bode da oferta",
-        "evidenceRef": "Levítico 16:15"
-      },
-      {
-        "label": "Assim fará a expiação pelo santuário",
-        "evidenceRef": "Levítico 16:16"
-      },
-      {
-        "label": "E ninguém estará na tenda",
-        "evidenceRef": "Levítico 16:17"
-      },
-      {
-        "label": "Então sairá ao altar que está",
-        "evidenceRef": "Levítico 16:18"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "resultado",
-        "text": "O texto liga as partes com \"Então\".",
-        "marker": "Então",
-        "evidenceRef": "Levítico 16:15"
-      },
-      {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"quando\".",
-        "marker": "quando",
-        "evidenceRef": "Levítico 16:17"
-      },
-      {
-        "kind": "resultado",
-        "text": "O texto liga as partes com \"Então\".",
-        "marker": "Então",
-        "evidenceRef": "Levítico 16:18"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "Hebreus 13:15",
-        "bridge": "Sacrifício de louvor"
-      },
-      {
-        "ref": "1 Pedro 1:16",
-        "bridge": "Sede santos como eu"
-      },
-      {
-        "ref": "2 Coríntios 6:16",
-        "bridge": "Deus no meio do povo"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O culto é só formalidade; o Senhor não se importa com o detalhe.",
-        "why": "O texto detalha oferta, sangue e altar com precisão."
-      },
-      {
-        "text": "Qualquer animal ou gesto serve, mesmo contra a regra do texto.",
-        "why": "Há exigências claras: sem defeito, lugar e rito definidos."
-      },
-      {
-        "text": "Santidade é só sentimento, sem distinção prática.",
-        "why": "O texto exige distinguir limpo e imundo, santo e profano."
-      }
-    ],
-    "centralInsight": "Um bode morre no santuário; o outro leva embora as culpas do povo.",
-    "anchorQuestion": "O que Levítico 16:15 destaca neste trecho?"
+ "study": {
+  "passageRef": "Levítico 16:15–20",
+  "passages": [
+   {
+    "ref": "Levítico 16:15–20"
+   },
+   {
+    "ref": "Levítico 16:21–22"
+   }
+  ],
+  "context": "No Dia da Expiação, Arão entra além do véu com sangue. Depois, um bode vivo leva as culpas ao deserto.",
+  "keyword": "Bode vivo",
+  "keywordGloss": "O bode que carrega as iniquidades para longe.",
+  "focusQuestion": "Que culpa você precisa deixar Deus levar embora?",
+  "reflectionPrompts": [
+   "O sangue além do véu",
+   "O altar purificado",
+   "O bode no deserto"
+  ],
+  "facts": [
+   {
+    "text": "O sangue do bode era levado para dentro do véu.",
+    "evidenceRef": "Levítico 16:15",
+    "evidenceSpan": "levará seu sangue para dentro do véu"
+   },
+   {
+    "text": "A expiação era feita pelo santuário.",
+    "evidenceRef": "Levítico 16:16",
+    "evidenceSpan": "fará a expiação pelo santuário"
+   },
+   {
+    "text": "Arão confessava as iniquidades sobre o bode vivo.",
+    "evidenceRef": "Levítico 16:21",
+    "evidenceSpan": "confessará sobre ele todas as iniquidades"
+   },
+   {
+    "text": "O bode era solto no deserto.",
+    "evidenceRef": "Levítico 16:22",
+    "evidenceSpan": "o homem soltará o bode no deserto"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "propiciatório",
+    "gloss": "Tampa da arca, onde o sangue era aspergido."
+   },
+   {
+    "term": "transgressões",
+    "gloss": "Rebeldias contra a lei de Deus."
+   }
+  ],
+  "structure": [
+   {
+    "label": "O sangue no santuário",
+    "evidenceRef": "Levítico 16:15–17"
+   },
+   {
+    "label": "O altar purificado",
+    "evidenceRef": "Levítico 16:18–19"
+   },
+   {
+    "label": "O bode vivo",
+    "evidenceRef": "Levítico 16:20–22"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "sequência",
+    "text": "Concluída a expiação, Arão traz o bode vivo.",
+    "marker": "Então",
+    "evidenceRef": "Levítico 16:20"
+   },
+   {
+    "kind": "resultado",
+    "text": "O bode leva as iniquidades para uma terra solitária.",
+    "marker": null,
+    "evidenceRef": "Levítico 16:22"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "Hebreus 9:12",
+    "bridge": "Cristo entra com o próprio sangue"
+   },
+   {
+    "ref": "Salmo 103:12",
+    "bridge": "Pecados afastados para longe"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "Arão entrava acompanhado na tenda.",
+    "why": "Ninguém estava na tenda quando ele entrava (16:17)."
+   },
+   {
+    "text": "O bode vivo era morto no altar.",
+    "why": "Ele era solto no deserto (16:22)."
+   },
+   {
+    "text": "Só o povo precisava de expiação.",
+    "why": "Arão fazia expiação também por si e por sua casa (16:17)."
+   }
+  ],
+  "centralInsight": "Um bode morre no santuário; o outro leva embora as culpas do povo.",
+  "anchorQuestion": "O que Arão fazia com as mãos sobre o bode vivo?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Levítico 16:22, o bode vivo era sacrificado no altar.",
+   "verseRef": "Levítico 16:22",
+   "correctOptionId": "false",
+   "evidenceSpan": "o homem soltará o bode no deserto",
+   "feedbackCorrect": "O bode vivo era solto.",
+   "feedbackWrong": {
+    "true": "O verso diz que o bode foi solto no deserto."
+   },
+   "hint": "Veja o destino do bode vivo.",
+   "learningObjective": "Julgar uma afirmação pelo texto (16:22).",
+   "evidence": [
+    "Levítico 16:22"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Levítico 16:15, toque sobre o que o sangue do bode era aspergido.",
+   "verseRef": "Levítico 16:15",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Em Levítico 16:15, o texto inclui Então.",
-      "verseRef": "Levítico 16:15",
-      "correctOptionId": "true",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Levítico 16:15 afirma.",
-      "evidence": [
-        "Levítico 16:15"
-      ]
+     "id": "a",
+     "text": "véu"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Levítico 16:15, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Levítico 16:15",
-      "options": [
-        {
-          "id": "a",
-          "text": "Então"
-        },
-        {
-          "id": "b",
-          "text": "degolará"
-        },
-        {
-          "id": "c",
-          "text": "bode"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo destaca Então.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Levítico 16:15"
-      ]
+     "id": "b",
+     "text": "novilho"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Levítico 16:17, o que o texto apresenta com clareza.",
-      "verseRef": "Levítico 16:17",
-      "options": [
-        {
-          "id": "a",
-          "text": "Assim"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total sem nenhuma fala"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer personagem"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de agir no relato"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Assim",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Levítico 16:17"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Levítico 16:16 na ordem do texto.",
-      "verseRef": "Levítico 16:16",
-      "options": [
-        {
-          "id": "a",
-          "text": "Assim"
-        },
-        {
-          "id": "b",
-          "text": "pelo santuário em razão"
-        },
-        {
-          "id": "c",
-          "text": "das impurezas dos filhos de Israel"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Assim",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Levítico 16:16"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Levítico 16:18, complete a palavra que o texto usa com peso.",
-      "verseRef": "Levítico 16:18",
-      "options": [
-        {
-          "id": "a",
-          "text": "sairá"
-        },
-        {
-          "id": "b",
-          "text": "Então"
-        },
-        {
-          "id": "c",
-          "text": "degolará"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "sairá",
-      "feedbackCorrect": "A palavra do versículo é sairá.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Levítico 16:18"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Levítico 16:15 comunica que se liga a este contexto.",
-      "verseRef": "Levítico 16:15",
-      "passageA": {
-        "ref": "Levítico 16:15"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Cena de Sangue e bode: o Senhor instrui Israel sobre culto, pureza e vida santa."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Relato ligado ao contexto"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo conversa com o contexto da cena.",
-      "feedbackWrong": {
-        "b": "O texto chama a enfrentar, não a fugir.",
-        "c": "O texto fala no meio da história, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Levítico 16:15"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Levítico 16:15, o texto trata as ideias como desconexas, sem ligação.",
-      "verseRef": "Levítico 16:15",
-      "correctOptionId": "false",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Levítico 16:15 afirma.",
-      "evidence": [
-        "Levítico 16:15"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Levítico 16:15, toque a palavra que marca a relação no texto.",
-      "verseRef": "Levítico 16:15",
-      "options": [
-        {
-          "id": "a",
-          "text": "degolará"
-        },
-        {
-          "id": "b",
-          "text": "Então"
-        },
-        {
-          "id": "c",
-          "text": "bode"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "degolará",
-      "feedbackCorrect": "O versículo destaca degolará.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Levítico 16:15"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Segundo Levítico 16:18, o que o texto apresenta com clareza.",
-      "verseRef": "Levítico 16:18",
-      "options": [
-        {
-          "id": "a",
-          "text": "O relato mostra então"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Levítico 16:18"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Como avança o movimento desta cena.",
-      "verseRef": "Levítico 16:15",
-      "options": [
-        {
-          "id": "a",
-          "text": "Então degolará o bode da oferta"
-        },
-        {
-          "id": "b",
-          "text": "Assim fará a expiação pelo santuário"
-        },
-        {
-          "id": "c",
-          "text": "E ninguém estará na tenda"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "Os movimentos seguem a ordem do texto.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do texto.",
-      "evidence": [
-        "Levítico 16:15"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Levítico 16:17, complete a palavra que o texto usa com peso.",
-      "verseRef": "Levítico 16:17",
-      "options": [
-        {
-          "id": "a",
-          "text": "ninguém"
-        },
-        {
-          "id": "b",
-          "text": "Então"
-        },
-        {
-          "id": "c",
-          "text": "degolará"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "ninguém",
-      "feedbackCorrect": "A palavra do versículo é ninguém.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Levítico 16:17"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Levítico 16:15 a Hebreus 13:15.",
-      "verseRef": "Levítico 16:15",
-      "passageA": {
-        "ref": "Levítico 16:15"
-      },
-      "passageB": {
-        "ref": "Hebreus 13:15"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Sacrifício de louvor"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Levítico 16:15"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "O texto permite concluir que Deus está ausente e indiferente.",
-      "verseRef": "Levítico 16:22",
-      "correctOptionId": "false",
-      "evidenceSpan": "O",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Levítico 16:22 afirma.",
-      "evidence": [
-        "Levítico 16:22"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Levítico 16:20, toque o trecho que sustenta a leitura do texto.",
-      "verseRef": "Levítico 16:20",
-      "options": [
-        {
-          "id": "a",
-          "text": "ter"
-        },
-        {
-          "id": "b",
-          "text": "Então"
-        },
-        {
-          "id": "c",
-          "text": "concluído"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "ter",
-      "feedbackCorrect": "O versículo destaca ter.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Levítico 16:20"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Segundo Levítico 16:19, o que o texto apresenta com clareza.",
-      "verseRef": "Levítico 16:19",
-      "options": [
-        {
-          "id": "a",
-          "text": "O relato mostra e com esse sangue aspergirá"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E com esse sangue aspergirá sobre o altar",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Levítico 16:19"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência mostra a lógica do texto.",
-      "verseRef": "Levítico 16:15",
-      "options": [
-        {
-          "id": "a",
-          "text": "A cena apresenta a situação"
-        },
-        {
-          "id": "b",
-          "text": "Alguém age ou decide no relato"
-        },
-        {
-          "id": "c",
-          "text": "O trecho chega ao desfecho"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "A lógica vai da situação ao desfecho.",
-      "feedbackWrong": {
-        "default": "Comece pela situação do relato."
-      },
-      "hint": "Da situação ao desfecho.",
-      "learningObjective": "Ver o encadeamento do texto.",
-      "evidence": [
-        "Levítico 16:15"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Levítico 16:19, complete a palavra que o texto usa com peso.",
-      "verseRef": "Levítico 16:19",
-      "options": [
-        {
-          "id": "a",
-          "text": "esse"
-        },
-        {
-          "id": "b",
-          "text": "Então"
-        },
-        {
-          "id": "c",
-          "text": "degolará"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "esse",
-      "feedbackCorrect": "A palavra do versículo é esse.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Levítico 16:19"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Levítico 16:15 a 1 Pedro 1:16.",
-      "verseRef": "Levítico 16:15",
-      "passageA": {
-        "ref": "Levítico 16:15"
-      },
-      "passageB": {
-        "ref": "1 Pedro 1:16"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Sede santos como eu"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Levítico 16:15"
-      ]
+     "id": "c",
+     "text": "propiciatório"
     }
-  ]
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "aspergindo-o sobre o propiciatório",
+   "feedbackCorrect": "O sangue chega ao lugar mais santo.",
+   "feedbackWrong": {
+    "a": "O véu é por onde ele passa.",
+    "b": "O novilho é o outro sangue."
+   },
+   "hint": "Veja o que fica além do véu.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (16:15).",
+   "evidence": [
+    "Levítico 16:15"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Levítico 16:17, quem ficava na tenda quando Arão entrava?",
+   "verseRef": "Levítico 16:17",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ninguém, até que ele saísse"
+    },
+    {
+     "id": "b",
+     "text": "Os filhos de Arão, ao lado"
+    },
+    {
+     "id": "c",
+     "text": "Moisés e os anciãos"
+    },
+    {
+     "id": "d",
+     "text": "Todo o povo reunido ali"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "E ninguém estará na tenda da congregação",
+   "feedbackCorrect": "Arão entra sozinho.",
+   "feedbackWrong": {
+    "b": "Nem os filhos entravam.",
+    "c": "Moisés não aparece aqui.",
+    "d": "O povo fica fora."
+   },
+   "hint": "Veja quem fica de fora.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (16:17).",
+   "evidence": [
+    "Levítico 16:17"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Levítico 16:22 na ordem do texto.",
+   "verseRef": "Levítico 16:22",
+   "options": [
+    {
+     "id": "a",
+     "text": "e o homem soltará o bode no deserto."
+    },
+    {
+     "id": "b",
+     "text": "O bode levará sobre si todas as iniquidades deles"
+    },
+    {
+     "id": "c",
+     "text": "para uma terra solitária"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "c",
+    "a"
+   ],
+   "evidenceSpan": "para uma terra solitária",
+   "feedbackCorrect": "Carga, destino, soltura.",
+   "feedbackWrong": {
+    "default": "O verso termina com o homem soltando o bode."
+   },
+   "hint": "Veja o que o bode leva.",
+   "learningObjective": "Reconhecer a sequência do texto (16:22).",
+   "evidence": [
+    "Levítico 16:22"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Levítico 16:19, quantas vezes Arão aspergia o sangue sobre o altar?",
+   "verseRef": "Levítico 16:19",
+   "options": [
+    {
+     "id": "a",
+     "text": "três"
+    },
+    {
+     "id": "b",
+     "text": "sete"
+    },
+    {
+     "id": "c",
+     "text": "doze"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "usando o dedo, sete vezes",
+   "feedbackCorrect": "A aspersão completa purifica o altar.",
+   "feedbackWrong": {
+    "a": "Três não é o número.",
+    "c": "Doze não aparece."
+   },
+   "hint": "Veja o que Arão usa para aspergir e quantas vezes.",
+   "learningObjective": "Lembrar a palavra exata do versículo (16:19).",
+   "evidence": [
+    "Levítico 16:19"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Levítico 16:21 mostra?",
+   "verseRef": "Levítico 16:21",
+   "passageA": {
+    "ref": "Levítico 16:21"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "O sangue do bode já tinha purificado o santuário, a tenda e o altar."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "O bode vivo também é morto no altar"
+    },
+    {
+     "id": "b",
+     "text": "Arão manda o povo embora"
+    },
+    {
+     "id": "c",
+     "text": "Agora as culpas são confessadas sobre o bode vivo"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "confessará sobre ele todas as iniquidades",
+   "feedbackCorrect": "O segundo bode mostra a culpa levada embora.",
+   "feedbackWrong": {
+    "a": "O bode vivo vai ao deserto.",
+    "b": "O povo ouve a confissão."
+   },
+   "hint": "Veja o que Arão faz com as mãos.",
+   "learningObjective": "Ligar o versículo ao seu contexto (16:21).",
+   "evidence": [
+    "Levítico 16:21"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Levítico 16:17, Arão também fazia expiação por si mesmo e por sua casa.",
+   "verseRef": "Levítico 16:17",
+   "correctOptionId": "true",
+   "evidenceSpan": "fará a expiação por si mesmo, por sua casa",
+   "feedbackCorrect": "O sumo sacerdote também precisava de expiação.",
+   "feedbackWrong": {
+    "false": "O verso inclui o próprio Arão."
+   },
+   "hint": "Veja por quem a expiação é feita.",
+   "learningObjective": "Julgar uma afirmação pelo texto (16:17).",
+   "evidence": [
+    "Levítico 16:17"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Levítico 16:21, toque quantas mãos Arão colocava sobre o bode.",
+   "verseRef": "Levítico 16:21",
+   "options": [
+    {
+     "id": "a",
+     "text": "cabeça"
+    },
+    {
+     "id": "b",
+     "text": "ambas"
+    },
+    {
+     "id": "c",
+     "text": "homem"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "colocará ambas as mãos",
+   "feedbackCorrect": "As duas mãos mostram a entrega de toda a culpa.",
+   "feedbackWrong": {
+    "a": "A cabeça é onde as mãos vão.",
+    "c": "O homem leva o bode."
+   },
+   "hint": "Veja a quantidade de mãos.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (16:21).",
+   "evidence": [
+    "Levítico 16:21"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Em Levítico 16:16, por que era preciso fazer expiação pelo santuário?",
+   "verseRef": "Levítico 16:16",
+   "options": [
+    {
+     "id": "a",
+     "text": "Por causa das impurezas e pecados do povo"
+    },
+    {
+     "id": "b",
+     "text": "Porque o santuário já estava muito velho"
+    },
+    {
+     "id": "c",
+     "text": "Porque o povo pedia uma grande festa"
+    },
+    {
+     "id": "d",
+     "text": "Porque Arão queria mais glória para si"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "em razão das impurezas dos filhos de Israel",
+   "feedbackCorrect": "O pecado do povo afeta o lugar onde Deus habita.",
+   "feedbackWrong": {
+    "b": "O texto não fala de idade.",
+    "c": "Não há festa aqui.",
+    "d": "Arão obedece à lei."
+   },
+   "hint": "Veja o motivo dado pelo verso.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (16:16).",
+   "evidence": [
+    "Levítico 16:16"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Levítico 16:18–19?",
+   "verseRef": "Levítico 16:18–19",
+   "options": [
+    {
+     "id": "a",
+     "text": "Asperge sete vezes e o purifica"
+    },
+    {
+     "id": "b",
+     "text": "Arão sai ao altar diante do Senhor"
+    },
+    {
+     "id": "c",
+     "text": "Põe sangue nos chifres do altar"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "c",
+    "a"
+   ],
+   "evidenceSpan": "e o purificará e santificará",
+   "feedbackCorrect": "Sair, marcar, purificar.",
+   "feedbackWrong": {
+    "default": "A purificação vem depois da aspersão."
+   },
+   "hint": "Veja o que Arão faz antes de aspergir.",
+   "learningObjective": "Reconhecer a sequência do texto (16:18–19).",
+   "evidence": [
+    "Levítico 16:18–19"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Levítico 16:22, como era a terra para onde o bode ia?",
+   "verseRef": "Levítico 16:22",
+   "options": [
+    {
+     "id": "a",
+     "text": "solitária"
+    },
+    {
+     "id": "b",
+     "text": "fértil"
+    },
+    {
+     "id": "c",
+     "text": "santa"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "para uma terra solitária",
+   "feedbackCorrect": "A culpa vai para longe do povo.",
+   "feedbackWrong": {
+    "b": "A terra não é chamada de fértil.",
+    "c": "Ela não é santa."
+   },
+   "hint": "Veja que ninguém mora lá.",
+   "learningObjective": "Lembrar a palavra exata do versículo (16:22).",
+   "evidence": [
+    "Levítico 16:22"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Levítico 16:15 a Hebreus 9:12?",
+   "verseRef": "Levítico 16:15",
+   "passageA": {
+    "ref": "Levítico 16:15",
+    "text": "levará seu sangue para dentro do véu"
+   },
+   "passageB": {
+    "ref": "Hebreus 9:12"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Cristo entra com sangue de bodes"
+    },
+    {
+     "id": "b",
+     "text": "Cristo entra todo ano"
+    },
+    {
+     "id": "c",
+     "text": "Cristo entra com o próprio sangue"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "levará seu sangue para dentro do véu",
+   "feedbackCorrect": "Arão levava sangue de bode; Cristo entrou com o próprio sangue, uma vez.",
+   "feedbackWrong": {
+    "a": "Hebreus diz: não com sangue de bodes.",
+    "b": "Hebreus diz: uma vez por todas."
+   },
+   "hint": "Veja que sangue Cristo levou.",
+   "learningObjective": "Ligar o versículo ao seu contexto (16:15).",
+   "evidence": [
+    "Levítico 16:15",
+    "Hebreus 9:12"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Levítico 16:20, o bode vivo era trazido antes de purificarem o santuário.",
+   "verseRef": "Levítico 16:20",
+   "correctOptionId": "false",
+   "evidenceSpan": "ao ter concluído a expiação do santuário",
+   "feedbackCorrect": "O bode vivo vem depois.",
+   "feedbackWrong": {
+    "true": "O verso diz que ele vem ao ter concluído a expiação."
+   },
+   "hint": "Veja quando o bode vivo é trazido.",
+   "learningObjective": "Julgar uma afirmação pelo texto (16:20).",
+   "evidence": [
+    "Levítico 16:20"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Levítico 16:21, toque para onde o bode era enviado.",
+   "verseRef": "Levítico 16:21",
+   "options": [
+    {
+     "id": "a",
+     "text": "homem"
+    },
+    {
+     "id": "b",
+     "text": "pecados"
+    },
+    {
+     "id": "c",
+     "text": "deserto"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "o enviará ao deserto",
+   "feedbackCorrect": "O bode é levado para longe.",
+   "feedbackWrong": {
+    "a": "O homem é quem o leva.",
+    "b": "Os pecados são o que ele carrega."
+   },
+   "hint": "Veja o lugar do envio.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (16:21).",
+   "evidence": [
+    "Levítico 16:21"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura Levítico 16:21–22 sustenta sobre a culpa?",
+   "verseRef": "Levítico 16:21–22",
+   "options": [
+    {
+     "id": "a",
+     "text": "Confessada, ela é levada para longe do povo"
+    },
+    {
+     "id": "b",
+     "text": "Ela continua no meio do povo para sempre"
+    },
+    {
+     "id": "c",
+     "text": "Ela some sem nenhuma confissão"
+    },
+    {
+     "id": "d",
+     "text": "Ela passa para o homem que solta o bode"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "O bode levará sobre si todas as iniquidades deles",
+   "feedbackCorrect": "O bode é a imagem da culpa removida.",
+   "feedbackWrong": {
+    "b": "O bode leva a culpa embora.",
+    "c": "Arão confessa sobre o bode.",
+    "d": "O bode é quem leva a culpa."
+   },
+   "hint": "Veja quem carrega as iniquidades.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (16:21–22).",
+   "evidence": [
+    "Levítico 16:21–22"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica do bode vivo em Levítico 16:20–21?",
+   "verseRef": "Levítico 16:20–21",
+   "options": [
+    {
+     "id": "a",
+     "text": "Arão confessa as culpas sobre o bode"
+    },
+    {
+     "id": "b",
+     "text": "A expiação do santuário é concluída"
+    },
+    {
+     "id": "c",
+     "text": "O bode é enviado ao deserto"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "a",
+    "c"
+   ],
+   "evidenceSpan": "e o enviará ao deserto",
+   "feedbackCorrect": "Purificar o lugar, transferir a culpa, mandá-la embora.",
+   "feedbackWrong": {
+    "default": "O envio vem depois da confissão."
+   },
+   "hint": "Pense no que o bode carrega quando sai.",
+   "learningObjective": "Reconhecer a sequência do texto (16:20–21).",
+   "evidence": [
+    "Levítico 16:20–21"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Levítico 16:21, o que Arão fazia sobre o bode vivo?",
+   "verseRef": "Levítico 16:21",
+   "options": [
+    {
+     "id": "a",
+     "text": "cantará"
+    },
+    {
+     "id": "b",
+     "text": "confessará"
+    },
+    {
+     "id": "c",
+     "text": "comerá"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "confessará sobre ele todas as iniquidades",
+   "feedbackCorrect": "A culpa é dita em voz alta sobre o bode.",
+   "feedbackWrong": {
+    "a": "Não há canto no verso.",
+    "c": "O bode não é comido."
+   },
+   "hint": "Veja o que Arão diz sobre as iniquidades.",
+   "learningObjective": "Lembrar a palavra exata do versículo (16:21).",
+   "evidence": [
+    "Levítico 16:21"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Levítico 16:22 a Salmo 103:12?",
+   "verseRef": "Levítico 16:22",
+   "passageA": {
+    "ref": "Levítico 16:22",
+    "text": "O bode levará sobre si todas as iniquidades deles"
+   },
+   "passageB": {
+    "ref": "Salmo 103:12"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Pecados guardados para sempre"
+    },
+    {
+     "id": "b",
+     "text": "Pecados afastados para longe"
+    },
+    {
+     "id": "c",
+     "text": "Pecados que voltam todo dia"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "levará sobre si todas as iniquidades",
+   "feedbackCorrect": "O salmo diz que Deus afasta as transgressões como o oriente do ocidente.",
+   "feedbackWrong": {
+    "a": "O salmo fala de afastar.",
+    "c": "O salmo fala de distância, não de volta."
+   },
+   "hint": "Veja a distância que o salmo usa.",
+   "learningObjective": "Ligar o versículo ao seu contexto (16:22).",
+   "evidence": [
+    "Levítico 16:22",
+    "Salmo 103:12"
+   ]
+  }
+ ]
 }

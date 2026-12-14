@@ -695,35 +695,35 @@
       "difficulty": "profundezas",
       "type": "find_in_text",
       "skill": "interpret",
-      "question": "Em 2 Samuel 11:3, toque o trecho que sustenta a leitura do episódio.",
-      "prompt": "Em 2 Samuel 11:3, toque o trecho que sustenta a leitura do episódio.",
-      "cue": "Em 2 Samuel 11:3, toque o trecho que sustenta a leitura do episódio.",
+      "question": "Em 2 Samuel 11:3, toque o que Davi ficou sabendo sobre Bate-Seba e devia tê-lo feito parar.",
+      "prompt": "Em 2 Samuel 11:3, toque o que Davi ficou sabendo sobre Bate-Seba e devia tê-lo feito parar.",
+      "cue": "Em 2 Samuel 11:3, toque o que Davi ficou sabendo sobre Bate-Seba e devia tê-lo feito parar.",
       "verseRef": "2 Samuel 11:3",
       "passageText": "E Davi enviou mensageiros para perguntar quem era aquela mulher; disseram-lhe: \"É Bate-Seba, filha de Eliã e mulher de Urias, o heteu.\"",
       "options": [
         {
           "id": "a",
-          "text": "enviou"
+          "text": "filha de Eliã"
         },
         {
           "id": "b",
-          "text": "perguntar"
+          "text": "mulher de Urias"
         },
         {
           "id": "c",
-          "text": "quem"
+          "text": "mensageiros"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "enviou",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "mulher de Urias",
+      "feedbackCorrect": "Davi soube que ela era mulher de Urias e, mesmo assim, seguiu adiante.",
       "feedbackWrong": {
-        "b": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
+        "a": "Ser filha de Eliã não era o impedimento; o peso está no casamento.",
+        "c": "Os mensageiros só levam a pergunta; a resposta traz o impedimento."
       },
-      "hint": "Procure no versículo o trecho pedido.",
-      "learningObjective": "Localizar no texto.",
+      "hint": "Que informação deveria ter feito Davi parar?",
+      "learningObjective": "Ver que Davi pecou sabendo que Bate-Seba era casada.",
       "evidence": [
         "2 Samuel 11:3"
       ]

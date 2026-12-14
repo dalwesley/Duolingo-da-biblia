@@ -695,35 +695,35 @@
       "difficulty": "profundezas",
       "type": "find_in_text",
       "skill": "interpret",
-      "question": "Em 2 Samuel 16:8, toque o trecho que sustenta a leitura do episódio.",
-      "prompt": "Em 2 Samuel 16:8, toque o trecho que sustenta a leitura do episódio.",
-      "cue": "Em 2 Samuel 16:8, toque o trecho que sustenta a leitura do episódio.",
+      "question": "Em 2 Samuel 16:8, toque como Simei chama Davi.",
+      "prompt": "Em 2 Samuel 16:8, toque como Simei chama Davi.",
+      "cue": "Em 2 Samuel 16:8, toque como Simei chama Davi.",
       "verseRef": "2 Samuel 16:8",
       "passageText": "O Senhor agora te retribuiu por todo o sangue da casa de Saul, cujo lugar usurpaste; o Senhor entregou o reino nas mãos de Absalão, teu filho. Eis-te agora em tua desgraça, pois és um homem de sangue.",
       "options": [
         {
           "id": "a",
-          "text": "agora"
+          "text": "casa de Saul"
         },
         {
           "id": "b",
-          "text": "Senhor"
+          "text": "teu filho"
         },
         {
           "id": "c",
-          "text": "retribuiu"
+          "text": "homem de sangue"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "Senhor",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "homem de sangue",
+      "feedbackCorrect": "Simei acusa Davi de ser homem de sangue e o culpa pela queda da casa de Saul.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
+        "a": "A casa de Saul é quem Simei diz que Davi feriu, não o nome que dá a Davi.",
+        "b": "Teu filho é Absalão, a quem o reino foi entregue."
       },
-      "hint": "Procure no versículo o trecho pedido.",
-      "learningObjective": "Localizar no texto.",
+      "hint": "Procure a acusação feita contra o próprio Davi.",
+      "learningObjective": "Reconhecer a acusação de Simei contra Davi.",
       "evidence": [
         "2 Samuel 16:8"
       ]

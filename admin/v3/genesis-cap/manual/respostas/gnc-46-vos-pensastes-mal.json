@@ -1,714 +1,707 @@
 {
-  "study": {
-    "passageRef": "Gênesis 50:15–20",
-    "passages": [
-      {
-        "ref": "Gênesis 50:15–20"
-      },
-      {
-        "ref": "Gênesis 50:21"
-      }
-    ],
-    "context": "Os irmãos temem depois da morte do pai; José chora e fala de perdão.",
-    "keyword": "Deus",
-    "keywordGloss": "Palavra que carrega o sentido desta cena.",
-    "focusQuestion": "O que este trecho pede de você diante de Deus?",
-    "reflectionPrompts": [
-      "Vós pensastes mal",
-      "Confiança",
-      "Obediência"
-    ],
-    "facts": [
-      {
-        "text": "Vendo irmãos josé pai era morto.",
-        "evidenceRef": "Gênesis 50:15",
-        "evidenceSpan": "Vendo os irmãos de José que seu pai"
-      },
-      {
-        "text": "Enviaram josé dizendo 'teu pai ordenou.",
-        "evidenceRef": "Gênesis 50:16",
-        "evidenceSpan": "E enviaram a José"
-      },
-      {
-        "text": "Direis josé perdoa transgressão teus irmãos.",
-        "evidenceRef": "Gênesis 50:17",
-        "evidenceSpan": "a transgressão de teus irmãos e o seu"
-      },
-      {
-        "text": "Irmãos vieram prostraram diante dizendo estamos.",
-        "evidenceRef": "Gênesis 50:18",
-        "evidenceSpan": "seus irmãos vieram e se prostraram diante dele"
-      },
-      {
-        "text": "José respondeu temam acaso estou eu.",
-        "evidenceRef": "Gênesis 50:19",
-        "evidenceSpan": "acaso estou eu no lugar de Deus"
-      },
-      {
-        "text": "Vocês verdade intentaram mal contra mim.",
-        "evidenceRef": "Gênesis 50:20",
-        "evidenceSpan": "que se conservem muitos em vida"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "Deus",
-        "gloss": "Palavra que carrega o sentido desta cena."
-      },
-      {
-        "term": "Vendo",
-        "gloss": "Termo literal do trecho desta cena."
-      },
-      {
-        "term": "irmãos",
-        "gloss": "Termo literal do trecho desta cena."
-      }
-    ],
-    "structure": [
-      {
-        "label": "Vendo irmãos josé pai era",
-        "evidenceRef": "Gênesis 50:15"
-      },
-      {
-        "label": "Enviaram josé dizendo 'teu pai",
-        "evidenceRef": "Gênesis 50:16"
-      },
-      {
-        "label": "Direis josé perdoa transgressão teus",
-        "evidenceRef": "Gênesis 50:17"
-      },
-      {
-        "label": "Irmãos vieram prostraram diante dizendo",
-        "evidenceRef": "Gênesis 50:18"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "sequência",
-        "text": "O marcador \"antes\" liga o fluxo do relato neste versículo.",
-        "marker": "antes",
-        "evidenceRef": "Gênesis 50:16"
-      },
-      {
-        "kind": "causa",
-        "text": "O marcador \"pois\" liga o fluxo do relato neste versículo.",
-        "marker": "pois",
-        "evidenceRef": "Gênesis 50:17"
-      },
-      {
-        "kind": "resultado",
-        "text": "O marcador \"Então\" liga o fluxo do relato neste versículo.",
-        "marker": "Então",
-        "evidenceRef": "Gênesis 50:18"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "Gênesis 50:20",
-        "bridge": "Deus tornou em bem"
-      },
-      {
-        "ref": "Gênesis 45:8",
-        "bridge": "Deus enviou José"
-      },
-      {
-        "ref": "Gênesis 32:28",
-        "bridge": "Nome Israel"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "Deus está ausente e o texto só registra acaso humano.",
-        "why": "O relato nomeia a ação ou a palavra de Deus no trecho."
-      },
-      {
-        "text": "O trecho autoriza qualquer conduta sem juízo moral.",
-        "why": "As ações humanas são narradas com consequências claras."
-      },
-      {
-        "text": "A promessa de Deus falhou e o texto admite derrota final.",
-        "why": "O mal que os irmãos pensaram, Deus o tornou em bem para salvar muita gente."
-      }
-    ],
-    "centralInsight": "O mal que os irmãos pensaram, Deus o tornou em bem para salvar muita gente.",
-    "anchorQuestion": "O que Gênesis 50:15 destaca nesta cena?"
+ "study": {
+  "passageRef": "Gênesis 50:15–20",
+  "passages": [
+   {
+    "ref": "Gênesis 50:15–20"
+   },
+   {
+    "ref": "Gênesis 50:21"
+   }
+  ],
+  "context": "Jacó morreu e foi sepultado em Canaã. De volta ao Egito, os irmãos de José tiveram medo de que ele se vingasse.",
+  "keyword": "Transformou em bem",
+  "keywordGloss": "Deus usou o mal dos irmãos para salvar muitas vidas.",
+  "focusQuestion": "Que mal sofrido você pode entregar a Deus, que o transforma em bem?",
+  "reflectionPrompts": [
+   "O medo dos irmãos",
+   "José chora",
+   "Não temam"
+  ],
+  "facts": [
+   {
+    "text": "Os irmãos temeram que José retribuísse o mal.",
+    "evidenceRef": "Gênesis 50:15",
+    "evidenceSpan": "nos retribuirá com certeza todo o mal que lhe fizemos"
+   },
+   {
+    "text": "Os irmãos pediram perdão pela transgressão.",
+    "evidenceRef": "Gênesis 50:17",
+    "evidenceSpan": "Perdoa, pois, a transgressão de teus irmãos"
+   },
+   {
+    "text": "José chorou enquanto falavam com ele.",
+    "evidenceRef": "Gênesis 50:17",
+    "evidenceSpan": "José chorou enquanto falavam com ele"
+   },
+   {
+    "text": "Os irmãos se prostraram diante de José.",
+    "evidenceRef": "Gênesis 50:18",
+    "evidenceSpan": "se prostraram diante dele"
+   },
+   {
+    "text": "José prometeu sustentar os irmãos e seus filhos.",
+    "evidenceRef": "Gênesis 50:21",
+    "evidenceSpan": "eu sustentarei vocês e seus filhos"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "transgressão",
+    "gloss": "Quebra de uma regra; pecado contra alguém."
+   },
+   {
+    "term": "intentaram",
+    "gloss": "Planejaram, quiseram fazer."
+   },
+   {
+    "term": "consolou",
+    "gloss": "Deu ânimo e conforto."
+   }
+  ],
+  "structure": [
+   {
+    "label": "O medo dos irmãos",
+    "evidenceRef": "Gênesis 50:15–17"
+   },
+   {
+    "label": "Os irmãos se prostram",
+    "evidenceRef": "Gênesis 50:18"
+   },
+   {
+    "label": "A resposta de José",
+    "evidenceRef": "Gênesis 50:19–21"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "contraste",
+    "text": "Eles intentaram o mal, contudo Deus o transformou em bem.",
+    "marker": "contudo",
+    "evidenceRef": "Gênesis 50:20"
+   },
+   {
+    "kind": "propósito",
+    "text": "Deus transformou o mal para que muitos se conservem em vida.",
+    "marker": "para realizar",
+    "evidenceRef": "Gênesis 50:20"
+   },
+   {
+    "kind": "sequência",
+    "text": "Depois de falar, José os consolou.",
+    "marker": "Assim, os consolou",
+    "evidenceRef": "Gênesis 50:21"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "Romanos 12:19",
+    "bridge": "Não se vinguem"
+   },
+   {
+    "ref": "Romanos 8:28",
+    "bridge": "Tudo coopera para o bem"
+   },
+   {
+    "ref": "Efésios 4:32",
+    "bridge": "Perdoem uns aos outros"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "José esperou o pai morrer para se vingar.",
+    "why": "Ele chora e promete sustento (50:17, 50:21)."
+   },
+   {
+    "text": "José se põe no lugar de Deus.",
+    "why": "Ele pergunta: estou eu no lugar de Deus? (50:19)."
+   },
+   {
+    "text": "O mal dos irmãos foi apagado da história.",
+    "why": "José nomeia o mal e mostra o que Deus fez dele (50:20)."
+   }
+  ],
+  "centralInsight": "O mal que os irmãos pensaram, Deus o tornou em bem para salvar muita gente.",
+  "anchorQuestion": "O que Deus fez com o mal que os irmãos intentaram?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Gênesis 50:18, os irmãos se prostraram diante de José.",
+   "verseRef": "Gênesis 50:18",
+   "correctOptionId": "true",
+   "evidenceSpan": "se prostraram diante dele",
+   "feedbackCorrect": "O último sonho se cumpre de novo.",
+   "feedbackWrong": {
+    "false": "O texto diz isso."
+   },
+   "hint": "Veja o gesto dos irmãos.",
+   "learningObjective": "Julgar uma afirmação pelo texto (50:18).",
+   "evidence": [
+    "Gênesis 50:18"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Gênesis 50:17, toque o que José fez enquanto falavam com ele.",
+   "verseRef": "Gênesis 50:17",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Segundo Gênesis 50:15, vendo os irmãos de José que seu pai.",
-      "verseRef": "Gênesis 50:15",
-      "correctOptionId": "true",
-      "evidenceSpan": "Vendo os irmãos de José que seu pai",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Gênesis 50:15 afirma.",
-      "evidence": [
-        "Gênesis 50:15"
-      ]
+     "id": "a",
+     "text": "chorou"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Gênesis 50:15, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Gênesis 50:15",
-      "options": [
-        {
-          "id": "a",
-          "text": "Vendo"
-        },
-        {
-          "id": "b",
-          "text": "irmãos"
-        },
-        {
-          "id": "c",
-          "text": "José"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Vendo",
-      "feedbackCorrect": "O versículo destaca essa expressão no texto.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Gênesis 50:15"
-      ]
+     "id": "b",
+     "text": "Perdoa"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Gênesis 50:17, o que o texto apresenta com clareza.",
-      "verseRef": "Gênesis 50:17",
-      "options": [
-        {
-          "id": "a",
-          "text": "Há direis josé perdoa transgressão no relato"
-        },
-        {
-          "id": "b",
-          "text": "O relato omite qualquer personagem"
-        },
-        {
-          "id": "c",
-          "text": "Nada acontece neste versículo"
-        },
-        {
-          "id": "d",
-          "text": "O texto só lista números sem ação"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Assim direis a José",
-      "feedbackCorrect": "Essa opção resume o que o versículo sustenta.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "Releia o versículo, o relato diz outra coisa.",
-        "d": "Essa opção não encontra apoio no texto."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Gênesis 50:17"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Gênesis 50:15 na ordem do texto.",
-      "verseRef": "Gênesis 50:15",
-      "options": [
-        {
-          "id": "a",
-          "text": "Vendo os irmãos"
-        },
-        {
-          "id": "b",
-          "text": "de José"
-        },
-        {
-          "id": "c",
-          "text": "que seu pai"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Vendo os irmãos",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Gênesis 50:15"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Gênesis 50:15, complete a palavra que o texto usa com peso.",
-      "verseRef": "Gênesis 50:15",
-      "options": [
-        {
-          "id": "a",
-          "text": "irmãos"
-        },
-        {
-          "id": "b",
-          "text": "Vendo"
-        },
-        {
-          "id": "c",
-          "text": "José"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "irmãos",
-      "feedbackCorrect": "Essa é a palavra que o versículo usa.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Gênesis 50:15"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Gênesis 50:15 comunica que se liga a este contexto.",
-      "verseRef": "Gênesis 50:15",
-      "passageA": {
-        "ref": "Gênesis 50:15"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Os irmãos temem depois da morte do pai; José chora e fala de perdão."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Fato ligado ao relato"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda oração"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Vendo",
-      "feedbackCorrect": "O versículo conversa com o contexto da cena.",
-      "feedbackWrong": {
-        "b": "O texto chama à confiança, não à fuga.",
-        "c": "O texto fala de Deus, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Gênesis 50:15"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Gênesis 50:16, o marcador antes une ideias no fluxo do texto.",
-      "verseRef": "Gênesis 50:16",
-      "correctOptionId": "true",
-      "evidenceSpan": "antes",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Gênesis 50:16 afirma.",
-      "evidence": [
-        "Gênesis 50:16"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Gênesis 50:16, toque a palavra que marca a relação no texto.",
-      "verseRef": "Gênesis 50:16",
-      "options": [
-        {
-          "id": "a",
-          "text": "antes"
-        },
-        {
-          "id": "b",
-          "text": "enviaram"
-        },
-        {
-          "id": "c",
-          "text": "José"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "antes",
-      "feedbackCorrect": "O versículo destaca essa expressão no texto.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Gênesis 50:16"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Segundo Gênesis 50:18, o que o texto apresenta com clareza.",
-      "verseRef": "Gênesis 50:18",
-      "options": [
-        {
-          "id": "a",
-          "text": "As partes do texto se ligam no fluxo do relato"
-        },
-        {
-          "id": "b",
-          "text": "As ideias ficam soltas sem relação"
-        },
-        {
-          "id": "c",
-          "text": "O texto só repete o mesmo ato"
-        },
-        {
-          "id": "d",
-          "text": "Não há avanço entre as falas"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "Essa opção resume o que o versículo sustenta.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "Releia o versículo, o relato diz outra coisa.",
-        "d": "Essa opção não encontra apoio no texto."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Gênesis 50:18"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Como avança o movimento desta cena.",
-      "verseRef": "Gênesis 50:15",
-      "options": [
-        {
-          "id": "a",
-          "text": "Vendo irmãos josé pai era"
-        },
-        {
-          "id": "b",
-          "text": "Enviaram josé dizendo 'teu pai"
-        },
-        {
-          "id": "c",
-          "text": "Direis josé perdoa transgressão teus"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Vendo",
-      "feedbackCorrect": "Os movimentos seguem a ordem do texto.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do texto.",
-      "evidence": [
-        "Gênesis 50:15"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Gênesis 50:17, complete a palavra que o texto usa com peso.",
-      "verseRef": "Gênesis 50:17",
-      "options": [
-        {
-          "id": "a",
-          "text": "Deus"
-        },
-        {
-          "id": "b",
-          "text": "Vendo"
-        },
-        {
-          "id": "c",
-          "text": "irmãos"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Deus",
-      "feedbackCorrect": "Essa é a palavra que o versículo usa.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Gênesis 50:17"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Gênesis 50:15 a Gênesis 50:20.",
-      "verseRef": "Gênesis 50:15",
-      "passageA": {
-        "ref": "Gênesis 50:15"
-      },
-      "passageB": {
-        "ref": "Gênesis 50:20"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Deus tornou em bem"
-        },
-        {
-          "id": "b",
-          "text": "Contradição sem ponte"
-        },
-        {
-          "id": "c",
-          "text": "Tema de guerra só"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Vendo",
-      "feedbackCorrect": "Os textos se encontram nesse tema.",
-      "feedbackWrong": {
-        "b": "Há ponte temática entre os textos.",
-        "c": "A ponte não é só guerra."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a um cruzamento bíblico.",
-      "evidence": [
-        "Gênesis 50:15",
-        "Gênesis 50:20"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "O texto permite concluir que Deus está ausente e indiferente nesta cena.",
-      "verseRef": "Gênesis 50:21",
-      "correctOptionId": "false",
-      "evidenceSpan": "Agora",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Gênesis 50:21 afirma.",
-      "evidence": [
-        "Gênesis 50:21"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Gênesis 50:19, toque o trecho que sustenta a leitura do texto.",
-      "verseRef": "Gênesis 50:19",
-      "options": [
-        {
-          "id": "a",
-          "text": "José"
-        },
-        {
-          "id": "b",
-          "text": "respondeu"
-        },
-        {
-          "id": "c",
-          "text": "temam"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "José",
-      "feedbackCorrect": "O versículo destaca essa expressão no texto.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Gênesis 50:19"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Segundo Gênesis 50:19, o que o texto apresenta com clareza.",
-      "verseRef": "Gênesis 50:19",
-      "options": [
-        {
-          "id": "a",
-          "text": "A leitura firme segue o que o texto afirma"
-        },
-        {
-          "id": "b",
-          "text": "Deus some e o acaso governa a cena"
-        },
-        {
-          "id": "c",
-          "text": "O texto anula toda promessa anterior"
-        },
-        {
-          "id": "d",
-          "text": "Qualquer leitura vale igualmente"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "José",
-      "feedbackCorrect": "Essa opção resume o que o versículo sustenta.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "Releia o versículo, o relato diz outra coisa.",
-        "d": "Essa opção não encontra apoio no texto."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Gênesis 50:19"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência mostra a lógica do texto.",
-      "verseRef": "Gênesis 50:15",
-      "options": [
-        {
-          "id": "a",
-          "text": "A cena apresenta a situação dos personagens"
-        },
-        {
-          "id": "b",
-          "text": "Deus ou o personagem age no relato"
-        },
-        {
-          "id": "c",
-          "text": "O relato chega ao desfecho do trecho"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Vendo",
-      "feedbackCorrect": "A lógica vai da situação ao desfecho.",
-      "feedbackWrong": {
-        "default": "Comece pela situação e avance ao fim."
-      },
-      "hint": "Da situação ao desfecho.",
-      "learningObjective": "Ver o encadeamento do texto.",
-      "evidence": [
-        "Gênesis 50:15"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Gênesis 50:19, complete a palavra que o texto usa com peso.",
-      "verseRef": "Gênesis 50:19",
-      "options": [
-        {
-          "id": "a",
-          "text": "respondeu"
-        },
-        {
-          "id": "b",
-          "text": "Vendo"
-        },
-        {
-          "id": "c",
-          "text": "irmãos"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "respondeu",
-      "feedbackCorrect": "Essa é a palavra que o versículo usa.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Gênesis 50:19"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Gênesis 50:15 a Gênesis 45:8.",
-      "verseRef": "Gênesis 50:15",
-      "passageA": {
-        "ref": "Gênesis 50:15"
-      },
-      "passageB": {
-        "ref": "Gênesis 45:8"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Deus enviou José"
-        },
-        {
-          "id": "b",
-          "text": "Contradição sem ponte"
-        },
-        {
-          "id": "c",
-          "text": "Tema de guerra só"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Vendo",
-      "feedbackCorrect": "Os textos se encontram nesse tema.",
-      "feedbackWrong": {
-        "b": "Há ponte temática entre os textos.",
-        "c": "A ponte não é só guerra."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a um cruzamento bíblico.",
-      "evidence": [
-        "Gênesis 50:15",
-        "Gênesis 45:8"
-      ]
+     "id": "c",
+     "text": "rogamos"
     }
-  ]
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "E José chorou",
+   "feedbackCorrect": "José se comove.",
+   "feedbackWrong": {
+    "b": "\"Perdoa\" é o pedido.",
+    "c": "\"Rogamos\" é dos irmãos."
+   },
+   "hint": "Procure a reação de José.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (50:17).",
+   "evidence": [
+    "Gênesis 50:17"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Gênesis 50:15, o que os irmãos temeram?",
+   "verseRef": "Gênesis 50:15",
+   "options": [
+    {
+     "id": "a",
+     "text": "Que Faraó os mandasse de volta a Canaã"
+    },
+    {
+     "id": "b",
+     "text": "Que José retribuísse o mal que fizeram"
+    },
+    {
+     "id": "c",
+     "text": "Que a fome voltasse ao Egito de novo"
+    },
+    {
+     "id": "d",
+     "text": "Que Benjamim fosse preso outra vez"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "nos retribuirá com certeza todo o mal",
+   "feedbackCorrect": "A culpa antiga ainda pesa.",
+   "feedbackWrong": {
+    "a": "Não falam de Faraó.",
+    "c": "Não há fome.",
+    "d": "Benjamim não aparece."
+   },
+   "hint": "Veja o medo deles.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (50:15).",
+   "evidence": [
+    "Gênesis 50:15"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Gênesis 50:20 na ordem do texto.",
+   "verseRef": "Gênesis 50:20",
+   "options": [
+    {
+     "id": "a",
+     "text": "Vocês, na verdade, intentaram o mal contra mim"
+    },
+    {
+     "id": "b",
+     "text": "para realizar, como vocês veem agora, que se conservem muitos em vida."
+    },
+    {
+     "id": "c",
+     "text": "contudo, Deus o transformou em bem"
+    }
+   ],
+   "correctOrder": [
+    "a",
+    "c",
+    "b"
+   ],
+   "evidenceSpan": "Deus o transformou em bem",
+   "feedbackCorrect": "Mal, virada, propósito.",
+   "feedbackWrong": {
+    "default": "O propósito vem por último."
+   },
+   "hint": "Comece pelo que eles fizeram.",
+   "learningObjective": "Reconhecer a sequência do texto (50:20).",
+   "evidence": [
+    "Gênesis 50:20"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Gênesis 50:18, como os irmãos dizem que estão ali?",
+   "verseRef": "Gênesis 50:18",
+   "options": [
+    {
+     "id": "a",
+     "text": "reis"
+    },
+    {
+     "id": "b",
+     "text": "irmãos"
+    },
+    {
+     "id": "c",
+     "text": "servos"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "Estamos aqui como seus servos",
+   "feedbackCorrect": "Eles se oferecem como servos.",
+   "feedbackWrong": {
+    "a": "Não são reis.",
+    "b": "Eles dizem outra coisa."
+   },
+   "hint": "Veja o gesto dos irmãos diante de José.",
+   "learningObjective": "Lembrar a palavra exata do versículo (50:18).",
+   "evidence": [
+    "Gênesis 50:18"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Gênesis 50:20 mostra?",
+   "verseRef": "Gênesis 50:20",
+   "passageA": {
+    "ref": "Gênesis 50:20"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "Os irmãos tinham vendido José como escravo por inveja."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Deus transforma aquele mal em salvação"
+    },
+    {
+     "id": "b",
+     "text": "Deus deixa o mal sem resposta"
+    },
+    {
+     "id": "c",
+     "text": "José devolve o mal aos irmãos"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "Deus o transformou em bem",
+   "feedbackCorrect": "O mal não teve a última palavra.",
+   "feedbackWrong": {
+    "b": "Deus age.",
+    "c": "José perdoa."
+   },
+   "hint": "Lembre o que eles fizeram.",
+   "learningObjective": "Ligar o versículo ao seu contexto (50:20).",
+   "evidence": [
+    "Gênesis 50:20"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Gênesis 50:19, José pergunta se está no lugar de Deus.",
+   "verseRef": "Gênesis 50:19",
+   "correctOptionId": "true",
+   "evidenceSpan": "acaso estou eu no lugar de Deus?",
+   "feedbackCorrect": "José deixa o juízo com Deus.",
+   "feedbackWrong": {
+    "false": "O texto diz isso."
+   },
+   "hint": "Veja a pergunta de José.",
+   "learningObjective": "Julgar uma afirmação pelo texto (50:19).",
+   "evidence": [
+    "Gênesis 50:19"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Gênesis 50:20, toque a palavra que vira o mal em bem.",
+   "verseRef": "Gênesis 50:20",
+   "options": [
+    {
+     "id": "a",
+     "text": "contudo"
+    },
+    {
+     "id": "b",
+     "text": "verdade"
+    },
+    {
+     "id": "c",
+     "text": "agora"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "contudo, Deus o transformou em bem",
+   "feedbackCorrect": "\"Contudo\" muda o sentido da história.",
+   "feedbackWrong": {
+    "b": "\"Verdade\" confirma o mal.",
+    "c": "\"Agora\" é o tempo."
+   },
+   "hint": "Pense na virada.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (50:20).",
+   "evidence": [
+    "Gênesis 50:20"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Em Gênesis 50:17, como os irmãos pedem perdão?",
+   "verseRef": "Gênesis 50:17",
+   "options": [
+    {
+     "id": "a",
+     "text": "Como reis vindos da terra de Canaã"
+    },
+    {
+     "id": "b",
+     "text": "Como servos do Deus do pai de José"
+    },
+    {
+     "id": "c",
+     "text": "Como estrangeiros sem nenhuma culpa"
+    },
+    {
+     "id": "d",
+     "text": "Como filhos que exigem a herança"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "a transgressão dos servos do Deus de teu pai",
+   "feedbackCorrect": "Eles apelam ao Deus que os une.",
+   "feedbackWrong": {
+    "a": "Não são reis.",
+    "c": "Eles têm culpa.",
+    "d": "Não exigem."
+   },
+   "hint": "Veja como se chamam.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (50:17).",
+   "evidence": [
+    "Gênesis 50:17"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Gênesis 50:16–17?",
+   "verseRef": "Gênesis 50:16–17",
+   "options": [
+    {
+     "id": "a",
+     "text": "José chora ao ouvir"
+    },
+    {
+     "id": "b",
+     "text": "Citam a ordem do pai"
+    },
+    {
+     "id": "c",
+     "text": "Os irmãos mandam recado a José"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "b",
+    "a"
+   ],
+   "evidenceSpan": "E José chorou",
+   "feedbackCorrect": "Recado, pedido, choro.",
+   "feedbackWrong": {
+    "default": "O choro vem por último."
+   },
+   "hint": "Pense na reação de José.",
+   "learningObjective": "Reconhecer a sequência do texto (50:16–17).",
+   "evidence": [
+    "Gênesis 50:16–17"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Gênesis 50:21, a que José falou?",
+   "verseRef": "Gênesis 50:21",
+   "options": [
+    {
+     "id": "a",
+     "text": "ouvido"
+    },
+    {
+     "id": "b",
+     "text": "rosto"
+    },
+    {
+     "id": "c",
+     "text": "coração"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "falou ao coração deles",
+   "feedbackCorrect": "José fala com carinho.",
+   "feedbackWrong": {
+    "a": "Não diz ouvido.",
+    "b": "Não diz rosto."
+   },
+   "hint": "Veja que José consolou os irmãos.",
+   "learningObjective": "Lembrar a palavra exata do versículo (50:21).",
+   "evidence": [
+    "Gênesis 50:21"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Gênesis 50:20 a Romanos 8:28?",
+   "verseRef": "Gênesis 50:20",
+   "passageA": {
+    "ref": "Gênesis 50:20",
+    "text": "Deus o transformou em bem"
+   },
+   "passageB": {
+    "ref": "Romanos 8:28"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "O mal sempre vence"
+    },
+    {
+     "id": "b",
+     "text": "Tudo coopera para o bem"
+    },
+    {
+     "id": "c",
+     "text": "Nada tem propósito"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "Deus o transformou em bem",
+   "feedbackCorrect": "Paulo diz que Deus faz tudo cooperar para o bem.",
+   "feedbackWrong": {
+    "a": "Deus faz o bem.",
+    "c": "Há propósito."
+   },
+   "hint": "Veja o que Paulo afirma.",
+   "learningObjective": "Ligar o versículo ao seu contexto (50:20).",
+   "evidence": [
+    "Gênesis 50:20",
+    "Romanos 8:28"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Gênesis 50:21, José deixa os irmãos sem sustento após perdoar.",
+   "verseRef": "Gênesis 50:21",
+   "correctOptionId": "false",
+   "evidenceSpan": "eu sustentarei vocês e seus filhos",
+   "feedbackCorrect": "O perdão vira cuidado concreto.",
+   "feedbackWrong": {
+    "true": "José promete sustentar."
+   },
+   "hint": "Veja a promessa de José.",
+   "learningObjective": "Julgar uma afirmação pelo texto (50:21).",
+   "evidence": [
+    "Gênesis 50:21"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Gênesis 50:20, toque o que Deus quis conservar.",
+   "verseRef": "Gênesis 50:20",
+   "options": [
+    {
+     "id": "a",
+     "text": "mal"
+    },
+    {
+     "id": "b",
+     "text": "muitos em vida"
+    },
+    {
+     "id": "c",
+     "text": "mim"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "que se conservem muitos em vida",
+   "feedbackCorrect": "O propósito é salvar vidas.",
+   "feedbackWrong": {
+    "a": "\"Mal\" é o que fizeram.",
+    "c": "\"Mim\" é José."
+   },
+   "hint": "Procure o propósito de Deus.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (50:20).",
+   "evidence": [
+    "Gênesis 50:20"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura Gênesis 50:19–20 sustenta?",
+   "verseRef": "Gênesis 50:20",
+   "options": [
+    {
+     "id": "a",
+     "text": "José perdoa porque esqueceu o que sofreu"
+    },
+    {
+     "id": "b",
+     "text": "José perdoa só por medo de Faraó"
+    },
+    {
+     "id": "c",
+     "text": "José perdoa porque vê Deus agindo no mal"
+    },
+    {
+     "id": "d",
+     "text": "José perdoa porque os irmãos são ricos"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "Deus o transformou em bem",
+   "feedbackCorrect": "José nomeia o mal e confia em Deus.",
+   "feedbackWrong": {
+    "a": "Ele lembra.",
+    "b": "Não há medo.",
+    "d": "Não fala de riqueza."
+   },
+   "hint": "Repare no que José vê.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (50:20).",
+   "evidence": [
+    "Gênesis 50:20"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Siga o encadeamento de Gênesis 50:20–21.",
+   "verseRef": "Gênesis 50:20–21",
+   "options": [
+    {
+     "id": "a",
+     "text": "Mostra o que Deus fez dele"
+    },
+    {
+     "id": "b",
+     "text": "José nomeia o mal deles"
+    },
+    {
+     "id": "c",
+     "text": "Promete sustento e consola"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "a",
+    "c"
+   ],
+   "evidenceSpan": "os consolou",
+   "feedbackCorrect": "Mal, bem, cuidado.",
+   "feedbackWrong": {
+    "default": "O cuidado fecha."
+   },
+   "hint": "Pense no fim da conversa.",
+   "learningObjective": "Reconhecer a sequência do texto (50:20–21).",
+   "evidence": [
+    "Gênesis 50:20–21"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Gênesis 50:19, o que José diz aos irmãos primeiro?",
+   "verseRef": "Gênesis 50:19",
+   "options": [
+    {
+     "id": "a",
+     "text": "fujam"
+    },
+    {
+     "id": "b",
+     "text": "chorem"
+    },
+    {
+     "id": "c",
+     "text": "temam"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "Não temam",
+   "feedbackCorrect": "José tira o medo deles.",
+   "feedbackWrong": {
+    "a": "Não manda fugir.",
+    "b": "Não manda chorar."
+   },
+   "hint": "Veja a pergunta de José: acaso estou no lugar de Deus?",
+   "learningObjective": "Lembrar a palavra exata do versículo (50:19).",
+   "evidence": [
+    "Gênesis 50:19"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Gênesis 50:19 a Romanos 12:19?",
+   "verseRef": "Gênesis 50:19",
+   "passageA": {
+    "ref": "Gênesis 50:19",
+    "text": "acaso estou eu no lugar de Deus?"
+   },
+   "passageB": {
+    "ref": "Romanos 12:19"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Vingar-se é certo"
+    },
+    {
+     "id": "b",
+     "text": "Deus não julga"
+    },
+    {
+     "id": "c",
+     "text": "Vingança pertence a Deus"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "acaso estou eu no lugar de Deus?",
+   "feedbackCorrect": "Paulo diz para não se vingarem e deixarem o juízo a Deus.",
+   "feedbackWrong": {
+    "a": "Deus julga.",
+    "b": "Não se vingar."
+   },
+   "hint": "Veja o que Paulo pede.",
+   "learningObjective": "Ligar o versículo ao seu contexto (50:19).",
+   "evidence": [
+    "Gênesis 50:19",
+    "Romanos 12:19"
+   ]
+  }
+ ]
 }

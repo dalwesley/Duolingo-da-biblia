@@ -199,24 +199,24 @@
       "options": [
         {
           "id": "a",
-          "text": "cidade das coroas"
-        },
-        {
-          "id": "b",
           "text": "príncipes"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "mercadores"
+        },
+        {
+          "id": "c",
+          "text": "cidade das coroas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Tiro, a cidade das coroas",
       "feedbackCorrect": "Tiro é chamada cidade das coroas.",
       "feedbackWrong": {
-        "b": "Príncipes descreve os mercadores; o título é cidade das coroas.",
-        "c": "Mercadores são príncipes; o título da cidade é cidade das coroas."
+        "a": "Príncipes descreve os mercadores; o título é cidade das coroas.",
+        "b": "Mercadores são príncipes; o título da cidade é cidade das coroas."
       },
       "hint": "Veja como Tiro é nomeada no versículo.",
       "learningObjective": "Identificar o título de Tiro.",
@@ -239,29 +239,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Humilhar a soberania de toda a beleza e rebaixar os nobres"
+          "text": "Exaltar os mercadores de Tiro para sempre"
         },
         {
           "id": "b",
-          "text": "Calar a angústia do Egito sobre Tiro"
-        },
-        {
-          "id": "c",
           "text": "Dar ancoradouro novo aos navios de Társis"
         },
         {
+          "id": "c",
+          "text": "Humilhar a glória de Tiro e abater os mais nobres"
+        },
+        {
           "id": "d",
-          "text": "Exaltar os mercadores de Tiro para sempre"
+          "text": "Calar a angústia do Egito sobre Tiro"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "para humilhar a soberania de toda a beleza e para rebaixar os mais nobres da terra",
       "feedbackCorrect": "O plano mira soberba e nobreza mercantil.",
       "feedbackWrong": {
-        "b": "O Egito se angustia com as notícias.",
-        "c": "O texto diz que não há ancoradouro.",
-        "d": "O plano é humilhar, não exaltar."
+        "a": "O plano é humilhar, não exaltar.",
+        "b": "O texto diz que não há ancoradouro.",
+        "d": "O Egito se angustia com as notícias."
       },
       "hint": "Leia as duas finalidades com para.",
       "learningObjective": "Reconhecer o propósito do plano.",
@@ -329,24 +329,24 @@
       "options": [
         {
           "id": "a",
-          "text": "planejou"
+          "text": "ignorou"
         },
         {
           "id": "b",
-          "text": "celebrou"
+          "text": "planejou"
         },
         {
           "id": "c",
-          "text": "ignorou"
+          "text": "celebrou"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "O SENHOR dos Exércitos planejou isso",
       "feedbackCorrect": "O verbo do desígnio é planejou.",
       "feedbackWrong": {
-        "b": "Não há celebração da soberba aqui.",
-        "c": "O texto afirma o plano, não a ignorância."
+        "a": "O texto afirma o plano, não a ignorância.",
+        "c": "Não há celebração da soberba aqui."
       },
       "hint": "O verbo depois de Exércitos.",
       "learningObjective": "Lembrar o verbo do desígnio.",
@@ -377,24 +377,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Exaltação dos nobres"
-        },
-        {
-          "id": "b",
           "text": "Ancoradouro restaurado"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Plano contra a soberba"
+        },
+        {
+          "id": "c",
+          "text": "Exaltação dos nobres"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "para humilhar a soberania de toda a beleza",
       "feedbackCorrect": "No contexto da queda, o Senhor revela o plano de humilhar.",
       "feedbackWrong": {
-        "a": "O plano rebaixa os nobres.",
-        "b": "Não há ancoradouro na assolação."
+        "a": "Não há ancoradouro na assolação.",
+        "c": "O plano rebaixa os nobres."
       },
       "hint": "Veja a finalidade do plano.",
       "learningObjective": "Ligar o contexto ao plano divino.",
@@ -452,23 +452,23 @@
       "options": [
         {
           "id": "a",
-          "text": "terra"
+          "text": "para"
         },
         {
           "id": "b",
-          "text": "para"
+          "text": "terra"
         },
         {
           "id": "c",
           "text": "SENHOR"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "para humilhar a soberania de toda a beleza",
       "feedbackCorrect": "\"Para\" introduz o propósito do desígnio.",
       "feedbackWrong": {
-        "a": "Terra fecha o alcance dos nobres.",
+        "b": "Terra fecha o alcance dos nobres.",
         "c": "SENHOR é quem planeja."
       },
       "hint": "É a preposição antes de humilhar.",
@@ -492,29 +492,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Os mercadores planejaram a própria queda"
+          "text": "O Senhor planejou humilhar a glória mercante"
         },
         {
           "id": "b",
-          "text": "O Senhor planejou humilhar a glória mercante de Tiro"
+          "text": "Os próprios mercadores planejaram a queda"
         },
         {
           "id": "c",
-          "text": "O plano era só comercial, sem juízo"
+          "text": "Chipre inventou o desígnio sem Deus algum"
         },
         {
           "id": "d",
-          "text": "Chipre inventou o desígnio sem Deus"
+          "text": "O plano era só comercial, sem nenhum juízo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "O SENHOR dos Exércitos planejou isso",
       "feedbackCorrect": "A pergunta do v.8 recebe resposta no v.9: o Senhor planejou.",
       "feedbackWrong": {
-        "a": "Quem planejou é o Senhor.",
-        "c": "O propósito é humilhar a soberba.",
-        "d": "Chipre só revela a notícia no v.1."
+        "b": "Quem planejou é o Senhor.",
+        "c": "Chipre só revela a notícia no v.1.",
+        "d": "O propósito é humilhar a soberba."
       },
       "hint": "Una a pergunta do v.8 à resposta do v.9.",
       "learningObjective": "Relacionar pergunta e resposta do desígnio.",
@@ -584,11 +584,11 @@
       "options": [
         {
           "id": "a",
-          "text": "embora"
+          "text": "depois"
         },
         {
           "id": "b",
-          "text": "depois"
+          "text": "embora"
         },
         {
           "id": "c",
@@ -600,8 +600,8 @@
       "evidenceSpan": "porque está assolada",
       "feedbackCorrect": "\"Porque\" marca a causa do uivo.",
       "feedbackWrong": {
-        "a": "Embora não está no versículo.",
-        "b": "Depois não introduz a causa aqui."
+        "a": "Depois não introduz a causa aqui.",
+        "b": "Embora não está no versículo."
       },
       "hint": "A palavra antes de está assolada.",
       "learningObjective": "Lembrar o marcador causal do uivo.",
@@ -636,20 +636,20 @@
         },
         {
           "id": "b",
-          "text": "Soberba precede a queda"
+          "text": "Glória sem juízo"
         },
         {
           "id": "c",
-          "text": "Glória sem juízo"
+          "text": "Soberba precede a queda"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "para humilhar a soberania de toda a beleza",
       "feedbackCorrect": "O plano contra a soberba ecoa a lógica de Provérbios.",
       "feedbackWrong": {
         "a": "Os nobres são rebaixados.",
-        "c": "A glória é humilhada."
+        "b": "A glória é humilhada."
       },
       "hint": "Compare soberba e queda.",
       "learningObjective": "Ligar o plano à soberba que precede a queda.",
@@ -708,7 +708,7 @@
       "options": [
         {
           "id": "a",
-          "text": "humilhar a soberania"
+          "text": "planejou"
         },
         {
           "id": "b",
@@ -716,16 +716,16 @@
         },
         {
           "id": "c",
-          "text": "planejou"
+          "text": "humilhar a soberania"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "para humilhar a soberania de toda a beleza",
       "feedbackCorrect": "O alvo é humilhar a soberania de toda a beleza.",
       "feedbackWrong": {
-        "b": "Exércitos nomeia o Senhor.",
-        "c": "Planejou é o verbo; o alvo vem depois de para."
+        "a": "Planejou é o verbo; o alvo vem depois de para.",
+        "b": "Exércitos nomeia o Senhor."
       },
       "hint": "Leia depois da primeira ocorrência de para.",
       "learningObjective": "Tocar o alvo do plano.",
@@ -748,7 +748,7 @@
       "options": [
         {
           "id": "a",
-          "text": "O Egito celebra sem dor a queda de Tiro"
+          "text": "O Senhor planeja humilhar soberba e nobreza mercante"
         },
         {
           "id": "b",
@@ -756,21 +756,21 @@
         },
         {
           "id": "c",
-          "text": "O Senhor planeja humilhar soberba e nobreza mercante"
+          "text": "Mercadores-príncipes estão acima do juízo"
         },
         {
           "id": "d",
-          "text": "Mercadores-príncipes estão acima do juízo"
+          "text": "O Egito celebra sem dor a queda de Tiro"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "para rebaixar os mais nobres da terra",
       "feedbackCorrect": "Coroas e nobres caem sob o plano do Senhor.",
       "feedbackWrong": {
-        "a": "O Egito se angustia.",
         "b": "Tiro é cidade das coroas; a glória é real e humilhada.",
-        "d": "Os nobres são rebaixados."
+        "c": "Os nobres são rebaixados.",
+        "d": "O Egito se angustia."
       },
       "hint": "Una cidade das coroas ao plano.",
       "learningObjective": "Escolher a leitura sustentável da glória.",
@@ -816,7 +816,7 @@
       "feedbackWrong": {
         "default": "Comece por Isaías; Apocalipse fecha."
       },
-      "hint": "Siga a ordem da revelação.",
+      "hint": "Do profeta deste capítulo ao profeta do exílio e à visão de João.",
       "learningObjective": "Encadear o tema da cidade mercante.",
       "evidence": [
         "Isaías 23:9",
@@ -840,11 +840,11 @@
       "options": [
         {
           "id": "a",
-          "text": "brechas"
+          "text": "eiras"
         },
         {
           "id": "b",
-          "text": "eiras"
+          "text": "brechas"
         },
         {
           "id": "c",
@@ -856,8 +856,8 @@
       "evidenceSpan": "a cidade das coroas",
       "feedbackCorrect": "O termo da glória mercante é coroas.",
       "feedbackWrong": {
-        "a": "Brechas são de Jerusalém em outro oráculo.",
-        "b": "Eira aparece noutro contexto."
+        "a": "Eira aparece noutro contexto.",
+        "b": "Brechas são de Jerusalém em outro oráculo."
       },
       "hint": "O título depois de cidade das.",
       "learningObjective": "Lembrar o termo da glória de Tiro.",
@@ -891,20 +891,20 @@
         },
         {
           "id": "b",
-          "text": "Nobreza sem juízo"
+          "text": "Mercadores choram a cidade"
         },
         {
           "id": "c",
-          "text": "Mercadores choram a cidade"
+          "text": "Nobreza sem juízo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "cujos mercadores são príncipes",
       "feedbackCorrect": "Nos dois textos a glória mercante cai e provoca lamento.",
       "feedbackWrong": {
         "a": "A queda expõe o risco.",
-        "b": "Os nobres são rebaixados."
+        "c": "Os nobres são rebaixados."
       },
       "hint": "Compare o destino dos mercadores.",
       "learningObjective": "Ligar os mercadores de Tiro ao Apocalipse.",

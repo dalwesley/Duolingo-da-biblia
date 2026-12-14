@@ -570,35 +570,35 @@
       "difficulty": "caminhada",
       "type": "complete",
       "skill": "understand",
-      "question": "Em 2 Crônicas 20:20, ___ no SENHOR, vosso Deus, e estarão seguros.",
-      "prompt": "Em 2 Crônicas 20:20, ___ no SENHOR, vosso Deus, e estarão seguros.",
-      "cue": "Em 2 Crônicas 20:20, ___ no SENHOR, vosso Deus, e estarão seguros.",
+      "question": "Em 2 Crônicas 20:20: \"levantaram-se e foram ao deserto de ___\"",
+      "prompt": "Em 2 Crônicas 20:20: \"levantaram-se e foram ao deserto de ___\"",
+      "cue": "Em 2 Crônicas 20:20: \"levantaram-se e foram ao deserto de ___\"",
       "verseRef": "2 Crônicas 20:20",
       "passageText": "E pela manhã bem cedo, levantaram-se e foram ao deserto de Tecoa. Ao partirem Josafá se pôs em pé e disse: Ouçam-me, ó Judá e vós, habitantes de Jerusalém! Creiam no SENHOR, vosso Deus, e estarão seguros; creiam nos vossos profetas e prosperarão.",
-      "template": "E pela manhã bem cedo, levantaram-se e foram ao deserto de Tecoa. Ao partirem Josafá se pôs em pé e disse: Ouçam-me, ó Judá e vós, habitantes de Jerusalém! ___ no SENHOR, vosso Deus, e estarão seguros; creiam nos vossos profetas e prosperarão.",
+      "template": "E pela manhã bem cedo, levantaram-se e foram ao deserto de ___. Ao partirem Josafá se pôs em pé e disse: Ouçam-me, ó Judá e vós, habitantes de Jerusalém! Creiam no SENHOR, vosso Deus, e estarão seguros; creiam nos vossos profetas e prosperarão.",
       "options": [
         {
           "id": "a",
-          "text": "Fujam"
+          "text": "Judá"
         },
         {
           "id": "b",
-          "text": "Neguem"
+          "text": "Seir"
         },
         {
           "id": "c",
-          "text": "Creiam"
+          "text": "Tecoa"
         }
       ],
       "correctOptionId": "c",
       "correctAnswer": "c",
-      "evidenceSpan": "Creiam no SENHOR, vosso Deus, e estarão seguros",
-      "feedbackCorrect": "A segurança vem de crer no Senhor.",
+      "evidenceSpan": "deserto de Tecoa",
+      "feedbackCorrect": "Lugar.",
       "feedbackWrong": {
-        "a": "A ordem é crer, não fugir.",
-        "b": "Não há negação; há fé."
+        "a": "Judá muda o lugar.",
+        "b": "Seir muda o lugar."
       },
-      "hint": "Veja o primeiro imperativo da fala de Josafá.",
+      "hint": "Lembre a manhã bem cedo.",
       "learningObjective": "Lembrar o verbo da fé.",
       "evidence": [
         "2 Crônicas 20:20"

@@ -1,712 +1,695 @@
 {
-  "study": {
-    "passageRef": "Levítico 13:1–6",
-    "passages": [
-      {
-        "ref": "Levítico 13:1–6"
-      },
-      {
-        "ref": "Levítico 13:7–8"
-      }
-    ],
-    "context": "Cena de O sacerdote examina: o Senhor instrui Israel sobre culto, pureza e vida santa.",
-    "keyword": "Senhor",
-    "keywordGloss": "Nome ou título central neste trecho.",
-    "focusQuestion": "O que esta cena pede de você diante de Deus?",
-    "reflectionPrompts": [
-      "O sacerdote examina",
-      "Fidelidade",
-      "Decisão"
-    ],
-    "facts": [
-      {
-        "text": "O Senhor falou a Moisés e a Arão.",
-        "evidenceRef": "Levítico 13:1",
-        "evidenceSpan": "O Senhor falou a Moisés e a Arão"
-      },
-      {
-        "text": "Quando um homem tiver na pele da sua.",
-        "evidenceRef": "Levítico 13:2",
-        "evidenceSpan": "Quando um homem tiver na pele da sua"
-      },
-      {
-        "text": "O.",
-        "evidenceRef": "Levítico 13:3",
-        "evidenceSpan": "O"
-      },
-      {
-        "text": "Se a mancha branca na pele de sua.",
-        "evidenceRef": "Levítico 13:4",
-        "evidenceSpan": "Se a mancha branca na pele de sua"
-      },
-      {
-        "text": "E.",
-        "evidenceRef": "Levítico 13:5",
-        "evidenceSpan": "E"
-      },
-      {
-        "text": "E o sacerdote o examinará novamente ao sétimo.",
-        "evidenceRef": "Levítico 13:6",
-        "evidenceSpan": "E o sacerdote o examinará novamente ao sétimo"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "Senhor",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "sacerdote",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "Arão",
-        "gloss": "Nome ou título central neste trecho."
-      }
-    ],
-    "structure": [
-      {
-        "label": "O senhor falou a moisés",
-        "evidenceRef": "Levítico 13:1"
-      },
-      {
-        "label": "Quando um homem tiver na pele",
-        "evidenceRef": "Levítico 13:2"
-      },
-      {
-        "label": "O sacerdote examinará a lesão na",
-        "evidenceRef": "Levítico 13:3"
-      },
-      {
-        "label": "Se a mancha branca na pele",
-        "evidenceRef": "Levítico 13:4"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"Quando\".",
-        "marker": "Quando",
-        "evidenceRef": "Levítico 13:2"
-      },
-      {
-        "kind": "resultado",
-        "text": "O texto liga as partes com \"então\".",
-        "marker": "então",
-        "evidenceRef": "Levítico 13:4"
-      },
-      {
-        "kind": "resultado",
-        "text": "O texto liga as partes com \"então\".",
-        "marker": "então",
-        "evidenceRef": "Levítico 13:5"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "Isaías 61:1",
-        "bridge": "Liberdade aos cativos"
-      },
-      {
-        "ref": "Hebreus 9:14",
-        "bridge": "Sangue que purifica"
-      },
-      {
-        "ref": "Efésios 5:2",
-        "bridge": "Cristo oferta agradável"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O culto é só formalidade; o Senhor não se importa com o detalhe.",
-        "why": "O texto detalha oferta, sangue e altar com precisão."
-      },
-      {
-        "text": "Qualquer animal ou gesto serve, mesmo contra a regra do texto.",
-        "why": "Há exigências claras: sem defeito, lugar e rito definidos."
-      },
-      {
-        "text": "Santidade é só sentimento, sem distinção prática.",
-        "why": "O texto exige distinguir limpo e imundo, santo e profano."
-      }
-    ],
-    "centralInsight": "A comunidade não ignora a impureza: há exame paciente antes do juízo.",
-    "anchorQuestion": "O que Levítico 13:1 destaca neste trecho?"
+ "study": {
+  "passageRef": "Levítico 13:2–7",
+  "passages": [
+   {
+    "ref": "Levítico 13:2–7"
+   },
+   {
+    "ref": "Levítico 13:1"
+   },
+   {
+    "ref": "Levítico 13:8"
+   }
+  ],
+  "context": "A lei passa da mãe ao doente de pele. O sacerdote examina antes de declarar alguém limpo ou imundo.",
+  "keyword": "Examinará",
+  "keywordGloss": "O sacerdote olha com cuidado antes de decidir.",
+  "focusQuestion": "Você tem paciência para olhar antes de julgar?",
+  "reflectionPrompts": [
+   "A mancha na pele",
+   "Sete dias de espera",
+   "Limpo ou imundo"
+  ],
+  "facts": [
+   {
+    "text": "Quem tinha mancha na pele era levado ao sacerdote.",
+    "evidenceRef": "Levítico 13:2",
+    "evidenceSpan": "será levado a Arão, o sacerdote"
+   },
+   {
+    "text": "O sacerdote examinava a lesão.",
+    "evidenceRef": "Levítico 13:3",
+    "evidenceSpan": "O sacerdote examinará a lesão na pele"
+   },
+   {
+    "text": "Na dúvida, isolava por sete dias.",
+    "evidenceRef": "Levítico 13:4",
+    "evidenceSpan": "isolará o portador da praga por sete dias"
+   },
+   {
+    "text": "Se a ferida regredia, era declarado limpo.",
+    "evidenceRef": "Levítico 13:6",
+    "evidenceSpan": "o sacerdote o declarará limpo"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "praga",
+    "gloss": "Doença ou lesão que se espalha."
+   },
+   {
+    "term": "pústula",
+    "gloss": "Pequena ferida na pele."
+   }
+  ],
+  "structure": [
+   {
+    "label": "A mancha levada ao sacerdote",
+    "evidenceRef": "Levítico 13:2"
+   },
+   {
+    "label": "O exame",
+    "evidenceRef": "Levítico 13:3"
+   },
+   {
+    "label": "O isolamento",
+    "evidenceRef": "Levítico 13:4–5"
+   },
+   {
+    "label": "O resultado",
+    "evidenceRef": "Levítico 13:6–8"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "contraste",
+    "text": "Se a mancha se espalha, é imundo; se regride, é limpo.",
+    "marker": "Mas",
+    "evidenceRef": "Levítico 13:7"
+   },
+   {
+    "kind": "sequência",
+    "text": "Ao sétimo dia, o sacerdote examina de novo.",
+    "marker": "novamente",
+    "evidenceRef": "Levítico 13:6"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "Mateus 8:3",
+    "bridge": "Jesus toca o leproso"
+   },
+   {
+    "ref": "Tiago 1:19",
+    "bridge": "Pronto para ouvir, tardio para falar"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "O sacerdote decidia de longe e rápido.",
+    "why": "Ele examina, espera e examina de novo (13:3–6)."
+   },
+   {
+    "text": "Toda mancha era lepra.",
+    "why": "Podia ser apenas uma pústula (13:6)."
+   },
+   {
+    "text": "Quem tinha mancha ia direto para fora.",
+    "why": "Primeiro havia isolamento e reexame (13:4–5)."
+   }
+  ],
+  "centralInsight": "A comunidade não ignora a impureza: há exame paciente antes do juízo.",
+  "anchorQuestion": "O que o sacerdote fazia quando a mancha não era clara?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Levítico 13:4, na dúvida, o sacerdote declarava a pessoa imunda na hora.",
+   "verseRef": "Levítico 13:4",
+   "correctOptionId": "false",
+   "evidenceSpan": "isolará o portador da praga por sete dias",
+   "feedbackCorrect": "Na dúvida, ele esperava sete dias.",
+   "feedbackWrong": {
+    "true": "O verso manda isolar por sete dias."
+   },
+   "hint": "Veja o que o sacerdote faz quando não é claro.",
+   "learningObjective": "Julgar uma afirmação pelo texto (13:4).",
+   "evidence": [
+    "Levítico 13:4"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Levítico 13:2, toque a quem era levado quem tinha a mancha.",
+   "verseRef": "Levítico 13:2",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Em Levítico 13:1, o texto inclui O Senhor falou a Moisés e a Arão.",
-      "verseRef": "Levítico 13:1",
-      "correctOptionId": "true",
-      "evidenceSpan": "O Senhor falou a Moisés e a Arão",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Levítico 13:1 afirma.",
-      "evidence": [
-        "Levítico 13:1"
-      ]
+     "id": "a",
+     "text": "homem"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Levítico 13:1, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Levítico 13:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Senhor"
-        },
-        {
-          "id": "b",
-          "text": "falou"
-        },
-        {
-          "id": "c",
-          "text": "Moisés"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Senhor",
-      "feedbackCorrect": "O versículo destaca Senhor.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Levítico 13:1"
-      ]
+     "id": "b",
+     "text": "Arão"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Levítico 13:3, o que o texto apresenta com clareza.",
-      "verseRef": "Levítico 13:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "O"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total sem nenhuma fala"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer personagem"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de agir no relato"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "O",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Levítico 13:3"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Levítico 13:2 na ordem do texto.",
-      "verseRef": "Levítico 13:2",
-      "options": [
-        {
-          "id": "a",
-          "text": "Quando um homem tiver"
-        },
-        {
-          "id": "b",
-          "text": "na pele da sua"
-        },
-        {
-          "id": "c",
-          "text": "carne uma inchação"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Quando um homem tiver",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Levítico 13:2"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Levítico 13:4, complete a palavra que o texto usa com peso.",
-      "verseRef": "Levítico 13:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "mancha"
-        },
-        {
-          "id": "b",
-          "text": "Senhor"
-        },
-        {
-          "id": "c",
-          "text": "falou"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "mancha",
-      "feedbackCorrect": "A palavra do versículo é mancha.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Levítico 13:4"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Levítico 13:1 comunica que se liga a este contexto.",
-      "verseRef": "Levítico 13:1",
-      "passageA": {
-        "ref": "Levítico 13:1"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Cena de O sacerdote examina: o Senhor instrui Israel sobre culto, pureza e vida santa."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Relato ligado ao contexto"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "O",
-      "feedbackCorrect": "O versículo conversa com o contexto da cena.",
-      "feedbackWrong": {
-        "b": "O texto chama a enfrentar, não a fugir.",
-        "c": "O texto fala no meio da história, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Levítico 13:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Levítico 13:2, o texto trata as ideias como desconexas, sem ligação.",
-      "verseRef": "Levítico 13:2",
-      "correctOptionId": "false",
-      "evidenceSpan": "Quando",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Levítico 13:2 afirma.",
-      "evidence": [
-        "Levítico 13:2"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Levítico 13:2, toque a palavra que marca a relação no texto.",
-      "verseRef": "Levítico 13:2",
-      "options": [
-        {
-          "id": "a",
-          "text": "Quando"
-        },
-        {
-          "id": "b",
-          "text": "homem"
-        },
-        {
-          "id": "c",
-          "text": "tiver"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Quando",
-      "feedbackCorrect": "O versículo destaca Quando.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Levítico 13:2"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Segundo Levítico 13:4, o que o texto apresenta com clareza.",
-      "verseRef": "Levítico 13:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "O relato mostra se a mancha branca na"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Se a mancha branca na pele de sua",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Levítico 13:4"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Como avança o movimento desta cena.",
-      "verseRef": "Levítico 13:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "O senhor falou a moisés"
-        },
-        {
-          "id": "b",
-          "text": "Quando um homem tiver na pele"
-        },
-        {
-          "id": "c",
-          "text": "O sacerdote examinará a lesão na"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "O",
-      "feedbackCorrect": "Os movimentos seguem a ordem do texto.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do texto.",
-      "evidence": [
-        "Levítico 13:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Levítico 13:3, complete a palavra que o texto usa com peso.",
-      "verseRef": "Levítico 13:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "sacerdote"
-        },
-        {
-          "id": "b",
-          "text": "Senhor"
-        },
-        {
-          "id": "c",
-          "text": "falou"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "sacerdote",
-      "feedbackCorrect": "A palavra do versículo é sacerdote.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Levítico 13:3"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Levítico 13:1 a Isaías 61:1.",
-      "verseRef": "Levítico 13:1",
-      "passageA": {
-        "ref": "Levítico 13:1"
-      },
-      "passageB": {
-        "ref": "Isaías 61:1"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Liberdade aos cativos"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "O",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Levítico 13:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "O texto permite concluir que Deus está ausente e indiferente.",
-      "verseRef": "Levítico 13:8",
-      "correctOptionId": "false",
-      "evidenceSpan": "O",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Levítico 13:8 afirma.",
-      "evidence": [
-        "Levítico 13:8"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Levítico 13:6, toque o trecho que sustenta a leitura do texto.",
-      "verseRef": "Levítico 13:6",
-      "options": [
-        {
-          "id": "a",
-          "text": "examinará"
-        },
-        {
-          "id": "b",
-          "text": "sacerdote"
-        },
-        {
-          "id": "c",
-          "text": "novamente"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "examinará",
-      "feedbackCorrect": "O versículo destaca examinará.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Levítico 13:6"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Segundo Levítico 13:5, o que o texto apresenta com clareza.",
-      "verseRef": "Levítico 13:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "Santidade exige distinção prática"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Levítico 13:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência mostra a lógica do texto.",
-      "verseRef": "Levítico 13:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "A cena apresenta a situação"
-        },
-        {
-          "id": "b",
-          "text": "Alguém age ou decide no relato"
-        },
-        {
-          "id": "c",
-          "text": "O trecho chega ao desfecho"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "O",
-      "feedbackCorrect": "A lógica vai da situação ao desfecho.",
-      "feedbackWrong": {
-        "default": "Comece pela situação do relato."
-      },
-      "hint": "Da situação ao desfecho.",
-      "learningObjective": "Ver o encadeamento do texto.",
-      "evidence": [
-        "Levítico 13:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Levítico 13:5, complete a palavra que o texto usa com peso.",
-      "verseRef": "Levítico 13:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "sétimo"
-        },
-        {
-          "id": "b",
-          "text": "Senhor"
-        },
-        {
-          "id": "c",
-          "text": "falou"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "sétimo",
-      "feedbackCorrect": "A palavra do versículo é sétimo.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Levítico 13:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Levítico 13:1 a Hebreus 9:14.",
-      "verseRef": "Levítico 13:1",
-      "passageA": {
-        "ref": "Levítico 13:1"
-      },
-      "passageB": {
-        "ref": "Hebreus 9:14"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Sangue que purifica"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "O",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Levítico 13:1"
-      ]
+     "id": "c",
+     "text": "pele"
     }
-  ]
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "será levado a Arão, o sacerdote",
+   "feedbackCorrect": "O sacerdote examinava a pele.",
+   "feedbackWrong": {
+    "a": "O homem é quem tem a mancha.",
+    "c": "A pele é onde está a mancha."
+   },
+   "hint": "Veja o nome do sacerdote.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (13:2).",
+   "evidence": [
+    "Levítico 13:2"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Levítico 13:3, o que indicava lepra?",
+   "verseRef": "Levítico 13:3",
+   "options": [
+    {
+     "id": "a",
+     "text": "Cabelo branco e lesão mais funda que a pele"
+    },
+    {
+     "id": "b",
+     "text": "Mancha pequena que some num único dia"
+    },
+    {
+     "id": "c",
+     "text": "Pele vermelha depois de muito tempo ao sol"
+    },
+    {
+     "id": "d",
+     "text": "Coceira leve sem nenhuma mudança na pele"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "se o cabelo na lesão se tornar branco",
+   "feedbackCorrect": "Dois sinais juntos marcavam a lepra.",
+   "feedbackWrong": {
+    "b": "O verso fala de lesão profunda.",
+    "c": "Sol não é citado.",
+    "d": "O verso não fala de coceira."
+   },
+   "hint": "Veja o que acontece com o cabelo na lesão.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (13:3).",
+   "evidence": [
+    "Levítico 13:3"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Levítico 13:6 na ordem do texto.",
+   "verseRef": "Levítico 13:6",
+   "options": [
+    {
+     "id": "a",
+     "text": "E o sacerdote o examinará novamente ao sétimo dia"
+    },
+    {
+     "id": "b",
+     "text": "então o sacerdote o declarará limpo"
+    },
+    {
+     "id": "c",
+     "text": "se a ferida regrediu e não se espalhou na pele"
+    }
+   ],
+   "correctOrder": [
+    "a",
+    "c",
+    "b"
+   ],
+   "evidenceSpan": "o sacerdote o declarará limpo",
+   "feedbackCorrect": "Exame, condição, decisão.",
+   "feedbackWrong": {
+    "default": "A declaração depende do que se vê no exame."
+   },
+   "hint": "Veja o que o sacerdote verifica antes de declarar.",
+   "learningObjective": "Reconhecer a sequência do texto (13:6).",
+   "evidence": [
+    "Levítico 13:6"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Levítico 13:5, em que dia o sacerdote examinava de novo?",
+   "verseRef": "Levítico 13:5",
+   "options": [
+    {
+     "id": "a",
+     "text": "terceiro"
+    },
+    {
+     "id": "b",
+     "text": "décimo"
+    },
+    {
+     "id": "c",
+     "text": "sétimo"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "ao sétimo dia, o sacerdote o examinará",
+   "feedbackCorrect": "O isolamento durava uma semana.",
+   "feedbackWrong": {
+    "a": "Terceiro não é o dia citado.",
+    "b": "Décimo não aparece."
+   },
+   "hint": "Veja quanto durava o isolamento.",
+   "learningObjective": "Lembrar a palavra exata do versículo (13:5).",
+   "evidence": [
+    "Levítico 13:5"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Levítico 13:3 mostra?",
+   "verseRef": "Levítico 13:3",
+   "passageA": {
+    "ref": "Levítico 13:3"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "A mãe que deu à luz era purificada depois de um tempo e de uma oferta."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "O doente decide sozinho se está limpo"
+    },
+    {
+     "id": "b",
+     "text": "Agora o sacerdote examina a pele antes de decidir"
+    },
+    {
+     "id": "c",
+     "text": "O povo vota se o doente está limpo"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "O sacerdote examinará a lesão na pele",
+   "feedbackCorrect": "A decisão é do sacerdote, depois do exame.",
+   "feedbackWrong": {
+    "a": "Quem decide é o sacerdote.",
+    "c": "O povo não decide."
+   },
+   "hint": "Veja quem examina a lesão.",
+   "learningObjective": "Ligar o versículo ao seu contexto (13:3).",
+   "evidence": [
+    "Levítico 13:3"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Levítico 13:6, a pessoa declarada limpa ainda lavava as suas vestes.",
+   "verseRef": "Levítico 13:6",
+   "correctOptionId": "true",
+   "evidenceSpan": "ele lavará suas vestes e será limpo",
+   "feedbackCorrect": "Até o limpo passa por lavagem.",
+   "feedbackWrong": {
+    "false": "O verso manda lavar as vestes."
+   },
+   "hint": "Veja o que ele faz depois de declarado limpo.",
+   "learningObjective": "Julgar uma afirmação pelo texto (13:6).",
+   "evidence": [
+    "Levítico 13:6"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Levítico 13:4, toque a cor dos pelos que indicaria lepra.",
+   "verseRef": "Levítico 13:4",
+   "options": [
+    {
+     "id": "a",
+     "text": "pele"
+    },
+    {
+     "id": "b",
+     "text": "mancha"
+    },
+    {
+     "id": "c",
+     "text": "brancos"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "e os pelos não se tiverem tornado brancos",
+   "feedbackCorrect": "Pelos brancos eram sinal da praga.",
+   "feedbackWrong": {
+    "a": "A pele é onde está a mancha.",
+    "b": "A mancha é a lesão."
+   },
+   "hint": "Veja a cor ligada aos pelos.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (13:4).",
+   "evidence": [
+    "Levítico 13:4"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Em Levítico 13:4–5, por que o sacerdote isola em vez de decidir?",
+   "verseRef": "Levítico 13:4–5",
+   "options": [
+    {
+     "id": "a",
+     "text": "Porque queria castigar o doente"
+    },
+    {
+     "id": "b",
+     "text": "Porque os sinais ainda não eram claros"
+    },
+    {
+     "id": "c",
+     "text": "Porque não sabia examinar a pele"
+    },
+    {
+     "id": "d",
+     "text": "Porque o povo pediu isolamento"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "isolará o portador da praga por sete dias",
+   "feedbackCorrect": "O tempo mostra o que o primeiro olhar não mostra.",
+   "feedbackWrong": {
+    "a": "O isolamento não é castigo.",
+    "c": "Ele examina com cuidado.",
+    "d": "O povo não aparece."
+   },
+   "hint": "Veja como a mancha parecia no primeiro exame.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (13:4–5).",
+   "evidence": [
+    "Levítico 13:4–5"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Levítico 13:4–5?",
+   "verseRef": "Levítico 13:4–5",
+   "options": [
+    {
+     "id": "a",
+     "text": "A mancha não parece funda"
+    },
+    {
+     "id": "b",
+     "text": "No sétimo dia examina de novo"
+    },
+    {
+     "id": "c",
+     "text": "O sacerdote isola por sete dias"
+    }
+   ],
+   "correctOrder": [
+    "a",
+    "c",
+    "b"
+   ],
+   "evidenceSpan": "ao sétimo dia, o sacerdote o examinará",
+   "feedbackCorrect": "Dúvida, espera, reexame.",
+   "feedbackWrong": {
+    "default": "O reexame só vem depois da semana de isolamento."
+   },
+   "hint": "Veja quanto tempo o sacerdote espera.",
+   "learningObjective": "Reconhecer a sequência do texto (13:4–5).",
+   "evidence": [
+    "Levítico 13:4–5"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Levítico 13:7, o que acontece quando a erupção se estende?",
+   "verseRef": "Levítico 13:7",
+   "options": [
+    {
+     "id": "a",
+     "text": "apresentará"
+    },
+    {
+     "id": "b",
+     "text": "esconderá"
+    },
+    {
+     "id": "c",
+     "text": "curará"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "ela se apresentará novamente ao sacerdote",
+   "feedbackCorrect": "A mudança leva a pessoa de volta ao sacerdote.",
+   "feedbackWrong": {
+    "b": "Esconder não é saída.",
+    "c": "A erupção que se estende não está curada."
+   },
+   "hint": "Veja para onde a pessoa volta.",
+   "learningObjective": "Lembrar a palavra exata do versículo (13:7).",
+   "evidence": [
+    "Levítico 13:7"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Levítico 13:3 a Mateus 8:3?",
+   "verseRef": "Levítico 13:3",
+   "passageA": {
+    "ref": "Levítico 13:3",
+    "text": "O sacerdote examinará a lesão na pele"
+   },
+   "passageB": {
+    "ref": "Mateus 8:3"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Jesus manda o leproso embora"
+    },
+    {
+     "id": "b",
+     "text": "Jesus toca e limpa o leproso"
+    },
+    {
+     "id": "c",
+     "text": "Jesus evita tocar o leproso"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "O sacerdote examinará a lesão",
+   "feedbackCorrect": "O sacerdote declarava; Jesus toca e purifica.",
+   "feedbackWrong": {
+    "a": "Jesus o purifica.",
+    "c": "Jesus estende a mão e toca."
+   },
+   "hint": "Veja o que Jesus faz com a mão.",
+   "learningObjective": "Ligar o versículo ao seu contexto (13:3).",
+   "evidence": [
+    "Levítico 13:3",
+    "Mateus 8:3"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Levítico 13:8, a mancha espalhada era sinal de que a pessoa estava curada.",
+   "verseRef": "Levítico 13:8",
+   "correctOptionId": "false",
+   "evidenceSpan": "o sacerdote o declarará imundo; é lepra",
+   "feedbackCorrect": "Espalhar era sinal de lepra.",
+   "feedbackWrong": {
+    "true": "O verso diz que é lepra."
+   },
+   "hint": "Veja o que significa a mancha que se espalha.",
+   "learningObjective": "Julgar uma afirmação pelo texto (13:8).",
+   "evidence": [
+    "Levítico 13:8"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Levítico 13:6, toque o que a mancha era quando regredia.",
+   "verseRef": "Levítico 13:6",
+   "options": [
+    {
+     "id": "a",
+     "text": "pústula"
+    },
+    {
+     "id": "b",
+     "text": "sétimo"
+    },
+    {
+     "id": "c",
+     "text": "vestes"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "é apenas uma pústula",
+   "feedbackCorrect": "Nem toda mancha era lepra.",
+   "feedbackWrong": {
+    "b": "Sétimo é o dia do exame.",
+    "c": "As vestes são lavadas."
+   },
+   "hint": "Veja o nome dado à ferida simples.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (13:6).",
+   "evidence": [
+    "Levítico 13:6"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura Levítico 13:5–6 sustenta sobre julgar?",
+   "verseRef": "Levítico 13:5–6",
+   "options": [
+    {
+     "id": "a",
+     "text": "O primeiro olhar basta para condenar"
+    },
+    {
+     "id": "b",
+     "text": "Na dúvida, a pessoa deve ser expulsa"
+    },
+    {
+     "id": "c",
+     "text": "O exame repetido mostra desconfiança de Deus"
+    },
+    {
+     "id": "d",
+     "text": "Antes de declarar, é preciso examinar com paciência"
+    }
+   ],
+   "correctOptionId": "d",
+   "evidenceSpan": "o sacerdote o examinará novamente ao sétimo dia",
+   "feedbackCorrect": "A espera evita julgar mal.",
+   "feedbackWrong": {
+    "a": "O sacerdote examina mais de uma vez.",
+    "b": "Na dúvida, ele isola e espera.",
+    "c": "O exame segue a lei de Deus."
+   },
+   "hint": "Veja quantas vezes o sacerdote examina.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (13:5–6).",
+   "evidence": [
+    "Levítico 13:5–6"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica do caso que piora em Levítico 13:7–8?",
+   "verseRef": "Levítico 13:7–8",
+   "options": [
+    {
+     "id": "a",
+     "text": "A pessoa volta ao sacerdote"
+    },
+    {
+     "id": "b",
+     "text": "O sacerdote a declara imunda"
+    },
+    {
+     "id": "c",
+     "text": "A erupção se estende"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "a",
+    "b"
+   ],
+   "evidenceSpan": "é lepra",
+   "feedbackCorrect": "Mudança, novo exame, decisão.",
+   "feedbackWrong": {
+    "default": "A declaração vem depois do novo exame."
+   },
+   "hint": "Veja o que leva a pessoa de volta.",
+   "learningObjective": "Reconhecer a sequência do texto (13:7–8).",
+   "evidence": [
+    "Levítico 13:7–8"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Levítico 13:2, como era a mancha descrita junto à inchação e à pústula?",
+   "verseRef": "Levítico 13:2",
+   "options": [
+    {
+     "id": "a",
+     "text": "escura"
+    },
+    {
+     "id": "b",
+     "text": "lustrosa"
+    },
+    {
+     "id": "c",
+     "text": "seca"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "uma mancha lustrosa",
+   "feedbackCorrect": "O brilho da mancha pedia exame.",
+   "feedbackWrong": {
+    "a": "O verso não fala de mancha escura.",
+    "c": "\"Seca\" não aparece."
+   },
+   "hint": "Veja os três sinais da pele no verso.",
+   "learningObjective": "Lembrar a palavra exata do versículo (13:2).",
+   "evidence": [
+    "Levítico 13:2"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Levítico 13:4 a Tiago 1:19?",
+   "verseRef": "Levítico 13:4",
+   "passageA": {
+    "ref": "Levítico 13:4",
+    "text": "isolará o portador da praga por sete dias"
+   },
+   "passageB": {
+    "ref": "Tiago 1:19"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Tardio para julgar com pressa"
+    },
+    {
+     "id": "b",
+     "text": "Pressa em decidir"
+    },
+    {
+     "id": "c",
+     "text": "Julgar sem ouvir"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "isolará o portador da praga",
+   "feedbackCorrect": "Tiago pede lentidão para falar e para se irar.",
+   "feedbackWrong": {
+    "b": "Tiago pede calma.",
+    "c": "Tiago pede pronto para ouvir."
+   },
+   "hint": "Veja o que Tiago diz para ser tardio.",
+   "learningObjective": "Ligar o versículo ao seu contexto (13:4).",
+   "evidence": [
+    "Levítico 13:4",
+    "Tiago 1:19"
+   ]
+  }
+ ]
 }

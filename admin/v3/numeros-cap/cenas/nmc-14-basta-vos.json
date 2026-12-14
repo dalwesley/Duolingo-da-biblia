@@ -13,138 +13,124 @@
         "text": "E, amanhã, acendam fogo sobre eles e lancem incenso diante do Senhor; o homem que o Senhor escolher, este será o santo; basta para vocês, filhos de Levi."
       }
     ],
-    "context": "Cena de Basta-vos: o Senhor instrui Israel sobre culto, pureza e vida santa.",
-    "keyword": "Senhor",
-    "keywordGloss": "Nome ou título central neste trecho.",
-    "focusQuestion": "O que esta cena pede de você diante de Deus?",
+    "context": "Depois das franjas da memória, um grupo de levitas e rubenitas se levanta contra Moisés e Arão, dizendo que todo o povo é santo.",
+    "keyword": "Incensário",
+    "keywordGloss": "Vaso onde se queimava incenso diante do Senhor.",
+    "focusQuestion": "Você aceita o lugar que Deus lhe deu, ou deseja o lugar do outro?",
     "reflectionPrompts": [
-      "Basta-vos",
-      "Fidelidade",
-      "Decisão"
+      "A revolta de Corá",
+      "Moisés prostrado",
+      "Deus escolhe"
     ],
     "facts": [
       {
-        "text": "Corá.",
+        "text": "Corá era levita, filho de Isar e de Coate.",
         "evidenceRef": "Números 16:1",
-        "evidenceSpan": "Corá"
+        "evidenceSpan": "Corá, filho de Isar, filho de Coate"
       },
       {
-        "text": "E.",
+        "text": "Duzentos e cinquenta príncipes se levantaram.",
         "evidenceRef": "Números 16:2",
-        "evidenceSpan": "E"
+        "evidenceSpan": "duzentos e cinquenta homens"
       },
       {
-        "text": "E se reuniram contra Moisés e contra Arão.",
+        "text": "Eles diziam que toda a congregação era santa.",
         "evidenceRef": "Números 16:3",
-        "evidenceSpan": "E se reuniram contra Moisés e contra Arão"
+        "evidenceSpan": "toda esta congregação é santa"
       },
       {
-        "text": "E.",
+        "text": "Moisés se prostrou com o rosto em terra.",
         "evidenceRef": "Números 16:4",
-        "evidenceSpan": "E"
+        "evidenceSpan": "prostrou-se com o rosto em terra"
       },
       {
-        "text": "E falou a Corá e a toda a.",
-        "evidenceRef": "Números 16:5",
-        "evidenceSpan": "E falou a Corá e a toda a"
-      },
-      {
-        "text": "Fazei.",
+        "text": "Moisés mandou que tomassem incensários.",
         "evidenceRef": "Números 16:6",
-        "evidenceSpan": "Fazei"
+        "evidenceSpan": "tomai vós incensários"
       }
     ],
     "keyTerms": [
       {
-        "term": "Senhor",
-        "gloss": "Nome ou título central neste trecho."
+        "term": "incensários",
+        "gloss": "Vasos para queimar incenso no culto."
       },
       {
-        "term": "Moisés",
-        "gloss": "Nome ou título central neste trecho."
+        "term": "renome",
+        "gloss": "Fama, nome conhecido no povo."
       },
       {
-        "term": "Arão",
-        "gloss": "Nome ou título central neste trecho."
+        "term": "congregação",
+        "gloss": "O povo reunido diante de Deus."
       }
     ],
     "structure": [
       {
-        "label": "Corá filho de isar filho",
-        "evidenceRef": "Números 16:1"
+        "label": "A revolta se forma",
+        "evidenceRef": "Números 16:1–2"
       },
       {
-        "label": "E levantaram se diante de moisés",
-        "evidenceRef": "Números 16:2"
-      },
-      {
-        "label": "E se reuniram contra moisés",
+        "label": "A acusação",
         "evidenceRef": "Números 16:3"
       },
       {
-        "label": "E ao ouvir isso moisés prostrou",
+        "label": "Moisés se prostra",
         "evidenceRef": "Números 16:4"
+      },
+      {
+        "label": "A prova dos incensários",
+        "evidenceRef": "Números 16:5–7"
       }
     ],
     "relations": [
       {
-        "kind": "causa",
-        "text": "O texto liga as partes com \"pois\".",
-        "marker": "pois",
-        "evidenceRef": "Números 16:3"
+        "kind": "contraste",
+        "text": "Eles dizem que todos são santos, mas o Senhor escolherá o santo.",
+        "marker": null,
+        "evidenceRef": "Números 16:5"
       },
       {
-        "kind": "sequência",
-        "text": "O relato avança de um gesto ao seguinte.",
+        "kind": "propósito",
+        "text": "Os incensários servem para o Senhor mostrar quem ele escolhe.",
         "marker": null,
-        "evidenceRef": "Números 16:2"
+        "evidenceRef": "Números 16:7"
       }
     ],
     "crossRefs": [
       {
-        "ref": "Deuteronômio 18:18",
-        "bridge": "Profeta como Moisés",
-        "text": "Levantarei para eles um profeta do meio de seus irmãos, semelhante a você, e porei as minhas palavras na sua boca; ele lhes dirá tudo o que eu lhe ordenar."
+        "ref": "Hebreus 5:4",
+        "bridge": "Ninguém toma a honra para si",
+        "text": "E ninguém toma essa honra para si a não ser aquele que é chamado por Deus, como ocorreu com Arão."
       },
       {
-        "ref": "Êxodo 32:26",
-        "bridge": "Levi se põe com o Senhor",
-        "text": "Moisés levantou-se à porta do acampamento e disse: Quem é do Senhor, venha até mim. Então, se reuniram a ele todos os filhos de Levi."
-      },
-      {
-        "ref": "1 Coríntios 10:9",
-        "bridge": "Não tentem o Senhor",
-        "text": "E não ponhamos à prova o Senhor, como alguns deles também fizeram e pereceram pelas mordeduras das serpentes."
+        "ref": "Judas 1:11",
+        "bridge": "A contradição de Corá",
+        "text": "Ai deles! Porque se deixaram levar pelo caminho de Caim, e, movidos de ganância, se precipitaram no erro de Balaão, e pereceram na revolta de Corá."
       }
     ],
     "misreadings": [
       {
-        "text": "O culto é só formalidade; o Senhor não se importa com o detalhe.",
-        "why": "O texto detalha oferta, sangue e altar com precisão."
+        "text": "Corá defendia a igualdade de todos com humildade.",
+        "why": "Ele queria o sacerdócio (16:7, \"basta para vocês\")."
       },
       {
-        "text": "Qualquer animal ou gesto serve, mesmo contra a regra do texto.",
-        "why": "Há exigências claras: sem defeito, lugar e rito definidos."
+        "text": "Moisés reagiu com raiva.",
+        "why": "Ele se prostrou (16:4)."
       },
       {
-        "text": "Santidade é só sentimento, sem distinção prática.",
-        "why": "O texto exige distinguir limpo e imundo, santo e profano."
+        "text": "Os homens eram gente sem importância.",
+        "why": "Eram príncipes, homens de renome (16:2)."
       }
     ],
     "centralInsight": "Querer o sacerdócio sem chamado é se levantar contra o próprio Senhor.",
-    "anchorQuestion": "O que Números 16:1 destaca neste trecho?",
+    "anchorQuestion": "Quem decide quem é santo e se chega ao Senhor?",
     "relatedVerses": [
       {
-        "reference": "Deuteronômio 18:18",
-        "reason": "Profeta como Moisés"
+        "reference": "Hebreus 5:4",
+        "reason": "Ninguém toma a honra para si"
       },
       {
-        "reference": "Êxodo 32:26",
-        "reason": "Levi se põe com o Senhor"
-      },
-      {
-        "reference": "1 Coríntios 10:9",
-        "reason": "Não tentem o Senhor"
+        "reference": "Judas 1:11",
+        "reason": "A contradição de Corá"
       }
     ]
   },
@@ -156,11 +142,11 @@
       "difficulty": "semente",
       "type": "true_false",
       "skill": "observe",
-      "question": "Em Números 16:1, o texto inclui Corá.",
-      "prompt": "Em Números 16:1, o texto inclui Corá.",
-      "cue": "Em Números 16:1, o texto inclui Corá.",
-      "verseRef": "Números 16:1",
-      "passageText": "Corá, filho de Isar, filho de Coate, da tribo de Levi, uniu-se a Datã e Abirão, filhos de Eliabe, e a Om, filho de Pelete, da tribo de Rúben.",
+      "question": "Em Números 16:2, os homens que se levantaram eram príncipes da congregação, homens de renome.",
+      "prompt": "Em Números 16:2, os homens que se levantaram eram príncipes da congregação, homens de renome.",
+      "cue": "Em Números 16:2, os homens que se levantaram eram príncipes da congregação, homens de renome.",
+      "verseRef": "Números 16:2",
+      "passageText": "E levantaram-se diante de Moisés duzentos e cinquenta homens dos filhos de Israel, príncipes da congregação, escolhidos da multidão, homens de renome.",
       "options": [
         {
           "id": "true",
@@ -173,15 +159,15 @@
       ],
       "correctOptionId": "true",
       "correctAnswer": "true",
-      "evidenceSpan": "Corá",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
+      "evidenceSpan": "príncipes da congregação",
+      "feedbackCorrect": "Os rebeldes eram líderes conhecidos.",
       "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
+        "false": "O verso os chama de príncipes."
       },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Números 16:1 afirma.",
+      "hint": "Veja como o verso descreve os duzentos e cinquenta.",
+      "learningObjective": "Julgar uma afirmação pelo texto (16:2).",
       "evidence": [
-        "Números 16:1"
+        "Números 16:2"
       ]
     },
     {
@@ -191,35 +177,35 @@
       "difficulty": "semente",
       "type": "find_in_text",
       "skill": "observe",
-      "question": "Em Números 16:1, toque quem ou o quê o versículo destaca.",
-      "prompt": "Em Números 16:1, toque quem ou o quê o versículo destaca.",
-      "cue": "Em Números 16:1, toque quem ou o quê o versículo destaca.",
+      "question": "Em Números 16:1, toque o pai de Corá.",
+      "prompt": "Em Números 16:1, toque o pai de Corá.",
+      "cue": "Em Números 16:1, toque o pai de Corá.",
       "verseRef": "Números 16:1",
       "passageText": "Corá, filho de Isar, filho de Coate, da tribo de Levi, uniu-se a Datã e Abirão, filhos de Eliabe, e a Om, filho de Pelete, da tribo de Rúben.",
       "options": [
         {
           "id": "a",
-          "text": "Isar"
+          "text": "Coate"
         },
         {
           "id": "b",
-          "text": "filho"
+          "text": "Eliabe"
         },
         {
           "id": "c",
-          "text": "Corá"
+          "text": "Isar"
         }
       ],
       "correctOptionId": "c",
       "correctAnswer": "c",
-      "evidenceSpan": "Corá",
-      "feedbackCorrect": "O versículo destaca Corá.",
+      "evidenceSpan": "Corá, filho de Isar",
+      "feedbackCorrect": "Corá era filho de Isar.",
       "feedbackWrong": {
-        "a": "Essa opção aparece no texto, mas não é o alvo.",
-        "b": "Essa opção aparece no texto, mas não responde ao pedido."
+        "a": "Coate é o avô.",
+        "b": "Eliabe é pai de Datã e Abirão."
       },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
+      "hint": "Veja o primeiro \"filho de\" depois de Corá.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (16:1).",
       "evidence": [
         "Números 16:1"
       ]
@@ -231,42 +217,42 @@
       "difficulty": "semente",
       "type": "choice",
       "skill": "observe",
-      "question": "Segundo Números 16:3, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Números 16:3, o que o texto apresenta com clareza.",
-      "cue": "Segundo Números 16:3, o que o texto apresenta com clareza.",
-      "verseRef": "Números 16:3",
-      "passageText": "E se reuniram contra Moisés e contra Arão e lhes disseram: Basta! Para vocês, pois toda esta congregação é santa, e cada um deles é santo, e o Senhor está no meio deles; por que, então, vocês se exaltam sobre a congregação do Senhor?",
+      "question": "Segundo Números 16:6, o que Corá e seu grupo deviam tomar?",
+      "prompt": "Segundo Números 16:6, o que Corá e seu grupo deviam tomar?",
+      "cue": "Segundo Números 16:6, o que Corá e seu grupo deviam tomar?",
+      "verseRef": "Números 16:6",
+      "passageText": "Fazei o seguinte: tomai vós incensários, Corá e toda a sua congregação.",
       "options": [
         {
           "id": "a",
-          "text": "A ausência de qualquer personagem"
+          "text": "Incensários"
         },
         {
           "id": "b",
-          "text": "A proibição de agir no relato"
+          "text": "Espadas"
         },
         {
           "id": "c",
-          "text": "E"
+          "text": "Bordões"
         },
         {
           "id": "d",
-          "text": "O silêncio total sem nenhuma fala"
+          "text": "Trombetas"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "tomai vós incensários",
+      "feedbackCorrect": "O teste seria com incenso diante do Senhor.",
       "feedbackWrong": {
-        "a": "O texto não sustenta essa leitura.",
-        "b": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
+        "b": "Não haveria luta.",
+        "c": "As varas vêm no capítulo seguinte.",
+        "d": "Trombetas não aparecem."
       },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
+      "hint": "Veja o objeto ligado ao incenso.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (16:6).",
       "evidence": [
-        "Números 16:3"
+        "Números 16:6"
       ]
     },
     {
@@ -276,41 +262,41 @@
       "difficulty": "semente",
       "type": "order",
       "skill": "observe",
-      "question": "Monte Números 16:2 na ordem do texto.",
-      "prompt": "Monte Números 16:2 na ordem do texto.",
-      "cue": "Monte Números 16:2 na ordem do texto.",
-      "verseRef": "Números 16:2",
-      "passageText": "E levantaram-se diante de Moisés duzentos e cinquenta homens dos filhos de Israel, príncipes da congregação, escolhidos da multidão, homens de renome.",
+      "question": "Monte Números 16:7 na ordem do texto.",
+      "prompt": "Monte Números 16:7 na ordem do texto.",
+      "cue": "Monte Números 16:7 na ordem do texto.",
+      "verseRef": "Números 16:7",
+      "passageText": "E, amanhã, acendam fogo sobre eles e lancem incenso diante do Senhor; o homem que o Senhor escolher, este será o santo; basta para vocês, filhos de Levi.",
       "options": [
         {
           "id": "a",
-          "text": "E levantaram"
+          "text": "o homem que o Senhor escolher, este será o santo"
         },
         {
           "id": "b",
-          "text": "de Moisés duzentos"
+          "text": "E, amanhã, acendam fogo sobre eles"
         },
         {
           "id": "c",
-          "text": "cinquenta homens dos filhos de Israel"
+          "text": "e lancem incenso diante do Senhor"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "b",
       "correctOrder": [
-        "a",
         "b",
-        "c"
+        "c",
+        "a"
       ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "E levantaram",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
+      "correctAnswer": "b,c,a",
+      "evidenceSpan": "lancem incenso diante do Senhor",
+      "feedbackCorrect": "Fogo, incenso, escolha.",
       "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
+        "default": "A escolha é de Deus, depois do incenso."
       },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
+      "hint": "Pense no rito e no seu resultado.",
+      "learningObjective": "Reconhecer a sequência do texto (16:7).",
       "evidence": [
-        "Números 16:2"
+        "Números 16:7"
       ]
     },
     {
@@ -320,36 +306,36 @@
       "difficulty": "semente",
       "type": "complete",
       "skill": "observe",
-      "question": "Em Números 16:4, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Números 16:4, complete a palavra que o texto usa com peso.",
-      "cue": "Em Números 16:4, complete a palavra que o texto usa com peso.",
+      "question": "Em Números 16:4: \"E ao ouvir isso, Moisés prostrou-se com o ___ em terra.\"",
+      "prompt": "Em Números 16:4: \"E ao ouvir isso, Moisés prostrou-se com o ___ em terra.\"",
+      "cue": "Em Números 16:4: \"E ao ouvir isso, Moisés prostrou-se com o ___ em terra.\"",
       "verseRef": "Números 16:4",
       "passageText": "E ao ouvir isso, Moisés prostrou-se com o rosto em terra.",
-      "template": "E ao ___ isso, Moisés prostrou-se com o rosto em terra.",
+      "template": "E ao ouvir isso, Moisés prostrou-se com o ___ em terra.",
       "options": [
         {
           "id": "a",
-          "text": "Corá"
+          "text": "rosto"
         },
         {
           "id": "b",
-          "text": "filho"
+          "text": "cajado"
         },
         {
           "id": "c",
-          "text": "ouvir"
+          "text": "manto"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "ouvir",
-      "feedbackCorrect": "A palavra do versículo é ouvir.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "com o rosto em terra",
+      "feedbackCorrect": "Moisés se humilha diante da acusação.",
       "feedbackWrong": {
-        "a": "Essa palavra não é a que o versículo usa aqui.",
-        "b": "Essa palavra não é a que o versículo usa aqui."
+        "b": "O cajado não é citado.",
+        "c": "O manto não é citado."
       },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
+      "hint": "Pense na postura de quem se humilha.",
+      "learningObjective": "Lembrar a palavra exata do versículo (16:4).",
       "evidence": [
         "Números 16:4"
       ]
@@ -361,45 +347,45 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Números 16:1 comunica que se liga a este contexto.",
-      "prompt": "O que Números 16:1 comunica que se liga a este contexto.",
-      "cue": "O que Números 16:1 comunica que se liga a este contexto.",
-      "verseRef": "Números 16:1",
-      "passageText": "Corá, filho de Isar, filho de Coate, da tribo de Levi, uniu-se a Datã e Abirão, filhos de Eliabe, e a Om, filho de Pelete, da tribo de Rúben.",
+      "question": "Diante disso, o que Números 16:3 mostra?",
+      "prompt": "Diante disso, o que Números 16:3 mostra?",
+      "cue": "Diante disso, o que Números 16:3 mostra?",
+      "verseRef": "Números 16:3",
+      "passageText": "E se reuniram contra Moisés e contra Arão e lhes disseram: Basta! Para vocês, pois toda esta congregação é santa, e cada um deles é santo, e o Senhor está no meio deles; por que, então, vocês se exaltam sobre a congregação do Senhor?",
       "passageA": {
-        "ref": "Números 16:1",
-        "text": "Corá, filho de Isar, filho de Coate, da tribo de Levi, uniu-se a Datã e Abirão, filhos de Eliabe, e a Om, filho de Pelete, da tribo de Rúben."
+        "ref": "Números 16:3",
+        "text": "E se reuniram contra Moisés e contra Arão e lhes disseram: Basta! Para vocês, pois toda esta congregação é santa, e cada um deles é santo, e o Senhor está no meio deles; por que, então, vocês se exaltam sobre a congregação do Senhor?"
       },
       "passageB": {
         "ref": "Contexto",
-        "text": "Cena de Basta-vos: o Senhor instrui Israel sobre culto, pureza e vida santa."
+        "text": "Arão e seus filhos tinham sido separados como sacerdotes pelo Senhor."
       },
       "options": [
         {
           "id": "a",
-          "text": "Fuga de toda decisão"
+          "text": "O grupo acusa Moisés e Arão de se exaltarem"
         },
         {
           "id": "b",
-          "text": "Silêncio sem Deus"
+          "text": "O grupo agradece a Moisés pelo sacerdócio"
         },
         {
           "id": "c",
-          "text": "Relato ligado ao contexto"
+          "text": "O grupo pede para sair do acampamento"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "Corá",
-      "feedbackCorrect": "O versículo conversa com o contexto da cena.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "vocês se exaltam sobre a congregação",
+      "feedbackCorrect": "A revolta questiona a escolha de Deus.",
       "feedbackWrong": {
-        "a": "O texto chama a enfrentar, não a fugir.",
-        "b": "O texto fala no meio da história, não de silêncio vazio."
+        "b": "Não há gratidão.",
+        "c": "Eles querem o lugar de Arão."
       },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
+      "hint": "Veja do que acusam Moisés e Arão.",
+      "learningObjective": "Ligar o versículo ao seu contexto (16:3).",
       "evidence": [
-        "Números 16:1"
+        "Números 16:3"
       ]
     },
     {
@@ -409,11 +395,11 @@
       "difficulty": "caminhada",
       "type": "true_false",
       "skill": "understand",
-      "question": "Em Números 16:3, a palavra pois liga ideias no fluxo do texto.",
-      "prompt": "Em Números 16:3, a palavra pois liga ideias no fluxo do texto.",
-      "cue": "Em Números 16:3, a palavra pois liga ideias no fluxo do texto.",
-      "verseRef": "Números 16:3",
-      "passageText": "E se reuniram contra Moisés e contra Arão e lhes disseram: Basta! Para vocês, pois toda esta congregação é santa, e cada um deles é santo, e o Senhor está no meio deles; por que, então, vocês se exaltam sobre a congregação do Senhor?",
+      "question": "Em Números 16:5, Moisés responde que o próprio Senhor mostrará quem é seu e quem se chegará a ele.",
+      "prompt": "Em Números 16:5, Moisés responde que o próprio Senhor mostrará quem é seu e quem se chegará a ele.",
+      "cue": "Em Números 16:5, Moisés responde que o próprio Senhor mostrará quem é seu e quem se chegará a ele.",
+      "verseRef": "Números 16:5",
+      "passageText": "E falou a Corá e a toda a sua congregação dizendo: Amanhã pela manhã, o Senhor fará saber quem é Seu e quem é o santo que fará chegar a Ele; aquele a quem escolher fará chegar a Ele.",
       "options": [
         {
           "id": "true",
@@ -426,15 +412,15 @@
       ],
       "correctOptionId": "true",
       "correctAnswer": "true",
-      "evidenceSpan": "pois",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
+      "evidenceSpan": "o Senhor fará saber quem é Seu",
+      "feedbackCorrect": "Moisés deixa a escolha com Deus.",
       "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
+        "false": "O verso põe a decisão no Senhor."
       },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Números 16:3 afirma.",
+      "hint": "Veja quem fará saber a resposta.",
+      "learningObjective": "Julgar uma afirmação pelo texto (16:5).",
       "evidence": [
-        "Números 16:3"
+        "Números 16:5"
       ]
     },
     {
@@ -444,35 +430,35 @@
       "difficulty": "caminhada",
       "type": "find_in_text",
       "skill": "understand",
-      "question": "Em Números 16:3, toque a palavra que marca a relação no texto.",
-      "prompt": "Em Números 16:3, toque a palavra que marca a relação no texto.",
-      "cue": "Em Números 16:3, toque a palavra que marca a relação no texto.",
+      "question": "Em Números 16:3, toque a palavra que abre a acusação contra Moisés e Arão.",
+      "prompt": "Em Números 16:3, toque a palavra que abre a acusação contra Moisés e Arão.",
+      "cue": "Em Números 16:3, toque a palavra que abre a acusação contra Moisés e Arão.",
       "verseRef": "Números 16:3",
       "passageText": "E se reuniram contra Moisés e contra Arão e lhes disseram: Basta! Para vocês, pois toda esta congregação é santa, e cada um deles é santo, e o Senhor está no meio deles; por que, então, vocês se exaltam sobre a congregação do Senhor?",
       "options": [
         {
           "id": "a",
-          "text": "reuniram"
+          "text": "santa"
         },
         {
           "id": "b",
-          "text": "pois"
+          "text": "Basta"
         },
         {
           "id": "c",
-          "text": "contra"
+          "text": "meio"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "pois",
-      "feedbackCorrect": "O versículo destaca pois.",
+      "evidenceSpan": "Basta!",
+      "feedbackCorrect": "\"Basta!\" mostra a irritação deles.",
       "feedbackWrong": {
-        "a": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
+        "a": "\"Santa\" é o argumento.",
+        "c": "\"Meio\" diz onde está o Senhor."
       },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
+      "hint": "Procure a exclamação que inicia a fala.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (16:3).",
       "evidence": [
         "Números 16:3"
       ]
@@ -484,42 +470,42 @@
       "difficulty": "caminhada",
       "type": "choice",
       "skill": "understand",
-      "question": "Segundo Números 16:4, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Números 16:4, o que o texto apresenta com clareza.",
-      "cue": "Segundo Números 16:4, o que o texto apresenta com clareza.",
-      "verseRef": "Números 16:4",
-      "passageText": "E ao ouvir isso, Moisés prostrou-se com o rosto em terra.",
+      "question": "Em Números 16:3–4, como Moisés reage à acusação?",
+      "prompt": "Em Números 16:3–4, como Moisés reage à acusação?",
+      "cue": "Em Números 16:3–4, como Moisés reage à acusação?",
+      "verseRef": "Números 16:3–4",
+      "passageText": "E se reuniram contra Moisés e contra Arão e lhes disseram: Basta! Para vocês, pois toda esta congregação é santa, e cada um deles é santo, e o Senhor está no meio deles; por que, então, vocês se exaltam sobre a congregação do Senhor? E ao ouvir isso, Moisés prostrou-se com o rosto em terra.",
       "options": [
         {
           "id": "a",
-          "text": "Nada de concreto acontece no trecho"
+          "text": "Ele se humilha em vez de revidar"
         },
         {
           "id": "b",
-          "text": "O texto mostra: ao ouvir isso, Moisés prostrou-se com o rosto em terra"
+          "text": "Ele manda prender os acusadores"
         },
         {
           "id": "c",
-          "text": "Os personagens fogem de toda decisão"
+          "text": "Ele foge para a tenda da congregação"
         },
         {
           "id": "d",
-          "text": "O texto apaga o nome de Deus da cena"
+          "text": "Ele concorda que se exaltou"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "E ao ouvir isso, Moisés prostrou-se com o rosto em terra.",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "Moisés prostrou-se com o rosto em terra",
+      "feedbackCorrect": "Moisés se prostra diante da acusação.",
       "feedbackWrong": {
-        "a": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
+        "b": "Ninguém é preso.",
+        "c": "Ele fica diante deles.",
+        "d": "Ele não concorda."
       },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
+      "hint": "Compare o tom da acusação com o gesto de Moisés.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (16:3–4).",
       "evidence": [
-        "Números 16:4"
+        "Números 16:3–4"
       ]
     },
     {
@@ -529,41 +515,41 @@
       "difficulty": "caminhada",
       "type": "order",
       "skill": "understand",
-      "question": "Como avança o movimento desta cena.",
-      "prompt": "Como avança o movimento desta cena.",
-      "cue": "Como avança o movimento desta cena.",
-      "verseRef": "Números 16:1",
-      "passageText": "Corá, filho de Isar, filho de Coate, da tribo de Levi, uniu-se a Datã e Abirão, filhos de Eliabe, e a Om, filho de Pelete, da tribo de Rúben.",
+      "question": "Como avança Números 16:5–6?",
+      "prompt": "Como avança Números 16:5–6?",
+      "cue": "Como avança Números 16:5–6?",
+      "verseRef": "Números 16:5–6",
+      "passageText": "E falou a Corá e a toda a sua congregação dizendo: Amanhã pela manhã, o Senhor fará saber quem é Seu e quem é o santo que fará chegar a Ele; aquele a quem escolher fará chegar a Ele. Fazei o seguinte: tomai vós incensários, Corá e toda a sua congregação.",
       "options": [
         {
           "id": "a",
-          "text": "Corá filho de isar filho"
+          "text": "Manda tomar incensários para a prova"
         },
         {
           "id": "b",
-          "text": "E levantaram se diante de moisés"
+          "text": "Moisés fala a Corá e ao seu grupo"
         },
         {
           "id": "c",
-          "text": "E se reuniram contra moisés"
+          "text": "Diz que o Senhor mostrará o escolhido"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "b",
       "correctOrder": [
-        "a",
         "b",
-        "c"
+        "c",
+        "a"
       ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "Corá",
-      "feedbackCorrect": "Os movimentos seguem a ordem do texto.",
+      "correctAnswer": "b,c,a",
+      "evidenceSpan": "tomai vós incensários",
+      "feedbackCorrect": "Fala, princípio, prova.",
       "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
+        "default": "A prova concretiza o princípio."
       },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do texto.",
+      "hint": "Pense em como a escolha será mostrada.",
+      "learningObjective": "Reconhecer a sequência do texto (16:5–6).",
       "evidence": [
-        "Números 16:1"
+        "Números 16:5–6"
       ]
     },
     {
@@ -573,38 +559,38 @@
       "difficulty": "caminhada",
       "type": "complete",
       "skill": "understand",
-      "question": "Em Números 16:5, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Números 16:5, complete a palavra que o texto usa com peso.",
-      "cue": "Em Números 16:5, complete a palavra que o texto usa com peso.",
-      "verseRef": "Números 16:5",
-      "passageText": "E falou a Corá e a toda a sua congregação dizendo: Amanhã pela manhã, o Senhor fará saber quem é Seu e quem é o santo que fará chegar a Ele; aquele a quem escolher fará chegar a Ele.",
-      "template": "E ___ a Corá e a toda a sua congregação dizendo: Amanhã pela manhã, o Senhor fará saber quem é Seu e quem é o santo que fará chegar a Ele; aquele a quem escolher fará chegar a Ele.",
+      "question": "Em Números 16:2: \"príncipes da congregação, escolhidos da multidão, homens de ___.\"",
+      "prompt": "Em Números 16:2: \"príncipes da congregação, escolhidos da multidão, homens de ___.\"",
+      "cue": "Em Números 16:2: \"príncipes da congregação, escolhidos da multidão, homens de ___.\"",
+      "verseRef": "Números 16:2",
+      "passageText": "E levantaram-se diante de Moisés duzentos e cinquenta homens dos filhos de Israel, príncipes da congregação, escolhidos da multidão, homens de renome.",
+      "template": "E levantaram-se diante de Moisés duzentos e cinquenta homens dos filhos de Israel, príncipes da congregação, escolhidos da multidão, homens de ___.",
       "options": [
         {
           "id": "a",
-          "text": "filho"
+          "text": "guerra"
         },
         {
           "id": "b",
-          "text": "Corá"
+          "text": "renome"
         },
         {
           "id": "c",
-          "text": "falou"
+          "text": "idade"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "falou",
-      "feedbackCorrect": "A palavra do versículo é falou.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "homens de renome",
+      "feedbackCorrect": "Eram líderes conhecidos.",
       "feedbackWrong": {
-        "a": "Essa palavra não é a que o versículo usa aqui.",
-        "b": "Essa palavra não é a que o versículo usa aqui."
+        "a": "Guerra não descreve o grupo aqui.",
+        "c": "Idade não é o destaque."
       },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
+      "hint": "Ligue a \"príncipes\" e \"escolhidos da multidão\".",
+      "learningObjective": "Lembrar a palavra exata do versículo (16:2).",
       "evidence": [
-        "Números 16:5"
+        "Números 16:2"
       ]
     },
     {
@@ -614,45 +600,46 @@
       "difficulty": "caminhada",
       "type": "connect",
       "skill": "understand",
-      "question": "O que liga Números 16:1 a Deuteronômio 18:18.",
-      "prompt": "O que liga Números 16:1 a Deuteronômio 18:18.",
-      "cue": "O que liga Números 16:1 a Deuteronômio 18:18.",
-      "verseRef": "Números 16:1",
-      "passageText": "Corá, filho de Isar, filho de Coate, da tribo de Levi, uniu-se a Datã e Abirão, filhos de Eliabe, e a Om, filho de Pelete, da tribo de Rúben.",
+      "question": "O que liga Números 16:5 a Hebreus 5:4?",
+      "prompt": "O que liga Números 16:5 a Hebreus 5:4?",
+      "cue": "O que liga Números 16:5 a Hebreus 5:4?",
+      "verseRef": "Números 16:5",
+      "passageText": "E falou a Corá e a toda a sua congregação dizendo: Amanhã pela manhã, o Senhor fará saber quem é Seu e quem é o santo que fará chegar a Ele; aquele a quem escolher fará chegar a Ele.",
       "passageA": {
-        "ref": "Números 16:1",
-        "text": "Corá, filho de Isar, filho de Coate, da tribo de Levi, uniu-se a Datã e Abirão, filhos de Eliabe, e a Om, filho de Pelete, da tribo de Rúben."
+        "ref": "Números 16:5",
+        "text": "o Senhor fará saber quem é Seu"
       },
       "passageB": {
-        "ref": "Deuteronômio 18:18",
-        "text": "Levantarei para eles um profeta do meio de seus irmãos, semelhante a você, e porei as minhas palavras na sua boca; ele lhes dirá tudo o que eu lhe ordenar."
+        "ref": "Hebreus 5:4",
+        "text": "E ninguém toma essa honra para si a não ser aquele que é chamado por Deus, como ocorreu com Arão."
       },
       "options": [
         {
           "id": "a",
-          "text": "Profeta como Moisés"
+          "text": "Sacerdócio comprado com ofertas"
         },
         {
           "id": "b",
-          "text": "Negação de Deus"
+          "text": "Todos podem ser sumo sacerdote"
         },
         {
           "id": "c",
-          "text": "Ausência de sentido"
+          "text": "Ninguém toma a honra para si"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Corá",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "quem é Seu",
+      "feedbackCorrect": "Hebreus diz que o chamado vem de Deus.",
       "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
+        "a": "Não se compra o chamado.",
+        "b": "Hebreus nega isso."
       },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
+      "hint": "Veja quem chama o sacerdote em Hebreus.",
+      "learningObjective": "Ligar o versículo ao seu contexto (16:5).",
       "evidence": [
-        "Números 16:1"
+        "Números 16:5",
+        "Hebreus 5:4"
       ]
     },
     {
@@ -662,11 +649,11 @@
       "difficulty": "profundezas",
       "type": "true_false",
       "skill": "interpret",
-      "question": "O texto permite concluir que Deus está ausente e indiferente.",
-      "prompt": "O texto permite concluir que Deus está ausente e indiferente.",
-      "cue": "O texto permite concluir que Deus está ausente e indiferente.",
-      "verseRef": "Números 16:7",
-      "passageText": "E, amanhã, acendam fogo sobre eles e lancem incenso diante do Senhor; o homem que o Senhor escolher, este será o santo; basta para vocês, filhos de Levi.",
+      "question": "Em Números 16:3, Corá defende apenas a santidade do povo, sem querer nada para si.",
+      "prompt": "Em Números 16:3, Corá defende apenas a santidade do povo, sem querer nada para si.",
+      "cue": "Em Números 16:3, Corá defende apenas a santidade do povo, sem querer nada para si.",
+      "verseRef": "Números 16:3",
+      "passageText": "E se reuniram contra Moisés e contra Arão e lhes disseram: Basta! Para vocês, pois toda esta congregação é santa, e cada um deles é santo, e o Senhor está no meio deles; por que, então, vocês se exaltam sobre a congregação do Senhor?",
       "options": [
         {
           "id": "true",
@@ -679,15 +666,15 @@
       ],
       "correctOptionId": "false",
       "correctAnswer": "false",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
+      "evidenceSpan": "por que, então, vocês se exaltam",
+      "feedbackCorrect": "A fala esconde o desejo do sacerdócio.",
       "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
+        "true": "Moisés diz \"basta para vocês, filhos de Levi\"."
       },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Números 16:7 afirma.",
+      "hint": "Compare a fala de Corá com o “basta” que Moisés devolve.",
+      "learningObjective": "Julgar uma afirmação pelo texto (16:3).",
       "evidence": [
-        "Números 16:7"
+        "Números 16:3"
       ]
     },
     {
@@ -697,37 +684,37 @@
       "difficulty": "profundezas",
       "type": "find_in_text",
       "skill": "interpret",
-      "question": "Em Números 16:6, toque o trecho que sustenta a leitura do texto.",
-      "prompt": "Em Números 16:6, toque o trecho que sustenta a leitura do texto.",
-      "cue": "Em Números 16:6, toque o trecho que sustenta a leitura do texto.",
-      "verseRef": "Números 16:6",
-      "passageText": "Fazei o seguinte: tomai vós incensários, Corá e toda a sua congregação.",
+      "question": "Em Números 16:7, toque o que mostra que os levitas queriam mais do que tinham.",
+      "prompt": "Em Números 16:7, toque o que mostra que os levitas queriam mais do que tinham.",
+      "cue": "Em Números 16:7, toque o que mostra que os levitas queriam mais do que tinham.",
+      "verseRef": "Números 16:7",
+      "passageText": "E, amanhã, acendam fogo sobre eles e lancem incenso diante do Senhor; o homem que o Senhor escolher, este será o santo; basta para vocês, filhos de Levi.",
       "options": [
         {
           "id": "a",
-          "text": "seguinte"
+          "text": "incenso"
         },
         {
           "id": "b",
-          "text": "Fazei"
+          "text": "fogo"
         },
         {
           "id": "c",
-          "text": "tomai"
+          "text": "basta para vocês"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "Fazei",
-      "feedbackCorrect": "O versículo destaca Fazei.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "basta para vocês, filhos de Levi",
+      "feedbackCorrect": "Moisés devolve o \"basta\" aos levitas.",
       "feedbackWrong": {
-        "a": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
+        "a": "Incenso é parte da prova.",
+        "b": "Fogo vai nos incensários."
       },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
+      "hint": "Veja a frase que ecoa a acusação deles.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (16:7).",
       "evidence": [
-        "Números 16:6"
+        "Números 16:7"
       ]
     },
     {
@@ -737,40 +724,40 @@
       "difficulty": "profundezas",
       "type": "choice",
       "skill": "interpret",
-      "question": "Segundo Números 16:5, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Números 16:5, o que o texto apresenta com clareza.",
-      "cue": "Segundo Números 16:5, o que o texto apresenta com clareza.",
+      "question": "Que leitura Números 16:5 sustenta sobre o sacerdócio?",
+      "prompt": "Que leitura Números 16:5 sustenta sobre o sacerdócio?",
+      "cue": "Que leitura Números 16:5 sustenta sobre o sacerdócio?",
       "verseRef": "Números 16:5",
       "passageText": "E falou a Corá e a toda a sua congregação dizendo: Amanhã pela manhã, o Senhor fará saber quem é Seu e quem é o santo que fará chegar a Ele; aquele a quem escolher fará chegar a Ele.",
       "options": [
         {
           "id": "a",
-          "text": "Nada de concreto acontece no trecho"
+          "text": "Todos podem chegar ao altar se quiserem"
         },
         {
           "id": "b",
-          "text": "O texto mostra: falou a Corá e a toda a sua congregação dizendo: Amanhã pela"
+          "text": "Quem se chega a Deus é quem ele escolhe"
         },
         {
           "id": "c",
-          "text": "Os personagens fogem de toda decisão"
+          "text": "O mais famoso deve ser o sacerdote"
         },
         {
           "id": "d",
-          "text": "O texto apaga o nome de Deus da cena"
+          "text": "A maioria decide quem é o santo"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "E falou a Corá e a toda a sua congregação dizendo: Amanhã",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
+      "evidenceSpan": "aquele a quem escolher fará chegar a Ele",
+      "feedbackCorrect": "A escolha é de Deus, não do grupo.",
       "feedbackWrong": {
-        "a": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
+        "a": "O texto restringe.",
+        "c": "A fama não conta.",
+        "d": "A maioria não decide."
       },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
+      "hint": "Veja quem faz chegar a Deus.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (16:5).",
       "evidence": [
         "Números 16:5"
       ]
@@ -782,41 +769,41 @@
       "difficulty": "profundezas",
       "type": "order",
       "skill": "interpret",
-      "question": "Qual sequência mostra a lógica do texto.",
-      "prompt": "Qual sequência mostra a lógica do texto.",
-      "cue": "Qual sequência mostra a lógica do texto.",
-      "verseRef": "Números 16:1",
-      "passageText": "Corá, filho de Isar, filho de Coate, da tribo de Levi, uniu-se a Datã e Abirão, filhos de Eliabe, e a Om, filho de Pelete, da tribo de Rúben.",
+      "question": "Qual sequência mostra a lógica de Números 16:2–3?",
+      "prompt": "Qual sequência mostra a lógica de Números 16:2–3?",
+      "cue": "Qual sequência mostra a lógica de Números 16:2–3?",
+      "verseRef": "Números 16:2–3",
+      "passageText": "E levantaram-se diante de Moisés duzentos e cinquenta homens dos filhos de Israel, príncipes da congregação, escolhidos da multidão, homens de renome. E se reuniram contra Moisés e contra Arão e lhes disseram: Basta! Para vocês, pois toda esta congregação é santa, e cada um deles é santo, e o Senhor está no meio deles; por que, então, vocês se exaltam sobre a congregação do Senhor?",
       "options": [
         {
           "id": "a",
-          "text": "A cena apresenta a situação"
+          "text": "Acusam Moisés e Arão de se exaltar"
         },
         {
           "id": "b",
-          "text": "Alguém age ou decide no relato"
+          "text": "Líderes famosos se levantam juntos"
         },
         {
           "id": "c",
-          "text": "O trecho chega ao desfecho"
+          "text": "Eles alegam que todos são santos"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "b",
       "correctOrder": [
-        "a",
         "b",
-        "c"
+        "c",
+        "a"
       ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "Corá",
-      "feedbackCorrect": "A lógica vai da situação ao desfecho.",
+      "correctAnswer": "b,c,a",
+      "evidenceSpan": "vocês se exaltam",
+      "feedbackCorrect": "Força, argumento, acusação.",
       "feedbackWrong": {
-        "default": "Comece pela situação do relato."
+        "default": "A acusação é o alvo do argumento."
       },
-      "hint": "Da situação ao desfecho.",
-      "learningObjective": "Ver o encadeamento do texto.",
+      "hint": "Pense no que o argumento quer provar.",
+      "learningObjective": "Reconhecer a sequência do texto (16:2–3).",
       "evidence": [
-        "Números 16:1"
+        "Números 16:2–3"
       ]
     },
     {
@@ -826,38 +813,38 @@
       "difficulty": "profundezas",
       "type": "complete",
       "skill": "interpret",
-      "question": "Em Números 16:5, qual palavra completa o sentido do trecho.",
-      "prompt": "Em Números 16:5, qual palavra completa o sentido do trecho.",
-      "cue": "Em Números 16:5, qual palavra completa o sentido do trecho.",
-      "verseRef": "Números 16:5",
-      "passageText": "E falou a Corá e a toda a sua congregação dizendo: Amanhã pela manhã, o Senhor fará saber quem é Seu e quem é o santo que fará chegar a Ele; aquele a quem escolher fará chegar a Ele.",
-      "template": "E falou a Corá e a ___ a sua congregação dizendo: Amanhã pela manhã, o Senhor fará saber quem é Seu e quem é o santo que fará chegar a Ele; aquele a quem escolher fará chegar a Ele.",
+      "question": "Em Números 16:3: \"e o Senhor está no ___ deles; por que, então, vocês se exaltam sobre a congregação do Senhor?\"",
+      "prompt": "Em Números 16:3: \"e o Senhor está no ___ deles; por que, então, vocês se exaltam sobre a congregação do Senhor?\"",
+      "cue": "Em Números 16:3: \"e o Senhor está no ___ deles; por que, então, vocês se exaltam sobre a congregação do Senhor?\"",
+      "verseRef": "Números 16:3",
+      "passageText": "E se reuniram contra Moisés e contra Arão e lhes disseram: Basta! Para vocês, pois toda esta congregação é santa, e cada um deles é santo, e o Senhor está no meio deles; por que, então, vocês se exaltam sobre a congregação do Senhor?",
+      "template": "E se reuniram contra Moisés e contra Arão e lhes disseram: Basta! Para vocês, pois toda esta congregação é santa, e cada um deles é santo, e o Senhor está no ___ deles; por que, então, vocês se exaltam sobre a congregação do Senhor?",
       "options": [
         {
           "id": "a",
-          "text": "toda"
+          "text": "lugar"
         },
         {
           "id": "b",
-          "text": "filho"
+          "text": "alto"
         },
         {
           "id": "c",
-          "text": "Corá"
+          "text": "meio"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "toda",
-      "feedbackCorrect": "A palavra do versículo é toda.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "está no meio deles",
+      "feedbackCorrect": "O argumento usa a presença de Deus no povo.",
       "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
+        "a": "\"Lugar\" não completa a ideia.",
+        "b": "\"Alto\" muda o sentido."
       },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
+      "hint": "Lembre onde o tabernáculo ficava no acampamento.",
+      "learningObjective": "Lembrar a palavra exata do versículo (16:3).",
       "evidence": [
-        "Números 16:5"
+        "Números 16:3"
       ]
     },
     {
@@ -867,45 +854,46 @@
       "difficulty": "profundezas",
       "type": "connect",
       "skill": "interpret",
-      "question": "O que liga Números 16:1 a Êxodo 32:26.",
-      "prompt": "O que liga Números 16:1 a Êxodo 32:26.",
-      "cue": "O que liga Números 16:1 a Êxodo 32:26.",
+      "question": "O que liga Números 16:1 a Judas 1:11?",
+      "prompt": "O que liga Números 16:1 a Judas 1:11?",
+      "cue": "O que liga Números 16:1 a Judas 1:11?",
       "verseRef": "Números 16:1",
       "passageText": "Corá, filho de Isar, filho de Coate, da tribo de Levi, uniu-se a Datã e Abirão, filhos de Eliabe, e a Om, filho de Pelete, da tribo de Rúben.",
       "passageA": {
         "ref": "Números 16:1",
-        "text": "Corá, filho de Isar, filho de Coate, da tribo de Levi, uniu-se a Datã e Abirão, filhos de Eliabe, e a Om, filho de Pelete, da tribo de Rúben."
+        "text": "Corá, filho de Isar"
       },
       "passageB": {
-        "ref": "Êxodo 32:26",
-        "text": "Moisés levantou-se à porta do acampamento e disse: Quem é do Senhor, venha até mim. Então, se reuniram a ele todos os filhos de Levi."
+        "ref": "Judas 1:11",
+        "text": "Ai deles! Porque se deixaram levar pelo caminho de Caim, e, movidos de ganância, se precipitaram no erro de Balaão, e pereceram na revolta de Corá."
       },
       "options": [
         {
           "id": "a",
-          "text": "Levi se põe com o Senhor"
+          "text": "A contradição de Corá"
         },
         {
           "id": "b",
-          "text": "Negação de Deus"
+          "text": "A obediência de Corá"
         },
         {
           "id": "c",
-          "text": "Ausência de sentido"
+          "text": "A vitória de Corá"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
-      "evidenceSpan": "Corá",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
+      "evidenceSpan": "Corá, filho de Isar",
+      "feedbackCorrect": "Judas usa Corá como exemplo de rebeldia.",
       "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
+        "b": "Corá não obedece.",
+        "c": "Corá perece."
       },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
+      "hint": "Veja como Judas cita Corá.",
+      "learningObjective": "Ligar o versículo ao seu contexto (16:1).",
       "evidence": [
-        "Números 16:1"
+        "Números 16:1",
+        "Judas 1:11"
       ]
     }
   ]

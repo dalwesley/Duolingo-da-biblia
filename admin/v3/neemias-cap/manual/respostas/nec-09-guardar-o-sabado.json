@@ -1,712 +1,709 @@
 {
-  "study": {
-    "passageRef": "Neemias 13:15–20",
-    "passages": [
-      {
-        "ref": "Neemias 13:15–20"
-      },
-      {
-        "ref": "Neemias 13:21–22"
-      }
-    ],
-    "context": "Cena de Guardar o sábado: o texto acompanha personagens e decisões diante de Deus.",
-    "keyword": "Deus",
-    "keywordGloss": "Nome ou título central neste trecho.",
-    "focusQuestion": "O que esta cena pede de você diante de Deus?",
-    "reflectionPrompts": [
-      "Guardar o sábado",
-      "Fidelidade",
-      "Decisão"
-    ],
-    "facts": [
-      {
-        "text": "Nos dias em que vi em Judá aqueles.",
-        "evidenceRef": "Neemias 13:15",
-        "evidenceSpan": "Nos dias em que vi em Judá aqueles"
-      },
-      {
-        "text": "Também.",
-        "evidenceRef": "Neemias 13:16",
-        "evidenceSpan": "Também"
-      },
-      {
-        "text": "Então.",
-        "evidenceRef": "Neemias 13:17",
-        "evidenceSpan": "Então"
-      },
-      {
-        "text": "Acaso.",
-        "evidenceRef": "Neemias 13:18",
-        "evidenceSpan": "Acaso"
-      },
-      {
-        "text": "Aconteceu.",
-        "evidenceRef": "Neemias 13:19",
-        "evidenceSpan": "Aconteceu"
-      },
-      {
-        "text": "Então.",
-        "evidenceRef": "Neemias 13:20",
-        "evidenceSpan": "Então"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "Deus",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "dias",
-        "gloss": "Termo que carrega o sentido desta cena."
-      },
-      {
-        "term": "Judá",
-        "gloss": "Termo que carrega o sentido desta cena."
-      }
-    ],
-    "structure": [
-      {
-        "label": "Nos dias em que vi em",
-        "evidenceRef": "Neemias 13:15"
-      },
-      {
-        "label": "Também havia tírios morando ali",
-        "evidenceRef": "Neemias 13:16"
-      },
-      {
-        "label": "Então contendi com os nobres",
-        "evidenceRef": "Neemias 13:17"
-      },
-      {
-        "label": "Acaso não fizeram assim seus pais",
-        "evidenceRef": "Neemias 13:18"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"Também\".",
-        "marker": "Também",
-        "evidenceRef": "Neemias 13:16"
-      },
-      {
-        "kind": "resultado",
-        "text": "O texto liga as partes com \"Então\".",
-        "marker": "Então",
-        "evidenceRef": "Neemias 13:17"
-      },
-      {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"antes\".",
-        "marker": "antes",
-        "evidenceRef": "Neemias 13:19"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "2 Crônicas 7:14",
-        "bridge": "Povo que se humilha"
-      },
-      {
-        "ref": "Isaías 58:12",
-        "bridge": "Reparador de muros"
-      },
-      {
-        "ref": "Salmos 122:7",
-        "bridge": "Paz nos muros"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O trecho é só história humana, sem ação de Deus.",
-        "why": "O texto nomeia o Senhor e suas obras no meio do relato."
-      },
-      {
-        "text": "Os personagens agem sem risco nem escolha real.",
-        "why": "O relato mostra decisões custosas e consequências claras."
-      },
-      {
-        "text": "Qualquer leitura serve, mesmo contra as palavras do texto.",
-        "why": "As afirmações do texto são concretas e verificáveis no versículo."
-      }
-    ],
-    "centralInsight": "Santificai o dia de sábado: fechei as portas para que não haja carga no dia santo.",
-    "anchorQuestion": "O que Neemias 13:15 destaca neste trecho?"
+ "study": {
+  "passageRef": "Neemias 13:15–20",
+  "passages": [
+   {
+    "ref": "Neemias 13:15–20"
+   },
+   {
+    "ref": "Neemias 13:21–22"
+   }
+  ],
+  "context": "Neemias voltou a Jerusalém depois de um tempo na corte do rei e encontrou o pacto sendo quebrado. Uma das falhas era o comércio no sábado.",
+  "keyword": "Sábado",
+  "keywordGloss": "O dia santo de descanso, que Neemias protege fechando as portas ao comércio.",
+  "focusQuestion": "O que tem invadido o tempo que você separou para Deus?",
+  "reflectionPrompts": [
+   "O sábado profanado",
+   "As portas fechadas",
+   "Lembra-te de mim"
+  ],
+  "facts": [
+   {
+    "text": "Em Judá, pisavam lagares e traziam cargas no sábado.",
+    "evidenceRef": "Neemias 13:15",
+    "evidenceSpan": "aqueles que pisavam lagares no sábado"
+   },
+   {
+    "text": "Tírios vendiam peixes e mercadorias no sábado.",
+    "evidenceRef": "Neemias 13:16",
+    "evidenceSpan": "no sábado vendiam aos filhos de Judá em Jerusalém"
+   },
+   {
+    "text": "Neemias confrontou os nobres de Judá.",
+    "evidenceRef": "Neemias 13:17",
+    "evidenceSpan": "contendi com os nobres de Judá"
+   },
+   {
+    "text": "Ele mandou fechar as portas antes do sábado.",
+    "evidenceRef": "Neemias 13:19",
+    "evidenceSpan": "ordenei que as portas de Jerusalém fossem fechadas"
+   },
+   {
+    "text": "Depois da advertência, não vieram mais no sábado.",
+    "evidenceRef": "Neemias 13:21",
+    "evidenceSpan": "Desde então não vieram mais no sábado"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "lagares",
+    "gloss": "Tanques onde se pisavam uvas para fazer vinho."
+   },
+   {
+    "term": "profanando",
+    "gloss": "Tratando como comum o que é santo."
+   },
+   {
+    "term": "tírios",
+    "gloss": "Comerciantes de Tiro, cidade fenícia do litoral."
+   }
+  ],
+  "structure": [
+   {
+    "label": "O sábado profanado",
+    "evidenceRef": "Neemias 13:15–16"
+   },
+   {
+    "label": "O confronto com os nobres",
+    "evidenceRef": "Neemias 13:17–18"
+   },
+   {
+    "label": "As portas fechadas",
+    "evidenceRef": "Neemias 13:19–21"
+   },
+   {
+    "label": "A oração de Neemias",
+    "evidenceRef": "Neemias 13:22"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "propósito",
+    "text": "Põe moços nas portas para que nenhuma carga entre no sábado.",
+    "marker": "para que",
+    "evidenceRef": "Neemias 13:19"
+   },
+   {
+    "kind": "resultado",
+    "text": "Depois da advertência, os comerciantes não vêm mais no sábado.",
+    "marker": "Desde então",
+    "evidenceRef": "Neemias 13:21"
+   },
+   {
+    "kind": "causa",
+    "text": "O mal veio porque os pais agiram assim.",
+    "marker": null,
+    "evidenceRef": "Neemias 13:18"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "Jeremias 17:21",
+    "bridge": "Não introduzir fardos pelas portas"
+   },
+   {
+    "ref": "Salmos 51:1",
+    "bridge": "Perdão pela multidão das misericórdias"
+   },
+   {
+    "ref": "Isaías 58:13",
+    "bridge": "Chamar o sábado de deleitoso"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "Só estrangeiros quebravam o sábado.",
+    "why": "Os de Judá também pisavam lagares e compravam no sábado (13:15–16)."
+   },
+   {
+    "text": "Neemias apenas pregou contra o comércio.",
+    "why": "Ele fechou as portas e pôs guardas nelas (13:19)."
+   },
+   {
+    "text": "Neemias confia só no que fez.",
+    "why": "Ele pede perdão segundo a misericórdia de Deus (13:22)."
+   }
+  ],
+  "centralInsight": "Santificai o dia de sábado: fechei as portas para que não haja carga no dia santo.",
+  "anchorQuestion": "O que Neemias fez para proteger o sábado?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Neemias 13:19, Neemias mandou fechar as portas de Jerusalém antes do sábado.",
+   "verseRef": "Neemias 13:19",
+   "correctOptionId": "true",
+   "evidenceSpan": "ordenei que as portas de Jerusalém fossem fechadas",
+   "feedbackCorrect": "Ao cair da tarde, as portas são fechadas para proteger o sábado.",
+   "feedbackWrong": {
+    "false": "Releia 13:19: \"ordenei que as portas de Jerusalém fossem fechadas\"."
+   },
+   "hint": "Veja o que Neemias ordenou.",
+   "learningObjective": "Observar a ação de Neemias.",
+   "evidence": [
+    "Neemias 13:19"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Neemias 13:16, toque o povo estrangeiro que vendia peixes no sábado.",
+   "verseRef": "Neemias 13:16",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Em Neemias 13:15, o texto inclui Nos dias em que vi em Judá aqueles.",
-      "verseRef": "Neemias 13:15",
-      "correctOptionId": "true",
-      "evidenceSpan": "Nos dias em que vi em Judá aqueles",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Neemias 13:15 afirma.",
-      "evidence": [
-        "Neemias 13:15"
-      ]
+     "id": "a",
+     "text": "filhos de Judá"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Neemias 13:15, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Neemias 13:15",
-      "options": [
-        {
-          "id": "a",
-          "text": "dias"
-        },
-        {
-          "id": "b",
-          "text": "Judá"
-        },
-        {
-          "id": "c",
-          "text": "aqueles"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "dias",
-      "feedbackCorrect": "O versículo destaca dias.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Neemias 13:15"
-      ]
+     "id": "b",
+     "text": "tírios"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Neemias 13:17, o que o texto apresenta com clareza.",
-      "verseRef": "Neemias 13:17",
-      "options": [
-        {
-          "id": "a",
-          "text": "Então"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total sem nenhuma fala"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer personagem"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de agir no relato"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Neemias 13:17"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Neemias 13:16 na ordem do texto.",
-      "verseRef": "Neemias 13:16",
-      "options": [
-        {
-          "id": "a",
-          "text": "Também havia tírios morando"
-        },
-        {
-          "id": "b",
-          "text": "ali"
-        },
-        {
-          "id": "c",
-          "text": "e toda sorte de mercadorias"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Também havia tírios morando",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Neemias 13:16"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Neemias 13:18, complete a palavra que o texto usa com peso.",
-      "verseRef": "Neemias 13:18",
-      "options": [
-        {
-          "id": "a",
-          "text": "Acaso"
-        },
-        {
-          "id": "b",
-          "text": "Nos"
-        },
-        {
-          "id": "c",
-          "text": "dias"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Acaso",
-      "feedbackCorrect": "A palavra do versículo é Acaso.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Neemias 13:18"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Neemias 13:15 comunica que se liga a este contexto.",
-      "verseRef": "Neemias 13:15",
-      "passageA": {
-        "ref": "Neemias 13:15"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Cena de Guardar o sábado: o texto acompanha personagens e decisões diante de Deus."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Relato ligado ao contexto"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Nos",
-      "feedbackCorrect": "O versículo conversa com o contexto da cena.",
-      "feedbackWrong": {
-        "b": "O texto chama a enfrentar, não a fugir.",
-        "c": "O texto fala no meio da história, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Neemias 13:15"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Neemias 13:16, o texto trata as ideias como desconexas, sem ligação.",
-      "verseRef": "Neemias 13:16",
-      "correctOptionId": "false",
-      "evidenceSpan": "Também",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Neemias 13:16 afirma.",
-      "evidence": [
-        "Neemias 13:16"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Neemias 13:16, toque a palavra que marca a relação no texto.",
-      "verseRef": "Neemias 13:16",
-      "options": [
-        {
-          "id": "a",
-          "text": "Também"
-        },
-        {
-          "id": "b",
-          "text": "havia"
-        },
-        {
-          "id": "c",
-          "text": "tírios"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Também",
-      "feedbackCorrect": "O versículo destaca Também.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Neemias 13:16"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Segundo Neemias 13:18, o que o texto apresenta com clareza.",
-      "verseRef": "Neemias 13:18",
-      "options": [
-        {
-          "id": "a",
-          "text": "O relato mostra uma decisão concreta"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Acaso",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Neemias 13:18"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Como avança o movimento desta cena.",
-      "verseRef": "Neemias 13:15",
-      "options": [
-        {
-          "id": "a",
-          "text": "Nos dias em que vi em"
-        },
-        {
-          "id": "b",
-          "text": "Também havia tírios morando ali"
-        },
-        {
-          "id": "c",
-          "text": "Então contendi com os nobres"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Nos",
-      "feedbackCorrect": "Os movimentos seguem a ordem do texto.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do texto.",
-      "evidence": [
-        "Neemias 13:15"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Neemias 13:17, complete a palavra que o texto usa com peso.",
-      "verseRef": "Neemias 13:17",
-      "options": [
-        {
-          "id": "a",
-          "text": "Então"
-        },
-        {
-          "id": "b",
-          "text": "Nos"
-        },
-        {
-          "id": "c",
-          "text": "dias"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "A palavra do versículo é Então.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Neemias 13:17"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Neemias 13:15 a 2 Crônicas 7:14.",
-      "verseRef": "Neemias 13:15",
-      "passageA": {
-        "ref": "Neemias 13:15"
-      },
-      "passageB": {
-        "ref": "2 Crônicas 7:14"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Povo que se humilha"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Nos",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Neemias 13:15"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "O texto permite concluir que Deus está ausente e indiferente.",
-      "verseRef": "Neemias 13:22",
-      "correctOptionId": "false",
-      "evidenceSpan": "Também",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Neemias 13:22 afirma.",
-      "evidence": [
-        "Neemias 13:22"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Neemias 13:20, toque o trecho que sustenta a leitura do texto.",
-      "verseRef": "Neemias 13:20",
-      "options": [
-        {
-          "id": "a",
-          "text": "comerciantes"
-        },
-        {
-          "id": "b",
-          "text": "Então"
-        },
-        {
-          "id": "c",
-          "text": "vendedores"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "comerciantes",
-      "feedbackCorrect": "O versículo destaca comerciantes.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Neemias 13:20"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Segundo Neemias 13:19, o que o texto apresenta com clareza.",
-      "verseRef": "Neemias 13:19",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto aponta a ação dos personagens"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Aconteceu",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Neemias 13:19"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência mostra a lógica do texto.",
-      "verseRef": "Neemias 13:15",
-      "options": [
-        {
-          "id": "a",
-          "text": "A cena apresenta a situação"
-        },
-        {
-          "id": "b",
-          "text": "Alguém age ou decide no relato"
-        },
-        {
-          "id": "c",
-          "text": "O trecho chega ao desfecho"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Nos",
-      "feedbackCorrect": "A lógica vai da situação ao desfecho.",
-      "feedbackWrong": {
-        "default": "Comece pela situação do relato."
-      },
-      "hint": "Da situação ao desfecho.",
-      "learningObjective": "Ver o encadeamento do texto.",
-      "evidence": [
-        "Neemias 13:15"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Neemias 13:19, complete a palavra que o texto usa com peso.",
-      "verseRef": "Neemias 13:19",
-      "options": [
-        {
-          "id": "a",
-          "text": "Aconteceu"
-        },
-        {
-          "id": "b",
-          "text": "Nos"
-        },
-        {
-          "id": "c",
-          "text": "dias"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Aconteceu",
-      "feedbackCorrect": "A palavra do versículo é Aconteceu.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Neemias 13:19"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Neemias 13:15 a Isaías 58:12.",
-      "verseRef": "Neemias 13:15",
-      "passageA": {
-        "ref": "Neemias 13:15"
-      },
-      "passageB": {
-        "ref": "Isaías 58:12"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Reparador de muros"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Nos",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Neemias 13:15"
-      ]
+     "id": "c",
+     "text": "peixes"
     }
-  ]
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "Também havia tírios morando ali, que traziam peixes",
+   "feedbackCorrect": "Os tírios traziam peixes e vendiam no sábado.",
+   "feedbackWrong": {
+    "a": "\"Filhos de Judá\" eram os que compravam.",
+    "c": "\"Peixes\" é o que vendiam."
+   },
+   "hint": "Veja quem trazia os peixes para vender aos de Judá.",
+   "learningObjective": "Observar quem vendia.",
+   "evidence": [
+    "Neemias 13:16"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Neemias 13:15, o que Neemias viu em Judá no sábado?",
+   "verseRef": "Neemias 13:15",
+   "options": [
+    {
+     "id": "a",
+     "text": "Pessoas orando juntas no templo de Deus"
+    },
+    {
+     "id": "b",
+     "text": "Pessoas pisando lagares e trazendo cargas"
+    },
+    {
+     "id": "c",
+     "text": "Soldados guardando as portas da cidade"
+    },
+    {
+     "id": "d",
+     "text": "Crianças estudando a Lei de Moisés"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "aqueles que pisavam lagares no sábado e traziam trigo carregado sobre os jumentos",
+   "feedbackCorrect": "Trabalho e comércio no dia santo.",
+   "feedbackWrong": {
+    "a": "O texto fala de trabalho, não de oração.",
+    "c": "Os guardas vêm depois, por ordem de Neemias.",
+    "d": "O texto não fala de estudo."
+   },
+   "hint": "Veja o que estava sobre os jumentos no sábado.",
+   "learningObjective": "Identificar o que Neemias viu.",
+   "evidence": [
+    "Neemias 13:15"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Neemias 13:19b na ordem do texto.",
+   "verseRef": "Neemias 13:19",
+   "options": [
+    {
+     "id": "a",
+     "text": "para que nenhuma carga entrasse"
+    },
+    {
+     "id": "b",
+     "text": "no dia de sábado."
+    },
+    {
+     "id": "c",
+     "text": "Coloquei alguns dos meus moços nas portas"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "a",
+    "b"
+   ],
+   "evidenceSpan": "Coloquei alguns dos meus moços nas portas",
+   "feedbackCorrect": "Neemias põe guardas para que nenhuma carga entre no sábado.",
+   "feedbackWrong": {
+    "default": "Os guardas vêm antes do objetivo."
+   },
+   "hint": "Pense no que os moços de Neemias deviam impedir.",
+   "learningObjective": "Reconhecer a sequência de Neemias 13:19.",
+   "evidence": [
+    "Neemias 13:19"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Neemias 13:17, com quem Neemias contendeu?",
+   "verseRef": "Neemias 13:17",
+   "options": [
+    {
+     "id": "a",
+     "text": "inimigos"
+    },
+    {
+     "id": "b",
+     "text": "nobres"
+    },
+    {
+     "id": "c",
+     "text": "pastores"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "contendi com os nobres de Judá",
+   "feedbackCorrect": "Neemias confronta os líderes do próprio povo.",
+   "feedbackWrong": {
+    "a": "Ele confronta gente de Judá, não inimigos.",
+    "c": "O texto fala dos nobres."
+   },
+   "hint": "Veja que são homens de Judá, não estrangeiros.",
+   "learningObjective": "Lembrar quem foi confrontado.",
+   "evidence": [
+    "Neemias 13:17"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Neemias 13:15 mostra?",
+   "verseRef": "Neemias 13:15",
+   "passageA": {
+    "ref": "Neemias 13:15"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "A Lei mandava guardar o sábado como dia santo, sem trabalho nem comércio."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "O comércio no sábado quebrava a Lei de Deus"
+    },
+    {
+     "id": "b",
+     "text": "Vender no sábado era um costume aprovado"
+    },
+    {
+     "id": "c",
+     "text": "Só os estrangeiros guardavam o sábado"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "protestei contra eles por venderem mantimentos naquele dia",
+   "feedbackCorrect": "Trabalhar e vender no sábado era quebrar a Lei; por isso Neemias protesta.",
+   "feedbackWrong": {
+    "b": "Neemias protesta contra isso.",
+    "c": "Os estrangeiros também vendiam no sábado."
+   },
+   "hint": "Veja por que Neemias protesta.",
+   "learningObjective": "Ligar o protesto à Lei do sábado.",
+   "evidence": [
+    "Neemias 13:15"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Neemias 13:20, os comerciantes desistiram logo e voltaram para casa.",
+   "verseRef": "Neemias 13:20",
+   "correctOptionId": "false",
+   "evidenceSpan": "pernoitaram fora de Jerusalém, uma ou duas vezes",
+   "feedbackCorrect": "Eles insistiram, dormindo fora do muro uma ou duas vezes.",
+   "feedbackWrong": {
+    "true": "Releia 13:20: \"pernoitaram fora de Jerusalém, uma ou duas vezes\"."
+   },
+   "hint": "Veja o que os comerciantes fizeram.",
+   "learningObjective": "Compreender a insistência dos comerciantes.",
+   "evidence": [
+    "Neemias 13:20"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Neemias 13:18, toque quem, segundo Neemias, já tinha agido assim antes.",
+   "verseRef": "Neemias 13:18",
+   "options": [
+    {
+     "id": "a",
+     "text": "seus pais"
+    },
+    {
+     "id": "b",
+     "text": "nosso Deus"
+    },
+    {
+     "id": "c",
+     "text": "Israel"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "não fizeram assim seus pais",
+   "feedbackCorrect": "\"Seus pais\": profanar o sábado repetia o pecado antigo.",
+   "feedbackWrong": {
+    "b": "\"Nosso Deus\" trouxe o mal; não é quem pecou.",
+    "c": "\"Israel\" é quem sofre a ira."
+   },
+   "hint": "Veja a quem Neemias compara os nobres.",
+   "learningObjective": "Reconhecer o argumento histórico.",
+   "evidence": [
+    "Neemias 13:18"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Qual é o argumento de Neemias em Neemias 13:17–18?",
+   "verseRef": "Neemias 13:17–18",
+   "options": [
+    {
+     "id": "a",
+     "text": "O sábado era apenas um costume antigo"
+    },
+    {
+     "id": "b",
+     "text": "Profanar o sábado repete o pecado dos pais"
+    },
+    {
+     "id": "c",
+     "text": "O comércio ajudava a cidade a prosperar"
+    },
+    {
+     "id": "d",
+     "text": "Os pais tinham guardado bem o sábado"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "Acaso, não fizeram assim seus pais",
+   "feedbackCorrect": "O exílio veio por pecados assim; repeti-los traz ira maior.",
+   "feedbackWrong": {
+    "a": "Ele chama a profanação de mal.",
+    "c": "Ele diz que traz mal sobre a cidade.",
+    "d": "É o contrário: os pais profanaram."
+   },
+   "hint": "Veja o que Neemias lembra sobre o mal que veio à cidade.",
+   "learningObjective": "Compreender o argumento de Neemias.",
+   "evidence": [
+    "Neemias 13:17–18"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Neemias 13:20–21?",
+   "verseRef": "Neemias 13:20–21",
+   "options": [
+    {
+     "id": "a",
+     "text": "Eles deixam de vir no sábado"
+    },
+    {
+     "id": "b",
+     "text": "Os comerciantes passam a noite fora do muro"
+    },
+    {
+     "id": "c",
+     "text": "Neemias adverte contra isso"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "c",
+    "a"
+   ],
+   "evidenceSpan": "Desde então não vieram mais no sábado",
+   "feedbackCorrect": "Os comerciantes dormem fora, Neemias adverte e eles deixam de vir.",
+   "feedbackWrong": {
+    "default": "A advertência vem depois de os comerciantes dormirem fora."
+   },
+   "hint": "Pense no que fez os comerciantes desistirem.",
+   "learningObjective": "Compreender o movimento da reforma.",
+   "evidence": [
+    "Neemias 13:20–21"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Neemias 13:19, como deviam ficar as portas de Jerusalém?",
+   "verseRef": "Neemias 13:19",
+   "options": [
+    {
+     "id": "a",
+     "text": "abertas"
+    },
+    {
+     "id": "b",
+     "text": "fechadas"
+    },
+    {
+     "id": "c",
+     "text": "pintadas"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "que as portas de Jerusalém fossem fechadas",
+   "feedbackCorrect": "Portas fechadas: nenhuma carga entraria no sábado.",
+   "feedbackWrong": {
+    "a": "É o contrário do que Neemias ordenou.",
+    "c": "O texto fala de fechar, não de enfeitar."
+   },
+   "hint": "Veja quando a ordem foi dada: ao cair da tarde, antes do sábado.",
+   "learningObjective": "Compreender a medida de Neemias.",
+   "evidence": [
+    "Neemias 13:19"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Neemias 13:19 a Jeremias 17:21?",
+   "verseRef": "Neemias 13:19",
+   "passageA": {
+    "ref": "Neemias 13:19",
+    "text": "para que nenhuma carga entrasse no dia de sábado"
+   },
+   "passageB": {
+    "ref": "Jeremias 17:21"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Não introduzir fardos pelas portas"
+    },
+    {
+     "id": "b",
+     "text": "Carregar fardos só à noite"
+    },
+    {
+     "id": "c",
+     "text": "Abrir as portas ao comércio"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "para que nenhuma carga entrasse no dia de sábado",
+   "feedbackCorrect": "Neemias faz cumprir o que Jeremias já mandava: nada de fardos pelas portas.",
+   "feedbackWrong": {
+    "b": "Jeremias proíbe fardos no sábado.",
+    "c": "Os dois textos fecham as portas ao comércio."
+   },
+   "hint": "Veja o que Jeremias proíbe.",
+   "learningObjective": "Relacionar a medida de Neemias a Jeremias.",
+   "evidence": [
+    "Neemias 13:19"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Neemias 13:22, Neemias apoia o pedido de perdão na misericórdia de Deus.",
+   "verseRef": "Neemias 13:22",
+   "correctOptionId": "true",
+   "evidenceSpan": "perdoa-me segundo a abundância da tua misericórdia",
+   "feedbackCorrect": "Ele pede perdão segundo a abundância da misericórdia de Deus.",
+   "feedbackWrong": {
+    "false": "Releia 13:22: \"perdoa-me segundo a abundância da tua misericórdia\"."
+   },
+   "hint": "Veja em que Neemias se apoia.",
+   "learningObjective": "Interpretar a oração de Neemias.",
+   "evidence": [
+    "Neemias 13:22"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Neemias 13:18, toque o que os nobres traziam sobre Israel ao profanar o sábado.",
+   "verseRef": "Neemias 13:18",
+   "options": [
+    {
+     "id": "a",
+     "text": "esta cidade"
+    },
+    {
+     "id": "b",
+     "text": "ira maior"
+    },
+    {
+     "id": "c",
+     "text": "seus pais"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "vocês ainda trazem uma ira maior sobre Israel",
+   "feedbackCorrect": "\"Ira maior\": repetir o pecado agrava a culpa.",
+   "feedbackWrong": {
+    "a": "\"Esta cidade\" é onde o mal caiu.",
+    "c": "\"Seus pais\" pecaram antes."
+   },
+   "hint": "Compare o mal que veio pelos pais com o que os nobres atraem agora.",
+   "learningObjective": "Sustentar com o texto a gravidade do pecado.",
+   "evidence": [
+    "Neemias 13:18"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura Neemias 13:21 sustenta?",
+   "verseRef": "Neemias 13:21",
+   "options": [
+    {
+     "id": "a",
+     "text": "A firmeza de Neemias acaba com o comércio"
+    },
+    {
+     "id": "b",
+     "text": "Neemias tolera o comércio fora do muro"
+    },
+    {
+     "id": "c",
+     "text": "Os comerciantes venceram a disputa com ele"
+    },
+    {
+     "id": "d",
+     "text": "Neemias pune os comerciantes com prisão"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "Desde então não vieram mais no sábado",
+   "feedbackCorrect": "A advertência firme encerra o comércio no dia santo.",
+   "feedbackWrong": {
+    "b": "Ele os adverte por passarem a noite ali.",
+    "c": "Eles não vieram mais no sábado.",
+    "d": "Ele só ameaça; o texto não fala de prisão."
+   },
+   "hint": "Veja o efeito da advertência.",
+   "learningObjective": "Escolher a leitura que o texto sustenta.",
+   "evidence": [
+    "Neemias 13:21"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra o fim do comércio em Neemias 13:20–21?",
+   "verseRef": "Neemias 13:20–21",
+   "options": [
+    {
+     "id": "a",
+     "text": "Neemias os adverte com firmeza"
+    },
+    {
+     "id": "b",
+     "text": "Eles não voltam mais no sábado"
+    },
+    {
+     "id": "c",
+     "text": "Comerciantes passam a noite fora"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "a",
+    "b"
+   ],
+   "evidenceSpan": "Desde então não vieram mais no sábado",
+   "feedbackCorrect": "Da insistência à advertência e ao fim.",
+   "feedbackWrong": {
+    "default": "A advertência encerra o comércio no sábado."
+   },
+   "hint": "Veja a ameaça que Neemias faz a quem dorme junto ao muro.",
+   "learningObjective": "Ver a firmeza que protege o sábado.",
+   "evidence": [
+    "Neemias 13:20–21"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Neemias 13:22, segundo a abundância de que Neemias pede perdão?",
+   "verseRef": "Neemias 13:22",
+   "options": [
+    {
+     "id": "a",
+     "text": "ira"
+    },
+    {
+     "id": "b",
+     "text": "misericórdia"
+    },
+    {
+     "id": "c",
+     "text": "lei"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "segundo a abundância da tua misericórdia",
+   "feedbackCorrect": "Misericórdia: o reformador termina pedindo graça.",
+   "feedbackWrong": {
+    "a": "Ele pede perdão, não ira.",
+    "c": "Ele pede perdão pela graça, não pela lei."
+   },
+   "hint": "Veja o que Neemias pede: que Deus se lembre dele e o perdoe.",
+   "learningObjective": "Lembrar a base da oração.",
+   "evidence": [
+    "Neemias 13:22"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Neemias 13:22 a Salmos 51:1?",
+   "verseRef": "Neemias 13:22",
+   "passageA": {
+    "ref": "Neemias 13:22",
+    "text": "perdoa-me segundo a abundância da tua misericórdia"
+   },
+   "passageB": {
+    "ref": "Salmos 51:1"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Perdão pela multidão das misericórdias"
+    },
+    {
+     "id": "b",
+     "text": "Perdão pelas boas obras"
+    },
+    {
+     "id": "c",
+     "text": "Perdão sem arrependimento"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "perdoa-me segundo a abundância da tua misericórdia",
+   "feedbackCorrect": "Neemias e Davi pedem perdão apoiados na misericórdia de Deus.",
+   "feedbackWrong": {
+    "b": "Os dois pedem segundo a misericórdia, não as obras.",
+    "c": "Os dois pedem perdão com humildade."
+   },
+   "hint": "Veja em que Davi se apoia.",
+   "learningObjective": "Ligar a oração de Neemias ao salmo.",
+   "evidence": [
+    "Neemias 13:22"
+   ]
+  }
+ ]
 }

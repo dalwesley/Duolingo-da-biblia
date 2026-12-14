@@ -695,35 +695,35 @@
       "difficulty": "profundezas",
       "type": "find_in_text",
       "skill": "interpret",
-      "question": "Em 2 Samuel 18:13, toque o trecho que sustenta a leitura do episódio.",
-      "prompt": "Em 2 Samuel 18:13, toque o trecho que sustenta a leitura do episódio.",
-      "cue": "Em 2 Samuel 18:13, toque o trecho que sustenta a leitura do episódio.",
+      "question": "Em 2 Samuel 18:13, toque por que o soldado não quis matar Absalão.",
+      "prompt": "Em 2 Samuel 18:13, toque por que o soldado não quis matar Absalão.",
+      "cue": "Em 2 Samuel 18:13, toque por que o soldado não quis matar Absalão.",
       "verseRef": "2 Samuel 18:13",
       "passageText": "Se eu tivesse agido traiçoeiramente contra a vida dele, nada disso ficaria oculto ao rei, e você mesmo se oporia a isso.",
       "options": [
         {
           "id": "a",
-          "text": "agido"
+          "text": "traiçoeiramente"
         },
         {
           "id": "b",
-          "text": "contra"
+          "text": "oculto ao rei"
         },
         {
           "id": "c",
-          "text": "traiçoeiramente"
+          "text": "contra a vida"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "agido",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "oculto ao rei",
+      "feedbackCorrect": "Ele sabia que nada ficaria oculto ao rei, que tinha pedido para poupar Absalão.",
       "feedbackWrong": {
-        "b": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
+        "a": "Traiçoeiramente descreve o ato que ele recusou, não o motivo.",
+        "c": "Contra a vida diz o que seria o ato; o motivo vem depois."
       },
-      "hint": "Procure no versículo o trecho pedido.",
-      "learningObjective": "Localizar no texto.",
+      "hint": "Procure o que aconteceria se ele agisse.",
+      "learningObjective": "Ver que a ordem do rei pesava sobre os soldados.",
       "evidence": [
         "2 Samuel 18:13"
       ]

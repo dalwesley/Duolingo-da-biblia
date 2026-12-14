@@ -454,26 +454,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Rezim"
-        },
-        {
-          "id": "b",
           "text": "mas"
         },
         {
+          "id": "b",
+          "text": "Rezim"
+        },
+        {
           "id": "c",
-          "text": "Síria"
+          "text": "Peca"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "mas",
-      "feedbackCorrect": "Isso: \"mas\" é o que o versículo diz.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "mas não conseguiram prevalecer",
+      "feedbackCorrect": "Livramento.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
+        "b": "\"Rezim\" é da Síria.",
+        "c": "\"Peca\" é de Israel."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Pense no resultado do cerco.",
       "learningObjective": "Tocar o mas.",
       "evidence": [
         "2 Reis 16:5"
@@ -577,35 +577,35 @@
       "difficulty": "caminhada",
       "type": "complete",
       "skill": "understand",
-      "question": "Em 2 Reis 16:11, complete: Urias, o ___, edificou um altar.",
-      "prompt": "Em 2 Reis 16:11, complete: Urias, o ___, edificou um altar.",
-      "cue": "Em 2 Reis 16:11, complete: Urias, o ___, edificou um altar.",
+      "question": "Em 2 Reis 16:11: \"E Urias, o sacerdote, edificou um ___\"",
+      "prompt": "Em 2 Reis 16:11: \"E Urias, o sacerdote, edificou um ___\"",
+      "cue": "Em 2 Reis 16:11: \"E Urias, o sacerdote, edificou um ___\"",
       "verseRef": "2 Reis 16:11",
       "passageText": "E Urias, o sacerdote, edificou um altar segundo tudo o que o rei Acaz tinha ordenado de Damasco; assim o fez o sacerdote Urias, antes que o rei Acaz viesse de Damasco.",
-      "template": "E Urias, o ___, edificou um altar segundo tudo o que o rei Acaz tinha ordenado de Damasco; assim o fez o sacerdote Urias, antes que o rei Acaz viesse de Damasco.",
+      "template": "E Urias, o sacerdote, edificou um ___ segundo tudo o que o rei Acaz tinha ordenado de Damasco; assim o fez o sacerdote Urias, antes que o rei Acaz viesse de Damasco.",
       "options": [
         {
           "id": "a",
-          "text": "general"
+          "text": "templo"
         },
         {
           "id": "b",
-          "text": "sacerdote"
+          "text": "altar"
         },
         {
           "id": "c",
-          "text": "profeta"
+          "text": "palácio"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "Urias, o sacerdote, edificou um altar",
-      "feedbackCorrect": "Sacerdote.",
+      "evidenceSpan": "edificou um altar",
+      "feedbackCorrect": "Cópia.",
       "feedbackWrong": {
-        "a": "Volte ao texto e compare as opções.",
-        "c": "Volte ao texto e compare as opções."
+        "a": "Templo muda a palavra.",
+        "c": "Palácio muda a palavra."
       },
-      "hint": "O título de Urias.",
+      "hint": "Lembre o modelo de Damasco.",
       "learningObjective": "Lembrar sacerdote.",
       "evidence": [
         "2 Reis 16:11"
@@ -711,26 +711,26 @@
       "options": [
         {
           "id": "a",
-          "text": "altar"
-        },
-        {
-          "id": "b",
           "text": "sacrificando"
         },
         {
+          "id": "b",
+          "text": "altar"
+        },
+        {
           "id": "c",
-          "text": "aproximou"
+          "text": "viu"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "sacrificando",
-      "feedbackCorrect": "Isso: \"sacrificando\" é o que o versículo diz.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "sacrificando sobre ele",
+      "feedbackCorrect": "Culto copiado.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
+        "b": "\"altar\" é o objeto.",
+        "c": "\"viu\" veio antes."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Pense no que o rei fez no altar novo.",
       "learningObjective": "Tocar o sacrifício.",
       "evidence": [
         "2 Reis 16:12"
@@ -751,19 +751,19 @@
       "options": [
         {
           "id": "a",
-          "text": "Urias inventa o altar contra a vontade de Acaz"
+          "text": "Acaz busca ajuda humana, mas mantém o culto intacto"
         },
         {
           "id": "b",
-          "text": "Acaz só busca ajuda sem mudar o culto"
+          "text": "O Senhor ordena que o templo siga o modelo de Damasco"
         },
         {
           "id": "c",
-          "text": "Acaz troca a confiança no Senhor ao socorro ímpio e ao culto copiado"
+          "text": "Acaz troca o Senhor por socorro ímpio e culto copiado"
         },
         {
           "id": "d",
-          "text": "O Senhor ordena o modelo de Damasco"
+          "text": "Urias inventa o altar contra a vontade do rei Acaz"
         }
       ],
       "correctOptionId": "c",

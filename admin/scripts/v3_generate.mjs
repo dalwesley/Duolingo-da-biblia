@@ -12,6 +12,9 @@
  *   --concurrency N   cenas em paralelo (padrão 2)
  *   --effort nível    esforço no fornecedor anthropic (padrão high)
  *   --force           refaz cenas que já existem em cenas/
+ *   --refazer         só as cenas prontas que o filtro de molde barra (_v3_junk.mjs)
+ *
+ * Grok: --provider xai --model <id do modelo> com XAI_API_KEY no ambiente.
  *   --dry-run         só monta os prompts em log/ e estima o tamanho
  *
  * Antes: node admin/scripts/v3_inputs.mjs --trail <slug>
@@ -28,6 +31,7 @@ import { hydrateCena, scopeErrors } from './_v3_hydrate.mjs';
 import { fixPrompt, systemPrompt, userPrompt } from './_v3_prompts.mjs';
 import { argValue, readJson, trailDir } from './_v3_paths.mjs';
 import { validateCenaData } from './validate_pilot_v3.mjs';
+import { junkErrors, qualityErrors } from './_v3_junk.mjs';
 
 async function runScene({ packet, index, dir, opts, system }) {
   const slug = packet.mission.slug;
@@ -52,6 +56,7 @@ async function runScene({ packet, index, dir, opts, system }) {
       cena = hydrateCena(parseJsonReply(raw), packet);
       last = validateCenaData(cena, slug, { trail: packet.trail.slug, boss });
       last.errors.push(...scopeErrors(cena, packet));
+      last.errors.push(...junkErrors(cena), ...qualityErrors(cena));
     } catch (e) {
       last = { errors: [`resposta inválida: ${e.message}`], warnings: [] };
     }
@@ -118,7 +123,12 @@ async function main() {
     .sort()
     .map((f) => readJson(join(inputsDir, f)));
   let todo = all.map((packet, index) => ({ packet, index })).filter(({ packet }) => !only.length || only.includes(packet.mission.slug));
-  if (!process.argv.includes('--force')) {
+  if (process.argv.includes('--refazer')) {
+    todo = todo.filter(({ packet }) => {
+      const f = join(dir, 'cenas', `${packet.mission.slug}.json`);
+      return existsSync(f) && junkErrors(readJson(f)).length > 0;
+    });
+  } else if (!process.argv.includes('--force')) {
     todo = todo.filter(({ packet }) => !existsSync(join(dir, 'cenas', `${packet.mission.slug}.json`)));
   }
   const limit = Number(argValue('--limit') || 0);

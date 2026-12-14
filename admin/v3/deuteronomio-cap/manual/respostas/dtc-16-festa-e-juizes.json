@@ -1,712 +1,698 @@
 {
-  "study": {
-    "passageRef": "Deuteronômio 16:13–18",
-    "passages": [
-      {
-        "ref": "Deuteronômio 16:13–18"
-      },
-      {
-        "ref": "Deuteronômio 16:19–20"
-      }
-    ],
-    "context": "Cena de Festa e juízes: o Senhor instrui Israel sobre culto, pureza e vida santa.",
-    "keyword": "Senhor",
-    "keywordGloss": "Nome ou título central neste trecho.",
-    "focusQuestion": "O que esta cena pede de você diante de Deus?",
-    "reflectionPrompts": [
-      "Festa e juízes",
-      "Fidelidade",
-      "Decisão"
-    ],
-    "facts": [
-      {
-        "text": "Celebrarás a festa dos Tabernáculos durante sete dias.",
-        "evidenceRef": "Deuteronômio 16:13",
-        "evidenceSpan": "Celebrarás a festa dos Tabernáculos durante sete dias"
-      },
-      {
-        "text": "E.",
-        "evidenceRef": "Deuteronômio 16:14",
-        "evidenceSpan": "E"
-      },
-      {
-        "text": "Sete.",
-        "evidenceRef": "Deuteronômio 16:15",
-        "evidenceSpan": "Sete"
-      },
-      {
-        "text": "Três.",
-        "evidenceRef": "Deuteronômio 16:16",
-        "evidenceSpan": "Três"
-      },
-      {
-        "text": "Cada.",
-        "evidenceRef": "Deuteronômio 16:17",
-        "evidenceSpan": "Cada"
-      },
-      {
-        "text": "Juízes e oficiais constituirás em todas as tuas.",
-        "evidenceRef": "Deuteronômio 16:18",
-        "evidenceSpan": "Juízes e oficiais constituirás em todas as tuas"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "Senhor",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "Deus",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "Tabernáculos",
-        "gloss": "Festa dos Tabernáculos: alegria após a colheita perante o Senhor."
-      }
-    ],
-    "structure": [
-      {
-        "label": "Celebrarás a festa dos tabernáculos durante",
-        "evidenceRef": "Deuteronômio 16:13"
-      },
-      {
-        "label": "E na tua festa te alegrarás",
-        "evidenceRef": "Deuteronômio 16:14"
-      },
-      {
-        "label": "Sete dias celebrarás a festa ao",
-        "evidenceRef": "Deuteronômio 16:15"
-      },
-      {
-        "label": "Três vezes ao ano todo homem",
-        "evidenceRef": "Deuteronômio 16:16"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"quando\".",
-        "marker": "quando",
-        "evidenceRef": "Deuteronômio 16:13"
-      },
-      {
-        "kind": "causa",
-        "text": "O texto liga as partes com \"porque\".",
-        "marker": "porque",
-        "evidenceRef": "Deuteronômio 16:15"
-      },
-      {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"para que\".",
-        "marker": "para que",
-        "evidenceRef": "Deuteronômio 16:18"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "Hebreus 12:29",
-        "bridge": "Deus é fogo consumidor"
-      },
-      {
-        "ref": "Números 14:22–23",
-        "bridge": "Não entrarão na terra"
-      },
-      {
-        "ref": "Gálatas 3:10",
-        "bridge": "Sob a maldição da lei"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O culto é só formalidade; o Senhor não se importa com o detalhe.",
-        "why": "O texto detalha oferta, sangue e altar com precisão."
-      },
-      {
-        "text": "Qualquer animal ou gesto serve, mesmo contra a regra do texto.",
-        "why": "Há exigências claras: sem defeito, lugar e rito definidos."
-      },
-      {
-        "text": "Santidade é só sentimento, sem distinção prática.",
-        "why": "O texto exige distinguir limpo e imundo, santo e profano."
-      }
-    ],
-    "centralInsight": "Celebrar ao Senhor e fazer justiça reta andam juntos na terra prometida.",
-    "anchorQuestion": "O que Deuteronômio 16:13 destaca neste trecho?"
+ "study": {
+  "passageRef": "Deuteronômio 16:13–18",
+  "passages": [
+   {
+    "ref": "Deuteronômio 16:13–18"
+   },
+   {
+    "ref": "Deuteronômio 16:19–20"
+   }
+  ],
+  "context": "Na festa dos Tabernáculos toda a casa se alegra, até o órfão e a viúva; nas cidades, juízes devem julgar com justiça reta, sem suborno.",
+  "keyword": "justiça reta",
+  "keywordGloss": "Julgamento sem favor, sem presente e sem desvio.",
+  "focusQuestion": "Onde a sua alegria e a sua justiça incluem os mais fracos?",
+  "reflectionPrompts": [
+   "Festa com todos",
+   "Ninguém de mãos vazias",
+   "Juízes sem suborno"
+  ],
+  "facts": [
+   {
+    "text": "A festa dura sete dias.",
+    "evidenceRef": "Deuteronômio 16:13",
+    "evidenceSpan": "durante sete dias"
+   },
+   {
+    "text": "O órfão e a viúva também se alegram.",
+    "evidenceRef": "Deuteronômio 16:14",
+    "evidenceSpan": "o órfão e a viúva"
+   },
+   {
+    "text": "Os homens sobem três vezes ao ano.",
+    "evidenceRef": "Deuteronômio 16:16",
+    "evidenceSpan": "Três vezes ao ano"
+   },
+   {
+    "text": "O suborno cega os olhos dos sábios.",
+    "evidenceRef": "Deuteronômio 16:19",
+    "evidenceSpan": "cega os olhos dos sábios"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "Tabernáculos",
+    "gloss": "Festa das tendas, após a colheita."
+   },
+   {
+    "term": "acepção",
+    "gloss": "Favorecer alguém pela aparência."
+   },
+   {
+    "term": "suborno",
+    "gloss": "Presente para torcer o juízo."
+   }
+  ],
+  "structure": [
+   {
+    "label": "A festa das tendas",
+    "evidenceRef": "Deuteronômio 16:13–15"
+   },
+   {
+    "label": "As três subidas",
+    "evidenceRef": "Deuteronômio 16:16–17"
+   },
+   {
+    "label": "Juízes e justiça",
+    "evidenceRef": "Deuteronômio 16:18–20"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "causa",
+    "text": "Celebra-se porque o Senhor abençoará a colheita.",
+    "marker": "porque",
+    "evidenceRef": "Deuteronômio 16:15"
+   },
+   {
+    "kind": "causa",
+    "text": "Não se aceita suborno, pois ele cega os sábios.",
+    "marker": "pois",
+    "evidenceRef": "Deuteronômio 16:19"
+   },
+   {
+    "kind": "propósito",
+    "text": "Busca-se a justiça para que se viva e herde a terra.",
+    "marker": "para que",
+    "evidenceRef": "Deuteronômio 16:20"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "Tiago 2:1",
+    "bridge": "Sem acepção de pessoas"
+   },
+   {
+    "ref": "João 7:2",
+    "bridge": "A festa dos Tabernáculos"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "A festa era só para a família.",
+    "why": "Inclui servo, levita, órfão e viúva (16:14)."
+   },
+   {
+    "text": "Cada um oferece o mesmo valor.",
+    "why": "\"conforme a sua capacidade\" (16:17)."
+   },
+   {
+    "text": "Um juiz sábio resiste a qualquer suborno.",
+    "why": "\"o suborno cega os olhos dos sábios\" (16:19)."
+   }
+  ],
+  "centralInsight": "Celebrar ao Senhor e fazer justiça reta andam juntos na terra prometida.",
+  "anchorQuestion": "Por que a festa e a justiça aparecem juntas?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Deuteronômio 16:13, a festa dos Tabernáculos vinha depois da colheita da eira e do lagar.",
+   "verseRef": "Deuteronômio 16:13",
+   "correctOptionId": "true",
+   "evidenceSpan": "quando tiveres recolhido da tua eira",
+   "feedbackCorrect": "A festa celebra a colheita.",
+   "feedbackWrong": {
+    "false": "O verso liga a festa ao recolhimento."
+   },
+   "hint": "Veja quando a festa acontece.",
+   "learningObjective": "Julgar uma afirmação pelo texto (16:13).",
+   "evidence": [
+    "Deuteronômio 16:13"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Deuteronômio 16:16, toque quantas vezes ao ano os homens se apresentariam.",
+   "verseRef": "Deuteronômio 16:16",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Em Deuteronômio 16:13, o texto inclui Celebrarás a festa dos Tabernáculos durante sete dias.",
-      "verseRef": "Deuteronômio 16:13",
-      "correctOptionId": "true",
-      "evidenceSpan": "Celebrarás a festa dos Tabernáculos durante sete dias",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Deuteronômio 16:13 afirma.",
-      "evidence": [
-        "Deuteronômio 16:13"
-      ]
+     "id": "a",
+     "text": "Três vezes"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Deuteronômio 16:13, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Deuteronômio 16:13",
-      "options": [
-        {
-          "id": "a",
-          "text": "Celebrarás"
-        },
-        {
-          "id": "b",
-          "text": "festa"
-        },
-        {
-          "id": "c",
-          "text": "Tabernáculos"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Celebrarás",
-      "feedbackCorrect": "O versículo destaca Celebrarás.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Deuteronômio 16:13"
-      ]
+     "id": "b",
+     "text": "mãos vazias"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Deuteronômio 16:15, o que o texto apresenta com clareza.",
-      "verseRef": "Deuteronômio 16:15",
-      "options": [
-        {
-          "id": "a",
-          "text": "E"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total sem nenhuma fala"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer personagem"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de agir no relato"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Deuteronômio 16:15"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Deuteronômio 16:14 na ordem do texto.",
-      "verseRef": "Deuteronômio 16:14",
-      "options": [
-        {
-          "id": "a",
-          "text": "E na tua festa"
-        },
-        {
-          "id": "b",
-          "text": "te alegrarás"
-        },
-        {
-          "id": "c",
-          "text": "o teu filho"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "E na tua festa",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Deuteronômio 16:14"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Deuteronômio 16:16, complete a palavra que o texto usa com peso.",
-      "verseRef": "Deuteronômio 16:16",
-      "options": [
-        {
-          "id": "a",
-          "text": "Três"
-        },
-        {
-          "id": "b",
-          "text": "Celebrarás"
-        },
-        {
-          "id": "c",
-          "text": "festa"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Três",
-      "feedbackCorrect": "A palavra do versículo é Três.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Deuteronômio 16:16"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Deuteronômio 16:13 comunica que se liga a este contexto.",
-      "verseRef": "Deuteronômio 16:13",
-      "passageA": {
-        "ref": "Deuteronômio 16:13"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Cena de Festa e juízes: o Senhor instrui Israel sobre culto, pureza e vida santa."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Relato ligado ao contexto"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Celebrarás",
-      "feedbackCorrect": "O versículo conversa com o contexto da cena.",
-      "feedbackWrong": {
-        "b": "O texto chama a enfrentar, não a fugir.",
-        "c": "O texto fala no meio da história, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Deuteronômio 16:13"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Deuteronômio 16:13, a palavra quando liga ideias no fluxo do texto.",
-      "verseRef": "Deuteronômio 16:13",
-      "correctOptionId": "true",
-      "evidenceSpan": "quando",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Deuteronômio 16:13 afirma.",
-      "evidence": [
-        "Deuteronômio 16:13"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Deuteronômio 16:13, toque a palavra que marca a relação no texto.",
-      "verseRef": "Deuteronômio 16:13",
-      "options": [
-        {
-          "id": "a",
-          "text": "quando"
-        },
-        {
-          "id": "b",
-          "text": "Celebrarás"
-        },
-        {
-          "id": "c",
-          "text": "festa"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "quando",
-      "feedbackCorrect": "O versículo destaca quando.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Deuteronômio 16:13"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Segundo Deuteronômio 16:16, o que o texto apresenta com clareza.",
-      "verseRef": "Deuteronômio 16:16",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto afirma que três vezes ao ano, todo homem entre vocês se apresentará diante"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Três",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Deuteronômio 16:16"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Como avança o movimento desta cena.",
-      "verseRef": "Deuteronômio 16:13",
-      "options": [
-        {
-          "id": "a",
-          "text": "Celebrarás a festa dos tabernáculos durante"
-        },
-        {
-          "id": "b",
-          "text": "E na tua festa te alegrarás"
-        },
-        {
-          "id": "c",
-          "text": "Sete dias celebrarás a festa"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Celebrarás",
-      "feedbackCorrect": "Os movimentos seguem a ordem do texto.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do texto.",
-      "evidence": [
-        "Deuteronômio 16:13"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Deuteronômio 16:15, complete a palavra que o texto usa com peso.",
-      "verseRef": "Deuteronômio 16:15",
-      "options": [
-        {
-          "id": "a",
-          "text": "Sete"
-        },
-        {
-          "id": "b",
-          "text": "Celebrarás"
-        },
-        {
-          "id": "c",
-          "text": "festa"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Sete",
-      "feedbackCorrect": "A palavra do versículo é Sete.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Deuteronômio 16:15"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Deuteronômio 16:13 a Hebreus 12:29.",
-      "verseRef": "Deuteronômio 16:13",
-      "passageA": {
-        "ref": "Deuteronômio 16:13"
-      },
-      "passageB": {
-        "ref": "Hebreus 12:29"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Deus é fogo consumidor"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Celebrarás",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Deuteronômio 16:13"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "O texto permite concluir que Deus está ausente e indiferente.",
-      "verseRef": "Deuteronômio 16:20",
-      "correctOptionId": "false",
-      "evidenceSpan": "A",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Deuteronômio 16:20 afirma.",
-      "evidence": [
-        "Deuteronômio 16:20"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Deuteronômio 16:18, toque o trecho que sustenta a leitura do texto.",
-      "verseRef": "Deuteronômio 16:18",
-      "options": [
-        {
-          "id": "a",
-          "text": "Juízes"
-        },
-        {
-          "id": "b",
-          "text": "oficiais"
-        },
-        {
-          "id": "c",
-          "text": "constituirás"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Juízes",
-      "feedbackCorrect": "O versículo destaca Juízes.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Deuteronômio 16:18"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Segundo Deuteronômio 16:17, o que o texto apresenta com clareza.",
-      "verseRef": "Deuteronômio 16:17",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto afirma que cada um oferecerá conforme a sua capacidade, segundo a bênção"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Cada",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Deuteronômio 16:17"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência mostra a lógica do texto.",
-      "verseRef": "Deuteronômio 16:13",
-      "options": [
-        {
-          "id": "a",
-          "text": "A cena apresenta a situação"
-        },
-        {
-          "id": "b",
-          "text": "Alguém age ou decide no relato"
-        },
-        {
-          "id": "c",
-          "text": "O trecho chega ao desfecho"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Celebrarás",
-      "feedbackCorrect": "A lógica vai da situação ao desfecho.",
-      "feedbackWrong": {
-        "default": "Comece pela situação do relato."
-      },
-      "hint": "Da situação ao desfecho.",
-      "learningObjective": "Ver o encadeamento do texto.",
-      "evidence": [
-        "Deuteronômio 16:13"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Deuteronômio 16:17, complete a palavra que o texto usa com peso.",
-      "verseRef": "Deuteronômio 16:17",
-      "options": [
-        {
-          "id": "a",
-          "text": "Cada"
-        },
-        {
-          "id": "b",
-          "text": "Celebrarás"
-        },
-        {
-          "id": "c",
-          "text": "festa"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Cada",
-      "feedbackCorrect": "A palavra do versículo é Cada.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Deuteronômio 16:17"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Deuteronômio 16:13 a Números 14:22–23.",
-      "verseRef": "Deuteronômio 16:13",
-      "passageA": {
-        "ref": "Deuteronômio 16:13"
-      },
-      "passageB": {
-        "ref": "Números 14:22–23"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Não entrarão na terra"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Celebrarás",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Deuteronômio 16:13"
-      ]
+     "id": "c",
+     "text": "pães"
     }
-  ]
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "Três vezes ao ano",
+   "feedbackCorrect": "Três festas, três subidas.",
+   "feedbackWrong": {
+    "b": "\"Mãos vazias\" é como não ir.",
+    "c": "\"Pães\" é parte do nome de uma festa."
+   },
+   "hint": "Conte as festas citadas no verso.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (16:16).",
+   "evidence": [
+    "Deuteronômio 16:16"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Deuteronômio 16:14, quem devia se alegrar na festa?",
+   "verseRef": "Deuteronômio 16:14",
+   "options": [
+    {
+     "id": "a",
+     "text": "Só os sacerdotes e os levitas"
+    },
+    {
+     "id": "b",
+     "text": "Toda a casa, o levita e os pobres"
+    },
+    {
+     "id": "c",
+     "text": "Só os homens que tinham terra"
+    },
+    {
+     "id": "d",
+     "text": "Só o rei e os seus oficiais"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "o órfão e a viúva",
+   "feedbackCorrect": "A festa alcança todos.",
+   "feedbackWrong": {
+    "a": "O verso inclui a casa toda.",
+    "c": "Não depende de terra.",
+    "d": "Rei não aparece."
+   },
+   "hint": "Veja a lista de quem se alegra.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (16:14).",
+   "evidence": [
+    "Deuteronômio 16:14"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Deuteronômio 16:19 na ordem do texto.",
+   "verseRef": "Deuteronômio 16:19",
+   "options": [
+    {
+     "id": "a",
+     "text": "Não perverterás a justiça"
+    },
+    {
+     "id": "b",
+     "text": "pois o suborno cega os olhos dos sábios"
+    },
+    {
+     "id": "c",
+     "text": "não farás acepção de pessoas, nem aceitarás suborno"
+    }
+   ],
+   "correctOrder": [
+    "a",
+    "c",
+    "b"
+   ],
+   "evidenceSpan": "nem aceitarás suborno",
+   "feedbackCorrect": "Proibição, lista e motivo.",
+   "feedbackWrong": {
+    "default": "O motivo fecha."
+   },
+   "hint": "Pense no efeito do presente escondido.",
+   "learningObjective": "Reconhecer a sequência do texto (16:19).",
+   "evidence": [
+    "Deuteronômio 16:19"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Deuteronômio 16:18: \"Juízes e ___ constituirás em todas as tuas cidades que o Senhor, teu Deus, te der entre as tuas tribos, para que julguem o povo com justiça reta.\"",
+   "verseRef": "Deuteronômio 16:18",
+   "options": [
+    {
+     "id": "a",
+     "text": "ladrões"
+    },
+    {
+     "id": "b",
+     "text": "oficiais"
+    },
+    {
+     "id": "c",
+     "text": "cantores"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "Juízes e oficiais",
+   "feedbackCorrect": "Juízes e oficiais cuidam da justiça.",
+   "feedbackWrong": {
+    "a": "Ladrões não são constituídos.",
+    "c": "Cantores não julgam."
+   },
+   "hint": "Pense em quem cuida da ordem nas cidades.",
+   "learningObjective": "Lembrar a palavra exata do versículo (16:18).",
+   "evidence": [
+    "Deuteronômio 16:18"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Deuteronômio 16:15 mostra?",
+   "verseRef": "Deuteronômio 16:15",
+   "passageA": {
+    "ref": "Deuteronômio 16:15"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "O povo tinha colhido muito na terra."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "A colheita dispensa a festa"
+    },
+    {
+     "id": "b",
+     "text": "A festa pede jejum de sete dias"
+    },
+    {
+     "id": "c",
+     "text": "A festa celebra a bênção de Deus na colheita"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "te abençoará em toda a tua colheita",
+   "feedbackCorrect": "A colheita vira louvor.",
+   "feedbackWrong": {
+    "a": "A festa é ordenada.",
+    "b": "Não é jejum."
+   },
+   "hint": "Veja o \"porque\" da festa.",
+   "learningObjective": "Ligar o versículo ao seu contexto (16:15).",
+   "evidence": [
+    "Deuteronômio 16:15"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Deuteronômio 16:20, buscar só a justiça está ligado a viver e herdar a terra.",
+   "verseRef": "Deuteronômio 16:20",
+   "correctOptionId": "true",
+   "evidenceSpan": "para que viva e herde a terra",
+   "feedbackCorrect": "A justiça sustenta a vida na terra.",
+   "feedbackWrong": {
+    "false": "O verso dá esse propósito."
+   },
+   "hint": "Veja o fruto da busca pela justiça.",
+   "learningObjective": "Julgar uma afirmação pelo texto (16:20).",
+   "evidence": [
+    "Deuteronômio 16:20"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Deuteronômio 16:19, toque o que cega os olhos dos sábios.",
+   "verseRef": "Deuteronômio 16:19",
+   "options": [
+    {
+     "id": "a",
+     "text": "suborno"
+    },
+    {
+     "id": "b",
+     "text": "justiça"
+    },
+    {
+     "id": "c",
+     "text": "pessoas"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "o suborno cega os olhos",
+   "feedbackCorrect": "O presente torce o juízo.",
+   "feedbackWrong": {
+    "b": "A justiça é o que se perverte.",
+    "c": "Pessoas são as favorecidas."
+   },
+   "hint": "Pense no presente dado para virar uma causa.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (16:19).",
+   "evidence": [
+    "Deuteronômio 16:19"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Em Deuteronômio 16:17, quanto cada um ofereceria?",
+   "verseRef": "Deuteronômio 16:17",
+   "options": [
+    {
+     "id": "a",
+     "text": "Conforme a bênção que Deus lhe deu"
+    },
+    {
+     "id": "b",
+     "text": "Sempre a décima parte do ouro"
+    },
+    {
+     "id": "c",
+     "text": "O mesmo valor para todos"
+    },
+    {
+     "id": "d",
+     "text": "Só o que sobrasse da festa"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "segundo a bênção que o Senhor",
+   "feedbackCorrect": "A oferta segue a bênção.",
+   "feedbackWrong": {
+    "b": "O ouro não é citado.",
+    "c": "Cada um dá conforme pode.",
+    "d": "Não é sobra."
+   },
+   "hint": "Veja a medida da oferta.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (16:17).",
+   "evidence": [
+    "Deuteronômio 16:17"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Deuteronômio 16:16–17?",
+   "verseRef": "Deuteronômio 16:16–17",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ninguém chega de mãos vazias"
+    },
+    {
+     "id": "b",
+     "text": "Cada um dá conforme foi abençoado"
+    },
+    {
+     "id": "c",
+     "text": "Os homens sobem três vezes ao ano"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "a",
+    "b"
+   ],
+   "evidenceSpan": "conforme a sua capacidade",
+   "feedbackCorrect": "Subida, oferta e medida.",
+   "feedbackWrong": {
+    "default": "A medida fecha."
+   },
+   "hint": "Pense em como a oferta acompanha a bênção.",
+   "learningObjective": "Reconhecer a sequência do texto (16:16–17).",
+   "evidence": [
+    "Deuteronômio 16:16–17"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Deuteronômio 16:15: \"Sete dias celebrarás a festa ao SENHOR, teu Deus, no lugar que o SENHOR escolher; porque o SENHOR, teu Deus, te abençoará em toda a tua colheita e em toda a obra das tuas mãos. Assim, te alegrarás ___.\"",
+   "verseRef": "Deuteronômio 16:15",
+   "options": [
+    {
+     "id": "a",
+     "text": "plenamente"
+    },
+    {
+     "id": "b",
+     "text": "pouco"
+    },
+    {
+     "id": "c",
+     "text": "sozinho"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "te alegrarás plenamente",
+   "feedbackCorrect": "A alegria é completa.",
+   "feedbackWrong": {
+    "b": "\"Pouco\" não cabe com a bênção.",
+    "c": "A festa é com todos."
+   },
+   "hint": "Pense na medida da alegria de quem foi abençoado.",
+   "learningObjective": "Lembrar a palavra exata do versículo (16:15).",
+   "evidence": [
+    "Deuteronômio 16:15"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Deuteronômio 16:19 a Tiago 2:1?",
+   "verseRef": "Deuteronômio 16:19",
+   "passageA": {
+    "ref": "Deuteronômio 16:19",
+    "text": "não farás acepção de pessoas"
+   },
+   "passageB": {
+    "ref": "Tiago 2:1"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "O rico merece mais honra"
+    },
+    {
+     "id": "b",
+     "text": "A fé não faz favoritismo"
+    },
+    {
+     "id": "c",
+     "text": "O juiz escolhe os amigos"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "não farás acepção de pessoas",
+   "feedbackCorrect": "Tiago proíbe acepção na igreja.",
+   "feedbackWrong": {
+    "a": "Tiago condena isso.",
+    "c": "Não há favor."
+   },
+   "hint": "Veja o aviso de Tiago sobre o rico e o pobre.",
+   "learningObjective": "Ligar o versículo ao seu contexto (16:19).",
+   "evidence": [
+    "Deuteronômio 16:19",
+    "Tiago 2:1"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Deuteronômio 16:19, um juiz sábio pode aceitar suborno sem perder a visão da causa.",
+   "verseRef": "Deuteronômio 16:19",
+   "correctOptionId": "false",
+   "evidenceSpan": "o suborno cega os olhos dos sábios",
+   "feedbackCorrect": "Nem o sábio escapa.",
+   "feedbackWrong": {
+    "true": "O verso diz que o suborno cega os sábios."
+   },
+   "hint": "Veja o que o suborno faz até com os sábios.",
+   "learningObjective": "Julgar uma afirmação pelo texto (16:19).",
+   "evidence": [
+    "Deuteronômio 16:19"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Deuteronômio 16:20, toque a palavra que mostra que nada além da justiça vale.",
+   "verseRef": "Deuteronômio 16:20",
+   "options": [
+    {
+     "id": "a",
+     "text": "somente"
+    },
+    {
+     "id": "b",
+     "text": "herde"
+    },
+    {
+     "id": "c",
+     "text": "buscará"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "somente a justiça",
+   "feedbackCorrect": "A justiça é a única meta.",
+   "feedbackWrong": {
+    "b": "\"Herde\" é o fruto.",
+    "c": "\"Buscará\" é o verbo."
+   },
+   "hint": "Pense na exclusividade da busca.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (16:20).",
+   "evidence": [
+    "Deuteronômio 16:20"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura Deuteronômio 16:14–15 sustenta?",
+   "verseRef": "Deuteronômio 16:14–15",
+   "options": [
+    {
+     "id": "a",
+     "text": "A festa inclui os pobres e os estrangeiros"
+    },
+    {
+     "id": "b",
+     "text": "A festa é só para a família do dono"
+    },
+    {
+     "id": "c",
+     "text": "A alegria depende de ter muita terra"
+    },
+    {
+     "id": "d",
+     "text": "A festa é feita longe do Senhor"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "o estrangeiro, o órfão e a viúva",
+   "feedbackCorrect": "A alegria de Deus é partilhada.",
+   "feedbackWrong": {
+    "b": "Inclui servo e levita.",
+    "c": "O órfão não tem terra.",
+    "d": "É no lugar escolhido."
+   },
+   "hint": "Veja quem entra na lista da festa.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (16:14–15).",
+   "evidence": [
+    "Deuteronômio 16:14–15"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de Deuteronômio 16:18–19?",
+   "verseRef": "Deuteronômio 16:18–19",
+   "options": [
+    {
+     "id": "a",
+     "text": "Não aceitam suborno nem favorecem ninguém"
+    },
+    {
+     "id": "b",
+     "text": "Juízes são postos nas cidades"
+    },
+    {
+     "id": "c",
+     "text": "Devem julgar com justiça reta"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "c",
+    "a"
+   ],
+   "evidenceSpan": "com justiça reta",
+   "feedbackCorrect": "Cargo, missão e limites.",
+   "feedbackWrong": {
+    "default": "Os limites fecham."
+   },
+   "hint": "Pense no que ameaça a justiça reta.",
+   "learningObjective": "Reconhecer a sequência do texto (16:18–19).",
+   "evidence": [
+    "Deuteronômio 16:18–19"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Deuteronômio 16:17: \"Cada um oferecerá conforme a sua ___, segundo a bênção que o Senhor, seu Deus, lhe concedeu.\"",
+   "verseRef": "Deuteronômio 16:17",
+   "options": [
+    {
+     "id": "a",
+     "text": "idade"
+    },
+    {
+     "id": "b",
+     "text": "fama"
+    },
+    {
+     "id": "c",
+     "text": "capacidade"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "conforme a sua capacidade",
+   "feedbackCorrect": "Cada um dá como pode.",
+   "feedbackWrong": {
+    "a": "A idade não mede a oferta.",
+    "b": "A fama também não."
+   },
+   "hint": "Veja o que a bênção recebida define.",
+   "learningObjective": "Lembrar a palavra exata do versículo (16:17).",
+   "evidence": [
+    "Deuteronômio 16:17"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Deuteronômio 16:13 a João 7:2?",
+   "verseRef": "Deuteronômio 16:13",
+   "passageA": {
+    "ref": "Deuteronômio 16:13",
+    "text": "a festa dos Tabernáculos"
+   },
+   "passageB": {
+    "ref": "João 7:2"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Jesus proíbe a festa"
+    },
+    {
+     "id": "b",
+     "text": "Jesus também sobe à festa"
+    },
+    {
+     "id": "c",
+     "text": "A festa acaba no Egito"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "a festa dos Tabernáculos",
+   "feedbackCorrect": "João cita a mesma festa.",
+   "feedbackWrong": {
+    "a": "Jesus vai à festa.",
+    "c": "Ela segue em Israel."
+   },
+   "hint": "Veja que festa estava perto em João 7.",
+   "learningObjective": "Ligar o versículo ao seu contexto (16:13).",
+   "evidence": [
+    "Deuteronômio 16:13",
+    "João 7:2"
+   ]
+  }
+ ]
 }

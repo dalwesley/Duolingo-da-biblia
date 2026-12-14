@@ -196,7 +196,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Acar"
+          "text": "Carmi"
         },
         {
           "id": "b",
@@ -204,18 +204,18 @@
         },
         {
           "id": "c",
-          "text": "Carmi"
+          "text": "Acar"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Acar",
-      "feedbackCorrect": "Isso: \"Acar\" é o que o versículo diz.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "Acar, o perturbador de Israel",
+      "feedbackCorrect": "Acar pecou na coisa condenada e trouxe desgraça.",
       "feedbackWrong": {
-        "b": "\"filhos\" está no versículo, mas não responde à pergunta.",
-        "c": "Essa opção não é o trecho pedido."
+        "a": "Carmi é o pai de Acar.",
+        "b": "\"filhos\" só abre a lista."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Pense em quem pecou na coisa condenada.",
       "learningObjective": "Identificar Acar como o perturbador de Israel.",
       "evidence": [
         "1 Crônicas 2:7"
@@ -462,13 +462,13 @@
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "Todavia",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
+      "evidenceSpan": "Todavia, Tamar",
+      "feedbackCorrect": "Todavia abre esperança depois do juízo sobre Er.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
+        "a": "\"nora\" diz quem ela é.",
+        "c": "Tamar é a mulher, não o contraste."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Pense na palavra que vira a história depois de Er.",
       "learningObjective": "Reconhecer o marcador de contraste em 2:4.",
       "evidence": [
         "1 Crônicas 2:4"
@@ -695,19 +695,19 @@
       "difficulty": "profundezas",
       "type": "find_in_text",
       "skill": "interpret",
-      "question": "Em 1 Crônicas 2:4, toque o trecho que sustenta que a linhagem de Judá continua após Er.",
-      "prompt": "Em 1 Crônicas 2:4, toque o trecho que sustenta que a linhagem de Judá continua após Er.",
-      "cue": "Em 1 Crônicas 2:4, toque o trecho que sustenta que a linhagem de Judá continua após Er.",
+      "question": "Em 1 Crônicas 2:4, toque a mulher por quem a linhagem de Judá continua após Er.",
+      "prompt": "Em 1 Crônicas 2:4, toque a mulher por quem a linhagem de Judá continua após Er.",
+      "cue": "Em 1 Crônicas 2:4, toque a mulher por quem a linhagem de Judá continua após Er.",
       "verseRef": "1 Crônicas 2:4",
       "passageText": "Todavia, Tamar, nora dele, deu à luz a Perez e a Zera; todos os filhos de Judá eram cinco.",
       "options": [
         {
           "id": "a",
-          "text": "dele"
+          "text": "Judá"
         },
         {
           "id": "b",
-          "text": "nora"
+          "text": "Perez"
         },
         {
           "id": "c",
@@ -716,13 +716,13 @@
       ],
       "correctOptionId": "c",
       "correctAnswer": "c",
-      "evidenceSpan": "Tamar",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
+      "evidenceSpan": "Tamar, nora dele, deu à luz",
+      "feedbackCorrect": "Por Tamar nascem Perez e Zera.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "b": "Essa opção não é o trecho pedido."
+        "a": "Judá é o patriarca.",
+        "b": "Perez é o filho."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Pense na nora que deu à luz gêmeos.",
       "learningObjective": "Sustentar com o texto a continuidade da linhagem.",
       "evidence": [
         "1 Crônicas 2:4"
@@ -747,24 +747,24 @@
         },
         {
           "id": "b",
-          "text": "Deus guarda nomes da linhagem, inclusive falhas e juízos"
+          "text": "Os doze filhos são omitidos"
         },
         {
           "id": "c",
-          "text": "Os doze filhos de Israel são omitidos"
+          "text": "Deus guarda nomes, inclusive falhas"
         },
         {
           "id": "d",
-          "text": "Tamar fica de fora da memória de Judá"
+          "text": "Tamar fica de fora da memória"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Acar, o perturbador de Israel, que pecou na coisa condenada",
       "feedbackCorrect": "A lista nomeia os doze, Tamar, Er e Acar: memória completa.",
       "feedbackWrong": {
         "a": "Er e Acar mostram falha e juízo na própria lista.",
-        "c": "2:1–2 nomeia os doze antes de detalhar Judá.",
+        "b": "2:1–2 nomeia os doze antes de detalhar Judá.",
         "d": "Tamar é nomeada e gera Perez e Zera."
       },
       "hint": "Compare cada opção com o que a lista de fato registra.",
@@ -811,7 +811,7 @@
       "feedbackWrong": {
         "default": "Comece pela promessa em Gênesis; Mateus fecha o fio."
       },
-      "hint": "Siga a ordem da história bíblica.",
+      "hint": "Pense na promessa feita a Judá e em como ela chega a Jesus.",
       "learningObjective": "Ver a lista de Judá no fio que chega a Cristo.",
       "evidence": [
         "Gênesis 49:10",

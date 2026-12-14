@@ -695,35 +695,35 @@
       "difficulty": "profundezas",
       "type": "find_in_text",
       "skill": "interpret",
-      "question": "Em 2 Samuel 21:5, toque o trecho que sustenta a leitura do episódio.",
-      "prompt": "Em 2 Samuel 21:5, toque o trecho que sustenta a leitura do episódio.",
-      "cue": "Em 2 Samuel 21:5, toque o trecho que sustenta a leitura do episódio.",
+      "question": "Em 2 Samuel 21:5, toque o que os gibeonitas dizem que Saul fez com eles.",
+      "prompt": "Em 2 Samuel 21:5, toque o que os gibeonitas dizem que Saul fez com eles.",
+      "cue": "Em 2 Samuel 21:5, toque o que os gibeonitas dizem que Saul fez com eles.",
       "verseRef": "2 Samuel 21:5",
       "passageText": "E disseram ao rei: Quanto ao homem que nos destruiu e intentou nos fazer perecer, de modo que não pudéssemos subsistir em nenhuma parte de Israel.",
       "options": [
         {
           "id": "a",
-          "text": "homem"
+          "text": "disseram"
         },
         {
           "id": "b",
-          "text": "Quanto"
+          "text": "nos destruiu"
         },
         {
           "id": "c",
-          "text": "destruiu"
+          "text": "Israel"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "Quanto",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
+      "evidenceSpan": "nos destruiu",
+      "feedbackCorrect": "Os gibeonitas lembram que Saul os destruiu e quis fazê-los perecer.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
+        "a": "Disseram só abre a fala; o crime de Saul está nela.",
+        "c": "Israel é onde eles queriam viver, não o que Saul fez."
       },
-      "hint": "Procure no versículo o trecho pedido.",
-      "learningObjective": "Localizar no texto.",
+      "hint": "Procure o verbo da acusação contra Saul.",
+      "learningObjective": "Ver a causa da fome: o mal de Saul contra os gibeonitas.",
       "evidence": [
         "2 Samuel 21:5"
       ]

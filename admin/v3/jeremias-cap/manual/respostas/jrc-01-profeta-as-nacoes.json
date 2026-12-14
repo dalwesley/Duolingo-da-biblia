@@ -1,457 +1,707 @@
 {
-  "study": {
-    "passageRef": "Jeremias 1:9–14",
-    "passages": [
-      { "ref": "Jeremias 1:9–14" },
-      { "ref": "Jeremias 1:15–19" }
-    ],
-    "context": "Jeremias é chamado: o Senhor toca sua boca, põe nele a palavra e o constitui sobre nações. Visões da amendoeira e da panela do Norte antecipam juízo; o profeta é fortalecido como muro.",
-    "keyword": "palavra",
-    "keywordGloss": "O que o Senhor coloca na boca de Jeremias para arrancar e edificar.",
-    "focusQuestion": "Onde você teme falar o que o Senhor manda, em vez de confiar que Ele está contigo?",
-    "reflectionPrompts": ["Palavra na boca", "Alerta para cumprir", "Não temas"],
-    "facts": [
-      {
-        "text": "O Senhor estendeu a mão, tocou a boca de Jeremias e colocou nele as suas palavras.",
-        "evidenceRef": "Jeremias 1:9",
-        "evidenceSpan": "Eis que colocarei as minhas palavras na tua boca"
-      },
-      {
-        "text": "Jeremias foi constituído sobre nações e reinos para arrancar, derribar, destruir, arruinar, edificar e plantar.",
-        "evidenceRef": "Jeremias 1:10",
-        "evidenceSpan": "para arrancar, derribar, destruir e arruinar, e também para edificar e plantar"
-      },
-      {
-        "text": "Jeremias viu uma vara de amendoeira, e o Senhor disse que está alerta para cumprir a palavra.",
-        "evidenceRef": "Jeremias 1:11",
-        "evidenceSpan": "Vejo uma vara de amendoeira"
-      },
-      {
-        "text": "Do Norte se derramará o mal sobre todos os habitantes da terra.",
-        "evidenceRef": "Jeremias 1:14",
-        "evidenceSpan": "Do Norte se derramará o mal sobre todos os habitantes da terra"
-      },
-      {
-        "text": "O juízo vem porque abandonaram o Senhor, queimaram incenso a deuses estranhos e se prostraram diante das obras das mãos.",
-        "evidenceRef": "Jeremias 1:16",
-        "evidenceSpan": "pois me abandonaram e queimaram incenso a deuses estranhos"
-      },
-      {
-        "text": "Eles lutarão contra Jeremias, mas não prevalecerão, porque o Senhor está com ele para livrá-lo.",
-        "evidenceRef": "Jeremias 1:19",
-        "evidenceSpan": "Eles lutarão contra ti, mas não prevalecerão"
-      }
-    ],
-    "keyTerms": [
-      { "term": "palavras", "gloss": "O conteúdo que o Senhor coloca na boca do profeta." },
-      { "term": "amendoeira", "gloss": "Sinal de que o Senhor está alerta para cumprir a palavra." },
-      { "term": "Norte", "gloss": "Direção de onde se derramará o mal sobre a terra." }
-    ],
-    "structure": [
-      { "label": "Palavra na boca e missão sobre nações", "evidenceRef": "Jeremias 1:9–10" },
-      { "label": "Visão da amendoeira e vigilância de Deus", "evidenceRef": "Jeremias 1:11–12" },
-      { "label": "Panela do Norte e sentença por idolatria", "evidenceRef": "Jeremias 1:13–16" },
-      { "label": "Fortaleza do profeta e promessa de livramento", "evidenceRef": "Jeremias 1:17–19" }
-    ],
-    "relations": [
-      {
-        "kind": "causa",
-        "text": "A sentença vem porque abandonaram o Senhor e queimaram incenso a deuses estranhos.",
-        "marker": "pois",
-        "evidenceRef": "Jeremias 1:16"
-      },
-      {
-        "kind": "contraste",
-        "text": "Lutarão contra o profeta, mas não prevalecerão.",
-        "marker": "mas",
-        "evidenceRef": "Jeremias 1:19"
-      },
-      {
-        "kind": "resultado",
-        "text": "A visão correta da amendoeira confirma que o Senhor está alerta para cumprir a palavra.",
-        "marker": "pois",
-        "evidenceRef": "Jeremias 1:12"
-      }
-    ],
-    "crossRefs": [
-      { "ref": "Êxodo 4:12", "bridge": "Deus põe palavras na boca" },
-      { "ref": "Isaías 6:8", "bridge": "Envio do profeta" },
-      { "ref": "Mateus 28:20", "bridge": "Eu estou convosco" }
-    ],
-    "misreadings": [
-      {
-        "text": "Jeremias só edifica; não há missão de derribar.",
-        "why": "O v.10 lista arrancar, derribar, destruir e também edificar e plantar."
-      },
-      {
-        "text": "O mal do Norte é acaso, sem ligação com a idolatria de Judá.",
-        "why": "O v.16 liga a sentença ao abandono e ao culto a deuses estranhos."
-      },
-      {
-        "text": "Se temer diante deles, nada muda; o Senhor não fala disso.",
-        "why": "O v.17 avisa: não te espantes, para que eu não te infunda temor."
-      }
-    ],
-    "centralInsight": "Não temas diante deles, porque eu sou contigo para te livrar, diz o Senhor.",
-    "anchorQuestion": "O que Jeremias 1:19 promete sobre quem luta contra o profeta?"
+ "study": {
+  "passageRef": "Jeremias 1:9–14",
+  "passages": [
+   {
+    "ref": "Jeremias 1:9–14"
+   },
+   {
+    "ref": "Jeremias 1:15–19"
+   }
+  ],
+  "context": "Jeremias, jovem de Anatote, acaba de ouvir que Deus o escolheu antes de nascer. Agora recebe a palavra na boca, duas visões e a ordem de falar a Judá.",
+  "keyword": "coluna de ferro",
+  "keywordGloss": "Imagem da firmeza que Deus dá ao profeta diante da oposição.",
+  "focusQuestion": "Onde você precisa de coragem para dizer o que Deus mandou?",
+  "reflectionPrompts": [
+   "Palavras na boca",
+   "Deus alerta para cumprir",
+   "Firme diante de todos"
+  ],
+  "facts": [
+   {
+    "text": "O Senhor tocou a boca de Jeremias.",
+    "evidenceRef": "Jeremias 1:9",
+    "evidenceSpan": "tocou-me na boca"
+   },
+   {
+    "text": "Jeremias viu uma vara de amendoeira.",
+    "evidenceRef": "Jeremias 1:11",
+    "evidenceSpan": "Vejo uma vara de amendoeira"
+   },
+   {
+    "text": "A panela ao fogo tinha a boca voltada para o norte.",
+    "evidenceRef": "Jeremias 1:13",
+    "evidenceSpan": "cuja boca se inclina para o norte"
+   },
+   {
+    "text": "Os reinos do Norte poriam tronos às portas de Jerusalém.",
+    "evidenceRef": "Jeremias 1:15",
+    "evidenceSpan": "cada reino porá o seu trono à entrada das portas de Jerusalém"
+   },
+   {
+    "text": "Deus promete estar com Jeremias para livrá-lo.",
+    "evidenceRef": "Jeremias 1:19",
+    "evidenceSpan": "eu estou contigo, diz o Senhor, para te livrar"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "amendoeira",
+    "gloss": "Árvore que floresce cedo; em hebraico, seu nome soa como \"vigiar\"."
+   },
+   {
+    "term": "sentenças",
+    "gloss": "Juízos que Deus pronuncia contra a maldade de Judá."
+   },
+   {
+    "term": "alerta",
+    "gloss": "Deus vigia a própria palavra para cumpri-la."
+   }
+  ],
+  "structure": [
+   {
+    "label": "Palavras postas na boca",
+    "evidenceRef": "Jeremias 1:9–10"
+   },
+   {
+    "label": "Duas visões: amendoeira e panela",
+    "evidenceRef": "Jeremias 1:11–14"
+   },
+   {
+    "label": "O juízo vindo do Norte",
+    "evidenceRef": "Jeremias 1:15–16"
+   },
+   {
+    "label": "Ordem e promessa ao profeta",
+    "evidenceRef": "Jeremias 1:17–19"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "causa",
+    "text": "Jeremias viu certo, e a visão aponta que Deus está alerta para cumprir.",
+    "marker": "pois",
+    "evidenceRef": "Jeremias 1:12"
+   },
+   {
+    "kind": "causa",
+    "text": "As sentenças vêm por causa da malícia e da idolatria.",
+    "marker": "por causa de",
+    "evidenceRef": "Jeremias 1:16"
+   },
+   {
+    "kind": "contraste",
+    "text": "Eles lutarão, mas não prevalecerão.",
+    "marker": "mas",
+    "evidenceRef": "Jeremias 1:19"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "Êxodo 4:12",
+    "bridge": "Deus ensina o que falar"
+   },
+   {
+    "ref": "Isaías 41:10",
+    "bridge": "Não temas, estou contigo"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "Jeremias recebe só palavras de destruição.",
+    "why": "A missão inclui \"edificar e plantar\" (1:10)."
+   },
+   {
+    "text": "O mal do Norte vem sem motivo.",
+    "why": "Deus fala \"por causa de toda a sua malícia\" (1:16)."
+   },
+   {
+    "text": "Jeremias não sofreria oposição.",
+    "why": "\"Eles lutarão contra ti\" (1:19)."
+   }
+  ],
+  "centralInsight": "Não temas diante deles, porque eu sou contigo para te livrar, diz o Senhor.",
+  "anchorQuestion": "Por que Jeremias podia falar sem medo diante dos reis de Judá?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Jeremias 1:9, o Senhor toca a boca do profeta e promete pôr nela as suas palavras.",
+   "verseRef": "Jeremias 1:9",
+   "correctOptionId": "true",
+   "evidenceSpan": "tocou-me na boca",
+   "feedbackCorrect": "O toque vem junto com a promessa das palavras.",
+   "feedbackWrong": {
+    "false": "O verso diz que Deus tocou a boca e prometeu as palavras."
+   },
+   "hint": "Veja o gesto da mão do Senhor no profeta.",
+   "learningObjective": "Julgar uma afirmação pelo texto (1:9).",
+   "evidence": [
+    "Jeremias 1:9"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Jeremias 1:13, toque o objeto que o profeta vê ao fogo.",
+   "verseRef": "Jeremias 1:13",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Em Jeremias 1:9, o Senhor coloca as suas palavras na boca de Jeremias.",
-      "verseRef": "Jeremias 1:9",
-      "correctOptionId": "true",
-      "evidenceSpan": "Eis que colocarei as minhas palavras na tua boca",
-      "feedbackCorrect": "O chamado começa com a palavra de Deus na boca do profeta.",
-      "feedbackWrong": { "false": "O versículo afirma: colocarei as minhas palavras na tua boca." },
-      "hint": "Veja o que o Senhor diz ao tocar a boca.",
-      "learningObjective": "Observar a colocação da palavra.",
-      "evidence": ["Jeremias 1:9"]
+     "id": "a",
+     "text": "fogo"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Jeremias 1:11, toque o que Jeremias viu.",
-      "verseRef": "Jeremias 1:11",
-      "options": [
-        { "id": "a", "text": "vara de amendoeira" },
-        { "id": "b", "text": "palavra do SENHOR" },
-        { "id": "c", "text": "Jeremias" }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Vejo uma vara de amendoeira",
-      "feedbackCorrect": "A visão é uma vara de amendoeira.",
-      "feedbackWrong": {
-        "b": "A palavra introduz a pergunta; o visto é a vara.",
-        "c": "Jeremias é quem vê, não o objeto da visão."
-      },
-      "hint": "Leia a resposta de Jeremias.",
-      "learningObjective": "Identificar o objeto da primeira visão.",
-      "evidence": ["Jeremias 1:11"]
+     "id": "b",
+     "text": "norte"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Jeremias 1:14, de onde se derramará o mal?",
-      "verseRef": "Jeremias 1:14",
-      "options": [
-        { "id": "a", "text": "Do Norte" },
-        { "id": "b", "text": "Do sul do Egito" },
-        { "id": "c", "text": "Do meio do templo" },
-        { "id": "d", "text": "Do Oriente distante" }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Do Norte se derramará o mal",
-      "feedbackCorrect": "O Senhor liga a panela inclinada ao mal que vem do Norte.",
-      "feedbackWrong": {
-        "b": "O texto aponta o Norte, não o Egito.",
-        "c": "O mal se derrama sobre os habitantes da terra, vindo do Norte.",
-        "d": "A direção nomeada é o Norte."
-      },
-      "hint": "Leia a primeira expressão do versículo.",
-      "learningObjective": "Localizar a origem do mal anunciado.",
-      "evidence": ["Jeremias 1:14"]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Jeremias 1:10 na ordem das ações da missão.",
-      "verseRef": "Jeremias 1:10",
-      "options": [
-        { "id": "a", "text": "para arrancar, derribar, destruir e arruinar" },
-        { "id": "b", "text": "e também para edificar e plantar" },
-        { "id": "c", "text": "Hoje te constituí sobre as nações e reinos" }
-      ],
-      "correctOrder": ["c", "a", "b"],
-      "evidenceSpan": "para arrancar, derribar, destruir e arruinar, e também para edificar e plantar",
-      "feedbackCorrect": "Primeiro a constituição; depois o derribar; enfim o edificar.",
-      "feedbackWrong": { "default": "Comece por \"Hoje te constituí\"." },
-      "hint": "O versículo abre com a constituição.",
-      "learningObjective": "Reconhecer a ordem da missão.",
-      "evidence": ["Jeremias 1:10"]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Jeremias 1:19, eles lutarão contra ti, mas não quê?",
-      "verseRef": "Jeremias 1:19",
-      "options": [
-        { "id": "a", "text": "prevalecerão" },
-        { "id": "b", "text": "lutarão" },
-        { "id": "c", "text": "temerão" }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "mas não prevalecerão",
-      "feedbackCorrect": "A luta vem; a vitória deles não.",
-      "feedbackWrong": {
-        "b": "Eles de fato lutarão; o que não farão é prevalecer.",
-        "c": "O temor é o risco do profeta no v.17, não este verbo."
-      },
-      "hint": "Veja o que vem depois de \"mas não\".",
-      "learningObjective": "Lembrar a promessa de não prevalecerem.",
-      "evidence": ["Jeremias 1:19"]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Jeremias 1:9 comunica que se liga a este contexto?",
-      "verseRef": "Jeremias 1:9",
-      "passageA": { "ref": "Jeremias 1:9", "text": "Eis que colocarei as minhas palavras na tua boca" },
-      "passageB": { "ref": "Contexto", "text": "O profeta não inventa a mensagem; fala o que Deus põe nele." },
-      "options": [
-        { "id": "a", "text": "Palavra dada por Deus" },
-        { "id": "b", "text": "Mensagem só humana" },
-        { "id": "c", "text": "Boca sem conteúdo" }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Eis que colocarei as minhas palavras na tua boca",
-      "feedbackCorrect": "A autoridade do chamado está na palavra colocada por Deus.",
-      "feedbackWrong": {
-        "b": "As palavras são do Senhor, não invenção do profeta.",
-        "c": "O texto enche a boca com as palavras de Deus."
-      },
-      "hint": "Veja o que é colocado na boca.",
-      "learningObjective": "Ligar o toque na boca à origem da mensagem.",
-      "evidence": ["Jeremias 1:9"]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Jeremias 1:16, a sentença do Senhor vem sem o texto apontar a causa da malícia do povo.",
-      "verseRef": "Jeremias 1:16",
-      "correctOptionId": "false",
-      "evidenceSpan": "pois me abandonaram e queimaram incenso a deuses estranhos",
-      "feedbackCorrect": "O \"pois\" marca a causa: abandono e culto a deuses estranhos.",
-      "feedbackWrong": { "true": "O versículo explica a sentença com \"pois\"." },
-      "hint": "Procure a palavra que introduz a razão.",
-      "learningObjective": "Compreender a causa do juízo.",
-      "evidence": ["Jeremias 1:16"]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Jeremias 1:19, toque a palavra que marca o contraste com a luta contra o profeta.",
-      "verseRef": "Jeremias 1:19",
-      "options": [
-        { "id": "a", "text": "mas" },
-        { "id": "b", "text": "lutarão" },
-        { "id": "c", "text": "Senhor" }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "mas não prevalecerão",
-      "feedbackCorrect": "\"Mas\" vira a página: luta sim, prevalecer não.",
-      "feedbackWrong": {
-        "b": "Lutarão é a ameaça; o contraste vem no \"mas\".",
-        "c": "O Senhor garante o livramento; o marcador é \"mas\"."
-      },
-      "hint": "É a conjunção antes de \"não prevalecerão\".",
-      "learningObjective": "Tocar o marcador de contraste.",
-      "evidence": ["Jeremias 1:19"]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Como Jeremias 1:11–12 relaciona a visão e a ação de Deus?",
-      "verseRef": "Jeremias 1:11–12",
-      "options": [
-        { "id": "a", "text": "Ver corretamente confirma que Deus está alerta para cumprir" },
-        { "id": "b", "text": "A amendoeira anula a palavra do Senhor" },
-        { "id": "c", "text": "Deus não liga a visão ao cumprimento" },
-        { "id": "d", "text": "Jeremias viu errado e foi corrigido" }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Viste corretamente, pois estou alerta para cumprir a minha palavra",
-      "feedbackCorrect": "A visão certa aponta para a vigilância de Deus sobre a palavra.",
-      "feedbackWrong": {
-        "b": "A visão confirma o cumprimento, não o anula.",
-        "c": "O \"pois\" liga a visão ao estar alerta.",
-        "d": "O Senhor diz: viste corretamente."
-      },
-      "hint": "Leia a resposta do Senhor no v.12.",
-      "learningObjective": "Relacionar visão e cumprimento.",
-      "evidence": ["Jeremias 1:11–12"]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Como avança o chamado em Jeremias 1:9–14?",
-      "verseRef": "Jeremias 1:9–14",
-      "options": [
-        { "id": "a", "text": "Palavra na boca e missão sobre nações" },
-        { "id": "b", "text": "Visão da amendoeira e vigilância de Deus" },
-        { "id": "c", "text": "Panela do Norte e mal anunciado" }
-      ],
-      "correctOrder": ["a", "b", "c"],
-      "evidenceSpan": "Do Norte se derramará o mal",
-      "feedbackCorrect": "Missão, vigilância e juízo do Norte formam a sequência.",
-      "feedbackWrong": { "default": "O mal do Norte fecha este bloco." },
-      "hint": "A panela vem depois da amendoeira.",
-      "learningObjective": "Ver a progressão do chamado ao juízo.",
-      "evidence": ["Jeremias 1:9–14"]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Jeremias 1:12, o Senhor está alerta para quê a sua palavra?",
-      "verseRef": "Jeremias 1:12",
-      "options": [
-        { "id": "a", "text": "cumprir" },
-        { "id": "b", "text": "esconder" },
-        { "id": "c", "text": "adiar" }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "pois estou alerta para cumprir a minha palavra",
-      "feedbackCorrect": "A vigilância de Deus aponta para o cumprimento.",
-      "feedbackWrong": {
-        "b": "O texto fala em cumprir, não em esconder.",
-        "c": "Alerta para cumprir não sugere adiar."
-      },
-      "hint": "Veja o infinitivo depois de \"para\".",
-      "learningObjective": "Lembrar o verbo da vigilância divina.",
-      "evidence": ["Jeremias 1:12"]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Jeremias 1:9 a Êxodo 4:12?",
-      "verseRef": "Jeremias 1:9",
-      "passageA": { "ref": "Jeremias 1:9", "text": "Eis que colocarei as minhas palavras na tua boca" },
-      "passageB": { "ref": "Êxodo 4:12" },
-      "options": [
-        { "id": "a", "text": "Deus põe palavras na boca" },
-        { "id": "b", "text": "Profeta fala sozinho" },
-        { "id": "c", "text": "Boca sem ajuda divina" }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Eis que colocarei as minhas palavras na tua boca",
-      "feedbackCorrect": "Nos dois textos Deus equipa a boca do enviado.",
-      "feedbackWrong": {
-        "b": "A palavra vem de Deus, não só do profeta.",
-        "c": "O Senhor mesmo coloca as palavras."
-      },
-      "hint": "Compare o que Deus faz com a boca.",
-      "learningObjective": "Ligar o chamado de Jeremias ao de Moisés.",
-      "evidence": ["Jeremias 1:9", "Êxodo 4:12"]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "Jeremias 1:17–19 sustenta que o profeta não deve temer, porque o Senhor o fortalece e promete livramento.",
-      "verseRef": "Jeremias 1:17–19",
-      "correctOptionId": "true",
-      "evidenceSpan": "pois eu estou contigo, diz o Senhor, para te livrar",
-      "feedbackCorrect": "Fortaleza, aviso contra o temor e promessa de livramento andam juntos.",
-      "feedbackWrong": { "false": "O texto une \"não te espantes\" e \"eu estou contigo para te livrar\"." },
-      "hint": "Leia o fim do v.19 com o aviso do v.17.",
-      "learningObjective": "Interpretar temor e presença de Deus juntos.",
-      "evidence": ["Jeremias 1:17–19"]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Jeremias 1:18, toque a imagem que mostra Jeremias como defesa contra a terra.",
-      "verseRef": "Jeremias 1:18",
-      "options": [
-        { "id": "a", "text": "cidade fortificada" },
-        { "id": "b", "text": "príncipes" },
-        { "id": "c", "text": "sacerdotes" }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "te coloco como uma cidade fortificada",
-      "feedbackCorrect": "Ele é posto como cidade fortificada, coluna de ferro e muros de bronze.",
-      "feedbackWrong": {
-        "b": "Príncipes estão entre os oponentes, não a imagem do profeta.",
-        "c": "Sacerdotes também são oposição; a imagem é cidade fortificada."
-      },
-      "hint": "Veja a primeira comparação depois de \"como\".",
-      "learningObjective": "Sustentar a fortaleza do chamado.",
-      "evidence": ["Jeremias 1:18"]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Que leitura Jeremias 1:10–16 sustenta sobre a missão do profeta?",
-      "verseRef": "Jeremias 1:10–16",
-      "options": [
-        { "id": "a", "text": "A palavra derriba e edifica, e o juízo responde à idolatria" },
-        { "id": "b", "text": "Só há edificação; nada será arrancado" },
-        { "id": "c", "text": "O mal do Norte não tem causa ética" },
-        { "id": "d", "text": "A missão é só para Judá, nunca para nações" }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "para arrancar, derribar, destruir e arruinar, e também para edificar e plantar",
-      "feedbackCorrect": "A missão é dupla, e a sentença explica o abandono e os ídolos.",
-      "feedbackWrong": {
-        "b": "O v.10 inclui arrancar e derribar.",
-        "c": "O v.16 dá a causa da sentença.",
-        "d": "O v.10 o constitui sobre nações e reinos."
-      },
-      "hint": "Una a lista do v.10 à causa do v.16.",
-      "learningObjective": "Escolher a leitura sustentável da missão.",
-      "evidence": ["Jeremias 1:10–16"]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência liga o envio de Jeremias à presença prometida?",
-      "verseRef": "Jeremias 1:9",
-      "options": [
-        { "id": "a", "text": "Deus põe a palavra na boca do enviado" },
-        { "id": "b", "text": "Isaías responde ao envio com eis-me aqui" },
-        { "id": "c", "text": "Jesus promete estar com os discípulos" }
-      ],
-      "correctOrder": ["a", "b", "c"],
-      "evidenceSpan": "Eis que colocarei as minhas palavras na tua boca",
-      "evidence": ["Jeremias 1:9", "Isaías 6:8", "Mateus 28:20"],
-      "feedbackCorrect": "Palavra, envio e presença atravessam a Escritura.",
-      "feedbackWrong": { "default": "Comece por Jeremias; depois Isaías; enfim Mateus." },
-      "hint": "Siga palavra → envio → presença.",
-      "learningObjective": "Encadear chamado e presença na Bíblia."
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Jeremias 1:10, além de arrancar e derribar, Jeremias também deve edificar e quê?",
-      "verseRef": "Jeremias 1:10",
-      "options": [
-        { "id": "a", "text": "plantar" },
-        { "id": "b", "text": "temer" },
-        { "id": "c", "text": "abandonar" }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "e também para edificar e plantar",
-      "feedbackCorrect": "A missão inclui edificar e plantar, não só destruir.",
-      "feedbackWrong": {
-        "b": "O temor é o que o profeta deve evitar.",
-        "c": "Abandonar é a culpa do povo no v.16."
-      },
-      "hint": "O par final com \"edificar e\".",
-      "learningObjective": "Lembrar o lado construtivo da missão.",
-      "evidence": ["Jeremias 1:10"]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Jeremias 1:19 a Mateus 28:20?",
-      "verseRef": "Jeremias 1:19",
-      "passageA": { "ref": "Jeremias 1:19", "text": "pois eu estou contigo, diz o Senhor, para te livrar" },
-      "passageB": { "ref": "Mateus 28:20" },
-      "options": [
-        { "id": "a", "text": "Eu estou convosco" },
-        { "id": "b", "text": "Enviado abandonado" },
-        { "id": "c", "text": "Vitória dos inimigos" }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "pois eu estou contigo, diz o Senhor, para te livrar",
-      "feedbackCorrect": "A promessa de presença sustenta o enviado em ambos os textos.",
-      "feedbackWrong": {
-        "b": "Nos dois Deus promete estar com o enviado.",
-        "c": "Em Jeremias os inimigos não prevalecem."
-      },
-      "hint": "Compare a presença prometida.",
-      "learningObjective": "Ligar o livramento de Jeremias à presença de Jesus.",
-      "evidence": ["Jeremias 1:19", "Mateus 28:20"]
+     "id": "c",
+     "text": "panela"
     }
-  ]
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "Vejo uma panela ao fogo",
+   "feedbackCorrect": "A segunda visão é uma panela fervendo.",
+   "feedbackWrong": {
+    "a": "O fogo é onde o objeto está.",
+    "b": "O norte é a direção da boca dele."
+   },
+   "hint": "Veja a segunda coisa que Jeremias diz ver.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (1:13).",
+   "evidence": [
+    "Jeremias 1:13"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Jeremias 1:15, onde cada reino do Norte porá o seu trono?",
+   "verseRef": "Jeremias 1:15",
+   "options": [
+    {
+     "id": "a",
+     "text": "No pátio do templo, diante do altar"
+    },
+    {
+     "id": "b",
+     "text": "Às margens do grande rio Eufrates"
+    },
+    {
+     "id": "c",
+     "text": "No alto do monte Sião, no palácio"
+    },
+    {
+     "id": "d",
+     "text": "À entrada das portas de Jerusalém"
+    }
+   ],
+   "correctOptionId": "d",
+   "evidenceSpan": "porá o seu trono à entrada das portas de Jerusalém",
+   "feedbackCorrect": "Os tronos às portas mostram o cerco da cidade.",
+   "feedbackWrong": {
+    "a": "O verso fala das portas, não do templo.",
+    "b": "O Eufrates não aparece neste verso.",
+    "c": "Os tronos ficam nas portas, não num palácio."
+   },
+   "hint": "Veja que parte da cidade os reis invasores ocupam.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (1:15).",
+   "evidence": [
+    "Jeremias 1:15"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Jeremias 1:10 na ordem do texto.",
+   "verseRef": "Jeremias 1:10",
+   "options": [
+    {
+     "id": "a",
+     "text": "para arrancar, derribar, destruir e arruinar"
+    },
+    {
+     "id": "b",
+     "text": "e também para edificar e plantar"
+    },
+    {
+     "id": "c",
+     "text": "Hoje te constituí sobre as nações e reinos"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "a",
+    "b"
+   ],
+   "evidenceSpan": "e também para edificar e plantar",
+   "feedbackCorrect": "Autoridade, ações de juízo e ações de construção.",
+   "feedbackWrong": {
+    "default": "A lista de construir não abre o verso."
+   },
+   "hint": "Pense na autoridade dada e nas duas listas de ações.",
+   "learningObjective": "Reconhecer a sequência do texto (1:10).",
+   "evidence": [
+    "Jeremias 1:10"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Jeremias 1:18: \"Eis que hoje te coloco como uma cidade fortificada, como uma coluna de ___ e como muros de bronze.\"",
+   "verseRef": "Jeremias 1:18",
+   "options": [
+    {
+     "id": "a",
+     "text": "ferro"
+    },
+    {
+     "id": "b",
+     "text": "cera"
+    },
+    {
+     "id": "c",
+     "text": "areia"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "como uma coluna de ferro",
+   "feedbackCorrect": "O metal mostra firmeza diante de todos.",
+   "feedbackWrong": {
+    "b": "Cera derrete; não é firmeza.",
+    "c": "Areia cede; o verso fala de força."
+   },
+   "hint": "Veja as imagens de defesa ao lado dos muros de bronze.",
+   "learningObjective": "Lembrar a palavra exata do versículo (1:18).",
+   "evidence": [
+    "Jeremias 1:18"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Jeremias 1:9 mostra?",
+   "verseRef": "Jeremias 1:9",
+   "passageA": {
+    "ref": "Jeremias 1:9"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "Jeremias tinha dito que não sabia falar, pois era jovem."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Jeremias aprende a falar sozinho"
+    },
+    {
+     "id": "b",
+     "text": "O profeta fica calado diante dos reis"
+    },
+    {
+     "id": "c",
+     "text": "Deus mesmo dá as palavras ao profeta"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "colocarei as minhas palavras na tua boca",
+   "feedbackCorrect": "O medo de não saber falar recebe resposta.",
+   "feedbackWrong": {
+    "a": "Ele não aprende sozinho: Deus põe as palavras.",
+    "b": "Ele é enviado justamente para falar."
+   },
+   "hint": "Veja o que o Senhor promete pôr na boca dele.",
+   "learningObjective": "Ligar o versículo ao seu contexto (1:9).",
+   "evidence": [
+    "Jeremias 1:9"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Jeremias 1:12, Deus aprova o que Jeremias viu e liga a visão à sua vigilância sobre a palavra.",
+   "verseRef": "Jeremias 1:12",
+   "correctOptionId": "true",
+   "evidenceSpan": "pois estou alerta para cumprir a minha palavra",
+   "feedbackCorrect": "O \"pois\" liga a visão à vigilância de Deus.",
+   "feedbackWrong": {
+    "false": "O verso dá a vigilância de Deus como razão."
+   },
+   "hint": "Veja o motivo que o Senhor dá depois de elogiar a visão.",
+   "learningObjective": "Julgar uma afirmação pelo texto (1:12).",
+   "evidence": [
+    "Jeremias 1:12"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Jeremias 1:19, toque a palavra que separa a luta do seu fracasso.",
+   "verseRef": "Jeremias 1:19",
+   "options": [
+    {
+     "id": "a",
+     "text": "pois"
+    },
+    {
+     "id": "b",
+     "text": "mas"
+    },
+    {
+     "id": "c",
+     "text": "contra"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "mas não prevalecerão",
+   "feedbackCorrect": "A palavra mostra que a luta não vence.",
+   "feedbackWrong": {
+    "a": "\"Pois\" dá a razão, não o contraste.",
+    "c": "\"Contra\" diz o alvo da luta."
+   },
+   "hint": "Veja o que acontece depois que eles lutam contra o profeta.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (1:19).",
+   "evidence": [
+    "Jeremias 1:19"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Segundo Jeremias 1:16, por que Deus proclama sentenças contra Judá?",
+   "verseRef": "Jeremias 1:16",
+   "options": [
+    {
+     "id": "a",
+     "text": "Os reinos do Norte eram mais fortes que eles"
+    },
+    {
+     "id": "b",
+     "text": "Jeremias pediu um castigo para o seu povo"
+    },
+    {
+     "id": "c",
+     "text": "Abandonaram o Senhor e serviram a outros deuses"
+    },
+    {
+     "id": "d",
+     "text": "Os muros de Jerusalém estavam em ruínas"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "pois me abandonaram e queimaram incenso a deuses estranhos",
+   "feedbackCorrect": "A idolatria é a causa das sentenças.",
+   "feedbackWrong": {
+    "a": "A força do Norte é instrumento, não causa.",
+    "b": "Jeremias não pede castigo aqui.",
+    "d": "O verso não fala de muros caídos."
+   },
+   "hint": "Veja o que o povo fez com o incenso.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (1:16).",
+   "evidence": [
+    "Jeremias 1:16"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Jeremias 1:13–14?",
+   "verseRef": "Jeremias 1:13–14",
+   "options": [
+    {
+     "id": "a",
+     "text": "Jeremias descreve uma panela fervendo"
+    },
+    {
+     "id": "b",
+     "text": "Deus pergunta o que o profeta vê"
+    },
+    {
+     "id": "c",
+     "text": "Deus explica o mal que virá"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "a",
+    "c"
+   ],
+   "evidenceSpan": "Do Norte se derramará o mal",
+   "feedbackCorrect": "Pergunta, visão e explicação.",
+   "feedbackWrong": {
+    "default": "A explicação vem depois da descrição."
+   },
+   "hint": "Pense em quem descreve e quem interpreta a visão.",
+   "learningObjective": "Reconhecer a sequência do texto (1:13–14).",
+   "evidence": [
+    "Jeremias 1:13–14"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Jeremias 1:17: \"Cinge os lombos, prepara-te, levanta-te e diz-lhes tudo o que eu te ordenar; não te ___ diante deles.\"",
+   "verseRef": "Jeremias 1:17",
+   "options": [
+    {
+     "id": "a",
+     "text": "espantes"
+    },
+    {
+     "id": "b",
+     "text": "alegres"
+    },
+    {
+     "id": "c",
+     "text": "cales"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "não te espantes diante deles",
+   "feedbackCorrect": "Deus proíbe o pavor diante dos ouvintes.",
+   "feedbackWrong": {
+    "b": "Alegria não é o risco do profeta aqui.",
+    "c": "Calar contradiz o \"diz-lhes tudo\"."
+   },
+   "hint": "Veja o que Deus faria se o profeta temesse o povo.",
+   "learningObjective": "Lembrar a palavra exata do versículo (1:17).",
+   "evidence": [
+    "Jeremias 1:17"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Jeremias 1:19 a Isaías 41:10?",
+   "verseRef": "Jeremias 1:19",
+   "passageA": {
+    "ref": "Jeremias 1:19",
+    "text": "pois eu estou contigo, diz o Senhor, para te livrar"
+   },
+   "passageB": {
+    "ref": "Isaías 41:10"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Deus livra só quem é forte"
+    },
+    {
+     "id": "b",
+     "text": "Sua presença afasta o medo"
+    },
+    {
+     "id": "c",
+     "text": "O profeta luta sozinho"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "eu estou contigo",
+   "feedbackCorrect": "Isaías repete: não temas, estou contigo.",
+   "feedbackWrong": {
+    "a": "Isaías fala ao fraco, não ao forte.",
+    "c": "O verso diz que Deus está com ele."
+   },
+   "hint": "Veja o que Deus diz estar fazendo junto ao profeta.",
+   "learningObjective": "Ligar o versículo ao seu contexto (1:19).",
+   "evidence": [
+    "Jeremias 1:19",
+    "Isaías 41:10"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Jeremias 1:10, a missão do profeta é só anunciar ruína, sem nenhuma esperança de reconstrução.",
+   "verseRef": "Jeremias 1:10",
+   "correctOptionId": "false",
+   "evidenceSpan": "e também para edificar e plantar",
+   "feedbackCorrect": "A missão tem juízo e também reconstrução.",
+   "feedbackWrong": {
+    "true": "O verso inclui edificar e plantar."
+   },
+   "hint": "Veja se há ações de construir na lista de Deus.",
+   "learningObjective": "Julgar uma afirmação pelo texto (1:10).",
+   "evidence": [
+    "Jeremias 1:10"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Jeremias 1:19, toque o trecho que explica por que os inimigos não vencem.",
+   "verseRef": "Jeremias 1:19",
+   "options": [
+    {
+     "id": "a",
+     "text": "Eles lutarão"
+    },
+    {
+     "id": "b",
+     "text": "eu estou contigo"
+    },
+    {
+     "id": "c",
+     "text": "não prevalecerão"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "pois eu estou contigo",
+   "feedbackCorrect": "A presença de Deus é a razão da vitória.",
+   "feedbackWrong": {
+    "a": "A luta é o ataque, não a razão.",
+    "c": "Esse é o resultado, não a razão."
+   },
+   "hint": "Veja o que vem depois do \"pois\" nesta promessa.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (1:19).",
+   "evidence": [
+    "Jeremias 1:19"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura Jeremias 1:16–17 sustenta?",
+   "verseRef": "Jeremias 1:16–17",
+   "options": [
+    {
+     "id": "a",
+     "text": "O profeta escolhe o que vai dizer ao povo"
+    },
+    {
+     "id": "b",
+     "text": "O juízo depende do medo de Jeremias"
+    },
+    {
+     "id": "c",
+     "text": "O profeta fala porque Deus julga a idolatria"
+    },
+    {
+     "id": "d",
+     "text": "Deus só manda falar aos reis de Judá"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "diz-lhes tudo o que eu te ordenar",
+   "feedbackCorrect": "A mensagem nasce do juízo de Deus contra os ídolos.",
+   "feedbackWrong": {
+    "a": "Ele diz \"tudo o que eu te ordenar\".",
+    "b": "O medo do profeta não muda o juízo.",
+    "d": "As sentenças são contra todo o povo."
+   },
+   "hint": "Ligue as sentenças contra os ídolos à ordem de falar.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (1:16–17).",
+   "evidence": [
+    "Jeremias 1:16–17"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de Jeremias 1:11–12?",
+   "verseRef": "Jeremias 1:11–12",
+   "options": [
+    {
+     "id": "a",
+     "text": "A palavra de Deus será cumprida"
+    },
+    {
+     "id": "b",
+     "text": "Deus confirma que ele viu bem"
+    },
+    {
+     "id": "c",
+     "text": "Jeremias vê uma vara de amendoeira"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "b",
+    "a"
+   ],
+   "evidenceSpan": "estou alerta para cumprir a minha palavra",
+   "feedbackCorrect": "Visão, aprovação e garantia.",
+   "feedbackWrong": {
+    "default": "A garantia do cumprimento fecha a lógica."
+   },
+   "hint": "Pense no que a amendoeira, que desperta cedo, anuncia.",
+   "learningObjective": "Reconhecer a sequência do texto (1:11–12).",
+   "evidence": [
+    "Jeremias 1:11–12"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Jeremias 1:12: \"E o Senhor me disse: Viste corretamente, pois estou ___ para cumprir a minha palavra.\"",
+   "verseRef": "Jeremias 1:12",
+   "options": [
+    {
+     "id": "a",
+     "text": "distante"
+    },
+    {
+     "id": "b",
+     "text": "alerta"
+    },
+    {
+     "id": "c",
+     "text": "calado"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "pois estou alerta para cumprir",
+   "feedbackCorrect": "Deus vigia a palavra até ela se cumprir.",
+   "feedbackWrong": {
+    "a": "Um Deus distante não garante a palavra.",
+    "c": "Calado contradiz a palavra que ele envia."
+   },
+   "hint": "Pense na amendoeira, árvore que desperta antes das outras.",
+   "learningObjective": "Lembrar a palavra exata do versículo (1:12).",
+   "evidence": [
+    "Jeremias 1:12"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Jeremias 1:9 a Êxodo 4:12?",
+   "verseRef": "Jeremias 1:9",
+   "passageA": {
+    "ref": "Jeremias 1:9",
+    "text": "colocarei as minhas palavras na tua boca"
+   },
+   "passageB": {
+    "ref": "Êxodo 4:12"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Moisés falava melhor que Jeremias"
+    },
+    {
+     "id": "b",
+     "text": "Só Moisés recebeu palavras de Deus"
+    },
+    {
+     "id": "c",
+     "text": "Deus dá a palavra ao enviado"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "as minhas palavras na tua boca",
+   "feedbackCorrect": "Como a Moisés, Deus ensina o que falar.",
+   "feedbackWrong": {
+    "a": "O ponto não é comparar talentos.",
+    "b": "Jeremias também recebe as palavras."
+   },
+   "hint": "Compare a boca de Moisés com a do profeta.",
+   "learningObjective": "Ligar o versículo ao seu contexto (1:9).",
+   "evidence": [
+    "Jeremias 1:9",
+    "Êxodo 4:12"
+   ]
+  }
+ ]
 }

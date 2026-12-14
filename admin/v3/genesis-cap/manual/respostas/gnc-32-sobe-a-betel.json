@@ -1,714 +1,711 @@
 {
-  "study": {
-    "passageRef": "Gênesis 35:1–6",
-    "passages": [
-      {
-        "ref": "Gênesis 35:1–6"
-      },
-      {
-        "ref": "Gênesis 35:7"
-      }
-    ],
-    "context": "Deus manda Jacó subir a Betel; a família guarda os deuses estranhos e constrói um altar.",
-    "keyword": "Deus",
-    "keywordGloss": "Palavra que carrega o sentido desta cena.",
-    "focusQuestion": "O que este trecho pede de você diante de Deus?",
-    "reflectionPrompts": [
-      "Sobe a Betel",
-      "Confiança",
-      "Obediência"
-    ],
-    "facts": [
-      {
-        "text": "Deus disse jacó levanta-te sobe betel.",
-        "evidenceRef": "Gênesis 35:1",
-        "evidenceSpan": "faz um altar ao Deus que te apareceu"
-      },
-      {
-        "text": "Jacó disse família todos estavam lançai.",
-        "evidenceRef": "Gênesis 35:2",
-        "evidenceSpan": "Jacó disse à sua família e a todos"
-      },
-      {
-        "text": "Levantemo-nos subamos betel farei ali altar.",
-        "evidenceRef": "Gênesis 35:3",
-        "evidenceSpan": "farei ali um altar ao Deus que me"
-      },
-      {
-        "text": "Entregaram jacó todos deuses estrangeiros tinham.",
-        "evidenceRef": "Gênesis 35:4",
-        "evidenceSpan": "a Jacó todos os deuses estrangeiros que tinham"
-      },
-      {
-        "text": "Tendo partido terror deus apoderou cidades.",
-        "evidenceRef": "Gênesis 35:5",
-        "evidenceSpan": "o terror de Deus se apoderou das cidades"
-      },
-      {
-        "text": "Jacó chegou luz chamada betel terra.",
-        "evidenceRef": "Gênesis 35:6",
-        "evidenceSpan": "ele e todo o povo que o acompanhava"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "Deus",
-        "gloss": "Palavra que carrega o sentido desta cena."
-      },
-      {
-        "term": "disse",
-        "gloss": "Termo literal do trecho desta cena."
-      },
-      {
-        "term": "Jacó",
-        "gloss": "Termo literal do trecho desta cena."
-      }
-    ],
-    "structure": [
-      {
-        "label": "Deus disse jacó levanta-te sobe",
-        "evidenceRef": "Gênesis 35:1"
-      },
-      {
-        "label": "Jacó disse família todos estavam",
-        "evidenceRef": "Gênesis 35:2"
-      },
-      {
-        "label": "Levantemo-nos subamos betel farei ali",
-        "evidenceRef": "Gênesis 35:3"
-      },
-      {
-        "label": "Entregaram jacó todos deuses estrangeiros",
-        "evidenceRef": "Gênesis 35:4"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "resultado",
-        "text": "O marcador \"Então\" liga o fluxo do relato neste versículo.",
-        "marker": "Então",
-        "evidenceRef": "Gênesis 35:1"
-      },
-      {
-        "kind": "resultado",
-        "text": "O marcador \"Então\" liga o fluxo do relato neste versículo.",
-        "marker": "Então",
-        "evidenceRef": "Gênesis 35:2"
-      },
-      {
-        "kind": "resultado",
-        "text": "O marcador \"Então\" liga o fluxo do relato neste versículo.",
-        "marker": "Então",
-        "evidenceRef": "Gênesis 35:4"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "Gênesis 32:28",
-        "bridge": "Nome Israel"
-      },
-      {
-        "ref": "Gênesis 28:15",
-        "bridge": "Eu estou contigo"
-      },
-      {
-        "ref": "Gênesis 26:3",
-        "bridge": "Promessa a Isaque"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "Deus está ausente e o texto só registra acaso humano.",
-        "why": "O relato nomeia a ação ou a palavra de Deus no trecho."
-      },
-      {
-        "text": "O trecho autoriza qualquer conduta sem juízo moral.",
-        "why": "As ações humanas são narradas com consequências claras."
-      },
-      {
-        "text": "A promessa de Deus falhou e o texto admite derrota final.",
-        "why": "Voltar a Betel é deixar os ídolos e cumprir o voto feito no medo."
-      }
-    ],
-    "centralInsight": "Voltar a Betel é deixar os ídolos e cumprir o voto feito no medo.",
-    "anchorQuestion": "O que Gênesis 35:1 destaca nesta cena?"
+ "study": {
+  "passageRef": "Gênesis 35:1–6",
+  "passages": [
+   {
+    "ref": "Gênesis 35:1–6"
+   },
+   {
+    "ref": "Gênesis 35:7"
+   }
+  ],
+  "context": "Depois do massacre de Siquém feito por Simeão e Levi, Jacó temia os povos vizinhos. Anos antes, ele tinha feito um voto em Betel ao fugir de Esaú.",
+  "keyword": "Betel",
+  "keywordGloss": "\"Casa de Deus\": o lugar onde Deus apareceu a Jacó e para onde agora o manda voltar.",
+  "focusQuestion": "O que você precisa deixar para trás para voltar ao altar de Deus?",
+  "reflectionPrompts": [
+   "A ordem de subir",
+   "Os ídolos enterrados",
+   "O altar em El-Betel"
+  ],
+  "facts": [
+   {
+    "text": "Deus mandou Jacó subir a Betel e fazer um altar.",
+    "evidenceRef": "Gênesis 35:1",
+    "evidenceSpan": "sobe a Betel e habita ali; faz um altar"
+   },
+   {
+    "text": "Jacó mandou a família lançar fora os deuses estranhos.",
+    "evidenceRef": "Gênesis 35:2",
+    "evidenceSpan": "Lançai fora os deuses estranhos"
+   },
+   {
+    "text": "Jacó escondeu os ídolos debaixo do carvalho.",
+    "evidenceRef": "Gênesis 35:4",
+    "evidenceSpan": "Jacó os escondeu debaixo do carvalho"
+   },
+   {
+    "text": "O terror de Deus caiu sobre as cidades ao redor.",
+    "evidenceRef": "Gênesis 35:5",
+    "evidenceSpan": "o terror de Deus se apoderou das cidades ao redor"
+   },
+   {
+    "text": "Jacó chamou o lugar de El-Betel.",
+    "evidenceRef": "Gênesis 35:7",
+    "evidenceSpan": "chamou aquele lugar El-Betel"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "deuses estranhos",
+    "gloss": "Ídolos de outros povos que a família guardava."
+   },
+   {
+    "term": "argolas",
+    "gloss": "Brincos ligados ao culto dos ídolos, entregues junto com eles."
+   },
+   {
+    "term": "angústia",
+    "gloss": "Grande aperto e medo, como na fuga de Esaú."
+   }
+  ],
+  "structure": [
+   {
+    "label": "A ordem de Deus",
+    "evidenceRef": "Gênesis 35:1"
+   },
+   {
+    "label": "A família se purifica",
+    "evidenceRef": "Gênesis 35:2–4"
+   },
+   {
+    "label": "A viagem protegida",
+    "evidenceRef": "Gênesis 35:5–6"
+   },
+   {
+    "label": "O altar em El-Betel",
+    "evidenceRef": "Gênesis 35:7"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "propósito",
+    "text": "Jacó vai a Betel para fazer um altar ao Deus que lhe respondeu.",
+    "marker": "ao Deus que",
+    "evidenceRef": "Gênesis 35:3"
+   },
+   {
+    "kind": "resultado",
+    "text": "O terror de Deus fez as cidades não perseguirem Jacó.",
+    "marker": "de modo que",
+    "evidenceRef": "Gênesis 35:5"
+   },
+   {
+    "kind": "causa",
+    "text": "O lugar se chama El-Betel porque Deus se revelou ali.",
+    "marker": "porque",
+    "evidenceRef": "Gênesis 35:7"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "Josué 24:23",
+    "bridge": "Deixar os deuses estranhos"
+   },
+   {
+    "ref": "1 Tessalonicenses 1:9",
+    "bridge": "Deixar ídolos, servir a Deus"
+   },
+   {
+    "ref": "Salmo 120:1",
+    "bridge": "Clamei na angústia"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "Jacó podia levar os ídolos ao altar de Deus.",
+    "why": "Ele manda lançar fora os deuses estranhos (35:2)."
+   },
+   {
+    "text": "Jacó viajou protegido pela força dos filhos.",
+    "why": "O terror de Deus impediu a perseguição (35:5)."
+   },
+   {
+    "text": "Betel era um lugar novo para Jacó.",
+    "why": "Deus lhe apareceu ali quando fugia de Esaú (35:1, 35:7)."
+   }
+  ],
+  "centralInsight": "Voltar a Betel é deixar os ídolos e cumprir o voto feito no medo.",
+  "anchorQuestion": "O que a família de Jacó entregou antes de subir a Betel?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Gênesis 35:4, Jacó queimou os ídolos no altar.",
+   "verseRef": "Gênesis 35:4",
+   "correctOptionId": "false",
+   "evidenceSpan": "Jacó os escondeu debaixo do carvalho",
+   "feedbackCorrect": "Jacó enterra os ídolos debaixo do carvalho.",
+   "feedbackWrong": {
+    "true": "O texto diz que ele os escondeu debaixo do carvalho."
+   },
+   "hint": "Veja onde os ídolos ficaram.",
+   "learningObjective": "Julgar uma afirmação pelo texto (35:4).",
+   "evidence": [
+    "Gênesis 35:4"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Gênesis 35:4, toque o que pendia das orelhas.",
+   "verseRef": "Gênesis 35:4",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Segundo Gênesis 35:1, faz um altar ao Deus que te apareceu.",
-      "verseRef": "Gênesis 35:1",
-      "correctOptionId": "true",
-      "evidenceSpan": "faz um altar ao Deus que te apareceu",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Gênesis 35:1 afirma.",
-      "evidence": [
-        "Gênesis 35:1"
-      ]
+     "id": "a",
+     "text": "mãos"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Gênesis 35:1, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Gênesis 35:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Deus"
-        },
-        {
-          "id": "b",
-          "text": "disse"
-        },
-        {
-          "id": "c",
-          "text": "Jacó"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Deus",
-      "feedbackCorrect": "O versículo destaca essa expressão no texto.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Gênesis 35:1"
-      ]
+     "id": "b",
+     "text": "carvalho"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Gênesis 35:3, o que o texto apresenta com clareza.",
-      "verseRef": "Gênesis 35:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "Há levantemo-nos subamos betel farei no relato"
-        },
-        {
-          "id": "b",
-          "text": "O relato omite qualquer personagem"
-        },
-        {
-          "id": "c",
-          "text": "Nada acontece neste versículo"
-        },
-        {
-          "id": "d",
-          "text": "O texto só lista números sem ação"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Levantemo-nos e subamos a",
-      "feedbackCorrect": "Essa opção resume o que o versículo sustenta.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "Releia o versículo, o relato diz outra coisa.",
-        "d": "Essa opção não encontra apoio no texto."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Gênesis 35:3"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Gênesis 35:1 na ordem do texto.",
-      "verseRef": "Gênesis 35:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Então Deus disse"
-        },
-        {
-          "id": "b",
-          "text": "a Jacó"
-        },
-        {
-          "id": "c",
-          "text": "Levanta-te"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Então Deus disse",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Gênesis 35:1"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Gênesis 35:1, complete a palavra que o texto usa com peso.",
-      "verseRef": "Gênesis 35:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "disse"
-        },
-        {
-          "id": "b",
-          "text": "Deus"
-        },
-        {
-          "id": "c",
-          "text": "Jacó"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "disse",
-      "feedbackCorrect": "Essa é a palavra que o versículo usa.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Gênesis 35:1"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Gênesis 35:1 comunica que se liga a este contexto.",
-      "verseRef": "Gênesis 35:1",
-      "passageA": {
-        "ref": "Gênesis 35:1"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Deus manda Jacó subir a Betel; a família guarda os deuses estranhos e constrói um altar."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Fato ligado ao relato"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda oração"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo conversa com o contexto da cena.",
-      "feedbackWrong": {
-        "b": "O texto chama à confiança, não à fuga.",
-        "c": "O texto fala de Deus, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Gênesis 35:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Gênesis 35:1, o texto trata as ideias como desconexas, sem qualquer ligação.",
-      "verseRef": "Gênesis 35:1",
-      "correctOptionId": "false",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Gênesis 35:1 afirma.",
-      "evidence": [
-        "Gênesis 35:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Gênesis 35:1, toque a palavra que marca a relação no texto.",
-      "verseRef": "Gênesis 35:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Então"
-        },
-        {
-          "id": "b",
-          "text": "Deus"
-        },
-        {
-          "id": "c",
-          "text": "disse"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo destaca essa expressão no texto.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Gênesis 35:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Segundo Gênesis 35:4, o que o texto apresenta com clareza.",
-      "verseRef": "Gênesis 35:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "As partes do texto se ligam no fluxo do relato"
-        },
-        {
-          "id": "b",
-          "text": "As ideias ficam soltas sem relação"
-        },
-        {
-          "id": "c",
-          "text": "O texto só repete o mesmo ato"
-        },
-        {
-          "id": "d",
-          "text": "Não há avanço entre as falas"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "Essa opção resume o que o versículo sustenta.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "Releia o versículo, o relato diz outra coisa.",
-        "d": "Essa opção não encontra apoio no texto."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Gênesis 35:4"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Como avança o movimento desta cena.",
-      "verseRef": "Gênesis 35:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Deus disse jacó levanta-te sobe"
-        },
-        {
-          "id": "b",
-          "text": "Jacó disse família todos estavam"
-        },
-        {
-          "id": "c",
-          "text": "Levantemo-nos subamos betel farei ali"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "Os movimentos seguem a ordem do texto.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do texto.",
-      "evidence": [
-        "Gênesis 35:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Gênesis 35:3, complete a palavra que o texto usa com peso.",
-      "verseRef": "Gênesis 35:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "Levantemo-nos"
-        },
-        {
-          "id": "b",
-          "text": "Deus"
-        },
-        {
-          "id": "c",
-          "text": "disse"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Levantemo-nos",
-      "feedbackCorrect": "Essa é a palavra que o versículo usa.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Gênesis 35:3"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Gênesis 35:1 a Gênesis 32:28.",
-      "verseRef": "Gênesis 35:1",
-      "passageA": {
-        "ref": "Gênesis 35:1"
-      },
-      "passageB": {
-        "ref": "Gênesis 32:28"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Nome Israel"
-        },
-        {
-          "id": "b",
-          "text": "Contradição sem ponte"
-        },
-        {
-          "id": "c",
-          "text": "Tema de guerra só"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "Os textos se encontram nesse tema.",
-      "feedbackWrong": {
-        "b": "Há ponte temática entre os textos.",
-        "c": "A ponte não é só guerra."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a um cruzamento bíblico.",
-      "evidence": [
-        "Gênesis 35:1",
-        "Gênesis 32:28"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "O texto permite concluir que Deus está ausente e indiferente nesta cena.",
-      "verseRef": "Gênesis 35:7",
-      "correctOptionId": "false",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Gênesis 35:7 afirma.",
-      "evidence": [
-        "Gênesis 35:7"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Gênesis 35:5, toque o trecho que sustenta a leitura do texto.",
-      "verseRef": "Gênesis 35:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "tendo"
-        },
-        {
-          "id": "b",
-          "text": "partido"
-        },
-        {
-          "id": "c",
-          "text": "terror"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "tendo",
-      "feedbackCorrect": "O versículo destaca essa expressão no texto.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Gênesis 35:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Segundo Gênesis 35:5, o que o texto apresenta com clareza.",
-      "verseRef": "Gênesis 35:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "A leitura firme segue o que o texto afirma"
-        },
-        {
-          "id": "b",
-          "text": "Deus some e o acaso governa a cena"
-        },
-        {
-          "id": "c",
-          "text": "O texto anula toda promessa anterior"
-        },
-        {
-          "id": "d",
-          "text": "Qualquer leitura vale igualmente"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "Essa opção resume o que o versículo sustenta.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "Releia o versículo, o relato diz outra coisa.",
-        "d": "Essa opção não encontra apoio no texto."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Gênesis 35:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência mostra a lógica do texto.",
-      "verseRef": "Gênesis 35:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "A cena apresenta a situação dos personagens"
-        },
-        {
-          "id": "b",
-          "text": "Deus ou o personagem age no relato"
-        },
-        {
-          "id": "c",
-          "text": "O relato chega ao desfecho do trecho"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "A lógica vai da situação ao desfecho.",
-      "feedbackWrong": {
-        "default": "Comece pela situação e avance ao fim."
-      },
-      "hint": "Da situação ao desfecho.",
-      "learningObjective": "Ver o encadeamento do texto.",
-      "evidence": [
-        "Gênesis 35:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Gênesis 35:5, complete a palavra que o texto usa com peso.",
-      "verseRef": "Gênesis 35:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "Jacó"
-        },
-        {
-          "id": "b",
-          "text": "Deus"
-        },
-        {
-          "id": "c",
-          "text": "disse"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Jacó",
-      "feedbackCorrect": "Essa é a palavra que o versículo usa.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Gênesis 35:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Gênesis 35:1 a Gênesis 28:15.",
-      "verseRef": "Gênesis 35:1",
-      "passageA": {
-        "ref": "Gênesis 35:1"
-      },
-      "passageB": {
-        "ref": "Gênesis 28:15"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Eu estou contigo"
-        },
-        {
-          "id": "b",
-          "text": "Contradição sem ponte"
-        },
-        {
-          "id": "c",
-          "text": "Tema de guerra só"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "Os textos se encontram nesse tema.",
-      "feedbackWrong": {
-        "b": "Há ponte temática entre os textos.",
-        "c": "A ponte não é só guerra."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a um cruzamento bíblico.",
-      "evidence": [
-        "Gênesis 35:1",
-        "Gênesis 28:15"
-      ]
+     "id": "c",
+     "text": "argolas"
     }
-  ]
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "as argolas que lhes pendiam das orelhas",
+   "feedbackCorrect": "As argolas são entregues junto com os ídolos.",
+   "feedbackWrong": {
+    "a": "\"Mãos\" é onde estavam os deuses.",
+    "b": "\"Carvalho\" é onde foram escondidos."
+   },
+   "hint": "Procure o enfeite das orelhas.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (35:4).",
+   "evidence": [
+    "Gênesis 35:4"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Gênesis 35:6, qual era o nome antigo de Betel?",
+   "verseRef": "Gênesis 35:6",
+   "options": [
+    {
+     "id": "a",
+     "text": "Siquém, junto ao carvalho"
+    },
+    {
+     "id": "b",
+     "text": "Hebrom, perto de Mamre"
+    },
+    {
+     "id": "c",
+     "text": "Maanaim, onde viu os anjos"
+    },
+    {
+     "id": "d",
+     "text": "Luz, na terra de Canaã"
+    }
+   ],
+   "correctOptionId": "d",
+   "evidenceSpan": "Jacó chegou a Luz, que é chamada Betel",
+   "feedbackCorrect": "Betel antes se chamava Luz.",
+   "feedbackWrong": {
+    "a": "Siquém é outro lugar.",
+    "b": "Hebrom é outro lugar.",
+    "c": "Maanaim é outro lugar."
+   },
+   "hint": "Veja o outro nome da cidade.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (35:6).",
+   "evidence": [
+    "Gênesis 35:6"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Gênesis 35:2 na ordem do texto.",
+   "verseRef": "Gênesis 35:2",
+   "options": [
+    {
+     "id": "a",
+     "text": "e mudai as vossas vestes"
+    },
+    {
+     "id": "b",
+     "text": "Lançai fora os deuses estranhos que há no meio de vós"
+    },
+    {
+     "id": "c",
+     "text": "purificai-vos"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "c",
+    "a"
+   ],
+   "evidenceSpan": "purificai-vos",
+   "feedbackCorrect": "Lançar fora, purificar, trocar as vestes.",
+   "feedbackWrong": {
+    "default": "As vestes vêm por último."
+   },
+   "hint": "Comece pelos deuses.",
+   "learningObjective": "Reconhecer a sequência do texto (35:2).",
+   "evidence": [
+    "Gênesis 35:2"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Gênesis 35:7, que nome Jacó deu ao lugar do altar?",
+   "verseRef": "Gênesis 35:7",
+   "options": [
+    {
+     "id": "a",
+     "text": "El-Betel"
+    },
+    {
+     "id": "b",
+     "text": "Maanaim"
+    },
+    {
+     "id": "c",
+     "text": "Galeede"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "chamou aquele lugar El-Betel",
+   "feedbackCorrect": "El-Betel: o Deus de Betel.",
+   "feedbackWrong": {
+    "b": "Maanaim é o acampamento de Deus.",
+    "c": "Galeede é o monte com Labão."
+   },
+   "hint": "Veja que o nome lembra que Deus se revelou ali.",
+   "learningObjective": "Lembrar a palavra exata do versículo (35:7).",
+   "evidence": [
+    "Gênesis 35:7"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Gênesis 35:2 mostra?",
+   "verseRef": "Gênesis 35:2",
+   "passageA": {
+    "ref": "Gênesis 35:2"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "Raquel tinha levado escondidos os ídolos da casa de Labão quando a família fugiu."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Jacó deixa os ídolos para a viagem"
+    },
+    {
+     "id": "b",
+     "text": "Jacó manda tirar os ídolos da casa"
+    },
+    {
+     "id": "c",
+     "text": "Jacó leva os ídolos ao altar"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "Lançai fora os deuses estranhos",
+   "feedbackCorrect": "Subir a Betel pede uma casa limpa de ídolos.",
+   "feedbackWrong": {
+    "a": "Ele manda lançar fora.",
+    "c": "Ele manda tirar."
+   },
+   "hint": "Veja a ordem de Jacó.",
+   "learningObjective": "Ligar o versículo ao seu contexto (35:2).",
+   "evidence": [
+    "Gênesis 35:2"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Gênesis 35:5, as cidades não perseguiram Jacó por causa do terror de Deus.",
+   "verseRef": "Gênesis 35:5",
+   "correctOptionId": "true",
+   "evidenceSpan": "o terror de Deus se apoderou das cidades ao redor de modo que não perseguiram",
+   "feedbackCorrect": "Deus protege a viagem.",
+   "feedbackWrong": {
+    "false": "O texto liga o terror de Deus à falta de perseguição."
+   },
+   "hint": "Veja o que impediu a perseguição.",
+   "learningObjective": "Julgar uma afirmação pelo texto (35:5).",
+   "evidence": [
+    "Gênesis 35:5"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Gênesis 35:5, toque as palavras que trazem o resultado do terror de Deus.",
+   "verseRef": "Gênesis 35:5",
+   "options": [
+    {
+     "id": "a",
+     "text": "de modo que"
+    },
+    {
+     "id": "b",
+     "text": "ao redor"
+    },
+    {
+     "id": "c",
+     "text": "tendo partido"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "de modo que não perseguiram",
+   "feedbackCorrect": "\"De modo que\" traz a consequência.",
+   "feedbackWrong": {
+    "b": "\"Ao redor\" diz onde.",
+    "c": "\"Tendo partido\" diz quando."
+   },
+   "hint": "Pense no efeito do terror sobre as cidades.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (35:5).",
+   "evidence": [
+    "Gênesis 35:5"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Em Gênesis 35:3, por que Jacó quer fazer o altar?",
+   "verseRef": "Gênesis 35:3",
+   "options": [
+    {
+     "id": "a",
+     "text": "Porque Labão mandou fazer um altar ali"
+    },
+    {
+     "id": "b",
+     "text": "Porque Deus respondeu na angústia e o acompanhou"
+    },
+    {
+     "id": "c",
+     "text": "Porque queria ser rei daquela terra"
+    },
+    {
+     "id": "d",
+     "text": "Porque os ídolos precisavam de um lugar"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "ao Deus que me respondeu no dia da minha angústia",
+   "feedbackCorrect": "O altar é gratidão pela fidelidade de Deus.",
+   "feedbackWrong": {
+    "a": "Labão ficou para trás.",
+    "c": "Não há desejo de reinar.",
+    "d": "Os ídolos foram jogados fora."
+   },
+   "hint": "Veja como Jacó descreve Deus.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (35:3).",
+   "evidence": [
+    "Gênesis 35:3"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Gênesis 35:3–4?",
+   "verseRef": "Gênesis 35:3–4",
+   "options": [
+    {
+     "id": "a",
+     "text": "Jacó os enterra debaixo do carvalho"
+    },
+    {
+     "id": "b",
+     "text": "Jacó chama todos a subir a Betel"
+    },
+    {
+     "id": "c",
+     "text": "A família entrega os ídolos e argolas"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "c",
+    "a"
+   ],
+   "evidenceSpan": "debaixo do carvalho",
+   "feedbackCorrect": "Chamado, entrega, sepultamento.",
+   "feedbackWrong": {
+    "default": "O enterro vem depois da entrega."
+   },
+   "hint": "Pense no que precisa vir antes de esconder.",
+   "learningObjective": "Reconhecer a sequência do texto (35:3–4).",
+   "evidence": [
+    "Gênesis 35:3–4"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Gênesis 35:2, o que a família devia mudar?",
+   "verseRef": "Gênesis 35:2",
+   "options": [
+    {
+     "id": "a",
+     "text": "vestes"
+    },
+    {
+     "id": "b",
+     "text": "nomes"
+    },
+    {
+     "id": "c",
+     "text": "tendas"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "mudai as vossas vestes",
+   "feedbackCorrect": "Trocar as vestes mostra recomeço limpo.",
+   "feedbackWrong": {
+    "b": "Não fala de nomes.",
+    "c": "Não fala de tendas."
+   },
+   "hint": "Veja que a ordem fala de purificar-se também por fora.",
+   "learningObjective": "Lembrar a palavra exata do versículo (35:2).",
+   "evidence": [
+    "Gênesis 35:2"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Gênesis 35:2 a Josué 24:23?",
+   "verseRef": "Gênesis 35:2",
+   "passageA": {
+    "ref": "Gênesis 35:2",
+    "text": "Lançai fora os deuses estranhos"
+   },
+   "passageB": {
+    "ref": "Josué 24:23"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Deixar os deuses estranhos"
+    },
+    {
+     "id": "b",
+     "text": "Juntar todos os deuses"
+    },
+    {
+     "id": "c",
+     "text": "Esconder Deus dos povos"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "Lançai fora os deuses estranhos",
+   "feedbackCorrect": "Josué também manda o povo tirar os deuses estranhos e se voltar ao Senhor.",
+   "feedbackWrong": {
+    "b": "Josué manda tirar.",
+    "c": "Josué chama a servir ao Senhor."
+   },
+   "hint": "Veja o que Josué manda.",
+   "learningObjective": "Ligar o versículo ao seu contexto (35:2).",
+   "evidence": [
+    "Gênesis 35:2",
+    "Josué 24:23"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Gênesis 35:7, Betel é um lugar novo, sem história com Jacó.",
+   "verseRef": "Gênesis 35:7",
+   "correctOptionId": "false",
+   "evidenceSpan": "porque ali Deus se revelou a ele quando fugia",
+   "feedbackCorrect": "Deus já tinha se revelado ali a Jacó.",
+   "feedbackWrong": {
+    "true": "O texto lembra que Deus se revelou ali quando ele fugia."
+   },
+   "hint": "Veja o que Deus fez ali antes.",
+   "learningObjective": "Julgar uma afirmação pelo texto (35:7).",
+   "evidence": [
+    "Gênesis 35:7"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Gênesis 35:3, toque o trecho que mostra Deus presente na estrada.",
+   "verseRef": "Gênesis 35:3",
+   "options": [
+    {
+     "id": "a",
+     "text": "subamos"
+    },
+    {
+     "id": "b",
+     "text": "um altar"
+    },
+    {
+     "id": "c",
+     "text": "me acompanhou"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "me acompanhou no caminho",
+   "feedbackCorrect": "Deus caminhou com Jacó todo o tempo.",
+   "feedbackWrong": {
+    "a": "\"Subamos\" é o convite.",
+    "b": "\"Um altar\" é o que fará."
+   },
+   "hint": "Procure o que Deus fez no caminho.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (35:3).",
+   "evidence": [
+    "Gênesis 35:3"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura Gênesis 35:1–2 sustenta?",
+   "verseRef": "Gênesis 35:1–2",
+   "options": [
+    {
+     "id": "a",
+     "text": "Jacó pode servir a Deus e aos ídolos juntos"
+    },
+    {
+     "id": "b",
+     "text": "Os ídolos protegem a família na viagem"
+    },
+    {
+     "id": "c",
+     "text": "Voltar ao altar de Deus pede deixar os ídolos"
+    },
+    {
+     "id": "d",
+     "text": "Deus manda Jacó fugir de Esaú de novo"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "Lançai fora os deuses estranhos",
+   "feedbackCorrect": "A volta a Betel exige uma casa limpa.",
+   "feedbackWrong": {
+    "a": "Ele manda lançar fora.",
+    "b": "Quem protege é Deus.",
+    "d": "A ordem é subir a Betel."
+   },
+   "hint": "Pense no que a ordem de Deus provoca.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (35:1–2).",
+   "evidence": [
+    "Gênesis 35:1–2"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Siga o encadeamento de Gênesis 35:6–7.",
+   "verseRef": "Gênesis 35:6–7",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ele dá ao lugar o nome El-Betel"
+    },
+    {
+     "id": "b",
+     "text": "Jacó chega a Luz, que é Betel"
+    },
+    {
+     "id": "c",
+     "text": "Ele constrói um altar"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "c",
+    "a"
+   ],
+   "evidenceSpan": "chamou aquele lugar El-Betel",
+   "feedbackCorrect": "Chegada, altar, nome.",
+   "feedbackWrong": {
+    "default": "O nome vem depois do altar."
+   },
+   "hint": "Pense no que Jacó faz ao chegar.",
+   "learningObjective": "Reconhecer a sequência do texto (35:6–7).",
+   "evidence": [
+    "Gênesis 35:6–7"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Gênesis 35:3, em que dia Deus respondeu a Jacó?",
+   "verseRef": "Gênesis 35:3",
+   "options": [
+    {
+     "id": "a",
+     "text": "festa"
+    },
+    {
+     "id": "b",
+     "text": "angústia"
+    },
+    {
+     "id": "c",
+     "text": "vitória"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "no dia da minha angústia",
+   "feedbackCorrect": "Deus respondeu quando Jacó estava em aperto.",
+   "feedbackWrong": {
+    "a": "Não era festa.",
+    "c": "Não era vitória."
+   },
+   "hint": "Lembre a fuga de Esaú.",
+   "learningObjective": "Lembrar a palavra exata do versículo (35:3).",
+   "evidence": [
+    "Gênesis 35:3"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Gênesis 35:4 a 1 Tessalonicenses 1:9?",
+   "verseRef": "Gênesis 35:4",
+   "passageA": {
+    "ref": "Gênesis 35:4",
+    "text": "entregaram a Jacó todos os deuses estrangeiros"
+   },
+   "passageB": {
+    "ref": "1 Tessalonicenses 1:9"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Deixar ídolos para servir a Deus"
+    },
+    {
+     "id": "b",
+     "text": "Guardar ídolos em casa"
+    },
+    {
+     "id": "c",
+     "text": "Servir aos dois"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "entregaram a Jacó todos os deuses estrangeiros",
+   "feedbackCorrect": "Paulo elogia os que deixaram os ídolos para servir ao Deus vivo.",
+   "feedbackWrong": {
+    "b": "Paulo fala de deixar.",
+    "c": "Paulo fala de servir só a Deus."
+   },
+   "hint": "Veja o que os tessalonicenses deixaram.",
+   "learningObjective": "Ligar o versículo ao seu contexto (35:4).",
+   "evidence": [
+    "Gênesis 35:4",
+    "1 Tessalonicenses 1:9"
+   ]
+  }
+ ]
 }

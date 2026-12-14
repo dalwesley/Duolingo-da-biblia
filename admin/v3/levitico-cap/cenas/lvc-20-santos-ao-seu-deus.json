@@ -13,144 +13,111 @@
         "text": "Ele não sairá do santuário, nem profanará o santuário do seu Deus, pois a consagração do azeite da unção a seu Deus está sobre ele; eu sou o Senhor."
       }
     ],
-    "context": "Cena de Santos ao seu Deus: o Senhor instrui Israel sobre culto, pureza e vida santa.",
-    "keyword": "Senhor",
-    "keywordGloss": "Nome ou título central neste trecho.",
-    "focusQuestion": "O que esta cena pede de você diante de Deus?",
+    "context": "Depois das leis para todo o povo, Deus dá regras próprias para os sacerdotes que servem no altar.",
+    "keyword": "Santos ao seu Deus",
+    "keywordGloss": "Os sacerdotes carregam um chamado maior de santidade.",
+    "focusQuestion": "O que muda em quem está perto do altar?",
     "reflectionPrompts": [
-      "Santos ao seu Deus",
-      "Fidelidade",
-      "Decisão"
+      "O pão do seu Deus",
+      "A família do sacerdote",
+      "O sumo sacerdote"
     ],
     "facts": [
       {
-        "text": "Serão santos ao seu Deus e não profanarão.",
+        "text": "Os sacerdotes oferecem o pão do seu Deus.",
         "evidenceRef": "Levítico 21:6",
-        "evidenceSpan": "Serão santos ao seu Deus e não profanarão"
+        "evidenceSpan": "o pão do seu Deus"
       },
       {
-        "text": "Não devem se casar com mulher prostituta ou.",
+        "text": "O sacerdote não se casa com mulher repudiada.",
         "evidenceRef": "Levítico 21:7",
-        "evidenceSpan": "Não devem se casar com mulher prostituta ou"
+        "evidenceSpan": "nem com mulher repudiada de seu marido"
       },
       {
-        "text": "Por.",
-        "evidenceRef": "Levítico 21:8",
-        "evidenceSpan": "Por"
-      },
-      {
-        "text": "E se a filha de um sacerdote se.",
-        "evidenceRef": "Levítico 21:9",
-        "evidenceSpan": "E se a filha de um sacerdote se"
-      },
-      {
-        "text": "E.",
+        "text": "O sumo sacerdote não rasga as vestes.",
         "evidenceRef": "Levítico 21:10",
-        "evidenceSpan": "E"
+        "evidenceSpan": "nem rasgará as suas vestes"
       },
       {
-        "text": "E.",
+        "text": "O sumo sacerdote não se aproxima de cadáver.",
         "evidenceRef": "Levítico 21:11",
-        "evidenceSpan": "E"
+        "evidenceSpan": "não se aproximará de nenhum cadáver"
       }
     ],
     "keyTerms": [
       {
-        "term": "Senhor",
-        "gloss": "Nome ou título central neste trecho."
+        "term": "desgrenhará",
+        "gloss": "Deixar os cabelos soltos e despenteados, sinal de luto."
       },
       {
-        "term": "Deus",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "sacerdote",
-        "gloss": "Nome ou título central neste trecho."
+        "term": "unção",
+        "gloss": "Óleo que separa para o serviço de Deus."
       }
     ],
     "structure": [
       {
-        "label": "Serão santos ao seu deus",
-        "evidenceRef": "Levítico 21:6"
+        "label": "Santos porque oferecem",
+        "evidenceRef": "Levítico 21:6–8"
       },
       {
-        "label": "Não devem se casar com mulher",
-        "evidenceRef": "Levítico 21:7"
-      },
-      {
-        "label": "Por isso você o consagrará pois",
-        "evidenceRef": "Levítico 21:8"
-      },
-      {
-        "label": "E se a filha de um",
+        "label": "A filha do sacerdote",
         "evidenceRef": "Levítico 21:9"
+      },
+      {
+        "label": "O sumo sacerdote",
+        "evidenceRef": "Levítico 21:10–12"
       }
     ],
     "relations": [
       {
         "kind": "causa",
-        "text": "O texto liga as partes com \"pois\".",
+        "text": "Serão santos porque oferecem o pão do seu Deus.",
         "marker": "pois",
         "evidenceRef": "Levítico 21:6"
       },
       {
         "kind": "causa",
-        "text": "O texto liga as partes com \"pois\".",
+        "text": "O sumo sacerdote não sai, porque a unção está sobre ele.",
         "marker": "pois",
-        "evidenceRef": "Levítico 21:7"
-      },
-      {
-        "kind": "causa",
-        "text": "O texto liga as partes com \"pois\".",
-        "marker": "pois",
-        "evidenceRef": "Levítico 21:8"
+        "evidenceRef": "Levítico 21:12"
       }
     ],
     "crossRefs": [
       {
-        "ref": "Efésios 5:2",
-        "bridge": "Cristo oferta agradável",
-        "text": "E andem em amor, assim como Cristo nos amou e se entregou a si mesmo por nós, como oferta e sacrifício a Deus, em aroma suave."
+        "ref": "Hebreus 7:26",
+        "bridge": "Sumo sacerdote santo e sem mancha",
+        "text": "Porque nos convinha um sumo sacerdote como este: santo, inculpável, sem mácula, separado dos pecadores e feito mais alto do que os céus."
       },
       {
-        "ref": "Hebreus 10:19",
-        "bridge": "Entrada pelo sangue",
-        "text": "Portanto, irmãos, temos a ousadia de entrar no Santo dos Santos pelo sangue de Jesus."
-      },
-      {
-        "ref": "Isaías 61:1",
-        "bridge": "Liberdade aos cativos",
-        "text": "O Espírito do Senhor Deus está sobre mim, porque o Senhor me ungiu para anunciar boas-novas aos quebrantados; enviou-me a curar os que têm o coração ferido, a proclamar libertação aos cativos e a pôr em liberdade os algemados;"
+        "ref": "1 Pedro 2:5",
+        "bridge": "Sacerdócio santo",
+        "text": "Vocês também, como pedras vivas, estão sendo edificados como uma casa espiritual e um sacerdócio santo, a fim de oferecer sacrifícios espirituais agradáveis a Deus, por intermédio de Jesus Cristo."
       }
     ],
     "misreadings": [
       {
-        "text": "O culto é só formalidade; o Senhor não se importa com o detalhe.",
-        "why": "O texto detalha oferta, sangue e altar com precisão."
+        "text": "O sacerdote vivia como qualquer outro.",
+        "why": "Ele tinha regras próprias de santidade (21:6–7)."
       },
       {
-        "text": "Qualquer animal ou gesto serve, mesmo contra a regra do texto.",
-        "why": "Há exigências claras: sem defeito, lugar e rito definidos."
+        "text": "O sumo sacerdote podia fazer luto como todos.",
+        "why": "Ele não desgrenha os cabelos nem rasga as vestes (21:10)."
       },
       {
-        "text": "Santidade é só sentimento, sem distinção prática.",
-        "why": "O texto exige distinguir limpo e imundo, santo e profano."
+        "text": "O santo depende do sacerdote.",
+        "why": "É o Senhor quem o santifica (21:8)."
       }
     ],
     "centralInsight": "Quem se chega ao altar carrega um chamado mais alto de santidade.",
-    "anchorQuestion": "O que Levítico 21:6 destaca neste trecho?",
+    "anchorQuestion": "Por que os sacerdotes tinham regras mais altas de santidade?",
     "relatedVerses": [
       {
-        "reference": "Efésios 5:2",
-        "reason": "Cristo oferta agradável"
+        "reference": "Hebreus 7:26",
+        "reason": "Sumo sacerdote santo e sem mancha"
       },
       {
-        "reference": "Hebreus 10:19",
-        "reason": "Entrada pelo sangue"
-      },
-      {
-        "reference": "Isaías 61:1",
-        "reason": "Liberdade aos cativos"
+        "reference": "1 Pedro 2:5",
+        "reason": "Sacerdócio santo"
       }
     ]
   },
@@ -162,11 +129,264 @@
       "difficulty": "semente",
       "type": "true_false",
       "skill": "observe",
-      "question": "Em Levítico 21:6, o texto inclui Serão santos ao seu Deus e não profanarão.",
-      "prompt": "Em Levítico 21:6, o texto inclui Serão santos ao seu Deus e não profanarão.",
-      "cue": "Em Levítico 21:6, o texto inclui Serão santos ao seu Deus e não profanarão.",
+      "question": "Em Levítico 21:10, o sumo sacerdote podia rasgar as vestes no luto.",
+      "prompt": "Em Levítico 21:10, o sumo sacerdote podia rasgar as vestes no luto.",
+      "cue": "Em Levítico 21:10, o sumo sacerdote podia rasgar as vestes no luto.",
+      "verseRef": "Levítico 21:10",
+      "passageText": "E o sumo sacerdote entre seus irmãos, sobre cuja cabeça foi derramado o óleo da unção e que foi consagrado para vestir as vestes sagradas, não desgrenhará os cabelos nem rasgará as suas vestes.",
+      "options": [
+        {
+          "id": "true",
+          "text": "Verdadeiro"
+        },
+        {
+          "id": "false",
+          "text": "Falso"
+        }
+      ],
+      "correctOptionId": "false",
+      "correctAnswer": "false",
+      "evidenceSpan": "nem rasgará as suas vestes",
+      "feedbackCorrect": "O sumo sacerdote não mostrava luto assim.",
+      "feedbackWrong": {
+        "true": "O verso proíbe rasgar as vestes."
+      },
+      "hint": "Veja o que o sumo sacerdote não faz com as roupas.",
+      "learningObjective": "Julgar uma afirmação pelo texto (21:10).",
+      "evidence": [
+        "Levítico 21:10"
+      ]
+    },
+    {
+      "id": "levitico-cap-sem-lvc-20-santos-ao-seu-deus-02",
+      "trail": "levitico-cap",
+      "section": "lvc-20-santos-ao-seu-deus",
+      "difficulty": "semente",
+      "type": "find_in_text",
+      "skill": "observe",
+      "question": "Em Levítico 21:6, toque o que os sacerdotes oferecem, chamado de comida do seu Deus.",
+      "prompt": "Em Levítico 21:6, toque o que os sacerdotes oferecem, chamado de comida do seu Deus.",
+      "cue": "Em Levítico 21:6, toque o que os sacerdotes oferecem, chamado de comida do seu Deus.",
       "verseRef": "Levítico 21:6",
       "passageText": "Serão santos ao seu Deus e não profanarão o nome do seu Deus, pois oferecem as ofertas queimadas ao Senhor, o pão do seu Deus; portanto, serão santos.",
+      "options": [
+        {
+          "id": "a",
+          "text": "nome"
+        },
+        {
+          "id": "b",
+          "text": "santos"
+        },
+        {
+          "id": "c",
+          "text": "pão"
+        }
+      ],
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "o pão do seu Deus",
+      "feedbackCorrect": "As ofertas são chamadas de pão do seu Deus.",
+      "feedbackWrong": {
+        "a": "O nome é o que não profanam.",
+        "b": "\"Ofertas\" é o termo geral."
+      },
+      "hint": "Veja o alimento citado no verso.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (21:6).",
+      "evidence": [
+        "Levítico 21:6"
+      ]
+    },
+    {
+      "id": "levitico-cap-sem-lvc-20-santos-ao-seu-deus-03",
+      "trail": "levitico-cap",
+      "section": "lvc-20-santos-ao-seu-deus",
+      "difficulty": "semente",
+      "type": "choice",
+      "skill": "observe",
+      "question": "Segundo Levítico 21:11, de que o sumo sacerdote não se aproximava?",
+      "prompt": "Segundo Levítico 21:11, de que o sumo sacerdote não se aproximava?",
+      "cue": "Segundo Levítico 21:11, de que o sumo sacerdote não se aproximava?",
+      "verseRef": "Levítico 21:11",
+      "passageText": "E não se aproximará de nenhum cadáver, nem se deixará contaminar por seu pai ou sua mãe.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Do altar do holocausto"
+        },
+        {
+          "id": "b",
+          "text": "Dos irmãos levitas"
+        },
+        {
+          "id": "c",
+          "text": "Do povo nas festas"
+        },
+        {
+          "id": "d",
+          "text": "De cadáver, nem dos pais"
+        }
+      ],
+      "correctOptionId": "d",
+      "correctAnswer": "d",
+      "evidenceSpan": "não se aproximará de nenhum cadáver",
+      "feedbackCorrect": "Nem pelos pais ele se contaminava.",
+      "feedbackWrong": {
+        "a": "Ele serve no altar.",
+        "b": "Os irmãos não são o problema.",
+        "c": "O povo não é citado aqui."
+      },
+      "hint": "Veja até onde vai a regra sobre a família.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (21:11).",
+      "evidence": [
+        "Levítico 21:11"
+      ]
+    },
+    {
+      "id": "levitico-cap-sem-lvc-20-santos-ao-seu-deus-04",
+      "trail": "levitico-cap",
+      "section": "lvc-20-santos-ao-seu-deus",
+      "difficulty": "semente",
+      "type": "order",
+      "skill": "observe",
+      "question": "Monte Levítico 21:12 na ordem do texto.",
+      "prompt": "Monte Levítico 21:12 na ordem do texto.",
+      "cue": "Monte Levítico 21:12 na ordem do texto.",
+      "verseRef": "Levítico 21:12",
+      "passageText": "Ele não sairá do santuário, nem profanará o santuário do seu Deus, pois a consagração do azeite da unção a seu Deus está sobre ele; eu sou o Senhor.",
+      "options": [
+        {
+          "id": "a",
+          "text": "nem profanará o santuário do seu Deus"
+        },
+        {
+          "id": "b",
+          "text": "Ele não sairá do santuário"
+        },
+        {
+          "id": "c",
+          "text": "pois a consagração do azeite da unção a seu Deus está sobre ele"
+        }
+      ],
+      "correctOptionId": "b",
+      "correctOrder": [
+        "b",
+        "a",
+        "c"
+      ],
+      "correctAnswer": "b,a,c",
+      "evidenceSpan": "nem profanará o santuário",
+      "feedbackCorrect": "Ficar, não profanar, a razão.",
+      "feedbackWrong": {
+        "default": "A razão vem depois das proibições."
+      },
+      "hint": "Veja o que está sobre o sumo sacerdote.",
+      "learningObjective": "Reconhecer a sequência do texto (21:12).",
+      "evidence": [
+        "Levítico 21:12"
+      ]
+    },
+    {
+      "id": "levitico-cap-sem-lvc-20-santos-ao-seu-deus-05",
+      "trail": "levitico-cap",
+      "section": "lvc-20-santos-ao-seu-deus",
+      "difficulty": "semente",
+      "type": "complete",
+      "skill": "observe",
+      "question": "Em Levítico 21:9, o que a filha do sacerdote profanava ao se prostituir?",
+      "prompt": "Em Levítico 21:9, o que a filha do sacerdote profanava ao se prostituir?",
+      "cue": "Em Levítico 21:9, o que a filha do sacerdote profanava ao se prostituir?",
+      "verseRef": "Levítico 21:9",
+      "passageText": "E se a filha de um sacerdote se prostituir, ela profana a honra de seu pai; será queimada com fogo.",
+      "template": "E se a filha de um sacerdote se prostituir, ela profana a ___ de seu pai; será queimada com fogo.",
+      "options": [
+        {
+          "id": "a",
+          "text": "casa"
+        },
+        {
+          "id": "b",
+          "text": "terra"
+        },
+        {
+          "id": "c",
+          "text": "honra"
+        }
+      ],
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "ela profana a honra de seu pai",
+      "feedbackCorrect": "O pecado da filha atinge o pai sacerdote.",
+      "feedbackWrong": {
+        "a": "O verso não fala de casa.",
+        "b": "A terra não é citada."
+      },
+      "hint": "Veja a quem a vergonha da filha atinge.",
+      "learningObjective": "Lembrar a palavra exata do versículo (21:9).",
+      "evidence": [
+        "Levítico 21:9"
+      ]
+    },
+    {
+      "id": "levitico-cap-sem-lvc-20-santos-ao-seu-deus-06",
+      "trail": "levitico-cap",
+      "section": "lvc-20-santos-ao-seu-deus",
+      "difficulty": "semente",
+      "type": "connect",
+      "skill": "observe",
+      "question": "Diante disso, o que Levítico 21:6 mostra?",
+      "prompt": "Diante disso, o que Levítico 21:6 mostra?",
+      "cue": "Diante disso, o que Levítico 21:6 mostra?",
+      "verseRef": "Levítico 21:6",
+      "passageText": "Serão santos ao seu Deus e não profanarão o nome do seu Deus, pois oferecem as ofertas queimadas ao Senhor, o pão do seu Deus; portanto, serão santos.",
+      "passageA": {
+        "ref": "Levítico 21:6",
+        "text": "Serão santos ao seu Deus e não profanarão o nome do seu Deus, pois oferecem as ofertas queimadas ao Senhor, o pão do seu Deus; portanto, serão santos."
+      },
+      "passageB": {
+        "ref": "Contexto",
+        "text": "Em Levítico 19, Deus chamou todo o povo a ser santo."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Os sacerdotes ficam livres da santidade"
+        },
+        {
+          "id": "b",
+          "text": "Só o povo precisa ser santo"
+        },
+        {
+          "id": "c",
+          "text": "Os sacerdotes têm um chamado ainda mais exigente"
+        }
+      ],
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "Serão santos ao seu Deus",
+      "feedbackCorrect": "Quem serve no altar carrega mais responsabilidade.",
+      "feedbackWrong": {
+        "a": "O verso pede santidade a eles.",
+        "b": "Os sacerdotes também são chamados."
+      },
+      "hint": "Veja o que os sacerdotes oferecem.",
+      "learningObjective": "Ligar o versículo ao seu contexto (21:6).",
+      "evidence": [
+        "Levítico 21:6"
+      ]
+    },
+    {
+      "id": "levitico-cap-cam-lvc-20-santos-ao-seu-deus-01",
+      "trail": "levitico-cap",
+      "section": "lvc-20-santos-ao-seu-deus",
+      "difficulty": "caminhada",
+      "type": "true_false",
+      "skill": "understand",
+      "question": "Em Levítico 21:8, é o Senhor quem santifica o sacerdote.",
+      "prompt": "Em Levítico 21:8, é o Senhor quem santifica o sacerdote.",
+      "cue": "Em Levítico 21:8, é o Senhor quem santifica o sacerdote.",
+      "verseRef": "Levítico 21:8",
+      "passageText": "Por isso, você o consagrará, pois ele oferece o pão do seu Deus: será santo para você, pois eu, o SENHOR que o santifico, sou santo.",
       "options": [
         {
           "id": "true",
@@ -179,268 +399,15 @@
       ],
       "correctOptionId": "true",
       "correctAnswer": "true",
-      "evidenceSpan": "Serão santos ao seu Deus e não profanarão",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
+      "evidenceSpan": "eu, o SENHOR que o santifico, sou santo",
+      "feedbackCorrect": "A santidade vem de Deus.",
       "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
+        "false": "O verso diz: o Senhor que o santifico."
       },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Levítico 21:6 afirma.",
-      "evidence": [
-        "Levítico 21:6"
-      ]
-    },
-    {
-      "id": "levitico-cap-sem-lvc-20-santos-ao-seu-deus-02",
-      "trail": "levitico-cap",
-      "section": "lvc-20-santos-ao-seu-deus",
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "skill": "observe",
-      "question": "Em Levítico 21:6, toque quem ou o quê o versículo destaca.",
-      "prompt": "Em Levítico 21:6, toque quem ou o quê o versículo destaca.",
-      "cue": "Em Levítico 21:6, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Levítico 21:6",
-      "passageText": "Serão santos ao seu Deus e não profanarão o nome do seu Deus, pois oferecem as ofertas queimadas ao Senhor, o pão do seu Deus; portanto, serão santos.",
-      "options": [
-        {
-          "id": "a",
-          "text": "seu"
-        },
-        {
-          "id": "b",
-          "text": "santos"
-        },
-        {
-          "id": "c",
-          "text": "Deus"
-        }
-      ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "santos",
-      "feedbackCorrect": "O versículo destaca santos.",
-      "feedbackWrong": {
-        "a": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Levítico 21:6"
-      ]
-    },
-    {
-      "id": "levitico-cap-sem-lvc-20-santos-ao-seu-deus-03",
-      "trail": "levitico-cap",
-      "section": "lvc-20-santos-ao-seu-deus",
-      "difficulty": "semente",
-      "type": "choice",
-      "skill": "observe",
-      "question": "Segundo Levítico 21:8, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Levítico 21:8, o que o texto apresenta com clareza.",
-      "cue": "Segundo Levítico 21:8, o que o texto apresenta com clareza.",
-      "verseRef": "Levítico 21:8",
-      "passageText": "Por isso, você o consagrará, pois ele oferece o pão do seu Deus: será santo para você, pois eu, o SENHOR que o santifico, sou santo.",
-      "options": [
-        {
-          "id": "a",
-          "text": "O silêncio total sem nenhuma fala"
-        },
-        {
-          "id": "b",
-          "text": "A ausência de qualquer personagem"
-        },
-        {
-          "id": "c",
-          "text": "Por"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de agir no relato"
-        }
-      ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "Por",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "a": "O texto não sustenta essa leitura.",
-        "b": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
+      "hint": "Veja quem santifica o sacerdote.",
+      "learningObjective": "Julgar uma afirmação pelo texto (21:8).",
       "evidence": [
         "Levítico 21:8"
-      ]
-    },
-    {
-      "id": "levitico-cap-sem-lvc-20-santos-ao-seu-deus-04",
-      "trail": "levitico-cap",
-      "section": "lvc-20-santos-ao-seu-deus",
-      "difficulty": "semente",
-      "type": "order",
-      "skill": "observe",
-      "question": "Monte Levítico 21:7 na ordem do texto.",
-      "prompt": "Monte Levítico 21:7 na ordem do texto.",
-      "cue": "Monte Levítico 21:7 na ordem do texto.",
-      "verseRef": "Levítico 21:7",
-      "passageText": "Não devem se casar com mulher prostituta ou desonrada, nem com mulher repudiada de seu marido, pois são santos diante de seu Deus.",
-      "options": [
-        {
-          "id": "a",
-          "text": "Não devem se casar"
-        },
-        {
-          "id": "b",
-          "text": "com mulher prostituta"
-        },
-        {
-          "id": "c",
-          "text": "desonrada"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "Não devem se casar",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Levítico 21:7"
-      ]
-    },
-    {
-      "id": "levitico-cap-sem-lvc-20-santos-ao-seu-deus-05",
-      "trail": "levitico-cap",
-      "section": "lvc-20-santos-ao-seu-deus",
-      "difficulty": "semente",
-      "type": "complete",
-      "skill": "observe",
-      "question": "Em Levítico 21:9, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Levítico 21:9, complete a palavra que o texto usa com peso.",
-      "cue": "Em Levítico 21:9, complete a palavra que o texto usa com peso.",
-      "verseRef": "Levítico 21:9",
-      "passageText": "E se a filha de um sacerdote se prostituir, ela profana a honra de seu pai; será queimada com fogo.",
-      "template": "E se a ___ de um sacerdote se prostituir, ela profana a honra de seu pai; será queimada com fogo.",
-      "options": [
-        {
-          "id": "a",
-          "text": "filha"
-        },
-        {
-          "id": "b",
-          "text": "Serão"
-        },
-        {
-          "id": "c",
-          "text": "santos"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "filha",
-      "feedbackCorrect": "A palavra do versículo é filha.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Levítico 21:9"
-      ]
-    },
-    {
-      "id": "levitico-cap-sem-lvc-20-santos-ao-seu-deus-06",
-      "trail": "levitico-cap",
-      "section": "lvc-20-santos-ao-seu-deus",
-      "difficulty": "semente",
-      "type": "connect",
-      "skill": "observe",
-      "question": "O que Levítico 21:6 comunica que se liga a este contexto.",
-      "prompt": "O que Levítico 21:6 comunica que se liga a este contexto.",
-      "cue": "O que Levítico 21:6 comunica que se liga a este contexto.",
-      "verseRef": "Levítico 21:6",
-      "passageText": "Serão santos ao seu Deus e não profanarão o nome do seu Deus, pois oferecem as ofertas queimadas ao Senhor, o pão do seu Deus; portanto, serão santos.",
-      "passageA": {
-        "ref": "Levítico 21:6",
-        "text": "Serão santos ao seu Deus e não profanarão o nome do seu Deus, pois oferecem as ofertas queimadas ao Senhor, o pão do seu Deus; portanto, serão santos."
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Cena de Santos ao seu Deus: o Senhor instrui Israel sobre culto, pureza e vida santa."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Relato ligado ao contexto"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Serão",
-      "feedbackCorrect": "O versículo conversa com o contexto da cena.",
-      "feedbackWrong": {
-        "b": "O texto chama a enfrentar, não a fugir.",
-        "c": "O texto fala no meio da história, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Levítico 21:6"
-      ]
-    },
-    {
-      "id": "levitico-cap-cam-lvc-20-santos-ao-seu-deus-01",
-      "trail": "levitico-cap",
-      "section": "lvc-20-santos-ao-seu-deus",
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "skill": "understand",
-      "question": "Em Levítico 21:6, o texto trata as ideias como desconexas, sem ligação.",
-      "prompt": "Em Levítico 21:6, o texto trata as ideias como desconexas, sem ligação.",
-      "cue": "Em Levítico 21:6, o texto trata as ideias como desconexas, sem ligação.",
-      "verseRef": "Levítico 21:6",
-      "passageText": "Serão santos ao seu Deus e não profanarão o nome do seu Deus, pois oferecem as ofertas queimadas ao Senhor, o pão do seu Deus; portanto, serão santos.",
-      "options": [
-        {
-          "id": "true",
-          "text": "Verdadeiro"
-        },
-        {
-          "id": "false",
-          "text": "Falso"
-        }
-      ],
-      "correctOptionId": "false",
-      "correctAnswer": "false",
-      "evidenceSpan": "pois",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Levítico 21:6 afirma.",
-      "evidence": [
-        "Levítico 21:6"
       ]
     },
     {
@@ -450,37 +417,37 @@
       "difficulty": "caminhada",
       "type": "find_in_text",
       "skill": "understand",
-      "question": "Em Levítico 21:6, toque a palavra que marca a relação no texto.",
-      "prompt": "Em Levítico 21:6, toque a palavra que marca a relação no texto.",
-      "cue": "Em Levítico 21:6, toque a palavra que marca a relação no texto.",
-      "verseRef": "Levítico 21:6",
-      "passageText": "Serão santos ao seu Deus e não profanarão o nome do seu Deus, pois oferecem as ofertas queimadas ao Senhor, o pão do seu Deus; portanto, serão santos.",
+      "question": "Em Levítico 21:10, toque o que foi derramado sobre a cabeça do sumo sacerdote.",
+      "prompt": "Em Levítico 21:10, toque o que foi derramado sobre a cabeça do sumo sacerdote.",
+      "cue": "Em Levítico 21:10, toque o que foi derramado sobre a cabeça do sumo sacerdote.",
+      "verseRef": "Levítico 21:10",
+      "passageText": "E o sumo sacerdote entre seus irmãos, sobre cuja cabeça foi derramado o óleo da unção e que foi consagrado para vestir as vestes sagradas, não desgrenhará os cabelos nem rasgará as suas vestes.",
       "options": [
         {
           "id": "a",
-          "text": "seu"
+          "text": "vestes"
         },
         {
           "id": "b",
-          "text": "pois"
+          "text": "cabelos"
         },
         {
           "id": "c",
-          "text": "santos"
+          "text": "óleo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "pois",
-      "feedbackCorrect": "O versículo destaca pois.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "foi derramado o óleo da unção",
+      "feedbackCorrect": "O óleo o separa para o serviço.",
       "feedbackWrong": {
-        "a": "Essa opção aparece no texto, mas não é o alvo.",
-        "c": "Essa opção aparece no texto, mas não responde ao pedido."
+        "a": "As vestes ele veste.",
+        "b": "Os cabelos ele não desgrenha."
       },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
+      "hint": "Veja o que escorre sobre a cabeça.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (21:10).",
       "evidence": [
-        "Levítico 21:6"
+        "Levítico 21:10"
       ]
     },
     {
@@ -490,42 +457,42 @@
       "difficulty": "caminhada",
       "type": "choice",
       "skill": "understand",
-      "question": "Segundo Levítico 21:9, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Levítico 21:9, o que o texto apresenta com clareza.",
-      "cue": "Segundo Levítico 21:9, o que o texto apresenta com clareza.",
-      "verseRef": "Levítico 21:9",
-      "passageText": "E se a filha de um sacerdote se prostituir, ela profana a honra de seu pai; será queimada com fogo.",
+      "question": "Em Levítico 21:7, por que o sacerdote não se casava com qualquer mulher?",
+      "prompt": "Em Levítico 21:7, por que o sacerdote não se casava com qualquer mulher?",
+      "cue": "Em Levítico 21:7, por que o sacerdote não se casava com qualquer mulher?",
+      "verseRef": "Levítico 21:7",
+      "passageText": "Não devem se casar com mulher prostituta ou desonrada, nem com mulher repudiada de seu marido, pois são santos diante de seu Deus.",
       "options": [
         {
           "id": "a",
-          "text": "Os personagens fogem de toda decisão"
+          "text": "Porque devia ficar solteiro"
         },
         {
           "id": "b",
-          "text": "O texto apaga o nome de Deus da cena"
+          "text": "Porque o povo escolhia sua esposa"
         },
         {
           "id": "c",
-          "text": "Nada de concreto acontece no trecho"
+          "text": "Porque era santo diante de seu Deus"
         },
         {
           "id": "d",
-          "text": "O texto liga causa e efeito"
+          "text": "Porque Moisés decidia isso sozinho"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
-      "evidenceSpan": "E se a filha de um sacerdote se",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "pois são santos diante de seu Deus",
+      "feedbackCorrect": "O casamento também refletia a santidade.",
       "feedbackWrong": {
-        "a": "O texto não sustenta essa leitura.",
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura."
+        "a": "Ele podia casar.",
+        "b": "O povo não escolhe.",
+        "d": "A lei é do Senhor."
       },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
+      "hint": "Veja a razão que fecha o verso.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (21:7).",
       "evidence": [
-        "Levítico 21:9"
+        "Levítico 21:7"
       ]
     },
     {
@@ -535,41 +502,41 @@
       "difficulty": "caminhada",
       "type": "order",
       "skill": "understand",
-      "question": "Como avança o movimento desta cena.",
-      "prompt": "Como avança o movimento desta cena.",
-      "cue": "Como avança o movimento desta cena.",
-      "verseRef": "Levítico 21:6",
-      "passageText": "Serão santos ao seu Deus e não profanarão o nome do seu Deus, pois oferecem as ofertas queimadas ao Senhor, o pão do seu Deus; portanto, serão santos.",
+      "question": "Como avança Levítico 21:10–11?",
+      "prompt": "Como avança Levítico 21:10–11?",
+      "cue": "Como avança Levítico 21:10–11?",
+      "verseRef": "Levítico 21:10–11",
+      "passageText": "E o sumo sacerdote entre seus irmãos, sobre cuja cabeça foi derramado o óleo da unção e que foi consagrado para vestir as vestes sagradas, não desgrenhará os cabelos nem rasgará as suas vestes. E não se aproximará de nenhum cadáver, nem se deixará contaminar por seu pai ou sua mãe.",
       "options": [
         {
           "id": "a",
-          "text": "Serão santos ao seu deus"
+          "text": "Não se aproxima de cadáver"
         },
         {
           "id": "b",
-          "text": "Não devem se casar com mulher"
+          "text": "Não mostra luto com cabelos e vestes"
         },
         {
           "id": "c",
-          "text": "Por isso você o consagrará pois"
+          "text": "O sumo sacerdote recebe o óleo da unção"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "c",
       "correctOrder": [
-        "a",
+        "c",
         "b",
-        "c"
+        "a"
       ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "Serão",
-      "feedbackCorrect": "Os movimentos seguem a ordem do texto.",
+      "correctAnswer": "c,b,a",
+      "evidenceSpan": "não se aproximará de nenhum cadáver",
+      "feedbackCorrect": "Unção, sem luto, sem contato com morte.",
       "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
+        "default": "A unção explica as proibições."
       },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do texto.",
+      "hint": "Pense no que o óleo exige dele.",
+      "learningObjective": "Reconhecer a sequência do texto (21:10–11).",
       "evidence": [
-        "Levítico 21:6"
+        "Levítico 21:10–11"
       ]
     },
     {
@@ -579,38 +546,38 @@
       "difficulty": "caminhada",
       "type": "complete",
       "skill": "understand",
-      "question": "Em Levítico 21:8, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Levítico 21:8, complete a palavra que o texto usa com peso.",
-      "cue": "Em Levítico 21:8, complete a palavra que o texto usa com peso.",
-      "verseRef": "Levítico 21:8",
-      "passageText": "Por isso, você o consagrará, pois ele oferece o pão do seu Deus: será santo para você, pois eu, o SENHOR que o santifico, sou santo.",
-      "template": "Por ___, você o consagrará, pois ele oferece o pão do seu Deus: será santo para você, pois eu, o SENHOR que o santifico, sou santo.",
+      "question": "Em Levítico 21:12, que consagração estava sobre o sumo sacerdote? A do azeite da...",
+      "prompt": "Em Levítico 21:12, que consagração estava sobre o sumo sacerdote? A do azeite da...",
+      "cue": "Em Levítico 21:12, que consagração estava sobre o sumo sacerdote? A do azeite da...",
+      "verseRef": "Levítico 21:12",
+      "passageText": "Ele não sairá do santuário, nem profanará o santuário do seu Deus, pois a consagração do azeite da unção a seu Deus está sobre ele; eu sou o Senhor.",
+      "template": "Ele não sairá do santuário, nem profanará o santuário do seu Deus, pois a consagração do azeite da ___ a seu Deus está sobre ele; eu sou o Senhor.",
       "options": [
         {
           "id": "a",
-          "text": "santos"
+          "text": "festa"
         },
         {
           "id": "b",
-          "text": "isso"
+          "text": "tenda"
         },
         {
           "id": "c",
-          "text": "Serão"
+          "text": "unção"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "isso",
-      "feedbackCorrect": "A palavra do versículo é isso.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "do azeite da unção",
+      "feedbackCorrect": "O azeite o separava para Deus.",
       "feedbackWrong": {
-        "a": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
+        "a": "Festa não é citada aqui.",
+        "b": "A tenda não aparece no verso."
       },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
+      "hint": "Pense no óleo derramado na cabeça dele.",
+      "learningObjective": "Lembrar a palavra exata do versículo (21:12).",
       "evidence": [
-        "Levítico 21:8"
+        "Levítico 21:12"
       ]
     },
     {
@@ -620,45 +587,46 @@
       "difficulty": "caminhada",
       "type": "connect",
       "skill": "understand",
-      "question": "O que liga Levítico 21:6 a Efésios 5:2.",
-      "prompt": "O que liga Levítico 21:6 a Efésios 5:2.",
-      "cue": "O que liga Levítico 21:6 a Efésios 5:2.",
-      "verseRef": "Levítico 21:6",
-      "passageText": "Serão santos ao seu Deus e não profanarão o nome do seu Deus, pois oferecem as ofertas queimadas ao Senhor, o pão do seu Deus; portanto, serão santos.",
+      "question": "O que liga Levítico 21:10 a Hebreus 7:26?",
+      "prompt": "O que liga Levítico 21:10 a Hebreus 7:26?",
+      "cue": "O que liga Levítico 21:10 a Hebreus 7:26?",
+      "verseRef": "Levítico 21:10",
+      "passageText": "E o sumo sacerdote entre seus irmãos, sobre cuja cabeça foi derramado o óleo da unção e que foi consagrado para vestir as vestes sagradas, não desgrenhará os cabelos nem rasgará as suas vestes.",
       "passageA": {
-        "ref": "Levítico 21:6",
-        "text": "Serão santos ao seu Deus e não profanarão o nome do seu Deus, pois oferecem as ofertas queimadas ao Senhor, o pão do seu Deus; portanto, serão santos."
+        "ref": "Levítico 21:10",
+        "text": "sobre cuja cabeça foi derramado o óleo da unção"
       },
       "passageB": {
-        "ref": "Efésios 5:2",
-        "text": "E andem em amor, assim como Cristo nos amou e se entregou a si mesmo por nós, como oferta e sacrifício a Deus, em aroma suave."
+        "ref": "Hebreus 7:26",
+        "text": "Porque nos convinha um sumo sacerdote como este: santo, inculpável, sem mácula, separado dos pecadores e feito mais alto do que os céus."
       },
       "options": [
         {
           "id": "a",
-          "text": "Cristo oferta agradável"
+          "text": "Sumo sacerdote santo e sem mancha"
         },
         {
           "id": "b",
-          "text": "Negação de Deus"
+          "text": "Sumo sacerdote com defeitos"
         },
         {
           "id": "c",
-          "text": "Ausência de sentido"
+          "text": "Sumo sacerdote sem unção"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
-      "evidenceSpan": "Serão",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
+      "evidenceSpan": "foi derramado o óleo da unção",
+      "feedbackCorrect": "Hebreus apresenta Jesus como sumo sacerdote santo e separado dos pecadores.",
       "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
+        "b": "Hebreus diz sem mácula.",
+        "c": "Hebreus diz que nos convinha esse sacerdote."
       },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
+      "hint": "Veja como Hebreus descreve Jesus.",
+      "learningObjective": "Ligar o versículo ao seu contexto (21:10).",
       "evidence": [
-        "Levítico 21:6"
+        "Levítico 21:10",
+        "Hebreus 7:26"
       ]
     },
     {
@@ -668,11 +636,11 @@
       "difficulty": "profundezas",
       "type": "true_false",
       "skill": "interpret",
-      "question": "O texto permite concluir que Deus está ausente e indiferente.",
-      "prompt": "O texto permite concluir que Deus está ausente e indiferente.",
-      "cue": "O texto permite concluir que Deus está ausente e indiferente.",
-      "verseRef": "Levítico 21:12",
-      "passageText": "Ele não sairá do santuário, nem profanará o santuário do seu Deus, pois a consagração do azeite da unção a seu Deus está sobre ele; eu sou o Senhor.",
+      "question": "Em Levítico 21:6, os sacerdotes eram santos por causa do próprio esforço.",
+      "prompt": "Em Levítico 21:6, os sacerdotes eram santos por causa do próprio esforço.",
+      "cue": "Em Levítico 21:6, os sacerdotes eram santos por causa do próprio esforço.",
+      "verseRef": "Levítico 21:6",
+      "passageText": "Serão santos ao seu Deus e não profanarão o nome do seu Deus, pois oferecem as ofertas queimadas ao Senhor, o pão do seu Deus; portanto, serão santos.",
       "options": [
         {
           "id": "true",
@@ -685,15 +653,15 @@
       ],
       "correctOptionId": "false",
       "correctAnswer": "false",
-      "evidenceSpan": "Ele",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
+      "evidenceSpan": "pois oferecem as ofertas queimadas ao Senhor",
+      "feedbackCorrect": "O motivo é o serviço ao Senhor.",
       "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
+        "true": "O verso liga a santidade ao que eles oferecem."
       },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Levítico 21:12 afirma.",
+      "hint": "Veja o que os sacerdotes oferecem.",
+      "learningObjective": "Julgar uma afirmação pelo texto (21:6).",
       "evidence": [
-        "Levítico 21:12"
+        "Levítico 21:6"
       ]
     },
     {
@@ -703,37 +671,37 @@
       "difficulty": "profundezas",
       "type": "find_in_text",
       "skill": "interpret",
-      "question": "Em Levítico 21:11, toque o trecho que sustenta a leitura do texto.",
-      "prompt": "Em Levítico 21:11, toque o trecho que sustenta a leitura do texto.",
-      "cue": "Em Levítico 21:11, toque o trecho que sustenta a leitura do texto.",
-      "verseRef": "Levítico 21:11",
-      "passageText": "E não se aproximará de nenhum cadáver, nem se deixará contaminar por seu pai ou sua mãe.",
+      "question": "Em Levítico 21:9, toque a pessoa da família do sacerdote citada.",
+      "prompt": "Em Levítico 21:9, toque a pessoa da família do sacerdote citada.",
+      "cue": "Em Levítico 21:9, toque a pessoa da família do sacerdote citada.",
+      "verseRef": "Levítico 21:9",
+      "passageText": "E se a filha de um sacerdote se prostituir, ela profana a honra de seu pai; será queimada com fogo.",
       "options": [
         {
           "id": "a",
-          "text": "aproximará"
+          "text": "pai"
         },
         {
           "id": "b",
-          "text": "cadáver"
+          "text": "filha"
         },
         {
           "id": "c",
-          "text": "nenhum"
+          "text": "fogo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "aproximará",
-      "feedbackCorrect": "O versículo destaca aproximará.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "se a filha de um sacerdote",
+      "feedbackCorrect": "A família do sacerdote também representa a casa.",
       "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não é o alvo.",
-        "c": "Essa opção aparece no texto, mas não responde ao pedido."
+        "a": "O pai é quem é desonrado.",
+        "c": "O fogo é o castigo."
       },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
+      "hint": "Veja quem se prostitui no verso.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (21:9).",
       "evidence": [
-        "Levítico 21:11"
+        "Levítico 21:9"
       ]
     },
     {
@@ -743,42 +711,42 @@
       "difficulty": "profundezas",
       "type": "choice",
       "skill": "interpret",
-      "question": "Segundo Levítico 21:10, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Levítico 21:10, o que o texto apresenta com clareza.",
-      "cue": "Segundo Levítico 21:10, o que o texto apresenta com clareza.",
-      "verseRef": "Levítico 21:10",
-      "passageText": "E o sumo sacerdote entre seus irmãos, sobre cuja cabeça foi derramado o óleo da unção e que foi consagrado para vestir as vestes sagradas, não desgrenhará os cabelos nem rasgará as suas vestes.",
+      "question": "Que leitura Levítico 21:8 sustenta sobre a santidade do sacerdote?",
+      "prompt": "Que leitura Levítico 21:8 sustenta sobre a santidade do sacerdote?",
+      "cue": "Que leitura Levítico 21:8 sustenta sobre a santidade do sacerdote?",
+      "verseRef": "Levítico 21:8",
+      "passageText": "Por isso, você o consagrará, pois ele oferece o pão do seu Deus: será santo para você, pois eu, o SENHOR que o santifico, sou santo.",
       "options": [
         {
           "id": "a",
-          "text": "Os personagens fogem de toda decisão"
+          "text": "Ela vem do cargo, sem relação com Deus"
         },
         {
           "id": "b",
-          "text": "Santidade exige distinção prática"
+          "text": "Ela é decidida pelo povo em assembleia"
         },
         {
           "id": "c",
-          "text": "Nada de concreto acontece no trecho"
+          "text": "Ela some quando o sacerdote envelhece"
         },
         {
           "id": "d",
-          "text": "O texto apaga o nome de Deus da cena"
+          "text": "Ela vem do Senhor, que é santo e o santifica"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
+      "evidenceSpan": "eu, o SENHOR que o santifico, sou santo",
+      "feedbackCorrect": "A fonte da santidade é Deus.",
       "feedbackWrong": {
-        "a": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
+        "a": "O verso põe Deus como fonte.",
+        "b": "O povo não decide.",
+        "c": "O texto não fala de idade."
       },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
+      "hint": "Veja quem santifica.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (21:8).",
       "evidence": [
-        "Levítico 21:10"
+        "Levítico 21:8"
       ]
     },
     {
@@ -788,39 +756,39 @@
       "difficulty": "profundezas",
       "type": "order",
       "skill": "interpret",
-      "question": "Qual sequência mostra a lógica do texto.",
-      "prompt": "Qual sequência mostra a lógica do texto.",
-      "cue": "Qual sequência mostra a lógica do texto.",
+      "question": "Qual sequência mostra a lógica de Levítico 21:6?",
+      "prompt": "Qual sequência mostra a lógica de Levítico 21:6?",
+      "cue": "Qual sequência mostra a lógica de Levítico 21:6?",
       "verseRef": "Levítico 21:6",
       "passageText": "Serão santos ao seu Deus e não profanarão o nome do seu Deus, pois oferecem as ofertas queimadas ao Senhor, o pão do seu Deus; portanto, serão santos.",
       "options": [
         {
           "id": "a",
-          "text": "A cena apresenta a situação"
+          "text": "Pois oferecem o pão do seu Deus"
         },
         {
           "id": "b",
-          "text": "Alguém age ou decide no relato"
+          "text": "Os sacerdotes devem ser santos"
         },
         {
           "id": "c",
-          "text": "O trecho chega ao desfecho"
+          "text": "Portanto, serão santos"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "b",
       "correctOrder": [
-        "a",
         "b",
+        "a",
         "c"
       ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "Serão",
-      "feedbackCorrect": "A lógica vai da situação ao desfecho.",
+      "correctAnswer": "b,a,c",
+      "evidenceSpan": "portanto, serão santos",
+      "feedbackCorrect": "Chamado, razão, chamado reforçado.",
       "feedbackWrong": {
-        "default": "Comece pela situação do relato."
+        "default": "O verso abre e fecha com a santidade."
       },
-      "hint": "Da situação ao desfecho.",
-      "learningObjective": "Ver o encadeamento do texto.",
+      "hint": "Veja como o verso abre e fecha.",
+      "learningObjective": "Reconhecer a sequência do texto (21:6).",
       "evidence": [
         "Levítico 21:6"
       ]
@@ -832,38 +800,38 @@
       "difficulty": "profundezas",
       "type": "complete",
       "skill": "interpret",
-      "question": "Em Levítico 21:10, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Levítico 21:10, complete a palavra que o texto usa com peso.",
-      "cue": "Em Levítico 21:10, complete a palavra que o texto usa com peso.",
-      "verseRef": "Levítico 21:10",
-      "passageText": "E o sumo sacerdote entre seus irmãos, sobre cuja cabeça foi derramado o óleo da unção e que foi consagrado para vestir as vestes sagradas, não desgrenhará os cabelos nem rasgará as suas vestes.",
-      "template": "E o ___ sacerdote entre seus irmãos, sobre cuja cabeça foi derramado o óleo da unção e que foi consagrado para vestir as vestes sagradas, não desgrenhará os cabelos nem rasgará as suas vestes.",
+      "question": "Em Levítico 21:7, de quem a mulher era repudiada?",
+      "prompt": "Em Levítico 21:7, de quem a mulher era repudiada?",
+      "cue": "Em Levítico 21:7, de quem a mulher era repudiada?",
+      "verseRef": "Levítico 21:7",
+      "passageText": "Não devem se casar com mulher prostituta ou desonrada, nem com mulher repudiada de seu marido, pois são santos diante de seu Deus.",
+      "template": "Não devem se casar com mulher prostituta ou desonrada, nem com mulher repudiada de seu ___, pois são santos diante de seu Deus.",
       "options": [
         {
           "id": "a",
-          "text": "santos"
+          "text": "marido"
         },
         {
           "id": "b",
-          "text": "Serão"
+          "text": "pai"
         },
         {
           "id": "c",
-          "text": "sumo"
+          "text": "rei"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "sumo",
-      "feedbackCorrect": "A palavra do versículo é sumo.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "mulher repudiada de seu marido",
+      "feedbackCorrect": "Repudiada é mandada embora pelo marido.",
       "feedbackWrong": {
-        "a": "Essa palavra não é a que o versículo usa aqui.",
-        "b": "Essa palavra não é a que o versículo usa aqui."
+        "b": "O pai não aparece.",
+        "c": "Rei não é citado."
       },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
+      "hint": "Veja quem manda a mulher embora.",
+      "learningObjective": "Lembrar a palavra exata do versículo (21:7).",
       "evidence": [
-        "Levítico 21:10"
+        "Levítico 21:7"
       ]
     },
     {
@@ -873,45 +841,46 @@
       "difficulty": "profundezas",
       "type": "connect",
       "skill": "interpret",
-      "question": "O que liga Levítico 21:6 a Hebreus 10:19.",
-      "prompt": "O que liga Levítico 21:6 a Hebreus 10:19.",
-      "cue": "O que liga Levítico 21:6 a Hebreus 10:19.",
+      "question": "O que liga Levítico 21:6 a 1 Pedro 2:5?",
+      "prompt": "O que liga Levítico 21:6 a 1 Pedro 2:5?",
+      "cue": "O que liga Levítico 21:6 a 1 Pedro 2:5?",
       "verseRef": "Levítico 21:6",
       "passageText": "Serão santos ao seu Deus e não profanarão o nome do seu Deus, pois oferecem as ofertas queimadas ao Senhor, o pão do seu Deus; portanto, serão santos.",
       "passageA": {
         "ref": "Levítico 21:6",
-        "text": "Serão santos ao seu Deus e não profanarão o nome do seu Deus, pois oferecem as ofertas queimadas ao Senhor, o pão do seu Deus; portanto, serão santos."
+        "text": "pois oferecem as ofertas queimadas ao Senhor"
       },
       "passageB": {
-        "ref": "Hebreus 10:19",
-        "text": "Portanto, irmãos, temos a ousadia de entrar no Santo dos Santos pelo sangue de Jesus."
+        "ref": "1 Pedro 2:5",
+        "text": "Vocês também, como pedras vivas, estão sendo edificados como uma casa espiritual e um sacerdócio santo, a fim de oferecer sacrifícios espirituais agradáveis a Deus, por intermédio de Jesus Cristo."
       },
       "options": [
         {
           "id": "a",
-          "text": "Ausência de sentido"
+          "text": "Só sacerdotes antigos servem"
         },
         {
           "id": "b",
-          "text": "Entrada pelo sangue"
+          "text": "Sacrifícios de animais hoje"
         },
         {
           "id": "c",
-          "text": "Negação de Deus"
+          "text": "Cristãos como sacerdócio santo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "Serão",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "oferecem as ofertas queimadas",
+      "feedbackCorrect": "Pedro chama os cristãos de sacerdócio santo que oferece sacrifícios espirituais.",
       "feedbackWrong": {
-        "a": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
+        "a": "Pedro inclui os cristãos.",
+        "b": "Pedro fala de sacrifícios espirituais."
       },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
+      "hint": "Veja como Pedro chama a igreja.",
+      "learningObjective": "Ligar o versículo ao seu contexto (21:6).",
       "evidence": [
-        "Levítico 21:6"
+        "Levítico 21:6",
+        "1 Pedro 2:5"
       ]
     }
   ]

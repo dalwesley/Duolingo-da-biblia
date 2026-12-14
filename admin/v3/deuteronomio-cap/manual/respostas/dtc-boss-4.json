@@ -1,922 +1,932 @@
 {
-  "study": {
-    "passageRef": "Deuteronômio 13:1–5",
-    "passages": [
-      {
-        "ref": "Deuteronômio 13:1–5"
-      },
-      {
-        "ref": "Deuteronômio 14:22–26"
-      },
-      {
-        "ref": "Deuteronômio 15:4–8"
-      },
-      {
-        "ref": "Deuteronômio 16:13–17"
-      },
-      {
-        "ref": "Deuteronômio 17:14–17"
-      }
-    ],
-    "context": "Cena de Travessia: Povo distinto: o Senhor instrui Israel sobre culto, pureza e vida santa.",
-    "keyword": "Senhor",
-    "keywordGloss": "Nome ou título central neste trecho.",
-    "focusQuestion": "O que esta cena pede de você diante de Deus?",
-    "reflectionPrompts": [
-      "Travessia: Povo distinto",
-      "Fidelidade",
-      "Decisão"
-    ],
-    "facts": [
-      {
-        "text": "Se surgir entre você um profeta ou sonhador.",
-        "evidenceRef": "Deuteronômio 13:1",
-        "evidenceSpan": "Se surgir entre você um profeta ou sonhador"
-      },
-      {
-        "text": "E aquele profeta ou sonhador de sonhos deverá.",
-        "evidenceRef": "Deuteronômio 13:5",
-        "evidenceSpan": "E aquele profeta ou sonhador de sonhos deverá"
-      },
-      {
-        "text": "Certamente.",
-        "evidenceRef": "Deuteronômio 14:22",
-        "evidenceSpan": "Certamente"
-      },
-      {
-        "text": "E com esse dinheiro usarás para tudo o.",
-        "evidenceRef": "Deuteronômio 14:26",
-        "evidenceSpan": "E com esse dinheiro usarás para tudo o"
-      },
-      {
-        "text": "Entretanto.",
-        "evidenceRef": "Deuteronômio 15:4",
-        "evidenceSpan": "Entretanto"
-      },
-      {
-        "text": "Antes.",
-        "evidenceRef": "Deuteronômio 15:8",
-        "evidenceSpan": "Antes"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "Senhor",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "Deus",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "terra",
-        "gloss": "Nome ou título central neste trecho."
-      }
-    ],
-    "structure": [
-      {
-        "label": "Se surgir entre você um profeta",
-        "evidenceRef": "Deuteronômio 13:1"
-      },
-      {
-        "label": "E aquele profeta ou sonhador",
-        "evidenceRef": "Deuteronômio 13:5"
-      },
-      {
-        "label": "Certamente você deverá dar os dízimos",
-        "evidenceRef": "Deuteronômio 14:22"
-      },
-      {
-        "label": "E com esse dinheiro usarás",
-        "evidenceRef": "Deuteronômio 14:26"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "causa",
-        "text": "O texto liga as partes com \"pois\".",
-        "marker": "pois",
-        "evidenceRef": "Deuteronômio 13:5"
-      },
-      {
-        "kind": "contraste",
-        "text": "O texto liga as partes com \"Entretanto\".",
-        "marker": "Entretanto",
-        "evidenceRef": "Deuteronômio 15:4"
-      },
-      {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"Antes\".",
-        "marker": "Antes",
-        "evidenceRef": "Deuteronômio 15:8"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "Atos 3:22",
-        "bridge": "Profeta como Moisés"
-      },
-      {
-        "ref": "Êxodo 20:2–3",
-        "bridge": "Eu sou o Senhor"
-      },
-      {
-        "ref": "Romanos 10:6–8",
-        "bridge": "A palavra está perto"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O culto é só formalidade; o Senhor não se importa com o detalhe.",
-        "why": "O texto detalha oferta, sangue e altar com precisão."
-      },
-      {
-        "text": "Qualquer animal ou gesto serve, mesmo contra a regra do texto.",
-        "why": "Há exigências claras: sem defeito, lugar e rito definidos."
-      },
-      {
-        "text": "Santidade é só sentimento, sem distinção prática.",
-        "why": "O texto exige distinguir limpo e imundo, santo e profano."
-      }
-    ],
-    "centralInsight": "Um povo santo vive fiel, generoso e justo",
-    "anchorQuestion": "O que Deuteronômio 13:1 destaca neste trecho?"
+ "study": {
+  "passageRef": "Deuteronômio 13:1–6",
+  "passages": [
+   {
+    "ref": "Deuteronômio 13:1–6"
+   },
+   {
+    "ref": "Deuteronômio 13:7–8"
+   },
+   {
+    "ref": "Deuteronômio 14:22–27"
+   },
+   {
+    "ref": "Deuteronômio 14:28–29"
+   },
+   {
+    "ref": "Deuteronômio 15:4–9"
+   },
+   {
+    "ref": "Deuteronômio 15:10–14"
+   },
+   {
+    "ref": "Deuteronômio 16:13–18"
+   },
+   {
+    "ref": "Deuteronômio 16:19–20"
+   },
+   {
+    "ref": "Deuteronômio 17:14–19"
+   },
+   {
+    "ref": "Deuteronômio 17:20"
+   }
+  ],
+  "context": "Esta travessia junta os capítulos 13 a 17: fidelidade acima dos sinais, dízimo que partilha, mão aberta ao pobre, festa com justiça e um rei sob a lei.",
+  "keyword": "povo distinto",
+  "keywordGloss": "Israel vive diferente das nações por pertencer a Deus.",
+  "focusQuestion": "Em que você é diferente por pertencer a Deus?",
+  "reflectionPrompts": [
+   "Fiéis acima dos sinais",
+   "Generosos com o pobre",
+   "Justos e humildes"
+  ],
+  "facts": [
+   {
+    "text": "Deus prova o povo pelo falso profeta.",
+    "evidenceRef": "Deuteronômio 13:3",
+    "evidenceSpan": "vos prova"
+   },
+   {
+    "text": "O levita come do dízimo.",
+    "evidenceRef": "Deuteronômio 14:29",
+    "evidenceSpan": "virá o levita"
+   },
+   {
+    "text": "Não se fecha a mão ao pobre.",
+    "evidenceRef": "Deuteronômio 15:7",
+    "evidenceSpan": "nem feches a mão"
+   },
+   {
+    "text": "Ninguém chega de mãos vazias.",
+    "evidenceRef": "Deuteronômio 16:16",
+    "evidenceSpan": "de mãos vazias"
+   },
+   {
+    "text": "O rei lê a lei todos os dias.",
+    "evidenceRef": "Deuteronômio 17:19",
+    "evidenceSpan": "lerá todos os dias"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "remissão",
+    "gloss": "Perdão das dívidas no sétimo ano."
+   },
+   {
+    "term": "suborno",
+    "gloss": "Presente que torce o juízo."
+   },
+   {
+    "term": "acepção",
+    "gloss": "Favor pela aparência."
+   }
+  ],
+  "structure": [
+   {
+    "label": "Fidelidade",
+    "evidenceRef": "Deuteronômio 13:3–5"
+   },
+   {
+    "label": "Dízimo e partilha",
+    "evidenceRef": "Deuteronômio 14:22–29"
+   },
+   {
+    "label": "Mão aberta",
+    "evidenceRef": "Deuteronômio 15:7–11"
+   },
+   {
+    "label": "Festa e justiça",
+    "evidenceRef": "Deuteronômio 16:13–20"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "causa",
+    "text": "O profeta morre, pois falou rebeldia.",
+    "marker": "pois",
+    "evidenceRef": "Deuteronômio 13:5"
+   },
+   {
+    "kind": "causa",
+    "text": "Dá livremente, pois o Senhor abençoará.",
+    "marker": "pois",
+    "evidenceRef": "Deuteronômio 15:10"
+   },
+   {
+    "kind": "propósito",
+    "text": "O rei lê para que aprenda a temer.",
+    "marker": "para que",
+    "evidenceRef": "Deuteronômio 17:19"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "Mateus 24:24",
+    "bridge": "Falsos profetas com sinais"
+   },
+   {
+    "ref": "Tiago 1:27",
+    "bridge": "Visitar órfãos e viúvas"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "Um sinal verdadeiro prova o profeta.",
+    "why": "\"Não ouvireis\" (13:3)."
+   },
+   {
+    "text": "O dízimo era só para o dono.",
+    "why": "O levita e os pobres comem (14:29)."
+   },
+   {
+    "text": "O rei estava acima da lei.",
+    "why": "Ele lê a lei todo dia (17:19)."
+   }
+  ],
+  "centralInsight": "Um povo santo vive fiel, generoso e justo",
+  "anchorQuestion": "O que torna Israel diferente das nações nestes capítulos?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Deuteronômio 16:16, ninguém devia aparecer diante do Senhor sem oferta.",
+   "verseRef": "Deuteronômio 16:16",
+   "correctOptionId": "true",
+   "evidenceSpan": "ninguém deverá comparecer de mãos vazias",
+   "feedbackCorrect": "A subida inclui oferta.",
+   "feedbackWrong": {
+    "false": "O verso proíbe as mãos vazias."
+   },
+   "hint": "Veja como o povo devia chegar diante do Senhor.",
+   "learningObjective": "Julgar uma afirmação pelo texto (16:16).",
+   "evidence": [
+    "Deuteronômio 16:16"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Deuteronômio 13:5, toque de que casa o Senhor resgatou o povo.",
+   "verseRef": "Deuteronômio 13:5",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Em Deuteronômio 13:1, o texto inclui Se surgir entre você um profeta ou sonhador.",
-      "verseRef": "Deuteronômio 13:1",
-      "correctOptionId": "true",
-      "evidenceSpan": "Se surgir entre você um profeta ou sonhador",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Deuteronômio 13:1 afirma.",
-      "evidence": [
-        "Deuteronômio 13:1"
-      ]
+     "id": "a",
+     "text": "Egito"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Deuteronômio 13:1, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Deuteronômio 13:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "surgir"
-        },
-        {
-          "id": "b",
-          "text": "você"
-        },
-        {
-          "id": "c",
-          "text": "profeta"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "surgir",
-      "feedbackCorrect": "O versículo destaca surgir.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Deuteronômio 13:1"
-      ]
+     "id": "b",
+     "text": "caminho"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Deuteronômio 14:22, o que o texto apresenta com clareza.",
-      "verseRef": "Deuteronômio 14:22",
-      "options": [
-        {
-          "id": "a",
-          "text": "Certamente"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total sem nenhuma fala"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer personagem"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de agir no relato"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Certamente",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Deuteronômio 14:22"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Deuteronômio 13:5 na ordem do texto.",
-      "verseRef": "Deuteronômio 13:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "E aquele profeta"
-        },
-        {
-          "id": "b",
-          "text": "sonhador de sonhos deverá"
-        },
-        {
-          "id": "c",
-          "text": "ser morto"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "E aquele profeta",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Deuteronômio 13:5"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Deuteronômio 14:26, complete a palavra que o texto usa com peso.",
-      "verseRef": "Deuteronômio 14:26",
-      "options": [
-        {
-          "id": "a",
-          "text": "esse"
-        },
-        {
-          "id": "b",
-          "text": "surgir"
-        },
-        {
-          "id": "c",
-          "text": "entre"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "esse",
-      "feedbackCorrect": "A palavra do versículo é esse.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Deuteronômio 14:26"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Deuteronômio 13:1 comunica que se liga a este contexto.",
-      "verseRef": "Deuteronômio 13:1",
-      "passageA": {
-        "ref": "Deuteronômio 13:1"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Cena de Travessia: Povo distinto: o Senhor instrui Israel sobre culto, pureza e vida santa."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Relato ligado ao contexto"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Se",
-      "feedbackCorrect": "O versículo conversa com o contexto da cena.",
-      "feedbackWrong": {
-        "b": "O texto chama a enfrentar, não a fugir.",
-        "c": "O texto fala no meio da história, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Deuteronômio 13:1"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Deuteronômio 16:13, toque outra palavra central do trecho.",
-      "verseRef": "Deuteronômio 16:13",
-      "options": [
-        {
-          "id": "a",
-          "text": "Celebrarás"
-        },
-        {
-          "id": "b",
-          "text": "a"
-        },
-        {
-          "id": "c",
-          "text": "festa"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Celebrarás",
-      "feedbackCorrect": "O trecho destaca Celebrarás.",
-      "feedbackWrong": {
-        "b": "Não é o alvo deste toque.",
-        "c": "Não é o alvo deste toque."
-      },
-      "hint": "Busque outra palavra forte no versículo.",
-      "learningObjective": "Identificar mais um trecho do bloco.",
-      "evidence": [
-        "Deuteronômio 16:13"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Deuteronômio 17:14 na ordem do texto.",
-      "verseRef": "Deuteronômio 17:14",
-      "options": [
-        {
-          "id": "a",
-          "text": "Quando entrares na terra"
-        },
-        {
-          "id": "b",
-          "text": "que o Senhor"
-        },
-        {
-          "id": "c",
-          "text": "Deus"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Quando entrares na terra",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência do versículo."
-      },
-      "hint": "Comece pelo início.",
-      "learningObjective": "Ordenar outro trecho do bloco.",
-      "evidence": [
-        "Deuteronômio 17:14"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Deuteronômio 13:5, a palavra pois liga ideias no fluxo do texto.",
-      "verseRef": "Deuteronômio 13:5",
-      "correctOptionId": "true",
-      "evidenceSpan": "pois",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Deuteronômio 13:5 afirma.",
-      "evidence": [
-        "Deuteronômio 13:5"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Deuteronômio 13:5, toque a palavra que marca a relação no texto.",
-      "verseRef": "Deuteronômio 13:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "pois"
-        },
-        {
-          "id": "b",
-          "text": "aquele"
-        },
-        {
-          "id": "c",
-          "text": "profeta"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "pois",
-      "feedbackCorrect": "O versículo destaca pois.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Deuteronômio 13:5"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Segundo Deuteronômio 14:26, o que o texto apresenta com clareza.",
-      "verseRef": "Deuteronômio 14:26",
-      "options": [
-        {
-          "id": "a",
-          "text": "O trecho registra o que o Senhor fala e faz"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E com esse dinheiro usarás para tudo o",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Deuteronômio 14:26"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Como avança o movimento desta cena.",
-      "verseRef": "Deuteronômio 13:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Se surgir entre você um profeta"
-        },
-        {
-          "id": "b",
-          "text": "E aquele profeta ou sonhador"
-        },
-        {
-          "id": "c",
-          "text": "Certamente você deverá dar os dízimos"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Se",
-      "feedbackCorrect": "Os movimentos seguem a ordem do texto.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do texto.",
-      "evidence": [
-        "Deuteronômio 13:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Deuteronômio 14:22, complete a palavra que o texto usa com peso.",
-      "verseRef": "Deuteronômio 14:22",
-      "options": [
-        {
-          "id": "a",
-          "text": "Certamente"
-        },
-        {
-          "id": "b",
-          "text": "surgir"
-        },
-        {
-          "id": "c",
-          "text": "entre"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Certamente",
-      "feedbackCorrect": "A palavra do versículo é Certamente.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Deuteronômio 14:22"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Deuteronômio 13:1 a Atos 3:22.",
-      "verseRef": "Deuteronômio 13:1",
-      "passageA": {
-        "ref": "Deuteronômio 13:1"
-      },
-      "passageB": {
-        "ref": "Atos 3:22"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Profeta como Moisés"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Se",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Deuteronômio 13:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Deuteronômio 16:17, toque outra palavra central do trecho.",
-      "verseRef": "Deuteronômio 16:17",
-      "options": [
-        {
-          "id": "a",
-          "text": "Cada"
-        },
-        {
-          "id": "b",
-          "text": "um"
-        },
-        {
-          "id": "c",
-          "text": "oferecerá"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Cada",
-      "feedbackCorrect": "O trecho destaca Cada.",
-      "feedbackWrong": {
-        "b": "Não é o alvo deste toque.",
-        "c": "Não é o alvo deste toque."
-      },
-      "hint": "Busque outra palavra forte no versículo.",
-      "learningObjective": "Identificar mais um trecho do bloco.",
-      "evidence": [
-        "Deuteronômio 16:17"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Ordene o movimento deste trecho do bloco.",
-      "verseRef": "Deuteronômio 17:17",
-      "options": [
-        {
-          "id": "a",
-          "text": "Surge a tensão do bloco caminhada"
-        },
-        {
-          "id": "b",
-          "text": "Alguém age com decisão em caminhada"
-        },
-        {
-          "id": "c",
-          "text": "O bloco chega ao desfecho em caminhada"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Ele",
-      "feedbackCorrect": "O bloco caminha da tensão ao desfecho.",
-      "feedbackWrong": {
-        "default": "Comece pela tensão do bloco."
-      },
-      "hint": "Da tensão ao desfecho.",
-      "learningObjective": "Ordenar a lógica do bloco.",
-      "evidence": [
-        "Deuteronômio 17:17"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "O texto permite concluir que Deus está ausente e indiferente.",
-      "verseRef": "Deuteronômio 17:17",
-      "correctOptionId": "false",
-      "evidenceSpan": "Ele",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Deuteronômio 17:17 afirma.",
-      "evidence": [
-        "Deuteronômio 17:17"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Deuteronômio 15:8, toque o trecho que sustenta a leitura do texto.",
-      "verseRef": "Deuteronômio 15:8",
-      "options": [
-        {
-          "id": "a",
-          "text": "Antes"
-        },
-        {
-          "id": "b",
-          "text": "abrirás"
-        },
-        {
-          "id": "c",
-          "text": "generosamente"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Antes",
-      "feedbackCorrect": "O versículo destaca Antes.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Deuteronômio 15:8"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Segundo Deuteronômio 15:4, o que o texto apresenta com clareza.",
-      "verseRef": "Deuteronômio 15:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "O trecho registra o que o Senhor fala e faz"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Entretanto",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Deuteronômio 15:4"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência mostra a lógica do texto.",
-      "verseRef": "Deuteronômio 13:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "A cena apresenta a situação"
-        },
-        {
-          "id": "b",
-          "text": "Alguém age ou decide no relato"
-        },
-        {
-          "id": "c",
-          "text": "O trecho chega ao desfecho"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Se",
-      "feedbackCorrect": "A lógica vai da situação ao desfecho.",
-      "feedbackWrong": {
-        "default": "Comece pela situação do relato."
-      },
-      "hint": "Da situação ao desfecho.",
-      "learningObjective": "Ver o encadeamento do texto.",
-      "evidence": [
-        "Deuteronômio 13:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Deuteronômio 15:4, complete a palavra que o texto usa com peso.",
-      "verseRef": "Deuteronômio 15:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "Entretanto"
-        },
-        {
-          "id": "b",
-          "text": "surgir"
-        },
-        {
-          "id": "c",
-          "text": "partir"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Entretanto",
-      "feedbackCorrect": "A palavra do versículo é Entretanto.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Deuteronômio 15:4"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Deuteronômio 13:1 a Êxodo 20:2–3.",
-      "verseRef": "Deuteronômio 13:1",
-      "passageA": {
-        "ref": "Deuteronômio 13:1"
-      },
-      "passageB": {
-        "ref": "Êxodo 20:2–3"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Eu sou o Senhor"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Se",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Deuteronômio 13:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Deuteronômio 17:14, toque outra palavra central do trecho.",
-      "verseRef": "Deuteronômio 17:14",
-      "options": [
-        {
-          "id": "a",
-          "text": "entrares"
-        },
-        {
-          "id": "b",
-          "text": "Quando"
-        },
-        {
-          "id": "c",
-          "text": "na"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "entrares",
-      "feedbackCorrect": "O trecho destaca entrares.",
-      "feedbackWrong": {
-        "b": "Não é o alvo deste toque.",
-        "c": "Não é o alvo deste toque."
-      },
-      "hint": "Busque outra palavra forte no versículo.",
-      "learningObjective": "Identificar mais um trecho do bloco.",
-      "evidence": [
-        "Deuteronômio 17:14"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Ordene o encadeamento ligado a Deuteronômio 13:1.",
-      "verseRef": "Deuteronômio 13:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Surge a tensão do bloco profundezas"
-        },
-        {
-          "id": "b",
-          "text": "Alguém age com decisão em profundezas"
-        },
-        {
-          "id": "c",
-          "text": "O bloco chega ao desfecho em profundezas"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Se",
-      "feedbackCorrect": "O bloco caminha da tensão ao desfecho.",
-      "feedbackWrong": {
-        "default": "Comece pela tensão do bloco."
-      },
-      "hint": "Da tensão ao desfecho.",
-      "learningObjective": "Ordenar a lógica do bloco.",
-      "evidence": [
-        "Deuteronômio 13:1"
-      ]
+     "id": "c",
+     "text": "servidão"
     }
-  ]
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "da casa da servidão",
+   "feedbackCorrect": "Israel saiu da escravidão.",
+   "feedbackWrong": {
+    "a": "\"Egito\" vem com \"terra\".",
+    "b": "\"Caminho\" é o que se ordena."
+   },
+   "hint": "Pense no que Israel era antes do êxodo.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (13:5).",
+   "evidence": [
+    "Deuteronômio 13:5"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Deuteronômio 15:6, como Israel ficaria diante das nações?",
+   "verseRef": "Deuteronômio 15:6",
+   "options": [
+    {
+     "id": "a",
+     "text": "Pediria empréstimo a todas elas sempre"
+    },
+    {
+     "id": "b",
+     "text": "Serviria a todas elas como servo"
+    },
+    {
+     "id": "c",
+     "text": "Emprestaria a elas e não seria dominado"
+    },
+    {
+     "id": "d",
+     "text": "Fugiria delas para o deserto vazio"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "emprestarás a muitas nações",
+   "feedbackCorrect": "A bênção dá liberdade.",
+   "feedbackWrong": {
+    "a": "Israel não tomaria empréstimo.",
+    "b": "Não seria dominado.",
+    "d": "Fugir não é citado."
+   },
+   "hint": "Veja o que Israel faria com as nações.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (15:6).",
+   "evidence": [
+    "Deuteronômio 15:6"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Deuteronômio 14:29 na ordem do texto.",
+   "verseRef": "Deuteronômio 14:29",
+   "options": [
+    {
+     "id": "a",
+     "text": "e comerão e se fartarão"
+    },
+    {
+     "id": "b",
+     "text": "o estrangeiro, o órfão e a viúva que estão dentro da tua cidade"
+    },
+    {
+     "id": "c",
+     "text": "Então, virá o levita (pois não tem parte nem herança contigo)"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "b",
+    "a"
+   ],
+   "evidenceSpan": "e comerão e se fartarão",
+   "feedbackCorrect": "Levita, pobres e fartura.",
+   "feedbackWrong": {
+    "default": "A fartura fecha."
+   },
+   "hint": "Pense em quem se senta à mesa do terceiro ano.",
+   "learningObjective": "Reconhecer a sequência do texto (14:29).",
+   "evidence": [
+    "Deuteronômio 14:29"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Deuteronômio 13:4: \"Segui o Senhor, vosso Deus; temei-O; guardai os Seus ___, ouvindo a Sua voz, servi-O e a Ele vos chegareis.\"",
+   "verseRef": "Deuteronômio 13:4",
+   "options": [
+    {
+     "id": "a",
+     "text": "mandamentos"
+    },
+    {
+     "id": "b",
+     "text": "tesouros"
+    },
+    {
+     "id": "c",
+     "text": "rebanhos"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "guardai os Seus mandamentos",
+   "feedbackCorrect": "Obedecer é ouvir a voz.",
+   "feedbackWrong": {
+    "b": "Tesouros não se guardam \"ouvindo\".",
+    "c": "Rebanhos não são de Deus aqui."
+   },
+   "hint": "Pense no que se guarda ouvindo a voz de Deus.",
+   "learningObjective": "Lembrar a palavra exata do versículo (13:4).",
+   "evidence": [
+    "Deuteronômio 13:4"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Deuteronômio 15:4 mostra?",
+   "verseRef": "Deuteronômio 15:4",
+   "passageA": {
+    "ref": "Deuteronômio 15:4"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "Na terra haveria irmãos pobres."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Os pobres são culpa de Deus"
+    },
+    {
+     "id": "b",
+     "text": "A bênção de Deus busca tirar a pobreza"
+    },
+    {
+     "id": "c",
+     "text": "Deus não liga para os pobres"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "não haverá pobres entre ti",
+   "feedbackCorrect": "Deus quer um povo sem miséria.",
+   "feedbackWrong": {
+    "a": "Deus abençoa.",
+    "c": "Ele cuida deles."
+   },
+   "hint": "Veja o que a bênção traria.",
+   "learningObjective": "Ligar o versículo ao seu contexto (15:4).",
+   "evidence": [
+    "Deuteronômio 15:4"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Deuteronômio 17:19, toque por quanto tempo o rei leria a lei.",
+   "verseRef": "Deuteronômio 17:19",
+   "options": [
+    {
+     "id": "a",
+     "text": "vida"
+    },
+    {
+     "id": "b",
+     "text": "estatutos"
+    },
+    {
+     "id": "c",
+     "text": "todos os dias"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "lerá todos os dias",
+   "feedbackCorrect": "A leitura é diária.",
+   "feedbackWrong": {
+    "a": "\"Vida\" mede, mas o verso diz os dias.",
+    "b": "\"Estatutos\" são o conteúdo."
+   },
+   "hint": "Pense na rotina do rei.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (17:19).",
+   "evidence": [
+    "Deuteronômio 17:19"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Deuteronômio 16:20 na ordem do texto.",
+   "verseRef": "Deuteronômio 16:20",
+   "options": [
+    {
+     "id": "a",
+     "text": "que o Senhor, seu Deus, lhe dá."
+    },
+    {
+     "id": "b",
+     "text": "A justiça, somente a justiça, você buscará"
+    },
+    {
+     "id": "c",
+     "text": "para que viva e herde a terra"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "c",
+    "a"
+   ],
+   "evidenceSpan": "para que viva",
+   "feedbackCorrect": "Busca, vida e dom.",
+   "feedbackWrong": {
+    "default": "O dom de Deus fecha."
+   },
+   "hint": "Pense no prêmio de buscar a justiça.",
+   "learningObjective": "Reconhecer a sequência do texto (16:20).",
+   "evidence": [
+    "Deuteronômio 16:20"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Deuteronômio 13:6, o convite a outros deuses só viria de estranhos.",
+   "verseRef": "Deuteronômio 13:6",
+   "correctOptionId": "false",
+   "evidenceSpan": "Se teu irmão, filho de tua mãe",
+   "feedbackCorrect": "Pode vir de alguém querido.",
+   "feedbackWrong": {
+    "true": "O verso fala de irmão e amigo."
+   },
+   "hint": "Veja quem pode fazer o convite.",
+   "learningObjective": "Julgar uma afirmação pelo texto (13:6).",
+   "evidence": [
+    "Deuteronômio 13:6"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Deuteronômio 14:24, toque o que não se conseguiria levar num caminho longo.",
+   "verseRef": "Deuteronômio 14:24",
+   "options": [
+    {
+     "id": "a",
+     "text": "animais"
+    },
+    {
+     "id": "b",
+     "text": "nome"
+    },
+    {
+     "id": "c",
+     "text": "caminho"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "não puderes levar os animais",
+   "feedbackCorrect": "O dízimo vivo pesava.",
+   "feedbackWrong": {
+    "b": "O nome é posto no lugar.",
+    "c": "O caminho é o problema."
+   },
+   "hint": "Pense no peso do dízimo vivo.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (14:24).",
+   "evidence": [
+    "Deuteronômio 14:24"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Em Deuteronômio 16:18, para que haver juízes nas cidades?",
+   "verseRef": "Deuteronômio 16:18",
+   "options": [
+    {
+     "id": "a",
+     "text": "Para cobrar impostos para o rei"
+    },
+    {
+     "id": "b",
+     "text": "Para vigiar as festas do ano"
+    },
+    {
+     "id": "c",
+     "text": "Para punir só os estrangeiros"
+    },
+    {
+     "id": "d",
+     "text": "Para julgar o povo com justiça reta"
+    }
+   ],
+   "correctOptionId": "d",
+   "evidenceSpan": "com justiça reta",
+   "feedbackCorrect": "Juízes servem à justiça.",
+   "feedbackWrong": {
+    "a": "Imposto não aparece.",
+    "b": "Festas são outra lei.",
+    "c": "Todos são julgados."
+   },
+   "hint": "Veja o \"para que\" dos juízes.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (16:18).",
+   "evidence": [
+    "Deuteronômio 16:18"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Deuteronômio 17:19–20?",
+   "verseRef": "Deuteronômio 17:19–20",
+   "options": [
+    {
+     "id": "a",
+     "text": "Aprende a temer e a cumprir"
+    },
+    {
+     "id": "b",
+     "text": "Não se exalta sobre os irmãos"
+    },
+    {
+     "id": "c",
+     "text": "O rei lê a lei todos os dias"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "a",
+    "b"
+   ],
+   "evidenceSpan": "não se exalte",
+   "feedbackCorrect": "Leitura, temor e humildade.",
+   "feedbackWrong": {
+    "default": "A humildade fecha."
+   },
+   "hint": "Pense no que a leitura faz com o orgulho.",
+   "learningObjective": "Reconhecer a sequência do texto (17:19–20).",
+   "evidence": [
+    "Deuteronômio 17:19–20"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Deuteronômio 15:8: \"Antes, abrirás generosamente a tua ___ para ele e lhe emprestarás o que lhe falta, quanto baste na medida do necessário.\"",
+   "verseRef": "Deuteronômio 15:8",
+   "options": [
+    {
+     "id": "a",
+     "text": "boca"
+    },
+    {
+     "id": "b",
+     "text": "conta"
+    },
+    {
+     "id": "c",
+     "text": "mão"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "abrirás generosamente a tua mão",
+   "feedbackCorrect": "A mão aberta ajuda.",
+   "feedbackWrong": {
+    "a": "Abrir a boca não empresta.",
+    "b": "\"Conta\" não cabe com \"generosamente\" aqui."
+   },
+   "hint": "Veja o que 15:7 manda não fechar.",
+   "learningObjective": "Lembrar a palavra exata do versículo (15:8).",
+   "evidence": [
+    "Deuteronômio 15:8"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Deuteronômio 13:3 a Mateus 24:24?",
+   "verseRef": "Deuteronômio 13:3",
+   "passageA": {
+    "ref": "Deuteronômio 13:3",
+    "text": "Não ouvireis as palavras daquele profeta"
+   },
+   "passageB": {
+    "ref": "Mateus 24:24"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Todo milagre prova a verdade"
+    },
+    {
+     "id": "b",
+     "text": "Profetas nunca enganam"
+    },
+    {
+     "id": "c",
+     "text": "Nem todo sinal vem de Deus"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "Não ouvireis",
+   "feedbackCorrect": "Jesus avisa de sinais enganosos.",
+   "feedbackWrong": {
+    "a": "Milagre não prova tudo.",
+    "b": "Há falsos profetas."
+   },
+   "hint": "Veja o aviso de Jesus sobre sinais.",
+   "learningObjective": "Ligar o versículo ao seu contexto (13:3).",
+   "evidence": [
+    "Deuteronômio 13:3",
+    "Mateus 24:24"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Deuteronômio 16:19, toque o que não se deve fazer com pessoas no julgamento.",
+   "verseRef": "Deuteronômio 16:19",
+   "options": [
+    {
+     "id": "a",
+     "text": "acepção"
+    },
+    {
+     "id": "b",
+     "text": "suborno"
+    },
+    {
+     "id": "c",
+     "text": "justiça"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "não farás acepção de pessoas",
+   "feedbackCorrect": "Não se favorece ninguém.",
+   "feedbackWrong": {
+    "b": "Suborno é o que não se aceita.",
+    "c": "Justiça é o que não se perverte."
+   },
+   "hint": "Pense em favorecer alguém pelo rosto.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (16:19).",
+   "evidence": [
+    "Deuteronômio 16:19"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Deuteronômio 14:26–27?",
+   "verseRef": "Deuteronômio 14:26–27",
+   "options": [
+    {
+     "id": "a",
+     "text": "O dinheiro compra o que a alma deseja"
+    },
+    {
+     "id": "b",
+     "text": "O levita não é esquecido"
+    },
+    {
+     "id": "c",
+     "text": "A casa se alegra diante do Senhor"
+    }
+   ],
+   "correctOrder": [
+    "a",
+    "c",
+    "b"
+   ],
+   "evidenceSpan": "não desampararás o levita",
+   "feedbackCorrect": "Compra, festa e cuidado.",
+   "feedbackWrong": {
+    "default": "O levita fecha."
+   },
+   "hint": "Pense em quem não pode faltar na festa.",
+   "learningObjective": "Reconhecer a sequência do texto (14:26–27).",
+   "evidence": [
+    "Deuteronômio 14:26–27"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Deuteronômio 15:10, a bênção de Deus sobre a obra está ligada a dar livremente.",
+   "verseRef": "Deuteronômio 15:10",
+   "correctOptionId": "true",
+   "evidenceSpan": "pois, por isso, o Senhor, teu Deus, te abençoará",
+   "feedbackCorrect": "Dar abre a bênção.",
+   "feedbackWrong": {
+    "false": "O verso liga uma coisa à outra."
+   },
+   "hint": "Veja o motivo da bênção em toda a obra.",
+   "learningObjective": "Julgar uma afirmação pelo texto (15:10).",
+   "evidence": [
+    "Deuteronômio 15:10"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Deuteronômio 17:17, toque o que o rei não devia acumular, junto com o ouro.",
+   "verseRef": "Deuteronômio 17:17",
+   "options": [
+    {
+     "id": "a",
+     "text": "mulheres"
+    },
+    {
+     "id": "b",
+     "text": "coração"
+    },
+    {
+     "id": "c",
+     "text": "prata"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "riquezas de prata ou ouro",
+   "feedbackCorrect": "Riqueza é limitada.",
+   "feedbackWrong": {
+    "a": "Mulheres não se \"acumulam\" no verso.",
+    "b": "O coração é o que se desvia."
+   },
+   "hint": "Veja as riquezas que o verso proíbe juntar.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (17:17).",
+   "evidence": [
+    "Deuteronômio 17:17"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura Deuteronômio 13:3–4 sustenta?",
+   "verseRef": "Deuteronômio 13:3–4",
+   "options": [
+    {
+     "id": "a",
+     "text": "Milagres valem mais que a obediência"
+    },
+    {
+     "id": "b",
+     "text": "Sonhos são a voz mais segura de Deus"
+    },
+    {
+     "id": "c",
+     "text": "Seguir a Deus é só evitar profetas"
+    },
+    {
+     "id": "d",
+     "text": "Fidelidade a Deus pesa mais que milagres"
+    }
+   ],
+   "correctOptionId": "d",
+   "evidenceSpan": "Segui o Senhor, vosso Deus",
+   "feedbackCorrect": "O teste é seguir a Deus.",
+   "feedbackWrong": {
+    "a": "Obediência vem primeiro.",
+    "b": "O sonhador é rejeitado.",
+    "c": "É seguir, temer e servir."
+   },
+   "hint": "Ligue o teste de 13:3 à ordem de 13:4.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (13:3–4).",
+   "evidence": [
+    "Deuteronômio 13:3–4"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de Deuteronômio 15:9–10?",
+   "verseRef": "Deuteronômio 15:9–10",
+   "options": [
+    {
+     "id": "a",
+     "text": "Os olhos ficam malignos com o pobre"
+    },
+    {
+     "id": "b",
+     "text": "O coração calcula o ano da remissão"
+    },
+    {
+     "id": "c",
+     "text": "Deus manda dar livremente"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "a",
+    "c"
+   ],
+   "evidenceSpan": "Livremente lhe darás",
+   "feedbackCorrect": "Cálculo, dureza e remédio.",
+   "feedbackWrong": {
+    "default": "O remédio fecha."
+   },
+   "hint": "Pense no remédio para o coração mesquinho.",
+   "learningObjective": "Reconhecer a sequência do texto (15:9–10).",
+   "evidence": [
+    "Deuteronômio 15:9–10"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Deuteronômio 16:19: \"Não perverterás a justiça, não farás acepção de pessoas, nem aceitarás suborno; pois o suborno cega os olhos dos sábios e ___ a causa dos justos.\"",
+   "verseRef": "Deuteronômio 16:19",
+   "options": [
+    {
+     "id": "a",
+     "text": "protege"
+    },
+    {
+     "id": "b",
+     "text": "subverte"
+    },
+    {
+     "id": "c",
+     "text": "defende"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "subverte a causa dos justos",
+   "feedbackCorrect": "O suborno destrói a justiça.",
+   "feedbackWrong": {
+    "a": "Proteger é o contrário.",
+    "c": "Defender também."
+   },
+   "hint": "Pense no estrago do suborno no julgamento.",
+   "learningObjective": "Lembrar a palavra exata do versículo (16:19).",
+   "evidence": [
+    "Deuteronômio 16:19"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Deuteronômio 14:29 a Tiago 1:27?",
+   "verseRef": "Deuteronômio 14:29",
+   "passageA": {
+    "ref": "Deuteronômio 14:29",
+    "text": "o estrangeiro, o órfão e a viúva"
+   },
+   "passageB": {
+    "ref": "Tiago 1:27"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Os órfãos se viram sozinhos"
+    },
+    {
+     "id": "b",
+     "text": "A fé ignora viúvas"
+    },
+    {
+     "id": "c",
+     "text": "Cuidar dos frágeis é culto"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "o órfão e a viúva",
+   "feedbackCorrect": "Tiago chama isso de religião pura.",
+   "feedbackWrong": {
+    "a": "Eles precisam de cuidado.",
+    "b": "A fé visita."
+   },
+   "hint": "Veja o que Tiago chama de religião pura.",
+   "learningObjective": "Ligar o versículo ao seu contexto (14:29).",
+   "evidence": [
+    "Deuteronômio 14:29",
+    "Tiago 1:27"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Deuteronômio 15:11, toque como se deve abrir a mão ao pobre.",
+   "verseRef": "Deuteronômio 15:11",
+   "options": [
+    {
+     "id": "a",
+     "text": "de boa vontade"
+    },
+    {
+     "id": "b",
+     "text": "irmão"
+    },
+    {
+     "id": "c",
+     "text": "terra"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "que abras de boa vontade a mão",
+   "feedbackCorrect": "Dar com ânimo.",
+   "feedbackWrong": {
+    "b": "Irmão é quem recebe.",
+    "c": "Terra é onde."
+   },
+   "hint": "Pense no ânimo de quem dá.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (15:11).",
+   "evidence": [
+    "Deuteronômio 15:11"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de Deuteronômio 17:15–16?",
+   "verseRef": "Deuteronômio 17:15–16",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ninguém volta ao Egito por eles"
+    },
+    {
+     "id": "b",
+     "text": "O rei não junta cavalos"
+    },
+    {
+     "id": "c",
+     "text": "Deus escolhe um rei entre os irmãos"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "b",
+    "a"
+   ],
+   "evidenceSpan": "Nunca mais voltareis",
+   "feedbackCorrect": "Escolha, limite e caminho fechado.",
+   "feedbackWrong": {
+    "default": "O caminho fechado fecha."
+   },
+   "hint": "Pense no caminho que Deus fechou para o rei.",
+   "learningObjective": "Reconhecer a sequência do texto (17:15–16).",
+   "evidence": [
+    "Deuteronômio 17:15–16"
+   ]
+  }
+ ]
 }

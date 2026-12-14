@@ -205,24 +205,24 @@
       "options": [
         {
           "id": "a",
-          "text": "ajudo"
-        },
-        {
-          "id": "b",
           "text": "fortaleço"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Não temas"
+        },
+        {
+          "id": "c",
+          "text": "ajudo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Não temas, pois estou contigo",
       "feedbackCorrect": "A ordem de abertura é Não temas.",
       "feedbackWrong": {
-        "a": "Ajudo também é ação divina; a ordem é Não temas.",
-        "b": "Fortaleço é a ação de Deus, não a ordem inicial."
+        "a": "Fortaleço é a ação de Deus, não a ordem inicial.",
+        "c": "Ajudo também é ação divina; a ordem é Não temas."
       },
       "hint": "São as primeiras palavras do versículo.",
       "learningObjective": "Identificar a ordem Não temas.",
@@ -245,29 +245,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Negou o título de servo"
-        },
-        {
-          "id": "b",
           "text": "Escolheu-o e não o rejeitou"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Esqueceu o chamado remoto"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Rejeitou-o desde as extremidades"
+        },
+        {
+          "id": "d",
+          "text": "Negou o título de servo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "eu te escolhi e não te rejeitei",
       "feedbackCorrect": "Escolha e não rejeição fecham o versículo.",
       "feedbackWrong": {
-        "a": "Disse: Tu és meu servo.",
-        "c": "Ele chamou dos cantos mais remotos.",
-        "d": "O texto nega a rejeição."
+        "b": "Ele chamou dos cantos mais remotos.",
+        "c": "O texto nega a rejeição.",
+        "d": "Disse: Tu és meu servo."
       },
       "hint": "Leia o final depois de te disse.",
       "learningObjective": "Reconhecer escolha sem rejeição.",
@@ -339,20 +339,20 @@
         },
         {
           "id": "b",
-          "text": "Redentor"
+          "text": "arado"
         },
         {
           "id": "c",
-          "text": "arado"
+          "text": "Redentor"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o teu Redentor é o Santo de Israel",
       "feedbackCorrect": "Redentor é o título do Santo que ajuda Jacó.",
       "feedbackWrong": {
         "a": "Adversário não é o título dado aqui.",
-        "c": "Arado é a imagem de Israel no v.15."
+        "b": "Arado é a imagem de Israel no v.15."
       },
       "hint": "É o título paralelo ao Santo de Israel.",
       "learningObjective": "Lembrar o título Redentor.",
@@ -387,11 +387,11 @@
         },
         {
           "id": "b",
-          "text": "Rejeição definitiva"
+          "text": "Vitória sem ajuda"
         },
         {
           "id": "c",
-          "text": "Vitória sem ajuda"
+          "text": "Rejeição definitiva"
         }
       ],
       "correctOptionId": "a",
@@ -399,8 +399,8 @@
       "evidenceSpan": "Não temas, pois estou contigo",
       "feedbackCorrect": "No contexto do servo escolhido, a ordem é não temer porque Deus está presente.",
       "feedbackWrong": {
-        "b": "Deus diz que não rejeitou o servo.",
-        "c": "Ele fortalece, ajuda e sustenta."
+        "b": "Ele fortalece, ajuda e sustenta.",
+        "c": "Deus diz que não rejeitou o servo."
       },
       "hint": "Una a ordem ao motivo pois estou contigo.",
       "learningObjective": "Ligar o contexto ao Não temas.",
@@ -458,23 +458,23 @@
       "options": [
         {
           "id": "a",
-          "text": "pois"
+          "text": "mão"
         },
         {
           "id": "b",
-          "text": "mão"
+          "text": "pois"
         },
         {
           "id": "c",
           "text": "fiel"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Não temas, pois estou contigo",
       "feedbackCorrect": "Pois introduz a causa: estou contigo.",
       "feedbackWrong": {
-        "b": "Mão aparece na ajuda; o marcador causal é pois.",
+        "a": "Mão aparece na ajuda; o marcador causal é pois.",
         "c": "Fiel qualifica a mão; a razão começa em pois."
       },
       "hint": "Procure a palavra que introduz a razão de não temer.",
@@ -498,7 +498,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Receberão a mão direita fiel"
+          "text": "Serão reduzidos a nada e não serão achados"
         },
         {
           "id": "b",
@@ -510,17 +510,17 @@
         },
         {
           "id": "d",
-          "text": "Serão reduzidos a nada e não serão achados"
+          "text": "Receberão a mão direita fiel"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "serão reduzidos a nada, e aqueles que contenderem contigo perecerão",
       "feedbackCorrect": "Vergonha, nada e perecimento descrevem o fim dos que contenderem.",
       "feedbackWrong": {
-        "a": "A mão direita fiel sustenta Israel, não os opositores.",
         "b": "Abraão é amigo de Deus; os adversários viram nada.",
-        "c": "O texto anuncia perecimento, não domínio eterno."
+        "c": "O texto anuncia perecimento, não domínio eterno.",
+        "d": "A mão direita fiel sustenta Israel, não os opositores."
       },
       "hint": "Veja o destino dos que se envergonham contra ti.",
       "learningObjective": "Compreender o resultado para os adversários.",
@@ -590,24 +590,24 @@
       "options": [
         {
           "id": "a",
-          "text": "fraca"
+          "text": "fiel"
         },
         {
           "id": "b",
-          "text": "alheia"
+          "text": "fraca"
         },
         {
           "id": "c",
-          "text": "fiel"
+          "text": "alheia"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "te sustento com a minha mão direita fiel",
       "feedbackCorrect": "A mão direita fiel fecha a promessa de ajuda.",
       "feedbackWrong": {
-        "a": "O texto afirma mão direita fiel, não fraca.",
-        "b": "A mão é do Senhor, fiel."
+        "b": "O texto afirma mão direita fiel, não fraca.",
+        "c": "A mão é do Senhor, fiel."
       },
       "hint": "Veja o adjetivo da mão direita.",
       "learningObjective": "Lembrar o marcador causal da ajuda.",
@@ -642,20 +642,20 @@
         },
         {
           "id": "b",
-          "text": "Vermezinho sem ajuda"
+          "text": "Não temas; Deus contigo"
         },
         {
           "id": "c",
-          "text": "Não temas; Deus contigo"
+          "text": "Vermezinho sem ajuda"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Não temas, pois estou contigo",
       "feedbackCorrect": "Nos dois textos, o não temer se apoia na presença de Deus.",
       "feedbackWrong": {
         "a": "O arado é imagem posterior em Isaías 41.",
-        "b": "O texto afirma ajuda, não abandono."
+        "c": "O texto afirma ajuda, não abandono."
       },
       "hint": "Compare a ordem e a presença de Deus.",
       "learningObjective": "Ligar Não temas em Isaías à mesma ordem em Deuteronômio.",
@@ -718,20 +718,20 @@
         },
         {
           "id": "b",
-          "text": "Santo"
+          "text": "vermezinho"
         },
         {
           "id": "c",
-          "text": "vermezinho"
+          "text": "Santo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Não temas, ó vermezinho de Jacó",
       "feedbackCorrect": "Vermezinho nomeia a fragilidade do povo ajudado.",
       "feedbackWrong": {
         "a": "Redentor é quem ajuda, não a fragilidade.",
-        "b": "Santo é o título de Deus."
+        "c": "Santo é o título de Deus."
       },
       "hint": "É o vocativo antes de de Jacó.",
       "learningObjective": "Sustentar a leitura da fragilidade do povo.",
@@ -758,24 +758,24 @@
         },
         {
           "id": "b",
-          "text": "Escolhido e não rejeitado, pode não temer"
+          "text": "Servo sem relação com Abraão"
         },
         {
           "id": "c",
-          "text": "Servo sem relação com Abraão"
+          "text": "Escolhido e não rejeitado, pode não temer"
         },
         {
           "id": "d",
           "text": "Escolhido para viver sem a ajuda de Deus"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "eu te escolhi e não te rejeitei",
       "feedbackCorrect": "A eleição sem rejeição fundamenta o Não temas.",
       "feedbackWrong": {
         "a": "Deus afirma que não rejeitou.",
-        "c": "Israel é descendência de Abraão, meu amigo.",
+        "b": "Israel é descendência de Abraão, meu amigo.",
         "d": "Ele fortalece, ajuda e sustenta."
       },
       "hint": "Una escolha e Não temas.",
@@ -894,24 +894,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus a favor do seu povo"
-        },
-        {
-          "id": "b",
           "text": "Rejeição de Abraão"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Palha sem vento"
+        },
+        {
+          "id": "c",
+          "text": "Deus a favor do seu povo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Não temas, pois estou contigo",
       "feedbackCorrect": "A presença de Deus a favor do povo ecoa: se Deus é por nós.",
       "feedbackWrong": {
-        "b": "Abraão é chamado amigo; não há rejeição aqui.",
-        "c": "A palha é dos adversários espalhados, não a ponte com Romanos."
+        "a": "Abraão é chamado amigo; não há rejeição aqui.",
+        "b": "A palha é dos adversários espalhados, não a ponte com Romanos."
       },
       "hint": "Pense em Deus presente e a favor.",
       "learningObjective": "Ligar o Não temas à confiança de Romanos 8.",

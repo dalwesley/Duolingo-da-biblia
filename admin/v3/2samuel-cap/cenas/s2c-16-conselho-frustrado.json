@@ -695,35 +695,35 @@
       "difficulty": "profundezas",
       "type": "find_in_text",
       "skill": "interpret",
-      "question": "Em 2 Samuel 17:8, toque o trecho que sustenta a leitura do episódio.",
-      "prompt": "Em 2 Samuel 17:8, toque o trecho que sustenta a leitura do episódio.",
-      "cue": "Em 2 Samuel 17:8, toque o trecho que sustenta a leitura do episódio.",
+      "question": "Em 2 Samuel 17:8, toque a imagem que Husai usa para frear o ataque de Absalão.",
+      "prompt": "Em 2 Samuel 17:8, toque a imagem que Husai usa para frear o ataque de Absalão.",
+      "cue": "Em 2 Samuel 17:8, toque a imagem que Husai usa para frear o ataque de Absalão.",
       "verseRef": "2 Samuel 17:8",
       "passageText": "Disse ainda Husai: Você conhece bem seu pai e seus homens, que são valentes e estão enfurecidos como uma ursa no campo, que teve seus filhotes roubados; e também seu pai é um homem de guerra e não passará a noite com o povo.",
       "options": [
         {
           "id": "a",
-          "text": "Você"
+          "text": "ursa"
         },
         {
           "id": "b",
-          "text": "ainda"
+          "text": "valentes"
         },
         {
           "id": "c",
-          "text": "Husai"
+          "text": "homem de guerra"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "ainda",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "ursa",
+      "feedbackCorrect": "Husai compara Davi e seus homens a uma ursa sem filhotes para assustar Absalão.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
+        "b": "Valentes descreve os homens; a imagem é uma comparação.",
+        "c": "Homem de guerra descreve Davi sem comparação; procure a imagem."
       },
-      "hint": "Procure no versículo o trecho pedido.",
-      "learningObjective": "Localizar no texto.",
+      "hint": "Procure a comparação que Husai faz.",
+      "learningObjective": "Ver como o conselho de Husai usa o medo para salvar Davi.",
       "evidence": [
         "2 Samuel 17:8"
       ]

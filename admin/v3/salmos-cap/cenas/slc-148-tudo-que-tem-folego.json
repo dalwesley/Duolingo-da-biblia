@@ -9,138 +9,130 @@
         "text": "Louvem ao Senhor! Louvem a Deus em seu santuário; louvem-no no céu que é a obra de seu poder. Louvem-no por suas obras poderosas; louvem-no segundo a imensidão de sua grandeza. Louvem-no ao som da trombeta; louvem-no com o saltério e com a harpa. Louva-o com adufes e danças; louva-o com instrumentos de cordas e com flautas. Louva-o com címbalos ressonantes; louva-o com címbalos vibrantes. Tudo que tem vida louve ao Senhor. Aleluia!"
       }
     ],
-    "context": "Louvai a Deus no seu santuário; louvai-o com timbrel e danças. Tudo quanto tem fôlego louve ao Senhor.",
-    "keyword": "Senhor",
-    "keywordGloss": "Palavra central neste trecho do salmo.",
-    "focusQuestion": "Como este salmo orienta a sua oração hoje?",
+    "context": "O último salmo é uma festa: louvem a Deus no santuário e no céu, pelo que ele faz e pelo que ele é, com todos os instrumentos; tudo que tem vida louve ao Senhor.",
+    "keyword": "címbalos",
+    "keywordGloss": "Pratos de metal que soam.",
+    "focusQuestion": "Que \"instrumento\" da sua vida você pode usar para louvar?",
     "reflectionPrompts": [
-      "Tudo que tem fôlego",
-      "Confiança",
-      "Oração"
+      "Onde louvar",
+      "Por que louvar",
+      "Com que louvar"
     ],
     "facts": [
       {
-        "text": "Louvem ao Senhor.",
+        "text": "Louvem no santuário.",
         "evidenceRef": "Salmos 150:1",
-        "evidenceSpan": "Louvem ao Senhor"
+        "evidenceSpan": "Louvem a Deus em seu santuário"
       },
       {
-        "text": "Louvem-no por suas obras poderosas.",
+        "text": "Por suas obras poderosas.",
         "evidenceRef": "Salmos 150:2",
         "evidenceSpan": "Louvem-no por suas obras poderosas"
       },
       {
-        "text": "Louvem-no ao som da trombeta.",
+        "text": "Segundo sua grandeza.",
+        "evidenceRef": "Salmos 150:2",
+        "evidenceSpan": "segundo a imensidão de sua grandeza"
+      },
+      {
+        "text": "Com trombeta e harpa.",
         "evidenceRef": "Salmos 150:3",
         "evidenceSpan": "Louvem-no ao som da trombeta"
       },
       {
-        "text": "Louva-o com adufes e danças.",
-        "evidenceRef": "Salmos 150:4",
-        "evidenceSpan": "Louva-o com adufes e danças"
-      },
-      {
-        "text": "Louva-o com címbalos ressonantes.",
-        "evidenceRef": "Salmos 150:5",
-        "evidenceSpan": "Louva-o com címbalos ressonantes"
-      },
-      {
-        "text": "Tudo que tem vida louve ao Senhor.",
+        "text": "Tudo que tem vida louve.",
         "evidenceRef": "Salmos 150:6",
         "evidenceSpan": "Tudo que tem vida louve ao Senhor"
       }
     ],
     "keyTerms": [
       {
-        "term": "Senhor",
-        "gloss": "Palavra central neste trecho do salmo."
+        "term": "adufes",
+        "gloss": "Pandeiros."
       },
       {
-        "term": "Deus",
-        "gloss": "Palavra central neste trecho do salmo."
+        "term": "saltério",
+        "gloss": "Instrumento de cordas."
       },
       {
-        "term": "Louvem",
-        "gloss": "Termo que carrega o sentido deste salmo."
+        "term": "imensidão",
+        "gloss": "Tamanho sem fim."
       }
     ],
     "structure": [
       {
-        "label": "Louvem ao senhor louvem a deus",
+        "label": "Onde louvar",
         "evidenceRef": "Salmos 150:1"
       },
       {
-        "label": "Louvem-no por suas obras poderosas louvem-no",
+        "label": "Por que louvar",
         "evidenceRef": "Salmos 150:2"
       },
       {
-        "label": "Louvem-no ao som da trombeta louvem-no",
-        "evidenceRef": "Salmos 150:3"
+        "label": "Com que louvar",
+        "evidenceRef": "Salmos 150:3–5"
       },
       {
-        "label": "Louva-o com adufes e danças louva-o",
-        "evidenceRef": "Salmos 150:4"
+        "label": "Quem louva",
+        "evidenceRef": "Salmos 150:6"
       }
     ],
     "relations": [
       {
-        "kind": "sequência",
-        "text": "O salmo avança na oração e no argumento.",
+        "kind": "causa",
+        "text": "Louvem por suas obras.",
+        "marker": "por",
+        "evidenceRef": "Salmos 150:2"
+      },
+      {
+        "kind": "resultado",
+        "text": "Tudo que tem vida louve.",
         "marker": null,
-        "evidenceRef": "Salmos 150:1"
+        "evidenceRef": "Salmos 150:6"
       },
       {
         "kind": "sequência",
-        "text": "O salmo avança na oração e no argumento.",
+        "text": "Trombeta, cordas, címbalos.",
         "marker": null,
-        "evidenceRef": "Salmos 150:2"
+        "evidenceRef": "Salmos 150:5"
       }
     ],
     "crossRefs": [
       {
-        "ref": "Salmos 119:105",
-        "bridge": "Lâmpada para os pés",
-        "text": "A tua palavra é lâmpada para os meus pés e luz para o meu caminho"
+        "ref": "Apocalipse 19:6",
+        "bridge": "Aleluia final",
+        "text": "E ouvi como a voz de uma grande multidão, como a voz de muitas águas e como a voz de fortes trovões, dizendo: Aleluia! Pois o Senhor, nosso Deus, o Todo-Poderoso reina."
       },
       {
-        "ref": "Isaías 40:31",
-        "bridge": "Renovam as forças",
-        "text": "Mas os que esperam no Senhor renovam suas forças; sobem com asas como águias; correm e não se cansam; caminham e não se fatigam."
-      },
-      {
-        "ref": "1 Pedro 5:7",
-        "bridge": "Lançar o cuidado",
-        "text": "Lancem sobre ele toda a sua preocupação porque ele se importa com vocês."
+        "ref": "Colossenses 3:16",
+        "bridge": "Salmos e hinos",
+        "text": "Que a palavra de Cristo habite ricamente em vós, ensinando e aconselhando-vos mutuamente em toda a sabedoria, louvando a Deus com salmos, hinos e cânticos espirituais, cantando com gratidão em vosso coração."
       }
     ],
     "misreadings": [
       {
-        "text": "O salmo só fala de emoção humana, sem relação com Deus.",
-        "why": "O texto dirige-se a Deus e fala da sua ação."
+        "text": "O louvor é só com a voz.",
+        "why": "\"ao som da trombeta\" (150:3)."
       },
       {
-        "text": "Tudo no trecho é ameaça sem esperança.",
-        "why": "O saltério fecha em festa: todo instrumento e todo fôlego para o louvor."
+        "text": "Só alguns devem louvar.",
+        "why": "\"Tudo que tem vida\" (150:6)."
       },
       {
-        "text": "O texto permite qualquer leitura, sem apoiar-se nas palavras.",
-        "why": "As afirmações do salmo são concretas e verificáveis no versículo."
+        "text": "Louvamos sem motivo.",
+        "why": "\"por suas obras poderosas\" (150:2)."
       }
     ],
     "centralInsight": "O saltério fecha em festa: todo instrumento e todo fôlego para o louvor.",
-    "anchorQuestion": "O que Salmos 150:1 destaca neste salmo?",
+    "anchorQuestion": "Como encerrar o dia louvando a Deus?",
     "relatedVerses": [
       {
-        "reference": "Salmos 119:105",
-        "reason": "Lâmpada para os pés"
+        "reference": "Apocalipse 19:6",
+        "reason": "Aleluia final"
       },
       {
-        "reference": "Isaías 40:31",
-        "reason": "Renovam as forças"
-      },
-      {
-        "reference": "1 Pedro 5:7",
-        "reason": "Lançar o cuidado"
+        "reference": "Colossenses 3:16",
+        "reason": "Salmos e hinos"
       }
     ]
   },
@@ -152,11 +144,518 @@
       "difficulty": "semente",
       "type": "true_false",
       "skill": "observe",
-      "question": "Segundo Salmos 150:1, louvem ao Senhor.",
-      "prompt": "Segundo Salmos 150:1, louvem ao Senhor.",
-      "cue": "Segundo Salmos 150:1, louvem ao Senhor.",
+      "question": "Em Salmos 150:6, só os sacerdotes devem louvar.",
+      "prompt": "Em Salmos 150:6, só os sacerdotes devem louvar.",
+      "cue": "Em Salmos 150:6, só os sacerdotes devem louvar.",
+      "verseRef": "Salmos 150:6",
+      "passageText": "Tudo que tem vida louve ao Senhor. Aleluia!",
+      "options": [
+        {
+          "id": "true",
+          "text": "Verdadeiro"
+        },
+        {
+          "id": "false",
+          "text": "Falso"
+        }
+      ],
+      "correctOptionId": "false",
+      "correctAnswer": "false",
+      "evidenceSpan": "Tudo que tem vida louve ao Senhor",
+      "feedbackCorrect": "Todos.",
+      "feedbackWrong": {
+        "true": "Tudo que tem vida."
+      },
+      "hint": "Repare em quem deve louvar.",
+      "learningObjective": "Julgar uma afirmação pelo texto (150:6).",
+      "evidence": [
+        "Salmos 150:6"
+      ]
+    },
+    {
+      "id": "salmos-cap-sem-slc-148-tudo-que-tem-folego-02",
+      "trail": "salmos-cap",
+      "section": "slc-148-tudo-que-tem-folego",
+      "difficulty": "semente",
+      "type": "find_in_text",
+      "skill": "observe",
+      "question": "Em Salmos 150:3, toque o instrumento de sopro.",
+      "prompt": "Em Salmos 150:3, toque o instrumento de sopro.",
+      "cue": "Em Salmos 150:3, toque o instrumento de sopro.",
+      "verseRef": "Salmos 150:3",
+      "passageText": "Louvem-no ao som da trombeta; louvem-no com o saltério e com a harpa.",
+      "options": [
+        {
+          "id": "a",
+          "text": "trombeta"
+        },
+        {
+          "id": "b",
+          "text": "saltério"
+        },
+        {
+          "id": "c",
+          "text": "harpa"
+        }
+      ],
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "ao som da trombeta",
+      "feedbackCorrect": "Som forte.",
+      "feedbackWrong": {
+        "b": "\"Saltério\" é de cordas.",
+        "c": "\"Harpa\" é de cordas."
+      },
+      "hint": "Compare com o saltério e a harpa.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (150:3).",
+      "evidence": [
+        "Salmos 150:3"
+      ]
+    },
+    {
+      "id": "salmos-cap-sem-slc-148-tudo-que-tem-folego-03",
+      "trail": "salmos-cap",
+      "section": "slc-148-tudo-que-tem-folego",
+      "difficulty": "semente",
+      "type": "choice",
+      "skill": "observe",
+      "question": "Segundo Salmos 150:1, onde louvar a Deus?",
+      "prompt": "Segundo Salmos 150:1, onde louvar a Deus?",
+      "cue": "Segundo Salmos 150:1, onde louvar a Deus?",
       "verseRef": "Salmos 150:1",
       "passageText": "Louvem ao Senhor! Louvem a Deus em seu santuário; louvem-no no céu que é a obra de seu poder.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Só na hora da guerra"
+        },
+        {
+          "id": "b",
+          "text": "No templo e no alto"
+        },
+        {
+          "id": "c",
+          "text": "No mercado da cidade"
+        },
+        {
+          "id": "d",
+          "text": "No palácio do rei"
+        }
+      ],
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "em seu santuário; louvem-no no céu",
+      "feedbackCorrect": "Lugares de louvor.",
+      "feedbackWrong": {
+        "a": "Não guerra.",
+        "c": "Não mercado.",
+        "d": "Não palácio."
+      },
+      "hint": "Pense na obra do seu poder.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (150:1).",
+      "evidence": [
+        "Salmos 150:1"
+      ]
+    },
+    {
+      "id": "salmos-cap-sem-slc-148-tudo-que-tem-folego-04",
+      "trail": "salmos-cap",
+      "section": "slc-148-tudo-que-tem-folego",
+      "difficulty": "semente",
+      "type": "order",
+      "skill": "observe",
+      "question": "Monte Salmos 150:4 na ordem do texto.",
+      "prompt": "Monte Salmos 150:4 na ordem do texto.",
+      "cue": "Monte Salmos 150:4 na ordem do texto.",
+      "verseRef": "Salmos 150:4",
+      "passageText": "Louva-o com adufes e danças; louva-o com instrumentos de cordas e com flautas.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Louva-o com adufes e danças"
+        },
+        {
+          "id": "b",
+          "text": "e com flautas"
+        },
+        {
+          "id": "c",
+          "text": "louva-o com instrumentos de cordas"
+        }
+      ],
+      "correctOptionId": "a",
+      "correctOrder": [
+        "a",
+        "c",
+        "b"
+      ],
+      "correctAnswer": "a,c,b",
+      "evidenceSpan": "e com flautas",
+      "feedbackCorrect": "Dança e música.",
+      "feedbackWrong": {
+        "default": "As flautas vêm por último."
+      },
+      "hint": "Repare na dança e nos instrumentos.",
+      "learningObjective": "Reconhecer a sequência do texto (150:4).",
+      "evidence": [
+        "Salmos 150:4"
+      ]
+    },
+    {
+      "id": "salmos-cap-sem-slc-148-tudo-que-tem-folego-05",
+      "trail": "salmos-cap",
+      "section": "slc-148-tudo-que-tem-folego",
+      "difficulty": "semente",
+      "type": "complete",
+      "skill": "observe",
+      "question": "Em Salmos 150:2: \"Louvem-no por suas obras poderosas; louvem-no segundo a ___ de sua grandeza.\"",
+      "prompt": "Em Salmos 150:2: \"Louvem-no por suas obras poderosas; louvem-no segundo a ___ de sua grandeza.\"",
+      "cue": "Em Salmos 150:2: \"Louvem-no por suas obras poderosas; louvem-no segundo a ___ de sua grandeza.\"",
+      "verseRef": "Salmos 150:2",
+      "passageText": "Louvem-no por suas obras poderosas; louvem-no segundo a imensidão de sua grandeza.",
+      "template": "Louvem-no por suas obras poderosas; louvem-no segundo a ___ de sua grandeza.",
+      "options": [
+        {
+          "id": "a",
+          "text": "metade"
+        },
+        {
+          "id": "b",
+          "text": "pequenez"
+        },
+        {
+          "id": "c",
+          "text": "imensidão"
+        }
+      ],
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "a imensidão de sua grandeza",
+      "feedbackCorrect": "Sem fim.",
+      "feedbackWrong": {
+        "a": "Metade muda o sentido.",
+        "b": "Pequenez inverte o sentido."
+      },
+      "hint": "Lembre as obras poderosas.",
+      "learningObjective": "Lembrar a palavra exata do versículo (150:2).",
+      "evidence": [
+        "Salmos 150:2"
+      ]
+    },
+    {
+      "id": "salmos-cap-sem-slc-148-tudo-que-tem-folego-06",
+      "trail": "salmos-cap",
+      "section": "slc-148-tudo-que-tem-folego",
+      "difficulty": "semente",
+      "type": "connect",
+      "skill": "observe",
+      "question": "Diante disso, o que Salmos 150:6 mostra?",
+      "prompt": "Diante disso, o que Salmos 150:6 mostra?",
+      "cue": "Diante disso, o que Salmos 150:6 mostra?",
+      "verseRef": "Salmos 150:6",
+      "passageText": "Tudo que tem vida louve ao Senhor. Aleluia!",
+      "passageA": {
+        "ref": "Salmos 150:6",
+        "text": "Tudo que tem vida louve ao Senhor. Aleluia!"
+      },
+      "passageB": {
+        "ref": "Contexto",
+        "text": "Este é o último verso de todo o livro de Salmos."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "O livro termina em tristeza"
+        },
+        {
+          "id": "b",
+          "text": "O livro termina sem convite"
+        },
+        {
+          "id": "c",
+          "text": "O livro termina chamando tudo ao louvor"
+        }
+      ],
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "Tudo que tem vida louve ao Senhor",
+      "feedbackCorrect": "Final em festa.",
+      "feedbackWrong": {
+        "a": "Em louvor.",
+        "b": "Com convite."
+      },
+      "hint": "Veja quem é chamado no fim.",
+      "learningObjective": "Ligar o versículo ao seu contexto (150:6).",
+      "evidence": [
+        "Salmos 150:6"
+      ]
+    },
+    {
+      "id": "salmos-cap-cam-slc-148-tudo-que-tem-folego-01",
+      "trail": "salmos-cap",
+      "section": "slc-148-tudo-que-tem-folego",
+      "difficulty": "caminhada",
+      "type": "true_false",
+      "skill": "understand",
+      "question": "Em Salmos 150:2, louvamos a Deus sem motivo algum.",
+      "prompt": "Em Salmos 150:2, louvamos a Deus sem motivo algum.",
+      "cue": "Em Salmos 150:2, louvamos a Deus sem motivo algum.",
+      "verseRef": "Salmos 150:2",
+      "passageText": "Louvem-no por suas obras poderosas; louvem-no segundo a imensidão de sua grandeza.",
+      "options": [
+        {
+          "id": "true",
+          "text": "Verdadeiro"
+        },
+        {
+          "id": "false",
+          "text": "Falso"
+        }
+      ],
+      "correctOptionId": "false",
+      "correctAnswer": "false",
+      "evidenceSpan": "por suas obras poderosas",
+      "feedbackCorrect": "Há motivo.",
+      "feedbackWrong": {
+        "true": "Pelas obras."
+      },
+      "hint": "Repare no motivo do louvor.",
+      "learningObjective": "Julgar uma afirmação pelo texto (150:2).",
+      "evidence": [
+        "Salmos 150:2"
+      ]
+    },
+    {
+      "id": "salmos-cap-cam-slc-148-tudo-que-tem-folego-02",
+      "trail": "salmos-cap",
+      "section": "slc-148-tudo-que-tem-folego",
+      "difficulty": "caminhada",
+      "type": "find_in_text",
+      "skill": "understand",
+      "question": "Em Salmos 150:4, toque o que acompanha os adufes.",
+      "prompt": "Em Salmos 150:4, toque o que acompanha os adufes.",
+      "cue": "Em Salmos 150:4, toque o que acompanha os adufes.",
+      "verseRef": "Salmos 150:4",
+      "passageText": "Louva-o com adufes e danças; louva-o com instrumentos de cordas e com flautas.",
+      "options": [
+        {
+          "id": "a",
+          "text": "danças"
+        },
+        {
+          "id": "b",
+          "text": "flautas"
+        },
+        {
+          "id": "c",
+          "text": "cordas"
+        }
+      ],
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "com adufes e danças",
+      "feedbackCorrect": "Festa.",
+      "feedbackWrong": {
+        "b": "\"Flautas\" vêm depois.",
+        "c": "\"Cordas\" também."
+      },
+      "hint": "Compare com as flautas e as cordas.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (150:4).",
+      "evidence": [
+        "Salmos 150:4"
+      ]
+    },
+    {
+      "id": "salmos-cap-cam-slc-148-tudo-que-tem-folego-03",
+      "trail": "salmos-cap",
+      "section": "slc-148-tudo-que-tem-folego",
+      "difficulty": "caminhada",
+      "type": "choice",
+      "skill": "understand",
+      "question": "Em Salmos 150:5, como são os címbalos?",
+      "prompt": "Em Salmos 150:5, como são os címbalos?",
+      "cue": "Em Salmos 150:5, como são os címbalos?",
+      "verseRef": "Salmos 150:5",
+      "passageText": "Louva-o com címbalos ressonantes; louva-o com címbalos vibrantes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Quebrados ao meio"
+        },
+        {
+          "id": "b",
+          "text": "Escondidos no templo"
+        },
+        {
+          "id": "c",
+          "text": "Que soam forte"
+        },
+        {
+          "id": "d",
+          "text": "Mudos e frios"
+        }
+      ],
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "címbalos ressonantes",
+      "feedbackCorrect": "Som alto.",
+      "feedbackWrong": {
+        "a": "Não quebrados.",
+        "b": "Não escondidos.",
+        "d": "Não mudos."
+      },
+      "hint": "Pense no barulho da festa.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (150:5).",
+      "evidence": [
+        "Salmos 150:5"
+      ]
+    },
+    {
+      "id": "salmos-cap-cam-slc-148-tudo-que-tem-folego-04",
+      "trail": "salmos-cap",
+      "section": "slc-148-tudo-que-tem-folego",
+      "difficulty": "caminhada",
+      "type": "order",
+      "skill": "understand",
+      "question": "Como avança Salmos 150:1–2?",
+      "prompt": "Como avança Salmos 150:1–2?",
+      "cue": "Como avança Salmos 150:1–2?",
+      "verseRef": "Salmos 150:1–2",
+      "passageText": "Louvem ao Senhor! Louvem a Deus em seu santuário; louvem-no no céu que é a obra de seu poder. Louvem-no por suas obras poderosas; louvem-no segundo a imensidão de sua grandeza.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Louvem por sua grandeza"
+        },
+        {
+          "id": "b",
+          "text": "Louvem no santuário e no céu"
+        },
+        {
+          "id": "c",
+          "text": "Louvem pelas obras de Deus"
+        }
+      ],
+      "correctOptionId": "b",
+      "correctOrder": [
+        "b",
+        "c",
+        "a"
+      ],
+      "correctAnswer": "b,c,a",
+      "evidenceSpan": "segundo a imensidão de sua grandeza",
+      "feedbackCorrect": "Lugar e motivos.",
+      "feedbackWrong": {
+        "default": "A grandeza vem por último."
+      },
+      "hint": "Pense no lugar e nos motivos.",
+      "learningObjective": "Reconhecer a sequência do texto (150:1–2).",
+      "evidence": [
+        "Salmos 150:1–2"
+      ]
+    },
+    {
+      "id": "salmos-cap-cam-slc-148-tudo-que-tem-folego-05",
+      "trail": "salmos-cap",
+      "section": "slc-148-tudo-que-tem-folego",
+      "difficulty": "caminhada",
+      "type": "complete",
+      "skill": "understand",
+      "question": "Em Salmos 150:5: \"Louva-o com címbalos ressonantes; louva-o com címbalos ___.\"",
+      "prompt": "Em Salmos 150:5: \"Louva-o com címbalos ressonantes; louva-o com címbalos ___.\"",
+      "cue": "Em Salmos 150:5: \"Louva-o com címbalos ressonantes; louva-o com címbalos ___.\"",
+      "verseRef": "Salmos 150:5",
+      "passageText": "Louva-o com címbalos ressonantes; louva-o com címbalos vibrantes.",
+      "template": "Louva-o com címbalos ressonantes; louva-o com címbalos ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "calados"
+        },
+        {
+          "id": "b",
+          "text": "vibrantes"
+        },
+        {
+          "id": "c",
+          "text": "quebrados"
+        }
+      ],
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "címbalos vibrantes",
+      "feedbackCorrect": "Som vivo.",
+      "feedbackWrong": {
+        "a": "Calados inverte o sentido.",
+        "c": "Quebrados muda o sentido."
+      },
+      "hint": "Lembre os címbalos ressonantes.",
+      "learningObjective": "Lembrar a palavra exata do versículo (150:5).",
+      "evidence": [
+        "Salmos 150:5"
+      ]
+    },
+    {
+      "id": "salmos-cap-cam-slc-148-tudo-que-tem-folego-06",
+      "trail": "salmos-cap",
+      "section": "slc-148-tudo-que-tem-folego",
+      "difficulty": "caminhada",
+      "type": "connect",
+      "skill": "understand",
+      "question": "O que liga Salmos 150:6 a Apocalipse 19:6?",
+      "prompt": "O que liga Salmos 150:6 a Apocalipse 19:6?",
+      "cue": "O que liga Salmos 150:6 a Apocalipse 19:6?",
+      "verseRef": "Salmos 150:6",
+      "passageText": "Tudo que tem vida louve ao Senhor. Aleluia!",
+      "passageA": {
+        "ref": "Salmos 150:6",
+        "text": "Aleluia!"
+      },
+      "passageB": {
+        "ref": "Apocalipse 19:6",
+        "text": "E ouvi como a voz de uma grande multidão, como a voz de muitas águas e como a voz de fortes trovões, dizendo: Aleluia! Pois o Senhor, nosso Deus, o Todo-Poderoso reina."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "O céu fica calado"
+        },
+        {
+          "id": "b",
+          "text": "Ninguém louva"
+        },
+        {
+          "id": "c",
+          "text": "A multidão grita Aleluia"
+        }
+      ],
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "Aleluia",
+      "feedbackCorrect": "João ouve.",
+      "feedbackWrong": {
+        "a": "Aleluia.",
+        "b": "Louvam."
+      },
+      "hint": "Pense no som de muitas águas.",
+      "learningObjective": "Ligar o versículo ao seu contexto (150:6).",
+      "evidence": [
+        "Salmos 150:6",
+        "Apocalipse 19:6"
+      ]
+    },
+    {
+      "id": "salmos-cap-pro-slc-148-tudo-que-tem-folego-01",
+      "trail": "salmos-cap",
+      "section": "slc-148-tudo-que-tem-folego",
+      "difficulty": "profundezas",
+      "type": "true_false",
+      "skill": "interpret",
+      "question": "Em Salmos 150:2, o louvor responde ao que Deus faz e ao que Deus é.",
+      "prompt": "Em Salmos 150:2, o louvor responde ao que Deus faz e ao que Deus é.",
+      "cue": "Em Salmos 150:2, o louvor responde ao que Deus faz e ao que Deus é.",
+      "verseRef": "Salmos 150:2",
+      "passageText": "Louvem-no por suas obras poderosas; louvem-no segundo a imensidão de sua grandeza.",
       "options": [
         {
           "id": "true",
@@ -169,521 +668,15 @@
       ],
       "correctOptionId": "true",
       "correctAnswer": "true",
-      "evidenceSpan": "Louvem ao Senhor",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
+      "evidenceSpan": "por suas obras poderosas; louvem-no segundo a imensidão de sua grandeza",
+      "feedbackCorrect": "Obras e ser.",
       "feedbackWrong": {
-        "false": "Releia o versículo: o texto aponta outra direção."
+        "false": "O verso diz isso."
       },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 150:1 afirma.",
+      "hint": "Repare nas obras e na grandeza.",
+      "learningObjective": "Julgar uma afirmação pelo texto (150:2).",
       "evidence": [
-        "Salmos 150:1"
-      ]
-    },
-    {
-      "id": "salmos-cap-sem-slc-148-tudo-que-tem-folego-02",
-      "trail": "salmos-cap",
-      "section": "slc-148-tudo-que-tem-folego",
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "skill": "observe",
-      "question": "Em Salmos 150:1, toque quem ou o quê o versículo destaca.",
-      "prompt": "Em Salmos 150:1, toque quem ou o quê o versículo destaca.",
-      "cue": "Em Salmos 150:1, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Salmos 150:1",
-      "passageText": "Louvem ao Senhor! Louvem a Deus em seu santuário; louvem-no no céu que é a obra de seu poder.",
-      "options": [
-        {
-          "id": "a",
-          "text": "Louvem"
-        },
-        {
-          "id": "b",
-          "text": "Senhor"
-        },
-        {
-          "id": "c",
-          "text": "Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Louvem",
-      "feedbackCorrect": "O versículo destaca «Louvem».",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Salmos 150:1"
-      ]
-    },
-    {
-      "id": "salmos-cap-sem-slc-148-tudo-que-tem-folego-03",
-      "trail": "salmos-cap",
-      "section": "slc-148-tudo-que-tem-folego",
-      "difficulty": "semente",
-      "type": "choice",
-      "skill": "observe",
-      "question": "Segundo Salmos 150:3, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Salmos 150:3, o que o texto apresenta com clareza.",
-      "cue": "Segundo Salmos 150:3, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 150:3",
-      "passageText": "Louvem-no ao som da trombeta; louvem-no com o saltério e com a harpa.",
-      "options": [
-        {
-          "id": "a",
-          "text": "Louvem-no ao som da trombeta"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer orante no texto"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de louvar o Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Louvem-no ao som da trombeta",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Salmos 150:3"
-      ]
-    },
-    {
-      "id": "salmos-cap-sem-slc-148-tudo-que-tem-folego-04",
-      "trail": "salmos-cap",
-      "section": "slc-148-tudo-que-tem-folego",
-      "difficulty": "semente",
-      "type": "order",
-      "skill": "observe",
-      "question": "Monte Salmos 150:1 na ordem do texto.",
-      "prompt": "Monte Salmos 150:1 na ordem do texto.",
-      "cue": "Monte Salmos 150:1 na ordem do texto.",
-      "verseRef": "Salmos 150:1",
-      "passageText": "Louvem ao Senhor! Louvem a Deus em seu santuário; louvem-no no céu que é a obra de seu poder.",
-      "options": [
-        {
-          "id": "a",
-          "text": "Louvem ao Senhor! Louvem a Deus"
-        },
-        {
-          "id": "b",
-          "text": "em seu santuário; louvem-no no céu"
-        },
-        {
-          "id": "c",
-          "text": "que é a obra de seu poder."
-        }
-      ],
-      "correctOptionId": "a",
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "Louvem ao",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Salmos 150:1"
-      ]
-    },
-    {
-      "id": "salmos-cap-sem-slc-148-tudo-que-tem-folego-05",
-      "trail": "salmos-cap",
-      "section": "slc-148-tudo-que-tem-folego",
-      "difficulty": "semente",
-      "type": "complete",
-      "skill": "observe",
-      "question": "Em Salmos 150:4, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Salmos 150:4, complete a palavra que o texto usa com peso.",
-      "cue": "Em Salmos 150:4, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 150:4",
-      "passageText": "Louva-o com adufes e danças; louva-o com instrumentos de cordas e com flautas.",
-      "template": "___ com adufes e danças; louva-o com instrumentos de cordas e com flautas.",
-      "options": [
-        {
-          "id": "a",
-          "text": "Louva-o"
-        },
-        {
-          "id": "b",
-          "text": "Louvem"
-        },
-        {
-          "id": "c",
-          "text": "Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Louva-o",
-      "feedbackCorrect": "A palavra do versículo é «Louva-o».",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Salmos 150:4"
-      ]
-    },
-    {
-      "id": "salmos-cap-sem-slc-148-tudo-que-tem-folego-06",
-      "trail": "salmos-cap",
-      "section": "slc-148-tudo-que-tem-folego",
-      "difficulty": "semente",
-      "type": "connect",
-      "skill": "observe",
-      "question": "O que Salmos 150:1 comunica que se liga a este contexto.",
-      "prompt": "O que Salmos 150:1 comunica que se liga a este contexto.",
-      "cue": "O que Salmos 150:1 comunica que se liga a este contexto.",
-      "verseRef": "Salmos 150:1",
-      "passageText": "Louvem ao Senhor! Louvem a Deus em seu santuário; louvem-no no céu que é a obra de seu poder.",
-      "passageA": {
-        "ref": "Salmos 150:1",
-        "text": "Louvem ao Senhor! Louvem a Deus em seu santuário; louvem-no no céu que é a obra de seu poder."
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Louvai a Deus no seu santuário; louvai-o com timbrel e danças. Tudo quanto tem fôlego louve ao Senhor."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Oração ligada ao salmo"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda oração"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Louvem",
-      "feedbackCorrect": "O versículo conversa com o contexto do salmo.",
-      "feedbackWrong": {
-        "b": "O salmo chama à oração, não à fuga.",
-        "c": "O texto fala a Deus, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Salmos 150:1"
-      ]
-    },
-    {
-      "id": "salmos-cap-cam-slc-148-tudo-que-tem-folego-01",
-      "trail": "salmos-cap",
-      "section": "slc-148-tudo-que-tem-folego",
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "skill": "understand",
-      "question": "Em Salmos 150:1, o salmo trata as ideias como desconexas, sem qualquer ligação.",
-      "prompt": "Em Salmos 150:1, o salmo trata as ideias como desconexas, sem qualquer ligação.",
-      "cue": "Em Salmos 150:1, o salmo trata as ideias como desconexas, sem qualquer ligação.",
-      "verseRef": "Salmos 150:1",
-      "passageText": "Louvem ao Senhor! Louvem a Deus em seu santuário; louvem-no no céu que é a obra de seu poder.",
-      "options": [
-        {
-          "id": "true",
-          "text": "Verdadeiro"
-        },
-        {
-          "id": "false",
-          "text": "Falso"
-        }
-      ],
-      "correctOptionId": "false",
-      "correctAnswer": "false",
-      "evidenceSpan": "Louvem",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
-      "feedbackWrong": {
-        "true": "Releia o versículo: o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 150:1 afirma.",
-      "evidence": [
-        "Salmos 150:1"
-      ]
-    },
-    {
-      "id": "salmos-cap-cam-slc-148-tudo-que-tem-folego-02",
-      "trail": "salmos-cap",
-      "section": "slc-148-tudo-que-tem-folego",
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "skill": "understand",
-      "question": "Em Salmos 150:3, toque quem ou o quê o versículo destaca.",
-      "prompt": "Em Salmos 150:3, toque quem ou o quê o versículo destaca.",
-      "cue": "Em Salmos 150:3, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Salmos 150:3",
-      "passageText": "Louvem-no ao som da trombeta; louvem-no com o saltério e com a harpa.",
-      "options": [
-        {
-          "id": "a",
-          "text": "Louvem-no"
-        },
-        {
-          "id": "b",
-          "text": "som"
-        },
-        {
-          "id": "c",
-          "text": "trombeta"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Louvem-no",
-      "feedbackCorrect": "O versículo destaca «Louvem-no».",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Salmos 150:3"
-      ]
-    },
-    {
-      "id": "salmos-cap-cam-slc-148-tudo-que-tem-folego-03",
-      "trail": "salmos-cap",
-      "section": "slc-148-tudo-que-tem-folego",
-      "difficulty": "caminhada",
-      "type": "choice",
-      "skill": "understand",
-      "question": "Segundo Salmos 150:4, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Salmos 150:4, o que o texto apresenta com clareza.",
-      "cue": "Segundo Salmos 150:4, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 150:4",
-      "passageText": "Louva-o com adufes e danças; louva-o com instrumentos de cordas e com flautas.",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto liga a ação de Deus ao orante"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer orante no texto"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de louvar o Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Louva-o com adufes e danças",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Salmos 150:4"
-      ]
-    },
-    {
-      "id": "salmos-cap-cam-slc-148-tudo-que-tem-folego-04",
-      "trail": "salmos-cap",
-      "section": "slc-148-tudo-que-tem-folego",
-      "difficulty": "caminhada",
-      "type": "order",
-      "skill": "understand",
-      "question": "O texto mostra avança o movimento deste salmo.",
-      "prompt": "O texto mostra avança o movimento deste salmo.",
-      "cue": "O texto mostra avança o movimento deste salmo.",
-      "verseRef": "Salmos 150:1",
-      "passageText": "Louvem ao Senhor! Louvem a Deus em seu santuário; louvem-no no céu que é a obra de seu poder.",
-      "options": [
-        {
-          "id": "a",
-          "text": "Louvem ao senhor louvem a deus"
-        },
-        {
-          "id": "b",
-          "text": "Louvem-no por suas obras poderosas louvem-no"
-        },
-        {
-          "id": "c",
-          "text": "Louvem-no ao som da trombeta louvem-no"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "Louvem",
-      "feedbackCorrect": "Os movimentos seguem a ordem do salmo.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do salmo.",
-      "evidence": [
-        "Salmos 150:1"
-      ]
-    },
-    {
-      "id": "salmos-cap-cam-slc-148-tudo-que-tem-folego-05",
-      "trail": "salmos-cap",
-      "section": "slc-148-tudo-que-tem-folego",
-      "difficulty": "caminhada",
-      "type": "complete",
-      "skill": "understand",
-      "question": "Em Salmos 150:5, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Salmos 150:5, complete a palavra que o texto usa com peso.",
-      "cue": "Em Salmos 150:5, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 150:5",
-      "passageText": "Louva-o com címbalos ressonantes; louva-o com címbalos vibrantes.",
-      "template": "Louva-o com ___ ressonantes; louva-o com címbalos vibrantes.",
-      "options": [
-        {
-          "id": "a",
-          "text": "címbalos"
-        },
-        {
-          "id": "b",
-          "text": "Louvem"
-        },
-        {
-          "id": "c",
-          "text": "Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "címbalos",
-      "feedbackCorrect": "A palavra do versículo é «címbalos».",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Salmos 150:5"
-      ]
-    },
-    {
-      "id": "salmos-cap-cam-slc-148-tudo-que-tem-folego-06",
-      "trail": "salmos-cap",
-      "section": "slc-148-tudo-que-tem-folego",
-      "difficulty": "caminhada",
-      "type": "connect",
-      "skill": "understand",
-      "question": "O que liga Salmos 150:1 a Salmos 119:105.",
-      "prompt": "O que liga Salmos 150:1 a Salmos 119:105.",
-      "cue": "O que liga Salmos 150:1 a Salmos 119:105.",
-      "verseRef": "Salmos 150:1",
-      "passageText": "Louvem ao Senhor! Louvem a Deus em seu santuário; louvem-no no céu que é a obra de seu poder.",
-      "passageA": {
-        "ref": "Salmos 150:1",
-        "text": "Louvem ao Senhor! Louvem a Deus em seu santuário; louvem-no no céu que é a obra de seu poder."
-      },
-      "passageB": {
-        "ref": "Salmos 119:105",
-        "text": "A tua palavra é lâmpada para os meus pés e luz para o meu caminho"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Lâmpada para os pés"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de oração"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Louvem",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o salmo a outro texto.",
-      "evidence": [
-        "Salmos 150:1"
-      ]
-    },
-    {
-      "id": "salmos-cap-pro-slc-148-tudo-que-tem-folego-01",
-      "trail": "salmos-cap",
-      "section": "slc-148-tudo-que-tem-folego",
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "skill": "interpret",
-      "question": "O salmo permite concluir que Deus está ausente e indiferente ao orante.",
-      "prompt": "O salmo permite concluir que Deus está ausente e indiferente ao orante.",
-      "cue": "O salmo permite concluir que Deus está ausente e indiferente ao orante.",
-      "verseRef": "Salmos 150:6",
-      "passageText": "Tudo que tem vida louve ao Senhor. Aleluia!",
-      "options": [
-        {
-          "id": "true",
-          "text": "Verdadeiro"
-        },
-        {
-          "id": "false",
-          "text": "Falso"
-        }
-      ],
-      "correctOptionId": "false",
-      "correctAnswer": "false",
-      "evidenceSpan": "Tudo",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
-      "feedbackWrong": {
-        "true": "Releia o versículo: o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 150:6 afirma.",
-      "evidence": [
-        "Salmos 150:6"
+        "Salmos 150:2"
       ]
     },
     {
@@ -693,37 +686,37 @@
       "difficulty": "profundezas",
       "type": "find_in_text",
       "skill": "interpret",
-      "question": "Em Salmos 150:6, toque o trecho que sustenta a leitura do salmo.",
-      "prompt": "Em Salmos 150:6, toque o trecho que sustenta a leitura do salmo.",
-      "cue": "Em Salmos 150:6, toque o trecho que sustenta a leitura do salmo.",
-      "verseRef": "Salmos 150:6",
-      "passageText": "Tudo que tem vida louve ao Senhor. Aleluia!",
+      "question": "Em Salmos 150:1, toque onde, além do céu, Deus é louvado.",
+      "prompt": "Em Salmos 150:1, toque onde, além do céu, Deus é louvado.",
+      "cue": "Em Salmos 150:1, toque onde, além do céu, Deus é louvado.",
+      "verseRef": "Salmos 150:1",
+      "passageText": "Louvem ao Senhor! Louvem a Deus em seu santuário; louvem-no no céu que é a obra de seu poder.",
       "options": [
         {
           "id": "a",
-          "text": "Tudo"
+          "text": "céu"
         },
         {
           "id": "b",
-          "text": "vida"
+          "text": "poder"
         },
         {
           "id": "c",
-          "text": "louve"
+          "text": "santuário"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Tudo",
-      "feedbackCorrect": "O versículo destaca «Tudo».",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "em seu santuário",
+      "feedbackCorrect": "Templo.",
       "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
+        "a": "\"Céu\" é a obra do poder.",
+        "b": "\"Poder\" fez o céu."
       },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
+      "hint": "Compare com o céu, obra do seu poder.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (150:1).",
       "evidence": [
-        "Salmos 150:6"
+        "Salmos 150:1"
       ]
     },
     {
@@ -733,42 +726,42 @@
       "difficulty": "profundezas",
       "type": "choice",
       "skill": "interpret",
-      "question": "Segundo Salmos 150:5, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Salmos 150:5, o que o texto apresenta com clareza.",
-      "cue": "Segundo Salmos 150:5, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 150:5",
-      "passageText": "Louva-o com címbalos ressonantes; louva-o com címbalos vibrantes.",
+      "question": "Que leitura Salmos 150:3–4 sustenta?",
+      "prompt": "Que leitura Salmos 150:3–4 sustenta?",
+      "cue": "Que leitura Salmos 150:3–4 sustenta?",
+      "verseRef": "Salmos 150:3–4",
+      "passageText": "Louvem-no ao som da trombeta; louvem-no com o saltério e com a harpa. Louva-o com adufes e danças; louva-o com instrumentos de cordas e com flautas.",
       "options": [
         {
           "id": "a",
-          "text": "O texto liga a ação de Deus ao orante"
+          "text": "Instrumentos afastam de Deus"
         },
         {
           "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
+          "text": "Só a voz pode louvar"
         },
         {
           "id": "c",
-          "text": "A ausência de qualquer orante no texto"
+          "text": "Dança é proibida no louvor"
         },
         {
           "id": "d",
-          "text": "A proibição de louvar o Senhor"
+          "text": "Todo tipo de som serve ao louvor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Louva-o com címbalos ressonantes",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
+      "evidenceSpan": "Louva-o com adufes e danças",
+      "feedbackCorrect": "Louvor amplo.",
       "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
+        "a": "Aproximam.",
+        "b": "Instrumentos também.",
+        "c": "Dança também."
       },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
+      "hint": "Pense na trombeta, nas cordas e na dança.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (150:3–4).",
       "evidence": [
-        "Salmos 150:5"
+        "Salmos 150:3–4"
       ]
     },
     {
@@ -778,41 +771,41 @@
       "difficulty": "profundezas",
       "type": "order",
       "skill": "interpret",
-      "question": "Qual sequência mostra a lógica do salmo.",
-      "prompt": "Qual sequência mostra a lógica do salmo.",
-      "cue": "Qual sequência mostra a lógica do salmo.",
-      "verseRef": "Salmos 150:1",
-      "passageText": "Louvem ao Senhor! Louvem a Deus em seu santuário; louvem-no no céu que é a obra de seu poder.",
+      "question": "Qual sequência mostra a lógica de Salmos 150:5–6?",
+      "prompt": "Qual sequência mostra a lógica de Salmos 150:5–6?",
+      "cue": "Qual sequência mostra a lógica de Salmos 150:5–6?",
+      "verseRef": "Salmos 150:5–6",
+      "passageText": "Louva-o com címbalos ressonantes; louva-o com címbalos vibrantes. Tudo que tem vida louve ao Senhor. Aleluia!",
       "options": [
         {
           "id": "a",
-          "text": "O orante apresenta sua situação a Deus"
+          "text": "Címbalos vibram também"
         },
         {
           "id": "b",
-          "text": "O texto afirma a ação ou o caráter de Deus"
+          "text": "Címbalos ressoam no louvor"
         },
         {
           "id": "c",
-          "text": "Surge confiança, louvor ou pedido final"
+          "text": "Todo ser vivo louva a Deus"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "b",
       "correctOrder": [
-        "a",
         "b",
+        "a",
         "c"
       ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "Louvem",
-      "feedbackCorrect": "A lógica vai da situação à resposta de fé.",
+      "correctAnswer": "b,a,c",
+      "evidenceSpan": "Tudo que tem vida louve ao Senhor",
+      "feedbackCorrect": "Música que chega a todos.",
       "feedbackWrong": {
-        "default": "Comece pela situação do orante."
+        "default": "Os vivos vêm por último."
       },
-      "hint": "Do clamor à confiança.",
-      "learningObjective": "Ver o encadeamento do salmo.",
+      "hint": "Pense na música que termina em todos.",
+      "learningObjective": "Reconhecer a sequência do texto (150:5–6).",
       "evidence": [
-        "Salmos 150:1"
+        "Salmos 150:5–6"
       ]
     },
     {
@@ -822,38 +815,38 @@
       "difficulty": "profundezas",
       "type": "complete",
       "skill": "interpret",
-      "question": "Em Salmos 150:5, complete a palavra que o texto usa com peso (pro).",
-      "prompt": "Em Salmos 150:5, complete a palavra que o texto usa com peso (pro).",
-      "cue": "Em Salmos 150:5, complete a palavra que o texto usa com peso (pro).",
-      "verseRef": "Salmos 150:5",
-      "passageText": "Louva-o com címbalos ressonantes; louva-o com címbalos vibrantes.",
-      "template": "Louva-o com címbalos ___; louva-o com címbalos vibrantes.",
+      "question": "Em Salmos 150:6: \"Tudo que tem ___ louve ao Senhor. Aleluia!\"",
+      "prompt": "Em Salmos 150:6: \"Tudo que tem ___ louve ao Senhor. Aleluia!\"",
+      "cue": "Em Salmos 150:6: \"Tudo que tem ___ louve ao Senhor. Aleluia!\"",
+      "verseRef": "Salmos 150:6",
+      "passageText": "Tudo que tem vida louve ao Senhor. Aleluia!",
+      "template": "Tudo que tem ___ louve ao Senhor. Aleluia!",
       "options": [
         {
           "id": "a",
-          "text": "ressonantes"
+          "text": "vida"
         },
         {
           "id": "b",
-          "text": "Louvem"
+          "text": "ouro"
         },
         {
           "id": "c",
-          "text": "Senhor"
+          "text": "poder"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
-      "evidenceSpan": "ressonantes",
-      "feedbackCorrect": "A palavra do versículo é «ressonantes».",
+      "evidenceSpan": "Tudo que tem vida",
+      "feedbackCorrect": "Todos os vivos.",
       "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
+        "b": "Ouro muda o sentido.",
+        "c": "Poder muda o sentido."
       },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
+      "hint": "Lembre o fim do livro de Salmos.",
+      "learningObjective": "Lembrar a palavra exata do versículo (150:6).",
       "evidence": [
-        "Salmos 150:5"
+        "Salmos 150:6"
       ]
     },
     {
@@ -863,45 +856,46 @@
       "difficulty": "profundezas",
       "type": "connect",
       "skill": "interpret",
-      "question": "O que liga Salmos 150:1 a Isaías 40:31.",
-      "prompt": "O que liga Salmos 150:1 a Isaías 40:31.",
-      "cue": "O que liga Salmos 150:1 a Isaías 40:31.",
-      "verseRef": "Salmos 150:1",
-      "passageText": "Louvem ao Senhor! Louvem a Deus em seu santuário; louvem-no no céu que é a obra de seu poder.",
+      "question": "O que liga Salmos 150:4 a Colossenses 3:16?",
+      "prompt": "O que liga Salmos 150:4 a Colossenses 3:16?",
+      "cue": "O que liga Salmos 150:4 a Colossenses 3:16?",
+      "verseRef": "Salmos 150:4",
+      "passageText": "Louva-o com adufes e danças; louva-o com instrumentos de cordas e com flautas.",
       "passageA": {
-        "ref": "Salmos 150:1",
-        "text": "Louvem ao Senhor! Louvem a Deus em seu santuário; louvem-no no céu que é a obra de seu poder."
+        "ref": "Salmos 150:4",
+        "text": "instrumentos de cordas e com flautas"
       },
       "passageB": {
-        "ref": "Isaías 40:31",
-        "text": "Mas os que esperam no Senhor renovam suas forças; sobem com asas como águias; correm e não se cansam; caminham e não se fatigam."
+        "ref": "Colossenses 3:16",
+        "text": "Que a palavra de Cristo habite ricamente em vós, ensinando e aconselhando-vos mutuamente em toda a sabedoria, louvando a Deus com salmos, hinos e cânticos espirituais, cantando com gratidão em vosso coração."
       },
       "options": [
         {
           "id": "a",
-          "text": "Renovam as forças"
+          "text": "Só ouvir sermões"
         },
         {
           "id": "b",
-          "text": "Negação de Deus"
+          "text": "Cantai salmos, hinos e cânticos"
         },
         {
           "id": "c",
-          "text": "Ausência de oração"
+          "text": "Cantar é proibido"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Louvem",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "instrumentos de cordas",
+      "feedbackCorrect": "Paulo ecoa.",
       "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
+        "a": "Louvai.",
+        "c": "Cantai."
       },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o salmo a outro texto.",
+      "hint": "Pense na Palavra habitando ricamente.",
+      "learningObjective": "Ligar o versículo ao seu contexto (150:4).",
       "evidence": [
-        "Salmos 150:1"
+        "Salmos 150:4",
+        "Colossenses 3:16"
       ]
     }
   ]

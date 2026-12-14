@@ -13,144 +13,135 @@
         "text": "Traga-me caça e faça um prato saboroso, para que eu coma e te abençoe diante do Senhor, antes que eu morra. Agora, meu filho, preste atenção às minhas palavras com as quais eu lhe ordeno. Vai agora ao rebanho e traze-me dois bons cabritos; deles farei uma comida saborosa para o teu pai, como ele aprecia. E você a levará ao seu pai, para que ele a coma e te abençoe antes que morra."
       }
     ],
-    "context": "Isaque envelhece; Rebeca ouve e prepara Jacó para tomar a bênção de Esaú.",
-    "keyword": "Senhor",
-    "keywordGloss": "Palavra que carrega o sentido desta cena.",
-    "focusQuestion": "O que este trecho pede de você diante de Deus?",
+    "context": "Esaú tinha vendido o direito de primogenitura a Jacó por um prato de comida. Antes do nascimento dos gêmeos, Deus tinha dito que o mais velho serviria o mais novo.",
+    "keyword": "Bênção",
+    "keywordGloss": "A palavra do pai que passava a herança e o futuro ao filho.",
+    "focusQuestion": "Em que você tem tentado conseguir pela esperteza o que só Deus pode dar?",
     "reflectionPrompts": [
-      "A bênção em jogo",
-      "Confiança",
-      "Obediência"
+      "O pedido de Isaque",
+      "Rebeca escuta",
+      "O plano dos cabritos"
     ],
     "facts": [
       {
-        "text": "Aconteceu isaque envelheceu olhos enfraqueceram modo.",
+        "text": "Isaque estava velho e não podia ver.",
         "evidenceRef": "Gênesis 27:1",
-        "evidenceSpan": "quando Isaque envelheceu e seus olhos se enfraqueceram"
+        "evidenceSpan": "seus olhos se enfraqueceram de modo que não podia ver"
       },
       {
-        "text": "Respondeu eis estou velho sei dia.",
-        "evidenceRef": "Gênesis 27:2",
-        "evidenceSpan": "que estou velho e não sei o dia"
-      },
-      {
-        "text": "Agora toma tuas armas aljava arco.",
+        "text": "Isaque mandou Esaú caçar e preparar uma refeição.",
         "evidenceRef": "Gênesis 27:3",
-        "evidenceSpan": "sai ao campo e apanha para mim alguma"
+        "evidenceSpan": "apanha para mim alguma caça"
       },
       {
-        "text": "Prepara-me refeição saborosa eu aprecio traze-a.",
-        "evidenceRef": "Gênesis 27:4",
-        "evidenceSpan": "e traze-a a mim para que eu coma"
-      },
-      {
-        "text": "Rebeca ouviu enquanto isaque falava filho.",
+        "text": "Rebeca ouviu a conversa de Isaque com Esaú.",
         "evidenceRef": "Gênesis 27:5",
-        "evidenceSpan": "E Rebeca ouviu enquanto Isaque falava com seu"
+        "evidenceSpan": "Rebeca ouviu enquanto Isaque falava"
       },
       {
-        "text": "Rebeca disse jacó filho ouvi pai.",
-        "evidenceRef": "Gênesis 27:6",
-        "evidenceSpan": "Ouvi teu pai falando com Esaú"
+        "text": "Rebeca mandou Jacó buscar dois bons cabritos.",
+        "evidenceRef": "Gênesis 27:9",
+        "evidenceSpan": "traze-me dois bons cabritos"
+      },
+      {
+        "text": "Rebeca queria que Jacó recebesse a bênção.",
+        "evidenceRef": "Gênesis 27:10",
+        "evidenceSpan": "para que ele a coma e te abençoe"
       }
     ],
     "keyTerms": [
       {
-        "term": "Senhor",
-        "gloss": "Palavra que carrega o sentido desta cena."
+        "term": "aljava",
+        "gloss": "Estojo onde o caçador leva as flechas."
       },
       {
-        "term": "aconteceu",
-        "gloss": "Termo literal do trecho desta cena."
+        "term": "filho mais velho",
+        "gloss": "O primogênito, que recebia a parte maior da herança."
       },
       {
-        "term": "Isaque",
-        "gloss": "Termo literal do trecho desta cena."
+        "term": "saborosa",
+        "gloss": "Gostosa, bem temperada; o prato que Isaque apreciava."
       }
     ],
     "structure": [
       {
-        "label": "Aconteceu isaque envelheceu olhos enfraqueceram",
-        "evidenceRef": "Gênesis 27:1"
+        "label": "Isaque chama Esaú",
+        "evidenceRef": "Gênesis 27:1–4"
       },
       {
-        "label": "Respondeu eis estou velho sei",
-        "evidenceRef": "Gênesis 27:2"
+        "label": "Rebeca escuta e conta a Jacó",
+        "evidenceRef": "Gênesis 27:5–7"
       },
       {
-        "label": "Agora toma tuas armas aljava",
-        "evidenceRef": "Gênesis 27:3"
-      },
-      {
-        "label": "Prepara-me refeição saborosa eu aprecio",
-        "evidenceRef": "Gênesis 27:4"
+        "label": "Rebeca monta o plano",
+        "evidenceRef": "Gênesis 27:8–10"
       }
     ],
     "relations": [
       {
-        "kind": "sequência",
-        "text": "O marcador \"quando\" liga o fluxo do relato neste versículo.",
-        "marker": "quando",
-        "evidenceRef": "Gênesis 27:1"
-      },
-      {
-        "kind": "causa",
-        "text": "O marcador \"pois\" liga o fluxo do relato neste versículo.",
-        "marker": "pois",
-        "evidenceRef": "Gênesis 27:3"
-      },
-      {
-        "kind": "sequência",
-        "text": "O marcador \"antes\" liga o fluxo do relato neste versículo.",
-        "marker": "antes",
+        "kind": "propósito",
+        "text": "Isaque pede a refeição para abençoar Esaú antes de morrer.",
+        "marker": "para que",
         "evidenceRef": "Gênesis 27:4"
+      },
+      {
+        "kind": "sequência",
+        "text": "Esaú vai ao campo, e então Rebeca chama Jacó.",
+        "marker": "Então",
+        "evidenceRef": "Gênesis 27:6"
+      },
+      {
+        "kind": "propósito",
+        "text": "Rebeca prepara a comida para que Jacó seja abençoado.",
+        "marker": "para que",
+        "evidenceRef": "Gênesis 27:10"
       }
     ],
     "crossRefs": [
       {
-        "ref": "Gênesis 26:3",
-        "bridge": "Promessa a Isaque",
-        "text": "Peregrina nesta terra, e estarei contigo e te abençoarei; porque a ti e à tua descendência darei todas estas terras e confirmarei o juramento que fiz a Abraão, teu pai."
+        "ref": "Gênesis 25:23",
+        "bridge": "O mais velho servirá ao novo",
+        "text": "E o Senhor lhe disse: Há duas nações no seu ventre, e dois povos se dividirão das suas entranhas; um povo será mais forte que o outro, e o mais velho servirá ao mais jovem."
       },
       {
-        "ref": "Gênesis 28:15",
-        "bridge": "Eu estou contigo",
-        "text": "Eis que estou contigo e te guardarei por onde quer que fores; e te farei retornar a esta terra, pois não te deixarei até que eu tenha cumprido o que te prometi."
+        "ref": "Hebreus 12:16",
+        "bridge": "Esaú despreza a primogenitura",
+        "text": "Ninguém seja impuro ou profano, como Esaú, que por um prato de comida vendeu o seu direito de primogenitura."
       },
       {
-        "ref": "Gênesis 22:8",
-        "bridge": "Deus proverá",
-        "text": "E Abraão respondeu: Deus proverá para si, meu filho, o cordeiro para o holocausto. E assim, ambos continuaram a caminhar juntos."
+        "ref": "Provérbios 19:21",
+        "bridge": "O conselho do Senhor permanece",
+        "text": "Há muitos planos no coração do homem, mas o desígnio do SENHOR permanecerá."
       }
     ],
     "misreadings": [
       {
-        "text": "Deus está ausente e o texto só registra acaso humano.",
-        "why": "O relato nomeia a ação ou a palavra de Deus no trecho."
+        "text": "Rebeca agiu porque Deus mandou enganar Isaque.",
+        "why": "O texto mostra Rebeca dando ordens por conta própria (27:8)."
       },
       {
-        "text": "O trecho autoriza qualquer conduta sem juízo moral.",
-        "why": "As ações humanas são narradas com consequências claras."
+        "text": "Isaque chamou os dois filhos para abençoar.",
+        "why": "Ele chamou só Esaú (27:1)."
       },
       {
-        "text": "A promessa de Deus falhou e o texto admite derrota final.",
-        "why": "A família corre atrás da bênção com pressa e engano."
+        "text": "A bênção era só um costume sem peso.",
+        "why": "Isaque fala em abençoar antes de morrer, diante do Senhor (27:4, 27:7)."
       }
     ],
     "centralInsight": "A família corre atrás da bênção com pressa e engano.",
-    "anchorQuestion": "O que Gênesis 27:1 destaca nesta cena?",
+    "anchorQuestion": "Quem Isaque queria abençoar, e o que Rebeca fez?",
     "relatedVerses": [
       {
-        "reference": "Gênesis 26:3",
-        "reason": "Promessa a Isaque"
+        "reference": "Gênesis 25:23",
+        "reason": "O mais velho servirá ao novo"
       },
       {
-        "reference": "Gênesis 28:15",
-        "reason": "Eu estou contigo"
+        "reference": "Hebreus 12:16",
+        "reason": "Esaú despreza a primogenitura"
       },
       {
-        "reference": "Gênesis 22:8",
-        "reason": "Deus proverá"
+        "reference": "Provérbios 19:21",
+        "reason": "O conselho do Senhor permanece"
       }
     ]
   },
@@ -162,9 +153,9 @@
       "difficulty": "semente",
       "type": "true_false",
       "skill": "observe",
-      "question": "Segundo Gênesis 27:1, quando Isaque envelheceu e seus olhos se enfraqueceram.",
-      "prompt": "Segundo Gênesis 27:1, quando Isaque envelheceu e seus olhos se enfraqueceram.",
-      "cue": "Segundo Gênesis 27:1, quando Isaque envelheceu e seus olhos se enfraqueceram.",
+      "question": "Em Gênesis 27:1, Isaque chamou Esaú, seu filho mais velho.",
+      "prompt": "Em Gênesis 27:1, Isaque chamou Esaú, seu filho mais velho.",
+      "cue": "Em Gênesis 27:1, Isaque chamou Esaú, seu filho mais velho.",
       "verseRef": "Gênesis 27:1",
       "passageText": "E aconteceu que, quando Isaque envelheceu e seus olhos se enfraqueceram de modo que não podia ver, chamou Esaú, seu filho mais velho, e lhe disse: Meu filho! Ele respondeu: Aqui estou!",
       "options": [
@@ -179,13 +170,13 @@
       ],
       "correctOptionId": "true",
       "correctAnswer": "true",
-      "evidenceSpan": "quando Isaque envelheceu e seus olhos se enfraqueceram",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
+      "evidenceSpan": "chamou Esaú, seu filho mais velho",
+      "feedbackCorrect": "Isaque quer abençoar o primogênito.",
       "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
+        "false": "O texto diz que chamou Esaú."
       },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Gênesis 27:1 afirma.",
+      "hint": "Veja quem foi chamado.",
+      "learningObjective": "Julgar uma afirmação pelo texto (27:1).",
       "evidence": [
         "Gênesis 27:1"
       ]
@@ -197,37 +188,37 @@
       "difficulty": "semente",
       "type": "find_in_text",
       "skill": "observe",
-      "question": "Em Gênesis 27:1, toque quem ou o quê o versículo destaca.",
-      "prompt": "Em Gênesis 27:1, toque quem ou o quê o versículo destaca.",
-      "cue": "Em Gênesis 27:1, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Gênesis 27:1",
-      "passageText": "E aconteceu que, quando Isaque envelheceu e seus olhos se enfraqueceram de modo que não podia ver, chamou Esaú, seu filho mais velho, e lhe disse: Meu filho! Ele respondeu: Aqui estou!",
+      "question": "Em Gênesis 27:3, toque o que Esaú devia levar além das armas e da aljava.",
+      "prompt": "Em Gênesis 27:3, toque o que Esaú devia levar além das armas e da aljava.",
+      "cue": "Em Gênesis 27:3, toque o que Esaú devia levar além das armas e da aljava.",
+      "verseRef": "Gênesis 27:3",
+      "passageText": "Agora, pois, toma as tuas armas, a tua aljava e o teu arco, sai ao campo e apanha para mim alguma caça.",
       "options": [
         {
           "id": "a",
-          "text": "aconteceu"
+          "text": "ao campo"
         },
         {
           "id": "b",
-          "text": "envelheceu"
+          "text": "alguma caça"
         },
         {
           "id": "c",
-          "text": "Isaque"
+          "text": "o teu arco"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "aconteceu",
-      "feedbackCorrect": "O versículo destaca essa expressão no texto.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "a tua aljava e o teu arco",
+      "feedbackCorrect": "Arco e aljava: equipamento de caçador.",
       "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não é o alvo.",
-        "c": "Essa opção aparece no texto, mas não responde ao pedido."
+        "a": "\"Ao campo\" é para onde vai.",
+        "b": "\"Alguma caça\" é o que trará."
       },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
+      "hint": "Procure a arma de atirar flechas.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (27:3).",
       "evidence": [
-        "Gênesis 27:1"
+        "Gênesis 27:3"
       ]
     },
     {
@@ -237,42 +228,42 @@
       "difficulty": "semente",
       "type": "choice",
       "skill": "observe",
-      "question": "Segundo Gênesis 27:3, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Gênesis 27:3, o que o texto apresenta com clareza.",
-      "cue": "Segundo Gênesis 27:3, o que o texto apresenta com clareza.",
-      "verseRef": "Gênesis 27:3",
-      "passageText": "Agora, pois, toma as tuas armas, a tua aljava e o teu arco, sai ao campo e apanha para mim alguma caça.",
+      "question": "Segundo Gênesis 27:9, o que Rebeca pediu a Jacó?",
+      "prompt": "Segundo Gênesis 27:9, o que Rebeca pediu a Jacó?",
+      "cue": "Segundo Gênesis 27:9, o que Rebeca pediu a Jacó?",
+      "verseRef": "Gênesis 27:9",
+      "passageText": "Vai agora ao rebanho e traze-me dois bons cabritos; deles farei uma comida saborosa para o teu pai, como ele aprecia.",
       "options": [
         {
           "id": "a",
-          "text": "Nada acontece neste versículo"
+          "text": "Um novilho tenro e bom"
         },
         {
           "id": "b",
-          "text": "O relato omite qualquer personagem"
+          "text": "Dois bons cabritos do rebanho"
         },
         {
           "id": "c",
-          "text": "O texto só lista números sem ação"
+          "text": "Uma caça apanhada no campo"
         },
         {
           "id": "d",
-          "text": "Há agora toma tuas armas no relato"
+          "text": "Pão e vinho para o pai"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
-      "evidenceSpan": "Agora",
-      "feedbackCorrect": "Essa opção resume o que o versículo sustenta.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "traze-me dois bons cabritos",
+      "feedbackCorrect": "Rebeca usa cabritos para imitar a caça.",
       "feedbackWrong": {
-        "a": "Releia o versículo, o relato diz outra coisa.",
-        "b": "O texto não sustenta essa leitura.",
-        "c": "Essa opção não encontra apoio no texto."
+        "a": "Novilho é de outra cena.",
+        "c": "A caça é o pedido a Esaú.",
+        "d": "O texto diz cabritos."
       },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
+      "hint": "Veja o animal pedido.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (27:9).",
       "evidence": [
-        "Gênesis 27:3"
+        "Gênesis 27:9"
       ]
     },
     {
@@ -290,31 +281,31 @@
       "options": [
         {
           "id": "a",
-          "text": "E aconteceu"
+          "text": "e seus olhos se enfraqueceram de modo que não podia ver"
         },
         {
           "id": "b",
-          "text": "que"
+          "text": "chamou Esaú, seu filho mais velho"
         },
         {
           "id": "c",
-          "text": "quando Isaque envelheceu"
+          "text": "E aconteceu que, quando Isaque envelheceu"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "c",
       "correctOrder": [
+        "c",
         "a",
-        "b",
-        "c"
+        "b"
       ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "E aconteceu",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
+      "correctAnswer": "c,a,b",
+      "evidenceSpan": "chamou Esaú, seu filho mais velho",
+      "feedbackCorrect": "Velhice, cegueira, chamado.",
       "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
+        "default": "O chamado vem depois da descrição."
       },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
+      "hint": "Comece pela velhice.",
+      "learningObjective": "Reconhecer a sequência do texto (27:1).",
       "evidence": [
         "Gênesis 27:1"
       ]
@@ -326,38 +317,38 @@
       "difficulty": "semente",
       "type": "complete",
       "skill": "observe",
-      "question": "Em Gênesis 27:1, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Gênesis 27:1, complete a palavra que o texto usa com peso.",
-      "cue": "Em Gênesis 27:1, complete a palavra que o texto usa com peso.",
-      "verseRef": "Gênesis 27:1",
-      "passageText": "E aconteceu que, quando Isaque envelheceu e seus olhos se enfraqueceram de modo que não podia ver, chamou Esaú, seu filho mais velho, e lhe disse: Meu filho! Ele respondeu: Aqui estou!",
-      "template": "E aconteceu que, quando ___ envelheceu e seus olhos se enfraqueceram de modo que não podia ver, chamou Esaú, seu filho mais velho, e lhe disse: Meu filho! Ele respondeu: Aqui estou!",
+      "question": "Em Gênesis 27:2, o que Isaque diz que não sabe?",
+      "prompt": "Em Gênesis 27:2, o que Isaque diz que não sabe?",
+      "cue": "Em Gênesis 27:2, o que Isaque diz que não sabe?",
+      "verseRef": "Gênesis 27:2",
+      "passageText": "E ele respondeu: Eis que estou velho e não sei o dia da minha morte.",
+      "template": "E ele respondeu: Eis que estou velho e não sei o ___ da minha morte.",
       "options": [
         {
           "id": "a",
-          "text": "Isaque"
+          "text": "nome"
         },
         {
           "id": "b",
-          "text": "aconteceu"
+          "text": "lugar"
         },
         {
           "id": "c",
-          "text": "envelheceu"
+          "text": "dia"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Isaque",
-      "feedbackCorrect": "Essa é a palavra que o versículo usa.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "não sei o dia da minha morte",
+      "feedbackCorrect": "Isaque sente que o fim pode estar perto.",
       "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
+        "a": "Não é o nome.",
+        "b": "Não é o lugar."
       },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
+      "hint": "Veja o que Isaque diz de si: está velho.",
+      "learningObjective": "Lembrar a palavra exata do versículo (27:2).",
       "evidence": [
-        "Gênesis 27:1"
+        "Gênesis 27:2"
       ]
     },
     {
@@ -367,45 +358,45 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Gênesis 27:1 comunica que se liga a este contexto.",
-      "prompt": "O que Gênesis 27:1 comunica que se liga a este contexto.",
-      "cue": "O que Gênesis 27:1 comunica que se liga a este contexto.",
-      "verseRef": "Gênesis 27:1",
-      "passageText": "E aconteceu que, quando Isaque envelheceu e seus olhos se enfraqueceram de modo que não podia ver, chamou Esaú, seu filho mais velho, e lhe disse: Meu filho! Ele respondeu: Aqui estou!",
+      "question": "Diante disso, o que Gênesis 27:5 mostra?",
+      "prompt": "Diante disso, o que Gênesis 27:5 mostra?",
+      "cue": "Diante disso, o que Gênesis 27:5 mostra?",
+      "verseRef": "Gênesis 27:5",
+      "passageText": "E Rebeca ouviu enquanto Isaque falava com seu filho Esaú; então Esaú foi ao campo para apanhar a caça que deveria trazer",
       "passageA": {
-        "ref": "Gênesis 27:1",
-        "text": "E aconteceu que, quando Isaque envelheceu e seus olhos se enfraqueceram de modo que não podia ver, chamou Esaú, seu filho mais velho, e lhe disse: Meu filho! Ele respondeu: Aqui estou!"
+        "ref": "Gênesis 27:5",
+        "text": "E Rebeca ouviu enquanto Isaque falava com seu filho Esaú; então Esaú foi ao campo para apanhar a caça que deveria trazer"
       },
       "passageB": {
         "ref": "Contexto",
-        "text": "Isaque envelhece; Rebeca ouve e prepara Jacó para tomar a bênção de Esaú."
+        "text": "Antes do nascimento, Deus tinha dito a Rebeca que o mais velho serviria o mais novo."
       },
       "options": [
         {
           "id": "a",
-          "text": "Silêncio sem Deus"
+          "text": "Rebeca escuta e decide agir por conta própria"
         },
         {
           "id": "b",
-          "text": "Fato ligado ao relato"
+          "text": "Rebeca espera Deus cumprir a palavra"
         },
         {
           "id": "c",
-          "text": "Fuga de toda oração"
+          "text": "Rebeca conta a Isaque o que Deus disse"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "O versículo conversa com o contexto da cena.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "E Rebeca ouviu enquanto Isaque falava",
+      "feedbackCorrect": "Ela ouve e corre para agir.",
       "feedbackWrong": {
-        "a": "O texto fala de Deus, não de silêncio vazio.",
-        "c": "O texto chama à confiança, não à fuga."
+        "b": "O texto mostra pressa.",
+        "c": "Ela fala com Jacó."
       },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
+      "hint": "Veja o que Rebeca fez.",
+      "learningObjective": "Ligar o versículo ao seu contexto (27:5).",
       "evidence": [
-        "Gênesis 27:1"
+        "Gênesis 27:5"
       ]
     },
     {
@@ -415,11 +406,11 @@
       "difficulty": "caminhada",
       "type": "true_false",
       "skill": "understand",
-      "question": "Em Gênesis 27:1, o marcador quando une ideias no fluxo do texto.",
-      "prompt": "Em Gênesis 27:1, o marcador quando une ideias no fluxo do texto.",
-      "cue": "Em Gênesis 27:1, o marcador quando une ideias no fluxo do texto.",
-      "verseRef": "Gênesis 27:1",
-      "passageText": "E aconteceu que, quando Isaque envelheceu e seus olhos se enfraqueceram de modo que não podia ver, chamou Esaú, seu filho mais velho, e lhe disse: Meu filho! Ele respondeu: Aqui estou!",
+      "question": "Em Gênesis 27:4, Isaque pede a refeição para abençoar Esaú antes de morrer.",
+      "prompt": "Em Gênesis 27:4, Isaque pede a refeição para abençoar Esaú antes de morrer.",
+      "cue": "Em Gênesis 27:4, Isaque pede a refeição para abençoar Esaú antes de morrer.",
+      "verseRef": "Gênesis 27:4",
+      "passageText": "E prepara-me uma refeição saborosa, como eu aprecio, e traze-a a mim para que eu coma; assim a minha alma te abençoará antes que eu morra.",
       "options": [
         {
           "id": "true",
@@ -432,15 +423,15 @@
       ],
       "correctOptionId": "true",
       "correctAnswer": "true",
-      "evidenceSpan": "quando",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
+      "evidenceSpan": "assim a minha alma te abençoará antes que eu morra",
+      "feedbackCorrect": "A refeição prepara a bênção.",
       "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
+        "false": "O texto liga a comida à bênção."
       },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Gênesis 27:1 afirma.",
+      "hint": "Veja para que é a refeição.",
+      "learningObjective": "Julgar uma afirmação pelo texto (27:4).",
       "evidence": [
-        "Gênesis 27:1"
+        "Gênesis 27:4"
       ]
     },
     {
@@ -450,37 +441,37 @@
       "difficulty": "caminhada",
       "type": "find_in_text",
       "skill": "understand",
-      "question": "Em Gênesis 27:1, toque a palavra que marca a relação no texto.",
-      "prompt": "Em Gênesis 27:1, toque a palavra que marca a relação no texto.",
-      "cue": "Em Gênesis 27:1, toque a palavra que marca a relação no texto.",
-      "verseRef": "Gênesis 27:1",
-      "passageText": "E aconteceu que, quando Isaque envelheceu e seus olhos se enfraqueceram de modo que não podia ver, chamou Esaú, seu filho mais velho, e lhe disse: Meu filho! Ele respondeu: Aqui estou!",
+      "question": "Em Gênesis 27:6, toque a palavra que liga a saída de Esaú à ação de Rebeca.",
+      "prompt": "Em Gênesis 27:6, toque a palavra que liga a saída de Esaú à ação de Rebeca.",
+      "cue": "Em Gênesis 27:6, toque a palavra que liga a saída de Esaú à ação de Rebeca.",
+      "verseRef": "Gênesis 27:6",
+      "passageText": "Então, Rebeca disse a Jacó, seu filho: Ouvi teu pai falando com Esaú, teu irmão, assim:",
       "options": [
         {
           "id": "a",
-          "text": "Isaque"
+          "text": "assim"
         },
         {
           "id": "b",
-          "text": "aconteceu"
+          "text": "Então"
         },
         {
           "id": "c",
-          "text": "quando"
+          "text": "teu irmão"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "quando",
-      "feedbackCorrect": "O versículo destaca essa expressão no texto.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "Então, Rebeca disse a Jacó",
+      "feedbackCorrect": "\"Então\" marca o momento do plano.",
       "feedbackWrong": {
-        "a": "Essa opção aparece no texto, mas não é o alvo.",
-        "b": "Essa opção aparece no texto, mas não responde ao pedido."
+        "a": "\"Assim\" introduz a fala.",
+        "c": "\"Teu irmão\" é Esaú."
       },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
+      "hint": "Pense no momento em que Rebeca fala.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (27:6).",
       "evidence": [
-        "Gênesis 27:1"
+        "Gênesis 27:6"
       ]
     },
     {
@@ -490,42 +481,42 @@
       "difficulty": "caminhada",
       "type": "choice",
       "skill": "understand",
-      "question": "Segundo Gênesis 27:4, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Gênesis 27:4, o que o texto apresenta com clareza.",
-      "cue": "Segundo Gênesis 27:4, o que o texto apresenta com clareza.",
-      "verseRef": "Gênesis 27:4",
-      "passageText": "E prepara-me uma refeição saborosa, como eu aprecio, e traze-a a mim para que eu coma; assim a minha alma te abençoará antes que eu morra.",
+      "question": "Em Gênesis 27:8–9, como Rebeca age?",
+      "prompt": "Em Gênesis 27:8–9, como Rebeca age?",
+      "cue": "Em Gênesis 27:8–9, como Rebeca age?",
+      "verseRef": "Gênesis 27:8–9",
+      "passageText": "Agora, meu filho, preste atenção às minhas palavras com as quais eu lhe ordeno. Vai agora ao rebanho e traze-me dois bons cabritos; deles farei uma comida saborosa para o teu pai, como ele aprecia.",
       "options": [
         {
           "id": "a",
-          "text": "O texto só repete o mesmo ato"
+          "text": "Dá ordens a Jacó e prepara a comida no lugar da caça"
         },
         {
           "id": "b",
-          "text": "As ideias ficam soltas sem relação"
+          "text": "Pede a Isaque que abençoe os dois filhos juntos"
         },
         {
           "id": "c",
-          "text": "Não há avanço entre as falas"
+          "text": "Manda Jacó caçar no campo junto com Esaú"
         },
         {
           "id": "d",
-          "text": "As partes do texto se ligam no fluxo do relato"
+          "text": "Pede a Jacó que ore pedindo a bênção do pai"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
-      "evidenceSpan": "E prepara-me uma refeição",
-      "feedbackCorrect": "Essa opção resume o que o versículo sustenta.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "preste atenção às minhas palavras",
+      "feedbackCorrect": "Rebeca toma o controle.",
       "feedbackWrong": {
-        "a": "Releia o versículo, o relato diz outra coisa.",
-        "b": "O texto não sustenta essa leitura.",
-        "c": "Essa opção não encontra apoio no texto."
+        "b": "Ela fala com Jacó.",
+        "c": "Ela usa cabritos.",
+        "d": "Ela não fala de oração."
       },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
+      "hint": "Veja o que Rebeca ordena.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (27:8–9).",
       "evidence": [
-        "Gênesis 27:4"
+        "Gênesis 27:8–9"
       ]
     },
     {
@@ -535,41 +526,41 @@
       "difficulty": "caminhada",
       "type": "order",
       "skill": "understand",
-      "question": "Como avança o movimento desta cena.",
-      "prompt": "Como avança o movimento desta cena.",
-      "cue": "Como avança o movimento desta cena.",
-      "verseRef": "Gênesis 27:1",
-      "passageText": "E aconteceu que, quando Isaque envelheceu e seus olhos se enfraqueceram de modo que não podia ver, chamou Esaú, seu filho mais velho, e lhe disse: Meu filho! Ele respondeu: Aqui estou!",
+      "question": "Como avança Gênesis 27:5–6?",
+      "prompt": "Como avança Gênesis 27:5–6?",
+      "cue": "Como avança Gênesis 27:5–6?",
+      "verseRef": "Gênesis 27:5–6",
+      "passageText": "E Rebeca ouviu enquanto Isaque falava com seu filho Esaú; então Esaú foi ao campo para apanhar a caça que deveria trazer Então, Rebeca disse a Jacó, seu filho: Ouvi teu pai falando com Esaú, teu irmão, assim:",
       "options": [
         {
           "id": "a",
-          "text": "Aconteceu isaque envelheceu olhos enfraqueceram"
+          "text": "Esaú sai para caçar"
         },
         {
           "id": "b",
-          "text": "Respondeu eis estou velho sei"
+          "text": "Rebeca escuta a conversa"
         },
         {
           "id": "c",
-          "text": "Agora toma tuas armas aljava"
+          "text": "Rebeca chama Jacó"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "b",
       "correctOrder": [
-        "a",
         "b",
+        "a",
         "c"
       ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "Os movimentos seguem a ordem do texto.",
+      "correctAnswer": "b,a,c",
+      "evidenceSpan": "Então, Rebeca disse a Jacó",
+      "feedbackCorrect": "Escuta, saída, plano.",
       "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
+        "default": "Rebeca chama Jacó depois que Esaú sai."
       },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do texto.",
+      "hint": "Pense no que Rebeca espera acontecer.",
+      "learningObjective": "Reconhecer a sequência do texto (27:5–6).",
       "evidence": [
-        "Gênesis 27:1"
+        "Gênesis 27:5–6"
       ]
     },
     {
@@ -579,38 +570,38 @@
       "difficulty": "caminhada",
       "type": "complete",
       "skill": "understand",
-      "question": "Em Gênesis 27:3, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Gênesis 27:3, complete a palavra que o texto usa com peso.",
-      "cue": "Em Gênesis 27:3, complete a palavra que o texto usa com peso.",
-      "verseRef": "Gênesis 27:3",
-      "passageText": "Agora, pois, toma as tuas armas, a tua aljava e o teu arco, sai ao campo e apanha para mim alguma caça.",
-      "template": "___, pois, toma as tuas armas, a tua aljava e o teu arco, sai ao campo e apanha para mim alguma caça.",
+      "question": "Em Gênesis 27:8, o que Rebeca pede que Jacó preste?",
+      "prompt": "Em Gênesis 27:8, o que Rebeca pede que Jacó preste?",
+      "cue": "Em Gênesis 27:8, o que Rebeca pede que Jacó preste?",
+      "verseRef": "Gênesis 27:8",
+      "passageText": "Agora, meu filho, preste atenção às minhas palavras com as quais eu lhe ordeno.",
+      "template": "Agora, meu filho, preste ___ às minhas palavras com as quais eu lhe ordeno.",
       "options": [
         {
           "id": "a",
-          "text": "aconteceu"
+          "text": "socorro"
         },
         {
           "id": "b",
-          "text": "Agora"
+          "text": "atenção"
         },
         {
           "id": "c",
-          "text": "Isaque"
+          "text": "contas"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "Agora",
-      "feedbackCorrect": "Essa é a palavra que o versículo usa.",
+      "evidenceSpan": "preste atenção às minhas palavras",
+      "feedbackCorrect": "Rebeca quer Jacó atento ao plano.",
       "feedbackWrong": {
-        "a": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
+        "a": "Não é socorro.",
+        "c": "Não é prestar contas."
       },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
+      "hint": "Veja que Rebeca está dando uma ordem ao filho.",
+      "learningObjective": "Lembrar a palavra exata do versículo (27:8).",
       "evidence": [
-        "Gênesis 27:3"
+        "Gênesis 27:8"
       ]
     },
     {
@@ -620,46 +611,46 @@
       "difficulty": "caminhada",
       "type": "connect",
       "skill": "understand",
-      "question": "O que liga Gênesis 27:1 a Gênesis 26:3.",
-      "prompt": "O que liga Gênesis 27:1 a Gênesis 26:3.",
-      "cue": "O que liga Gênesis 27:1 a Gênesis 26:3.",
+      "question": "O que liga Gênesis 27:1 a Gênesis 25:23?",
+      "prompt": "O que liga Gênesis 27:1 a Gênesis 25:23?",
+      "cue": "O que liga Gênesis 27:1 a Gênesis 25:23?",
       "verseRef": "Gênesis 27:1",
       "passageText": "E aconteceu que, quando Isaque envelheceu e seus olhos se enfraqueceram de modo que não podia ver, chamou Esaú, seu filho mais velho, e lhe disse: Meu filho! Ele respondeu: Aqui estou!",
       "passageA": {
         "ref": "Gênesis 27:1",
-        "text": "E aconteceu que, quando Isaque envelheceu e seus olhos se enfraqueceram de modo que não podia ver, chamou Esaú, seu filho mais velho, e lhe disse: Meu filho! Ele respondeu: Aqui estou!"
+        "text": "chamou Esaú, seu filho mais velho"
       },
       "passageB": {
-        "ref": "Gênesis 26:3",
-        "text": "Peregrina nesta terra, e estarei contigo e te abençoarei; porque a ti e à tua descendência darei todas estas terras e confirmarei o juramento que fiz a Abraão, teu pai."
+        "ref": "Gênesis 25:23",
+        "text": "E o Senhor lhe disse: Há duas nações no seu ventre, e dois povos se dividirão das suas entranhas; um povo será mais forte que o outro, e o mais velho servirá ao mais jovem."
       },
       "options": [
         {
           "id": "a",
-          "text": "Tema de guerra só"
+          "text": "O mais velho servirá"
         },
         {
           "id": "b",
-          "text": "Contradição sem ponte"
+          "text": "Os dois serão iguais"
         },
         {
           "id": "c",
-          "text": "Promessa a Isaque"
+          "text": "Esaú terá a bênção"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "Os textos se encontram nesse tema.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "chamou Esaú, seu filho mais velho",
+      "feedbackCorrect": "Deus tinha dito que o mais velho serviria ao mais novo.",
       "feedbackWrong": {
-        "a": "A ponte não é só guerra.",
-        "b": "Há ponte temática entre os textos."
+        "b": "Deus distinguiu os dois.",
+        "c": "Deus disse outra coisa."
       },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a um cruzamento bíblico.",
+      "hint": "Veja o que Deus disse dos gêmeos.",
+      "learningObjective": "Ligar o versículo ao seu contexto (27:1).",
       "evidence": [
         "Gênesis 27:1",
-        "Gênesis 26:3"
+        "Gênesis 25:23"
       ]
     },
     {
@@ -669,11 +660,11 @@
       "difficulty": "profundezas",
       "type": "true_false",
       "skill": "interpret",
-      "question": "O texto permite concluir que Deus está ausente e indiferente nesta cena.",
-      "prompt": "O texto permite concluir que Deus está ausente e indiferente nesta cena.",
-      "cue": "O texto permite concluir que Deus está ausente e indiferente nesta cena.",
-      "verseRef": "Gênesis 27:10",
-      "passageText": "E você a levará ao seu pai, para que ele a coma e te abençoe antes que morra.",
+      "question": "Em Gênesis 27:8, Rebeca age porque Deus mandou enganar Isaque.",
+      "prompt": "Em Gênesis 27:8, Rebeca age porque Deus mandou enganar Isaque.",
+      "cue": "Em Gênesis 27:8, Rebeca age porque Deus mandou enganar Isaque.",
+      "verseRef": "Gênesis 27:8",
+      "passageText": "Agora, meu filho, preste atenção às minhas palavras com as quais eu lhe ordeno.",
       "options": [
         {
           "id": "true",
@@ -686,15 +677,15 @@
       ],
       "correctOptionId": "false",
       "correctAnswer": "false",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
+      "evidenceSpan": "preste atenção às minhas palavras com as quais eu lhe ordeno",
+      "feedbackCorrect": "As ordens são de Rebeca, não de Deus.",
       "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
+        "true": "O texto mostra Rebeca ordenando por conta própria."
       },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Gênesis 27:10 afirma.",
+      "hint": "Veja de quem são as palavras.",
+      "learningObjective": "Julgar uma afirmação pelo texto (27:8).",
       "evidence": [
-        "Gênesis 27:10"
+        "Gênesis 27:8"
       ]
     },
     {
@@ -704,37 +695,37 @@
       "difficulty": "profundezas",
       "type": "find_in_text",
       "skill": "interpret",
-      "question": "Em Gênesis 27:5, toque o trecho que sustenta a leitura do texto.",
-      "prompt": "Em Gênesis 27:5, toque o trecho que sustenta a leitura do texto.",
-      "cue": "Em Gênesis 27:5, toque o trecho que sustenta a leitura do texto.",
-      "verseRef": "Gênesis 27:5",
-      "passageText": "E Rebeca ouviu enquanto Isaque falava com seu filho Esaú; então Esaú foi ao campo para apanhar a caça que deveria trazer",
+      "question": "Em Gênesis 27:7, toque o trecho que mostra o peso da bênção.",
+      "prompt": "Em Gênesis 27:7, toque o trecho que mostra o peso da bênção.",
+      "cue": "Em Gênesis 27:7, toque o trecho que mostra o peso da bênção.",
+      "verseRef": "Gênesis 27:7",
+      "passageText": "Traga-me caça e faça um prato saboroso, para que eu coma e te abençoe diante do Senhor, antes que eu morra.",
       "options": [
         {
           "id": "a",
-          "text": "Rebeca"
+          "text": "Traga-me caça"
         },
         {
           "id": "b",
-          "text": "enquanto"
+          "text": "prato saboroso"
         },
         {
           "id": "c",
-          "text": "ouviu"
+          "text": "diante do Senhor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Rebeca",
-      "feedbackCorrect": "O versículo destaca essa expressão no texto.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "te abençoe diante do Senhor",
+      "feedbackCorrect": "A bênção é dada diante de Deus.",
       "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não é o alvo.",
-        "c": "Essa opção aparece no texto, mas não responde ao pedido."
+        "a": "\"Traga-me caça\" é o pedido.",
+        "b": "\"Prato saboroso\" é a comida."
       },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
+      "hint": "Procure diante de quem.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (27:7).",
       "evidence": [
-        "Gênesis 27:5"
+        "Gênesis 27:7"
       ]
     },
     {
@@ -744,42 +735,42 @@
       "difficulty": "profundezas",
       "type": "choice",
       "skill": "interpret",
-      "question": "Segundo Gênesis 27:5, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Gênesis 27:5, o que o texto apresenta com clareza.",
-      "cue": "Segundo Gênesis 27:5, o que o texto apresenta com clareza.",
-      "verseRef": "Gênesis 27:5",
-      "passageText": "E Rebeca ouviu enquanto Isaque falava com seu filho Esaú; então Esaú foi ao campo para apanhar a caça que deveria trazer",
+      "question": "Que leitura Gênesis 27:9–10 sustenta?",
+      "prompt": "Que leitura Gênesis 27:9–10 sustenta?",
+      "cue": "Que leitura Gênesis 27:9–10 sustenta?",
+      "verseRef": "Gênesis 27:9–10",
+      "passageText": "Vai agora ao rebanho e traze-me dois bons cabritos; deles farei uma comida saborosa para o teu pai, como ele aprecia. E você a levará ao seu pai, para que ele a coma e te abençoe antes que morra.",
       "options": [
         {
           "id": "a",
-          "text": "Deus some e o acaso governa a cena"
+          "text": "A família busca a bênção com engano, sem esperar Deus"
         },
         {
           "id": "b",
-          "text": "A leitura firme segue o que o texto afirma"
+          "text": "Rebeca confia em Deus e espera o tempo dele"
         },
         {
           "id": "c",
-          "text": "Qualquer leitura vale igualmente"
+          "text": "Jacó recusa o plano e conta tudo ao pai"
         },
         {
           "id": "d",
-          "text": "O texto anula toda promessa anterior"
+          "text": "Isaque pede a Rebeca que prepare a comida"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "E Rebeca ouviu enquanto",
-      "feedbackCorrect": "Essa opção resume o que o versículo sustenta.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "para que ele a coma e te abençoe",
+      "feedbackCorrect": "A pressa e o engano marcam a cena.",
       "feedbackWrong": {
-        "a": "O texto não sustenta essa leitura.",
-        "c": "Essa opção não encontra apoio no texto.",
-        "d": "Releia o versículo, o relato diz outra coisa."
+        "b": "Ela não espera.",
+        "c": "Jacó não recusa aqui.",
+        "d": "Isaque pediu a Esaú."
       },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
+      "hint": "Pense em quem planeja a comida.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (27:9–10).",
       "evidence": [
-        "Gênesis 27:5"
+        "Gênesis 27:9–10"
       ]
     },
     {
@@ -789,41 +780,41 @@
       "difficulty": "profundezas",
       "type": "order",
       "skill": "interpret",
-      "question": "Qual sequência mostra a lógica do texto.",
-      "prompt": "Qual sequência mostra a lógica do texto.",
-      "cue": "Qual sequência mostra a lógica do texto.",
-      "verseRef": "Gênesis 27:1",
-      "passageText": "E aconteceu que, quando Isaque envelheceu e seus olhos se enfraqueceram de modo que não podia ver, chamou Esaú, seu filho mais velho, e lhe disse: Meu filho! Ele respondeu: Aqui estou!",
+      "question": "Siga o encadeamento de Gênesis 27:3–4.",
+      "prompt": "Siga o encadeamento de Gênesis 27:3–4.",
+      "cue": "Siga o encadeamento de Gênesis 27:3–4.",
+      "verseRef": "Gênesis 27:3–4",
+      "passageText": "Agora, pois, toma as tuas armas, a tua aljava e o teu arco, sai ao campo e apanha para mim alguma caça. E prepara-me uma refeição saborosa, como eu aprecio, e traze-a a mim para que eu coma; assim a minha alma te abençoará antes que eu morra.",
       "options": [
         {
           "id": "a",
-          "text": "A cena apresenta a situação dos personagens"
+          "text": "Ele prepara o prato que o pai aprecia"
         },
         {
           "id": "b",
-          "text": "Deus ou o personagem age no relato"
+          "text": "O pai o abençoará antes de morrer"
         },
         {
           "id": "c",
-          "text": "O relato chega ao desfecho do trecho"
+          "text": "Esaú deve caçar no campo"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "c",
       "correctOrder": [
+        "c",
         "a",
-        "b",
-        "c"
+        "b"
       ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "A lógica vai da situação ao desfecho.",
+      "correctAnswer": "c,a,b",
+      "evidenceSpan": "antes que eu morra",
+      "feedbackCorrect": "Caça, prato, bênção.",
       "feedbackWrong": {
-        "default": "Comece pela situação e avance ao fim."
+        "default": "A bênção é o alvo final."
       },
-      "hint": "Da situação ao desfecho.",
-      "learningObjective": "Ver o encadeamento do texto.",
+      "hint": "Pense para que serve a refeição.",
+      "learningObjective": "Reconhecer a sequência do texto (27:3–4).",
       "evidence": [
-        "Gênesis 27:1"
+        "Gênesis 27:3–4"
       ]
     },
     {
@@ -833,38 +824,38 @@
       "difficulty": "profundezas",
       "type": "complete",
       "skill": "interpret",
-      "question": "Em Gênesis 27:5, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Gênesis 27:5, complete a palavra que o texto usa com peso.",
-      "cue": "Em Gênesis 27:5, complete a palavra que o texto usa com peso.",
-      "verseRef": "Gênesis 27:5",
-      "passageText": "E Rebeca ouviu enquanto Isaque falava com seu filho Esaú; então Esaú foi ao campo para apanhar a caça que deveria trazer",
-      "template": "E Rebeca ___ enquanto Isaque falava com seu filho Esaú; então Esaú foi ao campo para apanhar a caça que deveria trazer",
+      "question": "Em Gênesis 27:4, quem abençoará Esaú, nas palavras de Isaque?",
+      "prompt": "Em Gênesis 27:4, quem abençoará Esaú, nas palavras de Isaque?",
+      "cue": "Em Gênesis 27:4, quem abençoará Esaú, nas palavras de Isaque?",
+      "verseRef": "Gênesis 27:4",
+      "passageText": "E prepara-me uma refeição saborosa, como eu aprecio, e traze-a a mim para que eu coma; assim a minha alma te abençoará antes que eu morra.",
+      "template": "E prepara-me uma refeição saborosa, como eu aprecio, e traze-a a mim para que eu coma; assim a minha ___ te abençoará antes que eu morra.",
       "options": [
         {
           "id": "a",
-          "text": "Isaque"
+          "text": "alma"
         },
         {
           "id": "b",
-          "text": "ouviu"
+          "text": "casa"
         },
         {
           "id": "c",
-          "text": "aconteceu"
+          "text": "boca"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "ouviu",
-      "feedbackCorrect": "Essa é a palavra que o versículo usa.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "a minha alma te abençoará",
+      "feedbackCorrect": "A bênção vem do íntimo de Isaque.",
       "feedbackWrong": {
-        "a": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
+        "b": "Não é a casa.",
+        "c": "O texto diz outra palavra."
       },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
+      "hint": "Veja o que Isaque quer fazer depois de comer.",
+      "learningObjective": "Lembrar a palavra exata do versículo (27:4).",
       "evidence": [
-        "Gênesis 27:5"
+        "Gênesis 27:4"
       ]
     },
     {
@@ -874,46 +865,46 @@
       "difficulty": "profundezas",
       "type": "connect",
       "skill": "interpret",
-      "question": "O que liga Gênesis 27:1 a Gênesis 28:15.",
-      "prompt": "O que liga Gênesis 27:1 a Gênesis 28:15.",
-      "cue": "O que liga Gênesis 27:1 a Gênesis 28:15.",
-      "verseRef": "Gênesis 27:1",
-      "passageText": "E aconteceu que, quando Isaque envelheceu e seus olhos se enfraqueceram de modo que não podia ver, chamou Esaú, seu filho mais velho, e lhe disse: Meu filho! Ele respondeu: Aqui estou!",
+      "question": "O que liga Gênesis 27:4 a Hebreus 12:16?",
+      "prompt": "O que liga Gênesis 27:4 a Hebreus 12:16?",
+      "cue": "O que liga Gênesis 27:4 a Hebreus 12:16?",
+      "verseRef": "Gênesis 27:4",
+      "passageText": "E prepara-me uma refeição saborosa, como eu aprecio, e traze-a a mim para que eu coma; assim a minha alma te abençoará antes que eu morra.",
       "passageA": {
-        "ref": "Gênesis 27:1",
-        "text": "E aconteceu que, quando Isaque envelheceu e seus olhos se enfraqueceram de modo que não podia ver, chamou Esaú, seu filho mais velho, e lhe disse: Meu filho! Ele respondeu: Aqui estou!"
+        "ref": "Gênesis 27:4",
+        "text": "assim a minha alma te abençoará antes que eu morra"
       },
       "passageB": {
-        "ref": "Gênesis 28:15",
-        "text": "Eis que estou contigo e te guardarei por onde quer que fores; e te farei retornar a esta terra, pois não te deixarei até que eu tenha cumprido o que te prometi."
+        "ref": "Hebreus 12:16",
+        "text": "Ninguém seja impuro ou profano, como Esaú, que por um prato de comida vendeu o seu direito de primogenitura."
       },
       "options": [
         {
           "id": "a",
-          "text": "Contradição sem ponte"
+          "text": "Jacó vende a bênção"
         },
         {
           "id": "b",
-          "text": "Tema de guerra só"
+          "text": "Esaú honra a bênção"
         },
         {
           "id": "c",
-          "text": "Eu estou contigo"
+          "text": "Esaú despreza a primogenitura"
         }
       ],
       "correctOptionId": "c",
       "correctAnswer": "c",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "Os textos se encontram nesse tema.",
+      "evidenceSpan": "assim a minha alma te abençoará",
+      "feedbackCorrect": "Hebreus lembra que Esaú vendeu a primogenitura por uma refeição.",
       "feedbackWrong": {
-        "a": "Há ponte temática entre os textos.",
-        "b": "A ponte não é só guerra."
+        "a": "Foi Esaú quem vendeu.",
+        "b": "Hebreus diz que ele desprezou."
       },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a um cruzamento bíblico.",
+      "hint": "Veja o que Esaú fez em Hebreus.",
+      "learningObjective": "Ligar o versículo ao seu contexto (27:4).",
       "evidence": [
-        "Gênesis 27:1",
-        "Gênesis 28:15"
+        "Gênesis 27:4",
+        "Hebreus 12:16"
       ]
     }
   ]

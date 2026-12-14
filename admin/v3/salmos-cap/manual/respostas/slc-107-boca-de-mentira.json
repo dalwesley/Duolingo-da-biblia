@@ -1,712 +1,703 @@
 {
-  "study": {
-    "passageRef": "Salmos 109:1–6",
-    "passages": [
-      {
-        "ref": "Salmos 109:1–6"
-      },
-      {
-        "ref": "Salmos 109:7–8"
-      }
-    ],
-    "context": "Ó Deus do meu louvor, não te cales; cercaram-me com palavras de ódio. Livra-me.",
-    "keyword": "Deus",
-    "keywordGloss": "Palavra central neste trecho do salmo.",
-    "focusQuestion": "Como este salmo orienta a sua oração hoje?",
-    "reflectionPrompts": [
-      "Boca de mentira",
-      "Confiança",
-      "Oração"
-    ],
-    "facts": [
-      {
-        "text": "Ó Deus, a quem louvo, não te cales!",
-        "evidenceRef": "Salmos 109:1",
-        "evidenceSpan": "Ó Deus"
-      },
-      {
-        "text": "Pois a boca dos ímpios e dos enganadores.",
-        "evidenceRef": "Salmos 109:2",
-        "evidenceSpan": "Pois a boca dos ímpios e dos enganadores"
-      },
-      {
-        "text": "Cercam-me com palavras odiosas e me atacam sem.",
-        "evidenceRef": "Salmos 109:3",
-        "evidenceSpan": "Cercam-me com palavras odiosas e me atacam sem"
-      },
-      {
-        "text": "Por causa do meu amor eles se tornam.",
-        "evidenceRef": "Salmos 109:4",
-        "evidenceSpan": "Por causa do meu amor eles se tornam"
-      },
-      {
-        "text": "Retribuíram-me o bem com o mal e o.",
-        "evidenceRef": "Salmos 109:5",
-        "evidenceSpan": "Retribuíram-me o bem com o mal e o"
-      },
-      {
-        "text": "Suscita contra ele um ímpio.",
-        "evidenceRef": "Salmos 109:6",
-        "evidenceSpan": "Suscita contra ele um ímpio"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "Deus",
-        "gloss": "Palavra central neste trecho do salmo."
-      },
-      {
-        "term": "quem",
-        "gloss": "Termo que carrega o sentido deste salmo."
-      },
-      {
-        "term": "louvo",
-        "gloss": "Termo que carrega o sentido deste salmo."
-      }
-    ],
-    "structure": [
-      {
-        "label": "Ó deus a quem louvo não",
-        "evidenceRef": "Salmos 109:1"
-      },
-      {
-        "label": "Pois a boca dos ímpios e",
-        "evidenceRef": "Salmos 109:2"
-      },
-      {
-        "label": "Cercam-me com palavras odiosas e me",
-        "evidenceRef": "Salmos 109:3"
-      },
-      {
-        "label": "Por causa do meu amor eles",
-        "evidenceRef": "Salmos 109:4"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "causa",
-        "text": "O texto liga as partes com \"Pois\".",
-        "marker": "Pois",
-        "evidenceRef": "Salmos 109:2"
-      },
-      {
-        "kind": "contraste",
-        "text": "O texto liga as partes com \"entretanto\".",
-        "marker": "entretanto",
-        "evidenceRef": "Salmos 109:4"
-      },
-      {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"Quando\".",
-        "marker": "Quando",
-        "evidenceRef": "Salmos 109:7"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "Salmos 27:1",
-        "bridge": "Luz e salvação"
-      },
-      {
-        "ref": "Salmos 90:1",
-        "bridge": "Morada em todas as gerações"
-      },
-      {
-        "ref": "Salmos 121:2",
-        "bridge": "Socorro vem do Senhor"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O salmo só fala de emoção humana, sem relação com Deus.",
-        "why": "O texto dirige-se a Deus e fala da sua ação."
-      },
-      {
-        "text": "Tudo no trecho é ameaça sem esperança.",
-        "why": "Acusação e oração imprecatoria: o pobre e necessitado ainda louva no meio da assembleia."
-      },
-      {
-        "text": "O texto permite qualquer leitura, sem apoiar-se nas palavras.",
-        "why": "As afirmações do salmo são concretas e verificáveis no versículo."
-      }
-    ],
-    "centralInsight": "Acusação e oração imprecatoria: o pobre e necessitado ainda louva no meio da assembleia.",
-    "anchorQuestion": "O que Salmos 109:1 destaca neste salmo?"
+ "study": {
+  "passageRef": "Salmos 109:1–6",
+  "passages": [
+   {
+    "ref": "Salmos 109:1–6"
+   },
+   {
+    "ref": "Salmos 109:7–8"
+   }
+  ],
+  "context": "Davi é atacado com mentiras e paga com ódio pelo amor que deu; ele ora e entrega a causa a Deus.",
+  "keyword": "imprecação",
+  "keywordGloss": "Oração pedindo juízo contra o inimigo.",
+  "focusQuestion": "O que você faz quando retribuem seu amor com ódio?",
+  "reflectionPrompts": [
+   "Não te cales",
+   "Eu, entretanto, oro",
+   "Que outro tome o encargo"
+  ],
+  "facts": [
+   {
+    "text": "Davi louva a Deus e pede que não se cale.",
+    "evidenceRef": "Salmos 109:1",
+    "evidenceSpan": "Ó Deus, a quem louvo, não te cales!"
+   },
+   {
+    "text": "Os ímpios falam com língua mentirosa.",
+    "evidenceRef": "Salmos 109:2",
+    "evidenceSpan": "falam contra mim com uma língua mentirosa"
+   },
+   {
+    "text": "Atacam sem causa.",
+    "evidenceRef": "Salmos 109:3",
+    "evidenceSpan": "me atacam sem causa"
+   },
+   {
+    "text": "Davi ora.",
+    "evidenceRef": "Salmos 109:4",
+    "evidenceSpan": "eu, entretanto, oro"
+   },
+   {
+    "text": "Retribuíram o bem com o mal.",
+    "evidenceRef": "Salmos 109:5",
+    "evidenceSpan": "Retribuíram-me o bem com o mal"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "acusador",
+    "gloss": "Quem aponta culpa no tribunal."
+   },
+   {
+    "term": "encargo",
+    "gloss": "Função, cargo."
+   },
+   {
+    "term": "desatou",
+    "gloss": "Soltou-se."
+   }
+  ],
+  "structure": [
+   {
+    "label": "Pedido",
+    "evidenceRef": "Salmos 109:1–3"
+   },
+   {
+    "label": "Amor pago com ódio",
+    "evidenceRef": "Salmos 109:4–5"
+   },
+   {
+    "label": "Juízo pedido",
+    "evidenceRef": "Salmos 109:6–8"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "causa",
+    "text": "Pede que Deus fale pois a boca dos ímpios se desatou.",
+    "marker": "Pois",
+    "evidenceRef": "Salmos 109:2"
+   },
+   {
+    "kind": "contraste",
+    "text": "Viram adversários; ele, entretanto, ora.",
+    "marker": "entretanto",
+    "evidenceRef": "Salmos 109:4"
+   },
+   {
+    "kind": "contraste",
+    "text": "Pagam o amor com ódio.",
+    "marker": null,
+    "evidenceRef": "Salmos 109:5"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "Atos 1:20",
+    "bridge": "Outro tome o seu encargo"
+   },
+   {
+    "ref": "Mateus 5:44",
+    "bridge": "Orai pelos que vos perseguem"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "Davi provocou os ataques.",
+    "why": "\"me atacam sem causa\" (109:3)."
+   },
+   {
+    "text": "Davi respondeu com ódio.",
+    "why": "\"eu, entretanto, oro\" (109:4)."
+   },
+   {
+    "text": "Os inimigos pagaram o bem com o bem.",
+    "why": "\"Retribuíram-me o bem com o mal\" (109:5)."
+   }
+  ],
+  "centralInsight": "Acusação e oração imprecatoria: o pobre e necessitado ainda louva no meio da assembleia.",
+  "anchorQuestion": "Como entregar a Deus uma injustiça em vez de vingar-se?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Salmos 109:3, Davi é atacado sem ter dado motivo.",
+   "verseRef": "Salmos 109:3",
+   "correctOptionId": "true",
+   "evidenceSpan": "me atacam sem causa",
+   "feedbackCorrect": "Injustiça pura.",
+   "feedbackWrong": {
+    "false": "O verso diz isso."
+   },
+   "hint": "Repare na causa do ataque.",
+   "learningObjective": "Julgar uma afirmação pelo texto (109:3).",
+   "evidence": [
+    "Salmos 109:3"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Salmos 109:2, toque como é a língua dos ímpios.",
+   "verseRef": "Salmos 109:2",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Segundo Salmos 109:1, ó Deus.",
-      "verseRef": "Salmos 109:1",
-      "correctOptionId": "true",
-      "evidenceSpan": "Ó Deus",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
-      "feedbackWrong": {
-        "false": "Releia o versículo: o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 109:1 afirma.",
-      "evidence": [
-        "Salmos 109:1"
-      ]
+     "id": "a",
+     "text": "boca"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Salmos 109:1, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Salmos 109:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Deus"
-        },
-        {
-          "id": "b",
-          "text": "quem"
-        },
-        {
-          "id": "c",
-          "text": "louvo"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Deus",
-      "feedbackCorrect": "O versículo destaca «Deus».",
-      "feedbackWrong": {
-        "b": "Não é o alvo.",
-        "c": "Não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Salmos 109:1"
-      ]
+     "id": "b",
+     "text": "mentirosa"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Salmos 109:3, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 109:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "Cercam-me com palavras odiosas e me atacam sem"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer orante no texto"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de louvar o Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Cercam-me com palavras odiosas e me atacam sem",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Salmos 109:3"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Salmos 109:1 na ordem do texto.",
-      "verseRef": "Salmos 109:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Ó Deus"
-        },
-        {
-          "id": "b",
-          "text": "a quem louvo"
-        },
-        {
-          "id": "c",
-          "text": "não te cales"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Ó Deus",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Salmos 109:1"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Salmos 109:4, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 109:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "causa"
-        },
-        {
-          "id": "b",
-          "text": "Deus"
-        },
-        {
-          "id": "c",
-          "text": "quem"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "causa",
-      "feedbackCorrect": "A palavra do versículo é «causa».",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Salmos 109:4"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Salmos 109:1 comunica que se liga a este contexto.",
-      "verseRef": "Salmos 109:1",
-      "passageA": {
-        "ref": "Salmos 109:1"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Ó Deus do meu louvor, não te cales; cercaram-me com palavras de ódio. Livra-me."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Oração ligada ao salmo"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda oração"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Ó",
-      "feedbackCorrect": "O versículo conversa com o contexto do salmo.",
-      "feedbackWrong": {
-        "b": "O salmo chama à oração, não à fuga.",
-        "c": "O texto fala a Deus, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Salmos 109:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Salmos 109:2, o marcador Pois une ideias no fluxo do texto.",
-      "verseRef": "Salmos 109:2",
-      "correctOptionId": "true",
-      "evidenceSpan": "Pois",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
-      "feedbackWrong": {
-        "false": "Releia o versículo: o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 109:2 afirma.",
-      "evidence": [
-        "Salmos 109:2"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Salmos 109:2, toque a palavra que marca a relação no texto.",
-      "verseRef": "Salmos 109:2",
-      "options": [
-        {
-          "id": "a",
-          "text": "Pois"
-        },
-        {
-          "id": "b",
-          "text": "boca"
-        },
-        {
-          "id": "c",
-          "text": "dos"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Pois",
-      "feedbackCorrect": "O versículo destaca «Pois».",
-      "feedbackWrong": {
-        "b": "Não é o alvo.",
-        "c": "Não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Salmos 109:2"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Segundo Salmos 109:4, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 109:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto liga a ação de Deus ao orante"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer orante no texto"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de louvar o Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Por causa do meu amor eles se tornam",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Salmos 109:4"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "O texto mostra avança o movimento deste salmo.",
-      "verseRef": "Salmos 109:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Ó deus a quem louvo não"
-        },
-        {
-          "id": "b",
-          "text": "Pois a boca dos ímpios"
-        },
-        {
-          "id": "c",
-          "text": "Cercam-me com palavras odiosas e me"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Ó",
-      "feedbackCorrect": "Os movimentos seguem a ordem do salmo.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do salmo.",
-      "evidence": [
-        "Salmos 109:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Salmos 109:3, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 109:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "Cercam-me"
-        },
-        {
-          "id": "b",
-          "text": "Deus"
-        },
-        {
-          "id": "c",
-          "text": "quem"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Cercam-me",
-      "feedbackCorrect": "A palavra do versículo é «Cercam-me».",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Salmos 109:3"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Salmos 109:1 a Salmos 27:1.",
-      "verseRef": "Salmos 109:1",
-      "passageA": {
-        "ref": "Salmos 109:1"
-      },
-      "passageB": {
-        "ref": "Salmos 27:1"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Luz e salvação"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de oração"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Ó",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o salmo a outro texto.",
-      "evidence": [
-        "Salmos 109:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "O salmo permite concluir que Deus está ausente e indiferente ao orante.",
-      "verseRef": "Salmos 109:8",
-      "correctOptionId": "false",
-      "evidenceSpan": "Sejam",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
-      "feedbackWrong": {
-        "true": "Releia o versículo: o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 109:8 afirma.",
-      "evidence": [
-        "Salmos 109:8"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Salmos 109:8, toque o trecho que sustenta a leitura do salmo.",
-      "verseRef": "Salmos 109:8",
-      "options": [
-        {
-          "id": "a",
-          "text": "Sejam"
-        },
-        {
-          "id": "b",
-          "text": "breves"
-        },
-        {
-          "id": "c",
-          "text": "seus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Sejam",
-      "feedbackCorrect": "O versículo destaca «Sejam».",
-      "feedbackWrong": {
-        "b": "Não é o alvo.",
-        "c": "Não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Salmos 109:8"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Segundo Salmos 109:5, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 109:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto liga a ação de Deus ao orante"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer orante no texto"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de louvar o Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Retribuíram-me o bem com o mal e o",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Salmos 109:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência mostra a lógica do salmo.",
-      "verseRef": "Salmos 109:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "O orante apresenta sua situação a Deus"
-        },
-        {
-          "id": "b",
-          "text": "O texto afirma a ação ou o caráter de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Surge confiança, louvor ou pedido final"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Ó",
-      "feedbackCorrect": "A lógica vai da situação à resposta de fé.",
-      "feedbackWrong": {
-        "default": "Comece pela situação do orante."
-      },
-      "hint": "Do clamor à confiança.",
-      "learningObjective": "Ver o encadeamento do salmo.",
-      "evidence": [
-        "Salmos 109:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Salmos 109:5, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 109:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "Retribuíram-me"
-        },
-        {
-          "id": "b",
-          "text": "Deus"
-        },
-        {
-          "id": "c",
-          "text": "quem"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Retribuíram-me",
-      "feedbackCorrect": "A palavra do versículo é «Retribuíram-me».",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Salmos 109:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Salmos 109:1 a Salmos 90:1.",
-      "verseRef": "Salmos 109:1",
-      "passageA": {
-        "ref": "Salmos 109:1"
-      },
-      "passageB": {
-        "ref": "Salmos 90:1"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Morada em todas as gerações"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de oração"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Ó",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o salmo a outro texto.",
-      "evidence": [
-        "Salmos 109:1"
-      ]
+     "id": "c",
+     "text": "enganadores"
     }
-  ]
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "com uma língua mentirosa",
+   "feedbackCorrect": "Ataque com palavras.",
+   "feedbackWrong": {
+    "a": "\"Boca\" se desatou.",
+    "c": "\"Enganadores\" são eles."
+   },
+   "hint": "Compare com a boca que se desatou.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (109:2).",
+   "evidence": [
+    "Salmos 109:2"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Salmos 109:5, como pagaram o amor de Davi?",
+   "verseRef": "Salmos 109:5",
+   "options": [
+    {
+     "id": "a",
+     "text": "Honrando-o"
+    },
+    {
+     "id": "b",
+     "text": "Premiando-o"
+    },
+    {
+     "id": "c",
+     "text": "Servindo-o"
+    },
+    {
+     "id": "d",
+     "text": "Odiando-o"
+    }
+   ],
+   "correctOptionId": "d",
+   "evidenceSpan": "o amor com ódio",
+   "feedbackCorrect": "Ingratidão.",
+   "feedbackWrong": {
+    "a": "Não honraram.",
+    "b": "Não premiaram.",
+    "c": "Não serviram."
+   },
+   "hint": "Pense no bem pago com o mal.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (109:5).",
+   "evidence": [
+    "Salmos 109:5"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Salmos 109:2 na ordem do texto.",
+   "verseRef": "Salmos 109:2",
+   "options": [
+    {
+     "id": "a",
+     "text": "falam contra mim"
+    },
+    {
+     "id": "b",
+     "text": "Pois a boca dos ímpios e dos enganadores se desatou contra mim"
+    },
+    {
+     "id": "c",
+     "text": "com uma língua mentirosa"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "a",
+    "c"
+   ],
+   "evidenceSpan": "com uma língua mentirosa",
+   "feedbackCorrect": "Boca e língua.",
+   "feedbackWrong": {
+    "default": "A língua vem por último."
+   },
+   "hint": "Repare na fala dos inimigos.",
+   "learningObjective": "Reconhecer a sequência do texto (109:2).",
+   "evidence": [
+    "Salmos 109:2"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Salmos 109:1: \"Ó Deus, a quem ___, não te cales!\"",
+   "verseRef": "Salmos 109:1",
+   "options": [
+    {
+     "id": "a",
+     "text": "esqueço"
+    },
+    {
+     "id": "b",
+     "text": "acuso"
+    },
+    {
+     "id": "c",
+     "text": "louvo"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "Ó Deus, a quem louvo",
+   "feedbackCorrect": "Mesmo atacado, louva.",
+   "feedbackWrong": {
+    "a": "Esqueço inverte o sentido.",
+    "b": "Acuso muda o sentido."
+   },
+   "hint": "Lembre o pedido para Deus falar.",
+   "learningObjective": "Lembrar a palavra exata do versículo (109:1).",
+   "evidence": [
+    "Salmos 109:1"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Salmos 109:4 mostra?",
+   "verseRef": "Salmos 109:4",
+   "passageA": {
+    "ref": "Salmos 109:4"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "Muitos respondem ao ataque atacando de volta."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Davi responde com vingança"
+    },
+    {
+     "id": "b",
+     "text": "Davi foge e se cala"
+    },
+    {
+     "id": "c",
+     "text": "Davi responde com oração"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "eu, entretanto, oro",
+   "feedbackCorrect": "Oração no lugar da vingança.",
+   "feedbackWrong": {
+    "a": "Ele ora.",
+    "b": "Ele ora."
+   },
+   "hint": "Veja o \"entretanto\" de Davi.",
+   "learningObjective": "Ligar o versículo ao seu contexto (109:4).",
+   "evidence": [
+    "Salmos 109:4"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Salmos 109:4, em vez de revidar, Davi ora.",
+   "verseRef": "Salmos 109:4",
+   "correctOptionId": "true",
+   "evidenceSpan": "eu, entretanto, oro",
+   "feedbackCorrect": "Resposta de fé.",
+   "feedbackWrong": {
+    "false": "O verso diz isso."
+   },
+   "hint": "Repare na resposta de Davi.",
+   "learningObjective": "Julgar uma afirmação pelo texto (109:4).",
+   "evidence": [
+    "Salmos 109:4"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Salmos 109:6, toque quem deve estar à direita do ímpio.",
+   "verseRef": "Salmos 109:6",
+   "options": [
+    {
+     "id": "a",
+     "text": "ímpio"
+    },
+    {
+     "id": "b",
+     "text": "direita"
+    },
+    {
+     "id": "c",
+     "text": "acusador"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "um acusador esteja à sua direita",
+   "feedbackCorrect": "Juízo pedido.",
+   "feedbackWrong": {
+    "a": "\"Ímpio\" é suscitado.",
+    "b": "\"Direita\" é o lugar."
+   },
+   "hint": "Pense no tribunal.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (109:6).",
+   "evidence": [
+    "Salmos 109:6"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Em Salmos 109:3, com que os inimigos cercam Davi?",
+   "verseRef": "Salmos 109:3",
+   "options": [
+    {
+     "id": "a",
+     "text": "Palavras de ódio"
+    },
+    {
+     "id": "b",
+     "text": "Muros de pedra"
+    },
+    {
+     "id": "c",
+     "text": "Soldados armados"
+    },
+    {
+     "id": "d",
+     "text": "Cordas e laços"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "Cercam-me com palavras odiosas",
+   "feedbackCorrect": "Cerco verbal.",
+   "feedbackWrong": {
+    "b": "Não muros.",
+    "c": "Não soldados.",
+    "d": "Não cordas."
+   },
+   "hint": "Pense no ataque sem causa.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (109:3).",
+   "evidence": [
+    "Salmos 109:3"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Salmos 109:6–7?",
+   "verseRef": "Salmos 109:6–7",
+   "options": [
+    {
+     "id": "a",
+     "text": "Pede que seja condenado no juízo"
+    },
+    {
+     "id": "b",
+     "text": "Pede um acusador contra o ímpio"
+    },
+    {
+     "id": "c",
+     "text": "Que sua oração conte como pecado"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "a",
+    "c"
+   ],
+   "evidenceSpan": "que a sua oração seja considerada como pecado",
+   "feedbackCorrect": "Tribunal e sentença.",
+   "feedbackWrong": {
+    "default": "A oração vem por último."
+   },
+   "hint": "Pense no tribunal que vira condenação.",
+   "learningObjective": "Reconhecer a sequência do texto (109:6–7).",
+   "evidence": [
+    "Salmos 109:6–7"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Salmos 109:8: \"Sejam breves os seus ___ e que outro tome o seu encargo.\"",
+   "verseRef": "Salmos 109:8",
+   "options": [
+    {
+     "id": "a",
+     "text": "dias"
+    },
+    {
+     "id": "b",
+     "text": "cantos"
+    },
+    {
+     "id": "c",
+     "text": "jejuns"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "Sejam breves os seus dias",
+   "feedbackCorrect": "Fim do traidor.",
+   "feedbackWrong": {
+    "b": "Cantos muda o sentido.",
+    "c": "Jejuns muda o sentido."
+   },
+   "hint": "Lembre o encargo passado a outro.",
+   "learningObjective": "Lembrar a palavra exata do versículo (109:8).",
+   "evidence": [
+    "Salmos 109:8"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Salmos 109:4 a Mateus 5:44?",
+   "verseRef": "Salmos 109:4",
+   "passageA": {
+    "ref": "Salmos 109:4",
+    "text": "eu, entretanto, oro"
+   },
+   "passageB": {
+    "ref": "Mateus 5:44"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Orai pelos que vos perseguem"
+    },
+    {
+     "id": "b",
+     "text": "Odiai os inimigos"
+    },
+    {
+     "id": "c",
+     "text": "Vingai-vos logo"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "oro",
+   "feedbackCorrect": "Jesus ensina igual.",
+   "feedbackWrong": {
+    "b": "Orai.",
+    "c": "Não vingueis."
+   },
+   "hint": "Pense no Sermão do Monte sobre inimigos.",
+   "learningObjective": "Ligar o versículo ao seu contexto (109:4).",
+   "evidence": [
+    "Salmos 109:4",
+    "Mateus 5:44"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Salmos 109:5, os inimigos agradeceram o bem que Davi fez.",
+   "verseRef": "Salmos 109:5",
+   "correctOptionId": "false",
+   "evidenceSpan": "Retribuíram-me o bem com o mal",
+   "feedbackCorrect": "Pagaram com o mal.",
+   "feedbackWrong": {
+    "true": "Retribuíram com o mal."
+   },
+   "hint": "Repare no que deram em troca.",
+   "learningObjective": "Julgar uma afirmação pelo texto (109:5).",
+   "evidence": [
+    "Salmos 109:5"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Salmos 109:8, toque o que outro deve tomar.",
+   "verseRef": "Salmos 109:8",
+   "options": [
+    {
+     "id": "a",
+     "text": "dias"
+    },
+    {
+     "id": "b",
+     "text": "outro"
+    },
+    {
+     "id": "c",
+     "text": "encargo"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "que outro tome o seu encargo",
+   "feedbackCorrect": "O lugar passa adiante.",
+   "feedbackWrong": {
+    "a": "\"Dias\" serão breves.",
+    "b": "\"Outro\" é quem toma."
+   },
+   "hint": "Compare com os dias breves.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (109:8).",
+   "evidence": [
+    "Salmos 109:8"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura Salmos 109:4–5 sustenta?",
+   "verseRef": "Salmos 109:4–5",
+   "options": [
+    {
+     "id": "a",
+     "text": "Davi devolve o mal na mesma moeda"
+    },
+    {
+     "id": "b",
+     "text": "Os inimigos amam Davi de volta"
+    },
+    {
+     "id": "c",
+     "text": "Davi deixa de orar por tristeza"
+    },
+    {
+     "id": "d",
+     "text": "Davi responde ao ódio com oração"
+    }
+   ],
+   "correctOptionId": "d",
+   "evidenceSpan": "eu, entretanto, oro",
+   "feedbackCorrect": "Oração contra o ódio.",
+   "feedbackWrong": {
+    "a": "Ele ora.",
+    "b": "Eles odeiam.",
+    "c": "Ele ora."
+   },
+   "hint": "Pense no amor pago com ódio.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (109:4–5).",
+   "evidence": [
+    "Salmos 109:4–5"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de Salmos 109:7–8?",
+   "verseRef": "Salmos 109:7–8",
+   "options": [
+    {
+     "id": "a",
+     "text": "Que seus dias sejam breves"
+    },
+    {
+     "id": "b",
+     "text": "Que seja condenado no juízo"
+    },
+    {
+     "id": "c",
+     "text": "Que outro tome o seu encargo"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "a",
+    "c"
+   ],
+   "evidenceSpan": "que outro tome o seu encargo",
+   "feedbackCorrect": "Queda total.",
+   "feedbackWrong": {
+    "default": "O encargo vem por último."
+   },
+   "hint": "Pense na queda total do traidor.",
+   "learningObjective": "Reconhecer a sequência do texto (109:7–8).",
+   "evidence": [
+    "Salmos 109:7–8"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Salmos 109:3: \"Cercam-me com palavras ___ e me atacam sem causa.\"",
+   "verseRef": "Salmos 109:3",
+   "options": [
+    {
+     "id": "a",
+     "text": "doces"
+    },
+    {
+     "id": "b",
+     "text": "sábias"
+    },
+    {
+     "id": "c",
+     "text": "odiosas"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "palavras odiosas",
+   "feedbackCorrect": "Fala cheia de ódio.",
+   "feedbackWrong": {
+    "a": "Doces inverte o sentido.",
+    "b": "Sábias muda o sentido."
+   },
+   "hint": "Lembre a língua mentirosa.",
+   "learningObjective": "Lembrar a palavra exata do versículo (109:3).",
+   "evidence": [
+    "Salmos 109:3"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Salmos 109:8 a Atos 1:20?",
+   "verseRef": "Salmos 109:8",
+   "passageA": {
+    "ref": "Salmos 109:8",
+    "text": "que outro tome o seu encargo"
+   },
+   "passageB": {
+    "ref": "Atos 1:20"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Judas volta ao cargo"
+    },
+    {
+     "id": "b",
+     "text": "O cargo fica vazio"
+    },
+    {
+     "id": "c",
+     "text": "Outro toma o lugar de Judas"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "outro tome o seu encargo",
+   "feedbackCorrect": "Pedro cita o salmo.",
+   "feedbackWrong": {
+    "a": "Outro tomou.",
+    "b": "Foi preenchido."
+   },
+   "hint": "Pense na escolha de Matias.",
+   "learningObjective": "Ligar o versículo ao seu contexto (109:8).",
+   "evidence": [
+    "Salmos 109:8",
+    "Atos 1:20"
+   ]
+  }
+ ]
 }

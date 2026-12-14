@@ -1,709 +1,695 @@
 {
-  "study": {
-    "passageRef": "Deuteronômio 24:10–15",
-    "passages": [
-      {
-        "ref": "Deuteronômio 24:10–15"
-      }
-    ],
-    "context": "Cena de O penhor e o salário: o Senhor instrui Israel sobre culto, pureza e vida santa.",
-    "keyword": "Senhor",
-    "keywordGloss": "Nome ou título central neste trecho.",
-    "focusQuestion": "O que esta cena pede de você diante de Deus?",
-    "reflectionPrompts": [
-      "O penhor e o salário",
-      "Fidelidade",
-      "Decisão"
-    ],
-    "facts": [
-      {
-        "text": "Quando.",
-        "evidenceRef": "Deuteronômio 24:10",
-        "evidenceSpan": "Quando"
-      },
-      {
-        "text": "Ficarás.",
-        "evidenceRef": "Deuteronômio 24:11",
-        "evidenceSpan": "Ficarás"
-      },
-      {
-        "text": "Se.",
-        "evidenceRef": "Deuteronômio 24:12",
-        "evidenceSpan": "Se"
-      },
-      {
-        "text": "Ao.",
-        "evidenceRef": "Deuteronômio 24:13",
-        "evidenceSpan": "Ao"
-      },
-      {
-        "text": "Não.",
-        "evidenceRef": "Deuteronômio 24:14",
-        "evidenceSpan": "Não"
-      },
-      {
-        "text": "No.",
-        "evidenceRef": "Deuteronômio 24:15",
-        "evidenceSpan": "No"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "Senhor",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "Deus",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "terra",
-        "gloss": "Nome ou título central neste trecho."
-      }
-    ],
-    "structure": [
-      {
-        "label": "Quando você emprestar algo ao seu",
-        "evidenceRef": "Deuteronômio 24:10"
-      },
-      {
-        "label": "Ficarás do lado de fora",
-        "evidenceRef": "Deuteronômio 24:11"
-      },
-      {
-        "label": "Se ele for um homem pobre",
-        "evidenceRef": "Deuteronômio 24:12"
-      },
-      {
-        "label": "Ao pôr do sol certamente restituirás",
-        "evidenceRef": "Deuteronômio 24:13"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"Quando\".",
-        "marker": "Quando",
-        "evidenceRef": "Deuteronômio 24:10"
-      },
-      {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"para que\".",
-        "marker": "para que",
-        "evidenceRef": "Deuteronômio 24:13"
-      },
-      {
-        "kind": "causa",
-        "text": "O texto liga as partes com \"pois\".",
-        "marker": "pois",
-        "evidenceRef": "Deuteronômio 24:15"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "Atos 3:22",
-        "bridge": "Profeta como Moisés"
-      },
-      {
-        "ref": "Êxodo 20:2–3",
-        "bridge": "Eu sou o Senhor"
-      },
-      {
-        "ref": "Romanos 10:6–8",
-        "bridge": "A palavra está perto"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O culto é só formalidade; o Senhor não se importa com o detalhe.",
-        "why": "O texto detalha oferta, sangue e altar com precisão."
-      },
-      {
-        "text": "Qualquer animal ou gesto serve, mesmo contra a regra do texto.",
-        "why": "Há exigências claras: sem defeito, lugar e rito definidos."
-      },
-      {
-        "text": "Santidade é só sentimento, sem distinção prática.",
-        "why": "O texto exige distinguir limpo e imundo, santo e profano."
-      }
-    ],
-    "centralInsight": "O Senhor ouve o clamor de quem espera o salário e o manto de noite.",
-    "anchorQuestion": "O que Deuteronômio 24:10 destaca neste trecho?"
+ "study": {
+  "passageRef": "Deuteronômio 24:10–15",
+  "passages": [
+   {
+    "ref": "Deuteronômio 24:10–15"
+   }
+  ],
+  "context": "A lei protege quem deve e quem trabalha: o credor não invade a casa, devolve a capa à noite e paga o salário no mesmo dia.",
+  "keyword": "penhor",
+  "keywordGloss": "Objeto deixado como garantia de uma dívida.",
+  "focusQuestion": "Quem depende de você para dormir em paz hoje?",
+  "reflectionPrompts": [
+   "O credor do lado de fora",
+   "A capa à noite",
+   "O salário no dia"
+  ],
+  "facts": [
+   {
+    "text": "O credor não entra na casa.",
+    "evidenceRef": "Deuteronômio 24:10",
+    "evidenceSpan": "não entrará em sua casa"
+   },
+   {
+    "text": "O credor espera do lado de fora.",
+    "evidenceRef": "Deuteronômio 24:11",
+    "evidenceSpan": "Ficarás do lado de fora"
+   },
+   {
+    "text": "A capa volta ao pôr do sol.",
+    "evidenceRef": "Deuteronômio 24:13",
+    "evidenceSpan": "Ao pôr do sol"
+   },
+   {
+    "text": "O salário é pago no mesmo dia.",
+    "evidenceRef": "Deuteronômio 24:15",
+    "evidenceSpan": "No seu dia"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "penhor",
+    "gloss": "Garantia de uma dívida."
+   },
+   {
+    "term": "capa",
+    "gloss": "Manto que servia de coberta."
+   },
+   {
+    "term": "oprimirás",
+    "gloss": "Esmagar quem é fraco."
+   }
+  ],
+  "structure": [
+   {
+    "label": "O penhor e a casa",
+    "evidenceRef": "Deuteronômio 24:10–11"
+   },
+   {
+    "label": "A capa do pobre",
+    "evidenceRef": "Deuteronômio 24:12–13"
+   },
+   {
+    "label": "O salário do trabalhador",
+    "evidenceRef": "Deuteronômio 24:14–15"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "propósito",
+    "text": "A capa volta para que o pobre durma.",
+    "marker": "para que",
+    "evidenceRef": "Deuteronômio 24:13"
+   },
+   {
+    "kind": "causa",
+    "text": "Paga-se no dia, pois ele é pobre.",
+    "marker": "pois",
+    "evidenceRef": "Deuteronômio 24:15"
+   },
+   {
+    "kind": "propósito",
+    "text": "Paga-se para que ele não clame contra você.",
+    "marker": "para que",
+    "evidenceRef": "Deuteronômio 24:15"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "Tiago 5:4",
+    "bridge": "O salário retido clama"
+   },
+   {
+    "ref": "Êxodo 22:26",
+    "bridge": "Capa devolvida ao pôr do sol"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "O credor pode entrar e escolher o penhor.",
+    "why": "\"Ficarás do lado de fora\" (24:11)."
+   },
+   {
+    "text": "O salário pode esperar.",
+    "why": "\"No seu dia\" (24:15)."
+   },
+   {
+    "text": "Só o irmão tem direitos.",
+    "why": "Vale também para o estrangeiro (24:14)."
+   }
+  ],
+  "centralInsight": "O Senhor ouve o clamor de quem espera o salário e o manto de noite.",
+  "anchorQuestion": "Por que Deus se importa com a capa e o salário do pobre?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Deuteronômio 24:11, o credor esperava fora, e o devedor trazia o penhor.",
+   "verseRef": "Deuteronômio 24:11",
+   "correctOptionId": "true",
+   "evidenceSpan": "Ficarás do lado de fora",
+   "feedbackCorrect": "O devedor não é humilhado.",
+   "feedbackWrong": {
+    "false": "O verso diz isso."
+   },
+   "hint": "Veja onde o credor fica.",
+   "learningObjective": "Julgar uma afirmação pelo texto (24:11).",
+   "evidence": [
+    "Deuteronômio 24:11"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Deuteronômio 24:13, toque o que se devolve ao pobre ao pôr do sol.",
+   "verseRef": "Deuteronômio 24:13",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Em Deuteronômio 24:10, o texto inclui Quando.",
-      "verseRef": "Deuteronômio 24:10",
-      "correctOptionId": "true",
-      "evidenceSpan": "Quando",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Deuteronômio 24:10 afirma.",
-      "evidence": [
-        "Deuteronômio 24:10"
-      ]
+     "id": "a",
+     "text": "sol"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Deuteronômio 24:10, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Deuteronômio 24:10",
-      "options": [
-        {
-          "id": "a",
-          "text": "você"
-        },
-        {
-          "id": "b",
-          "text": "emprestar"
-        },
-        {
-          "id": "c",
-          "text": "algo"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "você",
-      "feedbackCorrect": "O versículo destaca você.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Deuteronômio 24:10"
-      ]
+     "id": "b",
+     "text": "justiça"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Deuteronômio 24:12, o que o texto apresenta com clareza.",
-      "verseRef": "Deuteronômio 24:12",
-      "options": [
-        {
-          "id": "a",
-          "text": "Se"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total sem nenhuma fala"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer personagem"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de agir no relato"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Se",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Deuteronômio 24:12"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Deuteronômio 24:11 na ordem do texto.",
-      "verseRef": "Deuteronômio 24:11",
-      "options": [
-        {
-          "id": "a",
-          "text": "Ficarás do lado"
-        },
-        {
-          "id": "b",
-          "text": "fora"
-        },
-        {
-          "id": "c",
-          "text": "a quem emprestaste aí trará o penhor para ti"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Ficarás do lado",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Deuteronômio 24:11"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Deuteronômio 24:13, complete a palavra que o texto usa com peso.",
-      "verseRef": "Deuteronômio 24:13",
-      "options": [
-        {
-          "id": "a",
-          "text": "certamente"
-        },
-        {
-          "id": "b",
-          "text": "Quando"
-        },
-        {
-          "id": "c",
-          "text": "você"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "certamente",
-      "feedbackCorrect": "A palavra do versículo é certamente.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Deuteronômio 24:13"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Deuteronômio 24:10 comunica que se liga a este contexto.",
-      "verseRef": "Deuteronômio 24:10",
-      "passageA": {
-        "ref": "Deuteronômio 24:10"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Cena de O penhor e o salário: o Senhor instrui Israel sobre culto, pureza e vida santa."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Relato ligado ao contexto"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Quando",
-      "feedbackCorrect": "O versículo conversa com o contexto da cena.",
-      "feedbackWrong": {
-        "b": "O texto chama a enfrentar, não a fugir.",
-        "c": "O texto fala no meio da história, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Deuteronômio 24:10"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Deuteronômio 24:10, a palavra Quando liga ideias no fluxo do texto.",
-      "verseRef": "Deuteronômio 24:10",
-      "correctOptionId": "true",
-      "evidenceSpan": "Quando",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Deuteronômio 24:10 afirma.",
-      "evidence": [
-        "Deuteronômio 24:10"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Deuteronômio 24:10, toque a palavra que marca a relação no texto.",
-      "verseRef": "Deuteronômio 24:10",
-      "options": [
-        {
-          "id": "a",
-          "text": "Quando"
-        },
-        {
-          "id": "b",
-          "text": "você"
-        },
-        {
-          "id": "c",
-          "text": "emprestar"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Quando",
-      "feedbackCorrect": "O versículo destaca Quando.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Deuteronômio 24:10"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Segundo Deuteronômio 24:13, o que o texto apresenta com clareza.",
-      "verseRef": "Deuteronômio 24:13",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto afirma que ao pôr do sol, certamente restituirás a capa para que ele durma"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Se",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Deuteronômio 24:13"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Como avança o movimento desta cena.",
-      "verseRef": "Deuteronômio 24:10",
-      "options": [
-        {
-          "id": "a",
-          "text": "Quando você emprestar algo ao seu"
-        },
-        {
-          "id": "b",
-          "text": "Ficarás do lado de fora"
-        },
-        {
-          "id": "c",
-          "text": "Se ele for um homem pobre"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Quando",
-      "feedbackCorrect": "Os movimentos seguem a ordem do texto.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do texto.",
-      "evidence": [
-        "Deuteronômio 24:10"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Deuteronômio 24:12, complete a palavra que o texto usa com peso.",
-      "verseRef": "Deuteronômio 24:12",
-      "options": [
-        {
-          "id": "a",
-          "text": "homem"
-        },
-        {
-          "id": "b",
-          "text": "Quando"
-        },
-        {
-          "id": "c",
-          "text": "você"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "homem",
-      "feedbackCorrect": "A palavra do versículo é homem.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Deuteronômio 24:12"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Deuteronômio 24:10 a Atos 3:22.",
-      "verseRef": "Deuteronômio 24:10",
-      "passageA": {
-        "ref": "Deuteronômio 24:10"
-      },
-      "passageB": {
-        "ref": "Atos 3:22"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Profeta como Moisés"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Quando",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Deuteronômio 24:10"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "O texto permite concluir que Deus está ausente e indiferente.",
-      "verseRef": "Deuteronômio 24:15",
-      "correctOptionId": "false",
-      "evidenceSpan": "No",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Deuteronômio 24:15 afirma.",
-      "evidence": [
-        "Deuteronômio 24:15"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Deuteronômio 24:15, toque o trecho que sustenta a leitura do texto.",
-      "verseRef": "Deuteronômio 24:15",
-      "options": [
-        {
-          "id": "a",
-          "text": "seu"
-        },
-        {
-          "id": "b",
-          "text": "dia"
-        },
-        {
-          "id": "c",
-          "text": "você"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "seu",
-      "feedbackCorrect": "O versículo destaca seu.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Deuteronômio 24:15"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Segundo Deuteronômio 24:14, o que o texto apresenta com clareza.",
-      "verseRef": "Deuteronômio 24:14",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto afirma que não oprimirás o trabalhador pobre e necessitado, seja ele teu"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Não",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Deuteronômio 24:14"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência mostra a lógica do texto.",
-      "verseRef": "Deuteronômio 24:10",
-      "options": [
-        {
-          "id": "a",
-          "text": "A cena apresenta a situação"
-        },
-        {
-          "id": "b",
-          "text": "Alguém age ou decide no relato"
-        },
-        {
-          "id": "c",
-          "text": "O trecho chega ao desfecho"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Quando",
-      "feedbackCorrect": "A lógica vai da situação ao desfecho.",
-      "feedbackWrong": {
-        "default": "Comece pela situação do relato."
-      },
-      "hint": "Da situação ao desfecho.",
-      "learningObjective": "Ver o encadeamento do texto.",
-      "evidence": [
-        "Deuteronômio 24:10"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Deuteronômio 24:14, complete a palavra que o texto usa com peso.",
-      "verseRef": "Deuteronômio 24:14",
-      "options": [
-        {
-          "id": "a",
-          "text": "oprimirás"
-        },
-        {
-          "id": "b",
-          "text": "Quando"
-        },
-        {
-          "id": "c",
-          "text": "você"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "oprimirás",
-      "feedbackCorrect": "A palavra do versículo é oprimirás.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Deuteronômio 24:14"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Deuteronômio 24:10 a Êxodo 20:2–3.",
-      "verseRef": "Deuteronômio 24:10",
-      "passageA": {
-        "ref": "Deuteronômio 24:10"
-      },
-      "passageB": {
-        "ref": "Êxodo 20:2–3"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Eu sou o Senhor"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Quando",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Deuteronômio 24:10"
-      ]
+     "id": "c",
+     "text": "capa"
     }
-  ]
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "restituirás a capa",
+   "feedbackCorrect": "A capa aquece o pobre.",
+   "feedbackWrong": {
+    "a": "O sol marca a hora.",
+    "b": "Justiça é o juízo de Deus."
+   },
+   "hint": "Pense no que aquece o pobre à noite.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (24:13).",
+   "evidence": [
+    "Deuteronômio 24:13"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Deuteronômio 24:14, quem não devia ser oprimido?",
+   "verseRef": "Deuteronômio 24:14",
+   "options": [
+    {
+     "id": "a",
+     "text": "Só o trabalhador que fosse irmão"
+    },
+    {
+     "id": "b",
+     "text": "O trabalhador pobre, irmão ou estrangeiro"
+    },
+    {
+     "id": "c",
+     "text": "Só o rico que emprestasse dinheiro"
+    },
+    {
+     "id": "d",
+     "text": "Só os levitas das cidades"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "seja ele teu irmão ou um estrangeiro",
+   "feedbackCorrect": "A proteção vale para todos.",
+   "feedbackWrong": {
+    "a": "Inclui o estrangeiro.",
+    "c": "O rico não é o foco.",
+    "d": "Levitas não aparecem."
+   },
+   "hint": "Veja quem o verso inclui.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (24:14).",
+   "evidence": [
+    "Deuteronômio 24:14"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Deuteronômio 24:15 na ordem do texto.",
+   "verseRef": "Deuteronômio 24:15",
+   "options": [
+    {
+     "id": "a",
+     "text": "pois ele é pobre e sua vida disso depende"
+    },
+    {
+     "id": "b",
+     "text": "No seu dia, você lhe dará o seu salário, antes do sol se pôr"
+    },
+    {
+     "id": "c",
+     "text": "para que não clame contra você ao Senhor"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "a",
+    "c"
+   ],
+   "evidenceSpan": "sua vida disso depende",
+   "feedbackCorrect": "Ordem, motivo e risco.",
+   "feedbackWrong": {
+    "default": "O clamor fecha."
+   },
+   "hint": "Pense na pressa de quem depende do dia.",
+   "learningObjective": "Reconhecer a sequência do texto (24:15).",
+   "evidence": [
+    "Deuteronômio 24:15"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Deuteronômio 24:10: \"Quando você emprestar algo ao seu próximo, não entrará em sua casa para retirar o ___.\"",
+   "verseRef": "Deuteronômio 24:10",
+   "options": [
+    {
+     "id": "a",
+     "text": "filho"
+    },
+    {
+     "id": "b",
+     "text": "penhor"
+    },
+    {
+     "id": "c",
+     "text": "pão"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "para retirar o penhor",
+   "feedbackCorrect": "O credor não invade.",
+   "feedbackWrong": {
+    "a": "Filho não é garantia aqui.",
+    "c": "Pão não é o caso."
+   },
+   "hint": "Veja o que o homem traz para fora em 24:11.",
+   "learningObjective": "Lembrar a palavra exata do versículo (24:10).",
+   "evidence": [
+    "Deuteronômio 24:10"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Deuteronômio 24:12 mostra?",
+   "verseRef": "Deuteronômio 24:12",
+   "passageA": {
+    "ref": "Deuteronômio 24:12"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "O pobre deixou a capa como penhor."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "O credor não fica com ela à noite"
+    },
+    {
+     "id": "b",
+     "text": "O credor guarda a capa por um ano"
+    },
+    {
+     "id": "c",
+     "text": "A capa vira do credor para sempre"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "não ficarás com o seu penhor durante a noite",
+   "feedbackCorrect": "A noite do pobre é protegida.",
+   "feedbackWrong": {
+    "b": "Não há um ano.",
+    "c": "Ela volta."
+   },
+   "hint": "Veja o que acontece à noite.",
+   "learningObjective": "Ligar o versículo ao seu contexto (24:12).",
+   "evidence": [
+    "Deuteronômio 24:12"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Deuteronômio 24:13, devolver a capa é chamado de justiça diante do Senhor.",
+   "verseRef": "Deuteronômio 24:13",
+   "correctOptionId": "true",
+   "evidenceSpan": "isso será considerado justiça",
+   "feedbackCorrect": "A bondade é justiça.",
+   "feedbackWrong": {
+    "false": "O verso dá esse nome."
+   },
+   "hint": "Veja como Deus vê a devolução.",
+   "learningObjective": "Julgar uma afirmação pelo texto (24:13).",
+   "evidence": [
+    "Deuteronômio 24:13"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Deuteronômio 24:15, toque a quem o pobre clamaria se o salário atrasasse.",
+   "verseRef": "Deuteronômio 24:15",
+   "options": [
+    {
+     "id": "a",
+     "text": "salário"
+    },
+    {
+     "id": "b",
+     "text": "Senhor"
+    },
+    {
+     "id": "c",
+     "text": "sol"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "não clame contra você ao Senhor",
+   "feedbackCorrect": "Deus ouve o pobre.",
+   "feedbackWrong": {
+    "a": "O salário é a causa.",
+    "c": "O sol é a hora."
+   },
+   "hint": "Pense em quem ouve o clamor do trabalhador.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (24:15).",
+   "evidence": [
+    "Deuteronômio 24:15"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Em Deuteronômio 24:12–13, por que devolver a capa ao pôr do sol?",
+   "verseRef": "Deuteronômio 24:12–13",
+   "options": [
+    {
+     "id": "a",
+     "text": "Para que o credor fique livre dela"
+    },
+    {
+     "id": "b",
+     "text": "Para que a capa seque ao sol"
+    },
+    {
+     "id": "c",
+     "text": "Para que o pobre durma com ela"
+    },
+    {
+     "id": "d",
+     "text": "Para que o juiz confira a dívida"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "para que ele durma com ela",
+   "feedbackCorrect": "A noite pede a capa.",
+   "feedbackWrong": {
+    "a": "O credor não é o foco.",
+    "b": "Secar não é o motivo.",
+    "d": "Juiz não aparece."
+   },
+   "hint": "Veja o \"para que\" de 24:13.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (24:12–13).",
+   "evidence": [
+    "Deuteronômio 24:12–13"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Deuteronômio 24:10–11?",
+   "verseRef": "Deuteronômio 24:10–11",
+   "options": [
+    {
+     "id": "a",
+     "text": "Não entra na casa dele"
+    },
+    {
+     "id": "b",
+     "text": "Espera fora o penhor ser trazido"
+    },
+    {
+     "id": "c",
+     "text": "Alguém empresta ao próximo"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "a",
+    "b"
+   ],
+   "evidenceSpan": "aí trará o penhor para ti",
+   "feedbackCorrect": "Empréstimo, limite e espera.",
+   "feedbackWrong": {
+    "default": "A espera fecha."
+   },
+   "hint": "Pense na dignidade de quem deve.",
+   "learningObjective": "Reconhecer a sequência do texto (24:10–11).",
+   "evidence": [
+    "Deuteronômio 24:10–11"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Deuteronômio 24:14: \"Não ___ o trabalhador pobre e necessitado, seja ele teu irmão ou um estrangeiro que habita na tua terra e nas tuas cidades.\"",
+   "verseRef": "Deuteronômio 24:14",
+   "options": [
+    {
+     "id": "a",
+     "text": "pagarás"
+    },
+    {
+     "id": "b",
+     "text": "oprimirás"
+    },
+    {
+     "id": "c",
+     "text": "ensinarás"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "Não oprimirás o trabalhador",
+   "feedbackCorrect": "O fraco é protegido.",
+   "feedbackWrong": {
+    "a": "\"Não pagarás\" seria injustiça.",
+    "c": "Ensinar muda o sentido."
+   },
+   "hint": "Pense no abuso que o trabalhador sofre.",
+   "learningObjective": "Lembrar a palavra exata do versículo (24:14).",
+   "evidence": [
+    "Deuteronômio 24:14"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Deuteronômio 24:15 a Tiago 5:4?",
+   "verseRef": "Deuteronômio 24:15",
+   "passageA": {
+    "ref": "Deuteronômio 24:15",
+    "text": "No seu dia, você lhe dará o seu salário"
+   },
+   "passageB": {
+    "ref": "Tiago 5:4"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "O salário retido clama a Deus"
+    },
+    {
+     "id": "b",
+     "text": "O patrão paga quando quiser"
+    },
+    {
+     "id": "c",
+     "text": "Deus não ouve o trabalhador"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "lhe dará o seu salário",
+   "feedbackCorrect": "Tiago diz que o salário retido clama.",
+   "feedbackWrong": {
+    "b": "Não é quando quiser.",
+    "c": "Deus ouve."
+   },
+   "hint": "Veja o que Tiago diz do salário retido.",
+   "learningObjective": "Ligar o versículo ao seu contexto (24:15).",
+   "evidence": [
+    "Deuteronômio 24:15",
+    "Tiago 5:4"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Deuteronômio 24:15, atrasar o salário do pobre é só um detalhe sem peso diante de Deus.",
+   "verseRef": "Deuteronômio 24:15",
+   "correctOptionId": "false",
+   "evidenceSpan": "e haja em você pecado",
+   "feedbackCorrect": "O atraso é pecado.",
+   "feedbackWrong": {
+    "true": "O verso chama de pecado."
+   },
+   "hint": "Veja o que o atraso vira diante do Senhor.",
+   "learningObjective": "Julgar uma afirmação pelo texto (24:15).",
+   "evidence": [
+    "Deuteronômio 24:15"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Deuteronômio 24:13, toque o que o pobre faria pelo credor que devolve a capa.",
+   "verseRef": "Deuteronômio 24:13",
+   "options": [
+    {
+     "id": "a",
+     "text": "durma"
+    },
+    {
+     "id": "b",
+     "text": "abençoará"
+    },
+    {
+     "id": "c",
+     "text": "sol"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "ele te abençoará",
+   "feedbackCorrect": "O pobre responde com bênção.",
+   "feedbackWrong": {
+    "a": "\"Durma\" é o que ele faz.",
+    "c": "\"Sol\" é a hora."
+   },
+   "hint": "Pense na resposta de gratidão do pobre.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (24:13).",
+   "evidence": [
+    "Deuteronômio 24:13"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura Deuteronômio 24:14–15 sustenta?",
+   "verseRef": "Deuteronômio 24:14–15",
+   "options": [
+    {
+     "id": "a",
+     "text": "Deus ouve o pobre que depende do salário"
+    },
+    {
+     "id": "b",
+     "text": "O salário pode esperar o fim do mês"
+    },
+    {
+     "id": "c",
+     "text": "Só o irmão tem direito ao salário"
+    },
+    {
+     "id": "d",
+     "text": "O pobre não pode clamar a ninguém"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "sua vida disso depende",
+   "feedbackCorrect": "O pobre tem Deus como defensor.",
+   "feedbackWrong": {
+    "b": "É no dia.",
+    "c": "O estrangeiro também.",
+    "d": "Ele clama ao Senhor."
+   },
+   "hint": "Ligue o pobre de 24:14 ao clamor de 24:15.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (24:14–15).",
+   "evidence": [
+    "Deuteronômio 24:14–15"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de Deuteronômio 24:12–13?",
+   "verseRef": "Deuteronômio 24:12–13",
+   "options": [
+    {
+     "id": "a",
+     "text": "O pobre abençoa e há justiça"
+    },
+    {
+     "id": "b",
+     "text": "O pobre deixa a capa como penhor"
+    },
+    {
+     "id": "c",
+     "text": "A capa volta ao pôr do sol"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "c",
+    "a"
+   ],
+   "evidenceSpan": "ele te abençoará",
+   "feedbackCorrect": "Garantia, devolução e bênção.",
+   "feedbackWrong": {
+    "default": "A bênção fecha."
+   },
+   "hint": "Pense no que a devolução produz.",
+   "learningObjective": "Reconhecer a sequência do texto (24:12–13).",
+   "evidence": [
+    "Deuteronômio 24:12–13"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Deuteronômio 24:12: \"Se ele for um homem ___, não ficarás com o seu penhor durante a noite;\"",
+   "verseRef": "Deuteronômio 24:12",
+   "options": [
+    {
+     "id": "a",
+     "text": "rico"
+    },
+    {
+     "id": "b",
+     "text": "pobre"
+    },
+    {
+     "id": "c",
+     "text": "velho"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "um homem pobre",
+   "feedbackCorrect": "O pobre precisa da capa.",
+   "feedbackWrong": {
+    "a": "O rico tem outra coberta.",
+    "c": "A idade não é o critério."
+   },
+   "hint": "Pense em quem precisa da capa para dormir.",
+   "learningObjective": "Lembrar a palavra exata do versículo (24:12).",
+   "evidence": [
+    "Deuteronômio 24:12"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Deuteronômio 24:13 a Êxodo 22:26?",
+   "verseRef": "Deuteronômio 24:13",
+   "passageA": {
+    "ref": "Deuteronômio 24:13",
+    "text": "restituirás a capa para que ele durma com ela"
+   },
+   "passageB": {
+    "ref": "Êxodo 22:26"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Êxodo manda ficar com a capa"
+    },
+    {
+     "id": "b",
+     "text": "A mesma lei protege a capa"
+    },
+    {
+     "id": "c",
+     "text": "A capa é só do credor"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "restituirás a capa",
+   "feedbackCorrect": "Êxodo dá a mesma ordem.",
+   "feedbackWrong": {
+    "a": "Êxodo manda devolver.",
+    "c": "Ela volta ao pobre."
+   },
+   "hint": "Veja a lei da capa em Êxodo.",
+   "learningObjective": "Ligar o versículo ao seu contexto (24:13).",
+   "evidence": [
+    "Deuteronômio 24:13",
+    "Êxodo 22:26"
+   ]
+  }
+ ]
 }

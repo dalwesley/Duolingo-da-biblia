@@ -201,23 +201,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Israel"
+          "text": "Desfavorecida"
         },
         {
           "id": "b",
-          "text": "Desfavorecida"
+          "text": "Israel"
         },
         {
           "id": "c",
           "text": "filha"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Chame o nome dela de Desfavorecida",
       "feedbackCorrect": "O nome é Desfavorecida.",
       "feedbackWrong": {
-        "a": "Israel é o alvo do juízo.",
+        "b": "Israel é o alvo do juízo.",
         "c": "Filha descreve o nascimento, não o nome."
       },
       "hint": "Procure o nome ordenado.",
@@ -379,24 +379,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Fim eterno sem esperança"
-        },
-        {
-          "id": "b",
           "text": "Salvação só pelo arco"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Juízo virado em restauração"
+        },
+        {
+          "id": "c",
+          "text": "Fim eterno sem esperança"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "se dirá: Vós sois filhos do Deus vivo",
       "feedbackCorrect": "Os nomes de juízo não são a última palavra.",
       "feedbackWrong": {
-        "a": "Há Todavia e promessa.",
-        "b": "1:7: não pelo arco."
+        "a": "1:7: não pelo arco.",
+        "c": "Há Todavia e promessa."
       },
       "hint": "Compare juízo e promessa.",
       "learningObjective": "Ligar os nomes à restauração.",
@@ -454,7 +454,7 @@
       "options": [
         {
           "id": "a",
-          "text": "areia"
+          "text": "Todavia"
         },
         {
           "id": "b",
@@ -462,16 +462,16 @@
         },
         {
           "id": "c",
-          "text": "Todavia"
+          "text": "areia"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Todavia, o número dos filhos de Israel",
       "feedbackCorrect": "\"Todavia\" vira o juízo para a promessa.",
       "feedbackWrong": {
-        "a": "É a comparação.",
-        "b": "É a comparação."
+        "b": "É a comparação.",
+        "c": "É a comparação."
       },
       "hint": "Procure o marcador no início.",
       "learningObjective": "Reconhecer o contraste.",
@@ -494,29 +494,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Só promessa sem juízo"
+          "text": "Juízo nos nomes e promessa após o Todavia"
         },
         {
           "id": "b",
-          "text": "Judá também fica sem compaixão"
+          "text": "Só juízo, sem nenhuma virada no fim"
         },
         {
           "id": "c",
-          "text": "Juízo nos nomes e promessa depois do Todavia"
+          "text": "Só promessa, sem juízo algum antes"
         },
         {
           "id": "d",
-          "text": "Só juízo sem nenhuma virada"
+          "text": "Judá também fica sem compaixão alguma"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Todavia, o número dos filhos de Israel será como a areia do mar",
       "feedbackCorrect": "Nomes de juízo; Todavia vem a restauração.",
       "feedbackWrong": {
-        "a": "Há nomes de juízo.",
-        "b": "1:7: Judá recebe compaixão.",
-        "d": "Há Todavia."
+        "b": "Há Todavia.",
+        "c": "Há nomes de juízo.",
+        "d": "1:7: Judá recebe compaixão."
       },
       "hint": "Compare 1:6–9 com 1:10.",
       "learningObjective": "Relacionar juízo e esperança.",
@@ -604,7 +604,7 @@
         "a": "Não.",
         "c": "Não."
       },
-      "hint": "É a primeira palavra do versículo.",
+      "hint": "Vira de Israel sem compaixão para Judá, que Deus salvará.",
       "learningObjective": "Lembrar o marcador.",
       "evidence": [
         "Oséias 1:7"
@@ -633,7 +633,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Rejeição sem volta"
+          "text": "Salvação pelo arco"
         },
         {
           "id": "b",
@@ -641,7 +641,7 @@
         },
         {
           "id": "c",
-          "text": "Salvação pelo arco"
+          "text": "Rejeição sem volta"
         }
       ],
       "correctOptionId": "b",
@@ -649,8 +649,8 @@
       "evidenceSpan": "se dirá: Vós sois filhos do Deus vivo",
       "feedbackCorrect": "Paulo cita a virada de Não-meu-povo para povo.",
       "feedbackWrong": {
-        "a": "Há restauração.",
-        "c": "Não é pelo arco."
+        "a": "Não é pelo arco.",
+        "c": "Há restauração."
       },
       "hint": "Compare a restauração do povo.",
       "learningObjective": "Relacionar Oséias e Romanos.",
@@ -713,11 +713,11 @@
         },
         {
           "id": "b",
-          "text": "areia"
+          "text": "mar"
         },
         {
           "id": "c",
-          "text": "mar"
+          "text": "areia"
         }
       ],
       "correctOptionId": "a",
@@ -725,8 +725,8 @@
       "evidenceSpan": "filhos do Deus vivo",
       "feedbackCorrect": "Se dirá: filhos do Deus vivo.",
       "feedbackWrong": {
-        "b": "Areia é a comparação do número.",
-        "c": "Mar é a comparação do número."
+        "b": "Mar é a comparação do número.",
+        "c": "Areia é a comparação do número."
       },
       "hint": "Procure o que se dirá.",
       "learningObjective": "Sustentar a restauração.",
@@ -749,31 +749,31 @@
       "options": [
         {
           "id": "a",
-          "text": "Juízo real seguido de restauração prometida"
+          "text": "Só juízo, sem esperança nenhuma depois"
         },
         {
           "id": "b",
-          "text": "Os nomes não têm sentido"
+          "text": "Juízo real seguido de restauração prometida"
         },
         {
           "id": "c",
-          "text": "Salvação só por armas"
+          "text": "Os nomes dos filhos não têm sentido"
         },
         {
           "id": "d",
-          "text": "Só juízo sem esperança"
+          "text": "Salvação vem só por arco e espada"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "se dirá: Vós sois filhos do Deus vivo",
       "feedbackCorrect": "Deus anuncia juízo real e, ainda assim, restauração.",
       "feedbackWrong": {
-        "b": "Os nomes têm explicação.",
-        "c": "1:7 nega salvação pelo arco.",
-        "d": "Há Todavia."
+        "a": "Há Todavia.",
+        "c": "Os nomes têm explicação.",
+        "d": "1:7 nega salvação pelo arco."
       },
-      "hint": "Compare cada opção com 1:6–11.",
+      "hint": "Compare os nomes de juízo com a promessa de filhos do Deus vivo.",
       "learningObjective": "Escolher a interpretação sustentada.",
       "evidence": [
         "Oséias 1:10"
@@ -841,23 +841,23 @@
       "options": [
         {
           "id": "a",
-          "text": "distante"
+          "text": "vivo"
         },
         {
           "id": "b",
-          "text": "vivo"
+          "text": "distante"
         },
         {
           "id": "c",
           "text": "morto"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "filhos do Deus vivo",
       "feedbackCorrect": "Filhos do Deus vivo.",
       "feedbackWrong": {
-        "a": "O texto diz vivo.",
+        "b": "O texto diz vivo.",
         "c": "O texto diz vivo."
       },
       "hint": "É o adjetivo de Deus no fim da declaração.",
@@ -889,24 +889,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Rejeição final"
-        },
-        {
-          "id": "b",
           "text": "Outrora não povo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Povo sem Deus"
+        },
+        {
+          "id": "c",
+          "text": "Rejeição final"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Vós sois filhos do Deus vivo",
       "feedbackCorrect": "Nos dois textos, quem não era povo torna-se povo de Deus.",
       "feedbackWrong": {
-        "a": "Há restauração.",
-        "c": "Há Deus vivo."
+        "b": "Há Deus vivo.",
+        "c": "Há restauração."
       },
       "hint": "Compare a identidade restaurada.",
       "learningObjective": "Ligar Oséias e Pedro.",

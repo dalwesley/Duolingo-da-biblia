@@ -241,29 +241,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Somente a lenha seca"
+          "text": "Somente a lenha seca do altar de Elias"
         },
         {
           "id": "b",
-          "text": "O holocausto, a lenha, as pedras, a terra e a água"
+          "text": "Só os profetas de Baal no monte"
         },
         {
           "id": "c",
-          "text": "Apenas os jarros vazios"
+          "text": "Apenas os jarros vazios ao redor"
         },
         {
           "id": "d",
-          "text": "Só o povo ao redor"
+          "text": "O holocausto, a lenha, as pedras e a água"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "consumiu o holocausto, a lenha, as pedras, a terra e ainda lambeu a água",
       "feedbackCorrect": "Nada fica de fora: até a água do rego é lambida.",
       "feedbackWrong": {
         "a": "O texto lista bem mais do que a lenha.",
-        "c": "Os jarros não são o alvo do fogo.",
-        "d": "O povo vê e cai; não é consumido."
+        "b": "O povo vê e cai; não é consumido.",
+        "c": "Os jarros não são o alvo do fogo."
       },
       "hint": "Leia a lista completa do que o fogo consome.",
       "learningObjective": "Observar o alcance do fogo.",
@@ -575,35 +575,35 @@
       "difficulty": "caminhada",
       "type": "complete",
       "skill": "understand",
-      "question": "Em 1 Reis 18:37, que ação Elias pede duas vezes ao Senhor?",
-      "prompt": "Em 1 Reis 18:37, que ação Elias pede duas vezes ao Senhor?",
-      "cue": "Em 1 Reis 18:37, que ação Elias pede duas vezes ao Senhor?",
+      "question": "Em 1 Reis 18:37: \"a ti fizeste retroceder o ___ deles\".",
+      "prompt": "Em 1 Reis 18:37: \"a ti fizeste retroceder o ___ deles\".",
+      "cue": "Em 1 Reis 18:37: \"a ti fizeste retroceder o ___ deles\".",
       "verseRef": "1 Reis 18:37",
       "passageText": "Responde-me, Senhor, responde-me, para que este povo saiba que tu, Senhor, és Deus e que a ti fizeste retroceder o coração deles.",
-      "template": "___, Senhor, responde-me, para que este povo saiba que tu, Senhor, és Deus e que a ti fizeste retroceder o coração deles.",
+      "template": "Responde-me, Senhor, responde-me, para que este povo saiba que tu, Senhor, és Deus e que a ti fizeste retroceder o ___ deles.",
       "options": [
         {
           "id": "a",
-          "text": "Castiga-me"
+          "text": "rosto"
         },
         {
           "id": "b",
-          "text": "Responde-me"
+          "text": "caminho"
         },
         {
           "id": "c",
-          "text": "Esconde-me"
+          "text": "coração"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "Responde-me, Senhor, responde-me",
-      "feedbackCorrect": "A repetição \"Responde-me\" carrega a urgência da oração.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "retroceder o coração deles",
+      "feedbackCorrect": "Deus traz o coração do povo de volta.",
       "feedbackWrong": {
-        "a": "Não há pedido de castigo sobre si.",
-        "c": "Ele não pede esconderijo; pede resposta."
+        "a": "Rosto muda a palavra.",
+        "b": "Caminho muda a palavra."
       },
-      "hint": "É o verbo repetido no começo do verso.",
+      "hint": "Pense no povo que volta para Deus por dentro.",
       "learningObjective": "Lembrar a ação pedida na oração.",
       "evidence": [
         "1 Reis 18:37"
@@ -748,28 +748,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Elias busca fama pessoal acima do povo"
+          "text": "O Senhor se revela para que o povo o confesse"
         },
         {
           "id": "b",
-          "text": "O povo fica em dúvida após o sinal"
+          "text": "Elias busca fama pessoal acima do povo"
         },
         {
           "id": "c",
-          "text": "O Senhor se revela para que o povo saiba e confesse quem é Deus"
+          "text": "O povo fica em dúvida após o sinal"
         },
         {
           "id": "d",
-          "text": "O fogo cai sobre um altar fácil de incendiar"
+          "text": "O fogo cai sobre um altar fácil de queimar"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "O SENHOR é Deus! O SENHOR é Deus!",
       "feedbackCorrect": "Oração pelo conhecimento de Deus e confissão pública após o fogo.",
       "feedbackWrong": {
-        "a": "Ele ora para o povo saber e o coração voltar.",
-        "b": "O povo cai e exclama duas vezes.",
+        "b": "Ele ora para o povo saber e o coração voltar.",
+        "c": "O povo cai e exclama duas vezes.",
         "d": "A água três vezes torna o sinal inequívoco."
       },
       "hint": "Una o \"para que\" da oração com a exclamação do povo.",
@@ -816,7 +816,7 @@
       "feedbackWrong": {
         "default": "Comece por Levítico; depois Carmelo; por fim Hebreus."
       },
-      "hint": "Siga a ordem da história bíblica.",
+      "hint": "Pense no fogo do tabernáculo, no Carmelo e na carta aos Hebreus.",
       "learningObjective": "Ver o fogo do Senhor como fio bíblico.",
       "evidence": [
         "Levítico 9:24",

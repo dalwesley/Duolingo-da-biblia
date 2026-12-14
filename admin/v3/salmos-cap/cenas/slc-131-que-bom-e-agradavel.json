@@ -9,124 +9,126 @@
         "text": "Como é bom e agradável que os irmãos habitem unidos É como o óleo precioso sobre a cabeça, que desce para a barba, a barba de Arão, e desce até à gola das suas vestes. Como o orvalho do Hermom, que desce sobre os montes de Sião; porque ali o Senhor ordena a bênção e a vida para sempre."
       }
     ],
-    "context": "Oh! quão bom e quão suave é que os irmãos vivam em união; como o óleo sobre a cabeça.",
-    "keyword": "Senhor",
-    "keywordGloss": "Palavra central neste trecho do salmo.",
-    "focusQuestion": "Como este salmo orienta a sua oração hoje?",
+    "context": "Como é bom os irmãos viverem unidos: é como o óleo que desce sobre Arão e o orvalho do Hermom sobre Sião, onde Deus ordena a bênção.",
+    "keyword": "Hermom",
+    "keywordGloss": "Monte alto ao norte de Israel.",
+    "focusQuestion": "Com quem você precisa buscar unidade?",
     "reflectionPrompts": [
-      "Que bom e agradável",
-      "Confiança",
-      "Oração"
+      "Bom e agradável",
+      "Óleo sobre Arão",
+      "Orvalho do Hermom"
     ],
     "facts": [
       {
-        "text": "Como é bom e agradável que os irmãos.",
+        "text": "Bom é viver unido.",
         "evidenceRef": "Salmos 133:1",
-        "evidenceSpan": "Como é bom e agradável que os irmãos"
+        "evidenceSpan": "Como é bom e agradável que os irmãos habitem unidos"
       },
       {
-        "text": "É como o óleo precioso sobre a cabeça.",
+        "text": "Como óleo precioso.",
         "evidenceRef": "Salmos 133:2",
         "evidenceSpan": "É como o óleo precioso sobre a cabeça"
       },
       {
-        "text": "Como o orvalho do Hermom.",
+        "text": "Desce sobre Arão.",
+        "evidenceRef": "Salmos 133:2",
+        "evidenceSpan": "a barba de Arão"
+      },
+      {
+        "text": "Como orvalho do Hermom.",
         "evidenceRef": "Salmos 133:3",
         "evidenceSpan": "Como o orvalho do Hermom"
       },
       {
-        "text": "Como é bom e agradável que os irmãos.",
-        "evidenceRef": "Salmos 133:1",
-        "evidenceSpan": "Como é bom e agradável que os irmãos"
+        "text": "Ali Deus ordena a bênção.",
+        "evidenceRef": "Salmos 133:3",
+        "evidenceSpan": "ali o Senhor ordena a bênção"
       }
     ],
     "keyTerms": [
       {
-        "term": "Senhor",
-        "gloss": "Palavra central neste trecho do salmo."
+        "term": "precioso",
+        "gloss": "De grande valor."
       },
       {
-        "term": "agradável",
-        "gloss": "Termo que carrega o sentido deste salmo."
+        "term": "gola",
+        "gloss": "Borda da roupa no pescoço."
       },
       {
-        "term": "irmãos",
-        "gloss": "Termo que carrega o sentido deste salmo."
+        "term": "orvalho",
+        "gloss": "Gotas da madrugada."
       }
     ],
     "structure": [
       {
-        "label": "Como é bom e agradável que",
+        "label": "Bom e agradável",
         "evidenceRef": "Salmos 133:1"
       },
       {
-        "label": "É como o óleo precioso sobre",
+        "label": "Óleo sobre Arão",
         "evidenceRef": "Salmos 133:2"
       },
       {
-        "label": "Como o orvalho do hermom que",
+        "label": "Orvalho e bênção",
         "evidenceRef": "Salmos 133:3"
       }
     ],
     "relations": [
       {
         "kind": "causa",
-        "text": "O texto liga as partes com \"porque\".",
+        "text": "Porque ali Deus ordena a bênção.",
         "marker": "porque",
         "evidenceRef": "Salmos 133:3"
       },
       {
         "kind": "sequência",
-        "text": "O salmo avança na oração e no argumento.",
-        "marker": null,
+        "text": "O óleo desce da cabeça à gola.",
+        "marker": "desce",
         "evidenceRef": "Salmos 133:2"
+      },
+      {
+        "kind": "resultado",
+        "text": "Vida para sempre.",
+        "marker": null,
+        "evidenceRef": "Salmos 133:3"
       }
     ],
     "crossRefs": [
       {
-        "ref": "Salmos 121:2",
-        "bridge": "Socorro vem do Senhor",
-        "text": "O meu socorro vem do Senhor, que criou os céus e a terra."
+        "ref": "João 17:21",
+        "bridge": "Que todos sejam um",
+        "text": "Para que todos sejam um, assim como Tu, ó Pai, estás em mim e eu em Ti; que eles também sejam um em nós, para que o mundo creia que Tu me enviaste."
       },
       {
-        "ref": "Mateus 5:3",
-        "bridge": "Bem-aventurados os humildes",
-        "text": "Bem-aventurados os humildes de espírito, porque deles é o reino dos céus."
-      },
-      {
-        "ref": "Romanos 8:31",
-        "bridge": "Se Deus é por nós",
-        "text": "O que diremos, pois, diante dessas coisas? Se Deus está por nós, quem será contra nós?"
+        "ref": "Efésios 4:3",
+        "bridge": "Unidade do Espírito",
+        "text": "Esforcem-se diligentemente para preservar a unidade do Espírito no vínculo da paz."
       }
     ],
     "misreadings": [
       {
-        "text": "O salmo só fala de emoção humana, sem relação com Deus.",
-        "why": "O texto dirige-se a Deus e fala da sua ação."
+        "text": "Unidade é só ausência de briga.",
+        "why": "\"É como o óleo precioso\" (133:2)."
       },
       {
-        "text": "Tudo no trecho é ameaça sem esperança.",
-        "why": "Unidade abençoada: ali o Senhor ordena a vida para sempre."
+        "text": "A bênção vem por esforço humano.",
+        "why": "\"ali o Senhor ordena a bênção\" (133:3)."
       },
       {
-        "text": "O texto permite qualquer leitura, sem apoiar-se nas palavras.",
-        "why": "As afirmações do salmo são concretas e verificáveis no versículo."
+        "text": "A unidade é coisa sem valor.",
+        "why": "\"Como é bom e agradável\" (133:1)."
       }
     ],
     "centralInsight": "Unidade abençoada: ali o Senhor ordena a vida para sempre.",
-    "anchorQuestion": "O que Salmos 133:1 destaca neste salmo?",
+    "anchorQuestion": "Que atitude sua pode trazer unidade hoje?",
     "relatedVerses": [
       {
-        "reference": "Salmos 121:2",
-        "reason": "Socorro vem do Senhor"
+        "reference": "João 17:21",
+        "reason": "Que todos sejam um"
       },
       {
-        "reference": "Mateus 5:3",
-        "reason": "Bem-aventurados os humildes"
-      },
-      {
-        "reference": "Romanos 8:31",
-        "reason": "Se Deus é por nós"
+        "reference": "Efésios 4:3",
+        "reason": "Unidade do Espírito"
       }
     ]
   },
@@ -138,9 +140,9 @@
       "difficulty": "semente",
       "type": "true_false",
       "skill": "observe",
-      "question": "Segundo Salmos 133:1, como é bom e agradável que os irmãos.",
-      "prompt": "Segundo Salmos 133:1, como é bom e agradável que os irmãos.",
-      "cue": "Segundo Salmos 133:1, como é bom e agradável que os irmãos.",
+      "question": "Em Salmos 133:1, a união dos irmãos é boa e agradável.",
+      "prompt": "Em Salmos 133:1, a união dos irmãos é boa e agradável.",
+      "cue": "Em Salmos 133:1, a união dos irmãos é boa e agradável.",
       "verseRef": "Salmos 133:1",
       "passageText": "Como é bom e agradável que os irmãos habitem unidos",
       "options": [
@@ -155,13 +157,13 @@
       ],
       "correctOptionId": "true",
       "correctAnswer": "true",
-      "evidenceSpan": "Como é bom e agradável que os irmãos",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
+      "evidenceSpan": "Como é bom e agradável que os irmãos habitem unidos",
+      "feedbackCorrect": "União boa.",
       "feedbackWrong": {
-        "false": "Releia o versículo: o texto aponta outra direção."
+        "false": "O verso diz isso."
       },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 133:1 afirma.",
+      "hint": "Repare em como é a união.",
+      "learningObjective": "Julgar uma afirmação pelo texto (133:1).",
       "evidence": [
         "Salmos 133:1"
       ]
@@ -173,37 +175,37 @@
       "difficulty": "semente",
       "type": "find_in_text",
       "skill": "observe",
-      "question": "Em Salmos 133:1, toque quem ou o quê o versículo destaca.",
-      "prompt": "Em Salmos 133:1, toque quem ou o quê o versículo destaca.",
-      "cue": "Em Salmos 133:1, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Salmos 133:1",
-      "passageText": "Como é bom e agradável que os irmãos habitem unidos",
+      "question": "Em Salmos 133:2, toque de quem é a barba.",
+      "prompt": "Em Salmos 133:2, toque de quem é a barba.",
+      "cue": "Em Salmos 133:2, toque de quem é a barba.",
+      "verseRef": "Salmos 133:2",
+      "passageText": "É como o óleo precioso sobre a cabeça, que desce para a barba, a barba de Arão, e desce até à gola das suas vestes.",
       "options": [
         {
           "id": "a",
-          "text": "bom"
+          "text": "cabeça"
         },
         {
           "id": "b",
-          "text": "agradável"
+          "text": "gola"
         },
         {
           "id": "c",
-          "text": "irmãos"
+          "text": "Arão"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "bom",
-      "feedbackCorrect": "O versículo destaca «bom».",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "a barba de Arão",
+      "feedbackCorrect": "Sacerdote ungido.",
       "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
+        "a": "\"Cabeça\" recebe o óleo.",
+        "b": "\"Gola\" é onde chega."
       },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
+      "hint": "Compare com a gola das vestes.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (133:2).",
       "evidence": [
-        "Salmos 133:1"
+        "Salmos 133:2"
       ]
     },
     {
@@ -213,40 +215,40 @@
       "difficulty": "semente",
       "type": "choice",
       "skill": "observe",
-      "question": "Segundo Salmos 133:3, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Salmos 133:3, o que o texto apresenta com clareza.",
-      "cue": "Segundo Salmos 133:3, o que o texto apresenta com clareza.",
+      "question": "Segundo Salmos 133:3, sobre onde desce o orvalho?",
+      "prompt": "Segundo Salmos 133:3, sobre onde desce o orvalho?",
+      "cue": "Segundo Salmos 133:3, sobre onde desce o orvalho?",
       "verseRef": "Salmos 133:3",
       "passageText": "Como o orvalho do Hermom, que desce sobre os montes de Sião; porque ali o Senhor ordena a bênção e a vida para sempre.",
       "options": [
         {
           "id": "a",
-          "text": "Como o orvalho do Hermom"
+          "text": "As colinas de Sião"
         },
         {
           "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
+          "text": "Os campos do Egito"
         },
         {
           "id": "c",
-          "text": "A ausência de qualquer orante no texto"
+          "text": "As areias do deserto"
         },
         {
           "id": "d",
-          "text": "A proibição de louvar o Senhor"
+          "text": "As águas do mar Morto"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
-      "evidenceSpan": "Como o orvalho do Hermom",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
+      "evidenceSpan": "que desce sobre os montes de Sião",
+      "feedbackCorrect": "Bênção em Sião.",
       "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
+        "b": "Não Egito.",
+        "c": "Não deserto.",
+        "d": "Não mar Morto."
       },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
+      "hint": "Pense no monte alto do norte.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (133:3).",
       "evidence": [
         "Salmos 133:3"
       ]
@@ -258,41 +260,41 @@
       "difficulty": "semente",
       "type": "order",
       "skill": "observe",
-      "question": "Monte Salmos 133:1 na ordem do texto.",
-      "prompt": "Monte Salmos 133:1 na ordem do texto.",
-      "cue": "Monte Salmos 133:1 na ordem do texto.",
-      "verseRef": "Salmos 133:1",
-      "passageText": "Como é bom e agradável que os irmãos habitem unidos",
+      "question": "Monte Salmos 133:3 na ordem do texto.",
+      "prompt": "Monte Salmos 133:3 na ordem do texto.",
+      "cue": "Monte Salmos 133:3 na ordem do texto.",
+      "verseRef": "Salmos 133:3",
+      "passageText": "Como o orvalho do Hermom, que desce sobre os montes de Sião; porque ali o Senhor ordena a bênção e a vida para sempre.",
       "options": [
         {
           "id": "a",
-          "text": "Como é bom"
+          "text": "porque ali o Senhor ordena a bênção e a vida para sempre"
         },
         {
           "id": "b",
-          "text": "e agradável"
+          "text": "Como o orvalho do Hermom"
         },
         {
           "id": "c",
-          "text": "os irmãos habitem unidos"
+          "text": "que desce sobre os montes de Sião"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "b",
       "correctOrder": [
-        "a",
         "b",
-        "c"
+        "c",
+        "a"
       ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "Como é bom",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
+      "correctAnswer": "b,c,a",
+      "evidenceSpan": "porque ali o Senhor ordena a bênção e a vida para sempre",
+      "feedbackCorrect": "Orvalho e bênção.",
       "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
+        "default": "A bênção vem por último."
       },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
+      "hint": "Repare no orvalho e na bênção.",
+      "learningObjective": "Reconhecer a sequência do texto (133:3).",
       "evidence": [
-        "Salmos 133:1"
+        "Salmos 133:3"
       ]
     },
     {
@@ -302,36 +304,36 @@
       "difficulty": "semente",
       "type": "complete",
       "skill": "observe",
-      "question": "Em Salmos 133:1, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Salmos 133:1, complete a palavra que o texto usa com peso.",
-      "cue": "Em Salmos 133:1, complete a palavra que o texto usa com peso.",
+      "question": "Em Salmos 133:1: \"Como é bom e agradável que os ___ habitem unidos\"",
+      "prompt": "Em Salmos 133:1: \"Como é bom e agradável que os ___ habitem unidos\"",
+      "cue": "Em Salmos 133:1: \"Como é bom e agradável que os ___ habitem unidos\"",
       "verseRef": "Salmos 133:1",
       "passageText": "Como é bom e agradável que os irmãos habitem unidos",
-      "template": "Como é bom e ___ que os irmãos habitem unidos",
+      "template": "Como é bom e agradável que os ___ habitem unidos",
       "options": [
         {
           "id": "a",
-          "text": "agradável"
+          "text": "inimigos"
         },
         {
           "id": "b",
-          "text": "Como"
+          "text": "estranhos"
         },
         {
           "id": "c",
-          "text": "bom"
+          "text": "irmãos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "agradável",
-      "feedbackCorrect": "A palavra do versículo é «agradável».",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "que os irmãos habitem unidos",
+      "feedbackCorrect": "Família de fé.",
       "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
+        "a": "Inimigos inverte o sentido.",
+        "b": "Estranhos muda o sentido."
       },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
+      "hint": "Lembre o que é bom e agradável.",
+      "learningObjective": "Lembrar a palavra exata do versículo (133:1).",
       "evidence": [
         "Salmos 133:1"
       ]
@@ -343,45 +345,45 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Salmos 133:1 comunica que se liga a este contexto.",
-      "prompt": "O que Salmos 133:1 comunica que se liga a este contexto.",
-      "cue": "O que Salmos 133:1 comunica que se liga a este contexto.",
-      "verseRef": "Salmos 133:1",
-      "passageText": "Como é bom e agradável que os irmãos habitem unidos",
+      "question": "Diante disso, o que Salmos 133:2 mostra?",
+      "prompt": "Diante disso, o que Salmos 133:2 mostra?",
+      "cue": "Diante disso, o que Salmos 133:2 mostra?",
+      "verseRef": "Salmos 133:2",
+      "passageText": "É como o óleo precioso sobre a cabeça, que desce para a barba, a barba de Arão, e desce até à gola das suas vestes.",
       "passageA": {
-        "ref": "Salmos 133:1",
-        "text": "Como é bom e agradável que os irmãos habitem unidos"
+        "ref": "Salmos 133:2",
+        "text": "É como o óleo precioso sobre a cabeça, que desce para a barba, a barba de Arão, e desce até à gola das suas vestes."
       },
       "passageB": {
         "ref": "Contexto",
-        "text": "Oh! quão bom e quão suave é que os irmãos vivam em união; como o óleo sobre a cabeça."
+        "text": "Na unção do sacerdote, o óleo era derramado em abundância."
       },
       "options": [
         {
           "id": "a",
-          "text": "Oração ligada ao salmo"
+          "text": "A unidade é pouca coisa"
         },
         {
           "id": "b",
-          "text": "Fuga de toda oração"
+          "text": "A unidade é bênção que transborda"
         },
         {
           "id": "c",
-          "text": "Silêncio sem Deus"
+          "text": "O óleo era desperdício"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Como",
-      "feedbackCorrect": "O versículo conversa com o contexto do salmo.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "É como o óleo precioso sobre a cabeça",
+      "feedbackCorrect": "Bênção abundante.",
       "feedbackWrong": {
-        "b": "O salmo chama à oração, não à fuga.",
-        "c": "O texto fala a Deus, não de silêncio vazio."
+        "a": "É muito.",
+        "c": "É precioso."
       },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
+      "hint": "Veja até onde o óleo desce.",
+      "learningObjective": "Ligar o versículo ao seu contexto (133:2).",
       "evidence": [
-        "Salmos 133:1"
+        "Salmos 133:2"
       ]
     },
     {
@@ -391,9 +393,9 @@
       "difficulty": "caminhada",
       "type": "true_false",
       "skill": "understand",
-      "question": "Em Salmos 133:3, o marcador porque une ideias no fluxo do texto.",
-      "prompt": "Em Salmos 133:3, o marcador porque une ideias no fluxo do texto.",
-      "cue": "Em Salmos 133:3, o marcador porque une ideias no fluxo do texto.",
+      "question": "Em Salmos 133:3, Deus ordena a bênção onde há união.",
+      "prompt": "Em Salmos 133:3, Deus ordena a bênção onde há união.",
+      "cue": "Em Salmos 133:3, Deus ordena a bênção onde há união.",
       "verseRef": "Salmos 133:3",
       "passageText": "Como o orvalho do Hermom, que desce sobre os montes de Sião; porque ali o Senhor ordena a bênção e a vida para sempre.",
       "options": [
@@ -408,13 +410,13 @@
       ],
       "correctOptionId": "true",
       "correctAnswer": "true",
-      "evidenceSpan": "porque",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
+      "evidenceSpan": "ali o Senhor ordena a bênção",
+      "feedbackCorrect": "Bênção ordenada.",
       "feedbackWrong": {
-        "false": "Releia o versículo: o texto aponta outra direção."
+        "false": "O verso diz isso."
       },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 133:3 afirma.",
+      "hint": "Repare no lugar onde a bênção é ordenada.",
+      "learningObjective": "Julgar uma afirmação pelo texto (133:3).",
       "evidence": [
         "Salmos 133:3"
       ]
@@ -426,35 +428,35 @@
       "difficulty": "caminhada",
       "type": "find_in_text",
       "skill": "understand",
-      "question": "Em Salmos 133:3, toque a palavra que marca a relação no texto.",
-      "prompt": "Em Salmos 133:3, toque a palavra que marca a relação no texto.",
-      "cue": "Em Salmos 133:3, toque a palavra que marca a relação no texto.",
+      "question": "Em Salmos 133:3, toque de onde vem o orvalho.",
+      "prompt": "Em Salmos 133:3, toque de onde vem o orvalho.",
+      "cue": "Em Salmos 133:3, toque de onde vem o orvalho.",
       "verseRef": "Salmos 133:3",
       "passageText": "Como o orvalho do Hermom, que desce sobre os montes de Sião; porque ali o Senhor ordena a bênção e a vida para sempre.",
       "options": [
         {
           "id": "a",
-          "text": "porque"
+          "text": "Sião"
         },
         {
           "id": "b",
-          "text": "orvalho"
+          "text": "Hermom"
         },
         {
           "id": "c",
-          "text": "Hermom"
+          "text": "montes"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "porque",
-      "feedbackCorrect": "O versículo destaca «porque».",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "Como o orvalho do Hermom",
+      "feedbackCorrect": "Monte alto.",
       "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
+        "a": "\"Sião\" recebe.",
+        "c": "\"Montes\" recebem."
       },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
+      "hint": "Compare com os montes de Sião.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (133:3).",
       "evidence": [
         "Salmos 133:3"
       ]
@@ -466,42 +468,42 @@
       "difficulty": "caminhada",
       "type": "choice",
       "skill": "understand",
-      "question": "Segundo Salmos 133:3, o que o texto apresenta com clareza (cam).",
-      "prompt": "Segundo Salmos 133:3, o que o texto apresenta com clareza (cam).",
-      "cue": "Segundo Salmos 133:3, o que o texto apresenta com clareza (cam).",
-      "verseRef": "Salmos 133:3",
-      "passageText": "Como o orvalho do Hermom, que desce sobre os montes de Sião; porque ali o Senhor ordena a bênção e a vida para sempre.",
+      "question": "Em Salmos 133:2, até onde desce o óleo?",
+      "prompt": "Em Salmos 133:2, até onde desce o óleo?",
+      "cue": "Em Salmos 133:2, até onde desce o óleo?",
+      "verseRef": "Salmos 133:2",
+      "passageText": "É como o óleo precioso sobre a cabeça, que desce para a barba, a barba de Arão, e desce até à gola das suas vestes.",
       "options": [
         {
           "id": "a",
-          "text": "O texto liga a ação de Deus ao orante"
+          "text": "Até a pedra do altar"
         },
         {
           "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
+          "text": "Até a ponta dos pés"
         },
         {
           "id": "c",
-          "text": "A ausência de qualquer orante no texto"
+          "text": "Até a areia do chão"
         },
         {
           "id": "d",
-          "text": "A proibição de louvar o Senhor"
+          "text": "Até a borda da roupa"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Como o orvalho do Hermom",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
+      "evidenceSpan": "desce até à gola das suas vestes",
+      "feedbackCorrect": "Transborda.",
       "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
+        "a": "Não altar.",
+        "b": "Não pés.",
+        "c": "Não chão."
       },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
+      "hint": "Pense na barba de Arão.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (133:2).",
       "evidence": [
-        "Salmos 133:3"
+        "Salmos 133:2"
       ]
     },
     {
@@ -511,41 +513,41 @@
       "difficulty": "caminhada",
       "type": "order",
       "skill": "understand",
-      "question": "O texto mostra avança o movimento deste salmo.",
-      "prompt": "O texto mostra avança o movimento deste salmo.",
-      "cue": "O texto mostra avança o movimento deste salmo.",
-      "verseRef": "Salmos 133:1",
-      "passageText": "Como é bom e agradável que os irmãos habitem unidos",
+      "question": "Como avança Salmos 133:2–3?",
+      "prompt": "Como avança Salmos 133:2–3?",
+      "cue": "Como avança Salmos 133:2–3?",
+      "verseRef": "Salmos 133:2–3",
+      "passageText": "É como o óleo precioso sobre a cabeça, que desce para a barba, a barba de Arão, e desce até à gola das suas vestes. Como o orvalho do Hermom, que desce sobre os montes de Sião; porque ali o Senhor ordena a bênção e a vida para sempre.",
       "options": [
         {
           "id": "a",
-          "text": "Como é bom e agradável"
+          "text": "O óleo desce sobre Arão"
         },
         {
           "id": "b",
-          "text": "É como o óleo precioso sobre"
+          "text": "Ali Deus ordena a bênção"
         },
         {
           "id": "c",
-          "text": "Como o orvalho do hermom"
+          "text": "O orvalho desce sobre Sião"
         }
       ],
       "correctOptionId": "a",
       "correctOrder": [
         "a",
-        "b",
-        "c"
+        "c",
+        "b"
       ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "Como",
-      "feedbackCorrect": "Os movimentos seguem a ordem do salmo.",
+      "correctAnswer": "a,c,b",
+      "evidenceSpan": "ali o Senhor ordena a bênção",
+      "feedbackCorrect": "Imagens que descem.",
       "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
+        "default": "A bênção vem por último."
       },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do salmo.",
+      "hint": "Pense nas duas imagens que descem.",
+      "learningObjective": "Reconhecer a sequência do texto (133:2–3).",
       "evidence": [
-        "Salmos 133:1"
+        "Salmos 133:2–3"
       ]
     },
     {
@@ -555,36 +557,36 @@
       "difficulty": "caminhada",
       "type": "complete",
       "skill": "understand",
-      "question": "Em Salmos 133:2, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Salmos 133:2, complete a palavra que o texto usa com peso.",
-      "cue": "Em Salmos 133:2, complete a palavra que o texto usa com peso.",
+      "question": "Em Salmos 133:2: \"É como o ___ precioso sobre a cabeça, que desce para a barba, a barba de Arão, e desce até à gola das suas vestes.\"",
+      "prompt": "Em Salmos 133:2: \"É como o ___ precioso sobre a cabeça, que desce para a barba, a barba de Arão, e desce até à gola das suas vestes.\"",
+      "cue": "Em Salmos 133:2: \"É como o ___ precioso sobre a cabeça, que desce para a barba, a barba de Arão, e desce até à gola das suas vestes.\"",
       "verseRef": "Salmos 133:2",
       "passageText": "É como o óleo precioso sobre a cabeça, que desce para a barba, a barba de Arão, e desce até à gola das suas vestes.",
       "template": "É como o ___ precioso sobre a cabeça, que desce para a barba, a barba de Arão, e desce até à gola das suas vestes.",
       "options": [
         {
           "id": "a",
-          "text": "óleo"
+          "text": "sangue"
         },
         {
           "id": "b",
-          "text": "Como"
+          "text": "pó"
         },
         {
           "id": "c",
-          "text": "bom"
+          "text": "óleo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "óleo",
-      "feedbackCorrect": "A palavra do versículo é «óleo».",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "o óleo precioso",
+      "feedbackCorrect": "Unção.",
       "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
+        "a": "Sangue muda o sentido.",
+        "b": "Pó muda o sentido."
       },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
+      "hint": "Lembre a unção do sacerdote.",
+      "learningObjective": "Lembrar a palavra exata do versículo (133:2).",
       "evidence": [
         "Salmos 133:2"
       ]
@@ -596,45 +598,46 @@
       "difficulty": "caminhada",
       "type": "connect",
       "skill": "understand",
-      "question": "O que liga Salmos 133:1 a Salmos 121:2.",
-      "prompt": "O que liga Salmos 133:1 a Salmos 121:2.",
-      "cue": "O que liga Salmos 133:1 a Salmos 121:2.",
+      "question": "O que liga Salmos 133:1 a João 17:21?",
+      "prompt": "O que liga Salmos 133:1 a João 17:21?",
+      "cue": "O que liga Salmos 133:1 a João 17:21?",
       "verseRef": "Salmos 133:1",
       "passageText": "Como é bom e agradável que os irmãos habitem unidos",
       "passageA": {
         "ref": "Salmos 133:1",
-        "text": "Como é bom e agradável que os irmãos habitem unidos"
+        "text": "que os irmãos habitem unidos"
       },
       "passageB": {
-        "ref": "Salmos 121:2",
-        "text": "O meu socorro vem do Senhor, que criou os céus e a terra."
+        "ref": "João 17:21",
+        "text": "Para que todos sejam um, assim como Tu, ó Pai, estás em mim e eu em Ti; que eles também sejam um em nós, para que o mundo creia que Tu me enviaste."
       },
       "options": [
         {
           "id": "a",
-          "text": "Socorro vem do Senhor"
+          "text": "Cada um por si"
         },
         {
           "id": "b",
-          "text": "Negação de Deus"
+          "text": "Jesus quer divisão"
         },
         {
           "id": "c",
-          "text": "Ausência de oração"
+          "text": "Jesus ora para que sejam um"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Como",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "habitem unidos",
+      "feedbackCorrect": "Jesus ora.",
       "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
+        "a": "Juntos.",
+        "b": "Unidade."
       },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o salmo a outro texto.",
+      "hint": "Pense na oração de Jesus pelos discípulos.",
+      "learningObjective": "Ligar o versículo ao seu contexto (133:1).",
       "evidence": [
-        "Salmos 133:1"
+        "Salmos 133:1",
+        "João 17:21"
       ]
     },
     {
@@ -644,9 +647,9 @@
       "difficulty": "profundezas",
       "type": "true_false",
       "skill": "interpret",
-      "question": "O salmo permite concluir que Deus está ausente e indiferente ao orante.",
-      "prompt": "O salmo permite concluir que Deus está ausente e indiferente ao orante.",
-      "cue": "O salmo permite concluir que Deus está ausente e indiferente ao orante.",
+      "question": "Em Salmos 133:3, a bênção dada ali dura pouco.",
+      "prompt": "Em Salmos 133:3, a bênção dada ali dura pouco.",
+      "cue": "Em Salmos 133:3, a bênção dada ali dura pouco.",
       "verseRef": "Salmos 133:3",
       "passageText": "Como o orvalho do Hermom, que desce sobre os montes de Sião; porque ali o Senhor ordena a bênção e a vida para sempre.",
       "options": [
@@ -661,13 +664,13 @@
       ],
       "correctOptionId": "false",
       "correctAnswer": "false",
-      "evidenceSpan": "Como",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
+      "evidenceSpan": "a vida para sempre",
+      "feedbackCorrect": "Vida eterna.",
       "feedbackWrong": {
-        "true": "Releia o versículo: o texto aponta outra direção."
+        "true": "É para sempre."
       },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 133:3 afirma.",
+      "hint": "Repare na duração da vida.",
+      "learningObjective": "Julgar uma afirmação pelo texto (133:3).",
       "evidence": [
         "Salmos 133:3"
       ]
@@ -679,37 +682,37 @@
       "difficulty": "profundezas",
       "type": "find_in_text",
       "skill": "interpret",
-      "question": "Em Salmos 133:3, toque o trecho que sustenta a leitura do salmo.",
-      "prompt": "Em Salmos 133:3, toque o trecho que sustenta a leitura do salmo.",
-      "cue": "Em Salmos 133:3, toque o trecho que sustenta a leitura do salmo.",
-      "verseRef": "Salmos 133:3",
-      "passageText": "Como o orvalho do Hermom, que desce sobre os montes de Sião; porque ali o Senhor ordena a bênção e a vida para sempre.",
+      "question": "Em Salmos 133:2, toque onde o óleo é derramado.",
+      "prompt": "Em Salmos 133:2, toque onde o óleo é derramado.",
+      "cue": "Em Salmos 133:2, toque onde o óleo é derramado.",
+      "verseRef": "Salmos 133:2",
+      "passageText": "É como o óleo precioso sobre a cabeça, que desce para a barba, a barba de Arão, e desce até à gola das suas vestes.",
       "options": [
         {
           "id": "a",
-          "text": "orvalho"
+          "text": "gola"
         },
         {
           "id": "b",
-          "text": "Hermom"
+          "text": "vestes"
         },
         {
           "id": "c",
-          "text": "desce"
+          "text": "cabeça"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "orvalho",
-      "feedbackCorrect": "O versículo destaca «orvalho».",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "sobre a cabeça",
+      "feedbackCorrect": "Início da unção.",
       "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
+        "a": "\"Gola\" é onde chega.",
+        "b": "\"Vestes\" têm a gola."
       },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
+      "hint": "Pense no óleo que ainda vai descer.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (133:2).",
       "evidence": [
-        "Salmos 133:3"
+        "Salmos 133:2"
       ]
     },
     {
@@ -719,42 +722,42 @@
       "difficulty": "profundezas",
       "type": "choice",
       "skill": "interpret",
-      "question": "Segundo Salmos 133:3, o que o texto apresenta com clareza (pro).",
-      "prompt": "Segundo Salmos 133:3, o que o texto apresenta com clareza (pro).",
-      "cue": "Segundo Salmos 133:3, o que o texto apresenta com clareza (pro).",
-      "verseRef": "Salmos 133:3",
-      "passageText": "Como o orvalho do Hermom, que desce sobre os montes de Sião; porque ali o Senhor ordena a bênção e a vida para sempre.",
+      "question": "Que leitura Salmos 133:1–2 sustenta?",
+      "prompt": "Que leitura Salmos 133:1–2 sustenta?",
+      "cue": "Que leitura Salmos 133:1–2 sustenta?",
+      "verseRef": "Salmos 133:1–2",
+      "passageText": "Como é bom e agradável que os irmãos habitem unidos É como o óleo precioso sobre a cabeça, que desce para a barba, a barba de Arão, e desce até à gola das suas vestes.",
       "options": [
         {
           "id": "a",
-          "text": "O texto liga a ação de Deus ao orante"
+          "text": "Os irmãos vivem separados"
         },
         {
           "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
+          "text": "A união é preciosa e sagrada"
         },
         {
           "id": "c",
-          "text": "A ausência de qualquer orante no texto"
+          "text": "O óleo fica só na cabeça"
         },
         {
           "id": "d",
-          "text": "A proibição de louvar o Senhor"
+          "text": "A unidade é sem valor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Como o orvalho do Hermom",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "É como o óleo precioso",
+      "feedbackCorrect": "União sagrada.",
       "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
+        "a": "Habitam unidos.",
+        "c": "Desce.",
+        "d": "Tem valor."
       },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
+      "hint": "Pense no óleo que desce.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (133:1–2).",
       "evidence": [
-        "Salmos 133:3"
+        "Salmos 133:1–2"
       ]
     },
     {
@@ -764,41 +767,41 @@
       "difficulty": "profundezas",
       "type": "order",
       "skill": "interpret",
-      "question": "Qual sequência mostra a lógica do salmo.",
-      "prompt": "Qual sequência mostra a lógica do salmo.",
-      "cue": "Qual sequência mostra a lógica do salmo.",
-      "verseRef": "Salmos 133:1",
-      "passageText": "Como é bom e agradável que os irmãos habitem unidos",
+      "question": "Qual sequência mostra a lógica de Salmos 133:1–2?",
+      "prompt": "Qual sequência mostra a lógica de Salmos 133:1–2?",
+      "cue": "Qual sequência mostra a lógica de Salmos 133:1–2?",
+      "verseRef": "Salmos 133:1–2",
+      "passageText": "Como é bom e agradável que os irmãos habitem unidos É como o óleo precioso sobre a cabeça, que desce para a barba, a barba de Arão, e desce até à gola das suas vestes.",
       "options": [
         {
           "id": "a",
-          "text": "O orante apresenta sua situação a Deus"
+          "text": "O óleo desce até a veste"
         },
         {
           "id": "b",
-          "text": "O texto afirma a ação ou o caráter de Deus"
+          "text": "É como óleo na cabeça"
         },
         {
           "id": "c",
-          "text": "Surge confiança, louvor ou pedido final"
+          "text": "A união dos irmãos é boa"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "c",
       "correctOrder": [
-        "a",
+        "c",
         "b",
-        "c"
+        "a"
       ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "Como",
-      "feedbackCorrect": "A lógica vai da situação à resposta de fé.",
+      "correctAnswer": "c,b,a",
+      "evidenceSpan": "até à gola das suas vestes",
+      "feedbackCorrect": "Bênção que se espalha.",
       "feedbackWrong": {
-        "default": "Comece pela situação do orante."
+        "default": "A veste vem por último."
       },
-      "hint": "Do clamor à confiança.",
-      "learningObjective": "Ver o encadeamento do salmo.",
+      "hint": "Pense na bênção que se espalha.",
+      "learningObjective": "Reconhecer a sequência do texto (133:1–2).",
       "evidence": [
-        "Salmos 133:1"
+        "Salmos 133:1–2"
       ]
     },
     {
@@ -808,38 +811,38 @@
       "difficulty": "profundezas",
       "type": "complete",
       "skill": "interpret",
-      "question": "Em Salmos 133:2, complete a palavra que o texto usa com peso (pro).",
-      "prompt": "Em Salmos 133:2, complete a palavra que o texto usa com peso (pro).",
-      "cue": "Em Salmos 133:2, complete a palavra que o texto usa com peso (pro).",
-      "verseRef": "Salmos 133:2",
-      "passageText": "É como o óleo precioso sobre a cabeça, que desce para a barba, a barba de Arão, e desce até à gola das suas vestes.",
-      "template": "É como o óleo ___ sobre a cabeça, que desce para a barba, a barba de Arão, e desce até à gola das suas vestes.",
+      "question": "Em Salmos 133:3: \"Como o orvalho do Hermom, que desce sobre os montes de Sião; porque ali o Senhor ordena a ___ e a vida para sempre.\"",
+      "prompt": "Em Salmos 133:3: \"Como o orvalho do Hermom, que desce sobre os montes de Sião; porque ali o Senhor ordena a ___ e a vida para sempre.\"",
+      "cue": "Em Salmos 133:3: \"Como o orvalho do Hermom, que desce sobre os montes de Sião; porque ali o Senhor ordena a ___ e a vida para sempre.\"",
+      "verseRef": "Salmos 133:3",
+      "passageText": "Como o orvalho do Hermom, que desce sobre os montes de Sião; porque ali o Senhor ordena a bênção e a vida para sempre.",
+      "template": "Como o orvalho do Hermom, que desce sobre os montes de Sião; porque ali o Senhor ordena a ___ e a vida para sempre.",
       "options": [
         {
           "id": "a",
-          "text": "precioso"
+          "text": "guerra"
         },
         {
           "id": "b",
-          "text": "Como"
+          "text": "bênção"
         },
         {
           "id": "c",
-          "text": "bom"
+          "text": "seca"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "precioso",
-      "feedbackCorrect": "A palavra do versículo é «precioso».",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "ordena a bênção",
+      "feedbackCorrect": "Dom de Deus.",
       "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
+        "a": "Guerra inverte o sentido.",
+        "c": "Seca inverte o sentido."
       },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
+      "hint": "Lembre o orvalho sobre Sião.",
+      "learningObjective": "Lembrar a palavra exata do versículo (133:3).",
       "evidence": [
-        "Salmos 133:2"
+        "Salmos 133:3"
       ]
     },
     {
@@ -849,45 +852,46 @@
       "difficulty": "profundezas",
       "type": "connect",
       "skill": "interpret",
-      "question": "O que liga Salmos 133:1 a Mateus 5:3.",
-      "prompt": "O que liga Salmos 133:1 a Mateus 5:3.",
-      "cue": "O que liga Salmos 133:1 a Mateus 5:3.",
+      "question": "O que liga Salmos 133:1 a Efésios 4:3?",
+      "prompt": "O que liga Salmos 133:1 a Efésios 4:3?",
+      "cue": "O que liga Salmos 133:1 a Efésios 4:3?",
       "verseRef": "Salmos 133:1",
       "passageText": "Como é bom e agradável que os irmãos habitem unidos",
       "passageA": {
         "ref": "Salmos 133:1",
-        "text": "Como é bom e agradável que os irmãos habitem unidos"
+        "text": "habitem unidos"
       },
       "passageB": {
-        "ref": "Mateus 5:3",
-        "text": "Bem-aventurados os humildes de espírito, porque deles é o reino dos céus."
+        "ref": "Efésios 4:3",
+        "text": "Esforcem-se diligentemente para preservar a unidade do Espírito no vínculo da paz."
       },
       "options": [
         {
           "id": "a",
-          "text": "Bem-aventurados os humildes"
+          "text": "A unidade não importa"
         },
         {
           "id": "b",
-          "text": "Negação de Deus"
+          "text": "Buscai a divisão"
         },
         {
           "id": "c",
-          "text": "Ausência de oração"
+          "text": "Preservai a unidade do Espírito"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Como",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "habitem unidos",
+      "feedbackCorrect": "Paulo ecoa.",
       "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
+        "a": "Importa.",
+        "b": "Unidade."
       },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o salmo a outro texto.",
+      "hint": "Pense no vínculo da paz.",
+      "learningObjective": "Ligar o versículo ao seu contexto (133:1).",
       "evidence": [
-        "Salmos 133:1"
+        "Salmos 133:1",
+        "Efésios 4:3"
       ]
     }
   ]

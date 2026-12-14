@@ -193,34 +193,34 @@
       "difficulty": "semente",
       "type": "find_in_text",
       "skill": "observe",
-      "question": "Em 2 Reis 20:2, toque o que Ezequias fez para a parede.",
-      "prompt": "Em 2 Reis 20:2, toque o que Ezequias fez para a parede.",
-      "cue": "Em 2 Reis 20:2, toque o que Ezequias fez para a parede.",
+      "question": "Em 2 Reis 20:2, toque o que Ezequias virou para a parede.",
+      "prompt": "Em 2 Reis 20:2, toque o que Ezequias virou para a parede.",
+      "cue": "Em 2 Reis 20:2, toque o que Ezequias virou para a parede.",
       "verseRef": "2 Reis 20:2",
       "passageText": "Então, Ezequias virou o rosto para a parede e orou ao Senhor, dizendo:",
       "options": [
         {
           "id": "a",
-          "text": "rosto"
+          "text": "parede"
         },
         {
           "id": "b",
-          "text": "virou"
+          "text": "Senhor"
         },
         {
           "id": "c",
-          "text": "Ezequias"
+          "text": "rosto"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "virou",
-      "feedbackCorrect": "Isso: \"virou\" é o que o versículo diz.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "virou o rosto para a parede",
+      "feedbackCorrect": "Oração.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "c": "\"Ezequias\" está no versículo, mas não responde à pergunta."
+        "a": "\"parede\" é para onde.",
+        "b": "\"Senhor\" ouve."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Pense no gesto de oração reservada.",
       "learningObjective": "Identificar o gesto da oração.",
       "evidence": [
         "2 Reis 20:2"
@@ -446,34 +446,34 @@
       "difficulty": "caminhada",
       "type": "find_in_text",
       "skill": "understand",
-      "question": "Em 2 Reis 20:1, toque o marcador de causa após a ordem de pôr a casa em ordem.",
-      "prompt": "Em 2 Reis 20:1, toque o marcador de causa após a ordem de pôr a casa em ordem.",
-      "cue": "Em 2 Reis 20:1, toque o marcador de causa após a ordem de pôr a casa em ordem.",
+      "question": "Em 2 Reis 20:1, toque o marcador da causa da ordem de pôr a casa em ordem.",
+      "prompt": "Em 2 Reis 20:1, toque o marcador da causa da ordem de pôr a casa em ordem.",
+      "cue": "Em 2 Reis 20:1, toque o marcador da causa da ordem de pôr a casa em ordem.",
       "verseRef": "2 Reis 20:1",
       "passageText": "Naqueles dias, Ezequias adoeceu de uma enfermidade mortal; então, o profeta Isaías, filho de Amoz, foi até ele e disse: Assim diz o Senhor: Ponha a sua casa em ordem, pois você morrerá e não viverá.",
       "options": [
         {
           "id": "a",
-          "text": "dias"
+          "text": "Naqueles"
         },
         {
           "id": "b",
-          "text": "pois"
+          "text": "Isaías"
         },
         {
           "id": "c",
-          "text": "adoeceu"
+          "text": "pois"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "pois",
-      "feedbackCorrect": "Isso: \"pois\" é o que o versículo diz.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "pois você morrerá",
+      "feedbackCorrect": "Causa.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
+        "a": "\"Naqueles\" abre o tempo.",
+        "b": "\"Isaías\" traz a palavra."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Pense no motivo da ordem.",
       "learningObjective": "Tocar o marcador de causa.",
       "evidence": [
         "2 Reis 20:1"
@@ -518,7 +518,7 @@
         "b": "Volte ao texto e compare as opções.",
         "c": "Volte ao texto e compare as opções."
       },
-      "hint": "Leia o \"não, mas\".",
+      "hint": "Lembre a escolha de Ezequias entre avançar e voltar.",
       "learningObjective": "Compreender a escolha do sinal.",
       "evidence": [
         "2 Reis 20:9",
@@ -711,26 +711,26 @@
       "options": [
         {
           "id": "a",
-          "text": "povo"
-        },
-        {
-          "id": "b",
           "text": "oração"
         },
         {
+          "id": "b",
+          "text": "lágrimas"
+        },
+        {
           "id": "c",
-          "text": "príncipe"
+          "text": "povo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "oração",
-      "feedbackCorrect": "Isso: \"oração\" é o que o versículo diz.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "Eu ouvi a tua oração",
+      "feedbackCorrect": "Resposta.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
+        "b": "\"lágrimas\" Ele viu.",
+        "c": "\"povo\" é de Ezequias."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Pense no clamor junto à parede.",
       "learningObjective": "Sustentar a leitura da oração ouvida.",
       "evidence": [
         "2 Reis 20:5"

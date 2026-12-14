@@ -9,43 +9,38 @@
         "text": "Então o Senhor disse a Moisés: Fala aos filhos de Israel: Quando um homem ou uma mulher cometer algum dos pecados em que os homens caem, ofendendo ao SENHOR, tal pessoa será considerada culpada. E confessarão o pecado que cometeram; e, pela culpa, farão a restituição integral acrescentando um quinto a essa quantia, e darão tudo àquele contra quem se tornaram culpados. Mas, se aquele homem não tiver um parente próximo a quem possa restituir a culpa, então a restituição que ele fizer ao Senhor pela culpa será do sacerdote, além do carneiro expiatório com o qual ele realizará a expiação. Todas as ofertas das coisas santas dos filhos de Israel que forem apresentadas ao sacerdote pertencem a ele. E as coisas sagradas de cada um serão suas; o que alguém der ao sacerdote será dele."
       }
     ],
-    "context": "No acampamento de Israel, antes de qualquer oferta a Deus, a Lei resolve primeiro a dívida entre vizinhos: quem prejudicou alguém precisa reconhecer o erro e devolver o que tirou, com juros.",
-    "keyword": "Restituir",
-    "keywordGloss": "Devolver à pessoa prejudicada o valor inteiro do dano, mais um quinto a mais.",
-    "focusQuestion": "Existe alguém que você prejudicou e ainda não reparou de verdade?",
+    "context": "Com o acampamento organizado, o Senhor trata da vida entre vizinhos: quando alguém prejudica o outro, a culpa precisa ser confessada e reparada.",
+    "keyword": "Restituição",
+    "keywordGloss": "Devolver o que se tirou, com um acréscimo, a quem foi lesado.",
+    "focusQuestion": "Há alguém a quem você deve um reparo concreto?",
     "reflectionPrompts": [
-      "Confessar sem rodeios",
-      "Devolver com juros",
-      "Acertar antes de orar"
+      "Ofensa ao Senhor",
+      "Confessar",
+      "Devolver com acréscimo"
     ],
     "facts": [
       {
-        "text": "Pecar contra o próximo também é tratado como ofensa ao Senhor.",
+        "text": "O pecado contra o próximo ofende ao Senhor.",
         "evidenceRef": "Números 5:6",
         "evidenceSpan": "ofendendo ao SENHOR"
       },
       {
-        "text": "Quem pecou confessa o que fez.",
+        "text": "O culpado devia confessar o pecado.",
         "evidenceRef": "Números 5:7",
-        "evidenceSpan": "E confessarão o pecado que cometeram"
+        "evidenceSpan": "confessarão o pecado que cometeram"
       },
       {
-        "text": "A restituição soma o valor total mais um quinto a mais.",
+        "text": "A restituição levava um quinto a mais.",
         "evidenceRef": "Números 5:7",
-        "evidenceSpan": "farão a restituição integral acrescentando um quinto a essa quantia"
+        "evidenceSpan": "acrescentando um quinto a essa quantia"
       },
       {
-        "text": "Sem parente próximo para receber, a restituição vai ao sacerdote.",
+        "text": "Sem parente, a restituição ficava com o sacerdote.",
         "evidenceRef": "Números 5:8",
-        "evidenceSpan": "a restituição que ele fizer ao Senhor pela culpa será do sacerdote"
+        "evidenceSpan": "será do sacerdote"
       },
       {
-        "text": "Além da restituição, há o carneiro expiatório para a expiação.",
-        "evidenceRef": "Números 5:8",
-        "evidenceSpan": "além do carneiro expiatório com o qual ele realizará a expiação"
-      },
-      {
-        "text": "As ofertas santas entregues ao sacerdote pertencem a ele.",
+        "text": "As ofertas santas apresentadas ao sacerdote eram dele.",
         "evidenceRef": "Números 5:9",
         "evidenceSpan": "pertencem a ele"
       }
@@ -53,100 +48,85 @@
     "keyTerms": [
       {
         "term": "restituição",
-        "gloss": "Devolver o valor inteiro a quem foi prejudicado, não só pedir desculpa."
-      },
-      {
-        "term": "confessarão",
-        "gloss": "Reconhecer em voz alta o que se fez, diante de quem foi ofendido."
+        "gloss": "Devolver por inteiro o que foi tirado."
       },
       {
         "term": "quinto",
-        "gloss": "Parte extra somada ao valor devolvido: o dano custa mais do que o tomado."
+        "gloss": "A quinta parte do valor, somada à devolução."
+      },
+      {
+        "term": "expiação",
+        "gloss": "Cobertura da culpa diante de Deus."
       }
     ],
     "structure": [
       {
-        "label": "Deus fala a Moisés sobre a culpa",
-        "evidenceRef": "Números 5:5"
+        "label": "A culpa diante do Senhor",
+        "evidenceRef": "Números 5:5–6"
       },
       {
-        "label": "O pecado contra alguém também ofende o Senhor",
-        "evidenceRef": "Números 5:6"
-      },
-      {
-        "label": "Confissão e restituição com acréscimo",
+        "label": "Confessar e restituir",
         "evidenceRef": "Números 5:7"
       },
       {
-        "label": "Destino da restituição sem herdeiro",
+        "label": "Quando falta o parente",
         "evidenceRef": "Números 5:8"
+      },
+      {
+        "label": "O que é do sacerdote",
+        "evidenceRef": "Números 5:9–10"
       }
     ],
     "relations": [
       {
         "kind": "sequência",
-        "text": "A confissão vem antes da restituição acrescida do quinto.",
-        "marker": null,
+        "text": "Depois da confissão vem a restituição.",
+        "marker": "e",
         "evidenceRef": "Números 5:7"
       },
       {
-        "kind": "resultado",
-        "text": "Sem parente a quem restituir, a reparação resulta ao sacerdote.",
+        "kind": "contraste",
+        "text": "Mas, sem parente, a restituição vai ao Senhor.",
         "marker": "Mas",
-        "evidenceRef": "Números 5:8"
-      },
-      {
-        "kind": "propósito",
-        "text": "O carneiro expiatório é trazido com a finalidade da expiação.",
-        "marker": null,
         "evidenceRef": "Números 5:8"
       }
     ],
     "crossRefs": [
       {
         "ref": "Levítico 6:5",
-        "bridge": "Restituir o dano com um quinto",
+        "bridge": "Restituir com um quinto a mais",
         "text": "Ou tudo aquilo sobre o que jurou falsamente; o restituirá por inteiro e ainda acrescentará a quinta parte a quem pertence, no dia de sua oferta pela culpa."
       },
       {
         "ref": "Lucas 19:8",
-        "bridge": "Reparar o dano causado ao próximo",
+        "bridge": "Zaqueu devolve o que tirou",
         "text": "E, levantando-se, Zaqueu disse ao Senhor: Senhor, resolvo dar aos pobres a metade dos meus bens; e, se nalguma coisa tenho defraudado alguém, restituo quatro vezes mais."
-      },
-      {
-        "ref": "Mateus 5:23–24",
-        "bridge": "Reconciliar antes de adorar",
-        "text": "Portanto, se ao trazeres a tua oferta ao altar te lembrares de que teu irmão possui algo contra ti, Deixe sua oferta diante do altar, vá primeiro reconciliar-se com seu irmão; depois retorne e apresente sua oferta."
       }
     ],
     "misreadings": [
       {
-        "text": "Pedir desculpa já resolve a culpa, sem precisar devolver nada.",
-        "why": "O texto exige restituição integral mais um quinto, não só confissão."
+        "text": "O pecado contra o vizinho não envolve Deus.",
+        "why": "O verso diz \"ofendendo ao SENHOR\" (5:6)."
       },
       {
-        "text": "A culpa contra o próximo é assunto só entre as pessoas, sem relação com o Senhor.",
-        "why": "O texto diz que ofender o próximo também é ofensa ao Senhor."
+        "text": "Pedir perdão basta, sem devolver nada.",
+        "why": "A restituição é integral, com um quinto a mais (5:7)."
       },
       {
-        "text": "Sem herdeiro para receber, a dívida simplesmente desaparece.",
-        "why": "O texto manda entregar a restituição ao sacerdote nesse caso."
+        "text": "Sem parente, a dívida desaparece.",
+        "why": "A restituição vai ao Senhor, pelo sacerdote (5:8)."
       }
     ],
     "centralInsight": "A culpa contra o irmão se trata com confissão e reparo concreto.",
-    "anchorQuestion": "O que a pessoa culpada deve fazer, além de confessar o pecado?",
+    "anchorQuestion": "Que dois passos o culpado deve dar segundo Números 5:7?",
     "relatedVerses": [
       {
         "reference": "Levítico 6:5",
-        "reason": "Restituir o dano com um quinto"
+        "reason": "Restituir com um quinto a mais"
       },
       {
         "reference": "Lucas 19:8",
-        "reason": "Reparar o dano causado ao próximo"
-      },
-      {
-        "reference": "Mateus 5:23–24",
-        "reason": "Reconciliar antes de adorar"
+        "reason": "Zaqueu devolve o que tirou"
       }
     ]
   },
@@ -158,9 +138,9 @@
       "difficulty": "semente",
       "type": "true_false",
       "skill": "observe",
-      "question": "Em Números 5:6, pecar contra o próximo também é considerado ofensa ao Senhor.",
-      "prompt": "Em Números 5:6, pecar contra o próximo também é considerado ofensa ao Senhor.",
-      "cue": "Em Números 5:6, pecar contra o próximo também é considerado ofensa ao Senhor.",
+      "question": "Em Números 5:6, a lei vale tanto para o homem quanto para a mulher que pecar.",
+      "prompt": "Em Números 5:6, a lei vale tanto para o homem quanto para a mulher que pecar.",
+      "cue": "Em Números 5:6, a lei vale tanto para o homem quanto para a mulher que pecar.",
       "verseRef": "Números 5:6",
       "passageText": "Fala aos filhos de Israel: Quando um homem ou uma mulher cometer algum dos pecados em que os homens caem, ofendendo ao SENHOR, tal pessoa será considerada culpada.",
       "options": [
@@ -175,13 +155,13 @@
       ],
       "correctOptionId": "true",
       "correctAnswer": "true",
-      "evidenceSpan": "ofendendo ao SENHOR",
-      "feedbackCorrect": "O texto diz que esse pecado é cometido \"ofendendo ao SENHOR\", não só contra a pessoa.",
+      "evidenceSpan": "um homem ou uma mulher",
+      "feedbackCorrect": "A regra alcança homens e mulheres.",
       "feedbackWrong": {
-        "false": "Releia Números 5:6: o texto chama isso de pecado \"ofendendo ao SENHOR\"."
+        "false": "O verso cita os dois."
       },
-      "hint": "Veja a quem o texto diz que o pecado ofende.",
-      "learningObjective": "Observar que o pecado contra o próximo também ofende o Senhor.",
+      "hint": "Veja quem o verso diz que pode cometer o pecado.",
+      "learningObjective": "Julgar uma afirmação pelo texto (5:6).",
       "evidence": [
         "Números 5:6"
       ]
@@ -193,37 +173,37 @@
       "difficulty": "semente",
       "type": "find_in_text",
       "skill": "observe",
-      "question": "Em Números 5:6, toque quem comete o pecado contra o próximo.",
-      "prompt": "Em Números 5:6, toque quem comete o pecado contra o próximo.",
-      "cue": "Em Números 5:6, toque quem comete o pecado contra o próximo.",
-      "verseRef": "Números 5:6",
-      "passageText": "Fala aos filhos de Israel: Quando um homem ou uma mulher cometer algum dos pecados em que os homens caem, ofendendo ao SENHOR, tal pessoa será considerada culpada.",
+      "question": "Em Números 5:8, toque o animal com que se fazia a expiação.",
+      "prompt": "Em Números 5:8, toque o animal com que se fazia a expiação.",
+      "cue": "Em Números 5:8, toque o animal com que se fazia a expiação.",
+      "verseRef": "Números 5:8",
+      "passageText": "Mas, se aquele homem não tiver um parente próximo a quem possa restituir a culpa, então a restituição que ele fizer ao Senhor pela culpa será do sacerdote, além do carneiro expiatório com o qual ele realizará a expiação.",
       "options": [
         {
           "id": "a",
-          "text": "filhos de Israel"
+          "text": "sacerdote"
         },
         {
           "id": "b",
-          "text": "ao SENHOR"
+          "text": "carneiro"
         },
         {
           "id": "c",
-          "text": "um homem"
+          "text": "parente"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "um homem",
-      "feedbackCorrect": "O texto nomeia \"um homem ou uma mulher\" como quem comete o pecado.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "além do carneiro expiatório",
+      "feedbackCorrect": "O carneiro era oferecido pela culpa.",
       "feedbackWrong": {
-        "a": "\"Filhos de Israel\" é quem recebe a instrução, não quem peca.",
-        "b": "\"Ao SENHOR\" é quem é ofendido, não quem comete o pecado."
+        "a": "O sacerdote faz a expiação.",
+        "c": "Parente é quem receberia a restituição."
       },
-      "hint": "Procure quem pratica o pecado, não quem é ofendido.",
-      "learningObjective": "Identificar quem comete o pecado contra o próximo.",
+      "hint": "Veja o que vem além da restituição.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (5:8).",
       "evidence": [
-        "Números 5:6"
+        "Números 5:8"
       ]
     },
     {
@@ -233,40 +213,40 @@
       "difficulty": "semente",
       "type": "choice",
       "skill": "observe",
-      "question": "Segundo Números 5:7, o que a pessoa culpada deve fazer.",
-      "prompt": "Segundo Números 5:7, o que a pessoa culpada deve fazer.",
-      "cue": "Segundo Números 5:7, o que a pessoa culpada deve fazer.",
+      "question": "Segundo Números 5:7, a quem o culpado entregava a restituição?",
+      "prompt": "Segundo Números 5:7, a quem o culpado entregava a restituição?",
+      "cue": "Segundo Números 5:7, a quem o culpado entregava a restituição?",
       "verseRef": "Números 5:7",
       "passageText": "E confessarão o pecado que cometeram; e, pela culpa, farão a restituição integral acrescentando um quinto a essa quantia, e darão tudo àquele contra quem se tornaram culpados.",
       "options": [
         {
           "id": "a",
-          "text": "Esperar o sacerdote descobrir sozinho"
+          "text": "Aos pobres do acampamento"
         },
         {
           "id": "b",
-          "text": "Confessar o pecado e restituir com um quinto a mais"
+          "text": "À pessoa contra quem pecou"
         },
         {
           "id": "c",
-          "text": "Oferecer um sacrifício, sem precisar confessar"
+          "text": "Ao chefe da sua tribo"
         },
         {
           "id": "d",
-          "text": "Pagar apenas o valor exato do que tomou, sem acréscimo"
+          "text": "A Moisés, diante da tenda"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "farão a restituição integral acrescentando um quinto a essa quantia",
-      "feedbackCorrect": "O texto manda confessar e restituir o valor integral mais um quinto.",
+      "evidenceSpan": "àquele contra quem se tornaram culpados",
+      "feedbackCorrect": "O dano é reparado com quem foi lesado.",
       "feedbackWrong": {
-        "a": "O texto manda confessar, não esperar ser descoberto.",
-        "c": "A confissão vem antes; o texto não dispensa esse passo.",
-        "d": "O texto pede o valor integral mais um quinto, não só o valor exato."
+        "a": "Os pobres não são citados aqui.",
+        "c": "O chefe da tribo não aparece.",
+        "d": "Moisés não recebe o valor."
       },
-      "hint": "Leia o que vem depois de \"confessarão\".",
-      "learningObjective": "Reconhecer os dois passos exigidos de quem pecou.",
+      "hint": "Veja quem foi prejudicado pela culpa.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (5:7).",
       "evidence": [
         "Números 5:7"
       ]
@@ -290,27 +270,27 @@
         },
         {
           "id": "b",
-          "text": "farão a restituição integral acrescentando um quinto"
+          "text": "e darão tudo àquele contra quem se tornaram culpados."
         },
         {
           "id": "c",
-          "text": "e darão tudo àquele contra quem se tornaram culpados"
+          "text": "farão a restituição integral acrescentando um quinto a essa quantia"
         }
       ],
       "correctOptionId": "a",
       "correctOrder": [
         "a",
-        "b",
-        "c"
+        "c",
+        "b"
       ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "E confessarão o pecado que cometeram",
-      "feedbackCorrect": "É a sequência do versículo: confessar, restituir com acréscimo e entregar à vítima.",
+      "correctAnswer": "a,c,b",
+      "evidenceSpan": "farão a restituição integral",
+      "feedbackCorrect": "Confissão, restituição, entrega.",
       "feedbackWrong": {
-        "default": "Comece pela confissão; a entrega à vítima vem por último."
+        "default": "A entrega à vítima encerra o verso."
       },
-      "hint": "O versículo começa pela confissão.",
-      "learningObjective": "Reconhecer a sequência de Números 5:7.",
+      "hint": "Pense no que se diz, no que se soma e no que se entrega.",
+      "learningObjective": "Reconhecer a sequência do texto (5:7).",
       "evidence": [
         "Números 5:7"
       ]
@@ -322,38 +302,38 @@
       "difficulty": "semente",
       "type": "complete",
       "skill": "observe",
-      "question": "Em Números 5:7, além do valor tomado, o que se acrescenta à restituição.",
-      "prompt": "Em Números 5:7, além do valor tomado, o que se acrescenta à restituição.",
-      "cue": "Em Números 5:7, além do valor tomado, o que se acrescenta à restituição.",
-      "verseRef": "Números 5:7",
-      "passageText": "E confessarão o pecado que cometeram; e, pela culpa, farão a restituição integral acrescentando um quinto a essa quantia, e darão tudo àquele contra quem se tornaram culpados.",
-      "template": "E confessarão o pecado que cometeram; e, pela culpa, farão a restituição integral acrescentando um ___ a essa quantia, e darão tudo àquele contra quem se tornaram culpados.",
+      "question": "Em Números 5:9: \"Todas as ofertas das coisas santas dos filhos de Israel que forem apresentadas ao ___ pertencem a ele.\"",
+      "prompt": "Em Números 5:9: \"Todas as ofertas das coisas santas dos filhos de Israel que forem apresentadas ao ___ pertencem a ele.\"",
+      "cue": "Em Números 5:9: \"Todas as ofertas das coisas santas dos filhos de Israel que forem apresentadas ao ___ pertencem a ele.\"",
+      "verseRef": "Números 5:9",
+      "passageText": "Todas as ofertas das coisas santas dos filhos de Israel que forem apresentadas ao sacerdote pertencem a ele.",
+      "template": "Todas as ofertas das coisas santas dos filhos de Israel que forem apresentadas ao ___ pertencem a ele.",
       "options": [
         {
           "id": "a",
-          "text": "terço"
+          "text": "rei"
         },
         {
           "id": "b",
-          "text": "quinto"
+          "text": "juiz"
         },
         {
           "id": "c",
-          "text": "dobro"
+          "text": "sacerdote"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "acrescentando um quinto a essa quantia",
-      "feedbackCorrect": "A restituição soma o valor integral mais um quinto a mais.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "apresentadas ao sacerdote",
+      "feedbackCorrect": "As ofertas santas ficavam com o sacerdote.",
       "feedbackWrong": {
-        "a": "O texto fala em acrescentar um quinto, não um terço.",
-        "c": "O texto fala em acrescentar um quinto, não o dobro."
+        "a": "O rei não recebe ofertas santas.",
+        "b": "O juiz não aparece no texto."
       },
-      "hint": "É a fração que o texto manda somar ao valor devolvido.",
-      "learningObjective": "Lembrar o acréscimo exigido na restituição.",
+      "hint": "Pense em quem servia no altar.",
+      "learningObjective": "Lembrar a palavra exata do versículo (5:9).",
       "evidence": [
-        "Números 5:7"
+        "Números 5:9"
       ]
     },
     {
@@ -363,9 +343,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Números 5:6 comunica que se liga a este contexto.",
-      "prompt": "O que Números 5:6 comunica que se liga a este contexto.",
-      "cue": "O que Números 5:6 comunica que se liga a este contexto.",
+      "question": "Diante disso, o que Números 5:6 mostra?",
+      "prompt": "Diante disso, o que Números 5:6 mostra?",
+      "cue": "Diante disso, o que Números 5:6 mostra?",
       "verseRef": "Números 5:6",
       "passageText": "Fala aos filhos de Israel: Quando um homem ou uma mulher cometer algum dos pecados em que os homens caem, ofendendo ao SENHOR, tal pessoa será considerada culpada.",
       "passageA": {
@@ -374,32 +354,32 @@
       },
       "passageB": {
         "ref": "Contexto",
-        "text": "Pecar contra o próximo também ofende ao Senhor."
+        "text": "Os capítulos anteriores organizaram o arraial em volta do tabernáculo."
       },
       "options": [
         {
           "id": "a",
-          "text": "O pecado atinge apenas a vítima"
+          "text": "Só o pecado no tabernáculo ofende a Deus"
         },
         {
           "id": "b",
-          "text": "A culpa desaparece sem confissão"
+          "text": "O pecado contra o vizinho não tem culpa"
         },
         {
           "id": "c",
-          "text": "Pecar contra o próximo ofende Deus"
+          "text": "Ferir o próximo também é ofensa ao Senhor"
         }
       ],
       "correctOptionId": "c",
       "correctAnswer": "c",
       "evidenceSpan": "ofendendo ao SENHOR",
-      "feedbackCorrect": "O texto diz que esse pecado é cometido \"ofendendo ao SENHOR\".",
+      "feedbackCorrect": "A vida entre vizinhos também é vivida diante de Deus.",
       "feedbackWrong": {
-        "a": "O texto nomeia o Senhor como ofendido, não só a vítima.",
-        "b": "O texto não trata de desaparecer; trata de confessar e restituir."
+        "a": "O verso fala de pecados comuns.",
+        "b": "O culpado é \"considerado culpado\"."
       },
-      "hint": "Veja a quem o texto diz que o pecado ofende.",
-      "learningObjective": "Ligar Números 5:6 à ideia de que o pecado contra o próximo também ofende a Deus.",
+      "hint": "Veja a quem o pecado ofende no verso.",
+      "learningObjective": "Ligar o versículo ao seu contexto (5:6).",
       "evidence": [
         "Números 5:6"
       ]
@@ -411,9 +391,9 @@
       "difficulty": "caminhada",
       "type": "true_false",
       "skill": "understand",
-      "question": "Em Números 5:8, mesmo sem parente para restituir, a dívida da pessoa simplesmente deixa de existir.",
-      "prompt": "Em Números 5:8, mesmo sem parente para restituir, a dívida da pessoa simplesmente deixa de existir.",
-      "cue": "Em Números 5:8, mesmo sem parente para restituir, a dívida da pessoa simplesmente deixa de existir.",
+      "question": "Em Números 5:8, se não houver parente para receber, a dívida do culpado simplesmente desaparece.",
+      "prompt": "Em Números 5:8, se não houver parente para receber, a dívida do culpado simplesmente desaparece.",
+      "cue": "Em Números 5:8, se não houver parente para receber, a dívida do culpado simplesmente desaparece.",
       "verseRef": "Números 5:8",
       "passageText": "Mas, se aquele homem não tiver um parente próximo a quem possa restituir a culpa, então a restituição que ele fizer ao Senhor pela culpa será do sacerdote, além do carneiro expiatório com o qual ele realizará a expiação.",
       "options": [
@@ -428,13 +408,13 @@
       ],
       "correctOptionId": "false",
       "correctAnswer": "false",
-      "evidenceSpan": "a restituição que ele fizer ao Senhor pela culpa será do sacerdote",
-      "feedbackCorrect": "Sem parente, a restituição não desaparece: ela vai para o sacerdote.",
+      "evidenceSpan": "a restituição que ele fizer ao Senhor",
+      "feedbackCorrect": "A restituição vai ao Senhor e fica com o sacerdote.",
       "feedbackWrong": {
-        "true": "Releia Números 5:8: sem parente, a restituição vai para o sacerdote."
+        "true": "O verso manda restituir ao Senhor."
       },
-      "hint": "Veja para onde vai a restituição quando não há parente.",
-      "learningObjective": "Compreender o destino da restituição sem herdeiro.",
+      "hint": "Veja a quem se paga quando falta o parente.",
+      "learningObjective": "Julgar uma afirmação pelo texto (5:8).",
       "evidence": [
         "Números 5:8"
       ]
@@ -446,35 +426,35 @@
       "difficulty": "caminhada",
       "type": "find_in_text",
       "skill": "understand",
-      "question": "Em Números 5:8, toque a palavra que marca a condição sobre quem não tem parente.",
-      "prompt": "Em Números 5:8, toque a palavra que marca a condição sobre quem não tem parente.",
-      "cue": "Em Números 5:8, toque a palavra que marca a condição sobre quem não tem parente.",
+      "question": "Em Números 5:8, toque a palavra que abre o caso de quem não tem parente.",
+      "prompt": "Em Números 5:8, toque a palavra que abre o caso de quem não tem parente.",
+      "cue": "Em Números 5:8, toque a palavra que abre o caso de quem não tem parente.",
       "verseRef": "Números 5:8",
       "passageText": "Mas, se aquele homem não tiver um parente próximo a quem possa restituir a culpa, então a restituição que ele fizer ao Senhor pela culpa será do sacerdote, além do carneiro expiatório com o qual ele realizará a expiação.",
       "options": [
         {
           "id": "a",
-          "text": "Mas"
+          "text": "além"
         },
         {
           "id": "b",
-          "text": "culpa"
+          "text": "então"
         },
         {
           "id": "c",
-          "text": "carneiro"
+          "text": "Mas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Mas, se aquele homem",
-      "feedbackCorrect": "\"Mas\" abre a condição: se não houver parente, a restituição muda de destino.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "Mas, se aquele homem não tiver um parente",
+      "feedbackCorrect": "\"Mas\" introduz o caso diferente.",
       "feedbackWrong": {
-        "b": "\"Culpa\" nomeia o problema, não marca a condição.",
-        "c": "\"Carneiro\" aparece depois, ligado à expiação."
+        "a": "\"Além\" soma o carneiro.",
+        "b": "\"Então\" traz a solução do caso."
       },
-      "hint": "Procure a palavra que abre a frase.",
-      "learningObjective": "Reconhecer o marcador que introduz a condição do versículo.",
+      "hint": "Procure a palavra que marca a exceção à regra do verso 7.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (5:8).",
       "evidence": [
         "Números 5:8"
       ]
@@ -486,40 +466,40 @@
       "difficulty": "caminhada",
       "type": "choice",
       "skill": "understand",
-      "question": "Como o versículo 8 se relaciona com o versículo 7, em Números 5:7–8.",
-      "prompt": "Como o versículo 8 se relaciona com o versículo 7, em Números 5:7–8.",
-      "cue": "Como o versículo 8 se relaciona com o versículo 7, em Números 5:7–8.",
+      "question": "Em Números 5:7–8, como o verso 8 se liga ao 7?",
+      "prompt": "Em Números 5:7–8, como o verso 8 se liga ao 7?",
+      "cue": "Em Números 5:7–8, como o verso 8 se liga ao 7?",
       "verseRef": "Números 5:7–8",
       "passageText": "E confessarão o pecado que cometeram; e, pela culpa, farão a restituição integral acrescentando um quinto a essa quantia, e darão tudo àquele contra quem se tornaram culpados. Mas, se aquele homem não tiver um parente próximo a quem possa restituir a culpa, então a restituição que ele fizer ao Senhor pela culpa será do sacerdote, além do carneiro expiatório com o qual ele realizará a expiação.",
       "options": [
         {
           "id": "a",
-          "text": "Prevê o que fazer quando não há um parente para receber a restituição"
+          "text": "Resolve o caso de quem não tem parente"
         },
         {
           "id": "b",
-          "text": "Transfere a culpa para o sacerdote, livrando quem pecou"
+          "text": "Passa a culpa do pecador ao sacerdote"
         },
         {
           "id": "c",
-          "text": "Cancela a obrigação de restituir, nesse caso"
+          "text": "Repete a mesma regra sem mudança"
         },
         {
           "id": "d",
-          "text": "Repete a mesma regra do versículo anterior, sem mudança"
+          "text": "Cancela a restituição para os pobres"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
-      "evidenceSpan": "a restituição que ele fizer ao Senhor pela culpa será do sacerdote",
-      "feedbackCorrect": "O versículo 8 trata o caso particular de quem não tem a quem restituir.",
+      "evidenceSpan": "Mas, se aquele homem não tiver um parente",
+      "feedbackCorrect": "O verso 8 cobre a falta do parente.",
       "feedbackWrong": {
-        "b": "A culpa é de quem pecou; o sacerdote só recebe a restituição.",
-        "c": "A obrigação continua; só muda quem recebe.",
-        "d": "O versículo 8 acrescenta um caso novo, não repete o 7."
+        "b": "A culpa continua de quem pecou.",
+        "c": "O verso 8 muda o destinatário.",
+        "d": "Ninguém fica livre de restituir."
       },
-      "hint": "Pense no que muda quando não há parente.",
-      "learningObjective": "Relacionar o caso sem herdeiro à regra geral da restituição.",
+      "hint": "Pense no que muda quando falta quem receba.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (5:7–8).",
       "evidence": [
         "Números 5:7–8"
       ]
@@ -531,41 +511,41 @@
       "difficulty": "caminhada",
       "type": "order",
       "skill": "understand",
-      "question": "Como avança a instrução em Números 5:6–8.",
-      "prompt": "Como avança a instrução em Números 5:6–8.",
-      "cue": "Como avança a instrução em Números 5:6–8.",
-      "verseRef": "Números 5:8",
-      "passageText": "Mas, se aquele homem não tiver um parente próximo a quem possa restituir a culpa, então a restituição que ele fizer ao Senhor pela culpa será do sacerdote, além do carneiro expiatório com o qual ele realizará a expiação.",
+      "question": "Como avança Números 5:6–7?",
+      "prompt": "Como avança Números 5:6–7?",
+      "cue": "Como avança Números 5:6–7?",
+      "verseRef": "Números 5:6–7",
+      "passageText": "Fala aos filhos de Israel: Quando um homem ou uma mulher cometer algum dos pecados em que os homens caem, ofendendo ao SENHOR, tal pessoa será considerada culpada. E confessarão o pecado que cometeram; e, pela culpa, farão a restituição integral acrescentando um quinto a essa quantia, e darão tudo àquele contra quem se tornaram culpados.",
       "options": [
         {
           "id": "a",
-          "text": "O pecado contra alguém também ofende o Senhor"
+          "text": "A pessoa é considerada culpada"
         },
         {
           "id": "b",
-          "text": "Quem pecou confessa e restitui com acréscimo"
+          "text": "Confessa e restitui com acréscimo"
         },
         {
           "id": "c",
-          "text": "Sem herdeiro, a restituição vai ao sacerdote"
+          "text": "Alguém peca contra o próximo"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "c",
       "correctOrder": [
+        "c",
         "a",
-        "b",
-        "c"
+        "b"
       ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "a restituição que ele fizer ao Senhor pela culpa será do sacerdote",
-      "feedbackCorrect": "Primeiro o pecado é nomeado, depois vem a restituição e, por fim, o caso sem herdeiro.",
+      "correctAnswer": "c,a,b",
+      "evidenceSpan": "E confessarão o pecado",
+      "feedbackCorrect": "Pecado, culpa, reparo.",
       "feedbackWrong": {
-        "default": "Comece pelo pecado contra o próximo; o caso sem herdeiro vem por último."
+        "default": "O reparo responde à culpa."
       },
-      "hint": "O caso sem herdeiro é a exceção, por isso vem depois.",
-      "learningObjective": "Compreender o encadeamento da instrução sobre restituição.",
+      "hint": "Pense no que a culpa exige.",
+      "learningObjective": "Reconhecer a sequência do texto (5:6–7).",
       "evidence": [
-        "Números 5:7–8"
+        "Números 5:6–7"
       ]
     },
     {
@@ -575,38 +555,38 @@
       "difficulty": "caminhada",
       "type": "complete",
       "skill": "understand",
-      "question": "Em Números 5:8, sem parente para restituir, de quem é a restituição.",
-      "prompt": "Em Números 5:8, sem parente para restituir, de quem é a restituição.",
-      "cue": "Em Números 5:8, sem parente para restituir, de quem é a restituição.",
-      "verseRef": "Números 5:8",
-      "passageText": "Mas, se aquele homem não tiver um parente próximo a quem possa restituir a culpa, então a restituição que ele fizer ao Senhor pela culpa será do sacerdote, além do carneiro expiatório com o qual ele realizará a expiação.",
-      "template": "Mas, se aquele homem não tiver um parente próximo a quem possa restituir a culpa, então a restituição que ele fizer ao Senhor pela culpa será do ___, além do carneiro expiatório com o qual ele realizará a expiação.",
+      "question": "Em Números 5:7: \"E ___ o pecado que cometeram; e, pela culpa, farão a restituição integral\"",
+      "prompt": "Em Números 5:7: \"E ___ o pecado que cometeram; e, pela culpa, farão a restituição integral\"",
+      "cue": "Em Números 5:7: \"E ___ o pecado que cometeram; e, pela culpa, farão a restituição integral\"",
+      "verseRef": "Números 5:7",
+      "passageText": "E confessarão o pecado que cometeram; e, pela culpa, farão a restituição integral acrescentando um quinto a essa quantia, e darão tudo àquele contra quem se tornaram culpados.",
+      "template": "E ___ o pecado que cometeram; e, pela culpa, farão a restituição integral acrescentando um quinto a essa quantia, e darão tudo àquele contra quem se tornaram culpados.",
       "options": [
         {
           "id": "a",
-          "text": "profeta"
+          "text": "esquecerão"
         },
         {
           "id": "b",
-          "text": "sacerdote"
+          "text": "confessarão"
         },
         {
           "id": "c",
-          "text": "levita"
+          "text": "esconderão"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "será do sacerdote",
-      "feedbackCorrect": "Sem parente próximo, a restituição é entregue ao sacerdote.",
+      "evidenceSpan": "E confessarão o pecado",
+      "feedbackCorrect": "Confessar abre o caminho do reparo.",
       "feedbackWrong": {
-        "a": "O texto nomeia o sacerdote, não o profeta.",
-        "c": "O texto nomeia o sacerdote, não o levita."
+        "a": "Esquecer não resolve a culpa.",
+        "c": "Esconder o pecado é o oposto."
       },
-      "hint": "É quem recebe a restituição quando falta um parente.",
-      "learningObjective": "Lembrar quem recebe a restituição sem herdeiro.",
+      "hint": "Ligue o pecado à restituição que vem em seguida na frase.",
+      "learningObjective": "Lembrar a palavra exata do versículo (5:7).",
       "evidence": [
-        "Números 5:8"
+        "Números 5:7"
       ]
     },
     {
@@ -616,14 +596,14 @@
       "difficulty": "caminhada",
       "type": "connect",
       "skill": "understand",
-      "question": "O que liga Números 5:7 a Levítico 6:5.",
-      "prompt": "O que liga Números 5:7 a Levítico 6:5.",
-      "cue": "O que liga Números 5:7 a Levítico 6:5.",
+      "question": "O que liga Números 5:7 a Levítico 6:5?",
+      "prompt": "O que liga Números 5:7 a Levítico 6:5?",
+      "cue": "O que liga Números 5:7 a Levítico 6:5?",
       "verseRef": "Números 5:7",
       "passageText": "E confessarão o pecado que cometeram; e, pela culpa, farão a restituição integral acrescentando um quinto a essa quantia, e darão tudo àquele contra quem se tornaram culpados.",
       "passageA": {
         "ref": "Números 5:7",
-        "text": "E confessarão o pecado que cometeram; e, pela culpa, farão a restituição integral acrescentando um quinto a essa quantia, e darão tudo àquele contra quem se tornaram culpados."
+        "text": "farão a restituição integral acrescentando um quinto"
       },
       "passageB": {
         "ref": "Levítico 6:5",
@@ -632,27 +612,27 @@
       "options": [
         {
           "id": "a",
-          "text": "Proibir toda oferta"
+          "text": "Oferecer sem devolver nada"
         },
         {
           "id": "b",
-          "text": "Restituir com um quinto"
+          "text": "Pagar só metade do valor"
         },
         {
           "id": "c",
-          "text": "Sacrifício diário obrigatório"
+          "text": "Restituir com um quinto a mais"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "farão a restituição integral acrescentando um quinto a essa quantia",
-      "feedbackCorrect": "Os dois textos exigem devolver o valor integral mais um quinto a mais.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "acrescentando um quinto",
+      "feedbackCorrect": "Levítico já ensinava a mesma soma.",
       "feedbackWrong": {
-        "a": "O texto manda restituir a culpa, não proibir ofertas.",
-        "c": "Aqui a ponte é a restituição com o quinto."
+        "a": "Levítico exige devolver.",
+        "b": "Os dois pedem tudo e mais um quinto."
       },
-      "hint": "Compare o que os dois textos mandam acrescentar.",
-      "learningObjective": "Relacionar a regra da restituição entre Números e Levítico.",
+      "hint": "Compare o que os dois textos mandam somar.",
+      "learningObjective": "Ligar o versículo ao seu contexto (5:7).",
       "evidence": [
         "Números 5:7",
         "Levítico 6:5"
@@ -665,9 +645,9 @@
       "difficulty": "profundezas",
       "type": "true_false",
       "skill": "interpret",
-      "question": "Números 5:6–7 sustenta que o pecado contra o próximo também é falta diante do Senhor, por isso pede confissão e reparo.",
-      "prompt": "Números 5:6–7 sustenta que o pecado contra o próximo também é falta diante do Senhor, por isso pede confissão e reparo.",
-      "cue": "Números 5:6–7 sustenta que o pecado contra o próximo também é falta diante do Senhor, por isso pede confissão e reparo.",
+      "question": "Em Números 5:6–7, o pecado contra o próximo é tratado como falta diante do Senhor e pede confissão e reparo.",
+      "prompt": "Em Números 5:6–7, o pecado contra o próximo é tratado como falta diante do Senhor e pede confissão e reparo.",
+      "cue": "Em Números 5:6–7, o pecado contra o próximo é tratado como falta diante do Senhor e pede confissão e reparo.",
       "verseRef": "Números 5:6–7",
       "passageText": "Fala aos filhos de Israel: Quando um homem ou uma mulher cometer algum dos pecados em que os homens caem, ofendendo ao SENHOR, tal pessoa será considerada culpada. E confessarão o pecado que cometeram; e, pela culpa, farão a restituição integral acrescentando um quinto a essa quantia, e darão tudo àquele contra quem se tornaram culpados.",
       "options": [
@@ -683,12 +663,12 @@
       "correctOptionId": "true",
       "correctAnswer": "true",
       "evidenceSpan": "ofendendo ao SENHOR",
-      "feedbackCorrect": "O texto chama o pecado contra o próximo de ofensa ao Senhor, e exige confissão e restituição.",
+      "feedbackCorrect": "A culpa tem lado humano e lado divino.",
       "feedbackWrong": {
-        "false": "O texto liga o pecado contra o próximo à ofensa ao Senhor, com confissão e restituição."
+        "false": "O verso liga o pecado ao Senhor."
       },
-      "hint": "Veja a quem o pecado contra o próximo é atribuído.",
-      "learningObjective": "Interpretar a ligação entre a ofensa ao próximo e a ofensa a Deus.",
+      "hint": "Repare a quem o pecado do verso 6 ofende.",
+      "learningObjective": "Julgar uma afirmação pelo texto (5:6–7).",
       "evidence": [
         "Números 5:6–7"
       ]
@@ -700,35 +680,35 @@
       "difficulty": "profundezas",
       "type": "find_in_text",
       "skill": "interpret",
-      "question": "Em Números 5:7, toque a quem se deve restituir, afinal.",
-      "prompt": "Em Números 5:7, toque a quem se deve restituir, afinal.",
-      "cue": "Em Números 5:7, toque a quem se deve restituir, afinal.",
+      "question": "Em Números 5:7, toque o que mostra que o reparo vai além do dano.",
+      "prompt": "Em Números 5:7, toque o que mostra que o reparo vai além do dano.",
+      "cue": "Em Números 5:7, toque o que mostra que o reparo vai além do dano.",
       "verseRef": "Números 5:7",
       "passageText": "E confessarão o pecado que cometeram; e, pela culpa, farão a restituição integral acrescentando um quinto a essa quantia, e darão tudo àquele contra quem se tornaram culpados.",
       "options": [
         {
           "id": "a",
-          "text": "o pecado que"
+          "text": "pecado"
         },
         {
           "id": "b",
-          "text": "àquele contra quem"
+          "text": "um quinto"
         },
         {
           "id": "c",
-          "text": "a restituição integral"
+          "text": "culpa"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "e darão tudo àquele contra quem se tornaram culpados",
-      "feedbackCorrect": "O texto manda entregar tudo \"àquele contra quem\" a pessoa pecou.",
+      "evidenceSpan": "acrescentando um quinto",
+      "feedbackCorrect": "O acréscimo mostra que o reparo é generoso.",
       "feedbackWrong": {
-        "a": "Isso nomeia o que foi cometido, não a quem se restitui.",
-        "c": "Isso nomeia o valor devolvido, não a quem se devolve."
+        "a": "O pecado é o motivo.",
+        "c": "A culpa é o estado de quem pecou."
       },
-      "hint": "Procure a quem a restituição é entregue, no fim do versículo.",
-      "learningObjective": "Sustentar com o texto que a restituição é dirigida à vítima.",
+      "hint": "Veja o que se soma ao valor devolvido.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (5:7).",
       "evidence": [
         "Números 5:7"
       ]
@@ -740,40 +720,40 @@
       "difficulty": "profundezas",
       "type": "choice",
       "skill": "interpret",
-      "question": "Qual leitura Números 5:6–7 sustenta sobre a culpa contra o próximo.",
-      "prompt": "Qual leitura Números 5:6–7 sustenta sobre a culpa contra o próximo.",
-      "cue": "Qual leitura Números 5:6–7 sustenta sobre a culpa contra o próximo.",
+      "question": "Que leitura Números 5:6–7 sustenta sobre a culpa contra o próximo?",
+      "prompt": "Que leitura Números 5:6–7 sustenta sobre a culpa contra o próximo?",
+      "cue": "Que leitura Números 5:6–7 sustenta sobre a culpa contra o próximo?",
       "verseRef": "Números 5:6–7",
       "passageText": "Fala aos filhos de Israel: Quando um homem ou uma mulher cometer algum dos pecados em que os homens caem, ofendendo ao SENHOR, tal pessoa será considerada culpada. E confessarão o pecado que cometeram; e, pela culpa, farão a restituição integral acrescentando um quinto a essa quantia, e darão tudo àquele contra quem se tornaram culpados.",
       "options": [
         {
           "id": "a",
-          "text": "Pedir desculpa já resolve a culpa, sem precisar devolver nada"
+          "text": "Pedir desculpa já resolve, sem devolver"
         },
         {
           "id": "b",
-          "text": "Ofender o próximo também ofende o Senhor; por isso exige reparo"
+          "text": "Ofender o próximo também ofende o Senhor"
         },
         {
           "id": "c",
-          "text": "Sem herdeiro, a dívida simplesmente desaparece"
+          "text": "Basta oferecer um sacrifício no altar"
         },
         {
           "id": "d",
-          "text": "A culpa é assunto só entre as pessoas, sem relação com o Senhor"
+          "text": "A culpa é assunto só entre pessoas"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "farão a restituição integral acrescentando um quinto a essa quantia",
-      "feedbackCorrect": "O texto chama isso de ofensa ao Senhor e exige confissão com restituição.",
+      "evidenceSpan": "ofendendo ao SENHOR",
+      "feedbackCorrect": "A ofensa ao próximo é também contra Deus.",
       "feedbackWrong": {
-        "a": "O texto exige restituição integral mais um quinto, não só confissão.",
-        "c": "Sem herdeiro, a restituição vai ao sacerdote; não desaparece.",
-        "d": "O texto nomeia o Senhor como ofendido, não só a pessoa."
+        "a": "A lei pede restituição.",
+        "c": "A confissão e o reparo vêm antes.",
+        "d": "O verso cita o Senhor."
       },
-      "hint": "Compare cada opção com o que o texto exige fazer.",
-      "learningObjective": "Escolher a interpretação que o texto sustenta sobre a culpa contra o próximo.",
+      "hint": "Veja o que o texto exige fazer.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (5:6–7).",
       "evidence": [
         "Números 5:6–7"
       ]
@@ -785,43 +765,41 @@
       "difficulty": "profundezas",
       "type": "order",
       "skill": "interpret",
-      "question": "Qual sequência revela o caminho da restituição que começa em Números 5:7.",
-      "prompt": "Qual sequência revela o caminho da restituição que começa em Números 5:7.",
-      "cue": "Qual sequência revela o caminho da restituição que começa em Números 5:7.",
-      "verseRef": "Números 5:6–7",
-      "passageText": "Fala aos filhos de Israel: Quando um homem ou uma mulher cometer algum dos pecados em que os homens caem, ofendendo ao SENHOR, tal pessoa será considerada culpada. E confessarão o pecado que cometeram; e, pela culpa, farão a restituição integral acrescentando um quinto a essa quantia, e darão tudo àquele contra quem se tornaram culpados.",
+      "question": "Qual sequência mostra a lógica de Números 5:8?",
+      "prompt": "Qual sequência mostra a lógica de Números 5:8?",
+      "cue": "Qual sequência mostra a lógica de Números 5:8?",
+      "verseRef": "Números 5:8",
+      "passageText": "Mas, se aquele homem não tiver um parente próximo a quem possa restituir a culpa, então a restituição que ele fizer ao Senhor pela culpa será do sacerdote, além do carneiro expiatório com o qual ele realizará a expiação.",
       "options": [
         {
           "id": "a",
-          "text": "A Lei manda restituir o dano com um quinto a mais"
+          "text": "A restituição vai ao Senhor"
         },
         {
           "id": "b",
-          "text": "A mesma regra aparece em Levítico, sobre a culpa e a restituição"
+          "text": "Falta o parente para receber"
         },
         {
           "id": "c",
-          "text": "Zaqueu promete devolver muito mais do que tomou"
+          "text": "O sacerdote faz a expiação com o carneiro"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "b",
       "correctOrder": [
-        "a",
         "b",
+        "a",
         "c"
       ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "farão a restituição integral acrescentando um quinto a essa quantia",
-      "feedbackCorrect": "A regra de Números se repete em Levítico e floresce em Zaqueu, no Evangelho.",
+      "correctAnswer": "b,a,c",
+      "evidenceSpan": "realizará a expiação",
+      "feedbackCorrect": "Falta, destino, expiação.",
       "feedbackWrong": {
-        "default": "Siga a história: Números, Levítico e, por fim, Zaqueu em Lucas."
+        "default": "A expiação completa o reparo."
       },
-      "hint": "Siga a ordem da história bíblica: Lei, Lei, Evangelho.",
-      "learningObjective": "Ver Números 5:7 como começo de um fio que atravessa a Bíblia.",
+      "hint": "Pense em quem recebe e em como a culpa é coberta.",
+      "learningObjective": "Reconhecer a sequência do texto (5:8).",
       "evidence": [
-        "Números 5:7",
-        "Levítico 6:5",
-        "Lucas 19:8"
+        "Números 5:8"
       ]
     },
     {
@@ -831,38 +809,38 @@
       "difficulty": "profundezas",
       "type": "complete",
       "skill": "interpret",
-      "question": "Em Números 5:7, o que a pessoa culpada faz com o pecado que cometeu.",
-      "prompt": "Em Números 5:7, o que a pessoa culpada faz com o pecado que cometeu.",
-      "cue": "Em Números 5:7, o que a pessoa culpada faz com o pecado que cometeu.",
-      "verseRef": "Números 5:7",
-      "passageText": "E confessarão o pecado que cometeram; e, pela culpa, farão a restituição integral acrescentando um quinto a essa quantia, e darão tudo àquele contra quem se tornaram culpados.",
-      "template": "E ___ o pecado que cometeram; e, pela culpa, farão a restituição integral acrescentando um quinto a essa quantia, e darão tudo àquele contra quem se tornaram culpados.",
+      "question": "Em Números 5:8: \"além do carneiro expiatório com o qual ele realizará a ___.\"",
+      "prompt": "Em Números 5:8: \"além do carneiro expiatório com o qual ele realizará a ___.\"",
+      "cue": "Em Números 5:8: \"além do carneiro expiatório com o qual ele realizará a ___.\"",
+      "verseRef": "Números 5:8",
+      "passageText": "Mas, se aquele homem não tiver um parente próximo a quem possa restituir a culpa, então a restituição que ele fizer ao Senhor pela culpa será do sacerdote, além do carneiro expiatório com o qual ele realizará a expiação.",
+      "template": "Mas, se aquele homem não tiver um parente próximo a quem possa restituir a culpa, então a restituição que ele fizer ao Senhor pela culpa será do sacerdote, além do carneiro expiatório com o qual ele realizará a ___.",
       "options": [
         {
           "id": "a",
-          "text": "ignorarão"
+          "text": "expiação"
         },
         {
           "id": "b",
-          "text": "esquecerão"
+          "text": "colheita"
         },
         {
           "id": "c",
-          "text": "confessarão"
+          "text": "festa"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "E confessarão o pecado que cometeram",
-      "feedbackCorrect": "O texto começa pela confissão: reconhecer em voz alta o que foi feito.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "realizará a expiação",
+      "feedbackCorrect": "O carneiro cobria a culpa diante de Deus.",
       "feedbackWrong": {
-        "a": "O texto não fala em ignorar; fala em confessar.",
-        "b": "O texto não fala em esquecer; fala em confessar."
+        "b": "Colheita não se faz com carneiro.",
+        "c": "Festa não é o fim do rito."
       },
-      "hint": "É o primeiro passo que o texto exige, antes da restituição.",
-      "learningObjective": "Lembrar o termo que carrega o sentido da cena.",
+      "hint": "Pense no que o carneiro faz pela culpa.",
+      "learningObjective": "Lembrar a palavra exata do versículo (5:8).",
       "evidence": [
-        "Números 5:7"
+        "Números 5:8"
       ]
     },
     {
@@ -872,14 +850,14 @@
       "difficulty": "profundezas",
       "type": "connect",
       "skill": "interpret",
-      "question": "O que liga Números 5:7 a Lucas 19:8.",
-      "prompt": "O que liga Números 5:7 a Lucas 19:8.",
-      "cue": "O que liga Números 5:7 a Lucas 19:8.",
+      "question": "O que liga Números 5:7 a Lucas 19:8?",
+      "prompt": "O que liga Números 5:7 a Lucas 19:8?",
+      "cue": "O que liga Números 5:7 a Lucas 19:8?",
       "verseRef": "Números 5:7",
       "passageText": "E confessarão o pecado que cometeram; e, pela culpa, farão a restituição integral acrescentando um quinto a essa quantia, e darão tudo àquele contra quem se tornaram culpados.",
       "passageA": {
         "ref": "Números 5:7",
-        "text": "E confessarão o pecado que cometeram; e, pela culpa, farão a restituição integral acrescentando um quinto a essa quantia, e darão tudo àquele contra quem se tornaram culpados."
+        "text": "darão tudo àquele contra quem se tornaram culpados"
       },
       "passageB": {
         "ref": "Lucas 19:8",
@@ -888,27 +866,27 @@
       "options": [
         {
           "id": "a",
-          "text": "Pagar impostos ao governo romano"
+          "text": "Zaqueu perdoa sem devolver"
         },
         {
           "id": "b",
-          "text": "Reparar o dano causado ao próximo"
+          "text": "Zaqueu paga impostos a Roma"
         },
         {
           "id": "c",
-          "text": "Perdoar sem exigir devolução"
+          "text": "Zaqueu devolve o que tirou"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "farão a restituição integral acrescentando um quinto a essa quantia",
-      "feedbackCorrect": "Nos dois textos, reparar o próximo é mais do que devolver o exato: é devolver com sobra.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "darão tudo àquele",
+      "feedbackCorrect": "Zaqueu vive o reparo que a lei pedia.",
       "feedbackWrong": {
-        "a": "Nenhum dos textos trata de impostos; tratam de reparar o próximo.",
-        "c": "Os dois textos exigem devolução concreta, não só perdão."
+        "a": "Zaqueu devolve, não só perdoa.",
+        "b": "Zaqueu devolve a quem lesou."
       },
-      "hint": "Compare o que cada um promete devolver a quem prejudicou.",
-      "learningObjective": "Ligar a restituição de Números ao gesto de Zaqueu no Evangelho.",
+      "hint": "Veja o que Zaqueu promete a quem prejudicou.",
+      "learningObjective": "Ligar o versículo ao seu contexto (5:7).",
       "evidence": [
         "Números 5:7",
         "Lucas 19:8"

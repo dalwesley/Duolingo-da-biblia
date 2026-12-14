@@ -198,8 +198,8 @@
       "question": "Em 2 Crônicas 18:13, toque o verbo do compromisso de Micaías.",
       "prompt": "Em 2 Crônicas 18:13, toque o verbo do compromisso de Micaías.",
       "cue": "Em 2 Crônicas 18:13, toque o verbo do compromisso de Micaías.",
-      "verseRef": "2 Crônicas 18:12–13",
-      "passageText": "E o mensageiro que foi chamar Micaías lhe disse: Eis que as palavras dos profetas, a uma voz, anunciam coisas boas para o rei; que a sua palavra seja, pois, como a palavra de um deles e fale o que é bom. Mas Micaías respondeu: Tão certo como vive o SENHOR, o que meu Deus me disser, isso falarei.",
+      "verseRef": "2 Crônicas 18:13",
+      "passageText": "Mas Micaías respondeu: Tão certo como vive o SENHOR, o que meu Deus me disser, isso falarei.",
       "options": [
         {
           "id": "a",
@@ -207,11 +207,11 @@
         },
         {
           "id": "b",
-          "text": "bom"
+          "text": "respondeu"
         },
         {
           "id": "c",
-          "text": "mensageiro"
+          "text": "vive"
         }
       ],
       "correctOptionId": "a",
@@ -219,8 +219,8 @@
       "evidenceSpan": "isso falarei",
       "feedbackCorrect": "Ele falará o que Deus disser.",
       "feedbackWrong": {
-        "b": "Bom era o pedido da corte.",
-        "c": "O mensageiro pediu outra coisa."
+        "b": "O mensageiro pediu outra coisa.",
+        "c": "Bom era o pedido da corte."
       },
       "hint": "Procure o verbo final da resposta.",
       "learningObjective": "Identificar o compromisso de falar.",
@@ -580,11 +580,11 @@
       "options": [
         {
           "id": "a",
-          "text": "O louvor só vem depois da espada"
+          "text": "O louvor só vem depois que a espada vence a guerra"
         },
         {
           "id": "b",
-          "text": "As emboscadas negam que a batalha seja de Deus"
+          "text": "As emboscadas mostram que a batalha era de Judá"
         },
         {
           "id": "c",
@@ -592,7 +592,7 @@
         },
         {
           "id": "d",
-          "text": "Judá precisa lutar primeiro para Deus agir"
+          "text": "Judá precisa lutar primeiro para que Deus possa agir"
         }
       ],
       "correctOptionId": "c",

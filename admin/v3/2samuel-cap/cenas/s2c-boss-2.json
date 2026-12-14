@@ -875,35 +875,35 @@
       "difficulty": "profundezas",
       "type": "find_in_text",
       "skill": "interpret",
-      "question": "Em 2 Samuel 9:1, toque o trecho que sustenta a leitura do episódio.",
-      "prompt": "Em 2 Samuel 9:1, toque o trecho que sustenta a leitura do episódio.",
-      "cue": "Em 2 Samuel 9:1, toque o trecho que sustenta a leitura do episódio.",
+      "question": "Em 2 Samuel 9:1, toque por amor a quem Davi quer fazer o bem.",
+      "prompt": "Em 2 Samuel 9:1, toque por amor a quem Davi quer fazer o bem.",
+      "cue": "Em 2 Samuel 9:1, toque por amor a quem Davi quer fazer o bem.",
       "verseRef": "2 Samuel 9:1",
       "passageText": "E Davi perguntou: Resta ainda alguém da casa de Saul, para que eu possa fazer um benefício a ele, por amor a Jônatas?",
       "options": [
         {
           "id": "a",
-          "text": "ainda"
+          "text": "Saul"
         },
         {
           "id": "b",
-          "text": "Resta"
+          "text": "Davi"
         },
         {
           "id": "c",
-          "text": "Davi"
+          "text": "Jônatas"
         }
       ],
       "correctOptionId": "c",
       "correctAnswer": "c",
-      "evidenceSpan": "Davi",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
+      "evidenceSpan": "Jônatas",
+      "feedbackCorrect": "Davi procura alguém da casa de Saul por amor a Jônatas, honrando a aliança com o amigo.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "b": "Essa opção não é o trecho pedido."
+        "a": "A casa de Saul é onde Davi procura; o amor é a outro.",
+        "b": "Davi é quem faz o bem, não o motivo dele."
       },
-      "hint": "Procure no versículo o trecho pedido.",
-      "learningObjective": "Localizar no texto.",
+      "hint": "Leia o fim da pergunta de Davi.",
+      "learningObjective": "Ver a bondade de Davi nascida da aliança com Jônatas.",
       "evidence": [
         "2 Samuel 9:1"
       ]
@@ -1094,35 +1094,35 @@
       "difficulty": "profundezas",
       "type": "find_in_text",
       "skill": "interpret",
-      "question": "Em 2 Samuel 9:6, toque o trecho que sustenta a leitura do episódio.",
-      "prompt": "Em 2 Samuel 9:6, toque o trecho que sustenta a leitura do episódio.",
-      "cue": "Em 2 Samuel 9:6, toque o trecho que sustenta a leitura do episódio.",
+      "question": "Em 2 Samuel 9:6, toque como Mefibosete se apresenta a Davi.",
+      "prompt": "Em 2 Samuel 9:6, toque como Mefibosete se apresenta a Davi.",
+      "cue": "Em 2 Samuel 9:6, toque como Mefibosete se apresenta a Davi.",
       "verseRef": "2 Samuel 9:6",
       "passageText": "Entrando Mefibosete, filho de Jônatas, filho de Saul, diante de Davi, prostrou-se com o rosto em terra. Davi disse: Mefibosete! Ele respondeu: Aqui está teu servo.",
       "options": [
         {
           "id": "a",
-          "text": "filho"
+          "text": "teu servo"
         },
         {
           "id": "b",
-          "text": "Entrando"
+          "text": "filho de Jônatas"
         },
         {
           "id": "c",
           "text": "Mefibosete"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "Entrando",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "teu servo",
+      "feedbackCorrect": "Neto de Saul, Mefibosete se prostra e se chama servo de Davi.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
+        "b": "Filho de Jônatas é como o narrador o apresenta, não como ele se chama.",
+        "c": "Mefibosete é como Davi o chama; ele responde de outro jeito."
       },
-      "hint": "Procure no versículo o trecho pedido.",
-      "learningObjective": "Localizar no texto.",
+      "hint": "Procure a resposta dele a Davi.",
+      "learningObjective": "Ver a humildade de Mefibosete diante do rei.",
       "evidence": [
         "2 Samuel 9:6"
       ]

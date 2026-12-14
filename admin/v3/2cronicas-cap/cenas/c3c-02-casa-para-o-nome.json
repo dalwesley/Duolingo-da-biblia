@@ -236,28 +236,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Porque o povo pediu um palácio"
+          "text": "Porque o Deus de Israel é maior que todos os deuses"
         },
         {
           "id": "b",
-          "text": "Porque o nosso Deus é maior do que todos os deuses"
+          "text": "Porque Davi mandou medir a casa exatamente assim"
         },
         {
           "id": "c",
-          "text": "Porque Davi mandou medir assim"
+          "text": "Porque o povo pediu um palácio para o seu rei"
         },
         {
           "id": "d",
-          "text": "Porque Hirão exigiu um templo maior"
+          "text": "Porque Hirão exigiu um templo maior que o de Tiro"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "será grande, porque o nosso Deus é maior do que todos os deuses",
       "feedbackCorrect": "A grandeza da casa espelha a grandeza de Deus.",
       "feedbackWrong": {
-        "a": "O texto fala da casa do Senhor, não de palácio do povo.",
-        "c": "O motivo dado é a grandeza de Deus.",
+        "b": "O motivo dado é a grandeza de Deus.",
+        "c": "O texto fala da casa do Senhor, não de palácio do povo.",
         "d": "Hirão não define o tamanho neste versículo."
       },
       "hint": "Leia a cláusula depois de \"porque\".",
@@ -489,29 +489,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Nega qualquer construção possível"
+          "text": "Diz que o templo consegue conter todo o céu"
         },
         {
           "id": "b",
-          "text": "Diz que o templo contém todo o céu"
+          "text": "Afirma a grandeza e lembra que Deus não cabe na casa"
         },
         {
           "id": "c",
-          "text": "Apaga o culto de incenso"
+          "text": "Apaga o culto de incenso diante do Senhor"
         },
         {
           "id": "d",
-          "text": "Afirma a grandeza e logo lembra que Deus não cabe na casa"
+          "text": "Nega que qualquer construção para Deus seja possível"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "os céus e até os céus dos céus não o podem conter",
       "feedbackCorrect": "Grandeza e humildade ficam juntas.",
       "feedbackWrong": {
-        "a": "Ele ainda edifica, porém para incenso.",
-        "b": "O texto diz o contrário sobre conter.",
-        "c": "2:6 menciona queimar incenso."
+        "a": "O texto diz o contrário sobre conter.",
+        "c": "2:6 menciona queimar incenso.",
+        "d": "Ele ainda edifica, porém para incenso."
       },
       "hint": "Leia o \"Mas\" que abre 2:6.",
       "learningObjective": "Relacionar grandeza e transcendência.",
@@ -735,15 +735,15 @@
       "difficulty": "profundezas",
       "type": "choice",
       "skill": "interpret",
-      "question": "Que leitura 2 Crônicas 2:1–9 sustenta?",
-      "prompt": "Que leitura 2 Crônicas 2:1–9 sustenta?",
-      "cue": "Que leitura 2 Crônicas 2:1–9 sustenta?",
+      "question": "Que leitura 2 Crônicas 2:5–6 sustenta?",
+      "prompt": "Que leitura 2 Crônicas 2:5–6 sustenta?",
+      "cue": "Que leitura 2 Crônicas 2:5–6 sustenta?",
       "verseRef": "2 Crônicas 2:5–6",
       "passageText": "E a casa que estou prestes a edificar será grande, porque o nosso Deus é maior do que todos os deuses. Mas quem teria poder para lhe edificar uma casa? Visto que os céus e até os céus dos céus não o podem conter, quem sou eu para lhe edificar uma casa senão para queimar incenso diante dele?",
       "options": [
         {
           "id": "a",
-          "text": "Dispensar Hirão e o culto de Israel"
+          "text": "Dispensar Hirão e todo o culto de incenso de Israel"
         },
         {
           "id": "b",
@@ -751,11 +751,11 @@
         },
         {
           "id": "c",
-          "text": "Edificar só para glória do reino"
+          "text": "Edificar só para a glória e a fama do reino de Salomão"
         },
         {
           "id": "d",
-          "text": "Conter Deus num templo maior que o céu"
+          "text": "Conter Deus num templo maior que o próprio céu dos céus"
         }
       ],
       "correctOptionId": "b",

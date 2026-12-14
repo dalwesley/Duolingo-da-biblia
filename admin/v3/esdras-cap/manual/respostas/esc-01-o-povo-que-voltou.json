@@ -1,712 +1,709 @@
 {
-  "study": {
-    "passageRef": "Esdras 2:64–69",
-    "passages": [
-      {
-        "ref": "Esdras 2:64–69"
-      },
-      {
-        "ref": "Esdras 2:70"
-      }
-    ],
-    "context": "Cena de O povo que voltou: o texto acompanha personagens e decisões diante de Deus.",
-    "keyword": "Senhor",
-    "keywordGloss": "Nome ou título central neste trecho.",
-    "focusQuestion": "O que esta cena pede de você diante de Deus?",
-    "reflectionPrompts": [
-      "O povo que voltou",
-      "Fidelidade",
-      "Decisão"
-    ],
-    "facts": [
-      {
-        "text": "Toda esta congregação reunida era de quarenta e.",
-        "evidenceRef": "Esdras 2:64",
-        "evidenceSpan": "Toda esta congregação reunida era de quarenta e"
-      },
-      {
-        "text": "Além.",
-        "evidenceRef": "Esdras 2:65",
-        "evidenceSpan": "Além"
-      },
-      {
-        "text": "Seus cavalos eram setecentos e trinta e seis.",
-        "evidenceRef": "Esdras 2:66",
-        "evidenceSpan": "Seus cavalos eram setecentos e trinta e seis"
-      },
-      {
-        "text": "Os camelos eram quatrocentos e trinta e cinco.",
-        "evidenceRef": "Esdras 2:67",
-        "evidenceSpan": "Os camelos eram quatrocentos e trinta e cinco"
-      },
-      {
-        "text": "E.",
-        "evidenceRef": "Esdras 2:68",
-        "evidenceSpan": "E"
-      },
-      {
-        "text": "Conforme.",
-        "evidenceRef": "Esdras 2:69",
-        "evidenceSpan": "Conforme"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "Senhor",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "Deus",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "Toda",
-        "gloss": "Termo que carrega o sentido desta cena."
-      }
-    ],
-    "structure": [
-      {
-        "label": "Toda esta congregação reunida era",
-        "evidenceRef": "Esdras 2:64"
-      },
-      {
-        "label": "Além dos seus servos e servas",
-        "evidenceRef": "Esdras 2:65"
-      },
-      {
-        "label": "Seus cavalos eram setecentos e trinta",
-        "evidenceRef": "Esdras 2:66"
-      },
-      {
-        "label": "Os camelos eram quatrocentos e trinta",
-        "evidenceRef": "Esdras 2:67"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"também\".",
-        "marker": "também",
-        "evidenceRef": "Esdras 2:65"
-      },
-      {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"a fim de\".",
-        "marker": "a fim de",
-        "evidenceRef": "Esdras 2:68"
-      },
-      {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"também\".",
-        "marker": "também",
-        "evidenceRef": "Esdras 2:70"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "Neemias 2:18",
-        "bridge": "Boa mão e edificar"
-      },
-      {
-        "ref": "Jeremias 29:10",
-        "bridge": "Volta após o exílio"
-      },
-      {
-        "ref": "Zacarias 4:6",
-        "bridge": "Não por força, mas pelo Espírito"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O trecho é só história humana, sem ação de Deus.",
-        "why": "O texto nomeia o Senhor e suas obras no meio do relato."
-      },
-      {
-        "text": "Os personagens agem sem risco nem escolha real.",
-        "why": "O relato mostra decisões custosas e consequências claras."
-      },
-      {
-        "text": "Qualquer leitura serve, mesmo contra as palavras do texto.",
-        "why": "As afirmações do texto são concretas e verificáveis no versículo."
-      }
-    ],
-    "centralInsight": "A congregação voltou do cativeiro e deu ofertas voluntárias para a casa de Deus.",
-    "anchorQuestion": "O que Esdras 2:64 destaca neste trecho?"
+ "study": {
+  "passageRef": "Esdras 2:64–69",
+  "passages": [
+   {
+    "ref": "Esdras 2:64–69"
+   },
+   {
+    "ref": "Esdras 2:70"
+   }
+  ],
+  "context": "Ciro, rei da Pérsia, permitiu que os judeus exilados voltassem a Jerusalém para reconstruir a casa do Senhor. Esdras 2 lista as famílias que voltaram e termina com o total do povo.",
+  "keyword": "Ofertas voluntárias",
+  "keywordGloss": "Dons dados de livre vontade, conforme a capacidade de cada um, para restaurar a casa de Deus.",
+  "focusQuestion": "O que você pode oferecer de boa vontade, conforme a sua capacidade, para a obra de Deus?",
+  "reflectionPrompts": [
+   "Um povo inteiro de volta",
+   "Dar conforme a capacidade",
+   "A casa no seu lugar"
+  ],
+  "facts": [
+   {
+    "text": "A congregação que voltou somava quarenta e dois mil trezentos e sessenta.",
+    "evidenceRef": "Esdras 2:64",
+    "evidenceSpan": "quarenta e dois mil trezentos e sessenta"
+   },
+   {
+    "text": "Também voltaram cantores e cantoras.",
+    "evidenceRef": "Esdras 2:65",
+    "evidenceSpan": "cantores e cantoras"
+   },
+   {
+    "text": "Alguns líderes das famílias deram ofertas voluntárias para a Casa de Deus.",
+    "evidenceRef": "Esdras 2:68",
+    "evidenceSpan": "deram ofertas voluntárias para a Casa de Deus"
+   },
+   {
+    "text": "Eles deram conforme suas capacidades para o tesouro da obra.",
+    "evidenceRef": "Esdras 2:69",
+    "evidenceSpan": "Conforme suas capacidades, deram para o tesouro da obra"
+   },
+   {
+    "text": "Todo o Israel passou a habitar em suas cidades.",
+    "evidenceRef": "Esdras 2:70",
+    "evidenceSpan": "todo o Israel também habitou em suas cidades"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "ofertas voluntárias",
+    "gloss": "Dons dados por vontade própria, sem imposição, para a obra da casa de Deus."
+   },
+   {
+    "term": "congregação",
+    "gloss": "O povo reunido que voltou do exílio, contado como um só conjunto."
+   },
+   {
+    "term": "tesouro da obra",
+    "gloss": "O fundo reunido para pagar a reconstrução da casa de Deus."
+   }
+  ],
+  "structure": [
+   {
+    "label": "O total do povo que voltou",
+    "evidenceRef": "Esdras 2:64–65"
+   },
+   {
+    "label": "Os animais da viagem",
+    "evidenceRef": "Esdras 2:66–67"
+   },
+   {
+    "label": "Ofertas para a Casa de Deus",
+    "evidenceRef": "Esdras 2:68–69"
+   },
+   {
+    "label": "O povo habita em suas cidades",
+    "evidenceRef": "Esdras 2:70"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "propósito",
+    "text": "Os líderes ofertam a fim de restaurar a casa em seu lugar.",
+    "marker": "a fim de",
+    "evidenceRef": "Esdras 2:68"
+   },
+   {
+    "kind": "sequência",
+    "text": "Ao chegarem à Casa do Senhor, os líderes deram ofertas.",
+    "marker": "chegarem",
+    "evidenceRef": "Esdras 2:68"
+   },
+   {
+    "kind": "causa",
+    "text": "Cada um deu conforme suas capacidades.",
+    "marker": "Conforme",
+    "evidenceRef": "Esdras 2:69"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "Êxodo 35:21",
+    "bridge": "Ofertas de coração disposto"
+   },
+   {
+    "ref": "2 Coríntios 9:7",
+    "bridge": "Deus ama quem dá com alegria"
+   },
+   {
+    "ref": "Jeremias 29:10",
+    "bridge": "A promessa de trazer de volta"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "As ofertas eram um imposto cobrado pelo rei.",
+    "why": "O texto diz que eram ofertas voluntárias (2:68)."
+   },
+   {
+    "text": "Todos deram a mesma quantia.",
+    "why": "Deram conforme suas capacidades (2:69)."
+   },
+   {
+    "text": "A lista de números não tem importância.",
+    "why": "Os números mostram um povo inteiro, com servos e cantores, voltando para a casa de Deus."
+   }
+  ],
+  "centralInsight": "A congregação voltou do cativeiro e deu ofertas voluntárias para a casa de Deus.",
+  "anchorQuestion": "Para que os líderes deram ofertas voluntárias?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Esdras 2:65, entre os que voltaram também havia cantores e cantoras.",
+   "verseRef": "Esdras 2:65",
+   "correctOptionId": "true",
+   "evidenceSpan": "cantores e cantoras",
+   "feedbackCorrect": "Voltaram também cantores e cantoras, prontos para o louvor.",
+   "feedbackWrong": {
+    "false": "Releia 2:65: contavam-se também cantores e cantoras."
+   },
+   "hint": "Veja quem é contado além dos servos.",
+   "learningObjective": "Observar quem fazia parte do povo que voltou.",
+   "evidence": [
+    "Esdras 2:65"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Esdras 2:69, toque o que foi dado além do ouro e da prata.",
+   "verseRef": "Esdras 2:69",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Em Esdras 2:64, o texto inclui Toda esta congregação reunida era de quarenta e.",
-      "verseRef": "Esdras 2:64",
-      "correctOptionId": "true",
-      "evidenceSpan": "Toda esta congregação reunida era de quarenta e",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Esdras 2:64 afirma.",
-      "evidence": [
-        "Esdras 2:64"
-      ]
+     "id": "a",
+     "text": "tesouro da obra"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Esdras 2:64, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Esdras 2:64",
-      "options": [
-        {
-          "id": "a",
-          "text": "Toda"
-        },
-        {
-          "id": "b",
-          "text": "esta"
-        },
-        {
-          "id": "c",
-          "text": "congregação"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Toda",
-      "feedbackCorrect": "O versículo destaca Toda.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Esdras 2:64"
-      ]
+     "id": "b",
+     "text": "vestes sacerdotais"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Esdras 2:66, o que o texto apresenta com clareza.",
-      "verseRef": "Esdras 2:66",
-      "options": [
-        {
-          "id": "a",
-          "text": "Seus cavalos eram setecentos e trinta e seis"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total sem nenhuma fala"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer personagem"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de agir no relato"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Seus cavalos eram setecentos e trinta e seis",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Esdras 2:66"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Esdras 2:65 na ordem do texto.",
-      "verseRef": "Esdras 2:65",
-      "options": [
-        {
-          "id": "a",
-          "text": "Além dos seus servos"
-        },
-        {
-          "id": "b",
-          "text": "e servas"
-        },
-        {
-          "id": "c",
-          "text": "sete mil trezentos e trinta e sete"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Além dos seus servos",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Esdras 2:65"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Esdras 2:67, complete a palavra que o texto usa com peso.",
-      "verseRef": "Esdras 2:67",
-      "options": [
-        {
-          "id": "a",
-          "text": "camelos"
-        },
-        {
-          "id": "b",
-          "text": "Toda"
-        },
-        {
-          "id": "c",
-          "text": "esta"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "camelos",
-      "feedbackCorrect": "A palavra do versículo é camelos.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Esdras 2:67"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Esdras 2:64 comunica que se liga a este contexto.",
-      "verseRef": "Esdras 2:64",
-      "passageA": {
-        "ref": "Esdras 2:64"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Cena de O povo que voltou: o texto acompanha personagens e decisões diante de Deus."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Relato ligado ao contexto"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Toda",
-      "feedbackCorrect": "O versículo conversa com o contexto da cena.",
-      "feedbackWrong": {
-        "b": "O texto chama a enfrentar, não a fugir.",
-        "c": "O texto fala no meio da história, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Esdras 2:64"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Esdras 2:65, a palavra também liga ideias no fluxo do texto.",
-      "verseRef": "Esdras 2:65",
-      "correctOptionId": "true",
-      "evidenceSpan": "também",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Esdras 2:65 afirma.",
-      "evidence": [
-        "Esdras 2:65"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Esdras 2:65, toque a palavra que marca a relação no texto.",
-      "verseRef": "Esdras 2:65",
-      "options": [
-        {
-          "id": "a",
-          "text": "também"
-        },
-        {
-          "id": "b",
-          "text": "Além"
-        },
-        {
-          "id": "c",
-          "text": "seus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "também",
-      "feedbackCorrect": "O versículo destaca também.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Esdras 2:65"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Segundo Esdras 2:67, o que o texto apresenta com clareza.",
-      "verseRef": "Esdras 2:67",
-      "options": [
-        {
-          "id": "a",
-          "text": "O relato mostra uma decisão concreta"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Os camelos eram quatrocentos e trinta e cinco",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Esdras 2:67"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Como avança o movimento desta cena.",
-      "verseRef": "Esdras 2:64",
-      "options": [
-        {
-          "id": "a",
-          "text": "Toda esta congregação reunida era"
-        },
-        {
-          "id": "b",
-          "text": "Além dos seus servos e servas"
-        },
-        {
-          "id": "c",
-          "text": "Seus cavalos eram setecentos e trinta"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Toda",
-      "feedbackCorrect": "Os movimentos seguem a ordem do texto.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do texto.",
-      "evidence": [
-        "Esdras 2:64"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Esdras 2:66, complete a palavra que o texto usa com peso.",
-      "verseRef": "Esdras 2:66",
-      "options": [
-        {
-          "id": "a",
-          "text": "Seus"
-        },
-        {
-          "id": "b",
-          "text": "Toda"
-        },
-        {
-          "id": "c",
-          "text": "esta"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Seus",
-      "feedbackCorrect": "A palavra do versículo é Seus.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Esdras 2:66"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Esdras 2:64 a Neemias 2:18.",
-      "verseRef": "Esdras 2:64",
-      "passageA": {
-        "ref": "Esdras 2:64"
-      },
-      "passageB": {
-        "ref": "Neemias 2:18"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Boa mão e edificar"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Toda",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Esdras 2:64"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "O texto permite concluir que Deus está ausente e indiferente.",
-      "verseRef": "Esdras 2:70",
-      "correctOptionId": "false",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Esdras 2:70 afirma.",
-      "evidence": [
-        "Esdras 2:70"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Esdras 2:69, toque o trecho que sustenta a leitura do texto.",
-      "verseRef": "Esdras 2:69",
-      "options": [
-        {
-          "id": "a",
-          "text": "Conforme"
-        },
-        {
-          "id": "b",
-          "text": "suas"
-        },
-        {
-          "id": "c",
-          "text": "capacidades"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Conforme",
-      "feedbackCorrect": "O versículo destaca Conforme.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Esdras 2:69"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Segundo Esdras 2:68, o que o texto apresenta com clareza.",
-      "verseRef": "Esdras 2:68",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto aponta a ação dos personagens"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Esdras 2:68"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência mostra a lógica do texto.",
-      "verseRef": "Esdras 2:64",
-      "options": [
-        {
-          "id": "a",
-          "text": "A cena apresenta a situação"
-        },
-        {
-          "id": "b",
-          "text": "Alguém age ou decide no relato"
-        },
-        {
-          "id": "c",
-          "text": "O trecho chega ao desfecho"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Toda",
-      "feedbackCorrect": "A lógica vai da situação ao desfecho.",
-      "feedbackWrong": {
-        "default": "Comece pela situação do relato."
-      },
-      "hint": "Da situação ao desfecho.",
-      "learningObjective": "Ver o encadeamento do texto.",
-      "evidence": [
-        "Esdras 2:64"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Esdras 2:68, complete a palavra que o texto usa com peso.",
-      "verseRef": "Esdras 2:68",
-      "options": [
-        {
-          "id": "a",
-          "text": "alguns"
-        },
-        {
-          "id": "b",
-          "text": "Toda"
-        },
-        {
-          "id": "c",
-          "text": "esta"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "alguns",
-      "feedbackCorrect": "A palavra do versículo é alguns.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Esdras 2:68"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Esdras 2:64 a Jeremias 29:10.",
-      "verseRef": "Esdras 2:64",
-      "passageA": {
-        "ref": "Esdras 2:64"
-      },
-      "passageB": {
-        "ref": "Jeremias 29:10"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Volta após o exílio"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Toda",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Esdras 2:64"
-      ]
+     "id": "c",
+     "text": "dracmas"
     }
-  ]
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "e cem vestes sacerdotais",
+   "feedbackCorrect": "Além de ouro e prata, deram cem vestes sacerdotais para o serviço da casa.",
+   "feedbackWrong": {
+    "a": "O tesouro da obra é para onde foram as ofertas.",
+    "c": "Dracmas é a medida do ouro, não outra oferta."
+   },
+   "hint": "Releia Esdras 2:69 com a pergunta em mente.",
+   "learningObjective": "Observar o que foi ofertado.",
+   "evidence": [
+    "Esdras 2:69"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Esdras 2:68, para que os líderes deram ofertas?",
+   "verseRef": "Esdras 2:68",
+   "options": [
+    {
+     "id": "a",
+     "text": "Para pagar a viagem de volta da Babilônia"
+    },
+    {
+     "id": "b",
+     "text": "Para restaurar a Casa de Deus em seu lugar"
+    },
+    {
+     "id": "c",
+     "text": "Para comprar terras na região de Jerusalém"
+    },
+    {
+     "id": "d",
+     "text": "Para pagar um tributo anual ao rei Ciro"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "a fim de restaurá-la em seu lugar",
+   "feedbackCorrect": "As ofertas tinham um alvo: restaurar a Casa de Deus no seu lugar.",
+   "feedbackWrong": {
+    "a": "A viagem já tinha terminado; eles já tinham chegado.",
+    "c": "O texto fala da casa de Deus, não de terras.",
+    "d": "Não era tributo; eram ofertas voluntárias."
+   },
+   "hint": "Veja o que os líderes queriam fazer com a Casa de Deus.",
+   "learningObjective": "Observar o propósito das ofertas.",
+   "evidence": [
+    "Esdras 2:68"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Esdras 2:68 na ordem do texto.",
+   "verseRef": "Esdras 2:68",
+   "options": [
+    {
+     "id": "a",
+     "text": "deram ofertas voluntárias para a Casa de Deus"
+    },
+    {
+     "id": "b",
+     "text": "E alguns dos líderes das famílias"
+    },
+    {
+     "id": "c",
+     "text": "ao chegarem à Casa do Senhor, que está em Jerusalém"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "c",
+    "a"
+   ],
+   "evidenceSpan": "ao chegarem à Casa do Senhor",
+   "feedbackCorrect": "Os líderes chegam à Casa do Senhor e ali dão ofertas voluntárias.",
+   "feedbackWrong": {
+    "default": "Primeiro quem; depois a chegada; por fim, a oferta."
+   },
+   "hint": "Pense no gesto dos líderes ao ver a Casa do Senhor.",
+   "learningObjective": "Reconhecer a sequência de Esdras 2:68.",
+   "evidence": [
+    "Esdras 2:68"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Esdras 2:64, como o texto chama o povo que voltou?",
+   "verseRef": "Esdras 2:64",
+   "options": [
+    {
+     "id": "a",
+     "text": "cidade"
+    },
+    {
+     "id": "b",
+     "text": "congregação"
+    },
+    {
+     "id": "c",
+     "text": "exército"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "Toda esta congregação reunida",
+   "feedbackCorrect": "O povo que voltou é uma congregação: um povo reunido diante de Deus.",
+   "feedbackWrong": {
+    "a": "O texto fala de pessoas reunidas, não de um lugar.",
+    "c": "Não era uma tropa; era um povo com famílias, servos e cantores."
+   },
+   "hint": "Veja como o versículo soma todos os que voltaram.",
+   "learningObjective": "Lembrar como o povo é descrito.",
+   "evidence": [
+    "Esdras 2:64"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Esdras 2:68 mostra?",
+   "verseRef": "Esdras 2:68",
+   "passageA": {
+    "ref": "Esdras 2:68"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "Quando os exilados voltaram, a casa do Senhor em Jerusalém estava destruída havia décadas."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Os líderes compram casas para morar"
+    },
+    {
+     "id": "b",
+     "text": "Os líderes ofertam para reconstruir a casa destruída"
+    },
+    {
+     "id": "c",
+     "text": "Os líderes pagam imposto para entrar na cidade"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "a fim de restaurá-la em seu lugar",
+   "feedbackCorrect": "A casa estava em ruínas; as ofertas são para restaurá-la no mesmo lugar.",
+   "feedbackWrong": {
+    "a": "As ofertas vão para a Casa de Deus, não para moradias.",
+    "c": "Não há imposto; as ofertas são voluntárias."
+   },
+   "hint": "Veja para onde vão as ofertas.",
+   "learningObjective": "Ligar as ofertas à casa destruída.",
+   "evidence": [
+    "Esdras 2:68"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Esdras 2:69, todos deram a mesma quantia, conforme a ordem do rei.",
+   "verseRef": "Esdras 2:69",
+   "correctOptionId": "false",
+   "evidenceSpan": "Conforme suas capacidades",
+   "feedbackCorrect": "Não havia valor fixo: cada um deu conforme suas capacidades.",
+   "feedbackWrong": {
+    "true": "Releia 2:69: deram \"conforme suas capacidades\"."
+   },
+   "hint": "Veja qual era a medida de cada oferta.",
+   "learningObjective": "Compreender a medida das ofertas.",
+   "evidence": [
+    "Esdras 2:69"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Esdras 2:68, toque a expressão que introduz o objetivo das ofertas.",
+   "verseRef": "Esdras 2:68",
+   "options": [
+    {
+     "id": "a",
+     "text": "ao chegarem"
+    },
+    {
+     "id": "b",
+     "text": "a fim de"
+    },
+    {
+     "id": "c",
+     "text": "em seu lugar"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "a fim de restaurá-la em seu lugar",
+   "feedbackCorrect": "\"A fim de\" mostra o objetivo: restaurar a casa em seu lugar.",
+   "feedbackWrong": {
+    "a": "\"Ao chegarem\" diz quando deram, não para quê.",
+    "c": "\"Em seu lugar\" diz onde a casa seria restaurada, não introduz o objetivo."
+   },
+   "hint": "Veja para que servia o que os líderes deram.",
+   "learningObjective": "Reconhecer o marcador de propósito.",
+   "evidence": [
+    "Esdras 2:68"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "O que \"conforme suas capacidades\" mostra em Esdras 2:69?",
+   "verseRef": "Esdras 2:69",
+   "options": [
+    {
+     "id": "a",
+     "text": "Só os ricos podiam ofertar"
+    },
+    {
+     "id": "b",
+     "text": "Cada um deu de acordo com o que podia"
+    },
+    {
+     "id": "c",
+     "text": "O rei marcou o valor de cada família"
+    },
+    {
+     "id": "d",
+     "text": "Quem não ofertasse ficaria fora da cidade"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "Conforme suas capacidades",
+   "feedbackCorrect": "A oferta não era igual para todos: cada um deu de acordo com o que podia.",
+   "feedbackWrong": {
+    "a": "O texto não exclui ninguém; mede pela capacidade.",
+    "c": "Não há valor marcado pelo rei; as ofertas são voluntárias.",
+    "d": "O texto não fala de castigo para quem não desse."
+   },
+   "hint": "Veja se alguém impôs um valor às famílias.",
+   "learningObjective": "Relacionar a oferta à capacidade de cada um.",
+   "evidence": [
+    "Esdras 2:69"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança a oferta em Esdras 2:68–69?",
+   "verseRef": "Esdras 2:68–69",
+   "options": [
+    {
+     "id": "a",
+     "text": "Dão ouro, prata e vestes para a obra"
+    },
+    {
+     "id": "b",
+     "text": "Dão ofertas voluntárias para restaurá-la"
+    },
+    {
+     "id": "c",
+     "text": "Os líderes chegam à Casa do Senhor"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "b",
+    "a"
+   ],
+   "evidenceSpan": "deram para o tesouro da obra",
+   "feedbackCorrect": "Chegam à Casa, ofertam e a oferta é medida em ouro, prata e vestes.",
+   "feedbackWrong": {
+    "default": "A chegada vem antes da oferta; o ouro e a prata detalham a oferta."
+   },
+   "hint": "Pense na diferença entre a intenção da oferta e a lista do que foi dado.",
+   "learningObjective": "Compreender o fim da volta do exílio.",
+   "evidence": [
+    "Esdras 2:68–69"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Esdras 2:68, que tipo de ofertas os líderes deram?",
+   "verseRef": "Esdras 2:68",
+   "options": [
+    {
+     "id": "a",
+     "text": "obrigatórias"
+    },
+    {
+     "id": "b",
+     "text": "voluntárias"
+    },
+    {
+     "id": "c",
+     "text": "emprestadas"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "deram ofertas voluntárias",
+   "feedbackCorrect": "Eram ofertas voluntárias: ninguém as exigiu.",
+   "feedbackWrong": {
+    "a": "É o contrário: ninguém os obrigou a dar.",
+    "c": "Não eram empréstimos; foram dadas para a obra."
+   },
+   "hint": "Veja se alguém mandou os líderes ofertarem.",
+   "learningObjective": "Compreender o caráter das ofertas.",
+   "evidence": [
+    "Esdras 2:68"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Esdras 2:68 a Êxodo 35:21?",
+   "verseRef": "Esdras 2:68",
+   "passageA": {
+    "ref": "Esdras 2:68",
+    "text": "deram ofertas voluntárias para a Casa de Deus"
+   },
+   "passageB": {
+    "ref": "Êxodo 35:21"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Ofertas de coração disposto"
+    },
+    {
+     "id": "b",
+     "text": "Ofertas cobradas pelos líderes"
+    },
+    {
+     "id": "c",
+     "text": "Ofertas para o próprio povo"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "deram ofertas voluntárias para a Casa de Deus",
+   "feedbackCorrect": "Como no tabernáculo, a casa de Deus é feita com ofertas de quem o coração moveu.",
+   "feedbackWrong": {
+    "b": "Nos dois textos a oferta vem do coração, não de cobrança.",
+    "c": "Nos dois textos a oferta é para a obra do Senhor."
+   },
+   "hint": "Veja o que moveu as pessoas em Êxodo.",
+   "learningObjective": "Relacionar as ofertas da volta às do tabernáculo.",
+   "evidence": [
+    "Esdras 2:68"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Esdras 2:68, as ofertas tinham como alvo restaurar a Casa de Deus no seu próprio lugar.",
+   "verseRef": "Esdras 2:68",
+   "correctOptionId": "true",
+   "evidenceSpan": "a fim de restaurá-la em seu lugar",
+   "feedbackCorrect": "Restaurar \"em seu lugar\" liga a volta à casa antiga: o povo retoma o culto onde ele estava.",
+   "feedbackWrong": {
+    "false": "Releia 2:68: as ofertas eram \"a fim de restaurá-la em seu lugar\"."
+   },
+   "hint": "Veja onde a casa seria restaurada.",
+   "learningObjective": "Interpretar a volta como restauração, não como começo do zero.",
+   "evidence": [
+    "Esdras 2:68"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Esdras 2:70, toque o trecho que mostra que o povo inteiro, e não só alguns, voltou a habitar suas cidades.",
+   "verseRef": "Esdras 2:70",
+   "options": [
+    {
+     "id": "a",
+     "text": "alguns do povo"
+    },
+    {
+     "id": "b",
+     "text": "todo o Israel"
+    },
+    {
+     "id": "c",
+     "text": "servidores do templo"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "todo o Israel também habitou em suas cidades",
+   "feedbackCorrect": "\"Todo o Israel\": a volta não é de um grupo isolado, mas do povo inteiro.",
+   "feedbackWrong": {
+    "a": "\"Alguns do povo\" é justamente uma parte, não o povo inteiro.",
+    "c": "Os servidores do templo são um grupo dentro do povo."
+   },
+   "hint": "Compare os grupos citados um a um com o povo como um todo.",
+   "learningObjective": "Sustentar com o texto que todo o povo foi restaurado.",
+   "evidence": [
+    "Esdras 2:70"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura Esdras 2:64–65 sustenta sobre os que voltaram?",
+   "verseRef": "Esdras 2:64–65",
+   "options": [
+    {
+     "id": "a",
+     "text": "Voltaram apenas os sacerdotes"
+    },
+    {
+     "id": "b",
+     "text": "Era um povo inteiro, com servos e cantores"
+    },
+    {
+     "id": "c",
+     "text": "Era um pequeno grupo de soldados"
+    },
+    {
+     "id": "d",
+     "text": "Voltaram sem trazer ninguém para servir"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "cantores e cantoras",
+   "feedbackCorrect": "Mais de quarenta e dois mil, com servos e cantores: um povo pronto para viver e adorar.",
+   "feedbackWrong": {
+    "a": "O texto conta toda a congregação, não só sacerdotes.",
+    "c": "Não há soldados na lista; há servos e cantores.",
+    "d": "Havia mais de sete mil servos e servas."
+   },
+   "hint": "Veja quem mais é contado além da congregação.",
+   "learningObjective": "Escolher a leitura que o texto sustenta sobre o povo.",
+   "evidence": [
+    "Esdras 2:64–65"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a oferta dos líderes em Esdras 2:68–69?",
+   "verseRef": "Esdras 2:68–69",
+   "options": [
+    {
+     "id": "a",
+     "text": "Cada um dá conforme sua capacidade"
+    },
+    {
+     "id": "b",
+     "text": "Os chefes de família vão à casa em Jerusalém"
+    },
+    {
+     "id": "c",
+     "text": "Ofertam para restaurar a casa"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "c",
+    "a"
+   ],
+   "evidenceSpan": "deram ofertas voluntárias para a Casa de Deus",
+   "feedbackCorrect": "Da chegada à oferta e à medida dela.",
+   "feedbackWrong": {
+    "default": "Os líderes chegam, ofertam e dão segundo podem."
+   },
+   "hint": "Veja que a oferta tem um alvo e uma medida.",
+   "learningObjective": "Ver a generosidade dos que voltaram.",
+   "evidence": [
+    "Esdras 2:68–69"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Esdras 2:69, qual era a medida das ofertas para o tesouro da obra?",
+   "verseRef": "Esdras 2:69",
+   "options": [
+    {
+     "id": "a",
+     "text": "dívidas"
+    },
+    {
+     "id": "b",
+     "text": "capacidades"
+    },
+    {
+     "id": "c",
+     "text": "ordens"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "Conforme suas capacidades",
+   "feedbackCorrect": "A medida era a capacidade de cada um: a oferta é proporcional, não igual.",
+   "feedbackWrong": {
+    "a": "Não se fala de dívidas; fala-se do que cada um podia.",
+    "c": "Não havia ordem de valor; as ofertas eram voluntárias."
+   },
+   "hint": "Pense no que decidia quanto cada família entregava.",
+   "learningObjective": "Lembrar a medida das ofertas.",
+   "evidence": [
+    "Esdras 2:69"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Esdras 2:69 a 2 Coríntios 9:7?",
+   "verseRef": "Esdras 2:69",
+   "passageA": {
+    "ref": "Esdras 2:69",
+    "text": "Conforme suas capacidades, deram para o tesouro da obra"
+   },
+   "passageB": {
+    "ref": "2 Coríntios 9:7"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Dar com alegria, não por obrigação"
+    },
+    {
+     "id": "b",
+     "text": "Dar só o que sobra"
+    },
+    {
+     "id": "c",
+     "text": "Dar para ser visto"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "Conforme suas capacidades",
+   "feedbackCorrect": "Nos dois textos, cada um dá conforme pode e decide no coração, sem imposição.",
+   "feedbackWrong": {
+    "b": "Paulo fala do que se decide no coração, não de sobras.",
+    "c": "Nenhum dos textos fala em dar para ser visto."
+   },
+   "hint": "Veja como Paulo diz que cada um deve contribuir.",
+   "learningObjective": "Ligar as ofertas da volta ao ensino de Paulo.",
+   "evidence": [
+    "Esdras 2:69"
+   ]
+  }
+ ]
 }

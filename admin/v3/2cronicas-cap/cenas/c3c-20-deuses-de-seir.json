@@ -493,11 +493,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus cancela a ira após a ameaça"
+          "text": "Deus cancela a ira logo após a ameaça do rei"
         },
         {
           "id": "b",
-          "text": "Amazias se arrepende e livra o profeta"
+          "text": "Amazias se arrepende e livra o profeta da morte"
         },
         {
           "id": "c",
@@ -505,7 +505,7 @@
         },
         {
           "id": "d",
-          "text": "O profeta elogia a nova idolatria"
+          "text": "O profeta elogia a nova idolatria do rei Amazias"
         }
       ],
       "correctOptionId": "c",
@@ -747,29 +747,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Buscar deuses derrotados e rejeitar a palavra prepara a entrega ao inimigo"
+          "text": "O orgulho de Amazias é louvado pelo rei Joás"
         },
         {
           "id": "b",
-          "text": "Os deuses de Seir salvam Judá de Israel"
+          "text": "Os deuses de Seir salvam Judá da mão de Israel"
         },
         {
           "id": "c",
-          "text": "Amazias é modelo de gratidão após a vitória"
+          "text": "Buscar deuses vencidos e rejeitar a palavra leva à derrota"
         },
         {
           "id": "d",
-          "text": "O orgulho de Amazias é louvado por Joás"
+          "text": "Amazias é modelo de gratidão a Deus após a vitória"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "porque eles haviam buscado os deuses dos edomitas",
       "feedbackCorrect": "Idolatria e surdez à palavra explicam a entrega.",
       "feedbackWrong": {
+        "a": "Joás o adverte contra o mal.",
         "b": "Judá é derrotado.",
-        "c": "Ele adora ídolos e ameaça o profeta.",
-        "d": "Joás o adverte contra o mal."
+        "d": "Ele adora ídolos e ameaça o profeta."
       },
       "hint": "Una 25:15–16 e 25:20.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -830,35 +830,35 @@
       "difficulty": "profundezas",
       "type": "complete",
       "skill": "interpret",
-      "question": "Em 2 Crônicas 25:14, Amazias tomou-os por seus ___.",
-      "prompt": "Em 2 Crônicas 25:14, Amazias tomou-os por seus ___.",
-      "cue": "Em 2 Crônicas 25:14, Amazias tomou-os por seus ___.",
+      "question": "Em 2 Crônicas 25:14: \"prostrou-se diante deles e queimou ___\"",
+      "prompt": "Em 2 Crônicas 25:14: \"prostrou-se diante deles e queimou ___\"",
+      "cue": "Em 2 Crônicas 25:14: \"prostrou-se diante deles e queimou ___\"",
       "verseRef": "2 Crônicas 25:14",
       "passageText": "E aconteceu que, após Amazias voltar da derrota dos edomitas, trouxe consigo os deuses dos filhos de Seir, tomou-os por seus deuses, prostrou-se diante deles e queimou incenso.",
-      "template": "E aconteceu que, após Amazias voltar da derrota dos edomitas, trouxe consigo os ___ dos filhos de Seir, tomou-os por seus deuses, prostrou-se diante deles e queimou incenso.",
+      "template": "E aconteceu que, após Amazias voltar da derrota dos edomitas, trouxe consigo os deuses dos filhos de Seir, tomou-os por seus deuses, prostrou-se diante deles e queimou ___.",
       "options": [
         {
           "id": "a",
-          "text": "aliados"
+          "text": "incenso"
         },
         {
           "id": "b",
-          "text": "deuses"
+          "text": "ofertas"
         },
         {
           "id": "c",
-          "text": "escravos"
+          "text": "gordura"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "tomou-os por seus deuses",
-      "feedbackCorrect": "O termo marca a troca do Senhor por ídolos vencidos.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "queimou incenso",
+      "feedbackCorrect": "Idolatria.",
       "feedbackWrong": {
-        "a": "O texto diz deuses.",
-        "c": "Não são escravos; são deuses para ele."
+        "b": "Ofertas muda a palavra.",
+        "c": "Gordura muda a palavra."
       },
-      "hint": "Veja o que ele os tomou por.",
+      "hint": "Lembre os deuses trazidos de Seir.",
       "learningObjective": "Lembrar o termo da idolatria.",
       "evidence": [
         "2 Crônicas 25:14"

@@ -1,907 +1,929 @@
 {
-  "study": {
-    "passageRef": "1 Reis 1:32–40",
-    "passages": [
-      {
-        "ref": "1 Reis 1:32–40"
-      },
-      {
-        "ref": "1 Reis 2:1–12"
-      },
-      {
-        "ref": "1 Reis 3:16–28"
-      },
-      {
-        "ref": "1 Reis 5:1–12"
-      }
-    ],
-    "context": "Revise a unção, o encargo de Davi, o julgamento sábio e a aliança com Hirão. Esta travessia revisa as cenas do bloco.",
-    "keyword": "Disse",
-    "keywordGloss": "É uma palavra central deste trecho: aparece no texto da cena.",
-    "focusQuestion": "O que este trecho pede de você diante de Deus?",
-    "reflectionPrompts": [
-      "Travessia: Salomão sobe",
-      "Ação do Senhor",
-      "Resposta do povo"
-    ],
-    "facts": [
-      {
-        "text": "O texto em 1 Reis 1:32 afirma: Disse o rei Davi: Chamem Zadoque.",
-        "evidenceRef": "1 Reis 1:32",
-        "evidenceSpan": "Disse o rei Davi: Chamem Zadoque"
-      },
-      {
-        "text": "O texto em 1 Reis 2:4 afirma: Para que o Senhor confirme a palavra que falou a meu.",
-        "evidenceRef": "1 Reis 2:4",
-        "evidenceSpan": "Para que o Senhor confirme a palavra que falou a meu"
-      },
-      {
-        "text": "O texto em 1 Reis 3:19 afirma: E, durante a noite, o filho daquela mulher faleceu,.",
-        "evidenceRef": "1 Reis 3:19",
-        "evidenceSpan": "E, durante a noite, o filho daquela mulher faleceu,"
-      },
-      {
-        "text": "O texto em 1 Reis 3:28 afirma: E todo o Israel ouviu a sentença que o rei havia.",
-        "evidenceRef": "1 Reis 3:28",
-        "evidenceSpan": "E todo o Israel ouviu a sentença que o rei havia"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "Disse",
-        "gloss": "Termo que aparece no trecho e carrega o sentido da cena."
-      },
-      {
-        "term": "Davi",
-        "gloss": "Termo que aparece no trecho e carrega o sentido da cena."
-      },
-      {
-        "term": "Chamem",
-        "gloss": "Termo que aparece no trecho e carrega o sentido da cena."
-      }
-    ],
-    "structure": [
-      {
-        "label": "A ação inicial se apresenta",
-        "evidenceRef": "1 Reis 1:32"
-      },
-      {
-        "label": "A decisão ou conflito avança",
-        "evidenceRef": "1 Reis 2:4"
-      },
-      {
-        "label": "O resultado fecha o trecho",
-        "evidenceRef": "1 Reis 3:28"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "causa",
-        "text": "O trecho liga ações e resultados em 1 Reis 3:19.",
-        "marker": null,
-        "evidenceRef": "1 Reis 3:19"
-      },
-      {
-        "kind": "resultado",
-        "text": "Há um desfecho registrado em 1 Reis 3:28.",
-        "marker": null,
-        "evidenceRef": "1 Reis 3:28"
-      },
-      {
-        "kind": "sequência",
-        "text": "A cena avança de 1 Reis 1:32 a 1 Reis 3:28.",
-        "marker": null,
-        "evidenceRef": "1 Reis 1:32"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "Salmos 23:1",
-        "bridge": "O Senhor é meu pastor"
-      },
-      {
-        "ref": "Salmos 46:1",
-        "bridge": "Deus é refúgio e força"
-      },
-      {
-        "ref": "Salmos 119:105",
-        "bridge": "Lâmpada para os pés"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O trecho não fala de Deus nem de responsabilidade humana.",
-        "why": "O texto registra ações de Deus e do povo."
-      },
-      {
-        "text": "Tudo no trecho é só metáfora sem fato histórico.",
-        "why": "O relato apresenta nomes, lugares e ações concretas."
-      },
-      {
-        "text": "Obediência e fé não importam neste capítulo.",
-        "why": "A cena gira em torno da resposta ao Senhor."
-      }
-    ],
-    "centralInsight": "O reinado começa com unção, obediência e sabedoria para edificar",
-    "anchorQuestion": "O que 1 Reis 1:32–40 ensina sobre o Senhor e o povo?"
+ "study": {
+  "passageRef": "1 Reis 1:32–37",
+  "passages": [
+   {
+    "ref": "1 Reis 1:32–37"
+   },
+   {
+    "ref": "1 Reis 1:38–40"
+   },
+   {
+    "ref": "1 Reis 2:1–6"
+   },
+   {
+    "ref": "1 Reis 2:7–12"
+   },
+   {
+    "ref": "1 Reis 3:16–21"
+   },
+   {
+    "ref": "1 Reis 3:22–27"
+   },
+   {
+    "ref": "1 Reis 3:28"
+   },
+   {
+    "ref": "1 Reis 5:1–6"
+   },
+   {
+    "ref": "1 Reis 5:7–12"
+   }
+  ],
+  "context": "Revisão da etapa: Salomão é ungido em Giom, recebe as últimas instruções de Davi, julga as duas mães com sabedoria e começa a preparar a casa do Senhor com os cedros de Hirão.",
+  "keyword": "sabedoria",
+  "keywordGloss": "Entender e agir segundo Deus.",
+  "focusQuestion": "O que nesta etapa mostra que a sabedoria vem de Deus?",
+  "reflectionPrompts": [
+   "Unção",
+   "Guarda os preceitos",
+   "Sabedoria e cedros"
+  ],
+  "facts": [
+   {
+    "text": "Viva o rei Salomão!",
+    "evidenceRef": "1 Reis 1:34",
+    "evidenceSpan": "Viva o rei Salomão!"
+   },
+   {
+    "text": "Esforça-te.",
+    "evidenceRef": "1 Reis 2:2",
+    "evidenceSpan": "Esforça-te e sê homem!"
+   },
+   {
+    "text": "Guarda os preceitos.",
+    "evidenceRef": "1 Reis 2:3",
+    "evidenceSpan": "guarda os preceitos do SENHOR"
+   },
+   {
+    "text": "Cortem o menino.",
+    "evidenceRef": "1 Reis 3:25",
+    "evidenceSpan": "Cortem o menino vivo ao meio"
+   },
+   {
+    "text": "Cedros do Líbano.",
+    "evidenceRef": "1 Reis 5:6",
+    "evidenceSpan": "cortem cedros do Líbano"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "Giom",
+    "gloss": "Fonte perto de Jerusalém."
+   },
+   {
+    "term": "cãs",
+    "gloss": "Cabelos brancos."
+   },
+   {
+    "term": "jangadas",
+    "gloss": "Balsas de madeira."
+   }
+  ],
+  "structure": [
+   {
+    "label": "Unção",
+    "evidenceRef": "1 Reis 1:32–40"
+   },
+   {
+    "label": "Instruções",
+    "evidenceRef": "1 Reis 2:1–10"
+   },
+   {
+    "label": "Duas mães",
+    "evidenceRef": "1 Reis 3:16–25"
+   },
+   {
+    "label": "Cedros",
+    "evidenceRef": "1 Reis 5:1–10"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "causa",
+    "text": "Ele reinará, pois determinei que seja príncipe.",
+    "marker": "pois",
+    "evidenceRef": "1 Reis 1:35"
+   },
+   {
+    "kind": "propósito",
+    "text": "Guarda os preceitos, para que prosperes.",
+    "marker": "para que",
+    "evidenceRef": "1 Reis 2:3"
+   },
+   {
+    "kind": "causa",
+    "text": "Hirão enviou servos, pois soube da unção.",
+    "marker": "pois",
+    "evidenceRef": "1 Reis 5:1"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "Josué 1:8",
+    "bridge": "Meditar na Lei"
+   },
+   {
+    "ref": "Tiago 1:5",
+    "bridge": "Pedir sabedoria"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "O trono se ganha só por força.",
+    "why": "Davi indica e Zadoque unge (1:34)."
+   },
+   {
+    "text": "Prosperidade vem sem obediência.",
+    "why": "\"guarda os preceitos… para que prosperes\" (2:3)."
+   },
+   {
+    "text": "Sabedoria é só esperteza humana.",
+    "why": "Hirão bendiz o SENHOR pelo filho sábio (5:7)."
+   }
+  ],
+  "centralInsight": "O reinado começa com unção, obediência e sabedoria para edificar",
+  "anchorQuestion": "Que decisão sua precisa de sabedoria de Deus hoje?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em 1 Reis 2:10, Davi foi sepultado na Cidade de Davi.",
+   "verseRef": "1 Reis 2:10",
+   "correctOptionId": "true",
+   "evidenceSpan": "foi sepultado na Cidade de Davi",
+   "feedbackCorrect": "Fim de Davi.",
+   "feedbackWrong": {
+    "false": "O verso diz isso."
+   },
+   "hint": "Repare onde Davi foi sepultado.",
+   "learningObjective": "Julgar uma afirmação pelo texto (2:10).",
+   "evidence": [
+    "1 Reis 2:10"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em 1 Reis 1:32, toque o profeta que Davi chamou.",
+   "verseRef": "1 Reis 1:32",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Em 1 Reis 1 —32 aparece a palavra Disse",
-      "verseRef": "1 Reis 1:32",
-      "correctOptionId": "true",
-      "evidenceSpan": "Disse o rei Davi: Chamem Zadoque",
-      "feedbackCorrect": "O versículo traz \"Disse\" no texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo com atenção."
-      },
-      "hint": "Compare a afirmação com o versículo.",
-      "learningObjective": "Conferir o fato no texto.",
-      "evidence": [
-        "1 Reis 1:32"
-      ]
+     "id": "a",
+     "text": "Natã"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em 1 Reis 1:32, toque quem ou o quê o texto destaca.",
-      "verseRef": "1 Reis 1:32",
-      "options": [
-        {
-          "id": "a",
-          "text": "Chamem"
-        },
-        {
-          "id": "b",
-          "text": "Disse"
-        },
-        {
-          "id": "c",
-          "text": "Zadoque"
-        }
-      ],
-      "correctOptionId": "b",
-      "evidenceSpan": "Disse",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
-      "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
-      },
-      "hint": "Procure no versículo o trecho pedido.",
-      "learningObjective": "Identificar no texto.",
-      "evidence": [
-        "1 Reis 1:32"
-      ]
+     "id": "b",
+     "text": "Zadoque"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo 1 Reis 2:4, o que o texto destaca?",
-      "verseRef": "1 Reis 2:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "A presença de Para que no relato"
-        },
-        {
-          "id": "b",
-          "text": "A ausência total de nomes"
-        },
-        {
-          "id": "c",
-          "text": "A proibição de orar"
-        },
-        {
-          "id": "d",
-          "text": "A destruição de toda a terra"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Para que o Senhor confirme a palavra que",
-      "feedbackCorrect": "O versículo traz esse elemento no relato.",
-      "feedbackWrong": {
-        "b": "Volte ao texto e compare as opções.",
-        "c": "Volte ao texto e compare as opções.",
-        "d": "Volte ao texto e compare as opções."
-      },
-      "hint": "Leia o que o versículo afirma.",
-      "learningObjective": "Identificar o fato do texto.",
-      "evidence": [
-        "1 Reis 2:4"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte 1 Reis 1:32 na ordem do texto.",
-      "verseRef": "1 Reis 1:32",
-      "options": [
-        {
-          "id": "a",
-          "text": "Disse"
-        },
-        {
-          "id": "b",
-          "text": "rei"
-        },
-        {
-          "id": "c",
-          "text": "Davi"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Disse",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a ordem do texto."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Reconhecer a ordem do texto.",
-      "evidence": [
-        "1 Reis 1:32"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em 1 Reis 2:4, que palavra importante o texto usa?",
-      "verseRef": "1 Reis 2:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "confirme"
-        },
-        {
-          "id": "b",
-          "text": "Senhor"
-        },
-        {
-          "id": "c",
-          "text": "palavra"
-        }
-      ],
-      "correctOptionId": "b",
-      "evidenceSpan": "Para que o Senhor confirme a palavra que falou a meu",
-      "feedbackCorrect": "Essa é a palavra que o versículo usa.",
-      "feedbackWrong": {
-        "a": "Volte ao texto e compare as opções.",
-        "c": "Volte ao texto e compare as opções."
-      },
-      "hint": "Veja a palavra que falta no sentido do versículo.",
-      "learningObjective": "Lembrar a palavra do texto.",
-      "evidence": [
-        "1 Reis 2:4"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que 1 Reis 1:32 comunica que se liga a este contexto?",
-      "verseRef": "1 Reis 1:32",
-      "passageA": {
-        "ref": "1 Reis 1:32"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Revise a unção, o encargo de Davi, o julgamento sábio e a aliança com Hirão."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Tema da passagem"
-        },
-        {
-          "id": "b",
-          "text": "Negação total do texto"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de qualquer nome"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Disse o rei Davi: Chamem Zadoque",
-      "feedbackCorrect": "O versículo e o contexto da cena se encontram.",
-      "feedbackWrong": {
-        "b": "Volte ao texto e compare as opções.",
-        "c": "Volte ao texto e compare as opções."
-      },
-      "hint": "Compare os dois textos com atenção.",
-      "learningObjective": "Ligar o versículo ao contexto.",
-      "evidence": [
-        "1 Reis 1:32"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em 1 Reis 1:35, toque o trecho pedido na revisão.",
-      "verseRef": "1 Reis 1:35",
-      "options": [
-        {
-          "id": "a",
-          "text": "trarão"
-        },
-        {
-          "id": "b",
-          "text": "vocês"
-        },
-        {
-          "id": "c",
-          "text": "assentará"
-        }
-      ],
-      "correctOptionId": "b",
-      "evidenceSpan": "vocês",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
-      "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
-      },
-      "hint": "Procure no versículo o trecho pedido.",
-      "learningObjective": "Revisar o texto.",
-      "evidence": [
-        "1 Reis 1:35"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Reordene 1 Reis 1:32 conforme o texto.",
-      "verseRef": "1 Reis 1:32",
-      "options": [
-        {
-          "id": "a",
-          "text": "Disse"
-        },
-        {
-          "id": "b",
-          "text": "rei"
-        },
-        {
-          "id": "c",
-          "text": "Davi"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Disse",
-      "feedbackCorrect": "Ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga o texto."
-      },
-      "hint": "Comece no início.",
-      "learningObjective": "Revisar a ordem.",
-      "evidence": [
-        "1 Reis 1:32"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em 1 Reis 3 —19 aparece a palavra durante",
-      "verseRef": "1 Reis 3:19",
-      "correctOptionId": "true",
-      "evidenceSpan": "E, durante a noite, o filho daquela mulher",
-      "feedbackCorrect": "O versículo traz \"durante\" no texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo com atenção."
-      },
-      "hint": "Compare a afirmação com o versículo.",
-      "learningObjective": "Conferir o fato no texto.",
-      "evidence": [
-        "1 Reis 3:19"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em 1 Reis 2:4, toque a palavra que marca a relação no texto.",
-      "verseRef": "1 Reis 2:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "palavra"
-        },
-        {
-          "id": "b",
-          "text": "confirme"
-        },
-        {
-          "id": "c",
-          "text": "falou"
-        }
-      ],
-      "correctOptionId": "b",
-      "evidenceSpan": "confirme",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
-      "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
-      },
-      "hint": "Procure no versículo o trecho pedido.",
-      "learningObjective": "Reconhecer o marcador.",
-      "evidence": [
-        "1 Reis 2:4"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Como 1 Reis 3:19 se relaciona com o restante do trecho?",
-      "verseRef": "1 Reis 3:19",
-      "options": [
-        {
-          "id": "a",
-          "text": "Aprofunda a causa, o contraste ou o resultado da ação"
-        },
-        {
-          "id": "b",
-          "text": "Apaga tudo o que veio antes"
-        },
-        {
-          "id": "c",
-          "text": "Introduz um livro diferente da Bíblia"
-        },
-        {
-          "id": "d",
-          "text": "Nega que Deus age na história"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E, durante a noite, o filho daquela mulher",
-      "feedbackCorrect": "O versículo avança a lógica do trecho.",
-      "feedbackWrong": {
-        "b": "Volte ao texto e compare as opções.",
-        "c": "Volte ao texto e compare as opções.",
-        "d": "Volte ao texto e compare as opções."
-      },
-      "hint": "Pense na função deste versículo no fluxo.",
-      "learningObjective": "Relacionar partes do texto.",
-      "evidence": [
-        "1 Reis 3:19"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Como avança o movimento deste trecho?",
-      "verseRef": "1 Reis 2:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "A ação inicial se apresenta"
-        },
-        {
-          "id": "b",
-          "text": "A decisão ou conflito avança"
-        },
-        {
-          "id": "c",
-          "text": "O resultado fecha o trecho"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Para que o Senhor confirme a palavra",
-      "feedbackCorrect": "Esse é o movimento do trecho.",
-      "feedbackWrong": {
-        "default": "Siga a ordem dos movimentos."
-      },
-      "hint": "Pense no começo, meio e fim.",
-      "learningObjective": "Compreender o movimento.",
-      "evidence": [
-        "1 Reis 2:4"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em 1 Reis 3:19, que palavra carrega a relação ou a ação?",
-      "verseRef": "1 Reis 3:19",
-      "options": [
-        {
-          "id": "a",
-          "text": "noite"
-        },
-        {
-          "id": "b",
-          "text": "durante"
-        },
-        {
-          "id": "c",
-          "text": "filho"
-        }
-      ],
-      "correctOptionId": "b",
-      "evidenceSpan": "E, durante a noite, o filho daquela mulher faleceu,",
-      "feedbackCorrect": "Essa é a palavra que o versículo usa.",
-      "feedbackWrong": {
-        "a": "Volte ao texto e compare as opções.",
-        "c": "Volte ao texto e compare as opções."
-      },
-      "hint": "Veja a palavra que falta no sentido do versículo.",
-      "learningObjective": "Lembrar a palavra do texto.",
-      "evidence": [
-        "1 Reis 3:19"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga 1 Reis 2:4 a Salmos 23:1?",
-      "verseRef": "1 Reis 2:4",
-      "passageA": {
-        "ref": "1 Reis 2:4"
-      },
-      "passageB": {
-        "ref": "Salmos 23:1"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "O Senhor é meu pastor"
-        },
-        {
-          "id": "b",
-          "text": "Negação da fé bíblica"
-        },
-        {
-          "id": "c",
-          "text": "Fim de toda oração"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Para que o Senhor confirme a palavra",
-      "feedbackCorrect": "Os dois textos se encontram nesse tema.",
-      "feedbackWrong": {
-        "b": "Volte ao texto e compare as opções.",
-        "c": "Volte ao texto e compare as opções."
-      },
-      "hint": "Compare o tema dos dois textos.",
-      "learningObjective": "Relacionar ao texto cruzado.",
-      "evidence": [
-        "1 Reis 2:4",
-        "Salmos 23:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em 1 Reis 2:1, toque o trecho pedido na revisão.",
-      "verseRef": "1 Reis 2:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "dias"
-        },
-        {
-          "id": "b",
-          "text": "aproximarem"
-        },
-        {
-          "id": "c",
-          "text": "morte"
-        }
-      ],
-      "correctOptionId": "b",
-      "evidenceSpan": "aproximarem",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
-      "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
-      },
-      "hint": "Procure no versículo o trecho pedido.",
-      "learningObjective": "Revisar o texto.",
-      "evidence": [
-        "1 Reis 2:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Qual a ordem dos movimentos na revisão?",
-      "verseRef": "1 Reis 1:38",
-      "options": [
-        {
-          "id": "a",
-          "text": "Revisão: abertura em 38"
-        },
-        {
-          "id": "b",
-          "text": "Revisão: o conflito do bloco"
-        },
-        {
-          "id": "c",
-          "text": "Revisão: o desfecho do bloco"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Então, desceram Zadoque, o sacerdote,",
-      "feedbackCorrect": "Esse é o arco da revisão.",
-      "feedbackWrong": {
-        "default": "Siga a ordem."
-      },
-      "hint": "Pense no arco do bloco.",
-      "learningObjective": "Revisar o arco.",
-      "evidence": [
-        "1 Reis 1:38"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "Em 1 Reis 3 —28 o nome todo está ausente do versículo",
-      "verseRef": "1 Reis 3:28",
-      "correctOptionId": "false",
-      "evidenceSpan": "todo",
-      "feedbackCorrect": "O versículo contém \"todo\".",
-      "feedbackWrong": {
-        "true": "Releia o versículo com atenção."
-      },
-      "hint": "Compare a afirmação com o versículo.",
-      "learningObjective": "Conferir o fato no texto.",
-      "evidence": [
-        "1 Reis 3:28"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em 1 Reis 3:28, toque o trecho que sustenta a leitura da cena.",
-      "verseRef": "1 Reis 3:28",
-      "options": [
-        {
-          "id": "a",
-          "text": "ouviu"
-        },
-        {
-          "id": "b",
-          "text": "Israel"
-        },
-        {
-          "id": "c",
-          "text": "sentença"
-        }
-      ],
-      "correctOptionId": "b",
-      "evidenceSpan": "Israel",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
-      "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
-      },
-      "hint": "Procure no versículo o trecho pedido.",
-      "learningObjective": "Identificar no texto.",
-      "evidence": [
-        "1 Reis 3:28"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Que leitura o trecho sustenta?",
-      "verseRef": "1 Reis 3:28",
-      "options": [
-        {
-          "id": "a",
-          "text": "O reinado começa com unção, obediência e sabedoria para edificar"
-        },
-        {
-          "id": "b",
-          "text": "Deus nunca age na história deste povo"
-        },
-        {
-          "id": "c",
-          "text": "O texto elogia a idolatria como caminho"
-        },
-        {
-          "id": "d",
-          "text": "Não há pecado nem juízo em nenhuma linha"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E todo o Israel ouviu a sentença que o rei",
-      "feedbackCorrect": "Essa leitura cabe no que o texto afirma.",
-      "feedbackWrong": {
-        "b": "Volte ao texto e compare as opções.",
-        "c": "Volte ao texto e compare as opções.",
-        "d": "Volte ao texto e compare as opções."
-      },
-      "hint": "Compare cada opção com o trecho.",
-      "learningObjective": "Escolher a interpretação sustentável.",
-      "evidence": [
-        "1 Reis 3:28"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência revela o sentido da cena?",
-      "verseRef": "1 Reis 3:28",
-      "options": [
-        {
-          "id": "a",
-          "text": "A promessa ou chamado se anuncia"
-        },
-        {
-          "id": "b",
-          "text": "A resposta humana se manifesta"
-        },
-        {
-          "id": "c",
-          "text": "O Senhor confirma o caminho"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "E todo o Israel ouviu a sentença que o",
-      "feedbackCorrect": "Esse é o movimento do trecho.",
-      "feedbackWrong": {
-        "default": "Siga a ordem dos movimentos."
-      },
-      "hint": "Pense no começo, meio e fim.",
-      "learningObjective": "Compreender o movimento.",
-      "evidence": [
-        "1 Reis 3:28"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em 1 Reis 1:32, que termo carrega o sentido da cena?",
-      "verseRef": "1 Reis 1:32",
-      "options": [
-        {
-          "id": "a",
-          "text": "Disse"
-        },
-        {
-          "id": "b",
-          "text": "Davi"
-        },
-        {
-          "id": "c",
-          "text": "Chamem"
-        }
-      ],
-      "correctOptionId": "b",
-      "evidenceSpan": "Disse o rei Davi: Chamem Zadoque",
-      "feedbackCorrect": "O termo \"Davi\" carrega o sentido da cena.",
-      "feedbackWrong": {
-        "a": "Volte ao texto e compare as opções.",
-        "c": "Volte ao texto e compare as opções."
-      },
-      "hint": "Veja a palavra que nomeia a ideia da cena.",
-      "learningObjective": "Lembrar o termo teológico.",
-      "evidence": [
-        "1 Reis 1:32"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga 1 Reis 3:28 a Salmos 46:1?",
-      "verseRef": "1 Reis 3:28",
-      "passageA": {
-        "ref": "1 Reis 3:28"
-      },
-      "passageB": {
-        "ref": "Salmos 46:1"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Deus é refúgio e força"
-        },
-        {
-          "id": "b",
-          "text": "Recusa de toda esperança"
-        },
-        {
-          "id": "c",
-          "text": "Culto aos ídolos das nações"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E todo o Israel ouviu a sentença que o",
-      "feedbackCorrect": "Os textos se encontram nesse tema de fé.",
-      "feedbackWrong": {
-        "b": "Volte ao texto e compare as opções.",
-        "c": "Volte ao texto e compare as opções."
-      },
-      "hint": "Compare o tema dos dois textos.",
-      "learningObjective": "Ligar ao texto cruzado de cumprimento.",
-      "evidence": [
-        "1 Reis 3:28",
-        "Salmos 46:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em 1 Reis 2:7, toque o trecho pedido na revisão.",
-      "verseRef": "1 Reis 2:7",
-      "options": [
-        {
-          "id": "a",
-          "text": "quanto"
-        },
-        {
-          "id": "b",
-          "text": "Entretanto"
-        },
-        {
-          "id": "c",
-          "text": "filhos"
-        }
-      ],
-      "correctOptionId": "b",
-      "evidenceSpan": "Entretanto",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
-      "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
-      },
-      "hint": "Procure no versículo o trecho pedido.",
-      "learningObjective": "Revisar o texto.",
-      "evidence": [
-        "1 Reis 2:7"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Como se encadeia o arco deste bloco?",
-      "verseRef": "1 Reis 2:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "Chamado ou juízo do bloco"
-        },
-        {
-          "id": "b",
-          "text": "Resposta do povo no bloco"
-        },
-        {
-          "id": "c",
-          "text": "Confirmação do Senhor no bloco"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Para que o Senhor confirme a palavra",
-      "feedbackCorrect": "Esse é o arco da revisão.",
-      "feedbackWrong": {
-        "default": "Siga a ordem."
-      },
-      "hint": "Pense no arco do bloco.",
-      "learningObjective": "Revisar o arco.",
-      "evidence": [
-        "1 Reis 2:4"
-      ]
+     "id": "c",
+     "text": "Benaia"
     }
-  ]
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "Natã, o profeta",
+   "feedbackCorrect": "Profeta.",
+   "feedbackWrong": {
+    "b": "Zadoque é sacerdote.",
+    "c": "Benaia é soldado."
+   },
+   "hint": "Zadoque é o sacerdote e Benaia, filho de Joiada; ache o profeta.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (1:32).",
+   "evidence": [
+    "1 Reis 1:32"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo 1 Reis 2:2–3, o que Davi pede a Salomão?",
+   "verseRef": "1 Reis 2:2–3",
+   "options": [
+    {
+     "id": "a",
+     "text": "Riqueza e alianças com reis estrangeiros"
+    },
+    {
+     "id": "b",
+     "text": "Coragem e obediência aos preceitos do SENHOR"
+    },
+    {
+     "id": "c",
+     "text": "Vingança contra todos os inimigos de Judá"
+    },
+    {
+     "id": "d",
+     "text": "Que deixe o trono para outro irmão"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "guarda os preceitos do SENHOR",
+   "feedbackCorrect": "Herança.",
+   "feedbackWrong": {
+    "a": "Não é riqueza.",
+    "c": "Não é vingança.",
+    "d": "Ele reina."
+   },
+   "hint": "Leia as ordens de Davi nos vv.2–3.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (2:2–3).",
+   "evidence": [
+    "1 Reis 2:2–3"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte 1 Reis 5:1 na ordem do texto.",
+   "verseRef": "1 Reis 5:1",
+   "options": [
+    {
+     "id": "a",
+     "text": "pois soube que o haviam ungido como rei em lugar de seu pai"
+    },
+    {
+     "id": "b",
+     "text": "E Hirão, rei de Tiro, enviou seus servos a Salomão"
+    },
+    {
+     "id": "c",
+     "text": "e Hirão sempre fora amigo de Davi"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "a",
+    "c"
+   ],
+   "evidenceSpan": "sempre fora amigo de Davi",
+   "feedbackCorrect": "Amizade.",
+   "feedbackWrong": {
+    "default": "A amizade vem no fim."
+   },
+   "hint": "Hirão tinha razões para honrar o filho do seu velho amigo.",
+   "learningObjective": "Reconhecer a sequência do texto (5:1).",
+   "evidence": [
+    "1 Reis 5:1"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em 1 Reis 2:7: \"quanto aos filhos de ___, o gileadita\"",
+   "verseRef": "1 Reis 2:7",
+   "options": [
+    {
+     "id": "a",
+     "text": "Barzilai"
+    },
+    {
+     "id": "b",
+     "text": "Simei"
+    },
+    {
+     "id": "c",
+     "text": "Abner"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "filhos de Barzilai",
+   "feedbackCorrect": "Gratidão.",
+   "feedbackWrong": {
+    "b": "Simei muda o nome.",
+    "c": "Abner muda o nome."
+   },
+   "hint": "Lembre os que comem à mesa do rei.",
+   "learningObjective": "Lembrar a palavra exata do versículo (2:7).",
+   "evidence": [
+    "1 Reis 2:7"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que 1 Reis 3:16 mostra?",
+   "verseRef": "1 Reis 3:16",
+   "passageA": {
+    "ref": "1 Reis 3:16"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "Em Israel, o rei julgava pessoalmente as disputas do povo."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Só nobres falam com o rei"
+    },
+    {
+     "id": "b",
+     "text": "Até os humildes chegam ao rei"
+    },
+    {
+     "id": "c",
+     "text": "O rei recusa casos difíceis"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "apresentaram-se diante do rei",
+   "feedbackCorrect": "Acesso.",
+   "feedbackWrong": {
+    "a": "Elas chegam.",
+    "c": "Ele julga."
+   },
+   "hint": "Veja quem se apresentou ao rei.",
+   "learningObjective": "Ligar o versículo ao seu contexto (3:16).",
+   "evidence": [
+    "1 Reis 3:16"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em 1 Reis 5:6, toque o povo que corta madeira melhor.",
+   "verseRef": "1 Reis 5:6",
+   "options": [
+    {
+     "id": "a",
+     "text": "sidônios"
+    },
+    {
+     "id": "b",
+     "text": "servos"
+    },
+    {
+     "id": "c",
+     "text": "cedros"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "como os sidônios",
+   "feedbackCorrect": "Habilidade.",
+   "feedbackWrong": {
+    "b": "\"servos\" ajudariam.",
+    "c": "\"cedros\" são a madeira."
+   },
+   "hint": "Servos são os que ajudarão e cedros, o que se corta; ache o povo hábil.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (5:6).",
+   "evidence": [
+    "1 Reis 5:6"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte 1 Reis 3:25 na ordem do texto.",
+   "verseRef": "1 Reis 3:25",
+   "options": [
+    {
+     "id": "a",
+     "text": "Cortem o menino vivo ao meio"
+    },
+    {
+     "id": "b",
+     "text": "E o rei disse"
+    },
+    {
+     "id": "c",
+     "text": "e deem metade a uma e metade à outra"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "a",
+    "c"
+   ],
+   "evidenceSpan": "metade à outra",
+   "feedbackCorrect": "Teste.",
+   "feedbackWrong": {
+    "default": "A divisão vem no fim."
+   },
+   "hint": "A sentença do rei parece cruel, mas é uma prova.",
+   "learningObjective": "Reconhecer a sequência do texto (3:25).",
+   "evidence": [
+    "1 Reis 3:25"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em 1 Reis 5:7, Hirão bendisse o SENHOR por dar a Davi um filho sábio.",
+   "verseRef": "1 Reis 5:7",
+   "correctOptionId": "true",
+   "evidenceSpan": "deu a Davi um filho sábio",
+   "feedbackCorrect": "Louvor.",
+   "feedbackWrong": {
+    "false": "O verso diz isso."
+   },
+   "hint": "Repare no que Hirão bendiz.",
+   "learningObjective": "Julgar uma afirmação pelo texto (5:7).",
+   "evidence": [
+    "1 Reis 5:7"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em 1 Reis 2:8, toque quem amaldiçoou Davi a caminho de Maanaim.",
+   "verseRef": "1 Reis 2:8",
+   "options": [
+    {
+     "id": "a",
+     "text": "Simei"
+    },
+    {
+     "id": "b",
+     "text": "Gera"
+    },
+    {
+     "id": "c",
+     "text": "Benjamim"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "Simei, filho de Gera",
+   "feedbackCorrect": "Ofensa.",
+   "feedbackWrong": {
+    "b": "Gera é o pai.",
+    "c": "Benjamim é a tribo."
+   },
+   "hint": "Pense em quem jogou pedras em Davi.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (2:8).",
+   "evidence": [
+    "1 Reis 2:8"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "O que Davi pede sobre Joabe em 1 Reis 2:5–6?",
+   "verseRef": "1 Reis 2:5–6",
+   "options": [
+    {
+     "id": "a",
+     "text": "Que Joabe seja promovido a chefe do palácio"
+    },
+    {
+     "id": "b",
+     "text": "Que Salomão esqueça tudo o que Joabe fez"
+    },
+    {
+     "id": "c",
+     "text": "Que Salomão aja com sabedoria diante do seu crime"
+    },
+    {
+     "id": "d",
+     "text": "Que Joabe reine ao lado de Salomão"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "Faz, pois, segundo a tua sabedoria",
+   "feedbackCorrect": "Justiça.",
+   "feedbackWrong": {
+    "a": "Não promove.",
+    "b": "Não esquece.",
+    "d": "Não reina."
+   },
+   "hint": "Pense em Abner e Amasa.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (2:5–6).",
+   "evidence": [
+    "1 Reis 2:5–6"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança 1 Reis 1:33–34?",
+   "verseRef": "1 Reis 1:33–34",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ungi-lo e tocar a trombeta"
+    },
+    {
+     "id": "b",
+     "text": "Montar Salomão na mula"
+    },
+    {
+     "id": "c",
+     "text": "Levá-lo a Giom"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "c",
+    "a"
+   ],
+   "evidenceSpan": "Viva o rei Salomão!",
+   "feedbackCorrect": "Ordem.",
+   "feedbackWrong": {
+    "default": "A unção vem por último."
+   },
+   "hint": "Pense na mula, em Giom e na trombeta.",
+   "learningObjective": "Reconhecer a sequência do texto (1:33–34).",
+   "evidence": [
+    "1 Reis 1:33–34"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em 1 Reis 5:8: \"madeiras de cedro e de ___\"",
+   "verseRef": "1 Reis 5:8",
+   "options": [
+    {
+     "id": "a",
+     "text": "oliveira"
+    },
+    {
+     "id": "b",
+     "text": "cipreste"
+    },
+    {
+     "id": "c",
+     "text": "carvalho"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "cedro e de cipreste",
+   "feedbackCorrect": "Material.",
+   "feedbackWrong": {
+    "a": "Oliveira muda a árvore.",
+    "c": "Carvalho muda a árvore."
+   },
+   "hint": "Lembre a resposta de Hirão.",
+   "learningObjective": "Lembrar a palavra exata do versículo (5:8).",
+   "evidence": [
+    "1 Reis 5:8"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga 1 Reis 5:7 a Tiago 1:5?",
+   "verseRef": "1 Reis 5:7",
+   "passageA": {
+    "ref": "1 Reis 5:7",
+    "text": "deu a Davi um filho sábio"
+   },
+   "passageB": {
+    "ref": "Tiago 1:5"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Sabedoria vem do ouro"
+    },
+    {
+     "id": "b",
+     "text": "Peça sabedoria a Deus"
+    },
+    {
+     "id": "c",
+     "text": "Deus nega sabedoria"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "sábio",
+   "feedbackCorrect": "Tiago ecoa.",
+   "feedbackWrong": {
+    "a": "De Deus.",
+    "c": "Ele dá."
+   },
+   "hint": "Pense em quem tem falta de sabedoria.",
+   "learningObjective": "Ligar o versículo ao seu contexto (5:7).",
+   "evidence": [
+    "1 Reis 5:7",
+    "Tiago 1:5"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em 1 Reis 3:20, toque quando a mulher trocou os filhos.",
+   "verseRef": "1 Reis 3:20",
+   "options": [
+    {
+     "id": "a",
+     "text": "braços"
+    },
+    {
+     "id": "b",
+     "text": "meia-noite"
+    },
+    {
+     "id": "c",
+     "text": "serva"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "à meia-noite",
+   "feedbackCorrect": "Engano.",
+   "feedbackWrong": {
+    "a": "\"braços\" receberam o morto.",
+    "c": "\"serva\" dormia."
+   },
+   "hint": "A serva dormia; ache o momento da troca.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (3:20).",
+   "evidence": [
+    "1 Reis 3:20"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança 1 Reis 5:8–9?",
+   "verseRef": "1 Reis 5:8–9",
+   "options": [
+    {
+     "id": "a",
+     "text": "As toras descem ao mar em jangadas"
+    },
+    {
+     "id": "b",
+     "text": "Salomão fornece provisões"
+    },
+    {
+     "id": "c",
+     "text": "Hirão aceita mandar a madeira"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "a",
+    "b"
+   ],
+   "evidenceSpan": "fornecendo provisões para a minha casa",
+   "feedbackCorrect": "Acordo.",
+   "feedbackWrong": {
+    "default": "As provisões vêm por último."
+   },
+   "hint": "Pense no aceite, no transporte e no pagamento.",
+   "learningObjective": "Reconhecer a sequência do texto (5:8–9).",
+   "evidence": [
+    "1 Reis 5:8–9"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em 1 Reis 2:8, Davi jurou matar Simei à espada.",
+   "verseRef": "1 Reis 2:8",
+   "correctOptionId": "false",
+   "evidenceSpan": "lhe jurei que não o mataria à espada",
+   "feedbackCorrect": "Juramento.",
+   "feedbackWrong": {
+    "true": "O verso diz que Davi jurou não matá-lo."
+   },
+   "hint": "Repare no que Davi jurou.",
+   "learningObjective": "Julgar uma afirmação pelo texto (2:8).",
+   "evidence": [
+    "1 Reis 2:8"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em 1 Reis 2:4, toque o que nunca faltaria se os filhos fossem fiéis.",
+   "verseRef": "1 Reis 2:4",
+   "options": [
+    {
+     "id": "a",
+     "text": "coração"
+    },
+    {
+     "id": "b",
+     "text": "alma"
+    },
+    {
+     "id": "c",
+     "text": "sucessor"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "nunca te faltará um sucessor",
+   "feedbackCorrect": "Promessa.",
+   "feedbackWrong": {
+    "a": "\"coração\" é como andar.",
+    "b": "\"alma\" também."
+   },
+   "hint": "Pense em quem ocupa o trono depois.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (2:4).",
+   "evidence": [
+    "1 Reis 2:4"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura 1 Reis 2:3–4 sustenta para a etapa?",
+   "verseRef": "1 Reis 2:3–4",
+   "options": [
+    {
+     "id": "a",
+     "text": "A promessa a Davi vale mesmo sem fidelidade"
+    },
+    {
+     "id": "b",
+     "text": "Prosperar depende só da força do exército"
+    },
+    {
+     "id": "c",
+     "text": "O trono firme depende de andar fiel diante de Deus"
+    },
+    {
+     "id": "d",
+     "text": "A Lei de Moisés não vale mais para reis"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "Se seus filhos guardarem o seu caminho",
+   "feedbackCorrect": "Fidelidade.",
+   "feedbackWrong": {
+    "a": "Pede fidelidade.",
+    "b": "Depende de Deus.",
+    "d": "Vale."
+   },
+   "hint": "Pense no \"se\" da promessa.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (2:3–4).",
+   "evidence": [
+    "1 Reis 2:3–4"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de 1 Reis 3:21–22?",
+   "verseRef": "1 Reis 3:21–22",
+   "options": [
+    {
+     "id": "a",
+     "text": "Debatem diante do rei"
+    },
+    {
+     "id": "b",
+     "text": "A mãe percebe que não é seu filho"
+    },
+    {
+     "id": "c",
+     "text": "As mulheres discutem quem é o vivo"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "c",
+    "a"
+   ],
+   "evidenceSpan": "Assim debateram diante do rei",
+   "feedbackCorrect": "Disputa.",
+   "feedbackWrong": {
+    "default": "O debate vem por último."
+   },
+   "hint": "Veja como uma descoberta pessoal vira disputa pública.",
+   "learningObjective": "Reconhecer a sequência do texto (3:21–22).",
+   "evidence": [
+    "1 Reis 3:21–22"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em 1 Reis 2:2: \"Esforça-te e sê ___!\"",
+   "verseRef": "1 Reis 2:2",
+   "options": [
+    {
+     "id": "a",
+     "text": "homem"
+    },
+    {
+     "id": "b",
+     "text": "forte"
+    },
+    {
+     "id": "c",
+     "text": "sábio"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "sê homem",
+   "feedbackCorrect": "Maturidade.",
+   "feedbackWrong": {
+    "b": "Forte muda a palavra.",
+    "c": "Sábio muda a palavra."
+   },
+   "hint": "Lembre o caminho de todos os mortais.",
+   "learningObjective": "Lembrar a palavra exata do versículo (2:2).",
+   "evidence": [
+    "1 Reis 2:2"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga 1 Reis 2:3 a Josué 1:8?",
+   "verseRef": "1 Reis 2:3",
+   "passageA": {
+    "ref": "1 Reis 2:3",
+    "text": "guarda os preceitos do SENHOR"
+   },
+   "passageB": {
+    "ref": "Josué 1:8"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "A Lei impede o sucesso"
+    },
+    {
+     "id": "b",
+     "text": "Meditar na Lei traz prosperidade"
+    },
+    {
+     "id": "c",
+     "text": "Josué esquece a Lei"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "preceitos",
+   "feedbackCorrect": "Josué ecoa.",
+   "feedbackWrong": {
+    "a": "Ajuda.",
+    "c": "Medita."
+   },
+   "hint": "Pense no livro da Lei.",
+   "learningObjective": "Ligar o versículo ao seu contexto (2:3).",
+   "evidence": [
+    "1 Reis 2:3",
+    "Josué 1:8"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em 1 Reis 5:4, toque o que o Senhor deu a Salomão.",
+   "verseRef": "1 Reis 5:4",
+   "options": [
+    {
+     "id": "a",
+     "text": "adversário"
+    },
+    {
+     "id": "b",
+     "text": "descanso"
+    },
+    {
+     "id": "c",
+     "text": "partes"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "concedido descanso",
+   "feedbackCorrect": "Paz.",
+   "feedbackWrong": {
+    "a": "Não há \"adversário\".",
+    "c": "\"partes\" são os lados."
+   },
+   "hint": "Adversário é o que não há; ache o que Deus concedeu de todas as partes.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (5:4).",
+   "evidence": [
+    "1 Reis 5:4"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de 1 Reis 1:39–40?",
+   "verseRef": "1 Reis 1:39–40",
+   "options": [
+    {
+     "id": "a",
+     "text": "A terra treme com o clamor"
+    },
+    {
+     "id": "b",
+     "text": "O povo aclama o novo rei"
+    },
+    {
+     "id": "c",
+     "text": "Zadoque unge Salomão"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "b",
+    "a"
+   ],
+   "evidenceSpan": "fez a terra tremer",
+   "feedbackCorrect": "Alegria.",
+   "feedbackWrong": {
+    "default": "A terra vem por último."
+   },
+   "hint": "O gesto sagrado gera uma festa enorme.",
+   "learningObjective": "Reconhecer a sequência do texto (1:39–40).",
+   "evidence": [
+    "1 Reis 1:39–40"
+   ]
+  }
+ ]
 }

@@ -201,23 +201,23 @@
       "options": [
         {
           "id": "a",
-          "text": "rei da Babilônia"
+          "text": "opressor"
         },
         {
           "id": "b",
-          "text": "lamento"
+          "text": "rei da Babilônia"
         },
         {
           "id": "c",
           "text": "tirania"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "lamento contra o rei da Babilônia",
       "feedbackCorrect": "O lamento é dirigido ao rei da Babilônia.",
       "feedbackWrong": {
-        "b": "\"Lamento\" é o que se levanta, não o alvo dele.",
+        "a": "Opressor descreve o rei; o alvo nomeado é o rei da Babilônia.",
         "c": "Tirania é o que acabou, não o alvo do lamento."
       },
       "hint": "Veja a frase depois de \"lamento contra\".",
@@ -241,29 +241,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Descansa, está sossegada e exulta"
+          "text": "Ninguém na terra se alegra"
         },
         {
           "id": "b",
-          "text": "Só as árvores choram"
+          "text": "Continua em dura e longa servidão"
         },
         {
           "id": "c",
-          "text": "Continua em dura servidão"
+          "text": "Descansa, fica sossegada e exulta"
         },
         {
           "id": "d",
-          "text": "Ninguém se alegra"
+          "text": "Só as árvores choram a queda"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Já descansa, já está sossegada toda a terra; todos exultam de júbilo",
       "feedbackCorrect": "A terra inteira descansa e todos exultam.",
       "feedbackWrong": {
-        "b": "Até ciprestes se alegram.",
-        "c": "O descanso já veio.",
-        "d": "Todos exultam de júbilo."
+        "a": "Todos exultam de júbilo.",
+        "b": "O descanso já veio.",
+        "d": "Até ciprestes se alegram."
       },
       "hint": "Leia os verbos do versículo.",
       "learningObjective": "Notar o júbilo da terra.",
@@ -331,24 +331,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Líbano"
-        },
-        {
-          "id": "b",
           "text": "trono"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "céu"
+        },
+        {
+          "id": "c",
+          "text": "Líbano"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Como tu caíste do céu, ó estrela da manhã",
       "feedbackCorrect": "A imagem abre com a queda do céu.",
       "feedbackWrong": {
-        "a": "Líbano é dos cedros no v.8.",
-        "b": "Tronos aparecem no Sheol, não nesta frase."
+        "a": "Tronos aparecem no Sheol, não nesta frase.",
+        "c": "Líbano é dos cedros no v.8."
       },
       "hint": "Veja de onde a estrela caiu.",
       "learningObjective": "Lembrar a origem da queda.",
@@ -379,7 +379,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Tirania reforçada"
+          "text": "Cetro ímpio destruído"
         },
         {
           "id": "b",
@@ -387,16 +387,16 @@
         },
         {
           "id": "c",
-          "text": "Cetro ímpio destruído"
+          "text": "Tirania reforçada"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "O Senhor destruiu o cetro dos ímpios",
       "feedbackCorrect": "O contexto do lamento é a destruição do cetro opressor.",
       "feedbackWrong": {
-        "a": "A tirania acabou.",
-        "b": "A terra descansa e exulta."
+        "b": "A terra descansa e exulta.",
+        "c": "A tirania acabou."
       },
       "hint": "Compare o cetro com o fim da opressão.",
       "learningObjective": "Ligar o cetro quebrado ao lamento.",
@@ -433,7 +433,7 @@
       "feedbackWrong": {
         "true": "O versículo abre com \"Então\", marcando a sequência."
       },
-      "hint": "Olhe a primeira palavra do versículo.",
+      "hint": "O lamento vem depois de Deus dar descanso a Israel no v.3.",
       "learningObjective": "Ver a sequência descanso → lamento.",
       "evidence": [
         "Isaías 14:4"
@@ -454,26 +454,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Como"
-        },
-        {
-          "id": "b",
           "text": "Então"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "tirania"
+        },
+        {
+          "id": "c",
+          "text": "Como"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Então, levantarás este lamento",
       "feedbackCorrect": "\"Então\" introduz o lamento no dia do descanso.",
       "feedbackWrong": {
-        "a": "\"Como\" abre as exclamações, não a sequência.",
-        "c": "Tirania é o que acabou."
+        "b": "Tirania é o que acabou.",
+        "c": "\"Como\" abre as exclamações, não a sequência."
       },
-      "hint": "É a primeira palavra do versículo.",
+      "hint": "Liga o descanso dado no v.3 ao canto contra Babilônia.",
       "learningObjective": "Reconhecer o marcador de sequência.",
       "evidence": [
         "Isaías 14:4"
@@ -494,31 +494,31 @@
       "options": [
         {
           "id": "a",
-          "text": "A ira dele agora aumenta"
-        },
-        {
-          "id": "b",
-          "text": "Ele continua ferindo sem resistência"
-        },
-        {
-          "id": "c",
           "text": "Quem feria povos agora é perseguido"
         },
         {
-          "id": "d",
+          "id": "b",
           "text": "Ninguém o perseguia antes nem agora"
+        },
+        {
+          "id": "c",
+          "text": "A ira dele agora aumenta"
+        },
+        {
+          "id": "d",
+          "text": "Ele continua ferindo sem resistência"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "agora é perseguido, sem que ninguém consiga detê-lo",
       "feedbackCorrect": "O contraste marca a inversão: de feroz a perseguido.",
       "feedbackWrong": {
-        "a": "A perseguição é contra ele.",
-        "b": "Agora é perseguido.",
-        "d": "Antes feria; agora é perseguido."
+        "b": "Antes feria; agora é perseguido.",
+        "c": "A perseguição é contra ele.",
+        "d": "Agora é perseguido."
       },
-      "hint": "Compare \"feriu\" com \"agora é perseguido\".",
+      "hint": "O tirano que batia nos povos agora sofre o mesmo que fazia.",
       "learningObjective": "Relacionar a inversão do opressor.",
       "evidence": [
         "Isaías 14:6"
@@ -586,11 +586,11 @@
       "options": [
         {
           "id": "a",
-          "text": "trono"
+          "text": "tirania"
         },
         {
           "id": "b",
-          "text": "tirania"
+          "text": "trono"
         },
         {
           "id": "c",
@@ -602,10 +602,10 @@
       "evidenceSpan": "Então, levantarás este lamento",
       "feedbackCorrect": "O lamento é levantado no dia do descanso da terra.",
       "feedbackWrong": {
-        "a": "O trono aparece na soberba do rei, não neste verbo.",
-        "b": "Tirania é o que acabou, não o que se levanta."
+        "a": "Tirania é o que acabou, não o que se levanta.",
+        "b": "O trono aparece na soberba do rei, não neste verbo."
       },
-      "hint": "Veja o substantivo depois de \"este\".",
+      "hint": "É um canto fúnebre irônico contra o opressor caído.",
       "learningObjective": "Lembrar o lamento levantado no dia do descanso.",
       "evidence": [
         "Isaías 14:4"
@@ -638,20 +638,20 @@
         },
         {
           "id": "b",
-          "text": "Orgulho lançado à terra"
+          "text": "Cetro fortalecido"
         },
         {
           "id": "c",
-          "text": "Cetro fortalecido"
+          "text": "Orgulho lançado à terra"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Como foste lançado à terra, tu que debilitavas as nações!",
       "feedbackCorrect": "Ambos descrevem a queda do orgulho exaltado.",
       "feedbackWrong": {
         "a": "A terra exulta de júbilo.",
-        "c": "O cetro foi destruído."
+        "b": "O cetro foi destruído."
       },
       "hint": "Compare queda e orgulho nos dois textos.",
       "learningObjective": "Ligar a estrela caída a Ezequiel.",
@@ -710,7 +710,7 @@
       "options": [
         {
           "id": "a",
-          "text": "terra"
+          "text": "estrela da manhã"
         },
         {
           "id": "b",
@@ -718,16 +718,16 @@
         },
         {
           "id": "c",
-          "text": "estrela da manhã"
+          "text": "terra"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "ó estrela da manhã, filho da alva!",
       "feedbackCorrect": "A imagem do caído é a estrela da manhã.",
       "feedbackWrong": {
-        "a": "Terra é o destino da queda.",
-        "b": "Nações são as que ele debilitava."
+        "b": "Nações são as que ele debilitava.",
+        "c": "Terra é o destino da queda."
       },
       "hint": "Leia o vocativo depois de \"céu\".",
       "learningObjective": "Tocar a imagem da queda.",
@@ -750,29 +750,29 @@
       "options": [
         {
           "id": "a",
-          "text": "A queda traz júbilo à terra e expõe a soberba na cova"
-        },
-        {
-          "id": "b",
-          "text": "A soberba sobe ainda mais no Sheol"
-        },
-        {
-          "id": "c",
           "text": "Ninguém nota a queda do rei"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "A queda traz júbilo à terra e expõe a soberba na cova"
+        },
+        {
+          "id": "c",
           "text": "A queda deixa a terra em pranto permanente"
+        },
+        {
+          "id": "d",
+          "text": "A soberba sobe ainda mais no Sheol"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "todos exultam de júbilo",
       "feedbackCorrect": "Júbilo na terra e soberba lançada na cova formam o quadro.",
       "feedbackWrong": {
-        "b": "A soberba é lançada na cova.",
-        "c": "Até ciprestes e o Sheol reagem.",
-        "d": "A terra exulta, não pranteia."
+        "a": "Até ciprestes e o Sheol reagem.",
+        "c": "A terra exulta, não pranteia.",
+        "d": "A soberba é lançada na cova."
       },
       "hint": "Compare o júbilo do v.7 com a cova do v.11.",
       "learningObjective": "Escolher a leitura da queda.",
@@ -819,7 +819,7 @@
       "feedbackWrong": {
         "default": "Comece por Isaías; depois Ezequiel; enfim Apocalipse."
       },
-      "hint": "Siga a ordem da revelação.",
+      "hint": "Do profeta deste capítulo a Ezequiel e à visão de João.",
       "learningObjective": "Encadear a queda de Babilônia.",
       "evidence": [
         "Isaías 14:12",
@@ -843,24 +843,24 @@
       "options": [
         {
           "id": "a",
-          "text": "descanso"
-        },
-        {
-          "id": "b",
           "text": "júbilo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "soberba"
+        },
+        {
+          "id": "c",
+          "text": "descanso"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Foi lançada na cova a tua soberba",
       "feedbackCorrect": "A soberba do opressor é lançada na cova.",
       "feedbackWrong": {
-        "a": "Descanso é do povo libertado.",
-        "b": "Júbilo é da terra, não do caído."
+        "a": "Júbilo é da terra, não do caído.",
+        "c": "Descanso é do povo libertado."
       },
       "hint": "Veja o que foi lançado na cova.",
       "learningObjective": "Lembrar o termo da humilhação.",
@@ -891,23 +891,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Tirania sem fim"
+          "text": "Queda da Babilônia"
         },
         {
           "id": "b",
-          "text": "Queda da Babilônia"
+          "text": "Tirania sem fim"
         },
         {
           "id": "c",
           "text": "Cetro eterno"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "lamento contra o rei da Babilônia",
       "feedbackCorrect": "Os dois textos anunciam o fim da Babilônia opressora.",
       "feedbackWrong": {
-        "a": "A tirania acabou.",
+        "b": "A tirania acabou.",
         "c": "O cetro foi destruído."
       },
       "hint": "Compare o fim anunciado de Babilônia.",

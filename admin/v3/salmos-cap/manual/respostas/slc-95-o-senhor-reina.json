@@ -1,712 +1,703 @@
 {
-  "study": {
-    "passageRef": "Salmos 97:1–6",
-    "passages": [
-      {
-        "ref": "Salmos 97:1–6"
-      },
-      {
-        "ref": "Salmos 97:7–12"
-      }
-    ],
-    "context": "O Senhor reina; a terra se alegre. Odeiais o mal, vós que amais o Senhor.",
-    "keyword": "Senhor",
-    "keywordGloss": "Palavra central neste trecho do salmo.",
-    "focusQuestion": "Como este salmo orienta a sua oração hoje?",
-    "reflectionPrompts": [
-      "O Senhor reina",
-      "Confiança",
-      "Oração"
-    ],
-    "facts": [
-      {
-        "text": "O Senhor reina; a terra se regozije, e as muitas ilhas se alegrem",
-        "evidenceRef": "Salmos 97:1",
-        "evidenceSpan": "O Senhor reina"
-      },
-      {
-        "text": "Nuvens e escuridão o cercam.",
-        "evidenceRef": "Salmos 97:2",
-        "evidenceSpan": "Nuvens e escuridão o cercam"
-      },
-      {
-        "text": "Um fogo vai à sua frente e consome.",
-        "evidenceRef": "Salmos 97:3",
-        "evidenceSpan": "Um fogo vai à sua frente e consome"
-      },
-      {
-        "text": "Os seus relâmpagos iluminam o mundo.",
-        "evidenceRef": "Salmos 97:4",
-        "evidenceSpan": "Os seus relâmpagos iluminam o mundo"
-      },
-      {
-        "text": "Os montes se derretem como cera na presença.",
-        "evidenceRef": "Salmos 97:5",
-        "evidenceSpan": "Os montes se derretem como cera na presença"
-      },
-      {
-        "text": "Os céus proclamam a sua justiça.",
-        "evidenceRef": "Salmos 97:6",
-        "evidenceSpan": "Os céus proclamam a sua justiça"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "Senhor",
-        "gloss": "Palavra central neste trecho do salmo."
-      },
-      {
-        "term": "reina",
-        "gloss": "Termo que carrega o sentido deste salmo."
-      },
-      {
-        "term": "terra",
-        "gloss": "Termo que carrega o sentido deste salmo."
-      }
-    ],
-    "structure": [
-      {
-        "label": "O senhor reina a terra se",
-        "evidenceRef": "Salmos 97:1"
-      },
-      {
-        "label": "Nuvens e escuridão o cercam justiça",
-        "evidenceRef": "Salmos 97:2"
-      },
-      {
-        "label": "Um fogo vai à sua frente",
-        "evidenceRef": "Salmos 97:3"
-      },
-      {
-        "label": "Os seus relâmpagos iluminam o mundo",
-        "evidenceRef": "Salmos 97:4"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"Se\".",
-        "marker": null,
-        "evidenceRef": "Salmos 97:1"
-      },
-      {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"se\".",
-        "marker": "se",
-        "evidenceRef": "Salmos 97:5"
-      },
-      {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"Se\".",
-        "marker": null,
-        "evidenceRef": "Salmos 97:7"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "Salmos 121:2",
-        "bridge": "Socorro vem do Senhor"
-      },
-      {
-        "ref": "Mateus 5:3",
-        "bridge": "Bem-aventurados os humildes"
-      },
-      {
-        "ref": "Romanos 8:31",
-        "bridge": "Se Deus é por nós"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O salmo só fala de emoção humana, sem relação com Deus.",
-        "why": "O texto dirige-se a Deus e fala da sua ação."
-      },
-      {
-        "text": "Tudo no trecho é ameaça sem esperança.",
-        "why": "Nuvem e trevas ao redor dele; luz se semeia para o justo."
-      },
-      {
-        "text": "O texto permite qualquer leitura, sem apoiar-se nas palavras.",
-        "why": "As afirmações do salmo são concretas e verificáveis no versículo."
-      }
-    ],
-    "centralInsight": "Nuvem e trevas ao redor dele; luz se semeia para o justo.",
-    "anchorQuestion": "O que Salmos 97:1 destaca neste salmo?"
+ "study": {
+  "passageRef": "Salmos 97:1–6",
+  "passages": [
+   {
+    "ref": "Salmos 97:1–6"
+   },
+   {
+    "ref": "Salmos 97:7–12"
+   }
+  ],
+  "context": "O Senhor reina cercado de nuvens e fogo; os ídolos são envergonhados, e a luz brilha para o justo.",
+  "keyword": "escultura",
+  "keywordGloss": "Imagem esculpida para adorar.",
+  "focusQuestion": "O que muda quando você ama o Senhor e detesta o mal?",
+  "reflectionPrompts": [
+   "Nuvens e fogo",
+   "Ídolos envergonhados",
+   "Luz para o justo"
+  ],
+  "facts": [
+   {
+    "text": "Justiça e juízo sustentam o trono.",
+    "evidenceRef": "Salmos 97:2",
+    "evidenceSpan": "justiça e juízo sustentam o seu trono"
+   },
+   {
+    "text": "Os montes derretem como cera.",
+    "evidenceRef": "Salmos 97:5",
+    "evidenceSpan": "Os montes se derretem como cera"
+   },
+   {
+    "text": "Os que servem imagens serão confundidos.",
+    "evidenceRef": "Salmos 97:7",
+    "evidenceSpan": "Sejam confundidos todos os que servem a imagens de escultura"
+   },
+   {
+    "text": "Os que amam o Senhor detestam o mal.",
+    "evidenceRef": "Salmos 97:10",
+    "evidenceSpan": "Vocês que amam o Senhor, detestem o mal"
+   },
+   {
+    "text": "A luz brilha para o justo.",
+    "evidenceRef": "Salmos 97:11",
+    "evidenceSpan": "A luz brilha para o justo"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "estremece",
+    "gloss": "Treme."
+   },
+   {
+    "term": "confundidos",
+    "gloss": "Envergonhados."
+   },
+   {
+    "term": "retos",
+    "gloss": "Corretos, íntegros."
+   }
+  ],
+  "structure": [
+   {
+    "label": "O Rei em glória",
+    "evidenceRef": "Salmos 97:1–6"
+   },
+   {
+    "label": "Ídolos e Sião",
+    "evidenceRef": "Salmos 97:7–9"
+   },
+   {
+    "label": "Amar e detestar",
+    "evidenceRef": "Salmos 97:10–12"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "causa",
+    "text": "Sião se alegra por causa da justiça de Deus.",
+    "marker": "por causa",
+    "evidenceRef": "Salmos 97:8"
+   },
+   {
+    "kind": "causa",
+    "text": "Exultam pois Deus é Altíssimo.",
+    "marker": "Pois",
+    "evidenceRef": "Salmos 97:9"
+   },
+   {
+    "kind": "resultado",
+    "text": "A terra vê os relâmpagos e estremece.",
+    "marker": null,
+    "evidenceRef": "Salmos 97:4"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "Hebreus 12:29",
+    "bridge": "Deus é fogo consumidor"
+   },
+   {
+    "ref": "Romanos 12:9",
+    "bridge": "Detestai o mal"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "Deus é só bondade, sem justiça.",
+    "why": "\"justiça e juízo sustentam o seu trono\" (97:2)."
+   },
+   {
+    "text": "Amar a Deus combina com amar o mal.",
+    "why": "\"detestem o mal\" (97:10)."
+   },
+   {
+    "text": "Os ídolos ficam em pé diante de Deus.",
+    "why": "\"prostrem-se diante dele todos os deuses\" (97:7)."
+   }
+  ],
+  "centralInsight": "Nuvem e trevas ao redor dele; luz se semeia para o justo.",
+  "anchorQuestion": "Que mal você precisa detestar para amar melhor ao Senhor?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Salmos 97:5, até os montes se desfazem diante do Senhor.",
+   "verseRef": "Salmos 97:5",
+   "correctOptionId": "true",
+   "evidenceSpan": "Os montes se derretem como cera",
+   "feedbackCorrect": "Nada resiste a Deus.",
+   "feedbackWrong": {
+    "false": "O verso diz isso."
+   },
+   "hint": "Repare no que acontece aos montes.",
+   "learningObjective": "Julgar uma afirmação pelo texto (97:5).",
+   "evidence": [
+    "Salmos 97:5"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Salmos 97:3, toque o que vai à frente do Senhor.",
+   "verseRef": "Salmos 97:3",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Segundo Salmos 97:1, o Senhor reina.",
-      "verseRef": "Salmos 97:1",
-      "correctOptionId": "true",
-      "evidenceSpan": "O Senhor reina",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
-      "feedbackWrong": {
-        "false": "Releia o versículo: o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 97:1 afirma.",
-      "evidence": [
-        "Salmos 97:1"
-      ]
+     "id": "a",
+     "text": "inimigos"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Salmos 97:1, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Salmos 97:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Senhor"
-        },
-        {
-          "id": "b",
-          "text": "reina"
-        },
-        {
-          "id": "c",
-          "text": "terra"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Senhor",
-      "feedbackCorrect": "O versículo destaca «Senhor».",
-      "feedbackWrong": {
-        "b": "Não é o alvo.",
-        "c": "Não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Salmos 97:1"
-      ]
+     "id": "b",
+     "text": "fogo"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Salmos 97:3, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 97:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "Um fogo vai à sua frente e consome"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer orante no texto"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de louvar o Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Um fogo vai à sua frente e consome",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Salmos 97:3"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Salmos 97:1 na ordem do texto.",
-      "verseRef": "Salmos 97:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "O"
-        },
-        {
-          "id": "b",
-          "text": "Senhor"
-        },
-        {
-          "id": "c",
-          "text": "reina"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "O",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Salmos 97:1"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Salmos 97:4, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 97:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "seus"
-        },
-        {
-          "id": "b",
-          "text": "Senhor"
-        },
-        {
-          "id": "c",
-          "text": "reina"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "seus",
-      "feedbackCorrect": "A palavra do versículo é «seus».",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Salmos 97:4"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Salmos 97:1 comunica que se liga a este contexto.",
-      "verseRef": "Salmos 97:1",
-      "passageA": {
-        "ref": "Salmos 97:1"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "O Senhor reina; a terra se alegre. Odeiais o mal, vós que amais o Senhor."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Oração ligada ao salmo"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda oração"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "O",
-      "feedbackCorrect": "O versículo conversa com o contexto do salmo.",
-      "feedbackWrong": {
-        "b": "O salmo chama à oração, não à fuga.",
-        "c": "O texto fala a Deus, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Salmos 97:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Salmos 97:1, o marcador Se une ideias no fluxo do texto.",
-      "verseRef": "Salmos 97:1",
-      "correctOptionId": "true",
-      "evidenceSpan": "Se",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
-      "feedbackWrong": {
-        "false": "Releia o versículo: o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 97:1 afirma.",
-      "evidence": [
-        "Salmos 97:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Salmos 97:1, toque a palavra que marca a relação no texto.",
-      "verseRef": "Salmos 97:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "reina"
-        },
-        {
-          "id": "b",
-          "text": "O"
-        },
-        {
-          "id": "c",
-          "text": "terra"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "reina",
-      "feedbackCorrect": "O versículo destaca «Se».",
-      "feedbackWrong": {
-        "b": "Não é o alvo.",
-        "c": "Não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Salmos 97:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Segundo Salmos 97:4, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 97:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto liga a ação de Deus ao orante"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer orante no texto"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de louvar o Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Os seus relâmpagos iluminam o mundo",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Salmos 97:4"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "O texto mostra avança o movimento deste salmo.",
-      "verseRef": "Salmos 97:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "O senhor reina a terra"
-        },
-        {
-          "id": "b",
-          "text": "Nuvens e escuridão o cercam justiça"
-        },
-        {
-          "id": "c",
-          "text": "Um fogo vai à sua frente"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "O",
-      "feedbackCorrect": "Os movimentos seguem a ordem do salmo.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do salmo.",
-      "evidence": [
-        "Salmos 97:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Salmos 97:3, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 97:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "fogo"
-        },
-        {
-          "id": "b",
-          "text": "Senhor"
-        },
-        {
-          "id": "c",
-          "text": "reina"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "fogo",
-      "feedbackCorrect": "A palavra do versículo é «fogo».",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Salmos 97:3"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Salmos 97:1 a Salmos 121:2.",
-      "verseRef": "Salmos 97:1",
-      "passageA": {
-        "ref": "Salmos 97:1"
-      },
-      "passageB": {
-        "ref": "Salmos 121:2"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Socorro vem do Senhor"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de oração"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "O",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o salmo a outro texto.",
-      "evidence": [
-        "Salmos 97:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "O salmo permite concluir que Deus está ausente e indiferente ao orante.",
-      "verseRef": "Salmos 97:12",
-      "correctOptionId": "false",
-      "evidenceSpan": "Alegrai-vos",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
-      "feedbackWrong": {
-        "true": "Releia o versículo: o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 97:12 afirma.",
-      "evidence": [
-        "Salmos 97:12"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Salmos 97:12, toque o trecho que sustenta a leitura do salmo.",
-      "verseRef": "Salmos 97:12",
-      "options": [
-        {
-          "id": "a",
-          "text": "Alegrai-vos"
-        },
-        {
-          "id": "b",
-          "text": "justos"
-        },
-        {
-          "id": "c",
-          "text": "Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Alegrai-vos",
-      "feedbackCorrect": "O versículo destaca «Alegrai-vos».",
-      "feedbackWrong": {
-        "b": "Não é o alvo.",
-        "c": "Não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Salmos 97:12"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Segundo Salmos 97:5, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 97:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto liga a ação de Deus ao orante"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer orante no texto"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de louvar o Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Os montes se derretem como cera na presença",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Salmos 97:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência mostra a lógica do salmo.",
-      "verseRef": "Salmos 97:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "O orante apresenta sua situação a Deus"
-        },
-        {
-          "id": "b",
-          "text": "O texto afirma a ação ou o caráter de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Surge confiança, louvor ou pedido final"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "O",
-      "feedbackCorrect": "A lógica vai da situação à resposta de fé.",
-      "feedbackWrong": {
-        "default": "Comece pela situação do orante."
-      },
-      "hint": "Do clamor à confiança.",
-      "learningObjective": "Ver o encadeamento do salmo.",
-      "evidence": [
-        "Salmos 97:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Salmos 97:5, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 97:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "montes"
-        },
-        {
-          "id": "b",
-          "text": "Senhor"
-        },
-        {
-          "id": "c",
-          "text": "reina"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "montes",
-      "feedbackCorrect": "A palavra do versículo é «montes».",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Salmos 97:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Salmos 97:1 a Mateus 5:3.",
-      "verseRef": "Salmos 97:1",
-      "passageA": {
-        "ref": "Salmos 97:1"
-      },
-      "passageB": {
-        "ref": "Mateus 5:3"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Bem-aventurados os humildes"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de oração"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "O",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o salmo a outro texto.",
-      "evidence": [
-        "Salmos 97:1"
-      ]
+     "id": "c",
+     "text": "redor"
     }
-  ]
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "Um fogo vai à sua frente",
+   "feedbackCorrect": "Deus é santo.",
+   "feedbackWrong": {
+    "a": "\"Inimigos\" são consumidos.",
+    "c": "\"Redor\" é onde estão."
+   },
+   "hint": "Veja o que consome os inimigos.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (97:3).",
+   "evidence": [
+    "Salmos 97:3"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Salmos 97:4, o que os relâmpagos fazem?",
+   "verseRef": "Salmos 97:4",
+   "options": [
+    {
+     "id": "a",
+     "text": "Apagam todo o fogo"
+    },
+    {
+     "id": "b",
+     "text": "Secam todos os rios"
+    },
+    {
+     "id": "c",
+     "text": "Acalmam a terra"
+    },
+    {
+     "id": "d",
+     "text": "Iluminam todo o mundo"
+    }
+   ],
+   "correctOptionId": "d",
+   "evidenceSpan": "Os seus relâmpagos iluminam o mundo",
+   "feedbackCorrect": "A glória se vê.",
+   "feedbackWrong": {
+    "a": "Não apagam.",
+    "b": "Não secam.",
+    "c": "A terra treme."
+   },
+   "hint": "Pense na terra que estremece.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (97:4).",
+   "evidence": [
+    "Salmos 97:4"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Salmos 97:2 na ordem do texto.",
+   "verseRef": "Salmos 97:2",
+   "options": [
+    {
+     "id": "a",
+     "text": "Nuvens e escuridão"
+    },
+    {
+     "id": "b",
+     "text": "justiça e juízo sustentam o seu trono"
+    },
+    {
+     "id": "c",
+     "text": "o cercam"
+    }
+   ],
+   "correctOrder": [
+    "a",
+    "c",
+    "b"
+   ],
+   "evidenceSpan": "justiça e juízo sustentam o seu trono",
+   "feedbackCorrect": "Mistério e base.",
+   "feedbackWrong": {
+    "default": "O trono vem por último."
+   },
+   "hint": "Repare no mistério e no fundamento.",
+   "learningObjective": "Reconhecer a sequência do texto (97:2).",
+   "evidence": [
+    "Salmos 97:2"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Salmos 97:11: \"A luz brilha para o justo, e a ___, para os retos de coração.\"",
+   "verseRef": "Salmos 97:11",
+   "options": [
+    {
+     "id": "a",
+     "text": "tristeza"
+    },
+    {
+     "id": "b",
+     "text": "sombra"
+    },
+    {
+     "id": "c",
+     "text": "alegria"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "e a alegria, para os retos",
+   "feedbackCorrect": "O justo é feliz.",
+   "feedbackWrong": {
+    "a": "Tristeza inverte o sentido.",
+    "b": "Sombra inverte o sentido."
+   },
+   "hint": "Lembre o louvor de 97:12.",
+   "learningObjective": "Lembrar a palavra exata do versículo (97:11).",
+   "evidence": [
+    "Salmos 97:11"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Salmos 97:7 mostra?",
+   "verseRef": "Salmos 97:7",
+   "passageA": {
+    "ref": "Salmos 97:7"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "Os povos vizinhos faziam estátuas de deuses."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Os ídolos são iguais a Deus"
+    },
+    {
+     "id": "b",
+     "text": "Deus aprova as estátuas"
+    },
+    {
+     "id": "c",
+     "text": "Quem serve ídolos será envergonhado"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "Sejam confundidos todos os que servem a imagens de escultura",
+   "feedbackCorrect": "Ídolos falham.",
+   "feedbackWrong": {
+    "a": "Não são.",
+    "b": "Ele rejeita."
+   },
+   "hint": "Veja o fim de quem serve imagens.",
+   "learningObjective": "Ligar o versículo ao seu contexto (97:7).",
+   "evidence": [
+    "Salmos 97:7"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Salmos 97:10, quem ama a Deus deve rejeitar o mal.",
+   "verseRef": "Salmos 97:10",
+   "correctOptionId": "true",
+   "evidenceSpan": "Vocês que amam o Senhor, detestem o mal",
+   "feedbackCorrect": "Amor e rejeição andam juntos.",
+   "feedbackWrong": {
+    "false": "O verso diz isso."
+   },
+   "hint": "Repare no que os que amam devem detestar.",
+   "learningObjective": "Julgar uma afirmação pelo texto (97:10).",
+   "evidence": [
+    "Salmos 97:10"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Salmos 97:1, toque o que se alegra junto com a terra.",
+   "verseRef": "Salmos 97:1",
+   "options": [
+    {
+     "id": "a",
+     "text": "terra"
+    },
+    {
+     "id": "b",
+     "text": "Senhor"
+    },
+    {
+     "id": "c",
+     "text": "ilhas"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "e as muitas ilhas se alegrem",
+   "feedbackCorrect": "Até os lugares distantes.",
+   "feedbackWrong": {
+    "a": "\"Terra\" se regozija.",
+    "b": "\"Senhor\" é quem reina."
+   },
+   "hint": "Compare com a terra que se regozija.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (97:1).",
+   "evidence": [
+    "Salmos 97:1"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Em Salmos 97:6, o que os céus proclamam?",
+   "verseRef": "Salmos 97:6",
+   "options": [
+    {
+     "id": "a",
+     "text": "A força dos reis"
+    },
+    {
+     "id": "b",
+     "text": "A queda do sol"
+    },
+    {
+     "id": "c",
+     "text": "A retidão de Deus"
+    },
+    {
+     "id": "d",
+     "text": "O nome dos ídolos"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "Os céus proclamam a sua justiça",
+   "feedbackCorrect": "O céu anuncia.",
+   "feedbackWrong": {
+    "a": "Não são reis.",
+    "b": "Não é o sol.",
+    "d": "Não são ídolos."
+   },
+   "hint": "Pense na glória vista pelas nações.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (97:6).",
+   "evidence": [
+    "Salmos 97:6"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Salmos 97:8–9?",
+   "verseRef": "Salmos 97:8–9",
+   "options": [
+    {
+     "id": "a",
+     "text": "Deus é Altíssimo sobre toda a terra"
+    },
+    {
+     "id": "b",
+     "text": "Sião ouve e se alegra"
+    },
+    {
+     "id": "c",
+     "text": "As filhas de Judá se regozijam"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "c",
+    "a"
+   ],
+   "evidenceSpan": "tu, Senhor, és o Altíssimo",
+   "feedbackCorrect": "Alegria e motivo.",
+   "feedbackWrong": {
+    "default": "O Altíssimo vem por último."
+   },
+   "hint": "Pense na alegria e no motivo.",
+   "learningObjective": "Reconhecer a sequência do texto (97:8–9).",
+   "evidence": [
+    "Salmos 97:8–9"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Salmos 97:10: \"Vocês que amam o Senhor, detestem o mal; ele guarda as ___ dos seus santos e os livra das mãos dos ímpios.\"",
+   "verseRef": "Salmos 97:10",
+   "options": [
+    {
+     "id": "a",
+     "text": "dívidas"
+    },
+    {
+     "id": "b",
+     "text": "armas"
+    },
+    {
+     "id": "c",
+     "text": "almas"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "ele guarda as almas dos seus santos",
+   "feedbackCorrect": "Deus protege.",
+   "feedbackWrong": {
+    "a": "Dívidas muda o sentido.",
+    "b": "Armas muda o sentido."
+   },
+   "hint": "Lembre os santos livrados dos ímpios.",
+   "learningObjective": "Lembrar a palavra exata do versículo (97:10).",
+   "evidence": [
+    "Salmos 97:10"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Salmos 97:3 a Hebreus 12:29?",
+   "verseRef": "Salmos 97:3",
+   "passageA": {
+    "ref": "Salmos 97:3",
+    "text": "Um fogo vai à sua frente"
+   },
+   "passageB": {
+    "ref": "Hebreus 12:29"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Deus é fogo apagado"
+    },
+    {
+     "id": "b",
+     "text": "Deus é fogo consumidor"
+    },
+    {
+     "id": "c",
+     "text": "Deus não é santo"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "Um fogo",
+   "feedbackCorrect": "Hebreus repete.",
+   "feedbackWrong": {
+    "a": "Ele consome.",
+    "c": "Ele é santo."
+   },
+   "hint": "Pense no Deus que é fogo diante do monte Sião.",
+   "learningObjective": "Ligar o versículo ao seu contexto (97:3).",
+   "evidence": [
+    "Salmos 97:3",
+    "Hebreus 12:29"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Salmos 97:2, o trono de Deus se apoia em força bruta.",
+   "verseRef": "Salmos 97:2",
+   "correctOptionId": "false",
+   "evidenceSpan": "justiça e juízo sustentam o seu trono",
+   "feedbackCorrect": "A base é justa.",
+   "feedbackWrong": {
+    "true": "É justiça e juízo."
+   },
+   "hint": "Repare no que sustenta o trono.",
+   "learningObjective": "Julgar uma afirmação pelo texto (97:2).",
+   "evidence": [
+    "Salmos 97:2"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Salmos 97:9, toque como Deus é chamado.",
+   "verseRef": "Salmos 97:9",
+   "options": [
+    {
+     "id": "a",
+     "text": "terra"
+    },
+    {
+     "id": "b",
+     "text": "Altíssimo"
+    },
+    {
+     "id": "c",
+     "text": "deuses"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "és o Altíssimo sobre toda a terra",
+   "feedbackCorrect": "Deus é supremo.",
+   "feedbackWrong": {
+    "a": "\"Terra\" é onde reina.",
+    "c": "\"Deuses\" estão abaixo."
+   },
+   "hint": "Pense em quem está acima de todos.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (97:9).",
+   "evidence": [
+    "Salmos 97:9"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura Salmos 97:10–11 sustenta?",
+   "verseRef": "Salmos 97:10–11",
+   "options": [
+    {
+     "id": "a",
+     "text": "Quem ama a Deus rejeita o mal e recebe luz"
+    },
+    {
+     "id": "b",
+     "text": "Quem ama a Deus pode tolerar o mal"
+    },
+    {
+     "id": "c",
+     "text": "A luz brilha só para os poderosos"
+    },
+    {
+     "id": "d",
+     "text": "Os santos ficam sem proteção"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "A luz brilha para o justo",
+   "feedbackCorrect": "Amar traz luz.",
+   "feedbackWrong": {
+    "b": "Deve detestar.",
+    "c": "É para o justo.",
+    "d": "Ele os guarda."
+   },
+   "hint": "Pense em detestar o mal e na luz.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (97:10–11).",
+   "evidence": [
+    "Salmos 97:10–11"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de Salmos 97:4–5?",
+   "verseRef": "Salmos 97:4–5",
+   "options": [
+    {
+     "id": "a",
+     "text": "Os montes derretem como cera"
+    },
+    {
+     "id": "b",
+     "text": "A terra vê e estremece"
+    },
+    {
+     "id": "c",
+     "text": "Os relâmpagos iluminam o mundo"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "b",
+    "a"
+   ],
+   "evidenceSpan": "Os montes se derretem como cera",
+   "feedbackCorrect": "Luz e tremor.",
+   "feedbackWrong": {
+    "default": "Os montes vêm por último."
+   },
+   "hint": "Pense na luz que faz tremer.",
+   "learningObjective": "Reconhecer a sequência do texto (97:4–5).",
+   "evidence": [
+    "Salmos 97:4–5"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Salmos 97:12: \"Alegrai-vos, ó justos, no Senhor, e dai louvores ao seu santo ___.\"",
+   "verseRef": "Salmos 97:12",
+   "options": [
+    {
+     "id": "a",
+     "text": "ídolo"
+    },
+    {
+     "id": "b",
+     "text": "inimigo"
+    },
+    {
+     "id": "c",
+     "text": "nome"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "ao seu santo nome",
+   "feedbackCorrect": "O louvor é ao Senhor.",
+   "feedbackWrong": {
+    "a": "Ídolo inverte o sentido.",
+    "b": "Inimigo muda o sentido."
+   },
+   "hint": "Lembre a luz que brilha para o justo.",
+   "learningObjective": "Lembrar a palavra exata do versículo (97:12).",
+   "evidence": [
+    "Salmos 97:12"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Salmos 97:10 a Romanos 12:9?",
+   "verseRef": "Salmos 97:10",
+   "passageA": {
+    "ref": "Salmos 97:10",
+    "text": "detestem o mal"
+   },
+   "passageB": {
+    "ref": "Romanos 12:9"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Tolerai o mal"
+    },
+    {
+     "id": "b",
+     "text": "Detestai o mal, apegai-vos ao bem"
+    },
+    {
+     "id": "c",
+     "text": "O mal não importa"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "detestem o mal",
+   "feedbackCorrect": "Paulo ecoa o salmo.",
+   "feedbackWrong": {
+    "a": "Detestai.",
+    "c": "Importa."
+   },
+   "hint": "Veja o amor sem fingimento.",
+   "learningObjective": "Ligar o versículo ao seu contexto (97:10).",
+   "evidence": [
+    "Salmos 97:10",
+    "Romanos 12:9"
+   ]
+  }
+ ]
 }

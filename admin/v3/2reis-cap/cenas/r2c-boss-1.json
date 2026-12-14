@@ -217,34 +217,34 @@
       "difficulty": "semente",
       "type": "find_in_text",
       "skill": "observe",
-      "question": "Em 2 Reis 2:9, toque o que Eliseu pediu em dobro.",
-      "prompt": "Em 2 Reis 2:9, toque o que Eliseu pediu em dobro.",
-      "cue": "Em 2 Reis 2:9, toque o que Eliseu pediu em dobro.",
+      "question": "Em 2 Reis 2:9, toque o que Eliseu pediu do espírito de Elias.",
+      "prompt": "Em 2 Reis 2:9, toque o que Eliseu pediu do espírito de Elias.",
+      "cue": "Em 2 Reis 2:9, toque o que Eliseu pediu do espírito de Elias.",
       "verseRef": "2 Reis 2:9",
       "passageText": "Sucedeu que, após passarem, Elias disse a Eliseu: \"Pede-me o que desejas que eu te faça, antes que eu seja levado de ti.\" Eliseu respondeu: \"Peço-te que me concedas uma porção dobrada do teu espírito.\"",
       "options": [
         {
           "id": "a",
-          "text": "passarem"
+          "text": "levado"
         },
         {
           "id": "b",
-          "text": "espírito"
+          "text": "porção dobrada"
         },
         {
           "id": "c",
-          "text": "após"
+          "text": "espírito"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "espírito",
-      "feedbackCorrect": "Isso: \"espírito\" é o que o versículo diz.",
+      "evidenceSpan": "uma porção dobrada do teu espírito",
+      "feedbackCorrect": "Herança.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
+        "a": "\"levado\" é Elias.",
+        "c": "\"espírito\" é de quem."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Pense na herança do primogênito.",
       "learningObjective": "Identificar o pedido de Eliseu.",
       "evidence": [
         "2 Reis 2:9"
@@ -435,34 +435,34 @@
       "difficulty": "semente",
       "type": "find_in_text",
       "skill": "observe",
-      "question": "Em 2 Reis 3:11, toque quem Josafá quer consultar.",
-      "prompt": "Em 2 Reis 3:11, toque quem Josafá quer consultar.",
-      "cue": "Em 2 Reis 3:11, toque quem Josafá quer consultar.",
+      "question": "Em 2 Reis 3:11, toque o profeta que o servo indica.",
+      "prompt": "Em 2 Reis 3:11, toque o profeta que o servo indica.",
+      "cue": "Em 2 Reis 3:11, toque o profeta que o servo indica.",
       "verseRef": "2 Reis 3:11",
       "passageText": "Então, Josafá perguntou: \"Não há aqui algum profeta do SENHOR para que possamos consultar o SENHOR por meio dele?\" Um dos servos do rei de Israel respondeu: \"Aqui está Eliseu, filho de Safate, que servia a Elias.\"",
       "options": [
         {
           "id": "a",
-          "text": "perguntou"
+          "text": "Eliseu"
         },
         {
           "id": "b",
-          "text": "SENHOR"
+          "text": "Elias"
         },
         {
           "id": "c",
-          "text": "aqui"
+          "text": "Safate"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "SENHOR",
-      "feedbackCorrect": "Isso: \"SENHOR\" é o que o versículo diz.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "Aqui está Eliseu, filho de Safate",
+      "feedbackCorrect": "Profeta.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
+        "b": "\"Elias\" era o mestre.",
+        "c": "\"Safate\" é o pai."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Pense em quem servia a Elias.",
       "learningObjective": "Observar a busca pelo profeta.",
       "evidence": [
         "2 Reis 3:11"
@@ -566,22 +566,22 @@
         },
         {
           "id": "b",
-          "text": "Vocês"
+          "text": "Porque"
         },
         {
           "id": "c",
-          "text": "Senhor"
+          "text": "Vocês"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
-      "evidenceSpan": "contudo",
-      "feedbackCorrect": "Isso: \"contudo\" é o que o versículo diz.",
+      "evidenceSpan": "contudo, este vale se encherá",
+      "feedbackCorrect": "Virada.",
       "feedbackWrong": {
-        "b": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
+        "b": "\"Porque\" abre a explicação.",
+        "c": "\"Vocês\" é a quem fala."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Pense na virada entre seca e água.",
       "learningObjective": "Tocar o marcador contudo.",
       "evidence": [
         "2 Reis 3:17"
@@ -626,7 +626,7 @@
         "b": "Volte ao texto e compare as opções.",
         "c": "Volte ao texto e compare as opções."
       },
-      "hint": "Leia o \"porém, agora\".",
+      "hint": "Lembre o pedido do terceiro capitão.",
       "learningObjective": "Relacionar juízo e pedido.",
       "evidence": [
         "2 Reis 1:14"
@@ -782,26 +782,26 @@
       "options": [
         {
           "id": "a",
-          "text": "disse"
+          "text": "porém"
         },
         {
           "id": "b",
-          "text": "Eliseu"
+          "text": "Betel"
         },
         {
           "id": "c",
-          "text": "porém"
+          "text": "Elias"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "porém",
-      "feedbackCorrect": "Isso: \"porém\" é o que o versículo diz.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "Eliseu, porém, respondeu",
+      "feedbackCorrect": "Fidelidade.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "b": "Essa opção não é o trecho pedido."
+        "b": "\"Betel\" é o destino.",
+        "c": "\"Elias\" deu a ordem."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Pense na recusa de Eliseu em ficar.",
       "learningObjective": "Tocar o contraste da fidelidade.",
       "evidence": [
         "2 Reis 2:2"
@@ -907,22 +907,22 @@
         },
         {
           "id": "b",
-          "text": "Baal-Zebube"
+          "text": "Ecrom"
         },
         {
           "id": "c",
-          "text": "você"
+          "text": "Baal-Zebube"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "Baal-Zebube",
-      "feedbackCorrect": "Isso: \"Baal-Zebube\" é o que o versículo diz.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "consultar a Baal-Zebube",
+      "feedbackCorrect": "Idolatria.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
+        "a": "\"Senhor\" é o Deus de Israel.",
+        "b": "\"Ecrom\" é a cidade."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Pense no deus dos filisteus.",
       "learningObjective": "Sustentar a leitura da idolatria.",
       "evidence": [
         "2 Reis 1:16"
@@ -1024,35 +1024,35 @@
       "difficulty": "profundezas",
       "type": "complete",
       "skill": "interpret",
-      "question": "Em 2 Reis 1:10, complete: desça ___ do céu e te consuma.",
-      "prompt": "Em 2 Reis 1:10, complete: desça ___ do céu e te consuma.",
-      "cue": "Em 2 Reis 1:10, complete: desça ___ do céu e te consuma.",
+      "question": "Em 2 Reis 1:10: \"Se eu sou ___ de Deus\"",
+      "prompt": "Em 2 Reis 1:10: \"Se eu sou ___ de Deus\"",
+      "cue": "Em 2 Reis 1:10: \"Se eu sou ___ de Deus\"",
       "verseRef": "2 Reis 1:10",
       "passageText": "Mas Elias respondeu ao capitão de cinquenta: \"Se eu sou homem de Deus, desça fogo do céu e te consuma a ti e aos teus cinquenta.\" E, de fato, fogo desceu do céu e o consumiu a ele e aos seus cinquenta.",
-      "template": "Mas Elias respondeu ao capitão de cinquenta: \"Se eu sou homem de Deus, desça ___ do céu e te consuma a ti e aos teus cinquenta.\" E, de fato, fogo desceu do céu e o consumiu a ele e aos seus cinquenta.",
+      "template": "Mas Elias respondeu ao capitão de cinquenta: \"Se eu sou ___ de Deus, desça fogo do céu e te consuma a ti e aos teus cinquenta.\" E, de fato, fogo desceu do céu e o consumiu a ele e aos seus cinquenta.",
       "options": [
         {
           "id": "a",
-          "text": "gelo"
+          "text": "servo"
         },
         {
           "id": "b",
-          "text": "vento"
+          "text": "profeta"
         },
         {
           "id": "c",
-          "text": "fogo"
+          "text": "homem"
         }
       ],
       "correctOptionId": "c",
       "correctAnswer": "c",
-      "evidenceSpan": "desça fogo do céu e te consuma",
-      "feedbackCorrect": "Fogo é o juízo declarado por Elias.",
+      "evidenceSpan": "Se eu sou homem de Deus",
+      "feedbackCorrect": "Autoridade.",
       "feedbackWrong": {
-        "a": "Volte ao texto e compare as opções.",
-        "b": "Volte ao texto e compare as opções."
+        "a": "Servo muda a palavra.",
+        "b": "Profeta muda a palavra."
       },
-      "hint": "O que deve descer do céu?",
+      "hint": "Lembre o capitão de cinquenta.",
       "learningObjective": "Lembrar o termo do juízo.",
       "evidence": [
         "2 Reis 1:10"
@@ -1122,26 +1122,26 @@
       "options": [
         {
           "id": "a",
-          "text": "homem"
-        },
-        {
-          "id": "b",
           "text": "dívida"
         },
         {
+          "id": "b",
+          "text": "azeite"
+        },
+        {
           "id": "c",
-          "text": "Deus"
+          "text": "filhos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "dívida",
-      "feedbackCorrect": "Isso: \"dívida\" é o que o versículo diz.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "pague sua dívida",
+      "feedbackCorrect": "Provisão.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
+        "b": "\"azeite\" é vendido.",
+        "c": "\"filhos\" vivem da sobra."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Pense no credor que ameaçava a casa.",
       "learningObjective": "Sustentar o propósito do milagre.",
       "evidence": [
         "2 Reis 4:7"

@@ -1,706 +1,703 @@
 {
-  "study": {
-    "passageRef": "Salmos 120:1–6",
-    "passages": [
-      {
-        "ref": "Salmos 120:1–6"
-      },
-      {
-        "ref": "Salmos 120:7"
-      }
-    ],
-    "context": "Na minha angústia clamei; livra-me dos lábios mentirosos. Ai de mim, que moro em Meseque.",
-    "keyword": "Senhor",
-    "keywordGloss": "Palavra central neste trecho do salmo.",
-    "focusQuestion": "Como este salmo orienta a sua oração hoje?",
-    "reflectionPrompts": [
-      "Livra-me dos lábios",
-      "Confiança",
-      "Oração"
-    ],
-    "facts": [
-      {
-        "text": "Na minha angústia.",
-        "evidenceRef": "Salmos 120:1",
-        "evidenceSpan": "Na minha angústia"
-      },
-      {
-        "text": "Senhor, livra-me dos lábios mentirosos e da língua enganadora.",
-        "evidenceRef": "Salmos 120:2",
-        "evidenceSpan": "Senhor"
-      },
-      {
-        "text": "Que te será dado.",
-        "evidenceRef": "Salmos 120:3",
-        "evidenceSpan": "Que te será dado"
-      },
-      {
-        "text": "Setas agudas do valente.",
-        "evidenceRef": "Salmos 120:4",
-        "evidenceSpan": "Setas agudas do valente"
-      },
-      {
-        "text": "Ai de mim, que peregrino em Meseque, e habito nas tendas de Quedar.",
-        "evidenceRef": "Salmos 120:5",
-        "evidenceSpan": "Ai de mim"
-      },
-      {
-        "text": "A minha alma já habitou por muito tempo.",
-        "evidenceRef": "Salmos 120:6",
-        "evidenceSpan": "A minha alma já habitou por muito tempo"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "Senhor",
-        "gloss": "Palavra central neste trecho do salmo."
-      },
-      {
-        "term": "minha",
-        "gloss": "Termo que carrega o sentido deste salmo."
-      },
-      {
-        "term": "angústia",
-        "gloss": "Termo que carrega o sentido deste salmo."
-      }
-    ],
-    "structure": [
-      {
-        "label": "Na minha angústia clamei ao senhor",
-        "evidenceRef": "Salmos 120:1"
-      },
-      {
-        "label": "Senhor livra-me dos lábios mentirosos e",
-        "evidenceRef": "Salmos 120:2"
-      },
-      {
-        "label": "Que te será dado ou que",
-        "evidenceRef": "Salmos 120:3"
-      },
-      {
-        "label": "Setas agudas do valente com brasas",
-        "evidenceRef": "Salmos 120:4"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "contraste",
-        "text": "O texto liga as partes com \"mas\".",
-        "marker": "mas",
-        "evidenceRef": "Salmos 120:7"
-      },
-      {
-        "kind": "sequência",
-        "text": "O salmo avança na oração e no argumento.",
-        "marker": null,
-        "evidenceRef": "Salmos 120:2"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "1 Pedro 5:7",
-        "bridge": "Lançar o cuidado"
-      },
-      {
-        "ref": "Filipenses 4:6",
-        "bridge": "Oração com ações de graças"
-      },
-      {
-        "ref": "Salmos 23:1",
-        "bridge": "O Senhor é pastor"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O salmo só fala de emoção humana, sem relação com Deus.",
-        "why": "O texto dirige-se a Deus e fala da sua ação."
-      },
-      {
-        "text": "Tudo no trecho é ameaça sem esperança.",
-        "why": "Longe da paz, o peregrino pede livramento da língua falsa."
-      },
-      {
-        "text": "O texto permite qualquer leitura, sem apoiar-se nas palavras.",
-        "why": "As afirmações do salmo são concretas e verificáveis no versículo."
-      }
-    ],
-    "centralInsight": "Longe da paz, o peregrino pede livramento da língua falsa.",
-    "anchorQuestion": "O que Salmos 120:1 destaca neste salmo?"
+ "study": {
+  "passageRef": "Salmos 120:1–6",
+  "passages": [
+   {
+    "ref": "Salmos 120:1–6"
+   },
+   {
+    "ref": "Salmos 120:7"
+   }
+  ],
+  "context": "Longe de casa, cercado de gente que odeia a paz, o peregrino clama a Deus contra a língua enganadora.",
+  "keyword": "Meseque",
+  "keywordGloss": "Povo distante, ao norte.",
+  "focusQuestion": "Como você reage quando falam mal de você?",
+  "reflectionPrompts": [
+   "Clamei e fui ouvido",
+   "Língua enganadora",
+   "Sou pacífico"
+  ],
+  "facts": [
+   {
+    "text": "Clamou e foi ouvido.",
+    "evidenceRef": "Salmos 120:1",
+    "evidenceSpan": "clamei ao Senhor, e ele me ouviu"
+   },
+   {
+    "text": "Pede livramento dos lábios mentirosos.",
+    "evidenceRef": "Salmos 120:2",
+    "evidenceSpan": "livra-me dos lábios mentirosos"
+   },
+   {
+    "text": "Peregrino em Meseque.",
+    "evidenceRef": "Salmos 120:5",
+    "evidenceSpan": "peregrino em Meseque"
+   },
+   {
+    "text": "Vive com quem odeia a paz.",
+    "evidenceRef": "Salmos 120:6",
+    "evidenceSpan": "com aqueles que odeiam a paz"
+   },
+   {
+    "text": "Ele quer paz; eles, guerra.",
+    "evidenceRef": "Salmos 120:7",
+    "evidenceSpan": "Sou pacífico, mas quando falo, eles insistem na guerra"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "zimbro",
+    "gloss": "Arbusto cuja brasa dura muito."
+   },
+   {
+    "term": "Quedar",
+    "gloss": "Tribo do deserto."
+   },
+   {
+    "term": "pacífico",
+    "gloss": "Amigo da paz."
+   }
+  ],
+  "structure": [
+   {
+    "label": "Clamor ouvido",
+    "evidenceRef": "Salmos 120:1–2"
+   },
+   {
+    "label": "Destino da língua",
+    "evidenceRef": "Salmos 120:3–4"
+   },
+   {
+    "label": "Longe da paz",
+    "evidenceRef": "Salmos 120:5–7"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "resultado",
+    "text": "Clamou e Deus ouviu.",
+    "marker": "e",
+    "evidenceRef": "Salmos 120:1"
+   },
+   {
+    "kind": "contraste",
+    "text": "É pacífico, mas eles querem guerra.",
+    "marker": "mas",
+    "evidenceRef": "Salmos 120:7"
+   },
+   {
+    "kind": "causa",
+    "text": "Lamenta por viver longe.",
+    "marker": null,
+    "evidenceRef": "Salmos 120:5"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "Tiago 3:6",
+    "bridge": "A língua é fogo"
+   },
+   {
+    "ref": "Mateus 5:9",
+    "bridge": "Bem-aventurados os pacificadores"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "Deus não ouviu o peregrino.",
+    "why": "\"e ele me ouviu\" (120:1)."
+   },
+   {
+    "text": "Ele também queria guerra.",
+    "why": "\"Sou pacífico\" (120:7)."
+   },
+   {
+    "text": "A língua falsa fica sem resposta.",
+    "why": "\"Setas agudas do valente\" (120:4)."
+   }
+  ],
+  "centralInsight": "Longe da paz, o peregrino pede livramento da língua falsa.",
+  "anchorQuestion": "Como ser pacífico entre quem gosta de briga?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Salmos 120:1, Deus ouviu o clamor na angústia.",
+   "verseRef": "Salmos 120:1",
+   "correctOptionId": "true",
+   "evidenceSpan": "clamei ao Senhor, e ele me ouviu",
+   "feedbackCorrect": "Deus responde.",
+   "feedbackWrong": {
+    "false": "O verso diz isso."
+   },
+   "hint": "Repare na resposta ao clamor.",
+   "learningObjective": "Julgar uma afirmação pelo texto (120:1).",
+   "evidence": [
+    "Salmos 120:1"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Salmos 120:2, toque o que é mentiroso.",
+   "verseRef": "Salmos 120:2",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Segundo Salmos 120:1, na minha angústia.",
-      "verseRef": "Salmos 120:1",
-      "correctOptionId": "true",
-      "evidenceSpan": "Na minha angústia",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
-      "feedbackWrong": {
-        "false": "Releia o versículo: o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 120:1 afirma.",
-      "evidence": [
-        "Salmos 120:1"
-      ]
+     "id": "a",
+     "text": "língua"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Salmos 120:1, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Salmos 120:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "minha"
-        },
-        {
-          "id": "b",
-          "text": "angústia"
-        },
-        {
-          "id": "c",
-          "text": "clamei"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "minha",
-      "feedbackCorrect": "O versículo destaca «minha».",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Salmos 120:1"
-      ]
+     "id": "b",
+     "text": "Senhor"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Salmos 120:3, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 120:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "Que te será dado"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer orante no texto"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de louvar o Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Que te será dado",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Salmos 120:3"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Salmos 120:1 na ordem do texto.",
-      "verseRef": "Salmos 120:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Na minha angústia"
-        },
-        {
-          "id": "b",
-          "text": "clamei ao Senhor"
-        },
-        {
-          "id": "c",
-          "text": "e ele me ouviu"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Na minha angústia",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Salmos 120:1"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Salmos 120:4, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 120:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "Setas"
-        },
-        {
-          "id": "b",
-          "text": "minha"
-        },
-        {
-          "id": "c",
-          "text": "angústia"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Setas",
-      "feedbackCorrect": "A palavra do versículo é «Setas».",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Salmos 120:4"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Salmos 120:1 comunica que se liga a este contexto.",
-      "verseRef": "Salmos 120:1",
-      "passageA": {
-        "ref": "Salmos 120:1"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Na minha angústia clamei; livra-me dos lábios mentirosos. Ai de mim, que moro em Meseque."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Oração ligada ao salmo"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda oração"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Na",
-      "feedbackCorrect": "O versículo conversa com o contexto do salmo.",
-      "feedbackWrong": {
-        "b": "O salmo chama à oração, não à fuga.",
-        "c": "O texto fala a Deus, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Salmos 120:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Salmos 120:7, o marcador mas une ideias no fluxo do texto.",
-      "verseRef": "Salmos 120:7",
-      "correctOptionId": "true",
-      "evidenceSpan": "mas",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
-      "feedbackWrong": {
-        "false": "Releia o versículo: o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 120:7 afirma.",
-      "evidence": [
-        "Salmos 120:7"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Salmos 120:7, toque a palavra que marca a relação no texto.",
-      "verseRef": "Salmos 120:7",
-      "options": [
-        {
-          "id": "a",
-          "text": "mas"
-        },
-        {
-          "id": "b",
-          "text": "Sou"
-        },
-        {
-          "id": "c",
-          "text": "pacífico"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "mas",
-      "feedbackCorrect": "O versículo destaca «mas».",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Salmos 120:7"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Segundo Salmos 120:4, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 120:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto liga a ação de Deus ao orante"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer orante no texto"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de louvar o Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Setas agudas do valente",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Salmos 120:4"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "O texto mostra avança o movimento deste salmo.",
-      "verseRef": "Salmos 120:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Na minha angústia clamei ao senhor"
-        },
-        {
-          "id": "b",
-          "text": "Senhor livra-me dos lábios mentirosos"
-        },
-        {
-          "id": "c",
-          "text": "Que te será dado"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Na",
-      "feedbackCorrect": "Os movimentos seguem a ordem do salmo.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do salmo.",
-      "evidence": [
-        "Salmos 120:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Salmos 120:3, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 120:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "dado"
-        },
-        {
-          "id": "b",
-          "text": "minha"
-        },
-        {
-          "id": "c",
-          "text": "angústia"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "dado",
-      "feedbackCorrect": "A palavra do versículo é «dado».",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Salmos 120:3"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Salmos 120:1 a 1 Pedro 5:7.",
-      "verseRef": "Salmos 120:1",
-      "passageA": {
-        "ref": "Salmos 120:1"
-      },
-      "passageB": {
-        "ref": "1 Pedro 5:7"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Lançar o cuidado"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de oração"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Na",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o salmo a outro texto.",
-      "evidence": [
-        "Salmos 120:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "O salmo permite concluir que Deus está ausente e indiferente ao orante.",
-      "verseRef": "Salmos 120:7",
-      "correctOptionId": "false",
-      "evidenceSpan": "Sou",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
-      "feedbackWrong": {
-        "true": "Releia o versículo: o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 120:7 afirma.",
-      "evidence": [
-        "Salmos 120:7"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Salmos 120:7, toque o trecho que sustenta a leitura do salmo.",
-      "verseRef": "Salmos 120:7",
-      "options": [
-        {
-          "id": "a",
-          "text": "Sou"
-        },
-        {
-          "id": "b",
-          "text": "pacífico"
-        },
-        {
-          "id": "c",
-          "text": "falo"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Sou",
-      "feedbackCorrect": "O versículo destaca «Sou».",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Salmos 120:7"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Segundo Salmos 120:5, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 120:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto liga a ação de Deus ao orante"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer orante no texto"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de louvar o Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Ai de mim",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Salmos 120:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência mostra a lógica do salmo.",
-      "verseRef": "Salmos 120:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "O orante apresenta sua situação a Deus"
-        },
-        {
-          "id": "b",
-          "text": "O texto afirma a ação ou o caráter de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Surge confiança, louvor ou pedido final"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Na",
-      "feedbackCorrect": "A lógica vai da situação à resposta de fé.",
-      "feedbackWrong": {
-        "default": "Comece pela situação do orante."
-      },
-      "hint": "Do clamor à confiança.",
-      "learningObjective": "Ver o encadeamento do salmo.",
-      "evidence": [
-        "Salmos 120:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Salmos 120:5, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 120:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "peregrino"
-        },
-        {
-          "id": "b",
-          "text": "minha"
-        },
-        {
-          "id": "c",
-          "text": "angústia"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "peregrino",
-      "feedbackCorrect": "A palavra do versículo é «peregrino».",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Salmos 120:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Salmos 120:1 a Filipenses 4:6.",
-      "verseRef": "Salmos 120:1",
-      "passageA": {
-        "ref": "Salmos 120:1"
-      },
-      "passageB": {
-        "ref": "Filipenses 4:6"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Oração com ações de graças"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de oração"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Na",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o salmo a outro texto.",
-      "evidence": [
-        "Salmos 120:1"
-      ]
+     "id": "c",
+     "text": "lábios"
     }
-  ]
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "dos lábios mentirosos",
+   "feedbackCorrect": "Fala falsa.",
+   "feedbackWrong": {
+    "a": "\"Língua\" é enganadora.",
+    "b": "\"Senhor\" é quem livra."
+   },
+   "hint": "Compare com a língua enganadora.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (120:2).",
+   "evidence": [
+    "Salmos 120:2"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Salmos 120:4, com que vêm as setas?",
+   "verseRef": "Salmos 120:4",
+   "options": [
+    {
+     "id": "a",
+     "text": "Com água fria"
+    },
+    {
+     "id": "b",
+     "text": "Com mel doce"
+    },
+    {
+     "id": "c",
+     "text": "Com carvão aceso"
+    },
+    {
+     "id": "d",
+     "text": "Com óleo puro"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "com brasas vivas de zimbro",
+   "feedbackCorrect": "Castigo ardente.",
+   "feedbackWrong": {
+    "a": "Não água.",
+    "b": "Não mel.",
+    "d": "Não óleo."
+   },
+   "hint": "Pense no arbusto do deserto.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (120:4).",
+   "evidence": [
+    "Salmos 120:4"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Salmos 120:7 na ordem do texto.",
+   "verseRef": "Salmos 120:7",
+   "options": [
+    {
+     "id": "a",
+     "text": "mas quando falo"
+    },
+    {
+     "id": "b",
+     "text": "eles insistem na guerra"
+    },
+    {
+     "id": "c",
+     "text": "Sou pacífico"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "a",
+    "b"
+   ],
+   "evidenceSpan": "eles insistem na guerra",
+   "feedbackCorrect": "Paz e reação.",
+   "feedbackWrong": {
+    "default": "A guerra vem por último."
+   },
+   "hint": "Repare na paz e na reação.",
+   "learningObjective": "Reconhecer a sequência do texto (120:7).",
+   "evidence": [
+    "Salmos 120:7"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Salmos 120:5: \"Ai de mim, que peregrino em Meseque, e habito nas ___ de Quedar.\"",
+   "verseRef": "Salmos 120:5",
+   "options": [
+    {
+     "id": "a",
+     "text": "tendas"
+    },
+    {
+     "id": "b",
+     "text": "cidades"
+    },
+    {
+     "id": "c",
+     "text": "praças"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "nas tendas de Quedar",
+   "feedbackCorrect": "Vida nômade.",
+   "feedbackWrong": {
+    "b": "Cidades muda o sentido.",
+    "c": "Praças muda o sentido."
+   },
+   "hint": "Lembre o peregrino longe de casa.",
+   "learningObjective": "Lembrar a palavra exata do versículo (120:5).",
+   "evidence": [
+    "Salmos 120:5"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Salmos 120:6 mostra?",
+   "verseRef": "Salmos 120:6",
+   "passageA": {
+    "ref": "Salmos 120:6"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "O peregrino vivia longe de Jerusalém, entre povos violentos."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Viveu muito tempo entre inimigos da paz"
+    },
+    {
+     "id": "b",
+     "text": "Viveu cercado de amigos"
+    },
+    {
+     "id": "c",
+     "text": "Nunca saiu de casa"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "com aqueles que odeiam a paz",
+   "feedbackCorrect": "Exílio cansativo.",
+   "feedbackWrong": {
+    "b": "Inimigos da paz.",
+    "c": "Estava longe."
+   },
+   "hint": "Veja com quem a alma habitou.",
+   "learningObjective": "Ligar o versículo ao seu contexto (120:6).",
+   "evidence": [
+    "Salmos 120:6"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Salmos 120:6, a convivência com os inimigos da paz durou muito.",
+   "verseRef": "Salmos 120:6",
+   "correctOptionId": "true",
+   "evidenceSpan": "já habitou por muito tempo",
+   "feedbackCorrect": "Longo exílio.",
+   "feedbackWrong": {
+    "false": "O verso diz isso."
+   },
+   "hint": "Repare em quanto tempo durou.",
+   "learningObjective": "Julgar uma afirmação pelo texto (120:6).",
+   "evidence": [
+    "Salmos 120:6"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Salmos 120:5, toque onde ele é peregrino.",
+   "verseRef": "Salmos 120:5",
+   "options": [
+    {
+     "id": "a",
+     "text": "Quedar"
+    },
+    {
+     "id": "b",
+     "text": "tendas"
+    },
+    {
+     "id": "c",
+     "text": "Meseque"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "peregrino em Meseque",
+   "feedbackCorrect": "Terra distante.",
+   "feedbackWrong": {
+    "a": "\"Quedar\" tem as tendas.",
+    "b": "\"Tendas\" são a moradia."
+   },
+   "hint": "Compare com as tendas de Quedar.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (120:5).",
+   "evidence": [
+    "Salmos 120:5"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Em Salmos 120:3, a quem o salmista pergunta?",
+   "verseRef": "Salmos 120:3",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ao rei de Edom"
+    },
+    {
+     "id": "b",
+     "text": "Ao povo santo"
+    },
+    {
+     "id": "c",
+     "text": "Ao sacerdote"
+    },
+    {
+     "id": "d",
+     "text": "À língua falsa"
+    }
+   ],
+   "correctOptionId": "d",
+   "evidenceSpan": "ó língua enganadora",
+   "feedbackCorrect": "Fala à mentira.",
+   "feedbackWrong": {
+    "a": "Não ao rei.",
+    "b": "Não ao povo.",
+    "c": "Não ao sacerdote."
+   },
+   "hint": "Pense na enganação que recebe resposta.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (120:3).",
+   "evidence": [
+    "Salmos 120:3"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Salmos 120:1–2?",
+   "verseRef": "Salmos 120:1–2",
+   "options": [
+    {
+     "id": "a",
+     "text": "Deus o ouve"
+    },
+    {
+     "id": "b",
+     "text": "Clama na angústia"
+    },
+    {
+     "id": "c",
+     "text": "Pede livramento dos mentirosos"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "a",
+    "c"
+   ],
+   "evidenceSpan": "livra-me dos lábios mentirosos",
+   "feedbackCorrect": "Clamor e pedido.",
+   "feedbackWrong": {
+    "default": "O pedido vem por último."
+   },
+   "hint": "Pense no clamor que vira pedido.",
+   "learningObjective": "Reconhecer a sequência do texto (120:1–2).",
+   "evidence": [
+    "Salmos 120:1–2"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Salmos 120:7: \"Sou ___, mas quando falo, eles insistem na guerra.\"",
+   "verseRef": "Salmos 120:7",
+   "options": [
+    {
+     "id": "a",
+     "text": "violento"
+    },
+    {
+     "id": "b",
+     "text": "pacífico"
+    },
+    {
+     "id": "c",
+     "text": "covarde"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "Sou pacífico",
+   "feedbackCorrect": "Amigo da paz.",
+   "feedbackWrong": {
+    "a": "Violento inverte o sentido.",
+    "c": "Covarde muda o sentido."
+   },
+   "hint": "Lembre a guerra que eles querem.",
+   "learningObjective": "Lembrar a palavra exata do versículo (120:7).",
+   "evidence": [
+    "Salmos 120:7"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Salmos 120:3 a Tiago 3:6?",
+   "verseRef": "Salmos 120:3",
+   "passageA": {
+    "ref": "Salmos 120:3",
+    "text": "ó língua enganadora"
+   },
+   "passageB": {
+    "ref": "Tiago 3:6"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "A língua é fogo"
+    },
+    {
+     "id": "b",
+     "text": "A língua é inofensiva"
+    },
+    {
+     "id": "c",
+     "text": "A língua cura tudo"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "ó língua enganadora",
+   "feedbackCorrect": "Tiago alerta.",
+   "feedbackWrong": {
+    "b": "É fogo.",
+    "c": "Destrói."
+   },
+   "hint": "Pense na fagulha que incendeia a floresta.",
+   "learningObjective": "Ligar o versículo ao seu contexto (120:3).",
+   "evidence": [
+    "Salmos 120:3",
+    "Tiago 3:6"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Salmos 120:7, os vizinhos aceitam a paz que ele propõe.",
+   "verseRef": "Salmos 120:7",
+   "correctOptionId": "false",
+   "evidenceSpan": "eles insistem na guerra",
+   "feedbackCorrect": "Eles querem guerra.",
+   "feedbackWrong": {
+    "true": "Insistem na guerra."
+   },
+   "hint": "Repare na resposta dos vizinhos.",
+   "learningObjective": "Julgar uma afirmação pelo texto (120:7).",
+   "evidence": [
+    "Salmos 120:7"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Salmos 120:4, toque de quem são as setas.",
+   "verseRef": "Salmos 120:4",
+   "options": [
+    {
+     "id": "a",
+     "text": "zimbro"
+    },
+    {
+     "id": "b",
+     "text": "brasas"
+    },
+    {
+     "id": "c",
+     "text": "valente"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "Setas agudas do valente",
+   "feedbackCorrect": "Arma de guerreiro.",
+   "feedbackWrong": {
+    "a": "\"Zimbro\" dá as brasas.",
+    "b": "\"Brasas\" acompanham."
+   },
+   "hint": "Compare com as brasas de zimbro.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (120:4).",
+   "evidence": [
+    "Salmos 120:4"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura Salmos 120:3–4 sustenta?",
+   "verseRef": "Salmos 120:3–4",
+   "options": [
+    {
+     "id": "a",
+     "text": "A língua falsa fica impune"
+    },
+    {
+     "id": "b",
+     "text": "As setas protegem o mentiroso"
+    },
+    {
+     "id": "c",
+     "text": "A mentira colhe castigo duro"
+    },
+    {
+     "id": "d",
+     "text": "O zimbro esfria a brasa"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "Setas agudas do valente",
+   "feedbackCorrect": "Juízo sobre a língua.",
+   "feedbackWrong": {
+    "a": "Não fica impune.",
+    "b": "Ferem.",
+    "d": "Brasas vivas."
+   },
+   "hint": "Pense na pergunta e na resposta do verso 4.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (120:3–4).",
+   "evidence": [
+    "Salmos 120:3–4"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de Salmos 120:5–6?",
+   "verseRef": "Salmos 120:5–6",
+   "options": [
+    {
+     "id": "a",
+     "text": "Habita nas tendas de Quedar"
+    },
+    {
+     "id": "b",
+     "text": "Vive muito com quem odeia a paz"
+    },
+    {
+     "id": "c",
+     "text": "Lamenta ser peregrino longe"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "a",
+    "b"
+   ],
+   "evidenceSpan": "odeiam a paz",
+   "feedbackCorrect": "Exílio que cansa.",
+   "feedbackWrong": {
+    "default": "O ódio à paz vem por último."
+   },
+   "hint": "Pense no exílio que cansa a alma.",
+   "learningObjective": "Reconhecer a sequência do texto (120:5–6).",
+   "evidence": [
+    "Salmos 120:5–6"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Salmos 120:3: \"Que te será dado, ou que te será acrescentado, ó língua ___?\"",
+   "verseRef": "Salmos 120:3",
+   "options": [
+    {
+     "id": "a",
+     "text": "enganadora"
+    },
+    {
+     "id": "b",
+     "text": "sábia"
+    },
+    {
+     "id": "c",
+     "text": "calada"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "ó língua enganadora",
+   "feedbackCorrect": "Falsidade.",
+   "feedbackWrong": {
+    "b": "Sábia inverte o sentido.",
+    "c": "Calada muda o sentido."
+   },
+   "hint": "Lembre os lábios mentirosos.",
+   "learningObjective": "Lembrar a palavra exata do versículo (120:3).",
+   "evidence": [
+    "Salmos 120:3"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Salmos 120:7 a Mateus 5:9?",
+   "verseRef": "Salmos 120:7",
+   "passageA": {
+    "ref": "Salmos 120:7",
+    "text": "Sou pacífico"
+   },
+   "passageB": {
+    "ref": "Mateus 5:9"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Bem-aventurados os briguentos"
+    },
+    {
+     "id": "b",
+     "text": "A paz é fraqueza"
+    },
+    {
+     "id": "c",
+     "text": "Bem-aventurados os pacificadores"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "Sou pacífico",
+   "feedbackCorrect": "Jesus abençoa a paz.",
+   "feedbackWrong": {
+    "a": "Pacificadores.",
+    "b": "É força."
+   },
+   "hint": "Pense nos filhos de Deus no sermão do monte.",
+   "learningObjective": "Ligar o versículo ao seu contexto (120:7).",
+   "evidence": [
+    "Salmos 120:7",
+    "Mateus 5:9"
+   ]
+  }
+ ]
 }

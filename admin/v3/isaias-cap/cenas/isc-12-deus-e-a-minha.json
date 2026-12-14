@@ -201,24 +201,24 @@
       "options": [
         {
           "id": "a",
-          "text": "fontes"
-        },
-        {
-          "id": "b",
           "text": "alegria"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "águas"
+        },
+        {
+          "id": "c",
+          "text": "fontes"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "colherão águas das fontes da salvação",
       "feedbackCorrect": "Com alegria colhem águas das fontes da salvação.",
       "feedbackWrong": {
-        "a": "Fontes são a origem; o que se colhe são as águas.",
-        "b": "Alegria é o modo, não o objeto colhido."
+        "a": "Alegria é o modo, não o objeto colhido.",
+        "c": "Fontes são a origem; o que se colhe são as águas."
       },
       "hint": "Veja o verbo \"colherão\".",
       "learningObjective": "Identificar o objeto da colheita alegre.",
@@ -309,7 +309,7 @@
       "feedbackWrong": {
         "default": "Comece por \"Eis que Deus\"."
       },
-      "hint": "O versículo abre com \"Eis que\".",
+      "hint": "Do anúncio de quem salva, à confiança, e de volta à salvação.",
       "learningObjective": "Seguir a ordem da confissão.",
       "evidence": [
         "Isaías 12:2"
@@ -331,7 +331,7 @@
       "options": [
         {
           "id": "a",
-          "text": "fracas"
+          "text": "grandiosas"
         },
         {
           "id": "b",
@@ -339,16 +339,16 @@
         },
         {
           "id": "c",
-          "text": "grandiosas"
+          "text": "fracas"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Ele realizou obras grandiosas",
       "feedbackCorrect": "O louvor nomeia obras grandiosas para toda a terra.",
       "feedbackWrong": {
-        "a": "O adjetivo é grandiosas.",
-        "b": "O texto manda que se saiba em toda a terra."
+        "b": "O texto manda que se saiba em toda a terra.",
+        "c": "O adjetivo é grandiosas."
       },
       "hint": "Veja o adjetivo depois de \"obras\".",
       "learningObjective": "Lembrar o adjetivo das obras do Senhor.",
@@ -379,23 +379,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Santo presente em Sião"
+          "text": "Silêncio entre os povos"
         },
         {
           "id": "b",
-          "text": "Silêncio entre os povos"
+          "text": "Santo presente em Sião"
         },
         {
           "id": "c",
           "text": "Ira permanente sem consolo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "grande é o Santo de Israel no meio de ti",
       "feedbackCorrect": "A presença do Santo no meio de Sião fecha o cântico.",
       "feedbackWrong": {
-        "b": "O dia manda anunciar feitos entre os povos.",
+        "a": "O dia manda anunciar feitos entre os povos.",
         "c": "A ira já se afastou no v.1."
       },
       "hint": "Compare a presença do Santo com o fim do bloco.",
@@ -454,7 +454,7 @@
       "options": [
         {
           "id": "a",
-          "text": "pois"
+          "text": "cântico"
         },
         {
           "id": "b",
@@ -462,16 +462,16 @@
         },
         {
           "id": "c",
-          "text": "cântico"
+          "text": "pois"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "pois o SENHOR Deus é a minha força e o meu cântico",
       "feedbackCorrect": "\"Pois\" liga a confiança à força e ao cântico do Senhor.",
       "feedbackWrong": {
-        "b": "Força é o conteúdo da razão, não o marcador.",
-        "c": "Cântico também é conteúdo, não o marcador."
+        "a": "Cântico também é conteúdo, não o marcador.",
+        "b": "Força é o conteúdo da razão, não o marcador."
       },
       "hint": "É a conjunção antes de \"o SENHOR Deus\".",
       "learningObjective": "Reconhecer o marcador de causa.",
@@ -494,11 +494,11 @@
       "options": [
         {
           "id": "a",
-          "text": "A ira se afastou e o consolo veio"
+          "text": "O consolo precede a ira no texto"
         },
         {
           "id": "b",
-          "text": "O consolo precede a ira no texto"
+          "text": "A ira se afastou e o consolo veio"
         },
         {
           "id": "c",
@@ -509,12 +509,12 @@
           "text": "Ira e consolo permanecem juntos sem mudança"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a tua ira se afastou, e agora me consolas",
       "feedbackCorrect": "O versículo marca virada: ira afastada, consolo presente.",
       "feedbackWrong": {
-        "b": "Primeiro a ira; depois o consolo.",
+        "a": "Primeiro a ira; depois o consolo.",
         "c": "O texto afirma o consolo agora.",
         "d": "Há mudança: a ira se afastou."
       },
@@ -634,24 +634,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Temor sem confiança"
-        },
-        {
-          "id": "b",
           "text": "Ira sem consolo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Força, cântico e salvação"
+        },
+        {
+          "id": "c",
+          "text": "Temor sem confiança"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o SENHOR Deus é a minha força e o meu cântico",
       "feedbackCorrect": "Os dois cânticos confessam o Senhor como força, cântico e salvação.",
       "feedbackWrong": {
-        "a": "O texto diz: confiarei e não temerei.",
-        "b": "Aqui a ira já se afastou."
+        "a": "Aqui a ira já se afastou.",
+        "c": "O texto diz: confiarei e não temerei."
       },
       "hint": "Compare as mesmas palavras nos dois cânticos.",
       "learningObjective": "Ligar o cântico a Êxodo 15.",
@@ -715,11 +715,11 @@
         },
         {
           "id": "b",
-          "text": "habitante"
+          "text": "fervor"
         },
         {
           "id": "c",
-          "text": "fervor"
+          "text": "habitante"
         }
       ],
       "correctOptionId": "a",
@@ -727,8 +727,8 @@
       "evidenceSpan": "grande é o Santo de Israel no meio de ti",
       "feedbackCorrect": "O motivo do júbilo é a grandeza do Santo no meio.",
       "feedbackWrong": {
-        "b": "O habitante é chamado a exultar, não o sujeito da grandeza.",
-        "c": "Fervor descreve o canto, não quem é grande."
+        "b": "Fervor descreve o canto, não quem é grande.",
+        "c": "O habitante é chamado a exultar, não o sujeito da grandeza."
       },
       "hint": "Leia depois de \"porque grande é\".",
       "learningObjective": "Tocar o sujeito da presença em Sião.",
@@ -755,7 +755,7 @@
         },
         {
           "id": "b",
-          "text": "A salvação dispensa qualquer confiança"
+          "text": "O temor deve permanecer mesmo após o consolo"
         },
         {
           "id": "c",
@@ -763,7 +763,7 @@
         },
         {
           "id": "d",
-          "text": "O temor deve permanecer mesmo após o consolo"
+          "text": "A salvação dispensa qualquer confiança"
         }
       ],
       "correctOptionId": "a",
@@ -771,9 +771,9 @@
       "evidenceSpan": "confiarei nele e não temerei",
       "feedbackCorrect": "Depois do consolo, a resposta é confiar e não temer.",
       "feedbackWrong": {
-        "b": "Confiar é explícito.",
+        "b": "O texto diz: não temerei.",
         "c": "Confiança e salvação andam juntas.",
-        "d": "O texto diz: não temerei."
+        "d": "Confiar é explícito."
       },
       "hint": "Una o consolo do v.1 à confissão do v.2.",
       "learningObjective": "Escolher a leitura que o cântico sustenta.",
@@ -847,20 +847,20 @@
         },
         {
           "id": "b",
-          "text": "temor"
+          "text": "cântico"
         },
         {
           "id": "c",
-          "text": "cântico"
+          "text": "temor"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "é a minha força e o meu cântico",
       "feedbackCorrect": "A confissão une força e cântico no Senhor.",
       "feedbackWrong": {
         "a": "Há cântico, não silêncio.",
-        "b": "O texto diz que não temerá."
+        "c": "O texto diz que não temerá."
       },
       "hint": "Veja o paralelo com \"força\".",
       "learningObjective": "Lembrar o termo do louvor pessoal.",
@@ -891,24 +891,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Águas da salvação"
+          "text": "Silêncio em Sião"
         },
         {
           "id": "b",
-          "text": "Ira sem consolo"
+          "text": "Águas da salvação"
         },
         {
           "id": "c",
-          "text": "Silêncio em Sião"
+          "text": "Ira sem consolo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "colherão águas das fontes da salvação",
       "feedbackCorrect": "Ambos falam de água que nutre a salvação/vida.",
       "feedbackWrong": {
-        "b": "O cântico já passou da ira ao consolo.",
-        "c": "Sião é chamada a exultar."
+        "a": "Sião é chamada a exultar.",
+        "c": "O cântico já passou da ira ao consolo."
       },
       "hint": "Compare a imagem da água.",
       "learningObjective": "Ligar as fontes ao tema da água viva.",

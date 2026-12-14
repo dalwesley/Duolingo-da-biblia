@@ -1,712 +1,698 @@
 {
-  "study": {
-    "passageRef": "Salmos 72:1–6",
-    "passages": [
-      {
-        "ref": "Salmos 72:1–6"
-      },
-      {
-        "ref": "Salmos 72:7–11"
-      }
-    ],
-    "context": "Ó Deus, dá ao rei os teus juízos; ele julgará o teu povo com justiça e os pobres.",
-    "keyword": "Deus",
-    "keywordGloss": "Palavra central neste trecho do salmo.",
-    "focusQuestion": "Como este salmo orienta a sua oração hoje?",
-    "reflectionPrompts": [
-      "O rei justo",
-      "Confiança",
-      "Oração"
-    ],
-    "facts": [
-      {
-        "text": "Ó Deus, concede ao rei os teus juízos e a tua justiça, ao filho do rei.",
-        "evidenceRef": "Salmos 72:1",
-        "evidenceSpan": "Ó Deus"
-      },
-      {
-        "text": "Ele julgará o seu povo com justiça e.",
-        "evidenceRef": "Salmos 72:2",
-        "evidenceSpan": "Ele julgará o seu povo com justiça e"
-      },
-      {
-        "text": "Os montes trarão paz ao povo.",
-        "evidenceRef": "Salmos 72:3",
-        "evidenceSpan": "Os montes trarão paz ao povo"
-      },
-      {
-        "text": "Julgará os aflitos do povo.",
-        "evidenceRef": "Salmos 72:4",
-        "evidenceSpan": "Julgará os aflitos do povo"
-      },
-      {
-        "text": "Te temerão enquanto o sol e a lua.",
-        "evidenceRef": "Salmos 72:5",
-        "evidenceSpan": "Te temerão enquanto o sol e a lua"
-      },
-      {
-        "text": "Ele será como a chuva que cai sobre.",
-        "evidenceRef": "Salmos 72:6",
-        "evidenceSpan": "Ele será como a chuva que cai sobre"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "Deus",
-        "gloss": "Palavra central neste trecho do salmo."
-      },
-      {
-        "term": "concede",
-        "gloss": "Termo que carrega o sentido deste salmo."
-      },
-      {
-        "term": "teus",
-        "gloss": "Termo que carrega o sentido deste salmo."
-      }
-    ],
-    "structure": [
-      {
-        "label": "Ó deus concede ao rei os",
-        "evidenceRef": "Salmos 72:1"
-      },
-      {
-        "label": "Ele julgará o seu povo com",
-        "evidenceRef": "Salmos 72:2"
-      },
-      {
-        "label": "Os montes trarão paz ao povo",
-        "evidenceRef": "Salmos 72:3"
-      },
-      {
-        "label": "Julgará os aflitos do povo salvará",
-        "evidenceRef": "Salmos 72:4"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"também\".",
-        "marker": "também",
-        "evidenceRef": "Salmos 72:3"
-      },
-      {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"se\".",
-        "marker": "se",
-        "evidenceRef": "Salmos 72:9"
-      },
-      {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"se\".",
-        "marker": "se",
-        "evidenceRef": "Salmos 72:11"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "Salmos 23:1",
-        "bridge": "O Senhor é pastor"
-      },
-      {
-        "ref": "Salmos 51:10",
-        "bridge": "Coração puro"
-      },
-      {
-        "ref": "Salmos 119:105",
-        "bridge": "Lâmpada para os pés"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O salmo só fala de emoção humana, sem relação com Deus.",
-        "why": "O texto dirige-se a Deus e fala da sua ação."
-      },
-      {
-        "text": "Tudo no trecho é ameaça sem esperança.",
-        "why": "O reinado ideal defende o pobre; a terra se enche da glória de Deus."
-      },
-      {
-        "text": "O texto permite qualquer leitura, sem apoiar-se nas palavras.",
-        "why": "As afirmações do salmo são concretas e verificáveis no versículo."
-      }
-    ],
-    "centralInsight": "O reinado ideal defende o pobre; a terra se enche da glória de Deus.",
-    "anchorQuestion": "O que Salmos 72:1 destaca neste salmo?"
+ "study": {
+  "passageRef": "Salmos 72:1–6",
+  "passages": [
+   {
+    "ref": "Salmos 72:1–6"
+   },
+   {
+    "ref": "Salmos 72:7–11"
+   }
+  ],
+  "context": "Salomão ora pelo rei: que ele julgue com justiça, defenda o pobre e reine sobre todas as nações, como figura do Rei que viria.",
+  "keyword": "opressor",
+  "keywordGloss": "Quem esmaga o fraco.",
+  "focusQuestion": "Que tipo de liderança agrada a Deus?",
+  "reflectionPrompts": [
+   "Rei justo",
+   "Chuva na grama",
+   "De mar a mar"
+  ],
+  "facts": [
+   {
+    "text": "O salmo pede a justiça de Deus para o rei.",
+    "evidenceRef": "Salmos 72:1",
+    "evidenceSpan": "concede ao rei os teus juízos e a tua justiça"
+   },
+   {
+    "text": "O rei salvará os filhos dos necessitados.",
+    "evidenceRef": "Salmos 72:4",
+    "evidenceSpan": "salvará os filhos dos necessitados"
+   },
+   {
+    "text": "O rei será como chuva na grama cortada.",
+    "evidenceRef": "Salmos 72:6",
+    "evidenceSpan": "como a chuva que cai sobre a grama cortada"
+   },
+   {
+    "text": "Todas as nações o servirão.",
+    "evidenceRef": "Salmos 72:11",
+    "evidenceSpan": "todas as nações o servirão"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "equidade",
+    "gloss": "Justiça igual para todos."
+   },
+   {
+    "term": "aguaceiros",
+    "gloss": "Chuvas fortes."
+   },
+   {
+    "term": "tributos",
+    "gloss": "Impostos pagos a um rei."
+   }
+  ],
+  "structure": [
+   {
+    "label": "Pedido pelo rei",
+    "evidenceRef": "Salmos 72:1–4"
+   },
+   {
+    "label": "Reinado que refresca",
+    "evidenceRef": "Salmos 72:5–7"
+   },
+   {
+    "label": "Domínio sobre as nações",
+    "evidenceRef": "Salmos 72:8–11"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "propósito",
+    "text": "O rei recebe justiça para julgar com retidão.",
+    "marker": null,
+    "evidenceRef": "Salmos 72:2"
+   },
+   {
+    "kind": "resultado",
+    "text": "No reinado justo, há abundância de paz.",
+    "marker": null,
+    "evidenceRef": "Salmos 72:7"
+   },
+   {
+    "kind": "contraste",
+    "text": "Salva o necessitado e destrói o opressor.",
+    "marker": null,
+    "evidenceRef": "Salmos 72:4"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "Isaías 11:4",
+    "bridge": "Julgará os pobres com justiça"
+   },
+   {
+    "ref": "Mateus 2:11",
+    "bridge": "Os magos trazem presentes"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "O rei governa com a própria sabedoria.",
+    "why": "\"concede ao rei os teus juízos\" (72:1)."
+   },
+   {
+    "text": "O reinado ideal favorece os fortes.",
+    "why": "\"salvará os filhos dos necessitados\" (72:4)."
+   },
+   {
+    "text": "O reino fica limitado a Israel.",
+    "why": "\"todas as nações o servirão\" (72:11)."
+   }
+  ],
+  "centralInsight": "O reinado ideal defende o pobre; a terra se enche da glória de Deus.",
+  "anchorQuestion": "Como Jesus cumpre o retrato deste rei?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Salmos 72:4, o rei justo protege os pobres e derruba quem os explora.",
+   "verseRef": "Salmos 72:4",
+   "correctOptionId": "true",
+   "evidenceSpan": "destruirá o opressor",
+   "feedbackCorrect": "O rei defende o fraco.",
+   "feedbackWrong": {
+    "false": "O verso diz isso."
+   },
+   "hint": "Repare no que o rei faz com o opressor.",
+   "learningObjective": "Julgar uma afirmação pelo texto (72:4).",
+   "evidence": [
+    "Salmos 72:4"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Salmos 72:6, toque o que a chuva molha.",
+   "verseRef": "Salmos 72:6",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Segundo Salmos 72:1, ó Deus.",
-      "verseRef": "Salmos 72:1",
-      "correctOptionId": "true",
-      "evidenceSpan": "Ó Deus",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
-      "feedbackWrong": {
-        "false": "Releia o versículo: o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 72:1 afirma.",
-      "evidence": [
-        "Salmos 72:1"
-      ]
+     "id": "a",
+     "text": "terra"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Salmos 72:1, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Salmos 72:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Deus"
-        },
-        {
-          "id": "b",
-          "text": "concede"
-        },
-        {
-          "id": "c",
-          "text": "rei"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Deus",
-      "feedbackCorrect": "O versículo destaca «Deus».",
-      "feedbackWrong": {
-        "b": "Não é o alvo.",
-        "c": "Não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Salmos 72:1"
-      ]
+     "id": "b",
+     "text": "aguaceiros"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Salmos 72:3, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 72:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "Os montes trarão paz ao povo"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer orante no texto"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de louvar o Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Os montes trarão paz ao povo",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Salmos 72:3"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Salmos 72:1 na ordem do texto.",
-      "verseRef": "Salmos 72:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Ó"
-        },
-        {
-          "id": "b",
-          "text": "Deus"
-        },
-        {
-          "id": "c",
-          "text": "concede"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Ó",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Salmos 72:1"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Salmos 72:4, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 72:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "Julgará"
-        },
-        {
-          "id": "b",
-          "text": "Deus"
-        },
-        {
-          "id": "c",
-          "text": "concede"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Julgará",
-      "feedbackCorrect": "A palavra do versículo é «Julgará».",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Salmos 72:4"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Salmos 72:1 comunica que se liga a este contexto.",
-      "verseRef": "Salmos 72:1",
-      "passageA": {
-        "ref": "Salmos 72:1"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Ó Deus, dá ao rei os teus juízos; ele julgará o teu povo com justiça e os pobres."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Oração ligada ao salmo"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda oração"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Ó",
-      "feedbackCorrect": "O versículo conversa com o contexto do salmo.",
-      "feedbackWrong": {
-        "b": "O salmo chama à oração, não à fuga.",
-        "c": "O texto fala a Deus, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Salmos 72:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Salmos 72:3, o marcador também une ideias no fluxo do texto.",
-      "verseRef": "Salmos 72:3",
-      "correctOptionId": "true",
-      "evidenceSpan": "também",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
-      "feedbackWrong": {
-        "false": "Releia o versículo: o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 72:3 afirma.",
-      "evidence": [
-        "Salmos 72:3"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Salmos 72:3, toque a palavra que marca a relação no texto.",
-      "verseRef": "Salmos 72:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "montes"
-        },
-        {
-          "id": "b",
-          "text": "trarão"
-        },
-        {
-          "id": "c",
-          "text": "paz"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "montes",
-      "feedbackCorrect": "O versículo destaca «também».",
-      "feedbackWrong": {
-        "b": "Não é o alvo.",
-        "c": "Não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Salmos 72:3"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Segundo Salmos 72:4, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 72:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto liga a ação de Deus ao orante"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer orante no texto"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de louvar o Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Julgará os aflitos do povo",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Salmos 72:4"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "O texto mostra avança o movimento deste salmo.",
-      "verseRef": "Salmos 72:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Ó deus concede ao rei"
-        },
-        {
-          "id": "b",
-          "text": "Ele julgará o seu povo"
-        },
-        {
-          "id": "c",
-          "text": "Os montes trarão paz ao povo"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Ó",
-      "feedbackCorrect": "Os movimentos seguem a ordem do salmo.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do salmo.",
-      "evidence": [
-        "Salmos 72:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Salmos 72:5, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 72:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "temerão"
-        },
-        {
-          "id": "b",
-          "text": "Deus"
-        },
-        {
-          "id": "c",
-          "text": "concede"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "temerão",
-      "feedbackCorrect": "A palavra do versículo é «temerão».",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Salmos 72:5"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Salmos 72:1 a Salmos 23:1.",
-      "verseRef": "Salmos 72:1",
-      "passageA": {
-        "ref": "Salmos 72:1"
-      },
-      "passageB": {
-        "ref": "Salmos 23:1"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "O Senhor é pastor"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de oração"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Ó",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o salmo a outro texto.",
-      "evidence": [
-        "Salmos 72:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "O salmo permite concluir que Deus está ausente e indiferente ao orante.",
-      "verseRef": "Salmos 72:11",
-      "correctOptionId": "false",
-      "evidenceSpan": "Todos",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
-      "feedbackWrong": {
-        "true": "Releia o versículo: o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 72:11 afirma.",
-      "evidence": [
-        "Salmos 72:11"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Salmos 72:11, toque o trecho que sustenta a leitura do salmo.",
-      "verseRef": "Salmos 72:11",
-      "options": [
-        {
-          "id": "a",
-          "text": "Todos"
-        },
-        {
-          "id": "b",
-          "text": "reis"
-        },
-        {
-          "id": "c",
-          "text": "prostrarão"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Todos",
-      "feedbackCorrect": "O versículo destaca «Todos».",
-      "feedbackWrong": {
-        "b": "Não é o alvo.",
-        "c": "Não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Salmos 72:11"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Segundo Salmos 72:5, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 72:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto liga a ação de Deus ao orante"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer orante no texto"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de louvar o Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Te temerão enquanto o sol e a lua",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Salmos 72:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência mostra a lógica do salmo.",
-      "verseRef": "Salmos 72:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "O orante apresenta sua situação a Deus"
-        },
-        {
-          "id": "b",
-          "text": "O texto afirma a ação ou o caráter de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Surge confiança, louvor ou pedido final"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Ó",
-      "feedbackCorrect": "A lógica vai da situação à resposta de fé.",
-      "feedbackWrong": {
-        "default": "Comece pela situação do orante."
-      },
-      "hint": "Do clamor à confiança.",
-      "learningObjective": "Ver o encadeamento do salmo.",
-      "evidence": [
-        "Salmos 72:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Salmos 72:5, complete a palavra que o texto usa com peso (pro).",
-      "verseRef": "Salmos 72:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "enquanto"
-        },
-        {
-          "id": "b",
-          "text": "Deus"
-        },
-        {
-          "id": "c",
-          "text": "concede"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "enquanto",
-      "feedbackCorrect": "A palavra do versículo é «enquanto».",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Salmos 72:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Salmos 72:1 a Salmos 51:10.",
-      "verseRef": "Salmos 72:1",
-      "passageA": {
-        "ref": "Salmos 72:1"
-      },
-      "passageB": {
-        "ref": "Salmos 51:10"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Coração puro"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de oração"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Ó",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o salmo a outro texto.",
-      "evidence": [
-        "Salmos 72:1"
-      ]
+     "id": "c",
+     "text": "grama"
     }
-  ]
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "a chuva que cai sobre a grama cortada",
+   "feedbackCorrect": "O rei renova o povo.",
+   "feedbackWrong": {
+    "a": "\"Terra\" é regada pelos aguaceiros.",
+    "b": "\"Aguaceiros\" são outra imagem."
+   },
+   "hint": "Compare a chuva com os aguaceiros no mesmo verso.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (72:6).",
+   "evidence": [
+    "Salmos 72:6"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Salmos 72:1, o que o salmo pede para o rei?",
+   "verseRef": "Salmos 72:1",
+   "options": [
+    {
+     "id": "a",
+     "text": "Muito ouro e muitos cavalos"
+    },
+    {
+     "id": "b",
+     "text": "Os juízos e a justiça de Deus"
+    },
+    {
+     "id": "c",
+     "text": "Um grande exército forte"
+    },
+    {
+     "id": "d",
+     "text": "Uma vida longa e tranquila"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "concede ao rei os teus juízos e a tua justiça",
+   "feedbackCorrect": "O rei precisa da justiça de Deus.",
+   "feedbackWrong": {
+    "a": "Não é ouro.",
+    "c": "Não é exército.",
+    "d": "Não é vida longa."
+   },
+   "hint": "Pense no que um juiz precisa para julgar bem.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (72:1).",
+   "evidence": [
+    "Salmos 72:1"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Salmos 72:4 na ordem do texto.",
+   "verseRef": "Salmos 72:4",
+   "options": [
+    {
+     "id": "a",
+     "text": "salvará os filhos dos necessitados"
+    },
+    {
+     "id": "b",
+     "text": "Julgará os aflitos do povo"
+    },
+    {
+     "id": "c",
+     "text": "e destruirá o opressor"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "a",
+    "c"
+   ],
+   "evidenceSpan": "e destruirá o opressor",
+   "feedbackCorrect": "Julgar, salvar e destruir.",
+   "feedbackWrong": {
+    "default": "O opressor vem por último."
+   },
+   "hint": "Repare nos três cuidados do rei.",
+   "learningObjective": "Reconhecer a sequência do texto (72:4).",
+   "evidence": [
+    "Salmos 72:4"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Salmos 72:3: \"Os montes trarão ___ ao povo, e as colinas, também trarão justiça.\"",
+   "verseRef": "Salmos 72:3",
+   "options": [
+    {
+     "id": "a",
+     "text": "guerra"
+    },
+    {
+     "id": "b",
+     "text": "fome"
+    },
+    {
+     "id": "c",
+     "text": "paz"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "Os montes trarão paz ao povo",
+   "feedbackCorrect": "O reinado justo traz bem-estar.",
+   "feedbackWrong": {
+    "a": "Guerra inverte o sentido.",
+    "b": "Fome inverte o sentido."
+   },
+   "hint": "Lembre o fruto do reinado justo para o povo.",
+   "learningObjective": "Lembrar a palavra exata do versículo (72:3).",
+   "evidence": [
+    "Salmos 72:3"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Salmos 72:10 mostra?",
+   "verseRef": "Salmos 72:10",
+   "passageA": {
+    "ref": "Salmos 72:10"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "Reis de terras distantes ouviam falar do rei de Israel."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Atacam o rei com exércitos"
+    },
+    {
+     "id": "b",
+     "text": "Ignoram o rei de Israel"
+    },
+    {
+     "id": "c",
+     "text": "Trazem tributos e presentes ao rei"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "pagarão tributos",
+   "feedbackCorrect": "O rei é honrado de longe.",
+   "feedbackWrong": {
+    "a": "Não atacam.",
+    "b": "Não ignoram."
+   },
+   "hint": "Veja o que Társis e Sabá fazem.",
+   "learningObjective": "Ligar o versículo ao seu contexto (72:10).",
+   "evidence": [
+    "Salmos 72:10"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Salmos 72:8, o domínio do rei fica limitado a uma cidade.",
+   "verseRef": "Salmos 72:8",
+   "correctOptionId": "false",
+   "evidenceSpan": "Dominará de mar a mar",
+   "feedbackCorrect": "O domínio é amplo.",
+   "feedbackWrong": {
+    "true": "Vai de mar a mar."
+   },
+   "hint": "Repare na extensão do domínio.",
+   "learningObjective": "Julgar uma afirmação pelo texto (72:8).",
+   "evidence": [
+    "Salmos 72:8"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Salmos 72:9, toque o que os inimigos lamberão.",
+   "verseRef": "Salmos 72:9",
+   "options": [
+    {
+     "id": "a",
+     "text": "pó"
+    },
+    {
+     "id": "b",
+     "text": "deserto"
+    },
+    {
+     "id": "c",
+     "text": "inimigos"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "seus inimigos lamberão o pó",
+   "feedbackCorrect": "Os inimigos são humilhados.",
+   "feedbackWrong": {
+    "b": "\"Deserto\" é onde vivem os que se curvam.",
+    "c": "\"Inimigos\" são os que lambem."
+   },
+   "hint": "Pense na humilhação dos que se opunham.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (72:9).",
+   "evidence": [
+    "Salmos 72:9"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Em Salmos 72:7, o que haverá nos dias do justo?",
+   "verseRef": "Salmos 72:7",
+   "options": [
+    {
+     "id": "a",
+     "text": "Muita guerra entre os povos"
+    },
+    {
+     "id": "b",
+     "text": "Muita paz enquanto houver lua"
+    },
+    {
+     "id": "c",
+     "text": "Pouca chuva e muita seca"
+    },
+    {
+     "id": "d",
+     "text": "Fome em toda a terra"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "haverá abundância de paz enquanto existir a lua",
+   "feedbackCorrect": "O reinado traz paz duradoura.",
+   "feedbackWrong": {
+    "a": "Não é guerra.",
+    "c": "Não é seca.",
+    "d": "Não é fome."
+   },
+   "hint": "Pense no florescer do justo.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (72:7).",
+   "evidence": [
+    "Salmos 72:7"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Salmos 72:2–3?",
+   "verseRef": "Salmos 72:2–3",
+   "options": [
+    {
+     "id": "a",
+     "text": "O rei julga o povo com justiça"
+    },
+    {
+     "id": "b",
+     "text": "Montes e colinas trazem paz e justiça"
+    },
+    {
+     "id": "c",
+     "text": "Trata os aflitos com equidade"
+    }
+   ],
+   "correctOrder": [
+    "a",
+    "c",
+    "b"
+   ],
+   "evidenceSpan": "Os montes trarão paz ao povo",
+   "feedbackCorrect": "Juízo e fruto.",
+   "feedbackWrong": {
+    "default": "A paz dos montes vem por último."
+   },
+   "hint": "Pense no juízo do rei e no fruto na terra.",
+   "learningObjective": "Reconhecer a sequência do texto (72:2–3).",
+   "evidence": [
+    "Salmos 72:2–3"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Salmos 72:11: \"Todos os reis se ___ ante ele; todas as nações o servirão\"",
+   "verseRef": "Salmos 72:11",
+   "options": [
+    {
+     "id": "a",
+     "text": "rebelarão"
+    },
+    {
+     "id": "b",
+     "text": "prostrarão"
+    },
+    {
+     "id": "c",
+     "text": "esconderão"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "Todos os reis se prostrarão",
+   "feedbackCorrect": "Os reis o honram.",
+   "feedbackWrong": {
+    "a": "Rebelarão inverte o sentido.",
+    "c": "Esconderão muda o sentido."
+   },
+   "hint": "Lembre os presentes trazidos em 72:10.",
+   "learningObjective": "Lembrar a palavra exata do versículo (72:11).",
+   "evidence": [
+    "Salmos 72:11"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Salmos 72:4 a Isaías 11:4?",
+   "verseRef": "Salmos 72:4",
+   "passageA": {
+    "ref": "Salmos 72:4",
+    "text": "Julgará os aflitos do povo"
+   },
+   "passageB": {
+    "ref": "Isaías 11:4"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "O Messias ignora os pobres"
+    },
+    {
+     "id": "b",
+     "text": "Os pobres não têm juiz"
+    },
+    {
+     "id": "c",
+     "text": "Messias julga os pobres com justiça"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "Julgará os aflitos",
+   "feedbackCorrect": "Isaías descreve o mesmo rei.",
+   "feedbackWrong": {
+    "a": "Ele cuida.",
+    "b": "Ele julga por eles."
+   },
+   "hint": "Veja o rebento de Jessé em Isaías 11.",
+   "learningObjective": "Ligar o versículo ao seu contexto (72:4).",
+   "evidence": [
+    "Salmos 72:4",
+    "Isaías 11:4"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Salmos 72:6, o reinado justo renova o povo como chuva no campo.",
+   "verseRef": "Salmos 72:6",
+   "correctOptionId": "true",
+   "evidenceSpan": "como a chuva que cai sobre a grama cortada",
+   "feedbackCorrect": "O rei refresca o povo.",
+   "feedbackWrong": {
+    "false": "O verso diz isso."
+   },
+   "hint": "Repare na imagem da chuva.",
+   "learningObjective": "Julgar uma afirmação pelo texto (72:6).",
+   "evidence": [
+    "Salmos 72:6"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Salmos 72:10, toque o que os reis de Társis pagarão.",
+   "verseRef": "Salmos 72:10",
+   "options": [
+    {
+     "id": "a",
+     "text": "presentes"
+    },
+    {
+     "id": "b",
+     "text": "ilhas"
+    },
+    {
+     "id": "c",
+     "text": "tributos"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "Os reis de Társis e das ilhas pagarão tributos",
+   "feedbackCorrect": "Reconhecem o rei.",
+   "feedbackWrong": {
+    "a": "\"Presentes\" vêm de Sabá.",
+    "b": "\"Ilhas\" são de onde vêm reis."
+   },
+   "hint": "Compare com o que Sabá e Sebá trazem.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (72:10).",
+   "evidence": [
+    "Salmos 72:10"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura Salmos 72:1–2 sustenta?",
+   "verseRef": "Salmos 72:1–2",
+   "options": [
+    {
+     "id": "a",
+     "text": "O rei julga bem com a justiça que Deus dá"
+    },
+    {
+     "id": "b",
+     "text": "O rei tem justiça própria e dispensa Deus"
+    },
+    {
+     "id": "c",
+     "text": "O rei julga os aflitos com dureza"
+    },
+    {
+     "id": "d",
+     "text": "O filho do rei não precisa de justiça"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "Ele julgará o seu povo com justiça",
+   "feedbackCorrect": "A justiça vem de Deus.",
+   "feedbackWrong": {
+    "b": "Ele precisa de Deus.",
+    "c": "É com equidade.",
+    "d": "Precisa sim."
+   },
+   "hint": "Pense no pedido feito antes de o rei julgar.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (72:1–2).",
+   "evidence": [
+    "Salmos 72:1–2"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de Salmos 72:5–6?",
+   "verseRef": "Salmos 72:5–6",
+   "options": [
+    {
+     "id": "a",
+     "text": "Será como chuva na grama cortada"
+    },
+    {
+     "id": "b",
+     "text": "O rei será temido por gerações"
+    },
+    {
+     "id": "c",
+     "text": "Será como aguaceiros que regam a terra"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "a",
+    "c"
+   ],
+   "evidenceSpan": "como os aguaceiros que irrigam a terra",
+   "feedbackCorrect": "Duração e refrigério.",
+   "feedbackWrong": {
+    "default": "Os aguaceiros vêm por último."
+   },
+   "hint": "Pense na duração e nas imagens de chuva.",
+   "learningObjective": "Reconhecer a sequência do texto (72:5–6).",
+   "evidence": [
+    "Salmos 72:5–6"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Salmos 72:8: \"Dominará de mar a mar e do rio até os ___ da terra.\"",
+   "verseRef": "Salmos 72:8",
+   "options": [
+    {
+     "id": "a",
+     "text": "muros"
+    },
+    {
+     "id": "b",
+     "text": "confins"
+    },
+    {
+     "id": "c",
+     "text": "portões"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "até os confins da terra",
+   "feedbackCorrect": "O domínio é total.",
+   "feedbackWrong": {
+    "a": "Muros muda o sentido.",
+    "c": "Portões muda o sentido."
+   },
+   "hint": "Lembre o \"de mar a mar\" no mesmo verso.",
+   "learningObjective": "Lembrar a palavra exata do versículo (72:8).",
+   "evidence": [
+    "Salmos 72:8"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Salmos 72:10 a Mateus 2:11?",
+   "verseRef": "Salmos 72:10",
+   "passageA": {
+    "ref": "Salmos 72:10",
+    "text": "os reis de Sabá e de Sebá trarão presentes"
+   },
+   "passageB": {
+    "ref": "Mateus 2:11"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Os magos trazem presentes a Jesus"
+    },
+    {
+     "id": "b",
+     "text": "Os magos atacam Jesus"
+    },
+    {
+     "id": "c",
+     "text": "Herodes dá presentes"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "trarão presentes",
+   "feedbackCorrect": "Jesus recebe a honra do rei.",
+   "feedbackWrong": {
+    "b": "Eles adoram.",
+    "c": "Herodes quer matar."
+   },
+   "hint": "Veja a visita dos magos em Belém.",
+   "learningObjective": "Ligar o versículo ao seu contexto (72:10).",
+   "evidence": [
+    "Salmos 72:10",
+    "Mateus 2:11"
+   ]
+  }
+ ]
 }

@@ -1,712 +1,714 @@
 {
-  "study": {
-    "passageRef": "Ester 3:1–6",
-    "passages": [
-      {
-        "ref": "Ester 3:1–6"
-      },
-      {
-        "ref": "Ester 3:7"
-      }
-    ],
-    "context": "Cena de Hamã exaltado: o texto acompanha personagens e decisões diante de Deus.",
-    "keyword": "Mardoqueu",
-    "keywordGloss": "Nome ou título central neste trecho.",
-    "focusQuestion": "O que esta cena pede de você diante de Deus?",
-    "reflectionPrompts": [
-      "Hamã exaltado",
-      "Fidelidade",
-      "Decisão"
-    ],
-    "facts": [
-      {
-        "text": "Depois.",
-        "evidenceRef": "Ester 3:1",
-        "evidenceSpan": "Depois"
-      },
-      {
-        "text": "E.",
-        "evidenceRef": "Ester 3:2",
-        "evidenceSpan": "E"
-      },
-      {
-        "text": "Então.",
-        "evidenceRef": "Ester 3:3",
-        "evidenceSpan": "Então"
-      },
-      {
-        "text": "Sucedeu.",
-        "evidenceRef": "Ester 3:4",
-        "evidenceSpan": "Sucedeu"
-      },
-      {
-        "text": "Vendo.",
-        "evidenceRef": "Ester 3:5",
-        "evidenceSpan": "Vendo"
-      },
-      {
-        "text": "Porém.",
-        "evidenceRef": "Ester 3:6",
-        "evidenceSpan": "Porém"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "Mardoqueu",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "Hamã",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "Depois",
-        "gloss": "Termo que carrega o sentido desta cena."
-      }
-    ],
-    "structure": [
-      {
-        "label": "Depois disso o rei assuero engrandeceu",
-        "evidenceRef": "Ester 3:1"
-      },
-      {
-        "label": "E todos os servos do rei",
-        "evidenceRef": "Ester 3:2"
-      },
-      {
-        "label": "Então os servos do rei",
-        "evidenceRef": "Ester 3:3"
-      },
-      {
-        "label": "Sucedeu que dizendo lhe isso dia",
-        "evidenceRef": "Ester 3:4"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "causa",
-        "text": "O texto liga as partes com \"pois\".",
-        "marker": "pois",
-        "evidenceRef": "Ester 3:2"
-      },
-      {
-        "kind": "resultado",
-        "text": "O texto liga as partes com \"Então\".",
-        "marker": "Então",
-        "evidenceRef": "Ester 3:3"
-      },
-      {
-        "kind": "causa",
-        "text": "O texto liga as partes com \"pois\".",
-        "marker": "pois",
-        "evidenceRef": "Ester 3:4"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "Provérbios 16:9",
-        "bridge": "Homem planeja, Senhor dirige"
-      },
-      {
-        "ref": "Romanos 8:28",
-        "bridge": "Tudo coopera para o bem"
-      },
-      {
-        "ref": "Isaías 54:17",
-        "bridge": "Nenhuma arma prosperará"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O trecho é só história humana, sem ação de Deus.",
-        "why": "O texto nomeia o Senhor e suas obras no meio do relato."
-      },
-      {
-        "text": "Os personagens agem sem risco nem escolha real.",
-        "why": "O relato mostra decisões custosas e consequências claras."
-      },
-      {
-        "text": "Qualquer leitura serve, mesmo contra as palavras do texto.",
-        "why": "As afirmações do texto são concretas e verificáveis no versículo."
-      }
-    ],
-    "centralInsight": "Hamã quer destruir todos os judeus por causa de um homem que não se prostra.",
-    "anchorQuestion": "O que Ester 3:1 destaca neste trecho?"
+ "study": {
+  "passageRef": "Ester 3:1–6",
+  "passages": [
+   {
+    "ref": "Ester 3:1–6"
+   },
+   {
+    "ref": "Ester 3:7"
+   }
+  ],
+  "context": "Mardoqueu, judeu exilado em Susã, criou a prima Ester, que agora era rainha. Pouco antes, ele tinha denunciado dois eunucos que tramavam matar o rei.",
+  "keyword": "Prostrar-se",
+  "keywordGloss": "Curvar-se até o chão diante de alguém em sinal de honra; Mardoqueu se recusa a fazer isso diante de Hamã.",
+  "focusQuestion": "Em que situação você precisa ficar firme, mesmo quando todos à sua volta cedem?",
+  "reflectionPrompts": [
+   "A firmeza de Mardoqueu",
+   "O orgulho ferido",
+   "Um povo inteiro em risco"
+  ],
+  "facts": [
+   {
+    "text": "O rei exaltou Hamã acima de todos os príncipes.",
+    "evidenceRef": "Ester 3:1",
+    "evidenceSpan": "colocando-o acima de todos os príncipes"
+   },
+   {
+    "text": "Os servos do rei se prostravam diante de Hamã por ordem do rei.",
+    "evidenceRef": "Ester 3:2",
+    "evidenceSpan": "pois assim tinha ordenado o rei a respeito dele"
+   },
+   {
+    "text": "Mardoqueu não se inclinava nem se prostrava diante de Hamã.",
+    "evidenceRef": "Ester 3:2",
+    "evidenceSpan": "Mardoqueu não se inclinava nem se prostrava"
+   },
+   {
+    "text": "Mardoqueu tinha declarado que era judeu.",
+    "evidenceRef": "Ester 3:4",
+    "evidenceSpan": "ele havia declarado que era judeu"
+   },
+   {
+    "text": "Hamã decidiu exterminar todos os judeus do reino.",
+    "evidenceRef": "Ester 3:6",
+    "evidenceSpan": "Hamã decidiu exterminar todos os judeus"
+   },
+   {
+    "text": "Lançaram sortes diante de Hamã até chegar ao mês de Adar.",
+    "evidenceRef": "Ester 3:7",
+    "evidenceSpan": "foram lançadas sortes diante de Hamã"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "agagita",
+    "gloss": "Descendente de Agague, rei dos amalequitas, antigos inimigos de Israel."
+   },
+   {
+    "term": "sortes",
+    "gloss": "Objetos lançados para escolher a data; delas vem o nome da festa de Purim."
+   },
+   {
+    "term": "prostravam",
+    "gloss": "Curvavam-se até o chão em honra a alguém; Mardoqueu se recusa diante de Hamã."
+   }
+  ],
+  "structure": [
+   {
+    "label": "O rei exalta Hamã",
+    "evidenceRef": "Ester 3:1"
+   },
+   {
+    "label": "Mardoqueu não se prostra",
+    "evidenceRef": "Ester 3:2–4"
+   },
+   {
+    "label": "Hamã se enfurece e mira todo o povo",
+    "evidenceRef": "Ester 3:5–6"
+   },
+   {
+    "label": "Sortes escolhem a data",
+    "evidenceRef": "Ester 3:7"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "contraste",
+    "text": "Todos se prostram diante de Hamã, mas Mardoqueu não.",
+    "marker": "No entanto",
+    "evidenceRef": "Ester 3:2"
+   },
+   {
+    "kind": "causa",
+    "text": "Os servos contam a Hamã porque Mardoqueu tinha declarado que era judeu.",
+    "marker": "pois",
+    "evidenceRef": "Ester 3:4"
+   },
+   {
+    "kind": "resultado",
+    "text": "Ao ver Mardoqueu de pé, Hamã se enche de furor.",
+    "marker": null,
+    "evidenceRef": "Ester 3:5"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "1 Samuel 15:8",
+    "bridge": "Agague, rei dos amalequitas"
+   },
+   {
+    "ref": "Daniel 3:18",
+    "bridge": "Fiéis que não se curvam"
+   },
+   {
+    "ref": "Provérbios 16:33",
+    "bridge": "Do Senhor vem a decisão"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "Mardoqueu se recusou só por teimosia ou orgulho.",
+    "why": "O texto liga a recusa ao fato de ele ser judeu (3:4), não a um capricho."
+   },
+   {
+    "text": "Hamã quer punir só o culpado.",
+    "why": "Atingir só Mardoqueu lhe pareceu pouco: ele decide exterminar todo o povo."
+   },
+   {
+    "text": "As sortes decidiram de fato o destino dos judeus.",
+    "why": "O texto só registra as sortes; o resto do livro mostra a data virando livramento."
+   }
+  ],
+  "centralInsight": "Hamã quer destruir todos os judeus por causa de um homem que não se prostra.",
+  "anchorQuestion": "Por que Hamã decidiu exterminar todos os judeus?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Ester 3:1, o rei colocou Hamã ao lado dos outros príncipes, como um deles.",
+   "verseRef": "Ester 3:1",
+   "correctOptionId": "false",
+   "evidenceSpan": "colocando-o acima de todos os príncipes",
+   "feedbackCorrect": "Hamã não fica entre os príncipes: o rei o põe acima de todos eles.",
+   "feedbackWrong": {
+    "true": "Releia 3:1: o rei colocou Hamã acima de todos os príncipes."
+   },
+   "hint": "Veja o lugar que Hamã recebe.",
+   "learningObjective": "Observar o tamanho da honra dada a Hamã.",
+   "evidence": [
+    "Ester 3:1"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Ester 3:2, toque quem se recusava a se prostrar diante de Hamã.",
+   "verseRef": "Ester 3:2",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Em Ester 3:1, o texto inclui Depois.",
-      "verseRef": "Ester 3:1",
-      "correctOptionId": "true",
-      "evidenceSpan": "Depois",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Ester 3:1 afirma.",
-      "evidence": [
-        "Ester 3:1"
-      ]
+     "id": "a",
+     "text": "servos do rei"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Ester 3:1, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Ester 3:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Depois"
-        },
-        {
-          "id": "b",
-          "text": "disso"
-        },
-        {
-          "id": "c",
-          "text": "rei"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Depois",
-      "feedbackCorrect": "O versículo destaca Depois.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Ester 3:1"
-      ]
+     "id": "b",
+     "text": "Mardoqueu"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Ester 3:3, o que o texto apresenta com clareza.",
-      "verseRef": "Ester 3:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "E"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total sem nenhuma fala"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer personagem"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de agir no relato"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Ester 3:3"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Ester 3:2 na ordem do texto.",
-      "verseRef": "Ester 3:2",
-      "options": [
-        {
-          "id": "a",
-          "text": "E todos os servos"
-        },
-        {
-          "id": "b",
-          "text": "do rei"
-        },
-        {
-          "id": "c",
-          "text": "à porta do rei"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "E todos os servos",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Ester 3:2"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Ester 3:4, complete a palavra que o texto usa com peso.",
-      "verseRef": "Ester 3:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "Sucedeu"
-        },
-        {
-          "id": "b",
-          "text": "Depois"
-        },
-        {
-          "id": "c",
-          "text": "disso"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Sucedeu",
-      "feedbackCorrect": "A palavra do versículo é Sucedeu.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Ester 3:4"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Ester 3:1 comunica que se liga a este contexto.",
-      "verseRef": "Ester 3:1",
-      "passageA": {
-        "ref": "Ester 3:1"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Cena de Hamã exaltado: o texto acompanha personagens e decisões diante de Deus."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Relato ligado ao contexto"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Depois",
-      "feedbackCorrect": "O versículo conversa com o contexto da cena.",
-      "feedbackWrong": {
-        "b": "O texto chama a enfrentar, não a fugir.",
-        "c": "O texto fala no meio da história, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Ester 3:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Ester 3:2, o texto trata as ideias como desconexas, sem ligação.",
-      "verseRef": "Ester 3:2",
-      "correctOptionId": "false",
-      "evidenceSpan": "pois",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Ester 3:2 afirma.",
-      "evidence": [
-        "Ester 3:2"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Ester 3:2, toque a palavra que marca a relação no texto.",
-      "verseRef": "Ester 3:2",
-      "options": [
-        {
-          "id": "a",
-          "text": "pois"
-        },
-        {
-          "id": "b",
-          "text": "todos"
-        },
-        {
-          "id": "c",
-          "text": "servos"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "pois",
-      "feedbackCorrect": "O versículo destaca pois.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Ester 3:2"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Segundo Ester 3:4, o que o texto apresenta com clareza.",
-      "verseRef": "Ester 3:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "O relato mostra uma decisão concreta"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Sucedeu",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Ester 3:4"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Como avança o movimento desta cena.",
-      "verseRef": "Ester 3:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Depois disso o rei assuero engrandeceu"
-        },
-        {
-          "id": "b",
-          "text": "E todos os servos do rei"
-        },
-        {
-          "id": "c",
-          "text": "Então os servos do rei"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Depois",
-      "feedbackCorrect": "Os movimentos seguem a ordem do texto.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do texto.",
-      "evidence": [
-        "Ester 3:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Ester 3:3, complete a palavra que o texto usa com peso.",
-      "verseRef": "Ester 3:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "Então"
-        },
-        {
-          "id": "b",
-          "text": "Depois"
-        },
-        {
-          "id": "c",
-          "text": "disso"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "A palavra do versículo é Então.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Ester 3:3"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Ester 3:1 a Provérbios 16:9.",
-      "verseRef": "Ester 3:1",
-      "passageA": {
-        "ref": "Ester 3:1"
-      },
-      "passageB": {
-        "ref": "Provérbios 16:9"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Homem planeja, Senhor dirige"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Depois",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Ester 3:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "O texto permite concluir que Deus está ausente e indiferente.",
-      "verseRef": "Ester 3:7",
-      "correctOptionId": "false",
-      "evidenceSpan": "No",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Ester 3:7 afirma.",
-      "evidence": [
-        "Ester 3:7"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Ester 3:6, toque o trecho que sustenta a leitura do texto.",
-      "verseRef": "Ester 3:6",
-      "options": [
-        {
-          "id": "a",
-          "text": "seus"
-        },
-        {
-          "id": "b",
-          "text": "olhos"
-        },
-        {
-          "id": "c",
-          "text": "insignificante"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "seus",
-      "feedbackCorrect": "O versículo destaca seus.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Ester 3:6"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Segundo Ester 3:5, o que o texto apresenta com clareza.",
-      "verseRef": "Ester 3:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto aponta a ação dos personagens"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Vendo",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Ester 3:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência mostra a lógica do texto.",
-      "verseRef": "Ester 3:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "A cena apresenta a situação"
-        },
-        {
-          "id": "b",
-          "text": "Alguém age ou decide no relato"
-        },
-        {
-          "id": "c",
-          "text": "O trecho chega ao desfecho"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Depois",
-      "feedbackCorrect": "A lógica vai da situação ao desfecho.",
-      "feedbackWrong": {
-        "default": "Comece pela situação do relato."
-      },
-      "hint": "Da situação ao desfecho.",
-      "learningObjective": "Ver o encadeamento do texto.",
-      "evidence": [
-        "Ester 3:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Ester 3:5, complete a palavra que o texto usa com peso.",
-      "verseRef": "Ester 3:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "Vendo"
-        },
-        {
-          "id": "b",
-          "text": "Depois"
-        },
-        {
-          "id": "c",
-          "text": "disso"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Vendo",
-      "feedbackCorrect": "A palavra do versículo é Vendo.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Ester 3:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Ester 3:1 a Romanos 8:28.",
-      "verseRef": "Ester 3:1",
-      "passageA": {
-        "ref": "Ester 3:1"
-      },
-      "passageB": {
-        "ref": "Romanos 8:28"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Tudo coopera para o bem"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Depois",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Ester 3:1"
-      ]
+     "id": "c",
+     "text": "porta do rei"
     }
-  ]
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "Mardoqueu não se inclinava nem se prostrava",
+   "feedbackCorrect": "Todos se prostravam; só Mardoqueu não se inclinava nem se prostrava.",
+   "feedbackWrong": {
+    "a": "Os servos do rei faziam o contrário: se prostravam.",
+    "c": "A porta do rei é o lugar, não uma pessoa."
+   },
+   "hint": "Veja quem destoa dos servos que ficavam à porta.",
+   "learningObjective": "Identificar quem não se curva.",
+   "evidence": [
+    "Ester 3:2"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Ester 3:3, o que os servos do rei perguntam a Mardoqueu?",
+   "verseRef": "Ester 3:3",
+   "options": [
+    {
+     "id": "a",
+     "text": "De que povo ele era e de onde viera"
+    },
+    {
+     "id": "b",
+     "text": "Por que ele desobedecia às ordens reais"
+    },
+    {
+     "id": "c",
+     "text": "Por que ele faltava ao banquete do rei"
+    },
+    {
+     "id": "d",
+     "text": "Quem o tinha posto de guarda à porta"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "Por que transgrides as ordens do rei?",
+   "feedbackCorrect": "Os servos cobram de Mardoqueu: por que ele transgride a ordem do rei?",
+   "feedbackWrong": {
+    "a": "O povo dele só aparece depois, quando contam a Hamã (3:6).",
+    "c": "Não há banquete nesta cena; a questão é a ordem de se prostrar.",
+    "d": "Ninguém pergunta isso; ele já estava à porta."
+   },
+   "hint": "Veja que acusação os servos fazem na pergunta deles.",
+   "learningObjective": "Observar a cobrança feita a Mardoqueu.",
+   "evidence": [
+    "Ester 3:3"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Ester 3:7 na ordem do texto.",
+   "verseRef": "Ester 3:7",
+   "options": [
+    {
+     "id": "a",
+     "text": "foram lançadas sortes diante de Hamã, dia a dia e mês a mês"
+    },
+    {
+     "id": "b",
+     "text": "No primeiro mês, que é o mês de Nisã"
+    },
+    {
+     "id": "c",
+     "text": "até o décimo segundo mês que é o mês de Adar"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "a",
+    "c"
+   ],
+   "evidenceSpan": "foram lançadas sortes diante de Hamã",
+   "feedbackCorrect": "As sortes começam em Nisã e correm dia a dia até chegar a Adar.",
+   "feedbackWrong": {
+    "default": "Siga o calendário: de Nisã até Adar."
+   },
+   "hint": "Note que as sortes são lançadas dia a dia, mês a mês.",
+   "learningObjective": "Reconhecer a sequência de Ester 3:7.",
+   "evidence": [
+    "Ester 3:7"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Ester 3:5, de que Hamã se enche ao ver Mardoqueu?",
+   "verseRef": "Ester 3:5",
+   "options": [
+    {
+     "id": "a",
+     "text": "medo"
+    },
+    {
+     "id": "b",
+     "text": "furor"
+    },
+    {
+     "id": "c",
+     "text": "alegria"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "encheu-se de furor",
+   "feedbackCorrect": "Ver Mardoqueu de pé enche Hamã de furor.",
+   "feedbackWrong": {
+    "a": "Hamã não tem medo de Mardoqueu; ele se enfurece.",
+    "c": "Não há alegria aqui: o orgulho dele foi ferido."
+   },
+   "hint": "Veja o que Hamã viu Mardoqueu deixar de fazer.",
+   "learningObjective": "Lembrar a reação de Hamã.",
+   "evidence": [
+    "Ester 3:5"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Ester 3:1 mostra?",
+   "verseRef": "Ester 3:1",
+   "passageA": {
+    "ref": "Ester 3:1"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "Agague foi rei dos amalequitas, povo que atacou Israel no deserto."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Hamã era filho do rei Agague"
+    },
+    {
+     "id": "b",
+     "text": "Hamã descende de um antigo inimigo de Israel"
+    },
+    {
+     "id": "c",
+     "text": "Hamã era um príncipe judeu da Pérsia"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "Hamã, filho de Hammedata, o agagita",
+   "feedbackCorrect": "\"O agagita\": Hamã vem da linhagem de Agague, inimigo antigo do povo de Deus.",
+   "feedbackWrong": {
+    "a": "O pai de Hamã é Hammedata; \"agagita\" indica a linhagem.",
+    "c": "Hamã é agagita, não judeu."
+   },
+   "hint": "Veja como o texto identifica a origem de Hamã.",
+   "learningObjective": "Ligar Hamã à antiga inimizade com Amaleque.",
+   "evidence": [
+    "Ester 3:1"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Ester 3:4, os servos contam a Hamã logo no primeiro dia em que Mardoqueu não se prostrou.",
+   "verseRef": "Ester 3:4",
+   "correctOptionId": "false",
+   "evidenceSpan": "dizendo-lhe isso dia após dia",
+   "feedbackCorrect": "Os servos insistem com Mardoqueu dia após dia; só depois levam o caso a Hamã.",
+   "feedbackWrong": {
+    "true": "Releia 3:4: eles falaram com Mardoqueu dia após dia antes de contar a Hamã."
+   },
+   "hint": "Veja quanto tempo os servos insistiram.",
+   "learningObjective": "Compreender a sequência que leva o caso a Hamã.",
+   "evidence": [
+    "Ester 3:4"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Ester 3:2, toque a expressão que marca o contraste entre os servos e Mardoqueu.",
+   "verseRef": "Ester 3:2",
+   "options": [
+    {
+     "id": "a",
+     "text": "pois"
+    },
+    {
+     "id": "b",
+     "text": "No entanto"
+    },
+    {
+     "id": "c",
+     "text": "diante de Hamã"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "No entanto, Mardoqueu não se inclinava",
+   "feedbackCorrect": "\"No entanto\" separa Mardoqueu de todos os que se prostravam.",
+   "feedbackWrong": {
+    "a": "\"Pois\" explica a ordem do rei; não marca o contraste.",
+    "c": "\"Diante de Hamã\" diz onde se prostravam, não a diferença."
+   },
+   "hint": "Compare o que todos fazem com o que Mardoqueu faz.",
+   "learningObjective": "Reconhecer o marcador de contraste.",
+   "evidence": [
+    "Ester 3:2"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Em Ester 3:4, por que os servos levam o caso de Mardoqueu a Hamã?",
+   "verseRef": "Ester 3:4",
+   "options": [
+    {
+     "id": "a",
+     "text": "Para ver se a justificativa de Mardoqueu ia valer"
+    },
+    {
+     "id": "b",
+     "text": "Porque Hamã os pagava para vigiar Mardoqueu"
+    },
+    {
+     "id": "c",
+     "text": "Porque o rei mandou investigar Mardoqueu"
+    },
+    {
+     "id": "d",
+     "text": "Para pedir que Hamã perdoasse Mardoqueu"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "para ver se as palavras de Mardoqueu se manteriam de pé",
+   "feedbackCorrect": "Mardoqueu se dizia judeu; os servos querem ver se essa razão vai se sustentar diante de Hamã.",
+   "feedbackWrong": {
+    "b": "O texto não fala de pagamento; os servos agem por conta própria.",
+    "c": "O rei não sabe de nada nesta cena.",
+    "d": "Eles não pedem perdão; levam o caso para ver no que dá."
+   },
+   "hint": "Veja o que Mardoqueu tinha declarado aos servos.",
+   "learningObjective": "Relacionar a denúncia à declaração de Mardoqueu.",
+   "evidence": [
+    "Ester 3:4"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança a reação de Hamã em Ester 3:5–6?",
+   "verseRef": "Ester 3:5–6",
+   "options": [
+    {
+     "id": "a",
+     "text": "Hamã se enche de furor"
+    },
+    {
+     "id": "b",
+     "text": "Hamã decide atingir todo o povo judeu"
+    },
+    {
+     "id": "c",
+     "text": "Hamã vê que Mardoqueu não se curva"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "a",
+    "b"
+   ],
+   "evidenceSpan": "Hamã decidiu exterminar todos os judeus",
+   "feedbackCorrect": "Hamã vê, se enfurece e então amplia o alvo: do homem para o povo inteiro.",
+   "feedbackWrong": {
+    "default": "O plano contra o povo vem por último, depois da raiva."
+   },
+   "hint": "Pense no motivo que fez Hamã achar pouco atingir um só homem.",
+   "learningObjective": "Compreender como a raiva de Hamã cresce.",
+   "evidence": [
+    "Ester 3:5–6"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Ester 3:6, como Hamã vê o plano de atingir só Mardoqueu?",
+   "verseRef": "Ester 3:6",
+   "options": [
+    {
+     "id": "a",
+     "text": "suficiente"
+    },
+    {
+     "id": "b",
+     "text": "insignificante"
+    },
+    {
+     "id": "c",
+     "text": "perigoso"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "foi insignificante o plano de atingir apenas Mardoqueu",
+   "feedbackCorrect": "Atingir só Mardoqueu parece pouco a Hamã: ele quer o povo inteiro.",
+   "feedbackWrong": {
+    "a": "É o contrário: para Hamã, atingir um só não bastava.",
+    "c": "Hamã não teme o plano; acha pouco."
+   },
+   "hint": "Veja o que Hamã decide fazer em vez de atingir só Mardoqueu.",
+   "learningObjective": "Compreender a virada do plano de Hamã.",
+   "evidence": [
+    "Ester 3:6"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Ester 3:2 a Daniel 3:18?",
+   "verseRef": "Ester 3:2",
+   "passageA": {
+    "ref": "Ester 3:2",
+    "text": "Mardoqueu não se inclinava nem se prostrava"
+   },
+   "passageB": {
+    "ref": "Daniel 3:18"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Servos que honram o rei"
+    },
+    {
+     "id": "b",
+     "text": "Fiéis que não se curvam"
+    },
+    {
+     "id": "c",
+     "text": "Medo do castigo do rei"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "Mardoqueu não se inclinava nem se prostrava",
+   "feedbackCorrect": "Mardoqueu e os amigos de Daniel ficam de pé quando todos se curvam por ordem do rei.",
+   "feedbackWrong": {
+    "a": "Os dois textos mostram o contrário: recusam a honra exigida pelo rei.",
+    "c": "Nenhum deles cede por medo; ficam firmes apesar do risco."
+   },
+   "hint": "Compare a atitude dos dois diante da ordem real.",
+   "learningObjective": "Relacionar a firmeza de Mardoqueu à dos amigos de Daniel.",
+   "evidence": [
+    "Ester 3:2"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Ester 3:6, a raiva de Hamã contra um homem se torna um plano contra um povo inteiro.",
+   "verseRef": "Ester 3:6",
+   "correctOptionId": "true",
+   "evidenceSpan": "Hamã decidiu exterminar todos os judeus",
+   "feedbackCorrect": "Para Hamã, punir só Mardoqueu era pouco: o ódio dele se volta contra todos os judeus.",
+   "feedbackWrong": {
+    "false": "Releia 3:6: Hamã decidiu exterminar todos os judeus, o povo de Mardoqueu."
+   },
+   "hint": "Veja quem Hamã decide atingir.",
+   "learningObjective": "Interpretar o alcance do ódio de Hamã.",
+   "evidence": [
+    "Ester 3:6"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Ester 3:4, toque o trecho que mostra o motivo da firmeza de Mardoqueu, segundo o texto.",
+   "verseRef": "Ester 3:4",
+   "options": [
+    {
+     "id": "a",
+     "text": "dia após dia"
+    },
+    {
+     "id": "b",
+     "text": "era judeu"
+    },
+    {
+     "id": "c",
+     "text": "Hamã"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "ele havia declarado que era judeu",
+   "feedbackCorrect": "O texto liga a recusa de Mardoqueu ao que ele é: judeu.",
+   "feedbackWrong": {
+    "a": "\"Dia após dia\" mostra a insistência dos servos, não o motivo dele.",
+    "c": "Hamã é quem recebe a denúncia, não o motivo."
+   },
+   "hint": "Veja o que Mardoqueu tinha contado aos servos sobre si mesmo.",
+   "learningObjective": "Sustentar com o texto a razão da firmeza de Mardoqueu.",
+   "evidence": [
+    "Ester 3:4"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura Ester 3:5–6 sustenta sobre Hamã?",
+   "verseRef": "Ester 3:5–6",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ele só quer fazer cumprir a lei do rei persa"
+    },
+    {
+     "id": "b",
+     "text": "Seu orgulho ferido vira ódio contra um povo"
+    },
+    {
+     "id": "c",
+     "text": "Ele tenta poupar os judeus que são inocentes"
+    },
+    {
+     "id": "d",
+     "text": "Ele age por ordem direta do rei Assuero"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "foi insignificante o plano de atingir apenas Mardoqueu",
+   "feedbackCorrect": "O furor por um homem que não se curva vira plano contra o povo inteiro.",
+   "feedbackWrong": {
+    "a": "Se fosse só a lei, bastaria punir Mardoqueu; Hamã quer todos.",
+    "c": "É o contrário: ele decide exterminar todos os judeus.",
+    "d": "A decisão é de Hamã; o rei ainda não sabe de nada."
+   },
+   "hint": "Compare o tamanho da ofensa com o tamanho do plano.",
+   "learningObjective": "Escolher a leitura que o texto sustenta sobre Hamã.",
+   "evidence": [
+    "Ester 3:5–6"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a tensão que nasce em Ester 3:1–2?",
+   "verseRef": "Ester 3:1–2",
+   "options": [
+    {
+     "id": "a",
+     "text": "Os servos se prostram diante de Hamã"
+    },
+    {
+     "id": "b",
+     "text": "Mardoqueu se recusa a se prostrar"
+    },
+    {
+     "id": "c",
+     "text": "O rei exalta Hamã, o agagita"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "a",
+    "b"
+   ],
+   "evidenceSpan": "Mardoqueu não se inclinava nem se prostrava",
+   "feedbackCorrect": "Da exaltação à reverência e à recusa.",
+   "feedbackWrong": {
+    "default": "Hamã sobe, todos se curvam, um só não se curva."
+   },
+   "hint": "Veja de onde vem a ordem de se prostrar diante de Hamã.",
+   "learningObjective": "Ver a origem do conflito com Hamã.",
+   "evidence": [
+    "Ester 3:1–2"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Ester 3:7, o que foi lançado diante de Hamã para escolher a data?",
+   "verseRef": "Ester 3:7",
+   "options": [
+    {
+     "id": "a",
+     "text": "flechas"
+    },
+    {
+     "id": "b",
+     "text": "moedas"
+    },
+    {
+     "id": "c",
+     "text": "sortes"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "foram lançadas sortes diante de Hamã",
+   "feedbackCorrect": "As sortes escolhem a data; delas vem o nome da festa de Purim.",
+   "feedbackWrong": {
+    "a": "Não se fala de flechas; a data sai das sortes.",
+    "b": "Moedas não escolhem dias; o texto fala de sortes."
+   },
+   "hint": "Veja como a data foi escolhida, dia a dia e mês a mês.",
+   "learningObjective": "Lembrar o termo que dá nome à festa de Purim.",
+   "evidence": [
+    "Ester 3:7"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Ester 3:7 a Provérbios 16:33?",
+   "verseRef": "Ester 3:7",
+   "passageA": {
+    "ref": "Ester 3:7",
+    "text": "foram lançadas sortes diante de Hamã"
+   },
+   "passageB": {
+    "ref": "Provérbios 16:33"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "A sorte decide o destino"
+    },
+    {
+     "id": "b",
+     "text": "Do Senhor vem a decisão"
+    },
+    {
+     "id": "c",
+     "text": "Hamã escolhe a data sozinho"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "foram lançadas sortes diante de Hamã",
+   "feedbackCorrect": "Hamã lança sortes, mas Provérbios lembra que toda decisão vem do Senhor.",
+   "feedbackWrong": {
+    "a": "Provérbios diz o contrário: a sorte cai, mas quem decide é o Senhor.",
+    "c": "A data sai das sortes, e o provérbio põe a decisão nas mãos do Senhor."
+   },
+   "hint": "Veja de quem Provérbios diz que vem a decisão.",
+   "learningObjective": "Ligar as sortes de Hamã ao governo do Senhor.",
+   "evidence": [
+    "Ester 3:7"
+   ]
+  }
+ ]
 }

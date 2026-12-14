@@ -1,913 +1,917 @@
 {
-  "study": {
-    "passageRef": "Números 7:84–85",
-    "passages": [
-      {
-        "ref": "Números 7:84–85"
-      },
-      {
-        "ref": "Números 8:5–10"
-      },
-      {
-        "ref": "Números 9:1–5"
-      },
-      {
-        "ref": "Números 10:29–33"
-      }
-    ],
-    "context": "Cena de Travessia: Dedicação e partida: o Senhor instrui Israel sobre culto, pureza e vida santa.",
-    "keyword": "Senhor",
-    "keywordGloss": "Nome ou título central neste trecho.",
-    "focusQuestion": "O que esta cena pede de você diante de Deus?",
-    "reflectionPrompts": [
-      "Travessia: Dedicação e",
-      "Fidelidade",
-      "Decisão"
-    ],
-    "facts": [
-      {
-        "text": "Esta é a dádiva feita pelos príncipes de.",
-        "evidenceRef": "Números 7:84",
-        "evidenceSpan": "Esta é a dádiva feita pelos príncipes de"
-      },
-      {
-        "text": "Todos os bois para o holocausto foram doze.",
-        "evidenceRef": "Números 7:87",
-        "evidenceSpan": "Todos os bois para o holocausto foram doze"
-      },
-      {
-        "text": "E.",
-        "evidenceRef": "Números 8:5",
-        "evidenceSpan": "E"
-      },
-      {
-        "text": "Você.",
-        "evidenceRef": "Números 8:10",
-        "evidenceSpan": "Você"
-      },
-      {
-        "text": "E o Senhor falou a Moisés no deserto.",
-        "evidenceRef": "Números 9:1",
-        "evidenceSpan": "E o Senhor falou a Moisés no deserto"
-      },
-      {
-        "text": "Celebraram a Páscoa no dia quatorze do primeiro.",
-        "evidenceRef": "Números 9:5",
-        "evidenceSpan": "Celebraram a Páscoa no dia quatorze do primeiro"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "Senhor",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "Moisés",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "levitas",
-        "gloss": "Nome ou título central neste trecho."
-      }
-    ],
-    "structure": [
-      {
-        "label": "Esta é a dádiva feita pelos",
-        "evidenceRef": "Números 7:84"
-      },
-      {
-        "label": "Todos os bois para o holocausto",
-        "evidenceRef": "Números 7:87"
-      },
-      {
-        "label": "E o senhor falou a moisés",
-        "evidenceRef": "Números 8:5"
-      },
-      {
-        "label": "Você apresentará os levitas diante",
-        "evidenceRef": "Números 8:10"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "causa",
-        "text": "O texto liga as partes com \"pois\".",
-        "marker": "pois",
-        "evidenceRef": "Números 10:29"
-      },
-      {
-        "kind": "sequência",
-        "text": "O relato avança de um gesto ao seguinte.",
-        "marker": null,
-        "evidenceRef": "Números 7:87"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "João 3:14",
-        "bridge": "Serpente levantada"
-      },
-      {
-        "ref": "Apocalipse 2:14",
-        "bridge": "Doutrina de Balaão"
-      },
-      {
-        "ref": "Josué 20:2–3",
-        "bridge": "Cidades de refúgio"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O culto é só formalidade; o Senhor não se importa com o detalhe.",
-        "why": "O texto detalha oferta, sangue e altar com precisão."
-      },
-      {
-        "text": "Qualquer animal ou gesto serve, mesmo contra a regra do texto.",
-        "why": "Há exigências claras: sem defeito, lugar e rito definidos."
-      },
-      {
-        "text": "Santidade é só sentimento, sem distinção prática.",
-        "why": "O texto exige distinguir limpo e imundo, santo e profano."
-      }
-    ],
-    "centralInsight": "Consagrados, o povo segue a presença de Deus",
-    "anchorQuestion": "O que Números 7:84 destaca neste trecho?"
+ "study": {
+  "passageRef": "Números 10:33–36",
+  "passages": [
+   {
+    "ref": "Números 10:33–36"
+   },
+   {
+    "ref": "Números 7:84–89"
+   },
+   {
+    "ref": "Números 8:5–10"
+   },
+   {
+    "ref": "Números 8:11–14"
+   },
+   {
+    "ref": "Números 9:1–6"
+   },
+   {
+    "ref": "Números 9:7–8"
+   },
+   {
+    "ref": "Números 10:29–32"
+   }
+  ],
+  "context": "Esta travessia revê a dedicação e a partida: as ofertas dos príncipes, os levitas apresentados, a Páscoa no deserto e a arca indo à frente.",
+  "keyword": "Consagração",
+  "keywordGloss": "Separar algo ou alguém para Deus.",
+  "focusQuestion": "O que precisa ser consagrado antes da sua próxima partida?",
+  "reflectionPrompts": [
+   "Ofertas e levitas",
+   "Páscoa lembrada",
+   "A arca à frente"
+  ],
+  "facts": [
+   {
+    "text": "Os príncipes deram doze pratos de prata.",
+    "evidenceRef": "Números 7:84",
+    "evidenceSpan": "doze pratos de prata"
+   },
+   {
+    "text": "Os levitas eram oferecidos como oferta movida.",
+    "evidenceRef": "Números 8:11",
+    "evidenceSpan": "como oferta movida"
+   },
+   {
+    "text": "Israel celebrou a Páscoa no deserto do Sinai.",
+    "evidenceRef": "Números 9:5",
+    "evidenceSpan": "no deserto do Sinai"
+   },
+   {
+    "text": "Moisés convidou Hobabe para ir com Israel.",
+    "evidenceRef": "Números 10:29",
+    "evidenceSpan": "Venha conosco"
+   },
+   {
+    "text": "A arca ia à frente do povo.",
+    "evidenceRef": "Números 10:33",
+    "evidenceSpan": "ia à frente deles"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "propiciatório",
+    "gloss": "Tampa da arca, de onde Deus falava."
+   },
+   {
+    "term": "oferta movida",
+    "gloss": "Apresentação diante do Senhor como dele."
+   },
+   {
+    "term": "Páscoa",
+    "gloss": "Festa da libertação do Egito."
+   }
+  ],
+  "structure": [
+   {
+    "label": "Ofertas e voz",
+    "evidenceRef": "Números 7:84–89"
+   },
+   {
+    "label": "Levitas consagrados",
+    "evidenceRef": "Números 8:10–14"
+   },
+   {
+    "label": "Páscoa e caso novo",
+    "evidenceRef": "Números 9:5–8"
+   },
+   {
+    "label": "A partida",
+    "evidenceRef": "Números 10:33–36"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "propósito",
+    "text": "Os levitas são oferecidos para o serviço do Senhor.",
+    "marker": "para",
+    "evidenceRef": "Números 8:11"
+   },
+   {
+    "kind": "sequência",
+    "text": "Quando a arca parte, Moisés clama ao Senhor.",
+    "marker": "Quando",
+    "evidenceRef": "Números 10:35"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "1 Coríntios 5:7",
+    "bridge": "Cristo é a nossa Páscoa"
+   },
+   {
+    "ref": "Hebreus 4:9",
+    "bridge": "Repouso que resta ao povo"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "As ofertas compravam a voz de Deus.",
+    "why": "Deus fala por iniciativa dele (7:89)."
+   },
+   {
+    "text": "Os levitas se consagravam sozinhos.",
+    "why": "O povo impõe as mãos (8:10)."
+   },
+   {
+    "text": "A arca era um amuleto.",
+    "why": "Moisés ora ao Senhor (10:35)."
+   }
+  ],
+  "centralInsight": "Consagrados, o povo segue a presença de Deus",
+  "anchorQuestion": "Por que o povo impunha as mãos sobre os levitas?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Números 7:84, os príncipes deram doze pratos de ouro para a consagração do altar.",
+   "verseRef": "Números 7:84",
+   "correctOptionId": "false",
+   "evidenceSpan": "doze pratos de prata",
+   "feedbackCorrect": "Os pratos eram de prata; o ouro era dos recipientes.",
+   "feedbackWrong": {
+    "true": "O verso diz pratos de prata."
+   },
+   "hint": "Separe o que era de prata do que era de ouro.",
+   "learningObjective": "Julgar uma afirmação pelo texto (7:84).",
+   "evidence": [
+    "Números 7:84"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Números 8:10, toque quem impunha as mãos sobre os levitas.",
+   "verseRef": "Números 8:10",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Em Números 7:84, o texto inclui Esta é a dádiva feita pelos príncipes de.",
-      "verseRef": "Números 7:84",
-      "correctOptionId": "true",
-      "evidenceSpan": "Esta é a dádiva feita pelos príncipes de",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Números 7:84 afirma.",
-      "evidence": [
-        "Números 7:84"
-      ]
+     "id": "a",
+     "text": "levitas"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Números 7:84, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Números 7:84",
-      "options": [
-        {
-          "id": "a",
-          "text": "Esta"
-        },
-        {
-          "id": "b",
-          "text": "dádiva"
-        },
-        {
-          "id": "c",
-          "text": "feita"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Esta",
-      "feedbackCorrect": "O versículo destaca Esta.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Números 7:84"
-      ]
+     "id": "b",
+     "text": "SENHOR"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Números 8:5, o que o texto apresenta com clareza.",
-      "verseRef": "Números 8:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "E"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total sem nenhuma fala"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer personagem"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de agir no relato"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Números 8:5"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Números 7:87 na ordem do texto.",
-      "verseRef": "Números 7:87",
-      "options": [
-        {
-          "id": "a",
-          "text": "Todos os bois"
-        },
-        {
-          "id": "b",
-          "text": "o holocausto foram doze"
-        },
-        {
-          "id": "c",
-          "text": "novilhos"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Todos os bois",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Números 7:87"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Números 8:10, complete a palavra que o texto usa com peso.",
-      "verseRef": "Números 8:10",
-      "options": [
-        {
-          "id": "a",
-          "text": "Você"
-        },
-        {
-          "id": "b",
-          "text": "Esta"
-        },
-        {
-          "id": "c",
-          "text": "dádiva"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Você",
-      "feedbackCorrect": "A palavra do versículo é Você.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Números 8:10"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Números 7:84 comunica que se liga a este contexto.",
-      "verseRef": "Números 7:84",
-      "passageA": {
-        "ref": "Números 7:84"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Cena de Travessia: Dedicação e partida: o Senhor instrui Israel sobre culto, pureza e vida santa."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Relato ligado ao contexto"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Esta",
-      "feedbackCorrect": "O versículo conversa com o contexto da cena.",
-      "feedbackWrong": {
-        "b": "O texto chama a enfrentar, não a fugir.",
-        "c": "O texto fala no meio da história, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Números 7:84"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Números 10:29, toque outra palavra central do trecho.",
-      "verseRef": "Números 10:29",
-      "options": [
-        {
-          "id": "a",
-          "text": "Disse"
-        },
-        {
-          "id": "b",
-          "text": "pois"
-        },
-        {
-          "id": "c",
-          "text": "Moisés"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Disse",
-      "feedbackCorrect": "O trecho destaca Disse.",
-      "feedbackWrong": {
-        "b": "Não é o alvo deste toque.",
-        "c": "Não é o alvo deste toque."
-      },
-      "hint": "Busque outra palavra forte no versículo.",
-      "learningObjective": "Identificar mais um trecho do bloco.",
-      "evidence": [
-        "Números 10:29"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Números 7:84 na ordem do texto.",
-      "verseRef": "Números 7:84",
-      "options": [
-        {
-          "id": "a",
-          "text": "Esta é a dádiva"
-        },
-        {
-          "id": "b",
-          "text": "feita pelos príncipes"
-        },
-        {
-          "id": "c",
-          "text": "Israel para a consagração do altar"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Esta é a dádiva",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência do versículo."
-      },
-      "hint": "Comece pelo início.",
-      "learningObjective": "Ordenar outro trecho do bloco.",
-      "evidence": [
-        "Números 7:84"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Números 10:29, o texto trata as ideias como desconexas, sem ligação.",
-      "verseRef": "Números 10:29",
-      "correctOptionId": "false",
-      "evidenceSpan": "pois",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Números 10:29 afirma.",
-      "evidence": [
-        "Números 10:29"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Números 10:29, toque a palavra que marca a relação no texto.",
-      "verseRef": "Números 10:29",
-      "options": [
-        {
-          "id": "a",
-          "text": "pois"
-        },
-        {
-          "id": "b",
-          "text": "Disse"
-        },
-        {
-          "id": "c",
-          "text": "Moisés"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "pois",
-      "feedbackCorrect": "O versículo destaca pois.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Números 10:29"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Segundo Números 8:10, o que o texto apresenta com clareza.",
-      "verseRef": "Números 8:10",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto mostra: você apresentará os levitas diante do SENHOR"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Você apresentará os levitas diante do SENHOR; e os filhos",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Números 8:10"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Como avança o movimento desta cena.",
-      "verseRef": "Números 7:84",
-      "options": [
-        {
-          "id": "a",
-          "text": "Esta é a dádiva feita pelos"
-        },
-        {
-          "id": "b",
-          "text": "Todos os bois para o holocausto"
-        },
-        {
-          "id": "c",
-          "text": "E o senhor falou a moisés"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Esta",
-      "feedbackCorrect": "Os movimentos seguem a ordem do texto.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do texto.",
-      "evidence": [
-        "Números 7:84"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Números 8:5, complete a palavra que o texto usa com peso.",
-      "verseRef": "Números 8:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "Senhor"
-        },
-        {
-          "id": "b",
-          "text": "Esta"
-        },
-        {
-          "id": "c",
-          "text": "dádiva"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Senhor",
-      "feedbackCorrect": "A palavra do versículo é Senhor.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Números 8:5"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Números 7:84 a João 3:14.",
-      "verseRef": "Números 7:84",
-      "passageA": {
-        "ref": "Números 7:84"
-      },
-      "passageB": {
-        "ref": "João 3:14"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Serpente levantada"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Esta",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Números 7:84"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Números 10:33, toque outra palavra central do trecho.",
-      "verseRef": "Números 10:33",
-      "options": [
-        {
-          "id": "a",
-          "text": "Partiram"
-        },
-        {
-          "id": "b",
-          "text": "portanto"
-        },
-        {
-          "id": "c",
-          "text": "do"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Partiram",
-      "feedbackCorrect": "O trecho destaca Partiram.",
-      "feedbackWrong": {
-        "b": "Não é o alvo deste toque.",
-        "c": "Não é o alvo deste toque."
-      },
-      "hint": "Busque outra palavra forte no versículo.",
-      "learningObjective": "Identificar mais um trecho do bloco.",
-      "evidence": [
-        "Números 10:33"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Ordene o movimento deste trecho do bloco.",
-      "verseRef": "Números 7:85",
-      "options": [
-        {
-          "id": "a",
-          "text": "Surge a tensão do bloco caminhada"
-        },
-        {
-          "id": "b",
-          "text": "Alguém age com decisão em caminhada"
-        },
-        {
-          "id": "c",
-          "text": "O bloco chega ao desfecho em caminhada"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Cada",
-      "feedbackCorrect": "O bloco caminha da tensão ao desfecho.",
-      "feedbackWrong": {
-        "default": "Comece pela tensão do bloco."
-      },
-      "hint": "Da tensão ao desfecho.",
-      "learningObjective": "Ordenar a lógica do bloco.",
-      "evidence": [
-        "Números 7:85"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "O texto permite concluir que Deus está ausente e indiferente.",
-      "verseRef": "Números 7:85",
-      "correctOptionId": "false",
-      "evidenceSpan": "Cada",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Números 7:85 afirma.",
-      "evidence": [
-        "Números 7:85"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Números 9:5, toque o trecho que sustenta a leitura do texto.",
-      "verseRef": "Números 9:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "Celebraram"
-        },
-        {
-          "id": "b",
-          "text": "Páscoa"
-        },
-        {
-          "id": "c",
-          "text": "dia"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Celebraram",
-      "feedbackCorrect": "O versículo destaca Celebraram.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Números 9:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Segundo Números 9:1, o que o texto apresenta com clareza.",
-      "verseRef": "Números 9:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto mostra: o Senhor falou a Moisés no deserto do Sinai, no segundo ano"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E o Senhor falou a Moisés no deserto",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Números 9:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência mostra a lógica do texto.",
-      "verseRef": "Números 7:84",
-      "options": [
-        {
-          "id": "a",
-          "text": "A cena apresenta a situação"
-        },
-        {
-          "id": "b",
-          "text": "Alguém age ou decide no relato"
-        },
-        {
-          "id": "c",
-          "text": "O trecho chega ao desfecho"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Esta",
-      "feedbackCorrect": "A lógica vai da situação ao desfecho.",
-      "feedbackWrong": {
-        "default": "Comece pela situação do relato."
-      },
-      "hint": "Da situação ao desfecho.",
-      "learningObjective": "Ver o encadeamento do texto.",
-      "evidence": [
-        "Números 7:84"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Números 9:1, complete a palavra que o texto usa com peso.",
-      "verseRef": "Números 9:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "falou"
-        },
-        {
-          "id": "b",
-          "text": "Esta"
-        },
-        {
-          "id": "c",
-          "text": "dádiva"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "falou",
-      "feedbackCorrect": "A palavra do versículo é falou.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Números 9:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Números 7:84 a Apocalipse 2:14.",
-      "verseRef": "Números 7:84",
-      "passageA": {
-        "ref": "Números 7:84"
-      },
-      "passageB": {
-        "ref": "Apocalipse 2:14"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Doutrina de Balaão"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Esta",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Números 7:84"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Números 7:84, toque outra palavra central do trecho.",
-      "verseRef": "Números 7:84",
-      "options": [
-        {
-          "id": "a",
-          "text": "dádiva"
-        },
-        {
-          "id": "b",
-          "text": "Esta"
-        },
-        {
-          "id": "c",
-          "text": "é"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "dádiva",
-      "feedbackCorrect": "O trecho destaca dádiva.",
-      "feedbackWrong": {
-        "b": "Não é o alvo deste toque.",
-        "c": "Não é o alvo deste toque."
-      },
-      "hint": "Busque outra palavra forte no versículo.",
-      "learningObjective": "Identificar mais um trecho do bloco.",
-      "evidence": [
-        "Números 7:84"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Ordene o encadeamento ligado a Números 7:86.",
-      "verseRef": "Números 7:86",
-      "options": [
-        {
-          "id": "a",
-          "text": "Surge a tensão do bloco profundezas"
-        },
-        {
-          "id": "b",
-          "text": "Alguém age com decisão em profundezas"
-        },
-        {
-          "id": "c",
-          "text": "O bloco chega ao desfecho em profundezas"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Doze",
-      "feedbackCorrect": "O bloco caminha da tensão ao desfecho.",
-      "feedbackWrong": {
-        "default": "Comece pela tensão do bloco."
-      },
-      "hint": "Da tensão ao desfecho.",
-      "learningObjective": "Ordenar a lógica do bloco.",
-      "evidence": [
-        "Números 7:86"
-      ]
+     "id": "c",
+     "text": "filhos de Israel"
     }
-  ]
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "os filhos de Israel lhe imporão as mãos",
+   "feedbackCorrect": "O povo todo participa da entrega.",
+   "feedbackWrong": {
+    "a": "Os levitas recebem as mãos.",
+    "b": "O Senhor recebe a oferta."
+   },
+   "hint": "Veja quem estava reunido diante da tenda.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (8:10).",
+   "evidence": [
+    "Números 8:10"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Números 9:5, onde Israel celebrou a Páscoa?",
+   "verseRef": "Números 9:5",
+   "options": [
+    {
+     "id": "a",
+     "text": "Na terra de Canaã"
+    },
+    {
+     "id": "b",
+     "text": "Às margens do Jordão"
+    },
+    {
+     "id": "c",
+     "text": "Na cidade de Ramessés"
+    },
+    {
+     "id": "d",
+     "text": "No deserto do Sinai"
+    }
+   ],
+   "correctOptionId": "d",
+   "evidenceSpan": "no deserto do Sinai",
+   "feedbackCorrect": "O povo ainda estava no Sinai.",
+   "feedbackWrong": {
+    "a": "Canaã ainda não fora alcançada.",
+    "b": "O Jordão fica longe.",
+    "c": "Ramessés ficou no Egito."
+   },
+   "hint": "Veja o lugar citado com a data.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (9:5).",
+   "evidence": [
+    "Números 9:5"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Números 10:29 na ordem do texto.",
+   "verseRef": "Números 10:29",
+   "options": [
+    {
+     "id": "a",
+     "text": "Venha conosco, e faremos o bem a você"
+    },
+    {
+     "id": "b",
+     "text": "Estamos a caminho do lugar que o SENHOR prometeu dar-nos"
+    },
+    {
+     "id": "c",
+     "text": "Disse, pois, Moisés a Hobabe"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "b",
+    "a"
+   ],
+   "evidenceSpan": "Venha conosco",
+   "feedbackCorrect": "Moisés fala, explica o destino e convida.",
+   "feedbackWrong": {
+    "default": "O convite vem depois do destino."
+   },
+   "hint": "Pense no que Moisés diz antes de convidar.",
+   "learningObjective": "Reconhecer a sequência do texto (10:29).",
+   "evidence": [
+    "Números 10:29"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Números 8:12: \"E os levitas colocarão as mãos sobre a ___ dos novilhos\"",
+   "verseRef": "Números 8:12",
+   "options": [
+    {
+     "id": "a",
+     "text": "cabeça"
+    },
+    {
+     "id": "b",
+     "text": "pele"
+    },
+    {
+     "id": "c",
+     "text": "cauda"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "sobre a cabeça dos novilhos",
+   "feedbackCorrect": "O gesto ligava os levitas ao animal.",
+   "feedbackWrong": {
+    "b": "A pele não é citada.",
+    "c": "A cauda não é citada."
+   },
+   "hint": "Repare no gesto que ligava os levitas ao animal oferecido.",
+   "learningObjective": "Lembrar a palavra exata do versículo (8:12).",
+   "evidence": [
+    "Números 8:12"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Números 7:89 mostra?",
+   "verseRef": "Números 7:89",
+   "passageA": {
+    "ref": "Números 7:89"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "O altar tinha acabado de ser consagrado com as ofertas das doze tribos."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Moisés fala ao povo do alto do altar"
+    },
+    {
+     "id": "b",
+     "text": "Moisés ouve Deus falar de cima da arca"
+    },
+    {
+     "id": "c",
+     "text": "Os príncipes entram na tenda para ouvir"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "ouvia a voz que lhe falava",
+   "feedbackCorrect": "Depois das ofertas, Deus fala com Moisés.",
+   "feedbackWrong": {
+    "a": "Moisés ouve; não discursa no altar.",
+    "c": "Só Moisés entra."
+   },
+   "hint": "Veja quem entra na tenda e o que ouve.",
+   "learningObjective": "Ligar o versículo ao seu contexto (7:89).",
+   "evidence": [
+    "Números 7:89"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Números 9:3, toque a hora em que a Páscoa era celebrada.",
+   "verseRef": "Números 9:3",
+   "options": [
+    {
+     "id": "a",
+     "text": "dia quatorze"
+    },
+    {
+     "id": "b",
+     "text": "crepúsculo da tarde"
+    },
+    {
+     "id": "c",
+     "text": "mês"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "ao crepúsculo da tarde",
+   "feedbackCorrect": "A festa começava no fim da tarde.",
+   "feedbackWrong": {
+    "a": "\"Dia quatorze\" é a data.",
+    "c": "\"Mês\" não diz a hora."
+   },
+   "hint": "Separe a data da hora no verso.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (9:3).",
+   "evidence": [
+    "Números 9:3"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Números 7:86 na ordem do texto.",
+   "verseRef": "Números 7:86",
+   "options": [
+    {
+     "id": "a",
+     "text": "cada um pesando dez siclos"
+    },
+    {
+     "id": "b",
+     "text": "Doze recipientes de ouro cheios de incenso"
+    },
+    {
+     "id": "c",
+     "text": "o total de ouro dos recipientes era de cento e vinte siclos."
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "a",
+    "c"
+   ],
+   "evidenceSpan": "cada um pesando dez siclos",
+   "feedbackCorrect": "Recipientes, peso de cada um, total.",
+   "feedbackWrong": {
+    "default": "O total vem depois do peso de cada um."
+   },
+   "hint": "Pense na conta de doze vezes dez.",
+   "learningObjective": "Reconhecer a sequência do texto (7:86).",
+   "evidence": [
+    "Números 7:86"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Números 10:31, Moisés pede que Hobabe fique porque precisava de alguém para levar a arca.",
+   "verseRef": "Números 10:31",
+   "correctOptionId": "false",
+   "evidenceSpan": "será nosso guia",
+   "feedbackCorrect": "Hobabe seria guia no deserto, não carregador da arca.",
+   "feedbackWrong": {
+    "true": "O verso fala de guia."
+   },
+   "hint": "Veja o papel que Moisés dá a Hobabe.",
+   "learningObjective": "Julgar uma afirmação pelo texto (10:31).",
+   "evidence": [
+    "Números 10:31"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Números 10:35, toque a palavra que marca o momento do clamor de Moisés.",
+   "verseRef": "Números 10:35",
+   "options": [
+    {
+     "id": "a",
+     "text": "teus"
+    },
+    {
+     "id": "b",
+     "text": "diante"
+    },
+    {
+     "id": "c",
+     "text": "Quando"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "Quando a arca partia",
+   "feedbackCorrect": "\"Quando\" liga a partida da arca ao clamor.",
+   "feedbackWrong": {
+    "a": "\"Teus\" fala dos inimigos de Deus.",
+    "b": "\"Diante\" diz onde fogem."
+   },
+   "hint": "Procure a palavra que fala da hora da partida.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (10:35).",
+   "evidence": [
+    "Números 10:35"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Em Números 8:11, para que os levitas eram apresentados como oferta movida?",
+   "verseRef": "Números 8:11",
+   "options": [
+    {
+     "id": "a",
+     "text": "Para serem sacrificados no altar"
+    },
+    {
+     "id": "b",
+     "text": "Para servir ao Senhor em nome do povo"
+    },
+    {
+     "id": "c",
+     "text": "Para substituir Arão no sacerdócio"
+    },
+    {
+     "id": "d",
+     "text": "Para guardar o povo na guerra"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "eles serão para o serviço do Senhor",
+   "feedbackCorrect": "A oferta viva é para o serviço.",
+   "feedbackWrong": {
+    "a": "Eles vivem para servir.",
+    "c": "Arão continua sacerdote.",
+    "d": "Não há guerra aqui."
+   },
+   "hint": "Veja o fim da apresentação no verso 11.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (8:11).",
+   "evidence": [
+    "Números 8:11"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Números 9:7–8?",
+   "verseRef": "Números 9:7–8",
+   "options": [
+    {
+     "id": "a",
+     "text": "Moisés espera ouvir o Senhor"
+    },
+    {
+     "id": "b",
+     "text": "Os impuros expõem o problema a Moisés"
+    },
+    {
+     "id": "c",
+     "text": "Perguntam por que ficariam de fora"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "c",
+    "a"
+   ],
+   "evidenceSpan": "eu ouvirei o que o Senhor vos ordenará",
+   "feedbackCorrect": "Problema, pergunta, espera.",
+   "feedbackWrong": {
+    "default": "A espera responde à pergunta."
+   },
+   "hint": "Pense no que Moisés faz com a dúvida.",
+   "learningObjective": "Reconhecer a sequência do texto (9:7–8).",
+   "evidence": [
+    "Números 9:7–8"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Números 7:88: \"esta é a oferta para a consagração do altar, após ter sido ___.\"",
+   "verseRef": "Números 7:88",
+   "options": [
+    {
+     "id": "a",
+     "text": "vendido"
+    },
+    {
+     "id": "b",
+     "text": "ungido"
+    },
+    {
+     "id": "c",
+     "text": "quebrado"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "após ter sido ungido",
+   "feedbackCorrect": "O altar ungido recebia as ofertas.",
+   "feedbackWrong": {
+    "a": "O altar não foi vendido.",
+    "c": "Quebrado não combina com consagração."
+   },
+   "hint": "Ligue ao dia da dádiva citado no verso 84.",
+   "learningObjective": "Lembrar a palavra exata do versículo (7:88).",
+   "evidence": [
+    "Números 7:88"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Números 9:2 a 1 Coríntios 5:7?",
+   "verseRef": "Números 9:2",
+   "passageA": {
+    "ref": "Números 9:2",
+    "text": "celebrarão a Páscoa em seu tempo apropriado"
+   },
+   "passageB": {
+    "ref": "1 Coríntios 5:7"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "A Páscoa acaba no Egito"
+    },
+    {
+     "id": "b",
+     "text": "Festa sem sacrifício algum"
+    },
+    {
+     "id": "c",
+     "text": "Cristo é a nossa Páscoa"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "celebrarão a Páscoa",
+   "feedbackCorrect": "Paulo vê Cristo como o cordeiro pascal.",
+   "feedbackWrong": {
+    "a": "A Páscoa aponta para Cristo.",
+    "b": "Paulo fala de sacrifício."
+   },
+   "hint": "Veja como Paulo chama Cristo.",
+   "learningObjective": "Ligar o versículo ao seu contexto (9:2).",
+   "evidence": [
+    "Números 9:2",
+    "1 Coríntios 5:7"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Números 10:32, toque a palavra que põe a condição para Hobabe receber o bem.",
+   "verseRef": "Números 10:32",
+   "options": [
+    {
+     "id": "a",
+     "text": "se"
+    },
+    {
+     "id": "b",
+     "text": "mesmo"
+    },
+    {
+     "id": "c",
+     "text": "bem"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "E se você vier conosco",
+   "feedbackCorrect": "\"Se\" condiciona a bênção à vinda de Hobabe.",
+   "feedbackWrong": {
+    "b": "\"Mesmo\" compara os bens.",
+    "c": "\"Bem\" é o que ele receberia."
+   },
+   "hint": "Procure a palavra que abre a condição.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (10:32).",
+   "evidence": [
+    "Números 10:32"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Números 8:6–7?",
+   "verseRef": "Números 8:6–7",
+   "options": [
+    {
+     "id": "a",
+     "text": "Moisés recebe a ordem de purificá-los"
+    },
+    {
+     "id": "b",
+     "text": "Deus manda separar os levitas do povo"
+    },
+    {
+     "id": "c",
+     "text": "O rito usa água, navalha e vestes lavadas"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "a",
+    "c"
+   ],
+   "evidenceSpan": "Assim você os purificará",
+   "feedbackCorrect": "Separação, ordem, rito.",
+   "feedbackWrong": {
+    "default": "O rito detalha a ordem."
+   },
+   "hint": "Pense no que precisa ser dito antes do como.",
+   "learningObjective": "Reconhecer a sequência do texto (8:6–7).",
+   "evidence": [
+    "Números 8:6–7"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Números 8:10–11, ao impor as mãos, o povo mostra que os levitas são oferecidos em seu nome.",
+   "verseRef": "Números 8:10–11",
+   "correctOptionId": "true",
+   "evidenceSpan": "da parte dos filhos de Israel",
+   "feedbackCorrect": "Os levitas são oferta do povo ao Senhor.",
+   "feedbackWrong": {
+    "false": "O verso diz \"da parte dos filhos de Israel\"."
+   },
+   "hint": "Veja de parte de quem Arão apresenta os levitas.",
+   "learningObjective": "Julgar uma afirmação pelo texto (8:10–11).",
+   "evidence": [
+    "Números 8:10–11"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Números 7:89, toque de onde a voz de Deus falava.",
+   "verseRef": "Números 7:89",
+   "options": [
+    {
+     "id": "a",
+     "text": "tenda"
+    },
+    {
+     "id": "b",
+     "text": "congregação"
+    },
+    {
+     "id": "c",
+     "text": "propiciatório"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "de cima do propiciatório",
+   "feedbackCorrect": "A voz vinha de cima do propiciatório.",
+   "feedbackWrong": {
+    "a": "Na tenda Moisés entrava.",
+    "b": "\"Congregação\" nomeia a tenda."
+   },
+   "hint": "Veja o que fica sobre a arca.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (7:89).",
+   "evidence": [
+    "Números 7:89"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura Números 9:8 sustenta?",
+   "verseRef": "Números 9:8",
+   "options": [
+    {
+     "id": "a",
+     "text": "Moisés resolve a dúvida por conta própria"
+    },
+    {
+     "id": "b",
+     "text": "Os impuros ficam sem resposta para sempre"
+    },
+    {
+     "id": "c",
+     "text": "Arão decide no lugar de Moisés"
+    },
+    {
+     "id": "d",
+     "text": "Diante de um caso novo, Moisés busca o Senhor"
+    }
+   ],
+   "correctOptionId": "d",
+   "evidenceSpan": "eu ouvirei o que o Senhor vos ordenará",
+   "feedbackCorrect": "O líder leva a dúvida a Deus.",
+   "feedbackWrong": {
+    "a": "Moisés espera o Senhor.",
+    "b": "Ele promete ouvir.",
+    "c": "Arão não decide."
+   },
+   "hint": "Veja de quem vem a resposta.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (9:8).",
+   "evidence": [
+    "Números 9:8"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de Números 10:35–36?",
+   "verseRef": "Números 10:35–36",
+   "options": [
+    {
+     "id": "a",
+     "text": "A arca parte e Moisés clama ao Senhor"
+    },
+    {
+     "id": "b",
+     "text": "Na parada, o Senhor volta ao povo"
+    },
+    {
+     "id": "c",
+     "text": "Os inimigos fogem diante dele"
+    }
+   ],
+   "correctOrder": [
+    "a",
+    "c",
+    "b"
+   ],
+   "evidenceSpan": "Volta, ó SENHOR",
+   "feedbackCorrect": "Partida, vitória, presença.",
+   "feedbackWrong": {
+    "default": "A presença fecha a jornada do dia."
+   },
+   "hint": "Pense no que Moisés pede ao parar.",
+   "learningObjective": "Reconhecer a sequência do texto (10:35–36).",
+   "evidence": [
+    "Números 10:35–36"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Números 8:14: \"Separarás os levitas do meio dos filhos de Israel, e os levitas serão para ___.\"",
+   "verseRef": "Números 8:14",
+   "options": [
+    {
+     "id": "a",
+     "text": "mim"
+    },
+    {
+     "id": "b",
+     "text": "si"
+    },
+    {
+     "id": "c",
+     "text": "eles"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "serão para mim",
+   "feedbackCorrect": "Os levitas pertencem ao Senhor.",
+   "feedbackWrong": {
+    "b": "Eles não são donos de si.",
+    "c": "Não são do povo."
+   },
+   "hint": "Repare em quem fala a Moisés nessa ordem.",
+   "learningObjective": "Lembrar a palavra exata do versículo (8:14).",
+   "evidence": [
+    "Números 8:14"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Números 10:33 a Hebreus 4:9?",
+   "verseRef": "Números 10:33",
+   "passageA": {
+    "ref": "Números 10:33",
+    "text": "em busca de um lugar de descanso"
+   },
+   "passageB": {
+    "ref": "Hebreus 4:9"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Descanso já completo no deserto"
+    },
+    {
+     "id": "b",
+     "text": "Repouso que resta ao povo"
+    },
+    {
+     "id": "c",
+     "text": "Repouso só dos levitas"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "um lugar de descanso",
+   "feedbackCorrect": "Hebreus vê o descanso final do povo.",
+   "feedbackWrong": {
+    "a": "Ainda resta.",
+    "c": "É para todo o povo."
+   },
+   "hint": "Veja o que Hebreus diz que ainda resta.",
+   "learningObjective": "Ligar o versículo ao seu contexto (10:33).",
+   "evidence": [
+    "Números 10:33",
+    "Hebreus 4:9"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Números 9:5, toque a expressão que mostra a obediência do povo.",
+   "verseRef": "Números 9:5",
+   "options": [
+    {
+     "id": "a",
+     "text": "assim procederam"
+    },
+    {
+     "id": "b",
+     "text": "deserto do Sinai"
+    },
+    {
+     "id": "c",
+     "text": "primeiro mês"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "assim procederam os filhos de Israel",
+   "feedbackCorrect": "O povo fez como o Senhor ordenara.",
+   "feedbackWrong": {
+    "b": "Deserto do Sinai é o lugar.",
+    "c": "Primeiro mês é a data."
+   },
+   "hint": "Veja como o povo responde à ordem dada a Moisés.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (9:5).",
+   "evidence": [
+    "Números 9:5"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de Números 8:12–13?",
+   "verseRef": "Números 8:12–13",
+   "options": [
+    {
+     "id": "a",
+     "text": "Eles são oferecidos como oferta movida"
+    },
+    {
+     "id": "b",
+     "text": "Os levitas põem as mãos nos novilhos"
+    },
+    {
+     "id": "c",
+     "text": "Os sacrifícios fazem expiação por eles"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "c",
+    "a"
+   ],
+   "evidenceSpan": "como oferta movida ao Senhor",
+   "feedbackCorrect": "Mãos, expiação, oferta.",
+   "feedbackWrong": {
+    "default": "Só purificados eles são oferecidos."
+   },
+   "hint": "Pense no que precisa acontecer antes da oferta.",
+   "learningObjective": "Reconhecer a sequência do texto (8:12–13).",
+   "evidence": [
+    "Números 8:12–13"
+   ]
+  }
+ ]
 }

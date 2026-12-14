@@ -1,712 +1,702 @@
 {
-  "study": {
-    "passageRef": "Deuteronômio 34:1–6",
-    "passages": [
-      {
-        "ref": "Deuteronômio 34:1–6"
-      },
-      {
-        "ref": "Deuteronômio 34:7"
-      }
-    ],
-    "context": "Cena de A terra vista de longe: o Senhor instrui Israel sobre culto, pureza e vida santa.",
-    "keyword": "Senhor",
-    "keywordGloss": "Nome ou título central neste trecho.",
-    "focusQuestion": "O que esta cena pede de você diante de Deus?",
-    "reflectionPrompts": [
-      "A terra vista de longe",
-      "Fidelidade",
-      "Decisão"
-    ],
-    "facts": [
-      {
-        "text": "Então.",
-        "evidenceRef": "Deuteronômio 34:1",
-        "evidenceSpan": "Então"
-      },
-      {
-        "text": "E.",
-        "evidenceRef": "Deuteronômio 34:2",
-        "evidenceSpan": "E"
-      },
-      {
-        "text": "E o Neguebe e a região do vale.",
-        "evidenceRef": "Deuteronômio 34:3",
-        "evidenceSpan": "E o Neguebe e a região do vale"
-      },
-      {
-        "text": "Disse.",
-        "evidenceRef": "Deuteronômio 34:4",
-        "evidenceSpan": "Disse"
-      },
-      {
-        "text": "Assim.",
-        "evidenceRef": "Deuteronômio 34:5",
-        "evidenceSpan": "Assim"
-      },
-      {
-        "text": "E.",
-        "evidenceRef": "Deuteronômio 34:6",
-        "evidenceSpan": "E"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "Senhor",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "Moisés",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "terra",
-        "gloss": "Nome ou título central neste trecho."
-      }
-    ],
-    "structure": [
-      {
-        "label": "Então moisés subiu das campinas",
-        "evidenceRef": "Deuteronômio 34:1"
-      },
-      {
-        "label": "E toda a região de naftali",
-        "evidenceRef": "Deuteronômio 34:2"
-      },
-      {
-        "label": "E o neguebe e a região",
-        "evidenceRef": "Deuteronômio 34:3"
-      },
-      {
-        "label": "Disse lhe o senhor esta é",
-        "evidenceRef": "Deuteronômio 34:4"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "resultado",
-        "text": "O texto liga as partes com \"Então\".",
-        "marker": "Então",
-        "evidenceRef": "Deuteronômio 34:1"
-      },
-      {
-        "kind": "contraste",
-        "text": "O texto liga as partes com \"porém\".",
-        "marker": "porém",
-        "evidenceRef": "Deuteronômio 34:4"
-      },
-      {
-        "kind": "contraste",
-        "text": "O texto liga as partes com \"nem\".",
-        "marker": "nem",
-        "evidenceRef": "Deuteronômio 34:7"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "Romanos 10:6–8",
-        "bridge": "A palavra está perto"
-      },
-      {
-        "ref": "Salmos 119:11",
-        "bridge": "Palavra no coração"
-      },
-      {
-        "ref": "Atos 3:22",
-        "bridge": "Profeta como Moisés"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O culto é só formalidade; o Senhor não se importa com o detalhe.",
-        "why": "O texto detalha oferta, sangue e altar com precisão."
-      },
-      {
-        "text": "Qualquer animal ou gesto serve, mesmo contra a regra do texto.",
-        "why": "Há exigências claras: sem defeito, lugar e rito definidos."
-      },
-      {
-        "text": "Santidade é só sentimento, sem distinção prática.",
-        "why": "O texto exige distinguir limpo e imundo, santo e profano."
-      }
-    ],
-    "centralInsight": "Moisés vê a promessa cumprida à vista, mesmo sem entrar nela.",
-    "anchorQuestion": "O que Deuteronômio 34:1 destaca neste trecho?"
+ "study": {
+  "passageRef": "Deuteronômio 34:1–4",
+  "passages": [
+   {
+    "ref": "Deuteronômio 34:1–4"
+   },
+   {
+    "ref": "Deuteronômio 34:5–7"
+   }
+  ],
+  "context": "No fim, Moisés sobe ao Nebo e Deus lhe mostra toda a terra jurada aos pais. Ele a vê, mas não entra; morre em Moabe, ainda com vigor, e Deus mesmo o sepulta.",
+  "keyword": "juramento",
+  "keywordGloss": "A promessa firme feita aos pais.",
+  "focusQuestion": "Que promessa de Deus você vê de longe, mesmo sem tocar ainda?",
+  "reflectionPrompts": [
+   "A terra mostrada",
+   "Ver sem entrar",
+   "O fim do servo"
+  ],
+  "facts": [
+   {
+    "text": "Moisés subiu ao Nebo.",
+    "evidenceRef": "Deuteronômio 34:1",
+    "evidenceSpan": "ao monte Nebo"
+   },
+   {
+    "text": "Deus o faz ver a terra.",
+    "evidenceRef": "Deuteronômio 34:4",
+    "evidenceSpan": "eu te faço vê-la"
+   },
+   {
+    "text": "Ninguém sabe onde está a sepultura.",
+    "evidenceRef": "Deuteronômio 34:6",
+    "evidenceSpan": "ninguém sabe onde se encontra a sua sepultura"
+   },
+   {
+    "text": "Seus olhos não se escureceram.",
+    "evidenceRef": "Deuteronômio 34:7",
+    "evidenceSpan": "seus olhos não se escureceram"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "Nebo",
+    "gloss": "Monte em Moabe."
+   },
+   {
+    "term": "Pisga",
+    "gloss": "Cume do Nebo."
+   },
+   {
+    "term": "sepultura",
+    "gloss": "Túmulo."
+   }
+  ],
+  "structure": [
+   {
+    "label": "A subida e a vista",
+    "evidenceRef": "Deuteronômio 34:1–3"
+   },
+   {
+    "label": "A promessa e o limite",
+    "evidenceRef": "Deuteronômio 34:4"
+   },
+   {
+    "label": "Morte e sepultura",
+    "evidenceRef": "Deuteronômio 34:5–6"
+   },
+   {
+    "label": "Vigor até o fim",
+    "evidenceRef": "Deuteronômio 34:7"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "contraste",
+    "text": "Ele vê a terra, porém não entra.",
+    "marker": "porém",
+    "evidenceRef": "Deuteronômio 34:4"
+   },
+   {
+    "kind": "resultado",
+    "text": "Assim, morreu ali Moisés.",
+    "marker": "Assim",
+    "evidenceRef": "Deuteronômio 34:5"
+   },
+   {
+    "kind": "contraste",
+    "text": "Morre, mas sem perder o vigor.",
+    "marker": "nem",
+    "evidenceRef": "Deuteronômio 34:7"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "Hebreus 11:13",
+    "bridge": "Viram de longe as promessas"
+   },
+   {
+    "ref": "Números 20:12",
+    "bridge": "Não introduzireis esta congregação"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "Deus quebrou a promessa.",
+    "why": "\"à tua descendência a darei\" (34:4)."
+   },
+   {
+    "text": "Moisés morreu fraco.",
+    "why": "\"nem seu vigor se abateu\" (34:7)."
+   },
+   {
+    "text": "O túmulo virou santuário.",
+    "why": "\"ninguém sabe onde\" (34:6)."
+   }
+  ],
+  "centralInsight": "Moisés vê a promessa cumprida à vista, mesmo sem entrar nela.",
+  "anchorQuestion": "O que significa ver a promessa sem entrar nela?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Deuteronômio 34:1, foi o próprio Senhor quem mostrou a terra a Moisés.",
+   "verseRef": "Deuteronômio 34:1",
+   "correctOptionId": "true",
+   "evidenceSpan": "o Senhor lhe mostrou toda a terra",
+   "feedbackCorrect": "Deus mostra.",
+   "feedbackWrong": {
+    "false": "O verso diz isso."
+   },
+   "hint": "Veja quem mostra a terra.",
+   "learningObjective": "Julgar uma afirmação pelo texto (34:1).",
+   "evidence": [
+    "Deuteronômio 34:1"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Deuteronômio 34:3, toque a cidade do vale ligada às palmeiras.",
+   "verseRef": "Deuteronômio 34:3",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Em Deuteronômio 34:1, o texto inclui Então.",
-      "verseRef": "Deuteronômio 34:1",
-      "correctOptionId": "true",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Deuteronômio 34:1 afirma.",
-      "evidence": [
-        "Deuteronômio 34:1"
-      ]
+     "id": "a",
+     "text": "Zoar"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Deuteronômio 34:1, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Deuteronômio 34:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Então"
-        },
-        {
-          "id": "b",
-          "text": "Moisés"
-        },
-        {
-          "id": "c",
-          "text": "subiu"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo destaca Então.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Deuteronômio 34:1"
-      ]
+     "id": "b",
+     "text": "Neguebe"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Deuteronômio 34:3, o que o texto apresenta com clareza.",
-      "verseRef": "Deuteronômio 34:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "E"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total sem nenhuma fala"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer personagem"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de agir no relato"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Deuteronômio 34:3"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Deuteronômio 34:2 na ordem do texto.",
-      "verseRef": "Deuteronômio 34:2",
-      "options": [
-        {
-          "id": "a",
-          "text": "E toda a região"
-        },
-        {
-          "id": "b",
-          "text": "de Naftali"
-        },
-        {
-          "id": "c",
-          "text": "de Efraim e Manassés"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "E toda a região",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Deuteronômio 34:2"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Deuteronômio 34:4, complete a palavra que o texto usa com peso.",
-      "verseRef": "Deuteronômio 34:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "Disse"
-        },
-        {
-          "id": "b",
-          "text": "Então"
-        },
-        {
-          "id": "c",
-          "text": "Moisés"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Disse",
-      "feedbackCorrect": "A palavra do versículo é Disse.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Deuteronômio 34:4"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Deuteronômio 34:1 comunica que se liga a este contexto.",
-      "verseRef": "Deuteronômio 34:1",
-      "passageA": {
-        "ref": "Deuteronômio 34:1"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Cena de A terra vista de longe: o Senhor instrui Israel sobre culto, pureza e vida santa."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Relato ligado ao contexto"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo conversa com o contexto da cena.",
-      "feedbackWrong": {
-        "b": "O texto chama a enfrentar, não a fugir.",
-        "c": "O texto fala no meio da história, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Deuteronômio 34:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Deuteronômio 34:1, a palavra Então liga ideias no fluxo do texto.",
-      "verseRef": "Deuteronômio 34:1",
-      "correctOptionId": "true",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Deuteronômio 34:1 afirma.",
-      "evidence": [
-        "Deuteronômio 34:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Deuteronômio 34:1, toque a palavra que marca a relação no texto.",
-      "verseRef": "Deuteronômio 34:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Moisés"
-        },
-        {
-          "id": "b",
-          "text": "Então"
-        },
-        {
-          "id": "c",
-          "text": "subiu"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Moisés",
-      "feedbackCorrect": "O versículo destaca Moisés.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Deuteronômio 34:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Segundo Deuteronômio 34:4, o que o texto apresenta com clareza.",
-      "verseRef": "Deuteronômio 34:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto afirma que disse-lhe o Senhor: Esta é a terra que, sob juramento, prometi"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Disse",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Deuteronômio 34:4"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Como avança o movimento desta cena.",
-      "verseRef": "Deuteronômio 34:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Então moisés subiu das campinas"
-        },
-        {
-          "id": "b",
-          "text": "E toda a região de naftali"
-        },
-        {
-          "id": "c",
-          "text": "E o neguebe e a região"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "Os movimentos seguem a ordem do texto.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do texto.",
-      "evidence": [
-        "Deuteronômio 34:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Deuteronômio 34:3, complete a palavra que o texto usa com peso.",
-      "verseRef": "Deuteronômio 34:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "Neguebe"
-        },
-        {
-          "id": "b",
-          "text": "Então"
-        },
-        {
-          "id": "c",
-          "text": "Moisés"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Neguebe",
-      "feedbackCorrect": "A palavra do versículo é Neguebe.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Deuteronômio 34:3"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Deuteronômio 34:1 a Romanos 10:6–8.",
-      "verseRef": "Deuteronômio 34:1",
-      "passageA": {
-        "ref": "Deuteronômio 34:1"
-      },
-      "passageB": {
-        "ref": "Romanos 10:6–8"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "A palavra está perto"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Deuteronômio 34:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "O texto permite concluir que Deus está ausente e indiferente.",
-      "verseRef": "Deuteronômio 34:7",
-      "correctOptionId": "false",
-      "evidenceSpan": "Moisés",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Deuteronômio 34:7 afirma.",
-      "evidence": [
-        "Deuteronômio 34:7"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Deuteronômio 34:6, toque o trecho que sustenta a leitura do texto.",
-      "verseRef": "Deuteronômio 34:6",
-      "options": [
-        {
-          "id": "a",
-          "text": "sepultou"
-        },
-        {
-          "id": "b",
-          "text": "vale"
-        },
-        {
-          "id": "c",
-          "text": "terra"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "sepultou",
-      "feedbackCorrect": "O versículo destaca sepultou.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Deuteronômio 34:6"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Segundo Deuteronômio 34:5, o que o texto apresenta com clareza.",
-      "verseRef": "Deuteronômio 34:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "O trecho registra o que o Senhor fala e faz"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Assim",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Deuteronômio 34:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência mostra a lógica do texto.",
-      "verseRef": "Deuteronômio 34:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "A cena apresenta a situação"
-        },
-        {
-          "id": "b",
-          "text": "Alguém age ou decide no relato"
-        },
-        {
-          "id": "c",
-          "text": "O trecho chega ao desfecho"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "A lógica vai da situação ao desfecho.",
-      "feedbackWrong": {
-        "default": "Comece pela situação do relato."
-      },
-      "hint": "Da situação ao desfecho.",
-      "learningObjective": "Ver o encadeamento do texto.",
-      "evidence": [
-        "Deuteronômio 34:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Deuteronômio 34:5, complete a palavra que o texto usa com peso.",
-      "verseRef": "Deuteronômio 34:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "Assim"
-        },
-        {
-          "id": "b",
-          "text": "Então"
-        },
-        {
-          "id": "c",
-          "text": "Moisés"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Assim",
-      "feedbackCorrect": "A palavra do versículo é Assim.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Deuteronômio 34:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Deuteronômio 34:1 a Salmos 119:11.",
-      "verseRef": "Deuteronômio 34:1",
-      "passageA": {
-        "ref": "Deuteronômio 34:1"
-      },
-      "passageB": {
-        "ref": "Salmos 119:11"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Palavra no coração"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Deuteronômio 34:1"
-      ]
+     "id": "c",
+     "text": "Jericó"
     }
-  ]
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "vale de Jericó",
+   "feedbackCorrect": "Jericó é a cidade das palmeiras.",
+   "feedbackWrong": {
+    "a": "Zoar é o limite.",
+    "b": "Neguebe é região."
+   },
+   "hint": "Pense na cidade que Moisés via de frente em 34:1.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (34:3).",
+   "evidence": [
+    "Deuteronômio 34:3"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Deuteronômio 34:7, que idade Moisés tinha ao morrer?",
+   "verseRef": "Deuteronômio 34:7",
+   "options": [
+    {
+     "id": "a",
+     "text": "Oitenta anos"
+    },
+    {
+     "id": "b",
+     "text": "Cento e dez anos"
+    },
+    {
+     "id": "c",
+     "text": "Noventa anos"
+    },
+    {
+     "id": "d",
+     "text": "Cento e vinte anos"
+    }
+   ],
+   "correctOptionId": "d",
+   "evidenceSpan": "cento e vinte anos",
+   "feedbackCorrect": "Uma vida longa.",
+   "feedbackWrong": {
+    "a": "Oitenta não.",
+    "b": "Cento e dez não.",
+    "c": "Noventa não."
+   },
+   "hint": "Veja o número do verso.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (34:7).",
+   "evidence": [
+    "Deuteronômio 34:7"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Deuteronômio 34:3 na ordem do texto.",
+   "verseRef": "Deuteronômio 34:3",
+   "options": [
+    {
+     "id": "a",
+     "text": "a cidade das palmeiras até Zoar."
+    },
+    {
+     "id": "b",
+     "text": "e a região do vale de Jericó"
+    },
+    {
+     "id": "c",
+     "text": "E o Neguebe"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "b",
+    "a"
+   ],
+   "evidenceSpan": "a cidade das palmeiras",
+   "feedbackCorrect": "Neguebe, vale e Zoar.",
+   "feedbackWrong": {
+    "default": "Zoar fecha."
+   },
+   "hint": "Pense na vista que desce ao sul.",
+   "learningObjective": "Reconhecer a sequência do texto (34:3).",
+   "evidence": [
+    "Deuteronômio 34:3"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Deuteronômio 34:6: \"E o sepultou em um vale, na terra de Moabe, defronte de Bete-Peor; e até hoje ninguém sabe onde se encontra a sua ___.\"",
+   "verseRef": "Deuteronômio 34:6",
+   "options": [
+    {
+     "id": "a",
+     "text": "herança"
+    },
+    {
+     "id": "b",
+     "text": "sepultura"
+    },
+    {
+     "id": "c",
+     "text": "cidade"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "a sua sepultura",
+   "feedbackCorrect": "O lugar ficou oculto.",
+   "feedbackWrong": {
+    "a": "Herança não se \"encontra\" assim.",
+    "c": "Cidade não cabe."
+   },
+   "hint": "Pense no que se faz com quem morre, em 34:5–6.",
+   "learningObjective": "Lembrar a palavra exata do versículo (34:6).",
+   "evidence": [
+    "Deuteronômio 34:6"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Deuteronômio 34:5 mostra?",
+   "verseRef": "Deuteronômio 34:5",
+   "passageA": {
+    "ref": "Deuteronômio 34:5"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "Deus disse que Moisés não entraria na terra."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Moisés entra escondido na terra"
+    },
+    {
+     "id": "b",
+     "text": "Moisés volta ao Egito"
+    },
+    {
+     "id": "c",
+     "text": "Moisés morre ali em Moabe"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "morreu ali Moisés",
+   "feedbackCorrect": "A palavra se cumpre.",
+   "feedbackWrong": {
+    "a": "Ele não entra.",
+    "b": "Não volta."
+   },
+   "hint": "Veja onde Moisés morre.",
+   "learningObjective": "Ligar o versículo ao seu contexto (34:5).",
+   "evidence": [
+    "Deuteronômio 34:5"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Deuteronômio 34:7, Moisés não morreu por estar fraco ou cego.",
+   "verseRef": "Deuteronômio 34:7",
+   "correctOptionId": "true",
+   "evidenceSpan": "seus olhos não se escureceram",
+   "feedbackCorrect": "Ele estava forte.",
+   "feedbackWrong": {
+    "false": "O verso diz isso."
+   },
+   "hint": "Veja como estavam os olhos e o vigor.",
+   "learningObjective": "Julgar uma afirmação pelo texto (34:7).",
+   "evidence": [
+    "Deuteronômio 34:7"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Deuteronômio 34:5, toque o título dado a Moisés na sua morte.",
+   "verseRef": "Deuteronômio 34:5",
+   "options": [
+    {
+     "id": "a",
+     "text": "palavra"
+    },
+    {
+     "id": "b",
+     "text": "servo"
+    },
+    {
+     "id": "c",
+     "text": "terra"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "Moisés, servo do Senhor",
+   "feedbackCorrect": "Moisés morre como servo.",
+   "feedbackWrong": {
+    "a": "Palavra é do Senhor.",
+    "c": "Terra é Moabe."
+   },
+   "hint": "Pense em como Deus via o seu líder.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (34:5).",
+   "evidence": [
+    "Deuteronômio 34:5"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Em Deuteronômio 34:4, o que Deus permite a Moisés?",
+   "verseRef": "Deuteronômio 34:4",
+   "options": [
+    {
+     "id": "a",
+     "text": "Entrar e morar um ano na terra"
+    },
+    {
+     "id": "b",
+     "text": "Escolher quem herdaria a terra"
+    },
+    {
+     "id": "c",
+     "text": "Conquistar Jericó com Josué"
+    },
+    {
+     "id": "d",
+     "text": "Ver a terra com os próprios olhos"
+    }
+   ],
+   "correctOptionId": "d",
+   "evidenceSpan": "eu te faço vê-la",
+   "feedbackCorrect": "Ele vê, não entra.",
+   "feedbackWrong": {
+    "a": "Não entra.",
+    "b": "Não escolhe.",
+    "c": "Não conquista."
+   },
+   "hint": "Veja o que Deus faz Moisés fazer.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (34:4).",
+   "evidence": [
+    "Deuteronômio 34:4"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Deuteronômio 34:5–6?",
+   "verseRef": "Deuteronômio 34:5–6",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ninguém sabe onde está o túmulo"
+    },
+    {
+     "id": "b",
+     "text": "Moisés morre em Moabe"
+    },
+    {
+     "id": "c",
+     "text": "É sepultado num vale"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "c",
+    "a"
+   ],
+   "evidenceSpan": "ninguém sabe",
+   "feedbackCorrect": "Morte, enterro e mistério.",
+   "feedbackWrong": {
+    "default": "O mistério fecha."
+   },
+   "hint": "Pense no fim discreto do grande líder.",
+   "learningObjective": "Reconhecer a sequência do texto (34:5–6).",
+   "evidence": [
+    "Deuteronômio 34:5–6"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Deuteronômio 34:4: \"Disse-lhe o Senhor: Esta é a terra que, sob ___, prometi a Abraão, a Isaque e a Jacó, dizendo: à tua descendência a darei; eu te faço vê-la com os teus próprios olhos; porém não irás para lá.\"",
+   "verseRef": "Deuteronômio 34:4",
+   "options": [
+    {
+     "id": "a",
+     "text": "juramento"
+    },
+    {
+     "id": "b",
+     "text": "protesto"
+    },
+    {
+     "id": "c",
+     "text": "ameaça"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "sob juramento",
+   "feedbackCorrect": "A promessa é firme.",
+   "feedbackWrong": {
+    "b": "Protesto não promete.",
+    "c": "Ameaça não."
+   },
+   "hint": "Pense na firmeza da promessa aos patriarcas.",
+   "learningObjective": "Lembrar a palavra exata do versículo (34:4).",
+   "evidence": [
+    "Deuteronômio 34:4"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Deuteronômio 34:4 a Hebreus 11:13?",
+   "verseRef": "Deuteronômio 34:4",
+   "passageA": {
+    "ref": "Deuteronômio 34:4",
+    "text": "eu te faço vê-la com os teus próprios olhos"
+   },
+   "passageB": {
+    "ref": "Hebreus 11:13"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Viram as promessas de longe"
+    },
+    {
+     "id": "b",
+     "text": "Receberam tudo o que esperavam"
+    },
+    {
+     "id": "c",
+     "text": "Esqueceram as promessas"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "te faço vê-la",
+   "feedbackCorrect": "Hebreus fala da fé que vê de longe.",
+   "feedbackWrong": {
+    "b": "Não receberam ainda.",
+    "c": "Não esqueceram."
+   },
+   "hint": "Veja o que Hebreus diz dos pais.",
+   "learningObjective": "Ligar o versículo ao seu contexto (34:4).",
+   "evidence": [
+    "Deuteronômio 34:4",
+    "Hebreus 11:13"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Deuteronômio 34:4, Deus quebra a promessa feita a Abraão ao barrar Moisés.",
+   "verseRef": "Deuteronômio 34:4",
+   "correctOptionId": "false",
+   "evidenceSpan": "à tua descendência a darei",
+   "feedbackCorrect": "A promessa era à descendência.",
+   "feedbackWrong": {
+    "true": "Ela se cumpre."
+   },
+   "hint": "Veja para quem a terra foi prometida.",
+   "learningObjective": "Julgar uma afirmação pelo texto (34:4).",
+   "evidence": [
+    "Deuteronômio 34:4"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Deuteronômio 34:1, toque o monte de onde Moisés viu a terra.",
+   "verseRef": "Deuteronômio 34:1",
+   "options": [
+    {
+     "id": "a",
+     "text": "Gileade"
+    },
+    {
+     "id": "b",
+     "text": "Nebo"
+    },
+    {
+     "id": "c",
+     "text": "Moabe"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "ao monte Nebo",
+   "feedbackCorrect": "O Nebo é o mirante.",
+   "feedbackWrong": {
+    "a": "Gileade é vista.",
+    "c": "Moabe é a região."
+   },
+   "hint": "Pense no alto de onde se via Jericó.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (34:1).",
+   "evidence": [
+    "Deuteronômio 34:1"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura Deuteronômio 34:6–7 sustenta?",
+   "verseRef": "Deuteronômio 34:6–7",
+   "options": [
+    {
+     "id": "a",
+     "text": "Moisés morreu cego e sem forças"
+    },
+    {
+     "id": "b",
+     "text": "O povo fez um grande túmulo"
+    },
+    {
+     "id": "c",
+     "text": "O fim de Moisés vem com vigor intacto"
+    },
+    {
+     "id": "d",
+     "text": "Moisés foi enterrado em Jericó"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "nem seu vigor se abateu",
+   "feedbackCorrect": "A morte vem pela palavra, não por fraqueza.",
+   "feedbackWrong": {
+    "a": "Ele via bem.",
+    "b": "Ninguém sabe o lugar.",
+    "d": "Foi em Moabe."
+   },
+   "hint": "Veja o vigor e o túmulo.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (34:6–7).",
+   "evidence": [
+    "Deuteronômio 34:6–7"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de Deuteronômio 34:4–5?",
+   "verseRef": "Deuteronômio 34:4–5",
+   "options": [
+    {
+     "id": "a",
+     "text": "Moisés morre segundo a palavra"
+    },
+    {
+     "id": "b",
+     "text": "Deus mostra a terra jurada"
+    },
+    {
+     "id": "c",
+     "text": "Diz que Moisés não entrará"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "c",
+    "a"
+   ],
+   "evidenceSpan": "de acordo com a palavra do Senhor",
+   "feedbackCorrect": "Promessa, limite e cumprimento.",
+   "feedbackWrong": {
+    "default": "O cumprimento fecha."
+   },
+   "hint": "Pense em como a palavra de Deus se cumpre.",
+   "learningObjective": "Reconhecer a sequência do texto (34:4–5).",
+   "evidence": [
+    "Deuteronômio 34:4–5"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Deuteronômio 34:1: \"Então, Moisés subiu das campinas de Moabe ao monte Nebo, ao cume de Pisga, que está em frente a Jericó; e o Senhor lhe ___ toda a terra, desde Gileade até Dã;\"",
+   "verseRef": "Deuteronômio 34:1",
+   "options": [
+    {
+     "id": "a",
+     "text": "negou"
+    },
+    {
+     "id": "b",
+     "text": "vendeu"
+    },
+    {
+     "id": "c",
+     "text": "mostrou"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "lhe mostrou toda a terra",
+   "feedbackCorrect": "Deus revela.",
+   "feedbackWrong": {
+    "a": "Negar contradiz 34:4.",
+    "b": "Vender não cabe."
+   },
+   "hint": "Pense no que Moisés recebe com os olhos.",
+   "learningObjective": "Lembrar a palavra exata do versículo (34:1).",
+   "evidence": [
+    "Deuteronômio 34:1"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Deuteronômio 34:4 a Números 20:12?",
+   "verseRef": "Deuteronômio 34:4",
+   "passageA": {
+    "ref": "Deuteronômio 34:4",
+    "text": "porém não irás para lá"
+   },
+   "passageB": {
+    "ref": "Números 20:12"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Moisés não honrou a Deus"
+    },
+    {
+     "id": "b",
+     "text": "Moisés estava velho demais"
+    },
+    {
+     "id": "c",
+     "text": "O povo não quis Moisés"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "não irás para lá",
+   "feedbackCorrect": "Números dá o motivo em Meribá.",
+   "feedbackWrong": {
+    "b": "Não foi idade.",
+    "c": "Foi Deus."
+   },
+   "hint": "Veja o motivo em Números.",
+   "learningObjective": "Ligar o versículo ao seu contexto (34:4).",
+   "evidence": [
+    "Deuteronômio 34:4",
+    "Números 20:12"
+   ]
+  }
+ ]
 }

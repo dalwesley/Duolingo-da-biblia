@@ -205,22 +205,22 @@
         },
         {
           "id": "b",
-          "text": "Todavia"
+          "text": "incenso"
         },
         {
           "id": "c",
-          "text": "foram"
+          "text": "povo"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
-      "evidenceSpan": "altos",
-      "feedbackCorrect": "Isso: \"altos\" é o que o versículo diz.",
+      "evidenceSpan": "os altos não foram removidos",
+      "feedbackCorrect": "Reforma parcial.",
       "feedbackWrong": {
-        "b": "\"Todavia\" está no versículo, mas não responde à pergunta.",
-        "c": "Essa opção não é o trecho pedido."
+        "b": "\"incenso\" era queimado.",
+        "c": "\"povo\" sacrificava."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Pense nos lugares de culto nas colinas.",
       "learningObjective": "Identificar os altos.",
       "evidence": [
         "2 Reis 14:4"
@@ -459,22 +459,22 @@
         },
         {
           "id": "b",
-          "text": "foram"
+          "text": "removidos"
         },
         {
           "id": "c",
-          "text": "removidos"
+          "text": "altos"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
-      "evidenceSpan": "pois",
-      "feedbackCorrect": "Isso: \"pois\" é o que o versículo diz.",
+      "evidenceSpan": "pois o povo ainda sacrificava",
+      "feedbackCorrect": "Causa.",
       "feedbackWrong": {
-        "b": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
+        "b": "\"removidos\" não foram.",
+        "c": "\"altos\" ficaram."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Pense no motivo de os altos ficarem.",
       "learningObjective": "Tocar o pois.",
       "evidence": [
         "2 Reis 14:4"
@@ -703,34 +703,34 @@
       "difficulty": "profundezas",
       "type": "find_in_text",
       "skill": "interpret",
-      "question": "Em 2 Reis 14:6, toque o termo que carrega a responsabilidade individual.",
-      "prompt": "Em 2 Reis 14:6, toque o termo que carrega a responsabilidade individual.",
-      "cue": "Em 2 Reis 14:6, toque o termo que carrega a responsabilidade individual.",
+      "question": "Em 2 Reis 14:6, toque a expressão que resume a responsabilidade individual.",
+      "prompt": "Em 2 Reis 14:6, toque a expressão que resume a responsabilidade individual.",
+      "cue": "Em 2 Reis 14:6, toque a expressão que resume a responsabilidade individual.",
       "verseRef": "2 Reis 14:6",
       "passageText": "Porém, os filhos dos assassinos não foram mortos, conforme está escrito no Livro da Lei de Moisés, no qual o SENHOR deu ordem, dizendo: \"Os pais não serão mortos por causa dos filhos, nem os filhos por causa dos pais; cada um será morto por seu próprio pecado.\"",
       "options": [
         {
           "id": "a",
-          "text": "filhos"
+          "text": "Moisés"
         },
         {
           "id": "b",
-          "text": "assassinos"
+          "text": "cada um"
         },
         {
           "id": "c",
-          "text": "foram"
+          "text": "assassinos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "filhos",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "cada um será morto por seu próprio pecado",
+      "feedbackCorrect": "Justiça.",
       "feedbackWrong": {
-        "b": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
+        "a": "\"Moisés\" escreveu a Lei.",
+        "c": "\"assassinos\" são os pais."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Pense no próprio pecado.",
       "learningObjective": "Tocar pecado.",
       "evidence": [
         "2 Reis 14:6"
@@ -751,7 +751,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Os altos mostram reforma completa"
+          "text": "Os altos que ficam mostram uma reforma completa em Judá"
         },
         {
           "id": "b",
@@ -759,11 +759,11 @@
         },
         {
           "id": "c",
-          "text": "O Senhor nega qualquer vitória a Amazias"
+          "text": "O Senhor nega qualquer vitória a Amazias por causa dos altos"
         },
         {
           "id": "d",
-          "text": "Amazias é fiel como Davi em tudo"
+          "text": "Amazias é fiel como Davi em tudo o que faz diante de Deus"
         }
       ],
       "correctOptionId": "b",

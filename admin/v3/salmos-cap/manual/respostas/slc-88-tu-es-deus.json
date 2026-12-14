@@ -1,712 +1,707 @@
 {
-  "study": {
-    "passageRef": "Salmos 90:1–6",
-    "passages": [
-      {
-        "ref": "Salmos 90:1–6"
-      },
-      {
-        "ref": "Salmos 90:7–12"
-      }
-    ],
-    "context": "Senhor, tu tens sido o nosso refúgio; mil anos aos teus olhos são como o dia de ontem. Ensina-nos a contar os nossos dias.",
-    "keyword": "Senhor",
-    "keywordGloss": "Palavra central neste trecho do salmo.",
-    "focusQuestion": "Como este salmo orienta a sua oração hoje?",
-    "reflectionPrompts": [
-      "Tu és Deus",
-      "Confiança",
-      "Oração"
-    ],
-    "facts": [
-      {
-        "text": "Senhor, tu tens sido o nosso refúgio de geração em geração.",
-        "evidenceRef": "Salmos 90:1",
-        "evidenceSpan": "Senhor"
-      },
-      {
-        "text": "Antes que os montes nascessem.",
-        "evidenceRef": "Salmos 90:2",
-        "evidenceSpan": "Antes que os montes nascessem"
-      },
-      {
-        "text": "Tu reduzes o homem ao pó e dizes.",
-        "evidenceRef": "Salmos 90:3",
-        "evidenceSpan": "Tu reduzes o homem ao pó e dizes"
-      },
-      {
-        "text": "Porque mil anos.",
-        "evidenceRef": "Salmos 90:4",
-        "evidenceSpan": "Porque mil anos"
-      },
-      {
-        "text": "Tu os arrastas como uma corrente de águas.",
-        "evidenceRef": "Salmos 90:5",
-        "evidenceSpan": "Tu os arrastas como uma corrente de águas"
-      },
-      {
-        "text": "De madrugada floresce e viceja.",
-        "evidenceRef": "Salmos 90:6",
-        "evidenceSpan": "De madrugada floresce e viceja"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "Senhor",
-        "gloss": "Palavra central neste trecho do salmo."
-      },
-      {
-        "term": "Deus",
-        "gloss": "Palavra central neste trecho do salmo."
-      },
-      {
-        "term": "tens",
-        "gloss": "Termo que carrega o sentido deste salmo."
-      }
-    ],
-    "structure": [
-      {
-        "label": "Senhor tu tens sido o nosso",
-        "evidenceRef": "Salmos 90:1"
-      },
-      {
-        "label": "Antes que os montes nascessem e",
-        "evidenceRef": "Salmos 90:2"
-      },
-      {
-        "label": "Tu reduzes o homem ao pó",
-        "evidenceRef": "Salmos 90:3"
-      },
-      {
-        "label": "Porque mil anos aos teus olhos",
-        "evidenceRef": "Salmos 90:4"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"Antes\".",
-        "marker": "Antes",
-        "evidenceRef": "Salmos 90:2"
-      },
-      {
-        "kind": "causa",
-        "text": "O texto liga as partes com \"Porque\".",
-        "marker": "Porque",
-        "evidenceRef": "Salmos 90:4"
-      },
-      {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"se\".",
-        "marker": "se",
-        "evidenceRef": "Salmos 90:6"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "Salmos 23:1",
-        "bridge": "O Senhor é pastor"
-      },
-      {
-        "ref": "Salmos 51:10",
-        "bridge": "Coração puro"
-      },
-      {
-        "ref": "Salmos 119:105",
-        "bridge": "Lâmpada para os pés"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O salmo só fala de emoção humana, sem relação com Deus.",
-        "why": "O texto dirige-se a Deus e fala da sua ação."
-      },
-      {
-        "text": "Tudo no trecho é ameaça sem esperança.",
-        "why": "Mortalidade e misericórdia: a sabedoria do coração começa no eterno Deus."
-      },
-      {
-        "text": "O texto permite qualquer leitura, sem apoiar-se nas palavras.",
-        "why": "As afirmações do salmo são concretas e verificáveis no versículo."
-      }
-    ],
-    "centralInsight": "Mortalidade e misericórdia: a sabedoria do coração começa no eterno Deus.",
-    "anchorQuestion": "O que Salmos 90:1 destaca neste salmo?"
+ "study": {
+  "passageRef": "Salmos 90:1–6",
+  "passages": [
+   {
+    "ref": "Salmos 90:1–6"
+   },
+   {
+    "ref": "Salmos 90:7–12"
+   }
+  ],
+  "context": "Moisés compara o Deus eterno com a vida curta do homem e pede sabedoria para contar os dias.",
+  "keyword": "vigília",
+  "keywordGloss": "Turno de guarda da noite.",
+  "focusQuestion": "Como você está usando os seus dias?",
+  "reflectionPrompts": [
+   "De eternidade",
+   "Como a relva",
+   "Contar os dias"
+  ],
+  "facts": [
+   {
+    "text": "Deus é refúgio de geração em geração.",
+    "evidenceRef": "Salmos 90:1",
+    "evidenceSpan": "tu tens sido o nosso refúgio"
+   },
+   {
+    "text": "Deus é Deus de eternidade a eternidade.",
+    "evidenceRef": "Salmos 90:2",
+    "evidenceSpan": "de eternidade a eternidade, tu és Deus"
+   },
+   {
+    "text": "Mil anos são como um dia para Deus.",
+    "evidenceRef": "Salmos 90:4",
+    "evidenceSpan": "mil anos, aos teus olhos, são como o dia de ontem"
+   },
+   {
+    "text": "A vida chega a setenta anos.",
+    "evidenceRef": "Salmos 90:10",
+    "evidenceSpan": "Os dias da nossa vida chegam a setenta anos"
+   },
+   {
+    "text": "Moisés pede sabedoria para contar os dias.",
+    "evidenceRef": "Salmos 90:12",
+    "evidenceSpan": "Ensina-nos a contar os nossos dias"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "robustez",
+    "gloss": "Força física."
+   },
+   {
+    "term": "enfado",
+    "gloss": "Cansaço, tédio."
+   },
+   {
+    "term": "relva",
+    "gloss": "Capim baixo."
+   }
+  ],
+  "structure": [
+   {
+    "label": "Deus eterno",
+    "evidenceRef": "Salmos 90:1–4"
+   },
+   {
+    "label": "Homem passageiro",
+    "evidenceRef": "Salmos 90:5–6"
+   },
+   {
+    "label": "Sob a ira",
+    "evidenceRef": "Salmos 90:7–11"
+   },
+   {
+    "label": "Contar os dias",
+    "evidenceRef": "Salmos 90:12"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "causa",
+    "text": "Mil anos são como ontem porque Deus é eterno.",
+    "marker": "Porque",
+    "evidenceRef": "Salmos 90:4"
+   },
+   {
+    "kind": "propósito",
+    "text": "Contar os dias para alcançar coração sábio.",
+    "marker": "para que",
+    "evidenceRef": "Salmos 90:12"
+   },
+   {
+    "kind": "contraste",
+    "text": "A relva floresce de manhã e seca à tarde.",
+    "marker": null,
+    "evidenceRef": "Salmos 90:6"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "Tiago 4:14",
+    "bridge": "A vida é neblina"
+   },
+   {
+    "ref": "2 Pedro 3:8",
+    "bridge": "Mil anos como um dia"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "Deus começou a existir com o mundo.",
+    "why": "\"Antes que os montes nascessem\" (90:2)."
+   },
+   {
+    "text": "A vida humana é longa e firme.",
+    "why": "\"acabam-se os nossos anos como um suspiro\" (90:9)."
+   },
+   {
+    "text": "Sabedoria vem sem aprender.",
+    "why": "\"Ensina-nos a contar os nossos dias\" (90:12)."
+   }
+  ],
+  "centralInsight": "Mortalidade e misericórdia: a sabedoria do coração começa no eterno Deus.",
+  "anchorQuestion": "O que muda quando você lembra que os dias são contados?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Salmos 90:2, Deus passou a existir quando a terra foi formada.",
+   "verseRef": "Salmos 90:2",
+   "correctOptionId": "false",
+   "evidenceSpan": "Antes que os montes nascessem",
+   "feedbackCorrect": "Deus é antes de tudo.",
+   "feedbackWrong": {
+    "true": "Ele é eterno."
+   },
+   "hint": "Repare no que vem antes dos montes.",
+   "learningObjective": "Julgar uma afirmação pelo texto (90:2).",
+   "evidence": [
+    "Salmos 90:2"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Salmos 90:5, toque a planta que floresce de manhã.",
+   "verseRef": "Salmos 90:5",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Segundo Salmos 90:1, senhor.",
-      "verseRef": "Salmos 90:1",
-      "correctOptionId": "true",
-      "evidenceSpan": "Senhor",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
-      "feedbackWrong": {
-        "false": "Releia o versículo: o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 90:1 afirma.",
-      "evidence": [
-        "Salmos 90:1"
-      ]
+     "id": "a",
+     "text": "águas"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Salmos 90:1, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Salmos 90:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Senhor"
-        },
-        {
-          "id": "b",
-          "text": "tens"
-        },
-        {
-          "id": "c",
-          "text": "sido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Senhor",
-      "feedbackCorrect": "O versículo destaca «Senhor».",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Salmos 90:1"
-      ]
+     "id": "b",
+     "text": "sono"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Salmos 90:3, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 90:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "Tu reduzes o homem ao pó e dizes"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer orante no texto"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de louvar o Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Tu reduzes o homem ao pó e dizes",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Salmos 90:3"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Salmos 90:1 na ordem do texto.",
-      "verseRef": "Salmos 90:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Senhor"
-        },
-        {
-          "id": "b",
-          "text": "tens sido"
-        },
-        {
-          "id": "c",
-          "text": "o nosso"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Senhor",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Salmos 90:1"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Salmos 90:4, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 90:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "anos"
-        },
-        {
-          "id": "b",
-          "text": "Senhor"
-        },
-        {
-          "id": "c",
-          "text": "tens"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "anos",
-      "feedbackCorrect": "A palavra do versículo é «anos».",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Salmos 90:4"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Salmos 90:1 comunica que se liga a este contexto.",
-      "verseRef": "Salmos 90:1",
-      "passageA": {
-        "ref": "Salmos 90:1"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Senhor, tu tens sido o nosso refúgio; mil anos aos teus olhos são como o dia de ontem. Ensina-nos a contar os nossos dias."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Oração ligada ao salmo"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda oração"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Senhor",
-      "feedbackCorrect": "O versículo conversa com o contexto do salmo.",
-      "feedbackWrong": {
-        "b": "O salmo chama à oração, não à fuga.",
-        "c": "O texto fala a Deus, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Salmos 90:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Salmos 90:2, o salmo trata as ideias como desconexas, sem qualquer ligação.",
-      "verseRef": "Salmos 90:2",
-      "correctOptionId": "false",
-      "evidenceSpan": "Antes",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
-      "feedbackWrong": {
-        "true": "Releia o versículo: o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 90:2 afirma.",
-      "evidence": [
-        "Salmos 90:2"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Salmos 90:2, toque a palavra que marca a relação no texto.",
-      "verseRef": "Salmos 90:2",
-      "options": [
-        {
-          "id": "a",
-          "text": "Antes"
-        },
-        {
-          "id": "b",
-          "text": "montes"
-        },
-        {
-          "id": "c",
-          "text": "nascessem"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Antes",
-      "feedbackCorrect": "O versículo destaca «Antes».",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Salmos 90:2"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Segundo Salmos 90:4, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 90:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto liga a ação de Deus ao orante"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer orante no texto"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de louvar o Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Porque mil anos",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Salmos 90:4"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "O texto mostra avança o movimento deste salmo.",
-      "verseRef": "Salmos 90:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Senhor tu tens sido o nosso"
-        },
-        {
-          "id": "b",
-          "text": "Antes que os montes nascessem"
-        },
-        {
-          "id": "c",
-          "text": "Tu reduzes o homem ao pó"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Senhor",
-      "feedbackCorrect": "Os movimentos seguem a ordem do salmo.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do salmo.",
-      "evidence": [
-        "Salmos 90:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Salmos 90:3, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 90:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "reduzes"
-        },
-        {
-          "id": "b",
-          "text": "Senhor"
-        },
-        {
-          "id": "c",
-          "text": "tens"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "reduzes",
-      "feedbackCorrect": "A palavra do versículo é «reduzes».",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Salmos 90:3"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Salmos 90:1 a Salmos 23:1.",
-      "verseRef": "Salmos 90:1",
-      "passageA": {
-        "ref": "Salmos 90:1"
-      },
-      "passageB": {
-        "ref": "Salmos 23:1"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "O Senhor é pastor"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de oração"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Senhor",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o salmo a outro texto.",
-      "evidence": [
-        "Salmos 90:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "O salmo permite concluir que Deus está ausente e indiferente ao orante.",
-      "verseRef": "Salmos 90:12",
-      "correctOptionId": "false",
-      "evidenceSpan": "Ensina-nos",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
-      "feedbackWrong": {
-        "true": "Releia o versículo: o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 90:12 afirma.",
-      "evidence": [
-        "Salmos 90:12"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Salmos 90:12, toque o trecho que sustenta a leitura do salmo.",
-      "verseRef": "Salmos 90:12",
-      "options": [
-        {
-          "id": "a",
-          "text": "Ensina-nos"
-        },
-        {
-          "id": "b",
-          "text": "contar"
-        },
-        {
-          "id": "c",
-          "text": "nossos"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Ensina-nos",
-      "feedbackCorrect": "O versículo destaca «Ensina-nos».",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Salmos 90:12"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Segundo Salmos 90:5, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 90:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto liga a ação de Deus ao orante"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer orante no texto"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de louvar o Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Tu os arrastas como uma corrente de águas",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Salmos 90:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência mostra a lógica do salmo.",
-      "verseRef": "Salmos 90:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "O orante apresenta sua situação a Deus"
-        },
-        {
-          "id": "b",
-          "text": "O texto afirma a ação ou o caráter de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Surge confiança, louvor ou pedido final"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Senhor",
-      "feedbackCorrect": "A lógica vai da situação à resposta de fé.",
-      "feedbackWrong": {
-        "default": "Comece pela situação do orante."
-      },
-      "hint": "Do clamor à confiança.",
-      "learningObjective": "Ver o encadeamento do salmo.",
-      "evidence": [
-        "Salmos 90:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Salmos 90:5, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 90:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "arrastas"
-        },
-        {
-          "id": "b",
-          "text": "Senhor"
-        },
-        {
-          "id": "c",
-          "text": "tens"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "arrastas",
-      "feedbackCorrect": "A palavra do versículo é «arrastas».",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Salmos 90:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Salmos 90:1 a Salmos 51:10.",
-      "verseRef": "Salmos 90:1",
-      "passageA": {
-        "ref": "Salmos 90:1"
-      },
-      "passageB": {
-        "ref": "Salmos 51:10"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Coração puro"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de oração"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Senhor",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o salmo a outro texto.",
-      "evidence": [
-        "Salmos 90:1"
-      ]
+     "id": "c",
+     "text": "relva"
     }
-  ]
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "são como a relva que floresce de manhã",
+   "feedbackCorrect": "A vida é breve.",
+   "feedbackWrong": {
+    "a": "\"Águas\" arrastam.",
+    "b": "\"Sono\" é outra imagem."
+   },
+   "hint": "Compare com a corrente que arrasta.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (90:5).",
+   "evidence": [
+    "Salmos 90:5"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Salmos 90:10, até quantos anos chega a vida, em geral?",
+   "verseRef": "Salmos 90:10",
+   "options": [
+    {
+     "id": "a",
+     "text": "Uns trezentos anos"
+    },
+    {
+     "id": "b",
+     "text": "Mais de mil anos"
+    },
+    {
+     "id": "c",
+     "text": "Uns vinte anos"
+    },
+    {
+     "id": "d",
+     "text": "Cerca de setenta anos"
+    }
+   ],
+   "correctOptionId": "d",
+   "evidenceSpan": "Os dias da nossa vida chegam a setenta anos",
+   "feedbackCorrect": "A vida é curta.",
+   "feedbackWrong": {
+    "a": "Não são trezentos.",
+    "b": "Não são mil.",
+    "c": "São mais de vinte."
+   },
+   "hint": "Pense nos que chegam a oitenta.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (90:10).",
+   "evidence": [
+    "Salmos 90:10"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Salmos 90:6 na ordem do texto.",
+   "verseRef": "Salmos 90:6",
+   "options": [
+    {
+     "id": "a",
+     "text": "à tarde corta-se e seca"
+    },
+    {
+     "id": "b",
+     "text": "De madrugada floresce"
+    },
+    {
+     "id": "c",
+     "text": "e viceja"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "c",
+    "a"
+   ],
+   "evidenceSpan": "à tarde corta-se e seca",
+   "feedbackCorrect": "Manhã e tarde.",
+   "feedbackWrong": {
+    "default": "A tarde vem por último."
+   },
+   "hint": "Repare na manhã e na tarde da planta.",
+   "learningObjective": "Reconhecer a sequência do texto (90:6).",
+   "evidence": [
+    "Salmos 90:6"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Salmos 90:1: \"Senhor, tu tens sido o nosso ___ de geração em geração.\"",
+   "verseRef": "Salmos 90:1",
+   "options": [
+    {
+     "id": "a",
+     "text": "problema"
+    },
+    {
+     "id": "b",
+     "text": "refúgio"
+    },
+    {
+     "id": "c",
+     "text": "inimigo"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "tu tens sido o nosso refúgio",
+   "feedbackCorrect": "Deus abriga sempre.",
+   "feedbackWrong": {
+    "a": "Problema inverte o sentido.",
+    "c": "Inimigo inverte o sentido."
+   },
+   "hint": "Lembre o Deus que é antes dos montes.",
+   "learningObjective": "Lembrar a palavra exata do versículo (90:1).",
+   "evidence": [
+    "Salmos 90:1"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Salmos 90:4 mostra?",
+   "verseRef": "Salmos 90:4",
+   "passageA": {
+    "ref": "Salmos 90:4"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "Para nós, mil anos parecem uma eternidade."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Deus também acha mil anos longos"
+    },
+    {
+     "id": "b",
+     "text": "Deus não conhece o tempo"
+    },
+    {
+     "id": "c",
+     "text": "Para Deus, mil anos são como ontem"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "mil anos, aos teus olhos, são como o dia de ontem",
+   "feedbackCorrect": "Deus está acima do tempo.",
+   "feedbackWrong": {
+    "a": "É curto para ele.",
+    "b": "Ele conhece."
+   },
+   "hint": "Veja como Deus olha o tempo.",
+   "learningObjective": "Ligar o versículo ao seu contexto (90:4).",
+   "evidence": [
+    "Salmos 90:4"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Salmos 90:12, Moisés pede para esquecer quantos dias tem.",
+   "verseRef": "Salmos 90:12",
+   "correctOptionId": "false",
+   "evidenceSpan": "Ensina-nos a contar os nossos dias",
+   "feedbackCorrect": "Ele quer contar.",
+   "feedbackWrong": {
+    "true": "Ele pede para contar."
+   },
+   "hint": "Repare no que ele pede para aprender.",
+   "learningObjective": "Julgar uma afirmação pelo texto (90:12).",
+   "evidence": [
+    "Salmos 90:12"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Salmos 90:9, toque com o que os anos acabam.",
+   "verseRef": "Salmos 90:9",
+   "options": [
+    {
+     "id": "a",
+     "text": "ira"
+    },
+    {
+     "id": "b",
+     "text": "dias"
+    },
+    {
+     "id": "c",
+     "text": "suspiro"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "acabam-se os nossos anos como um suspiro",
+   "feedbackCorrect": "A vida passa rápido.",
+   "feedbackWrong": {
+    "a": "\"Ira\" é onde passam.",
+    "b": "\"Dias\" são o que passa."
+   },
+   "hint": "Veja como os anos chegam ao fim.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (90:9).",
+   "evidence": [
+    "Salmos 90:9"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Em Salmos 90:3, a que Deus reduz o homem?",
+   "verseRef": "Salmos 90:3",
+   "options": [
+    {
+     "id": "a",
+     "text": "A um anjo do céu"
+    },
+    {
+     "id": "b",
+     "text": "A um rei poderoso"
+    },
+    {
+     "id": "c",
+     "text": "Ao pó da terra"
+    },
+    {
+     "id": "d",
+     "text": "A uma pedra dura"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "Tu reduzes o homem ao pó",
+   "feedbackCorrect": "O homem é frágil.",
+   "feedbackWrong": {
+    "a": "Não é anjo.",
+    "b": "Não é rei.",
+    "d": "Não é pedra."
+   },
+   "hint": "Lembre de onde Adão foi tirado.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (90:3).",
+   "evidence": [
+    "Salmos 90:3"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Salmos 90:5–6?",
+   "verseRef": "Salmos 90:5–6",
+   "options": [
+    {
+     "id": "a",
+     "text": "À tarde a relva é cortada e seca"
+    },
+    {
+     "id": "b",
+     "text": "Deus arrasta os homens como águas"
+    },
+    {
+     "id": "c",
+     "text": "Eles são como relva de manhã"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "c",
+    "a"
+   ],
+   "evidenceSpan": "à tarde corta-se e seca",
+   "feedbackCorrect": "Arrastar e secar.",
+   "feedbackWrong": {
+    "default": "A seca vem por último."
+   },
+   "hint": "Pense no dia curto da relva.",
+   "learningObjective": "Reconhecer a sequência do texto (90:5–6).",
+   "evidence": [
+    "Salmos 90:5–6"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Salmos 90:12: \"Ensina-nos a contar os nossos dias, para que alcancemos coração ___.\"",
+   "verseRef": "Salmos 90:12",
+   "options": [
+    {
+     "id": "a",
+     "text": "sábio"
+    },
+    {
+     "id": "b",
+     "text": "duro"
+    },
+    {
+     "id": "c",
+     "text": "vazio"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "para que alcancemos coração sábio",
+   "feedbackCorrect": "O alvo é a sabedoria.",
+   "feedbackWrong": {
+    "b": "Duro inverte o sentido.",
+    "c": "Vazio inverte o sentido."
+   },
+   "hint": "Lembre a lição que Moisés pede.",
+   "learningObjective": "Lembrar a palavra exata do versículo (90:12).",
+   "evidence": [
+    "Salmos 90:12"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Salmos 90:4 a 2 Pedro 3:8?",
+   "verseRef": "Salmos 90:4",
+   "passageA": {
+    "ref": "Salmos 90:4",
+    "text": "mil anos, aos teus olhos"
+   },
+   "passageB": {
+    "ref": "2 Pedro 3:8"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Deus se atrasa"
+    },
+    {
+     "id": "b",
+     "text": "Mil anos como um dia"
+    },
+    {
+     "id": "c",
+     "text": "O tempo prende Deus"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "mil anos",
+   "feedbackCorrect": "Pedro cita a mesma ideia.",
+   "feedbackWrong": {
+    "a": "Ele não se atrasa.",
+    "c": "Não prende."
+   },
+   "hint": "Pense no Senhor que não tarda a promessa.",
+   "learningObjective": "Ligar o versículo ao seu contexto (90:4).",
+   "evidence": [
+    "Salmos 90:4",
+    "2 Pedro 3:8"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Salmos 90:8, até os pecados escondidos ficam claros diante de Deus.",
+   "verseRef": "Salmos 90:8",
+   "correctOptionId": "true",
+   "evidenceSpan": "à luz do teu rosto os nossos pecados ocultos",
+   "feedbackCorrect": "Nada fica oculto.",
+   "feedbackWrong": {
+    "false": "O verso diz isso."
+   },
+   "hint": "Repare no que a luz do rosto revela.",
+   "learningObjective": "Julgar uma afirmação pelo texto (90:8).",
+   "evidence": [
+    "Salmos 90:8"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Salmos 90:4, toque a parte da noite com que mil anos são comparados.",
+   "verseRef": "Salmos 90:4",
+   "options": [
+    {
+     "id": "a",
+     "text": "ontem"
+    },
+    {
+     "id": "b",
+     "text": "olhos"
+    },
+    {
+     "id": "c",
+     "text": "vigília"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "como a vigília da noite",
+   "feedbackCorrect": "O tempo é curto para Deus.",
+   "feedbackWrong": {
+    "a": "\"Ontem\" é a outra imagem.",
+    "b": "\"Olhos\" são de Deus."
+   },
+   "hint": "Compare com o dia que se foi.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (90:4).",
+   "evidence": [
+    "Salmos 90:4"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura Salmos 90:10–11 sustenta?",
+   "verseRef": "Salmos 90:10–11",
+   "options": [
+    {
+     "id": "a",
+     "text": "A vida curta deve levar a temer a Deus"
+    },
+    {
+     "id": "b",
+     "text": "A vida longa dispensa temer a Deus"
+    },
+    {
+     "id": "c",
+     "text": "A força humana vence a canseira"
+    },
+    {
+     "id": "d",
+     "text": "Ninguém precisa pensar na ira"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "segundo o temor que te é devido",
+   "feedbackCorrect": "A brevidade ensina temor.",
+   "feedbackWrong": {
+    "b": "É curta.",
+    "c": "É canseira.",
+    "d": "Pergunta pela ira."
+   },
+   "hint": "Pense em setenta anos e na ira.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (90:10–11).",
+   "evidence": [
+    "Salmos 90:10–11"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de Salmos 90:8–9?",
+   "verseRef": "Salmos 90:8–9",
+   "options": [
+    {
+     "id": "a",
+     "text": "Os pecados ocultos vêm à luz"
+    },
+    {
+     "id": "b",
+     "text": "Deus vê as iniquidades"
+    },
+    {
+     "id": "c",
+     "text": "Os anos acabam como suspiro"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "a",
+    "c"
+   ],
+   "evidenceSpan": "acabam-se os nossos anos como um suspiro",
+   "feedbackCorrect": "Pecado e brevidade.",
+   "feedbackWrong": {
+    "default": "O suspiro vem por último."
+   },
+   "hint": "Pense no pecado que encurta os dias.",
+   "learningObjective": "Reconhecer a sequência do texto (90:8–9).",
+   "evidence": [
+    "Salmos 90:8–9"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Salmos 90:7: \"Pois somos consumidos pela tua ___, e pelo teu furor somos conturbados.\"",
+   "verseRef": "Salmos 90:7",
+   "options": [
+    {
+     "id": "a",
+     "text": "graça"
+    },
+    {
+     "id": "b",
+     "text": "ira"
+    },
+    {
+     "id": "c",
+     "text": "música"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "consumidos pela tua ira",
+   "feedbackCorrect": "O pecado traz juízo.",
+   "feedbackWrong": {
+    "a": "Graça muda o sentido.",
+    "c": "Música muda o sentido."
+   },
+   "hint": "Lembre os pecados postos diante de Deus.",
+   "learningObjective": "Lembrar a palavra exata do versículo (90:7).",
+   "evidence": [
+    "Salmos 90:7"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Salmos 90:12 a Tiago 4:14?",
+   "verseRef": "Salmos 90:12",
+   "passageA": {
+    "ref": "Salmos 90:12",
+    "text": "Ensina-nos a contar os nossos dias"
+   },
+   "passageB": {
+    "ref": "Tiago 4:14"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "A vida é como neblina"
+    },
+    {
+     "id": "b",
+     "text": "A vida é eterna aqui"
+    },
+    {
+     "id": "c",
+     "text": "O amanhã é certo"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "contar os nossos dias",
+   "feedbackCorrect": "Tiago lembra a brevidade.",
+   "feedbackWrong": {
+    "b": "É breve.",
+    "c": "É incerto."
+   },
+   "hint": "Veja o que Tiago diz do amanhã.",
+   "learningObjective": "Ligar o versículo ao seu contexto (90:12).",
+   "evidence": [
+    "Salmos 90:12",
+    "Tiago 4:14"
+   ]
+  }
+ ]
 }

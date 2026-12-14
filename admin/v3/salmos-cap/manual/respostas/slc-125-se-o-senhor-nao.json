@@ -1,704 +1,700 @@
 {
-  "study": {
-    "passageRef": "Salmos 127:1–5",
-    "passages": [
-      {
-        "ref": "Salmos 127:1–5"
-      }
-    ],
-    "context": "Se o Senhor não edificar a casa, em vão trabalham; os filhos são herança do Senhor.",
-    "keyword": "Senhor",
-    "keywordGloss": "Palavra central neste trecho do salmo.",
-    "focusQuestion": "Como este salmo orienta a sua oração hoje?",
-    "reflectionPrompts": [
-      "Se o Senhor não edificar",
-      "Confiança",
-      "Oração"
-    ],
-    "facts": [
-      {
-        "text": "Se o Senhor não edificar a casa.",
-        "evidenceRef": "Salmos 127:1",
-        "evidenceSpan": "Se o Senhor não edificar a casa"
-      },
-      {
-        "text": "Inútil é levantar-se de madrugada.",
-        "evidenceRef": "Salmos 127:2",
-        "evidenceSpan": "Inútil é levantar-se de madrugada"
-      },
-      {
-        "text": "Os filhos são a herança do Senhor e.",
-        "evidenceRef": "Salmos 127:3",
-        "evidenceSpan": "Os filhos são a herança do Senhor e"
-      },
-      {
-        "text": "Como flechas na mão de um guerreiro.",
-        "evidenceRef": "Salmos 127:4",
-        "evidenceSpan": "Como flechas na mão de um guerreiro"
-      },
-      {
-        "text": "Bem-aventurado é o homem que enche sua aljava.",
-        "evidenceRef": "Salmos 127:5",
-        "evidenceSpan": "Bem-aventurado é o homem que enche sua aljava"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "Senhor",
-        "gloss": "Palavra central neste trecho do salmo."
-      },
-      {
-        "term": "edificar",
-        "gloss": "Termo que carrega o sentido deste salmo."
-      },
-      {
-        "term": "casa",
-        "gloss": "Termo que carrega o sentido deste salmo."
-      }
-    ],
-    "structure": [
-      {
-        "label": "Se o senhor não edificar a",
-        "evidenceRef": "Salmos 127:1"
-      },
-      {
-        "label": "Inútil é levantar-se de madrugada repousar",
-        "evidenceRef": "Salmos 127:2"
-      },
-      {
-        "label": "Os filhos são a herança do",
-        "evidenceRef": "Salmos 127:3"
-      },
-      {
-        "label": "Como flechas na mão de um",
-        "evidenceRef": "Salmos 127:4"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"Se\".",
-        "marker": "Se",
-        "evidenceRef": "Salmos 127:1"
-      },
-      {
-        "kind": "causa",
-        "text": "O texto liga as partes com \"pois\".",
-        "marker": "pois",
-        "evidenceRef": "Salmos 127:2"
-      },
-      {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"quando\".",
-        "marker": "quando",
-        "evidenceRef": "Salmos 127:5"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "Salmos 27:1",
-        "bridge": "Luz e salvação"
-      },
-      {
-        "ref": "Salmos 90:1",
-        "bridge": "Morada em todas as gerações"
-      },
-      {
-        "ref": "Salmos 121:2",
-        "bridge": "Socorro vem do Senhor"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O salmo só fala de emoção humana, sem relação com Deus.",
-        "why": "O texto dirige-se a Deus e fala da sua ação."
-      },
-      {
-        "text": "Tudo no trecho é ameaça sem esperança.",
-        "why": "Trabalho e família sob a bênção: sem Deus, a vigília é vã."
-      },
-      {
-        "text": "O texto permite qualquer leitura, sem apoiar-se nas palavras.",
-        "why": "As afirmações do salmo são concretas e verificáveis no versículo."
-      }
-    ],
-    "centralInsight": "Trabalho e família sob a bênção: sem Deus, a vigília é vã.",
-    "anchorQuestion": "O que Salmos 127:1 destaca neste salmo?"
+ "study": {
+  "passageRef": "Salmos 127:1–5",
+  "passages": [
+   {
+    "ref": "Salmos 127:1–5"
+   }
+  ],
+  "context": "Sem Deus, construir e vigiar é inútil; ele dá sono aos amados, e os filhos são herança e flechas na mão do guerreiro.",
+  "keyword": "aljava",
+  "keywordGloss": "Estojo de flechas.",
+  "focusQuestion": "Que área da sua vida você tenta construir sem Deus?",
+  "reflectionPrompts": [
+   "Se o Senhor não edificar",
+   "Sono aos amados",
+   "Filhos como flechas"
+  ],
+  "facts": [
+   {
+    "text": "Sem Deus, em vão se edifica.",
+    "evidenceRef": "Salmos 127:1",
+    "evidenceSpan": "em vão trabalham os que a edificam"
+   },
+   {
+    "text": "Em vão vigia a sentinela.",
+    "evidenceRef": "Salmos 127:1",
+    "evidenceSpan": "em vão vigia a sentinela"
+   },
+   {
+    "text": "Deus dá sono aos amados.",
+    "evidenceRef": "Salmos 127:2",
+    "evidenceSpan": "aos seus amados ele dá o sono"
+   },
+   {
+    "text": "Filhos são herança.",
+    "evidenceRef": "Salmos 127:3",
+    "evidenceSpan": "Os filhos são a herança do Senhor"
+   },
+   {
+    "text": "Como flechas na mão.",
+    "evidenceRef": "Salmos 127:4",
+    "evidenceSpan": "Como flechas na mão de um guerreiro"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "sentinela",
+    "gloss": "Vigia da cidade."
+   },
+   {
+    "term": "pleitear",
+    "gloss": "Discutir causa em juízo."
+   },
+   {
+    "term": "mocidade",
+    "gloss": "Juventude."
+   }
+  ],
+  "structure": [
+   {
+    "label": "Casa e cidade",
+    "evidenceRef": "Salmos 127:1"
+   },
+   {
+    "label": "Sono dos amados",
+    "evidenceRef": "Salmos 127:2"
+   },
+   {
+    "label": "Filhos como herança",
+    "evidenceRef": "Salmos 127:3–5"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "contraste",
+    "text": "Sem Deus, em vão se edifica.",
+    "marker": null,
+    "evidenceRef": "Salmos 127:1"
+   },
+   {
+    "kind": "causa",
+    "text": "Pois aos amados ele dá o sono.",
+    "marker": "pois",
+    "evidenceRef": "Salmos 127:2"
+   },
+   {
+    "kind": "resultado",
+    "text": "Não será envergonhado.",
+    "marker": null,
+    "evidenceRef": "Salmos 127:5"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "Mateus 6:34",
+    "bridge": "Não vos inquieteis com o amanhã"
+   },
+   {
+    "ref": "Marcos 10:14",
+    "bridge": "Deixai vir a mim as crianças"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "O esforço humano basta.",
+    "why": "\"em vão trabalham os que a edificam\" (127:1)."
+   },
+   {
+    "text": "Filhos são um peso.",
+    "why": "\"Os filhos são a herança do Senhor\" (127:3)."
+   },
+   {
+    "text": "Ansiedade traz descanso.",
+    "why": "\"Inútil é levantar-se de madrugada\" (127:2)."
+   }
+  ],
+  "centralInsight": "Trabalho e família sob a bênção: sem Deus, a vigília é vã.",
+  "anchorQuestion": "Onde você precisa confiar mais e se angustiar menos?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Salmos 127:3, os filhos são herança do Senhor.",
+   "verseRef": "Salmos 127:3",
+   "correctOptionId": "true",
+   "evidenceSpan": "Os filhos são a herança do Senhor",
+   "feedbackCorrect": "Filhos são dom.",
+   "feedbackWrong": {
+    "false": "O verso diz isso."
+   },
+   "hint": "Repare no que os filhos são.",
+   "learningObjective": "Julgar uma afirmação pelo texto (127:3).",
+   "evidence": [
+    "Salmos 127:3"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Salmos 127:1, toque quem vigia em vão.",
+   "verseRef": "Salmos 127:1",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Segundo Salmos 127:1, se o Senhor não edificar a casa.",
-      "verseRef": "Salmos 127:1",
-      "correctOptionId": "true",
-      "evidenceSpan": "Se o Senhor não edificar a casa",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
-      "feedbackWrong": {
-        "false": "Releia o versículo: o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 127:1 afirma.",
-      "evidence": [
-        "Salmos 127:1"
-      ]
+     "id": "a",
+     "text": "cidade"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Salmos 127:1, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Salmos 127:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Senhor"
-        },
-        {
-          "id": "b",
-          "text": "não"
-        },
-        {
-          "id": "c",
-          "text": "edificar"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Senhor",
-      "feedbackCorrect": "O versículo destaca «Senhor».",
-      "feedbackWrong": {
-        "b": "Não é o alvo.",
-        "c": "Não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Salmos 127:1"
-      ]
+     "id": "b",
+     "text": "sentinela"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Salmos 127:3, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 127:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "Os filhos são a herança do Senhor"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer orante no texto"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de louvar o Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Os filhos são a herança do Senhor e",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Salmos 127:3"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Salmos 127:1 na ordem do texto.",
-      "verseRef": "Salmos 127:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Se"
-        },
-        {
-          "id": "b",
-          "text": "o"
-        },
-        {
-          "id": "c",
-          "text": "Senhor"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Se",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Salmos 127:1"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Salmos 127:4, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 127:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "flechas"
-        },
-        {
-          "id": "b",
-          "text": "Senhor"
-        },
-        {
-          "id": "c",
-          "text": "não"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "flechas",
-      "feedbackCorrect": "A palavra do versículo é «flechas».",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Salmos 127:4"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Salmos 127:1 comunica que se liga a este contexto.",
-      "verseRef": "Salmos 127:1",
-      "passageA": {
-        "ref": "Salmos 127:1"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Se o Senhor não edificar a casa, em vão trabalham; os filhos são herança do Senhor."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Oração ligada ao salmo"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda oração"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Se",
-      "feedbackCorrect": "O versículo conversa com o contexto do salmo.",
-      "feedbackWrong": {
-        "b": "O salmo chama à oração, não à fuga.",
-        "c": "O texto fala a Deus, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Salmos 127:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Salmos 127:1, o marcador Se une ideias no fluxo do texto.",
-      "verseRef": "Salmos 127:1",
-      "correctOptionId": "true",
-      "evidenceSpan": "Se",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
-      "feedbackWrong": {
-        "false": "Releia o versículo: o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 127:1 afirma.",
-      "evidence": [
-        "Salmos 127:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Salmos 127:1, toque a palavra que marca a relação no texto.",
-      "verseRef": "Salmos 127:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "não"
-        },
-        {
-          "id": "b",
-          "text": "Se"
-        },
-        {
-          "id": "c",
-          "text": "edificar"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "não",
-      "feedbackCorrect": "O versículo destaca «Se».",
-      "feedbackWrong": {
-        "b": "Não é o alvo.",
-        "c": "Não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Salmos 127:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Segundo Salmos 127:4, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 127:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto liga a ação de Deus ao orante"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer orante no texto"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de louvar o Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Como flechas na mão de um guerreiro",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Salmos 127:4"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "O texto mostra avança o movimento deste salmo.",
-      "verseRef": "Salmos 127:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Se o senhor não edificar"
-        },
-        {
-          "id": "b",
-          "text": "Inútil é levantar-se de madrugada repousar"
-        },
-        {
-          "id": "c",
-          "text": "Os filhos são a herança"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Se",
-      "feedbackCorrect": "Os movimentos seguem a ordem do salmo.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do salmo.",
-      "evidence": [
-        "Salmos 127:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Salmos 127:3, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 127:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "filhos"
-        },
-        {
-          "id": "b",
-          "text": "Senhor"
-        },
-        {
-          "id": "c",
-          "text": "não"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "filhos",
-      "feedbackCorrect": "A palavra do versículo é «filhos».",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Salmos 127:3"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Salmos 127:1 a Salmos 27:1.",
-      "verseRef": "Salmos 127:1",
-      "passageA": {
-        "ref": "Salmos 127:1"
-      },
-      "passageB": {
-        "ref": "Salmos 27:1"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Luz e salvação"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de oração"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Se",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o salmo a outro texto.",
-      "evidence": [
-        "Salmos 127:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "O salmo permite concluir que Deus está ausente e indiferente ao orante.",
-      "verseRef": "Salmos 127:5",
-      "correctOptionId": "false",
-      "evidenceSpan": "Bem-aventurado",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
-      "feedbackWrong": {
-        "true": "Releia o versículo: o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 127:5 afirma.",
-      "evidence": [
-        "Salmos 127:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Salmos 127:5, toque o trecho que sustenta a leitura do salmo.",
-      "verseRef": "Salmos 127:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "Bem-aventurado"
-        },
-        {
-          "id": "b",
-          "text": "homem"
-        },
-        {
-          "id": "c",
-          "text": "que"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Bem-aventurado",
-      "feedbackCorrect": "O versículo destaca «Bem-aventurado».",
-      "feedbackWrong": {
-        "b": "Não é o alvo.",
-        "c": "Não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Salmos 127:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Segundo Salmos 127:5, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 127:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto liga a ação de Deus ao orante"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer orante no texto"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de louvar o Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Bem-aventurado é o homem que enche sua aljava",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Salmos 127:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência mostra a lógica do salmo.",
-      "verseRef": "Salmos 127:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "O orante apresenta sua situação a Deus"
-        },
-        {
-          "id": "b",
-          "text": "O texto afirma a ação ou o caráter de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Surge confiança, louvor ou pedido final"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Se",
-      "feedbackCorrect": "A lógica vai da situação à resposta de fé.",
-      "feedbackWrong": {
-        "default": "Comece pela situação do orante."
-      },
-      "hint": "Do clamor à confiança.",
-      "learningObjective": "Ver o encadeamento do salmo.",
-      "evidence": [
-        "Salmos 127:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Salmos 127:1, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 127:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "edificar"
-        },
-        {
-          "id": "b",
-          "text": "Senhor"
-        },
-        {
-          "id": "c",
-          "text": "não"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "edificar",
-      "feedbackCorrect": "A palavra do versículo é «edificar».",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Salmos 127:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Salmos 127:1 a Salmos 90:1.",
-      "verseRef": "Salmos 127:1",
-      "passageA": {
-        "ref": "Salmos 127:1"
-      },
-      "passageB": {
-        "ref": "Salmos 90:1"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Morada em todas as gerações"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de oração"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Se",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o salmo a outro texto.",
-      "evidence": [
-        "Salmos 127:1"
-      ]
+     "id": "c",
+     "text": "casa"
     }
-  ]
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "em vão vigia a sentinela",
+   "feedbackCorrect": "Vigia insuficiente.",
+   "feedbackWrong": {
+    "a": "\"Cidade\" é guardada.",
+    "c": "\"Casa\" é edificada."
+   },
+   "hint": "Compare com a cidade guardada.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (127:1).",
+   "evidence": [
+    "Salmos 127:1"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Salmos 127:4, como são os filhos da mocidade?",
+   "verseRef": "Salmos 127:4",
+   "options": [
+    {
+     "id": "a",
+     "text": "Pedras de muro"
+    },
+    {
+     "id": "b",
+     "text": "Folhas ao vento"
+    },
+    {
+     "id": "c",
+     "text": "Flechas de herói"
+    },
+    {
+     "id": "d",
+     "text": "Grãos de areia"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "Como flechas na mão de um guerreiro",
+   "feedbackCorrect": "Força.",
+   "feedbackWrong": {
+    "a": "Não pedras.",
+    "b": "Não folhas.",
+    "d": "Não areia."
+   },
+   "hint": "Pense na aljava cheia.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (127:4).",
+   "evidence": [
+    "Salmos 127:4"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Salmos 127:2 na ordem do texto.",
+   "verseRef": "Salmos 127:2",
+   "options": [
+    {
+     "id": "a",
+     "text": "Inútil é levantar-se de madrugada"
+    },
+    {
+     "id": "b",
+     "text": "pois aos seus amados ele dá o sono"
+    },
+    {
+     "id": "c",
+     "text": "repousar tarde e comer o pão da aflição"
+    }
+   ],
+   "correctOrder": [
+    "a",
+    "c",
+    "b"
+   ],
+   "evidenceSpan": "pois aos seus amados ele dá o sono",
+   "feedbackCorrect": "Esforço e presente.",
+   "feedbackWrong": {
+    "default": "O sono vem por último."
+   },
+   "hint": "Repare no esforço e no presente.",
+   "learningObjective": "Reconhecer a sequência do texto (127:2).",
+   "evidence": [
+    "Salmos 127:2"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Salmos 127:5: \"Bem-aventurado é o homem que enche sua ___ com eles; não será envergonhado quando pleitear com os inimigos à porta.\"",
+   "verseRef": "Salmos 127:5",
+   "options": [
+    {
+     "id": "a",
+     "text": "aljava"
+    },
+    {
+     "id": "b",
+     "text": "casa"
+    },
+    {
+     "id": "c",
+     "text": "mesa"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "enche sua aljava",
+   "feedbackCorrect": "Muitos filhos.",
+   "feedbackWrong": {
+    "b": "Casa muda o sentido.",
+    "c": "Mesa muda o sentido."
+   },
+   "hint": "Lembre as flechas do guerreiro.",
+   "learningObjective": "Lembrar a palavra exata do versículo (127:5).",
+   "evidence": [
+    "Salmos 127:5"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Salmos 127:1 mostra?",
+   "verseRef": "Salmos 127:1",
+   "passageA": {
+    "ref": "Salmos 127:1"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "Cidades antigas tinham sentinelas nos muros dia e noite."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "A sentinela basta sozinha"
+    },
+    {
+     "id": "b",
+     "text": "Sem Deus, a vigia não basta"
+    },
+    {
+     "id": "c",
+     "text": "A cidade não precisa de guarda"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "em vão vigia a sentinela",
+   "feedbackCorrect": "Deus guarda.",
+   "feedbackWrong": {
+    "a": "Não basta.",
+    "c": "Precisa de Deus."
+   },
+   "hint": "Veja o \"se\" sobre a cidade.",
+   "learningObjective": "Ligar o versículo ao seu contexto (127:1).",
+   "evidence": [
+    "Salmos 127:1"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Salmos 127:2, Deus dá descanso a quem ele ama.",
+   "verseRef": "Salmos 127:2",
+   "correctOptionId": "true",
+   "evidenceSpan": "aos seus amados ele dá o sono",
+   "feedbackCorrect": "Descanso dado.",
+   "feedbackWrong": {
+    "false": "O verso diz isso."
+   },
+   "hint": "Repare no presente aos amados.",
+   "learningObjective": "Julgar uma afirmação pelo texto (127:2).",
+   "evidence": [
+    "Salmos 127:2"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Salmos 127:3, toque o que é o prêmio.",
+   "verseRef": "Salmos 127:3",
+   "options": [
+    {
+     "id": "a",
+     "text": "fruto"
+    },
+    {
+     "id": "b",
+     "text": "herança"
+    },
+    {
+     "id": "c",
+     "text": "filhos"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "o fruto do ventre é o seu prêmio",
+   "feedbackCorrect": "Prêmio de Deus.",
+   "feedbackWrong": {
+    "b": "\"Herança\" são os filhos.",
+    "c": "\"Filhos\" são herança."
+   },
+   "hint": "Compare com a herança do Senhor.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (127:3).",
+   "evidence": [
+    "Salmos 127:3"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Em Salmos 127:2, o que é inútil?",
+   "verseRef": "Salmos 127:2",
+   "options": [
+    {
+     "id": "a",
+     "text": "Dormir à noite"
+    },
+    {
+     "id": "b",
+     "text": "Orar a Deus"
+    },
+    {
+     "id": "c",
+     "text": "Viver ansioso"
+    },
+    {
+     "id": "d",
+     "text": "Comer com alegria"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "Inútil é levantar-se de madrugada",
+   "feedbackCorrect": "Ansiedade vã.",
+   "feedbackWrong": {
+    "a": "Dormir é dom.",
+    "b": "Orar vale.",
+    "d": "Comer é bom."
+   },
+   "hint": "Pense na madrugada e no pão da aflição.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (127:2).",
+   "evidence": [
+    "Salmos 127:2"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Salmos 127:3–4?",
+   "verseRef": "Salmos 127:3–4",
+   "options": [
+    {
+     "id": "a",
+     "text": "Os filhos são herança"
+    },
+    {
+     "id": "b",
+     "text": "São como flechas na mão"
+    },
+    {
+     "id": "c",
+     "text": "O fruto do ventre é prêmio"
+    }
+   ],
+   "correctOrder": [
+    "a",
+    "c",
+    "b"
+   ],
+   "evidenceSpan": "Como flechas na mão de um guerreiro",
+   "feedbackCorrect": "Presente e força.",
+   "feedbackWrong": {
+    "default": "As flechas vêm por último."
+   },
+   "hint": "Pense no presente que vira força.",
+   "learningObjective": "Reconhecer a sequência do texto (127:3–4).",
+   "evidence": [
+    "Salmos 127:3–4"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Salmos 127:1: \"Se o Senhor não edificar a ___, em vão trabalham os que a edificam; se o Senhor não guardar a cidade, em vão vigia a sentinela.\"",
+   "verseRef": "Salmos 127:1",
+   "options": [
+    {
+     "id": "a",
+     "text": "casa"
+    },
+    {
+     "id": "b",
+     "text": "torre"
+    },
+    {
+     "id": "c",
+     "text": "ponte"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "não edificar a casa",
+   "feedbackCorrect": "Obra de Deus.",
+   "feedbackWrong": {
+    "b": "Torre muda o sentido.",
+    "c": "Ponte muda o sentido."
+   },
+   "hint": "Lembre os que trabalham em vão.",
+   "learningObjective": "Lembrar a palavra exata do versículo (127:1).",
+   "evidence": [
+    "Salmos 127:1"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Salmos 127:2 a Mateus 6:34?",
+   "verseRef": "Salmos 127:2",
+   "passageA": {
+    "ref": "Salmos 127:2",
+    "text": "aos seus amados ele dá o sono"
+   },
+   "passageB": {
+    "ref": "Mateus 6:34"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Preocupe-se sempre"
+    },
+    {
+     "id": "b",
+     "text": "Não vos inquieteis com o amanhã"
+    },
+    {
+     "id": "c",
+     "text": "O amanhã depende de você"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "ele dá o sono",
+   "feedbackCorrect": "Jesus ecoa.",
+   "feedbackWrong": {
+    "a": "Não se inquiete.",
+    "c": "Deus cuida."
+   },
+   "hint": "Pense nos lírios e na preocupação.",
+   "learningObjective": "Ligar o versículo ao seu contexto (127:2).",
+   "evidence": [
+    "Salmos 127:2",
+    "Mateus 6:34"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Salmos 127:5, o homem de muitos filhos será envergonhado diante dos inimigos.",
+   "verseRef": "Salmos 127:5",
+   "correctOptionId": "false",
+   "evidenceSpan": "não será envergonhado",
+   "feedbackCorrect": "Honra.",
+   "feedbackWrong": {
+    "true": "Não será envergonhado."
+   },
+   "hint": "Repare no que acontece à porta.",
+   "learningObjective": "Julgar uma afirmação pelo texto (127:5).",
+   "evidence": [
+    "Salmos 127:5"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Salmos 127:5, toque onde se pleiteia com os inimigos.",
+   "verseRef": "Salmos 127:5",
+   "options": [
+    {
+     "id": "a",
+     "text": "porta"
+    },
+    {
+     "id": "b",
+     "text": "aljava"
+    },
+    {
+     "id": "c",
+     "text": "homem"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "com os inimigos à porta",
+   "feedbackCorrect": "Lugar do juízo.",
+   "feedbackWrong": {
+    "b": "\"Aljava\" é enchida.",
+    "c": "\"Homem\" é feliz."
+   },
+   "hint": "Compare com a aljava cheia.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (127:5).",
+   "evidence": [
+    "Salmos 127:5"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura Salmos 127:1–2 sustenta?",
+   "verseRef": "Salmos 127:1–2",
+   "options": [
+    {
+     "id": "a",
+     "text": "O esforço sozinho garante a segurança"
+    },
+    {
+     "id": "b",
+     "text": "Deus despreza o trabalho humano"
+    },
+    {
+     "id": "c",
+     "text": "Sem Deus, o esforço não traz descanso"
+    },
+    {
+     "id": "d",
+     "text": "A sentinela substitui o Senhor"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "em vão vigia a sentinela",
+   "feedbackCorrect": "Dependência.",
+   "feedbackWrong": {
+    "a": "Não garante.",
+    "b": "Não despreza.",
+    "d": "Não substitui."
+   },
+   "hint": "Pense no \"em vão\" e no sono.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (127:1–2).",
+   "evidence": [
+    "Salmos 127:1–2"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de Salmos 127:4–5?",
+   "verseRef": "Salmos 127:4–5",
+   "options": [
+    {
+     "id": "a",
+     "text": "Feliz quem enche a aljava"
+    },
+    {
+     "id": "b",
+     "text": "Filhos são como flechas"
+    },
+    {
+     "id": "c",
+     "text": "Não será envergonhado"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "a",
+    "c"
+   ],
+   "evidenceSpan": "não será envergonhado",
+   "feedbackCorrect": "Força que vira honra.",
+   "feedbackWrong": {
+    "default": "A honra vem por último."
+   },
+   "hint": "Pense na força que vira honra.",
+   "learningObjective": "Reconhecer a sequência do texto (127:4–5).",
+   "evidence": [
+    "Salmos 127:4–5"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Salmos 127:4: \"Como flechas na mão de um guerreiro, assim são os filhos da ___.\"",
+   "verseRef": "Salmos 127:4",
+   "options": [
+    {
+     "id": "a",
+     "text": "velhice"
+    },
+    {
+     "id": "b",
+     "text": "guerra"
+    },
+    {
+     "id": "c",
+     "text": "mocidade"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "os filhos da mocidade",
+   "feedbackCorrect": "Filhos jovens.",
+   "feedbackWrong": {
+    "a": "Velhice inverte o sentido.",
+    "b": "Guerra muda o sentido."
+   },
+   "hint": "Lembre as flechas na mão.",
+   "learningObjective": "Lembrar a palavra exata do versículo (127:4).",
+   "evidence": [
+    "Salmos 127:4"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Salmos 127:3 a Marcos 10:14?",
+   "verseRef": "Salmos 127:3",
+   "passageA": {
+    "ref": "Salmos 127:3",
+    "text": "Os filhos são a herança do Senhor"
+   },
+   "passageB": {
+    "ref": "Marcos 10:14"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Afastai as crianças"
+    },
+    {
+     "id": "b",
+     "text": "Deixai vir a mim as crianças"
+    },
+    {
+     "id": "c",
+     "text": "Crianças não importam"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "Os filhos",
+   "feedbackCorrect": "Jesus acolhe.",
+   "feedbackWrong": {
+    "a": "Deixai vir.",
+    "c": "Importam."
+   },
+   "hint": "Pense nos discípulos repreendidos.",
+   "learningObjective": "Ligar o versículo ao seu contexto (127:3).",
+   "evidence": [
+    "Salmos 127:3",
+    "Marcos 10:14"
+   ]
+  }
+ ]
 }

@@ -13,144 +13,139 @@
         "text": "E Mizpá, pois, disse: Que o Senhor vigie entre mim e você, quando estivermos separados um do outro. Se você maltratar minhas filhas e tomar outras mulheres além delas, não estando ninguém conosco, saiba que Deus é testemunha entre mim e você."
       }
     ],
-    "context": "Labão e Jacó fazem um acordo e levantam um montão como testemunha entre eles.",
-    "keyword": "Senhor",
-    "keywordGloss": "Palavra que carrega o sentido desta cena.",
-    "focusQuestion": "O que este trecho pede de você diante de Deus?",
+    "context": "Jacó fugiu de Labão com as esposas, os filhos e os rebanhos. Labão o perseguiu, mas Deus o avisou em sonho para não fazer mal a Jacó.",
+    "keyword": "Testemunha",
+    "keywordGloss": "O monte de pedras e o próprio Deus como garantia do acordo entre Jacó e Labão.",
+    "focusQuestion": "Em que relação você precisa lembrar que Deus vê o que ninguém vê?",
     "reflectionPrompts": [
-      "O monte da testemunha",
-      "Confiança",
-      "Obediência"
+      "Labão reclama tudo",
+      "O montão de pedras",
+      "Deus vigia"
     ],
     "facts": [
       {
-        "text": "Labão respondeu jacó filhas minhas filhas.",
+        "text": "Labão disse que filhas, filhos e rebanhos eram dele.",
         "evidenceRef": "Gênesis 31:43",
-        "evidenceSpan": "e tudo o que você vê é meu"
+        "evidenceSpan": "tudo o que você vê é meu"
       },
       {
-        "text": "Agora vem façamos aliança eu tu.",
+        "text": "Labão propôs uma aliança com Jacó.",
         "evidenceRef": "Gênesis 31:44",
-        "evidenceSpan": "que sirva de testemunho entre mim e ti"
+        "evidenceSpan": "façamos uma aliança, eu e tu"
       },
       {
-        "text": "Jacó tomou pedra levantou coluna.",
+        "text": "Jacó levantou uma pedra como coluna.",
         "evidenceRef": "Gênesis 31:45",
-        "evidenceSpan": "Jacó tomou uma pedra e a levantou como"
+        "evidenceSpan": "Jacó tomou uma pedra e a levantou como coluna"
       },
       {
-        "text": "Jacó disse irmãos ajuntem pedras pegaram.",
-        "evidenceRef": "Gênesis 31:46",
-        "evidenceSpan": "Eles pegaram pedras e fizeram um montão"
-      },
-      {
-        "text": "Labão chamou jegar-saaduta jacó nomeou galeede.",
+        "text": "Labão chamou o monte de Jegar-Saaduta e Jacó, de Galeede.",
         "evidenceRef": "Gênesis 31:47",
-        "evidenceSpan": "E Labão o chamou de Jegar-Saaduta"
+        "evidenceSpan": "Jacó o nomeou Galeede"
       },
       {
-        "text": "Labão disse monte testemunho hoje mim.",
-        "evidenceRef": "Gênesis 31:48",
-        "evidenceSpan": "Este monte será um testemunho hoje entre mim"
+        "text": "Deus seria testemunha entre os dois.",
+        "evidenceRef": "Gênesis 31:50",
+        "evidenceSpan": "Deus é testemunha entre mim e você"
       }
     ],
     "keyTerms": [
       {
-        "term": "Senhor",
-        "gloss": "Palavra que carrega o sentido desta cena."
+        "term": "coluna",
+        "gloss": "Pedra em pé que marca um lugar ou um acordo."
       },
       {
-        "term": "Deus",
-        "gloss": "Palavra que carrega o sentido desta cena."
+        "term": "Galeede",
+        "gloss": "Nome hebraico do montão: monte do testemunho."
       },
       {
-        "term": "aliança",
-        "gloss": "Palavra que carrega o sentido desta cena."
+        "term": "Mizpá",
+        "gloss": "Nome do lugar, que lembra \"torre de vigia\"."
       }
     ],
     "structure": [
       {
-        "label": "Labão respondeu jacó filhas minhas",
-        "evidenceRef": "Gênesis 31:43"
+        "label": "Labão reclama e propõe aliança",
+        "evidenceRef": "Gênesis 31:43–44"
       },
       {
-        "label": "Agora vem façamos aliança eu",
-        "evidenceRef": "Gênesis 31:44"
+        "label": "As pedras do testemunho",
+        "evidenceRef": "Gênesis 31:45–46"
       },
       {
-        "label": "Jacó tomou pedra levantou coluna",
-        "evidenceRef": "Gênesis 31:45"
+        "label": "Os nomes do monte",
+        "evidenceRef": "Gênesis 31:47–48"
       },
       {
-        "label": "Jacó disse irmãos ajuntem pedras",
-        "evidenceRef": "Gênesis 31:46"
+        "label": "O Senhor vigia o acordo",
+        "evidenceRef": "Gênesis 31:49–50"
       }
     ],
     "relations": [
       {
-        "kind": "resultado",
-        "text": "O marcador \"Então\" liga o fluxo do relato neste versículo.",
-        "marker": "Então",
-        "evidenceRef": "Gênesis 31:43"
-      },
-      {
-        "kind": "resultado",
-        "text": "O marcador \"Então\" liga o fluxo do relato neste versículo.",
-        "marker": "Então",
-        "evidenceRef": "Gênesis 31:45"
-      },
-      {
         "kind": "contraste",
-        "text": "O marcador \"mas\" liga o fluxo do relato neste versículo.",
+        "text": "Labão dá um nome ao monte, mas Jacó dá outro.",
         "marker": "mas",
         "evidenceRef": "Gênesis 31:47"
+      },
+      {
+        "kind": "resultado",
+        "text": "O monte é testemunho; por isso recebe o nome Galeede.",
+        "marker": "por isso",
+        "evidenceRef": "Gênesis 31:48"
+      },
+      {
+        "kind": "propósito",
+        "text": "Deus vigia quando os dois estiverem separados.",
+        "marker": "quando",
+        "evidenceRef": "Gênesis 31:49"
       }
     ],
     "crossRefs": [
       {
-        "ref": "Gênesis 32:28",
-        "bridge": "Nome Israel",
-        "text": "Então, disse: Não te chamarás mais Jacó, mas sim Israel; pois como príncipe lutaste com Deus e com os homens, e prevaleceste."
+        "ref": "Jó 16:19",
+        "bridge": "Testemunha nos céus",
+        "text": "Eis que agora sabeis que a minha testemunha está no céu, e quem defende a minha causa nas alturas."
       },
       {
-        "ref": "Gênesis 28:15",
-        "bridge": "Eu estou contigo",
-        "text": "Eis que estou contigo e te guardarei por onde quer que fores; e te farei retornar a esta terra, pois não te deixarei até que eu tenha cumprido o que te prometi."
+        "ref": "Provérbios 15:3",
+        "bridge": "Olhos do Senhor em todo lugar",
+        "text": "Os olhos do Senhor estão em toda parte contemplando os maus e os bons."
       },
       {
-        "ref": "Gênesis 26:3",
-        "bridge": "Promessa a Isaque",
-        "text": "Peregrina nesta terra, e estarei contigo e te abençoarei; porque a ti e à tua descendência darei todas estas terras e confirmarei o juramento que fiz a Abraão, teu pai."
+        "ref": "Josué 24:27",
+        "bridge": "Pedra como testemunha",
+        "text": "E Josué disse a todo o povo: Esta pedra nos servirá de testemunha, pois ela ouviu todas as palavras que o Senhor nos falou; assim, será testemunha contra vocês, para que não mintam ao seu Deus."
       }
     ],
     "misreadings": [
       {
-        "text": "Deus está ausente e o texto só registra acaso humano.",
-        "why": "O relato nomeia a ação ou a palavra de Deus no trecho."
+        "text": "O acordo nasceu de amizade e confiança.",
+        "why": "Labão diz que tudo é dele e pede Deus como vigia (31:43, 31:49)."
       },
       {
-        "text": "O trecho autoriza qualquer conduta sem juízo moral.",
-        "why": "As ações humanas são narradas com consequências claras."
+        "text": "As pedras tinham poder de vigiar.",
+        "why": "Quem vigia é o Senhor (31:49)."
       },
       {
-        "text": "A promessa de Deus falhou e o texto admite derrota final.",
-        "why": "O Senhor vigia o pacto quando a confiança entre homens já não basta."
+        "text": "Jacó e Labão deram o mesmo nome ao monte.",
+        "why": "Labão disse Jegar-Saaduta; Jacó, Galeede (31:47)."
       }
     ],
     "centralInsight": "O Senhor vigia o pacto quando a confiança entre homens já não basta.",
-    "anchorQuestion": "O que Gênesis 31:43 destaca nesta cena?",
+    "anchorQuestion": "Quem seria testemunha entre Jacó e Labão quando estivessem separados?",
     "relatedVerses": [
       {
-        "reference": "Gênesis 32:28",
-        "reason": "Nome Israel"
+        "reference": "Jó 16:19",
+        "reason": "Testemunha nos céus"
       },
       {
-        "reference": "Gênesis 28:15",
-        "reason": "Eu estou contigo"
+        "reference": "Provérbios 15:3",
+        "reason": "Olhos do Senhor em todo lugar"
       },
       {
-        "reference": "Gênesis 26:3",
-        "reason": "Promessa a Isaque"
+        "reference": "Josué 24:27",
+        "reason": "Pedra como testemunha"
       }
     ]
   },
@@ -162,11 +157,264 @@
       "difficulty": "semente",
       "type": "true_false",
       "skill": "observe",
-      "question": "Segundo Gênesis 31:43, e tudo o que você vê é meu.",
-      "prompt": "Segundo Gênesis 31:43, e tudo o que você vê é meu.",
-      "cue": "Segundo Gênesis 31:43, e tudo o que você vê é meu.",
+      "question": "Em Gênesis 31:47, Jacó e Labão deram o mesmo nome ao monte.",
+      "prompt": "Em Gênesis 31:47, Jacó e Labão deram o mesmo nome ao monte.",
+      "cue": "Em Gênesis 31:47, Jacó e Labão deram o mesmo nome ao monte.",
+      "verseRef": "Gênesis 31:47",
+      "passageText": "E Labão o chamou de Jegar-Saaduta, mas Jacó o nomeou Galeede.",
+      "options": [
+        {
+          "id": "true",
+          "text": "Verdadeiro"
+        },
+        {
+          "id": "false",
+          "text": "Falso"
+        }
+      ],
+      "correctOptionId": "false",
+      "correctAnswer": "false",
+      "evidenceSpan": "mas Jacó o nomeou Galeede",
+      "feedbackCorrect": "Cada um deu um nome na sua língua.",
+      "feedbackWrong": {
+        "true": "Labão disse Jegar-Saaduta; Jacó, Galeede."
+      },
+      "hint": "Compare os dois nomes do verso.",
+      "learningObjective": "Julgar uma afirmação pelo texto (31:47).",
+      "evidence": [
+        "Gênesis 31:47"
+      ]
+    },
+    {
+      "id": "genesis-cap-sem-gnc-28-o-monte-da-testemunha-02",
+      "trail": "genesis-cap",
+      "section": "gnc-28-o-monte-da-testemunha",
+      "difficulty": "semente",
+      "type": "find_in_text",
+      "skill": "observe",
+      "question": "Em Gênesis 31:45, toque o que Jacó levantou.",
+      "prompt": "Em Gênesis 31:45, toque o que Jacó levantou.",
+      "cue": "Em Gênesis 31:45, toque o que Jacó levantou.",
+      "verseRef": "Gênesis 31:45",
+      "passageText": "Então, Jacó tomou uma pedra e a levantou como coluna.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Jacó"
+        },
+        {
+          "id": "b",
+          "text": "uma pedra"
+        },
+        {
+          "id": "c",
+          "text": "coluna"
+        }
+      ],
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "Jacó tomou uma pedra",
+      "feedbackCorrect": "Jacó levanta uma pedra como sinal.",
+      "feedbackWrong": {
+        "a": "Jacó é quem levanta.",
+        "c": "\"Coluna\" é a função da pedra."
+      },
+      "hint": "Procure o objeto tomado.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (31:45).",
+      "evidence": [
+        "Gênesis 31:45"
+      ]
+    },
+    {
+      "id": "genesis-cap-sem-gnc-28-o-monte-da-testemunha-03",
+      "trail": "genesis-cap",
+      "section": "gnc-28-o-monte-da-testemunha",
+      "difficulty": "semente",
+      "type": "choice",
+      "skill": "observe",
+      "question": "Segundo Gênesis 31:46, o que fizeram ao redor do montão?",
+      "prompt": "Segundo Gênesis 31:46, o que fizeram ao redor do montão?",
+      "cue": "Segundo Gênesis 31:46, o que fizeram ao redor do montão?",
+      "verseRef": "Gênesis 31:46",
+      "passageText": "E Jacó disse a seus irmãos: Ajuntem pedras. Eles pegaram pedras e fizeram um montão, ao redor do qual comeram.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dividiram os rebanhos ao lado dele"
+        },
+        {
+          "id": "b",
+          "text": "Ofereceram holocaustos sobre ele"
+        },
+        {
+          "id": "c",
+          "text": "Comeram juntos ao redor dele"
+        },
+        {
+          "id": "d",
+          "text": "Dançaram e cantaram juntos"
+        }
+      ],
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "ao redor do qual comeram",
+      "feedbackCorrect": "A refeição sela o acordo.",
+      "feedbackWrong": {
+        "a": "Os rebanhos não são divididos.",
+        "b": "Não há holocausto aqui.",
+        "d": "Não há dança."
+      },
+      "hint": "Veja o que fizeram ali.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (31:46).",
+      "evidence": [
+        "Gênesis 31:46"
+      ]
+    },
+    {
+      "id": "genesis-cap-sem-gnc-28-o-monte-da-testemunha-04",
+      "trail": "genesis-cap",
+      "section": "gnc-28-o-monte-da-testemunha",
+      "difficulty": "semente",
+      "type": "order",
+      "skill": "observe",
+      "question": "Monte Gênesis 31:46 na ordem do texto.",
+      "prompt": "Monte Gênesis 31:46 na ordem do texto.",
+      "cue": "Monte Gênesis 31:46 na ordem do texto.",
+      "verseRef": "Gênesis 31:46",
+      "passageText": "E Jacó disse a seus irmãos: Ajuntem pedras. Eles pegaram pedras e fizeram um montão, ao redor do qual comeram.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ao redor do qual comeram."
+        },
+        {
+          "id": "b",
+          "text": "Eles pegaram pedras e fizeram um montão"
+        },
+        {
+          "id": "c",
+          "text": "E Jacó disse a seus irmãos: Ajuntem pedras"
+        }
+      ],
+      "correctOptionId": "c",
+      "correctOrder": [
+        "c",
+        "b",
+        "a"
+      ],
+      "correctAnswer": "c,b,a",
+      "evidenceSpan": "fizeram um montão",
+      "feedbackCorrect": "Ordem, montão, refeição.",
+      "feedbackWrong": {
+        "default": "A refeição vem por último."
+      },
+      "hint": "Comece pela ordem de Jacó.",
+      "learningObjective": "Reconhecer a sequência do texto (31:46).",
+      "evidence": [
+        "Gênesis 31:46"
+      ]
+    },
+    {
+      "id": "genesis-cap-sem-gnc-28-o-monte-da-testemunha-05",
+      "trail": "genesis-cap",
+      "section": "gnc-28-o-monte-da-testemunha",
+      "difficulty": "semente",
+      "type": "complete",
+      "skill": "observe",
+      "question": "Em Gênesis 31:44, o que Labão propõe fazer com Jacó?",
+      "prompt": "Em Gênesis 31:44, o que Labão propõe fazer com Jacó?",
+      "cue": "Em Gênesis 31:44, o que Labão propõe fazer com Jacó?",
+      "verseRef": "Gênesis 31:44",
+      "passageText": "Agora, vem e façamos uma aliança, eu e tu, que sirva de testemunho entre mim e ti.",
+      "template": "Agora, vem e façamos uma ___, eu e tu, que sirva de testemunho entre mim e ti.",
+      "options": [
+        {
+          "id": "a",
+          "text": "aliança"
+        },
+        {
+          "id": "b",
+          "text": "guerra"
+        },
+        {
+          "id": "c",
+          "text": "viagem"
+        }
+      ],
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "façamos uma aliança, eu e tu",
+      "feedbackCorrect": "Labão propõe um acordo com testemunho.",
+      "feedbackWrong": {
+        "b": "Ele não propõe luta.",
+        "c": "Não propõe viajar."
+      },
+      "hint": "Veja o que Labão propõe que sirva de testemunho entre os dois.",
+      "learningObjective": "Lembrar a palavra exata do versículo (31:44).",
+      "evidence": [
+        "Gênesis 31:44"
+      ]
+    },
+    {
+      "id": "genesis-cap-sem-gnc-28-o-monte-da-testemunha-06",
+      "trail": "genesis-cap",
+      "section": "gnc-28-o-monte-da-testemunha",
+      "difficulty": "semente",
+      "type": "connect",
+      "skill": "observe",
+      "question": "Diante disso, o que Gênesis 31:43 mostra?",
+      "prompt": "Diante disso, o que Gênesis 31:43 mostra?",
+      "cue": "Diante disso, o que Gênesis 31:43 mostra?",
       "verseRef": "Gênesis 31:43",
       "passageText": "Então, Labão respondeu a Jacó: \"As filhas são minhas filhas, os filhos são meus filhos, os rebanhos são meus rebanhos, e tudo o que você vê é meu. Que posso fazer hoje por essas minhas filhas ou pelos filhos que elas deram à luz?",
+      "passageA": {
+        "ref": "Gênesis 31:43",
+        "text": "Então, Labão respondeu a Jacó: \"As filhas são minhas filhas, os filhos são meus filhos, os rebanhos são meus rebanhos, e tudo o que você vê é meu. Que posso fazer hoje por essas minhas filhas ou pelos filhos que elas deram à luz?"
+      },
+      "passageB": {
+        "ref": "Contexto",
+        "text": "Jacó tinha trabalhado vinte anos para Labão, que mudou o salário dele muitas vezes."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Labão agradece a Jacó pelo trabalho"
+        },
+        {
+          "id": "b",
+          "text": "Labão diz que tudo de Jacó é dele"
+        },
+        {
+          "id": "c",
+          "text": "Labão devolve a Jacó o salário"
+        }
+      ],
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "tudo o que você vê é meu",
+      "feedbackCorrect": "Labão ainda reclama tudo para si.",
+      "feedbackWrong": {
+        "a": "Ele não agradece.",
+        "c": "Ele não paga nada."
+      },
+      "hint": "Veja o que Labão afirma.",
+      "learningObjective": "Ligar o versículo ao seu contexto (31:43).",
+      "evidence": [
+        "Gênesis 31:43"
+      ]
+    },
+    {
+      "id": "genesis-cap-cam-gnc-28-o-monte-da-testemunha-01",
+      "trail": "genesis-cap",
+      "section": "gnc-28-o-monte-da-testemunha",
+      "difficulty": "caminhada",
+      "type": "true_false",
+      "skill": "understand",
+      "question": "Em Gênesis 31:48, o monte recebe o nome Galeede por ser testemunho entre os dois.",
+      "prompt": "Em Gênesis 31:48, o monte recebe o nome Galeede por ser testemunho entre os dois.",
+      "cue": "Em Gênesis 31:48, o monte recebe o nome Galeede por ser testemunho entre os dois.",
+      "verseRef": "Gênesis 31:48",
+      "passageText": "Então Labão disse: Este monte será um testemunho hoje entre mim e você; por isso recebeu o nome de Galeede.",
       "options": [
         {
           "id": "true",
@@ -179,268 +427,15 @@
       ],
       "correctOptionId": "true",
       "correctAnswer": "true",
-      "evidenceSpan": "e tudo o que você vê é meu",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
+      "evidenceSpan": "por isso recebeu o nome de Galeede",
+      "feedbackCorrect": "O nome vem da função do monte.",
       "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
+        "false": "O \"por isso\" liga o nome ao testemunho."
       },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Gênesis 31:43 afirma.",
+      "hint": "Veja a ligação entre o nome e o testemunho.",
+      "learningObjective": "Julgar uma afirmação pelo texto (31:48).",
       "evidence": [
-        "Gênesis 31:43"
-      ]
-    },
-    {
-      "id": "genesis-cap-sem-gnc-28-o-monte-da-testemunha-02",
-      "trail": "genesis-cap",
-      "section": "gnc-28-o-monte-da-testemunha",
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "skill": "observe",
-      "question": "Em Gênesis 31:43, toque quem ou o quê o versículo destaca.",
-      "prompt": "Em Gênesis 31:43, toque quem ou o quê o versículo destaca.",
-      "cue": "Em Gênesis 31:43, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Gênesis 31:43",
-      "passageText": "Então, Labão respondeu a Jacó: \"As filhas são minhas filhas, os filhos são meus filhos, os rebanhos são meus rebanhos, e tudo o que você vê é meu. Que posso fazer hoje por essas minhas filhas ou pelos filhos que elas deram à luz?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Labão"
-        },
-        {
-          "id": "b",
-          "text": "respondeu"
-        },
-        {
-          "id": "c",
-          "text": "Jacó"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Labão",
-      "feedbackCorrect": "O versículo destaca essa expressão no texto.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Gênesis 31:43"
-      ]
-    },
-    {
-      "id": "genesis-cap-sem-gnc-28-o-monte-da-testemunha-03",
-      "trail": "genesis-cap",
-      "section": "gnc-28-o-monte-da-testemunha",
-      "difficulty": "semente",
-      "type": "choice",
-      "skill": "observe",
-      "question": "Segundo Gênesis 31:45, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Gênesis 31:45, o que o texto apresenta com clareza.",
-      "cue": "Segundo Gênesis 31:45, o que o texto apresenta com clareza.",
-      "verseRef": "Gênesis 31:45",
-      "passageText": "Então, Jacó tomou uma pedra e a levantou como coluna.",
-      "options": [
-        {
-          "id": "a",
-          "text": "Nada acontece neste versículo"
-        },
-        {
-          "id": "b",
-          "text": "Há jacó tomou pedra levantou no relato"
-        },
-        {
-          "id": "c",
-          "text": "O texto só lista números sem ação"
-        },
-        {
-          "id": "d",
-          "text": "O relato omite qualquer personagem"
-        }
-      ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "Essa opção resume o que o versículo sustenta.",
-      "feedbackWrong": {
-        "a": "Releia o versículo, o relato diz outra coisa.",
-        "c": "Essa opção não encontra apoio no texto.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Gênesis 31:45"
-      ]
-    },
-    {
-      "id": "genesis-cap-sem-gnc-28-o-monte-da-testemunha-04",
-      "trail": "genesis-cap",
-      "section": "gnc-28-o-monte-da-testemunha",
-      "difficulty": "semente",
-      "type": "order",
-      "skill": "observe",
-      "question": "Monte Gênesis 31:43 na ordem do texto.",
-      "prompt": "Monte Gênesis 31:43 na ordem do texto.",
-      "cue": "Monte Gênesis 31:43 na ordem do texto.",
-      "verseRef": "Gênesis 31:43",
-      "passageText": "Então, Labão respondeu a Jacó: \"As filhas são minhas filhas, os filhos são meus filhos, os rebanhos são meus rebanhos, e tudo o que você vê é meu. Que posso fazer hoje por essas minhas filhas ou pelos filhos que elas deram à luz?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Então"
-        },
-        {
-          "id": "b",
-          "text": "Labão respondeu"
-        },
-        {
-          "id": "c",
-          "text": "a Jacó"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Gênesis 31:43"
-      ]
-    },
-    {
-      "id": "genesis-cap-sem-gnc-28-o-monte-da-testemunha-05",
-      "trail": "genesis-cap",
-      "section": "gnc-28-o-monte-da-testemunha",
-      "difficulty": "semente",
-      "type": "complete",
-      "skill": "observe",
-      "question": "Em Gênesis 31:43, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Gênesis 31:43, complete a palavra que o texto usa com peso.",
-      "cue": "Em Gênesis 31:43, complete a palavra que o texto usa com peso.",
-      "verseRef": "Gênesis 31:43",
-      "passageText": "Então, Labão respondeu a Jacó: \"As filhas são minhas filhas, os filhos são meus filhos, os rebanhos são meus rebanhos, e tudo o que você vê é meu. Que posso fazer hoje por essas minhas filhas ou pelos filhos que elas deram à luz?",
-      "template": "Então, Labão ___ a Jacó: \"As filhas são minhas filhas, os filhos são meus filhos, os rebanhos são meus rebanhos, e tudo o que você vê é meu. Que posso fazer hoje por essas minhas filhas ou pelos filhos que elas deram à luz?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Jacó"
-        },
-        {
-          "id": "b",
-          "text": "respondeu"
-        },
-        {
-          "id": "c",
-          "text": "Labão"
-        }
-      ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "respondeu",
-      "feedbackCorrect": "Essa é a palavra que o versículo usa.",
-      "feedbackWrong": {
-        "a": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Gênesis 31:43"
-      ]
-    },
-    {
-      "id": "genesis-cap-sem-gnc-28-o-monte-da-testemunha-06",
-      "trail": "genesis-cap",
-      "section": "gnc-28-o-monte-da-testemunha",
-      "difficulty": "semente",
-      "type": "connect",
-      "skill": "observe",
-      "question": "O que Gênesis 31:43 comunica que se liga a este contexto.",
-      "prompt": "O que Gênesis 31:43 comunica que se liga a este contexto.",
-      "cue": "O que Gênesis 31:43 comunica que se liga a este contexto.",
-      "verseRef": "Gênesis 31:43",
-      "passageText": "Então, Labão respondeu a Jacó: \"As filhas são minhas filhas, os filhos são meus filhos, os rebanhos são meus rebanhos, e tudo o que você vê é meu. Que posso fazer hoje por essas minhas filhas ou pelos filhos que elas deram à luz?",
-      "passageA": {
-        "ref": "Gênesis 31:43",
-        "text": "Então, Labão respondeu a Jacó: \"As filhas são minhas filhas, os filhos são meus filhos, os rebanhos são meus rebanhos, e tudo o que você vê é meu. Que posso fazer hoje por essas minhas filhas ou pelos filhos que elas deram à luz?"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Labão e Jacó fazem um acordo e levantam um montão como testemunha entre eles."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Fuga de toda oração"
-        },
-        {
-          "id": "b",
-          "text": "Fato ligado ao relato"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo conversa com o contexto da cena.",
-      "feedbackWrong": {
-        "a": "O texto chama à confiança, não à fuga.",
-        "c": "O texto fala de Deus, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Gênesis 31:43"
-      ]
-    },
-    {
-      "id": "genesis-cap-cam-gnc-28-o-monte-da-testemunha-01",
-      "trail": "genesis-cap",
-      "section": "gnc-28-o-monte-da-testemunha",
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "skill": "understand",
-      "question": "Em Gênesis 31:43, o texto trata as ideias como desconexas, sem qualquer ligação.",
-      "prompt": "Em Gênesis 31:43, o texto trata as ideias como desconexas, sem qualquer ligação.",
-      "cue": "Em Gênesis 31:43, o texto trata as ideias como desconexas, sem qualquer ligação.",
-      "verseRef": "Gênesis 31:43",
-      "passageText": "Então, Labão respondeu a Jacó: \"As filhas são minhas filhas, os filhos são meus filhos, os rebanhos são meus rebanhos, e tudo o que você vê é meu. Que posso fazer hoje por essas minhas filhas ou pelos filhos que elas deram à luz?",
-      "options": [
-        {
-          "id": "true",
-          "text": "Verdadeiro"
-        },
-        {
-          "id": "false",
-          "text": "Falso"
-        }
-      ],
-      "correctOptionId": "false",
-      "correctAnswer": "false",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Gênesis 31:43 afirma.",
-      "evidence": [
-        "Gênesis 31:43"
+        "Gênesis 31:48"
       ]
     },
     {
@@ -450,37 +445,37 @@
       "difficulty": "caminhada",
       "type": "find_in_text",
       "skill": "understand",
-      "question": "Em Gênesis 31:43, toque a palavra que marca a relação no texto.",
-      "prompt": "Em Gênesis 31:43, toque a palavra que marca a relação no texto.",
-      "cue": "Em Gênesis 31:43, toque a palavra que marca a relação no texto.",
-      "verseRef": "Gênesis 31:43",
-      "passageText": "Então, Labão respondeu a Jacó: \"As filhas são minhas filhas, os filhos são meus filhos, os rebanhos são meus rebanhos, e tudo o que você vê é meu. Que posso fazer hoje por essas minhas filhas ou pelos filhos que elas deram à luz?",
+      "question": "Em Gênesis 31:47, toque a palavra que marca a diferença entre os nomes.",
+      "prompt": "Em Gênesis 31:47, toque a palavra que marca a diferença entre os nomes.",
+      "cue": "Em Gênesis 31:47, toque a palavra que marca a diferença entre os nomes.",
+      "verseRef": "Gênesis 31:47",
+      "passageText": "E Labão o chamou de Jegar-Saaduta, mas Jacó o nomeou Galeede.",
       "options": [
         {
           "id": "a",
-          "text": "respondeu"
+          "text": "mas"
         },
         {
           "id": "b",
-          "text": "Então"
+          "text": "chamou"
         },
         {
           "id": "c",
-          "text": "Labão"
+          "text": "nomeou"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo destaca essa expressão no texto.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "mas Jacó o nomeou Galeede",
+      "feedbackCorrect": "\"Mas\" contrapõe o nome de Labão ao de Jacó.",
       "feedbackWrong": {
-        "a": "Essa opção aparece no texto, mas não é o alvo.",
-        "c": "Essa opção aparece no texto, mas não responde ao pedido."
+        "b": "\"Chamou\" é o verbo de Labão.",
+        "c": "\"Nomeou\" é o verbo de Jacó."
       },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
+      "hint": "Compare o que cada homem fez com o monte.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (31:47).",
       "evidence": [
-        "Gênesis 31:43"
+        "Gênesis 31:47"
       ]
     },
     {
@@ -490,42 +485,42 @@
       "difficulty": "caminhada",
       "type": "choice",
       "skill": "understand",
-      "question": "Segundo Gênesis 31:46, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Gênesis 31:46, o que o texto apresenta com clareza.",
-      "cue": "Segundo Gênesis 31:46, o que o texto apresenta com clareza.",
-      "verseRef": "Gênesis 31:46",
-      "passageText": "E Jacó disse a seus irmãos: Ajuntem pedras. Eles pegaram pedras e fizeram um montão, ao redor do qual comeram.",
+      "question": "Em Gênesis 31:43–44, por que Labão propõe a aliança?",
+      "prompt": "Em Gênesis 31:43–44, por que Labão propõe a aliança?",
+      "cue": "Em Gênesis 31:43–44, por que Labão propõe a aliança?",
+      "verseRef": "Gênesis 31:43–44",
+      "passageText": "Então, Labão respondeu a Jacó: \"As filhas são minhas filhas, os filhos são meus filhos, os rebanhos são meus rebanhos, e tudo o que você vê é meu. Que posso fazer hoje por essas minhas filhas ou pelos filhos que elas deram à luz? Agora, vem e façamos uma aliança, eu e tu, que sirva de testemunho entre mim e ti.",
       "options": [
         {
           "id": "a",
-          "text": "Não há avanço entre as falas"
+          "text": "Ele quer tomar as filhas de volta para casa"
         },
         {
           "id": "b",
-          "text": "As partes do texto se ligam no fluxo do relato"
+          "text": "Ele quer dividir os rebanhos de Jacó com Esaú"
         },
         {
           "id": "c",
-          "text": "As ideias ficam soltas sem relação"
+          "text": "Ele não pode fazer nada e quer um acordo com testemunho"
         },
         {
           "id": "d",
-          "text": "O texto só repete o mesmo ato"
+          "text": "Ele quer que Jacó trabalhe para ele mais sete anos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "E Jacó disse a",
-      "feedbackCorrect": "Essa opção resume o que o versículo sustenta.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "façamos uma aliança, eu e tu, que sirva de testemunho",
+      "feedbackCorrect": "Sem poder impedir, Labão busca um acordo.",
       "feedbackWrong": {
-        "a": "Essa opção não encontra apoio no texto.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "Releia o versículo, o relato diz outra coisa."
+        "a": "Ele pergunta o que pode fazer por elas.",
+        "b": "Esaú não aparece.",
+        "d": "Não fala de mais anos."
       },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
+      "hint": "Veja a pergunta de Labão.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (31:43–44).",
       "evidence": [
-        "Gênesis 31:46"
+        "Gênesis 31:43–44"
       ]
     },
     {
@@ -535,41 +530,41 @@
       "difficulty": "caminhada",
       "type": "order",
       "skill": "understand",
-      "question": "Como avança o movimento desta cena.",
-      "prompt": "Como avança o movimento desta cena.",
-      "cue": "Como avança o movimento desta cena.",
-      "verseRef": "Gênesis 31:43",
-      "passageText": "Então, Labão respondeu a Jacó: \"As filhas são minhas filhas, os filhos são meus filhos, os rebanhos são meus rebanhos, e tudo o que você vê é meu. Que posso fazer hoje por essas minhas filhas ou pelos filhos que elas deram à luz?",
+      "question": "Como avança Gênesis 31:47–48?",
+      "prompt": "Como avança Gênesis 31:47–48?",
+      "cue": "Como avança Gênesis 31:47–48?",
+      "verseRef": "Gênesis 31:47–48",
+      "passageText": "E Labão o chamou de Jegar-Saaduta, mas Jacó o nomeou Galeede. Então Labão disse: Este monte será um testemunho hoje entre mim e você; por isso recebeu o nome de Galeede.",
       "options": [
         {
           "id": "a",
-          "text": "Labão respondeu jacó filhas minhas"
+          "text": "Os dois dão nomes ao monte"
         },
         {
           "id": "b",
-          "text": "Agora vem façamos aliança eu"
+          "text": "O nome Galeede é explicado"
         },
         {
           "id": "c",
-          "text": "Jacó tomou pedra levantou coluna"
+          "text": "Labão declara o monte como testemunho"
         }
       ],
       "correctOptionId": "a",
       "correctOrder": [
         "a",
-        "b",
-        "c"
+        "c",
+        "b"
       ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "Os movimentos seguem a ordem do texto.",
+      "correctAnswer": "a,c,b",
+      "evidenceSpan": "recebeu o nome de Galeede",
+      "feedbackCorrect": "Nomes, declaração, explicação.",
       "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
+        "default": "A explicação do nome vem por último."
       },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do texto.",
+      "hint": "Pense no que explica o nome.",
+      "learningObjective": "Reconhecer a sequência do texto (31:47–48).",
       "evidence": [
-        "Gênesis 31:43"
+        "Gênesis 31:47–48"
       ]
     },
     {
@@ -579,38 +574,38 @@
       "difficulty": "caminhada",
       "type": "complete",
       "skill": "understand",
-      "question": "Em Gênesis 31:45, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Gênesis 31:45, complete a palavra que o texto usa com peso.",
-      "cue": "Em Gênesis 31:45, complete a palavra que o texto usa com peso.",
-      "verseRef": "Gênesis 31:45",
-      "passageText": "Então, Jacó tomou uma pedra e a levantou como coluna.",
-      "template": "Então, ___ tomou uma pedra e a levantou como coluna.",
+      "question": "Em Gênesis 31:49, o que o Senhor faria entre os dois?",
+      "prompt": "Em Gênesis 31:49, o que o Senhor faria entre os dois?",
+      "cue": "Em Gênesis 31:49, o que o Senhor faria entre os dois?",
+      "verseRef": "Gênesis 31:49",
+      "passageText": "E Mizpá, pois, disse: Que o Senhor vigie entre mim e você, quando estivermos separados um do outro.",
+      "template": "E Mizpá, pois, disse: Que o Senhor ___ entre mim e você, quando estivermos separados um do outro.",
       "options": [
         {
           "id": "a",
-          "text": "Labão"
+          "text": "separe"
         },
         {
           "id": "b",
-          "text": "Jacó"
+          "text": "julgue"
         },
         {
           "id": "c",
-          "text": "respondeu"
+          "text": "vigie"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "Jacó",
-      "feedbackCorrect": "Essa é a palavra que o versículo usa.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "Que o Senhor vigie entre mim e você",
+      "feedbackCorrect": "O Senhor vigia quando eles estão longe.",
       "feedbackWrong": {
-        "a": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
+        "a": "Eles já estariam separados.",
+        "b": "O verbo é outro."
       },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
+      "hint": "Veja que os dois estarão separados um do outro.",
+      "learningObjective": "Lembrar a palavra exata do versículo (31:49).",
       "evidence": [
-        "Gênesis 31:45"
+        "Gênesis 31:49"
       ]
     },
     {
@@ -620,46 +615,46 @@
       "difficulty": "caminhada",
       "type": "connect",
       "skill": "understand",
-      "question": "O que liga Gênesis 31:43 a Gênesis 32:28.",
-      "prompt": "O que liga Gênesis 31:43 a Gênesis 32:28.",
-      "cue": "O que liga Gênesis 31:43 a Gênesis 32:28.",
-      "verseRef": "Gênesis 31:43",
-      "passageText": "Então, Labão respondeu a Jacó: \"As filhas são minhas filhas, os filhos são meus filhos, os rebanhos são meus rebanhos, e tudo o que você vê é meu. Que posso fazer hoje por essas minhas filhas ou pelos filhos que elas deram à luz?",
+      "question": "O que liga Gênesis 31:50 a Provérbios 15:3?",
+      "prompt": "O que liga Gênesis 31:50 a Provérbios 15:3?",
+      "cue": "O que liga Gênesis 31:50 a Provérbios 15:3?",
+      "verseRef": "Gênesis 31:50",
+      "passageText": "Se você maltratar minhas filhas e tomar outras mulheres além delas, não estando ninguém conosco, saiba que Deus é testemunha entre mim e você.",
       "passageA": {
-        "ref": "Gênesis 31:43",
-        "text": "Então, Labão respondeu a Jacó: \"As filhas são minhas filhas, os filhos são meus filhos, os rebanhos são meus rebanhos, e tudo o que você vê é meu. Que posso fazer hoje por essas minhas filhas ou pelos filhos que elas deram à luz?"
+        "ref": "Gênesis 31:50",
+        "text": "Deus é testemunha entre mim e você"
       },
       "passageB": {
-        "ref": "Gênesis 32:28",
-        "text": "Então, disse: Não te chamarás mais Jacó, mas sim Israel; pois como príncipe lutaste com Deus e com os homens, e prevaleceste."
+        "ref": "Provérbios 15:3",
+        "text": "Os olhos do Senhor estão em toda parte contemplando os maus e os bons."
       },
       "options": [
         {
           "id": "a",
-          "text": "Tema de guerra só"
+          "text": "Deus esquece o acordo"
         },
         {
           "id": "b",
-          "text": "Nome Israel"
+          "text": "Deus vê em todo lugar"
         },
         {
           "id": "c",
-          "text": "Contradição sem ponte"
+          "text": "Deus só vê o templo"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "Os textos se encontram nesse tema.",
+      "evidenceSpan": "Deus é testemunha entre mim e você",
+      "feedbackCorrect": "Provérbios diz que os olhos do Senhor estão em todo lugar.",
       "feedbackWrong": {
-        "a": "A ponte não é só guerra.",
-        "c": "Há ponte temática entre os textos."
+        "a": "Deus vigia.",
+        "c": "Provérbios diz todo lugar."
       },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a um cruzamento bíblico.",
+      "hint": "Veja onde estão os olhos do Senhor.",
+      "learningObjective": "Ligar o versículo ao seu contexto (31:50).",
       "evidence": [
-        "Gênesis 31:43",
-        "Gênesis 32:28"
+        "Gênesis 31:50",
+        "Provérbios 15:3"
       ]
     },
     {
@@ -669,11 +664,11 @@
       "difficulty": "profundezas",
       "type": "true_false",
       "skill": "interpret",
-      "question": "O texto permite concluir que Deus está ausente e indiferente nesta cena.",
-      "prompt": "O texto permite concluir que Deus está ausente e indiferente nesta cena.",
-      "cue": "O texto permite concluir que Deus está ausente e indiferente nesta cena.",
-      "verseRef": "Gênesis 31:50",
-      "passageText": "Se você maltratar minhas filhas e tomar outras mulheres além delas, não estando ninguém conosco, saiba que Deus é testemunha entre mim e você.",
+      "question": "Em Gênesis 31:49, as pedras do monte são as que vigiam o acordo.",
+      "prompt": "Em Gênesis 31:49, as pedras do monte são as que vigiam o acordo.",
+      "cue": "Em Gênesis 31:49, as pedras do monte são as que vigiam o acordo.",
+      "verseRef": "Gênesis 31:49",
+      "passageText": "E Mizpá, pois, disse: Que o Senhor vigie entre mim e você, quando estivermos separados um do outro.",
       "options": [
         {
           "id": "true",
@@ -686,15 +681,15 @@
       ],
       "correctOptionId": "false",
       "correctAnswer": "false",
-      "evidenceSpan": "Se",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
+      "evidenceSpan": "Que o Senhor vigie entre mim e você",
+      "feedbackCorrect": "Quem vigia é o Senhor, não as pedras.",
       "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
+        "true": "O texto pede que o Senhor vigie."
       },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Gênesis 31:50 afirma.",
+      "hint": "Veja quem vigia.",
+      "learningObjective": "Julgar uma afirmação pelo texto (31:49).",
       "evidence": [
-        "Gênesis 31:50"
+        "Gênesis 31:49"
       ]
     },
     {
@@ -704,37 +699,37 @@
       "difficulty": "profundezas",
       "type": "find_in_text",
       "skill": "interpret",
-      "question": "Em Gênesis 31:47, toque o trecho que sustenta a leitura do texto.",
-      "prompt": "Em Gênesis 31:47, toque o trecho que sustenta a leitura do texto.",
-      "cue": "Em Gênesis 31:47, toque o trecho que sustenta a leitura do texto.",
-      "verseRef": "Gênesis 31:47",
-      "passageText": "E Labão o chamou de Jegar-Saaduta, mas Jacó o nomeou Galeede.",
+      "question": "Em Gênesis 31:50, toque o trecho que mostra Deus como garantia.",
+      "prompt": "Em Gênesis 31:50, toque o trecho que mostra Deus como garantia.",
+      "cue": "Em Gênesis 31:50, toque o trecho que mostra Deus como garantia.",
+      "verseRef": "Gênesis 31:50",
+      "passageText": "Se você maltratar minhas filhas e tomar outras mulheres além delas, não estando ninguém conosco, saiba que Deus é testemunha entre mim e você.",
       "options": [
         {
           "id": "a",
-          "text": "Jegar-Saaduta"
+          "text": "outras mulheres"
         },
         {
           "id": "b",
-          "text": "Labão"
+          "text": "minhas filhas"
         },
         {
           "id": "c",
-          "text": "chamou"
+          "text": "Deus é testemunha"
         }
       ],
       "correctOptionId": "c",
       "correctAnswer": "c",
-      "evidenceSpan": "chamou",
-      "feedbackCorrect": "O versículo destaca essa expressão no texto.",
+      "evidenceSpan": "Deus é testemunha entre mim e você",
+      "feedbackCorrect": "Deus garante o acordo quando ninguém vê.",
       "feedbackWrong": {
-        "a": "Essa opção aparece no texto, mas não é o alvo.",
-        "b": "Essa opção aparece no texto, mas não responde ao pedido."
+        "a": "\"Outras mulheres\" é o risco.",
+        "b": "\"Minhas filhas\" são quem Labão protege."
       },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
+      "hint": "Procure o papel de Deus.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (31:50).",
       "evidence": [
-        "Gênesis 31:47"
+        "Gênesis 31:50"
       ]
     },
     {
@@ -744,42 +739,42 @@
       "difficulty": "profundezas",
       "type": "choice",
       "skill": "interpret",
-      "question": "Segundo Gênesis 31:47, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Gênesis 31:47, o que o texto apresenta com clareza.",
-      "cue": "Segundo Gênesis 31:47, o que o texto apresenta com clareza.",
-      "verseRef": "Gênesis 31:47",
-      "passageText": "E Labão o chamou de Jegar-Saaduta, mas Jacó o nomeou Galeede.",
+      "question": "Que leitura Gênesis 31:49–50 sustenta?",
+      "prompt": "Que leitura Gênesis 31:49–50 sustenta?",
+      "cue": "Que leitura Gênesis 31:49–50 sustenta?",
+      "verseRef": "Gênesis 31:49–50",
+      "passageText": "E Mizpá, pois, disse: Que o Senhor vigie entre mim e você, quando estivermos separados um do outro. Se você maltratar minhas filhas e tomar outras mulheres além delas, não estando ninguém conosco, saiba que Deus é testemunha entre mim e você.",
       "options": [
         {
           "id": "a",
-          "text": "O texto anula toda promessa anterior"
+          "text": "As pedras punem quem quebra o acordo"
         },
         {
           "id": "b",
-          "text": "Qualquer leitura vale igualmente"
+          "text": "Quando falta confiança, Deus vê o que ninguém vê"
         },
         {
           "id": "c",
-          "text": "A leitura firme segue o que o texto afirma"
+          "text": "Labão e Jacó confiavam um no outro de verdade"
         },
         {
           "id": "d",
-          "text": "Deus some e o acaso governa a cena"
+          "text": "Deus só vê o que acontece em público"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "E Labão o chamou",
-      "feedbackCorrect": "Essa opção resume o que o versículo sustenta.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "não estando ninguém conosco, saiba que Deus é testemunha",
+      "feedbackCorrect": "Deus é a testemunha do que fica escondido.",
       "feedbackWrong": {
-        "a": "Releia o versículo, o relato diz outra coisa.",
-        "b": "Essa opção não encontra apoio no texto.",
-        "d": "O texto não sustenta essa leitura."
+        "a": "As pedras só marcam.",
+        "c": "Eles precisam de Deus como vigia.",
+        "d": "Deus vê quando ninguém está."
       },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
+      "hint": "Pense no que acontece quando ninguém está perto.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (31:49–50).",
       "evidence": [
-        "Gênesis 31:47"
+        "Gênesis 31:49–50"
       ]
     },
     {
@@ -789,41 +784,41 @@
       "difficulty": "profundezas",
       "type": "order",
       "skill": "interpret",
-      "question": "Qual sequência mostra a lógica do texto.",
-      "prompt": "Qual sequência mostra a lógica do texto.",
-      "cue": "Qual sequência mostra a lógica do texto.",
-      "verseRef": "Gênesis 31:43",
-      "passageText": "Então, Labão respondeu a Jacó: \"As filhas são minhas filhas, os filhos são meus filhos, os rebanhos são meus rebanhos, e tudo o que você vê é meu. Que posso fazer hoje por essas minhas filhas ou pelos filhos que elas deram à luz?",
+      "question": "Siga o encadeamento de Gênesis 31:44–45.",
+      "prompt": "Siga o encadeamento de Gênesis 31:44–45.",
+      "cue": "Siga o encadeamento de Gênesis 31:44–45.",
+      "verseRef": "Gênesis 31:44–45",
+      "passageText": "Agora, vem e façamos uma aliança, eu e tu, que sirva de testemunho entre mim e ti. Então, Jacó tomou uma pedra e a levantou como coluna.",
       "options": [
         {
           "id": "a",
-          "text": "A cena apresenta a situação dos personagens"
+          "text": "Jacó ergue uma pedra como coluna"
         },
         {
           "id": "b",
-          "text": "Deus ou o personagem age no relato"
+          "text": "O acordo precisa de testemunho"
         },
         {
           "id": "c",
-          "text": "O relato chega ao desfecho do trecho"
+          "text": "Labão propõe uma aliança"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "c",
       "correctOrder": [
-        "a",
+        "c",
         "b",
-        "c"
+        "a"
       ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "A lógica vai da situação ao desfecho.",
+      "correctAnswer": "c,b,a",
+      "evidenceSpan": "a levantou como coluna",
+      "feedbackCorrect": "Proposta, necessidade, sinal.",
       "feedbackWrong": {
-        "default": "Comece pela situação e avance ao fim."
+        "default": "O sinal vem depois da proposta."
       },
-      "hint": "Da situação ao desfecho.",
-      "learningObjective": "Ver o encadeamento do texto.",
+      "hint": "Pense no que a pedra representa.",
+      "learningObjective": "Reconhecer a sequência do texto (31:44–45).",
       "evidence": [
-        "Gênesis 31:43"
+        "Gênesis 31:44–45"
       ]
     },
     {
@@ -833,38 +828,38 @@
       "difficulty": "profundezas",
       "type": "complete",
       "skill": "interpret",
-      "question": "Em Gênesis 31:47, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Gênesis 31:47, complete a palavra que o texto usa com peso.",
-      "cue": "Em Gênesis 31:47, complete a palavra que o texto usa com peso.",
-      "verseRef": "Gênesis 31:47",
-      "passageText": "E Labão o chamou de Jegar-Saaduta, mas Jacó o nomeou Galeede.",
-      "template": "E Labão o chamou de ___, mas Jacó o nomeou Galeede.",
+      "question": "Em Gênesis 31:50, o que Labão teme que Jacó faça com as filhas?",
+      "prompt": "Em Gênesis 31:50, o que Labão teme que Jacó faça com as filhas?",
+      "cue": "Em Gênesis 31:50, o que Labão teme que Jacó faça com as filhas?",
+      "verseRef": "Gênesis 31:50",
+      "passageText": "Se você maltratar minhas filhas e tomar outras mulheres além delas, não estando ninguém conosco, saiba que Deus é testemunha entre mim e você.",
+      "template": "Se você ___ minhas filhas e tomar outras mulheres além delas, não estando ninguém conosco, saiba que Deus é testemunha entre mim e você.",
       "options": [
         {
           "id": "a",
-          "text": "Labão"
+          "text": "maltratar"
         },
         {
           "id": "b",
-          "text": "respondeu"
+          "text": "abandonar"
         },
         {
           "id": "c",
-          "text": "Jegar-Saaduta"
+          "text": "vender"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "Jegar-Saaduta",
-      "feedbackCorrect": "Essa é a palavra que o versículo usa.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "Se você maltratar minhas filhas",
+      "feedbackCorrect": "Labão pede proteção às filhas.",
       "feedbackWrong": {
-        "a": "Essa palavra não é a que o versículo usa aqui.",
-        "b": "Essa palavra não é a que o versículo usa aqui."
+        "b": "O texto usa outro verbo.",
+        "c": "Não fala de venda."
       },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
+      "hint": "Pense no cuidado de um pai.",
+      "learningObjective": "Lembrar a palavra exata do versículo (31:50).",
       "evidence": [
-        "Gênesis 31:47"
+        "Gênesis 31:50"
       ]
     },
     {
@@ -874,46 +869,46 @@
       "difficulty": "profundezas",
       "type": "connect",
       "skill": "interpret",
-      "question": "O que liga Gênesis 31:43 a Gênesis 28:15.",
-      "prompt": "O que liga Gênesis 31:43 a Gênesis 28:15.",
-      "cue": "O que liga Gênesis 31:43 a Gênesis 28:15.",
-      "verseRef": "Gênesis 31:43",
-      "passageText": "Então, Labão respondeu a Jacó: \"As filhas são minhas filhas, os filhos são meus filhos, os rebanhos são meus rebanhos, e tudo o que você vê é meu. Que posso fazer hoje por essas minhas filhas ou pelos filhos que elas deram à luz?",
+      "question": "O que liga Gênesis 31:44 a Josué 24:27?",
+      "prompt": "O que liga Gênesis 31:44 a Josué 24:27?",
+      "cue": "O que liga Gênesis 31:44 a Josué 24:27?",
+      "verseRef": "Gênesis 31:44",
+      "passageText": "Agora, vem e façamos uma aliança, eu e tu, que sirva de testemunho entre mim e ti.",
       "passageA": {
-        "ref": "Gênesis 31:43",
-        "text": "Então, Labão respondeu a Jacó: \"As filhas são minhas filhas, os filhos são meus filhos, os rebanhos são meus rebanhos, e tudo o que você vê é meu. Que posso fazer hoje por essas minhas filhas ou pelos filhos que elas deram à luz?"
+        "ref": "Gênesis 31:44",
+        "text": "que sirva de testemunho entre mim e ti"
       },
       "passageB": {
-        "ref": "Gênesis 28:15",
-        "text": "Eis que estou contigo e te guardarei por onde quer que fores; e te farei retornar a esta terra, pois não te deixarei até que eu tenha cumprido o que te prometi."
+        "ref": "Josué 24:27",
+        "text": "E Josué disse a todo o povo: Esta pedra nos servirá de testemunha, pois ela ouviu todas as palavras que o Senhor nos falou; assim, será testemunha contra vocês, para que não mintam ao seu Deus."
       },
       "options": [
         {
           "id": "a",
-          "text": "Tema de guerra só"
+          "text": "Pedra que serve de testemunho"
         },
         {
           "id": "b",
-          "text": "Contradição sem ponte"
+          "text": "Pedra de altar pagão"
         },
         {
           "id": "c",
-          "text": "Eu estou contigo"
+          "text": "Pedra que dá sorte"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "Os textos se encontram nesse tema.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "que sirva de testemunho entre mim e ti",
+      "feedbackCorrect": "Josué também levanta uma pedra como testemunho de um compromisso.",
       "feedbackWrong": {
-        "a": "A ponte não é só guerra.",
-        "b": "Há ponte temática entre os textos."
+        "b": "É testemunho, não ídolo.",
+        "c": "Não fala de sorte."
       },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a um cruzamento bíblico.",
+      "hint": "Veja o que Josué diz da pedra.",
+      "learningObjective": "Ligar o versículo ao seu contexto (31:44).",
       "evidence": [
-        "Gênesis 31:43",
-        "Gênesis 28:15"
+        "Gênesis 31:44",
+        "Josué 24:27"
       ]
     }
   ]

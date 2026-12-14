@@ -209,11 +209,11 @@
         },
         {
           "id": "b",
-          "text": "restante"
+          "text": "casa de Jacó"
         },
         {
           "id": "c",
-          "text": "casa de Jacó"
+          "text": "restante"
         }
       ],
       "correctOptionId": "a",
@@ -221,10 +221,10 @@
       "evidenceSpan": "a quem carrego desde o nascimento",
       "feedbackCorrect": "O cuidado começa cedo: desde o nascimento e o ventre.",
       "feedbackWrong": {
-        "b": "Isso descreve o remanescente, não o começo do carregar.",
-        "c": "Isso nomeia quem ouve, não desde quando ele carrega."
+        "b": "Isso nomeia quem ouve, não desde quando ele carrega.",
+        "c": "Isso descreve o remanescente, não o começo do carregar."
       },
-      "hint": "Procure a palavra depois de \"desde o\".",
+      "hint": "O Senhor carrega Israel desde o começo da vida, desde o ventre.",
       "learningObjective": "Identificar desde quando o Senhor carrega Israel.",
       "evidence": [
         "Isaías 46:3"
@@ -245,29 +245,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Desce do lugar e salva na hora"
-        },
-        {
-          "id": "b",
-          "text": "Carrega o povo nos braços"
-        },
-        {
-          "id": "c",
           "text": "Fala em voz alta ao povo"
         },
         {
-          "id": "d",
+          "id": "b",
+          "text": "Desce do lugar e salva na hora"
+        },
+        {
+          "id": "c",
           "text": "Não responde e não livra da aflição"
+        },
+        {
+          "id": "d",
+          "text": "Carrega o povo nos braços"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "se alguém clama a ele, não responde e não livra ninguém de sua aflição",
       "feedbackCorrect": "O ídolo fica imóvel: não responde nem livra.",
       "feedbackWrong": {
-        "a": "O texto diz que ele permanece imóvel no lugar.",
-        "b": "Quem carrega o povo é o Senhor, não o ídolo.",
-        "c": "Quem clama não recebe resposta alguma."
+        "a": "Quem clama não recebe resposta alguma.",
+        "b": "O texto diz que ele permanece imóvel no lugar.",
+        "d": "Quem carrega o povo é o Senhor, não o ídolo."
       },
       "hint": "Leia o fim do versículo 7.",
       "learningObjective": "Observar a impotência do ídolo.",
@@ -335,7 +335,7 @@
       "options": [
         {
           "id": "a",
-          "text": "fim"
+          "text": "ouro"
         },
         {
           "id": "b",
@@ -343,16 +343,16 @@
         },
         {
           "id": "c",
-          "text": "ouro"
+          "text": "fim"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Anuncio o fim desde o início",
       "feedbackCorrect": "Só Deus anuncia o fim desde o começo e cumpre a vontade.",
       "feedbackWrong": {
-        "b": "O texto não fala de medo; fala do fim anunciado.",
-        "c": "O ouro aparece no culto aos ídolos, não neste anúncio."
+        "a": "O ouro aparece no culto aos ídolos, não neste anúncio.",
+        "b": "O texto não fala de medo; fala do fim anunciado."
       },
       "hint": "Leia as primeiras palavras do versículo 10.",
       "learningObjective": "Lembrar o que o Senhor anuncia desde o início.",
@@ -383,24 +383,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Ídolos sustentam a casa"
-        },
-        {
-          "id": "b",
           "text": "Deus carrega desde o ventre"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "O povo carrega a si mesmo"
+        },
+        {
+          "id": "c",
+          "text": "Ídolos sustentam a casa"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "levo nos braços desde o ventre materno",
       "feedbackCorrect": "Desde o ventre, o Senhor leva o povo nos braços.",
       "feedbackWrong": {
-        "a": "Os ídolos precisam ser carregados; não sustentam.",
-        "c": "O sujeito do carregar aqui é o Senhor, não o povo."
+        "b": "O sujeito do carregar aqui é o Senhor, não o povo.",
+        "c": "Os ídolos precisam ser carregados; não sustentam."
       },
       "hint": "Veja quem carrega e desde quando.",
       "learningObjective": "Ligar 46:3 ao cuidado contínuo de Deus.",
@@ -462,22 +462,22 @@
         },
         {
           "id": "b",
-          "text": "porque"
+          "text": "Oriente"
         },
         {
           "id": "c",
-          "text": "Oriente"
+          "text": "porque"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "porque assim eu disse, e assim o farei",
       "feedbackCorrect": "\"Porque\" marca a razão: ele disse e fará.",
       "feedbackWrong": {
         "a": "Isso é a imagem chamada, não o marcador da relação.",
-        "c": "Isso indica a direção da ave, não a ligação lógica."
+        "b": "Isso indica a direção da ave, não a ligação lógica."
       },
-      "hint": "Procure a palavra antes de \"assim eu disse\".",
+      "hint": "Liga o que Deus falou ao que ele fará: chamar a ave do Oriente.",
       "learningObjective": "Reconhecer o marcador que liga palavra e ação.",
       "evidence": [
         "Isaías 46:11"
@@ -498,28 +498,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Mostra o ídolo carregado, oposto ao Deus que carrega"
+          "text": "Repete a mesma promessa de sustento na velhice"
         },
         {
           "id": "b",
-          "text": "Mostra que o ídolo também salva o povo"
+          "text": "Mostra o ídolo carregado, oposto ao Deus que carrega"
         },
         {
           "id": "c",
-          "text": "Repete a mesma promessa de sustento na velhice"
+          "text": "Mostra que o ídolo também salva o povo"
         },
         {
           "id": "d",
           "text": "Explica que ouro e prata criam o Senhor"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Carregam-no nos ombros, levam-no e o colocam em seu lugar",
       "feedbackCorrect": "O povo carrega o ídolo; o Senhor, ao contrário, carrega o povo.",
       "feedbackWrong": {
-        "b": "O ídolo não responde nem livra da aflição.",
-        "c": "A promessa da velhice está em 46:4, não no ídolo.",
+        "a": "A promessa da velhice está em 46:4, não no ídolo.",
+        "c": "O ídolo não responde nem livra da aflição.",
         "d": "Ouro e prata fazem um deus falso, não o Senhor."
       },
       "hint": "Pergunte quem carrega e quem é carregado.",
@@ -588,7 +588,7 @@
       "options": [
         {
           "id": "a",
-          "text": "conselho"
+          "text": "ídolo"
         },
         {
           "id": "b",
@@ -596,16 +596,16 @@
         },
         {
           "id": "c",
-          "text": "ídolo"
+          "text": "conselho"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Meu conselho permanecerá de pé",
       "feedbackCorrect": "O plano do Senhor não cai: ele realiza toda a vontade.",
       "feedbackWrong": {
-        "b": "Não é o trono babilônico; é o conselho de Deus.",
-        "c": "O ídolo fica imóvel, mas não salva nem permanece como plano."
+        "a": "O ídolo fica imóvel, mas não salva nem permanece como plano.",
+        "b": "Não é o trono babilônico; é o conselho de Deus."
       },
       "hint": "Leia o que Deus diz depois de \"digo:\".",
       "learningObjective": "Compreender a firmeza do conselho divino.",
@@ -640,20 +640,20 @@
         },
         {
           "id": "b",
-          "text": "Ídolos sustentam Israel"
+          "text": "Deus carrega o seu povo"
         },
         {
           "id": "c",
-          "text": "Deus carrega o seu povo"
+          "text": "Ídolos sustentam Israel"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "levar-vos-ei, vos carregarei e vos salvarei",
       "feedbackCorrect": "Nos dois textos, o Senhor carrega o povo como quem sustenta.",
       "feedbackWrong": {
         "a": "Em ambos, quem carrega é Deus, não o povo.",
-        "b": "Isaías 46 mostra justamente a falência dos ídolos."
+        "c": "Isaías 46 mostra justamente a falência dos ídolos."
       },
       "hint": "Compare quem leva o povo em cada texto.",
       "learningObjective": "Relacionar o carregar de Deus em Isaías e Deuteronômio.",
@@ -712,24 +712,24 @@
       "options": [
         {
           "id": "a",
-          "text": "não responde"
-        },
-        {
-          "id": "b",
           "text": "ombros"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "lugar"
+        },
+        {
+          "id": "c",
+          "text": "não responde"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "se alguém clama a ele, não responde",
       "feedbackCorrect": "Clamar ao ídolo não produz resposta nem livramento.",
       "feedbackWrong": {
-        "b": "Isso descreve como o carregam, não a falha ao clamar.",
-        "c": "Isso diz onde o colocam, não se ele salva."
+        "a": "Isso descreve como o carregam, não a falha ao clamar.",
+        "b": "Isso diz onde o colocam, não se ele salva."
       },
       "hint": "Procure o que acontece quando alguém clama.",
       "learningObjective": "Sustentar com o texto a impotência do ídolo.",
@@ -752,29 +752,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O Senhor abandona o povo na velhice"
+          "text": "Ídolos e o Senhor salvam o povo do mesmo modo"
         },
         {
           "id": "b",
-          "text": "Ídolos e o Senhor salvam do mesmo modo"
+          "text": "Deus carrega o povo; o ídolo precisa ser carregado"
         },
         {
           "id": "c",
-          "text": "Ouro e prata tornam o ídolo vivo"
+          "text": "O Senhor abandona o povo quando chega a velhice"
         },
         {
           "id": "d",
-          "text": "Deus carrega o povo; o ídolo precisa ser carregado"
+          "text": "Ouro e prata bastam para tornar o ídolo vivo"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "levar-vos-ei, vos carregarei e vos salvarei",
       "feedbackCorrect": "O texto inverte a lógica: quem é Deus carrega; o falso deus é carregado.",
       "feedbackWrong": {
-        "a": "Ele promete sustentar até os cabelos brancos.",
-        "b": "O ídolo não responde nem livra; o Senhor salva.",
-        "c": "O ídolo feito permanece imóvel e mudo."
+        "a": "O ídolo não responde nem livra; o Senhor salva.",
+        "c": "Ele promete sustentar até os cabelos brancos.",
+        "d": "O ídolo feito permanece imóvel e mudo."
       },
       "hint": "Compare quem carrega em 46:3–4 e em 46:7.",
       "learningObjective": "Escolher a interpretação que o contraste sustenta.",
@@ -844,23 +844,23 @@
       "options": [
         {
           "id": "a",
-          "text": "contratam"
+          "text": "carregarei"
         },
         {
           "id": "b",
-          "text": "carregarei"
+          "text": "contratam"
         },
         {
           "id": "c",
           "text": "compararei"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "vos carregarei e vos salvarei",
       "feedbackCorrect": "Carregar é a marca do Senhor nesta cena: ele leva e salva.",
       "feedbackWrong": {
-        "a": "Contratar é o que o povo faz com o ourives do ídolo.",
+        "b": "Contratar é o que o povo faz com o ourives do ídolo.",
         "c": "Comparar aparece na pergunta de 46:5, não na promessa."
       },
       "hint": "Procure o verbo no meio da tríade final.",
@@ -896,20 +896,20 @@
         },
         {
           "id": "b",
-          "text": "Confiar no Senhor que sustenta"
+          "text": "Confiar no ídolo imóvel"
         },
         {
           "id": "c",
-          "text": "Confiar no ídolo imóvel"
+          "text": "Confiar no Senhor que sustenta"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "eu realizarei toda a minha vontade",
       "feedbackCorrect": "Quem anuncia e cumpre também sustenta quem lança nele o peso.",
       "feedbackWrong": {
         "a": "O Salmo chama a lançar o peso no Senhor, não a carregar sozinho.",
-        "c": "Isaías 46 mostra que o ídolo não responde nem livra."
+        "b": "Isaías 46 mostra que o ídolo não responde nem livra."
       },
       "hint": "Pense em quem realmente sustenta e cumpre.",
       "learningObjective": "Ligar o conselho soberano ao sustento do Senhor.",

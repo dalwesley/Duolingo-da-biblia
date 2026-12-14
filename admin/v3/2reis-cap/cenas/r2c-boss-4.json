@@ -594,15 +594,15 @@
         },
         {
           "id": "b",
-          "text": "Somem porque o povo os rejeitou"
+          "text": "Somem porque o povo os rejeitou de vez"
         },
         {
           "id": "c",
-          "text": "O povo nunca usou os altos"
+          "text": "O povo nunca chegou a usar os altos"
         },
         {
           "id": "d",
-          "text": "Ficam sem qualquer causa no texto"
+          "text": "Ficam sem qualquer causa dada pelo texto"
         }
       ],
       "correctOptionId": "a",
@@ -614,7 +614,7 @@
         "c": "O povo sacrificava.",
         "d": "Há causa: pois."
       },
-      "hint": "Leia o pois.",
+      "hint": "Lembre o motivo de os altos continuarem.",
       "learningObjective": "Compreender a causa dos altos.",
       "evidence": [
         "2 Reis 14:4"
@@ -1012,35 +1012,35 @@
       "difficulty": "profundezas",
       "type": "complete",
       "skill": "interpret",
-      "question": "Em 2 Reis 17:6, complete: transportou Israel para a ___.",
-      "prompt": "Em 2 Reis 17:6, complete: transportou Israel para a ___.",
-      "cue": "Em 2 Reis 17:6, complete: transportou Israel para a ___.",
+      "question": "Em 2 Reis 17:6: \"junto ao rio ___\"",
+      "prompt": "Em 2 Reis 17:6: \"junto ao rio ___\"",
+      "cue": "Em 2 Reis 17:6: \"junto ao rio ___\"",
       "verseRef": "2 Reis 17:6",
       "passageText": "No nono ano de Oséias, o rei da Assíria tomou Samaria e transportou Israel para a Assíria; e os fez habitar em Halah, em Habor, junto ao rio Gozã e nas cidades dos medos.",
-      "template": "No nono ano de Oséias, o rei da ___ tomou Samaria e transportou Israel para a Assíria; e os fez habitar em Halah, em Habor, junto ao rio Gozã e nas cidades dos medos.",
+      "template": "No nono ano de Oséias, o rei da Assíria tomou Samaria e transportou Israel para a Assíria; e os fez habitar em Halah, em Habor, junto ao rio ___ e nas cidades dos medos.",
       "options": [
         {
           "id": "a",
-          "text": "Egito"
+          "text": "Gozã"
         },
         {
           "id": "b",
-          "text": "Babilônia"
+          "text": "Jordão"
         },
         {
           "id": "c",
-          "text": "Assíria"
+          "text": "Eufrates"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "transportou Israel para a Assíria",
-      "feedbackCorrect": "Assíria.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "junto ao rio Gozã",
+      "feedbackCorrect": "Exílio.",
       "feedbackWrong": {
-        "a": "O Egito foi conspiração.",
-        "b": "Não é a Babilônia."
+        "b": "Jordão muda o rio.",
+        "c": "Eufrates muda o rio."
       },
-      "hint": "Para onde Israel vai.",
+      "hint": "Lembre as cidades dos medos.",
       "learningObjective": "Lembrar Assíria.",
       "evidence": [
         "2 Reis 17:6"

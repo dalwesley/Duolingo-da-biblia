@@ -1,712 +1,695 @@
 {
-  "study": {
-    "passageRef": "Levítico 4:1–6",
-    "passages": [
-      {
-        "ref": "Levítico 4:1–6"
-      },
-      {
-        "ref": "Levítico 4:7–12"
-      }
-    ],
-    "context": "Cena de Pecado sem querer: o Senhor instrui Israel sobre culto, pureza e vida santa.",
-    "keyword": "SENHOR",
-    "keywordGloss": "Nome ou título central neste trecho.",
-    "focusQuestion": "O que esta cena pede de você diante de Deus?",
-    "reflectionPrompts": [
-      "Pecado sem querer",
-      "Fidelidade",
-      "Decisão"
-    ],
-    "facts": [
-      {
-        "text": "Disse.",
-        "evidenceRef": "Levítico 4:1",
-        "evidenceSpan": "Disse"
-      },
-      {
-        "text": "Fale.",
-        "evidenceRef": "Levítico 4:2",
-        "evidenceSpan": "Fale"
-      },
-      {
-        "text": "Se o sacerdote ungido pecar causando escândalo ao.",
-        "evidenceRef": "Levítico 4:3",
-        "evidenceSpan": "Se o sacerdote ungido pecar causando escândalo ao"
-      },
-      {
-        "text": "E trará o novilho à porta da tenda.",
-        "evidenceRef": "Levítico 4:4",
-        "evidenceSpan": "E trará o novilho à porta da tenda"
-      },
-      {
-        "text": "Então.",
-        "evidenceRef": "Levítico 4:5",
-        "evidenceSpan": "Então"
-      },
-      {
-        "text": "E o sacerdote molhará o dedo no sangue.",
-        "evidenceRef": "Levítico 4:6",
-        "evidenceSpan": "E o sacerdote molhará o dedo no sangue"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "SENHOR",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "altar",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "holocausto",
-        "gloss": "Nome ou título central neste trecho."
-      }
-    ],
-    "structure": [
-      {
-        "label": "Disse então o senhor a moisés",
-        "evidenceRef": "Levítico 4:1"
-      },
-      {
-        "label": "Fale aos filhos de israel dizendo",
-        "evidenceRef": "Levítico 4:2"
-      },
-      {
-        "label": "Se o sacerdote ungido pecar causando",
-        "evidenceRef": "Levítico 4:3"
-      },
-      {
-        "label": "E trará o novilho à porta",
-        "evidenceRef": "Levítico 4:4"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "resultado",
-        "text": "O texto liga as partes com \"então\".",
-        "marker": "então",
-        "evidenceRef": "Levítico 4:1"
-      },
-      {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"Quando\".",
-        "marker": "Quando",
-        "evidenceRef": "Levítico 4:2"
-      },
-      {
-        "kind": "resultado",
-        "text": "O texto liga as partes com \"Então\".",
-        "marker": "Então",
-        "evidenceRef": "Levítico 4:5"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "Mateus 22:39",
-        "bridge": "Amar o próximo"
-      },
-      {
-        "ref": "Hebreus 13:11",
-        "bridge": "Queima fora do acampamento"
-      },
-      {
-        "ref": "João 1:29",
-        "bridge": "Cordeiro que tira o pecado"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O culto é só formalidade; o Senhor não se importa com o detalhe.",
-        "why": "O texto detalha oferta, sangue e altar com precisão."
-      },
-      {
-        "text": "Qualquer animal ou gesto serve, mesmo contra a regra do texto.",
-        "why": "Há exigências claras: sem defeito, lugar e rito definidos."
-      },
-      {
-        "text": "Santidade é só sentimento, sem distinção prática.",
-        "why": "O texto exige distinguir limpo e imundo, santo e profano."
-      }
-    ],
-    "centralInsight": "O Senhor prevê o pecado não intencional e abre caminho de perdão com sangue.",
-    "anchorQuestion": "O que Levítico 4:1 destaca neste trecho?"
+ "study": {
+  "passageRef": "Levítico 4:2–7",
+  "passages": [
+   {
+    "ref": "Levítico 4:2–7"
+   },
+   {
+    "ref": "Levítico 4:1"
+   },
+   {
+    "ref": "Levítico 4:8–12"
+   }
+  ],
+  "context": "Depois das ofertas voluntárias (cap. 1–3), a lei trata do pecado cometido por ignorância, começando pelo sacerdote ungido.",
+  "keyword": "Por ignorância",
+  "keywordGloss": "Pecado cometido sem perceber, que ainda assim precisa de expiação.",
+  "focusQuestion": "Que falhas você só percebe depois, e como volta a Deus por elas?",
+  "reflectionPrompts": [
+   "O pecado sem querer",
+   "O sangue diante do véu",
+   "O novilho fora do acampamento"
+  ],
+  "facts": [
+   {
+    "text": "A lei trata de quem peca por ignorância.",
+    "evidenceRef": "Levítico 4:2",
+    "evidenceSpan": "Quando alguém pecar por ignorância"
+   },
+   {
+    "text": "O sacerdote ungido oferecia um novilho sem defeito.",
+    "evidenceRef": "Levítico 4:3",
+    "evidenceSpan": "um novilho sem defeito"
+   },
+   {
+    "text": "O sangue era aspergido sete vezes diante do véu.",
+    "evidenceRef": "Levítico 4:6",
+    "evidenceSpan": "aspergirá sete vezes perante o SENHOR"
+   },
+   {
+    "text": "O resto do novilho era queimado fora do acampamento.",
+    "evidenceRef": "Levítico 4:12",
+    "evidenceSpan": "levado para fora do acampamento"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "véu",
+    "gloss": "Cortina que separava o lugar santíssimo dentro do santuário."
+   },
+   {
+    "term": "expiação",
+    "gloss": "Cobertura do pecado diante de Deus por meio do sacrifício."
+   }
+  ],
+  "structure": [
+   {
+    "label": "O pecado por ignorância",
+    "evidenceRef": "Levítico 4:1–2"
+   },
+   {
+    "label": "O novilho do sacerdote",
+    "evidenceRef": "Levítico 4:3–4"
+   },
+   {
+    "label": "O sangue no santuário",
+    "evidenceRef": "Levítico 4:5–7"
+   },
+   {
+    "label": "A gordura e o resto do novilho",
+    "evidenceRef": "Levítico 4:8–12"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "causa",
+    "text": "O sacerdote ungido traz um novilho porque pecou.",
+    "marker": "por seu pecado",
+    "evidenceRef": "Levítico 4:3"
+   },
+   {
+    "kind": "contraste",
+    "text": "A gordura vai ao altar, mas o resto do novilho sai do acampamento.",
+    "marker": "Mas",
+    "evidenceRef": "Levítico 4:11"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "Hebreus 13:11",
+    "bridge": "Corpos queimados fora do acampamento"
+   },
+   {
+    "ref": "Salmo 19:12",
+    "bridge": "Livra-me das faltas ocultas"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "Pecado sem querer não precisa de oferta.",
+    "why": "A lei pede oferta mesmo pelo pecado por ignorância (4:2–3)."
+   },
+   {
+    "text": "O sacerdote estava livre de pecar.",
+    "why": "O texto prevê que o sacerdote ungido também peca (4:3)."
+   },
+   {
+    "text": "Todo o novilho era queimado no altar.",
+    "why": "Só a gordura ia ao altar; o resto era queimado fora do acampamento (4:10–12)."
+   }
+  ],
+  "centralInsight": "O Senhor prevê o pecado não intencional e abre caminho de perdão com sangue.",
+  "anchorQuestion": "O que o sacerdote ungido fazia com o sangue do novilho?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Levítico 4:3, até o sacerdote ungido precisava de oferta quando pecava.",
+   "verseRef": "Levítico 4:3",
+   "correctOptionId": "true",
+   "evidenceSpan": "Se o sacerdote ungido pecar",
+   "feedbackCorrect": "Nem o sacerdote estava acima da lei.",
+   "feedbackWrong": {
+    "false": "O verso prevê o pecado do próprio sacerdote ungido."
+   },
+   "hint": "Veja quem é o primeiro caso desta lei.",
+   "learningObjective": "Julgar uma afirmação pelo texto (4:3).",
+   "evidence": [
+    "Levítico 4:3"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Levítico 4:6, toque em que o sacerdote molhava o dedo.",
+   "verseRef": "Levítico 4:6",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Em Levítico 4:1, o texto inclui Disse.",
-      "verseRef": "Levítico 4:1",
-      "correctOptionId": "true",
-      "evidenceSpan": "Disse",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Levítico 4:1 afirma.",
-      "evidence": [
-        "Levítico 4:1"
-      ]
+     "id": "a",
+     "text": "véu"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Levítico 4:1, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Levítico 4:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Disse"
-        },
-        {
-          "id": "b",
-          "text": "então"
-        },
-        {
-          "id": "c",
-          "text": "SENHOR"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Disse",
-      "feedbackCorrect": "O versículo destaca Disse.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Levítico 4:1"
-      ]
+     "id": "b",
+     "text": "santuário"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Levítico 4:3, o que o texto apresenta com clareza.",
-      "verseRef": "Levítico 4:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "O Senhor regula o culto aqui"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total sem nenhuma fala"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer personagem"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de agir no relato"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Se o sacerdote ungido pecar causando escândalo ao",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Levítico 4:3"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Levítico 4:2 na ordem do texto.",
-      "verseRef": "Levítico 4:2",
-      "options": [
-        {
-          "id": "a",
-          "text": "Fale aos filhos"
-        },
-        {
-          "id": "b",
-          "text": "Israel"
-        },
-        {
-          "id": "c",
-          "text": "pecar por ignorância contra qualquer um dos mandamentos do SENHOR"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Fale aos filhos",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Levítico 4:2"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Levítico 4:4, complete a palavra que o texto usa com peso.",
-      "verseRef": "Levítico 4:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "trará"
-        },
-        {
-          "id": "b",
-          "text": "Disse"
-        },
-        {
-          "id": "c",
-          "text": "então"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "trará",
-      "feedbackCorrect": "A palavra do versículo é trará.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Levítico 4:4"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Levítico 4:1 comunica que se liga a este contexto.",
-      "verseRef": "Levítico 4:1",
-      "passageA": {
-        "ref": "Levítico 4:1"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Cena de Pecado sem querer: o Senhor instrui Israel sobre culto, pureza e vida santa."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Relato ligado ao contexto"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Disse",
-      "feedbackCorrect": "O versículo conversa com o contexto da cena.",
-      "feedbackWrong": {
-        "b": "O texto chama a enfrentar, não a fugir.",
-        "c": "O texto fala no meio da história, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Levítico 4:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Levítico 4:1, a palavra então liga ideias no fluxo do texto.",
-      "verseRef": "Levítico 4:1",
-      "correctOptionId": "true",
-      "evidenceSpan": "então",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Levítico 4:1 afirma.",
-      "evidence": [
-        "Levítico 4:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Levítico 4:1, toque a palavra que marca a relação no texto.",
-      "verseRef": "Levítico 4:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "então"
-        },
-        {
-          "id": "b",
-          "text": "Disse"
-        },
-        {
-          "id": "c",
-          "text": "SENHOR"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "então",
-      "feedbackCorrect": "O versículo destaca então.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Levítico 4:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Segundo Levítico 4:4, o que o texto apresenta com clareza.",
-      "verseRef": "Levítico 4:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto liga causa e efeito"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E trará o novilho à porta da tenda",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Levítico 4:4"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Como avança o movimento desta cena.",
-      "verseRef": "Levítico 4:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Disse então o senhor a moisés"
-        },
-        {
-          "id": "b",
-          "text": "Fale aos filhos de israel dizendo"
-        },
-        {
-          "id": "c",
-          "text": "Se o sacerdote ungido pecar causando"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Disse",
-      "feedbackCorrect": "Os movimentos seguem a ordem do texto.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do texto.",
-      "evidence": [
-        "Levítico 4:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Levítico 4:3, complete a palavra que o texto usa com peso.",
-      "verseRef": "Levítico 4:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "sacerdote"
-        },
-        {
-          "id": "b",
-          "text": "Disse"
-        },
-        {
-          "id": "c",
-          "text": "então"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "sacerdote",
-      "feedbackCorrect": "A palavra do versículo é sacerdote.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Levítico 4:3"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Levítico 4:1 a Mateus 22:39.",
-      "verseRef": "Levítico 4:1",
-      "passageA": {
-        "ref": "Levítico 4:1"
-      },
-      "passageB": {
-        "ref": "Mateus 22:39"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Amar o próximo"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Disse",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Levítico 4:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "O texto permite concluir que Deus está ausente e indiferente.",
-      "verseRef": "Levítico 4:12",
-      "correctOptionId": "false",
-      "evidenceSpan": "O",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Levítico 4:12 afirma.",
-      "evidence": [
-        "Levítico 4:12"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Levítico 4:6, toque o trecho que sustenta a leitura do texto.",
-      "verseRef": "Levítico 4:6",
-      "options": [
-        {
-          "id": "a",
-          "text": "molhará"
-        },
-        {
-          "id": "b",
-          "text": "sacerdote"
-        },
-        {
-          "id": "c",
-          "text": "dedo"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "molhará",
-      "feedbackCorrect": "O versículo destaca molhará.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Levítico 4:6"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Segundo Levítico 4:5, o que o texto apresenta com clareza.",
-      "verseRef": "Levítico 4:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "O relato mostra então"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Levítico 4:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência mostra a lógica do texto.",
-      "verseRef": "Levítico 4:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "A cena apresenta a situação"
-        },
-        {
-          "id": "b",
-          "text": "Alguém age ou decide no relato"
-        },
-        {
-          "id": "c",
-          "text": "O trecho chega ao desfecho"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Disse",
-      "feedbackCorrect": "A lógica vai da situação ao desfecho.",
-      "feedbackWrong": {
-        "default": "Comece pela situação do relato."
-      },
-      "hint": "Da situação ao desfecho.",
-      "learningObjective": "Ver o encadeamento do texto.",
-      "evidence": [
-        "Levítico 4:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Levítico 4:5, complete a palavra que o texto usa com peso.",
-      "verseRef": "Levítico 4:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "ungido"
-        },
-        {
-          "id": "b",
-          "text": "Disse"
-        },
-        {
-          "id": "c",
-          "text": "então"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "ungido",
-      "feedbackCorrect": "A palavra do versículo é ungido.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Levítico 4:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Levítico 4:1 a Hebreus 13:11.",
-      "verseRef": "Levítico 4:1",
-      "passageA": {
-        "ref": "Levítico 4:1"
-      },
-      "passageB": {
-        "ref": "Hebreus 13:11"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Queima fora do acampamento"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Disse",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Levítico 4:1"
-      ]
+     "id": "c",
+     "text": "sangue"
     }
-  ]
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "E o sacerdote molhará o dedo no sangue",
+   "feedbackCorrect": "O dedo molhado aspergia diante do Senhor.",
+   "feedbackWrong": {
+    "a": "O véu é diante de onde ele asperge.",
+    "b": "O santuário é o lugar, não onde molha o dedo."
+   },
+   "hint": "Veja o que vinha do novilho imolado.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (4:6).",
+   "evidence": [
+    "Levítico 4:6"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Levítico 4:4, o que o sacerdote fazia antes de imolar o novilho?",
+   "verseRef": "Levítico 4:4",
+   "options": [
+    {
+     "id": "a",
+     "text": "Lavava o novilho com água pura"
+    },
+    {
+     "id": "b",
+     "text": "Levava o novilho ao monte"
+    },
+    {
+     "id": "c",
+     "text": "Queimava incenso diante dele"
+    },
+    {
+     "id": "d",
+     "text": "Punha a mão sobre a cabeça dele"
+    }
+   ],
+   "correctOptionId": "d",
+   "evidenceSpan": "porá a mão sobre a cabeça do novilho",
+   "feedbackCorrect": "O gesto liga o pecador ao animal.",
+   "feedbackWrong": {
+    "a": "A lavagem não é citada aqui.",
+    "b": "Ele o traz à porta da tenda, não a um monte.",
+    "c": "O incenso não aparece neste verso."
+   },
+   "hint": "Veja o que acontece à porta da tenda, diante do Senhor.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (4:4).",
+   "evidence": [
+    "Levítico 4:4"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Levítico 4:12 na ordem do texto.",
+   "verseRef": "Levítico 4:12",
+   "options": [
+    {
+     "id": "a",
+     "text": "a um lugar limpo, onde se lança a cinza"
+    },
+    {
+     "id": "b",
+     "text": "O novilho deverá ser levado para fora do acampamento"
+    },
+    {
+     "id": "c",
+     "text": "e será queimado com fogo sobre a lenha"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "a",
+    "c"
+   ],
+   "evidenceSpan": "a um lugar limpo",
+   "feedbackCorrect": "Levado, posto no lugar limpo e queimado.",
+   "feedbackWrong": {
+    "default": "Primeiro o novilho sai do acampamento; o fogo vem no lugar das cinzas."
+   },
+   "hint": "Veja para onde o novilho vai antes de chegar ao fogo.",
+   "learningObjective": "Reconhecer a sequência do texto (4:12).",
+   "evidence": [
+    "Levítico 4:12"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Levítico 4:3, como devia ser o novilho do sacerdote?",
+   "verseRef": "Levítico 4:3",
+   "options": [
+    {
+     "id": "a",
+     "text": "sem defeito"
+    },
+    {
+     "id": "b",
+     "text": "bem gordo"
+    },
+    {
+     "id": "c",
+     "text": "pequeno"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "um novilho sem defeito",
+   "feedbackCorrect": "O animal oferecido pelo pecado devia ser perfeito.",
+   "feedbackWrong": {
+    "b": "O verso não fala da gordura do animal aqui.",
+    "c": "O tamanho não é citado neste verso."
+   },
+   "hint": "Veja o que se exige do novilho de quem causou escândalo.",
+   "learningObjective": "Lembrar a palavra exata do versículo (4:3).",
+   "evidence": [
+    "Levítico 4:3"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Levítico 4:2 mostra?",
+   "verseRef": "Levítico 4:2",
+   "passageA": {
+    "ref": "Levítico 4:2"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "Nos capítulos 1 a 3, as ofertas eram trazidas por vontade, como presente ao Senhor."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "O pecado por ignorância fica sem nenhuma oferta"
+    },
+    {
+     "id": "b",
+     "text": "Só os pecados graves e públicos têm perdão"
+    },
+    {
+     "id": "c",
+     "text": "Agora há oferta até pelo pecado não percebido"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "Quando alguém pecar por ignorância",
+   "feedbackCorrect": "A lei abre caminho de perdão também para o erro sem querer.",
+   "feedbackWrong": {
+    "a": "A lei prevê oferta exatamente para esse caso.",
+    "b": "O verso trata do pecado sem querer."
+   },
+   "hint": "Veja que tipo de pecado abre este capítulo.",
+   "learningObjective": "Ligar o versículo ao seu contexto (4:2).",
+   "evidence": [
+    "Levítico 4:2"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Levítico 4:7, todo o sangue do novilho era posto sobre os chifres do altar do incenso.",
+   "verseRef": "Levítico 4:7",
+   "correctOptionId": "false",
+   "evidenceSpan": "todo o restante do sangue do novilho será derramado na base do altar do holocausto",
+   "feedbackCorrect": "Só uma parte ia aos chifres; o restante descia na base do outro altar.",
+   "feedbackWrong": {
+    "true": "O verso separa: um pouco nos chifres, o resto na base do altar do holocausto."
+   },
+   "hint": "Compare os dois altares citados no verso.",
+   "learningObjective": "Julgar uma afirmação pelo texto (4:7).",
+   "evidence": [
+    "Levítico 4:7"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Levítico 4:7, toque a parte do altar do incenso que recebia o sangue.",
+   "verseRef": "Levítico 4:7",
+   "options": [
+    {
+     "id": "a",
+     "text": "chifres"
+    },
+    {
+     "id": "b",
+     "text": "base"
+    },
+    {
+     "id": "c",
+     "text": "porta"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "sobre os chifres do altar do incenso aromático",
+   "feedbackCorrect": "O sangue tocava o altar que ficava dentro da tenda.",
+   "feedbackWrong": {
+    "b": "A base é do altar do holocausto.",
+    "c": "A porta é da tenda."
+   },
+   "hint": "Veja onde o sangue toca o altar que fica dentro da tenda.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (4:7).",
+   "evidence": [
+    "Levítico 4:7"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Em Levítico 4:5–6, por que o sangue entra na tenda?",
+   "verseRef": "Levítico 4:5–6",
+   "options": [
+    {
+     "id": "a",
+     "text": "Para ser guardado como lembrança do pecado"
+    },
+    {
+     "id": "b",
+     "text": "Para ser misturado ao incenso do altar"
+    },
+    {
+     "id": "c",
+     "text": "Para ser mostrado ao povo na porta"
+    },
+    {
+     "id": "d",
+     "text": "Para ser aspergido perante o Senhor, diante do véu"
+    }
+   ],
+   "correctOptionId": "d",
+   "evidenceSpan": "aspergirá sete vezes perante o SENHOR diante do véu do santuário",
+   "feedbackCorrect": "O sangue é levado para perto da presença do Senhor.",
+   "feedbackWrong": {
+    "a": "O sangue não é guardado; é aspergido.",
+    "b": "O incenso não se mistura ao sangue aqui.",
+    "c": "O sangue entra, não fica na porta."
+   },
+   "hint": "Veja o que o sacerdote faz com o dedo dentro da tenda.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (4:5–6).",
+   "evidence": [
+    "Levítico 4:5–6"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Levítico 4:9–10?",
+   "verseRef": "Levítico 4:9–10",
+   "options": [
+    {
+     "id": "a",
+     "text": "Faz-se como no sacrifício pacífico"
+    },
+    {
+     "id": "b",
+     "text": "O sacerdote queima tudo no altar do holocausto"
+    },
+    {
+     "id": "c",
+     "text": "Retiram-se os rins e o lóbulo do fígado"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "a",
+    "b"
+   ],
+   "evidenceSpan": "o sacerdote o queimará sobre o altar do holocausto",
+   "feedbackCorrect": "Retirar, comparar com a oferta pacífica, queimar.",
+   "feedbackWrong": {
+    "default": "A queima vem por último, sobre o altar do holocausto."
+   },
+   "hint": "Veja com qual outro sacrifício o texto compara a retirada.",
+   "learningObjective": "Reconhecer a sequência do texto (4:9–10).",
+   "evidence": [
+    "Levítico 4:9–10"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Levítico 4:12, a que tipo de lugar fora do acampamento o novilho era levado?",
+   "verseRef": "Levítico 4:12",
+   "options": [
+    {
+     "id": "a",
+     "text": "santo"
+    },
+    {
+     "id": "b",
+     "text": "limpo"
+    },
+    {
+     "id": "c",
+     "text": "escondido"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "a um lugar limpo",
+   "feedbackCorrect": "Mesmo fora do acampamento, o lugar era limpo.",
+   "feedbackWrong": {
+    "a": "O texto não chama esse lugar de santo.",
+    "c": "Não se trata de esconder o novilho."
+   },
+   "hint": "Veja onde se lança a cinza do altar.",
+   "learningObjective": "Lembrar a palavra exata do versículo (4:12).",
+   "evidence": [
+    "Levítico 4:12"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Levítico 4:12 a Hebreus 13:12?",
+   "verseRef": "Levítico 4:12",
+   "passageA": {
+    "ref": "Levítico 4:12",
+    "text": "O novilho deverá ser levado para fora do acampamento"
+   },
+   "passageB": {
+    "ref": "Hebreus 13:12"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "O novilho ficou no santuário"
+    },
+    {
+     "id": "b",
+     "text": "Jesus sofreu fora da porta"
+    },
+    {
+     "id": "c",
+     "text": "O perdão dispensa o sacrifício"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "levado para fora do acampamento",
+   "feedbackCorrect": "Hebreus liga o novilho queimado fora a Jesus, que sofreu fora da porta.",
+   "feedbackWrong": {
+    "a": "O texto diz que o novilho sai do acampamento.",
+    "c": "Hebreus fala de sangue que santifica."
+   },
+   "hint": "Veja onde Hebreus diz que Jesus sofreu.",
+   "learningObjective": "Ligar o versículo ao seu contexto (4:12).",
+   "evidence": [
+    "Levítico 4:12",
+    "Hebreus 13:12"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Levítico 4:2, o pecado por ignorância ainda conta como falta contra os mandamentos.",
+   "verseRef": "Levítico 4:2",
+   "correctOptionId": "true",
+   "evidenceSpan": "pecar por ignorância contra qualquer um dos mandamentos do SENHOR",
+   "feedbackCorrect": "Não saber não apaga a falta; ela pede expiação.",
+   "feedbackWrong": {
+    "false": "O verso chama o erro sem querer de pecado contra os mandamentos."
+   },
+   "hint": "Veja contra o que se peca, mesmo sem saber.",
+   "learningObjective": "Julgar uma afirmação pelo texto (4:2).",
+   "evidence": [
+    "Levítico 4:2"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Levítico 4:3, toque o que o pecado do sacerdote causava ao povo.",
+   "verseRef": "Levítico 4:3",
+   "options": [
+    {
+     "id": "a",
+     "text": "escândalo"
+    },
+    {
+     "id": "b",
+     "text": "novilho"
+    },
+    {
+     "id": "c",
+     "text": "defeito"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "pecar causando escândalo ao povo",
+   "feedbackCorrect": "O erro do líder atinge os outros.",
+   "feedbackWrong": {
+    "b": "O novilho é a oferta, não o efeito.",
+    "c": "\"Defeito\" fala do animal, não do povo."
+   },
+   "hint": "Pense no peso que o erro de um líder tem sobre os outros.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (4:3).",
+   "evidence": [
+    "Levítico 4:3"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura Levítico 4:3 sustenta sobre o líder que peca?",
+   "verseRef": "Levítico 4:3",
+   "options": [
+    {
+     "id": "a",
+     "text": "O pecado do líder atinge o povo e pede expiação"
+    },
+    {
+     "id": "b",
+     "text": "O sacerdote fica isento por ser ungido"
+    },
+    {
+     "id": "c",
+     "text": "O erro do líder é assunto só dele"
+    },
+    {
+     "id": "d",
+     "text": "O povo deve pagar pelo pecado do líder"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "Se o sacerdote ungido pecar causando escândalo ao povo",
+   "feedbackCorrect": "Quanto maior o lugar, maior o alcance da falta.",
+   "feedbackWrong": {
+    "b": "O ungido também oferece pelo pecado.",
+    "c": "O texto diz que causa escândalo ao povo.",
+    "d": "Quem traz o novilho é o próprio sacerdote."
+   },
+   "hint": "Veja quem é afetado quando o sacerdote ungido peca.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (4:3).",
+   "evidence": [
+    "Levítico 4:3"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra o destino do novilho em Levítico 4:11–12?",
+   "verseRef": "Levítico 4:11–12",
+   "options": [
+    {
+     "id": "a",
+     "text": "Tudo isso é levado para fora do acampamento"
+    },
+    {
+     "id": "b",
+     "text": "Ali o novilho é queimado sobre a lenha"
+    },
+    {
+     "id": "c",
+     "text": "Pele, carne e entranhas ficam de fora do altar"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "a",
+    "b"
+   ],
+   "evidenceSpan": "será queimado com fogo sobre a lenha",
+   "feedbackCorrect": "O que não sobe ao altar ainda é tratado com cuidado.",
+   "feedbackWrong": {
+    "default": "O fogo acontece só no lugar onde se lança a cinza."
+   },
+   "hint": "Pense no que acontece com o que não foi para o altar.",
+   "learningObjective": "Reconhecer a sequência do texto (4:11–12).",
+   "evidence": [
+    "Levítico 4:11–12"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Levítico 4:6, quantas vezes o sangue era aspergido perante o Senhor?",
+   "verseRef": "Levítico 4:6",
+   "options": [
+    {
+     "id": "a",
+     "text": "três"
+    },
+    {
+     "id": "b",
+     "text": "dez"
+    },
+    {
+     "id": "c",
+     "text": "sete"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "aspergirá sete vezes perante o SENHOR",
+   "feedbackCorrect": "O número marca uma purificação completa.",
+   "feedbackWrong": {
+    "a": "O verso não fala em três.",
+    "b": "Dez não é o número do verso."
+   },
+   "hint": "Veja o que o sacerdote faz diante do véu do santuário.",
+   "learningObjective": "Lembrar a palavra exata do versículo (4:6).",
+   "evidence": [
+    "Levítico 4:6"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Levítico 4:5 a Hebreus 9:7?",
+   "verseRef": "Levítico 4:5",
+   "passageA": {
+    "ref": "Levítico 4:5",
+    "text": "o sacerdote ungido tomará do sangue do novilho"
+   },
+   "passageB": {
+    "ref": "Hebreus 9:7"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Entrada livre sem nenhum sangue"
+    },
+    {
+     "id": "b",
+     "text": "Sacerdote que nunca peca"
+    },
+    {
+     "id": "c",
+     "text": "Sangue levado pelos erros do povo"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "tomará do sangue do novilho",
+   "feedbackCorrect": "Hebreus lembra que o sacerdote entrava com sangue, por si e pelos erros do povo.",
+   "feedbackWrong": {
+    "a": "Hebreus diz: não sem sangue.",
+    "b": "O sacerdote oferecia também por si mesmo."
+   },
+   "hint": "Veja por quem o sacerdote oferecia o sangue.",
+   "learningObjective": "Ligar o versículo ao seu contexto (4:5).",
+   "evidence": [
+    "Levítico 4:5",
+    "Hebreus 9:7"
+   ]
+  }
+ ]
 }

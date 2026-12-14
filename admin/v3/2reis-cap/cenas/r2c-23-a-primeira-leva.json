@@ -162,9 +162,9 @@
       "difficulty": "semente",
       "type": "true_false",
       "skill": "observe",
-      "question": "Em 2 Reis 24 —10, a cidade de Jerusalém foi cercada pelos servos de Nabucodonosor.",
-      "prompt": "Em 2 Reis 24 —10, a cidade de Jerusalém foi cercada pelos servos de Nabucodonosor.",
-      "cue": "Em 2 Reis 24 —10, a cidade de Jerusalém foi cercada pelos servos de Nabucodonosor.",
+      "question": "Em 2 Reis 24:10, a cidade de Jerusalém foi cercada pelos servos de Nabucodonosor.",
+      "prompt": "Em 2 Reis 24:10, a cidade de Jerusalém foi cercada pelos servos de Nabucodonosor.",
+      "cue": "Em 2 Reis 24:10, a cidade de Jerusalém foi cercada pelos servos de Nabucodonosor.",
       "verseRef": "2 Reis 24:10",
       "passageText": "Neste tempo, os servos de Nabucodonosor, rei da Babilônia, subiram a Jerusalém, e a cidade foi cercada.",
       "options": [
@@ -184,7 +184,7 @@
       "feedbackWrong": {
         "false": "Releia o versículo com atenção."
       },
-      "hint": "Veja o fim do versículo.",
+      "hint": "Repare no que aconteceu com Jerusalém.",
       "learningObjective": "Observar o cerco de Jerusalém.",
       "evidence": [
         "2 Reis 24:10"
@@ -197,34 +197,34 @@
       "difficulty": "semente",
       "type": "find_in_text",
       "skill": "observe",
-      "question": "Em 2 Reis 24:12, toque o que o rei da Babilônia fez a Joaquim.",
-      "prompt": "Em 2 Reis 24:12, toque o que o rei da Babilônia fez a Joaquim.",
-      "cue": "Em 2 Reis 24:12, toque o que o rei da Babilônia fez a Joaquim.",
+      "question": "Em 2 Reis 24:12, toque em que ano do reinado Joaquim foi levado.",
+      "prompt": "Em 2 Reis 24:12, toque em que ano do reinado Joaquim foi levado.",
+      "cue": "Em 2 Reis 24:12, toque em que ano do reinado Joaquim foi levado.",
       "verseRef": "2 Reis 24:12",
       "passageText": "Então, Joaquim, rei de Judá, subiu para se encontrar com o rei da Babilônia, com ele estavam sua mãe, seus servos, seus príncipes e seus oficiais; e no oitavo ano de seu reinado, o rei da Babilônia o levou cativo.",
       "options": [
         {
           "id": "a",
-          "text": "levou"
+          "text": "servos"
         },
         {
           "id": "b",
-          "text": "Judá"
+          "text": "mãe"
         },
         {
           "id": "c",
-          "text": "subiu"
+          "text": "oitavo ano"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "levou",
-      "feedbackCorrect": "Isso: \"levou\" é o que o versículo diz.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "no oitavo ano de seu reinado",
+      "feedbackCorrect": "Exílio.",
       "feedbackWrong": {
-        "b": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
+        "a": "\"servos\" também.",
+        "b": "\"mãe\" foi com ele."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Pense na data da deportação.",
       "learningObjective": "Identificar o destino de Joaquim.",
       "evidence": [
         "2 Reis 24:12"
@@ -450,34 +450,34 @@
       "difficulty": "caminhada",
       "type": "find_in_text",
       "skill": "understand",
-      "question": "Em 2 Reis 24:14, toque a palavra que marca quem ficou na terra.",
-      "prompt": "Em 2 Reis 24:14, toque a palavra que marca quem ficou na terra.",
-      "cue": "Em 2 Reis 24:14, toque a palavra que marca quem ficou na terra.",
+      "question": "Em 2 Reis 24:14, toque quem ficou na terra.",
+      "prompt": "Em 2 Reis 24:14, toque quem ficou na terra.",
+      "cue": "Em 2 Reis 24:14, toque quem ficou na terra.",
       "verseRef": "2 Reis 24:14",
       "passageText": "E transportou de Jerusalém todos os habitantes, incluindo os príncipes, os homens valentes, e dez mil artífices e ferreiros; ninguém ficou, exceto o povo pobre da terra.",
       "options": [
         {
           "id": "a",
-          "text": "Jerusalém"
+          "text": "povo pobre"
         },
         {
           "id": "b",
-          "text": "habitantes"
+          "text": "príncipes"
         },
         {
           "id": "c",
-          "text": "pobre"
+          "text": "artífices"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "pobre",
-      "feedbackCorrect": "Isso: \"pobre\" é o que o versículo diz.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "exceto o povo pobre da terra",
+      "feedbackCorrect": "Resto.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "b": "Essa opção não é o trecho pedido."
+        "b": "\"príncipes\" foram levados.",
+        "c": "\"artífices\" também."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Pense nos que não foram levados.",
       "learningObjective": "Reconhecer o marcador de contraste.",
       "evidence": [
         "2 Reis 24:14"
@@ -706,34 +706,34 @@
       "difficulty": "profundezas",
       "type": "find_in_text",
       "skill": "interpret",
-      "question": "Em 2 Reis 24:13, toque o trecho que mostra o cumprimento da palavra do Senhor.",
-      "prompt": "Em 2 Reis 24:13, toque o trecho que mostra o cumprimento da palavra do Senhor.",
-      "cue": "Em 2 Reis 24:13, toque o trecho que mostra o cumprimento da palavra do Senhor.",
+      "question": "Em 2 Reis 24:13, toque o que foi cortado em pedaços.",
+      "prompt": "Em 2 Reis 24:13, toque o que foi cortado em pedaços.",
+      "cue": "Em 2 Reis 24:13, toque o que foi cortado em pedaços.",
       "verseRef": "2 Reis 24:13",
       "passageText": "E levou de lá todos os tesouros da casa do SENHOR e os tesouros da casa do rei; e cortou em pedaços todos os utensílios de ouro que Salomão, rei de Israel, fizera para o templo do SENHOR, conforme a palavra que o SENHOR havia dito.",
       "options": [
         {
           "id": "a",
-          "text": "casa"
-        },
-        {
-          "id": "b",
           "text": "tesouros"
         },
         {
+          "id": "b",
+          "text": "utensílios de ouro"
+        },
+        {
           "id": "c",
-          "text": "havia dito"
+          "text": "templo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "havia dito",
-      "feedbackCorrect": "Isso: \"havia dito\" é o que o versículo diz.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "cortou em pedaços todos os utensílios de ouro",
+      "feedbackCorrect": "Saque.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "b": "Essa opção não é o trecho pedido."
+        "a": "\"tesouros\" foram levados.",
+        "c": "\"templo\" era o destino deles."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Pense no que Salomão fizera.",
       "learningObjective": "Sustentar o cumprimento da palavra no saque.",
       "evidence": [
         "2 Reis 24:13"

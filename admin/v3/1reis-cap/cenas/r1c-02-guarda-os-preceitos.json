@@ -192,34 +192,34 @@
       "difficulty": "semente",
       "type": "find_in_text",
       "skill": "observe",
-      "question": "Em 1 Reis 2:2, toque o que Davi pede a Salomão.",
-      "prompt": "Em 1 Reis 2:2, toque o que Davi pede a Salomão.",
-      "cue": "Em 1 Reis 2:2, toque o que Davi pede a Salomão.",
+      "question": "Em 1 Reis 2:2, toque o que Davi pede que Salomão seja.",
+      "prompt": "Em 1 Reis 2:2, toque o que Davi pede que Salomão seja.",
+      "cue": "Em 1 Reis 2:2, toque o que Davi pede que Salomão seja.",
       "verseRef": "1 Reis 2:2",
       "passageText": "Esforça-te e sê homem! Pois estou trilhando o caminho de todos os mortais. Coragem!",
       "options": [
         {
           "id": "a",
-          "text": "homem"
+          "text": "caminho"
         },
         {
           "id": "b",
-          "text": "Esforça"
+          "text": "homem"
         },
         {
           "id": "c",
-          "text": "estou"
+          "text": "mortais"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "Esforça",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
+      "evidenceSpan": "sê homem",
+      "feedbackCorrect": "Davi pede maturidade e coragem.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
+        "a": "\"caminho\" é o de todos.",
+        "c": "\"mortais\" fala de Davi morrendo."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Pense em força e maturidade diante da morte do pai.",
       "learningObjective": "Identificar o esforço pedido.",
       "evidence": [
         "1 Reis 2:2"
@@ -308,7 +308,7 @@
       "feedbackWrong": {
         "default": "Comece por guardar."
       },
-      "hint": "O que abre o verso?",
+      "hint": "Os \"para\" do verso mostram o propósito de cada passo.",
       "learningObjective": "Seguir a ordem do verso.",
       "evidence": [
         "1 Reis 2:3"
@@ -349,7 +349,7 @@
         "b": "Volte ao texto e compare as opções.",
         "c": "Volte ao texto e compare as opções."
       },
-      "hint": "O que deve guardar?",
+      "hint": "O que se guarda aqui está escrito na Lei de Moisés.",
       "learningObjective": "Lembrar preceitos.",
       "evidence": [
         "1 Reis 2:3"
@@ -445,34 +445,34 @@
       "difficulty": "caminhada",
       "type": "find_in_text",
       "skill": "understand",
-      "question": "Em 1 Reis 2:3, toque por onde Salomão deve andar.",
-      "prompt": "Em 1 Reis 2:3, toque por onde Salomão deve andar.",
-      "cue": "Em 1 Reis 2:3, toque por onde Salomão deve andar.",
+      "question": "Em 1 Reis 2:3, toque o que Salomão deve guardar além de estatutos, mandamentos e juízos.",
+      "prompt": "Em 1 Reis 2:3, toque o que Salomão deve guardar além de estatutos, mandamentos e juízos.",
+      "cue": "Em 1 Reis 2:3, toque o que Salomão deve guardar além de estatutos, mandamentos e juízos.",
       "verseRef": "1 Reis 2:3",
       "passageText": "E guarda os preceitos do SENHOR, teu Deus, para andares nos seus caminhos, para guardares os seus estatutos, os seus mandamentos, os seus juízos e os seus testemunhos, conforme está escrito na Lei de Moisés, para que prosperes em tudo o que fizeres e por onde quer que te voltares.",
       "options": [
         {
           "id": "a",
-          "text": "SENHOR"
+          "text": "caminhos"
         },
         {
           "id": "b",
-          "text": "Deus"
+          "text": "testemunhos"
         },
         {
           "id": "c",
-          "text": "caminhos"
+          "text": "SENHOR"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "caminhos",
-      "feedbackCorrect": "Isso: \"caminhos\" é o que o versículo diz.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "os seus testemunhos",
+      "feedbackCorrect": "Os testemunhos completam a lista da Lei.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "b": "Essa opção não é o trecho pedido."
+        "a": "\"caminhos\" são para andar.",
+        "c": "O SENHOR é o autor."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Pense nas palavras que Deus deu como prova da aliança.",
       "learningObjective": "Tocar o propósito.",
       "evidence": [
         "1 Reis 2:3"
@@ -493,28 +493,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Prosperar anula a Lei de Moisés"
+          "text": "Guardar o caminho confirma a promessa do trono"
         },
         {
           "id": "b",
-          "text": "O trono independe da fidelidade"
+          "text": "Só Joabe pode garantir a sucessão"
         },
         {
           "id": "c",
-          "text": "Guardar o caminho confirma a palavra sobre o sucessor"
+          "text": "O trono não depende de fidelidade alguma"
         },
         {
           "id": "d",
-          "text": "Só Joabe garante a sucessão"
+          "text": "Prosperar dispensa a Lei de Moisés"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "nunca te faltará um sucessor ao trono de Israel",
       "feedbackCorrect": "Obediência e trono caminham juntos.",
       "feedbackWrong": {
-        "a": "Volte ao texto e compare as opções.",
         "b": "Volte ao texto e compare as opções.",
+        "c": "Volte ao texto e compare as opções.",
         "d": "Volte ao texto e compare as opções."
       },
       "hint": "Una os dois para que.",
@@ -561,7 +561,7 @@
       "feedbackWrong": {
         "default": "Comece pelas instruções."
       },
-      "hint": "O que vem primeiro?",
+      "hint": "Pense em Davi perto da morte, na ordem dada e no trono firmado.",
       "learningObjective": "Ordenar a estrutura.",
       "evidence": [
         "1 Reis 2:1",
@@ -728,7 +728,7 @@
         "a": "Estatutos fazem parte da lista.",
         "c": "Testemunhos também estão na lista."
       },
-      "hint": "Onde está escrito o padrão?",
+      "hint": "Estatutos e testemunhos são listados; ache onde tudo está escrito.",
       "learningObjective": "Tocar a Lei de Moisés.",
       "evidence": [
         "1 Reis 2:4"
@@ -817,7 +817,7 @@
       "feedbackWrong": {
         "default": "Comece por guardar."
       },
-      "hint": "O que precede o trono?",
+      "hint": "Veja a condição que Deus põe para nunca faltar sucessor.",
       "learningObjective": "Encadear fidelidade e trono.",
       "evidence": [
         "1 Reis 2:4"

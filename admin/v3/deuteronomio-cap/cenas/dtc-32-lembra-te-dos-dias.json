@@ -13,138 +13,125 @@
         "text": "Ele o fez cavalgar sobre as alturas da terra, comer os primeiros frutos do campo, chupar mel da rocha e azeite da dura pedreira. Coalhada de vacas e leite de ovelhas, com a gordura dos cordeiros e dos carneiros que pastam em Basã e dos bodes, com o mais escolhido trigo; e bebeste o sangue das uvas, o mosto."
       }
     ],
-    "context": "Cena de Lembra-te dos dias: o Senhor instrui Israel sobre culto, pureza e vida santa.",
-    "keyword": "Senhor",
-    "keywordGloss": "Nome ou título central neste trecho.",
-    "focusQuestion": "O que esta cena pede de você diante de Deus?",
+    "context": "No cântico, Moisés manda lembrar: o Altíssimo escolheu Jacó como sua parte, achou-o no deserto, guardou-o como a menina dos olhos e o levou como a águia leva os filhotes.",
+    "keyword": "herança",
+    "keywordGloss": "A parte que pertence a alguém.",
+    "focusQuestion": "Que cuidado de Deus no passado você precisa lembrar?",
     "reflectionPrompts": [
-      "Lembra-te dos dias",
-      "Fidelidade",
-      "Decisão"
+      "Lembrar os dias",
+      "Achado no deserto",
+      "Fartura dada"
     ],
     "facts": [
       {
-        "text": "Lembra.",
+        "text": "Pergunta-se ao pai e aos anciãos.",
         "evidenceRef": "Deuteronômio 32:7",
-        "evidenceSpan": "Lembra"
+        "evidenceSpan": "pergunta a teu pai"
       },
       {
-        "text": "Quando o Altíssimo repartiu as heranças às nações.",
-        "evidenceRef": "Deuteronômio 32:8",
-        "evidenceSpan": "Quando o Altíssimo repartiu as heranças às nações"
-      },
-      {
-        "text": "Porque a porção do SENHOR é o seu.",
+        "text": "O povo é a porção do Senhor.",
         "evidenceRef": "Deuteronômio 32:9",
-        "evidenceSpan": "Porque a porção do SENHOR é o seu"
+        "evidenceSpan": "a porção do SENHOR é o seu povo"
       },
       {
-        "text": "Achou.",
+        "text": "Deus guardou-o como a menina dos olhos.",
         "evidenceRef": "Deuteronômio 32:10",
-        "evidenceSpan": "Achou"
+        "evidenceSpan": "guardou-o como a menina dos olhos"
       },
       {
-        "text": "Como a águia desperta a sua ninhada e.",
-        "evidenceRef": "Deuteronômio 32:11",
-        "evidenceSpan": "Como a águia desperta a sua ninhada e"
-      },
-      {
-        "text": "Assim.",
+        "text": "Não havia com ele deus estranho.",
         "evidenceRef": "Deuteronômio 32:12",
-        "evidenceSpan": "Assim"
+        "evidenceSpan": "não havia com ele deus estranho"
       }
     ],
     "keyTerms": [
       {
-        "term": "Senhor",
-        "gloss": "Nome ou título central neste trecho."
+        "term": "Altíssimo",
+        "gloss": "Deus acima de todos."
       },
       {
-        "term": "terra",
-        "gloss": "Nome ou título central neste trecho."
+        "term": "herança",
+        "gloss": "Parte recebida."
       },
       {
-        "term": "povo",
-        "gloss": "Nome ou título central neste trecho."
+        "term": "águia",
+        "gloss": "Ave que carrega os filhotes."
       }
     ],
     "structure": [
       {
-        "label": "Lembra te dos dias antigos atenta",
-        "evidenceRef": "Deuteronômio 32:7"
+        "label": "Lembrar",
+        "evidenceRef": "Deuteronômio 32:7–9"
       },
       {
-        "label": "Quando o altíssimo repartiu as heranças",
-        "evidenceRef": "Deuteronômio 32:8"
-      },
-      {
-        "label": "Porque a porção do senhor é",
-        "evidenceRef": "Deuteronômio 32:9"
-      },
-      {
-        "label": "Achou o em uma terra deserta",
+        "label": "Achado e guardado",
         "evidenceRef": "Deuteronômio 32:10"
+      },
+      {
+        "label": "Levado como a águia",
+        "evidenceRef": "Deuteronômio 32:11–12"
+      },
+      {
+        "label": "A fartura",
+        "evidenceRef": "Deuteronômio 32:13–14"
       }
     ],
     "relations": [
       {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"Quando\".",
-        "marker": "Quando",
-        "evidenceRef": "Deuteronômio 32:8"
-      },
-      {
         "kind": "causa",
-        "text": "O texto liga as partes com \"Porque\".",
+        "text": "Os limites foram postos porque o povo é a porção do Senhor.",
         "marker": "Porque",
         "evidenceRef": "Deuteronômio 32:9"
+      },
+      {
+        "kind": "sequência",
+        "text": "Achou-o, rodeou-o e cuidou dele.",
+        "marker": "rodeou-o",
+        "evidenceRef": "Deuteronômio 32:10"
+      },
+      {
+        "kind": "resultado",
+        "text": "Assim, o Senhor o guiou.",
+        "marker": "Assim",
+        "evidenceRef": "Deuteronômio 32:12"
       }
     ],
     "crossRefs": [
       {
-        "ref": "Hebreus 12:29",
-        "bridge": "Deus é fogo consumidor",
-        "text": "Porque o nosso Deus é fogo que consome."
+        "ref": "Êxodo 19:4",
+        "bridge": "Vos levei sobre asas de águia",
+        "text": "Vocês viram o que fiz aos egípcios, como os levei sobre asas de águia e os trouxe até Mim;"
       },
       {
-        "ref": "Números 14:22–23",
-        "bridge": "Não entrarão na terra",
-        "text": "E nenhum dos homens que viram a minha glória e os sinais que realizei no Egito e no deserto, me puseram à prova dez vezes e não obedeceram à minha voz; Não verão a terra que prometi por juramento a seus pais, e nenhum daqueles que me desprezaram a verá."
-      },
-      {
-        "ref": "Gálatas 3:10",
-        "bridge": "Sob a maldição da lei",
-        "text": "Todos aqueles que dependem das obras da lei estão sob maldição, pois está escrito: Maldito todo aquele que não permanece em todas as coisas escritas no livro da lei, para praticá-las."
+        "ref": "Salmos 17:8",
+        "bridge": "Guarda-me como a menina dos olhos",
+        "text": "Guarda-me como a menina dos olhos, esconde-me sob a sombra das tuas asas."
       }
     ],
     "misreadings": [
       {
-        "text": "O culto é só formalidade; o Senhor não se importa com o detalhe.",
-        "why": "O texto detalha oferta, sangue e altar com precisão."
+        "text": "Deus achou Israel na fartura.",
+        "why": "\"em uma terra deserta\" (32:10)."
       },
       {
-        "text": "Qualquer animal ou gesto serve, mesmo contra a regra do texto.",
-        "why": "Há exigências claras: sem defeito, lugar e rito definidos."
+        "text": "Outros deuses ajudaram.",
+        "why": "\"não havia com ele deus estranho\" (32:12)."
       },
       {
-        "text": "Santidade é só sentimento, sem distinção prática.",
-        "why": "O texto exige distinguir limpo e imundo, santo e profano."
+        "text": "A fartura veio do esforço.",
+        "why": "Deus o fez comer e beber (32:13)."
       }
     ],
     "centralInsight": "O Senhor cercou, cuidou e guardou Israel como a pupila do olho.",
-    "anchorQuestion": "O que Deuteronômio 32:7 destaca neste trecho?",
+    "anchorQuestion": "O que a imagem da águia ensina sobre o cuidado de Deus?",
     "relatedVerses": [
       {
-        "reference": "Hebreus 12:29",
-        "reason": "Deus é fogo consumidor"
+        "reference": "Êxodo 19:4",
+        "reason": "Vos levei sobre asas de águia"
       },
       {
-        "reference": "Números 14:22–23",
-        "reason": "Não entrarão na terra"
-      },
-      {
-        "reference": "Gálatas 3:10",
-        "reason": "Sob a maldição da lei"
+        "reference": "Salmos 17:8",
+        "reason": "Guarda-me como a menina dos olhos"
       }
     ]
   },
@@ -156,11 +143,518 @@
       "difficulty": "semente",
       "type": "true_false",
       "skill": "observe",
-      "question": "Em Deuteronômio 32:7, o texto inclui Lembra.",
-      "prompt": "Em Deuteronômio 32:7, o texto inclui Lembra.",
-      "cue": "Em Deuteronômio 32:7, o texto inclui Lembra.",
+      "question": "Em Deuteronômio 32:10, Deus achou Jacó numa cidade cheia de gente.",
+      "prompt": "Em Deuteronômio 32:10, Deus achou Jacó numa cidade cheia de gente.",
+      "cue": "Em Deuteronômio 32:10, Deus achou Jacó numa cidade cheia de gente.",
+      "verseRef": "Deuteronômio 32:10",
+      "passageText": "Achou-o em uma terra deserta, num ermo solitário povoado de uivos; rodeou-o e cuidou dele, guardou-o como a menina dos olhos.",
+      "options": [
+        {
+          "id": "true",
+          "text": "Verdadeiro"
+        },
+        {
+          "id": "false",
+          "text": "Falso"
+        }
+      ],
+      "correctOptionId": "false",
+      "correctAnswer": "false",
+      "evidenceSpan": "em uma terra deserta",
+      "feedbackCorrect": "Foi no deserto.",
+      "feedbackWrong": {
+        "true": "O verso diz terra deserta."
+      },
+      "hint": "Veja o lugar onde Deus o achou.",
+      "learningObjective": "Julgar uma afirmação pelo texto (32:10).",
+      "evidence": [
+        "Deuteronômio 32:10"
+      ]
+    },
+    {
+      "id": "deuteronomio-cap-sem-dtc-32-lembra-te-dos-dias-02",
+      "trail": "deuteronomio-cap",
+      "section": "dtc-32-lembra-te-dos-dias",
+      "difficulty": "semente",
+      "type": "find_in_text",
+      "skill": "observe",
+      "question": "Em Deuteronômio 32:11, toque a ave usada para mostrar o cuidado de Deus.",
+      "prompt": "Em Deuteronômio 32:11, toque a ave usada para mostrar o cuidado de Deus.",
+      "cue": "Em Deuteronômio 32:11, toque a ave usada para mostrar o cuidado de Deus.",
+      "verseRef": "Deuteronômio 32:11",
+      "passageText": "Como a águia desperta a sua ninhada e voa sobre os seus filhotes, estende as asas, toma-os e os leva sobre elas.",
+      "options": [
+        {
+          "id": "a",
+          "text": "asas"
+        },
+        {
+          "id": "b",
+          "text": "águia"
+        },
+        {
+          "id": "c",
+          "text": "ninhada"
+        }
+      ],
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "Como a águia",
+      "feedbackCorrect": "A águia carrega.",
+      "feedbackWrong": {
+        "a": "Asas são o meio.",
+        "c": "Ninhada são os filhotes."
+      },
+      "hint": "Pense na ave que voa alto.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (32:11).",
+      "evidence": [
+        "Deuteronômio 32:11"
+      ]
+    },
+    {
+      "id": "deuteronomio-cap-sem-dtc-32-lembra-te-dos-dias-03",
+      "trail": "deuteronomio-cap",
+      "section": "dtc-32-lembra-te-dos-dias",
+      "difficulty": "semente",
+      "type": "choice",
+      "skill": "observe",
+      "question": "Segundo Deuteronômio 32:7, a quem perguntar sobre os dias antigos?",
+      "prompt": "Segundo Deuteronômio 32:7, a quem perguntar sobre os dias antigos?",
+      "cue": "Segundo Deuteronômio 32:7, a quem perguntar sobre os dias antigos?",
       "verseRef": "Deuteronômio 32:7",
       "passageText": "Lembra-te dos dias antigos, atenta para os anos de gerações e gerações; pergunta a teu pai, e ele te informará; aos teus anciãos, e eles te contarão.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ao pai e aos anciãos"
+        },
+        {
+          "id": "b",
+          "text": "Aos filhos e aos servos"
+        },
+        {
+          "id": "c",
+          "text": "Aos vizinhos e aos sábios"
+        },
+        {
+          "id": "d",
+          "text": "Aos reis e aos profetas"
+        }
+      ],
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "pergunta a teu pai",
+      "feedbackCorrect": "A memória passa em casa.",
+      "feedbackWrong": {
+        "b": "Filhos ouvem.",
+        "c": "Vizinhos não.",
+        "d": "Reis não."
+      },
+      "hint": "Veja quem informa e conta.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (32:7).",
+      "evidence": [
+        "Deuteronômio 32:7"
+      ]
+    },
+    {
+      "id": "deuteronomio-cap-sem-dtc-32-lembra-te-dos-dias-04",
+      "trail": "deuteronomio-cap",
+      "section": "dtc-32-lembra-te-dos-dias",
+      "difficulty": "semente",
+      "type": "order",
+      "skill": "observe",
+      "question": "Monte Deuteronômio 32:13 na ordem do texto.",
+      "prompt": "Monte Deuteronômio 32:13 na ordem do texto.",
+      "cue": "Monte Deuteronômio 32:13 na ordem do texto.",
+      "verseRef": "Deuteronômio 32:13",
+      "passageText": "Ele o fez cavalgar sobre as alturas da terra, comer os primeiros frutos do campo, chupar mel da rocha e azeite da dura pedreira.",
+      "options": [
+        {
+          "id": "a",
+          "text": "chupar mel da rocha e azeite da dura pedreira."
+        },
+        {
+          "id": "b",
+          "text": "Ele o fez cavalgar sobre as alturas da terra"
+        },
+        {
+          "id": "c",
+          "text": "comer os primeiros frutos do campo"
+        }
+      ],
+      "correctOptionId": "b",
+      "correctOrder": [
+        "b",
+        "c",
+        "a"
+      ],
+      "correctAnswer": "b,c,a",
+      "evidenceSpan": "mel da rocha",
+      "feedbackCorrect": "Alturas, frutos e mel.",
+      "feedbackWrong": {
+        "default": "A pedreira fecha."
+      },
+      "hint": "Pense na fartura que brota de lugares duros.",
+      "learningObjective": "Reconhecer a sequência do texto (32:13).",
+      "evidence": [
+        "Deuteronômio 32:13"
+      ]
+    },
+    {
+      "id": "deuteronomio-cap-sem-dtc-32-lembra-te-dos-dias-05",
+      "trail": "deuteronomio-cap",
+      "section": "dtc-32-lembra-te-dos-dias",
+      "difficulty": "semente",
+      "type": "complete",
+      "skill": "observe",
+      "question": "Em Deuteronômio 32:9: \"Porque a porção do SENHOR é o seu povo; Jacó é a parte da sua ___.\"",
+      "prompt": "Em Deuteronômio 32:9: \"Porque a porção do SENHOR é o seu povo; Jacó é a parte da sua ___.\"",
+      "cue": "Em Deuteronômio 32:9: \"Porque a porção do SENHOR é o seu povo; Jacó é a parte da sua ___.\"",
+      "verseRef": "Deuteronômio 32:9",
+      "passageText": "Porque a porção do SENHOR é o seu povo; Jacó é a parte da sua herança.",
+      "template": "Porque a porção do SENHOR é o seu povo; Jacó é a parte da sua ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "dívida"
+        },
+        {
+          "id": "b",
+          "text": "herança"
+        },
+        {
+          "id": "c",
+          "text": "guerra"
+        }
+      ],
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "parte da sua herança",
+      "feedbackCorrect": "Jacó pertence a Deus.",
+      "feedbackWrong": {
+        "a": "Dívida não cabe.",
+        "c": "Guerra também não."
+      },
+      "hint": "Pense no que 32:8 repartiu às nações.",
+      "learningObjective": "Lembrar a palavra exata do versículo (32:9).",
+      "evidence": [
+        "Deuteronômio 32:9"
+      ]
+    },
+    {
+      "id": "deuteronomio-cap-sem-dtc-32-lembra-te-dos-dias-06",
+      "trail": "deuteronomio-cap",
+      "section": "dtc-32-lembra-te-dos-dias",
+      "difficulty": "semente",
+      "type": "connect",
+      "skill": "observe",
+      "question": "Diante disso, o que Deuteronômio 32:12 mostra?",
+      "prompt": "Diante disso, o que Deuteronômio 32:12 mostra?",
+      "cue": "Diante disso, o que Deuteronômio 32:12 mostra?",
+      "verseRef": "Deuteronômio 32:12",
+      "passageText": "Assim, o Senhor o guiou, e não havia com ele deus estranho.",
+      "passageA": {
+        "ref": "Deuteronômio 32:12",
+        "text": "Assim, o Senhor o guiou, e não havia com ele deus estranho."
+      },
+      "passageB": {
+        "ref": "Contexto",
+        "text": "A águia levava os filhotes nas asas."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Assim Israel voou para longe de Deus"
+        },
+        {
+          "id": "b",
+          "text": "Assim o Senhor guiou Israel sozinho"
+        },
+        {
+          "id": "c",
+          "text": "Assim os deuses estranhos guiaram Israel"
+        }
+      ],
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "o Senhor o guiou",
+      "feedbackCorrect": "A imagem explica o guia.",
+      "feedbackWrong": {
+        "a": "Ele não fugiu.",
+        "c": "Não havia deus estranho."
+      },
+      "hint": "Veja quem guiou Israel.",
+      "learningObjective": "Ligar o versículo ao seu contexto (32:12).",
+      "evidence": [
+        "Deuteronômio 32:12"
+      ]
+    },
+    {
+      "id": "deuteronomio-cap-cam-dtc-32-lembra-te-dos-dias-01",
+      "trail": "deuteronomio-cap",
+      "section": "dtc-32-lembra-te-dos-dias",
+      "difficulty": "caminhada",
+      "type": "true_false",
+      "skill": "understand",
+      "question": "Em Deuteronômio 32:12, outro deus ajudou o Senhor a guiar Israel.",
+      "prompt": "Em Deuteronômio 32:12, outro deus ajudou o Senhor a guiar Israel.",
+      "cue": "Em Deuteronômio 32:12, outro deus ajudou o Senhor a guiar Israel.",
+      "verseRef": "Deuteronômio 32:12",
+      "passageText": "Assim, o Senhor o guiou, e não havia com ele deus estranho.",
+      "options": [
+        {
+          "id": "true",
+          "text": "Verdadeiro"
+        },
+        {
+          "id": "false",
+          "text": "Falso"
+        }
+      ],
+      "correctOptionId": "false",
+      "correctAnswer": "false",
+      "evidenceSpan": "não havia com ele deus estranho",
+      "feedbackCorrect": "Só o Senhor guiou.",
+      "feedbackWrong": {
+        "true": "O verso nega isso."
+      },
+      "hint": "Veja quem estava com o Senhor.",
+      "learningObjective": "Julgar uma afirmação pelo texto (32:12).",
+      "evidence": [
+        "Deuteronômio 32:12"
+      ]
+    },
+    {
+      "id": "deuteronomio-cap-cam-dtc-32-lembra-te-dos-dias-02",
+      "trail": "deuteronomio-cap",
+      "section": "dtc-32-lembra-te-dos-dias",
+      "difficulty": "caminhada",
+      "type": "find_in_text",
+      "skill": "understand",
+      "question": "Em Deuteronômio 32:10, toque a expressão do cuidado mais delicado de Deus.",
+      "prompt": "Em Deuteronômio 32:10, toque a expressão do cuidado mais delicado de Deus.",
+      "cue": "Em Deuteronômio 32:10, toque a expressão do cuidado mais delicado de Deus.",
+      "verseRef": "Deuteronômio 32:10",
+      "passageText": "Achou-o em uma terra deserta, num ermo solitário povoado de uivos; rodeou-o e cuidou dele, guardou-o como a menina dos olhos.",
+      "options": [
+        {
+          "id": "a",
+          "text": "ermo"
+        },
+        {
+          "id": "b",
+          "text": "uivos"
+        },
+        {
+          "id": "c",
+          "text": "menina dos olhos"
+        }
+      ],
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "como a menina dos olhos",
+      "feedbackCorrect": "Deus protege o que mais preza.",
+      "feedbackWrong": {
+        "a": "Ermo é o lugar.",
+        "b": "Uivos são o som."
+      },
+      "hint": "Pense na parte do corpo que mais se protege.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (32:10).",
+      "evidence": [
+        "Deuteronômio 32:10"
+      ]
+    },
+    {
+      "id": "deuteronomio-cap-cam-dtc-32-lembra-te-dos-dias-03",
+      "trail": "deuteronomio-cap",
+      "section": "dtc-32-lembra-te-dos-dias",
+      "difficulty": "caminhada",
+      "type": "choice",
+      "skill": "understand",
+      "question": "Em Deuteronômio 32:8, como o Altíssimo fixou os limites dos povos?",
+      "prompt": "Em Deuteronômio 32:8, como o Altíssimo fixou os limites dos povos?",
+      "cue": "Em Deuteronômio 32:8, como o Altíssimo fixou os limites dos povos?",
+      "verseRef": "Deuteronômio 32:8",
+      "passageText": "Quando o Altíssimo repartiu as heranças às nações, quando separou os filhos dos homens uns dos outros, estabeleceu os limites dos povos, conforme o número dos filhos de Israel.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Conforme a riqueza das cidades"
+        },
+        {
+          "id": "b",
+          "text": "Conforme o tamanho de cada rio"
+        },
+        {
+          "id": "c",
+          "text": "Conforme a força de cada rei"
+        },
+        {
+          "id": "d",
+          "text": "Pelo número dos filhos de Israel"
+        }
+      ],
+      "correctOptionId": "d",
+      "correctAnswer": "d",
+      "evidenceSpan": "conforme o número dos filhos de Israel",
+      "feedbackCorrect": "Israel é a medida.",
+      "feedbackWrong": {
+        "a": "Riqueza não.",
+        "b": "Rios não.",
+        "c": "Reis não."
+      },
+      "hint": "Veja a medida usada no verso.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (32:8).",
+      "evidence": [
+        "Deuteronômio 32:8"
+      ]
+    },
+    {
+      "id": "deuteronomio-cap-cam-dtc-32-lembra-te-dos-dias-04",
+      "trail": "deuteronomio-cap",
+      "section": "dtc-32-lembra-te-dos-dias",
+      "difficulty": "caminhada",
+      "type": "order",
+      "skill": "understand",
+      "question": "Como avança Deuteronômio 32:10–11?",
+      "prompt": "Como avança Deuteronômio 32:10–11?",
+      "cue": "Como avança Deuteronômio 32:10–11?",
+      "verseRef": "Deuteronômio 32:10–11",
+      "passageText": "Achou-o em uma terra deserta, num ermo solitário povoado de uivos; rodeou-o e cuidou dele, guardou-o como a menina dos olhos. Como a águia desperta a sua ninhada e voa sobre os seus filhotes, estende as asas, toma-os e os leva sobre elas.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Rodeia-o e guarda-o"
+        },
+        {
+          "id": "b",
+          "text": "Leva-o como a águia aos filhotes"
+        },
+        {
+          "id": "c",
+          "text": "Deus acha Israel no deserto"
+        }
+      ],
+      "correctOptionId": "c",
+      "correctOrder": [
+        "c",
+        "a",
+        "b"
+      ],
+      "correctAnswer": "c,a,b",
+      "evidenceSpan": "os leva sobre elas",
+      "feedbackCorrect": "Achar, guardar e levar.",
+      "feedbackWrong": {
+        "default": "Levar fecha."
+      },
+      "hint": "Pense no cuidado que cresce de perto.",
+      "learningObjective": "Reconhecer a sequência do texto (32:10–11).",
+      "evidence": [
+        "Deuteronômio 32:10–11"
+      ]
+    },
+    {
+      "id": "deuteronomio-cap-cam-dtc-32-lembra-te-dos-dias-05",
+      "trail": "deuteronomio-cap",
+      "section": "dtc-32-lembra-te-dos-dias",
+      "difficulty": "caminhada",
+      "type": "complete",
+      "skill": "understand",
+      "question": "Em Deuteronômio 32:14: \"Coalhada de vacas e leite de ovelhas, com a gordura dos cordeiros e dos carneiros que pastam em ___ e dos bodes, com o mais escolhido trigo; e bebeste o sangue das uvas, o mosto.\"",
+      "prompt": "Em Deuteronômio 32:14: \"Coalhada de vacas e leite de ovelhas, com a gordura dos cordeiros e dos carneiros que pastam em ___ e dos bodes, com o mais escolhido trigo; e bebeste o sangue das uvas, o mosto.\"",
+      "cue": "Em Deuteronômio 32:14: \"Coalhada de vacas e leite de ovelhas, com a gordura dos cordeiros e dos carneiros que pastam em ___ e dos bodes, com o mais escolhido trigo; e bebeste o sangue das uvas, o mosto.\"",
+      "verseRef": "Deuteronômio 32:14",
+      "passageText": "Coalhada de vacas e leite de ovelhas, com a gordura dos cordeiros e dos carneiros que pastam em Basã e dos bodes, com o mais escolhido trigo; e bebeste o sangue das uvas, o mosto.",
+      "template": "Coalhada de vacas e leite de ovelhas, com a gordura dos cordeiros e dos carneiros que pastam em ___ e dos bodes, com o mais escolhido trigo; e bebeste o sangue das uvas, o mosto.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Egito"
+        },
+        {
+          "id": "b",
+          "text": "Basã"
+        },
+        {
+          "id": "c",
+          "text": "Edom"
+        }
+      ],
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "que pastam em Basã",
+      "feedbackCorrect": "Basã é pasto farto.",
+      "feedbackWrong": {
+        "a": "Egito é a servidão.",
+        "c": "Edom não é citado."
+      },
+      "hint": "Pense no pasto dos carneiros do verso.",
+      "learningObjective": "Lembrar a palavra exata do versículo (32:14).",
+      "evidence": [
+        "Deuteronômio 32:14"
+      ]
+    },
+    {
+      "id": "deuteronomio-cap-cam-dtc-32-lembra-te-dos-dias-06",
+      "trail": "deuteronomio-cap",
+      "section": "dtc-32-lembra-te-dos-dias",
+      "difficulty": "caminhada",
+      "type": "connect",
+      "skill": "understand",
+      "question": "O que liga Deuteronômio 32:11 a Êxodo 19:4?",
+      "prompt": "O que liga Deuteronômio 32:11 a Êxodo 19:4?",
+      "cue": "O que liga Deuteronômio 32:11 a Êxodo 19:4?",
+      "verseRef": "Deuteronômio 32:11",
+      "passageText": "Como a águia desperta a sua ninhada e voa sobre os seus filhotes, estende as asas, toma-os e os leva sobre elas.",
+      "passageA": {
+        "ref": "Deuteronômio 32:11",
+        "text": "Como a águia desperta a sua ninhada"
+      },
+      "passageB": {
+        "ref": "Êxodo 19:4",
+        "text": "Vocês viram o que fiz aos egípcios, como os levei sobre asas de águia e os trouxe até Mim;"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "A águia abandona os filhotes"
+        },
+        {
+          "id": "b",
+          "text": "Deus levou Israel sobre asas"
+        },
+        {
+          "id": "c",
+          "text": "Israel voou sozinho"
+        }
+      ],
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "os leva sobre elas",
+      "feedbackCorrect": "Êxodo usa a mesma imagem.",
+      "feedbackWrong": {
+        "a": "Ela carrega.",
+        "c": "Deus o levou."
+      },
+      "hint": "Veja a imagem de Êxodo.",
+      "learningObjective": "Ligar o versículo ao seu contexto (32:11).",
+      "evidence": [
+        "Deuteronômio 32:11",
+        "Êxodo 19:4"
+      ]
+    },
+    {
+      "id": "deuteronomio-cap-pro-dtc-32-lembra-te-dos-dias-01",
+      "trail": "deuteronomio-cap",
+      "section": "dtc-32-lembra-te-dos-dias",
+      "difficulty": "profundezas",
+      "type": "true_false",
+      "skill": "interpret",
+      "question": "Em Deuteronômio 32:9, Deus trata o seu povo como a parte que escolheu para si.",
+      "prompt": "Em Deuteronômio 32:9, Deus trata o seu povo como a parte que escolheu para si.",
+      "cue": "Em Deuteronômio 32:9, Deus trata o seu povo como a parte que escolheu para si.",
+      "verseRef": "Deuteronômio 32:9",
+      "passageText": "Porque a porção do SENHOR é o seu povo; Jacó é a parte da sua herança.",
       "options": [
         {
           "id": "true",
@@ -173,521 +667,15 @@
       ],
       "correctOptionId": "true",
       "correctAnswer": "true",
-      "evidenceSpan": "Lembra",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
+      "evidenceSpan": "a porção do SENHOR é o seu povo",
+      "feedbackCorrect": "O povo é dele.",
       "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
+        "false": "O verso diz isso."
       },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Deuteronômio 32:7 afirma.",
-      "evidence": [
-        "Deuteronômio 32:7"
-      ]
-    },
-    {
-      "id": "deuteronomio-cap-sem-dtc-32-lembra-te-dos-dias-02",
-      "trail": "deuteronomio-cap",
-      "section": "dtc-32-lembra-te-dos-dias",
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "skill": "observe",
-      "question": "Em Deuteronômio 32:7, toque quem ou o quê o versículo destaca.",
-      "prompt": "Em Deuteronômio 32:7, toque quem ou o quê o versículo destaca.",
-      "cue": "Em Deuteronômio 32:7, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Deuteronômio 32:7",
-      "passageText": "Lembra-te dos dias antigos, atenta para os anos de gerações e gerações; pergunta a teu pai, e ele te informará; aos teus anciãos, e eles te contarão.",
-      "options": [
-        {
-          "id": "a",
-          "text": "Lembra"
-        },
-        {
-          "id": "b",
-          "text": "antigos"
-        },
-        {
-          "id": "c",
-          "text": "dias"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Lembra",
-      "feedbackCorrect": "O versículo destaca Lembra.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não é o alvo.",
-        "c": "Essa opção aparece no texto, mas não responde ao pedido."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Deuteronômio 32:7"
-      ]
-    },
-    {
-      "id": "deuteronomio-cap-sem-dtc-32-lembra-te-dos-dias-03",
-      "trail": "deuteronomio-cap",
-      "section": "dtc-32-lembra-te-dos-dias",
-      "difficulty": "semente",
-      "type": "choice",
-      "skill": "observe",
-      "question": "Segundo Deuteronômio 32:9, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Deuteronômio 32:9, o que o texto apresenta com clareza.",
-      "cue": "Segundo Deuteronômio 32:9, o que o texto apresenta com clareza.",
-      "verseRef": "Deuteronômio 32:9",
-      "passageText": "Porque a porção do SENHOR é o seu povo; Jacó é a parte da sua herança.",
-      "options": [
-        {
-          "id": "a",
-          "text": "A proibição de agir no relato"
-        },
-        {
-          "id": "b",
-          "text": "A ausência de qualquer personagem"
-        },
-        {
-          "id": "c",
-          "text": "O silêncio total sem nenhuma fala"
-        },
-        {
-          "id": "d",
-          "text": "O texto deixa claro: porque a porção do SENHOR é o seu povo; Jacó é a parte"
-        }
-      ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
-      "evidenceSpan": "Porque a porção do SENHOR é o seu",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "a": "O texto não sustenta essa leitura.",
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
+      "hint": "Veja o que é a porção do Senhor.",
+      "learningObjective": "Julgar uma afirmação pelo texto (32:9).",
       "evidence": [
         "Deuteronômio 32:9"
-      ]
-    },
-    {
-      "id": "deuteronomio-cap-sem-dtc-32-lembra-te-dos-dias-04",
-      "trail": "deuteronomio-cap",
-      "section": "dtc-32-lembra-te-dos-dias",
-      "difficulty": "semente",
-      "type": "order",
-      "skill": "observe",
-      "question": "Monte Deuteronômio 32:8 na ordem do texto.",
-      "prompt": "Monte Deuteronômio 32:8 na ordem do texto.",
-      "cue": "Monte Deuteronômio 32:8 na ordem do texto.",
-      "verseRef": "Deuteronômio 32:8",
-      "passageText": "Quando o Altíssimo repartiu as heranças às nações, quando separou os filhos dos homens uns dos outros, estabeleceu os limites dos povos, conforme o número dos filhos de Israel.",
-      "options": [
-        {
-          "id": "a",
-          "text": "Quando o Altíssimo repartiu"
-        },
-        {
-          "id": "b",
-          "text": "as heranças às nações"
-        },
-        {
-          "id": "c",
-          "text": "quando separou os filhos dos homens uns dos outros"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "Quando o Altíssimo repartiu",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Deuteronômio 32:8"
-      ]
-    },
-    {
-      "id": "deuteronomio-cap-sem-dtc-32-lembra-te-dos-dias-05",
-      "trail": "deuteronomio-cap",
-      "section": "dtc-32-lembra-te-dos-dias",
-      "difficulty": "semente",
-      "type": "complete",
-      "skill": "observe",
-      "question": "Em Deuteronômio 32:10, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Deuteronômio 32:10, complete a palavra que o texto usa com peso.",
-      "cue": "Em Deuteronômio 32:10, complete a palavra que o texto usa com peso.",
-      "verseRef": "Deuteronômio 32:10",
-      "passageText": "Achou-o em uma terra deserta, num ermo solitário povoado de uivos; rodeou-o e cuidou dele, guardou-o como a menina dos olhos.",
-      "template": "___-o em uma terra deserta, num ermo solitário povoado de uivos; rodeou-o e cuidou dele, guardou-o como a menina dos olhos.",
-      "options": [
-        {
-          "id": "a",
-          "text": "Achou"
-        },
-        {
-          "id": "b",
-          "text": "Lembra"
-        },
-        {
-          "id": "c",
-          "text": "dos"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Achou",
-      "feedbackCorrect": "A palavra do versículo é Achou.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Deuteronômio 32:10"
-      ]
-    },
-    {
-      "id": "deuteronomio-cap-sem-dtc-32-lembra-te-dos-dias-06",
-      "trail": "deuteronomio-cap",
-      "section": "dtc-32-lembra-te-dos-dias",
-      "difficulty": "semente",
-      "type": "connect",
-      "skill": "observe",
-      "question": "O que Deuteronômio 32:7 comunica que se liga a este contexto.",
-      "prompt": "O que Deuteronômio 32:7 comunica que se liga a este contexto.",
-      "cue": "O que Deuteronômio 32:7 comunica que se liga a este contexto.",
-      "verseRef": "Deuteronômio 32:7",
-      "passageText": "Lembra-te dos dias antigos, atenta para os anos de gerações e gerações; pergunta a teu pai, e ele te informará; aos teus anciãos, e eles te contarão.",
-      "passageA": {
-        "ref": "Deuteronômio 32:7",
-        "text": "Lembra-te dos dias antigos, atenta para os anos de gerações e gerações; pergunta a teu pai, e ele te informará; aos teus anciãos, e eles te contarão."
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Cena de Lembra-te dos dias: o Senhor instrui Israel sobre culto, pureza e vida santa."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Fuga de toda decisão"
-        },
-        {
-          "id": "b",
-          "text": "Relato ligado ao contexto"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "Lembra",
-      "feedbackCorrect": "O versículo conversa com o contexto da cena.",
-      "feedbackWrong": {
-        "a": "O texto chama a enfrentar, não a fugir.",
-        "c": "O texto fala no meio da história, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Deuteronômio 32:7"
-      ]
-    },
-    {
-      "id": "deuteronomio-cap-cam-dtc-32-lembra-te-dos-dias-01",
-      "trail": "deuteronomio-cap",
-      "section": "dtc-32-lembra-te-dos-dias",
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "skill": "understand",
-      "question": "Em Deuteronômio 32:8, o texto trata as ideias como desconexas, sem ligação.",
-      "prompt": "Em Deuteronômio 32:8, o texto trata as ideias como desconexas, sem ligação.",
-      "cue": "Em Deuteronômio 32:8, o texto trata as ideias como desconexas, sem ligação.",
-      "verseRef": "Deuteronômio 32:8",
-      "passageText": "Quando o Altíssimo repartiu as heranças às nações, quando separou os filhos dos homens uns dos outros, estabeleceu os limites dos povos, conforme o número dos filhos de Israel.",
-      "options": [
-        {
-          "id": "true",
-          "text": "Verdadeiro"
-        },
-        {
-          "id": "false",
-          "text": "Falso"
-        }
-      ],
-      "correctOptionId": "false",
-      "correctAnswer": "false",
-      "evidenceSpan": "Quando",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Deuteronômio 32:8 afirma.",
-      "evidence": [
-        "Deuteronômio 32:8"
-      ]
-    },
-    {
-      "id": "deuteronomio-cap-cam-dtc-32-lembra-te-dos-dias-02",
-      "trail": "deuteronomio-cap",
-      "section": "dtc-32-lembra-te-dos-dias",
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "skill": "understand",
-      "question": "Em Deuteronômio 32:8, toque a palavra que marca a relação no texto.",
-      "prompt": "Em Deuteronômio 32:8, toque a palavra que marca a relação no texto.",
-      "cue": "Em Deuteronômio 32:8, toque a palavra que marca a relação no texto.",
-      "verseRef": "Deuteronômio 32:8",
-      "passageText": "Quando o Altíssimo repartiu as heranças às nações, quando separou os filhos dos homens uns dos outros, estabeleceu os limites dos povos, conforme o número dos filhos de Israel.",
-      "options": [
-        {
-          "id": "a",
-          "text": "repartiu"
-        },
-        {
-          "id": "b",
-          "text": "Quando"
-        },
-        {
-          "id": "c",
-          "text": "Altíssimo"
-        }
-      ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "Quando",
-      "feedbackCorrect": "O versículo destaca Quando.",
-      "feedbackWrong": {
-        "a": "Essa opção aparece no texto, mas não é o alvo.",
-        "c": "Essa opção aparece no texto, mas não responde ao pedido."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Deuteronômio 32:8"
-      ]
-    },
-    {
-      "id": "deuteronomio-cap-cam-dtc-32-lembra-te-dos-dias-03",
-      "trail": "deuteronomio-cap",
-      "section": "dtc-32-lembra-te-dos-dias",
-      "difficulty": "caminhada",
-      "type": "choice",
-      "skill": "understand",
-      "question": "Segundo Deuteronômio 32:10, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Deuteronômio 32:10, o que o texto apresenta com clareza.",
-      "cue": "Segundo Deuteronômio 32:10, o que o texto apresenta com clareza.",
-      "verseRef": "Deuteronômio 32:10",
-      "passageText": "Achou-o em uma terra deserta, num ermo solitário povoado de uivos; rodeou-o e cuidou dele, guardou-o como a menina dos olhos.",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto afirma que achou-o em uma terra deserta, num ermo solitário povoado de uivos"
-        },
-        {
-          "id": "b",
-          "text": "Nada de concreto acontece no trecho"
-        },
-        {
-          "id": "c",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "d",
-          "text": "O texto apaga o nome de Deus da cena"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Achou",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Deuteronômio 32:10"
-      ]
-    },
-    {
-      "id": "deuteronomio-cap-cam-dtc-32-lembra-te-dos-dias-04",
-      "trail": "deuteronomio-cap",
-      "section": "dtc-32-lembra-te-dos-dias",
-      "difficulty": "caminhada",
-      "type": "order",
-      "skill": "understand",
-      "question": "Como avança o movimento desta cena.",
-      "prompt": "Como avança o movimento desta cena.",
-      "cue": "Como avança o movimento desta cena.",
-      "verseRef": "Deuteronômio 32:7",
-      "passageText": "Lembra-te dos dias antigos, atenta para os anos de gerações e gerações; pergunta a teu pai, e ele te informará; aos teus anciãos, e eles te contarão.",
-      "options": [
-        {
-          "id": "a",
-          "text": "Lembra te dos dias antigos atenta"
-        },
-        {
-          "id": "b",
-          "text": "Quando o altíssimo repartiu as heranças"
-        },
-        {
-          "id": "c",
-          "text": "Porque a porção do senhor é"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "Lembra",
-      "feedbackCorrect": "Os movimentos seguem a ordem do texto.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do texto.",
-      "evidence": [
-        "Deuteronômio 32:7"
-      ]
-    },
-    {
-      "id": "deuteronomio-cap-cam-dtc-32-lembra-te-dos-dias-05",
-      "trail": "deuteronomio-cap",
-      "section": "dtc-32-lembra-te-dos-dias",
-      "difficulty": "caminhada",
-      "type": "complete",
-      "skill": "understand",
-      "question": "Em Deuteronômio 32:9, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Deuteronômio 32:9, complete a palavra que o texto usa com peso.",
-      "cue": "Em Deuteronômio 32:9, complete a palavra que o texto usa com peso.",
-      "verseRef": "Deuteronômio 32:9",
-      "passageText": "Porque a porção do SENHOR é o seu povo; Jacó é a parte da sua herança.",
-      "template": "Porque a ___ do SENHOR é o seu povo; Jacó é a parte da sua herança.",
-      "options": [
-        {
-          "id": "a",
-          "text": "dos"
-        },
-        {
-          "id": "b",
-          "text": "Lembra"
-        },
-        {
-          "id": "c",
-          "text": "porção"
-        }
-      ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "porção",
-      "feedbackCorrect": "A palavra do versículo é porção.",
-      "feedbackWrong": {
-        "a": "Essa palavra não é a que o versículo usa aqui.",
-        "b": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Deuteronômio 32:9"
-      ]
-    },
-    {
-      "id": "deuteronomio-cap-cam-dtc-32-lembra-te-dos-dias-06",
-      "trail": "deuteronomio-cap",
-      "section": "dtc-32-lembra-te-dos-dias",
-      "difficulty": "caminhada",
-      "type": "connect",
-      "skill": "understand",
-      "question": "O que liga Deuteronômio 32:7 a Hebreus 12:29.",
-      "prompt": "O que liga Deuteronômio 32:7 a Hebreus 12:29.",
-      "cue": "O que liga Deuteronômio 32:7 a Hebreus 12:29.",
-      "verseRef": "Deuteronômio 32:7",
-      "passageText": "Lembra-te dos dias antigos, atenta para os anos de gerações e gerações; pergunta a teu pai, e ele te informará; aos teus anciãos, e eles te contarão.",
-      "passageA": {
-        "ref": "Deuteronômio 32:7",
-        "text": "Lembra-te dos dias antigos, atenta para os anos de gerações e gerações; pergunta a teu pai, e ele te informará; aos teus anciãos, e eles te contarão."
-      },
-      "passageB": {
-        "ref": "Hebreus 12:29",
-        "text": "Porque o nosso Deus é fogo que consome."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "b",
-          "text": "Deus é fogo consumidor"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "Lembra",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "a": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Deuteronômio 32:7"
-      ]
-    },
-    {
-      "id": "deuteronomio-cap-pro-dtc-32-lembra-te-dos-dias-01",
-      "trail": "deuteronomio-cap",
-      "section": "dtc-32-lembra-te-dos-dias",
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "skill": "interpret",
-      "question": "O texto permite concluir que Deus está ausente e indiferente.",
-      "prompt": "O texto permite concluir que Deus está ausente e indiferente.",
-      "cue": "O texto permite concluir que Deus está ausente e indiferente.",
-      "verseRef": "Deuteronômio 32:14",
-      "passageText": "Coalhada de vacas e leite de ovelhas, com a gordura dos cordeiros e dos carneiros que pastam em Basã e dos bodes, com o mais escolhido trigo; e bebeste o sangue das uvas, o mosto.",
-      "options": [
-        {
-          "id": "true",
-          "text": "Verdadeiro"
-        },
-        {
-          "id": "false",
-          "text": "Falso"
-        }
-      ],
-      "correctOptionId": "false",
-      "correctAnswer": "false",
-      "evidenceSpan": "Coalhada",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Deuteronômio 32:14 afirma.",
-      "evidence": [
-        "Deuteronômio 32:14"
       ]
     },
     {
@@ -697,37 +685,37 @@
       "difficulty": "profundezas",
       "type": "find_in_text",
       "skill": "interpret",
-      "question": "Em Deuteronômio 32:12, toque o trecho que sustenta a leitura do texto.",
-      "prompt": "Em Deuteronômio 32:12, toque o trecho que sustenta a leitura do texto.",
-      "cue": "Em Deuteronômio 32:12, toque o trecho que sustenta a leitura do texto.",
-      "verseRef": "Deuteronômio 32:12",
-      "passageText": "Assim, o Senhor o guiou, e não havia com ele deus estranho.",
+      "question": "Em Deuteronômio 32:8, toque o título de Deus quando repartiu as nações.",
+      "prompt": "Em Deuteronômio 32:8, toque o título de Deus quando repartiu as nações.",
+      "cue": "Em Deuteronômio 32:8, toque o título de Deus quando repartiu as nações.",
+      "verseRef": "Deuteronômio 32:8",
+      "passageText": "Quando o Altíssimo repartiu as heranças às nações, quando separou os filhos dos homens uns dos outros, estabeleceu os limites dos povos, conforme o número dos filhos de Israel.",
       "options": [
         {
           "id": "a",
-          "text": "guiou"
+          "text": "limites"
         },
         {
           "id": "b",
-          "text": "Senhor"
+          "text": "heranças"
         },
         {
           "id": "c",
-          "text": "Assim"
+          "text": "Altíssimo"
         }
       ],
       "correctOptionId": "c",
       "correctAnswer": "c",
-      "evidenceSpan": "Assim",
-      "feedbackCorrect": "O versículo destaca Assim.",
+      "evidenceSpan": "Quando o Altíssimo",
+      "feedbackCorrect": "Deus acima de todos.",
       "feedbackWrong": {
-        "a": "Essa opção aparece no texto, mas não é o alvo.",
-        "b": "Essa opção aparece no texto, mas não responde ao pedido."
+        "a": "Limites são fixados.",
+        "b": "Heranças são repartidas."
       },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
+      "hint": "Pense em Deus acima de todos os povos.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (32:8).",
       "evidence": [
-        "Deuteronômio 32:12"
+        "Deuteronômio 32:8"
       ]
     },
     {
@@ -737,42 +725,42 @@
       "difficulty": "profundezas",
       "type": "choice",
       "skill": "interpret",
-      "question": "Segundo Deuteronômio 32:11, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Deuteronômio 32:11, o que o texto apresenta com clareza.",
-      "cue": "Segundo Deuteronômio 32:11, o que o texto apresenta com clareza.",
-      "verseRef": "Deuteronômio 32:11",
-      "passageText": "Como a águia desperta a sua ninhada e voa sobre os seus filhotes, estende as asas, toma-os e os leva sobre elas.",
+      "question": "Que leitura Deuteronômio 32:13–14 sustenta?",
+      "prompt": "Que leitura Deuteronômio 32:13–14 sustenta?",
+      "cue": "Que leitura Deuteronômio 32:13–14 sustenta?",
+      "verseRef": "Deuteronômio 32:13–14",
+      "passageText": "Ele o fez cavalgar sobre as alturas da terra, comer os primeiros frutos do campo, chupar mel da rocha e azeite da dura pedreira. Coalhada de vacas e leite de ovelhas, com a gordura dos cordeiros e dos carneiros que pastam em Basã e dos bodes, com o mais escolhido trigo; e bebeste o sangue das uvas, o mosto.",
       "options": [
         {
           "id": "a",
-          "text": "O texto apaga o nome de Deus da cena"
+          "text": "A terra era pobre e seca"
         },
         {
           "id": "b",
-          "text": "Nada de concreto acontece no trecho"
+          "text": "A fartura de Israel vem do cuidado de Deus"
         },
         {
           "id": "c",
-          "text": "Os personagens fogem de toda decisão"
+          "text": "O mel vinha só das colmeias"
         },
         {
           "id": "d",
-          "text": "O texto mostra: como a águia desperta a sua ninhada e voa sobre os seus"
+          "text": "Israel ficou rico por conta própria"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
-      "evidenceSpan": "Como a águia desperta a sua ninhada e voa sobre os seus",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "Ele o fez cavalgar",
+      "feedbackCorrect": "Deus dá a fartura.",
       "feedbackWrong": {
-        "a": "O texto não sustenta essa leitura.",
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura."
+        "a": "Era farta.",
+        "c": "Mel da rocha.",
+        "d": "Foi Deus."
       },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
+      "hint": "Veja quem age em 32:13.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (32:13–14).",
       "evidence": [
-        "Deuteronômio 32:11"
+        "Deuteronômio 32:13–14"
       ]
     },
     {
@@ -782,41 +770,41 @@
       "difficulty": "profundezas",
       "type": "order",
       "skill": "interpret",
-      "question": "Qual sequência mostra a lógica do texto.",
-      "prompt": "Qual sequência mostra a lógica do texto.",
-      "cue": "Qual sequência mostra a lógica do texto.",
-      "verseRef": "Deuteronômio 32:7",
-      "passageText": "Lembra-te dos dias antigos, atenta para os anos de gerações e gerações; pergunta a teu pai, e ele te informará; aos teus anciãos, e eles te contarão.",
+      "question": "Qual sequência mostra a lógica de Deuteronômio 32:7–8?",
+      "prompt": "Qual sequência mostra a lógica de Deuteronômio 32:7–8?",
+      "cue": "Qual sequência mostra a lógica de Deuteronômio 32:7–8?",
+      "verseRef": "Deuteronômio 32:7–8",
+      "passageText": "Lembra-te dos dias antigos, atenta para os anos de gerações e gerações; pergunta a teu pai, e ele te informará; aos teus anciãos, e eles te contarão. Quando o Altíssimo repartiu as heranças às nações, quando separou os filhos dos homens uns dos outros, estabeleceu os limites dos povos, conforme o número dos filhos de Israel.",
       "options": [
         {
           "id": "a",
-          "text": "A cena apresenta a situação"
+          "text": "Lembra os dias antigos"
         },
         {
           "id": "b",
-          "text": "Alguém age ou decide no relato"
+          "text": "Ouve como Deus repartiu as nações"
         },
         {
           "id": "c",
-          "text": "O trecho chega ao desfecho"
+          "text": "Pergunta aos pais e anciãos"
         }
       ],
       "correctOptionId": "a",
       "correctOrder": [
         "a",
-        "b",
-        "c"
+        "c",
+        "b"
       ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "Lembra",
-      "feedbackCorrect": "A lógica vai da situação ao desfecho.",
+      "correctAnswer": "a,c,b",
+      "evidenceSpan": "repartiu as heranças",
+      "feedbackCorrect": "Memória, pergunta e resposta.",
       "feedbackWrong": {
-        "default": "Comece pela situação do relato."
+        "default": "A resposta fecha."
       },
-      "hint": "Da situação ao desfecho.",
-      "learningObjective": "Ver o encadeamento do texto.",
+      "hint": "Pense na memória que se busca em casa.",
+      "learningObjective": "Reconhecer a sequência do texto (32:7–8).",
       "evidence": [
-        "Deuteronômio 32:7"
+        "Deuteronômio 32:7–8"
       ]
     },
     {
@@ -826,38 +814,38 @@
       "difficulty": "profundezas",
       "type": "complete",
       "skill": "interpret",
-      "question": "Em Deuteronômio 32:11, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Deuteronômio 32:11, complete a palavra que o texto usa com peso.",
-      "cue": "Em Deuteronômio 32:11, complete a palavra que o texto usa com peso.",
-      "verseRef": "Deuteronômio 32:11",
-      "passageText": "Como a águia desperta a sua ninhada e voa sobre os seus filhotes, estende as asas, toma-os e os leva sobre elas.",
-      "template": "Como a ___ desperta a sua ninhada e voa sobre os seus filhotes, estende as asas, toma-os e os leva sobre elas.",
+      "question": "Em Deuteronômio 32:10: \"Achou-o em uma terra deserta, num ermo solitário povoado de ___; rodeou-o e cuidou dele, guardou-o como a menina dos olhos.\"",
+      "prompt": "Em Deuteronômio 32:10: \"Achou-o em uma terra deserta, num ermo solitário povoado de ___; rodeou-o e cuidou dele, guardou-o como a menina dos olhos.\"",
+      "cue": "Em Deuteronômio 32:10: \"Achou-o em uma terra deserta, num ermo solitário povoado de ___; rodeou-o e cuidou dele, guardou-o como a menina dos olhos.\"",
+      "verseRef": "Deuteronômio 32:10",
+      "passageText": "Achou-o em uma terra deserta, num ermo solitário povoado de uivos; rodeou-o e cuidou dele, guardou-o como a menina dos olhos.",
+      "template": "Achou-o em uma terra deserta, num ermo solitário povoado de ___; rodeou-o e cuidou dele, guardou-o como a menina dos olhos.",
       "options": [
         {
           "id": "a",
-          "text": "dos"
+          "text": "flores"
         },
         {
           "id": "b",
-          "text": "águia"
+          "text": "festas"
         },
         {
           "id": "c",
-          "text": "Lembra"
+          "text": "uivos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "águia",
-      "feedbackCorrect": "A palavra do versículo é águia.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "povoado de uivos",
+      "feedbackCorrect": "O deserto era hostil.",
       "feedbackWrong": {
-        "a": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
+        "a": "Flores contradizem \"deserta\".",
+        "b": "Festas também."
       },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
+      "hint": "Pense no som de um lugar ermo.",
+      "learningObjective": "Lembrar a palavra exata do versículo (32:10).",
       "evidence": [
-        "Deuteronômio 32:11"
+        "Deuteronômio 32:10"
       ]
     },
     {
@@ -867,45 +855,46 @@
       "difficulty": "profundezas",
       "type": "connect",
       "skill": "interpret",
-      "question": "O que liga Deuteronômio 32:7 a Números 14:22–23.",
-      "prompt": "O que liga Deuteronômio 32:7 a Números 14:22–23.",
-      "cue": "O que liga Deuteronômio 32:7 a Números 14:22–23.",
-      "verseRef": "Deuteronômio 32:7",
-      "passageText": "Lembra-te dos dias antigos, atenta para os anos de gerações e gerações; pergunta a teu pai, e ele te informará; aos teus anciãos, e eles te contarão.",
+      "question": "O que liga Deuteronômio 32:10 a Salmos 17:8?",
+      "prompt": "O que liga Deuteronômio 32:10 a Salmos 17:8?",
+      "cue": "O que liga Deuteronômio 32:10 a Salmos 17:8?",
+      "verseRef": "Deuteronômio 32:10",
+      "passageText": "Achou-o em uma terra deserta, num ermo solitário povoado de uivos; rodeou-o e cuidou dele, guardou-o como a menina dos olhos.",
       "passageA": {
-        "ref": "Deuteronômio 32:7",
-        "text": "Lembra-te dos dias antigos, atenta para os anos de gerações e gerações; pergunta a teu pai, e ele te informará; aos teus anciãos, e eles te contarão."
+        "ref": "Deuteronômio 32:10",
+        "text": "guardou-o como a menina dos olhos"
       },
       "passageB": {
-        "ref": "Números 14:22–23",
-        "text": "E nenhum dos homens que viram a minha glória e os sinais que realizei no Egito e no deserto, me puseram à prova dez vezes e não obedeceram à minha voz; Não verão a terra que prometi por juramento a seus pais, e nenhum daqueles que me desprezaram a verá."
+        "ref": "Salmos 17:8",
+        "text": "Guarda-me como a menina dos olhos, esconde-me sob a sombra das tuas asas."
       },
       "options": [
         {
           "id": "a",
-          "text": "Não entrarão na terra"
+          "text": "Deus guarda só os fortes"
         },
         {
           "id": "b",
-          "text": "Negação de Deus"
+          "text": "O salmista pede o esquecimento"
         },
         {
           "id": "c",
-          "text": "Ausência de sentido"
+          "text": "O salmista pede o mesmo cuidado"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Lembra",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "guardou-o como a menina",
+      "feedbackCorrect": "Davi ora com a mesma imagem.",
       "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
+        "a": "Guarda o fraco.",
+        "b": "Pede guarda."
       },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
+      "hint": "Veja o pedido do salmo.",
+      "learningObjective": "Ligar o versículo ao seu contexto (32:10).",
       "evidence": [
-        "Deuteronômio 32:7"
+        "Deuteronômio 32:10",
+        "Salmos 17:8"
       ]
     }
   ]

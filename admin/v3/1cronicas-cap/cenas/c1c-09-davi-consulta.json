@@ -196,26 +196,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Davi"
+          "text": "Deus"
         },
         {
           "id": "b",
-          "text": "dizendo"
+          "text": "Davi"
         },
         {
           "id": "c",
-          "text": "Deus"
+          "text": "filisteus"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "Deus",
-      "feedbackCorrect": "Isso: \"Deus\" é o que o versículo diz.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "Davi consultou a Deus",
+      "feedbackCorrect": "Davi pergunta a Deus antes de lutar.",
       "feedbackWrong": {
-        "a": "\"Davi\" está no versículo, mas não responde à pergunta.",
-        "b": "Essa opção não é o trecho pedido."
+        "b": "Davi é quem consulta.",
+        "c": "Os filisteus são o inimigo."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Pense em quem respondeu \"Sobe\".",
       "learningObjective": "Identificar o temor do Senhor.",
       "evidence": [
         "1 Crônicas 14:10"
@@ -236,28 +236,28 @@
       "options": [
         {
           "id": "a",
-          "text": "Queime a arca diante deles"
+          "text": "Que não ataque e rodeie por trás deles"
         },
         {
           "id": "b",
-          "text": "Fuja para o Egito sem lutar"
+          "text": "Que queime a arca diante deles"
         },
         {
           "id": "c",
-          "text": "Não os ataque; rodeie por trás perto das amoreiras"
+          "text": "Que fuja para o Egito sem lutar"
         },
         {
           "id": "d",
-          "text": "Consulte a necromante de En-Dor"
+          "text": "Que consulte a necromante de En-Dor"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Não os ataque; mas rodeie por trás deles e ataque-os de frente, perto das amoreiras",
       "feedbackCorrect": "Deus muda a tática: rodear, não atacar de imediato.",
       "feedbackWrong": {
-        "a": "Não se queima a arca.",
-        "b": "Não há fuga ao Egito.",
+        "b": "Não se queima a arca.",
+        "c": "Não há fuga ao Egito.",
         "d": "Davi consulta a Deus, não necromante."
       },
       "hint": "Leia a ordem completa da resposta.",
@@ -449,7 +449,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus"
+          "text": "voltou"
         },
         {
           "id": "b",
@@ -457,18 +457,18 @@
         },
         {
           "id": "c",
-          "text": "consultar"
+          "text": "Deus"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "mas",
-      "feedbackCorrect": "Isso: \"mas\" é o que o versículo diz.",
+      "evidenceSpan": "mas rodeie por trás deles",
+      "feedbackCorrect": "Mas troca o ataque direto pelo cerco.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
+        "a": "\"voltou\" é a nova consulta.",
+        "c": "Deus é quem fala."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Pense na troca de ataque direto por cerco.",
       "learningObjective": "Reconhecer o marcador de contraste.",
       "evidence": [
         "1 Crônicas 14:14"
@@ -489,19 +489,19 @@
       "options": [
         {
           "id": "a",
-          "text": "Davi some após a segunda batalha"
-        },
-        {
-          "id": "b",
-          "text": "Davi desobedece e perde a fama"
-        },
-        {
-          "id": "c",
           "text": "As nações impõem temor ao Senhor"
         },
         {
+          "id": "b",
+          "text": "Davi desobedece e perde toda a fama"
+        },
+        {
+          "id": "c",
+          "text": "Davi some depois da segunda batalha"
+        },
+        {
           "id": "d",
-          "text": "A obediência traz fama e o temor do Senhor às nações"
+          "text": "A obediência traz fama e temor às nações"
         }
       ],
       "correctOptionId": "d",
@@ -509,9 +509,9 @@
       "evidenceSpan": "o Senhor impôs seu temor sobre todas aquelas nações",
       "feedbackCorrect": "Depois de fazer como Deus ordenara, vem a fama e o temor.",
       "feedbackWrong": {
-        "a": "O renome de Davi se espalha.",
+        "a": "É o Senhor quem impõe o temor.",
         "b": "14:16: Davi fez como Deus ordenara.",
-        "c": "É o Senhor quem impõe o temor."
+        "c": "O renome de Davi se espalha."
       },
       "hint": "Leia o resultado após a obediência.",
       "learningObjective": "Relacionar obediência e fama.",
@@ -703,7 +703,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus"
+          "text": "Gezer"
         },
         {
           "id": "b",
@@ -716,13 +716,13 @@
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "ordenara",
-      "feedbackCorrect": "Isso: \"ordenara\" é o que o versículo diz.",
+      "evidenceSpan": "Davi fez como Deus lhe ordenara",
+      "feedbackCorrect": "Davi faz exatamente o que Deus mandou.",
       "feedbackWrong": {
-        "a": "\"Deus\" está no versículo, mas não responde à pergunta.",
-        "c": "Essa opção não é o trecho pedido."
+        "a": "Gezer é o lugar.",
+        "c": "\"feriu\" é o resultado."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Pense em Davi seguindo a palavra à risca.",
       "learningObjective": "Sustentar a leitura da obediência.",
       "evidence": [
         "1 Crônicas 14:16"

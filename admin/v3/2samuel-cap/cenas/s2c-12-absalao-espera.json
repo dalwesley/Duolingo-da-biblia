@@ -695,15 +695,15 @@
       "difficulty": "profundezas",
       "type": "find_in_text",
       "skill": "interpret",
-      "question": "Em 2 Samuel 13:21, toque o trecho que sustenta a leitura do episódio.",
-      "prompt": "Em 2 Samuel 13:21, toque o trecho que sustenta a leitura do episódio.",
-      "cue": "Em 2 Samuel 13:21, toque o trecho que sustenta a leitura do episódio.",
+      "question": "Em 2 Samuel 13:21, toque a reação de Davi ao saber do crime de Amnom.",
+      "prompt": "Em 2 Samuel 13:21, toque a reação de Davi ao saber do crime de Amnom.",
+      "cue": "Em 2 Samuel 13:21, toque a reação de Davi ao saber do crime de Amnom.",
       "verseRef": "2 Samuel 13:21",
       "passageText": "E, ao ouvir o rei Davi todas essas coisas, acendeu-se grandemente a sua ira.",
       "options": [
         {
           "id": "a",
-          "text": "Davi"
+          "text": "ira"
         },
         {
           "id": "b",
@@ -711,19 +711,19 @@
         },
         {
           "id": "c",
-          "text": "essas"
+          "text": "grandemente"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "ouvir",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "ira",
+      "feedbackCorrect": "Davi sente grande ira, mas o relato não mostra nenhuma ação contra Amnom.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
+        "b": "Ouvir é como ele soube; a pergunta é o que ele sentiu.",
+        "c": "Grandemente diz o tamanho; toque o que ele sentiu."
       },
-      "hint": "Procure no versículo o trecho pedido.",
-      "learningObjective": "Localizar no texto.",
+      "hint": "Procure o sentimento do rei, não como ele soube.",
+      "learningObjective": "Notar a ira de Davi sem ação contra Amnom.",
       "evidence": [
         "2 Samuel 13:21"
       ]

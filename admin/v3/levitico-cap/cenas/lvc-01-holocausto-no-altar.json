@@ -175,7 +175,7 @@
       "feedbackWrong": {
         "false": "Releia Levítico 1:3: macho sem defeito."
       },
-      "hint": "Qual animal se traz?",
+      "hint": "Leia a condição posta para o macho trazido à porta da tenda.",
       "learningObjective": "Observar a exigência sem defeito.",
       "evidence": [
         "Levítico 1:3"
@@ -200,22 +200,22 @@
         },
         {
           "id": "b",
-          "text": "Senhor"
+          "text": "Tenda da Congregação"
         },
         {
           "id": "c",
-          "text": "Tenda da Congregação"
+          "text": "Senhor"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "da Tenda da Congregação",
       "feedbackCorrect": "Falou da Tenda da Congregação.",
       "feedbackWrong": {
         "a": "Moisés ouve; o lugar é a Tenda.",
-        "b": "O Senhor fala; o lugar é a Tenda."
+        "c": "O Senhor fala; o lugar é a Tenda."
       },
-      "hint": "De onde veio a voz?",
+      "hint": "Moisés ouve a voz vinda do lugar onde Deus se encontra com o povo.",
       "learningObjective": "Identificar o lugar da fala.",
       "evidence": [
         "Levítico 1:1"
@@ -236,7 +236,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Sobre o sangue"
+          "text": "Sobre a borda do altar"
         },
         {
           "id": "b",
@@ -244,11 +244,11 @@
         },
         {
           "id": "c",
-          "text": "Sobre o altar só"
+          "text": "Sobre a lenha arrumada"
         },
         {
           "id": "d",
-          "text": "Sobre a lenha"
+          "text": "Sobre o sangue aspergido"
         }
       ],
       "correctOptionId": "b",
@@ -256,11 +256,11 @@
       "evidenceSpan": "porá a mão sobre a cabeça do holocausto",
       "feedbackCorrect": "A mão vai sobre a cabeça, para expiação.",
       "feedbackWrong": {
-        "a": "O sangue é aspergido pelos sacerdotes.",
-        "c": "É a cabeça do animal.",
-        "d": "A lenha vem depois."
+        "a": "É a cabeça do animal.",
+        "c": "A lenha vem depois.",
+        "d": "O sangue é aspergido pelos sacerdotes."
       },
-      "hint": "Leia o gesto de 1:4.",
+      "hint": "Veja o que o ofertante toca antes de o animal ser aceito.",
       "learningObjective": "Observar a identificação com a oferta.",
       "evidence": [
         "Levítico 1:4"
@@ -304,7 +304,7 @@
       "feedbackWrong": {
         "default": "Comece pelo tipo de oferta."
       },
-      "hint": "A aceitação vem no fim.",
+      "hint": "Veja para que o macho sem defeito é trazido à porta da tenda.",
       "learningObjective": "Reconhecer a sequência.",
       "evidence": [
         "Levítico 1:3"
@@ -330,22 +330,22 @@
         },
         {
           "id": "b",
-          "text": "fraco"
+          "text": "agradável"
         },
         {
           "id": "c",
-          "text": "agradável"
+          "text": "fraco"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "aroma agradável ao Senhor",
       "feedbackCorrect": "É aroma agradável ao Senhor.",
       "feedbackWrong": {
         "a": "O texto diz agradável.",
-        "b": "Agradável, não fraco."
+        "c": "Agradável, não fraco."
       },
-      "hint": "Qual adjetivo descreve o aroma?",
+      "hint": "Lembre que o v.4 diz que o holocausto é aceito em favor do ofertante.",
       "learningObjective": "Lembrar o aroma agradável.",
       "evidence": [
         "Levítico 1:9"
@@ -393,7 +393,7 @@
         "b": "Há exigência clara.",
         "c": "O texto pede macho."
       },
-      "hint": "Que animal se traz?",
+      "hint": "Compare as opções com a exigência feita ao gado no v.3.",
       "learningObjective": "Ligar instrução e exigência.",
       "evidence": [
         "Levítico 1:3"
@@ -428,7 +428,7 @@
       "feedbackWrong": {
         "true": "Releia: macho sem defeito."
       },
-      "hint": "Qual condição do animal?",
+      "hint": "Veja que tipo de macho o v.3 exige para o homem ser aceito.",
       "learningObjective": "Compreender a exigência.",
       "evidence": [
         "Levítico 1:3"
@@ -468,7 +468,7 @@
         "b": "Gado é o tipo.",
         "c": "Porta é o lugar."
       },
-      "hint": "Procure o marcador de propósito.",
+      "hint": "Busque o elo entre trazer o macho e o homem ser aceito.",
       "learningObjective": "Reconhecer o propósito.",
       "evidence": [
         "Levítico 1:3"
@@ -489,29 +489,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Só o gesto importa, sem aceitação"
+          "text": "O holocausto é aceito em favor dele para expiação"
         },
         {
           "id": "b",
-          "text": "A expiação é só para os sacerdotes"
-        },
-        {
-          "id": "c",
           "text": "A mão cancela qualquer necessidade de sangue"
         },
         {
+          "id": "c",
+          "text": "Só o gesto importa, sem aceitação"
+        },
+        {
           "id": "d",
-          "text": "O holocausto é aceito em favor dele para expiação"
+          "text": "A expiação é só para os sacerdotes"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "aceito em seu favor, para a sua expiação",
       "feedbackCorrect": "Mão, aceitação e expiação caminham juntas.",
       "feedbackWrong": {
-        "a": "Há aceitação explícita.",
-        "b": "É em favor de quem oferece.",
-        "c": "O sangue ainda é aspergido."
+        "b": "O sangue ainda é aspergido.",
+        "c": "Há aceitação explícita.",
+        "d": "É em favor de quem oferece."
       },
       "hint": "Leia o fim de 1:4.",
       "learningObjective": "Relacionar gesto e expiação.",
@@ -526,41 +526,41 @@
       "difficulty": "caminhada",
       "type": "order",
       "skill": "understand",
-      "question": "Como avança o rito em Levítico 1:3–5?",
-      "prompt": "Como avança o rito em Levítico 1:3–5?",
-      "cue": "Como avança o rito em Levítico 1:3–5?",
-      "verseRef": "Levítico 1:5",
-      "passageText": "Degolará o novilho diante do Senhor; e os filhos de Arão, os sacerdotes, apresentarão o sangue e o aspergirão ao redor do altar que está à frente da entrada da tenda da congregação.",
+      "question": "Como avança o holocausto em Levítico 1:4–5?",
+      "prompt": "Como avança o holocausto em Levítico 1:4–5?",
+      "cue": "Como avança o holocausto em Levítico 1:4–5?",
+      "verseRef": "Levítico 1:4–5",
+      "passageText": "E porá a mão sobre a cabeça do holocausto, e este será aceito em seu favor, para a sua expiação. Degolará o novilho diante do Senhor; e os filhos de Arão, os sacerdotes, apresentarão o sangue e o aspergirão ao redor do altar que está à frente da entrada da tenda da congregação.",
       "options": [
         {
           "id": "a",
-          "text": "Traz macho sem defeito à porta"
+          "text": "Os sacerdotes aspergem o sangue ao redor do altar"
         },
         {
           "id": "b",
-          "text": "Põe a mão sobre a cabeça"
+          "text": "O holocausto é aceito para a sua expiação"
         },
         {
           "id": "c",
-          "text": "Sacerdotes aspergem o sangue"
+          "text": "O ofertante põe a mão na cabeça do animal"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "c",
       "correctOrder": [
-        "a",
+        "c",
         "b",
-        "c"
+        "a"
       ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "aspergirão ao redor do altar",
-      "feedbackCorrect": "Animal, identificação, sangue no altar.",
+      "correctAnswer": "c,b,a",
+      "evidenceSpan": "o aspergirão ao redor do altar",
+      "feedbackCorrect": "Mão, aceitação, sangue no altar.",
       "feedbackWrong": {
-        "default": "Comece pelo animal à porta."
+        "default": "O sangue só é aspergido depois que o animal é aceito e degolado."
       },
-      "hint": "O sangue vem depois da mão.",
-      "learningObjective": "Compreender o movimento do rito.",
+      "hint": "Veja o que os filhos de Arão fazem com o sangue.",
+      "learningObjective": "Reconhecer a sequência do texto (1:4–5).",
       "evidence": [
-        "Levítico 1:3–5"
+        "Levítico 1:4–5"
       ]
     },
     {
@@ -579,7 +579,7 @@
       "options": [
         {
           "id": "a",
-          "text": "festa"
+          "text": "ornamento"
         },
         {
           "id": "b",
@@ -587,7 +587,7 @@
         },
         {
           "id": "c",
-          "text": "ornamento"
+          "text": "festa"
         }
       ],
       "correctOptionId": "b",
@@ -595,10 +595,10 @@
       "evidenceSpan": "para a sua expiação",
       "feedbackCorrect": "Aceito em seu favor, para a sua expiação.",
       "feedbackWrong": {
-        "a": "O termo é expiação.",
-        "c": "Não é ornamento."
+        "a": "Não é ornamento.",
+        "c": "O termo é expiação."
       },
-      "hint": "Última palavra-chave do versículo.",
+      "hint": "A mão na cabeça liga o animal ao pecado de quem o oferece.",
       "learningObjective": "Lembrar a expiação.",
       "evidence": [
         "Levítico 1:4"
@@ -627,26 +627,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Lei dos alimentos"
+          "text": "Cristo oferta e sacrifício"
         },
         {
           "id": "b",
-          "text": "Cristo oferta e sacrifício"
+          "text": "Lei dos alimentos"
         },
         {
           "id": "c",
           "text": "Censo das tribos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "aroma agradável ao Senhor",
       "feedbackCorrect": "Efésios lê Cristo como oferta de aroma agradável.",
       "feedbackWrong": {
-        "a": "Não é o tema deste elo.",
+        "b": "Não é o tema deste elo.",
         "c": "Outro tema."
       },
-      "hint": "Que oferta sobe com aroma?",
+      "hint": "Em Efésios, o aroma suave vem de uma entrega feita por amor.",
       "learningObjective": "Relacionar aroma e Cristo.",
       "evidence": [
         "Levítico 1:9",
@@ -704,26 +704,26 @@
       "options": [
         {
           "id": "a",
-          "text": "aroma agradável"
+          "text": "água"
         },
         {
           "id": "b",
-          "text": "pernas"
+          "text": "aroma agradável"
         },
         {
           "id": "c",
-          "text": "água"
+          "text": "pernas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "aroma agradável ao Senhor",
       "feedbackCorrect": "É aroma agradável ao Senhor.",
       "feedbackWrong": {
-        "b": "Pernas são lavadas; o centro é o aroma.",
-        "c": "Água lava; o destino é o aroma."
+        "a": "Água lava; o destino é o aroma.",
+        "c": "Pernas são lavadas; o centro é o aroma."
       },
-      "hint": "O fim do versículo.",
+      "hint": "Água e pernas ficam no preparo; procure o que sobe do altar.",
       "learningObjective": "Sustentar o aroma ao Senhor.",
       "evidence": [
         "Levítico 1:9"
@@ -744,11 +744,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Qualquer animal com defeito serve"
+          "text": "Deus pede oferta sem defeito e total no altar"
         },
         {
           "id": "b",
-          "text": "O aroma não tem relação com o Senhor"
+          "text": "Qualquer animal com defeito serve"
         },
         {
           "id": "c",
@@ -756,17 +756,17 @@
         },
         {
           "id": "d",
-          "text": "Deus pede oferta sem defeito e total no altar"
+          "text": "O aroma não tem relação com o Senhor"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "aroma agradável ao Senhor",
       "feedbackCorrect": "Sem defeito, mão, sangue e aroma ao Senhor.",
       "feedbackWrong": {
-        "a": "Exige sem defeito.",
-        "b": "É ao Senhor.",
-        "c": "A mão é para expiação."
+        "b": "Exige sem defeito.",
+        "c": "A mão é para expiação.",
+        "d": "É ao Senhor."
       },
       "hint": "Una exigência e destino da oferta.",
       "learningObjective": "Escolher a leitura sustentável.",
@@ -782,43 +782,41 @@
       "difficulty": "profundezas",
       "type": "order",
       "skill": "interpret",
-      "question": "Qual sequência revela o fio da oferta?",
-      "prompt": "Qual sequência revela o fio da oferta?",
-      "cue": "Qual sequência revela o fio da oferta?",
-      "verseRef": "Levítico 1:9",
-      "passageText": "Mas suas entranhas e pernas serão lavadas com água; e o sacerdote queimará tudo isso sobre o altar; é holocausto, oferta queimada, que exala um aroma agradável ao Senhor.",
+      "question": "Qual sequência mostra a lógica do convite em Levítico 1:2–3?",
+      "prompt": "Qual sequência mostra a lógica do convite em Levítico 1:2–3?",
+      "cue": "Qual sequência mostra a lógica do convite em Levítico 1:2–3?",
+      "verseRef": "Levítico 1:2–3",
+      "passageText": "Fale aos filhos de Israel e diga-lhes: Quando alguém de vocês trouxer uma oferta ao Senhor, trarão suas ofertas de gado, de rebanho ou de animais pequenos. Se sua oferta for um holocausto de gado, trará um macho sem defeito à porta da tenda da congregação para que o homem seja aceito perante o SENHOR.",
       "options": [
         {
           "id": "a",
-          "text": "Holocausto sobe em aroma ao Senhor"
+          "text": "Deus fala ao povo sobre trazer ofertas"
         },
         {
           "id": "b",
-          "text": "Cristo se entrega como oferta"
+          "text": "Assim o ofertante é aceito perante o Senhor"
         },
         {
           "id": "c",
-          "text": "A igreja oferece o corpo como culto"
+          "text": "O holocausto de gado deve ser macho sem defeito"
         }
       ],
       "correctOptionId": "a",
       "correctOrder": [
         "a",
-        "b",
-        "c"
+        "c",
+        "b"
       ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "aroma agradável ao Senhor",
-      "feedbackCorrect": "Do altar a Cristo e ao culto vivo.",
+      "correctAnswer": "a,c,b",
+      "evidenceSpan": "para que o homem seja aceito perante o SENHOR",
+      "feedbackCorrect": "Convite, exigência, aceitação.",
       "feedbackWrong": {
-        "default": "Comece pelo holocausto."
+        "default": "A aceitação depende da oferta trazida como Deus pediu."
       },
-      "hint": "Ordem da história bíblica.",
-      "learningObjective": "Ver a oferta no fio bíblico.",
+      "hint": "Pense no que torna o ofertante aceito.",
+      "learningObjective": "Reconhecer a sequência do texto (1:2–3).",
       "evidence": [
-        "Levítico 1:9",
-        "Efésios 5:2",
-        "Romanos 12:1"
+        "Levítico 1:2–3"
       ]
     },
     {
@@ -837,26 +835,26 @@
       "options": [
         {
           "id": "a",
-          "text": "defeito"
+          "text": "ferido"
         },
         {
           "id": "b",
-          "text": "doente"
+          "text": "defeito"
         },
         {
           "id": "c",
-          "text": "ferido"
+          "text": "doente"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "macho sem defeito",
       "feedbackCorrect": "Sem defeito: a condição da aceitação.",
       "feedbackWrong": {
-        "b": "Não é doente; é sem defeito.",
-        "c": "Não é ferido."
+        "a": "Não é ferido.",
+        "c": "Não é doente; é sem defeito."
       },
-      "hint": "A palavra após \"sem\".",
+      "hint": "O v.3 nega uma condição do macho para que o homem seja aceito.",
       "learningObjective": "Lembrar sem defeito.",
       "evidence": [
         "Levítico 1:3"
@@ -885,26 +883,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Censo no deserto"
+          "text": "Sangue que purifica"
         },
         {
           "id": "b",
-          "text": "Muros de Jericó"
+          "text": "Censo no deserto"
         },
         {
           "id": "c",
-          "text": "Sangue que purifica"
+          "text": "Muros de Jericó"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "para a sua expiação",
       "feedbackCorrect": "Hebreus aponta o sangue que purifica de modo maior.",
       "feedbackWrong": {
-        "a": "Outro tema.",
-        "b": "Outra história."
+        "b": "Outro tema.",
+        "c": "Outra história."
       },
-      "hint": "O que a expiação envolve?",
+      "hint": "O v.5 mostra o que os sacerdotes fazem no altar depois da mão na cabeça.",
       "learningObjective": "Ligar expiação e sangue.",
       "evidence": [
         "Levítico 1:4",

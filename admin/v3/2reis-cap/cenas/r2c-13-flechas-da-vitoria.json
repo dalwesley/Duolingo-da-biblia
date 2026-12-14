@@ -833,35 +833,35 @@
       "difficulty": "profundezas",
       "type": "complete",
       "skill": "interpret",
-      "question": "Em 2 Reis 13:15, complete: Toma um arco e ___.",
-      "prompt": "Em 2 Reis 13:15, complete: Toma um arco e ___.",
-      "cue": "Em 2 Reis 13:15, complete: Toma um arco e ___.",
+      "question": "Em 2 Reis 13:15: \"E ___ lhe disse: Toma um arco e flechas\"",
+      "prompt": "Em 2 Reis 13:15: \"E ___ lhe disse: Toma um arco e flechas\"",
+      "cue": "Em 2 Reis 13:15: \"E ___ lhe disse: Toma um arco e flechas\"",
       "verseRef": "2 Reis 13:15",
       "passageText": "E Eliseu lhe disse: Toma um arco e flechas; e ele tomou um arco e flechas.",
-      "template": "E Eliseu lhe disse: Toma um arco e ___; e ele tomou um arco e flechas.",
+      "template": "E ___ lhe disse: Toma um arco e flechas; e ele tomou um arco e flechas.",
       "options": [
         {
           "id": "a",
-          "text": "cavalos"
+          "text": "Elias"
         },
         {
           "id": "b",
-          "text": "escudos"
+          "text": "Geazi"
         },
         {
           "id": "c",
-          "text": "flechas"
+          "text": "Eliseu"
         }
       ],
       "correctOptionId": "c",
       "correctAnswer": "c",
-      "evidenceSpan": "Toma um arco e flechas",
-      "feedbackCorrect": "Flechas.",
+      "evidenceSpan": "E Eliseu lhe disse",
+      "feedbackCorrect": "Profeta.",
       "feedbackWrong": {
-        "a": "Não é cavalos.",
-        "b": "Não é escudos."
+        "a": "Elias muda o nome.",
+        "b": "Geazi muda o nome."
       },
-      "hint": "O que acompanha o arco?",
+      "hint": "Lembre o profeta doente.",
       "learningObjective": "Lembrar flechas.",
       "evidence": [
         "2 Reis 13:15"

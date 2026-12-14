@@ -1,712 +1,695 @@
 {
-  "study": {
-    "passageRef": "Levítico 12:1–6",
-    "passages": [
-      {
-        "ref": "Levítico 12:1–6"
-      },
-      {
-        "ref": "Levítico 12:7–8"
-      }
-    ],
-    "context": "Cena de Purificação da mãe: o Senhor instrui Israel sobre culto, pureza e vida santa.",
-    "keyword": "Senhor",
-    "keywordGloss": "Nome ou título central neste trecho.",
-    "focusQuestion": "O que esta cena pede de você diante de Deus?",
-    "reflectionPrompts": [
-      "Purificação da mãe",
-      "Fidelidade",
-      "Decisão"
-    ],
-    "facts": [
-      {
-        "text": "Disse ainda o Senhor a Moisés.",
-        "evidenceRef": "Levítico 12:1",
-        "evidenceSpan": "Disse ainda o Senhor a Moisés"
-      },
-      {
-        "text": "Fale.",
-        "evidenceRef": "Levítico 12:2",
-        "evidenceSpan": "Fale"
-      },
-      {
-        "text": "No.",
-        "evidenceRef": "Levítico 12:3",
-        "evidenceSpan": "No"
-      },
-      {
-        "text": "E ela permanecerá trinta e três dias em.",
-        "evidenceRef": "Levítico 12:4",
-        "evidenceSpan": "E ela permanecerá trinta e três dias em"
-      },
-      {
-        "text": "Mas.",
-        "evidenceRef": "Levítico 12:5",
-        "evidenceSpan": "Mas"
-      },
-      {
-        "text": "E.",
-        "evidenceRef": "Levítico 12:6",
-        "evidenceSpan": "E"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "Senhor",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "holocausto",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "sacerdote",
-        "gloss": "Nome ou título central neste trecho."
-      }
-    ],
-    "structure": [
-      {
-        "label": "Disse ainda o senhor a moisés",
-        "evidenceRef": "Levítico 12:1"
-      },
-      {
-        "label": "Fale aos filhos de israel dizendo",
-        "evidenceRef": "Levítico 12:2"
-      },
-      {
-        "label": "No oitavo dia a carne",
-        "evidenceRef": "Levítico 12:3"
-      },
-      {
-        "label": "E ela permanecerá trinta e três",
-        "evidenceRef": "Levítico 12:4"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "contraste",
-        "text": "O texto liga as partes com \"nem\".",
-        "marker": "nem",
-        "evidenceRef": "Levítico 12:4"
-      },
-      {
-        "kind": "contraste",
-        "text": "O texto liga as partes com \"Mas\".",
-        "marker": "Mas",
-        "evidenceRef": "Levítico 12:5"
-      },
-      {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"quando\".",
-        "marker": "quando",
-        "evidenceRef": "Levítico 12:6"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "Isaías 61:1",
-        "bridge": "Liberdade aos cativos"
-      },
-      {
-        "ref": "Hebreus 9:14",
-        "bridge": "Sangue que purifica"
-      },
-      {
-        "ref": "Efésios 5:2",
-        "bridge": "Cristo oferta agradável"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O culto é só formalidade; o Senhor não se importa com o detalhe.",
-        "why": "O texto detalha oferta, sangue e altar com precisão."
-      },
-      {
-        "text": "Qualquer animal ou gesto serve, mesmo contra a regra do texto.",
-        "why": "Há exigências claras: sem defeito, lugar e rito definidos."
-      },
-      {
-        "text": "Santidade é só sentimento, sem distinção prática.",
-        "why": "O texto exige distinguir limpo e imundo, santo e profano."
-      }
-    ],
-    "centralInsight": "A vida nova passa por purificação, e o Senhor cuida de quem tem pouco.",
-    "anchorQuestion": "O que Levítico 12:1 destaca neste trecho?"
+ "study": {
+  "passageRef": "Levítico 12:2–7",
+  "passages": [
+   {
+    "ref": "Levítico 12:2–7"
+   },
+   {
+    "ref": "Levítico 12:1"
+   },
+   {
+    "ref": "Levítico 12:8"
+   }
+  ],
+  "context": "Depois das leis de animais limpos e imundos, a lei trata da mulher que dá à luz.",
+  "keyword": "Purificação",
+  "keywordGloss": "O tempo e a oferta que devolvem a mãe ao culto.",
+  "focusQuestion": "Como Deus mostra cuidado com quem tem pouco?",
+  "reflectionPrompts": [
+   "O tempo da mãe",
+   "A circuncisão do menino",
+   "A oferta dos pobres"
+  ],
+  "facts": [
+   {
+    "text": "O menino era circuncidado no oitavo dia.",
+    "evidenceRef": "Levítico 12:3",
+    "evidenceSpan": "No oitavo dia"
+   },
+   {
+    "text": "A mãe ficava trinta e três dias em purificação pelo menino.",
+    "evidenceRef": "Levítico 12:4",
+    "evidenceSpan": "trinta e três dias em sua purificação"
+   },
+   {
+    "text": "A mãe trazia um cordeiro e uma ave ao sacerdote.",
+    "evidenceRef": "Levítico 12:6",
+    "evidenceSpan": "um cordeiro de um ano como holocausto"
+   },
+   {
+    "text": "Quem não podia trazer cordeiro trazia duas aves.",
+    "evidenceRef": "Levítico 12:8",
+    "evidenceSpan": "tomará duas rolas ou dois pombinhos"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "circuncidada",
+    "gloss": "Corte do prepúcio, sinal da aliança."
+   },
+   {
+    "term": "expiação",
+    "gloss": "Cobertura do pecado diante de Deus."
+   }
+  ],
+  "structure": [
+   {
+    "label": "O menino",
+    "evidenceRef": "Levítico 12:2–4"
+   },
+   {
+    "label": "A menina",
+    "evidenceRef": "Levítico 12:5"
+   },
+   {
+    "label": "A oferta",
+    "evidenceRef": "Levítico 12:6–7"
+   },
+   {
+    "label": "A oferta dos pobres",
+    "evidenceRef": "Levítico 12:8"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "contraste",
+    "text": "Se não puder trazer cordeiro, traz duas aves.",
+    "marker": "Mas",
+    "evidenceRef": "Levítico 12:8"
+   },
+   {
+    "kind": "resultado",
+    "text": "O sacerdote faz expiação, e ela é purificada.",
+    "marker": "assim",
+    "evidenceRef": "Levítico 12:8"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "Lucas 2:24",
+    "bridge": "Maria oferece duas rolas"
+   },
+   {
+    "ref": "Gálatas 4:4",
+    "bridge": "Nascido de mulher, sob a lei"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "Ter filhos era pecado.",
+    "why": "A lei fala de purificação do fluxo de sangue (12:7)."
+   },
+   {
+    "text": "Só quem tinha cordeiro podia ser purificada.",
+    "why": "Duas rolas ou pombinhos bastavam (12:8)."
+   },
+   {
+    "text": "O tempo era o mesmo para menino e menina.",
+    "why": "Pela menina, o tempo era o dobro (12:5)."
+   }
+  ],
+  "centralInsight": "A vida nova passa por purificação, e o Senhor cuida de quem tem pouco.",
+  "anchorQuestion": "O que a mãe sem recursos podia trazer no lugar do cordeiro?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Levítico 12:3, o menino era circuncidado no oitavo dia.",
+   "verseRef": "Levítico 12:3",
+   "correctOptionId": "true",
+   "evidenceSpan": "No oitavo dia",
+   "feedbackCorrect": "O oitavo dia marca o sinal da aliança.",
+   "feedbackWrong": {
+    "false": "O verso marca o oitavo dia."
+   },
+   "hint": "Veja o dia da circuncisão.",
+   "learningObjective": "Julgar uma afirmação pelo texto (12:3).",
+   "evidence": [
+    "Levítico 12:3"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Levítico 12:6, toque o animal oferecido como holocausto pela mãe.",
+   "verseRef": "Levítico 12:6",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Em Levítico 12:1, o texto inclui Disse ainda o Senhor a Moisés.",
-      "verseRef": "Levítico 12:1",
-      "correctOptionId": "true",
-      "evidenceSpan": "Disse ainda o Senhor a Moisés",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Levítico 12:1 afirma.",
-      "evidence": [
-        "Levítico 12:1"
-      ]
+     "id": "a",
+     "text": "pombinha"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Levítico 12:1, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Levítico 12:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Disse"
-        },
-        {
-          "id": "b",
-          "text": "ainda"
-        },
-        {
-          "id": "c",
-          "text": "Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Disse",
-      "feedbackCorrect": "O versículo destaca Disse.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Levítico 12:1"
-      ]
+     "id": "b",
+     "text": "rolinha"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Levítico 12:3, o que o texto apresenta com clareza.",
-      "verseRef": "Levítico 12:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "No"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total sem nenhuma fala"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer personagem"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de agir no relato"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "No",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Levítico 12:3"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Levítico 12:2 na ordem do texto.",
-      "verseRef": "Levítico 12:2",
-      "options": [
-        {
-          "id": "a",
-          "text": "Fale aos filhos"
-        },
-        {
-          "id": "b",
-          "text": "Israel"
-        },
-        {
-          "id": "c",
-          "text": "mulher conceber e tiver um menino"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Fale aos filhos",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Levítico 12:2"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Levítico 12:4, complete a palavra que o texto usa com peso.",
-      "verseRef": "Levítico 12:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "permanecerá"
-        },
-        {
-          "id": "b",
-          "text": "Disse"
-        },
-        {
-          "id": "c",
-          "text": "ainda"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "permanecerá",
-      "feedbackCorrect": "A palavra do versículo é permanecerá.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Levítico 12:4"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Levítico 12:1 comunica que se liga a este contexto.",
-      "verseRef": "Levítico 12:1",
-      "passageA": {
-        "ref": "Levítico 12:1"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Cena de Purificação da mãe: o Senhor instrui Israel sobre culto, pureza e vida santa."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Relato ligado ao contexto"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Disse",
-      "feedbackCorrect": "O versículo conversa com o contexto da cena.",
-      "feedbackWrong": {
-        "b": "O texto chama a enfrentar, não a fugir.",
-        "c": "O texto fala no meio da história, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Levítico 12:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Levítico 12:4, a palavra nem liga ideias no fluxo do texto.",
-      "verseRef": "Levítico 12:4",
-      "correctOptionId": "true",
-      "evidenceSpan": "nem",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Levítico 12:4 afirma.",
-      "evidence": [
-        "Levítico 12:4"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Levítico 12:4, toque a palavra que marca a relação no texto.",
-      "verseRef": "Levítico 12:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "nem"
-        },
-        {
-          "id": "b",
-          "text": "ela"
-        },
-        {
-          "id": "c",
-          "text": "permanecerá"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "nem",
-      "feedbackCorrect": "O versículo destaca nem.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Levítico 12:4"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Segundo Levítico 12:4, o que o texto apresenta com clareza.",
-      "verseRef": "Levítico 12:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto liga causa e efeito"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E ela permanecerá trinta e três dias em",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Levítico 12:4"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Como avança o movimento desta cena.",
-      "verseRef": "Levítico 12:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Disse ainda o senhor a moisés"
-        },
-        {
-          "id": "b",
-          "text": "Fale aos filhos de israel dizendo"
-        },
-        {
-          "id": "c",
-          "text": "No oitavo dia a carne"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Disse",
-      "feedbackCorrect": "Os movimentos seguem a ordem do texto.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do texto.",
-      "evidence": [
-        "Levítico 12:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Levítico 12:3, complete a palavra que o texto usa com peso.",
-      "verseRef": "Levítico 12:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "oitavo"
-        },
-        {
-          "id": "b",
-          "text": "Disse"
-        },
-        {
-          "id": "c",
-          "text": "ainda"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "oitavo",
-      "feedbackCorrect": "A palavra do versículo é oitavo.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Levítico 12:3"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Levítico 12:1 a Isaías 61:1.",
-      "verseRef": "Levítico 12:1",
-      "passageA": {
-        "ref": "Levítico 12:1"
-      },
-      "passageB": {
-        "ref": "Isaías 61:1"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Liberdade aos cativos"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Disse",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Levítico 12:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "O texto permite concluir que Deus está ausente e indiferente.",
-      "verseRef": "Levítico 12:8",
-      "correctOptionId": "false",
-      "evidenceSpan": "Mas",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Levítico 12:8 afirma.",
-      "evidence": [
-        "Levítico 12:8"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Levítico 12:6, toque o trecho que sustenta a leitura do texto.",
-      "verseRef": "Levítico 12:6",
-      "options": [
-        {
-          "id": "a",
-          "text": "completarem"
-        },
-        {
-          "id": "b",
-          "text": "dias"
-        },
-        {
-          "id": "c",
-          "text": "sua"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "completarem",
-      "feedbackCorrect": "O versículo destaca completarem.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Levítico 12:6"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Segundo Levítico 12:5, o que o texto apresenta com clareza.",
-      "verseRef": "Levítico 12:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "Santidade exige distinção prática"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Mas",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Levítico 12:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência mostra a lógica do texto.",
-      "verseRef": "Levítico 12:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "A cena apresenta a situação"
-        },
-        {
-          "id": "b",
-          "text": "Alguém age ou decide no relato"
-        },
-        {
-          "id": "c",
-          "text": "O trecho chega ao desfecho"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Disse",
-      "feedbackCorrect": "A lógica vai da situação ao desfecho.",
-      "feedbackWrong": {
-        "default": "Comece pela situação do relato."
-      },
-      "hint": "Da situação ao desfecho.",
-      "learningObjective": "Ver o encadeamento do texto.",
-      "evidence": [
-        "Levítico 12:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Levítico 12:5, complete a palavra que o texto usa com peso.",
-      "verseRef": "Levítico 12:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "menina"
-        },
-        {
-          "id": "b",
-          "text": "Disse"
-        },
-        {
-          "id": "c",
-          "text": "ainda"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "menina",
-      "feedbackCorrect": "A palavra do versículo é menina.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Levítico 12:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Levítico 12:1 a Hebreus 9:14.",
-      "verseRef": "Levítico 12:1",
-      "passageA": {
-        "ref": "Levítico 12:1"
-      },
-      "passageB": {
-        "ref": "Hebreus 9:14"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Sangue que purifica"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Disse",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Levítico 12:1"
-      ]
+     "id": "c",
+     "text": "cordeiro"
     }
-  ]
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "um cordeiro de um ano como holocausto",
+   "feedbackCorrect": "O cordeiro era o holocausto; a ave, a oferta pelo pecado.",
+   "feedbackWrong": {
+    "a": "A pombinha era para o pecado.",
+    "b": "A rolinha também era para o pecado."
+   },
+   "hint": "Veja o animal de um ano.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (12:6).",
+   "evidence": [
+    "Levítico 12:6"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Levítico 12:8, o que fazia a mãe que não podia trazer cordeiro?",
+   "verseRef": "Levítico 12:8",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ficava para sempre sem ser purificada"
+    },
+    {
+     "id": "b",
+     "text": "Trazia um boi emprestado do vizinho"
+    },
+    {
+     "id": "c",
+     "text": "Pagava ao sacerdote em moedas de prata"
+    },
+    {
+     "id": "d",
+     "text": "Trazia duas rolas ou dois pombinhos"
+    }
+   ],
+   "correctOptionId": "d",
+   "evidenceSpan": "tomará duas rolas ou dois pombinhos",
+   "feedbackCorrect": "A lei cabe no bolso do pobre.",
+   "feedbackWrong": {
+    "a": "O verso diz que ela será purificada.",
+    "b": "O boi não é citado.",
+    "c": "Não há pagamento em prata."
+   },
+   "hint": "Veja as aves do verso.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (12:8).",
+   "evidence": [
+    "Levítico 12:8"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Levítico 12:4 na ordem do texto.",
+   "verseRef": "Levítico 12:4",
+   "options": [
+    {
+     "id": "a",
+     "text": "não tocará em coisa santa"
+    },
+    {
+     "id": "b",
+     "text": "E ela permanecerá trinta e três dias em sua purificação"
+    },
+    {
+     "id": "c",
+     "text": "nem entrará no santuário"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "a",
+    "c"
+   ],
+   "evidenceSpan": "não tocará em coisa santa",
+   "feedbackCorrect": "Tempo, coisa santa, santuário.",
+   "feedbackWrong": {
+    "default": "O verso começa pelo tempo."
+   },
+   "hint": "Veja quantos dias vêm antes das proibições.",
+   "learningObjective": "Reconhecer a sequência do texto (12:4).",
+   "evidence": [
+    "Levítico 12:4"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Levítico 12:2, quantos dias a mãe de um menino ficava impura?",
+   "verseRef": "Levítico 12:2",
+   "options": [
+    {
+     "id": "a",
+     "text": "dez"
+    },
+    {
+     "id": "b",
+     "text": "três"
+    },
+    {
+     "id": "c",
+     "text": "sete"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "ficará impura durante sete dias",
+   "feedbackCorrect": "Sete dias, como nos dias de sua menstruação.",
+   "feedbackWrong": {
+    "a": "Dez não aparece no verso.",
+    "b": "Três não aparece no verso."
+   },
+   "hint": "Compare com os dias de menstruação citados.",
+   "learningObjective": "Lembrar a palavra exata do versículo (12:2).",
+   "evidence": [
+    "Levítico 12:2"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Levítico 12:8 mostra?",
+   "verseRef": "Levítico 12:8",
+   "passageA": {
+    "ref": "Levítico 12:8"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "Pela lei, a mãe trazia um cordeiro de um ano e uma ave ao sacerdote."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Quem é pobre também pode ser purificada"
+    },
+    {
+     "id": "b",
+     "text": "Só os ricos podiam ser purificados"
+    },
+    {
+     "id": "c",
+     "text": "O pobre fica fora do santuário para sempre"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "se a sua condição não permitir trazer um cordeiro",
+   "feedbackCorrect": "Deus prevê a pobreza e abre caminho.",
+   "feedbackWrong": {
+    "b": "O verso dá outra saída ao pobre.",
+    "c": "Ela será purificada."
+   },
+   "hint": "Veja o que acontece se ela não tiver cordeiro.",
+   "learningObjective": "Ligar o versículo ao seu contexto (12:8).",
+   "evidence": [
+    "Levítico 12:8"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Levítico 12:5, pela menina a mãe ficava menos tempo em purificação.",
+   "verseRef": "Levítico 12:5",
+   "correctOptionId": "false",
+   "evidenceSpan": "permanecerá sessenta e seis dias em purificação",
+   "feedbackCorrect": "Pela menina, o tempo dobrava.",
+   "feedbackWrong": {
+    "true": "O verso fala de sessenta e seis dias, o dobro."
+   },
+   "hint": "Compare com os trinta e três dias do menino.",
+   "learningObjective": "Julgar uma afirmação pelo texto (12:5).",
+   "evidence": [
+    "Levítico 12:5"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Levítico 12:4, toque em que lugar a mãe não podia entrar.",
+   "verseRef": "Levítico 12:4",
+   "options": [
+    {
+     "id": "a",
+     "text": "purificação"
+    },
+    {
+     "id": "b",
+     "text": "santuário"
+    },
+    {
+     "id": "c",
+     "text": "dias"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "nem entrará no santuário",
+   "feedbackCorrect": "O tempo de purificação a afastava do santuário.",
+   "feedbackWrong": {
+    "a": "Purificação é o período.",
+    "c": "Dias é a contagem."
+   },
+   "hint": "Veja o lugar santo do verso.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (12:4).",
+   "evidence": [
+    "Levítico 12:4"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Em Levítico 12:6–7, o que a oferta faz pela mãe?",
+   "verseRef": "Levítico 12:6–7",
+   "options": [
+    {
+     "id": "a",
+     "text": "O sacerdote faz expiação e ela fica purificada"
+    },
+    {
+     "id": "b",
+     "text": "Ela paga pelo pecado de ter um filho"
+    },
+    {
+     "id": "c",
+     "text": "Ela ganha um lugar entre os sacerdotes"
+    },
+    {
+     "id": "d",
+     "text": "Ela recebe o filho de volta do altar"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "por ela fará expiação; e ela será purificada",
+   "feedbackCorrect": "A oferta a devolve ao culto.",
+   "feedbackWrong": {
+    "b": "Ter filho não é chamado de pecado.",
+    "c": "Não há cargo para ela.",
+    "d": "O menino não vai ao altar."
+   },
+   "hint": "Veja os dois verbos do verso 7.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (12:6–7).",
+   "evidence": [
+    "Levítico 12:6–7"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Levítico 12:6–7?",
+   "verseRef": "Levítico 12:6–7",
+   "options": [
+    {
+     "id": "a",
+     "text": "O sacerdote oferece e ela é purificada"
+    },
+    {
+     "id": "b",
+     "text": "Completam-se os dias da purificação"
+    },
+    {
+     "id": "c",
+     "text": "A mãe traz cordeiro e ave ao sacerdote"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "c",
+    "a"
+   ],
+   "evidenceSpan": "ela será purificada do fluxo de seu sangue",
+   "feedbackCorrect": "Tempo cumprido, oferta, purificação.",
+   "feedbackWrong": {
+    "default": "A purificação vem depois da oferta."
+   },
+   "hint": "Veja quando a mãe vai à tenda.",
+   "learningObjective": "Reconhecer a sequência do texto (12:6–7).",
+   "evidence": [
+    "Levítico 12:6–7"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Levítico 12:5, quantas semanas a mãe da menina ficava imunda?",
+   "verseRef": "Levítico 12:5",
+   "options": [
+    {
+     "id": "a",
+     "text": "duas"
+    },
+    {
+     "id": "b",
+     "text": "três"
+    },
+    {
+     "id": "c",
+     "text": "quatro"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "ficará imunda durante duas semanas",
+   "feedbackCorrect": "O tempo pela menina é o dobro.",
+   "feedbackWrong": {
+    "b": "Três não é o número do verso.",
+    "c": "Quatro não aparece."
+   },
+   "hint": "Compare com os sete dias do menino.",
+   "learningObjective": "Lembrar a palavra exata do versículo (12:5).",
+   "evidence": [
+    "Levítico 12:5"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Levítico 12:8 a Lucas 2:24?",
+   "verseRef": "Levítico 12:8",
+   "passageA": {
+    "ref": "Levítico 12:8",
+    "text": "tomará duas rolas ou dois pombinhos"
+   },
+   "passageB": {
+    "ref": "Lucas 2:24"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Maria oferece a oferta dos pobres"
+    },
+    {
+     "id": "b",
+     "text": "Maria oferece um boi"
+    },
+    {
+     "id": "c",
+     "text": "Maria não vai ao templo"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "duas rolas ou dois pombinhos",
+   "feedbackCorrect": "Maria e José oferecem duas rolas: a família de Jesus era pobre.",
+   "feedbackWrong": {
+    "b": "Lucas fala de rolas ou pombinhos.",
+    "c": "Lucas diz que foram ao templo."
+   },
+   "hint": "Veja o que Maria levou ao templo.",
+   "learningObjective": "Ligar o versículo ao seu contexto (12:8).",
+   "evidence": [
+    "Levítico 12:8",
+    "Lucas 2:24"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Levítico 12:8, a mãe pobre que trazia aves era purificada como a outra.",
+   "verseRef": "Levítico 12:8",
+   "correctOptionId": "true",
+   "evidenceSpan": "e ela será purificada",
+   "feedbackCorrect": "O resultado é o mesmo para ambas.",
+   "feedbackWrong": {
+    "false": "O verso diz que ela será purificada."
+   },
+   "hint": "Veja como termina o verso.",
+   "learningObjective": "Julgar uma afirmação pelo texto (12:8).",
+   "evidence": [
+    "Levítico 12:8"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Levítico 12:7, toque de que a mãe era purificada.",
+   "verseRef": "Levítico 12:7",
+   "options": [
+    {
+     "id": "a",
+     "text": "filho"
+    },
+    {
+     "id": "b",
+     "text": "fluxo"
+    },
+    {
+     "id": "c",
+     "text": "lei"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "ela será purificada do fluxo de seu sangue",
+   "feedbackCorrect": "A impureza vinha do sangue do parto.",
+   "feedbackWrong": {
+    "a": "O filho não é impureza.",
+    "c": "A lei é a regra."
+   },
+   "hint": "Veja o que sai do corpo no parto.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (12:7).",
+   "evidence": [
+    "Levítico 12:7"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura Levítico 12:8 sustenta sobre Deus?",
+   "verseRef": "Levítico 12:8",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ele aceita só quem pode pagar caro"
+    },
+    {
+     "id": "b",
+     "text": "Ele faz o caminho caber em quem tem pouco"
+    },
+    {
+     "id": "c",
+     "text": "Ele dispensa o pobre de qualquer oferta"
+    },
+    {
+     "id": "d",
+     "text": "Ele prefere aves a cordeiros"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "se a sua condição não permitir trazer um cordeiro",
+   "feedbackCorrect": "Deus ajusta a oferta à condição da mãe.",
+   "feedbackWrong": {
+    "a": "O pobre também é aceito.",
+    "c": "O pobre ainda traz duas aves.",
+    "d": "O cordeiro é a regra; as aves, a saída."
+   },
+   "hint": "Veja para quem é a regra das aves.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (12:8).",
+   "evidence": [
+    "Levítico 12:8"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra o começo da vida do menino em Levítico 12:2–3?",
+   "verseRef": "Levítico 12:2–3",
+   "options": [
+    {
+     "id": "a",
+     "text": "A mãe fica impura sete dias"
+    },
+    {
+     "id": "b",
+     "text": "O menino nasce"
+    },
+    {
+     "id": "c",
+     "text": "No oitavo dia ele é circuncidado"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "a",
+    "c"
+   ],
+   "evidenceSpan": "a carne do prepúcio do menino deverá ser circuncidada",
+   "feedbackCorrect": "Nascimento, sete dias, aliança.",
+   "feedbackWrong": {
+    "default": "A circuncisão vem depois dos sete dias."
+   },
+   "hint": "Pense no dia que vem depois dos sete.",
+   "learningObjective": "Reconhecer a sequência do texto (12:2–3).",
+   "evidence": [
+    "Levítico 12:2–3"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Levítico 12:6, que idade tinha o cordeiro do holocausto?",
+   "verseRef": "Levítico 12:6",
+   "options": [
+    {
+     "id": "a",
+     "text": "ano"
+    },
+    {
+     "id": "b",
+     "text": "mês"
+    },
+    {
+     "id": "c",
+     "text": "semana"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "um cordeiro de um ano",
+   "feedbackCorrect": "O cordeiro era jovem, de um ano.",
+   "feedbackWrong": {
+    "b": "O verso não fala de mês.",
+    "c": "Uma semana não é a idade citada."
+   },
+   "hint": "Veja a idade do animal para o holocausto.",
+   "learningObjective": "Lembrar a palavra exata do versículo (12:6).",
+   "evidence": [
+    "Levítico 12:6"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Levítico 12:2 a Gálatas 4:4?",
+   "verseRef": "Levítico 12:2",
+   "passageA": {
+    "ref": "Levítico 12:2",
+    "text": "Se uma mulher conceber e tiver um menino"
+   },
+   "passageB": {
+    "ref": "Gálatas 4:4"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Jesus nasce fora da lei"
+    },
+    {
+     "id": "b",
+     "text": "Jesus nasce sob a lei"
+    },
+    {
+     "id": "c",
+     "text": "A lei termina antes de Jesus"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "Se uma mulher conceber e tiver um menino",
+   "feedbackCorrect": "Paulo diz que o Filho nasceu de mulher, sob a lei.",
+   "feedbackWrong": {
+    "a": "Paulo diz sob a lei.",
+    "c": "Jesus nasce sob ela."
+   },
+   "hint": "Veja como Paulo descreve o nascimento do Filho.",
+   "learningObjective": "Ligar o versículo ao seu contexto (12:2).",
+   "evidence": [
+    "Levítico 12:2",
+    "Gálatas 4:4"
+   ]
+  }
+ ]
 }

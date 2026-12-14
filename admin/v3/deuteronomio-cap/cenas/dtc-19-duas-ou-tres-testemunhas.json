@@ -13,138 +13,121 @@
         "text": "Seu olho não terá compaixão: vida por vida, olho por olho, dente por dente, mão por mão, pé por pé."
       }
     ],
-    "context": "Cena de Duas ou três testemunhas: o Senhor instrui Israel sobre culto, pureza e vida santa.",
-    "keyword": "SENHOR",
-    "keywordGloss": "Nome ou título central neste trecho.",
-    "focusQuestion": "O que esta cena pede de você diante de Deus?",
+    "context": "A lei protege o acusado: uma testemunha só não basta, e quem mente no tribunal recebe o que planejava para o irmão.",
+    "keyword": "testemunha",
+    "keywordGloss": "Quem fala o que viu diante dos juízes.",
+    "focusQuestion": "Como você trata a verdade quando fala de alguém?",
     "reflectionPrompts": [
       "Duas ou três testemunhas",
-      "Fidelidade",
-      "Decisão"
+      "A investigação",
+      "A pena igual ao dano"
     ],
     "facts": [
       {
-        "text": "Não se levantará uma única testemunha contra ninguém.",
+        "text": "Uma só testemunha não basta.",
         "evidenceRef": "Deuteronômio 19:15",
-        "evidenceSpan": "Não se levantará uma única testemunha contra ninguém"
+        "evidenceSpan": "uma única testemunha"
       },
       {
-        "text": "Se uma testemunha falsa se levantar contra alguém.",
-        "evidenceRef": "Deuteronômio 19:16",
-        "evidenceSpan": "Se uma testemunha falsa se levantar contra alguém"
-      },
-      {
-        "text": "Então.",
+        "text": "Os dois vão perante o SENHOR.",
         "evidenceRef": "Deuteronômio 19:17",
-        "evidenceSpan": "Então"
+        "evidenceSpan": "se apresentarão perante o SENHOR"
       },
       {
-        "text": "Os.",
+        "text": "Os juízes investigam com cuidado.",
         "evidenceRef": "Deuteronômio 19:18",
-        "evidenceSpan": "Os"
+        "evidenceSpan": "uma investigação cuidadosa"
       },
       {
-        "text": "Far.",
-        "evidenceRef": "Deuteronômio 19:19",
-        "evidenceSpan": "Far"
-      },
-      {
-        "text": "Para.",
-        "evidenceRef": "Deuteronômio 19:20",
-        "evidenceSpan": "Para"
+        "text": "A pena é vida por vida.",
+        "evidenceRef": "Deuteronômio 19:21",
+        "evidenceSpan": "vida por vida"
       }
     ],
     "keyTerms": [
       {
-        "term": "SENHOR",
-        "gloss": "Nome ou título central neste trecho."
+        "term": "demanda",
+        "gloss": "Disputa levada ao juiz."
       },
       {
-        "term": "levantará",
-        "gloss": "Termo que carrega o sentido desta cena."
+        "term": "investigação",
+        "gloss": "Exame cuidadoso dos fatos."
       },
       {
-        "term": "única",
-        "gloss": "Termo que carrega o sentido desta cena."
+        "term": "compaixão",
+        "gloss": "Pena que poupa o culpado."
       }
     ],
     "structure": [
       {
-        "label": "Não se levantará uma única testemunha",
+        "label": "A regra das testemunhas",
         "evidenceRef": "Deuteronômio 19:15"
       },
       {
-        "label": "Se uma testemunha falsa se levantar",
-        "evidenceRef": "Deuteronômio 19:16"
+        "label": "A testemunha falsa",
+        "evidenceRef": "Deuteronômio 19:16–19"
       },
       {
-        "label": "Então aqueles dois homens que tiverem",
-        "evidenceRef": "Deuteronômio 19:17"
-      },
-      {
-        "label": "Os juízes farão uma investigação cuidadosa",
-        "evidenceRef": "Deuteronômio 19:18"
+        "label": "O efeito e a medida",
+        "evidenceRef": "Deuteronômio 19:20–21"
       }
     ],
     "relations": [
       {
-        "kind": "resultado",
-        "text": "O texto liga as partes com \"Então\".",
-        "marker": "Então",
-        "evidenceRef": "Deuteronômio 19:17"
-      },
-      {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"Para que\".",
+        "kind": "propósito",
+        "text": "A pena é pública para que os outros temam.",
         "marker": "Para que",
         "evidenceRef": "Deuteronômio 19:20"
+      },
+      {
+        "kind": "resultado",
+        "text": "Com a pena, o mal é tirado do meio do povo.",
+        "marker": "assim",
+        "evidenceRef": "Deuteronômio 19:19"
+      },
+      {
+        "kind": "contraste",
+        "text": "Uma testemunha não basta; duas ou três confirmam.",
+        "marker": "pelo testemunho",
+        "evidenceRef": "Deuteronômio 19:15"
       }
     ],
     "crossRefs": [
       {
-        "ref": "Josué 1:7–8",
-        "bridge": "Meditar na lei",
-        "text": "Esforça-te e sê muito corajoso para teres o cuidado de cumprir toda a lei que meu servo Moisés te ordenou; dela não te desvies, nem para a direita nem para a esquerda, para que tenhas sucesso por onde quer que fores. Não se afaste da tua boca o Livro desta Lei; antes, medita nele dia e noite, para que tenhas cuidado de fazer segundo tudo o que nele está escrito; pois assim farás prosperar o teu caminho e serás bem-sucedido."
+        "ref": "Mateus 18:16",
+        "bridge": "Duas ou três testemunhas",
+        "text": "Se ele, porém, não o ouvir, leve ainda com você uma ou duas pessoas, para que, pelo depoimento de duas ou três testemunhas, toda a palavra seja confirmada."
       },
       {
-        "ref": "João 5:46",
-        "bridge": "Moisés escreveu de mim",
-        "text": "Pois, se realmente acreditassem em Moisés, também creriam em mim; visto que ele escreveu a meu respeito."
-      },
-      {
-        "ref": "Romanos 12:19",
-        "bridge": "A mim pertence a vingança",
-        "text": "Não se vinguem, amados, mas deixem espaço para a ira; porque está escrito: A mim pertence a vingança; eu retribuirei, diz o Senhor."
+        "ref": "Êxodo 21:24",
+        "bridge": "Olho por olho",
+        "text": "Olho por olho, dente por dente, mão por mão, pé por pé."
       }
     ],
     "misreadings": [
       {
-        "text": "O culto é só formalidade; o Senhor não se importa com o detalhe.",
-        "why": "O texto detalha oferta, sangue e altar com precisão."
+        "text": "Uma voz basta para condenar.",
+        "why": "São precisas \"duas ou três testemunhas\" (19:15)."
       },
       {
-        "text": "Qualquer animal ou gesto serve, mesmo contra a regra do texto.",
-        "why": "Há exigências claras: sem defeito, lugar e rito definidos."
+        "text": "Mentir no tribunal não tem pena.",
+        "why": "\"Far-lhe-ás o que ele planejava\" (19:19)."
       },
       {
-        "text": "Santidade é só sentimento, sem distinção prática.",
-        "why": "O texto exige distinguir limpo e imundo, santo e profano."
+        "text": "A pena pode ser maior que o dano.",
+        "why": "\"olho por olho\" (19:21)."
       }
     ],
     "centralInsight": "A justiça protege da mentira e remove o mal do meio do povo.",
-    "anchorQuestion": "O que Deuteronômio 19:15 destaca neste trecho?",
+    "anchorQuestion": "Por que a lei pune a testemunha falsa com o mal que ela planejava?",
     "relatedVerses": [
       {
-        "reference": "Josué 1:7–8",
-        "reason": "Meditar na lei"
+        "reference": "Mateus 18:16",
+        "reason": "Duas ou três testemunhas"
       },
       {
-        "reference": "João 5:46",
-        "reason": "Moisés escreveu de mim"
-      },
-      {
-        "reference": "Romanos 12:19",
-        "reason": "A mim pertence a vingança"
+        "reference": "Êxodo 21:24",
+        "reason": "Olho por olho"
       }
     ]
   },
@@ -156,9 +139,9 @@
       "difficulty": "semente",
       "type": "true_false",
       "skill": "observe",
-      "question": "Em Deuteronômio 19:15, o texto inclui Não se levantará uma única testemunha contra ninguém.",
-      "prompt": "Em Deuteronômio 19:15, o texto inclui Não se levantará uma única testemunha contra ninguém.",
-      "cue": "Em Deuteronômio 19:15, o texto inclui Não se levantará uma única testemunha contra ninguém.",
+      "question": "Em Deuteronômio 19:15, uma só testemunha não basta para condenar alguém.",
+      "prompt": "Em Deuteronômio 19:15, uma só testemunha não basta para condenar alguém.",
+      "cue": "Em Deuteronômio 19:15, uma só testemunha não basta para condenar alguém.",
       "verseRef": "Deuteronômio 19:15",
       "passageText": "Não se levantará uma única testemunha contra ninguém por qualquer iniquidade ou pecado, seja qual for o que cometer; pelo testemunho de duas ou três testemunhas se confirmará o fato.",
       "options": [
@@ -173,13 +156,13 @@
       ],
       "correctOptionId": "true",
       "correctAnswer": "true",
-      "evidenceSpan": "Não se levantará uma única testemunha contra ninguém",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
+      "evidenceSpan": "Não se levantará uma única testemunha",
+      "feedbackCorrect": "É preciso mais de uma voz.",
       "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
+        "false": "O verso exige duas ou três."
       },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Deuteronômio 19:15 afirma.",
+      "hint": "Veja quantas testemunhas confirmam o fato.",
+      "learningObjective": "Julgar uma afirmação pelo texto (19:15).",
       "evidence": [
         "Deuteronômio 19:15"
       ]
@@ -191,37 +174,37 @@
       "difficulty": "semente",
       "type": "find_in_text",
       "skill": "observe",
-      "question": "Em Deuteronômio 19:15, toque quem ou o quê o versículo destaca.",
-      "prompt": "Em Deuteronômio 19:15, toque quem ou o quê o versículo destaca.",
-      "cue": "Em Deuteronômio 19:15, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Deuteronômio 19:15",
-      "passageText": "Não se levantará uma única testemunha contra ninguém por qualquer iniquidade ou pecado, seja qual for o que cometer; pelo testemunho de duas ou três testemunhas se confirmará o fato.",
+      "question": "Em Deuteronômio 19:17, toque quem, além dos juízes, recebe os dois homens.",
+      "prompt": "Em Deuteronômio 19:17, toque quem, além dos juízes, recebe os dois homens.",
+      "cue": "Em Deuteronômio 19:17, toque quem, além dos juízes, recebe os dois homens.",
+      "verseRef": "Deuteronômio 19:17",
+      "passageText": "Então, aqueles dois homens que tiverem a demanda se apresentarão perante o SENHOR, diante dos sacerdotes e dos juízes que houver naqueles dias.",
       "options": [
         {
           "id": "a",
-          "text": "única"
+          "text": "sacerdotes"
         },
         {
           "id": "b",
-          "text": "levantará"
+          "text": "homens"
         },
         {
           "id": "c",
-          "text": "testemunha"
+          "text": "demanda"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "levantará",
-      "feedbackCorrect": "O versículo destaca levantará.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "diante dos sacerdotes e dos juízes",
+      "feedbackCorrect": "Sacerdotes e juízes ouvem o caso.",
       "feedbackWrong": {
-        "a": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
+        "b": "\"Homens\" são as partes.",
+        "c": "\"Demanda\" é a disputa."
       },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
+      "hint": "Pense em quem servia no santuário.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (19:17).",
       "evidence": [
-        "Deuteronômio 19:15"
+        "Deuteronômio 19:17"
       ]
     },
     {
@@ -231,42 +214,42 @@
       "difficulty": "semente",
       "type": "choice",
       "skill": "observe",
-      "question": "Segundo Deuteronômio 19:17, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Deuteronômio 19:17, o que o texto apresenta com clareza.",
-      "cue": "Segundo Deuteronômio 19:17, o que o texto apresenta com clareza.",
-      "verseRef": "Deuteronômio 19:17",
-      "passageText": "Então, aqueles dois homens que tiverem a demanda se apresentarão perante o SENHOR, diante dos sacerdotes e dos juízes que houver naqueles dias.",
+      "question": "Segundo Deuteronômio 19:18, o que os juízes fariam?",
+      "prompt": "Segundo Deuteronômio 19:18, o que os juízes fariam?",
+      "cue": "Segundo Deuteronômio 19:18, o que os juízes fariam?",
+      "verseRef": "Deuteronômio 19:18",
+      "passageText": "Os juízes farão uma investigação cuidadosa; se a testemunha for falsa e tiver prestado um testemunho enganoso contra seu irmão,",
       "options": [
         {
           "id": "a",
-          "text": "A ausência de qualquer personagem"
+          "text": "Uma votação do povo"
         },
         {
           "id": "b",
-          "text": "A proibição de agir no relato"
+          "text": "Um juramento no templo"
         },
         {
           "id": "c",
-          "text": "O silêncio total sem nenhuma fala"
+          "text": "Uma investigação cuidadosa"
         },
         {
           "id": "d",
-          "text": "Então"
+          "text": "Um sorteio entre os dois"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "uma investigação cuidadosa",
+      "feedbackCorrect": "A verdade é buscada com cuidado.",
       "feedbackWrong": {
-        "a": "O texto não sustenta essa leitura.",
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura."
+        "a": "O povo não vota.",
+        "b": "Não há juramento.",
+        "d": "Não há sorteio."
       },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
+      "hint": "Veja o trabalho dos juízes.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (19:18).",
       "evidence": [
-        "Deuteronômio 19:17"
+        "Deuteronômio 19:18"
       ]
     },
     {
@@ -276,41 +259,41 @@
       "difficulty": "semente",
       "type": "order",
       "skill": "observe",
-      "question": "Monte Deuteronômio 19:16 na ordem do texto.",
-      "prompt": "Monte Deuteronômio 19:16 na ordem do texto.",
-      "cue": "Monte Deuteronômio 19:16 na ordem do texto.",
-      "verseRef": "Deuteronômio 19:16",
-      "passageText": "Se uma testemunha falsa se levantar contra alguém para acusá-lo de alguma transgressão",
+      "question": "Monte Deuteronômio 19:21 na ordem do texto.",
+      "prompt": "Monte Deuteronômio 19:21 na ordem do texto.",
+      "cue": "Monte Deuteronômio 19:21 na ordem do texto.",
+      "verseRef": "Deuteronômio 19:21",
+      "passageText": "Seu olho não terá compaixão: vida por vida, olho por olho, dente por dente, mão por mão, pé por pé.",
       "options": [
         {
           "id": "a",
-          "text": "Se uma testemunha falsa"
+          "text": "vida por vida, olho por olho"
         },
         {
           "id": "b",
-          "text": "se levantar contra alguém"
+          "text": "Seu olho não terá compaixão"
         },
         {
           "id": "c",
-          "text": "para acusá"
+          "text": "dente por dente, mão por mão, pé por pé."
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "b",
       "correctOrder": [
-        "a",
         "b",
+        "a",
         "c"
       ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "Se uma testemunha falsa",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
+      "correctAnswer": "b,a,c",
+      "evidenceSpan": "olho por olho",
+      "feedbackCorrect": "Sem pena, e a medida igual.",
       "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
+        "default": "O pé fecha a lista."
       },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
+      "hint": "Pense na medida igual entre dano e pena.",
+      "learningObjective": "Reconhecer a sequência do texto (19:21).",
       "evidence": [
-        "Deuteronômio 19:16"
+        "Deuteronômio 19:21"
       ]
     },
     {
@@ -320,38 +303,38 @@
       "difficulty": "semente",
       "type": "complete",
       "skill": "observe",
-      "question": "Em Deuteronômio 19:18, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Deuteronômio 19:18, complete a palavra que o texto usa com peso.",
-      "cue": "Em Deuteronômio 19:18, complete a palavra que o texto usa com peso.",
-      "verseRef": "Deuteronômio 19:18",
-      "passageText": "Os juízes farão uma investigação cuidadosa; se a testemunha for falsa e tiver prestado um testemunho enganoso contra seu irmão,",
-      "template": "Os ___ farão uma investigação cuidadosa; se a testemunha for falsa e tiver prestado um testemunho enganoso contra seu irmão,",
+      "question": "Em Deuteronômio 19:19: \"Far-lhe-ás o que ele ___ fazer ao seu irmão; assim, exterminarás o mal do meio de ti.\"",
+      "prompt": "Em Deuteronômio 19:19: \"Far-lhe-ás o que ele ___ fazer ao seu irmão; assim, exterminarás o mal do meio de ti.\"",
+      "cue": "Em Deuteronômio 19:19: \"Far-lhe-ás o que ele ___ fazer ao seu irmão; assim, exterminarás o mal do meio de ti.\"",
+      "verseRef": "Deuteronômio 19:19",
+      "passageText": "Far-lhe-ás o que ele planejava fazer ao seu irmão; assim, exterminarás o mal do meio de ti.",
+      "template": "Far-lhe-ás o que ele ___ fazer ao seu irmão; assim, exterminarás o mal do meio de ti.",
       "options": [
         {
           "id": "a",
-          "text": "Não"
+          "text": "esquecia"
         },
         {
           "id": "b",
-          "text": "levantará"
+          "text": "planejava"
         },
         {
           "id": "c",
-          "text": "juízes"
+          "text": "recusava"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "juízes",
-      "feedbackCorrect": "A palavra do versículo é juízes.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "o que ele planejava fazer",
+      "feedbackCorrect": "A pena espelha a intenção.",
       "feedbackWrong": {
-        "a": "Essa palavra não é a que o versículo usa aqui.",
-        "b": "Essa palavra não é a que o versículo usa aqui."
+        "a": "Ninguém é punido pelo que esqueceu.",
+        "c": "Recusar não é crime."
       },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
+      "hint": "Pense no mal que a testemunha falsa queria causar.",
+      "learningObjective": "Lembrar a palavra exata do versículo (19:19).",
       "evidence": [
-        "Deuteronômio 19:18"
+        "Deuteronômio 19:19"
       ]
     },
     {
@@ -361,45 +344,45 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Deuteronômio 19:15 comunica que se liga a este contexto.",
-      "prompt": "O que Deuteronômio 19:15 comunica que se liga a este contexto.",
-      "cue": "O que Deuteronômio 19:15 comunica que se liga a este contexto.",
-      "verseRef": "Deuteronômio 19:15",
-      "passageText": "Não se levantará uma única testemunha contra ninguém por qualquer iniquidade ou pecado, seja qual for o que cometer; pelo testemunho de duas ou três testemunhas se confirmará o fato.",
+      "question": "Diante disso, o que Deuteronômio 19:16 mostra?",
+      "prompt": "Diante disso, o que Deuteronômio 19:16 mostra?",
+      "cue": "Diante disso, o que Deuteronômio 19:16 mostra?",
+      "verseRef": "Deuteronômio 19:16",
+      "passageText": "Se uma testemunha falsa se levantar contra alguém para acusá-lo de alguma transgressão",
       "passageA": {
-        "ref": "Deuteronômio 19:15",
-        "text": "Não se levantará uma única testemunha contra ninguém por qualquer iniquidade ou pecado, seja qual for o que cometer; pelo testemunho de duas ou três testemunhas se confirmará o fato."
+        "ref": "Deuteronômio 19:16",
+        "text": "Se uma testemunha falsa se levantar contra alguém para acusá-lo de alguma transgressão"
       },
       "passageB": {
         "ref": "Contexto",
-        "text": "Cena de Duas ou três testemunhas: o Senhor instrui Israel sobre culto, pureza e vida santa."
+        "text": "Às vezes alguém mente num julgamento."
       },
       "options": [
         {
           "id": "a",
-          "text": "Fuga de toda decisão"
+          "text": "A lei prevê a testemunha falsa"
         },
         {
           "id": "b",
-          "text": "Silêncio sem Deus"
+          "text": "A mentira nunca chega ao tribunal"
         },
         {
           "id": "c",
-          "text": "Relato ligado ao contexto"
+          "text": "Toda acusação é sempre verdadeira"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "Não",
-      "feedbackCorrect": "O versículo conversa com o contexto da cena.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "Se uma testemunha falsa se levantar",
+      "feedbackCorrect": "A lei conta com a mentira.",
       "feedbackWrong": {
-        "a": "O texto chama a enfrentar, não a fugir.",
-        "b": "O texto fala no meio da história, não de silêncio vazio."
+        "b": "Ela chega.",
+        "c": "Nem toda é verdadeira."
       },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
+      "hint": "Veja que tipo de testemunha o verso imagina.",
+      "learningObjective": "Ligar o versículo ao seu contexto (19:16).",
       "evidence": [
-        "Deuteronômio 19:15"
+        "Deuteronômio 19:16"
       ]
     },
     {
@@ -409,11 +392,11 @@
       "difficulty": "caminhada",
       "type": "true_false",
       "skill": "understand",
-      "question": "Em Deuteronômio 19:17, a palavra Então liga ideias no fluxo do texto.",
-      "prompt": "Em Deuteronômio 19:17, a palavra Então liga ideias no fluxo do texto.",
-      "cue": "Em Deuteronômio 19:17, a palavra Então liga ideias no fluxo do texto.",
-      "verseRef": "Deuteronômio 19:17",
-      "passageText": "Então, aqueles dois homens que tiverem a demanda se apresentarão perante o SENHOR, diante dos sacerdotes e dos juízes que houver naqueles dias.",
+      "question": "Em Deuteronômio 19:20, punir a testemunha falsa serve para que outros temam e não repitam.",
+      "prompt": "Em Deuteronômio 19:20, punir a testemunha falsa serve para que outros temam e não repitam.",
+      "cue": "Em Deuteronômio 19:20, punir a testemunha falsa serve para que outros temam e não repitam.",
+      "verseRef": "Deuteronômio 19:20",
+      "passageText": "Para que os que permanecerem o ouçam, e temam, e nunca mais tornem a cometer tal mal no meio de ti.",
       "options": [
         {
           "id": "true",
@@ -426,15 +409,15 @@
       ],
       "correctOptionId": "true",
       "correctAnswer": "true",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
+      "evidenceSpan": "e temam, e nunca mais tornem",
+      "feedbackCorrect": "A pena educa o povo.",
       "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
+        "false": "O verso dá esse propósito."
       },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Deuteronômio 19:17 afirma.",
+      "hint": "Veja o efeito sobre quem fica.",
+      "learningObjective": "Julgar uma afirmação pelo texto (19:20).",
       "evidence": [
-        "Deuteronômio 19:17"
+        "Deuteronômio 19:20"
       ]
     },
     {
@@ -444,37 +427,37 @@
       "difficulty": "caminhada",
       "type": "find_in_text",
       "skill": "understand",
-      "question": "Em Deuteronômio 19:17, toque a palavra que marca a relação no texto.",
-      "prompt": "Em Deuteronômio 19:17, toque a palavra que marca a relação no texto.",
-      "cue": "Em Deuteronômio 19:17, toque a palavra que marca a relação no texto.",
-      "verseRef": "Deuteronômio 19:17",
-      "passageText": "Então, aqueles dois homens que tiverem a demanda se apresentarão perante o SENHOR, diante dos sacerdotes e dos juízes que houver naqueles dias.",
+      "question": "Em Deuteronômio 19:18, toque como foi o testemunho da falsa testemunha.",
+      "prompt": "Em Deuteronômio 19:18, toque como foi o testemunho da falsa testemunha.",
+      "cue": "Em Deuteronômio 19:18, toque como foi o testemunho da falsa testemunha.",
+      "verseRef": "Deuteronômio 19:18",
+      "passageText": "Os juízes farão uma investigação cuidadosa; se a testemunha for falsa e tiver prestado um testemunho enganoso contra seu irmão,",
       "options": [
         {
           "id": "a",
-          "text": "dois"
+          "text": "cuidadosa"
         },
         {
           "id": "b",
-          "text": "Então"
+          "text": "enganoso"
         },
         {
           "id": "c",
-          "text": "aqueles"
+          "text": "irmão"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo destaca Então.",
+      "evidenceSpan": "um testemunho enganoso",
+      "feedbackCorrect": "A mentira é descoberta.",
       "feedbackWrong": {
-        "a": "Essa opção aparece no texto, mas não é o alvo.",
-        "c": "Essa opção aparece no texto, mas não responde ao pedido."
+        "a": "\"Cuidadosa\" é a investigação.",
+        "c": "\"Irmão\" é a vítima."
       },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
+      "hint": "Pense no que a investigação descobre.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (19:18).",
       "evidence": [
-        "Deuteronômio 19:17"
+        "Deuteronômio 19:18"
       ]
     },
     {
@@ -484,42 +467,42 @@
       "difficulty": "caminhada",
       "type": "choice",
       "skill": "understand",
-      "question": "Segundo Deuteronômio 19:18, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Deuteronômio 19:18, o que o texto apresenta com clareza.",
-      "cue": "Segundo Deuteronômio 19:18, o que o texto apresenta com clareza.",
-      "verseRef": "Deuteronômio 19:18",
-      "passageText": "Os juízes farão uma investigação cuidadosa; se a testemunha for falsa e tiver prestado um testemunho enganoso contra seu irmão,",
+      "question": "Em Deuteronômio 19:19, o que acontece com a testemunha falsa?",
+      "prompt": "Em Deuteronômio 19:19, o que acontece com a testemunha falsa?",
+      "cue": "Em Deuteronômio 19:19, o que acontece com a testemunha falsa?",
+      "verseRef": "Deuteronômio 19:19",
+      "passageText": "Far-lhe-ás o que ele planejava fazer ao seu irmão; assim, exterminarás o mal do meio de ti.",
       "options": [
         {
           "id": "a",
-          "text": "Os personagens fogem de toda decisão"
+          "text": "Paga só uma pequena multa ao juiz"
         },
         {
           "id": "b",
-          "text": "O texto apaga o nome de Deus da cena"
+          "text": "É perdoada sem nada sofrer"
         },
         {
           "id": "c",
-          "text": "Nada de concreto acontece no trecho"
+          "text": "Vira juiz no lugar do outro"
         },
         {
           "id": "d",
-          "text": "O texto mostra: os juízes farão uma investigação cuidadosa"
+          "text": "Sofre o que planejava para o irmão"
         }
       ],
       "correctOptionId": "d",
       "correctAnswer": "d",
-      "evidenceSpan": "Os juízes farão uma investigação cuidadosa; se a testemunha",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
+      "evidenceSpan": "o que ele planejava fazer",
+      "feedbackCorrect": "A pena é a mesma intenção.",
       "feedbackWrong": {
-        "a": "O texto não sustenta essa leitura.",
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura."
+        "a": "Não há multa.",
+        "b": "Não é perdoada.",
+        "c": "Não vira juiz."
       },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
+      "hint": "Veja o que se faz com ela.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (19:19).",
       "evidence": [
-        "Deuteronômio 19:18"
+        "Deuteronômio 19:19"
       ]
     },
     {
@@ -529,41 +512,41 @@
       "difficulty": "caminhada",
       "type": "order",
       "skill": "understand",
-      "question": "Como avança o movimento desta cena.",
-      "prompt": "Como avança o movimento desta cena.",
-      "cue": "Como avança o movimento desta cena.",
-      "verseRef": "Deuteronômio 19:15",
-      "passageText": "Não se levantará uma única testemunha contra ninguém por qualquer iniquidade ou pecado, seja qual for o que cometer; pelo testemunho de duas ou três testemunhas se confirmará o fato.",
+      "question": "Como avança Deuteronômio 19:17–18?",
+      "prompt": "Como avança Deuteronômio 19:17–18?",
+      "cue": "Como avança Deuteronômio 19:17–18?",
+      "verseRef": "Deuteronômio 19:17–18",
+      "passageText": "Então, aqueles dois homens que tiverem a demanda se apresentarão perante o SENHOR, diante dos sacerdotes e dos juízes que houver naqueles dias. Os juízes farão uma investigação cuidadosa; se a testemunha for falsa e tiver prestado um testemunho enganoso contra seu irmão,",
       "options": [
         {
           "id": "a",
-          "text": "Não se levantará uma única testemunha"
+          "text": "Os juízes investigam com cuidado"
         },
         {
           "id": "b",
-          "text": "Se uma testemunha falsa se levantar"
+          "text": "Os dois vão perante o SENHOR"
         },
         {
           "id": "c",
-          "text": "Então aqueles dois homens que tiverem"
+          "text": "A mentira contra o irmão é descoberta"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "b",
       "correctOrder": [
-        "a",
         "b",
+        "a",
         "c"
       ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "Não",
-      "feedbackCorrect": "Os movimentos seguem a ordem do texto.",
+      "correctAnswer": "b,a,c",
+      "evidenceSpan": "testemunho enganoso",
+      "feedbackCorrect": "Audiência, exame e descoberta.",
       "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
+        "default": "A descoberta fecha."
       },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do texto.",
+      "hint": "Pense no caminho até a verdade aparecer.",
+      "learningObjective": "Reconhecer a sequência do texto (19:17–18).",
       "evidence": [
-        "Deuteronômio 19:15"
+        "Deuteronômio 19:17–18"
       ]
     },
     {
@@ -573,38 +556,38 @@
       "difficulty": "caminhada",
       "type": "complete",
       "skill": "understand",
-      "question": "Em Deuteronômio 19:19, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Deuteronômio 19:19, complete a palavra que o texto usa com peso.",
-      "cue": "Em Deuteronômio 19:19, complete a palavra que o texto usa com peso.",
-      "verseRef": "Deuteronômio 19:19",
-      "passageText": "Far-lhe-ás o que ele planejava fazer ao seu irmão; assim, exterminarás o mal do meio de ti.",
-      "template": "Far-lhe-ás o que ele ___ fazer ao seu irmão; assim, exterminarás o mal do meio de ti.",
+      "question": "Em Deuteronômio 19:15: \"Não se levantará uma única testemunha contra ninguém por qualquer iniquidade ou pecado, seja qual for o que cometer; pelo testemunho de duas ou três testemunhas se ___ o fato.\"",
+      "prompt": "Em Deuteronômio 19:15: \"Não se levantará uma única testemunha contra ninguém por qualquer iniquidade ou pecado, seja qual for o que cometer; pelo testemunho de duas ou três testemunhas se ___ o fato.\"",
+      "cue": "Em Deuteronômio 19:15: \"Não se levantará uma única testemunha contra ninguém por qualquer iniquidade ou pecado, seja qual for o que cometer; pelo testemunho de duas ou três testemunhas se ___ o fato.\"",
+      "verseRef": "Deuteronômio 19:15",
+      "passageText": "Não se levantará uma única testemunha contra ninguém por qualquer iniquidade ou pecado, seja qual for o que cometer; pelo testemunho de duas ou três testemunhas se confirmará o fato.",
+      "template": "Não se levantará uma única testemunha contra ninguém por qualquer iniquidade ou pecado, seja qual for o que cometer; pelo testemunho de duas ou três testemunhas se ___ o fato.",
       "options": [
         {
           "id": "a",
-          "text": "Não"
+          "text": "confirmará"
         },
         {
           "id": "b",
-          "text": "planejava"
+          "text": "esconderá"
         },
         {
           "id": "c",
-          "text": "levantará"
+          "text": "apagará"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "planejava",
-      "feedbackCorrect": "A palavra do versículo é planejava.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "se confirmará o fato",
+      "feedbackCorrect": "Várias vozes firmam o fato.",
       "feedbackWrong": {
-        "a": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
+        "b": "Nem os escondem.",
+        "c": "Testemunhas não apagam fatos."
       },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
+      "hint": "Pense no que muitas vozes fazem com a acusação.",
+      "learningObjective": "Lembrar a palavra exata do versículo (19:15).",
       "evidence": [
-        "Deuteronômio 19:19"
+        "Deuteronômio 19:15"
       ]
     },
     {
@@ -614,45 +597,46 @@
       "difficulty": "caminhada",
       "type": "connect",
       "skill": "understand",
-      "question": "O que liga Deuteronômio 19:15 a Josué 1:7–8.",
-      "prompt": "O que liga Deuteronômio 19:15 a Josué 1:7–8.",
-      "cue": "O que liga Deuteronômio 19:15 a Josué 1:7–8.",
+      "question": "O que liga Deuteronômio 19:15 a Mateus 18:16?",
+      "prompt": "O que liga Deuteronômio 19:15 a Mateus 18:16?",
+      "cue": "O que liga Deuteronômio 19:15 a Mateus 18:16?",
       "verseRef": "Deuteronômio 19:15",
       "passageText": "Não se levantará uma única testemunha contra ninguém por qualquer iniquidade ou pecado, seja qual for o que cometer; pelo testemunho de duas ou três testemunhas se confirmará o fato.",
       "passageA": {
         "ref": "Deuteronômio 19:15",
-        "text": "Não se levantará uma única testemunha contra ninguém por qualquer iniquidade ou pecado, seja qual for o que cometer; pelo testemunho de duas ou três testemunhas se confirmará o fato."
+        "text": "duas ou três testemunhas"
       },
       "passageB": {
-        "ref": "Josué 1:7–8",
-        "text": "Esforça-te e sê muito corajoso para teres o cuidado de cumprir toda a lei que meu servo Moisés te ordenou; dela não te desvies, nem para a direita nem para a esquerda, para que tenhas sucesso por onde quer que fores. Não se afaste da tua boca o Livro desta Lei; antes, medita nele dia e noite, para que tenhas cuidado de fazer segundo tudo o que nele está escrito; pois assim farás prosperar o teu caminho e serás bem-sucedido."
+        "ref": "Mateus 18:16",
+        "text": "Se ele, porém, não o ouvir, leve ainda com você uma ou duas pessoas, para que, pelo depoimento de duas ou três testemunhas, toda a palavra seja confirmada."
       },
       "options": [
         {
           "id": "a",
-          "text": "Negação de Deus"
+          "text": "Jesus usa a mesma regra"
         },
         {
           "id": "b",
-          "text": "Ausência de sentido"
+          "text": "Uma voz basta na igreja"
         },
         {
           "id": "c",
-          "text": "Meditar na lei"
+          "text": "Jesus abole as testemunhas"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "Não",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "duas ou três testemunhas",
+      "feedbackCorrect": "Jesus manda levar testemunhas.",
       "feedbackWrong": {
-        "a": "Os textos não sustentam essa ponte.",
-        "b": "Os textos não sustentam essa ponte."
+        "b": "Ele pede mais de uma.",
+        "c": "Ele confirma."
       },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
+      "hint": "Veja o conselho de Jesus para o irmão que erra.",
+      "learningObjective": "Ligar o versículo ao seu contexto (19:15).",
       "evidence": [
-        "Deuteronômio 19:15"
+        "Deuteronômio 19:15",
+        "Mateus 18:16"
       ]
     },
     {
@@ -662,9 +646,9 @@
       "difficulty": "profundezas",
       "type": "true_false",
       "skill": "interpret",
-      "question": "O texto permite concluir que Deus está ausente e indiferente.",
-      "prompt": "O texto permite concluir que Deus está ausente e indiferente.",
-      "cue": "O texto permite concluir que Deus está ausente e indiferente.",
+      "question": "Em Deuteronômio 19:21, a pena devia ser maior que o dano, para assustar.",
+      "prompt": "Em Deuteronômio 19:21, a pena devia ser maior que o dano, para assustar.",
+      "cue": "Em Deuteronômio 19:21, a pena devia ser maior que o dano, para assustar.",
       "verseRef": "Deuteronômio 19:21",
       "passageText": "Seu olho não terá compaixão: vida por vida, olho por olho, dente por dente, mão por mão, pé por pé.",
       "options": [
@@ -679,13 +663,13 @@
       ],
       "correctOptionId": "false",
       "correctAnswer": "false",
-      "evidenceSpan": "Seu",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
+      "evidenceSpan": "olho por olho, dente por dente",
+      "feedbackCorrect": "A pena é igual, não maior.",
       "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
+        "true": "O verso fala de medida igual."
       },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Deuteronômio 19:21 afirma.",
+      "hint": "Veja a medida entre olho e olho.",
+      "learningObjective": "Julgar uma afirmação pelo texto (19:21).",
       "evidence": [
         "Deuteronômio 19:21"
       ]
@@ -697,37 +681,37 @@
       "difficulty": "profundezas",
       "type": "find_in_text",
       "skill": "interpret",
-      "question": "Em Deuteronômio 19:20, toque o trecho que sustenta a leitura do texto.",
-      "prompt": "Em Deuteronômio 19:20, toque o trecho que sustenta a leitura do texto.",
-      "cue": "Em Deuteronômio 19:20, toque o trecho que sustenta a leitura do texto.",
-      "verseRef": "Deuteronômio 19:20",
-      "passageText": "Para que os que permanecerem o ouçam, e temam, e nunca mais tornem a cometer tal mal no meio de ti.",
+      "question": "Em Deuteronômio 19:19, toque o que é exterminado com a pena justa.",
+      "prompt": "Em Deuteronômio 19:19, toque o que é exterminado com a pena justa.",
+      "cue": "Em Deuteronômio 19:19, toque o que é exterminado com a pena justa.",
+      "verseRef": "Deuteronômio 19:19",
+      "passageText": "Far-lhe-ás o que ele planejava fazer ao seu irmão; assim, exterminarás o mal do meio de ti.",
       "options": [
         {
           "id": "a",
-          "text": "ouçam"
+          "text": "irmão"
         },
         {
           "id": "b",
-          "text": "temam"
+          "text": "meio"
         },
         {
           "id": "c",
-          "text": "permanecerem"
+          "text": "mal"
         }
       ],
       "correctOptionId": "c",
       "correctAnswer": "c",
-      "evidenceSpan": "permanecerem",
-      "feedbackCorrect": "O versículo destaca permanecerem.",
+      "evidenceSpan": "exterminarás o mal",
+      "feedbackCorrect": "O mal sai do povo.",
       "feedbackWrong": {
-        "a": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "b": "Essa opção aparece no texto, mas não é o alvo."
+        "a": "O irmão é protegido.",
+        "b": "\"Meio\" é de onde sai."
       },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
+      "hint": "Pense no que a mentira trazia ao povo.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (19:19).",
       "evidence": [
-        "Deuteronômio 19:20"
+        "Deuteronômio 19:19"
       ]
     },
     {
@@ -737,42 +721,42 @@
       "difficulty": "profundezas",
       "type": "choice",
       "skill": "interpret",
-      "question": "Segundo Deuteronômio 19:19, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Deuteronômio 19:19, o que o texto apresenta com clareza.",
-      "cue": "Segundo Deuteronômio 19:19, o que o texto apresenta com clareza.",
-      "verseRef": "Deuteronômio 19:19",
-      "passageText": "Far-lhe-ás o que ele planejava fazer ao seu irmão; assim, exterminarás o mal do meio de ti.",
+      "question": "Que leitura Deuteronômio 19:18–19 sustenta?",
+      "prompt": "Que leitura Deuteronômio 19:18–19 sustenta?",
+      "cue": "Que leitura Deuteronômio 19:18–19 sustenta?",
+      "verseRef": "Deuteronômio 19:18–19",
+      "passageText": "Os juízes farão uma investigação cuidadosa; se a testemunha for falsa e tiver prestado um testemunho enganoso contra seu irmão, Far-lhe-ás o que ele planejava fazer ao seu irmão; assim, exterminarás o mal do meio de ti.",
       "options": [
         {
           "id": "a",
-          "text": "Nada de concreto acontece no trecho"
+          "text": "O juiz deve decidir sem investigar"
         },
         {
           "id": "b",
-          "text": "Os personagens fogem de toda decisão"
+          "text": "A testemunha falsa não tem culpa"
         },
         {
           "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
+          "text": "Mentir no tribunal é coisa pequena"
         },
         {
           "id": "d",
-          "text": "O texto afirma que far-lhe-ás o que ele planejava fazer ao seu irmão"
+          "text": "Mentir no tribunal é atacar o irmão"
         }
       ],
       "correctOptionId": "d",
       "correctAnswer": "d",
-      "evidenceSpan": "Far",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
+      "evidenceSpan": "contra seu irmão",
+      "feedbackCorrect": "A mentira fere o irmão.",
       "feedbackWrong": {
-        "a": "O texto não sustenta essa leitura.",
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura."
+        "a": "Investiga-se.",
+        "b": "Ela é punida.",
+        "c": "É grave."
       },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
+      "hint": "Veja contra quem o testemunho foi dado.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (19:18–19).",
       "evidence": [
-        "Deuteronômio 19:19"
+        "Deuteronômio 19:18–19"
       ]
     },
     {
@@ -782,41 +766,41 @@
       "difficulty": "profundezas",
       "type": "order",
       "skill": "interpret",
-      "question": "Qual sequência mostra a lógica do texto.",
-      "prompt": "Qual sequência mostra a lógica do texto.",
-      "cue": "Qual sequência mostra a lógica do texto.",
-      "verseRef": "Deuteronômio 19:15",
-      "passageText": "Não se levantará uma única testemunha contra ninguém por qualquer iniquidade ou pecado, seja qual for o que cometer; pelo testemunho de duas ou três testemunhas se confirmará o fato.",
+      "question": "Qual sequência mostra a lógica de Deuteronômio 19:19–20?",
+      "prompt": "Qual sequência mostra a lógica de Deuteronômio 19:19–20?",
+      "cue": "Qual sequência mostra a lógica de Deuteronômio 19:19–20?",
+      "verseRef": "Deuteronômio 19:19–20",
+      "passageText": "Far-lhe-ás o que ele planejava fazer ao seu irmão; assim, exterminarás o mal do meio de ti. Para que os que permanecerem o ouçam, e temam, e nunca mais tornem a cometer tal mal no meio de ti.",
       "options": [
         {
           "id": "a",
-          "text": "A cena apresenta a situação"
+          "text": "A falsa testemunha sofre o que planejou"
         },
         {
           "id": "b",
-          "text": "Alguém age ou decide no relato"
+          "text": "Os outros ouvem e temem"
         },
         {
           "id": "c",
-          "text": "O trecho chega ao desfecho"
+          "text": "O mal é tirado do meio do povo"
         }
       ],
       "correctOptionId": "a",
       "correctOrder": [
         "a",
-        "b",
-        "c"
+        "c",
+        "b"
       ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "Não",
-      "feedbackCorrect": "A lógica vai da situação ao desfecho.",
+      "correctAnswer": "a,c,b",
+      "evidenceSpan": "o ouçam, e temam",
+      "feedbackCorrect": "Pena, limpeza e lição.",
       "feedbackWrong": {
-        "default": "Comece pela situação do relato."
+        "default": "A lição fecha."
       },
-      "hint": "Da situação ao desfecho.",
-      "learningObjective": "Ver o encadeamento do texto.",
+      "hint": "Pense em quem aprende com a pena.",
+      "learningObjective": "Reconhecer a sequência do texto (19:19–20).",
       "evidence": [
-        "Deuteronômio 19:15"
+        "Deuteronômio 19:19–20"
       ]
     },
     {
@@ -826,38 +810,38 @@
       "difficulty": "profundezas",
       "type": "complete",
       "skill": "interpret",
-      "question": "Em Deuteronômio 19:19, qual palavra completa o sentido do trecho.",
-      "prompt": "Em Deuteronômio 19:19, qual palavra completa o sentido do trecho.",
-      "cue": "Em Deuteronômio 19:19, qual palavra completa o sentido do trecho.",
-      "verseRef": "Deuteronômio 19:19",
-      "passageText": "Far-lhe-ás o que ele planejava fazer ao seu irmão; assim, exterminarás o mal do meio de ti.",
-      "template": "Far-lhe-ás o que ele planejava ___ ao seu irmão; assim, exterminarás o mal do meio de ti.",
+      "question": "Em Deuteronômio 19:16: \"Se uma testemunha ___ se levantar contra alguém para acusá-lo de alguma transgressão\"",
+      "prompt": "Em Deuteronômio 19:16: \"Se uma testemunha ___ se levantar contra alguém para acusá-lo de alguma transgressão\"",
+      "cue": "Em Deuteronômio 19:16: \"Se uma testemunha ___ se levantar contra alguém para acusá-lo de alguma transgressão\"",
+      "verseRef": "Deuteronômio 19:16",
+      "passageText": "Se uma testemunha falsa se levantar contra alguém para acusá-lo de alguma transgressão",
+      "template": "Se uma testemunha ___ se levantar contra alguém para acusá-lo de alguma transgressão",
       "options": [
         {
           "id": "a",
-          "text": "Não"
+          "text": "cansada"
         },
         {
           "id": "b",
-          "text": "fazer"
+          "text": "fiel"
         },
         {
           "id": "c",
-          "text": "levantará"
+          "text": "falsa"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "fazer",
-      "feedbackCorrect": "A palavra do versículo é fazer.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "uma testemunha falsa",
+      "feedbackCorrect": "O caso é de mentira.",
       "feedbackWrong": {
-        "a": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
+        "a": "Cansaço não é o caso.",
+        "b": "A fiel não é problema."
       },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
+      "hint": "Pense no que os juízes vão descobrir em 19:18.",
+      "learningObjective": "Lembrar a palavra exata do versículo (19:16).",
       "evidence": [
-        "Deuteronômio 19:19"
+        "Deuteronômio 19:16"
       ]
     },
     {
@@ -867,45 +851,46 @@
       "difficulty": "profundezas",
       "type": "connect",
       "skill": "interpret",
-      "question": "O que liga Deuteronômio 19:15 a João 5:46.",
-      "prompt": "O que liga Deuteronômio 19:15 a João 5:46.",
-      "cue": "O que liga Deuteronômio 19:15 a João 5:46.",
-      "verseRef": "Deuteronômio 19:15",
-      "passageText": "Não se levantará uma única testemunha contra ninguém por qualquer iniquidade ou pecado, seja qual for o que cometer; pelo testemunho de duas ou três testemunhas se confirmará o fato.",
+      "question": "O que liga Deuteronômio 19:21 a Êxodo 21:24?",
+      "prompt": "O que liga Deuteronômio 19:21 a Êxodo 21:24?",
+      "cue": "O que liga Deuteronômio 19:21 a Êxodo 21:24?",
+      "verseRef": "Deuteronômio 19:21",
+      "passageText": "Seu olho não terá compaixão: vida por vida, olho por olho, dente por dente, mão por mão, pé por pé.",
       "passageA": {
-        "ref": "Deuteronômio 19:15",
-        "text": "Não se levantará uma única testemunha contra ninguém por qualquer iniquidade ou pecado, seja qual for o que cometer; pelo testemunho de duas ou três testemunhas se confirmará o fato."
+        "ref": "Deuteronômio 19:21",
+        "text": "olho por olho"
       },
       "passageB": {
-        "ref": "João 5:46",
-        "text": "Pois, se realmente acreditassem em Moisés, também creriam em mim; visto que ele escreveu a meu respeito."
+        "ref": "Êxodo 21:24",
+        "text": "Olho por olho, dente por dente, mão por mão, pé por pé."
       },
       "options": [
         {
           "id": "a",
-          "text": "Ausência de sentido"
+          "text": "O juiz pune como quiser"
         },
         {
           "id": "b",
-          "text": "Negação de Deus"
+          "text": "A pena é sempre a morte"
         },
         {
           "id": "c",
-          "text": "Moisés escreveu de mim"
+          "text": "A pena mede o dano"
         }
       ],
       "correctOptionId": "c",
       "correctAnswer": "c",
-      "evidenceSpan": "Não",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
+      "evidenceSpan": "olho por olho",
+      "feedbackCorrect": "Êxodo dá a mesma medida.",
       "feedbackWrong": {
-        "a": "Os textos não sustentam essa ponte.",
-        "b": "Os textos não sustentam essa ponte."
+        "a": "Há limite.",
+        "b": "Não é sempre morte."
       },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
+      "hint": "Veja a regra repetida em Êxodo.",
+      "learningObjective": "Ligar o versículo ao seu contexto (19:21).",
       "evidence": [
-        "Deuteronômio 19:15"
+        "Deuteronômio 19:21",
+        "Êxodo 21:24"
       ]
     }
   ]

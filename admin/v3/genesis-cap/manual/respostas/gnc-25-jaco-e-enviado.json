@@ -1,708 +1,711 @@
 {
-  "study": {
-    "passageRef": "Gênesis 28:1–6",
-    "passages": [
-      {
-        "ref": "Gênesis 28:1–6"
-      },
-      {
-        "ref": "Gênesis 28:7–9"
-      }
-    ],
-    "context": "Isaque abençoa Jacó de verdade e o manda buscar mulher em Padã-Arã.",
-    "keyword": "Deus",
-    "keywordGloss": "Palavra que carrega o sentido desta cena.",
-    "focusQuestion": "O que este trecho pede de você diante de Deus?",
-    "reflectionPrompts": [
-      "Jacó é enviado",
-      "Confiança",
-      "Obediência"
-    ],
-    "facts": [
-      {
-        "text": "Isaque chamou jacó abençoou-o deu ordens.",
-        "evidenceRef": "Gênesis 28:1",
-        "evidenceSpan": "Não tomarás mulher dentre as filhas de Canaã"
-      },
-      {
-        "text": "Levanta-te vai padã-arã casa betuel pai.",
-        "evidenceRef": "Gênesis 28:2",
-        "evidenceSpan": "e toma lá para ti uma das filhas"
-      },
-      {
-        "text": "Deus todo-poderoso abençoe faça fecundo multiplique.",
-        "evidenceRef": "Gênesis 28:3",
-        "evidenceSpan": "que venhas a ser uma multidão de povos"
-      },
-      {
-        "text": "Conceda bênção abraão ti descendência contigo.",
-        "evidenceRef": "Gênesis 28:4",
-        "evidenceSpan": "para que possuas a terra de tuas peregrinações"
-      },
-      {
-        "text": "Isaque despediu jacó partiu padã-arã casa.",
-        "evidenceRef": "Gênesis 28:5",
-        "evidenceSpan": "mãe de Jacó e de Esaú"
-      },
-      {
-        "text": "Vendo esaú isaque abençoara jacó enviara.",
-        "evidenceRef": "Gênesis 28:6",
-        "evidenceSpan": "que Isaque abençoara a Jacó e o enviara"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "Deus",
-        "gloss": "Palavra que carrega o sentido desta cena."
-      },
-      {
-        "term": "bênção",
-        "gloss": "Palavra que carrega o sentido desta cena."
-      },
-      {
-        "term": "Isaque",
-        "gloss": "Termo literal do trecho desta cena."
-      }
-    ],
-    "structure": [
-      {
-        "label": "Isaque chamou jacó abençoou-o deu",
-        "evidenceRef": "Gênesis 28:1"
-      },
-      {
-        "label": "Levanta-te vai padã-arã casa betuel",
-        "evidenceRef": "Gênesis 28:2"
-      },
-      {
-        "label": "Deus todo-poderoso abençoe faça fecundo",
-        "evidenceRef": "Gênesis 28:3"
-      },
-      {
-        "label": "Conceda bênção abraão ti descendência",
-        "evidenceRef": "Gênesis 28:4"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "causa",
-        "text": "O marcador \"pois\" liga o fluxo do relato neste versículo.",
-        "marker": "pois",
-        "evidenceRef": "Gênesis 28:6"
-      },
-      {
-        "kind": "sequência",
-        "text": "O marcador \"também\" liga o fluxo do relato neste versículo.",
-        "marker": "também",
-        "evidenceRef": "Gênesis 28:8"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "Gênesis 28:15",
-        "bridge": "Eu estou contigo"
-      },
-      {
-        "ref": "Gênesis 26:3",
-        "bridge": "Promessa a Isaque"
-      },
-      {
-        "ref": "Gênesis 32:28",
-        "bridge": "Nome Israel"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "Deus está ausente e o texto só registra acaso humano.",
-        "why": "O relato nomeia a ação ou a palavra de Deus no trecho."
-      },
-      {
-        "text": "O trecho autoriza qualquer conduta sem juízo moral.",
-        "why": "As ações humanas são narradas com consequências claras."
-      },
-      {
-        "text": "A promessa de Deus falhou e o texto admite derrota final.",
-        "why": "A bênção de Abraão é confirmada a Jacó no envio, não só no engano."
-      }
-    ],
-    "centralInsight": "A bênção de Abraão é confirmada a Jacó no envio, não só no engano.",
-    "anchorQuestion": "O que Gênesis 28:1 destaca nesta cena?"
+ "study": {
+  "passageRef": "Gênesis 28:1–5",
+  "passages": [
+   {
+    "ref": "Gênesis 28:1–5"
+   },
+   {
+    "ref": "Gênesis 28:6–9"
+   }
+  ],
+  "context": "Jacó tinha enganado o pai e recebido a bênção no lugar de Esaú, que agora planejava matá-lo. Rebeca convenceu Isaque a mandar Jacó para longe.",
+  "keyword": "Bênção de Abraão",
+  "keywordGloss": "A promessa de descendência e terra que Isaque agora passa a Jacó de forma aberta.",
+  "focusQuestion": "Que bênção de Deus você recebeu e precisa viver com obediência?",
+  "reflectionPrompts": [
+   "A ordem de Isaque",
+   "A bênção de Abraão",
+   "A reação de Esaú"
+  ],
+  "facts": [
+   {
+    "text": "Isaque abençoou Jacó e lhe deu ordens.",
+    "evidenceRef": "Gênesis 28:1",
+    "evidenceSpan": "Isaque chamou a Jacó, abençoou-o e lhe deu ordens"
+   },
+   {
+    "text": "Jacó não devia casar com as filhas de Canaã.",
+    "evidenceRef": "Gênesis 28:1",
+    "evidenceSpan": "Não tomarás mulher dentre as filhas de Canaã"
+   },
+   {
+    "text": "Isaque mandou Jacó a Padã-Arã, à casa de Betuel.",
+    "evidenceRef": "Gênesis 28:2",
+    "evidenceSpan": "vai a Padã-Arã, à casa de Betuel"
+   },
+   {
+    "text": "Isaque pediu que Deus desse a Jacó a bênção de Abraão.",
+    "evidenceRef": "Gênesis 28:4",
+    "evidenceSpan": "te conceda a bênção de Abraão"
+   },
+   {
+    "text": "Esaú tomou por esposa Mahalate, filha de Ismael.",
+    "evidenceRef": "Gênesis 28:9",
+    "evidenceSpan": "tomou por esposa Mahalate, filha de Ismael"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "Todo-Poderoso",
+    "gloss": "Nome de Deus que destaca o seu poder para cumprir a promessa."
+   },
+   {
+    "term": "peregrinações",
+    "gloss": "As andanças de quem mora como estrangeiro numa terra."
+   },
+   {
+    "term": "Padã-Arã",
+    "gloss": "Região da família de Rebeca, ao norte, perto de Harã."
+   }
+  ],
+  "structure": [
+   {
+    "label": "A ordem sobre o casamento",
+    "evidenceRef": "Gênesis 28:1–2"
+   },
+   {
+    "label": "A bênção de Abraão sobre Jacó",
+    "evidenceRef": "Gênesis 28:3–4"
+   },
+   {
+    "label": "A partida de Jacó",
+    "evidenceRef": "Gênesis 28:5"
+   },
+   {
+    "label": "A reação de Esaú",
+    "evidenceRef": "Gênesis 28:6–9"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "propósito",
+    "text": "Deus multiplica Jacó para que ele seja uma multidão de povos.",
+    "marker": "para que",
+    "evidenceRef": "Gênesis 28:3"
+   },
+   {
+    "kind": "propósito",
+    "text": "A bênção é dada para que Jacó possua a terra.",
+    "marker": "para que",
+    "evidenceRef": "Gênesis 28:4"
+   },
+   {
+    "kind": "resultado",
+    "text": "Vendo que as cananeias desagradavam ao pai, Esaú se casa com uma filha de Ismael.",
+    "marker": "Vendo também",
+    "evidenceRef": "Gênesis 28:8"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "Gênesis 12:2",
+    "bridge": "A promessa de grande nação"
+   },
+   {
+    "ref": "Gênesis 35:11",
+    "bridge": "Fecundo e multiplicado"
+   },
+   {
+    "ref": "Hebreus 11:20",
+    "bridge": "Isaque abençoa pela fé"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "Jacó só recebeu a bênção por ter enganado o pai.",
+    "why": "Aqui Isaque o abençoa de forma aberta e consciente (28:1, 28:3–4)."
+   },
+   {
+    "text": "A bênção era só riqueza para Jacó.",
+    "why": "Ela inclui descendência e a terra dada a Abraão (28:3–4)."
+   },
+   {
+    "text": "Esaú agradou ao pai ao casar de novo.",
+    "why": "Ele já tinha outras mulheres; o texto só mostra a tentativa (28:9)."
+   }
+  ],
+  "centralInsight": "A bênção de Abraão é confirmada a Jacó no envio, não só no engano.",
+  "anchorQuestion": "Que bênção Isaque pediu a Deus para Jacó?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Gênesis 28:2, Isaque manda Jacó buscar esposa entre as filhas de Canaã.",
+   "verseRef": "Gênesis 28:2",
+   "correctOptionId": "false",
+   "evidenceSpan": "toma lá para ti uma das filhas de Labão",
+   "feedbackCorrect": "Jacó deve buscar esposa entre as filhas de Labão.",
+   "feedbackWrong": {
+    "true": "O texto manda tomar uma das filhas de Labão."
+   },
+   "hint": "Veja de que família a esposa deveria vir.",
+   "learningObjective": "Julgar uma afirmação pelo texto (28:2).",
+   "evidence": [
+    "Gênesis 28:2"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Gênesis 28:9, toque a mulher que Esaú tomou por esposa.",
+   "verseRef": "Gênesis 28:9",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Segundo Gênesis 28:1, não tomarás mulher dentre as filhas de Canaã.",
-      "verseRef": "Gênesis 28:1",
-      "correctOptionId": "true",
-      "evidenceSpan": "Não tomarás mulher dentre as filhas de Canaã",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Gênesis 28:1 afirma.",
-      "evidence": [
-        "Gênesis 28:1"
-      ]
+     "id": "a",
+     "text": "Nebaiote"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Gênesis 28:1, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Gênesis 28:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Isaque"
-        },
-        {
-          "id": "b",
-          "text": "chamou"
-        },
-        {
-          "id": "c",
-          "text": "Jacó"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Isaque",
-      "feedbackCorrect": "O versículo destaca essa expressão no texto.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Gênesis 28:1"
-      ]
+     "id": "b",
+     "text": "Mahalate"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Gênesis 28:3, o que o texto apresenta com clareza.",
-      "verseRef": "Gênesis 28:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "Há deus todo-poderoso abençoe faça no relato"
-        },
-        {
-          "id": "b",
-          "text": "O relato omite qualquer personagem"
-        },
-        {
-          "id": "c",
-          "text": "Nada acontece neste versículo"
-        },
-        {
-          "id": "d",
-          "text": "O texto só lista números sem ação"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Deus Todo-Poderoso te abençoe",
-      "feedbackCorrect": "Essa opção resume o que o versículo sustenta.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "Releia o versículo, o relato diz outra coisa.",
-        "d": "Essa opção não encontra apoio no texto."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Gênesis 28:3"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Gênesis 28:1 na ordem do texto.",
-      "verseRef": "Gênesis 28:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Isaque chamou"
-        },
-        {
-          "id": "b",
-          "text": "a Jacó"
-        },
-        {
-          "id": "c",
-          "text": "abençoou-o e lhe"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Isaque chamou",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Gênesis 28:1"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Gênesis 28:1, complete a palavra que o texto usa com peso.",
-      "verseRef": "Gênesis 28:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "chamou"
-        },
-        {
-          "id": "b",
-          "text": "Isaque"
-        },
-        {
-          "id": "c",
-          "text": "Jacó"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "chamou",
-      "feedbackCorrect": "Essa é a palavra que o versículo usa.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Gênesis 28:1"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Gênesis 28:1 comunica que se liga a este contexto.",
-      "verseRef": "Gênesis 28:1",
-      "passageA": {
-        "ref": "Gênesis 28:1"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Isaque abençoa Jacó de verdade e o manda buscar mulher em Padã-Arã."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Fato ligado ao relato"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda oração"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Isaque",
-      "feedbackCorrect": "O versículo conversa com o contexto da cena.",
-      "feedbackWrong": {
-        "b": "O texto chama à confiança, não à fuga.",
-        "c": "O texto fala de Deus, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Gênesis 28:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Gênesis 28:6, o texto trata as ideias como desconexas, sem qualquer ligação.",
-      "verseRef": "Gênesis 28:6",
-      "correctOptionId": "false",
-      "evidenceSpan": "pois",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Gênesis 28:6 afirma.",
-      "evidence": [
-        "Gênesis 28:6"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Gênesis 28:6, toque a palavra que marca a relação no texto.",
-      "verseRef": "Gênesis 28:6",
-      "options": [
-        {
-          "id": "a",
-          "text": "pois"
-        },
-        {
-          "id": "b",
-          "text": "Vendo"
-        },
-        {
-          "id": "c",
-          "text": "Esaú"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "pois",
-      "feedbackCorrect": "O versículo destaca essa expressão no texto.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Gênesis 28:6"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Segundo Gênesis 28:4, o que o texto apresenta com clareza.",
-      "verseRef": "Gênesis 28:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "As partes do texto se ligam no fluxo do relato"
-        },
-        {
-          "id": "b",
-          "text": "As ideias ficam soltas sem relação"
-        },
-        {
-          "id": "c",
-          "text": "O texto só repete o mesmo ato"
-        },
-        {
-          "id": "d",
-          "text": "Não há avanço entre as falas"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E te conceda a",
-      "feedbackCorrect": "Essa opção resume o que o versículo sustenta.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "Releia o versículo, o relato diz outra coisa.",
-        "d": "Essa opção não encontra apoio no texto."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Gênesis 28:4"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Como avança o movimento desta cena.",
-      "verseRef": "Gênesis 28:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Isaque chamou jacó abençoou-o deu"
-        },
-        {
-          "id": "b",
-          "text": "Levanta-te vai padã-arã casa betuel"
-        },
-        {
-          "id": "c",
-          "text": "Deus todo-poderoso abençoe faça fecundo"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Isaque",
-      "feedbackCorrect": "Os movimentos seguem a ordem do texto.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do texto.",
-      "evidence": [
-        "Gênesis 28:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Gênesis 28:3, complete a palavra que o texto usa com peso.",
-      "verseRef": "Gênesis 28:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "Deus"
-        },
-        {
-          "id": "b",
-          "text": "Isaque"
-        },
-        {
-          "id": "c",
-          "text": "chamou"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Deus",
-      "feedbackCorrect": "Essa é a palavra que o versículo usa.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Gênesis 28:3"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Gênesis 28:1 a Gênesis 28:15.",
-      "verseRef": "Gênesis 28:1",
-      "passageA": {
-        "ref": "Gênesis 28:1"
-      },
-      "passageB": {
-        "ref": "Gênesis 28:15"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Eu estou contigo"
-        },
-        {
-          "id": "b",
-          "text": "Contradição sem ponte"
-        },
-        {
-          "id": "c",
-          "text": "Tema de guerra só"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Isaque",
-      "feedbackCorrect": "Os textos se encontram nesse tema.",
-      "feedbackWrong": {
-        "b": "Há ponte temática entre os textos.",
-        "c": "A ponte não é só guerra."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a um cruzamento bíblico.",
-      "evidence": [
-        "Gênesis 28:1",
-        "Gênesis 28:15"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "O texto permite concluir que Deus está ausente e indiferente nesta cena.",
-      "verseRef": "Gênesis 28:9",
-      "correctOptionId": "false",
-      "evidenceSpan": "Esaú",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Gênesis 28:9 afirma.",
-      "evidence": [
-        "Gênesis 28:9"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Gênesis 28:5, toque o trecho que sustenta a leitura do texto.",
-      "verseRef": "Gênesis 28:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "despediu"
-        },
-        {
-          "id": "b",
-          "text": "Isaque"
-        },
-        {
-          "id": "c",
-          "text": "Jacó"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "despediu",
-      "feedbackCorrect": "O versículo destaca essa expressão no texto.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Gênesis 28:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Segundo Gênesis 28:5, o que o texto apresenta com clareza.",
-      "verseRef": "Gênesis 28:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "A leitura firme segue o que o texto afirma"
-        },
-        {
-          "id": "b",
-          "text": "Deus some e o acaso governa a cena"
-        },
-        {
-          "id": "c",
-          "text": "O texto anula toda promessa anterior"
-        },
-        {
-          "id": "d",
-          "text": "Qualquer leitura vale igualmente"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Assim",
-      "feedbackCorrect": "Essa opção resume o que o versículo sustenta.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "Releia o versículo, o relato diz outra coisa.",
-        "d": "Essa opção não encontra apoio no texto."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Gênesis 28:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência mostra a lógica do texto.",
-      "verseRef": "Gênesis 28:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "A cena apresenta a situação dos personagens"
-        },
-        {
-          "id": "b",
-          "text": "Deus ou o personagem age no relato"
-        },
-        {
-          "id": "c",
-          "text": "O relato chega ao desfecho do trecho"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Isaque",
-      "feedbackCorrect": "A lógica vai da situação ao desfecho.",
-      "feedbackWrong": {
-        "default": "Comece pela situação e avance ao fim."
-      },
-      "hint": "Da situação ao desfecho.",
-      "learningObjective": "Ver o encadeamento do texto.",
-      "evidence": [
-        "Gênesis 28:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Gênesis 28:5, complete a palavra que o texto usa com peso.",
-      "verseRef": "Gênesis 28:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "Jacó"
-        },
-        {
-          "id": "b",
-          "text": "Isaque"
-        },
-        {
-          "id": "c",
-          "text": "chamou"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Jacó",
-      "feedbackCorrect": "Essa é a palavra que o versículo usa.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Gênesis 28:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Gênesis 28:1 a Gênesis 26:3.",
-      "verseRef": "Gênesis 28:1",
-      "passageA": {
-        "ref": "Gênesis 28:1"
-      },
-      "passageB": {
-        "ref": "Gênesis 26:3"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Promessa a Isaque"
-        },
-        {
-          "id": "b",
-          "text": "Contradição sem ponte"
-        },
-        {
-          "id": "c",
-          "text": "Tema de guerra só"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Isaque",
-      "feedbackCorrect": "Os textos se encontram nesse tema.",
-      "feedbackWrong": {
-        "b": "Há ponte temática entre os textos.",
-        "c": "A ponte não é só guerra."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a um cruzamento bíblico.",
-      "evidence": [
-        "Gênesis 28:1",
-        "Gênesis 26:3"
-      ]
+     "id": "c",
+     "text": "Ismael"
     }
-  ]
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "tomou por esposa Mahalate",
+   "feedbackCorrect": "Mahalate é filha de Ismael.",
+   "feedbackWrong": {
+    "a": "Nebaiote é irmão dela.",
+    "c": "Ismael é o pai."
+   },
+   "hint": "Procure o nome feminino.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (28:9).",
+   "evidence": [
+    "Gênesis 28:9"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Gênesis 28:5, para a casa de quem Jacó partiu?",
+   "verseRef": "Gênesis 28:5",
+   "options": [
+    {
+     "id": "a",
+     "text": "De Ismael, filho de Abraão"
+    },
+    {
+     "id": "b",
+     "text": "De Abimeleque, rei de Gerar"
+    },
+    {
+     "id": "c",
+     "text": "De Efrom, filho de Zoar"
+    },
+    {
+     "id": "d",
+     "text": "De Labão, irmão de Rebeca"
+    }
+   ],
+   "correctOptionId": "d",
+   "evidenceSpan": "à casa de Labão, filho de Betuel",
+   "feedbackCorrect": "Jacó vai para a casa do tio.",
+   "feedbackWrong": {
+    "a": "Esaú é quem vai a Ismael.",
+    "b": "Abimeleque é de outra cena.",
+    "c": "Efrom vendeu o campo."
+   },
+   "hint": "Veja o nome do tio de Jacó.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (28:5).",
+   "evidence": [
+    "Gênesis 28:5"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Gênesis 28:3 na ordem do texto.",
+   "verseRef": "Gênesis 28:3",
+   "options": [
+    {
+     "id": "a",
+     "text": "te faça fecundo e te multiplique"
+    },
+    {
+     "id": "b",
+     "text": "Deus Todo-Poderoso te abençoe"
+    },
+    {
+     "id": "c",
+     "text": "para que venhas a ser uma multidão de povos"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "a",
+    "c"
+   ],
+   "evidenceSpan": "Deus Todo-Poderoso te abençoe",
+   "feedbackCorrect": "Bênção, fecundidade, multidão.",
+   "feedbackWrong": {
+    "default": "A multidão de povos é o fim."
+   },
+   "hint": "Comece pelo nome de Deus.",
+   "learningObjective": "Reconhecer a sequência do texto (28:3).",
+   "evidence": [
+    "Gênesis 28:3"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Gênesis 28:2, para que região Isaque manda Jacó ir?",
+   "verseRef": "Gênesis 28:2",
+   "options": [
+    {
+     "id": "a",
+     "text": "Gerar"
+    },
+    {
+     "id": "b",
+     "text": "Padã-Arã"
+    },
+    {
+     "id": "c",
+     "text": "Hebrom"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "vai a Padã-Arã",
+   "feedbackCorrect": "Padã-Arã é a terra da família de Rebeca.",
+   "feedbackWrong": {
+    "a": "Gerar é a cidade de Abimeleque.",
+    "c": "Hebrom é onde Sara foi sepultada."
+   },
+   "hint": "Pense na terra onde morava Betuel.",
+   "learningObjective": "Lembrar a palavra exata do versículo (28:2).",
+   "evidence": [
+    "Gênesis 28:2"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Gênesis 28:1 mostra?",
+   "verseRef": "Gênesis 28:1",
+   "passageA": {
+    "ref": "Gênesis 28:1"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "Esaú tinha se casado com mulheres de Canaã, e isso trouxe amargura a Isaque e Rebeca."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Isaque manda Jacó casar em Canaã"
+    },
+    {
+     "id": "b",
+     "text": "Isaque deixa Jacó escolher sem regra"
+    },
+    {
+     "id": "c",
+     "text": "Isaque proíbe Jacó de casar com cananeias"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "Não tomarás mulher dentre as filhas de Canaã",
+   "feedbackCorrect": "A dor com Esaú leva Isaque a dar ordem clara.",
+   "feedbackWrong": {
+    "a": "Ele proíbe.",
+    "b": "Há uma ordem."
+   },
+   "hint": "Veja a ordem de Isaque.",
+   "learningObjective": "Ligar o versículo ao seu contexto (28:1).",
+   "evidence": [
+    "Gênesis 28:1"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Gênesis 28:4, a bênção é dada para que Jacó possua a terra de suas peregrinações.",
+   "verseRef": "Gênesis 28:4",
+   "correctOptionId": "true",
+   "evidenceSpan": "para que possuas a terra de tuas peregrinações",
+   "feedbackCorrect": "A bênção tem um alvo: a terra prometida.",
+   "feedbackWrong": {
+    "false": "O \"para que\" mostra o alvo."
+   },
+   "hint": "Veja o propósito da bênção.",
+   "learningObjective": "Julgar uma afirmação pelo texto (28:4).",
+   "evidence": [
+    "Gênesis 28:4"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Gênesis 28:5, toque a palavra que liga a bênção à partida.",
+   "verseRef": "Gênesis 28:5",
+   "options": [
+    {
+     "id": "a",
+     "text": "arameu"
+    },
+    {
+     "id": "b",
+     "text": "Assim"
+    },
+    {
+     "id": "c",
+     "text": "irmão"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "Assim, Isaque despediu Jacó",
+   "feedbackCorrect": "\"Assim\" conclui a bênção com a despedida.",
+   "feedbackWrong": {
+    "a": "\"Arameu\" descreve Labão.",
+    "c": "\"Irmão\" diz o parentesco."
+   },
+   "hint": "Pense em como o verso começa a contar a partida.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (28:5).",
+   "evidence": [
+    "Gênesis 28:5"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Em Gênesis 28:6–7, o que Esaú percebe?",
+   "verseRef": "Gênesis 28:6–7",
+   "options": [
+    {
+     "id": "a",
+     "text": "Que Jacó fugiu sem a bênção do pai"
+    },
+    {
+     "id": "b",
+     "text": "Que Isaque mudou de ideia sobre Jacó"
+    },
+    {
+     "id": "c",
+     "text": "Que Rebeca mandou Jacó para Canaã"
+    },
+    {
+     "id": "d",
+     "text": "Que Jacó foi abençoado e obedeceu aos pais"
+    }
+   ],
+   "correctOptionId": "d",
+   "evidenceSpan": "Jacó obedecera a seu pai e a sua mãe",
+   "feedbackCorrect": "Esaú vê a bênção e a obediência de Jacó.",
+   "feedbackWrong": {
+    "a": "Jacó foi abençoado.",
+    "b": "Isaque confirmou a bênção.",
+    "c": "Jacó foi para Padã-Arã."
+   },
+   "hint": "Veja o que Esaú viu.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (28:6–7).",
+   "evidence": [
+    "Gênesis 28:6–7"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Gênesis 28:8–9?",
+   "verseRef": "Gênesis 28:8–9",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ele toma mais uma esposa"
+    },
+    {
+     "id": "b",
+     "text": "Esaú percebe o desgosto do pai"
+    },
+    {
+     "id": "c",
+     "text": "Ele vai à casa de Ismael"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "c",
+    "a"
+   ],
+   "evidenceSpan": "tomou por esposa Mahalate",
+   "feedbackCorrect": "Perceber, ir, casar.",
+   "feedbackWrong": {
+    "default": "O casamento vem por último."
+   },
+   "hint": "Pense no que motivou Esaú.",
+   "learningObjective": "Reconhecer a sequência do texto (28:8–9).",
+   "evidence": [
+    "Gênesis 28:8–9"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Gênesis 28:7, a quem Jacó obedeceu?",
+   "verseRef": "Gênesis 28:7",
+   "options": [
+    {
+     "id": "a",
+     "text": "irmão"
+    },
+    {
+     "id": "b",
+     "text": "pai"
+    },
+    {
+     "id": "c",
+     "text": "tio"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "Jacó obedecera a seu pai e a sua mãe",
+   "feedbackCorrect": "Jacó obedece aos pais.",
+   "feedbackWrong": {
+    "a": "Esaú é o irmão.",
+    "c": "Labão é o tio."
+   },
+   "hint": "Pense em quem deu a ordem.",
+   "learningObjective": "Lembrar a palavra exata do versículo (28:7).",
+   "evidence": [
+    "Gênesis 28:7"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Gênesis 28:3 a Gênesis 35:11?",
+   "verseRef": "Gênesis 28:3",
+   "passageA": {
+    "ref": "Gênesis 28:3",
+    "text": "te faça fecundo e te multiplique"
+   },
+   "passageB": {
+    "ref": "Gênesis 35:11"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Deus confirma a fecundidade"
+    },
+    {
+     "id": "b",
+     "text": "Deus muda a promessa"
+    },
+    {
+     "id": "c",
+     "text": "Deus esquece Jacó"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "te faça fecundo e te multiplique",
+   "feedbackCorrect": "Mais tarde Deus mesmo repete a Jacó: sê fecundo e multiplica-te.",
+   "feedbackWrong": {
+    "b": "É a mesma promessa.",
+    "c": "Deus confirma."
+   },
+   "hint": "Veja o que Deus diz a Jacó em Betel.",
+   "learningObjective": "Ligar o versículo ao seu contexto (28:3).",
+   "evidence": [
+    "Gênesis 28:3",
+    "Gênesis 35:11"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Gênesis 28:4, a bênção de Jacó é só de riqueza, sem ligação com Abraão.",
+   "verseRef": "Gênesis 28:4",
+   "correctOptionId": "false",
+   "evidenceSpan": "te conceda a bênção de Abraão",
+   "feedbackCorrect": "É a bênção de Abraão: descendência e terra.",
+   "feedbackWrong": {
+    "true": "O texto fala da bênção de Abraão."
+   },
+   "hint": "Veja de quem é a bênção.",
+   "learningObjective": "Julgar uma afirmação pelo texto (28:4).",
+   "evidence": [
+    "Gênesis 28:4"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Gênesis 28:4, toque o trecho que liga Jacó à promessa antiga.",
+   "verseRef": "Gênesis 28:4",
+   "options": [
+    {
+     "id": "a",
+     "text": "tua descendência"
+    },
+    {
+     "id": "b",
+     "text": "contigo"
+    },
+    {
+     "id": "c",
+     "text": "bênção de Abraão"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "te conceda a bênção de Abraão",
+   "feedbackCorrect": "A promessa passa de Abraão para Jacó.",
+   "feedbackWrong": {
+    "a": "\"Tua descendência\" é quem recebe junto.",
+    "b": "\"Contigo\" diz companhia."
+   },
+   "hint": "Procure o nome do avô.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (28:4).",
+   "evidence": [
+    "Gênesis 28:4"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura Gênesis 28:3–4 sustenta?",
+   "verseRef": "Gênesis 28:3–4",
+   "options": [
+    {
+     "id": "a",
+     "text": "Isaque é enganado de novo por Jacó"
+    },
+    {
+     "id": "b",
+     "text": "Isaque abençoa Esaú no lugar de Jacó"
+    },
+    {
+     "id": "c",
+     "text": "Isaque nega a Jacó a terra prometida"
+    },
+    {
+     "id": "d",
+     "text": "Isaque agora abençoa Jacó sabendo quem ele é"
+    }
+   ],
+   "correctOptionId": "d",
+   "evidenceSpan": "te conceda a bênção de Abraão",
+   "feedbackCorrect": "A bênção é confirmada de forma aberta.",
+   "feedbackWrong": {
+    "a": "Aqui não há engano.",
+    "b": "O texto fala de Jacó.",
+    "c": "A terra é incluída."
+   },
+   "hint": "Pense se há engano nesta cena.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (28:3–4).",
+   "evidence": [
+    "Gênesis 28:3–4"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Siga o encadeamento de Gênesis 28:3–4.",
+   "verseRef": "Gênesis 28:3–4",
+   "options": [
+    {
+     "id": "a",
+     "text": "Jacó recebe a terra dada a Abraão"
+    },
+    {
+     "id": "b",
+     "text": "Jacó vira multidão de povos"
+    },
+    {
+     "id": "c",
+     "text": "Deus faz Jacó fecundo"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "b",
+    "a"
+   ],
+   "evidenceSpan": "a qual foi dada por Deus a Abraão",
+   "feedbackCorrect": "Fecundidade, povo, terra.",
+   "feedbackWrong": {
+    "default": "A terra fecha a bênção."
+   },
+   "hint": "Pense no que fecha a bênção.",
+   "learningObjective": "Reconhecer a sequência do texto (28:3–4).",
+   "evidence": [
+    "Gênesis 28:3–4"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Gênesis 28:4, que terra Jacó possuiria?",
+   "verseRef": "Gênesis 28:4",
+   "options": [
+    {
+     "id": "a",
+     "text": "peregrinações"
+    },
+    {
+     "id": "b",
+     "text": "conquistas"
+    },
+    {
+     "id": "c",
+     "text": "riquezas"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "a terra de tuas peregrinações",
+   "feedbackCorrect": "A terra onde ele andou como estrangeiro será dele.",
+   "feedbackWrong": {
+    "b": "Não é terra de conquistas no texto.",
+    "c": "Não fala de riquezas."
+   },
+   "hint": "Veja de quem é a bênção passada a Jacó: de Abraão.",
+   "learningObjective": "Lembrar a palavra exata do versículo (28:4).",
+   "evidence": [
+    "Gênesis 28:4"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Gênesis 28:4 a Hebreus 11:20?",
+   "verseRef": "Gênesis 28:4",
+   "passageA": {
+    "ref": "Gênesis 28:4",
+    "text": "te conceda a bênção de Abraão"
+   },
+   "passageB": {
+    "ref": "Hebreus 11:20"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Isaque abençoa por medo"
+    },
+    {
+     "id": "b",
+     "text": "Esaú recebe tudo"
+    },
+    {
+     "id": "c",
+     "text": "Isaque abençoa pela fé"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "te conceda a bênção de Abraão",
+   "feedbackCorrect": "Hebreus diz que pela fé Isaque abençoou Jacó e Esaú quanto ao futuro.",
+   "feedbackWrong": {
+    "a": "Hebreus fala de fé.",
+    "b": "Hebreus cita os dois."
+   },
+   "hint": "Veja o que Hebreus diz de Isaque.",
+   "learningObjective": "Ligar o versículo ao seu contexto (28:4).",
+   "evidence": [
+    "Gênesis 28:4",
+    "Hebreus 11:20"
+   ]
+  }
+ ]
 }

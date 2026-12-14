@@ -9,6 +9,10 @@
  *   node admin/scripts/v3_manual.mjs pedidos --trail rute --completo
  *       → o mesmo, mas cada pedido já leva instruções, especificação e exemplo:
  *         cola numa conversa comum, sem Projeto nem arquivos no ChatGPT
+ *   node admin/scripts/v3_manual.mjs pedidos --trail genesis-cap --completo --refazer
+ *       → v3/<trilha>/manual/refazer/<nn>-<cena>.txt: só as cenas prontas que têm
+ *         perguntas de molde (_v3_junk.mjs); a resposta velha delas vai para
+ *         manual/respostas-molde/, e a nova entra em manual/respostas/ como sempre
  *   node admin/scripts/v3_manual.mjs conferir --trail rute
  *       → lê v3/rute/manual/respostas/<cena>.json, completa, valida;
  *         válidas vão para cenas/, as outras ganham manual/correcoes/<cena>.txt
@@ -27,7 +31,7 @@
  *         v3_translate.mjs --apply)
  */
 import { createHash } from 'crypto';
-import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'fs';
+import { existsSync, mkdirSync, readdirSync, readFileSync, renameSync, rmSync, writeFileSync } from 'fs';
 import { join } from 'path';
 import { parseJsonReply } from './_llm.mjs';
 import { hydrateCena, scopeErrors } from './_v3_hydrate.mjs';
@@ -35,6 +39,7 @@ import { FORMAT_RULES, ROLE, exampleJson, fixPromptInChat, specText, userPrompt 
 import { ADMIN_DIR, argValue, readJson, trailDir } from './_v3_paths.mjs';
 import { batchesOf, buildRequest, checkReply, pendingItems, saveTrail, storeTranslation, systemBoth } from './v3_translate.mjs';
 import { buildInputs } from './v3_inputs.mjs';
+import { junkErrors, qualityErrors } from './_v3_junk.mjs';
 import { validateCenaData } from './validate_pilot_v3.mjs';
 import { verseCount } from './_jfaal_core.mjs';
 
@@ -115,6 +120,10 @@ LIMITES QUE O VALIDADOR COBRA (os erros mais comuns; confira antes de responder)
 - Completar: opções com 1 palavra (2 só se for nome composto; nunca 3).
 - feedbackCorrect até 110 caracteres; cada feedbackWrong até 120; hint até 90, sem entregar a resposta.
 - verseRef de cada pergunta: um capítulo, até 2 versos (ex.: "Marcos 2:10–11"; nunca "Marcos 2:5–12").
+- Nada de pergunta de molde que serve para qualquer versículo ("toque quem ou o quê o versículo destaca", "o que o texto apresenta com clareza", "complete a palavra que o texto usa com peso"): diga o que procurar, com o conteúdo desta cena.
+- Nada de opção feita de palavras do versículo sem os conectivos ("Há farás terá trezentos côvados no relato"): opção de Escolha é frase com sentido.
+- Distratores plausíveis sobre este trecho (um detalhe trocado, uma pessoa trocada), nunca genéricos ("Nada acontece neste versículo", "Ausência completa do Senhor").
+- study: glosas e fatos próprios da cena, em frase completa.
 
 ===== ESPECIFICAÇÃO =====
 ${specText().trim()}
@@ -126,22 +135,45 @@ ${example}
 `;
 }
 
-function pedidos(trail, { completo = false } = {}) {
+/** Cena pronta em cenas/ que o filtro de molde barra. */
+function isJunkCena(dir, slug) {
+  const f = join(dir, 'cenas', `${slug}.json`);
+  return existsSync(f) && junkErrors(readJson(f, {})).length > 0;
+}
+
+function pedidos(trail, { completo = false, refazer = false } = {}) {
   const dir = trailDir(trail);
-  const out = join(dir, 'manual', 'pedidos');
+  const out = join(dir, 'manual', refazer ? 'refazer' : 'pedidos');
   mkdirSync(out, { recursive: true });
   mkdirSync(join(dir, 'manual', 'respostas'), { recursive: true });
+  // Pedidos de refazer velhos saem: a pasta mostra só o que ainda falta.
+  if (refazer) for (const f of readdirSync(out)) if (f.endsWith('.txt')) rmSync(join(out, f));
   const packets = packetsFor(trail, dir);
   let skipped = 0;
+  let parked = 0;
   packets.forEach((p, i) => {
-    if (existsSync(join(dir, 'cenas', `${p.mission.slug}.json`))) {
+    const slug = p.mission.slug;
+    if (refazer) {
+      if (!isJunkCena(dir, slug)) {
+        skipped++;
+        return;
+      }
+      // A resposta velha (de molde) sai do caminho do conferir.
+      const old = readdirSync(join(dir, 'manual', 'respostas')).filter((f) => slugOf(f) === slug);
+      for (const f of old) {
+        mkdirSync(join(dir, 'manual', 'respostas-molde'), { recursive: true });
+        renameSync(join(dir, 'manual', 'respostas', f), join(dir, 'manual', 'respostas-molde', f));
+        parked++;
+      }
+    } else if (existsSync(join(dir, 'cenas', `${slug}.json`))) {
       skipped++;
       return;
     }
     const head = completo ? standaloneHeader(p.mission.type) : '';
     writeFileSync(join(out, `${nn(i)}-${p.mission.slug}.txt`), `${head}${userPrompt(p, i)}\n`);
   });
-  console.log(`✓ ${packets.length - skipped} pedido(s) em ${out}${skipped ? ` (${skipped} cena(s) já prontas)` : ''}.`);
+  console.log(`✓ ${packets.length - skipped} pedido(s) em ${out}${skipped ? ` (${skipped} cena(s) ${refazer ? 'limpas' : 'já prontas'})` : ''}.`);
+  if (parked) console.log(`  ${parked} resposta(s) de molde movidas para manual/respostas-molde/`);
   console.log(`  Salve cada resposta em ${join(dir, 'manual', 'respostas')}/<cena>.json`);
 }
 
@@ -258,6 +290,7 @@ function conferir(trail) {
       cena = hydrateCena(raw, packet);
       result = validateCenaData(cena, slug, { trail: packet.trail.slug, boss: packet.mission.type === 'boss' });
       result.errors.push(...scopeErrors(cena, packet));
+      result.errors.push(...junkErrors(cena), ...qualityErrors(cena));
     } catch (e) {
       result = { errors: [`a resposta não é um JSON completo (${e.message}); peça a cena inteira de novo, só o JSON`], warnings: [] };
     }
@@ -273,8 +306,9 @@ function conferir(trail) {
     }
   }
   const missing = Object.keys(packets).filter((s) => !existsSync(join(dir, 'cenas', `${s}.json`)) && !bad.includes(s));
-  console.log(`\n${ok} cena(s) válidas agora · ${bad.length} para corrigir · ${missing.length} sem resposta ainda.`);
-  if (!bad.length && !missing.length) {
+  const junk = Object.keys(packets).filter((s) => !bad.includes(s) && isJunkCena(dir, s));
+  console.log(`\n${ok} cena(s) válidas agora · ${bad.length} para corrigir · ${missing.length} sem resposta ainda${junk.length ? ` · ${junk.length} de molde para refazer (pedidos --refazer)` : ''}.`);
+  if (!bad.length && !missing.length && !junk.length) {
     console.log(`Trilha completa. Próximo: shuffle_pilot_options.mjs, validate_pilot_v3.mjs --final e merge_pilot_v3.mjs com --trail ${trail}.`);
   }
 }
@@ -547,7 +581,8 @@ const needTrail = () => {
 };
 try {
   if (cmd === 'kit') kit();
-  else if (cmd === 'pedidos') pedidos(needTrail(), { completo: process.argv.includes('--completo') });
+  else if (cmd === 'pedidos')
+    pedidos(needTrail(), { completo: process.argv.includes('--completo'), refazer: process.argv.includes('--refazer') });
   else if (cmd === 'conferir') conferir(needTrail());
   else if (cmd === 'traducao') traducao(needTrail(), { completo: process.argv.includes('--completo') });
   else if (cmd === 'conferir-traducao') conferirTraducao(needTrail());

@@ -205,24 +205,24 @@
       "options": [
         {
           "id": "a",
-          "text": "ajuda"
-        },
-        {
-          "id": "b",
           "text": "pedra"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "envergonhado"
+        },
+        {
+          "id": "c",
+          "text": "ajuda"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "firmei o meu rosto como uma pedra",
       "feedbackCorrect": "Com a ajuda de Deus, o rosto fica firme como pedra.",
       "feedbackWrong": {
-        "a": "Cabelos aparecem na afronta de 50:6, não na firmeza.",
-        "c": "Escárnios são o que ele enfrenta, não o com que firma."
+        "b": "Escárnios são o que ele enfrenta, não o com que firma.",
+        "c": "Cabelos aparecem na afronta de 50:6, não na firmeza."
       },
       "hint": "Leia a comparação no meio do versículo.",
       "learningObjective": "Identificar a imagem da firmeza do Servo.",
@@ -245,29 +245,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Recusou ouvir o Senhor"
+          "text": "Deu as costas aos que feriam e não fugiu"
         },
         {
           "id": "b",
-          "text": "Ofereceu as costas e não escondeu o rosto"
+          "text": "Recusou ouvir a voz do Senhor Deus"
         },
         {
           "id": "c",
-          "text": "Pediu que a traça o consumisse"
+          "text": "Escondeu o rosto e fugiu dos agressores"
         },
         {
           "id": "d",
-          "text": "Escondeu o rosto e fugiu"
+          "text": "Pediu que a traça o consumisse logo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Ofereci as costas àqueles que me ferem",
       "feedbackCorrect": "Ele enfrenta a afronta sem retração nem rosto escondido.",
       "feedbackWrong": {
-        "a": "Em 50:5 ele afirma que não foi rebelde.",
-        "c": "A traça consome os acusadores em 50:9, não o Servo.",
-        "d": "O texto diz que não escondeu o rosto das afrontas."
+        "b": "Em 50:5 ele afirma que não foi rebelde.",
+        "c": "O texto diz que não escondeu o rosto das afrontas.",
+        "d": "A traça consome os acusadores em 50:9, não o Servo."
       },
       "hint": "Leia a primeira ação do versículo.",
       "learningObjective": "Observar a resposta do Servo à afronta.",
@@ -313,7 +313,7 @@
       "feedbackWrong": {
         "default": "Comece pela ajuda de Deus; a pedra fecha."
       },
-      "hint": "O versículo começa com \"Porque\".",
+      "hint": "Primeiro a ajuda de Deus, depois a falta de vergonha, e o rosto firme.",
       "learningObjective": "Reconhecer a sequência de Isaías 50:7.",
       "evidence": [
         "Isaías 50:7"
@@ -335,24 +335,24 @@
       "options": [
         {
           "id": "a",
-          "text": "escárnio"
+          "text": "justifica"
         },
         {
           "id": "b",
-          "text": "traça"
+          "text": "escárnio"
         },
         {
           "id": "c",
-          "text": "justifica"
+          "text": "traça"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Perto está aquele que me justifica",
       "feedbackCorrect": "O Justificador está perto; a acusação perde força.",
       "feedbackWrong": {
-        "a": "Escárnio é o que ele enfrenta, não quem está perto.",
-        "b": "A traça consome os adversários, não quem está perto."
+        "b": "Escárnio é o que ele enfrenta, não quem está perto.",
+        "c": "A traça consome os adversários, não quem está perto."
       },
       "hint": "Leia a primeira frase do versículo 8.",
       "learningObjective": "Lembrar quem está perto do Servo.",
@@ -387,20 +387,20 @@
         },
         {
           "id": "b",
-          "text": "Ouvido despertado para servir"
+          "text": "Língua muda sem propósito"
         },
         {
           "id": "c",
-          "text": "Língua muda sem propósito"
+          "text": "Ouvido despertado para servir"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "desperta meu ouvido para que eu ouça como os eruditos",
       "feedbackCorrect": "Manhã após manhã o ouvido é despertado para ouvir e falar.",
       "feedbackWrong": {
         "a": "O texto diz que o ouvido é despertado, não fechado.",
-        "c": "A língua existe para uma palavra boa ao cansado."
+        "b": "A língua existe para uma palavra boa ao cansado."
       },
       "hint": "Veja o que acontece todas as manhãs.",
       "learningObjective": "Ligar 50:4 ao serviço pela palavra.",
@@ -458,7 +458,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Porque"
+          "text": "humilhado"
         },
         {
           "id": "b",
@@ -466,16 +466,16 @@
         },
         {
           "id": "c",
-          "text": "humilhado"
+          "text": "Porque"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Porque o Senhor Deus me ajuda",
       "feedbackCorrect": "\"Porque\" aponta a causa: a ajuda do Senhor Deus.",
       "feedbackWrong": {
-        "b": "Isso é a imagem da firmeza, não a causa.",
-        "c": "Isso é o que ele sabe que não será, não a causa."
+        "a": "Isso é o que ele sabe que não será, não a causa.",
+        "b": "Isso é a imagem da firmeza, não a causa."
       },
       "hint": "Leia a primeira palavra do versículo.",
       "learningObjective": "Reconhecer o marcador de causa em 50:7.",
@@ -498,29 +498,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Os acusadores têm a última palavra"
+          "text": "O Servo fica sem qualquer defensor por perto"
         },
         {
           "id": "b",
-          "text": "A traça prova que Deus o condenou"
+          "text": "O Deus que justifica responde à acusação humana"
         },
         {
           "id": "c",
-          "text": "O Servo fica sem qualquer defensor"
+          "text": "Os acusadores ficam com a última palavra"
         },
         {
           "id": "d",
-          "text": "A justificação de Deus responde à acusação humana"
+          "text": "A traça prova que Deus condenou o Servo"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Eis que o Senhor Deus me ajuda; quem poderá me condenar?",
       "feedbackCorrect": "Quem justifica está perto; os acusadores se gastam como vestes.",
       "feedbackWrong": {
-        "a": "Ele desafia: quem poderá me acusar ou condenar?",
-        "b": "A traça consome os adversários, não o Servo.",
-        "c": "O Senhor Deus o ajuda e justifica."
+        "a": "O Senhor Deus o ajuda e justifica.",
+        "c": "Ele desafia: quem poderá me acusar ou condenar?",
+        "d": "A traça consome os adversários, não o Servo."
       },
       "hint": "Veja quem está perto e quem se desgasta.",
       "learningObjective": "Relacionar afronta e justificação divina.",
@@ -588,7 +588,7 @@
       "options": [
         {
           "id": "a",
-          "text": "erudito"
+          "text": "cansado"
         },
         {
           "id": "b",
@@ -596,7 +596,7 @@
         },
         {
           "id": "c",
-          "text": "cansado"
+          "text": "erudito"
         }
       ],
       "correctOptionId": "b",
@@ -604,10 +604,10 @@
       "evidenceSpan": "e eu não fui rebelde; não me retraí",
       "feedbackCorrect": "Ouvido aberto e vontade obediente: não foi rebelde.",
       "feedbackWrong": {
-        "a": "Erudito descreve a língua e o ouvido recebidos.",
-        "c": "Cansado é a quem ele fala, não o que ele nega ser."
+        "a": "Cansado é a quem ele fala, não o que ele nega ser.",
+        "c": "Erudito descreve a língua e o ouvido recebidos."
       },
-      "hint": "Leia o que vem depois de \"e eu não fui\".",
+      "hint": "Com ouvidos abertos por Deus, o Servo não resistiu nem recuou.",
       "learningObjective": "Compreender a obediência do Servo.",
       "evidence": [
         "Isaías 50:5"
@@ -640,20 +640,20 @@
         },
         {
           "id": "b",
-          "text": "Condenação certa do Justo"
+          "text": "Quem acusará se Deus justifica?"
         },
         {
           "id": "c",
-          "text": "Quem acusará se Deus justifica?"
+          "text": "Condenação certa do Justo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "quem poderá me condenar?",
       "feedbackCorrect": "Paulo ecoa a pergunta do Servo: Deus é quem justifica.",
       "feedbackWrong": {
         "a": "Nos dois textos, a justificação divina confronta a acusação.",
-        "b": "A pergunta retórica aponta para a impossibilidade de condenar."
+        "c": "A pergunta retórica aponta para a impossibilidade de condenar."
       },
       "hint": "Compare as perguntas sobre acusar e condenar.",
       "learningObjective": "Relacionar a justificação em Isaías e em Romanos.",
@@ -712,11 +712,11 @@
       "options": [
         {
           "id": "a",
-          "text": "manhãs"
+          "text": "eruditos"
         },
         {
           "id": "b",
-          "text": "eruditos"
+          "text": "manhãs"
         },
         {
           "id": "c",
@@ -728,8 +728,8 @@
       "evidenceSpan": "falar uma palavra boa ao cansado",
       "feedbackCorrect": "A formação erudita serve ao cansado, não ao aplauso.",
       "feedbackWrong": {
-        "a": "Isso marca o ritmo do despertar, não o destinatário.",
-        "b": "Isso descreve o tipo de língua, não a quem se fala."
+        "a": "Isso descreve o tipo de língua, não a quem se fala.",
+        "b": "Isso marca o ritmo do despertar, não o destinatário."
       },
       "hint": "Procure o fim da finalidade \"para que\".",
       "learningObjective": "Sustentar o destinatário da palavra do Servo.",
@@ -752,19 +752,19 @@
       "options": [
         {
           "id": "a",
-          "text": "Depende só da própria língua, sem Deus"
+          "text": "Depende só da própria língua, sem precisar de Deus"
         },
         {
           "id": "b",
-          "text": "Aceita a condenação dos acusadores"
+          "text": "Aceita a condenação que os acusadores lhe dão"
         },
         {
           "id": "c",
-          "text": "Foge da afronta para preservar a honra"
+          "text": "Foge da afronta para preservar a própria honra"
         },
         {
           "id": "d",
-          "text": "Ouve a Deus, sofre e fica seguro na justificação divina"
+          "text": "Ele ouve a Deus, sofre e confia no Deus que justifica"
         }
       ],
       "correctOptionId": "d",
@@ -844,23 +844,23 @@
       "options": [
         {
           "id": "a",
-          "text": "ajuda"
+          "text": "esconde"
         },
         {
           "id": "b",
-          "text": "esconde"
+          "text": "ajuda"
         },
         {
           "id": "c",
           "text": "condena"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Porque o Senhor Deus me ajuda",
       "feedbackCorrect": "Ajuda: a causa da firmeza e da ausência de vergonha.",
       "feedbackWrong": {
-        "b": "Ele não esconde o rosto; enfrenta a afronta.",
+        "a": "Ele não esconde o rosto; enfrenta a afronta.",
         "c": "Quem condena é desafiado; Deus ajuda."
       },
       "hint": "Leia o verbo depois de \"Senhor Deus me\".",
@@ -892,24 +892,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Ameaçar os ofensores"
+          "text": "Sofrer sem revidar"
         },
         {
           "id": "b",
-          "text": "Esconder o rosto da afronta"
+          "text": "Ameaçar os ofensores"
         },
         {
           "id": "c",
-          "text": "Sofrer sem revidar"
+          "text": "Esconder o rosto da afronta"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "não escondi o meu rosto das afrontas e dos escárnios",
       "feedbackCorrect": "Pedro descreve o mesmo caminho: afronta sem retaliação.",
       "feedbackWrong": {
-        "a": "Pedro diz que, ao sofrer, Cristo não fazia ameaças.",
-        "b": "Isaías diz que o Servo não escondeu o rosto."
+        "b": "Pedro diz que, ao sofrer, Cristo não fazia ameaças.",
+        "c": "Isaías diz que o Servo não escondeu o rosto."
       },
       "hint": "Compare a reação à afronta nos dois textos.",
       "learningObjective": "Ligar o Servo de Isaías ao exemplo em Pedro.",

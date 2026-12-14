@@ -1,714 +1,701 @@
 {
-  "study": {
-    "passageRef": "Gênesis 23:1–6",
-    "passages": [
-      {
-        "ref": "Gênesis 23:1–6"
-      },
-      {
-        "ref": "Gênesis 23:7–8"
-      }
-    ],
-    "context": "Sara morre em Quiriate-Arba; Abraão chora e pede um lugar para sepultá-la.",
-    "keyword": "senhor",
-    "keywordGloss": "Palavra que carrega o sentido desta cena.",
-    "focusQuestion": "O que este trecho pede de você diante de Deus?",
-    "reflectionPrompts": [
-      "O túmulo de Sara",
-      "Confiança",
-      "Obediência"
-    ],
-    "facts": [
-      {
-        "text": "Vida sara durou cento vinte sete.",
-        "evidenceRef": "Gênesis 23:1",
-        "evidenceSpan": "A vida de Sara durou cento e vinte"
-      },
-      {
-        "text": "Sara morreu quiriate-arba hebrom terra canaã.",
-        "evidenceRef": "Gênesis 23:2",
-        "evidenceSpan": "Abraão foi lamentar Sara e chorar por ela"
-      },
-      {
-        "text": "Abraão levantou-se presença morta falou filhos.",
-        "evidenceRef": "Gênesis 23:3",
-        "evidenceSpan": "levantou-se da presença de sua morta e falou"
-      },
-      {
-        "text": "Sou estrangeiro residente vocês concedam-me espaço.",
-        "evidenceRef": "Gênesis 23:4",
-        "evidenceSpan": "para que eu possa sepultar a minha morta"
-      },
-      {
-        "text": "Filhos hete responderam abraão dizendo.",
-        "evidenceRef": "Gênesis 23:5",
-        "evidenceSpan": "Os filhos de Hete responderam a Abraão"
-      },
-      {
-        "text": "Ouça-nos senhor tu és príncipe deus.",
-        "evidenceRef": "Gênesis 23:6",
-        "evidenceSpan": "sepulta a tua morta na melhor de nossas"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "senhor",
-        "gloss": "Palavra que carrega o sentido desta cena."
-      },
-      {
-        "term": "Deus",
-        "gloss": "Palavra que carrega o sentido desta cena."
-      },
-      {
-        "term": "vida",
-        "gloss": "Termo literal do trecho desta cena."
-      }
-    ],
-    "structure": [
-      {
-        "label": "Vida sara durou cento vinte",
-        "evidenceRef": "Gênesis 23:1"
-      },
-      {
-        "label": "Sara morreu quiriate-arba hebrom terra",
-        "evidenceRef": "Gênesis 23:2"
-      },
-      {
-        "label": "Abraão levantou-se presença morta falou",
-        "evidenceRef": "Gênesis 23:3"
-      },
-      {
-        "label": "Sou estrangeiro residente vocês concedam-me",
-        "evidenceRef": "Gênesis 23:4"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "resultado",
-        "text": "O marcador \"Então\" liga o fluxo do relato neste versículo.",
-        "marker": "Então",
-        "evidenceRef": "Gênesis 23:3"
-      },
-      {
-        "kind": "resultado",
-        "text": "O marcador \"Então\" liga o fluxo do relato neste versículo.",
-        "marker": "Então",
-        "evidenceRef": "Gênesis 23:7"
-      },
-      {
-        "kind": "sequência",
-        "text": "O marcador \"Se\" liga o fluxo do relato neste versículo.",
-        "marker": "Se",
-        "evidenceRef": "Gênesis 23:8"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "Gênesis 22:8",
-        "bridge": "Deus proverá"
-      },
-      {
-        "ref": "Gênesis 26:3",
-        "bridge": "Promessa a Isaque"
-      },
-      {
-        "ref": "Gênesis 28:15",
-        "bridge": "Eu estou contigo"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "Deus está ausente e o texto só registra acaso humano.",
-        "why": "O relato nomeia a ação ou a palavra de Deus no trecho."
-      },
-      {
-        "text": "O trecho autoriza qualquer conduta sem juízo moral.",
-        "why": "As ações humanas são narradas com consequências claras."
-      },
-      {
-        "text": "A promessa de Deus falhou e o texto admite derrota final.",
-        "why": "A primeira terra que Abraão possui em Canaã é um túmulo comprado com lágrimas."
-      }
-    ],
-    "centralInsight": "A primeira terra que Abraão possui em Canaã é um túmulo comprado com lágrimas.",
-    "anchorQuestion": "O que Gênesis 23:1 destaca nesta cena?"
+ "study": {
+  "passageRef": "Gênesis 23:1–6",
+  "passages": [
+   {
+    "ref": "Gênesis 23:1–6"
+   },
+   {
+    "ref": "Gênesis 23:7–8"
+   }
+  ],
+  "context": "Abraão vivia em Canaã havia anos como peregrino. Deus tinha prometido a terra, mas ele ainda não possuía nenhum pedaço dela.",
+  "keyword": "Estrangeiro e residente",
+  "keywordGloss": "Abraão mora na terra prometida, mas ainda como quem não é dono.",
+  "focusQuestion": "Como a esperança em Deus muda o jeito como você enfrenta o luto?",
+  "reflectionPrompts": [
+   "A morte de Sara",
+   "O pedido de sepultura",
+   "O respeito dos hititas"
+  ],
+  "facts": [
+   {
+    "text": "Sara viveu cento e vinte e sete anos.",
+    "evidenceRef": "Gênesis 23:1",
+    "evidenceSpan": "cento e vinte e sete anos"
+   },
+   {
+    "text": "Sara morreu em Hebrom, na terra de Canaã.",
+    "evidenceRef": "Gênesis 23:2",
+    "evidenceSpan": "que é Hebrom, na terra de Canaã"
+   },
+   {
+    "text": "Abraão chorou por Sara.",
+    "evidenceRef": "Gênesis 23:2",
+    "evidenceSpan": "Abraão foi lamentar Sara e chorar por ela"
+   },
+   {
+    "text": "Abraão se chamou estrangeiro e residente.",
+    "evidenceRef": "Gênesis 23:4",
+    "evidenceSpan": "Sou estrangeiro e residente entre vocês"
+   },
+   {
+    "text": "Os hititas chamaram Abraão de príncipe de Deus.",
+    "evidenceRef": "Gênesis 23:6",
+    "evidenceSpan": "tu és príncipe de Deus entre nós"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "sepultura",
+    "gloss": "Lugar para enterrar os mortos."
+   },
+   {
+    "term": "filhos de Hete",
+    "gloss": "Os hititas, povo que vivia em Hebrom."
+   }
+  ],
+  "structure": [
+   {
+    "label": "A morte e o choro",
+    "evidenceRef": "Gênesis 23:1–2"
+   },
+   {
+    "label": "O pedido de um lugar",
+    "evidenceRef": "Gênesis 23:3–4"
+   },
+   {
+    "label": "A resposta generosa",
+    "evidenceRef": "Gênesis 23:5–6"
+   },
+   {
+    "label": "Abraão pede intercessão",
+    "evidenceRef": "Gênesis 23:7–8"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "propósito",
+    "text": "Abraão pede um espaço para sepultar a sua morta.",
+    "marker": "para que",
+    "evidenceRef": "Gênesis 23:4"
+   },
+   {
+    "kind": "sequência",
+    "text": "Depois de chorar, Abraão se levanta e fala aos hititas.",
+    "marker": "Então",
+    "evidenceRef": "Gênesis 23:3"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "Hebreus 11:13",
+    "bridge": "Estrangeiros e peregrinos na terra"
+   },
+   {
+    "ref": "Atos 7:5",
+    "bridge": "Nem um pé de terra"
+   },
+   {
+    "ref": "1 Tessalonicenses 4:13",
+    "bridge": "Tristeza com esperança"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "Abraão já era dono de muitas terras em Canaã.",
+    "why": "Ele se diz estrangeiro e pede um espaço (23:4)."
+   },
+   {
+    "text": "Abraão não chorou, por ser homem de fé.",
+    "why": "O texto diz que ele foi lamentar Sara e chorar por ela (23:2)."
+   },
+   {
+    "text": "Os hititas desprezavam Abraão.",
+    "why": "Eles o chamam de príncipe de Deus (23:6)."
+   }
+  ],
+  "centralInsight": "A primeira terra que Abraão possui em Canaã é um túmulo comprado com lágrimas.",
+  "anchorQuestion": "Por que Abraão precisou pedir um lugar para enterrar Sara?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Gênesis 23:1, Sara viveu cento e trinta anos.",
+   "verseRef": "Gênesis 23:1",
+   "correctOptionId": "false",
+   "evidenceSpan": "cento e vinte e sete anos",
+   "feedbackCorrect": "Sara viveu cento e vinte e sete anos.",
+   "feedbackWrong": {
+    "true": "O texto diz cento e vinte e sete."
+   },
+   "hint": "Releia o número de anos.",
+   "learningObjective": "Julgar uma afirmação pelo texto (23:1).",
+   "evidence": [
+    "Gênesis 23:1"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Gênesis 23:2, toque o outro nome de Quiriate-Arba.",
+   "verseRef": "Gênesis 23:2",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Segundo Gênesis 23:1, a vida de Sara durou cento e vinte.",
-      "verseRef": "Gênesis 23:1",
-      "correctOptionId": "true",
-      "evidenceSpan": "A vida de Sara durou cento e vinte",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Gênesis 23:1 afirma.",
-      "evidence": [
-        "Gênesis 23:1"
-      ]
+     "id": "a",
+     "text": "Canaã"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Gênesis 23:1, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Gênesis 23:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "vida"
-        },
-        {
-          "id": "b",
-          "text": "Sara"
-        },
-        {
-          "id": "c",
-          "text": "durou"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "vida",
-      "feedbackCorrect": "O versículo destaca essa expressão no texto.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Gênesis 23:1"
-      ]
+     "id": "b",
+     "text": "Hebrom"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Gênesis 23:3, o que o texto apresenta com clareza.",
-      "verseRef": "Gênesis 23:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "Há abraão levantou-se presença morta no relato"
-        },
-        {
-          "id": "b",
-          "text": "O relato omite qualquer personagem"
-        },
-        {
-          "id": "c",
-          "text": "Nada acontece neste versículo"
-        },
-        {
-          "id": "d",
-          "text": "O texto só lista números sem ação"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "Essa opção resume o que o versículo sustenta.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "Releia o versículo, o relato diz outra coisa.",
-        "d": "Essa opção não encontra apoio no texto."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Gênesis 23:3"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Gênesis 23:1 na ordem do texto.",
-      "verseRef": "Gênesis 23:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "A vida de Sara durou"
-        },
-        {
-          "id": "b",
-          "text": "cento e vinte e sete anos"
-        },
-        {
-          "id": "c",
-          "text": "esses foram os anos da vida de Sara"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "A vida de Sara durou",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Gênesis 23:1"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Gênesis 23:1, complete a palavra que o texto usa com peso.",
-      "verseRef": "Gênesis 23:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Sara"
-        },
-        {
-          "id": "b",
-          "text": "vida"
-        },
-        {
-          "id": "c",
-          "text": "durou"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Sara",
-      "feedbackCorrect": "Essa é a palavra que o versículo usa.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Gênesis 23:1"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Gênesis 23:1 comunica que se liga a este contexto.",
-      "verseRef": "Gênesis 23:1",
-      "passageA": {
-        "ref": "Gênesis 23:1"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Sara morre em Quiriate-Arba; Abraão chora e pede um lugar para sepultá-la."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Fato ligado ao relato"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda oração"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "A",
-      "feedbackCorrect": "O versículo conversa com o contexto da cena.",
-      "feedbackWrong": {
-        "b": "O texto chama à confiança, não à fuga.",
-        "c": "O texto fala de Deus, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Gênesis 23:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Gênesis 23:3, o texto trata as ideias como desconexas, sem qualquer ligação.",
-      "verseRef": "Gênesis 23:3",
-      "correctOptionId": "false",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Gênesis 23:3 afirma.",
-      "evidence": [
-        "Gênesis 23:3"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Gênesis 23:3, toque a palavra que marca a relação no texto.",
-      "verseRef": "Gênesis 23:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "Então"
-        },
-        {
-          "id": "b",
-          "text": "Abraão"
-        },
-        {
-          "id": "c",
-          "text": "levantou-se"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo destaca essa expressão no texto.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Gênesis 23:3"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Segundo Gênesis 23:4, o que o texto apresenta com clareza.",
-      "verseRef": "Gênesis 23:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "As partes do texto se ligam no fluxo do relato"
-        },
-        {
-          "id": "b",
-          "text": "As ideias ficam soltas sem relação"
-        },
-        {
-          "id": "c",
-          "text": "O texto só repete o mesmo ato"
-        },
-        {
-          "id": "d",
-          "text": "Não há avanço entre as falas"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Sou estrangeiro e residente",
-      "feedbackCorrect": "Essa opção resume o que o versículo sustenta.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "Releia o versículo, o relato diz outra coisa.",
-        "d": "Essa opção não encontra apoio no texto."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Gênesis 23:4"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Como avança o movimento desta cena.",
-      "verseRef": "Gênesis 23:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Vida sara durou cento vinte"
-        },
-        {
-          "id": "b",
-          "text": "Sara morreu quiriate-arba hebrom terra"
-        },
-        {
-          "id": "c",
-          "text": "Abraão levantou-se presença morta falou"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "A",
-      "feedbackCorrect": "Os movimentos seguem a ordem do texto.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do texto.",
-      "evidence": [
-        "Gênesis 23:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Gênesis 23:3, complete a palavra que o texto usa com peso.",
-      "verseRef": "Gênesis 23:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "Abraão"
-        },
-        {
-          "id": "b",
-          "text": "vida"
-        },
-        {
-          "id": "c",
-          "text": "Sara"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Abraão",
-      "feedbackCorrect": "Essa é a palavra que o versículo usa.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Gênesis 23:3"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Gênesis 23:1 a Gênesis 22:8.",
-      "verseRef": "Gênesis 23:1",
-      "passageA": {
-        "ref": "Gênesis 23:1"
-      },
-      "passageB": {
-        "ref": "Gênesis 22:8"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Deus proverá"
-        },
-        {
-          "id": "b",
-          "text": "Contradição sem ponte"
-        },
-        {
-          "id": "c",
-          "text": "Tema de guerra só"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "A",
-      "feedbackCorrect": "Os textos se encontram nesse tema.",
-      "feedbackWrong": {
-        "b": "Há ponte temática entre os textos.",
-        "c": "A ponte não é só guerra."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a um cruzamento bíblico.",
-      "evidence": [
-        "Gênesis 23:1",
-        "Gênesis 22:8"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "O texto permite concluir que Deus está ausente e indiferente nesta cena.",
-      "verseRef": "Gênesis 23:8",
-      "correctOptionId": "false",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Gênesis 23:8 afirma.",
-      "evidence": [
-        "Gênesis 23:8"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Gênesis 23:5, toque o trecho que sustenta a leitura do texto.",
-      "verseRef": "Gênesis 23:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "filhos"
-        },
-        {
-          "id": "b",
-          "text": "Hete"
-        },
-        {
-          "id": "c",
-          "text": "responderam"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "filhos",
-      "feedbackCorrect": "O versículo destaca essa expressão no texto.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Gênesis 23:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Segundo Gênesis 23:5, o que o texto apresenta com clareza.",
-      "verseRef": "Gênesis 23:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "A leitura firme segue o que o texto afirma"
-        },
-        {
-          "id": "b",
-          "text": "Deus some e o acaso governa a cena"
-        },
-        {
-          "id": "c",
-          "text": "O texto anula toda promessa anterior"
-        },
-        {
-          "id": "d",
-          "text": "Qualquer leitura vale igualmente"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Os filhos de Hete",
-      "feedbackCorrect": "Essa opção resume o que o versículo sustenta.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "Releia o versículo, o relato diz outra coisa.",
-        "d": "Essa opção não encontra apoio no texto."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Gênesis 23:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência mostra a lógica do texto.",
-      "verseRef": "Gênesis 23:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "A cena apresenta a situação dos personagens"
-        },
-        {
-          "id": "b",
-          "text": "Deus ou o personagem age no relato"
-        },
-        {
-          "id": "c",
-          "text": "O relato chega ao desfecho do trecho"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "A",
-      "feedbackCorrect": "A lógica vai da situação ao desfecho.",
-      "feedbackWrong": {
-        "default": "Comece pela situação e avance ao fim."
-      },
-      "hint": "Da situação ao desfecho.",
-      "learningObjective": "Ver o encadeamento do texto.",
-      "evidence": [
-        "Gênesis 23:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Gênesis 23:5, complete a palavra que o texto usa com peso.",
-      "verseRef": "Gênesis 23:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "Hete"
-        },
-        {
-          "id": "b",
-          "text": "vida"
-        },
-        {
-          "id": "c",
-          "text": "Sara"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Hete",
-      "feedbackCorrect": "Essa é a palavra que o versículo usa.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Gênesis 23:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Gênesis 23:1 a Gênesis 26:3.",
-      "verseRef": "Gênesis 23:1",
-      "passageA": {
-        "ref": "Gênesis 23:1"
-      },
-      "passageB": {
-        "ref": "Gênesis 26:3"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Promessa a Isaque"
-        },
-        {
-          "id": "b",
-          "text": "Contradição sem ponte"
-        },
-        {
-          "id": "c",
-          "text": "Tema de guerra só"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "A",
-      "feedbackCorrect": "Os textos se encontram nesse tema.",
-      "feedbackWrong": {
-        "b": "Há ponte temática entre os textos.",
-        "c": "A ponte não é só guerra."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a um cruzamento bíblico.",
-      "evidence": [
-        "Gênesis 23:1",
-        "Gênesis 26:3"
-      ]
+     "id": "c",
+     "text": "Sara"
     }
-  ]
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "que é Hebrom",
+   "feedbackCorrect": "Quiriate-Arba é Hebrom.",
+   "feedbackWrong": {
+    "a": "Canaã é a terra.",
+    "c": "Sara é a falecida."
+   },
+   "hint": "Procure o nome da cidade.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (23:2).",
+   "evidence": [
+    "Gênesis 23:2"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Gênesis 23:6, como os filhos de Hete chamaram Abraão?",
+   "verseRef": "Gênesis 23:6",
+   "options": [
+    {
+     "id": "a",
+     "text": "Príncipe de Deus entre eles"
+    },
+    {
+     "id": "b",
+     "text": "Estrangeiro sem direito a nada"
+    },
+    {
+     "id": "c",
+     "text": "Rei de toda a terra de Canaã"
+    },
+    {
+     "id": "d",
+     "text": "Servo dos filhos de Hete"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "tu és príncipe de Deus entre nós",
+   "feedbackCorrect": "Os hititas respeitam Abraão.",
+   "feedbackWrong": {
+    "b": "Abraão se diz estrangeiro, mas eles o honram.",
+    "c": "Não o chamam de rei.",
+    "d": "Abraão se inclina, mas não é chamado servo."
+   },
+   "hint": "Veja o título dado a Abraão.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (23:6).",
+   "evidence": [
+    "Gênesis 23:6"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Gênesis 23:4 na ordem do texto.",
+   "verseRef": "Gênesis 23:4",
+   "options": [
+    {
+     "id": "a",
+     "text": "Sou estrangeiro e residente entre vocês"
+    },
+    {
+     "id": "b",
+     "text": "para que eu possa sepultar a minha morta."
+    },
+    {
+     "id": "c",
+     "text": "concedam-me um espaço para sepultura"
+    }
+   ],
+   "correctOrder": [
+    "a",
+    "c",
+    "b"
+   ],
+   "evidenceSpan": "Sou estrangeiro e residente entre vocês",
+   "feedbackCorrect": "Quem ele é, o que pede, para quê.",
+   "feedbackWrong": {
+    "default": "O propósito fecha o verso."
+   },
+   "hint": "Comece por como Abraão se apresenta.",
+   "learningObjective": "Reconhecer a sequência do texto (23:4).",
+   "evidence": [
+    "Gênesis 23:4"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Gênesis 23:8, junto a quem Abraão pede que intercedam?",
+   "verseRef": "Gênesis 23:8",
+   "options": [
+    {
+     "id": "a",
+     "text": "Efron"
+    },
+    {
+     "id": "b",
+     "text": "Hete"
+    },
+    {
+     "id": "c",
+     "text": "Zoar"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "junto a Efron, filho de Zoar",
+   "feedbackCorrect": "Efron é o dono do lugar que Abraão quer.",
+   "feedbackWrong": {
+    "b": "Hete é o povo.",
+    "c": "Zoar é o pai de Efron."
+   },
+   "hint": "Pense no filho de Zoar.",
+   "learningObjective": "Lembrar a palavra exata do versículo (23:8).",
+   "evidence": [
+    "Gênesis 23:8"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Gênesis 23:4 mostra?",
+   "verseRef": "Gênesis 23:4",
+   "passageA": {
+    "ref": "Gênesis 23:4"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "Deus tinha prometido a Abraão toda a terra de Canaã, mas até então ele não possuía nada ali."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Abraão precisa pedir um espaço na terra prometida"
+    },
+    {
+     "id": "b",
+     "text": "Abraão já tinha um túmulo da família"
+    },
+    {
+     "id": "c",
+     "text": "Abraão leva Sara de volta para Ur"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "concedam-me um espaço para sepultura",
+   "feedbackCorrect": "A promessa ainda não estava cumprida.",
+   "feedbackWrong": {
+    "b": "Ele pede um espaço; não tinha.",
+    "c": "Ele quer sepultar ali."
+   },
+   "hint": "Veja o que Abraão pede.",
+   "learningObjective": "Ligar o versículo ao seu contexto (23:4).",
+   "evidence": [
+    "Gênesis 23:4"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Gênesis 23:4, Abraão pede um espaço para que possa sepultar a sua morta.",
+   "verseRef": "Gênesis 23:4",
+   "correctOptionId": "true",
+   "evidenceSpan": "para que eu possa sepultar a minha morta",
+   "feedbackCorrect": "O pedido tem um propósito claro: sepultar Sara.",
+   "feedbackWrong": {
+    "false": "O texto dá o propósito com \"para que\"."
+   },
+   "hint": "Veja o propósito do pedido.",
+   "learningObjective": "Julgar uma afirmação pelo texto (23:4).",
+   "evidence": [
+    "Gênesis 23:4"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Gênesis 23:3, toque a palavra que liga o luto à conversa com os hititas.",
+   "verseRef": "Gênesis 23:3",
+   "options": [
+    {
+     "id": "a",
+     "text": "presença"
+    },
+    {
+     "id": "b",
+     "text": "dizendo"
+    },
+    {
+     "id": "c",
+     "text": "Então"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "Então, Abraão levantou-se",
+   "feedbackCorrect": "\"Então\" marca a passagem do choro para a ação.",
+   "feedbackWrong": {
+    "a": "\"Presença\" diz de onde ele se levantou.",
+    "b": "\"Dizendo\" introduz a fala."
+   },
+   "hint": "Ache a palavra de sequência.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (23:3).",
+   "evidence": [
+    "Gênesis 23:3"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Em Gênesis 23:5–6, como os hititas respondem?",
+   "verseRef": "Gênesis 23:5–6",
+   "options": [
+    {
+     "id": "a",
+     "text": "Recusam a Abraão qualquer pedaço de terra"
+    },
+    {
+     "id": "b",
+     "text": "Exigem que Abraão saia logo da cidade deles"
+    },
+    {
+     "id": "c",
+     "text": "Pedem que Sara seja levada de volta a Ur"
+    },
+    {
+     "id": "d",
+     "text": "Oferecem a melhor sepultura sem impedir nada"
+    }
+   ],
+   "correctOptionId": "d",
+   "evidenceSpan": "sepulta a tua morta na melhor de nossas sepulturas",
+   "feedbackCorrect": "A resposta é generosa e honrosa.",
+   "feedbackWrong": {
+    "a": "Eles oferecem, não recusam.",
+    "b": "Não mandam sair.",
+    "c": "Não falam de Ur."
+   },
+   "hint": "Veja o que eles oferecem.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (23:5–6).",
+   "evidence": [
+    "Gênesis 23:5–6"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Gênesis 23:2–3?",
+   "verseRef": "Gênesis 23:2–3",
+   "options": [
+    {
+     "id": "a",
+     "text": "Abraão chora por ela"
+    },
+    {
+     "id": "b",
+     "text": "Ele se levanta para falar aos hititas"
+    },
+    {
+     "id": "c",
+     "text": "Sara morre em Hebrom"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "a",
+    "b"
+   ],
+   "evidenceSpan": "falou aos filhos de Hete",
+   "feedbackCorrect": "Morte, luto, ação.",
+   "feedbackWrong": {
+    "default": "Ele só fala depois de chorar."
+   },
+   "hint": "Pense no que vem antes de se levantar.",
+   "learningObjective": "Reconhecer a sequência do texto (23:2–3).",
+   "evidence": [
+    "Gênesis 23:2–3"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Gênesis 23:2, o que Abraão foi fazer por Sara além de chorar?",
+   "verseRef": "Gênesis 23:2",
+   "options": [
+    {
+     "id": "a",
+     "text": "cantar"
+    },
+    {
+     "id": "b",
+     "text": "lamentar"
+    },
+    {
+     "id": "c",
+     "text": "jejuar"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "Abraão foi lamentar Sara",
+   "feedbackCorrect": "O luto de Abraão é real.",
+   "feedbackWrong": {
+    "a": "Não há canto.",
+    "c": "O texto não fala de jejum."
+   },
+   "hint": "Veja que Abraão vai até Hebrom por causa da morte de Sara.",
+   "learningObjective": "Lembrar a palavra exata do versículo (23:2).",
+   "evidence": [
+    "Gênesis 23:2"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Gênesis 23:4 a Hebreus 11:13?",
+   "verseRef": "Gênesis 23:4",
+   "passageA": {
+    "ref": "Gênesis 23:4",
+    "text": "Sou estrangeiro e residente entre vocês"
+   },
+   "passageB": {
+    "ref": "Hebreus 11:13"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Estrangeiros na terra prometida"
+    },
+    {
+     "id": "b",
+     "text": "Donos de toda a terra"
+    },
+    {
+     "id": "c",
+     "text": "Fugitivos sem fé"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "Sou estrangeiro e residente entre vocês",
+   "feedbackCorrect": "Hebreus diz que eles se confessaram estrangeiros e peregrinos.",
+   "feedbackWrong": {
+    "b": "Hebreus diz que não receberam as promessas ainda.",
+    "c": "Hebreus diz que morreram na fé."
+   },
+   "hint": "Veja como Hebreus diz que eles se confessavam.",
+   "learningObjective": "Ligar o versículo ao seu contexto (23:4).",
+   "evidence": [
+    "Gênesis 23:4",
+    "Hebreus 11:13"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Gênesis 23:2, Abraão não chora porque sabia que Sara estava com Deus.",
+   "verseRef": "Gênesis 23:2",
+   "correctOptionId": "false",
+   "evidenceSpan": "chorar por ela",
+   "feedbackCorrect": "A fé de Abraão não impede o choro.",
+   "feedbackWrong": {
+    "true": "O texto diz que ele chorou por Sara."
+   },
+   "hint": "Veja o que Abraão foi fazer.",
+   "learningObjective": "Julgar uma afirmação pelo texto (23:2).",
+   "evidence": [
+    "Gênesis 23:2"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Gênesis 23:4, toque o trecho que mostra que a terra ainda não era de Abraão.",
+   "verseRef": "Gênesis 23:4",
+   "options": [
+    {
+     "id": "a",
+     "text": "minha morta"
+    },
+    {
+     "id": "b",
+     "text": "um espaço"
+    },
+    {
+     "id": "c",
+     "text": "estrangeiro e residente"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "Sou estrangeiro e residente",
+   "feedbackCorrect": "Ele ainda vive como estrangeiro na terra prometida.",
+   "feedbackWrong": {
+    "a": "\"Minha morta\" é Sara.",
+    "b": "\"Um espaço\" é o que pede."
+   },
+   "hint": "Procure como Abraão se define.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (23:4).",
+   "evidence": [
+    "Gênesis 23:4"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura Gênesis 23:4 sustenta?",
+   "verseRef": "Gênesis 23:4",
+   "options": [
+    {
+     "id": "a",
+     "text": "Abraão vive pela promessa, ainda sem possuir a terra"
+    },
+    {
+     "id": "b",
+     "text": "Abraão desistiu da terra que Deus prometeu"
+    },
+    {
+     "id": "c",
+     "text": "Abraão é dono de Canaã e só pede por cortesia"
+    },
+    {
+     "id": "d",
+     "text": "Abraão quer voltar para a terra de onde saiu"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "Sou estrangeiro e residente entre vocês",
+   "feedbackCorrect": "Ele espera a terra como peregrino.",
+   "feedbackWrong": {
+    "b": "Ele pede para enterrar ali, sem desistir.",
+    "c": "Ele se diz estrangeiro.",
+    "d": "Ele quer sepultar em Canaã."
+   },
+   "hint": "Pense em por que ele pede.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (23:4).",
+   "evidence": [
+    "Gênesis 23:4"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Siga o encadeamento de Gênesis 23:6–7.",
+   "verseRef": "Gênesis 23:6–7",
+   "options": [
+    {
+     "id": "a",
+     "text": "Eles oferecem a melhor sepultura"
+    },
+    {
+     "id": "b",
+     "text": "Abraão se inclina diante do povo"
+    },
+    {
+     "id": "c",
+     "text": "Os hititas honram Abraão"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "a",
+    "b"
+   ],
+   "evidenceSpan": "se inclinou perante o povo da terra",
+   "feedbackCorrect": "Honra, oferta, gratidão.",
+   "feedbackWrong": {
+    "default": "A inclinação responde à oferta."
+   },
+   "hint": "Pense no gesto de quem agradece.",
+   "learningObjective": "Reconhecer a sequência do texto (23:6–7).",
+   "evidence": [
+    "Gênesis 23:6–7"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Gênesis 23:6, que título os hititas dão a Abraão?",
+   "verseRef": "Gênesis 23:6",
+   "options": [
+    {
+     "id": "a",
+     "text": "príncipe"
+    },
+    {
+     "id": "b",
+     "text": "profeta"
+    },
+    {
+     "id": "c",
+     "text": "pastor"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "tu és príncipe de Deus entre nós",
+   "feedbackCorrect": "O peregrino é visto como príncipe de Deus.",
+   "feedbackWrong": {
+    "b": "Profeta é como Deus o chama em Gerar.",
+    "c": "Pastor não aparece aqui."
+   },
+   "hint": "Veja como os hititas tratam Abraão ao oferecer a melhor sepultura.",
+   "learningObjective": "Lembrar a palavra exata do versículo (23:6).",
+   "evidence": [
+    "Gênesis 23:6"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Gênesis 23:4 a Atos 7:5?",
+   "verseRef": "Gênesis 23:4",
+   "passageA": {
+    "ref": "Gênesis 23:4",
+    "text": "concedam-me um espaço para sepultura"
+   },
+   "passageB": {
+    "ref": "Atos 7:5"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Herança já recebida"
+    },
+    {
+     "id": "b",
+     "text": "Terra comprada por Deus"
+    },
+    {
+     "id": "c",
+     "text": "Nem um pé de terra"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "concedam-me um espaço para sepultura",
+   "feedbackCorrect": "Estevão lembra que Deus não deu a Abraão nem um pé de terra como herança.",
+   "feedbackWrong": {
+    "a": "Estevão diz que não recebeu herança.",
+    "b": "Estevão fala de promessa."
+   },
+   "hint": "Veja o que Estevão diz que Abraão não recebeu.",
+   "learningObjective": "Ligar o versículo ao seu contexto (23:4).",
+   "evidence": [
+    "Gênesis 23:4",
+    "Atos 7:5"
+   ]
+  }
+ ]
 }

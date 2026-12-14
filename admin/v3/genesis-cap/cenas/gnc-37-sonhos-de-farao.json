@@ -13,144 +13,135 @@
         "text": "E as espigas mirradas devoravam as sete espigas grandes e cheias. Então, Faraó despertou e reconheceu que era um sonho. E, pela manhã, o espírito de Faraó estava perturbado, e ele enviou chamar todos os adivinhos do Egito e todos os seus sábios. Faraó lhes contou os seus sonhos, mas ninguém pôde interpretá-los."
       }
     ],
-    "context": "Faraó sonha com vacas e espigas; nenhum sábio do Egito sabe explicar.",
-    "keyword": "aconteceu",
-    "keywordGloss": "Termo literal do trecho desta cena.",
-    "focusQuestion": "O que este trecho pede de você diante de Deus?",
+    "context": "O copeiro esqueceu José por dois anos. Então Faraó teve dois sonhos que nenhum sábio do Egito conseguiu explicar.",
+    "keyword": "Perturbado",
+    "keywordGloss": "O espírito de Faraó fica inquieto: ele sente que os sonhos são sérios.",
+    "focusQuestion": "Onde você busca entendimento quando algo o perturba?",
     "reflectionPrompts": [
-      "Sonhos de Faraó",
-      "Confiança",
-      "Obediência"
+      "As vacas do Nilo",
+      "As espigas",
+      "Os sábios sem resposta"
     ],
     "facts": [
       {
-        "text": "Aconteceu após dois anos completos faraó.",
+        "text": "Faraó sonhou depois de dois anos completos.",
         "evidenceRef": "Gênesis 41:1",
-        "evidenceSpan": "parecia-lhe estar em pé junto ao Nilo"
+        "evidenceSpan": "após dois anos completos"
       },
       {
-        "text": "Eis rio subiam sete vacas formosas.",
+        "text": "Sete vacas formosas e robustas subiam do rio.",
         "evidenceRef": "Gênesis 41:2",
-        "evidenceSpan": "Eis que do rio subiam sete vacas formosas"
+        "evidenceSpan": "sete vacas formosas e robustas"
       },
       {
-        "text": "Eis após subiam rio outras sete.",
-        "evidenceRef": "Gênesis 41:3",
-        "evidenceSpan": "subiam do rio outras sete vacas"
-      },
-      {
-        "text": "Vacas feias magras comiam sete vacas.",
+        "text": "As vacas feias comiam as formosas.",
         "evidenceRef": "Gênesis 41:4",
-        "evidenceSpan": "as vacas feias e magras comiam as sete"
+        "evidenceSpan": "comiam as sete vacas formosas e gordas"
       },
       {
-        "text": "Voltou dormir sonhou outra vez eis.",
+        "text": "Sete espigas cheias brotavam de uma só haste.",
         "evidenceRef": "Gênesis 41:5",
-        "evidenceSpan": "E ele voltou a dormir e sonhou outra"
+        "evidenceSpan": "sete espigas cheias e boas"
       },
       {
-        "text": "Eis após surgiam sete espigas mirradas.",
-        "evidenceRef": "Gênesis 41:6",
-        "evidenceSpan": "surgiam sete espigas mirradas"
+        "text": "Ninguém pôde interpretar os sonhos.",
+        "evidenceRef": "Gênesis 41:8",
+        "evidenceSpan": "ninguém pôde interpretá-los"
       }
     ],
     "keyTerms": [
       {
-        "term": "aconteceu",
-        "gloss": "Termo literal do trecho desta cena."
+        "term": "Nilo",
+        "gloss": "O grande rio do Egito, fonte da vida do país."
       },
       {
-        "term": "após",
-        "gloss": "Termo literal do trecho desta cena."
+        "term": "espigas",
+        "gloss": "Pontas do trigo onde ficam os grãos."
       },
       {
-        "term": "dois",
-        "gloss": "Termo literal do trecho desta cena."
+        "term": "adivinhos",
+        "gloss": "Homens que diziam ler sinais e sonhos."
       }
     ],
     "structure": [
       {
-        "label": "Aconteceu após dois anos completos",
-        "evidenceRef": "Gênesis 41:1"
+        "label": "O sonho das vacas",
+        "evidenceRef": "Gênesis 41:1–4"
       },
       {
-        "label": "Eis rio subiam sete vacas",
-        "evidenceRef": "Gênesis 41:2"
+        "label": "O sonho das espigas",
+        "evidenceRef": "Gênesis 41:5–7"
       },
       {
-        "label": "Eis após subiam rio outras",
-        "evidenceRef": "Gênesis 41:3"
-      },
-      {
-        "label": "Vacas feias magras comiam sete",
-        "evidenceRef": "Gênesis 41:4"
+        "label": "Os sábios sem resposta",
+        "evidenceRef": "Gênesis 41:8"
       }
     ],
     "relations": [
       {
-        "kind": "resultado",
-        "text": "O marcador \"Então\" liga o fluxo do relato neste versículo.",
-        "marker": "Então",
-        "evidenceRef": "Gênesis 41:4"
+        "kind": "sequência",
+        "text": "Depois das vacas formosas, subiam outras sete, feias.",
+        "marker": "após elas",
+        "evidenceRef": "Gênesis 41:3"
       },
       {
-        "kind": "resultado",
-        "text": "O marcador \"Então\" liga o fluxo do relato neste versículo.",
-        "marker": "Então",
-        "evidenceRef": "Gênesis 41:7"
+        "kind": "sequência",
+        "text": "Faraó voltou a dormir e sonhou outra vez.",
+        "marker": "outra vez",
+        "evidenceRef": "Gênesis 41:5"
       },
       {
         "kind": "contraste",
-        "text": "O marcador \"mas\" liga o fluxo do relato neste versículo.",
+        "text": "Faraó contou os sonhos, mas ninguém os interpretou.",
         "marker": "mas",
         "evidenceRef": "Gênesis 41:8"
       }
     ],
     "crossRefs": [
       {
-        "ref": "Gênesis 45:8",
-        "bridge": "Deus enviou José",
-        "text": "Assim, não foram vocês que me enviaram para cá, mas Deus, que me estabeleceu como pai de Faraó, senhor de toda a sua casa, e governador de toda a terra do Egito."
+        "ref": "Daniel 2:27–28",
+        "bridge": "Só Deus revela mistérios",
+        "text": "Daniel respondeu na presença do rei e disse: O mistério que o rei exige, nenhum sábio nem astrólogo nem mago nem adivinho pode revelar ao rei. Mas há um Deus nos céus que revela os mistérios; Ele fez conhecer ao rei Nabucodonosor o que deve acontecer nos últimos dias. O teu sonho e as visões da tua cabeça, quando estavas no teu leito, são estas:"
       },
       {
-        "ref": "Gênesis 32:28",
-        "bridge": "Nome Israel",
-        "text": "Então, disse: Não te chamarás mais Jacó, mas sim Israel; pois como príncipe lutaste com Deus e com os homens, e prevaleceste."
+        "ref": "Gênesis 40:8",
+        "bridge": "Interpretações pertencem a Deus",
+        "text": "Eles lhe responderam: Tivemos um sonho, e não há quem o possa interpretar. José lhes disse: Acaso não pertencem a Deus as interpretações? Contem-me o sonho, por favor."
       },
       {
-        "ref": "Gênesis 50:20",
-        "bridge": "Deus tornou em bem",
-        "text": "Vocês, na verdade, intentaram o mal contra mim; contudo, Deus o transformou em bem, para realizar, como vocês veem agora, que se conservem muitos em vida."
+        "ref": "Isaías 44:25",
+        "bridge": "Deus confunde os adivinhos",
+        "text": "Que faço desaparecer os sinais dos profetas de mentira e enlouqueço os adivinhos; que faço voltar atrás os sábios e converto a sabedoria deles em loucura"
       }
     ],
     "misreadings": [
       {
-        "text": "Deus está ausente e o texto só registra acaso humano.",
-        "why": "O relato nomeia a ação ou a palavra de Deus no trecho."
+        "text": "Os sonhos eram só imaginação de Faraó.",
+        "why": "Faraó fica perturbado e os sonhos se repetem (41:8)."
       },
       {
-        "text": "O trecho autoriza qualquer conduta sem juízo moral.",
-        "why": "As ações humanas são narradas com consequências claras."
+        "text": "Os sábios do Egito explicaram o sonho.",
+        "why": "Ninguém pôde interpretá-los (41:8)."
       },
       {
-        "text": "A promessa de Deus falhou e o texto admite derrota final.",
-        "why": "Deus fala até a Faraó, e a sabedoria do Egito não basta para entender."
+        "text": "As vacas e espigas eram sonhos sem ligação.",
+        "why": "Os dois seguem o mesmo padrão: o fraco devora o forte (41:4, 41:7)."
       }
     ],
     "centralInsight": "Deus fala até a Faraó, e a sabedoria do Egito não basta para entender.",
-    "anchorQuestion": "O que Gênesis 41:1 destaca nesta cena?",
+    "anchorQuestion": "O que os sábios do Egito conseguiram fazer com os sonhos de Faraó?",
     "relatedVerses": [
       {
-        "reference": "Gênesis 45:8",
-        "reason": "Deus enviou José"
+        "reference": "Daniel 2:27–28",
+        "reason": "Só Deus revela mistérios"
       },
       {
-        "reference": "Gênesis 32:28",
-        "reason": "Nome Israel"
+        "reference": "Gênesis 40:8",
+        "reason": "Interpretações pertencem a Deus"
       },
       {
-        "reference": "Gênesis 50:20",
-        "reason": "Deus tornou em bem"
+        "reference": "Isaías 44:25",
+        "reason": "Deus confunde os adivinhos"
       }
     ]
   },
@@ -162,9 +153,9 @@
       "difficulty": "semente",
       "type": "true_false",
       "skill": "observe",
-      "question": "Segundo Gênesis 41:1, parecia-lhe estar em pé junto ao Nilo.",
-      "prompt": "Segundo Gênesis 41:1, parecia-lhe estar em pé junto ao Nilo.",
-      "cue": "Segundo Gênesis 41:1, parecia-lhe estar em pé junto ao Nilo.",
+      "question": "Em Gênesis 41:1, Faraó sonhou estar junto ao Nilo.",
+      "prompt": "Em Gênesis 41:1, Faraó sonhou estar junto ao Nilo.",
+      "cue": "Em Gênesis 41:1, Faraó sonhou estar junto ao Nilo.",
       "verseRef": "Gênesis 41:1",
       "passageText": "E aconteceu que, após dois anos completos, Faraó teve um sonho; parecia-lhe estar em pé junto ao Nilo.",
       "options": [
@@ -180,12 +171,12 @@
       "correctOptionId": "true",
       "correctAnswer": "true",
       "evidenceSpan": "parecia-lhe estar em pé junto ao Nilo",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
+      "feedbackCorrect": "O sonho começa às margens do Nilo.",
       "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
+        "false": "O texto fala do Nilo."
       },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Gênesis 41:1 afirma.",
+      "hint": "Veja onde Faraó estava.",
+      "learningObjective": "Julgar uma afirmação pelo texto (41:1).",
       "evidence": [
         "Gênesis 41:1"
       ]
@@ -197,37 +188,37 @@
       "difficulty": "semente",
       "type": "find_in_text",
       "skill": "observe",
-      "question": "Em Gênesis 41:1, toque quem ou o quê o versículo destaca.",
-      "prompt": "Em Gênesis 41:1, toque quem ou o quê o versículo destaca.",
-      "cue": "Em Gênesis 41:1, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Gênesis 41:1",
-      "passageText": "E aconteceu que, após dois anos completos, Faraó teve um sonho; parecia-lhe estar em pé junto ao Nilo.",
+      "question": "Em Gênesis 41:6, toque o que secou as espigas mirradas.",
+      "prompt": "Em Gênesis 41:6, toque o que secou as espigas mirradas.",
+      "cue": "Em Gênesis 41:6, toque o que secou as espigas mirradas.",
+      "verseRef": "Gênesis 41:6",
+      "passageText": "Eis que, após elas, surgiam sete espigas mirradas, secas pelo vento oriental.",
       "options": [
         {
           "id": "a",
-          "text": "aconteceu"
+          "text": "espigas"
         },
         {
           "id": "b",
-          "text": "dois"
+          "text": "mirradas"
         },
         {
           "id": "c",
-          "text": "após"
+          "text": "vento oriental"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "aconteceu",
-      "feedbackCorrect": "O versículo destaca essa expressão no texto.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "secas pelo vento oriental",
+      "feedbackCorrect": "O vento do leste secava as espigas.",
       "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não é o alvo.",
-        "c": "Essa opção aparece no texto, mas não responde ao pedido."
+        "a": "\"Espigas\" é o que secou.",
+        "b": "\"Mirradas\" as descreve."
       },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
+      "hint": "Procure a causa da seca.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (41:6).",
       "evidence": [
-        "Gênesis 41:1"
+        "Gênesis 41:6"
       ]
     },
     {
@@ -237,42 +228,42 @@
       "difficulty": "semente",
       "type": "choice",
       "skill": "observe",
-      "question": "Segundo Gênesis 41:3, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Gênesis 41:3, o que o texto apresenta com clareza.",
-      "cue": "Segundo Gênesis 41:3, o que o texto apresenta com clareza.",
-      "verseRef": "Gênesis 41:3",
-      "passageText": "Eis que, após elas, subiam do rio outras sete vacas, feias à vista e magras; e pararam junto às primeiras, na margem do rio.",
+      "question": "Segundo Gênesis 41:2, como eram as primeiras sete vacas?",
+      "prompt": "Segundo Gênesis 41:2, como eram as primeiras sete vacas?",
+      "cue": "Segundo Gênesis 41:2, como eram as primeiras sete vacas?",
+      "verseRef": "Gênesis 41:2",
+      "passageText": "Eis que do rio subiam sete vacas formosas e robustas e pastavam no prado.",
       "options": [
         {
           "id": "a",
-          "text": "Nada acontece neste versículo"
+          "text": "Feias e magras, de pé na margem"
         },
         {
           "id": "b",
-          "text": "Há eis após subiam rio no relato"
+          "text": "Formosas e robustas, pastando no prado"
         },
         {
           "id": "c",
-          "text": "O relato omite qualquer personagem"
+          "text": "Pequenas e fracas, presas no curral"
         },
         {
           "id": "d",
-          "text": "O texto só lista números sem ação"
+          "text": "Brancas e velhas, deitadas no chão"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "Eis",
-      "feedbackCorrect": "Essa opção resume o que o versículo sustenta.",
+      "evidenceSpan": "sete vacas formosas e robustas",
+      "feedbackCorrect": "As primeiras eram bonitas e fortes.",
       "feedbackWrong": {
-        "a": "Releia o versículo, o relato diz outra coisa.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "Essa opção não encontra apoio no texto."
+        "a": "Essas são as outras.",
+        "c": "Não diz curral.",
+        "d": "Não diz brancas."
       },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
+      "hint": "Veja as primeiras vacas.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (41:2).",
       "evidence": [
-        "Gênesis 41:3"
+        "Gênesis 41:2"
       ]
     },
     {
@@ -282,41 +273,41 @@
       "difficulty": "semente",
       "type": "order",
       "skill": "observe",
-      "question": "Monte Gênesis 41:1 na ordem do texto.",
-      "prompt": "Monte Gênesis 41:1 na ordem do texto.",
-      "cue": "Monte Gênesis 41:1 na ordem do texto.",
-      "verseRef": "Gênesis 41:1",
-      "passageText": "E aconteceu que, após dois anos completos, Faraó teve um sonho; parecia-lhe estar em pé junto ao Nilo.",
+      "question": "Monte Gênesis 41:3 na ordem do texto.",
+      "prompt": "Monte Gênesis 41:3 na ordem do texto.",
+      "cue": "Monte Gênesis 41:3 na ordem do texto.",
+      "verseRef": "Gênesis 41:3",
+      "passageText": "Eis que, após elas, subiam do rio outras sete vacas, feias à vista e magras; e pararam junto às primeiras, na margem do rio.",
       "options": [
         {
           "id": "a",
-          "text": "E aconteceu"
+          "text": "feias à vista e magras"
         },
         {
           "id": "b",
-          "text": "que"
+          "text": "Eis que, após elas, subiam do rio outras sete vacas"
         },
         {
           "id": "c",
-          "text": "após dois anos"
+          "text": "e pararam junto às primeiras, na margem do rio."
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "b",
       "correctOrder": [
-        "a",
         "b",
+        "a",
         "c"
       ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "E aconteceu",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
+      "correctAnswer": "b,a,c",
+      "evidenceSpan": "feias à vista e magras",
+      "feedbackCorrect": "Subida, descrição, parada.",
       "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
+        "default": "A parada vem por último."
       },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
+      "hint": "Comece por quem subia.",
+      "learningObjective": "Reconhecer a sequência do texto (41:3).",
       "evidence": [
-        "Gênesis 41:1"
+        "Gênesis 41:3"
       ]
     },
     {
@@ -326,38 +317,38 @@
       "difficulty": "semente",
       "type": "complete",
       "skill": "observe",
-      "question": "Em Gênesis 41:1, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Gênesis 41:1, complete a palavra que o texto usa com peso.",
-      "cue": "Em Gênesis 41:1, complete a palavra que o texto usa com peso.",
-      "verseRef": "Gênesis 41:1",
-      "passageText": "E aconteceu que, após dois anos completos, Faraó teve um sonho; parecia-lhe estar em pé junto ao Nilo.",
-      "template": "E aconteceu que, ___ dois anos completos, Faraó teve um sonho; parecia-lhe estar em pé junto ao Nilo.",
+      "question": "Em Gênesis 41:5, de quantas hastes brotavam as sete espigas?",
+      "prompt": "Em Gênesis 41:5, de quantas hastes brotavam as sete espigas?",
+      "cue": "Em Gênesis 41:5, de quantas hastes brotavam as sete espigas?",
+      "verseRef": "Gênesis 41:5",
+      "passageText": "E ele voltou a dormir e sonhou outra vez; eis que de uma só haste brotavam sete espigas cheias e boas.",
+      "template": "E ele voltou a dormir e sonhou outra vez; eis que de ___ só haste brotavam sete espigas cheias e boas.",
       "options": [
         {
           "id": "a",
-          "text": "aconteceu"
+          "text": "uma"
         },
         {
           "id": "b",
-          "text": "após"
+          "text": "sete"
         },
         {
           "id": "c",
-          "text": "dois"
+          "text": "duas"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "após",
-      "feedbackCorrect": "Essa é a palavra que o versículo usa.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "de uma só haste",
+      "feedbackCorrect": "Todas vinham de uma só haste.",
       "feedbackWrong": {
-        "a": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
+        "b": "Sete são as espigas.",
+        "c": "Não eram duas."
       },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
+      "hint": "Compare o número de espigas com o número de hastes.",
+      "learningObjective": "Lembrar a palavra exata do versículo (41:5).",
       "evidence": [
-        "Gênesis 41:1"
+        "Gênesis 41:5"
       ]
     },
     {
@@ -367,9 +358,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Gênesis 41:1 comunica que se liga a este contexto.",
-      "prompt": "O que Gênesis 41:1 comunica que se liga a este contexto.",
-      "cue": "O que Gênesis 41:1 comunica que se liga a este contexto.",
+      "question": "Diante disso, o que Gênesis 41:1 mostra?",
+      "prompt": "Diante disso, o que Gênesis 41:1 mostra?",
+      "cue": "Diante disso, o que Gênesis 41:1 mostra?",
       "verseRef": "Gênesis 41:1",
       "passageText": "E aconteceu que, após dois anos completos, Faraó teve um sonho; parecia-lhe estar em pé junto ao Nilo.",
       "passageA": {
@@ -378,32 +369,32 @@
       },
       "passageB": {
         "ref": "Contexto",
-        "text": "Faraó sonha com vacas e espigas; nenhum sábio do Egito sabe explicar."
+        "text": "O copeiro tinha esquecido José na prisão depois de voltar ao cargo."
       },
       "options": [
         {
           "id": "a",
-          "text": "Silêncio sem Deus"
+          "text": "Faraó sonha na mesma noite"
         },
         {
           "id": "b",
-          "text": "Fuga de toda oração"
+          "text": "Dois anos se passam até Faraó sonhar"
         },
         {
           "id": "c",
-          "text": "Fato ligado ao relato"
+          "text": "O copeiro lembra José logo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "O versículo conversa com o contexto da cena.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "após dois anos completos",
+      "feedbackCorrect": "A espera de José é longa.",
       "feedbackWrong": {
-        "a": "O texto fala de Deus, não de silêncio vazio.",
-        "b": "O texto chama à confiança, não à fuga."
+        "a": "O texto diz dois anos.",
+        "c": "Ele só lembra depois."
       },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
+      "hint": "Veja quanto tempo passou.",
+      "learningObjective": "Ligar o versículo ao seu contexto (41:1).",
       "evidence": [
         "Gênesis 41:1"
       ]
@@ -415,9 +406,9 @@
       "difficulty": "caminhada",
       "type": "true_false",
       "skill": "understand",
-      "question": "Em Gênesis 41:4, o texto trata as ideias como desconexas, sem qualquer ligação.",
-      "prompt": "Em Gênesis 41:4, o texto trata as ideias como desconexas, sem qualquer ligação.",
-      "cue": "Em Gênesis 41:4, o texto trata as ideias como desconexas, sem qualquer ligação.",
+      "question": "Em Gênesis 41:4, as vacas formosas comiam as vacas feias.",
+      "prompt": "Em Gênesis 41:4, as vacas formosas comiam as vacas feias.",
+      "cue": "Em Gênesis 41:4, as vacas formosas comiam as vacas feias.",
       "verseRef": "Gênesis 41:4",
       "passageText": "E as vacas feias e magras comiam as sete vacas formosas e gordas. Então, Faraó acordou.",
       "options": [
@@ -432,13 +423,13 @@
       ],
       "correctOptionId": "false",
       "correctAnswer": "false",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
+      "evidenceSpan": "as vacas feias e magras comiam as sete vacas formosas e gordas",
+      "feedbackCorrect": "Foi o contrário: as feias comiam as formosas.",
       "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
+        "true": "O texto inverte essa ordem."
       },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Gênesis 41:4 afirma.",
+      "hint": "Veja quem comia quem.",
+      "learningObjective": "Julgar uma afirmação pelo texto (41:4).",
       "evidence": [
         "Gênesis 41:4"
       ]
@@ -450,37 +441,37 @@
       "difficulty": "caminhada",
       "type": "find_in_text",
       "skill": "understand",
-      "question": "Em Gênesis 41:4, toque a palavra que marca a relação no texto.",
-      "prompt": "Em Gênesis 41:4, toque a palavra que marca a relação no texto.",
-      "cue": "Em Gênesis 41:4, toque a palavra que marca a relação no texto.",
-      "verseRef": "Gênesis 41:4",
-      "passageText": "E as vacas feias e magras comiam as sete vacas formosas e gordas. Então, Faraó acordou.",
+      "question": "Em Gênesis 41:5, toque a expressão que mostra que o sonho se repetiu.",
+      "prompt": "Em Gênesis 41:5, toque a expressão que mostra que o sonho se repetiu.",
+      "cue": "Em Gênesis 41:5, toque a expressão que mostra que o sonho se repetiu.",
+      "verseRef": "Gênesis 41:5",
+      "passageText": "E ele voltou a dormir e sonhou outra vez; eis que de uma só haste brotavam sete espigas cheias e boas.",
       "options": [
         {
           "id": "a",
-          "text": "vacas"
+          "text": "voltou"
         },
         {
           "id": "b",
-          "text": "Então"
+          "text": "uma só"
         },
         {
           "id": "c",
-          "text": "feias"
+          "text": "outra vez"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo destaca essa expressão no texto.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "sonhou outra vez",
+      "feedbackCorrect": "\"Outra vez\" marca o segundo sonho.",
       "feedbackWrong": {
-        "a": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
+        "a": "\"Voltou\" fala de dormir.",
+        "b": "\"Uma só\" fala da haste."
       },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
+      "hint": "Pense na repetição.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (41:5).",
       "evidence": [
-        "Gênesis 41:4"
+        "Gênesis 41:5"
       ]
     },
     {
@@ -490,42 +481,42 @@
       "difficulty": "caminhada",
       "type": "choice",
       "skill": "understand",
-      "question": "Segundo Gênesis 41:4, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Gênesis 41:4, o que o texto apresenta com clareza.",
-      "cue": "Segundo Gênesis 41:4, o que o texto apresenta com clareza.",
-      "verseRef": "Gênesis 41:4",
-      "passageText": "E as vacas feias e magras comiam as sete vacas formosas e gordas. Então, Faraó acordou.",
+      "question": "Em Gênesis 41:7, o que os dois sonhos têm em comum?",
+      "prompt": "Em Gênesis 41:7, o que os dois sonhos têm em comum?",
+      "cue": "Em Gênesis 41:7, o que os dois sonhos têm em comum?",
+      "verseRef": "Gênesis 41:7",
+      "passageText": "E as espigas mirradas devoravam as sete espigas grandes e cheias. Então, Faraó despertou e reconheceu que era um sonho.",
       "options": [
         {
           "id": "a",
-          "text": "As ideias ficam soltas sem relação"
+          "text": "O que é forte cresce e se multiplica"
         },
         {
           "id": "b",
-          "text": "As partes do texto se ligam no fluxo do relato"
+          "text": "O que é fraco devora o que é forte"
         },
         {
           "id": "c",
-          "text": "Não há avanço entre as falas"
+          "text": "As plantas morrem sem deixar sementes"
         },
         {
           "id": "d",
-          "text": "O texto só repete o mesmo ato"
+          "text": "Os animais fogem para longe do rio"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "E as vacas feias",
-      "feedbackCorrect": "Essa opção resume o que o versículo sustenta.",
+      "evidenceSpan": "as espigas mirradas devoravam as sete espigas grandes e cheias",
+      "feedbackCorrect": "Vacas e espigas seguem o mesmo padrão.",
       "feedbackWrong": {
-        "a": "O texto não sustenta essa leitura.",
-        "c": "Essa opção não encontra apoio no texto.",
-        "d": "Releia o versículo, o relato diz outra coisa."
+        "a": "É o contrário.",
+        "c": "Não fala de sementes.",
+        "d": "Não há fuga."
       },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
+      "hint": "Compare vacas e espigas.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (41:7).",
       "evidence": [
-        "Gênesis 41:4"
+        "Gênesis 41:7"
       ]
     },
     {
@@ -535,41 +526,41 @@
       "difficulty": "caminhada",
       "type": "order",
       "skill": "understand",
-      "question": "Como avança o movimento desta cena.",
-      "prompt": "Como avança o movimento desta cena.",
-      "cue": "Como avança o movimento desta cena.",
-      "verseRef": "Gênesis 41:1",
-      "passageText": "E aconteceu que, após dois anos completos, Faraó teve um sonho; parecia-lhe estar em pé junto ao Nilo.",
+      "question": "Como avança Gênesis 41:7–8?",
+      "prompt": "Como avança Gênesis 41:7–8?",
+      "cue": "Como avança Gênesis 41:7–8?",
+      "verseRef": "Gênesis 41:7–8",
+      "passageText": "E as espigas mirradas devoravam as sete espigas grandes e cheias. Então, Faraó despertou e reconheceu que era um sonho. E, pela manhã, o espírito de Faraó estava perturbado, e ele enviou chamar todos os adivinhos do Egito e todos os seus sábios. Faraó lhes contou os seus sonhos, mas ninguém pôde interpretá-los.",
       "options": [
         {
           "id": "a",
-          "text": "Aconteceu após dois anos completos"
+          "text": "As espigas mirradas devoram as cheias"
         },
         {
           "id": "b",
-          "text": "Eis rio subiam sete vacas"
+          "text": "Ninguém consegue interpretar"
         },
         {
           "id": "c",
-          "text": "Eis após subiam rio outras"
+          "text": "Faraó acorda perturbado"
         }
       ],
       "correctOptionId": "a",
       "correctOrder": [
         "a",
-        "b",
-        "c"
+        "c",
+        "b"
       ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "Os movimentos seguem a ordem do texto.",
+      "correctAnswer": "a,c,b",
+      "evidenceSpan": "ninguém pôde interpretá-los",
+      "feedbackCorrect": "Sonho, aflição, silêncio dos sábios.",
       "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
+        "default": "O silêncio vem por último."
       },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do texto.",
+      "hint": "Pense em quem não teve resposta.",
+      "learningObjective": "Reconhecer a sequência do texto (41:7–8).",
       "evidence": [
-        "Gênesis 41:1"
+        "Gênesis 41:7–8"
       ]
     },
     {
@@ -579,38 +570,38 @@
       "difficulty": "caminhada",
       "type": "complete",
       "skill": "understand",
-      "question": "Em Gênesis 41:3, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Gênesis 41:3, complete a palavra que o texto usa com peso.",
-      "cue": "Em Gênesis 41:3, complete a palavra que o texto usa com peso.",
-      "verseRef": "Gênesis 41:3",
-      "passageText": "Eis que, após elas, subiam do rio outras sete vacas, feias à vista e magras; e pararam junto às primeiras, na margem do rio.",
-      "template": "Eis que, após elas, ___ do rio outras sete vacas, feias à vista e magras; e pararam junto às primeiras, na margem do rio.",
+      "question": "Em Gênesis 41:8, como estava o espírito de Faraó pela manhã?",
+      "prompt": "Em Gênesis 41:8, como estava o espírito de Faraó pela manhã?",
+      "cue": "Em Gênesis 41:8, como estava o espírito de Faraó pela manhã?",
+      "verseRef": "Gênesis 41:8",
+      "passageText": "E, pela manhã, o espírito de Faraó estava perturbado, e ele enviou chamar todos os adivinhos do Egito e todos os seus sábios. Faraó lhes contou os seus sonhos, mas ninguém pôde interpretá-los.",
+      "template": "E, pela manhã, o espírito de Faraó estava ___, e ele enviou chamar todos os adivinhos do Egito e todos os seus sábios. Faraó lhes contou os seus sonhos, mas ninguém pôde interpretá-los.",
       "options": [
         {
           "id": "a",
-          "text": "aconteceu"
+          "text": "perturbado"
         },
         {
           "id": "b",
-          "text": "subiam"
+          "text": "alegre"
         },
         {
           "id": "c",
-          "text": "após"
+          "text": "tranquilo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "subiam",
-      "feedbackCorrect": "Essa é a palavra que o versículo usa.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "o espírito de Faraó estava perturbado",
+      "feedbackCorrect": "Faraó sente o peso dos sonhos.",
       "feedbackWrong": {
-        "a": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
+        "b": "Não estava alegre.",
+        "c": "Não estava tranquilo."
       },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
+      "hint": "Veja por que Faraó chama todos os adivinhos e sábios.",
+      "learningObjective": "Lembrar a palavra exata do versículo (41:8).",
       "evidence": [
-        "Gênesis 41:3"
+        "Gênesis 41:8"
       ]
     },
     {
@@ -620,46 +611,46 @@
       "difficulty": "caminhada",
       "type": "connect",
       "skill": "understand",
-      "question": "O que liga Gênesis 41:1 a Gênesis 45:8.",
-      "prompt": "O que liga Gênesis 41:1 a Gênesis 45:8.",
-      "cue": "O que liga Gênesis 41:1 a Gênesis 45:8.",
-      "verseRef": "Gênesis 41:1",
-      "passageText": "E aconteceu que, após dois anos completos, Faraó teve um sonho; parecia-lhe estar em pé junto ao Nilo.",
+      "question": "O que liga Gênesis 41:8 a Gênesis 40:8?",
+      "prompt": "O que liga Gênesis 41:8 a Gênesis 40:8?",
+      "cue": "O que liga Gênesis 41:8 a Gênesis 40:8?",
+      "verseRef": "Gênesis 41:8",
+      "passageText": "E, pela manhã, o espírito de Faraó estava perturbado, e ele enviou chamar todos os adivinhos do Egito e todos os seus sábios. Faraó lhes contou os seus sonhos, mas ninguém pôde interpretá-los.",
       "passageA": {
-        "ref": "Gênesis 41:1",
-        "text": "E aconteceu que, após dois anos completos, Faraó teve um sonho; parecia-lhe estar em pé junto ao Nilo."
+        "ref": "Gênesis 41:8",
+        "text": "ninguém pôde interpretá-los"
       },
       "passageB": {
-        "ref": "Gênesis 45:8",
-        "text": "Assim, não foram vocês que me enviaram para cá, mas Deus, que me estabeleceu como pai de Faraó, senhor de toda a sua casa, e governador de toda a terra do Egito."
+        "ref": "Gênesis 40:8",
+        "text": "Eles lhe responderam: Tivemos um sonho, e não há quem o possa interpretar. José lhes disse: Acaso não pertencem a Deus as interpretações? Contem-me o sonho, por favor."
       },
       "options": [
         {
           "id": "a",
-          "text": "Tema de guerra só"
+          "text": "Interpretar pertence a Deus"
         },
         {
           "id": "b",
-          "text": "Contradição sem ponte"
+          "text": "Sonhos sem sentido"
         },
         {
           "id": "c",
-          "text": "Deus enviou José"
+          "text": "Sábios sabem tudo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "Os textos se encontram nesse tema.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "ninguém pôde interpretá-los",
+      "feedbackCorrect": "José já tinha dito que as interpretações pertencem a Deus.",
       "feedbackWrong": {
-        "a": "A ponte não é só guerra.",
-        "b": "Há ponte temática entre os textos."
+        "b": "Os sábios falham.",
+        "c": "Deus interpreta."
       },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a um cruzamento bíblico.",
+      "hint": "Veja o que José disse antes.",
+      "learningObjective": "Ligar o versículo ao seu contexto (41:8).",
       "evidence": [
-        "Gênesis 41:1",
-        "Gênesis 45:8"
+        "Gênesis 41:8",
+        "Gênesis 40:8"
       ]
     },
     {
@@ -669,9 +660,9 @@
       "difficulty": "profundezas",
       "type": "true_false",
       "skill": "interpret",
-      "question": "O texto permite concluir que Deus está ausente e indiferente nesta cena.",
-      "prompt": "O texto permite concluir que Deus está ausente e indiferente nesta cena.",
-      "cue": "O texto permite concluir que Deus está ausente e indiferente nesta cena.",
+      "question": "Em Gênesis 41:8, os sábios do Egito conseguiram explicar os sonhos.",
+      "prompt": "Em Gênesis 41:8, os sábios do Egito conseguiram explicar os sonhos.",
+      "cue": "Em Gênesis 41:8, os sábios do Egito conseguiram explicar os sonhos.",
       "verseRef": "Gênesis 41:8",
       "passageText": "E, pela manhã, o espírito de Faraó estava perturbado, e ele enviou chamar todos os adivinhos do Egito e todos os seus sábios. Faraó lhes contou os seus sonhos, mas ninguém pôde interpretá-los.",
       "options": [
@@ -686,13 +677,13 @@
       ],
       "correctOptionId": "false",
       "correctAnswer": "false",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
+      "evidenceSpan": "ninguém pôde interpretá-los",
+      "feedbackCorrect": "A sabedoria do Egito não basta.",
       "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
+        "true": "Ninguém pôde interpretar."
       },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Gênesis 41:8 afirma.",
+      "hint": "Veja o resultado da consulta.",
+      "learningObjective": "Julgar uma afirmação pelo texto (41:8).",
       "evidence": [
         "Gênesis 41:8"
       ]
@@ -704,37 +695,37 @@
       "difficulty": "profundezas",
       "type": "find_in_text",
       "skill": "interpret",
-      "question": "Em Gênesis 41:5, toque o trecho que sustenta a leitura do texto.",
-      "prompt": "Em Gênesis 41:5, toque o trecho que sustenta a leitura do texto.",
-      "cue": "Em Gênesis 41:5, toque o trecho que sustenta a leitura do texto.",
-      "verseRef": "Gênesis 41:5",
-      "passageText": "E ele voltou a dormir e sonhou outra vez; eis que de uma só haste brotavam sete espigas cheias e boas.",
+      "question": "Em Gênesis 41:8, toque quem Faraó chamou além dos adivinhos.",
+      "prompt": "Em Gênesis 41:8, toque quem Faraó chamou além dos adivinhos.",
+      "cue": "Em Gênesis 41:8, toque quem Faraó chamou além dos adivinhos.",
+      "verseRef": "Gênesis 41:8",
+      "passageText": "E, pela manhã, o espírito de Faraó estava perturbado, e ele enviou chamar todos os adivinhos do Egito e todos os seus sábios. Faraó lhes contou os seus sonhos, mas ninguém pôde interpretá-los.",
       "options": [
         {
           "id": "a",
-          "text": "voltou"
+          "text": "sonhos"
         },
         {
           "id": "b",
-          "text": "sonhou"
+          "text": "sábios"
         },
         {
           "id": "c",
-          "text": "dormir"
+          "text": "espírito"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "voltou",
-      "feedbackCorrect": "O versículo destaca essa expressão no texto.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "todos os seus sábios",
+      "feedbackCorrect": "Faraó chama o melhor do Egito.",
       "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não é o alvo.",
-        "c": "Essa opção aparece no texto, mas não responde ao pedido."
+        "a": "\"Sonhos\" é o assunto.",
+        "c": "\"Espírito\" é de Faraó."
       },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
+      "hint": "Procure o outro grupo chamado.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (41:8).",
       "evidence": [
-        "Gênesis 41:5"
+        "Gênesis 41:8"
       ]
     },
     {
@@ -744,42 +735,42 @@
       "difficulty": "profundezas",
       "type": "choice",
       "skill": "interpret",
-      "question": "Segundo Gênesis 41:5, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Gênesis 41:5, o que o texto apresenta com clareza.",
-      "cue": "Segundo Gênesis 41:5, o que o texto apresenta com clareza.",
-      "verseRef": "Gênesis 41:5",
-      "passageText": "E ele voltou a dormir e sonhou outra vez; eis que de uma só haste brotavam sete espigas cheias e boas.",
+      "question": "Que leitura Gênesis 41:8 sustenta?",
+      "prompt": "Que leitura Gênesis 41:8 sustenta?",
+      "cue": "Que leitura Gênesis 41:8 sustenta?",
+      "verseRef": "Gênesis 41:8",
+      "passageText": "E, pela manhã, o espírito de Faraó estava perturbado, e ele enviou chamar todos os adivinhos do Egito e todos os seus sábios. Faraó lhes contou os seus sonhos, mas ninguém pôde interpretá-los.",
       "options": [
         {
           "id": "a",
-          "text": "O texto anula toda promessa anterior"
+          "text": "Deus fala a Faraó, e o Egito não entende"
         },
         {
           "id": "b",
-          "text": "A leitura firme segue o que o texto afirma"
+          "text": "Faraó entende tudo sem ajuda"
         },
         {
           "id": "c",
-          "text": "Qualquer leitura vale igualmente"
+          "text": "Faraó ignora os sonhos e volta a dormir"
         },
         {
           "id": "d",
-          "text": "Deus some e o acaso governa a cena"
+          "text": "Os adivinhos dão a resposta certa"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "E ele voltou a",
-      "feedbackCorrect": "Essa opção resume o que o versículo sustenta.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "ninguém pôde interpretá-los",
+      "feedbackCorrect": "A resposta terá de vir de Deus.",
       "feedbackWrong": {
-        "a": "Releia o versículo, o relato diz outra coisa.",
-        "c": "Essa opção não encontra apoio no texto.",
-        "d": "O texto não sustenta essa leitura."
+        "b": "Ele não entende.",
+        "c": "Ele fica perturbado.",
+        "d": "Ninguém responde."
       },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
+      "hint": "Repare em quem não conseguiu responder.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (41:8).",
       "evidence": [
-        "Gênesis 41:5"
+        "Gênesis 41:8"
       ]
     },
     {
@@ -789,41 +780,41 @@
       "difficulty": "profundezas",
       "type": "order",
       "skill": "interpret",
-      "question": "Qual sequência mostra a lógica do texto.",
-      "prompt": "Qual sequência mostra a lógica do texto.",
-      "cue": "Qual sequência mostra a lógica do texto.",
-      "verseRef": "Gênesis 41:1",
-      "passageText": "E aconteceu que, após dois anos completos, Faraó teve um sonho; parecia-lhe estar em pé junto ao Nilo.",
+      "question": "Siga o encadeamento de Gênesis 41:4–5.",
+      "prompt": "Siga o encadeamento de Gênesis 41:4–5.",
+      "cue": "Siga o encadeamento de Gênesis 41:4–5.",
+      "verseRef": "Gênesis 41:4–5",
+      "passageText": "E as vacas feias e magras comiam as sete vacas formosas e gordas. Então, Faraó acordou. E ele voltou a dormir e sonhou outra vez; eis que de uma só haste brotavam sete espigas cheias e boas.",
       "options": [
         {
           "id": "a",
-          "text": "A cena apresenta a situação dos personagens"
+          "text": "Faraó acorda e dorme de novo"
         },
         {
           "id": "b",
-          "text": "Deus ou o personagem age no relato"
+          "text": "Brotam sete espigas cheias"
         },
         {
           "id": "c",
-          "text": "O relato chega ao desfecho do trecho"
+          "text": "As vacas magras comem as gordas"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "c",
       "correctOrder": [
+        "c",
         "a",
-        "b",
-        "c"
+        "b"
       ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "A lógica vai da situação ao desfecho.",
+      "correctAnswer": "c,a,b",
+      "evidenceSpan": "sete espigas cheias e boas",
+      "feedbackCorrect": "Vacas, sono, espigas.",
       "feedbackWrong": {
-        "default": "Comece pela situação e avance ao fim."
+        "default": "As espigas vêm no segundo sonho."
       },
-      "hint": "Da situação ao desfecho.",
-      "learningObjective": "Ver o encadeamento do texto.",
+      "hint": "Pense no segundo sonho.",
+      "learningObjective": "Reconhecer a sequência do texto (41:4–5).",
       "evidence": [
-        "Gênesis 41:1"
+        "Gênesis 41:4–5"
       ]
     },
     {
@@ -833,38 +824,38 @@
       "difficulty": "profundezas",
       "type": "complete",
       "skill": "interpret",
-      "question": "Em Gênesis 41:5, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Gênesis 41:5, complete a palavra que o texto usa com peso.",
-      "cue": "Em Gênesis 41:5, complete a palavra que o texto usa com peso.",
-      "verseRef": "Gênesis 41:5",
-      "passageText": "E ele voltou a dormir e sonhou outra vez; eis que de uma só haste brotavam sete espigas cheias e boas.",
-      "template": "E ele voltou a ___ e sonhou outra vez; eis que de uma só haste brotavam sete espigas cheias e boas.",
+      "question": "Em Gênesis 41:1, quantos anos completos passaram até o sonho?",
+      "prompt": "Em Gênesis 41:1, quantos anos completos passaram até o sonho?",
+      "cue": "Em Gênesis 41:1, quantos anos completos passaram até o sonho?",
+      "verseRef": "Gênesis 41:1",
+      "passageText": "E aconteceu que, após dois anos completos, Faraó teve um sonho; parecia-lhe estar em pé junto ao Nilo.",
+      "template": "E aconteceu que, após ___ anos completos, Faraó teve um sonho; parecia-lhe estar em pé junto ao Nilo.",
       "options": [
         {
           "id": "a",
-          "text": "dormir"
+          "text": "sete"
         },
         {
           "id": "b",
-          "text": "aconteceu"
+          "text": "três"
         },
         {
           "id": "c",
-          "text": "após"
+          "text": "dois"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "dormir",
-      "feedbackCorrect": "Essa é a palavra que o versículo usa.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "após dois anos completos",
+      "feedbackCorrect": "Dois anos de esquecimento.",
       "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
+        "a": "Sete são as vacas.",
+        "b": "Não são três."
       },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
+      "hint": "Pense no tempo de José esquecido.",
+      "learningObjective": "Lembrar a palavra exata do versículo (41:1).",
       "evidence": [
-        "Gênesis 41:5"
+        "Gênesis 41:1"
       ]
     },
     {
@@ -874,46 +865,46 @@
       "difficulty": "profundezas",
       "type": "connect",
       "skill": "interpret",
-      "question": "O que liga Gênesis 41:1 a Gênesis 32:28.",
-      "prompt": "O que liga Gênesis 41:1 a Gênesis 32:28.",
-      "cue": "O que liga Gênesis 41:1 a Gênesis 32:28.",
-      "verseRef": "Gênesis 41:1",
-      "passageText": "E aconteceu que, após dois anos completos, Faraó teve um sonho; parecia-lhe estar em pé junto ao Nilo.",
+      "question": "O que liga Gênesis 41:8 a Daniel 2:27–28?",
+      "prompt": "O que liga Gênesis 41:8 a Daniel 2:27–28?",
+      "cue": "O que liga Gênesis 41:8 a Daniel 2:27–28?",
+      "verseRef": "Gênesis 41:8",
+      "passageText": "E, pela manhã, o espírito de Faraó estava perturbado, e ele enviou chamar todos os adivinhos do Egito e todos os seus sábios. Faraó lhes contou os seus sonhos, mas ninguém pôde interpretá-los.",
       "passageA": {
-        "ref": "Gênesis 41:1",
-        "text": "E aconteceu que, após dois anos completos, Faraó teve um sonho; parecia-lhe estar em pé junto ao Nilo."
+        "ref": "Gênesis 41:8",
+        "text": "ninguém pôde interpretá-los"
       },
       "passageB": {
-        "ref": "Gênesis 32:28",
-        "text": "Então, disse: Não te chamarás mais Jacó, mas sim Israel; pois como príncipe lutaste com Deus e com os homens, e prevaleceste."
+        "ref": "Daniel 2:27–28",
+        "text": "Daniel respondeu na presença do rei e disse: O mistério que o rei exige, nenhum sábio nem astrólogo nem mago nem adivinho pode revelar ao rei. Mas há um Deus nos céus que revela os mistérios; Ele fez conhecer ao rei Nabucodonosor o que deve acontecer nos últimos dias. O teu sonho e as visões da tua cabeça, quando estavas no teu leito, são estas:"
       },
       "options": [
         {
           "id": "a",
-          "text": "Tema de guerra só"
+          "text": "Magos revelam tudo"
         },
         {
           "id": "b",
-          "text": "Contradição sem ponte"
+          "text": "Deus revela mistérios"
         },
         {
           "id": "c",
-          "text": "Nome Israel"
+          "text": "Sonhos são acaso"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "Os textos se encontram nesse tema.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "ninguém pôde interpretá-los",
+      "feedbackCorrect": "Daniel também diz que os sábios não podem, mas há um Deus que revela.",
       "feedbackWrong": {
-        "a": "A ponte não é só guerra.",
-        "b": "Há ponte temática entre os textos."
+        "a": "Daniel fala de Deus.",
+        "c": "Os magos falham."
       },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a um cruzamento bíblico.",
+      "hint": "Veja quem revela em Daniel.",
+      "learningObjective": "Ligar o versículo ao seu contexto (41:8).",
       "evidence": [
-        "Gênesis 41:1",
-        "Gênesis 32:28"
+        "Gênesis 41:8",
+        "Daniel 2:27–28"
       ]
     }
   ]

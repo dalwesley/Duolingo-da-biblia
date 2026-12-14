@@ -1,712 +1,702 @@
 {
-  "study": {
-    "passageRef": "Salmos 58:1–6",
-    "passages": [
-      {
-        "ref": "Salmos 58:1–6"
-      },
-      {
-        "ref": "Salmos 58:7–11"
-      }
-    ],
-    "context": "Falais deveras a justiça? No ventre se desviaram. O justo se alegrará quando vir a vingança.",
-    "keyword": "Deus",
-    "keywordGloss": "Palavra central neste trecho do salmo.",
-    "focusQuestion": "Como este salmo orienta a sua oração hoje?",
-    "reflectionPrompts": [
-      "Juízes injustos",
-      "Confiança",
-      "Oração"
-    ],
-    "facts": [
-      {
-        "text": "Ao mestre de canto.",
-        "evidenceRef": "Salmos 58:1",
-        "evidenceSpan": "Ao mestre de canto"
-      },
-      {
-        "text": "Antes, no coração vocês tramam a iniquidade na terra, espalham a violência de suas mãos.",
-        "evidenceRef": "Salmos 58:2",
-        "evidenceSpan": "Antes"
-      },
-      {
-        "text": "Os ímpios se desviam desde o ventre.",
-        "evidenceRef": "Salmos 58:3",
-        "evidenceSpan": "Os ímpios se desviam desde o ventre"
-      },
-      {
-        "text": "O veneno deles é similar ao veneno de.",
-        "evidenceRef": "Salmos 58:4",
-        "evidenceSpan": "O veneno deles é similar ao veneno de"
-      },
-      {
-        "text": "Para não ouvir a voz dos encantadores.",
-        "evidenceRef": "Salmos 58:5",
-        "evidenceSpan": "Para não ouvir a voz dos encantadores"
-      },
-      {
-        "text": "Ó Deus, quebra-lhes os dentes na boca; arranca, SENHOR, os queixais dos leõezinhos.",
-        "evidenceRef": "Salmos 58:6",
-        "evidenceSpan": "Ó Deus"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "Deus",
-        "gloss": "Palavra central neste trecho do salmo."
-      },
-      {
-        "term": "SENHOR",
-        "gloss": "Palavra central neste trecho do salmo."
-      },
-      {
-        "term": "mestre",
-        "gloss": "Termo que carrega o sentido deste salmo."
-      }
-    ],
-    "structure": [
-      {
-        "label": "Ao mestre de canto segundo a",
-        "evidenceRef": "Salmos 58:1"
-      },
-      {
-        "label": "Antes no coração vocês tramam a",
-        "evidenceRef": "Salmos 58:2"
-      },
-      {
-        "label": "Os ímpios se desviam desde o",
-        "evidenceRef": "Salmos 58:3"
-      },
-      {
-        "label": "O veneno deles é similar ao",
-        "evidenceRef": "Salmos 58:4"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"Antes\".",
-        "marker": "Antes",
-        "evidenceRef": "Salmos 58:2"
-      },
-      {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"se\".",
-        "marker": "se",
-        "evidenceRef": "Salmos 58:3"
-      },
-      {
-        "kind": "contraste",
-        "text": "O texto liga as partes com \"nem\".",
-        "marker": "nem",
-        "evidenceRef": "Salmos 58:5"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "Salmos 90:1",
-        "bridge": "Morada em todas as gerações"
-      },
-      {
-        "ref": "Salmos 121:2",
-        "bridge": "Socorro vem do Senhor"
-      },
-      {
-        "ref": "Mateus 5:3",
-        "bridge": "Bem-aventurados os humildes"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O salmo só fala de emoção humana, sem relação com Deus.",
-        "why": "O texto dirige-se a Deus e fala da sua ação."
-      },
-      {
-        "text": "Tudo no trecho é ameaça sem esperança.",
-        "why": "Há juízo para juízes maus; a terra saberá que há um Deus que julga."
-      },
-      {
-        "text": "O texto permite qualquer leitura, sem apoiar-se nas palavras.",
-        "why": "As afirmações do salmo são concretas e verificáveis no versículo."
-      }
-    ],
-    "centralInsight": "Há juízo para juízes maus; a terra saberá que há um Deus que julga.",
-    "anchorQuestion": "O que Salmos 58:1 destaca neste salmo?"
+ "study": {
+  "passageRef": "Salmos 58:1–6",
+  "passages": [
+   {
+    "ref": "Salmos 58:1–6"
+   },
+   {
+    "ref": "Salmos 58:7–11"
+   }
+  ],
+  "context": "Davi denuncia juízes que tramam injustiça e pede que Deus os desfaça; no fim, todos verão que há um Deus que julga.",
+  "keyword": "juízo",
+  "keywordGloss": "Decisão justa de Deus sobre o mal.",
+  "focusQuestion": "Como você reage quando vê injustiça sem castigo?",
+  "reflectionPrompts": [
+   "Juízes injustos",
+   "Víbora surda",
+   "Deus que julga"
+  ],
+  "facts": [
+   {
+    "text": "Os juízes tramam iniquidade no coração.",
+    "evidenceRef": "Salmos 58:2",
+    "evidenceSpan": "no coração vocês tramam a iniquidade"
+   },
+   {
+    "text": "Os ímpios se desviam desde o ventre.",
+    "evidenceRef": "Salmos 58:3",
+    "evidenceSpan": "Os ímpios se desviam desde o ventre"
+   },
+   {
+    "text": "Eles são como víbora surda.",
+    "evidenceRef": "Salmos 58:4",
+    "evidenceSpan": "são como a víbora surda"
+   },
+   {
+    "text": "Há um Deus que julga na terra.",
+    "evidenceRef": "Salmos 58:11",
+    "evidenceSpan": "há um Deus que julga na terra"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "encantadores",
+    "gloss": "Os que tentavam domar serpentes com sons."
+   },
+   {
+    "term": "queixais",
+    "gloss": "Dentes grandes do fundo da boca."
+   },
+   {
+    "term": "embotadas",
+    "gloss": "Sem ponta, sem corte."
+   }
+  ],
+  "structure": [
+   {
+    "label": "Pergunta aos juízes",
+    "evidenceRef": "Salmos 58:1–2"
+   },
+   {
+    "label": "Ímpios como serpentes",
+    "evidenceRef": "Salmos 58:3–5"
+   },
+   {
+    "label": "Pedido de juízo",
+    "evidenceRef": "Salmos 58:6–9"
+   },
+   {
+    "label": "Deus julga",
+    "evidenceRef": "Salmos 58:10–11"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "contraste",
+    "text": "Em vez de justiça, eles tramam iniquidade.",
+    "marker": "Antes",
+    "evidenceRef": "Salmos 58:2"
+   },
+   {
+    "kind": "propósito",
+    "text": "Fecham os ouvidos para não ouvir.",
+    "marker": "Para",
+    "evidenceRef": "Salmos 58:5"
+   },
+   {
+    "kind": "resultado",
+    "text": "Então todos reconhecem o Deus que julga.",
+    "marker": "Então",
+    "evidenceRef": "Salmos 58:11"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "Romanos 12:19",
+    "bridge": "A vingança pertence a Deus"
+   },
+   {
+    "ref": "Lucas 18:7",
+    "bridge": "Deus fará justiça aos escolhidos"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "Os juízes julgavam com retidão.",
+    "why": "\"no coração vocês tramam a iniquidade\" (58:2)."
+   },
+   {
+    "text": "O ímpio escuta quem tenta corrigi-lo.",
+    "why": "\"como a víbora surda que fecha os ouvidos\" (58:4)."
+   },
+   {
+    "text": "A injustiça fica sem resposta para sempre.",
+    "why": "\"há um Deus que julga na terra\" (58:11)."
+   }
+  ],
+  "centralInsight": "Há juízo para juízes maus; a terra saberá que há um Deus que julga.",
+  "anchorQuestion": "Por que é bom saber que existe um Deus que julga?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Salmos 58:4, Davi diz que o mal dos ímpios envenena como uma cobra.",
+   "verseRef": "Salmos 58:4",
+   "correctOptionId": "true",
+   "evidenceSpan": "similar ao veneno de uma serpente",
+   "feedbackCorrect": "O mal deles mata como veneno.",
+   "feedbackWrong": {
+    "false": "O verso compara o veneno deles ao de uma serpente."
+   },
+   "hint": "Repare no animal citado.",
+   "learningObjective": "Julgar uma afirmação pelo texto (58:4).",
+   "evidence": [
+    "Salmos 58:4"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Salmos 58:6, toque o que Davi pede que Deus arranque dos leõezinhos.",
+   "verseRef": "Salmos 58:6",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Segundo Salmos 58:1, ao mestre de canto.",
-      "verseRef": "Salmos 58:1",
-      "correctOptionId": "true",
-      "evidenceSpan": "Ao mestre de canto",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
-      "feedbackWrong": {
-        "false": "Releia o versículo: o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 58:1 afirma.",
-      "evidence": [
-        "Salmos 58:1"
-      ]
+     "id": "a",
+     "text": "queixais"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Salmos 58:1, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Salmos 58:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "mestre"
-        },
-        {
-          "id": "b",
-          "text": "canto"
-        },
-        {
-          "id": "c",
-          "text": "segundo"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "mestre",
-      "feedbackCorrect": "O versículo destaca «mestre».",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Salmos 58:1"
-      ]
+     "id": "b",
+     "text": "boca"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Salmos 58:3, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 58:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "Os ímpios se desviam desde o ventre"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer orante no texto"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de louvar o Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Os ímpios se desviam desde o ventre",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Salmos 58:3"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Salmos 58:1 na ordem do texto.",
-      "verseRef": "Salmos 58:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Ao mestre"
-        },
-        {
-          "id": "b",
-          "text": "de canto"
-        },
-        {
-          "id": "c",
-          "text": "segundo"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Ao mestre",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Salmos 58:1"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Salmos 58:4, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 58:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "veneno"
-        },
-        {
-          "id": "b",
-          "text": "mestre"
-        },
-        {
-          "id": "c",
-          "text": "canto"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "veneno",
-      "feedbackCorrect": "A palavra do versículo é «veneno».",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Salmos 58:4"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Salmos 58:1 comunica que se liga a este contexto.",
-      "verseRef": "Salmos 58:1",
-      "passageA": {
-        "ref": "Salmos 58:1"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Falais deveras a justiça? No ventre se desviaram. O justo se alegrará quando vir a vingança."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Oração ligada ao salmo"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda oração"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Ao",
-      "feedbackCorrect": "O versículo conversa com o contexto do salmo.",
-      "feedbackWrong": {
-        "b": "O salmo chama à oração, não à fuga.",
-        "c": "O texto fala a Deus, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Salmos 58:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Salmos 58:2, o marcador Antes une ideias no fluxo do texto.",
-      "verseRef": "Salmos 58:2",
-      "correctOptionId": "true",
-      "evidenceSpan": "Antes",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
-      "feedbackWrong": {
-        "false": "Releia o versículo: o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 58:2 afirma.",
-      "evidence": [
-        "Salmos 58:2"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Salmos 58:2, toque a palavra que marca a relação no texto.",
-      "verseRef": "Salmos 58:2",
-      "options": [
-        {
-          "id": "a",
-          "text": "Antes"
-        },
-        {
-          "id": "b",
-          "text": "coração"
-        },
-        {
-          "id": "c",
-          "text": "vocês"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Antes",
-      "feedbackCorrect": "O versículo destaca «Antes».",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Salmos 58:2"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Segundo Salmos 58:4, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 58:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto liga a ação de Deus ao orante"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer orante no texto"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de louvar o Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "O veneno deles é similar ao veneno de",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Salmos 58:4"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "O texto mostra avança o movimento deste salmo.",
-      "verseRef": "Salmos 58:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Ao mestre de canto segundo"
-        },
-        {
-          "id": "b",
-          "text": "Antes no coração vocês tramam"
-        },
-        {
-          "id": "c",
-          "text": "Os ímpios se desviam desde"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Ao",
-      "feedbackCorrect": "Os movimentos seguem a ordem do salmo.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do salmo.",
-      "evidence": [
-        "Salmos 58:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Salmos 58:3, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 58:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "ímpios"
-        },
-        {
-          "id": "b",
-          "text": "mestre"
-        },
-        {
-          "id": "c",
-          "text": "canto"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "ímpios",
-      "feedbackCorrect": "A palavra do versículo é «ímpios».",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Salmos 58:3"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Salmos 58:1 a Salmos 90:1.",
-      "verseRef": "Salmos 58:1",
-      "passageA": {
-        "ref": "Salmos 58:1"
-      },
-      "passageB": {
-        "ref": "Salmos 90:1"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Morada em todas as gerações"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de oração"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Ao",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o salmo a outro texto.",
-      "evidence": [
-        "Salmos 58:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "O salmo permite concluir que Deus está ausente e indiferente ao orante.",
-      "verseRef": "Salmos 58:11",
-      "correctOptionId": "false",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
-      "feedbackWrong": {
-        "true": "Releia o versículo: o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 58:11 afirma.",
-      "evidence": [
-        "Salmos 58:11"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Salmos 58:11, toque o trecho que sustenta a leitura do salmo.",
-      "verseRef": "Salmos 58:11",
-      "options": [
-        {
-          "id": "a",
-          "text": "Então"
-        },
-        {
-          "id": "b",
-          "text": "homem"
-        },
-        {
-          "id": "c",
-          "text": "dirá"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo destaca «Então».",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Salmos 58:11"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Segundo Salmos 58:5, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 58:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto liga a ação de Deus ao orante"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer orante no texto"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de louvar o Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Para não ouvir a voz dos encantadores",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Salmos 58:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência mostra a lógica do salmo.",
-      "verseRef": "Salmos 58:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "O orante apresenta sua situação a Deus"
-        },
-        {
-          "id": "b",
-          "text": "O texto afirma a ação ou o caráter de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Surge confiança, louvor ou pedido final"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Ao",
-      "feedbackCorrect": "A lógica vai da situação à resposta de fé.",
-      "feedbackWrong": {
-        "default": "Comece pela situação do orante."
-      },
-      "hint": "Do clamor à confiança.",
-      "learningObjective": "Ver o encadeamento do salmo.",
-      "evidence": [
-        "Salmos 58:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Salmos 58:5, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 58:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "ouvir"
-        },
-        {
-          "id": "b",
-          "text": "mestre"
-        },
-        {
-          "id": "c",
-          "text": "canto"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "ouvir",
-      "feedbackCorrect": "A palavra do versículo é «ouvir».",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Salmos 58:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Salmos 58:1 a Salmos 121:2.",
-      "verseRef": "Salmos 58:1",
-      "passageA": {
-        "ref": "Salmos 58:1"
-      },
-      "passageB": {
-        "ref": "Salmos 121:2"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Socorro vem do Senhor"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de oração"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Ao",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o salmo a outro texto.",
-      "evidence": [
-        "Salmos 58:1"
-      ]
+     "id": "c",
+     "text": "SENHOR"
     }
-  ]
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "arranca, SENHOR, os queixais dos leõezinhos",
+   "feedbackCorrect": "Davi pede que Deus tire a força deles.",
+   "feedbackWrong": {
+    "b": "\"Boca\" é onde os dentes são quebrados.",
+    "c": "\"SENHOR\" é a quem Davi pede."
+   },
+   "hint": "Repare no verbo arrancar.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (58:6).",
+   "evidence": [
+    "Salmos 58:6"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Salmos 58:3, desde quando os ímpios se desviam?",
+   "verseRef": "Salmos 58:3",
+   "options": [
+    {
+     "id": "a",
+     "text": "Desde que viram o templo"
+    },
+    {
+     "id": "b",
+     "text": "Desde que estão no ventre"
+    },
+    {
+     "id": "c",
+     "text": "Desde a velhice cansada"
+    },
+    {
+     "id": "d",
+     "text": "Desde que perderam o rei"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "Os ímpios se desviam desde o ventre",
+   "feedbackCorrect": "O desvio começa muito cedo.",
+   "feedbackWrong": {
+    "a": "Não é o templo.",
+    "c": "Não é a velhice.",
+    "d": "O verso não fala de rei."
+   },
+   "hint": "Repare que o desvio vem cedo, junto com a mentira.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (58:3).",
+   "evidence": [
+    "Salmos 58:3"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Salmos 58:7 na ordem do texto.",
+   "verseRef": "Salmos 58:7",
+   "options": [
+    {
+     "id": "a",
+     "text": "que fiquem embotadas"
+    },
+    {
+     "id": "b",
+     "text": "ao dispararem suas flechas"
+    },
+    {
+     "id": "c",
+     "text": "Desapareçam como águas que se escoam rapidamente"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "b",
+    "a"
+   ],
+   "evidenceSpan": "que fiquem embotadas",
+   "feedbackCorrect": "Água que some, flecha sem ponta.",
+   "feedbackWrong": {
+    "default": "As flechas vêm depois da água."
+   },
+   "hint": "Davi usa duas imagens de coisa que perde a força.",
+   "learningObjective": "Reconhecer a sequência do texto (58:7).",
+   "evidence": [
+    "Salmos 58:7"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Salmos 58:11: \"Então, o homem dirá: Na verdade, há ___ para o justo; de fato, há um Deus que julga na terra.\"",
+   "verseRef": "Salmos 58:11",
+   "options": [
+    {
+     "id": "a",
+     "text": "castigo"
+    },
+    {
+     "id": "b",
+     "text": "recompensa"
+    },
+    {
+     "id": "c",
+     "text": "silêncio"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "há recompensa para o justo",
+   "feedbackCorrect": "A justiça vale a pena.",
+   "feedbackWrong": {
+    "a": "Castigo inverte o sentido.",
+    "c": "Silêncio muda o sentido."
+   },
+   "hint": "Veja o que o homem conclui ao ver a vingança.",
+   "learningObjective": "Lembrar a palavra exata do versículo (58:11).",
+   "evidence": [
+    "Salmos 58:11"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Salmos 58:1 mostra?",
+   "verseRef": "Salmos 58:1",
+   "passageA": {
+    "ref": "Salmos 58:1"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "Os juízes deviam defender o fraco com justiça."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Davi pergunta se eles julgam com retidão"
+    },
+    {
+     "id": "b",
+     "text": "Davi elogia os juízes do povo"
+    },
+    {
+     "id": "c",
+     "text": "Os juízes não têm poder algum"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "Julgais com retidão os filhos dos homens?",
+   "feedbackCorrect": "A pergunta denuncia a injustiça.",
+   "feedbackWrong": {
+    "b": "Ele não elogia.",
+    "c": "Eles têm poder."
+   },
+   "hint": "Veja a pergunta feita aos juízes.",
+   "learningObjective": "Ligar o versículo ao seu contexto (58:1).",
+   "evidence": [
+    "Salmos 58:1"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Salmos 58:5, a víbora se recusa a ouvir até o encantador mais hábil.",
+   "verseRef": "Salmos 58:5",
+   "correctOptionId": "true",
+   "evidenceSpan": "nem a do mais habilidoso dos encantadores",
+   "feedbackCorrect": "Nada a convence.",
+   "feedbackWrong": {
+    "false": "Ela não ouve nem o melhor encantador."
+   },
+   "hint": "Repare em quem a víbora ignora.",
+   "learningObjective": "Julgar uma afirmação pelo texto (58:5).",
+   "evidence": [
+    "Salmos 58:5"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Salmos 58:8, toque o animal que se dissolve.",
+   "verseRef": "Salmos 58:8",
+   "options": [
+    {
+     "id": "a",
+     "text": "mulher"
+    },
+    {
+     "id": "b",
+     "text": "lesma"
+    },
+    {
+     "id": "c",
+     "text": "sol"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "Como a lesma se dissolve",
+   "feedbackCorrect": "Os ímpios somem aos poucos.",
+   "feedbackWrong": {
+    "a": "\"Mulher\" é outra imagem.",
+    "c": "\"Sol\" é a luz que o aborto não viu."
+   },
+   "hint": "Veja a imagem do que derrete aos poucos.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (58:8).",
+   "evidence": [
+    "Salmos 58:8"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Em Salmos 58:9, como Deus arrebata os ímpios?",
+   "verseRef": "Salmos 58:9",
+   "options": [
+    {
+     "id": "a",
+     "text": "Como um vento leve suave"
+    },
+    {
+     "id": "b",
+     "text": "Como um fogo de lenha seca"
+    },
+    {
+     "id": "c",
+     "text": "Como um redemoinho forte"
+    },
+    {
+     "id": "d",
+     "text": "Como uma chuva mansa e fina"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "como um redemoinho",
+   "feedbackCorrect": "O juízo é rápido e forte.",
+   "feedbackWrong": {
+    "a": "Não é leve.",
+    "b": "Não é fogo.",
+    "d": "Não é chuva."
+   },
+   "hint": "Veja a indignação de Deus nesse verso.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (58:9).",
+   "evidence": [
+    "Salmos 58:9"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Salmos 58:1–2?",
+   "verseRef": "Salmos 58:1–2",
+   "options": [
+    {
+     "id": "a",
+     "text": "Afirma que eles tramam iniquidade"
+    },
+    {
+     "id": "b",
+     "text": "Diz que espalham violência com as mãos"
+    },
+    {
+     "id": "c",
+     "text": "Davi pergunta se os juízes falam justiça"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "a",
+    "b"
+   ],
+   "evidenceSpan": "espalham a violência de suas mãos",
+   "feedbackCorrect": "Pergunta, coração e mãos.",
+   "feedbackWrong": {
+    "default": "A violência das mãos vem por último."
+   },
+   "hint": "Repare que a pergunta recebe uma resposta dura.",
+   "learningObjective": "Reconhecer a sequência do texto (58:1–2).",
+   "evidence": [
+    "Salmos 58:1–2"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Salmos 58:4: \"O veneno deles é similar ao veneno de uma serpente; são como a víbora ___ que fecha os ouvidos,\"",
+   "verseRef": "Salmos 58:4",
+   "options": [
+    {
+     "id": "a",
+     "text": "dourada"
+    },
+    {
+     "id": "b",
+     "text": "surda"
+    },
+    {
+     "id": "c",
+     "text": "pequena"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "são como a víbora surda",
+   "feedbackCorrect": "Ela não quer ouvir.",
+   "feedbackWrong": {
+    "a": "Dourada muda o sentido.",
+    "c": "Pequena muda o sentido."
+   },
+   "hint": "Lembre por que os encantadores não a dominam.",
+   "learningObjective": "Lembrar a palavra exata do versículo (58:4).",
+   "evidence": [
+    "Salmos 58:4"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Salmos 58:11 a Romanos 12:19?",
+   "verseRef": "Salmos 58:11",
+   "passageA": {
+    "ref": "Salmos 58:11",
+    "text": "há um Deus que julga na terra"
+   },
+   "passageB": {
+    "ref": "Romanos 12:19"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Cada um se vinga sozinho"
+    },
+    {
+     "id": "b",
+     "text": "A vingança pertence a Deus"
+    },
+    {
+     "id": "c",
+     "text": "Deus ignora o mal"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "há um Deus que julga",
+   "feedbackCorrect": "Paulo deixa o juízo com Deus.",
+   "feedbackWrong": {
+    "a": "Não é cada um.",
+    "c": "Deus julga."
+   },
+   "hint": "Veja o conselho de Paulo aos romanos.",
+   "learningObjective": "Ligar o versículo ao seu contexto (58:11).",
+   "evidence": [
+    "Salmos 58:11",
+    "Romanos 12:19"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Salmos 58:10, o justo fica triste ao ver o juízo de Deus.",
+   "verseRef": "Salmos 58:10",
+   "correctOptionId": "false",
+   "evidenceSpan": "O justo se alegrará ao ver a vingança",
+   "feedbackCorrect": "O justo se alegra com a justiça.",
+   "feedbackWrong": {
+    "true": "O justo se alegra."
+   },
+   "hint": "Repare na reação do justo.",
+   "learningObjective": "Julgar uma afirmação pelo texto (58:10).",
+   "evidence": [
+    "Salmos 58:10"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Salmos 58:9, toque o que Deus mostra ao arrebatar os ímpios.",
+   "verseRef": "Salmos 58:9",
+   "options": [
+    {
+     "id": "a",
+     "text": "panelas"
+    },
+    {
+     "id": "b",
+     "text": "espinheiros"
+    },
+    {
+     "id": "c",
+     "text": "indignação"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "Ele as arrebatará na sua indignação",
+   "feedbackCorrect": "Deus se ira contra o mal.",
+   "feedbackWrong": {
+    "a": "\"Panelas\" são dos ímpios.",
+    "b": "\"Espinheiros\" são o fogo."
+   },
+   "hint": "Repare em com que Deus age contra eles.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (58:9).",
+   "evidence": [
+    "Salmos 58:9"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura Salmos 58:10–11 sustenta?",
+   "verseRef": "Salmos 58:10–11",
+   "options": [
+    {
+     "id": "a",
+     "text": "O justo perde tudo e o ímpio fica sem castigo"
+    },
+    {
+     "id": "b",
+     "text": "O juízo de Deus mostra que a justiça vale a pena"
+    },
+    {
+     "id": "c",
+     "text": "Ninguém na terra percebe o juízo de Deus"
+    },
+    {
+     "id": "d",
+     "text": "O juízo de Deus deixa o justo sem recompensa"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "há recompensa para o justo",
+   "feedbackCorrect": "O juízo traz esperança.",
+   "feedbackWrong": {
+    "a": "É o contrário.",
+    "c": "O homem percebe.",
+    "d": "Há recompensa."
+   },
+   "hint": "Pense no que o homem passa a dizer.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (58:10–11).",
+   "evidence": [
+    "Salmos 58:10–11"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de Salmos 58:6–7?",
+   "verseRef": "Salmos 58:6–7",
+   "options": [
+    {
+     "id": "a",
+     "text": "Os ímpios somem como água"
+    },
+    {
+     "id": "b",
+     "text": "As flechas deles perdem a ponta"
+    },
+    {
+     "id": "c",
+     "text": "Deus quebra os dentes dos ímpios"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "a",
+    "b"
+   ],
+   "evidenceSpan": "que fiquem embotadas",
+   "feedbackCorrect": "Dentes, água e flechas.",
+   "feedbackWrong": {
+    "default": "As flechas vêm por último."
+   },
+   "hint": "Pense em armas tiradas dos ímpios uma a uma.",
+   "learningObjective": "Reconhecer a sequência do texto (58:6–7).",
+   "evidence": [
+    "Salmos 58:6–7"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Salmos 58:2: \"Antes, no coração vocês tramam a iniquidade na terra, espalham a ___ de suas mãos.\"",
+   "verseRef": "Salmos 58:2",
+   "options": [
+    {
+     "id": "a",
+     "text": "bondade"
+    },
+    {
+     "id": "b",
+     "text": "comida"
+    },
+    {
+     "id": "c",
+     "text": "violência"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "espalham a violência",
+   "feedbackCorrect": "O mal sai para as mãos.",
+   "feedbackWrong": {
+    "a": "Bondade inverte o sentido.",
+    "b": "Comida muda o sentido."
+   },
+   "hint": "Lembre o que os juízes tramam no coração.",
+   "learningObjective": "Lembrar a palavra exata do versículo (58:2).",
+   "evidence": [
+    "Salmos 58:2"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Salmos 58:4 a Zacarias 7:11?",
+   "verseRef": "Salmos 58:4",
+   "passageA": {
+    "ref": "Salmos 58:4",
+    "text": "são como a víbora surda que fecha os ouvidos"
+   },
+   "passageB": {
+    "ref": "Zacarias 7:11"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Eles ouviram com atenção"
+    },
+    {
+     "id": "b",
+     "text": "Recusaram ouvir e taparam ouvidos"
+    },
+    {
+     "id": "c",
+     "text": "Os profetas ficaram mudos"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "fecha os ouvidos",
+   "feedbackCorrect": "O povo também tapou os ouvidos.",
+   "feedbackWrong": {
+    "a": "Não ouviram.",
+    "c": "Os profetas falaram."
+   },
+   "hint": "Veja como o povo reagiu aos profetas em Zacarias.",
+   "learningObjective": "Ligar o versículo ao seu contexto (58:4).",
+   "evidence": [
+    "Salmos 58:4",
+    "Zacarias 7:11"
+   ]
+  }
+ ]
 }

@@ -1,919 +1,926 @@
 {
-  "study": {
-    "passageRef": "Deuteronômio 9:7–8",
-    "passages": [
-      {
-        "ref": "Deuteronômio 9:7–8"
-      },
-      {
-        "ref": "Deuteronômio 10:1–5"
-      },
-      {
-        "ref": "Deuteronômio 11:18–22"
-      },
-      {
-        "ref": "Deuteronômio 12:1–4"
-      }
-    ],
-    "context": "Cena de Travessia: Coração e culto: o Senhor instrui Israel sobre culto, pureza e vida santa.",
-    "keyword": "Senhor",
-    "keywordGloss": "Nome ou título central neste trecho.",
-    "focusQuestion": "O que esta cena pede de você diante de Deus?",
-    "reflectionPrompts": [
-      "Travessia: Coração e culto",
-      "Fidelidade",
-      "Decisão"
-    ],
-    "facts": [
-      {
-        "text": "Lembrai.",
-        "evidenceRef": "Deuteronômio 9:7",
-        "evidenceSpan": "Lembrai"
-      },
-      {
-        "text": "E.",
-        "evidenceRef": "Deuteronômio 9:12",
-        "evidenceSpan": "E"
-      },
-      {
-        "text": "Naquele.",
-        "evidenceRef": "Deuteronômio 10:1",
-        "evidenceSpan": "Naquele"
-      },
-      {
-        "text": "E.",
-        "evidenceRef": "Deuteronômio 10:5",
-        "evidenceSpan": "E"
-      },
-      {
-        "text": "Ponham.",
-        "evidenceRef": "Deuteronômio 11:18",
-        "evidenceSpan": "Ponham"
-      },
-      {
-        "text": "Porque.",
-        "evidenceRef": "Deuteronômio 11:22",
-        "evidenceSpan": "Porque"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "Senhor",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "Deus",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "terra",
-        "gloss": "Nome ou título central neste trecho."
-      }
-    ],
-    "structure": [
-      {
-        "label": "Lembrai vos e não vos esqueçais",
-        "evidenceRef": "Deuteronômio 9:7"
-      },
-      {
-        "label": "E o senhor me disse levanta",
-        "evidenceRef": "Deuteronômio 9:12"
-      },
-      {
-        "label": "Naquele tempo o senhor me disse",
-        "evidenceRef": "Deuteronômio 10:1"
-      },
-      {
-        "label": "E virei me desci do monte",
-        "evidenceRef": "Deuteronômio 10:5"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "causa",
-        "text": "O texto liga as partes com \"pois\".",
-        "marker": "pois",
-        "evidenceRef": "Deuteronômio 9:12"
-      },
-      {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"também\".",
-        "marker": "também",
-        "evidenceRef": "Deuteronômio 10:1"
-      },
-      {
-        "kind": "causa",
-        "text": "O texto liga as partes com \"pois\".",
-        "marker": "pois",
-        "evidenceRef": "Deuteronômio 11:18"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "Hebreus 12:29",
-        "bridge": "Deus é fogo consumidor"
-      },
-      {
-        "ref": "Números 14:22–23",
-        "bridge": "Não entrarão na terra"
-      },
-      {
-        "ref": "Gálatas 3:10",
-        "bridge": "Sob a maldição da lei"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O culto é só formalidade; o Senhor não se importa com o detalhe.",
-        "why": "O texto detalha oferta, sangue e altar com precisão."
-      },
-      {
-        "text": "Qualquer animal ou gesto serve, mesmo contra a regra do texto.",
-        "why": "Há exigências claras: sem defeito, lugar e rito definidos."
-      },
-      {
-        "text": "Santidade é só sentimento, sem distinção prática.",
-        "why": "O texto exige distinguir limpo e imundo, santo e profano."
-      }
-    ],
-    "centralInsight": "O coração e o culto pertencem só ao Senhor",
-    "anchorQuestion": "O que Deuteronômio 9:7 destaca neste trecho?"
+ "study": {
+  "passageRef": "Deuteronômio 9:7–12",
+  "passages": [
+   {
+    "ref": "Deuteronômio 9:7–12"
+   },
+   {
+    "ref": "Deuteronômio 9:13–16"
+   },
+   {
+    "ref": "Deuteronômio 10:1–6"
+   },
+   {
+    "ref": "Deuteronômio 10:7–8"
+   },
+   {
+    "ref": "Deuteronômio 11:18–23"
+   },
+   {
+    "ref": "Deuteronômio 11:24–25"
+   },
+   {
+    "ref": "Deuteronômio 12:1–6"
+   },
+   {
+    "ref": "Deuteronômio 12:7"
+   }
+  ],
+  "context": "Esta travessia junta os capítulos 9 a 12: a rebeldia em Horebe, as novas tábuas na arca, a palavra na casa e o lugar que Deus escolhe para o culto.",
+  "keyword": "coração",
+  "keywordGloss": "Lugar onde a palavra deve ficar antes da mão e da porta.",
+  "focusQuestion": "Onde está guardada a palavra de Deus em você?",
+  "reflectionPrompts": [
+   "Rebeldia e tábuas",
+   "Palavra na casa",
+   "Culto no lugar escolhido"
+  ],
+  "facts": [
+   {
+    "text": "Moisés jejuou quarenta dias no monte.",
+    "evidenceRef": "Deuteronômio 9:9",
+    "evidenceSpan": "não comi pão, nem bebi água"
+   },
+   {
+    "text": "O povo fez um bezerro de fundição.",
+    "evidenceRef": "Deuteronômio 9:16",
+    "evidenceSpan": "um bezerro de fundição"
+   },
+   {
+    "text": "As novas tábuas ficaram na arca.",
+    "evidenceRef": "Deuteronômio 10:5",
+    "evidenceSpan": "coloquei as tábuas na arca"
+   },
+   {
+    "text": "As palavras ficam no coração.",
+    "evidenceRef": "Deuteronômio 11:18",
+    "evidenceSpan": "no coração e na alma"
+   },
+   {
+    "text": "Deus escolhe o lugar do culto.",
+    "evidenceRef": "Deuteronômio 12:5",
+    "evidenceSpan": "o lugar que o Senhor, seu Deus, escolher"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "Horebe",
+    "gloss": "Monte da aliança e do bezerro."
+   },
+   {
+    "term": "arca",
+    "gloss": "Caixa que guarda as tábuas."
+   },
+   {
+    "term": "frontais",
+    "gloss": "Faixas entre os olhos."
+   }
+  ],
+  "structure": [
+   {
+    "label": "Rebeldia em Horebe",
+    "evidenceRef": "Deuteronômio 9:12–16"
+   },
+   {
+    "label": "Novas tábuas",
+    "evidenceRef": "Deuteronômio 10:1–5"
+   },
+   {
+    "label": "Palavra na casa",
+    "evidenceRef": "Deuteronômio 11:18–21"
+   },
+   {
+    "label": "O lugar escolhido",
+    "evidenceRef": "Deuteronômio 12:5–7"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "causa",
+    "text": "Moisés desce porque o povo se corrompeu.",
+    "marker": "pois",
+    "evidenceRef": "Deuteronômio 9:12"
+   },
+   {
+    "kind": "propósito",
+    "text": "A palavra fica na casa para que os dias se multipliquem.",
+    "marker": "Para que",
+    "evidenceRef": "Deuteronômio 11:21"
+   },
+   {
+    "kind": "propósito",
+    "text": "Deus escolhe o lugar para pôr ali o nome.",
+    "marker": "para",
+    "evidenceRef": "Deuteronômio 12:5"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "Êxodo 32:8",
+    "bridge": "Depressa se desviaram"
+   },
+   {
+    "ref": "João 4:23",
+    "bridge": "Adorar em espírito e verdade"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "A rebeldia foi só um deslize.",
+    "why": "Foi \"desde o dia em que saístes do Egito\" (9:7)."
+   },
+   {
+    "text": "Depois do bezerro, Deus desistiu da lei.",
+    "why": "Ele escreve de novo nas tábuas (10:2)."
+   },
+   {
+    "text": "Cada um cultua onde quiser.",
+    "why": "O lugar é o que \"o Senhor... escolher\" (12:5)."
+   }
+  ],
+  "centralInsight": "O coração e o culto pertencem só ao Senhor",
+  "anchorQuestion": "Como Deus responde à rebeldia do povo nestes capítulos?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Deuteronômio 10:5, as novas tábuas foram guardadas na arca que Moisés fez.",
+   "verseRef": "Deuteronômio 10:5",
+   "correctOptionId": "true",
+   "evidenceSpan": "coloquei as tábuas na arca que eu fiz",
+   "feedbackCorrect": "A palavra fica guardada no meio do povo.",
+   "feedbackWrong": {
+    "false": "O verso diz que elas foram para a arca."
+   },
+   "hint": "Veja onde as tábuas foram parar.",
+   "learningObjective": "Julgar uma afirmação pelo texto (10:5).",
+   "evidence": [
+    "Deuteronômio 10:5"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Deuteronômio 9:9, toque o que Moisés não bebeu no monte.",
+   "verseRef": "Deuteronômio 9:9",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Em Deuteronômio 9:7, o texto inclui Lembrai.",
-      "verseRef": "Deuteronômio 9:7",
-      "correctOptionId": "true",
-      "evidenceSpan": "Lembrai",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Deuteronômio 9:7 afirma.",
-      "evidence": [
-        "Deuteronômio 9:7"
-      ]
+     "id": "a",
+     "text": "pão"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Deuteronômio 9:7, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Deuteronômio 9:7",
-      "options": [
-        {
-          "id": "a",
-          "text": "Lembrai"
-        },
-        {
-          "id": "b",
-          "text": "esqueçais"
-        },
-        {
-          "id": "c",
-          "text": "provocastes"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Lembrai",
-      "feedbackCorrect": "O versículo destaca Lembrai.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Deuteronômio 9:7"
-      ]
+     "id": "b",
+     "text": "água"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Deuteronômio 10:1, o que o texto apresenta com clareza.",
-      "verseRef": "Deuteronômio 10:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Naquele"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total sem nenhuma fala"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer personagem"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de agir no relato"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Naquele",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Deuteronômio 10:1"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Deuteronômio 9:12 na ordem do texto.",
-      "verseRef": "Deuteronômio 9:12",
-      "options": [
-        {
-          "id": "a",
-          "text": "E o Senhor me"
-        },
-        {
-          "id": "b",
-          "text": "disse"
-        },
-        {
-          "id": "c",
-          "text": "depressa daqui"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "E o Senhor me",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Deuteronômio 9:12"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Deuteronômio 10:5, complete a palavra que o texto usa com peso.",
-      "verseRef": "Deuteronômio 10:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "virei"
-        },
-        {
-          "id": "b",
-          "text": "Lembrai"
-        },
-        {
-          "id": "c",
-          "text": "vos"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "virei",
-      "feedbackCorrect": "A palavra do versículo é virei.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Deuteronômio 10:5"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Deuteronômio 9:7 comunica que se liga a este contexto.",
-      "verseRef": "Deuteronômio 9:7",
-      "passageA": {
-        "ref": "Deuteronômio 9:7"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Cena de Travessia: Coração e culto: o Senhor instrui Israel sobre culto, pureza e vida santa."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Relato ligado ao contexto"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Lembrai",
-      "feedbackCorrect": "O versículo conversa com o contexto da cena.",
-      "feedbackWrong": {
-        "b": "O texto chama a enfrentar, não a fugir.",
-        "c": "O texto fala no meio da história, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Deuteronômio 9:7"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Deuteronômio 12:1, toque outra palavra central do trecho.",
-      "verseRef": "Deuteronômio 12:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Estes"
-        },
-        {
-          "id": "b",
-          "text": "são"
-        },
-        {
-          "id": "c",
-          "text": "os"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Estes",
-      "feedbackCorrect": "O trecho destaca Estes.",
-      "feedbackWrong": {
-        "b": "Não é o alvo deste toque.",
-        "c": "Não é o alvo deste toque."
-      },
-      "hint": "Busque outra palavra forte no versículo.",
-      "learningObjective": "Identificar mais um trecho do bloco.",
-      "evidence": [
-        "Deuteronômio 12:1"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Deuteronômio 9:7 na ordem do texto.",
-      "verseRef": "Deuteronômio 9:7",
-      "options": [
-        {
-          "id": "a",
-          "text": "Lembrai"
-        },
-        {
-          "id": "b",
-          "text": "vos esqueçais"
-        },
-        {
-          "id": "c",
-          "text": "provocastes grandemente a ira do Senhor vosso Deus"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Lembrai",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência do versículo."
-      },
-      "hint": "Comece pelo início.",
-      "learningObjective": "Ordenar outro trecho do bloco.",
-      "evidence": [
-        "Deuteronômio 9:7"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Deuteronômio 9:12, a palavra pois liga ideias no fluxo do texto.",
-      "verseRef": "Deuteronômio 9:12",
-      "correctOptionId": "true",
-      "evidenceSpan": "pois",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Deuteronômio 9:12 afirma.",
-      "evidence": [
-        "Deuteronômio 9:12"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Deuteronômio 9:12, toque a palavra que marca a relação no texto.",
-      "verseRef": "Deuteronômio 9:12",
-      "options": [
-        {
-          "id": "a",
-          "text": "pois"
-        },
-        {
-          "id": "b",
-          "text": "Senhor"
-        },
-        {
-          "id": "c",
-          "text": "disse"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "pois",
-      "feedbackCorrect": "O versículo destaca pois.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Deuteronômio 9:12"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Segundo Deuteronômio 10:5, o que o texto apresenta com clareza.",
-      "verseRef": "Deuteronômio 10:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto mostra: virei-me, desci do monte e coloquei as tábuas na arca que eu"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E virei-me, desci do monte e coloquei as tábuas na arca",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Deuteronômio 10:5"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Como avança o movimento desta cena.",
-      "verseRef": "Deuteronômio 9:7",
-      "options": [
-        {
-          "id": "a",
-          "text": "Lembrai vos e não vos esqueçais"
-        },
-        {
-          "id": "b",
-          "text": "E o senhor me disse levanta"
-        },
-        {
-          "id": "c",
-          "text": "Naquele tempo o senhor me disse"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Lembrai",
-      "feedbackCorrect": "Os movimentos seguem a ordem do texto.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do texto.",
-      "evidence": [
-        "Deuteronômio 9:7"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Deuteronômio 10:1, complete a palavra que o texto usa com peso.",
-      "verseRef": "Deuteronômio 10:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Naquele"
-        },
-        {
-          "id": "b",
-          "text": "Lembrai"
-        },
-        {
-          "id": "c",
-          "text": "vos"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Naquele",
-      "feedbackCorrect": "A palavra do versículo é Naquele.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Deuteronômio 10:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Deuteronômio 9:7 a Hebreus 12:29.",
-      "verseRef": "Deuteronômio 9:7",
-      "passageA": {
-        "ref": "Deuteronômio 9:7"
-      },
-      "passageB": {
-        "ref": "Hebreus 12:29"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Deus é fogo consumidor"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Lembrai",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Deuteronômio 9:7"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Deuteronômio 12:4, toque outra palavra central do trecho.",
-      "verseRef": "Deuteronômio 12:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "farão"
-        },
-        {
-          "id": "b",
-          "text": "Não"
-        },
-        {
-          "id": "c",
-          "text": "isso"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "farão",
-      "feedbackCorrect": "O trecho destaca farão.",
-      "feedbackWrong": {
-        "b": "Não é o alvo deste toque.",
-        "c": "Não é o alvo deste toque."
-      },
-      "hint": "Busque outra palavra forte no versículo.",
-      "learningObjective": "Identificar mais um trecho do bloco.",
-      "evidence": [
-        "Deuteronômio 12:4"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Ordene o movimento deste trecho do bloco.",
-      "verseRef": "Deuteronômio 9:8",
-      "options": [
-        {
-          "id": "a",
-          "text": "Surge a tensão do bloco caminhada"
-        },
-        {
-          "id": "b",
-          "text": "Alguém age com decisão em caminhada"
-        },
-        {
-          "id": "c",
-          "text": "O bloco chega ao desfecho em caminhada"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Pois",
-      "feedbackCorrect": "O bloco caminha da tensão ao desfecho.",
-      "feedbackWrong": {
-        "default": "Comece pela tensão do bloco."
-      },
-      "hint": "Da tensão ao desfecho.",
-      "learningObjective": "Ordenar a lógica do bloco.",
-      "evidence": [
-        "Deuteronômio 9:8"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "O texto permite concluir que Deus está ausente e indiferente.",
-      "verseRef": "Deuteronômio 9:8",
-      "correctOptionId": "false",
-      "evidenceSpan": "Pois",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Deuteronômio 9:8 afirma.",
-      "evidence": [
-        "Deuteronômio 9:8"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Deuteronômio 11:22, toque o trecho que sustenta a leitura do texto.",
-      "verseRef": "Deuteronômio 11:22",
-      "options": [
-        {
-          "id": "a",
-          "text": "diligentemente"
-        },
-        {
-          "id": "b",
-          "text": "guardarem"
-        },
-        {
-          "id": "c",
-          "text": "todos"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "diligentemente",
-      "feedbackCorrect": "O versículo destaca diligentemente.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Deuteronômio 11:22"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Segundo Deuteronômio 11:18, o que o texto apresenta com clareza.",
-      "verseRef": "Deuteronômio 11:18",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto afirma que ponham, pois, estas minhas palavras no coração e na alma de vocês"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Ponham",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Deuteronômio 11:18"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência mostra a lógica do texto.",
-      "verseRef": "Deuteronômio 9:7",
-      "options": [
-        {
-          "id": "a",
-          "text": "A cena apresenta a situação"
-        },
-        {
-          "id": "b",
-          "text": "Alguém age ou decide no relato"
-        },
-        {
-          "id": "c",
-          "text": "O trecho chega ao desfecho"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Lembrai",
-      "feedbackCorrect": "A lógica vai da situação ao desfecho.",
-      "feedbackWrong": {
-        "default": "Comece pela situação do relato."
-      },
-      "hint": "Da situação ao desfecho.",
-      "learningObjective": "Ver o encadeamento do texto.",
-      "evidence": [
-        "Deuteronômio 9:7"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Deuteronômio 11:18, complete a palavra que o texto usa com peso.",
-      "verseRef": "Deuteronômio 11:18",
-      "options": [
-        {
-          "id": "a",
-          "text": "Ponham"
-        },
-        {
-          "id": "b",
-          "text": "Lembrai"
-        },
-        {
-          "id": "c",
-          "text": "vos"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Ponham",
-      "feedbackCorrect": "A palavra do versículo é Ponham.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Deuteronômio 11:18"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Deuteronômio 9:7 a Números 14:22–23.",
-      "verseRef": "Deuteronômio 9:7",
-      "passageA": {
-        "ref": "Deuteronômio 9:7"
-      },
-      "passageB": {
-        "ref": "Números 14:22–23"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Não entrarão na terra"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Lembrai",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Deuteronômio 9:7"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Deuteronômio 9:7, toque outra palavra central do trecho.",
-      "verseRef": "Deuteronômio 9:7",
-      "options": [
-        {
-          "id": "a",
-          "text": "esqueçais"
-        },
-        {
-          "id": "b",
-          "text": "Lembrai"
-        },
-        {
-          "id": "c",
-          "text": "vos"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "esqueçais",
-      "feedbackCorrect": "O trecho destaca esqueçais.",
-      "feedbackWrong": {
-        "b": "Não é o alvo deste toque.",
-        "c": "Não é o alvo deste toque."
-      },
-      "hint": "Busque outra palavra forte no versículo.",
-      "learningObjective": "Identificar mais um trecho do bloco.",
-      "evidence": [
-        "Deuteronômio 9:7"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Ordene o encadeamento ligado a Deuteronômio 9:9.",
-      "verseRef": "Deuteronômio 9:9",
-      "options": [
-        {
-          "id": "a",
-          "text": "Surge a tensão do bloco profundezas"
-        },
-        {
-          "id": "b",
-          "text": "Alguém age com decisão em profundezas"
-        },
-        {
-          "id": "c",
-          "text": "O bloco chega ao desfecho em profundezas"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Subindo",
-      "feedbackCorrect": "O bloco caminha da tensão ao desfecho.",
-      "feedbackWrong": {
-        "default": "Comece pela tensão do bloco."
-      },
-      "hint": "Da tensão ao desfecho.",
-      "learningObjective": "Ordenar a lógica do bloco.",
-      "evidence": [
-        "Deuteronômio 9:9"
-      ]
+     "id": "c",
+     "text": "tábuas"
     }
-  ]
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "nem bebi água",
+   "feedbackCorrect": "Moisés jejuou por completo.",
+   "feedbackWrong": {
+    "a": "Pão é o que ele não comeu.",
+    "c": "As tábuas ele recebeu."
+   },
+   "hint": "Pense no jejum completo de Moisés.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (9:9).",
+   "evidence": [
+    "Deuteronômio 9:9"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Deuteronômio 12:2, onde as nações serviam aos seus deuses?",
+   "verseRef": "Deuteronômio 12:2",
+   "options": [
+    {
+     "id": "a",
+     "text": "Só dentro das casas, em segredo"
+    },
+    {
+     "id": "b",
+     "text": "Apenas no rio Eufrates"
+    },
+    {
+     "id": "c",
+     "text": "Nas montanhas e sob árvores frondosas"
+    },
+    {
+     "id": "d",
+     "text": "Só no lugar escolhido pelo Senhor"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "nas altas montanhas, nos outeiros",
+   "feedbackCorrect": "O culto pagão se espalhava pelo campo.",
+   "feedbackWrong": {
+    "a": "O verso fala de lugares abertos.",
+    "b": "O Eufrates não é citado.",
+    "d": "Esse é o lugar de Israel."
+   },
+   "hint": "Veja os lugares altos e as árvores.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (12:2).",
+   "evidence": [
+    "Deuteronômio 12:2"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Deuteronômio 11:18 na ordem do texto.",
+   "verseRef": "Deuteronômio 11:18",
+   "options": [
+    {
+     "id": "a",
+     "text": "e como frontais entre os olhos"
+    },
+    {
+     "id": "b",
+     "text": "Ponham, pois, estas minhas palavras no coração e na alma de vocês"
+    },
+    {
+     "id": "c",
+     "text": "atem-nas como sinal nas mãos de vocês"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "c",
+    "a"
+   ],
+   "evidenceSpan": "como sinal nas mãos",
+   "feedbackCorrect": "Coração, mãos e olhos.",
+   "feedbackWrong": {
+    "default": "Os olhos fecham o verso."
+   },
+   "hint": "Pense no caminho da palavra por dentro e por fora.",
+   "learningObjective": "Reconhecer a sequência do texto (11:18).",
+   "evidence": [
+    "Deuteronômio 11:18"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Deuteronômio 10:7: \"De lá partiram para Gudgodá, e de Gudgodá para Jotbatá, uma terra de ___ de águas.\"",
+   "verseRef": "Deuteronômio 10:7",
+   "options": [
+    {
+     "id": "a",
+     "text": "ribeiros"
+    },
+    {
+     "id": "b",
+     "text": "torres"
+    },
+    {
+     "id": "c",
+     "text": "muros"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "uma terra de ribeiros de águas",
+   "feedbackCorrect": "Jotbatá tinha água corrente.",
+   "feedbackWrong": {
+    "b": "Torres de águas não existem aqui.",
+    "c": "Muros não são de água."
+   },
+   "hint": "Pense no descanso que Jotbatá trazia ao povo.",
+   "learningObjective": "Lembrar a palavra exata do versículo (10:7).",
+   "evidence": [
+    "Deuteronômio 10:7"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Deuteronômio 9:10 mostra?",
+   "verseRef": "Deuteronômio 9:10",
+   "passageA": {
+    "ref": "Deuteronômio 9:10"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "O povo ouviu Deus falar do meio do fogo."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "As palavras ficaram só na memória"
+    },
+    {
+     "id": "b",
+     "text": "Moisés inventou as palavras escritas"
+    },
+    {
+     "id": "c",
+     "text": "As mesmas palavras foram escritas em pedra"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "todas as palavras que o Senhor havia falado",
+   "feedbackCorrect": "O que foi dito virou escrita.",
+   "feedbackWrong": {
+    "a": "Elas foram escritas.",
+    "b": "Foi o dedo de Deus."
+   },
+   "hint": "Veja o que estava escrito nas tábuas.",
+   "learningObjective": "Ligar o versículo ao seu contexto (9:10).",
+   "evidence": [
+    "Deuteronômio 9:10"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Deuteronômio 12:3, toque o que Israel devia queimar.",
+   "verseRef": "Deuteronômio 12:3",
+   "options": [
+    {
+     "id": "a",
+     "text": "altares"
+    },
+    {
+     "id": "b",
+     "text": "colunas"
+    },
+    {
+     "id": "c",
+     "text": "postes-ídolos"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "queimarão os postes-ídolos",
+   "feedbackCorrect": "Os postes iam para o fogo.",
+   "feedbackWrong": {
+    "a": "Os altares são destruídos.",
+    "b": "As colunas são despedaçadas."
+   },
+   "hint": "Pense no objeto de madeira do culto das nações.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (12:3).",
+   "evidence": [
+    "Deuteronômio 12:3"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Deuteronômio 9:16 na ordem do texto.",
+   "verseRef": "Deuteronômio 9:16",
+   "options": [
+    {
+     "id": "a",
+     "text": "E olhei e percebi que vocês pecaram contra o Senhor, seu Deus"
+    },
+    {
+     "id": "b",
+     "text": "e logo se desviaram do caminho que o Senhor lhes ordenara"
+    },
+    {
+     "id": "c",
+     "text": "fizeram para si um bezerro de fundição"
+    }
+   ],
+   "correctOrder": [
+    "a",
+    "c",
+    "b"
+   ],
+   "evidenceSpan": "um bezerro de fundição",
+   "feedbackCorrect": "Olhar, ídolo e desvio.",
+   "feedbackWrong": {
+    "default": "O desvio fecha o verso."
+   },
+   "hint": "Pense no que Moisés viu ao chegar embaixo.",
+   "learningObjective": "Reconhecer a sequência do texto (9:16).",
+   "evidence": [
+    "Deuteronômio 9:16"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Deuteronômio 9:13, Deus descreve o povo como teimoso depois de prestar atenção nele.",
+   "verseRef": "Deuteronômio 9:13",
+   "correctOptionId": "true",
+   "evidenceSpan": "povo de dura cerviz",
+   "feedbackCorrect": "Dura cerviz é teimosia.",
+   "feedbackWrong": {
+    "false": "O verso traz esse juízo."
+   },
+   "hint": "Veja o que o Senhor concluiu ao olhar o povo.",
+   "learningObjective": "Julgar uma afirmação pelo texto (9:13).",
+   "evidence": [
+    "Deuteronômio 9:13"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Deuteronômio 10:8, toque o que Levi transportaria.",
+   "verseRef": "Deuteronômio 10:8",
+   "options": [
+    {
+     "id": "a",
+     "text": "arca"
+    },
+    {
+     "id": "b",
+     "text": "nome"
+    },
+    {
+     "id": "c",
+     "text": "tribo"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "para transportar a arca",
+   "feedbackCorrect": "Levi carrega a arca.",
+   "feedbackWrong": {
+    "b": "O nome é usado na bênção.",
+    "c": "Tribo é o próprio Levi."
+   },
+   "hint": "Pense no que guardava as tábuas.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (10:8).",
+   "evidence": [
+    "Deuteronômio 10:8"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Em Deuteronômio 11:20–21, para que escrever as palavras na casa?",
+   "verseRef": "Deuteronômio 11:20–21",
+   "options": [
+    {
+     "id": "a",
+     "text": "Para que os dias se multipliquem na terra"
+    },
+    {
+     "id": "b",
+     "text": "Para enfeitar a casa nas festas"
+    },
+    {
+     "id": "c",
+     "text": "Para mostrar riqueza aos vizinhos"
+    },
+    {
+     "id": "d",
+     "text": "Para afastar os inimigos da porta"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "se multipliquem na terra",
+   "feedbackCorrect": "A palavra na casa traz vida longa.",
+   "feedbackWrong": {
+    "b": "Não é enfeite.",
+    "c": "Não é riqueza.",
+    "d": "O verso não fala de inimigos."
+   },
+   "hint": "Veja o que acontece com os dias dos filhos.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (11:20–21).",
+   "evidence": [
+    "Deuteronômio 11:20–21"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Deuteronômio 10:3–4?",
+   "verseRef": "Deuteronômio 10:3–4",
+   "options": [
+    {
+     "id": "a",
+     "text": "Moisés faz a arca e lavra as tábuas"
+    },
+    {
+     "id": "b",
+     "text": "Deus escreve os dez mandamentos"
+    },
+    {
+     "id": "c",
+     "text": "Sobe ao monte com elas"
+    }
+   ],
+   "correctOrder": [
+    "a",
+    "c",
+    "b"
+   ],
+   "evidenceSpan": "escreveu o Senhor nas tábuas",
+   "feedbackCorrect": "Preparar, subir, receber.",
+   "feedbackWrong": {
+    "default": "A escrita é de Deus."
+   },
+   "hint": "Pense no que Moisés prepara e no que só Deus faz.",
+   "learningObjective": "Reconhecer a sequência do texto (10:3–4).",
+   "evidence": [
+    "Deuteronômio 10:3–4"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Deuteronômio 11:22: \"Porque, se diligentemente guardarem todos estes mandamentos que lhes ordeno, amando o Senhor, seu Deus, e andando em todos os seus caminhos, e a Ele se ___,\"",
+   "verseRef": "Deuteronômio 11:22",
+   "options": [
+    {
+     "id": "a",
+     "text": "venderem"
+    },
+    {
+     "id": "b",
+     "text": "esconderem"
+    },
+    {
+     "id": "c",
+     "text": "unirem"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "e a Ele se unirem",
+   "feedbackCorrect": "Obedecer leva à comunhão.",
+   "feedbackWrong": {
+    "a": "Ninguém se vende a Deus aqui.",
+    "b": "Esconder-se é o oposto."
+   },
+   "hint": "Veja o que acompanha amar e andar nos caminhos.",
+   "learningObjective": "Lembrar a palavra exata do versículo (11:22).",
+   "evidence": [
+    "Deuteronômio 11:22"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Deuteronômio 9:12 a Êxodo 32:8?",
+   "verseRef": "Deuteronômio 9:12",
+   "passageA": {
+    "ref": "Deuteronômio 9:12",
+    "text": "cedo se desviaram do caminho"
+   },
+   "passageB": {
+    "ref": "Êxodo 32:8"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "O desvio veio logo depois"
+    },
+    {
+     "id": "b",
+     "text": "O povo esperou anos para pecar"
+    },
+    {
+     "id": "c",
+     "text": "Moisés mandou fazer o bezerro"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "cedo se desviaram",
+   "feedbackCorrect": "Êxodo diz que se desviaram depressa.",
+   "feedbackWrong": {
+    "b": "Foi logo.",
+    "c": "Moisés estava no monte."
+   },
+   "hint": "Veja a rapidez do desvio em Êxodo.",
+   "learningObjective": "Ligar o versículo ao seu contexto (9:12).",
+   "evidence": [
+    "Deuteronômio 9:12",
+    "Êxodo 32:8"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Deuteronômio 11:23, toque o que Israel herdaria.",
+   "verseRef": "Deuteronômio 11:23",
+   "options": [
+    {
+     "id": "a",
+     "text": "Senhor"
+    },
+    {
+     "id": "b",
+     "text": "nações"
+    },
+    {
+     "id": "c",
+     "text": "vocês"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "vocês herdarão nações maiores",
+   "feedbackCorrect": "Israel herdaria povos maiores.",
+   "feedbackWrong": {
+    "a": "O Senhor é quem expulsa.",
+    "c": "\"Vocês\" é Israel."
+   },
+   "hint": "Pense nos povos maiores que Israel.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (11:23).",
+   "evidence": [
+    "Deuteronômio 11:23"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Deuteronômio 12:6–7?",
+   "verseRef": "Deuteronômio 12:6–7",
+   "options": [
+    {
+     "id": "a",
+     "text": "O povo leva ofertas ao lugar escolhido"
+    },
+    {
+     "id": "b",
+     "text": "Alegra-se com a família pela bênção"
+    },
+    {
+     "id": "c",
+     "text": "Come diante do Senhor"
+    }
+   ],
+   "correctOrder": [
+    "a",
+    "c",
+    "b"
+   ],
+   "evidenceSpan": "se alegrarão em tudo",
+   "feedbackCorrect": "Oferta, mesa e alegria.",
+   "feedbackWrong": {
+    "default": "A alegria fecha."
+   },
+   "hint": "Pense no que acontece depois da oferta.",
+   "learningObjective": "Reconhecer a sequência do texto (12:6–7).",
+   "evidence": [
+    "Deuteronômio 12:6–7"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Deuteronômio 12:5, cada tribo podia escolher o lugar do seu próprio culto.",
+   "verseRef": "Deuteronômio 12:5",
+   "correctOptionId": "false",
+   "evidenceSpan": "o lugar que o Senhor, seu Deus, escolher",
+   "feedbackCorrect": "Quem escolhe é Deus.",
+   "feedbackWrong": {
+    "true": "O verso dá a escolha ao Senhor."
+   },
+   "hint": "Veja quem escolhe o lugar.",
+   "learningObjective": "Julgar uma afirmação pelo texto (12:5).",
+   "evidence": [
+    "Deuteronômio 12:5"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Deuteronômio 9:14, toque o que Deus fala em apagar.",
+   "verseRef": "Deuteronômio 9:14",
+   "options": [
+    {
+     "id": "a",
+     "text": "céus"
+    },
+    {
+     "id": "b",
+     "text": "nação"
+    },
+    {
+     "id": "c",
+     "text": "nome"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "apague o seu nome",
+   "feedbackCorrect": "O pecado quase apaga a memória do povo.",
+   "feedbackWrong": {
+    "a": "Os céus são o alcance.",
+    "b": "A nação seria feita de Moisés."
+   },
+   "hint": "Pense no que restaria do povo na memória.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (9:14).",
+   "evidence": [
+    "Deuteronômio 9:14"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura Deuteronômio 9:15–16 sustenta?",
+   "verseRef": "Deuteronômio 9:15–16",
+   "options": [
+    {
+     "id": "a",
+     "text": "Moisés desce para comemorar com o povo"
+    },
+    {
+     "id": "b",
+     "text": "O bezerro foi feito com ordem de Deus"
+    },
+    {
+     "id": "c",
+     "text": "As tábuas nas mãos contrastam com o bezerro"
+    },
+    {
+     "id": "d",
+     "text": "O fogo no monte levou o povo à fé"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "as duas tábuas da aliança",
+   "feedbackCorrect": "Aliança em cima, ídolo embaixo.",
+   "feedbackWrong": {
+    "a": "Não há festa de Moisés.",
+    "b": "O bezerro é pecado.",
+    "d": "O povo pecou."
+   },
+   "hint": "Compare o que Moisés traz com o que vê.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (9:15–16).",
+   "evidence": [
+    "Deuteronômio 9:15–16"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de Deuteronômio 12:3–4?",
+   "verseRef": "Deuteronômio 12:3–4",
+   "options": [
+    {
+     "id": "a",
+     "text": "Mas não faz isso com o SENHOR"
+    },
+    {
+     "id": "b",
+     "text": "Apaga o nome dos deuses dali"
+    },
+    {
+     "id": "c",
+     "text": "Israel destrói os altares das nações"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "b",
+    "a"
+   ],
+   "evidenceSpan": "Não farão isso ao SENHOR",
+   "feedbackCorrect": "Destruir, apagar, distinguir.",
+   "feedbackWrong": {
+    "default": "A distinção vem por último."
+   },
+   "hint": "Pense na diferença entre o culto falso e o do SENHOR.",
+   "learningObjective": "Reconhecer a sequência do texto (12:3–4).",
+   "evidence": [
+    "Deuteronômio 12:3–4"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Deuteronômio 9:14: \"Deixa-me que eu os destrua e apague o seu nome de debaixo dos ___; e farei de você uma nação mais forte e mais numerosa do que esta.\"",
+   "verseRef": "Deuteronômio 9:14",
+   "options": [
+    {
+     "id": "a",
+     "text": "montes"
+    },
+    {
+     "id": "b",
+     "text": "rios"
+    },
+    {
+     "id": "c",
+     "text": "céus"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "de debaixo dos céus",
+   "feedbackCorrect": "O nome sumiria de toda a terra.",
+   "feedbackWrong": {
+    "a": "Montes não são o alcance total.",
+    "b": "Rios também não."
+   },
+   "hint": "Pense no alcance total da destruição.",
+   "learningObjective": "Lembrar a palavra exata do versículo (9:14).",
+   "evidence": [
+    "Deuteronômio 9:14"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Deuteronômio 12:5 a João 4:23?",
+   "verseRef": "Deuteronômio 12:5",
+   "passageA": {
+    "ref": "Deuteronômio 12:5",
+    "text": "Busquem o lugar que o Senhor, seu Deus, escolher"
+   },
+   "passageB": {
+    "ref": "João 4:23"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Deus aceita qualquer culto"
+    },
+    {
+     "id": "b",
+     "text": "Deus mora só no outeiro"
+    },
+    {
+     "id": "c",
+     "text": "Deus busca adoradores verdadeiros"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "Busquem o lugar",
+   "feedbackCorrect": "Jesus fala de quem o Pai procura.",
+   "feedbackWrong": {
+    "a": "O culto tem verdade.",
+    "b": "O outeiro é pagão."
+   },
+   "hint": "Veja quem o Pai procura em João.",
+   "learningObjective": "Ligar o versículo ao seu contexto (12:5).",
+   "evidence": [
+    "Deuteronômio 12:5",
+    "João 4:23"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Deuteronômio 10:6, toque o lugar onde Arão foi sepultado.",
+   "verseRef": "Deuteronômio 10:6",
+   "options": [
+    {
+     "id": "a",
+     "text": "Moserá"
+    },
+    {
+     "id": "b",
+     "text": "Eleazar"
+    },
+    {
+     "id": "c",
+     "text": "Beerote-Benê-Jaacã"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "Ali faleceu Arão e ali foi sepultado",
+   "feedbackCorrect": "Arão morre em Moserá.",
+   "feedbackWrong": {
+    "b": "Eleazar é o filho.",
+    "c": "De Beerote o povo partiu."
+   },
+   "hint": "Pense no destino da partida de Beerote.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (10:6).",
+   "evidence": [
+    "Deuteronômio 10:6"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de Deuteronômio 9:8–9?",
+   "verseRef": "Deuteronômio 9:8–9",
+   "options": [
+    {
+     "id": "a",
+     "text": "Fica quarenta dias sem comer"
+    },
+    {
+     "id": "b",
+     "text": "O povo provoca a ira em Horebe"
+    },
+    {
+     "id": "c",
+     "text": "Moisés sobe para receber as tábuas"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "c",
+    "a"
+   ],
+   "evidenceSpan": "não comi pão",
+   "feedbackCorrect": "Pecado embaixo, jejum em cima.",
+   "feedbackWrong": {
+    "default": "O jejum fecha."
+   },
+   "hint": "Pense no contraste entre o povo e Moisés no monte.",
+   "learningObjective": "Reconhecer a sequência do texto (9:8–9).",
+   "evidence": [
+    "Deuteronômio 9:8–9"
+   ]
+  }
+ ]
 }

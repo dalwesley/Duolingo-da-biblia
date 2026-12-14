@@ -245,31 +245,31 @@
       "options": [
         {
           "id": "a",
-          "text": "Água das cisternas"
-        },
-        {
-          "id": "b",
           "text": "Ouro do templo"
         },
         {
+          "id": "b",
+          "text": "Comida para o povo"
+        },
+        {
           "id": "c",
-          "text": "Cavalos de guerra"
+          "text": "Água das cisternas"
         },
         {
           "id": "d",
-          "text": "Pão"
+          "text": "Cavalos de guerra"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "não havia pão para o povo da terra",
       "feedbackCorrect": "A fome aperta: não havia pão.",
       "feedbackWrong": {
-        "a": "O texto fala de pão, não de água.",
-        "b": "Ouro não é o que falta aqui; falta pão.",
-        "c": "O versículo menciona pão, não cavalos."
+        "a": "Ouro não é o que falta aqui; falta pão.",
+        "c": "O texto fala de pão, não de água.",
+        "d": "O versículo menciona pão, não cavalos."
       },
-      "hint": "Leia o fim do versículo.",
+      "hint": "Pense no aperto da cidade cercada.",
       "learningObjective": "Observar a fome no cerco.",
       "evidence": [
         "2 Reis 25:3"
@@ -477,7 +477,7 @@
         "b": "\"Exército\" é quem age; o marcador é \"Mas\".",
         "c": "Jericó é o lugar; o contraste começa com \"Mas\"."
       },
-      "hint": "Procure a primeira palavra do versículo.",
+      "hint": "Pense na perseguição ao rei em fuga.",
       "learningObjective": "Reconhecer o marcador de contraste.",
       "evidence": [
         "2 Reis 25:5"

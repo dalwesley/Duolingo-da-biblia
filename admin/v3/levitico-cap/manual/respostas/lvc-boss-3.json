@@ -1,922 +1,922 @@
 {
-  "study": {
-    "passageRef": "Levítico 11:41–44",
-    "passages": [
-      {
-        "ref": "Levítico 11:41–44"
-      },
-      {
-        "ref": "Levítico 12:1–5"
-      },
-      {
-        "ref": "Levítico 13:1–5"
-      },
-      {
-        "ref": "Levítico 14:1–5"
-      },
-      {
-        "ref": "Levítico 15:25–28"
-      }
-    ],
-    "context": "Cena de Travessia: Pureza: o Senhor instrui Israel sobre culto, pureza e vida santa.",
-    "keyword": "Senhor",
-    "keywordGloss": "Nome ou título central neste trecho.",
-    "focusQuestion": "O que esta cena pede de você diante de Deus?",
-    "reflectionPrompts": [
-      "Travessia: Pureza",
-      "Fidelidade",
-      "Decisão"
-    ],
-    "facts": [
-      {
-        "text": "Todo réptil que se arrasta sobre a terra.",
-        "evidenceRef": "Levítico 11:41",
-        "evidenceSpan": "Todo réptil que se arrasta sobre a terra"
-      },
-      {
-        "text": "Eu.",
-        "evidenceRef": "Levítico 11:44",
-        "evidenceSpan": "Eu"
-      },
-      {
-        "text": "Disse ainda o Senhor a Moisés.",
-        "evidenceRef": "Levítico 12:1",
-        "evidenceSpan": "Disse ainda o Senhor a Moisés"
-      },
-      {
-        "text": "Mas.",
-        "evidenceRef": "Levítico 12:5",
-        "evidenceSpan": "Mas"
-      },
-      {
-        "text": "O Senhor falou a Moisés e a Arão.",
-        "evidenceRef": "Levítico 13:1",
-        "evidenceSpan": "O Senhor falou a Moisés e a Arão"
-      },
-      {
-        "text": "E.",
-        "evidenceRef": "Levítico 13:5",
-        "evidenceSpan": "E"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "Senhor",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "Deus",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "sacerdote",
-        "gloss": "Nome ou título central neste trecho."
-      }
-    ],
-    "structure": [
-      {
-        "label": "Todo réptil que se arrasta sobre",
-        "evidenceRef": "Levítico 11:41"
-      },
-      {
-        "label": "Eu sou o senhor vosso deus",
-        "evidenceRef": "Levítico 11:44"
-      },
-      {
-        "label": "Disse ainda o senhor a moisés",
-        "evidenceRef": "Levítico 12:1"
-      },
-      {
-        "label": "Mas se der à luz uma",
-        "evidenceRef": "Levítico 12:5"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "causa",
-        "text": "O texto liga as partes com \"pois\".",
-        "marker": "pois",
-        "evidenceRef": "Levítico 11:44"
-      },
-      {
-        "kind": "contraste",
-        "text": "O texto liga as partes com \"Mas\".",
-        "marker": "Mas",
-        "evidenceRef": "Levítico 12:5"
-      },
-      {
-        "kind": "resultado",
-        "text": "O texto liga as partes com \"então\".",
-        "marker": "então",
-        "evidenceRef": "Levítico 13:5"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "1 Pedro 1:16",
-        "bridge": "Sede santos como eu"
-      },
-      {
-        "ref": "2 Coríntios 6:16",
-        "bridge": "Deus no meio do povo"
-      },
-      {
-        "ref": "Lucas 4:18",
-        "bridge": "Boa nova aos pobres"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O culto é só formalidade; o Senhor não se importa com o detalhe.",
-        "why": "O texto detalha oferta, sangue e altar com precisão."
-      },
-      {
-        "text": "Qualquer animal ou gesto serve, mesmo contra a regra do texto.",
-        "why": "Há exigências claras: sem defeito, lugar e rito definidos."
-      },
-      {
-        "text": "Santidade é só sentimento, sem distinção prática.",
-        "why": "O texto exige distinguir limpo e imundo, santo e profano."
-      }
-    ],
-    "centralInsight": "A pureza protege a vida com Deus e com o próximo",
-    "anchorQuestion": "O que Levítico 11:41 destaca neste trecho?"
+ "study": {
+  "passageRef": "Levítico 13:2–7",
+  "passages": [
+   {
+    "ref": "Levítico 13:2–7"
+   },
+   {
+    "ref": "Levítico 11:41–46"
+   },
+   {
+    "ref": "Levítico 11:47"
+   },
+   {
+    "ref": "Levítico 12:1–6"
+   },
+   {
+    "ref": "Levítico 12:7–8"
+   },
+   {
+    "ref": "Levítico 13:1"
+   },
+   {
+    "ref": "Levítico 13:8"
+   },
+   {
+    "ref": "Levítico 14:1–6"
+   },
+   {
+    "ref": "Levítico 14:7–9"
+   },
+   {
+    "ref": "Levítico 15:25–30"
+   }
+  ],
+  "context": "Esta travessia revê as leis de pureza: animais, parto, pele, purificação do leproso e fluxos do corpo.",
+  "keyword": "Pureza",
+  "keywordGloss": "Estar apto a chegar perto de Deus e do povo.",
+  "focusQuestion": "Em que área da vida você precisa de purificação hoje?",
+  "reflectionPrompts": [
+   "Santos porque ele é santo",
+   "O exame paciente",
+   "O caminho de volta"
+  ],
+  "facts": [
+   {
+    "text": "Deus chama o povo a ser santo porque ele é santo.",
+    "evidenceRef": "Levítico 11:45",
+    "evidenceSpan": "sereis santos, porque eu sou santo"
+   },
+   {
+    "text": "A mãe pobre podia trazer duas rolas.",
+    "evidenceRef": "Levítico 12:8",
+    "evidenceSpan": "tomará duas rolas ou dois pombinhos"
+   },
+   {
+    "text": "O sacerdote isolava na dúvida por sete dias.",
+    "evidenceRef": "Levítico 13:4",
+    "evidenceSpan": "isolará o portador da praga por sete dias"
+   },
+   {
+    "text": "A ave viva era solta no campo.",
+    "evidenceRef": "Levítico 14:7",
+    "evidenceSpan": "soltará a ave viva para o campo aberto"
+   },
+   {
+    "text": "A mulher contava sete dias depois do fluxo.",
+    "evidenceRef": "Levítico 15:28",
+    "evidenceSpan": "então contará sete dias"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "distinção",
+    "gloss": "Separação entre o puro e o impuro."
+   },
+   {
+    "term": "hissopo",
+    "gloss": "Planta usada para aspergir."
+   }
+  ],
+  "structure": [
+   {
+    "label": "Santos como Deus",
+    "evidenceRef": "Levítico 11:41–47"
+   },
+   {
+    "label": "Mãe e filho",
+    "evidenceRef": "Levítico 12:2–8"
+   },
+   {
+    "label": "Pele e purificação",
+    "evidenceRef": "Levítico 13:2–8"
+   },
+   {
+    "label": "O fluxo",
+    "evidenceRef": "Levítico 15:25–30"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "causa",
+    "text": "Sereis santos, porque eu sou santo.",
+    "marker": "porque",
+    "evidenceRef": "Levítico 11:45"
+   },
+   {
+    "kind": "contraste",
+    "text": "Se não puder trazer cordeiro, a mãe traz duas aves.",
+    "marker": "Mas",
+    "evidenceRef": "Levítico 12:8"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "1 Pedro 1:16",
+    "bridge": "Sede santos como Deus"
+   },
+   {
+    "ref": "Marcos 1:41",
+    "bridge": "Jesus purifica o leproso"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "As leis de pureza não tinham relação com Deus.",
+    "why": "O motivo é a santidade de Deus (11:44–45)."
+   },
+   {
+    "text": "Quem ficava impuro nunca voltava ao culto.",
+    "why": "Havia tempo, exame e oferta para voltar (12:6–8; 14:7–8)."
+   },
+   {
+    "text": "O sacerdote julgava pela primeira impressão.",
+    "why": "Ele examinava e esperava sete dias (13:4–5)."
+   }
+  ],
+  "centralInsight": "A pureza protege a vida com Deus e com o próximo",
+  "anchorQuestion": "Que caminho a lei abre para quem ficou impuro voltar?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Levítico 14:2, o leproso curado era levado ao sacerdote.",
+   "verseRef": "Levítico 14:2",
+   "correctOptionId": "true",
+   "evidenceSpan": "será levado ao sacerdote",
+   "feedbackCorrect": "A volta começa com o sacerdote.",
+   "feedbackWrong": {
+    "false": "O verso diz que ele será levado ao sacerdote."
+   },
+   "hint": "Veja a quem o leproso é levado.",
+   "learningObjective": "Julgar uma afirmação pelo texto (14:2).",
+   "evidence": [
+    "Levítico 14:2"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Levítico 11:41, toque o animal que se arrasta e não se come.",
+   "verseRef": "Levítico 11:41",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Em Levítico 11:41, o texto inclui Todo réptil que se arrasta sobre a terra.",
-      "verseRef": "Levítico 11:41",
-      "correctOptionId": "true",
-      "evidenceSpan": "Todo réptil que se arrasta sobre a terra",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Levítico 11:41 afirma.",
-      "evidence": [
-        "Levítico 11:41"
-      ]
+     "id": "a",
+     "text": "réptil"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Levítico 11:41, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Levítico 11:41",
-      "options": [
-        {
-          "id": "a",
-          "text": "Todo"
-        },
-        {
-          "id": "b",
-          "text": "réptil"
-        },
-        {
-          "id": "c",
-          "text": "arrasta"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Todo",
-      "feedbackCorrect": "O versículo destaca Todo.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Levítico 11:41"
-      ]
+     "id": "b",
+     "text": "terra"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Levítico 12:1, o que o texto apresenta com clareza.",
-      "verseRef": "Levítico 12:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Disse ainda o Senhor a Moisés"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total sem nenhuma fala"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer personagem"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de agir no relato"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Disse ainda o Senhor a Moisés",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Levítico 12:1"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Levítico 11:44 na ordem do texto.",
-      "verseRef": "Levítico 11:44",
-      "options": [
-        {
-          "id": "a",
-          "text": "Eu sou o SENHOR"
-        },
-        {
-          "id": "b",
-          "text": "vosso Deus"
-        },
-        {
-          "id": "c",
-          "text": "vos consagrareis e sereis santos"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Eu sou o SENHOR",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Levítico 11:44"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Levítico 12:5, complete a palavra que o texto usa com peso.",
-      "verseRef": "Levítico 12:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "menina"
-        },
-        {
-          "id": "b",
-          "text": "Todo"
-        },
-        {
-          "id": "c",
-          "text": "réptil"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "menina",
-      "feedbackCorrect": "A palavra do versículo é menina.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Levítico 12:5"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Levítico 11:41 comunica que se liga a este contexto.",
-      "verseRef": "Levítico 11:41",
-      "passageA": {
-        "ref": "Levítico 11:41"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Cena de Travessia: Pureza: o Senhor instrui Israel sobre culto, pureza e vida santa."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Relato ligado ao contexto"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Todo",
-      "feedbackCorrect": "O versículo conversa com o contexto da cena.",
-      "feedbackWrong": {
-        "b": "O texto chama a enfrentar, não a fugir.",
-        "c": "O texto fala no meio da história, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Levítico 11:41"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Levítico 14:1, toque outra palavra central do trecho.",
-      "verseRef": "Levítico 14:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "então"
-        },
-        {
-          "id": "b",
-          "text": "Disse"
-        },
-        {
-          "id": "c",
-          "text": "o"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "então",
-      "feedbackCorrect": "O trecho destaca então.",
-      "feedbackWrong": {
-        "b": "Não é o alvo deste toque.",
-        "c": "Não é o alvo deste toque."
-      },
-      "hint": "Busque outra palavra forte no versículo.",
-      "learningObjective": "Identificar mais um trecho do bloco.",
-      "evidence": [
-        "Levítico 14:1"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Levítico 15:25 na ordem do texto.",
-      "verseRef": "Levítico 15:25",
-      "options": [
-        {
-          "id": "a",
-          "text": "Também a mulher"
-        },
-        {
-          "id": "b",
-          "text": "tiver fluxo de sangue"
-        },
-        {
-          "id": "c",
-          "text": "por muitos dias"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Também a mulher",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência do versículo."
-      },
-      "hint": "Comece pelo início.",
-      "learningObjective": "Ordenar outro trecho do bloco.",
-      "evidence": [
-        "Levítico 15:25"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Levítico 11:44, a palavra pois liga ideias no fluxo do texto.",
-      "verseRef": "Levítico 11:44",
-      "correctOptionId": "true",
-      "evidenceSpan": "pois",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Levítico 11:44 afirma.",
-      "evidence": [
-        "Levítico 11:44"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Levítico 11:44, toque a palavra que marca a relação no texto.",
-      "verseRef": "Levítico 11:44",
-      "options": [
-        {
-          "id": "a",
-          "text": "pois"
-        },
-        {
-          "id": "b",
-          "text": "sou"
-        },
-        {
-          "id": "c",
-          "text": "SENHOR"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "pois",
-      "feedbackCorrect": "O versículo destaca pois.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Levítico 11:44"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Segundo Levítico 12:5, o que o texto apresenta com clareza.",
-      "verseRef": "Levítico 12:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "O rito avança com propósito"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Mas",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Levítico 12:5"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Como avança o movimento desta cena.",
-      "verseRef": "Levítico 11:41",
-      "options": [
-        {
-          "id": "a",
-          "text": "Todo réptil que se arrasta sobre"
-        },
-        {
-          "id": "b",
-          "text": "Eu sou o senhor vosso deus"
-        },
-        {
-          "id": "c",
-          "text": "Disse ainda o senhor a moisés"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Todo",
-      "feedbackCorrect": "Os movimentos seguem a ordem do texto.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do texto.",
-      "evidence": [
-        "Levítico 11:41"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Levítico 12:1, complete a palavra que o texto usa com peso.",
-      "verseRef": "Levítico 12:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Disse"
-        },
-        {
-          "id": "b",
-          "text": "Todo"
-        },
-        {
-          "id": "c",
-          "text": "réptil"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Disse",
-      "feedbackCorrect": "A palavra do versículo é Disse.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Levítico 12:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Levítico 11:41 a 1 Pedro 1:16.",
-      "verseRef": "Levítico 11:41",
-      "passageA": {
-        "ref": "Levítico 11:41"
-      },
-      "passageB": {
-        "ref": "1 Pedro 1:16"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Sede santos como eu"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Todo",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Levítico 11:41"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Levítico 14:5, toque outra palavra central do trecho.",
-      "verseRef": "Levítico 14:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "sacerdote"
-        },
-        {
-          "id": "b",
-          "text": "O"
-        },
-        {
-          "id": "c",
-          "text": "ordenará"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "sacerdote",
-      "feedbackCorrect": "O trecho destaca sacerdote.",
-      "feedbackWrong": {
-        "b": "Não é o alvo deste toque.",
-        "c": "Não é o alvo deste toque."
-      },
-      "hint": "Busque outra palavra forte no versículo.",
-      "learningObjective": "Identificar mais um trecho do bloco.",
-      "evidence": [
-        "Levítico 14:5"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Ordene o movimento deste trecho do bloco.",
-      "verseRef": "Levítico 15:28",
-      "options": [
-        {
-          "id": "a",
-          "text": "Surge a tensão do bloco caminhada"
-        },
-        {
-          "id": "b",
-          "text": "Alguém age com decisão em caminhada"
-        },
-        {
-          "id": "c",
-          "text": "O bloco chega ao desfecho em caminhada"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Quando",
-      "feedbackCorrect": "O bloco caminha da tensão ao desfecho.",
-      "feedbackWrong": {
-        "default": "Comece pela tensão do bloco."
-      },
-      "hint": "Da tensão ao desfecho.",
-      "learningObjective": "Ordenar a lógica do bloco.",
-      "evidence": [
-        "Levítico 15:28"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "O texto permite concluir que Deus está ausente e indiferente.",
-      "verseRef": "Levítico 15:28",
-      "correctOptionId": "false",
-      "evidenceSpan": "Quando",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Levítico 15:28 afirma.",
-      "evidence": [
-        "Levítico 15:28"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Levítico 13:5, toque o trecho que sustenta a leitura do texto.",
-      "verseRef": "Levítico 13:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "sétimo"
-        },
-        {
-          "id": "b",
-          "text": "dia"
-        },
-        {
-          "id": "c",
-          "text": "sacerdote"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "sétimo",
-      "feedbackCorrect": "O versículo destaca sétimo.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Levítico 13:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Segundo Levítico 13:1, o que o texto apresenta com clareza.",
-      "verseRef": "Levítico 13:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "O relato mostra o senhor falou a moisés"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "O Senhor falou a Moisés e a Arão",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Levítico 13:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência mostra a lógica do texto.",
-      "verseRef": "Levítico 11:41",
-      "options": [
-        {
-          "id": "a",
-          "text": "A cena apresenta a situação"
-        },
-        {
-          "id": "b",
-          "text": "Alguém age ou decide no relato"
-        },
-        {
-          "id": "c",
-          "text": "O trecho chega ao desfecho"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Todo",
-      "feedbackCorrect": "A lógica vai da situação ao desfecho.",
-      "feedbackWrong": {
-        "default": "Comece pela situação do relato."
-      },
-      "hint": "Da situação ao desfecho.",
-      "learningObjective": "Ver o encadeamento do texto.",
-      "evidence": [
-        "Levítico 11:41"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Levítico 13:1, complete a palavra que o texto usa com peso.",
-      "verseRef": "Levítico 13:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Senhor"
-        },
-        {
-          "id": "b",
-          "text": "Todo"
-        },
-        {
-          "id": "c",
-          "text": "réptil"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Senhor",
-      "feedbackCorrect": "A palavra do versículo é Senhor.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Levítico 13:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Levítico 11:41 a 2 Coríntios 6:16.",
-      "verseRef": "Levítico 11:41",
-      "passageA": {
-        "ref": "Levítico 11:41"
-      },
-      "passageB": {
-        "ref": "2 Coríntios 6:16"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Deus no meio do povo"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Todo",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Levítico 11:41"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Levítico 15:25, toque outra palavra central do trecho.",
-      "verseRef": "Levítico 15:25",
-      "options": [
-        {
-          "id": "a",
-          "text": "Também"
-        },
-        {
-          "id": "b",
-          "text": "a"
-        },
-        {
-          "id": "c",
-          "text": "mulher"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Também",
-      "feedbackCorrect": "O trecho destaca Também.",
-      "feedbackWrong": {
-        "b": "Não é o alvo deste toque.",
-        "c": "Não é o alvo deste toque."
-      },
-      "hint": "Busque outra palavra forte no versículo.",
-      "learningObjective": "Identificar mais um trecho do bloco.",
-      "evidence": [
-        "Levítico 15:25"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência revela a lógica deste bloco na Interpretação.",
-      "verseRef": "Levítico 11:41",
-      "options": [
-        {
-          "id": "a",
-          "text": "Surge a tensão do bloco profundezas"
-        },
-        {
-          "id": "b",
-          "text": "Alguém age com decisão em profundezas"
-        },
-        {
-          "id": "c",
-          "text": "O bloco chega ao desfecho em profundezas"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Todo",
-      "feedbackCorrect": "O bloco caminha da tensão ao desfecho.",
-      "feedbackWrong": {
-        "default": "Comece pela tensão do bloco."
-      },
-      "hint": "Da tensão ao desfecho.",
-      "learningObjective": "Ordenar a lógica do bloco.",
-      "evidence": [
-        "Levítico 11:41"
-      ]
+     "id": "c",
+     "text": "abominação"
     }
-  ]
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "Todo réptil que se arrasta sobre a terra",
+   "feedbackCorrect": "O réptil é chamado de abominação.",
+   "feedbackWrong": {
+    "b": "A terra é onde ele se arrasta.",
+    "c": "Abominação é o que ele é."
+   },
+   "hint": "Veja o animal que se arrasta.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (11:41).",
+   "evidence": [
+    "Levítico 11:41"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Levítico 12:4, o que a mãe não podia fazer em sua purificação?",
+   "verseRef": "Levítico 12:4",
+   "options": [
+    {
+     "id": "a",
+     "text": "Sair de casa ou ver a família"
+    },
+    {
+     "id": "b",
+     "text": "Tocar em coisa santa ou entrar no santuário"
+    },
+    {
+     "id": "c",
+     "text": "Comer pão ou beber água"
+    },
+    {
+     "id": "d",
+     "text": "Falar com o sacerdote ou com Moisés"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "não tocará em coisa santa, nem entrará no santuário",
+   "feedbackCorrect": "Ela se afastava do santo por um tempo.",
+   "feedbackWrong": {
+    "a": "A família não é citada.",
+    "c": "Comida não é o assunto.",
+    "d": "Ela vai ao sacerdote depois."
+   },
+   "hint": "Veja o que era santo no verso.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (12:4).",
+   "evidence": [
+    "Levítico 12:4"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Levítico 13:3a na ordem do texto.",
+   "verseRef": "Levítico 13:3",
+   "options": [
+    {
+     "id": "a",
+     "text": "O sacerdote examinará a lesão na pele"
+    },
+    {
+     "id": "b",
+     "text": "é praga de lepra"
+    },
+    {
+     "id": "c",
+     "text": "se o cabelo na lesão se tornar branco"
+    }
+   ],
+   "correctOrder": [
+    "a",
+    "c",
+    "b"
+   ],
+   "evidenceSpan": "se o cabelo na lesão se tornar branco",
+   "feedbackCorrect": "Exame, sinal, conclusão.",
+   "feedbackWrong": {
+    "default": "A conclusão vem depois dos sinais."
+   },
+   "hint": "Veja o sinal do cabelo.",
+   "learningObjective": "Reconhecer a sequência do texto (13:3).",
+   "evidence": [
+    "Levítico 13:3"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Levítico 14:5, sobre que tipo de água a ave era degolada?",
+   "verseRef": "Levítico 14:5",
+   "options": [
+    {
+     "id": "a",
+     "text": "paradas"
+    },
+    {
+     "id": "b",
+     "text": "salgadas"
+    },
+    {
+     "id": "c",
+     "text": "correntes"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "sobre águas correntes",
+   "feedbackCorrect": "Água viva, que corre.",
+   "feedbackWrong": {
+    "a": "O verso não fala de água parada.",
+    "b": "O mar não aparece."
+   },
+   "hint": "Veja como a água se move.",
+   "learningObjective": "Lembrar a palavra exata do versículo (14:5).",
+   "evidence": [
+    "Levítico 14:5"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Levítico 15:28 mostra?",
+   "verseRef": "Levítico 15:28",
+   "passageA": {
+    "ref": "Levítico 15:28"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "A mulher com fluxo ficava impura todos os dias do fluxo."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Depois de parar o fluxo, ela fica limpa"
+    },
+    {
+     "id": "b",
+     "text": "Ela fica impura mesmo depois do fluxo parar"
+    },
+    {
+     "id": "c",
+     "text": "Ela fica limpa sem esperar nenhum dia"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "após isso será considerada limpa",
+   "feedbackCorrect": "A espera leva à pureza.",
+   "feedbackWrong": {
+    "b": "O verso diz que ela será limpa.",
+    "c": "Ela conta sete dias."
+   },
+   "hint": "Veja o que ela conta depois do fluxo.",
+   "learningObjective": "Ligar o versículo ao seu contexto (15:28).",
+   "evidence": [
+    "Levítico 15:28"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Levítico 12:3, toque o que era circuncidado no oitavo dia.",
+   "verseRef": "Levítico 12:3",
+   "options": [
+    {
+     "id": "a",
+     "text": "dia"
+    },
+    {
+     "id": "b",
+     "text": "menino"
+    },
+    {
+     "id": "c",
+     "text": "prepúcio"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "a carne do prepúcio do menino",
+   "feedbackCorrect": "A circuncisão marcava a aliança.",
+   "feedbackWrong": {
+    "a": "O dia é o oitavo.",
+    "b": "O menino é quem é circuncidado."
+   },
+   "hint": "Veja a parte do corpo citada.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (12:3).",
+   "evidence": [
+    "Levítico 12:3"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Levítico 14:4b na ordem do texto.",
+   "verseRef": "Levítico 14:4",
+   "options": [
+    {
+     "id": "a",
+     "text": "um pau de cedro, um pedaço de carmesim"
+    },
+    {
+     "id": "b",
+     "text": "se tomem duas aves vivas e limpas"
+    },
+    {
+     "id": "c",
+     "text": "e um ramo de hissopo."
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "a",
+    "c"
+   ],
+   "evidenceSpan": "duas aves vivas e limpas",
+   "feedbackCorrect": "Aves, cedro e carmesim, hissopo.",
+   "feedbackWrong": {
+    "default": "O verso começa pelas aves."
+   },
+   "hint": "Veja o que vem primeiro na lista.",
+   "learningObjective": "Reconhecer a sequência do texto (14:4).",
+   "evidence": [
+    "Levítico 14:4"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Levítico 13:5, se a praga não tivesse se alastrado, o sacerdote isolava por mais sete dias.",
+   "verseRef": "Levítico 13:5",
+   "correctOptionId": "true",
+   "evidenceSpan": "o sacerdote o isolará por outros sete dias",
+   "feedbackCorrect": "A paciência vai além de uma semana.",
+   "feedbackWrong": {
+    "false": "O verso pede outros sete dias."
+   },
+   "hint": "Veja quanto o isolamento pode durar.",
+   "learningObjective": "Julgar uma afirmação pelo texto (13:5).",
+   "evidence": [
+    "Levítico 13:5"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Levítico 11:44, toque a palavra que dá o motivo de ser santo.",
+   "verseRef": "Levítico 11:44",
+   "options": [
+    {
+     "id": "a",
+     "text": "portanto"
+    },
+    {
+     "id": "b",
+     "text": "pois"
+    },
+    {
+     "id": "c",
+     "text": "nenhum"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "pois eu sou santo",
+   "feedbackCorrect": "O \"pois\" traz o motivo: Deus é santo.",
+   "feedbackWrong": {
+    "a": "\"Portanto\" traz a ordem.",
+    "c": "\"Nenhum\" fala das criaturas."
+   },
+   "hint": "Procure o conector que explica por que o povo deve ser santo.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (11:44).",
+   "evidence": [
+    "Levítico 11:44"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Em Levítico 12:7–8, o que muda entre a mãe rica e a pobre?",
+   "verseRef": "Levítico 12:7–8",
+   "options": [
+    {
+     "id": "a",
+     "text": "Só a rica é purificada pelo sacerdote"
+    },
+    {
+     "id": "b",
+     "text": "A pobre espera o dobro do tempo"
+    },
+    {
+     "id": "c",
+     "text": "Só a oferta; as duas são purificadas"
+    },
+    {
+     "id": "d",
+     "text": "A pobre não precisa de oferta"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "e ela será purificada",
+   "feedbackCorrect": "A lei ajusta a oferta, não o resultado.",
+   "feedbackWrong": {
+    "a": "As duas são purificadas.",
+    "b": "O tempo não muda.",
+    "d": "Ela traz duas aves."
+   },
+   "hint": "Compare o fim dos versos 7 e 8.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (12:7–8).",
+   "evidence": [
+    "Levítico 12:7–8"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Levítico 14:6–7?",
+   "verseRef": "Levítico 14:6–7",
+   "options": [
+    {
+     "id": "a",
+     "text": "O sacerdote asperge sete vezes"
+    },
+    {
+     "id": "b",
+     "text": "Os itens são molhados no sangue da ave"
+    },
+    {
+     "id": "c",
+     "text": "Declara limpo e solta a ave viva"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "a",
+    "c"
+   ],
+   "evidenceSpan": "o declarará limpo",
+   "feedbackCorrect": "Molhar, aspergir, libertar.",
+   "feedbackWrong": {
+    "default": "A ave é solta depois da declaração."
+   },
+   "hint": "Veja quando a ave voa.",
+   "learningObjective": "Reconhecer a sequência do texto (14:6–7).",
+   "evidence": [
+    "Levítico 14:6–7"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Levítico 11:46, onde se move a alma vivente citada na lei?",
+   "verseRef": "Levítico 11:46",
+   "options": [
+    {
+     "id": "a",
+     "text": "árvores"
+    },
+    {
+     "id": "b",
+     "text": "cavernas"
+    },
+    {
+     "id": "c",
+     "text": "águas"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "toda alma vivente que se move nas águas",
+   "feedbackCorrect": "A lei alcança terra, céu e águas.",
+   "feedbackWrong": {
+    "a": "Árvores não são citadas.",
+    "b": "O verso não fala de cavernas."
+   },
+   "hint": "Pense onde vivem os peixes.",
+   "learningObjective": "Lembrar a palavra exata do versículo (11:46).",
+   "evidence": [
+    "Levítico 11:46"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Levítico 13:6 a Marcos 1:41?",
+   "verseRef": "Levítico 13:6",
+   "passageA": {
+    "ref": "Levítico 13:6",
+    "text": "então o sacerdote o declarará limpo"
+   },
+   "passageB": {
+    "ref": "Marcos 1:41"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Jesus toca e purifica"
+    },
+    {
+     "id": "b",
+     "text": "Jesus manda para longe"
+    },
+    {
+     "id": "c",
+     "text": "Jesus só observa a pele"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "o sacerdote o declarará limpo",
+   "feedbackCorrect": "O sacerdote declarava limpo; Jesus purifica com um toque.",
+   "feedbackWrong": {
+    "b": "Jesus toca o leproso.",
+    "c": "Jesus purifica."
+   },
+   "hint": "Veja o que Jesus faz com a mão.",
+   "learningObjective": "Ligar o versículo ao seu contexto (13:6).",
+   "evidence": [
+    "Levítico 13:6",
+    "Marcos 1:41"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Levítico 15:29, toque onde as aves eram levadas ao sacerdote.",
+   "verseRef": "Levítico 15:29",
+   "options": [
+    {
+     "id": "a",
+     "text": "sacerdote"
+    },
+    {
+     "id": "b",
+     "text": "dia"
+    },
+    {
+     "id": "c",
+     "text": "porta"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "à porta da tenda da congregação",
+   "feedbackCorrect": "A volta ao culto passa pela porta da tenda.",
+   "feedbackWrong": {
+    "a": "O sacerdote recebe as aves.",
+    "b": "O dia é o oitavo."
+   },
+   "hint": "Veja a entrada da tenda.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (15:29).",
+   "evidence": [
+    "Levítico 15:29"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Levítico 15:25–26?",
+   "verseRef": "Levítico 15:25–26",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ela é considerada imunda"
+    },
+    {
+     "id": "b",
+     "text": "A mulher tem fluxo fora do tempo"
+    },
+    {
+     "id": "c",
+     "text": "A cama e o que ela toca ficam imundos"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "a",
+    "c"
+   ],
+   "evidenceSpan": "toda coisa em que tocar será imunda",
+   "feedbackCorrect": "Condição, estado, contágio.",
+   "feedbackWrong": {
+    "default": "O contágio vem depois do estado de impureza."
+   },
+   "hint": "Veja o que acontece com a cama.",
+   "learningObjective": "Reconhecer a sequência do texto (15:25–26).",
+   "evidence": [
+    "Levítico 15:25–26"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Levítico 11:45, Deus pede santidade antes de tirar o povo do Egito.",
+   "verseRef": "Levítico 11:45",
+   "correctOptionId": "false",
+   "evidenceSpan": "que vos tirei da terra do Egito",
+   "feedbackCorrect": "A libertação já aconteceu.",
+   "feedbackWrong": {
+    "true": "O verso lembra que Deus já os tirou do Egito."
+   },
+   "hint": "Veja o tempo do verbo tirar.",
+   "learningObjective": "Julgar uma afirmação pelo texto (11:45).",
+   "evidence": [
+    "Levítico 11:45"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Levítico 13:8, toque o que a mancha espalhada revela.",
+   "verseRef": "Levítico 13:8",
+   "options": [
+    {
+     "id": "a",
+     "text": "pele"
+    },
+    {
+     "id": "b",
+     "text": "sacerdote"
+    },
+    {
+     "id": "c",
+     "text": "lepra"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "é lepra",
+   "feedbackCorrect": "A mancha que se espalha confirma a lepra.",
+   "feedbackWrong": {
+    "a": "A pele é onde está.",
+    "b": "O sacerdote examina."
+   },
+   "hint": "Veja a conclusão do verso.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (13:8).",
+   "evidence": [
+    "Levítico 13:8"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura Levítico 13:4 sustenta sobre o cuidado?",
+   "verseRef": "Levítico 13:4",
+   "options": [
+    {
+     "id": "a",
+     "text": "Na dúvida, é melhor expulsar logo"
+    },
+    {
+     "id": "b",
+     "text": "A dúvida mostra que o sacerdote errou"
+    },
+    {
+     "id": "c",
+     "text": "A dúvida dispensa novo exame"
+    },
+    {
+     "id": "d",
+     "text": "Na dúvida, esperar é mais justo que condenar"
+    }
+   ],
+   "correctOptionId": "d",
+   "evidenceSpan": "isolará o portador da praga por sete dias",
+   "feedbackCorrect": "O isolamento dá tempo à verdade.",
+   "feedbackWrong": {
+    "a": "A lei manda isolar e esperar.",
+    "b": "É parte da lei.",
+    "c": "Há novo exame no sétimo dia."
+   },
+   "hint": "Veja o que o sacerdote faz quando não é claro.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (13:4).",
+   "evidence": [
+    "Levítico 13:4"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de Levítico 11:44–45?",
+   "verseRef": "Levítico 11:44–45",
+   "options": [
+    {
+     "id": "a",
+     "text": "O povo é chamado a ser santo"
+    },
+    {
+     "id": "b",
+     "text": "Ele tirou o povo do Egito"
+    },
+    {
+     "id": "c",
+     "text": "O Senhor é o Deus do povo"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "b",
+    "a"
+   ],
+   "evidenceSpan": "para que eu seja o vosso Deus",
+   "feedbackCorrect": "Identidade, salvação, chamado.",
+   "feedbackWrong": {
+    "default": "O chamado é resposta ao que Deus fez."
+   },
+   "hint": "Veja o que vem antes do \"portanto\" do verso 45.",
+   "learningObjective": "Reconhecer a sequência do texto (11:44–45).",
+   "evidence": [
+    "Levítico 11:44–45"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Levítico 14:8, por quantos dias ele ficava fora da tenda?",
+   "verseRef": "Levítico 14:8",
+   "options": [
+    {
+     "id": "a",
+     "text": "três"
+    },
+    {
+     "id": "b",
+     "text": "sete"
+    },
+    {
+     "id": "c",
+     "text": "dez"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "ficará fora da sua tenda por sete dias",
+   "feedbackCorrect": "A volta é por etapas.",
+   "feedbackWrong": {
+    "a": "Três não é o número.",
+    "c": "Dez não aparece."
+   },
+   "hint": "Veja quanto tempo dura a espera.",
+   "learningObjective": "Lembrar a palavra exata do versículo (14:8).",
+   "evidence": [
+    "Levítico 14:8"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Levítico 12:8 a Lucas 2:24?",
+   "verseRef": "Levítico 12:8",
+   "passageA": {
+    "ref": "Levítico 12:8",
+    "text": "tomará duas rolas ou dois pombinhos"
+   },
+   "passageB": {
+    "ref": "Lucas 2:24"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Maria traz um cordeiro"
+    },
+    {
+     "id": "b",
+     "text": "Maria não cumpre a lei"
+    },
+    {
+     "id": "c",
+     "text": "Maria traz a oferta dos pobres"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "duas rolas ou dois pombinhos",
+   "feedbackCorrect": "Maria oferece duas rolas, como a lei previa para os pobres.",
+   "feedbackWrong": {
+    "a": "Lucas cita aves.",
+    "b": "Lucas diz que cumpriram a lei."
+   },
+   "hint": "Veja o que Maria ofereceu.",
+   "learningObjective": "Ligar o versículo ao seu contexto (12:8).",
+   "evidence": [
+    "Levítico 12:8",
+    "Lucas 2:24"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Levítico 15:30, toque perante quem a expiação era feita.",
+   "verseRef": "Levítico 15:30",
+   "options": [
+    {
+     "id": "a",
+     "text": "sacerdote"
+    },
+    {
+     "id": "b",
+     "text": "SENHOR"
+    },
+    {
+     "id": "c",
+     "text": "holocausto"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "perante o SENHOR",
+   "feedbackCorrect": "A restauração acontece diante de Deus.",
+   "feedbackWrong": {
+    "a": "O sacerdote é quem faz.",
+    "c": "O holocausto é uma oferta."
+   },
+   "hint": "Veja o nome divino no verso.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (15:30).",
+   "evidence": [
+    "Levítico 15:30"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de Levítico 12:7–8?",
+   "verseRef": "Levítico 12:7–8",
+   "options": [
+    {
+     "id": "a",
+     "text": "Quem não tem cordeiro traz duas aves"
+    },
+    {
+     "id": "b",
+     "text": "A lei pede cordeiro e ave"
+    },
+    {
+     "id": "c",
+     "text": "Nos dois casos, a mãe é purificada"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "a",
+    "c"
+   ],
+   "evidenceSpan": "o sacerdote realizará a expiação por ela",
+   "feedbackCorrect": "Regra, exceção, mesmo fim.",
+   "feedbackWrong": {
+    "default": "O fim é igual para rica e pobre."
+   },
+   "hint": "Veja como termina cada caso.",
+   "learningObjective": "Reconhecer a sequência do texto (12:7–8).",
+   "evidence": [
+    "Levítico 12:7–8"
+   ]
+  }
+ ]
 }

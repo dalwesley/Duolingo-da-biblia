@@ -13,144 +13,139 @@
         "text": "Protestei contra eles e disse: Por que passais a noite defronte do muro? Se o fizerdes novamente, eu os pegarei. Desde então não vieram mais no sábado. Também nisto, ó meu Deus, lembra-te de mim e perdoa-me segundo a abundância da tua misericórdia."
       }
     ],
-    "context": "Cena de Guardar o sábado: o texto acompanha personagens e decisões diante de Deus.",
-    "keyword": "Deus",
-    "keywordGloss": "Nome ou título central neste trecho.",
-    "focusQuestion": "O que esta cena pede de você diante de Deus?",
+    "context": "Neemias voltou a Jerusalém depois de um tempo na corte do rei e encontrou o pacto sendo quebrado. Uma das falhas era o comércio no sábado.",
+    "keyword": "Sábado",
+    "keywordGloss": "O dia santo de descanso, que Neemias protege fechando as portas ao comércio.",
+    "focusQuestion": "O que tem invadido o tempo que você separou para Deus?",
     "reflectionPrompts": [
-      "Guardar o sábado",
-      "Fidelidade",
-      "Decisão"
+      "O sábado profanado",
+      "As portas fechadas",
+      "Lembra-te de mim"
     ],
     "facts": [
       {
-        "text": "Nos dias em que vi em Judá aqueles.",
+        "text": "Em Judá, pisavam lagares e traziam cargas no sábado.",
         "evidenceRef": "Neemias 13:15",
-        "evidenceSpan": "Nos dias em que vi em Judá aqueles"
+        "evidenceSpan": "aqueles que pisavam lagares no sábado"
       },
       {
-        "text": "Também.",
+        "text": "Tírios vendiam peixes e mercadorias no sábado.",
         "evidenceRef": "Neemias 13:16",
-        "evidenceSpan": "Também"
+        "evidenceSpan": "no sábado vendiam aos filhos de Judá em Jerusalém"
       },
       {
-        "text": "Então.",
+        "text": "Neemias confrontou os nobres de Judá.",
         "evidenceRef": "Neemias 13:17",
-        "evidenceSpan": "Então"
+        "evidenceSpan": "contendi com os nobres de Judá"
       },
       {
-        "text": "Acaso.",
-        "evidenceRef": "Neemias 13:18",
-        "evidenceSpan": "Acaso"
-      },
-      {
-        "text": "Aconteceu.",
+        "text": "Ele mandou fechar as portas antes do sábado.",
         "evidenceRef": "Neemias 13:19",
-        "evidenceSpan": "Aconteceu"
+        "evidenceSpan": "ordenei que as portas de Jerusalém fossem fechadas"
       },
       {
-        "text": "Então.",
-        "evidenceRef": "Neemias 13:20",
-        "evidenceSpan": "Então"
+        "text": "Depois da advertência, não vieram mais no sábado.",
+        "evidenceRef": "Neemias 13:21",
+        "evidenceSpan": "Desde então não vieram mais no sábado"
       }
     ],
     "keyTerms": [
       {
-        "term": "Deus",
-        "gloss": "Nome ou título central neste trecho."
+        "term": "lagares",
+        "gloss": "Tanques onde se pisavam uvas para fazer vinho."
       },
       {
-        "term": "dias",
-        "gloss": "Termo que carrega o sentido desta cena."
+        "term": "profanando",
+        "gloss": "Tratando como comum o que é santo."
       },
       {
-        "term": "Judá",
-        "gloss": "Termo que carrega o sentido desta cena."
+        "term": "tírios",
+        "gloss": "Comerciantes de Tiro, cidade fenícia do litoral."
       }
     ],
     "structure": [
       {
-        "label": "Nos dias em que vi em",
-        "evidenceRef": "Neemias 13:15"
+        "label": "O sábado profanado",
+        "evidenceRef": "Neemias 13:15–16"
       },
       {
-        "label": "Também havia tírios morando ali",
-        "evidenceRef": "Neemias 13:16"
+        "label": "O confronto com os nobres",
+        "evidenceRef": "Neemias 13:17–18"
       },
       {
-        "label": "Então contendi com os nobres",
-        "evidenceRef": "Neemias 13:17"
+        "label": "As portas fechadas",
+        "evidenceRef": "Neemias 13:19–21"
       },
       {
-        "label": "Acaso não fizeram assim seus pais",
-        "evidenceRef": "Neemias 13:18"
+        "label": "A oração de Neemias",
+        "evidenceRef": "Neemias 13:22"
       }
     ],
     "relations": [
       {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"Também\".",
-        "marker": "Também",
-        "evidenceRef": "Neemias 13:16"
+        "kind": "propósito",
+        "text": "Põe moços nas portas para que nenhuma carga entre no sábado.",
+        "marker": "para que",
+        "evidenceRef": "Neemias 13:19"
       },
       {
         "kind": "resultado",
-        "text": "O texto liga as partes com \"Então\".",
-        "marker": "Então",
-        "evidenceRef": "Neemias 13:17"
+        "text": "Depois da advertência, os comerciantes não vêm mais no sábado.",
+        "marker": "Desde então",
+        "evidenceRef": "Neemias 13:21"
       },
       {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"antes\".",
-        "marker": "antes",
-        "evidenceRef": "Neemias 13:19"
+        "kind": "causa",
+        "text": "O mal veio porque os pais agiram assim.",
+        "marker": null,
+        "evidenceRef": "Neemias 13:18"
       }
     ],
     "crossRefs": [
       {
-        "ref": "2 Crônicas 7:14",
-        "bridge": "Povo que se humilha",
-        "text": "E se o meu povo, que se chama pelo meu nome, se humilhar, orar, e me buscar, e se converter dos seus maus caminhos, então, eu ouvirei dos céus, perdoarei os seus pecados e curarei a sua terra."
+        "ref": "Jeremias 17:21",
+        "bridge": "Não introduzir fardos pelas portas",
+        "text": "Assim diz o Senhor: Cuidem de suas almas e não carreguem fardos no dia de sábado, nem os introduzam pelas portas de Jerusalém."
       },
       {
-        "ref": "Isaías 58:12",
-        "bridge": "Reparador de muros",
-        "text": "Os que surgirem de você reconstruirão as antigas ruínas; você levantará os fundamentos de muitas gerações e será chamado de reparador das brechas, restaurador de veredas para que a terra se torne habitável."
+        "ref": "Salmos 51:1",
+        "bridge": "Perdão pela multidão das misericórdias",
+        "text": "Compadece-te de mim, ó Deus, segundo a tua benignidade; e, segundo a multidão das tuas misericórdias, apaga as minhas transgressões."
       },
       {
-        "ref": "Salmos 122:7",
-        "bridge": "Paz nos muros",
-        "text": "Haja paz dentro de teus muros, e prosperidade nos teus palácios."
+        "ref": "Isaías 58:13",
+        "bridge": "Chamar o sábado de deleitoso",
+        "text": "Se desviares o pé de profanar o sábado e de cuidar dos teus próprios interesses no meu santo dia; se chamares ao sábado deleitoso e santo dia do SENHOR, digno de honra, e o honrares não seguindo os teus caminhos, não pretendendo fazer a tua própria vontade, nem falando palavras vãs,"
       }
     ],
     "misreadings": [
       {
-        "text": "O trecho é só história humana, sem ação de Deus.",
-        "why": "O texto nomeia o Senhor e suas obras no meio do relato."
+        "text": "Só estrangeiros quebravam o sábado.",
+        "why": "Os de Judá também pisavam lagares e compravam no sábado (13:15–16)."
       },
       {
-        "text": "Os personagens agem sem risco nem escolha real.",
-        "why": "O relato mostra decisões custosas e consequências claras."
+        "text": "Neemias apenas pregou contra o comércio.",
+        "why": "Ele fechou as portas e pôs guardas nelas (13:19)."
       },
       {
-        "text": "Qualquer leitura serve, mesmo contra as palavras do texto.",
-        "why": "As afirmações do texto são concretas e verificáveis no versículo."
+        "text": "Neemias confia só no que fez.",
+        "why": "Ele pede perdão segundo a misericórdia de Deus (13:22)."
       }
     ],
     "centralInsight": "Santificai o dia de sábado: fechei as portas para que não haja carga no dia santo.",
-    "anchorQuestion": "O que Neemias 13:15 destaca neste trecho?",
+    "anchorQuestion": "O que Neemias fez para proteger o sábado?",
     "relatedVerses": [
       {
-        "reference": "2 Crônicas 7:14",
-        "reason": "Povo que se humilha"
+        "reference": "Jeremias 17:21",
+        "reason": "Não introduzir fardos pelas portas"
       },
       {
-        "reference": "Isaías 58:12",
-        "reason": "Reparador de muros"
+        "reference": "Salmos 51:1",
+        "reason": "Perdão pela multidão das misericórdias"
       },
       {
-        "reference": "Salmos 122:7",
-        "reason": "Paz nos muros"
+        "reference": "Isaías 58:13",
+        "reason": "Chamar o sábado de deleitoso"
       }
     ]
   },
@@ -162,11 +157,11 @@
       "difficulty": "semente",
       "type": "true_false",
       "skill": "observe",
-      "question": "Em Neemias 13:15, o texto inclui Nos dias em que vi em Judá aqueles.",
-      "prompt": "Em Neemias 13:15, o texto inclui Nos dias em que vi em Judá aqueles.",
-      "cue": "Em Neemias 13:15, o texto inclui Nos dias em que vi em Judá aqueles.",
-      "verseRef": "Neemias 13:15",
-      "passageText": "Nos dias em que vi em Judá aqueles que pisavam lagares no sábado e traziam trigo carregado sobre os jumentos, além de vinho, uvas, figos e toda sorte de cargas, que levavam a Jerusalém no dia de sábado; protestei contra eles por venderem mantimentos naquele dia.",
+      "question": "Em Neemias 13:19, Neemias mandou fechar as portas de Jerusalém antes do sábado.",
+      "prompt": "Em Neemias 13:19, Neemias mandou fechar as portas de Jerusalém antes do sábado.",
+      "cue": "Em Neemias 13:19, Neemias mandou fechar as portas de Jerusalém antes do sábado.",
+      "verseRef": "Neemias 13:19",
+      "passageText": "Aconteceu que, ao cair da tarde, antes do sábado, ordenei que as portas de Jerusalém fossem fechadas, e determinei que não se abrissem até depois do sábado. Coloquei alguns dos meus moços nas portas, para que nenhuma carga entrasse no dia de sábado.",
       "options": [
         {
           "id": "true",
@@ -179,15 +174,15 @@
       ],
       "correctOptionId": "true",
       "correctAnswer": "true",
-      "evidenceSpan": "Nos dias em que vi em Judá aqueles",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
+      "evidenceSpan": "ordenei que as portas de Jerusalém fossem fechadas",
+      "feedbackCorrect": "Ao cair da tarde, as portas são fechadas para proteger o sábado.",
       "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
+        "false": "Releia 13:19: \"ordenei que as portas de Jerusalém fossem fechadas\"."
       },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Neemias 13:15 afirma.",
+      "hint": "Veja o que Neemias ordenou.",
+      "learningObjective": "Observar a ação de Neemias.",
       "evidence": [
-        "Neemias 13:15"
+        "Neemias 13:19"
       ]
     },
     {
@@ -197,37 +192,37 @@
       "difficulty": "semente",
       "type": "find_in_text",
       "skill": "observe",
-      "question": "Em Neemias 13:15, toque quem ou o quê o versículo destaca.",
-      "prompt": "Em Neemias 13:15, toque quem ou o quê o versículo destaca.",
-      "cue": "Em Neemias 13:15, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Neemias 13:15",
-      "passageText": "Nos dias em que vi em Judá aqueles que pisavam lagares no sábado e traziam trigo carregado sobre os jumentos, além de vinho, uvas, figos e toda sorte de cargas, que levavam a Jerusalém no dia de sábado; protestei contra eles por venderem mantimentos naquele dia.",
+      "question": "Em Neemias 13:16, toque o povo estrangeiro que vendia peixes no sábado.",
+      "prompt": "Em Neemias 13:16, toque o povo estrangeiro que vendia peixes no sábado.",
+      "cue": "Em Neemias 13:16, toque o povo estrangeiro que vendia peixes no sábado.",
+      "verseRef": "Neemias 13:16",
+      "passageText": "Também havia tírios morando ali, que traziam peixes e toda sorte de mercadorias, e no sábado vendiam aos filhos de Judá em Jerusalém.",
       "options": [
         {
           "id": "a",
-          "text": "dias"
+          "text": "peixes"
         },
         {
           "id": "b",
-          "text": "Judá"
+          "text": "filhos de Judá"
         },
         {
           "id": "c",
-          "text": "aqueles"
+          "text": "tírios"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "dias",
-      "feedbackCorrect": "O versículo destaca dias.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "Também havia tírios morando ali, que traziam peixes",
+      "feedbackCorrect": "Os tírios traziam peixes e vendiam no sábado.",
       "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
+        "a": "\"Peixes\" é o que vendiam.",
+        "b": "\"Filhos de Judá\" eram os que compravam."
       },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
+      "hint": "Veja quem trazia os peixes para vender aos de Judá.",
+      "learningObjective": "Observar quem vendia.",
       "evidence": [
-        "Neemias 13:15"
+        "Neemias 13:16"
       ]
     },
     {
@@ -237,42 +232,42 @@
       "difficulty": "semente",
       "type": "choice",
       "skill": "observe",
-      "question": "Segundo Neemias 13:17, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Neemias 13:17, o que o texto apresenta com clareza.",
-      "cue": "Segundo Neemias 13:17, o que o texto apresenta com clareza.",
-      "verseRef": "Neemias 13:17",
-      "passageText": "Então, contendi com os nobres de Judá e lhes disse: Que mal é este que vocês estão cometendo profanando o dia de sábado?",
+      "question": "Segundo Neemias 13:15, o que Neemias viu em Judá no sábado?",
+      "prompt": "Segundo Neemias 13:15, o que Neemias viu em Judá no sábado?",
+      "cue": "Segundo Neemias 13:15, o que Neemias viu em Judá no sábado?",
+      "verseRef": "Neemias 13:15",
+      "passageText": "Nos dias em que vi em Judá aqueles que pisavam lagares no sábado e traziam trigo carregado sobre os jumentos, além de vinho, uvas, figos e toda sorte de cargas, que levavam a Jerusalém no dia de sábado; protestei contra eles por venderem mantimentos naquele dia.",
       "options": [
         {
           "id": "a",
-          "text": "Então"
+          "text": "Crianças estudando a Lei de Moisés"
         },
         {
           "id": "b",
-          "text": "O silêncio total sem nenhuma fala"
+          "text": "Pessoas pisando lagares e trazendo cargas"
         },
         {
           "id": "c",
-          "text": "A ausência de qualquer personagem"
+          "text": "Soldados guardando as portas da cidade"
         },
         {
           "id": "d",
-          "text": "A proibição de agir no relato"
+          "text": "Pessoas orando juntas no templo de Deus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "aqueles que pisavam lagares no sábado e traziam trigo carregado sobre os jumentos",
+      "feedbackCorrect": "Trabalho e comércio no dia santo.",
       "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
+        "a": "O texto não fala de estudo.",
+        "c": "Os guardas vêm depois, por ordem de Neemias.",
+        "d": "O texto fala de trabalho, não de oração."
       },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
+      "hint": "Veja o que estava sobre os jumentos no sábado.",
+      "learningObjective": "Identificar o que Neemias viu.",
       "evidence": [
-        "Neemias 13:17"
+        "Neemias 13:15"
       ]
     },
     {
@@ -282,41 +277,41 @@
       "difficulty": "semente",
       "type": "order",
       "skill": "observe",
-      "question": "Monte Neemias 13:16 na ordem do texto.",
-      "prompt": "Monte Neemias 13:16 na ordem do texto.",
-      "cue": "Monte Neemias 13:16 na ordem do texto.",
-      "verseRef": "Neemias 13:16",
-      "passageText": "Também havia tírios morando ali, que traziam peixes e toda sorte de mercadorias, e no sábado vendiam aos filhos de Judá em Jerusalém.",
+      "question": "Monte Neemias 13:19b na ordem do texto.",
+      "prompt": "Monte Neemias 13:19b na ordem do texto.",
+      "cue": "Monte Neemias 13:19b na ordem do texto.",
+      "verseRef": "Neemias 13:19",
+      "passageText": "Aconteceu que, ao cair da tarde, antes do sábado, ordenei que as portas de Jerusalém fossem fechadas, e determinei que não se abrissem até depois do sábado. Coloquei alguns dos meus moços nas portas, para que nenhuma carga entrasse no dia de sábado.",
       "options": [
         {
           "id": "a",
-          "text": "Também havia tírios morando"
+          "text": "para que nenhuma carga entrasse"
         },
         {
           "id": "b",
-          "text": "ali"
+          "text": "no dia de sábado."
         },
         {
           "id": "c",
-          "text": "e toda sorte de mercadorias"
+          "text": "Coloquei alguns dos meus moços nas portas"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "c",
       "correctOrder": [
+        "c",
         "a",
-        "b",
-        "c"
+        "b"
       ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "Também havia tírios morando",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
+      "correctAnswer": "c,a,b",
+      "evidenceSpan": "Coloquei alguns dos meus moços nas portas",
+      "feedbackCorrect": "Neemias põe guardas para que nenhuma carga entre no sábado.",
       "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
+        "default": "Os guardas vêm antes do objetivo."
       },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
+      "hint": "Pense no que os moços de Neemias deviam impedir.",
+      "learningObjective": "Reconhecer a sequência de Neemias 13:19.",
       "evidence": [
-        "Neemias 13:16"
+        "Neemias 13:19"
       ]
     },
     {
@@ -326,38 +321,38 @@
       "difficulty": "semente",
       "type": "complete",
       "skill": "observe",
-      "question": "Em Neemias 13:18, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Neemias 13:18, complete a palavra que o texto usa com peso.",
-      "cue": "Em Neemias 13:18, complete a palavra que o texto usa com peso.",
-      "verseRef": "Neemias 13:18",
-      "passageText": "Acaso, não fizeram assim seus pais e nosso Deus não trouxe todo este mal sobre nós e sobre esta cidade? E vocês ainda trazem uma ira maior sobre Israel, profanando o sábado.",
-      "template": "___, não fizeram assim seus pais e nosso Deus não trouxe todo este mal sobre nós e sobre esta cidade? E vocês ainda trazem uma ira maior sobre Israel, profanando o sábado.",
+      "question": "Em Neemias 13:17, com quem Neemias contendeu?",
+      "prompt": "Em Neemias 13:17, com quem Neemias contendeu?",
+      "cue": "Em Neemias 13:17, com quem Neemias contendeu?",
+      "verseRef": "Neemias 13:17",
+      "passageText": "Então, contendi com os nobres de Judá e lhes disse: Que mal é este que vocês estão cometendo profanando o dia de sábado?",
+      "template": "Então, contendi com os ___ de Judá e lhes disse: Que mal é este que vocês estão cometendo profanando o dia de sábado?",
       "options": [
         {
           "id": "a",
-          "text": "Acaso"
+          "text": "nobres"
         },
         {
           "id": "b",
-          "text": "Nos"
+          "text": "inimigos"
         },
         {
           "id": "c",
-          "text": "dias"
+          "text": "pastores"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
-      "evidenceSpan": "Acaso",
-      "feedbackCorrect": "A palavra do versículo é Acaso.",
+      "evidenceSpan": "contendi com os nobres de Judá",
+      "feedbackCorrect": "Neemias confronta os líderes do próprio povo.",
       "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
+        "b": "Ele confronta gente de Judá, não inimigos.",
+        "c": "O texto fala dos nobres."
       },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
+      "hint": "Veja que são homens de Judá, não estrangeiros.",
+      "learningObjective": "Lembrar quem foi confrontado.",
       "evidence": [
-        "Neemias 13:18"
+        "Neemias 13:17"
       ]
     },
     {
@@ -367,9 +362,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Neemias 13:15 comunica que se liga a este contexto.",
-      "prompt": "O que Neemias 13:15 comunica que se liga a este contexto.",
-      "cue": "O que Neemias 13:15 comunica que se liga a este contexto.",
+      "question": "Diante disso, o que Neemias 13:15 mostra?",
+      "prompt": "Diante disso, o que Neemias 13:15 mostra?",
+      "cue": "Diante disso, o que Neemias 13:15 mostra?",
       "verseRef": "Neemias 13:15",
       "passageText": "Nos dias em que vi em Judá aqueles que pisavam lagares no sábado e traziam trigo carregado sobre os jumentos, além de vinho, uvas, figos e toda sorte de cargas, que levavam a Jerusalém no dia de sábado; protestei contra eles por venderem mantimentos naquele dia.",
       "passageA": {
@@ -378,32 +373,32 @@
       },
       "passageB": {
         "ref": "Contexto",
-        "text": "Cena de Guardar o sábado: o texto acompanha personagens e decisões diante de Deus."
+        "text": "A Lei mandava guardar o sábado como dia santo, sem trabalho nem comércio."
       },
       "options": [
         {
           "id": "a",
-          "text": "Relato ligado ao contexto"
+          "text": "Só os estrangeiros guardavam o sábado"
         },
         {
           "id": "b",
-          "text": "Fuga de toda decisão"
+          "text": "O comércio no sábado quebrava a Lei de Deus"
         },
         {
           "id": "c",
-          "text": "Silêncio sem Deus"
+          "text": "Vender no sábado era um costume aprovado"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Nos",
-      "feedbackCorrect": "O versículo conversa com o contexto da cena.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "protestei contra eles por venderem mantimentos naquele dia",
+      "feedbackCorrect": "Trabalhar e vender no sábado era quebrar a Lei; por isso Neemias protesta.",
       "feedbackWrong": {
-        "b": "O texto chama a enfrentar, não a fugir.",
-        "c": "O texto fala no meio da história, não de silêncio vazio."
+        "a": "Os estrangeiros também vendiam no sábado.",
+        "c": "Neemias protesta contra isso."
       },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
+      "hint": "Veja por que Neemias protesta.",
+      "learningObjective": "Ligar o protesto à Lei do sábado.",
       "evidence": [
         "Neemias 13:15"
       ]
@@ -415,11 +410,11 @@
       "difficulty": "caminhada",
       "type": "true_false",
       "skill": "understand",
-      "question": "Em Neemias 13:16, o texto trata as ideias como desconexas, sem ligação.",
-      "prompt": "Em Neemias 13:16, o texto trata as ideias como desconexas, sem ligação.",
-      "cue": "Em Neemias 13:16, o texto trata as ideias como desconexas, sem ligação.",
-      "verseRef": "Neemias 13:16",
-      "passageText": "Também havia tírios morando ali, que traziam peixes e toda sorte de mercadorias, e no sábado vendiam aos filhos de Judá em Jerusalém.",
+      "question": "Em Neemias 13:20, os comerciantes desistiram logo e voltaram para casa.",
+      "prompt": "Em Neemias 13:20, os comerciantes desistiram logo e voltaram para casa.",
+      "cue": "Em Neemias 13:20, os comerciantes desistiram logo e voltaram para casa.",
+      "verseRef": "Neemias 13:20",
+      "passageText": "Então, os comerciantes e os vendedores de toda sorte de mercadorias pernoitaram fora de Jerusalém, uma ou duas vezes.",
       "options": [
         {
           "id": "true",
@@ -432,15 +427,15 @@
       ],
       "correctOptionId": "false",
       "correctAnswer": "false",
-      "evidenceSpan": "Também",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
+      "evidenceSpan": "pernoitaram fora de Jerusalém, uma ou duas vezes",
+      "feedbackCorrect": "Eles insistiram, dormindo fora do muro uma ou duas vezes.",
       "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
+        "true": "Releia 13:20: \"pernoitaram fora de Jerusalém, uma ou duas vezes\"."
       },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Neemias 13:16 afirma.",
+      "hint": "Veja o que os comerciantes fizeram.",
+      "learningObjective": "Compreender a insistência dos comerciantes.",
       "evidence": [
-        "Neemias 13:16"
+        "Neemias 13:20"
       ]
     },
     {
@@ -450,37 +445,37 @@
       "difficulty": "caminhada",
       "type": "find_in_text",
       "skill": "understand",
-      "question": "Em Neemias 13:16, toque a palavra que marca a relação no texto.",
-      "prompt": "Em Neemias 13:16, toque a palavra que marca a relação no texto.",
-      "cue": "Em Neemias 13:16, toque a palavra que marca a relação no texto.",
-      "verseRef": "Neemias 13:16",
-      "passageText": "Também havia tírios morando ali, que traziam peixes e toda sorte de mercadorias, e no sábado vendiam aos filhos de Judá em Jerusalém.",
+      "question": "Em Neemias 13:18, toque quem, segundo Neemias, já tinha agido assim antes.",
+      "prompt": "Em Neemias 13:18, toque quem, segundo Neemias, já tinha agido assim antes.",
+      "cue": "Em Neemias 13:18, toque quem, segundo Neemias, já tinha agido assim antes.",
+      "verseRef": "Neemias 13:18",
+      "passageText": "Acaso, não fizeram assim seus pais e nosso Deus não trouxe todo este mal sobre nós e sobre esta cidade? E vocês ainda trazem uma ira maior sobre Israel, profanando o sábado.",
       "options": [
         {
           "id": "a",
-          "text": "Também"
+          "text": "nosso Deus"
         },
         {
           "id": "b",
-          "text": "havia"
+          "text": "seus pais"
         },
         {
           "id": "c",
-          "text": "tírios"
+          "text": "Israel"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Também",
-      "feedbackCorrect": "O versículo destaca Também.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "não fizeram assim seus pais",
+      "feedbackCorrect": "\"Seus pais\": profanar o sábado repetia o pecado antigo.",
       "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
+        "a": "\"Nosso Deus\" trouxe o mal; não é quem pecou.",
+        "c": "\"Israel\" é quem sofre a ira."
       },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
+      "hint": "Veja a quem Neemias compara os nobres.",
+      "learningObjective": "Reconhecer o argumento histórico.",
       "evidence": [
-        "Neemias 13:16"
+        "Neemias 13:18"
       ]
     },
     {
@@ -490,42 +485,42 @@
       "difficulty": "caminhada",
       "type": "choice",
       "skill": "understand",
-      "question": "Segundo Neemias 13:18, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Neemias 13:18, o que o texto apresenta com clareza.",
-      "cue": "Segundo Neemias 13:18, o que o texto apresenta com clareza.",
-      "verseRef": "Neemias 13:18",
-      "passageText": "Acaso, não fizeram assim seus pais e nosso Deus não trouxe todo este mal sobre nós e sobre esta cidade? E vocês ainda trazem uma ira maior sobre Israel, profanando o sábado.",
+      "question": "Qual é o argumento de Neemias em Neemias 13:17–18?",
+      "prompt": "Qual é o argumento de Neemias em Neemias 13:17–18?",
+      "cue": "Qual é o argumento de Neemias em Neemias 13:17–18?",
+      "verseRef": "Neemias 13:17–18",
+      "passageText": "Então, contendi com os nobres de Judá e lhes disse: Que mal é este que vocês estão cometendo profanando o dia de sábado? Acaso, não fizeram assim seus pais e nosso Deus não trouxe todo este mal sobre nós e sobre esta cidade? E vocês ainda trazem uma ira maior sobre Israel, profanando o sábado.",
       "options": [
         {
           "id": "a",
-          "text": "O relato mostra uma decisão concreta"
+          "text": "O sábado era apenas um costume antigo"
         },
         {
           "id": "b",
-          "text": "Os personagens fogem de toda decisão"
+          "text": "O comércio ajudava a cidade a prosperar"
         },
         {
           "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
+          "text": "Os pais tinham guardado bem o sábado"
         },
         {
           "id": "d",
-          "text": "Nada de concreto acontece no trecho"
+          "text": "Profanar o sábado repete o pecado dos pais"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Acaso",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
+      "evidenceSpan": "Acaso, não fizeram assim seus pais",
+      "feedbackCorrect": "O exílio veio por pecados assim; repeti-los traz ira maior.",
       "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
+        "a": "Ele chama a profanação de mal.",
+        "b": "Ele diz que traz mal sobre a cidade.",
+        "c": "É o contrário: os pais profanaram."
       },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
+      "hint": "Veja o que Neemias lembra sobre o mal que veio à cidade.",
+      "learningObjective": "Compreender o argumento de Neemias.",
       "evidence": [
-        "Neemias 13:18"
+        "Neemias 13:17–18"
       ]
     },
     {
@@ -535,41 +530,41 @@
       "difficulty": "caminhada",
       "type": "order",
       "skill": "understand",
-      "question": "Como avança o movimento desta cena.",
-      "prompt": "Como avança o movimento desta cena.",
-      "cue": "Como avança o movimento desta cena.",
-      "verseRef": "Neemias 13:15",
-      "passageText": "Nos dias em que vi em Judá aqueles que pisavam lagares no sábado e traziam trigo carregado sobre os jumentos, além de vinho, uvas, figos e toda sorte de cargas, que levavam a Jerusalém no dia de sábado; protestei contra eles por venderem mantimentos naquele dia.",
+      "question": "Como avança Neemias 13:20–21?",
+      "prompt": "Como avança Neemias 13:20–21?",
+      "cue": "Como avança Neemias 13:20–21?",
+      "verseRef": "Neemias 13:20–21",
+      "passageText": "Então, os comerciantes e os vendedores de toda sorte de mercadorias pernoitaram fora de Jerusalém, uma ou duas vezes. Protestei contra eles e disse: Por que passais a noite defronte do muro? Se o fizerdes novamente, eu os pegarei. Desde então não vieram mais no sábado.",
       "options": [
         {
           "id": "a",
-          "text": "Nos dias em que vi em"
+          "text": "Eles deixam de vir no sábado"
         },
         {
           "id": "b",
-          "text": "Também havia tírios morando ali"
+          "text": "Os comerciantes passam a noite fora do muro"
         },
         {
           "id": "c",
-          "text": "Então contendi com os nobres"
+          "text": "Neemias adverte contra isso"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "b",
       "correctOrder": [
-        "a",
         "b",
-        "c"
+        "c",
+        "a"
       ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "Nos",
-      "feedbackCorrect": "Os movimentos seguem a ordem do texto.",
+      "correctAnswer": "b,c,a",
+      "evidenceSpan": "Desde então não vieram mais no sábado",
+      "feedbackCorrect": "Os comerciantes dormem fora, Neemias adverte e eles deixam de vir.",
       "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
+        "default": "A advertência vem depois de os comerciantes dormirem fora."
       },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do texto.",
+      "hint": "Pense no que fez os comerciantes desistirem.",
+      "learningObjective": "Compreender o movimento da reforma.",
       "evidence": [
-        "Neemias 13:15"
+        "Neemias 13:20–21"
       ]
     },
     {
@@ -579,38 +574,38 @@
       "difficulty": "caminhada",
       "type": "complete",
       "skill": "understand",
-      "question": "Em Neemias 13:17, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Neemias 13:17, complete a palavra que o texto usa com peso.",
-      "cue": "Em Neemias 13:17, complete a palavra que o texto usa com peso.",
-      "verseRef": "Neemias 13:17",
-      "passageText": "Então, contendi com os nobres de Judá e lhes disse: Que mal é este que vocês estão cometendo profanando o dia de sábado?",
-      "template": "___, contendi com os nobres de Judá e lhes disse: Que mal é este que vocês estão cometendo profanando o dia de sábado?",
+      "question": "Em Neemias 13:19, como deviam ficar as portas de Jerusalém?",
+      "prompt": "Em Neemias 13:19, como deviam ficar as portas de Jerusalém?",
+      "cue": "Em Neemias 13:19, como deviam ficar as portas de Jerusalém?",
+      "verseRef": "Neemias 13:19",
+      "passageText": "Aconteceu que, ao cair da tarde, antes do sábado, ordenei que as portas de Jerusalém fossem fechadas, e determinei que não se abrissem até depois do sábado. Coloquei alguns dos meus moços nas portas, para que nenhuma carga entrasse no dia de sábado.",
+      "template": "Aconteceu que, ao cair da tarde, antes do sábado, ordenei que as portas de Jerusalém fossem ___, e determinei que não se abrissem até depois do sábado. Coloquei alguns dos meus moços nas portas, para que nenhuma carga entrasse no dia de sábado.",
       "options": [
         {
           "id": "a",
-          "text": "Então"
+          "text": "fechadas"
         },
         {
           "id": "b",
-          "text": "Nos"
+          "text": "pintadas"
         },
         {
           "id": "c",
-          "text": "dias"
+          "text": "abertas"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "A palavra do versículo é Então.",
+      "evidenceSpan": "que as portas de Jerusalém fossem fechadas",
+      "feedbackCorrect": "Portas fechadas: nenhuma carga entraria no sábado.",
       "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
+        "b": "O texto fala de fechar, não de enfeitar.",
+        "c": "É o contrário do que Neemias ordenou."
       },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
+      "hint": "Veja quando a ordem foi dada: ao cair da tarde, antes do sábado.",
+      "learningObjective": "Compreender a medida de Neemias.",
       "evidence": [
-        "Neemias 13:17"
+        "Neemias 13:19"
       ]
     },
     {
@@ -620,45 +615,45 @@
       "difficulty": "caminhada",
       "type": "connect",
       "skill": "understand",
-      "question": "O que liga Neemias 13:15 a 2 Crônicas 7:14.",
-      "prompt": "O que liga Neemias 13:15 a 2 Crônicas 7:14.",
-      "cue": "O que liga Neemias 13:15 a 2 Crônicas 7:14.",
-      "verseRef": "Neemias 13:15",
-      "passageText": "Nos dias em que vi em Judá aqueles que pisavam lagares no sábado e traziam trigo carregado sobre os jumentos, além de vinho, uvas, figos e toda sorte de cargas, que levavam a Jerusalém no dia de sábado; protestei contra eles por venderem mantimentos naquele dia.",
+      "question": "O que liga Neemias 13:19 a Jeremias 17:21?",
+      "prompt": "O que liga Neemias 13:19 a Jeremias 17:21?",
+      "cue": "O que liga Neemias 13:19 a Jeremias 17:21?",
+      "verseRef": "Neemias 13:19",
+      "passageText": "Aconteceu que, ao cair da tarde, antes do sábado, ordenei que as portas de Jerusalém fossem fechadas, e determinei que não se abrissem até depois do sábado. Coloquei alguns dos meus moços nas portas, para que nenhuma carga entrasse no dia de sábado.",
       "passageA": {
-        "ref": "Neemias 13:15",
-        "text": "Nos dias em que vi em Judá aqueles que pisavam lagares no sábado e traziam trigo carregado sobre os jumentos, além de vinho, uvas, figos e toda sorte de cargas, que levavam a Jerusalém no dia de sábado; protestei contra eles por venderem mantimentos naquele dia."
+        "ref": "Neemias 13:19",
+        "text": "para que nenhuma carga entrasse no dia de sábado"
       },
       "passageB": {
-        "ref": "2 Crônicas 7:14",
-        "text": "E se o meu povo, que se chama pelo meu nome, se humilhar, orar, e me buscar, e se converter dos seus maus caminhos, então, eu ouvirei dos céus, perdoarei os seus pecados e curarei a sua terra."
+        "ref": "Jeremias 17:21",
+        "text": "Assim diz o Senhor: Cuidem de suas almas e não carreguem fardos no dia de sábado, nem os introduzam pelas portas de Jerusalém."
       },
       "options": [
         {
           "id": "a",
-          "text": "Povo que se humilha"
+          "text": "Abrir as portas ao comércio"
         },
         {
           "id": "b",
-          "text": "Negação de Deus"
+          "text": "Carregar fardos só à noite"
         },
         {
           "id": "c",
-          "text": "Ausência de sentido"
+          "text": "Não introduzir fardos pelas portas"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Nos",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "para que nenhuma carga entrasse no dia de sábado",
+      "feedbackCorrect": "Neemias faz cumprir o que Jeremias já mandava: nada de fardos pelas portas.",
       "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
+        "a": "Os dois textos fecham as portas ao comércio.",
+        "b": "Jeremias proíbe fardos no sábado."
       },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
+      "hint": "Veja o que Jeremias proíbe.",
+      "learningObjective": "Relacionar a medida de Neemias a Jeremias.",
       "evidence": [
-        "Neemias 13:15"
+        "Neemias 13:19"
       ]
     },
     {
@@ -668,9 +663,9 @@
       "difficulty": "profundezas",
       "type": "true_false",
       "skill": "interpret",
-      "question": "O texto permite concluir que Deus está ausente e indiferente.",
-      "prompt": "O texto permite concluir que Deus está ausente e indiferente.",
-      "cue": "O texto permite concluir que Deus está ausente e indiferente.",
+      "question": "Em Neemias 13:22, Neemias apoia o pedido de perdão na misericórdia de Deus.",
+      "prompt": "Em Neemias 13:22, Neemias apoia o pedido de perdão na misericórdia de Deus.",
+      "cue": "Em Neemias 13:22, Neemias apoia o pedido de perdão na misericórdia de Deus.",
       "verseRef": "Neemias 13:22",
       "passageText": "Também nisto, ó meu Deus, lembra-te de mim e perdoa-me segundo a abundância da tua misericórdia.",
       "options": [
@@ -683,15 +678,15 @@
           "text": "Falso"
         }
       ],
-      "correctOptionId": "false",
-      "correctAnswer": "false",
-      "evidenceSpan": "Também",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
+      "correctOptionId": "true",
+      "correctAnswer": "true",
+      "evidenceSpan": "perdoa-me segundo a abundância da tua misericórdia",
+      "feedbackCorrect": "Ele pede perdão segundo a abundância da misericórdia de Deus.",
       "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
+        "false": "Releia 13:22: \"perdoa-me segundo a abundância da tua misericórdia\"."
       },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Neemias 13:22 afirma.",
+      "hint": "Veja em que Neemias se apoia.",
+      "learningObjective": "Interpretar a oração de Neemias.",
       "evidence": [
         "Neemias 13:22"
       ]
@@ -703,37 +698,37 @@
       "difficulty": "profundezas",
       "type": "find_in_text",
       "skill": "interpret",
-      "question": "Em Neemias 13:20, toque o trecho que sustenta a leitura do texto.",
-      "prompt": "Em Neemias 13:20, toque o trecho que sustenta a leitura do texto.",
-      "cue": "Em Neemias 13:20, toque o trecho que sustenta a leitura do texto.",
-      "verseRef": "Neemias 13:20",
-      "passageText": "Então, os comerciantes e os vendedores de toda sorte de mercadorias pernoitaram fora de Jerusalém, uma ou duas vezes.",
+      "question": "Em Neemias 13:18, toque o que os nobres traziam sobre Israel ao profanar o sábado.",
+      "prompt": "Em Neemias 13:18, toque o que os nobres traziam sobre Israel ao profanar o sábado.",
+      "cue": "Em Neemias 13:18, toque o que os nobres traziam sobre Israel ao profanar o sábado.",
+      "verseRef": "Neemias 13:18",
+      "passageText": "Acaso, não fizeram assim seus pais e nosso Deus não trouxe todo este mal sobre nós e sobre esta cidade? E vocês ainda trazem uma ira maior sobre Israel, profanando o sábado.",
       "options": [
         {
           "id": "a",
-          "text": "comerciantes"
+          "text": "ira maior"
         },
         {
           "id": "b",
-          "text": "Então"
+          "text": "seus pais"
         },
         {
           "id": "c",
-          "text": "vendedores"
+          "text": "esta cidade"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
-      "evidenceSpan": "comerciantes",
-      "feedbackCorrect": "O versículo destaca comerciantes.",
+      "evidenceSpan": "vocês ainda trazem uma ira maior sobre Israel",
+      "feedbackCorrect": "\"Ira maior\": repetir o pecado agrava a culpa.",
       "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
+        "b": "\"Seus pais\" pecaram antes.",
+        "c": "\"Esta cidade\" é onde o mal caiu."
       },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
+      "hint": "Compare o mal que veio pelos pais com o que os nobres atraem agora.",
+      "learningObjective": "Sustentar com o texto a gravidade do pecado.",
       "evidence": [
-        "Neemias 13:20"
+        "Neemias 13:18"
       ]
     },
     {
@@ -743,42 +738,42 @@
       "difficulty": "profundezas",
       "type": "choice",
       "skill": "interpret",
-      "question": "Segundo Neemias 13:19, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Neemias 13:19, o que o texto apresenta com clareza.",
-      "cue": "Segundo Neemias 13:19, o que o texto apresenta com clareza.",
-      "verseRef": "Neemias 13:19",
-      "passageText": "Aconteceu que, ao cair da tarde, antes do sábado, ordenei que as portas de Jerusalém fossem fechadas, e determinei que não se abrissem até depois do sábado. Coloquei alguns dos meus moços nas portas, para que nenhuma carga entrasse no dia de sábado.",
+      "question": "Que leitura Neemias 13:21 sustenta?",
+      "prompt": "Que leitura Neemias 13:21 sustenta?",
+      "cue": "Que leitura Neemias 13:21 sustenta?",
+      "verseRef": "Neemias 13:21",
+      "passageText": "Protestei contra eles e disse: Por que passais a noite defronte do muro? Se o fizerdes novamente, eu os pegarei. Desde então não vieram mais no sábado.",
       "options": [
         {
           "id": "a",
-          "text": "O texto aponta a ação dos personagens"
+          "text": "Neemias pune os comerciantes com prisão"
         },
         {
           "id": "b",
-          "text": "Os personagens fogem de toda decisão"
+          "text": "Neemias tolera o comércio fora do muro"
         },
         {
           "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
+          "text": "Os comerciantes venceram a disputa com ele"
         },
         {
           "id": "d",
-          "text": "Nada de concreto acontece no trecho"
+          "text": "A firmeza de Neemias acaba com o comércio"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Aconteceu",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
+      "evidenceSpan": "Desde então não vieram mais no sábado",
+      "feedbackCorrect": "A advertência firme encerra o comércio no dia santo.",
       "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
+        "a": "Ele só ameaça; o texto não fala de prisão.",
+        "b": "Ele os adverte por passarem a noite ali.",
+        "c": "Eles não vieram mais no sábado."
       },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
+      "hint": "Veja o efeito da advertência.",
+      "learningObjective": "Escolher a leitura que o texto sustenta.",
       "evidence": [
-        "Neemias 13:19"
+        "Neemias 13:21"
       ]
     },
     {
@@ -788,41 +783,41 @@
       "difficulty": "profundezas",
       "type": "order",
       "skill": "interpret",
-      "question": "Qual sequência mostra a lógica do texto.",
-      "prompt": "Qual sequência mostra a lógica do texto.",
-      "cue": "Qual sequência mostra a lógica do texto.",
-      "verseRef": "Neemias 13:15",
-      "passageText": "Nos dias em que vi em Judá aqueles que pisavam lagares no sábado e traziam trigo carregado sobre os jumentos, além de vinho, uvas, figos e toda sorte de cargas, que levavam a Jerusalém no dia de sábado; protestei contra eles por venderem mantimentos naquele dia.",
+      "question": "Qual sequência mostra o fim do comércio em Neemias 13:20–21?",
+      "prompt": "Qual sequência mostra o fim do comércio em Neemias 13:20–21?",
+      "cue": "Qual sequência mostra o fim do comércio em Neemias 13:20–21?",
+      "verseRef": "Neemias 13:20–21",
+      "passageText": "Então, os comerciantes e os vendedores de toda sorte de mercadorias pernoitaram fora de Jerusalém, uma ou duas vezes. Protestei contra eles e disse: Por que passais a noite defronte do muro? Se o fizerdes novamente, eu os pegarei. Desde então não vieram mais no sábado.",
       "options": [
         {
           "id": "a",
-          "text": "A cena apresenta a situação"
+          "text": "Neemias os adverte com firmeza"
         },
         {
           "id": "b",
-          "text": "Alguém age ou decide no relato"
+          "text": "Eles não voltam mais no sábado"
         },
         {
           "id": "c",
-          "text": "O trecho chega ao desfecho"
+          "text": "Comerciantes passam a noite fora"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "c",
       "correctOrder": [
+        "c",
         "a",
-        "b",
-        "c"
+        "b"
       ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "Nos",
-      "feedbackCorrect": "A lógica vai da situação ao desfecho.",
+      "correctAnswer": "c,a,b",
+      "evidenceSpan": "Desde então não vieram mais no sábado",
+      "feedbackCorrect": "Da insistência à advertência e ao fim.",
       "feedbackWrong": {
-        "default": "Comece pela situação do relato."
+        "default": "A advertência encerra o comércio no sábado."
       },
-      "hint": "Da situação ao desfecho.",
-      "learningObjective": "Ver o encadeamento do texto.",
+      "hint": "Veja a ameaça que Neemias faz a quem dorme junto ao muro.",
+      "learningObjective": "Ver a firmeza que protege o sábado.",
       "evidence": [
-        "Neemias 13:15"
+        "Neemias 13:20–21"
       ]
     },
     {
@@ -832,38 +827,38 @@
       "difficulty": "profundezas",
       "type": "complete",
       "skill": "interpret",
-      "question": "Em Neemias 13:19, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Neemias 13:19, complete a palavra que o texto usa com peso.",
-      "cue": "Em Neemias 13:19, complete a palavra que o texto usa com peso.",
-      "verseRef": "Neemias 13:19",
-      "passageText": "Aconteceu que, ao cair da tarde, antes do sábado, ordenei que as portas de Jerusalém fossem fechadas, e determinei que não se abrissem até depois do sábado. Coloquei alguns dos meus moços nas portas, para que nenhuma carga entrasse no dia de sábado.",
-      "template": "___ que, ao cair da tarde, antes do sábado, ordenei que as portas de Jerusalém fossem fechadas, e determinei que não se abrissem até depois do sábado. Coloquei alguns dos meus moços nas portas, para que nenhuma carga entrasse no dia de sábado.",
+      "question": "Em Neemias 13:22, segundo a abundância de que Neemias pede perdão?",
+      "prompt": "Em Neemias 13:22, segundo a abundância de que Neemias pede perdão?",
+      "cue": "Em Neemias 13:22, segundo a abundância de que Neemias pede perdão?",
+      "verseRef": "Neemias 13:22",
+      "passageText": "Também nisto, ó meu Deus, lembra-te de mim e perdoa-me segundo a abundância da tua misericórdia.",
+      "template": "Também nisto, ó meu Deus, lembra-te de mim e perdoa-me segundo a abundância da tua ___.",
       "options": [
         {
           "id": "a",
-          "text": "Aconteceu"
+          "text": "ira"
         },
         {
           "id": "b",
-          "text": "Nos"
+          "text": "misericórdia"
         },
         {
           "id": "c",
-          "text": "dias"
+          "text": "lei"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Aconteceu",
-      "feedbackCorrect": "A palavra do versículo é Aconteceu.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "segundo a abundância da tua misericórdia",
+      "feedbackCorrect": "Misericórdia: o reformador termina pedindo graça.",
       "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
+        "a": "Ele pede perdão, não ira.",
+        "c": "Ele pede perdão pela graça, não pela lei."
       },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
+      "hint": "Veja o que Neemias pede: que Deus se lembre dele e o perdoe.",
+      "learningObjective": "Lembrar a base da oração.",
       "evidence": [
-        "Neemias 13:19"
+        "Neemias 13:22"
       ]
     },
     {
@@ -873,45 +868,45 @@
       "difficulty": "profundezas",
       "type": "connect",
       "skill": "interpret",
-      "question": "O que liga Neemias 13:15 a Isaías 58:12.",
-      "prompt": "O que liga Neemias 13:15 a Isaías 58:12.",
-      "cue": "O que liga Neemias 13:15 a Isaías 58:12.",
-      "verseRef": "Neemias 13:15",
-      "passageText": "Nos dias em que vi em Judá aqueles que pisavam lagares no sábado e traziam trigo carregado sobre os jumentos, além de vinho, uvas, figos e toda sorte de cargas, que levavam a Jerusalém no dia de sábado; protestei contra eles por venderem mantimentos naquele dia.",
+      "question": "O que liga Neemias 13:22 a Salmos 51:1?",
+      "prompt": "O que liga Neemias 13:22 a Salmos 51:1?",
+      "cue": "O que liga Neemias 13:22 a Salmos 51:1?",
+      "verseRef": "Neemias 13:22",
+      "passageText": "Também nisto, ó meu Deus, lembra-te de mim e perdoa-me segundo a abundância da tua misericórdia.",
       "passageA": {
-        "ref": "Neemias 13:15",
-        "text": "Nos dias em que vi em Judá aqueles que pisavam lagares no sábado e traziam trigo carregado sobre os jumentos, além de vinho, uvas, figos e toda sorte de cargas, que levavam a Jerusalém no dia de sábado; protestei contra eles por venderem mantimentos naquele dia."
+        "ref": "Neemias 13:22",
+        "text": "perdoa-me segundo a abundância da tua misericórdia"
       },
       "passageB": {
-        "ref": "Isaías 58:12",
-        "text": "Os que surgirem de você reconstruirão as antigas ruínas; você levantará os fundamentos de muitas gerações e será chamado de reparador das brechas, restaurador de veredas para que a terra se torne habitável."
+        "ref": "Salmos 51:1",
+        "text": "Compadece-te de mim, ó Deus, segundo a tua benignidade; e, segundo a multidão das tuas misericórdias, apaga as minhas transgressões."
       },
       "options": [
         {
           "id": "a",
-          "text": "Reparador de muros"
+          "text": "Perdão pela multidão das misericórdias"
         },
         {
           "id": "b",
-          "text": "Negação de Deus"
+          "text": "Perdão sem arrependimento"
         },
         {
           "id": "c",
-          "text": "Ausência de sentido"
+          "text": "Perdão pelas boas obras"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
-      "evidenceSpan": "Nos",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
+      "evidenceSpan": "perdoa-me segundo a abundância da tua misericórdia",
+      "feedbackCorrect": "Neemias e Davi pedem perdão apoiados na misericórdia de Deus.",
       "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
+        "b": "Os dois pedem perdão com humildade.",
+        "c": "Os dois pedem segundo a misericórdia, não as obras."
       },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
+      "hint": "Veja em que Davi se apoia.",
+      "learningObjective": "Ligar a oração de Neemias ao salmo.",
       "evidence": [
-        "Neemias 13:15"
+        "Neemias 13:22"
       ]
     }
   ]

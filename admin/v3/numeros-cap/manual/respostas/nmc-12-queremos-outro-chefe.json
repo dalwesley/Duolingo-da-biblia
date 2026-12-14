@@ -1,712 +1,701 @@
 {
-  "study": {
-    "passageRef": "Números 14:1–6",
-    "passages": [
-      {
-        "ref": "Números 14:1–6"
-      },
-      {
-        "ref": "Números 14:7–10"
-      }
-    ],
-    "context": "Cena de Queremos outro chefe: o Senhor instrui Israel sobre culto, pureza e vida santa.",
-    "keyword": "Senhor",
-    "keywordGloss": "Nome ou título central neste trecho.",
-    "focusQuestion": "O que esta cena pede de você diante de Deus?",
-    "reflectionPrompts": [
-      "Queremos outro chefe",
-      "Fidelidade",
-      "Decisão"
-    ],
-    "facts": [
-      {
-        "text": "Então toda a congregação se levantou e clamou.",
-        "evidenceRef": "Números 14:1",
-        "evidenceSpan": "Então toda a congregação se levantou e clamou"
-      },
-      {
-        "text": "E todos os filhos de Israel murmuraram contra.",
-        "evidenceRef": "Números 14:2",
-        "evidenceSpan": "E todos os filhos de Israel murmuraram contra"
-      },
-      {
-        "text": "E por que o Senhor nos trouxe a.",
-        "evidenceRef": "Números 14:3",
-        "evidenceSpan": "E por que o Senhor nos trouxe a"
-      },
-      {
-        "text": "E.",
-        "evidenceRef": "Números 14:4",
-        "evidenceSpan": "E"
-      },
-      {
-        "text": "Então.",
-        "evidenceRef": "Números 14:5",
-        "evidenceSpan": "Então"
-      },
-      {
-        "text": "E.",
-        "evidenceRef": "Números 14:6",
-        "evidenceSpan": "E"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "Senhor",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "Moisés",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "Arão",
-        "gloss": "Nome ou título central neste trecho."
-      }
-    ],
-    "structure": [
-      {
-        "label": "Então toda a congregação se levantou",
-        "evidenceRef": "Números 14:1"
-      },
-      {
-        "label": "E todos os filhos de israel",
-        "evidenceRef": "Números 14:2"
-      },
-      {
-        "label": "E por que o senhor nos",
-        "evidenceRef": "Números 14:3"
-      },
-      {
-        "label": "E diziam uns aos outros levantemos",
-        "evidenceRef": "Números 14:4"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "resultado",
-        "text": "O texto liga as partes com \"Então\".",
-        "marker": "Então",
-        "evidenceRef": "Números 14:1"
-      },
-      {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"para que\".",
-        "marker": "para que",
-        "evidenceRef": "Números 14:3"
-      },
-      {
-        "kind": "resultado",
-        "text": "O texto liga as partes com \"Então\".",
-        "marker": "Então",
-        "evidenceRef": "Números 14:5"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "Êxodo 32:26",
-        "bridge": "Levi se põe com o Senhor"
-      },
-      {
-        "ref": "1 Coríntios 10:9",
-        "bridge": "Não tentem o Senhor"
-      },
-      {
-        "ref": "2 Pedro 2:15",
-        "bridge": "Caminho de Balaão"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O culto é só formalidade; o Senhor não se importa com o detalhe.",
-        "why": "O texto detalha oferta, sangue e altar com precisão."
-      },
-      {
-        "text": "Qualquer animal ou gesto serve, mesmo contra a regra do texto.",
-        "why": "Há exigências claras: sem defeito, lugar e rito definidos."
-      },
-      {
-        "text": "Santidade é só sentimento, sem distinção prática.",
-        "why": "O texto exige distinguir limpo e imundo, santo e profano."
-      }
-    ],
-    "centralInsight": "A incredulidade prefere a escravidão; só dois confiam que o Senhor é capaz.",
-    "anchorQuestion": "O que Números 14:1 destaca neste trecho?"
+ "study": {
+  "passageRef": "Números 14:1–6",
+  "passages": [
+   {
+    "ref": "Números 14:1–6"
+   },
+   {
+    "ref": "Números 14:7–10"
+   }
+  ],
+  "context": "Depois do relatório dos espias, a noite é de choro. O povo murmura e quer voltar ao Egito, mas Josué e Calebe falam de outro modo.",
+  "keyword": "Rebeldes",
+  "keywordGloss": "Quem se levanta contra o Senhor e recusa confiar nele.",
+  "focusQuestion": "Diante do medo, você procura um caminho de volta ou confia?",
+  "reflectionPrompts": [
+   "Noite de choro",
+   "Voltar ao Egito",
+   "Josué e Calebe"
+  ],
+  "facts": [
+   {
+    "text": "Toda a congregação chorou naquela noite.",
+    "evidenceRef": "Números 14:1",
+    "evidenceSpan": "o povo chorou naquela noite"
+   },
+   {
+    "text": "O povo desejava ter morrido no Egito.",
+    "evidenceRef": "Números 14:2",
+    "evidenceSpan": "Tomara que tivéssemos morrido na terra do Egito"
+   },
+   {
+    "text": "Eles queriam levantar um capitão para voltar.",
+    "evidenceRef": "Números 14:4",
+    "evidenceSpan": "Levantemos um capitão e voltemos para o Egito"
+   },
+   {
+    "text": "Josué e Calebe rasgaram as vestes.",
+    "evidenceRef": "Números 14:6",
+    "evidenceSpan": "rasgaram suas vestes"
+   },
+   {
+    "text": "A glória do Senhor apareceu na tenda.",
+    "evidenceRef": "Números 14:10",
+    "evidenceSpan": "a glória do Senhor apareceu"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "murmuraram",
+    "gloss": "Reclamaram contra Deus e seus líderes."
+   },
+   {
+    "term": "capitão",
+    "gloss": "Chefe escolhido para levar o povo de volta."
+   },
+   {
+    "term": "glória",
+    "gloss": "Brilho da presença do Senhor."
+   }
+  ],
+  "structure": [
+   {
+    "label": "O choro e a murmuração",
+    "evidenceRef": "Números 14:1–3"
+   },
+   {
+    "label": "O plano de voltar",
+    "evidenceRef": "Números 14:4–5"
+   },
+   {
+    "label": "A fala de Josué e Calebe",
+    "evidenceRef": "Números 14:6–9"
+   },
+   {
+    "label": "A glória aparece",
+    "evidenceRef": "Números 14:10"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "contraste",
+    "text": "O povo quer apedrejar, porém a glória do Senhor aparece.",
+    "marker": "porém",
+    "evidenceRef": "Números 14:10"
+   },
+   {
+    "kind": "causa",
+    "text": "Não temam o povo, pois o Senhor é conosco.",
+    "marker": "pois",
+    "evidenceRef": "Números 14:9"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "Hebreus 3:12",
+    "bridge": "Coração mau e incrédulo"
+   },
+   {
+    "ref": "Romanos 8:31",
+    "bridge": "Se Deus é por nós"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "O povo tinha razão de voltar ao Egito.",
+    "why": "Josué e Calebe dizem que a terra é muitíssimo boa (14:7)."
+   },
+   {
+    "text": "Josué e Calebe negavam a força do inimigo.",
+    "why": "Eles dizem que o Senhor é conosco (14:9)."
+   },
+   {
+    "text": "Moisés e Arão brigaram com o povo.",
+    "why": "Eles se prostram com o rosto em terra (14:5)."
+   }
+  ],
+  "centralInsight": "A incredulidade prefere a escravidão; só dois confiam que o Senhor é capaz.",
+  "anchorQuestion": "O que Josué e Calebe disseram sobre a terra?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Números 14:6, Moisés e Arão rasgaram as vestes diante do povo.",
+   "verseRef": "Números 14:6",
+   "correctOptionId": "false",
+   "evidenceSpan": "Josué, filho de Num, e Calebe filho de Jefoné",
+   "feedbackCorrect": "Foram Josué e Calebe que rasgaram as vestes.",
+   "feedbackWrong": {
+    "true": "O verso cita Josué e Calebe."
+   },
+   "hint": "Veja os nomes no verso 6.",
+   "learningObjective": "Julgar uma afirmação pelo texto (14:6).",
+   "evidence": [
+    "Números 14:6"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Números 14:4, toque quem o povo queria levantar.",
+   "verseRef": "Números 14:4",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Em Números 14:1, o texto inclui Então toda a congregação se levantou e clamou.",
-      "verseRef": "Números 14:1",
-      "correctOptionId": "true",
-      "evidenceSpan": "Então toda a congregação se levantou e clamou",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Números 14:1 afirma.",
-      "evidence": [
-        "Números 14:1"
-      ]
+     "id": "a",
+     "text": "Egito"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Números 14:1, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Números 14:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Então"
-        },
-        {
-          "id": "b",
-          "text": "toda"
-        },
-        {
-          "id": "c",
-          "text": "congregação"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo destaca Então.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Números 14:1"
-      ]
+     "id": "b",
+     "text": "capitão"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Números 14:3, o que o texto apresenta com clareza.",
-      "verseRef": "Números 14:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto deixa claro: por que o Deus nos trouxe a esta terra para sermos feridos"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total sem nenhuma fala"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer personagem"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de agir no relato"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E por que o Senhor nos trouxe a esta terra para sermos",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Números 14:3"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Números 14:2 na ordem do texto.",
-      "verseRef": "Números 14:2",
-      "options": [
-        {
-          "id": "a",
-          "text": "E todos os filhos"
-        },
-        {
-          "id": "b",
-          "text": "de Israel murmuraram contra"
-        },
-        {
-          "id": "c",
-          "text": "Moisés e contra Arão"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "E todos os filhos",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Números 14:2"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Números 14:4, complete a palavra que o texto usa com peso.",
-      "verseRef": "Números 14:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "diziam"
-        },
-        {
-          "id": "b",
-          "text": "Então"
-        },
-        {
-          "id": "c",
-          "text": "toda"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "diziam",
-      "feedbackCorrect": "A palavra do versículo é diziam.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Números 14:4"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Números 14:1 comunica que se liga a este contexto.",
-      "verseRef": "Números 14:1",
-      "passageA": {
-        "ref": "Números 14:1"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Cena de Queremos outro chefe: o Senhor instrui Israel sobre culto, pureza e vida santa."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Relato ligado ao contexto"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo conversa com o contexto da cena.",
-      "feedbackWrong": {
-        "b": "O texto chama a enfrentar, não a fugir.",
-        "c": "O texto fala no meio da história, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Números 14:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Números 14:1, o texto trata as ideias como desconexas, sem ligação.",
-      "verseRef": "Números 14:1",
-      "correctOptionId": "false",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Números 14:1 afirma.",
-      "evidence": [
-        "Números 14:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Números 14:1, toque a palavra que marca a relação no texto.",
-      "verseRef": "Números 14:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "toda"
-        },
-        {
-          "id": "b",
-          "text": "Então"
-        },
-        {
-          "id": "c",
-          "text": "congregação"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "toda",
-      "feedbackCorrect": "O versículo destaca toda.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Números 14:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Segundo Números 14:4, o que o texto apresenta com clareza.",
-      "verseRef": "Números 14:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto mostra: diziam uns aos outros: Levantemos um capitão e voltemos"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E diziam uns aos outros: Levantemos um capitão e voltemos",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Números 14:4"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Como avança o movimento desta cena.",
-      "verseRef": "Números 14:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Então toda a congregação se levantou"
-        },
-        {
-          "id": "b",
-          "text": "E todos os filhos de israel"
-        },
-        {
-          "id": "c",
-          "text": "E por que o senhor nos"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "Os movimentos seguem a ordem do texto.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do texto.",
-      "evidence": [
-        "Números 14:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Números 14:3, complete a palavra que o texto usa com peso.",
-      "verseRef": "Números 14:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "Senhor"
-        },
-        {
-          "id": "b",
-          "text": "Então"
-        },
-        {
-          "id": "c",
-          "text": "toda"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Senhor",
-      "feedbackCorrect": "A palavra do versículo é Senhor.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Números 14:3"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Números 14:1 a Êxodo 32:26.",
-      "verseRef": "Números 14:1",
-      "passageA": {
-        "ref": "Números 14:1"
-      },
-      "passageB": {
-        "ref": "Êxodo 32:26"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Levi se põe com o Senhor"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Números 14:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "O texto permite concluir que Deus está ausente e indiferente.",
-      "verseRef": "Números 14:10",
-      "correctOptionId": "false",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Números 14:10 afirma.",
-      "evidence": [
-        "Números 14:10"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Números 14:6, toque o trecho que sustenta a leitura do texto.",
-      "verseRef": "Números 14:6",
-      "options": [
-        {
-          "id": "a",
-          "text": "Josué"
-        },
-        {
-          "id": "b",
-          "text": "filho"
-        },
-        {
-          "id": "c",
-          "text": "Num"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Josué",
-      "feedbackCorrect": "O versículo destaca Josué.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Números 14:6"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Segundo Números 14:5, o que o texto apresenta com clareza.",
-      "verseRef": "Números 14:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto mostra: então, Moisés e Arão se prostraram com o rosto em terra"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então, Moisés e Arão se prostraram com o rosto em terra",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Números 14:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência mostra a lógica do texto.",
-      "verseRef": "Números 14:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "A cena apresenta a situação"
-        },
-        {
-          "id": "b",
-          "text": "Alguém age ou decide no relato"
-        },
-        {
-          "id": "c",
-          "text": "O trecho chega ao desfecho"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "A lógica vai da situação ao desfecho.",
-      "feedbackWrong": {
-        "default": "Comece pela situação do relato."
-      },
-      "hint": "Da situação ao desfecho.",
-      "learningObjective": "Ver o encadeamento do texto.",
-      "evidence": [
-        "Números 14:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Números 14:5, complete a palavra que o texto usa com peso.",
-      "verseRef": "Números 14:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "Moisés"
-        },
-        {
-          "id": "b",
-          "text": "Então"
-        },
-        {
-          "id": "c",
-          "text": "toda"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Moisés",
-      "feedbackCorrect": "A palavra do versículo é Moisés.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Números 14:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Números 14:1 a 1 Coríntios 10:9.",
-      "verseRef": "Números 14:1",
-      "passageA": {
-        "ref": "Números 14:1"
-      },
-      "passageB": {
-        "ref": "1 Coríntios 10:9"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Não tentem o Senhor"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Números 14:1"
-      ]
+     "id": "c",
+     "text": "outros"
     }
-  ]
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "Levantemos um capitão",
+   "feedbackCorrect": "O povo quer um novo chefe para voltar.",
+   "feedbackWrong": {
+    "a": "O Egito é o destino.",
+    "c": "\"Outros\" diz a quem falavam."
+   },
+   "hint": "Veja o líder que eles queriam.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (14:4).",
+   "evidence": [
+    "Números 14:4"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Números 14:5, o que Moisés e Arão fizeram?",
+   "verseRef": "Números 14:5",
+   "options": [
+    {
+     "id": "a",
+     "text": "Fugiram para a tenda da congregação"
+    },
+    {
+     "id": "b",
+     "text": "Mandaram prender os murmuradores"
+    },
+    {
+     "id": "c",
+     "text": "Prostraram-se com o rosto em terra"
+    },
+    {
+     "id": "d",
+     "text": "Escolheram um novo capitão"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "se prostraram com o rosto em terra",
+   "feedbackCorrect": "Diante da revolta, eles se prostram.",
+   "feedbackWrong": {
+    "a": "Eles ficam diante do povo.",
+    "b": "Ninguém é preso.",
+    "d": "O capitão era ideia do povo."
+   },
+   "hint": "Veja a posição do corpo dos dois.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (14:5).",
+   "evidence": [
+    "Números 14:5"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Números 14:2 na ordem do texto.",
+   "verseRef": "Números 14:2",
+   "options": [
+    {
+     "id": "a",
+     "text": "Tomara que tivéssemos morrido na terra do Egito"
+    },
+    {
+     "id": "b",
+     "text": "e toda a congregação lhes disse"
+    },
+    {
+     "id": "c",
+     "text": "E todos os filhos de Israel murmuraram contra Moisés e contra Arão"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "b",
+    "a"
+   ],
+   "evidenceSpan": "murmuraram contra Moisés",
+   "feedbackCorrect": "Murmuração, fala, desejo de morte.",
+   "feedbackWrong": {
+    "default": "O desejo de morte encerra a queixa."
+   },
+   "hint": "Pense na queixa antes do lamento.",
+   "learningObjective": "Reconhecer a sequência do texto (14:2).",
+   "evidence": [
+    "Números 14:2"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Números 14:1: \"Então toda a congregação se levantou e clamou em alta voz; e o povo ___ naquela noite.\"",
+   "verseRef": "Números 14:1",
+   "options": [
+    {
+     "id": "a",
+     "text": "dormiu"
+    },
+    {
+     "id": "b",
+     "text": "cantou"
+    },
+    {
+     "id": "c",
+     "text": "chorou"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "o povo chorou naquela noite",
+   "feedbackCorrect": "A noite foi de choro e lamento.",
+   "feedbackWrong": {
+    "a": "Ninguém dormiu em paz.",
+    "b": "Não havia canto."
+   },
+   "hint": "Ligue o clamor em alta voz ao que vem em seguida.",
+   "learningObjective": "Lembrar a palavra exata do versículo (14:1).",
+   "evidence": [
+    "Números 14:1"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Números 14:7 mostra?",
+   "verseRef": "Números 14:7",
+   "passageA": {
+    "ref": "Números 14:7"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "Dez espias tinham espalhado medo sobre a terra e seus moradores."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Os dois dizem que a terra é muito boa"
+    },
+    {
+     "id": "b",
+     "text": "Os dois concordam que a terra é ruim"
+    },
+    {
+     "id": "c",
+     "text": "Os dois pedem para voltar ao Egito"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "uma terra muitíssimo boa",
+   "feedbackCorrect": "Os dois dão outro relatório.",
+   "feedbackWrong": {
+    "b": "Eles elogiam a terra.",
+    "c": "Eles querem entrar."
+   },
+   "hint": "Veja como os dois descrevem a terra.",
+   "learningObjective": "Ligar o versículo ao seu contexto (14:7).",
+   "evidence": [
+    "Números 14:7"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Números 14:9, Josué e Calebe dizem que o povo não deve temer, pois o Senhor está com eles.",
+   "verseRef": "Números 14:9",
+   "correctOptionId": "true",
+   "evidenceSpan": "o Senhor é conosco; não os temam",
+   "feedbackCorrect": "A presença do Senhor tira o medo.",
+   "feedbackWrong": {
+    "false": "O verso dá esse motivo."
+   },
+   "hint": "Veja a razão que os dois dão contra o medo.",
+   "learningObjective": "Julgar uma afirmação pelo texto (14:9).",
+   "evidence": [
+    "Números 14:9"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Números 14:10, toque a palavra que vira a cena contra o plano de apedrejar.",
+   "verseRef": "Números 14:10",
+   "options": [
+    {
+     "id": "a",
+     "text": "glória"
+    },
+    {
+     "id": "b",
+     "text": "porém"
+    },
+    {
+     "id": "c",
+     "text": "todos"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "porém a glória do Senhor apareceu",
+   "feedbackCorrect": "\"Porém\" interrompe o apedrejamento.",
+   "feedbackWrong": {
+    "a": "\"Glória\" é o que aparece.",
+    "c": "\"Todos\" diz quem vê."
+   },
+   "hint": "Procure a palavra que corta o plano do povo.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (14:10).",
+   "evidence": [
+    "Números 14:10"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Em Números 14:3–4, como a pergunta do verso 3 leva ao plano do verso 4?",
+   "verseRef": "Números 14:3–4",
+   "options": [
+    {
+     "id": "a",
+     "text": "O povo pede armas para lutar na terra"
+    },
+    {
+     "id": "b",
+     "text": "O povo decide confiar e seguir Moisés"
+    },
+    {
+     "id": "c",
+     "text": "O medo leva o povo a orar ao Senhor"
+    },
+    {
+     "id": "d",
+     "text": "O medo da espada vira plano de voltar ao Egito"
+    }
+   ],
+   "correctOptionId": "d",
+   "evidenceSpan": "voltemos para o Egito",
+   "feedbackCorrect": "O medo gera o desejo de voltar.",
+   "feedbackWrong": {
+    "a": "Ninguém pede armas.",
+    "b": "Eles rejeitam Moisés.",
+    "c": "Não há oração."
+   },
+   "hint": "Pense no que o medo produz.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (14:3–4).",
+   "evidence": [
+    "Números 14:3–4"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Números 14:5–6?",
+   "verseRef": "Números 14:5–6",
+   "options": [
+    {
+     "id": "a",
+     "text": "Moisés e Arão se prostram diante do povo"
+    },
+    {
+     "id": "b",
+     "text": "Os dois rasgam as vestes em luto"
+    },
+    {
+     "id": "c",
+     "text": "Josué e Calebe aparecem na cena"
+    }
+   ],
+   "correctOrder": [
+    "a",
+    "c",
+    "b"
+   ],
+   "evidenceSpan": "rasgaram suas vestes",
+   "feedbackCorrect": "Prostração, entrada dos espias fiéis, luto.",
+   "feedbackWrong": {
+    "default": "O luto é a reação de Josué e Calebe."
+   },
+   "hint": "Pense em quem reage depois de Moisés.",
+   "learningObjective": "Reconhecer a sequência do texto (14:5–6).",
+   "evidence": [
+    "Números 14:5–6"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Números 14:2: \"e toda a congregação lhes disse: Tomara que tivéssemos ___ na terra do Egito ou mesmo neste deserto!\"",
+   "verseRef": "Números 14:2",
+   "options": [
+    {
+     "id": "a",
+     "text": "vivido"
+    },
+    {
+     "id": "b",
+     "text": "morrido"
+    },
+    {
+     "id": "c",
+     "text": "ficado"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "tivéssemos morrido",
+   "feedbackCorrect": "O povo prefere a morte à caminhada.",
+   "feedbackWrong": {
+    "a": "\"Vivido\" muda o desabafo.",
+    "c": "\"Ficado\" não combina com \"neste deserto\"."
+   },
+   "hint": "Pense no desabafo de quem perdeu a esperança.",
+   "learningObjective": "Lembrar a palavra exata do versículo (14:2).",
+   "evidence": [
+    "Números 14:2"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Números 14:9 a Romanos 8:31?",
+   "verseRef": "Números 14:9",
+   "passageA": {
+    "ref": "Números 14:9",
+    "text": "o Senhor é conosco"
+   },
+   "passageB": {
+    "ref": "Romanos 8:31"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Deus contra o seu povo"
+    },
+    {
+     "id": "b",
+     "text": "Força humana basta"
+    },
+    {
+     "id": "c",
+     "text": "Deus por nós, ninguém contra"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "o Senhor é conosco",
+   "feedbackCorrect": "Paulo usa a mesma lógica da presença de Deus.",
+   "feedbackWrong": {
+    "a": "Deus está a favor.",
+    "b": "A força vem de Deus."
+   },
+   "hint": "Veja a pergunta de Paulo.",
+   "learningObjective": "Ligar o versículo ao seu contexto (14:9).",
+   "evidence": [
+    "Números 14:9",
+    "Romanos 8:31"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Números 14:3, o povo acusa o Senhor de tê-lo trazido para morrer, mostrando falta de confiança.",
+   "verseRef": "Números 14:3",
+   "correctOptionId": "true",
+   "evidenceSpan": "por que o Senhor nos trouxe a esta terra para sermos feridos à espada",
+   "feedbackCorrect": "A pergunta acusa Deus de má intenção.",
+   "feedbackWrong": {
+    "false": "O povo culpa o Senhor."
+   },
+   "hint": "Veja a quem o povo atribui a viagem.",
+   "learningObjective": "Julgar uma afirmação pelo texto (14:3).",
+   "evidence": [
+    "Números 14:3"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Números 14:9, toque a comparação que mostra o inimigo fraco diante do Senhor.",
+   "verseRef": "Números 14:9",
+   "options": [
+    {
+     "id": "a",
+     "text": "medo"
+    },
+    {
+     "id": "b",
+     "text": "nosso pão"
+    },
+    {
+     "id": "c",
+     "text": "rebeldes"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "eles são como nosso pão",
+   "feedbackCorrect": "Os inimigos seriam \"comidos\" como pão.",
+   "feedbackWrong": {
+    "a": "Medo é o que não devem ter.",
+    "c": "Rebeldes é o que não devem ser."
+   },
+   "hint": "Veja com o que os inimigos são comparados.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (14:9).",
+   "evidence": [
+    "Números 14:9"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura Números 14:8 sustenta?",
+   "verseRef": "Números 14:8",
+   "options": [
+    {
+     "id": "a",
+     "text": "Entrar na terra depende da força do povo"
+    },
+    {
+     "id": "b",
+     "text": "Entrar na terra depende do agrado do Senhor"
+    },
+    {
+     "id": "c",
+     "text": "A terra era ruim e não valia o risco"
+    },
+    {
+     "id": "d",
+     "text": "Deus já tinha desistido de Israel"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "Se o Senhor se agradar de nós",
+   "feedbackCorrect": "A conquista é obra de Deus.",
+   "feedbackWrong": {
+    "a": "A força não é o critério.",
+    "c": "A terra flui leite e mel.",
+    "d": "O texto supõe o agrado de Deus."
+   },
+   "hint": "Veja de quem depende a entrada.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (14:8).",
+   "evidence": [
+    "Números 14:8"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de Números 14:9–10?",
+   "verseRef": "Números 14:9–10",
+   "options": [
+    {
+     "id": "a",
+     "text": "O povo quer apedrejá-los"
+    },
+    {
+     "id": "b",
+     "text": "A glória do Senhor aparece na tenda"
+    },
+    {
+     "id": "c",
+     "text": "Josué e Calebe chamam à confiança"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "a",
+    "b"
+   ],
+   "evidenceSpan": "a glória do Senhor apareceu",
+   "feedbackCorrect": "Convite à fé, rejeição, intervenção.",
+   "feedbackWrong": {
+    "default": "Deus intervém depois da rejeição."
+   },
+   "hint": "Pense em quem age quando o povo se volta contra os fiéis.",
+   "learningObjective": "Reconhecer a sequência do texto (14:9–10).",
+   "evidence": [
+    "Números 14:9–10"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Números 14:9: \"Somente não sejam ___ contra o Senhor e não tenham medo do povo desta terra\"",
+   "verseRef": "Números 14:9",
+   "options": [
+    {
+     "id": "a",
+     "text": "gratos"
+    },
+    {
+     "id": "b",
+     "text": "calados"
+    },
+    {
+     "id": "c",
+     "text": "rebeldes"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "não sejam rebeldes",
+   "feedbackCorrect": "O perigo maior era se rebelar contra Deus.",
+   "feedbackWrong": {
+    "a": "Gratos não seria aviso.",
+    "b": "Calados não combina com \"contra o Senhor\"."
+   },
+   "hint": "Ligue ao \"contra o Senhor\" que vem na mesma frase.",
+   "learningObjective": "Lembrar a palavra exata do versículo (14:9).",
+   "evidence": [
+    "Números 14:9"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Números 14:2 a Hebreus 3:12?",
+   "verseRef": "Números 14:2",
+   "passageA": {
+    "ref": "Números 14:2",
+    "text": "todos os filhos de Israel murmuraram"
+   },
+   "passageB": {
+    "ref": "Hebreus 3:12"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Coração forte e corajoso"
+    },
+    {
+     "id": "b",
+     "text": "Coração mau e incrédulo"
+    },
+    {
+     "id": "c",
+     "text": "Coração que volta a Deus"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "murmuraram",
+   "feedbackCorrect": "Hebreus alerta contra o mesmo coração.",
+   "feedbackWrong": {
+    "a": "Hebreus fala de incredulidade.",
+    "c": "A murmuração se afasta de Deus."
+   },
+   "hint": "Veja o tipo de coração que Hebreus teme.",
+   "learningObjective": "Ligar o versículo ao seu contexto (14:2).",
+   "evidence": [
+    "Números 14:2",
+    "Hebreus 3:12"
+   ]
+  }
+ ]
 }

@@ -695,35 +695,35 @@
       "difficulty": "profundezas",
       "type": "find_in_text",
       "skill": "interpret",
-      "question": "Em 2 Samuel 12:4, toque o trecho que sustenta a leitura do episódio.",
-      "prompt": "Em 2 Samuel 12:4, toque o trecho que sustenta a leitura do episódio.",
-      "cue": "Em 2 Samuel 12:4, toque o trecho que sustenta a leitura do episódio.",
+      "question": "Em 2 Samuel 12:4, toque o que o rico tomou em vez de usar o que era seu.",
+      "prompt": "Em 2 Samuel 12:4, toque o que o rico tomou em vez de usar o que era seu.",
+      "cue": "Em 2 Samuel 12:4, toque o que o rico tomou em vez de usar o que era seu.",
       "verseRef": "2 Samuel 12:4",
       "passageText": "E, quando um viajante chegou à casa do homem rico, ele não quis usar de suas ovelhas e do gado para preparar um banquete para ele; mas, pelo contrário, tomou a cordeirinha do homem pobre e a preparou para o viajante.",
       "options": [
         {
           "id": "a",
-          "text": "homem"
+          "text": "suas ovelhas"
         },
         {
           "id": "b",
-          "text": "viajante"
+          "text": "banquete"
         },
         {
           "id": "c",
-          "text": "chegou"
+          "text": "cordeirinha"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "viajante",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "cordeirinha",
+      "feedbackCorrect": "O rico poupou o próprio rebanho e tomou a cordeirinha do pobre, como Davi fez com Urias.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
+        "a": "As ovelhas eram do rico, e ele não quis usá-las.",
+        "b": "O banquete é o motivo; a pergunta é o que ele tomou."
       },
-      "hint": "Procure no versículo o trecho pedido.",
-      "learningObjective": "Localizar no texto.",
+      "hint": "Compare o que o rico tinha com o que ele pegou.",
+      "learningObjective": "Ligar a parábola de Natã ao pecado de Davi.",
       "evidence": [
         "2 Samuel 12:4"
       ]

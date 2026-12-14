@@ -204,20 +204,20 @@
         },
         {
           "id": "b",
-          "text": "reservatório"
+          "text": "não olhaste"
         },
         {
           "id": "c",
-          "text": "não olhaste"
+          "text": "reservatório"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "mas não olhaste para aquele que causou essas calamidades",
       "feedbackCorrect": "Fizeram obras, mas não olharam para o Senhor.",
       "feedbackWrong": {
         "a": "Muros são o que fortaleceram.",
-        "b": "Reservatório é o que fizeram."
+        "c": "Reservatório é o que fizeram."
       },
       "hint": "Veja a negação depois de mas.",
       "learningObjective": "Identificar a falha do olhar.",
@@ -240,19 +240,19 @@
       "options": [
         {
           "id": "a",
-          "text": "Vamos deixar os muros sem reforço"
+          "text": "Deixemos os muros da cidade sem reforço"
         },
         {
           "id": "b",
-          "text": "Vamos olhar para o Senhor antigo"
+          "text": "Choremos e vistamos pano de saco hoje"
         },
         {
           "id": "c",
-          "text": "Vamos comer e beber, pois amanhã morreremos"
+          "text": "Comamos e bebamos, que amanhã morremos"
         },
         {
           "id": "d",
-          "text": "Vamos chorar e vestir cilício"
+          "text": "Olhemos para o Senhor que fez tudo"
         }
       ],
       "correctOptionId": "c",
@@ -261,8 +261,8 @@
       "feedbackCorrect": "A festa carrega o slogan cínico da morte.",
       "feedbackWrong": {
         "a": "Eles reforçam os muros.",
-        "b": "Não olhar ao Senhor é a acusação do v.11.",
-        "d": "Choro e cilício são o que o Senhor convoca."
+        "b": "Choro e cilício são o que o Senhor convoca.",
+        "d": "Não olhar ao Senhor é a acusação do v.11."
       },
       "hint": "Leia a fala no fim do versículo.",
       "learningObjective": "Reconhecer o slogan da festa.",
@@ -330,7 +330,7 @@
       "options": [
         {
           "id": "a",
-          "text": "cilício"
+          "text": "vinho"
         },
         {
           "id": "b",
@@ -338,16 +338,16 @@
         },
         {
           "id": "c",
-          "text": "vinho"
+          "text": "cilício"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "e o uso de cilício",
       "feedbackCorrect": "O cilício fecha a lista do pranto convocado.",
       "feedbackWrong": {
-        "b": "Touros também são da festa, não do chamado.",
-        "c": "Vinho pertence à festa rebelde do v.13."
+        "a": "Vinho pertence à festa rebelde do v.13.",
+        "b": "Touros também são da festa, não do chamado."
       },
       "hint": "O último item da convocação.",
       "learningObjective": "Lembrar o sinal do pranto.",
@@ -453,26 +453,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Contudo"
-        },
-        {
-          "id": "b",
           "text": "alegria"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "vinho"
+        },
+        {
+          "id": "c",
+          "text": "Contudo"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Contudo, há apenas alegria e festa",
       "feedbackCorrect": "\"Contudo\" vira do chamado ao choro para a festa.",
       "feedbackWrong": {
-        "b": "Alegria é o conteúdo da resposta.",
-        "c": "Vinho faz parte da festa, não do marcador."
+        "a": "Alegria é o conteúdo da resposta.",
+        "b": "Vinho faz parte da festa, não do marcador."
       },
-      "hint": "É a primeira palavra do versículo.",
+      "hint": "Vira do choro que o Senhor pediu no v.12 para a festa do povo.",
       "learningObjective": "Tocar o marcador de contraste.",
       "evidence": [
         "Isaías 22:13"
@@ -493,29 +493,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Choro e festa têm o mesmo valor no texto"
-        },
-        {
-          "id": "b",
           "text": "O Senhor pede choro; o povo responde com festa"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "A festa prova que olharam para o Senhor"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "O povo veste cilício e o Senhor rejeita"
+        },
+        {
+          "id": "d",
+          "text": "Choro e festa têm o mesmo valor no texto"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Contudo, há apenas alegria e festa",
       "feedbackCorrect": "O contraste \"Contudo\" expõe a resposta rebelde.",
       "feedbackWrong": {
-        "a": "O texto opõe os dois.",
-        "c": "O olhar ao Senhor faltou no v.11.",
-        "d": "O cilício é o pedido, não a resposta."
+        "b": "O olhar ao Senhor faltou no v.11.",
+        "c": "O cilício é o pedido, não a resposta.",
+        "d": "O texto opõe os dois."
       },
       "hint": "Compare o v.12 com o Contudo do v.13.",
       "learningObjective": "Relacionar chamado e resposta.",
@@ -585,24 +585,24 @@
       "options": [
         {
           "id": "a",
-          "text": "quando"
-        },
-        {
-          "id": "b",
           "text": "mas"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "pois"
+        },
+        {
+          "id": "c",
+          "text": "quando"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "pois amanhã morreremos",
       "feedbackCorrect": "\"Pois\" marca a causa cínica da festa.",
       "feedbackWrong": {
-        "a": "Quando não aparece nesta fala.",
-        "b": "Mas marca contraste no v.11."
+        "a": "Mas marca contraste no v.11.",
+        "c": "Quando não aparece nesta fala."
       },
       "hint": "A palavra antes de amanhã.",
       "learningObjective": "Lembrar o marcador causal da festa.",
@@ -633,24 +633,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Cilício como festa"
-        },
-        {
-          "id": "b",
           "text": "Muros sem brechas"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Comer e beber, amanhã morreremos"
+        },
+        {
+          "id": "c",
+          "text": "Cilício como festa"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Vamos comer e beber, pois amanhã morreremos",
       "feedbackCorrect": "Paulo ecoa o slogan da festa cínica de Isaías.",
       "feedbackWrong": {
-        "a": "Cilício é o contrário da festa.",
-        "b": "As brechas são numerosas no v.9."
+        "a": "As brechas são numerosas no v.9.",
+        "c": "Cilício é o contrário da festa."
       },
       "hint": "Compare as palavras da frase.",
       "learningObjective": "Ligar o slogan a Paulo.",
@@ -713,11 +713,11 @@
         },
         {
           "id": "b",
-          "text": "ouvidos"
+          "text": "revelou"
         },
         {
           "id": "c",
-          "text": "revelou"
+          "text": "ouvidos"
         }
       ],
       "correctOptionId": "a",
@@ -725,8 +725,8 @@
       "evidenceSpan": "não vos será perdoada",
       "feedbackCorrect": "A iniquidade não será perdoada, diz o Senhor.",
       "feedbackWrong": {
-        "b": "Ouvidos recebem a revelação; a sentença é não ser perdoada.",
-        "c": "Revelou introduz a palavra; a sentença é o não perdão."
+        "b": "Revelou introduz a palavra; a sentença é o não perdão.",
+        "c": "Ouvidos recebem a revelação; a sentença é não ser perdoada."
       },
       "hint": "Procure a negação sobre a maldade.",
       "learningObjective": "Tocar o trecho da sentença.",
@@ -749,29 +749,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Reforçar muros dispensa arrependimento"
+          "text": "Reforçar os muros dispensa o arrependimento"
         },
         {
           "id": "b",
-          "text": "Obras sem olhar e festa no lugar do choro trazem sentença"
+          "text": "A festa responde bem ao chamado do Senhor"
         },
         {
           "id": "c",
-          "text": "A maldade da festa será logo esquecida"
+          "text": "Obras sem olhar a Deus e festa no lugar do choro"
         },
         {
           "id": "d",
-          "text": "A festa responde bem ao chamado do Senhor"
+          "text": "A maldade da festa será logo esquecida"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "esta maldade não vos será perdoada até que morrais",
       "feedbackCorrect": "O arco une falha do olhar, festa rebelde e sentença.",
       "feedbackWrong": {
         "a": "O texto denuncia obras sem olhar.",
-        "c": "O perdão é negado até a morte.",
-        "d": "O Contudo opõe festa ao choro."
+        "b": "O Contudo opõe festa ao choro.",
+        "d": "O perdão é negado até a morte."
       },
       "hint": "Una v.11, v.13 e v.14.",
       "learningObjective": "Escolher a leitura sustentável do oráculo.",
@@ -818,7 +818,7 @@
       "feedbackWrong": {
         "default": "Comece por Isaías; Paulo fecha."
       },
-      "hint": "Siga a ordem da revelação.",
+      "hint": "Do profeta deste capítulo a um profeta do campo, e depois a Corinto.",
       "learningObjective": "Encadear o tema da festa cínica.",
       "evidence": [
         "Isaías 22:13",
@@ -842,7 +842,7 @@
       "options": [
         {
           "id": "a",
-          "text": "maldade"
+          "text": "água"
         },
         {
           "id": "b",
@@ -850,16 +850,16 @@
         },
         {
           "id": "c",
-          "text": "água"
+          "text": "maldade"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "esta maldade não vos será perdoada",
       "feedbackCorrect": "O termo teológico da sentença é maldade.",
       "feedbackWrong": {
-        "b": "Brechas são das muralhas no v.9.",
-        "c": "Água é do tanque no v.11."
+        "a": "Água é do tanque no v.11.",
+        "b": "Brechas são das muralhas no v.9."
       },
       "hint": "O sujeito da negação do perdão.",
       "learningObjective": "Lembrar o termo da sentença.",
@@ -894,20 +894,20 @@
         },
         {
           "id": "b",
-          "text": "Festa como resposta"
+          "text": "Voltai com jejum e choro"
         },
         {
           "id": "c",
-          "text": "Voltai com jejum e choro"
+          "text": "Festa como resposta"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "convocará o choro, o pranto",
       "feedbackCorrect": "Os dois textos pedem retorno com choro, não com festa.",
       "feedbackWrong": {
         "a": "Obras sem olhar são denunciadas.",
-        "b": "A festa é a resposta condenada."
+        "c": "A festa é a resposta condenada."
       },
       "hint": "Compare o chamado ao arrependimento.",
       "learningObjective": "Ligar o chamado ao choro em Joel.",

@@ -1,712 +1,701 @@
 {
-  "study": {
-    "passageRef": "Números 23:18–23",
-    "passages": [
-      {
-        "ref": "Números 23:18–23"
-      },
-      {
-        "ref": "Números 23:24"
-      }
-    ],
-    "context": "Cena de Deus não é homem: o Senhor instrui Israel sobre culto, pureza e vida santa.",
-    "keyword": "SENHOR",
-    "keywordGloss": "Nome ou título central neste trecho.",
-    "focusQuestion": "O que esta cena pede de você diante de Deus?",
-    "reflectionPrompts": [
-      "Deus não é homem",
-      "Fidelidade",
-      "Decisão"
-    ],
-    "facts": [
-      {
-        "text": "Então.",
-        "evidenceRef": "Números 23:18",
-        "evidenceSpan": "Então"
-      },
-      {
-        "text": "Deus.",
-        "evidenceRef": "Números 23:19",
-        "evidenceSpan": "Deus"
-      },
-      {
-        "text": "Recebi.",
-        "evidenceRef": "Números 23:20",
-        "evidenceSpan": "Recebi"
-      },
-      {
-        "text": "Não.",
-        "evidenceRef": "Números 23:21",
-        "evidenceSpan": "Não"
-      },
-      {
-        "text": "Deus.",
-        "evidenceRef": "Números 23:22",
-        "evidenceSpan": "Deus"
-      },
-      {
-        "text": "Pois.",
-        "evidenceRef": "Números 23:23",
-        "evidenceSpan": "Pois"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "SENHOR",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "Deus",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "povo",
-        "gloss": "Nome ou título central neste trecho."
-      }
-    ],
-    "structure": [
-      {
-        "label": "Então proferiu a sua parábola",
-        "evidenceRef": "Números 23:18"
-      },
-      {
-        "label": "Deus não é homem",
-        "evidenceRef": "Números 23:19"
-      },
-      {
-        "label": "Recebi a ordem para abençoar ele",
-        "evidenceRef": "Números 23:20"
-      },
-      {
-        "label": "Não viu iniquidade em jacó nem",
-        "evidenceRef": "Números 23:21"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "resultado",
-        "text": "O texto liga as partes com \"Então\".",
-        "marker": "Então",
-        "evidenceRef": "Números 23:18"
-      },
-      {
-        "kind": "contraste",
-        "text": "O texto liga as partes com \"nem\".",
-        "marker": "nem",
-        "evidenceRef": "Números 23:19"
-      },
-      {
-        "kind": "contraste",
-        "text": "O texto liga as partes com \"nem\".",
-        "marker": "nem",
-        "evidenceRef": "Números 23:21"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "Hebreus 7:23–24",
-        "bridge": "Sacerdócio permanente"
-      },
-      {
-        "ref": "Hebreus 3:7–8",
-        "bridge": "Não endureçam o coração"
-      },
-      {
-        "ref": "Hebreus 9:13–14",
-        "bridge": "Purificação maior"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O culto é só formalidade; o Senhor não se importa com o detalhe.",
-        "why": "O texto detalha oferta, sangue e altar com precisão."
-      },
-      {
-        "text": "Qualquer animal ou gesto serve, mesmo contra a regra do texto.",
-        "why": "Há exigências claras: sem defeito, lugar e rito definidos."
-      },
-      {
-        "text": "Santidade é só sentimento, sem distinção prática.",
-        "why": "O texto exige distinguir limpo e imundo, santo e profano."
-      }
-    ],
-    "centralInsight": "Não se pode revogar a bênção do Senhor: ele fez e cumprirá.",
-    "anchorQuestion": "O que Números 23:18 destaca neste trecho?"
+ "study": {
+  "passageRef": "Números 23:18–23",
+  "passages": [
+   {
+    "ref": "Números 23:18–23"
+   },
+   {
+    "ref": "Números 23:24"
+   }
+  ],
+  "context": "Balaque levou Balaão a vários altos para tentar amaldiçoar Israel. Em vez disso, saem bênçãos da boca do adivinho.",
+  "keyword": "Parábola",
+  "keywordGloss": "Fala solene e poética de Balaão.",
+  "focusQuestion": "Você descansa no fato de que Deus cumpre o que promete?",
+  "reflectionPrompts": [
+   "Deus não mente",
+   "A bênção não se anula",
+   "Que coisas Deus tem feito"
+  ],
+  "facts": [
+   {
+    "text": "Balaão chama Balaque a ouvir.",
+    "evidenceRef": "Números 23:18",
+    "evidenceSpan": "Levanta-te, Balaque, e ouve"
+   },
+   {
+    "text": "Deus não é homem para que minta.",
+    "evidenceRef": "Números 23:19",
+    "evidenceSpan": "Deus não é homem, para que minta"
+   },
+   {
+    "text": "Balaão não podia anular a bênção.",
+    "evidenceRef": "Números 23:20",
+    "evidenceSpan": "eu não posso anulá-la"
+   },
+   {
+    "text": "O Senhor está com Israel.",
+    "evidenceRef": "Números 23:21",
+    "evidenceSpan": "o SENHOR, seu Deus, está com ele"
+   },
+   {
+    "text": "Contra Jacó não vale encantamento.",
+    "evidenceRef": "Números 23:23",
+    "evidenceSpan": "contra Jacó não vale encantamento"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "parábola",
+    "gloss": "Discurso solene em forma de poema."
+   },
+   {
+    "term": "encantamento",
+    "gloss": "Prática mágica para fazer mal."
+   },
+   {
+    "term": "aclamações",
+    "gloss": "Gritos de festa ao rei."
+   }
+  ],
+  "structure": [
+   {
+    "label": "Ouça, Balaque",
+    "evidenceRef": "Números 23:18"
+   },
+   {
+    "label": "Deus não mente",
+    "evidenceRef": "Números 23:19–20"
+   },
+   {
+    "label": "Deus com Israel",
+    "evidenceRef": "Números 23:21–22"
+   },
+   {
+    "label": "Nada vale contra Jacó",
+    "evidenceRef": "Números 23:23–24"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "causa",
+    "text": "Deus não mente porque não é homem.",
+    "marker": "para que",
+    "evidenceRef": "Números 23:19"
+   },
+   {
+    "kind": "resultado",
+    "text": "Como Deus abençoou, Balaão não pode anular.",
+    "marker": "e",
+    "evidenceRef": "Números 23:20"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "Tito 1:2",
+    "bridge": "Deus que não pode mentir"
+   },
+   {
+    "ref": "Hebreus 6:18",
+    "bridge": "Impossível que Deus minta"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "Deus muda de ideia como os homens.",
+    "why": "Ele não é homem para se arrepender (23:19)."
+   },
+   {
+    "text": "Balaão podia trocar a bênção.",
+    "why": "Ele diz que não pode anulá-la (23:20)."
+   },
+   {
+    "text": "Israel era um povo sem pecado.",
+    "why": "O texto fala de Deus não imputar, não da perfeição do povo (23:21)."
+   }
+  ],
+  "centralInsight": "Não se pode revogar a bênção do Senhor: ele fez e cumprirá.",
+  "anchorQuestion": "Por que a bênção de Deus sobre Israel não pode ser anulada?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Números 23:22, a força de Israel é comparada à do boi selvagem.",
+   "verseRef": "Números 23:22",
+   "correctOptionId": "true",
+   "evidenceSpan": "a sua força é como a do boi selvagem",
+   "feedbackCorrect": "A comparação mostra a força dada por Deus.",
+   "feedbackWrong": {
+    "false": "O verso usa o boi selvagem."
+   },
+   "hint": "Veja o animal da comparação.",
+   "learningObjective": "Julgar uma afirmação pelo texto (23:22).",
+   "evidence": [
+    "Números 23:22"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Números 23:24, toque o animal com que o povo é comparado ao se erguer.",
+   "verseRef": "Números 23:24",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Em Números 23:18, o texto inclui Então.",
-      "verseRef": "Números 23:18",
-      "correctOptionId": "true",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Números 23:18 afirma.",
-      "evidence": [
-        "Números 23:18"
-      ]
+     "id": "a",
+     "text": "leão"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Números 23:18, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Números 23:18",
-      "options": [
-        {
-          "id": "a",
-          "text": "Então"
-        },
-        {
-          "id": "b",
-          "text": "proferiu"
-        },
-        {
-          "id": "c",
-          "text": "sua"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo destaca Então.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Números 23:18"
-      ]
+     "id": "b",
+     "text": "presa"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Números 23:20, o que o texto apresenta com clareza.",
-      "verseRef": "Números 23:20",
-      "options": [
-        {
-          "id": "a",
-          "text": "Recebi"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total sem nenhuma fala"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer personagem"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de agir no relato"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Recebi",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Números 23:20"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Números 23:19 na ordem do texto.",
-      "verseRef": "Números 23:19",
-      "options": [
-        {
-          "id": "a",
-          "text": "Deus não é homem"
-        },
-        {
-          "id": "b",
-          "text": "para que minta"
-        },
-        {
-          "id": "c",
-          "text": "filho do homem"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Deus não é homem",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Números 23:19"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Números 23:21, complete a palavra que o texto usa com peso.",
-      "verseRef": "Números 23:21",
-      "options": [
-        {
-          "id": "a",
-          "text": "iniquidade"
-        },
-        {
-          "id": "b",
-          "text": "Então"
-        },
-        {
-          "id": "c",
-          "text": "proferiu"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "iniquidade",
-      "feedbackCorrect": "A palavra do versículo é iniquidade.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Números 23:21"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Números 23:18 comunica que se liga a este contexto.",
-      "verseRef": "Números 23:18",
-      "passageA": {
-        "ref": "Números 23:18"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Cena de Deus não é homem: o Senhor instrui Israel sobre culto, pureza e vida santa."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Relato ligado ao contexto"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo conversa com o contexto da cena.",
-      "feedbackWrong": {
-        "b": "O texto chama a enfrentar, não a fugir.",
-        "c": "O texto fala no meio da história, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Números 23:18"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Números 23:18, a palavra Então liga ideias no fluxo do texto.",
-      "verseRef": "Números 23:18",
-      "correctOptionId": "true",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Números 23:18 afirma.",
-      "evidence": [
-        "Números 23:18"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Números 23:18, toque a palavra que marca a relação no texto.",
-      "verseRef": "Números 23:18",
-      "options": [
-        {
-          "id": "a",
-          "text": "proferiu"
-        },
-        {
-          "id": "b",
-          "text": "Então"
-        },
-        {
-          "id": "c",
-          "text": "sua"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "proferiu",
-      "feedbackCorrect": "O versículo destaca proferiu.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Números 23:18"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Segundo Números 23:21, o que o texto apresenta com clareza.",
-      "verseRef": "Números 23:21",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto afirma que não viu iniquidade em Jacó, nem maldade em Israel"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Não",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Números 23:21"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Como avança o movimento desta cena.",
-      "verseRef": "Números 23:18",
-      "options": [
-        {
-          "id": "a",
-          "text": "Então proferiu a sua parábola"
-        },
-        {
-          "id": "b",
-          "text": "Deus não é homem no relato"
-        },
-        {
-          "id": "c",
-          "text": "Recebi a ordem para abençoar ele"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "Os movimentos seguem a ordem do texto.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do texto.",
-      "evidence": [
-        "Números 23:18"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Números 23:20, complete a palavra que o texto usa com peso.",
-      "verseRef": "Números 23:20",
-      "options": [
-        {
-          "id": "a",
-          "text": "Recebi"
-        },
-        {
-          "id": "b",
-          "text": "Então"
-        },
-        {
-          "id": "c",
-          "text": "proferiu"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Recebi",
-      "feedbackCorrect": "A palavra do versículo é Recebi.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Números 23:20"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Números 23:18 a Hebreus 7:23–24.",
-      "verseRef": "Números 23:18",
-      "passageA": {
-        "ref": "Números 23:18"
-      },
-      "passageB": {
-        "ref": "Hebreus 7:23–24"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Sacerdócio permanente"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Números 23:18"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "O texto permite concluir que Deus está ausente e indiferente.",
-      "verseRef": "Números 23:24",
-      "correctOptionId": "false",
-      "evidenceSpan": "Eis",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Números 23:24 afirma.",
-      "evidence": [
-        "Números 23:24"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Números 23:23, toque o trecho que sustenta a leitura do texto.",
-      "verseRef": "Números 23:23",
-      "options": [
-        {
-          "id": "a",
-          "text": "contra"
-        },
-        {
-          "id": "b",
-          "text": "Jacó"
-        },
-        {
-          "id": "c",
-          "text": "vale"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "contra",
-      "feedbackCorrect": "O versículo destaca contra.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Números 23:23"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Segundo Números 23:22, o que o texto apresenta com clareza.",
-      "verseRef": "Números 23:22",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto afirma que deus os tirou do Egito"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Deus",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Números 23:22"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência mostra a lógica do texto.",
-      "verseRef": "Números 23:18",
-      "options": [
-        {
-          "id": "a",
-          "text": "A cena apresenta a situação"
-        },
-        {
-          "id": "b",
-          "text": "Alguém age ou decide no relato"
-        },
-        {
-          "id": "c",
-          "text": "O trecho chega ao desfecho"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "A lógica vai da situação ao desfecho.",
-      "feedbackWrong": {
-        "default": "Comece pela situação do relato."
-      },
-      "hint": "Da situação ao desfecho.",
-      "learningObjective": "Ver o encadeamento do texto.",
-      "evidence": [
-        "Números 23:18"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Números 23:22, complete a palavra que o texto usa com peso.",
-      "verseRef": "Números 23:22",
-      "options": [
-        {
-          "id": "a",
-          "text": "Deus"
-        },
-        {
-          "id": "b",
-          "text": "Então"
-        },
-        {
-          "id": "c",
-          "text": "proferiu"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Deus",
-      "feedbackCorrect": "A palavra do versículo é Deus.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Números 23:22"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Números 23:18 a Hebreus 3:7–8.",
-      "verseRef": "Números 23:18",
-      "passageA": {
-        "ref": "Números 23:18"
-      },
-      "passageB": {
-        "ref": "Hebreus 3:7–8"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Não endureçam o coração"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Números 23:18"
-      ]
+     "id": "c",
+     "text": "sangue"
     }
-  ]
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "se erguerá como leão",
+   "feedbackCorrect": "O povo se ergue como leão.",
+   "feedbackWrong": {
+    "b": "A presa é o que se devora.",
+    "c": "O sangue vem da presa."
+   },
+   "hint": "Veja o animal que se ergue.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (23:24).",
+   "evidence": [
+    "Números 23:24"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Números 23:18, a quem Balaão manda ouvir a parábola?",
+   "verseRef": "Números 23:18",
+   "options": [
+    {
+     "id": "a",
+     "text": "Aos anciãos de Midiã"
+    },
+    {
+     "id": "b",
+     "text": "A Balaque, filho de Zipor"
+    },
+    {
+     "id": "c",
+     "text": "Ao povo de Israel"
+    },
+    {
+     "id": "d",
+     "text": "Aos príncipes de Edom"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "Levanta-te, Balaque, e ouve",
+   "feedbackCorrect": "Balaão fala direto a Balaque.",
+   "feedbackWrong": {
+    "a": "Os anciãos não são citados.",
+    "c": "Israel está longe.",
+    "d": "Edom não aparece."
+   },
+   "hint": "Veja o nome chamado no verso.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (23:18).",
+   "evidence": [
+    "Números 23:18"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Números 23:20 na ordem do texto.",
+   "verseRef": "Números 23:20",
+   "options": [
+    {
+     "id": "a",
+     "text": "ele abençoou"
+    },
+    {
+     "id": "b",
+     "text": "Recebi a ordem para abençoar"
+    },
+    {
+     "id": "c",
+     "text": "e eu não posso anulá-la."
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "a",
+    "c"
+   ],
+   "evidenceSpan": "eu não posso anulá-la",
+   "feedbackCorrect": "Ordem, bênção, impossibilidade.",
+   "feedbackWrong": {
+    "default": "A impossibilidade fecha o verso."
+   },
+   "hint": "Pense no que Balaão recebe e no que não pode fazer.",
+   "learningObjective": "Reconhecer a sequência do texto (23:20).",
+   "evidence": [
+    "Números 23:20"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Números 23:23: \"Pois contra Jacó não vale encantamento, nem ___ contra Israel\"",
+   "verseRef": "Números 23:23",
+   "options": [
+    {
+     "id": "a",
+     "text": "oração"
+    },
+    {
+     "id": "b",
+     "text": "canção"
+    },
+    {
+     "id": "c",
+     "text": "adivinhação"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "nem adivinhação contra Israel",
+   "feedbackCorrect": "As artes de Balaão não funcionam.",
+   "feedbackWrong": {
+    "a": "Oração não é o que falha aqui.",
+    "b": "Canção não é arma."
+   },
+   "hint": "Pense na outra prática de quem tenta prever e amaldiçoar.",
+   "learningObjective": "Lembrar a palavra exata do versículo (23:23).",
+   "evidence": [
+    "Números 23:23"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Números 23:19 mostra?",
+   "verseRef": "Números 23:19",
+   "passageA": {
+    "ref": "Números 23:19"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "Balaque já tinha levado Balaão a dois lugares altos para tentar a maldição."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Deus não muda o que prometeu"
+    },
+    {
+     "id": "b",
+     "text": "Deus muda se Balaque insistir"
+    },
+    {
+     "id": "c",
+     "text": "Deus aceita trocar a bênção"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "Deus não é homem, para que minta",
+   "feedbackCorrect": "A insistência de Balaque não muda Deus.",
+   "feedbackWrong": {
+    "b": "Ele não se arrepende.",
+    "c": "A bênção fica."
+   },
+   "hint": "Veja o que o verso diz de Deus.",
+   "learningObjective": "Ligar o versículo ao seu contexto (23:19).",
+   "evidence": [
+    "Números 23:19"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Números 23:19, Deus não volta atrás porque, diferente do homem, ele não mente.",
+   "verseRef": "Números 23:19",
+   "correctOptionId": "true",
+   "evidenceSpan": "Deus não é homem, para que minta",
+   "feedbackCorrect": "A diferença entre Deus e o homem explica a firmeza da promessa.",
+   "feedbackWrong": {
+    "false": "O verso faz esse contraste."
+   },
+   "hint": "Compare Deus com o homem no verso.",
+   "learningObjective": "Julgar uma afirmação pelo texto (23:19).",
+   "evidence": [
+    "Números 23:19"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Números 23:23, toque a palavra que abre a razão de nada valer contra Jacó.",
+   "verseRef": "Números 23:23",
+   "options": [
+    {
+     "id": "a",
+     "text": "Pois"
+    },
+    {
+     "id": "b",
+     "text": "agora"
+    },
+    {
+     "id": "c",
+     "text": "coisas"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "Pois contra Jacó não vale encantamento",
+   "feedbackCorrect": "\"Pois\" liga a força de Israel à proteção.",
+   "feedbackWrong": {
+    "b": "\"Agora\" marca o tempo.",
+    "c": "\"Coisas\" fala das obras de Deus."
+   },
+   "hint": "Procure a palavra que abre a explicação.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (23:23).",
+   "evidence": [
+    "Números 23:23"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Em Números 23:21, por que há aclamações em Israel?",
+   "verseRef": "Números 23:21",
+   "options": [
+    {
+     "id": "a",
+     "text": "Porque venceram Balaque em batalha"
+    },
+    {
+     "id": "b",
+     "text": "Porque Balaão os elogiou primeiro"
+    },
+    {
+     "id": "c",
+     "text": "Porque o boi selvagem era deles"
+    },
+    {
+     "id": "d",
+     "text": "Porque o Senhor, seu Rei, está com eles"
+    }
+   ],
+   "correctOptionId": "d",
+   "evidenceSpan": "o SENHOR, seu Deus, está com ele",
+   "feedbackCorrect": "A presença do Rei gera festa.",
+   "feedbackWrong": {
+    "a": "Não houve batalha aqui.",
+    "b": "A festa é ao Senhor.",
+    "c": "O boi é comparação."
+   },
+   "hint": "Veja quem está com Israel.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (23:21).",
+   "evidence": [
+    "Números 23:21"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Números 23:21–22?",
+   "verseRef": "Números 23:21–22",
+   "options": [
+    {
+     "id": "a",
+     "text": "O Senhor está com o povo como Rei"
+    },
+    {
+     "id": "b",
+     "text": "Deus não vê maldade em Israel"
+    },
+    {
+     "id": "c",
+     "text": "Ele os tirou do Egito com força"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "a",
+    "c"
+   ],
+   "evidenceSpan": "Deus os tirou do Egito",
+   "feedbackCorrect": "Perdão, presença, libertação.",
+   "feedbackWrong": {
+    "default": "A libertação mostra a força."
+   },
+   "hint": "Pense no que o Rei já fez.",
+   "learningObjective": "Reconhecer a sequência do texto (23:21–22).",
+   "evidence": [
+    "Números 23:21–22"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Números 23:19: \"nem filho do homem, para que se ___\"",
+   "verseRef": "Números 23:19",
+   "options": [
+    {
+     "id": "a",
+     "text": "arrependa"
+    },
+    {
+     "id": "b",
+     "text": "levante"
+    },
+    {
+     "id": "c",
+     "text": "alegre"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "para que se arrependa",
+   "feedbackCorrect": "Deus não volta atrás.",
+   "feedbackWrong": {
+    "b": "\"Levante\" não forma o contraste.",
+    "c": "\"Alegre\" muda o sentido."
+   },
+   "hint": "Ligue ao \"para que minta\" no começo da frase.",
+   "learningObjective": "Lembrar a palavra exata do versículo (23:19).",
+   "evidence": [
+    "Números 23:19"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Números 23:19 a Tito 1:2?",
+   "verseRef": "Números 23:19",
+   "passageA": {
+    "ref": "Números 23:19",
+    "text": "Deus não é homem, para que minta"
+   },
+   "passageB": {
+    "ref": "Tito 1:2"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Deus que muda de palavra"
+    },
+    {
+     "id": "b",
+     "text": "Deus que não pode mentir"
+    },
+    {
+     "id": "c",
+     "text": "Promessa que pode falhar"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "para que minta",
+   "feedbackCorrect": "Paulo repete que Deus não mente.",
+   "feedbackWrong": {
+    "a": "Deus não muda.",
+    "c": "A promessa não falha."
+   },
+   "hint": "Veja como Paulo descreve Deus.",
+   "learningObjective": "Ligar o versículo ao seu contexto (23:19).",
+   "evidence": [
+    "Números 23:19",
+    "Tito 1:2"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Números 23:21, Israel é descrito como um povo que nunca pecou.",
+   "verseRef": "Números 23:21",
+   "correctOptionId": "false",
+   "evidenceSpan": "Não viu iniquidade em Jacó",
+   "feedbackCorrect": "O texto fala de como Deus vê o povo, não de perfeição.",
+   "feedbackWrong": {
+    "true": "Israel pecou muito no deserto."
+   },
+   "hint": "Pense em quem não vê iniquidade.",
+   "learningObjective": "Julgar uma afirmação pelo texto (23:21).",
+   "evidence": [
+    "Números 23:21"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Números 23:20, toque o que Balaão diz que não pode fazer com a bênção.",
+   "verseRef": "Números 23:20",
+   "options": [
+    {
+     "id": "a",
+     "text": "abençoar"
+    },
+    {
+     "id": "b",
+     "text": "anulá-la"
+    },
+    {
+     "id": "c",
+     "text": "ordem"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "eu não posso anulá-la",
+   "feedbackCorrect": "A bênção de Deus é firme.",
+   "feedbackWrong": {
+    "a": "Abençoar é o que ele fez.",
+    "c": "A ordem ele recebeu."
+   },
+   "hint": "Veja o limite de Balaão.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (23:20).",
+   "evidence": [
+    "Números 23:20"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura Números 23:23 sustenta?",
+   "verseRef": "Números 23:23",
+   "options": [
+    {
+     "id": "a",
+     "text": "A magia funciona se usada bem"
+    },
+    {
+     "id": "b",
+     "text": "Nenhuma magia vence o povo que Deus guarda"
+    },
+    {
+     "id": "c",
+     "text": "Israel vence por suas próprias artes"
+    },
+    {
+     "id": "d",
+     "text": "Jacó usava encantamentos também"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "contra Jacó não vale encantamento",
+   "feedbackCorrect": "Deus protege Israel da magia.",
+   "feedbackWrong": {
+    "a": "O verso nega isso.",
+    "c": "A obra é de Deus.",
+    "d": "Não há magia em Jacó."
+   },
+   "hint": "Veja o que não vale contra Jacó.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (23:23).",
+   "evidence": [
+    "Números 23:23"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de Números 23:19–20?",
+   "verseRef": "Números 23:19–20",
+   "options": [
+    {
+     "id": "a",
+     "text": "O que ele promete, cumpre"
+    },
+    {
+     "id": "b",
+     "text": "Por isso a bênção não se anula"
+    },
+    {
+     "id": "c",
+     "text": "Deus não mente nem volta atrás"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "a",
+    "b"
+   ],
+   "evidenceSpan": "eu não posso anulá-la",
+   "feedbackCorrect": "Caráter, promessa, firmeza.",
+   "feedbackWrong": {
+    "default": "A firmeza decorre do caráter."
+   },
+   "hint": "Pense no que torna a bênção firme.",
+   "learningObjective": "Reconhecer a sequência do texto (23:19–20).",
+   "evidence": [
+    "Números 23:19–20"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Números 23:21: \"e entre eles se ouvem aclamações ao seu ___.\"",
+   "verseRef": "Números 23:21",
+   "options": [
+    {
+     "id": "a",
+     "text": "irmão"
+    },
+    {
+     "id": "b",
+     "text": "Rei"
+    },
+    {
+     "id": "c",
+     "text": "servo"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "aclamações ao seu Rei",
+   "feedbackCorrect": "O Senhor é aclamado como Rei.",
+   "feedbackWrong": {
+    "a": "Irmão não é aclamado assim.",
+    "c": "Servo não recebe aclamação."
+   },
+   "hint": "Pense no título dado ao Senhor no meio do povo.",
+   "learningObjective": "Lembrar a palavra exata do versículo (23:21).",
+   "evidence": [
+    "Números 23:21"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Números 23:19 a Hebreus 6:18?",
+   "verseRef": "Números 23:19",
+   "passageA": {
+    "ref": "Números 23:19",
+    "text": "tendo Ele prometido, não o cumprirá?"
+   },
+   "passageB": {
+    "ref": "Hebreus 6:18"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Promessa que pode mudar"
+    },
+    {
+     "id": "b",
+     "text": "Impossível que Deus minta"
+    },
+    {
+     "id": "c",
+     "text": "Juramento sem valor"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "tendo Ele prometido",
+   "feedbackCorrect": "Hebreus firma a esperança na promessa de Deus.",
+   "feedbackWrong": {
+    "a": "A promessa não muda.",
+    "c": "O juramento vale."
+   },
+   "hint": "Veja o que Hebreus diz ser impossível.",
+   "learningObjective": "Ligar o versículo ao seu contexto (23:19).",
+   "evidence": [
+    "Números 23:19",
+    "Hebreus 6:18"
+   ]
+  }
+ ]
 }

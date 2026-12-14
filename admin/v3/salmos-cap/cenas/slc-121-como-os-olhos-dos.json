@@ -9,128 +9,126 @@
         "text": "A ti elevo os meus olhos, ó Senhor, que habitas nos céus. Assim como os olhos dos servos estão fixos nas mãos de seus senhores, e os olhos da serva, na mão de sua senhora, assim os nossos olhos estão voltados para o SENHOR, nosso Deus, até que Ele se compadeça de nós. Tem misericórdia de nós, ó Senhor, tem misericórdia; pois estamos sobremodo fatigados de desprezo. A nossa alma está saturada da zombaria daqueles que estão à vontade e do desprezo dos soberbos."
       }
     ],
-    "context": "A ti levanto os olhos; como os olhos dos servos à mão dos seus senhores, assim os nossos a Deus.",
-    "keyword": "Senhor",
-    "keywordGloss": "Palavra central neste trecho do salmo.",
-    "focusQuestion": "Como este salmo orienta a sua oração hoje?",
+    "context": "Como servos olham as mãos do senhor, o povo olha para Deus até que ele tenha compaixão, cansado do desprezo dos soberbos.",
+    "keyword": "soberbos",
+    "keywordGloss": "Orgulhosos.",
+    "focusQuestion": "Para onde seus olhos se voltam quando é desprezado?",
     "reflectionPrompts": [
-      "Como os olhos dos servos",
-      "Confiança",
-      "Oração"
+      "Olhos para o céu",
+      "Como servos",
+      "Tem misericórdia"
     ],
     "facts": [
       {
-        "text": "A ti elevo os meus olhos.",
+        "text": "Eleva os olhos a Deus.",
         "evidenceRef": "Salmos 123:1",
         "evidenceSpan": "A ti elevo os meus olhos"
       },
       {
-        "text": "Assim como os olhos dos servos estão fixos.",
+        "text": "Como olhos de servos.",
         "evidenceRef": "Salmos 123:2",
-        "evidenceSpan": "Assim como os olhos dos servos estão fixos"
+        "evidenceSpan": "os olhos dos servos estão fixos nas mãos de seus senhores"
       },
       {
-        "text": "Tem misericórdia de nós.",
+        "text": "Espera a compaixão.",
+        "evidenceRef": "Salmos 123:2",
+        "evidenceSpan": "até que Ele se compadeça de nós"
+      },
+      {
+        "text": "Pede misericórdia.",
         "evidenceRef": "Salmos 123:3",
         "evidenceSpan": "Tem misericórdia de nós"
       },
       {
-        "text": "A nossa alma está saturada da zombaria daqueles.",
+        "text": "Fartos de zombaria.",
         "evidenceRef": "Salmos 123:4",
-        "evidenceSpan": "A nossa alma está saturada da zombaria daqueles"
+        "evidenceSpan": "saturada da zombaria"
       }
     ],
     "keyTerms": [
       {
-        "term": "Senhor",
-        "gloss": "Palavra central neste trecho do salmo."
+        "term": "saturada",
+        "gloss": "Cheia demais."
       },
       {
-        "term": "Deus",
-        "gloss": "Palavra central neste trecho do salmo."
+        "term": "fatigados",
+        "gloss": "Cansados."
       },
       {
-        "term": "elevo",
-        "gloss": "Termo que carrega o sentido deste salmo."
+        "term": "zombaria",
+        "gloss": "Deboche."
       }
     ],
     "structure": [
       {
-        "label": "A ti elevo os meus olhos",
+        "label": "Olhos no céu",
         "evidenceRef": "Salmos 123:1"
       },
       {
-        "label": "Assim como os olhos dos servos",
+        "label": "Como servos",
         "evidenceRef": "Salmos 123:2"
       },
       {
-        "label": "Tem misericórdia de nós ó senhor",
-        "evidenceRef": "Salmos 123:3"
-      },
-      {
-        "label": "A nossa alma está saturada da",
-        "evidenceRef": "Salmos 123:4"
+        "label": "Clamor por misericórdia",
+        "evidenceRef": "Salmos 123:3–4"
       }
     ],
     "relations": [
       {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"se\".",
-        "marker": "se",
+        "kind": "propósito",
+        "text": "Olham até que ele se compadeça.",
+        "marker": "até que",
         "evidenceRef": "Salmos 123:2"
       },
       {
         "kind": "causa",
-        "text": "O texto liga as partes com \"pois\".",
+        "text": "Pede misericórdia pois estão cansados.",
         "marker": "pois",
         "evidenceRef": "Salmos 123:3"
+      },
+      {
+        "kind": "resultado",
+        "text": "A alma está saturada.",
+        "marker": null,
+        "evidenceRef": "Salmos 123:4"
       }
     ],
     "crossRefs": [
       {
-        "ref": "Filipenses 4:6",
-        "bridge": "Oração com ações de graças",
-        "text": "Não estejam ansiosos por nada; em tudo, porém, apresentem suas petições a Deus, pela oração e pela súplica, com ações de graças."
+        "ref": "Hebreus 12:2",
+        "bridge": "Olhando para Jesus",
+        "text": "Olhando firmemente para Jesus, o autor e consumador da fé, que, pela alegria que lhe estava proposta, suportou a cruz, não fazendo caso da ignomínia, e está assentado à direita do trono de Deus."
       },
       {
-        "ref": "Salmos 23:1",
-        "bridge": "O Senhor é pastor",
-        "text": "O Senhor é o meu pastor; nada me faltará."
-      },
-      {
-        "ref": "Salmos 51:10",
-        "bridge": "Coração puro",
-        "text": "Cria em mim, ó Deus, um coração puro e renova dentro de mim um espírito inabalável."
+        "ref": "Mateus 5:11",
+        "bridge": "Bem-aventurados os insultados",
+        "text": "Bem-aventurados sois, quando vos injuriarem e vos perseguirem, e, mentindo, disserem todo mal contra vós, por minha causa."
       }
     ],
     "misreadings": [
       {
-        "text": "O salmo só fala de emoção humana, sem relação com Deus.",
-        "why": "O texto dirige-se a Deus e fala da sua ação."
+        "text": "Os olhos ficam nos homens.",
+        "why": "\"A ti elevo os meus olhos\" (123:1)."
       },
       {
-        "text": "Tudo no trecho é ameaça sem esperança.",
-        "why": "Mera misericórdia pedida sob o desprezo dos arrogantes."
+        "text": "O povo desiste de esperar.",
+        "why": "\"até que Ele se compadeça\" (123:2)."
       },
       {
-        "text": "O texto permite qualquer leitura, sem apoiar-se nas palavras.",
-        "why": "As afirmações do salmo são concretas e verificáveis no versículo."
+        "text": "O desprezo era pequeno.",
+        "why": "\"sobremodo fatigados de desprezo\" (123:3)."
       }
     ],
     "centralInsight": "Mera misericórdia pedida sob o desprezo dos arrogantes.",
-    "anchorQuestion": "O que Salmos 123:1 destaca neste salmo?",
+    "anchorQuestion": "Como manter os olhos em Deus enquanto espera?",
     "relatedVerses": [
       {
-        "reference": "Filipenses 4:6",
-        "reason": "Oração com ações de graças"
+        "reference": "Hebreus 12:2",
+        "reason": "Olhando para Jesus"
       },
       {
-        "reference": "Salmos 23:1",
-        "reason": "O Senhor é pastor"
-      },
-      {
-        "reference": "Salmos 51:10",
-        "reason": "Coração puro"
+        "reference": "Mateus 5:11",
+        "reason": "Bem-aventurados os insultados"
       }
     ]
   },
@@ -142,11 +140,518 @@
       "difficulty": "semente",
       "type": "true_false",
       "skill": "observe",
-      "question": "Segundo Salmos 123:1, a ti elevo os meus olhos.",
-      "prompt": "Segundo Salmos 123:1, a ti elevo os meus olhos.",
-      "cue": "Segundo Salmos 123:1, a ti elevo os meus olhos.",
+      "question": "Em Salmos 123:1, o salmista olha para os montes.",
+      "prompt": "Em Salmos 123:1, o salmista olha para os montes.",
+      "cue": "Em Salmos 123:1, o salmista olha para os montes.",
       "verseRef": "Salmos 123:1",
       "passageText": "A ti elevo os meus olhos, ó Senhor, que habitas nos céus.",
+      "options": [
+        {
+          "id": "true",
+          "text": "Verdadeiro"
+        },
+        {
+          "id": "false",
+          "text": "Falso"
+        }
+      ],
+      "correctOptionId": "false",
+      "correctAnswer": "false",
+      "evidenceSpan": "A ti elevo os meus olhos, ó Senhor",
+      "feedbackCorrect": "Olha para Deus.",
+      "feedbackWrong": {
+        "true": "Olha para o Senhor."
+      },
+      "hint": "Repare para quem ele olha.",
+      "learningObjective": "Julgar uma afirmação pelo texto (123:1).",
+      "evidence": [
+        "Salmos 123:1"
+      ]
+    },
+    {
+      "id": "salmos-cap-sem-slc-121-como-os-olhos-dos-02",
+      "trail": "salmos-cap",
+      "section": "slc-121-como-os-olhos-dos",
+      "difficulty": "semente",
+      "type": "find_in_text",
+      "skill": "observe",
+      "question": "Em Salmos 123:2, toque em que os servos fixam os olhos.",
+      "prompt": "Em Salmos 123:2, toque em que os servos fixam os olhos.",
+      "cue": "Em Salmos 123:2, toque em que os servos fixam os olhos.",
+      "verseRef": "Salmos 123:2",
+      "passageText": "Assim como os olhos dos servos estão fixos nas mãos de seus senhores, e os olhos da serva, na mão de sua senhora, assim os nossos olhos estão voltados para o SENHOR, nosso Deus, até que Ele se compadeça de nós.",
+      "options": [
+        {
+          "id": "a",
+          "text": "mãos"
+        },
+        {
+          "id": "b",
+          "text": "servos"
+        },
+        {
+          "id": "c",
+          "text": "olhos"
+        }
+      ],
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "fixos nas mãos de seus senhores",
+      "feedbackCorrect": "Atenção ao sinal.",
+      "feedbackWrong": {
+        "b": "\"Servos\" olham.",
+        "c": "\"Olhos\" se fixam."
+      },
+      "hint": "Compare com a mão da senhora.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (123:2).",
+      "evidence": [
+        "Salmos 123:2"
+      ]
+    },
+    {
+      "id": "salmos-cap-sem-slc-121-como-os-olhos-dos-03",
+      "trail": "salmos-cap",
+      "section": "slc-121-como-os-olhos-dos",
+      "difficulty": "semente",
+      "type": "choice",
+      "skill": "observe",
+      "question": "Segundo Salmos 123:1, onde Deus habita?",
+      "prompt": "Segundo Salmos 123:1, onde Deus habita?",
+      "cue": "Segundo Salmos 123:1, onde Deus habita?",
+      "verseRef": "Salmos 123:1",
+      "passageText": "A ti elevo os meus olhos, ó Senhor, que habitas nos céus.",
+      "options": [
+        {
+          "id": "a",
+          "text": "No alto céu"
+        },
+        {
+          "id": "b",
+          "text": "No fundo do mar"
+        },
+        {
+          "id": "c",
+          "text": "No deserto"
+        },
+        {
+          "id": "d",
+          "text": "Na montanha"
+        }
+      ],
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "que habitas nos céus",
+      "feedbackCorrect": "Deus nas alturas.",
+      "feedbackWrong": {
+        "b": "Não no mar.",
+        "c": "Não no deserto.",
+        "d": "Não na montanha."
+      },
+      "hint": "Pense nos olhos erguidos.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (123:1).",
+      "evidence": [
+        "Salmos 123:1"
+      ]
+    },
+    {
+      "id": "salmos-cap-sem-slc-121-como-os-olhos-dos-04",
+      "trail": "salmos-cap",
+      "section": "slc-121-como-os-olhos-dos",
+      "difficulty": "semente",
+      "type": "order",
+      "skill": "observe",
+      "question": "Monte Salmos 123:3 na ordem do texto.",
+      "prompt": "Monte Salmos 123:3 na ordem do texto.",
+      "cue": "Monte Salmos 123:3 na ordem do texto.",
+      "verseRef": "Salmos 123:3",
+      "passageText": "Tem misericórdia de nós, ó Senhor, tem misericórdia; pois estamos sobremodo fatigados de desprezo.",
+      "options": [
+        {
+          "id": "a",
+          "text": "tem misericórdia"
+        },
+        {
+          "id": "b",
+          "text": "Tem misericórdia de nós, ó Senhor"
+        },
+        {
+          "id": "c",
+          "text": "pois estamos sobremodo fatigados de desprezo"
+        }
+      ],
+      "correctOptionId": "b",
+      "correctOrder": [
+        "b",
+        "a",
+        "c"
+      ],
+      "correctAnswer": "b,a,c",
+      "evidenceSpan": "pois estamos sobremodo fatigados de desprezo",
+      "feedbackCorrect": "Pedido repetido.",
+      "feedbackWrong": {
+        "default": "O cansaço vem por último."
+      },
+      "hint": "Repare no pedido repetido.",
+      "learningObjective": "Reconhecer a sequência do texto (123:3).",
+      "evidence": [
+        "Salmos 123:3"
+      ]
+    },
+    {
+      "id": "salmos-cap-sem-slc-121-como-os-olhos-dos-05",
+      "trail": "salmos-cap",
+      "section": "slc-121-como-os-olhos-dos",
+      "difficulty": "semente",
+      "type": "complete",
+      "skill": "observe",
+      "question": "Em Salmos 123:4: \"A nossa alma está saturada da ___ daqueles que estão à vontade e do desprezo dos soberbos.\"",
+      "prompt": "Em Salmos 123:4: \"A nossa alma está saturada da ___ daqueles que estão à vontade e do desprezo dos soberbos.\"",
+      "cue": "Em Salmos 123:4: \"A nossa alma está saturada da ___ daqueles que estão à vontade e do desprezo dos soberbos.\"",
+      "verseRef": "Salmos 123:4",
+      "passageText": "A nossa alma está saturada da zombaria daqueles que estão à vontade e do desprezo dos soberbos.",
+      "template": "A nossa alma está saturada da ___ daqueles que estão à vontade e do desprezo dos soberbos.",
+      "options": [
+        {
+          "id": "a",
+          "text": "zombaria"
+        },
+        {
+          "id": "b",
+          "text": "ajuda"
+        },
+        {
+          "id": "c",
+          "text": "bondade"
+        }
+      ],
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "saturada da zombaria",
+      "feedbackCorrect": "Deboche cansa.",
+      "feedbackWrong": {
+        "b": "Ajuda inverte o sentido.",
+        "c": "Bondade inverte o sentido."
+      },
+      "hint": "Lembre os soberbos à vontade.",
+      "learningObjective": "Lembrar a palavra exata do versículo (123:4).",
+      "evidence": [
+        "Salmos 123:4"
+      ]
+    },
+    {
+      "id": "salmos-cap-sem-slc-121-como-os-olhos-dos-06",
+      "trail": "salmos-cap",
+      "section": "slc-121-como-os-olhos-dos",
+      "difficulty": "semente",
+      "type": "connect",
+      "skill": "observe",
+      "question": "Diante disso, o que Salmos 123:2 mostra?",
+      "prompt": "Diante disso, o que Salmos 123:2 mostra?",
+      "cue": "Diante disso, o que Salmos 123:2 mostra?",
+      "verseRef": "Salmos 123:2",
+      "passageText": "Assim como os olhos dos servos estão fixos nas mãos de seus senhores, e os olhos da serva, na mão de sua senhora, assim os nossos olhos estão voltados para o SENHOR, nosso Deus, até que Ele se compadeça de nós.",
+      "passageA": {
+        "ref": "Salmos 123:2",
+        "text": "Assim como os olhos dos servos estão fixos nas mãos de seus senhores, e os olhos da serva, na mão de sua senhora, assim os nossos olhos estão voltados para o SENHOR, nosso Deus, até que Ele se compadeça de nós."
+      },
+      "passageB": {
+        "ref": "Contexto",
+        "text": "Na época, servos ficavam atentos a qualquer sinal da mão do senhor."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "O povo ignora Deus"
+        },
+        {
+          "id": "b",
+          "text": "O povo espera atento o sinal de Deus"
+        },
+        {
+          "id": "c",
+          "text": "O povo olha para si"
+        }
+      ],
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "assim os nossos olhos estão voltados para o SENHOR",
+      "feedbackCorrect": "Atenção a Deus.",
+      "feedbackWrong": {
+        "a": "Olha para Deus.",
+        "c": "Espera."
+      },
+      "hint": "Veja como os olhos esperam.",
+      "learningObjective": "Ligar o versículo ao seu contexto (123:2).",
+      "evidence": [
+        "Salmos 123:2"
+      ]
+    },
+    {
+      "id": "salmos-cap-cam-slc-121-como-os-olhos-dos-01",
+      "trail": "salmos-cap",
+      "section": "slc-121-como-os-olhos-dos",
+      "difficulty": "caminhada",
+      "type": "true_false",
+      "skill": "understand",
+      "question": "Em Salmos 123:3, o povo está descansado e feliz.",
+      "prompt": "Em Salmos 123:3, o povo está descansado e feliz.",
+      "cue": "Em Salmos 123:3, o povo está descansado e feliz.",
+      "verseRef": "Salmos 123:3",
+      "passageText": "Tem misericórdia de nós, ó Senhor, tem misericórdia; pois estamos sobremodo fatigados de desprezo.",
+      "options": [
+        {
+          "id": "true",
+          "text": "Verdadeiro"
+        },
+        {
+          "id": "false",
+          "text": "Falso"
+        }
+      ],
+      "correctOptionId": "false",
+      "correctAnswer": "false",
+      "evidenceSpan": "estamos sobremodo fatigados de desprezo",
+      "feedbackCorrect": "Cansaço real.",
+      "feedbackWrong": {
+        "true": "Estão fatigados."
+      },
+      "hint": "Repare no cansaço do povo.",
+      "learningObjective": "Julgar uma afirmação pelo texto (123:3).",
+      "evidence": [
+        "Salmos 123:3"
+      ]
+    },
+    {
+      "id": "salmos-cap-cam-slc-121-como-os-olhos-dos-02",
+      "trail": "salmos-cap",
+      "section": "slc-121-como-os-olhos-dos",
+      "difficulty": "caminhada",
+      "type": "find_in_text",
+      "skill": "understand",
+      "question": "Em Salmos 123:2, toque quem olha a mão da senhora.",
+      "prompt": "Em Salmos 123:2, toque quem olha a mão da senhora.",
+      "cue": "Em Salmos 123:2, toque quem olha a mão da senhora.",
+      "verseRef": "Salmos 123:2",
+      "passageText": "Assim como os olhos dos servos estão fixos nas mãos de seus senhores, e os olhos da serva, na mão de sua senhora, assim os nossos olhos estão voltados para o SENHOR, nosso Deus, até que Ele se compadeça de nós.",
+      "options": [
+        {
+          "id": "a",
+          "text": "servos"
+        },
+        {
+          "id": "b",
+          "text": "serva"
+        },
+        {
+          "id": "c",
+          "text": "senhores"
+        }
+      ],
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "e os olhos da serva",
+      "feedbackCorrect": "Servidão atenta.",
+      "feedbackWrong": {
+        "a": "\"Servos\" olham os senhores.",
+        "c": "\"Senhores\" são olhados."
+      },
+      "hint": "Compare com os servos e seus senhores.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (123:2).",
+      "evidence": [
+        "Salmos 123:2"
+      ]
+    },
+    {
+      "id": "salmos-cap-cam-slc-121-como-os-olhos-dos-03",
+      "trail": "salmos-cap",
+      "section": "slc-121-como-os-olhos-dos",
+      "difficulty": "caminhada",
+      "type": "choice",
+      "skill": "understand",
+      "question": "Em Salmos 123:4, quem despreza o povo?",
+      "prompt": "Em Salmos 123:4, quem despreza o povo?",
+      "cue": "Em Salmos 123:4, quem despreza o povo?",
+      "verseRef": "Salmos 123:4",
+      "passageText": "A nossa alma está saturada da zombaria daqueles que estão à vontade e do desprezo dos soberbos.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Os profetas"
+        },
+        {
+          "id": "b",
+          "text": "Os anjos"
+        },
+        {
+          "id": "c",
+          "text": "Os arrogantes"
+        },
+        {
+          "id": "d",
+          "text": "Os pobres"
+        }
+      ],
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "do desprezo dos soberbos",
+      "feedbackCorrect": "Orgulho que fere.",
+      "feedbackWrong": {
+        "a": "Não profetas.",
+        "b": "Não anjos.",
+        "d": "Não pobres."
+      },
+      "hint": "Pense em quem está à vontade.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (123:4).",
+      "evidence": [
+        "Salmos 123:4"
+      ]
+    },
+    {
+      "id": "salmos-cap-cam-slc-121-como-os-olhos-dos-04",
+      "trail": "salmos-cap",
+      "section": "slc-121-como-os-olhos-dos",
+      "difficulty": "caminhada",
+      "type": "order",
+      "skill": "understand",
+      "question": "Como avança Salmos 123:1–2?",
+      "prompt": "Como avança Salmos 123:1–2?",
+      "cue": "Como avança Salmos 123:1–2?",
+      "verseRef": "Salmos 123:1–2",
+      "passageText": "A ti elevo os meus olhos, ó Senhor, que habitas nos céus. Assim como os olhos dos servos estão fixos nas mãos de seus senhores, e os olhos da serva, na mão de sua senhora, assim os nossos olhos estão voltados para o SENHOR, nosso Deus, até que Ele se compadeça de nós.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Espera até Deus ter compaixão"
+        },
+        {
+          "id": "b",
+          "text": "Olha como servos olham o senhor"
+        },
+        {
+          "id": "c",
+          "text": "Eleva os olhos a quem habita nos céus"
+        }
+      ],
+      "correctOptionId": "c",
+      "correctOrder": [
+        "c",
+        "b",
+        "a"
+      ],
+      "correctAnswer": "c,b,a",
+      "evidenceSpan": "até que Ele se compadeça de nós",
+      "feedbackCorrect": "Olhar que espera.",
+      "feedbackWrong": {
+        "default": "A compaixão vem por último."
+      },
+      "hint": "Pense no olhar que espera.",
+      "learningObjective": "Reconhecer a sequência do texto (123:1–2).",
+      "evidence": [
+        "Salmos 123:1–2"
+      ]
+    },
+    {
+      "id": "salmos-cap-cam-slc-121-como-os-olhos-dos-05",
+      "trail": "salmos-cap",
+      "section": "slc-121-como-os-olhos-dos",
+      "difficulty": "caminhada",
+      "type": "complete",
+      "skill": "understand",
+      "question": "Em Salmos 123:3: \"Tem misericórdia de nós, ó Senhor, tem misericórdia; pois estamos sobremodo ___ de desprezo.\"",
+      "prompt": "Em Salmos 123:3: \"Tem misericórdia de nós, ó Senhor, tem misericórdia; pois estamos sobremodo ___ de desprezo.\"",
+      "cue": "Em Salmos 123:3: \"Tem misericórdia de nós, ó Senhor, tem misericórdia; pois estamos sobremodo ___ de desprezo.\"",
+      "verseRef": "Salmos 123:3",
+      "passageText": "Tem misericórdia de nós, ó Senhor, tem misericórdia; pois estamos sobremodo fatigados de desprezo.",
+      "template": "Tem misericórdia de nós, ó Senhor, tem misericórdia; pois estamos sobremodo ___ de desprezo.",
+      "options": [
+        {
+          "id": "a",
+          "text": "felizes"
+        },
+        {
+          "id": "b",
+          "text": "fatigados"
+        },
+        {
+          "id": "c",
+          "text": "livres"
+        }
+      ],
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "sobremodo fatigados",
+      "feedbackCorrect": "Cansaço.",
+      "feedbackWrong": {
+        "a": "Felizes inverte o sentido.",
+        "c": "Livres muda o sentido."
+      },
+      "hint": "Lembre o desprezo que pesa.",
+      "learningObjective": "Lembrar a palavra exata do versículo (123:3).",
+      "evidence": [
+        "Salmos 123:3"
+      ]
+    },
+    {
+      "id": "salmos-cap-cam-slc-121-como-os-olhos-dos-06",
+      "trail": "salmos-cap",
+      "section": "slc-121-como-os-olhos-dos",
+      "difficulty": "caminhada",
+      "type": "connect",
+      "skill": "understand",
+      "question": "O que liga Salmos 123:1 a Hebreus 12:2?",
+      "prompt": "O que liga Salmos 123:1 a Hebreus 12:2?",
+      "cue": "O que liga Salmos 123:1 a Hebreus 12:2?",
+      "verseRef": "Salmos 123:1",
+      "passageText": "A ti elevo os meus olhos, ó Senhor, que habitas nos céus.",
+      "passageA": {
+        "ref": "Salmos 123:1",
+        "text": "A ti elevo os meus olhos"
+      },
+      "passageB": {
+        "ref": "Hebreus 12:2",
+        "text": "Olhando firmemente para Jesus, o autor e consumador da fé, que, pela alegria que lhe estava proposta, suportou a cruz, não fazendo caso da ignomínia, e está assentado à direita do trono de Deus."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "Olhando para Jesus"
+        },
+        {
+          "id": "b",
+          "text": "Olhando para si mesmo"
+        },
+        {
+          "id": "c",
+          "text": "Olhando para trás"
+        }
+      ],
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "elevo os meus olhos",
+      "feedbackCorrect": "Hebreus aponta.",
+      "feedbackWrong": {
+        "b": "Para Jesus.",
+        "c": "Para frente."
+      },
+      "hint": "Pense no autor e consumador da fé.",
+      "learningObjective": "Ligar o versículo ao seu contexto (123:1).",
+      "evidence": [
+        "Salmos 123:1",
+        "Hebreus 12:2"
+      ]
+    },
+    {
+      "id": "salmos-cap-pro-slc-121-como-os-olhos-dos-01",
+      "trail": "salmos-cap",
+      "section": "slc-121-como-os-olhos-dos",
+      "difficulty": "profundezas",
+      "type": "true_false",
+      "skill": "interpret",
+      "question": "Em Salmos 123:2, o olhar do povo espera até Deus agir.",
+      "prompt": "Em Salmos 123:2, o olhar do povo espera até Deus agir.",
+      "cue": "Em Salmos 123:2, o olhar do povo espera até Deus agir.",
+      "verseRef": "Salmos 123:2",
+      "passageText": "Assim como os olhos dos servos estão fixos nas mãos de seus senhores, e os olhos da serva, na mão de sua senhora, assim os nossos olhos estão voltados para o SENHOR, nosso Deus, até que Ele se compadeça de nós.",
       "options": [
         {
           "id": "true",
@@ -159,521 +664,15 @@
       ],
       "correctOptionId": "true",
       "correctAnswer": "true",
-      "evidenceSpan": "A ti elevo os meus olhos",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
+      "evidenceSpan": "até que Ele se compadeça de nós",
+      "feedbackCorrect": "Espera paciente.",
       "feedbackWrong": {
-        "false": "Releia o versículo: o texto aponta outra direção."
+        "false": "O verso diz isso."
       },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 123:1 afirma.",
-      "evidence": [
-        "Salmos 123:1"
-      ]
-    },
-    {
-      "id": "salmos-cap-sem-slc-121-como-os-olhos-dos-02",
-      "trail": "salmos-cap",
-      "section": "slc-121-como-os-olhos-dos",
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "skill": "observe",
-      "question": "Em Salmos 123:1, toque quem ou o quê o versículo destaca.",
-      "prompt": "Em Salmos 123:1, toque quem ou o quê o versículo destaca.",
-      "cue": "Em Salmos 123:1, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Salmos 123:1",
-      "passageText": "A ti elevo os meus olhos, ó Senhor, que habitas nos céus.",
-      "options": [
-        {
-          "id": "a",
-          "text": "elevo"
-        },
-        {
-          "id": "b",
-          "text": "meus"
-        },
-        {
-          "id": "c",
-          "text": "olhos"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "elevo",
-      "feedbackCorrect": "O versículo destaca «elevo».",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Salmos 123:1"
-      ]
-    },
-    {
-      "id": "salmos-cap-sem-slc-121-como-os-olhos-dos-03",
-      "trail": "salmos-cap",
-      "section": "slc-121-como-os-olhos-dos",
-      "difficulty": "semente",
-      "type": "choice",
-      "skill": "observe",
-      "question": "Segundo Salmos 123:3, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Salmos 123:3, o que o texto apresenta com clareza.",
-      "cue": "Segundo Salmos 123:3, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 123:3",
-      "passageText": "Tem misericórdia de nós, ó Senhor, tem misericórdia; pois estamos sobremodo fatigados de desprezo.",
-      "options": [
-        {
-          "id": "a",
-          "text": "Tem misericórdia de nós"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer orante no texto"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de louvar o Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Tem misericórdia de nós",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Salmos 123:3"
-      ]
-    },
-    {
-      "id": "salmos-cap-sem-slc-121-como-os-olhos-dos-04",
-      "trail": "salmos-cap",
-      "section": "slc-121-como-os-olhos-dos",
-      "difficulty": "semente",
-      "type": "order",
-      "skill": "observe",
-      "question": "Monte Salmos 123:1 na ordem do texto.",
-      "prompt": "Monte Salmos 123:1 na ordem do texto.",
-      "cue": "Monte Salmos 123:1 na ordem do texto.",
-      "verseRef": "Salmos 123:1",
-      "passageText": "A ti elevo os meus olhos, ó Senhor, que habitas nos céus.",
-      "options": [
-        {
-          "id": "a",
-          "text": "A ti"
-        },
-        {
-          "id": "b",
-          "text": "elevo"
-        },
-        {
-          "id": "c",
-          "text": "meus olhos"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "A ti",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Salmos 123:1"
-      ]
-    },
-    {
-      "id": "salmos-cap-sem-slc-121-como-os-olhos-dos-05",
-      "trail": "salmos-cap",
-      "section": "slc-121-como-os-olhos-dos",
-      "difficulty": "semente",
-      "type": "complete",
-      "skill": "observe",
-      "question": "Em Salmos 123:4, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Salmos 123:4, complete a palavra que o texto usa com peso.",
-      "cue": "Em Salmos 123:4, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 123:4",
-      "passageText": "A nossa alma está saturada da zombaria daqueles que estão à vontade e do desprezo dos soberbos.",
-      "template": "A ___ alma está saturada da zombaria daqueles que estão à vontade e do desprezo dos soberbos.",
-      "options": [
-        {
-          "id": "a",
-          "text": "nossa"
-        },
-        {
-          "id": "b",
-          "text": "elevo"
-        },
-        {
-          "id": "c",
-          "text": "meus"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "nossa",
-      "feedbackCorrect": "A palavra do versículo é «nossa».",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Salmos 123:4"
-      ]
-    },
-    {
-      "id": "salmos-cap-sem-slc-121-como-os-olhos-dos-06",
-      "trail": "salmos-cap",
-      "section": "slc-121-como-os-olhos-dos",
-      "difficulty": "semente",
-      "type": "connect",
-      "skill": "observe",
-      "question": "O que Salmos 123:1 comunica que se liga a este contexto.",
-      "prompt": "O que Salmos 123:1 comunica que se liga a este contexto.",
-      "cue": "O que Salmos 123:1 comunica que se liga a este contexto.",
-      "verseRef": "Salmos 123:1",
-      "passageText": "A ti elevo os meus olhos, ó Senhor, que habitas nos céus.",
-      "passageA": {
-        "ref": "Salmos 123:1",
-        "text": "A ti elevo os meus olhos, ó Senhor, que habitas nos céus."
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "A ti levanto os olhos; como os olhos dos servos à mão dos seus senhores, assim os nossos a Deus."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Oração ligada ao salmo"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda oração"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "A",
-      "feedbackCorrect": "O versículo conversa com o contexto do salmo.",
-      "feedbackWrong": {
-        "b": "O salmo chama à oração, não à fuga.",
-        "c": "O texto fala a Deus, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Salmos 123:1"
-      ]
-    },
-    {
-      "id": "salmos-cap-cam-slc-121-como-os-olhos-dos-01",
-      "trail": "salmos-cap",
-      "section": "slc-121-como-os-olhos-dos",
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "skill": "understand",
-      "question": "Em Salmos 123:2, o salmo trata as ideias como desconexas, sem qualquer ligação.",
-      "prompt": "Em Salmos 123:2, o salmo trata as ideias como desconexas, sem qualquer ligação.",
-      "cue": "Em Salmos 123:2, o salmo trata as ideias como desconexas, sem qualquer ligação.",
-      "verseRef": "Salmos 123:2",
-      "passageText": "Assim como os olhos dos servos estão fixos nas mãos de seus senhores, e os olhos da serva, na mão de sua senhora, assim os nossos olhos estão voltados para o SENHOR, nosso Deus, até que Ele se compadeça de nós.",
-      "options": [
-        {
-          "id": "true",
-          "text": "Verdadeiro"
-        },
-        {
-          "id": "false",
-          "text": "Falso"
-        }
-      ],
-      "correctOptionId": "false",
-      "correctAnswer": "false",
-      "evidenceSpan": "se",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
-      "feedbackWrong": {
-        "true": "Releia o versículo: o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 123:2 afirma.",
+      "hint": "Repare até quando os olhos esperam.",
+      "learningObjective": "Julgar uma afirmação pelo texto (123:2).",
       "evidence": [
         "Salmos 123:2"
-      ]
-    },
-    {
-      "id": "salmos-cap-cam-slc-121-como-os-olhos-dos-02",
-      "trail": "salmos-cap",
-      "section": "slc-121-como-os-olhos-dos",
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "skill": "understand",
-      "question": "Em Salmos 123:2, toque a palavra que marca a relação no texto.",
-      "prompt": "Em Salmos 123:2, toque a palavra que marca a relação no texto.",
-      "cue": "Em Salmos 123:2, toque a palavra que marca a relação no texto.",
-      "verseRef": "Salmos 123:2",
-      "passageText": "Assim como os olhos dos servos estão fixos nas mãos de seus senhores, e os olhos da serva, na mão de sua senhora, assim os nossos olhos estão voltados para o SENHOR, nosso Deus, até que Ele se compadeça de nós.",
-      "options": [
-        {
-          "id": "a",
-          "text": "se"
-        },
-        {
-          "id": "b",
-          "text": "Assim"
-        },
-        {
-          "id": "c",
-          "text": "olhos"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "se",
-      "feedbackCorrect": "O versículo destaca «se».",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Salmos 123:2"
-      ]
-    },
-    {
-      "id": "salmos-cap-cam-slc-121-como-os-olhos-dos-03",
-      "trail": "salmos-cap",
-      "section": "slc-121-como-os-olhos-dos",
-      "difficulty": "caminhada",
-      "type": "choice",
-      "skill": "understand",
-      "question": "Segundo Salmos 123:4, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Salmos 123:4, o que o texto apresenta com clareza.",
-      "cue": "Segundo Salmos 123:4, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 123:4",
-      "passageText": "A nossa alma está saturada da zombaria daqueles que estão à vontade e do desprezo dos soberbos.",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto liga a ação de Deus ao orante"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer orante no texto"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de louvar o Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "A nossa alma está saturada da zombaria daqueles",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Salmos 123:4"
-      ]
-    },
-    {
-      "id": "salmos-cap-cam-slc-121-como-os-olhos-dos-04",
-      "trail": "salmos-cap",
-      "section": "slc-121-como-os-olhos-dos",
-      "difficulty": "caminhada",
-      "type": "order",
-      "skill": "understand",
-      "question": "O texto mostra avança o movimento deste salmo.",
-      "prompt": "O texto mostra avança o movimento deste salmo.",
-      "cue": "O texto mostra avança o movimento deste salmo.",
-      "verseRef": "Salmos 123:1",
-      "passageText": "A ti elevo os meus olhos, ó Senhor, que habitas nos céus.",
-      "options": [
-        {
-          "id": "a",
-          "text": "A ti elevo os meus olhos"
-        },
-        {
-          "id": "b",
-          "text": "Assim como os olhos dos servos"
-        },
-        {
-          "id": "c",
-          "text": "Tem misericórdia de nós ó senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "A",
-      "feedbackCorrect": "Os movimentos seguem a ordem do salmo.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do salmo.",
-      "evidence": [
-        "Salmos 123:1"
-      ]
-    },
-    {
-      "id": "salmos-cap-cam-slc-121-como-os-olhos-dos-05",
-      "trail": "salmos-cap",
-      "section": "slc-121-como-os-olhos-dos",
-      "difficulty": "caminhada",
-      "type": "complete",
-      "skill": "understand",
-      "question": "Em Salmos 123:3, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Salmos 123:3, complete a palavra que o texto usa com peso.",
-      "cue": "Em Salmos 123:3, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 123:3",
-      "passageText": "Tem misericórdia de nós, ó Senhor, tem misericórdia; pois estamos sobremodo fatigados de desprezo.",
-      "template": "Tem ___ de nós, ó Senhor, tem misericórdia; pois estamos sobremodo fatigados de desprezo.",
-      "options": [
-        {
-          "id": "a",
-          "text": "misericórdia"
-        },
-        {
-          "id": "b",
-          "text": "elevo"
-        },
-        {
-          "id": "c",
-          "text": "meus"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "misericórdia",
-      "feedbackCorrect": "A palavra do versículo é «misericórdia».",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Salmos 123:3"
-      ]
-    },
-    {
-      "id": "salmos-cap-cam-slc-121-como-os-olhos-dos-06",
-      "trail": "salmos-cap",
-      "section": "slc-121-como-os-olhos-dos",
-      "difficulty": "caminhada",
-      "type": "connect",
-      "skill": "understand",
-      "question": "O que liga Salmos 123:1 a Filipenses 4:6.",
-      "prompt": "O que liga Salmos 123:1 a Filipenses 4:6.",
-      "cue": "O que liga Salmos 123:1 a Filipenses 4:6.",
-      "verseRef": "Salmos 123:1",
-      "passageText": "A ti elevo os meus olhos, ó Senhor, que habitas nos céus.",
-      "passageA": {
-        "ref": "Salmos 123:1",
-        "text": "A ti elevo os meus olhos, ó Senhor, que habitas nos céus."
-      },
-      "passageB": {
-        "ref": "Filipenses 4:6",
-        "text": "Não estejam ansiosos por nada; em tudo, porém, apresentem suas petições a Deus, pela oração e pela súplica, com ações de graças."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Oração com ações de graças"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de oração"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "A",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o salmo a outro texto.",
-      "evidence": [
-        "Salmos 123:1"
-      ]
-    },
-    {
-      "id": "salmos-cap-pro-slc-121-como-os-olhos-dos-01",
-      "trail": "salmos-cap",
-      "section": "slc-121-como-os-olhos-dos",
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "skill": "interpret",
-      "question": "O salmo permite concluir que Deus está ausente e indiferente ao orante.",
-      "prompt": "O salmo permite concluir que Deus está ausente e indiferente ao orante.",
-      "cue": "O salmo permite concluir que Deus está ausente e indiferente ao orante.",
-      "verseRef": "Salmos 123:4",
-      "passageText": "A nossa alma está saturada da zombaria daqueles que estão à vontade e do desprezo dos soberbos.",
-      "options": [
-        {
-          "id": "true",
-          "text": "Verdadeiro"
-        },
-        {
-          "id": "false",
-          "text": "Falso"
-        }
-      ],
-      "correctOptionId": "false",
-      "correctAnswer": "false",
-      "evidenceSpan": "A",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
-      "feedbackWrong": {
-        "true": "Releia o versículo: o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 123:4 afirma.",
-      "evidence": [
-        "Salmos 123:4"
       ]
     },
     {
@@ -683,35 +682,35 @@
       "difficulty": "profundezas",
       "type": "find_in_text",
       "skill": "interpret",
-      "question": "Em Salmos 123:4, toque o trecho que sustenta a leitura do salmo.",
-      "prompt": "Em Salmos 123:4, toque o trecho que sustenta a leitura do salmo.",
-      "cue": "Em Salmos 123:4, toque o trecho que sustenta a leitura do salmo.",
+      "question": "Em Salmos 123:4, toque o que vem dos soberbos.",
+      "prompt": "Em Salmos 123:4, toque o que vem dos soberbos.",
+      "cue": "Em Salmos 123:4, toque o que vem dos soberbos.",
       "verseRef": "Salmos 123:4",
       "passageText": "A nossa alma está saturada da zombaria daqueles que estão à vontade e do desprezo dos soberbos.",
       "options": [
         {
           "id": "a",
-          "text": "alma"
+          "text": "desprezo"
         },
         {
           "id": "b",
-          "text": "nossa"
+          "text": "zombaria"
         },
         {
           "id": "c",
-          "text": "está"
+          "text": "alma"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
-      "evidenceSpan": "alma",
-      "feedbackCorrect": "O versículo destaca «alma».",
+      "evidenceSpan": "do desprezo dos soberbos",
+      "feedbackCorrect": "Orgulho cruel.",
       "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
+        "b": "\"Zombaria\" vem dos que estão à vontade.",
+        "c": "\"Alma\" está saturada."
       },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
+      "hint": "Compare com a zombaria dos que estão à vontade.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (123:4).",
       "evidence": [
         "Salmos 123:4"
       ]
@@ -723,42 +722,42 @@
       "difficulty": "profundezas",
       "type": "choice",
       "skill": "interpret",
-      "question": "Segundo Salmos 123:4, o que o texto apresenta com clareza (pro).",
-      "prompt": "Segundo Salmos 123:4, o que o texto apresenta com clareza (pro).",
-      "cue": "Segundo Salmos 123:4, o que o texto apresenta com clareza (pro).",
-      "verseRef": "Salmos 123:4",
-      "passageText": "A nossa alma está saturada da zombaria daqueles que estão à vontade e do desprezo dos soberbos.",
+      "question": "Que leitura Salmos 123:2–3 sustenta?",
+      "prompt": "Que leitura Salmos 123:2–3 sustenta?",
+      "cue": "Que leitura Salmos 123:2–3 sustenta?",
+      "verseRef": "Salmos 123:2–3",
+      "passageText": "Assim como os olhos dos servos estão fixos nas mãos de seus senhores, e os olhos da serva, na mão de sua senhora, assim os nossos olhos estão voltados para o SENHOR, nosso Deus, até que Ele se compadeça de nós. Tem misericórdia de nós, ó Senhor, tem misericórdia; pois estamos sobremodo fatigados de desprezo.",
       "options": [
         {
           "id": "a",
-          "text": "O texto liga a ação de Deus ao orante"
+          "text": "Deus já se compadeceu antes"
         },
         {
           "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
+          "text": "O povo desiste de esperar"
         },
         {
           "id": "c",
-          "text": "A ausência de qualquer orante no texto"
+          "text": "A espera vira clamor por graça"
         },
         {
           "id": "d",
-          "text": "A proibição de louvar o Senhor"
+          "text": "O desprezo não cansa"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "A nossa alma está saturada da zombaria daqueles",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "Tem misericórdia de nós",
+      "feedbackCorrect": "Espera e clamor.",
       "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
+        "a": "Ainda espera.",
+        "b": "Não desiste.",
+        "d": "Cansa."
       },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
+      "hint": "Pense nos olhos e no pedido repetido.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (123:2–3).",
       "evidence": [
-        "Salmos 123:4"
+        "Salmos 123:2–3"
       ]
     },
     {
@@ -768,41 +767,41 @@
       "difficulty": "profundezas",
       "type": "order",
       "skill": "interpret",
-      "question": "Qual sequência mostra a lógica do salmo.",
-      "prompt": "Qual sequência mostra a lógica do salmo.",
-      "cue": "Qual sequência mostra a lógica do salmo.",
-      "verseRef": "Salmos 123:1",
-      "passageText": "A ti elevo os meus olhos, ó Senhor, que habitas nos céus.",
+      "question": "Qual sequência mostra a lógica de Salmos 123:3–4?",
+      "prompt": "Qual sequência mostra a lógica de Salmos 123:3–4?",
+      "cue": "Qual sequência mostra a lógica de Salmos 123:3–4?",
+      "verseRef": "Salmos 123:3–4",
+      "passageText": "Tem misericórdia de nós, ó Senhor, tem misericórdia; pois estamos sobremodo fatigados de desprezo. A nossa alma está saturada da zombaria daqueles que estão à vontade e do desprezo dos soberbos.",
       "options": [
         {
           "id": "a",
-          "text": "O orante apresenta sua situação a Deus"
+          "text": "Pede misericórdia duas vezes"
         },
         {
           "id": "b",
-          "text": "O texto afirma a ação ou o caráter de Deus"
+          "text": "A alma está farta de zombaria"
         },
         {
           "id": "c",
-          "text": "Surge confiança, louvor ou pedido final"
+          "text": "Está cansado de desprezo"
         }
       ],
       "correctOptionId": "a",
       "correctOrder": [
         "a",
-        "b",
-        "c"
+        "c",
+        "b"
       ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "A",
-      "feedbackCorrect": "A lógica vai da situação à resposta de fé.",
+      "correctAnswer": "a,c,b",
+      "evidenceSpan": "saturada da zombaria",
+      "feedbackCorrect": "Clamor e motivo.",
       "feedbackWrong": {
-        "default": "Comece pela situação do orante."
+        "default": "A zombaria vem por último."
       },
-      "hint": "Do clamor à confiança.",
-      "learningObjective": "Ver o encadeamento do salmo.",
+      "hint": "Pense no clamor e no motivo.",
+      "learningObjective": "Reconhecer a sequência do texto (123:3–4).",
       "evidence": [
-        "Salmos 123:1"
+        "Salmos 123:3–4"
       ]
     },
     {
@@ -812,36 +811,36 @@
       "difficulty": "profundezas",
       "type": "complete",
       "skill": "interpret",
-      "question": "Em Salmos 123:1, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Salmos 123:1, complete a palavra que o texto usa com peso.",
-      "cue": "Em Salmos 123:1, complete a palavra que o texto usa com peso.",
+      "question": "Em Salmos 123:1: \"A ti elevo os meus olhos, ó Senhor, que habitas nos ___.\"",
+      "prompt": "Em Salmos 123:1: \"A ti elevo os meus olhos, ó Senhor, que habitas nos ___.\"",
+      "cue": "Em Salmos 123:1: \"A ti elevo os meus olhos, ó Senhor, que habitas nos ___.\"",
       "verseRef": "Salmos 123:1",
       "passageText": "A ti elevo os meus olhos, ó Senhor, que habitas nos céus.",
-      "template": "A ti elevo os ___ olhos, ó Senhor, que habitas nos céus.",
+      "template": "A ti elevo os meus olhos, ó Senhor, que habitas nos ___.",
       "options": [
         {
           "id": "a",
-          "text": "meus"
+          "text": "mares"
         },
         {
           "id": "b",
-          "text": "elevo"
+          "text": "céus"
         },
         {
           "id": "c",
-          "text": "olhos"
+          "text": "vales"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "meus",
-      "feedbackCorrect": "A palavra do versículo é «meus».",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "que habitas nos céus",
+      "feedbackCorrect": "Deus no alto.",
       "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
+        "a": "Mares muda o sentido.",
+        "c": "Vales muda o sentido."
       },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
+      "hint": "Lembre para onde o olhar sobe.",
+      "learningObjective": "Lembrar a palavra exata do versículo (123:1).",
       "evidence": [
         "Salmos 123:1"
       ]
@@ -853,45 +852,46 @@
       "difficulty": "profundezas",
       "type": "connect",
       "skill": "interpret",
-      "question": "O que liga Salmos 123:1 a Salmos 23:1.",
-      "prompt": "O que liga Salmos 123:1 a Salmos 23:1.",
-      "cue": "O que liga Salmos 123:1 a Salmos 23:1.",
-      "verseRef": "Salmos 123:1",
-      "passageText": "A ti elevo os meus olhos, ó Senhor, que habitas nos céus.",
+      "question": "O que liga Salmos 123:4 a Mateus 5:11?",
+      "prompt": "O que liga Salmos 123:4 a Mateus 5:11?",
+      "cue": "O que liga Salmos 123:4 a Mateus 5:11?",
+      "verseRef": "Salmos 123:4",
+      "passageText": "A nossa alma está saturada da zombaria daqueles que estão à vontade e do desprezo dos soberbos.",
       "passageA": {
-        "ref": "Salmos 123:1",
-        "text": "A ti elevo os meus olhos, ó Senhor, que habitas nos céus."
+        "ref": "Salmos 123:4",
+        "text": "do desprezo dos soberbos"
       },
       "passageB": {
-        "ref": "Salmos 23:1",
-        "text": "O Senhor é o meu pastor; nada me faltará."
+        "ref": "Mateus 5:11",
+        "text": "Bem-aventurados sois, quando vos injuriarem e vos perseguirem, e, mentindo, disserem todo mal contra vós, por minha causa."
       },
       "options": [
         {
           "id": "a",
-          "text": "O Senhor é pastor"
+          "text": "Os insultados são malditos"
         },
         {
           "id": "b",
-          "text": "Negação de Deus"
+          "text": "Revide o insulto"
         },
         {
           "id": "c",
-          "text": "Ausência de oração"
+          "text": "Bem-aventurados os insultados"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "A",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "do desprezo",
+      "feedbackCorrect": "Jesus consola.",
       "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
+        "a": "São bem-aventurados.",
+        "b": "Não revide."
       },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o salmo a outro texto.",
+      "hint": "Pense na recompensa nos céus.",
+      "learningObjective": "Ligar o versículo ao seu contexto (123:4).",
       "evidence": [
-        "Salmos 123:1"
+        "Salmos 123:4",
+        "Mateus 5:11"
       ]
     }
   ]

@@ -205,23 +205,23 @@
       "options": [
         {
           "id": "a",
-          "text": "grande luz"
+          "text": "sombra"
         },
         {
           "id": "b",
-          "text": "sombra"
+          "text": "grande luz"
         },
         {
           "id": "c",
           "text": "morte"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "viu uma grande luz",
       "feedbackCorrect": "Uma grande luz brilha sobre as trevas.",
       "feedbackWrong": {
-        "b": "Sombra descreve o lugar antigo.",
+        "a": "Sombra descreve o lugar antigo.",
         "c": "Morte marca a região; o que se vê é a luz."
       },
       "hint": "Veja o que foi visto.",
@@ -245,31 +245,31 @@
       "options": [
         {
           "id": "a",
-          "text": "O cetro do opressor"
+          "text": "O cetro firme do opressor"
         },
         {
           "id": "b",
-          "text": "O zelo do Senhor dos Exércitos"
+          "text": "A bota pesada do guerreiro"
         },
         {
           "id": "c",
-          "text": "A força dos midianitas"
+          "text": "A força dos exércitos midianitas"
         },
         {
           "id": "d",
-          "text": "A bota do guerreiro"
+          "text": "O zelo ardente do próprio Senhor"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "O zelo do Senhor dos Exércitos realizará isso",
       "feedbackCorrect": "Quem realiza é o zelo do Senhor.",
       "feedbackWrong": {
         "a": "O cetro do opressor foi rompido.",
-        "c": "Midiã é comparação da derrota no v.4.",
-        "d": "A bota será queimada."
+        "b": "A bota será queimada.",
+        "c": "Midiã é comparação da derrota no v.4."
       },
-      "hint": "Leia a última frase do versículo.",
+      "hint": "Não é força humana: é o ardor do próprio Deus que cumpre.",
       "learningObjective": "Notar quem realiza a promessa.",
       "evidence": [
         "Isaías 9:7"
@@ -335,7 +335,7 @@
       "options": [
         {
           "id": "a",
-          "text": "nome"
+          "text": "trono"
         },
         {
           "id": "b",
@@ -343,7 +343,7 @@
         },
         {
           "id": "c",
-          "text": "trono"
+          "text": "nome"
         }
       ],
       "correctOptionId": "b",
@@ -351,8 +351,8 @@
       "evidenceSpan": "tu rompeste o jugo que pesava sobre eles",
       "feedbackCorrect": "O jugo do opressor é rompido.",
       "feedbackWrong": {
-        "a": "Nome aparece nos títulos do v.6.",
-        "c": "Trono aparece no v.7 como promessa."
+        "a": "Trono aparece no v.7 como promessa.",
+        "c": "Nome aparece nos títulos do v.6."
       },
       "hint": "O que pesava sobre eles?",
       "learningObjective": "Lembrar o que foi rompido.",
@@ -458,26 +458,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Paz"
+          "text": "Porque"
         },
         {
           "id": "b",
-          "text": "Porque"
+          "text": "Paz"
         },
         {
           "id": "c",
           "text": "ombros"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Porque um menino nos nasceu",
       "feedbackCorrect": "\"Porque\" introduz a razão do anúncio.",
       "feedbackWrong": {
-        "a": "Paz é parte do nome.",
+        "b": "Paz é parte do nome.",
         "c": "Ombros recebem o governo; o marcador é Porque."
       },
-      "hint": "É a primeira palavra do versículo.",
+      "hint": "Explica por que a luz e a alegria chegaram: um menino.",
       "learningObjective": "Tocar o marcador causal.",
       "evidence": [
         "Isaías 9:6"
@@ -498,29 +498,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O jugo rompido se explica pelo menino que governa"
+          "text": "O menino nasce sem nenhuma ligação com o jugo"
         },
         {
           "id": "b",
-          "text": "O opressor permanece com o cetro"
+          "text": "O opressor permanece com o cetro na mão"
         },
         {
           "id": "c",
-          "text": "A luz some quando o menino nasce"
+          "text": "O jugo rompido se explica pelo menino que reina"
         },
         {
           "id": "d",
-          "text": "O menino nasce sem ligação com o jugo"
+          "text": "A luz some de vez quando o menino nasce"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "tu rompeste o jugo que pesava sobre eles",
       "feedbackCorrect": "Pois e Porque encadeiam libertação e nascimento.",
       "feedbackWrong": {
+        "a": "O Porque do v.6 liga o menino à virada.",
         "b": "O cetro do opressor foi rompido.",
-        "c": "A luz brilha; o menino a explica.",
-        "d": "O Porque do v.6 liga o menino à virada."
+        "d": "A luz brilha; o menino a explica."
       },
       "hint": "Una o Pois do v.4 ao Porque do v.6.",
       "learningObjective": "Relacionar jugo e menino.",
@@ -607,7 +607,7 @@
         "a": "\"Logo\" não abre o versículo.",
         "c": "Aqui a ligação é causal."
       },
-      "hint": "É a primeira palavra do versículo.",
+      "hint": "Explica a alegria do v.3: o jugo foi rompido.",
       "learningObjective": "Lembrar o marcador causal do jugo.",
       "evidence": [
         "Isaías 9:4"
@@ -640,11 +640,11 @@
         },
         {
           "id": "b",
-          "text": "Trevas sem luz"
+          "text": "Sem cumprimento"
         },
         {
           "id": "c",
-          "text": "Sem cumprimento"
+          "text": "Trevas sem luz"
         }
       ],
       "correctOptionId": "a",
@@ -652,8 +652,8 @@
       "evidenceSpan": "O povo que caminhava em trevas viu uma grande luz",
       "feedbackCorrect": "Mateus lê a luz de Isaías na Galileia de Jesus.",
       "feedbackWrong": {
-        "b": "Os dois textos anunciam luz.",
-        "c": "Mateus apresenta cumprimento."
+        "b": "Mateus apresenta cumprimento.",
+        "c": "Os dois textos anunciam luz."
       },
       "hint": "Compare a luz sobre o povo.",
       "learningObjective": "Ligar a luz a Mateus.",
@@ -712,11 +712,11 @@
       "options": [
         {
           "id": "a",
-          "text": "seus ombros"
+          "text": "um filho"
         },
         {
           "id": "b",
-          "text": "um filho"
+          "text": "seus ombros"
         },
         {
           "id": "c",
@@ -728,8 +728,8 @@
       "evidenceSpan": "Príncipe da Paz",
       "feedbackCorrect": "Príncipe da Paz fecha os nomes do menino.",
       "feedbackWrong": {
-        "a": "Ombros recebem o governo.",
-        "b": "Filho afirma o dom; o título de paz vem no fim."
+        "a": "Filho afirma o dom; o título de paz vem no fim.",
+        "b": "Ombros recebem o governo."
       },
       "hint": "Veja o último nome da lista.",
       "learningObjective": "Sustentar a paz no nome do menino.",
@@ -752,29 +752,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Luz e libertação culminam no menino que governa sem fim"
+          "text": "O governo depende apenas do poder de Midiã"
         },
         {
           "id": "b",
-          "text": "A luz some e o jugo volta"
+          "text": "Não há trono, nem paz, nem reino que dure"
         },
         {
           "id": "c",
-          "text": "Não há trono nem paz"
+          "text": "A luz some e o jugo volta a pesar sobre eles"
         },
         {
           "id": "d",
-          "text": "O governo depende só de Midiã"
+          "text": "Luz e libertação culminam no menino que reina"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
       "evidenceSpan": "e o governo está sobre os seus ombros",
       "feedbackCorrect": "A cena inteira aponta para o menino e o trono.",
       "feedbackWrong": {
-        "b": "Luz brilha e jugo se rompe.",
-        "c": "Há trono de Davi e paz sem fim.",
-        "d": "Midiã é comparação; quem realiza é o zelo do Senhor."
+        "a": "Midiã é comparação; quem realiza é o zelo do Senhor.",
+        "b": "Há trono de Davi e paz sem fim.",
+        "c": "Luz brilha e jugo se rompe."
       },
       "hint": "Una luz, jugo e menino.",
       "learningObjective": "Escolher a leitura do arco.",
@@ -844,24 +844,24 @@
       "options": [
         {
           "id": "a",
-          "text": "jugo"
-        },
-        {
-          "id": "b",
           "text": "governo"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "cetro"
+        },
+        {
+          "id": "c",
+          "text": "jugo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "e o governo está sobre os seus ombros",
       "feedbackCorrect": "Governo é o termo da autoridade do menino.",
       "feedbackWrong": {
-        "a": "Jugo foi rompido no v.4.",
-        "c": "Cetro do opressor foi rompido."
+        "b": "Cetro do opressor foi rompido.",
+        "c": "Jugo foi rompido no v.4."
       },
       "hint": "O que está sobre os ombros?",
       "learningObjective": "Lembrar o termo teológico do governo.",
@@ -892,24 +892,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Trono de Davi sem fim"
-        },
-        {
-          "id": "b",
           "text": "Trono temporário"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Sem reino algum"
+        },
+        {
+          "id": "c",
+          "text": "Trono de Davi sem fim"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "sobre o trono de Davi e seu reino",
       "feedbackCorrect": "Lucas ecoa o trono de Davi e o reinado sem fim.",
       "feedbackWrong": {
-        "b": "Os dois textos falam de permanência.",
-        "c": "Há reino explícito."
+        "a": "Os dois textos falam de permanência.",
+        "b": "Há reino explícito."
       },
       "hint": "Compare o trono de Davi.",
       "learningObjective": "Ligar o trono a Lucas.",

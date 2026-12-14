@@ -1,915 +1,711 @@
 {
-  "study": {
-    "slug": "s1c-05-dagom-cai",
-    "passageRef": "1 Samuel 5:1–7",
-    "passageText": "Os filisteus, portanto, capturaram a arca de Deus e a transportaram de Ebenézer a Asdode. E os filisteus tomaram a arca de Deus e a puseram na casa de Dagon, ao lado dele. Levantando-se, porém, de madrugada os de Asdode, no dia seguinte, eis que Dagom estava caído com o rosto em terra, diante da arca do Senhor; tomaram-no e tornaram a pô-lo no seu lugar. E, levantando-se de madrugada no dia seguinte, eis que Dagom jazia caído de bruços diante da arca do SENHOR; a cabeça de Dagom e as duas mãos estavam cortadas sobre o limiar; apenas o tronco dele ficara. Por isso, os sacerdotes de Dagom e todos os que entram na casa de Dagom não pisam o chão onde está o limiar de Dagom em Asdode, até os dias atuais. A mão do Senhor pesou sobre os filisteus em Asdode e os assolou; Ele os feriu com tumores, tanto em Asdode como em seu território. Vendo os homens de Asdode que assim estava, disseram: Não fique conosco a arca do Deus de Israel; pois a sua mão é dura sobre nós e sobre Dagom, nosso deus.",
-    "passages": [
-      {
-        "ref": "1 Samuel 5:1–7",
-        "text": "Os filisteus, portanto, capturaram a arca de Deus e a transportaram de Ebenézer a Asdode. E os filisteus tomaram a arca de Deus e a puseram na casa de Dagon, ao lado dele. Levantando-se, porém, de madrugada os de Asdode, no dia seguinte, eis que Dagom estava caído com o rosto em terra, diante da arca do Senhor; tomaram-no e tornaram a pô-lo no seu lugar. E, levantando-se de madrugada no dia seguinte, eis que Dagom jazia caído de bruços diante da arca do SENHOR; a cabeça de Dagom e as duas mãos estavam cortadas sobre o limiar; apenas o tronco dele ficara. Por isso, os sacerdotes de Dagom e todos os que entram na casa de Dagom não pisam o chão onde está o limiar de Dagom em Asdode, até os dias atuais. A mão do Senhor pesou sobre os filisteus em Asdode e os assolou; Ele os feriu com tumores, tanto em Asdode como em seu território. Vendo os homens de Asdode que assim estava, disseram: Não fique conosco a arca do Deus de Israel; pois a sua mão é dura sobre nós e sobre Dagom, nosso deus."
-      }
-    ],
-    "context": "Os filisteus levam a arca a Asdode e a põem junto a Dagom; o ídolo cai e a mão do Senhor pesa.",
-    "keyword": "Dagom",
-    "keywordGloss": "O ídolo de Asdode que cai diante da arca do Senhor.",
-    "focusQuestion": "Que ídolo ainda divide o lugar com o Senhor na sua vida?",
-    "reflectionPrompts": [
-      "Arca em Asdode",
-      "Ídolo caído",
-      "Mão do Senhor"
-    ],
-    "facts": [
-      {
-        "text": "A arca foi levada de Ebenézer a Asdode.",
-        "evidenceRef": "1 Samuel 5:1",
-        "evidenceSpan": "de Ebenézer a Asdode"
-      },
-      {
-        "text": "Puseram a arca na casa de Dagon, ao lado dele.",
-        "evidenceRef": "1 Samuel 5:2",
-        "evidenceSpan": "a puseram na casa de Dagon, ao lado dele"
-      },
-      {
-        "text": "Dagom estava caído com o rosto em terra.",
-        "evidenceRef": "1 Samuel 5:3",
-        "evidenceSpan": "Dagom estava caído com o rosto em terra"
-      },
-      {
-        "text": "Cabeça e mãos de Dagom foram cortadas.",
-        "evidenceRef": "1 Samuel 5:4",
-        "evidenceSpan": "a cabeça de Dagom e as duas mãos estavam cortadas"
-      },
-      {
-        "text": "A mão do Senhor pesou e os feriu com tumores.",
-        "evidenceRef": "1 Samuel 5:6",
-        "evidenceSpan": "A mão do Senhor pesou sobre os filisteus"
-      },
-      {
-        "text": "Os de Asdode não querem a arca consigo.",
-        "evidenceRef": "1 Samuel 5:7",
-        "evidenceSpan": "Não fique conosco a arca do Deus de Israel"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "Dagom",
-        "gloss": "Ídolo que cai diante da arca."
-      },
-      {
-        "term": "pesou",
-        "gloss": "A mão do Senhor aflige Asdode."
-      },
-      {
-        "term": "limiar",
-        "gloss": "Onde ficam cabeça e mãos cortadas."
-      }
-    ],
-    "structure": [
-      {
-        "label": "Arca colocada junto a Dagom",
-        "evidenceRef": "1 Samuel 5:1–2"
-      },
-      {
-        "label": "Quedas sucessivas do ídolo",
-        "evidenceRef": "1 Samuel 5:3–5"
-      },
-      {
-        "label": "Mão do Senhor e pedido de remoção",
-        "evidenceRef": "1 Samuel 5:6–7"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "contraste",
-        "text": "Levantam-se; porém Dagom está caído diante da arca.",
-        "marker": "porém",
-        "evidenceRef": "1 Samuel 5:3"
-      },
-      {
-        "kind": "resultado",
-        "text": "Por isso sacerdotes não pisam o limiar.",
-        "marker": "Por isso",
-        "evidenceRef": "1 Samuel 5:5"
-      },
-      {
-        "kind": "causa",
-        "text": "Não fique a arca, pois a mão é dura.",
-        "marker": "pois",
-        "evidenceRef": "1 Samuel 5:7"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "Isaías 46:1",
-        "bridge": "Ídolos caem impotentes",
-        "text": "Bel se encurva, Nebo se abaixa; seus ídolos são postos sobre os animais e as bestas; as cargas que costumavam levar são um fardo para os animais já fatigados."
-      },
-      {
-        "ref": "Êxodo 12:12",
-        "bridge": "Juízo sobre os deuses",
-        "text": "E, nesta noite, passarei pela terra do Egito e ferirei todos os primogênitos na terra do Egito, desde os homens até os animais; e executarei juízo sobre todos os deuses do Egito. Eu sou o SENHOR."
-      },
-      {
-        "ref": "Salmos 115:4",
-        "bridge": "Ídolos obra de mãos",
-        "text": "Os ídolos deles são prata e ouro, produto das mãos dos homens."
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "Dagom vence a arca do Senhor.",
-        "why": "Dagom cai duas vezes diante da arca."
-      },
-      {
-        "text": "A mão do Senhor não toca Asdode.",
-        "why": "A mão pesou e os feriu com tumores."
-      },
-      {
-        "text": "Os de Asdode querem guardar a arca.",
-        "why": "Pedem que a arca não fique consigo."
-      }
-    ],
-    "centralInsight": "Diante da arca do Senhor, o ídolo cai e a mão de Deus pesa sobre quem o desafia.",
-    "anchorQuestion": "Segundo 1 Samuel 5:4, o que aconteceu à cabeça e às mãos de Dagom?",
-    "relatedVerses": [
-      {
-        "reference": "Isaías 46:1",
-        "reason": "Ídolos caem impotentes"
-      },
-      {
-        "reference": "Êxodo 12:12",
-        "reason": "Juízo sobre os deuses"
-      },
-      {
-        "reference": "Salmos 115:4",
-        "reason": "Ídolos obra de mãos"
-      }
-    ]
+ "study": {
+  "passageRef": "1 Samuel 5:1–6",
+  "passages": [
+   {
+    "ref": "1 Samuel 5:1–6"
+   },
+   {
+    "ref": "1 Samuel 5:7"
+   }
+  ],
+  "context": "Os filisteus venceram Israel e levaram a arca como troféu. Dagom era o principal deus deles.",
+  "keyword": "limiar",
+  "keywordGloss": "A soleira da porta, a pedra na entrada.",
+  "focusQuestion": "Que ídolo na sua vida precisa cair diante do Senhor?",
+  "reflectionPrompts": [
+   "A arca na casa de Dagom",
+   "O ídolo cai",
+   "A mão pesada"
+  ],
+  "facts": [
+   {
+    "text": "Os filisteus levaram a arca a Asdode.",
+    "evidenceRef": "1 Samuel 5:1",
+    "evidenceSpan": "a transportaram de Ebenézer a Asdode"
+   },
+   {
+    "text": "Puseram a arca na casa de Dagon.",
+    "evidenceRef": "1 Samuel 5:2",
+    "evidenceSpan": "a puseram na casa de Dagon, ao lado dele"
+   },
+   {
+    "text": "Dagom caiu com o rosto em terra.",
+    "evidenceRef": "1 Samuel 5:3",
+    "evidenceSpan": "Dagom estava caído com o rosto em terra"
+   },
+   {
+    "text": "Só o tronco de Dagom ficou.",
+    "evidenceRef": "1 Samuel 5:4",
+    "evidenceSpan": "apenas o tronco dele ficara"
+   },
+   {
+    "text": "O Senhor feriu os de Asdode com tumores.",
+    "evidenceRef": "1 Samuel 5:6",
+    "evidenceSpan": "Ele os feriu com tumores"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "Dagom",
+    "gloss": "Deus principal dos filisteus."
+   },
+   {
+    "term": "limiar",
+    "gloss": "Soleira da porta."
+   },
+   {
+    "term": "tumores",
+    "gloss": "Inchaços doloridos no corpo."
+   }
+  ],
+  "structure": [
+   {
+    "label": "A arca na casa de Dagom",
+    "evidenceRef": "1 Samuel 5:1–2"
+   },
+   {
+    "label": "A primeira queda",
+    "evidenceRef": "1 Samuel 5:3"
+   },
+   {
+    "label": "A segunda queda",
+    "evidenceRef": "1 Samuel 5:4–5"
+   },
+   {
+    "label": "A mão do Senhor pesa",
+    "evidenceRef": "1 Samuel 5:6–7"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "contraste",
+    "text": "Os de Asdode levantam, porém encontram Dagom caído.",
+    "marker": "porém",
+    "evidenceRef": "1 Samuel 5:3"
+   },
+   {
+    "kind": "resultado",
+    "text": "Desde então ninguém pisa o limiar de Dagom.",
+    "marker": "Por isso",
+    "evidenceRef": "1 Samuel 5:5"
+   },
+   {
+    "kind": "causa",
+    "text": "Querem tirar a arca, pois a mão de Deus é dura.",
+    "marker": "pois",
+    "evidenceRef": "1 Samuel 5:7"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "Isaías 46:1",
+    "bridge": "Ídolos que se curvam"
+   },
+   {
+    "ref": "Êxodo 12:12",
+    "bridge": "Juízo sobre os deuses"
+   },
+   {
+    "ref": "Salmos 115:4",
+    "bridge": "Ídolos feitos por mãos"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "Os filisteus venceram o Deus de Israel.",
+    "why": "Dagom cai \"diante da arca do Senhor\" (5:3)."
+   },
+   {
+    "text": "Dagom caiu por acaso, uma vez só.",
+    "why": "Ele cai de novo e perde cabeça e mãos (5:4)."
+   },
+   {
+    "text": "Os de Asdode quiseram ficar com a arca.",
+    "why": "\"Não fique conosco a arca\" (5:7)."
+   }
+  ],
+  "centralInsight": "Diante da arca do Senhor, o ídolo cai e a mão de Deus pesa sobre quem o desafia.",
+  "anchorQuestion": "O que aconteceu com Dagom diante da arca?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em 1 Samuel 5:1, a arca capturada foi levada para Asdode, cidade dos filisteus.",
+   "verseRef": "1 Samuel 5:1",
+   "correctOptionId": "true",
+   "evidenceSpan": "a transportaram de Ebenézer a Asdode",
+   "feedbackCorrect": "A arca foi como troféu para Asdode.",
+   "feedbackWrong": {
+    "false": "O verso diz que a levaram a Asdode."
+   },
+   "hint": "Veja para onde a arca foi levada.",
+   "learningObjective": "Julgar uma afirmação pelo texto (5:1).",
+   "evidence": [
+    "1 Samuel 5:1"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em 1 Samuel 5:4, toque a parte de Dagom que ficou no lugar.",
+   "verseRef": "1 Samuel 5:4",
+   "options": [
     {
-      "id": "1samuel-cap-sem-s1c-05-dagom-cai-01",
-      "trail": "1samuel-cap",
-      "section": "s1c-05-dagom-cai",
-      "difficulty": "semente",
-      "type": "true_false",
-      "skill": "observe",
-      "question": "Em 1 Samuel 5:3, Dagom estava caído com o rosto em terra diante da arca do Senhor.",
-      "prompt": "Em 1 Samuel 5:3, Dagom estava caído com o rosto em terra diante da arca do Senhor.",
-      "cue": "Em 1 Samuel 5:3, Dagom estava caído com o rosto em terra diante da arca do Senhor.",
-      "verseRef": "1 Samuel 5:3",
-      "passageText": "Levantando-se, porém, de madrugada os de Asdode, no dia seguinte, eis que Dagom estava caído com o rosto em terra, diante da arca do Senhor; tomaram-no e tornaram a pô-lo no seu lugar.",
-      "options": [
-        {
-          "id": "true",
-          "text": "Verdadeiro"
-        },
-        {
-          "id": "false",
-          "text": "Falso"
-        }
-      ],
-      "correctOptionId": "true",
-      "correctAnswer": "true",
-      "evidenceSpan": "Dagom estava caído com o rosto em terra, diante da arca do Senhor",
-      "feedbackCorrect": "O ídolo cai diante da arca.",
-      "feedbackWrong": {
-        "false": "O texto descreve Dagom caído."
-      },
-      "hint": "Veja o que encontram de madrugada.",
-      "learningObjective": "Observar a queda de Dagom.",
-      "evidence": [
-        "1 Samuel 5:3"
-      ]
+     "id": "a",
+     "text": "tronco"
     },
     {
-      "id": "1samuel-cap-sem-s1c-05-dagom-cai-02",
-      "trail": "1samuel-cap",
-      "section": "s1c-05-dagom-cai",
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "skill": "observe",
-      "question": "Em 1 Samuel 5:2, toque ao lado de quem puseram a arca.",
-      "prompt": "Em 1 Samuel 5:2, toque ao lado de quem puseram a arca.",
-      "cue": "Em 1 Samuel 5:2, toque ao lado de quem puseram a arca.",
-      "verseRef": "1 Samuel 5:2",
-      "passageText": "E os filisteus tomaram a arca de Deus e a puseram na casa de Dagon, ao lado dele.",
-      "options": [
-        {
-          "id": "a",
-          "text": "filisteus"
-        },
-        {
-          "id": "b",
-          "text": "tomaram"
-        },
-        {
-          "id": "c",
-          "text": "arca"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "filisteus",
-      "feedbackCorrect": "Ao lado de Dagon.",
-      "feedbackWrong": {
-        "b": "Outro termo.",
-        "c": "Outro termo."
-      },
-      "hint": "Veja a casa.",
-      "learningObjective": "Identificar Dagon.",
-      "evidence": [
-        "1 Samuel 5:2"
-      ]
+     "id": "b",
+     "text": "cabeça"
     },
     {
-      "id": "1samuel-cap-sem-s1c-05-dagom-cai-03",
-      "trail": "1samuel-cap",
-      "section": "s1c-05-dagom-cai",
-      "difficulty": "semente",
-      "type": "choice",
-      "skill": "observe",
-      "question": "Segundo 1 Samuel 5:4, o que restou de Dagom?",
-      "prompt": "Segundo 1 Samuel 5:4, o que restou de Dagom?",
-      "cue": "Segundo 1 Samuel 5:4, o que restou de Dagom?",
-      "verseRef": "1 Samuel 5:4",
-      "passageText": "E, levantando-se de madrugada no dia seguinte, eis que Dagom jazia caído de bruços diante da arca do SENHOR; a cabeça de Dagom e as duas mãos estavam cortadas sobre o limiar; apenas o tronco dele ficara.",
-      "options": [
-        {
-          "id": "a",
-          "text": "Apenas o tronco"
-        },
-        {
-          "id": "b",
-          "text": "Cabeça e mãos intactas"
-        },
-        {
-          "id": "c",
-          "text": "O ídolo de pé"
-        },
-        {
-          "id": "d",
-          "text": "Nada: desapareceu"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "apenas o tronco dele ficara",
-      "feedbackCorrect": "Só o tronco.",
-      "feedbackWrong": {
-        "b": "Estavam cortadas.",
-        "c": "Estava caído.",
-        "d": "Ficara o tronco."
-      },
-      "hint": "Leia o fim do versículo.",
-      "learningObjective": "Observar a mutilação.",
-      "evidence": [
-        "1 Samuel 5:4"
-      ]
-    },
-    {
-      "id": "1samuel-cap-sem-s1c-05-dagom-cai-04",
-      "trail": "1samuel-cap",
-      "section": "s1c-05-dagom-cai",
-      "difficulty": "semente",
-      "type": "order",
-      "skill": "observe",
-      "question": "Monte 1 Samuel 5:3 na ordem do texto.",
-      "prompt": "Monte 1 Samuel 5:3 na ordem do texto.",
-      "cue": "Monte 1 Samuel 5:3 na ordem do texto.",
-      "verseRef": "1 Samuel 5:3",
-      "passageText": "Levantando-se, porém, de madrugada os de Asdode, no dia seguinte, eis que Dagom estava caído com o rosto em terra, diante da arca do Senhor; tomaram-no e tornaram a pô-lo no seu lugar.",
-      "options": [
-        {
-          "id": "a",
-          "text": "Levantando-se, porém, de madrugada os de Asdode"
-        },
-        {
-          "id": "b",
-          "text": "eis que Dagom estava caído com o rosto em terra"
-        },
-        {
-          "id": "c",
-          "text": "diante da arca do Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "diante da arca do Senhor",
-      "feedbackCorrect": "Levantam, veem caído, diante da arca.",
-      "feedbackWrong": {
-        "default": "Comece pelo levantar."
-      },
-      "hint": "Onde Dagom cai?",
-      "learningObjective": "Seguir a ordem.",
-      "evidence": [
-        "1 Samuel 5:3"
-      ]
-    },
-    {
-      "id": "1samuel-cap-sem-s1c-05-dagom-cai-05",
-      "trail": "1samuel-cap",
-      "section": "s1c-05-dagom-cai",
-      "difficulty": "semente",
-      "type": "complete",
-      "skill": "observe",
-      "question": "Em 1 Samuel 5:6, complete: A mão do Senhor ___ sobre os filisteus.",
-      "prompt": "Em 1 Samuel 5:6, complete: A mão do Senhor ___ sobre os filisteus.",
-      "cue": "Em 1 Samuel 5:6, complete: A mão do Senhor ___ sobre os filisteus.",
-      "verseRef": "1 Samuel 5:6",
-      "passageText": "A mão do Senhor pesou sobre os filisteus em Asdode e os assolou; Ele os feriu com tumores, tanto em Asdode como em seu território.",
-      "template": "A mão do Senhor ___ sobre os filisteus em Asdode e os assolou; Ele os feriu com tumores, tanto em Asdode como em seu território.",
-      "options": [
-        {
-          "id": "a",
-          "text": "pesou"
-        },
-        {
-          "id": "b",
-          "text": "afrouxou"
-        },
-        {
-          "id": "c",
-          "text": "pousou"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "A mão do Senhor pesou sobre os filisteus",
-      "feedbackCorrect": "Pesou.",
-      "feedbackWrong": {
-        "b": "Não afrouxou.",
-        "c": "O verbo é pesou."
-      },
-      "hint": "O verbo da mão.",
-      "learningObjective": "Lembrar a mão pesada.",
-      "evidence": [
-        "1 Samuel 5:6"
-      ]
-    },
-    {
-      "id": "1samuel-cap-sem-s1c-05-dagom-cai-06",
-      "trail": "1samuel-cap",
-      "section": "s1c-05-dagom-cai",
-      "difficulty": "semente",
-      "type": "connect",
-      "skill": "observe",
-      "question": "O que 1 Samuel 5:7 comunica que se liga a este contexto?",
-      "prompt": "O que 1 Samuel 5:7 comunica que se liga a este contexto?",
-      "cue": "O que 1 Samuel 5:7 comunica que se liga a este contexto?",
-      "verseRef": "1 Samuel 5:7",
-      "passageText": "Vendo os homens de Asdode que assim estava, disseram: Não fique conosco a arca do Deus de Israel; pois a sua mão é dura sobre nós e sobre Dagom, nosso deus.",
-      "passageA": {
-        "ref": "1 Samuel 5:7",
-        "text": "Vendo os homens de Asdode que assim estava, disseram: Não fique conosco a arca do Deus de Israel; pois a sua mão é dura sobre nós e sobre Dagom, nosso deus."
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Asdode reconhece que a mão do Deus de Israel é dura."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Mão dura sobre Asdode"
-        },
-        {
-          "id": "b",
-          "text": "Dagom venceu a arca"
-        },
-        {
-          "id": "c",
-          "text": "Arca fica para sempre"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "a sua mão é dura sobre nós e sobre Dagom",
-      "feedbackCorrect": "A mão é dura.",
-      "feedbackWrong": {
-        "b": "Dagom cai.",
-        "c": "Pedem remoção."
-      },
-      "hint": "Veja o motivo do pedido.",
-      "learningObjective": "Ligar reconhecimento e temor.",
-      "evidence": [
-        "1 Samuel 5:7"
-      ]
-    },
-    {
-      "id": "1samuel-cap-cam-s1c-05-dagom-cai-01",
-      "trail": "1samuel-cap",
-      "section": "s1c-05-dagom-cai",
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "skill": "understand",
-      "question": "Em 1 Samuel 5:3, ao levantarem-se, os de Asdode encontram Dagom de pé ao lado da arca.",
-      "prompt": "Em 1 Samuel 5:3, ao levantarem-se, os de Asdode encontram Dagom de pé ao lado da arca.",
-      "cue": "Em 1 Samuel 5:3, ao levantarem-se, os de Asdode encontram Dagom de pé ao lado da arca.",
-      "verseRef": "1 Samuel 5:3",
-      "passageText": "Levantando-se, porém, de madrugada os de Asdode, no dia seguinte, eis que Dagom estava caído com o rosto em terra, diante da arca do Senhor; tomaram-no e tornaram a pô-lo no seu lugar.",
-      "options": [
-        {
-          "id": "true",
-          "text": "Verdadeiro"
-        },
-        {
-          "id": "false",
-          "text": "Falso"
-        }
-      ],
-      "correctOptionId": "false",
-      "correctAnswer": "false",
-      "evidenceSpan": "Dagom estava caído com o rosto em terra",
-      "feedbackCorrect": "Porém: Dagom estava caído.",
-      "feedbackWrong": {
-        "true": "O porém mostra Dagom caído."
-      },
-      "hint": "Leia o porém.",
-      "learningObjective": "Ver o contraste.",
-      "evidence": [
-        "1 Samuel 5:3"
-      ]
-    },
-    {
-      "id": "1samuel-cap-cam-s1c-05-dagom-cai-02",
-      "trail": "1samuel-cap",
-      "section": "s1c-05-dagom-cai",
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "skill": "understand",
-      "question": "Em 1 Samuel 5:3, toque a palavra que marca o contraste com a expectativa.",
-      "prompt": "Em 1 Samuel 5:3, toque a palavra que marca o contraste com a expectativa.",
-      "cue": "Em 1 Samuel 5:3, toque a palavra que marca o contraste com a expectativa.",
-      "verseRef": "1 Samuel 5:3",
-      "passageText": "Levantando-se, porém, de madrugada os de Asdode, no dia seguinte, eis que Dagom estava caído com o rosto em terra, diante da arca do Senhor; tomaram-no e tornaram a pô-lo no seu lugar.",
-      "options": [
-        {
-          "id": "a",
-          "text": "porém"
-        },
-        {
-          "id": "b",
-          "text": "madrugada"
-        },
-        {
-          "id": "c",
-          "text": "lugar"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Levantando-se, porém, de madrugada",
-      "feedbackCorrect": "Porém marca a surpresa.",
-      "feedbackWrong": {
-        "b": "Madrugada é o tempo.",
-        "c": "Lugar é para onde põem."
-      },
-      "hint": "Palavra entre vírgulas.",
-      "learningObjective": "Tocar o marcador.",
-      "evidence": [
-        "1 Samuel 5:3"
-      ]
-    },
-    {
-      "id": "1samuel-cap-cam-s1c-05-dagom-cai-03",
-      "trail": "1samuel-cap",
-      "section": "s1c-05-dagom-cai",
-      "difficulty": "caminhada",
-      "type": "choice",
-      "skill": "understand",
-      "question": "Que relação 1 Samuel 5:7 faz com a mão do Senhor?",
-      "prompt": "Que relação 1 Samuel 5:7 faz com a mão do Senhor?",
-      "cue": "Que relação 1 Samuel 5:7 faz com a mão do Senhor?",
-      "verseRef": "1 Samuel 5:7",
-      "passageText": "Vendo os homens de Asdode que assim estava, disseram: Não fique conosco a arca do Deus de Israel; pois a sua mão é dura sobre nós e sobre Dagom, nosso deus.",
-      "options": [
-        {
-          "id": "a",
-          "text": "Não fique a arca, pois a mão é dura"
-        },
-        {
-          "id": "b",
-          "text": "Fique a arca, pois Dagom venceu"
-        },
-        {
-          "id": "c",
-          "text": "A mão é leve; por isso pedem a arca"
-        },
-        {
-          "id": "d",
-          "text": "Removem Dagom para guardar a arca"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "pois a sua mão é dura sobre nós",
-      "feedbackCorrect": "Causa do pedido de remoção.",
-      "feedbackWrong": {
-        "b": "Pedem remoção.",
-        "c": "A mão é dura.",
-        "d": "Não é o texto."
-      },
-      "hint": "Leia o pois.",
-      "learningObjective": "Compreender a causa.",
-      "evidence": [
-        "1 Samuel 5:7"
-      ]
-    },
-    {
-      "id": "1samuel-cap-cam-s1c-05-dagom-cai-04",
-      "trail": "1samuel-cap",
-      "section": "s1c-05-dagom-cai",
-      "difficulty": "caminhada",
-      "type": "order",
-      "skill": "understand",
-      "question": "Ordene os movimentos da cena.",
-      "prompt": "Ordene os movimentos da cena.",
-      "cue": "Ordene os movimentos da cena.",
-      "verseRef": "1 Samuel 5:7",
-      "passageText": "Vendo os homens de Asdode que assim estava, disseram: Não fique conosco a arca do Deus de Israel; pois a sua mão é dura sobre nós e sobre Dagom, nosso deus.",
-      "options": [
-        {
-          "id": "a",
-          "text": "Arca colocada junto a Dagom"
-        },
-        {
-          "id": "b",
-          "text": "Quedas sucessivas do ídolo"
-        },
-        {
-          "id": "c",
-          "text": "Mão do Senhor e pedido de remoção"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "Não fique conosco a arca do Deus de Israel",
-      "feedbackCorrect": "Colocam, cai, pedem remoção.",
-      "feedbackWrong": {
-        "default": "Comece pela colocação."
-      },
-      "hint": "O que fecha a cena?",
-      "learningObjective": "Ordenar a estrutura.",
-      "evidence": [
-        "1 Samuel 5:2",
-        "1 Samuel 5:7"
-      ]
-    },
-    {
-      "id": "1samuel-cap-cam-s1c-05-dagom-cai-05",
-      "trail": "1samuel-cap",
-      "section": "s1c-05-dagom-cai",
-      "difficulty": "caminhada",
-      "type": "complete",
-      "skill": "understand",
-      "question": "Em 1 Samuel 5:7, complete: ___ a sua mão é dura sobre nós.",
-      "prompt": "Em 1 Samuel 5:7, complete: ___ a sua mão é dura sobre nós.",
-      "cue": "Em 1 Samuel 5:7, complete: ___ a sua mão é dura sobre nós.",
-      "verseRef": "1 Samuel 5:7",
-      "passageText": "Vendo os homens de Asdode que assim estava, disseram: Não fique conosco a arca do Deus de Israel; pois a sua mão é dura sobre nós e sobre Dagom, nosso deus.",
-      "template": "Vendo os homens de Asdode que assim estava, disseram: Não fique conosco a arca do Deus de Israel; ___ a sua mão é dura sobre nós e sobre Dagom, nosso deus.",
-      "options": [
-        {
-          "id": "a",
-          "text": "pois"
-        },
-        {
-          "id": "b",
-          "text": "embora"
-        },
-        {
-          "id": "c",
-          "text": "nunca"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "pois a sua mão é dura sobre nós",
-      "feedbackCorrect": "Pois marca a causa.",
-      "feedbackWrong": {
-        "b": "Não é embora.",
-        "c": "Não é nunca."
-      },
-      "hint": "Palavra antes da mão.",
-      "learningObjective": "Lembrar o marcador causal.",
-      "evidence": [
-        "1 Samuel 5:7"
-      ]
-    },
-    {
-      "id": "1samuel-cap-cam-s1c-05-dagom-cai-06",
-      "trail": "1samuel-cap",
-      "section": "s1c-05-dagom-cai",
-      "difficulty": "caminhada",
-      "type": "connect",
-      "skill": "understand",
-      "question": "O que liga 1 Samuel 5:4 a Isaías 46:1?",
-      "prompt": "O que liga 1 Samuel 5:4 a Isaías 46:1?",
-      "cue": "O que liga 1 Samuel 5:4 a Isaías 46:1?",
-      "verseRef": "1 Samuel 5:4",
-      "passageText": "E, levantando-se de madrugada no dia seguinte, eis que Dagom jazia caído de bruços diante da arca do SENHOR; a cabeça de Dagom e as duas mãos estavam cortadas sobre o limiar; apenas o tronco dele ficara.",
-      "passageA": {
-        "ref": "1 Samuel 5:4",
-        "text": "E, levantando-se de madrugada no dia seguinte, eis que Dagom jazia caído de bruços diante da arca do SENHOR; a cabeça de Dagom e as duas mãos estavam cortadas sobre o limiar; apenas o tronco dele ficara."
-      },
-      "passageB": {
-        "ref": "Isaías 46:1",
-        "text": "Bel se encurva, Nebo se abaixa; seus ídolos são postos sobre os animais e as bestas; as cargas que costumavam levar são um fardo para os animais já fatigados."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Ídolos caem impotentes"
-        },
-        {
-          "id": "b",
-          "text": "Ídolos vencem a arca"
-        },
-        {
-          "id": "c",
-          "text": "Deuses salvam Asdode"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Dagom jazia caído de bruços",
-      "feedbackCorrect": "Ídolos caem.",
-      "feedbackWrong": {
-        "b": "Dagom cai.",
-        "c": "Há juízo."
-      },
-      "hint": "Compare a queda.",
-      "learningObjective": "Ligar a Isaías.",
-      "evidence": [
-        "1 Samuel 5:4",
-        "Isaías 46:1"
-      ]
-    },
-    {
-      "id": "1samuel-cap-pro-s1c-05-dagom-cai-01",
-      "trail": "1samuel-cap",
-      "section": "s1c-05-dagom-cai",
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "skill": "interpret",
-      "question": "Em 1 Samuel 5:4–7, o Senhor mostra superioridade sobre Dagom e pesa a mão sobre Asdode.",
-      "prompt": "Em 1 Samuel 5:4–7, o Senhor mostra superioridade sobre Dagom e pesa a mão sobre Asdode.",
-      "cue": "Em 1 Samuel 5:4–7, o Senhor mostra superioridade sobre Dagom e pesa a mão sobre Asdode.",
-      "verseRef": "1 Samuel 5:7",
-      "passageText": "Vendo os homens de Asdode que assim estava, disseram: Não fique conosco a arca do Deus de Israel; pois a sua mão é dura sobre nós e sobre Dagom, nosso deus.",
-      "options": [
-        {
-          "id": "true",
-          "text": "Verdadeiro"
-        },
-        {
-          "id": "false",
-          "text": "Falso"
-        }
-      ],
-      "correctOptionId": "true",
-      "correctAnswer": "true",
-      "evidenceSpan": "a sua mão é dura sobre nós e sobre Dagom, nosso deus",
-      "feedbackCorrect": "Ídolo caído e mão dura.",
-      "feedbackWrong": {
-        "false": "Dagom cai e a mão pesa."
-      },
-      "hint": "Una queda e mão.",
-      "learningObjective": "Interpretar a superioridade do Senhor.",
-      "evidence": [
-        "1 Samuel 5:4–7"
-      ]
-    },
-    {
-      "id": "1samuel-cap-pro-s1c-05-dagom-cai-02",
-      "trail": "1samuel-cap",
-      "section": "s1c-05-dagom-cai",
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "skill": "interpret",
-      "question": "Em 1 Samuel 5:4, toque o que restou de Dagom.",
-      "prompt": "Em 1 Samuel 5:4, toque o que restou de Dagom.",
-      "cue": "Em 1 Samuel 5:4, toque o que restou de Dagom.",
-      "verseRef": "1 Samuel 5:4",
-      "passageText": "E, levantando-se de madrugada no dia seguinte, eis que Dagom jazia caído de bruços diante da arca do SENHOR; a cabeça de Dagom e as duas mãos estavam cortadas sobre o limiar; apenas o tronco dele ficara.",
-      "options": [
-        {
-          "id": "a",
-          "text": "tronco"
-        },
-        {
-          "id": "b",
-          "text": "cabeça"
-        },
-        {
-          "id": "c",
-          "text": "mãos"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "apenas o tronco dele ficara",
-      "feedbackCorrect": "Apenas o tronco.",
-      "feedbackWrong": {
-        "b": "Cabeça estava cortada.",
-        "c": "Mãos estavam cortadas."
-      },
-      "hint": "O que ficara?",
-      "learningObjective": "Sustentar a impotência do ídolo.",
-      "evidence": [
-        "1 Samuel 5:4"
-      ]
-    },
-    {
-      "id": "1samuel-cap-pro-s1c-05-dagom-cai-03",
-      "trail": "1samuel-cap",
-      "section": "s1c-05-dagom-cai",
-      "difficulty": "profundezas",
-      "type": "choice",
-      "skill": "interpret",
-      "question": "Que leitura 1 Samuel 5:1–7 sustenta sobre Dagom e a arca?",
-      "prompt": "Que leitura 1 Samuel 5:1–7 sustenta sobre Dagom e a arca?",
-      "cue": "Que leitura 1 Samuel 5:1–7 sustenta sobre Dagom e a arca?",
-      "verseRef": "1 Samuel 5:3–4",
-      "passageText": "Levantando-se, porém, de madrugada os de Asdode, no dia seguinte, eis que Dagom estava caído com o rosto em terra, diante da arca do Senhor; tomaram-no e tornaram a pô-lo no seu lugar. E, levantando-se de madrugada no dia seguinte, eis que Dagom jazia caído de bruços diante da arca do SENHOR; a cabeça de Dagom e as duas mãos estavam cortadas sobre o limiar; apenas o tronco dele ficara.",
-      "options": [
-        {
-          "id": "a",
-          "text": "Diante da arca, o ídolo cai e é desfeito"
-        },
-        {
-          "id": "b",
-          "text": "Dagom vence a arca do Senhor"
-        },
-        {
-          "id": "c",
-          "text": "A mão do Senhor não toca Asdode"
-        },
-        {
-          "id": "d",
-          "text": "Asdode quer guardar a arca para sempre"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Dagom jazia caído de bruços diante da arca do SENHOR",
-      "feedbackCorrect": "O ídolo não resiste.",
-      "feedbackWrong": {
-        "b": "Dagom cai.",
-        "c": "A mão pesou.",
-        "d": "Pedem remoção."
-      },
-      "hint": "Compare as duas madrugadas.",
-      "learningObjective": "Escolher a leitura sustentável.",
-      "evidence": [
-        "1 Samuel 5:3–4"
-      ]
-    },
-    {
-      "id": "1samuel-cap-pro-s1c-05-dagom-cai-04",
-      "trail": "1samuel-cap",
-      "section": "s1c-05-dagom-cai",
-      "difficulty": "profundezas",
-      "type": "order",
-      "skill": "interpret",
-      "question": "Qual sequência revela o juízo do Senhor sobre os ídolos?",
-      "prompt": "Qual sequência revela o juízo do Senhor sobre os ídolos?",
-      "cue": "Qual sequência revela o juízo do Senhor sobre os ídolos?",
-      "verseRef": "1 Samuel 5:4",
-      "passageText": "E, levantando-se de madrugada no dia seguinte, eis que Dagom jazia caído de bruços diante da arca do SENHOR; a cabeça de Dagom e as duas mãos estavam cortadas sobre o limiar; apenas o tronco dele ficara.",
-      "options": [
-        {
-          "id": "a",
-          "text": "Dagom cai mutilado diante da arca"
-        },
-        {
-          "id": "b",
-          "text": "O Senhor executa juízo sobre os deuses"
-        },
-        {
-          "id": "c",
-          "text": "Ídolos de ouro e prata não falam"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "apenas o tronco dele ficara",
-      "feedbackCorrect": "Dagom, Êxodo e Salmo.",
-      "feedbackWrong": {
-        "default": "Siga Samuel, Êxodo e Salmo."
-      },
-      "hint": "Siga a ordem bíblica.",
-      "learningObjective": "Ver o fio do juízo.",
-      "evidence": [
-        "1 Samuel 5:4",
-        "Êxodo 12:12",
-        "Salmos 115:4"
-      ]
-    },
-    {
-      "id": "1samuel-cap-pro-s1c-05-dagom-cai-05",
-      "trail": "1samuel-cap",
-      "section": "s1c-05-dagom-cai",
-      "difficulty": "profundezas",
-      "type": "complete",
-      "skill": "interpret",
-      "question": "Em 1 Samuel 5:4, complete: estavam cortadas sobre o ___.",
-      "prompt": "Em 1 Samuel 5:4, complete: estavam cortadas sobre o ___.",
-      "cue": "Em 1 Samuel 5:4, complete: estavam cortadas sobre o ___.",
-      "verseRef": "1 Samuel 5:4",
-      "passageText": "E, levantando-se de madrugada no dia seguinte, eis que Dagom jazia caído de bruços diante da arca do SENHOR; a cabeça de Dagom e as duas mãos estavam cortadas sobre o limiar; apenas o tronco dele ficara.",
-      "template": "E, levantando-se de madrugada no dia seguinte, eis que Dagom jazia caído de bruços diante da arca do SENHOR; a cabeça de Dagom e as duas mãos estavam cortadas sobre o ___; apenas o tronco dele ficara.",
-      "options": [
-        {
-          "id": "a",
-          "text": "limiar"
-        },
-        {
-          "id": "b",
-          "text": "trono"
-        },
-        {
-          "id": "c",
-          "text": "altar"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "estavam cortadas sobre o limiar",
-      "feedbackCorrect": "Limiar marca a humilhação.",
-      "feedbackWrong": {
-        "b": "Não é trono.",
-        "c": "Não é altar."
-      },
-      "hint": "Onde caem cabeça e mãos?",
-      "learningObjective": "Lembrar o termo do limiar.",
-      "evidence": [
-        "1 Samuel 5:4"
-      ]
-    },
-    {
-      "id": "1samuel-cap-pro-s1c-05-dagom-cai-06",
-      "trail": "1samuel-cap",
-      "section": "s1c-05-dagom-cai",
-      "difficulty": "profundezas",
-      "type": "connect",
-      "skill": "interpret",
-      "question": "O que liga 1 Samuel 5:6 a Êxodo 12:12?",
-      "prompt": "O que liga 1 Samuel 5:6 a Êxodo 12:12?",
-      "cue": "O que liga 1 Samuel 5:6 a Êxodo 12:12?",
-      "verseRef": "1 Samuel 5:6",
-      "passageText": "A mão do Senhor pesou sobre os filisteus em Asdode e os assolou; Ele os feriu com tumores, tanto em Asdode como em seu território.",
-      "passageA": {
-        "ref": "1 Samuel 5:6",
-        "text": "A mão do Senhor pesou sobre os filisteus em Asdode e os assolou; Ele os feriu com tumores, tanto em Asdode como em seu território."
-      },
-      "passageB": {
-        "ref": "Êxodo 12:12",
-        "text": "E, nesta noite, passarei pela terra do Egito e ferirei todos os primogênitos na terra do Egito, desde os homens até os animais; e executarei juízo sobre todos os deuses do Egito. Eu sou o SENHOR."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Juízo sobre os deuses"
-        },
-        {
-          "id": "b",
-          "text": "Paz com os ídolos"
-        },
-        {
-          "id": "c",
-          "text": "Vitória de Dagom"
-        }
-      ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "A mão do Senhor pesou sobre os filisteus",
-      "feedbackCorrect": "A mão do Senhor julga.",
-      "feedbackWrong": {
-        "b": "Há juízo.",
-        "c": "Dagom cai."
-      },
-      "hint": "Compare a mão do Senhor.",
-      "learningObjective": "Ligar ao Êxodo.",
-      "evidence": [
-        "1 Samuel 5:6",
-        "Êxodo 12:12"
-      ]
+     "id": "c",
+     "text": "mãos"
     }
-  ]
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "apenas o tronco dele ficara",
+   "feedbackCorrect": "O ídolo ficou mutilado.",
+   "feedbackWrong": {
+    "b": "A cabeça foi cortada.",
+    "c": "As mãos também foram cortadas."
+   },
+   "hint": "Veja o que sobrou depois das partes cortadas.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (5:4).",
+   "evidence": [
+    "1 Samuel 5:4"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo 1 Samuel 5:6, com que o Senhor feriu os de Asdode?",
+   "verseRef": "1 Samuel 5:6",
+   "options": [
+    {
+     "id": "a",
+     "text": "Com fome"
+    },
+    {
+     "id": "b",
+     "text": "Com granizo"
+    },
+    {
+     "id": "c",
+     "text": "Com tumores"
+    },
+    {
+     "id": "d",
+     "text": "Com cegueira"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "Ele os feriu com tumores",
+   "feedbackCorrect": "A doença veio sobre a cidade e o território.",
+   "feedbackWrong": {
+    "a": "Fome não aparece no verso.",
+    "b": "Granizo é de outro relato.",
+    "d": "Cegueira não aparece."
+   },
+   "hint": "Veja o que a mão do Senhor trouxe a Asdode.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (5:6).",
+   "evidence": [
+    "1 Samuel 5:6"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte 1 Samuel 5:3 na ordem do texto.",
+   "verseRef": "1 Samuel 5:3",
+   "options": [
+    {
+     "id": "a",
+     "text": "eis que Dagom estava caído com o rosto em terra"
+    },
+    {
+     "id": "b",
+     "text": "tomaram-no e tornaram a pô-lo no seu lugar"
+    },
+    {
+     "id": "c",
+     "text": "Levantando-se, porém, de madrugada os de Asdode"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "a",
+    "b"
+   ],
+   "evidenceSpan": "eis que Dagom estava caído com o rosto em terra",
+   "feedbackCorrect": "Madrugada, ídolo caído e ídolo reerguido.",
+   "feedbackWrong": {
+    "default": "Repor Dagom vem depois de achá-lo caído."
+   },
+   "hint": "Pense na surpresa da manhã e na reação do povo.",
+   "learningObjective": "Reconhecer a sequência do texto (5:3).",
+   "evidence": [
+    "1 Samuel 5:3"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em 1 Samuel 5:2: \"E os filisteus tomaram a ___ de Deus e a puseram na casa de Dagon, ao lado dele.\"",
+   "verseRef": "1 Samuel 5:2",
+   "options": [
+    {
+     "id": "a",
+     "text": "arca"
+    },
+    {
+     "id": "b",
+     "text": "tábua"
+    },
+    {
+     "id": "c",
+     "text": "espada"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "tomaram a arca de Deus",
+   "feedbackCorrect": "O troféu era a arca do Senhor.",
+   "feedbackWrong": {
+    "b": "Tábua não é o que foi capturado.",
+    "c": "Espada não aparece no relato."
+   },
+   "hint": "Pense no troféu de guerra levado de Ebenézer.",
+   "learningObjective": "Lembrar a palavra exata do versículo (5:2).",
+   "evidence": [
+    "1 Samuel 5:2"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que 1 Samuel 5:2 mostra?",
+   "verseRef": "1 Samuel 5:2",
+   "passageA": {
+    "ref": "1 Samuel 5:2"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "Na guerra antiga, o vencedor punha os objetos do deus vencido no templo do seu próprio deus."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Os filisteus quiseram humilhar o Deus de Israel"
+    },
+    {
+     "id": "b",
+     "text": "Os filisteus quiseram adorar o Senhor"
+    },
+    {
+     "id": "c",
+     "text": "A arca foi guardada para ser devolvida"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "a puseram na casa de Dagon",
+   "feedbackCorrect": "Era um troféu diante do ídolo.",
+   "feedbackWrong": {
+    "b": "Eles a puseram junto de Dagom.",
+    "c": "Não pensavam em devolver."
+   },
+   "hint": "Veja onde os filisteus colocaram a arca.",
+   "learningObjective": "Ligar o versículo ao seu contexto (5:2).",
+   "evidence": [
+    "1 Samuel 5:2"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em 1 Samuel 5:7, os de Asdode querem a arca longe porque a mão do Deus de Israel pesa sobre eles.",
+   "verseRef": "1 Samuel 5:7",
+   "correctOptionId": "true",
+   "evidenceSpan": "pois a sua mão é dura sobre nós",
+   "feedbackCorrect": "O sofrimento faz o povo rejeitar a arca.",
+   "feedbackWrong": {
+    "false": "O verso dá esse motivo para o pedido."
+   },
+   "hint": "Veja o motivo do pedido dos homens de Asdode.",
+   "learningObjective": "Julgar uma afirmação pelo texto (5:7).",
+   "evidence": [
+    "1 Samuel 5:7"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em 1 Samuel 5:5, toque a expressão que mostra a consequência da queda de Dagom.",
+   "verseRef": "1 Samuel 5:5",
+   "options": [
+    {
+     "id": "a",
+     "text": "sacerdotes"
+    },
+    {
+     "id": "b",
+     "text": "Por isso"
+    },
+    {
+     "id": "c",
+     "text": "casa"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "Por isso, os sacerdotes de Dagom",
+   "feedbackCorrect": "O costume nasce da queda do ídolo.",
+   "feedbackWrong": {
+    "a": "\"Sacerdotes\" são os que seguem o costume.",
+    "c": "\"Casa\" é o templo de Dagom."
+   },
+   "hint": "Pense no costume nascido da queda do ídolo.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (5:5).",
+   "evidence": [
+    "1 Samuel 5:5"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Em 1 Samuel 5:3–4, como a segunda queda se compara à primeira?",
+   "verseRef": "1 Samuel 5:3–4",
+   "options": [
+    {
+     "id": "a",
+     "text": "É igual: Dagom só tomba sem dano"
+    },
+    {
+     "id": "b",
+     "text": "É pior: o ídolo cai de novo e se quebra"
+    },
+    {
+     "id": "c",
+     "text": "É mais leve: Dagom fica de joelhos"
+    },
+    {
+     "id": "d",
+     "text": "Não há segunda queda, só um sonho"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "apenas o tronco dele ficara",
+   "feedbackCorrect": "Na segunda vez, Dagom perde cabeça e mãos.",
+   "feedbackWrong": {
+    "a": "Na segunda, ele se quebra.",
+    "c": "Ele cai de bruços.",
+    "d": "O texto fala de duas manhãs."
+   },
+   "hint": "Compare as duas madrugadas em Asdode.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (5:3–4).",
+   "evidence": [
+    "1 Samuel 5:3–4"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança 1 Samuel 5:6–7?",
+   "verseRef": "1 Samuel 5:6–7",
+   "options": [
+    {
+     "id": "a",
+     "text": "Pedem que a arca vá embora"
+    },
+    {
+     "id": "b",
+     "text": "A mão do Senhor fere Asdode"
+    },
+    {
+     "id": "c",
+     "text": "Os homens percebem a situação"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "c",
+    "a"
+   ],
+   "evidenceSpan": "Não fique conosco a arca",
+   "feedbackCorrect": "Castigo, percepção e pedido.",
+   "feedbackWrong": {
+    "default": "O pedido vem depois de verem o castigo."
+   },
+   "hint": "Pense na reação de Asdode à doença.",
+   "learningObjective": "Reconhecer a sequência do texto (5:6–7).",
+   "evidence": [
+    "1 Samuel 5:6–7"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em 1 Samuel 5:6: \"A mão do Senhor ___ sobre os filisteus em Asdode e os assolou...\"",
+   "verseRef": "1 Samuel 5:6",
+   "options": [
+    {
+     "id": "a",
+     "text": "pesou"
+    },
+    {
+     "id": "b",
+     "text": "passou"
+    },
+    {
+     "id": "c",
+     "text": "descansou"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "A mão do Senhor pesou",
+   "feedbackCorrect": "O castigo de Deus foi sentido com força.",
+   "feedbackWrong": {
+    "b": "Passou não mostra castigo.",
+    "c": "Descansou é o oposto de assolar."
+   },
+   "hint": "Pense no castigo que veio com os tumores.",
+   "learningObjective": "Lembrar a palavra exata do versículo (5:6).",
+   "evidence": [
+    "1 Samuel 5:6"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga 1 Samuel 5:4 a Isaías 46:1?",
+   "verseRef": "1 Samuel 5:4",
+   "passageA": {
+    "ref": "1 Samuel 5:4",
+    "text": "Dagom jazia caído de bruços"
+   },
+   "passageB": {
+    "ref": "Isaías 46:1"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Ídolos que se curvam e caem"
+    },
+    {
+     "id": "b",
+     "text": "Ídolos que salvam seus povos"
+    },
+    {
+     "id": "c",
+     "text": "Ídolos que vencem o Senhor"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "Dagom jazia caído de bruços",
+   "feedbackCorrect": "Dagom, Bel e Nebo se curvam.",
+   "feedbackWrong": {
+    "b": "Ídolos não salvam.",
+    "c": "Eles caem diante do Senhor."
+   },
+   "hint": "Veja o que acontece com Bel e Nebo.",
+   "learningObjective": "Ligar o versículo ao seu contexto (5:4).",
+   "evidence": [
+    "1 Samuel 5:4",
+    "Isaías 46:1"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em 1 Samuel 5:3, depois da primeira queda, os filisteus entendem que o Senhor é Deus.",
+   "verseRef": "1 Samuel 5:3",
+   "correctOptionId": "false",
+   "evidenceSpan": "tomaram-no e tornaram a pô-lo no seu lugar",
+   "feedbackCorrect": "Eles insistem no ídolo.",
+   "feedbackWrong": {
+    "true": "O verso diz que puseram Dagom de volta."
+   },
+   "hint": "Veja o que fazem com o ídolo caído.",
+   "learningObjective": "Julgar uma afirmação pelo texto (5:3).",
+   "evidence": [
+    "1 Samuel 5:3"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em 1 Samuel 5:7, toque o trecho que mostra que o próprio ídolo foi atingido.",
+   "verseRef": "1 Samuel 5:7",
+   "options": [
+    {
+     "id": "a",
+     "text": "nosso deus"
+    },
+    {
+     "id": "b",
+     "text": "sobre Dagom"
+    },
+    {
+     "id": "c",
+     "text": "Deus de Israel"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "sobre nós e sobre Dagom",
+   "feedbackCorrect": "A mão do Senhor pesa até sobre o ídolo.",
+   "feedbackWrong": {
+    "a": "\"Nosso deus\" só nomeia Dagom.",
+    "c": "\"Deus de Israel\" é quem pesa a mão."
+   },
+   "hint": "Veja quem mais sente a mão dura além do povo.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (5:7).",
+   "evidence": [
+    "1 Samuel 5:7"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura 1 Samuel 5:3–4 sustenta?",
+   "verseRef": "1 Samuel 5:3–4",
+   "options": [
+    {
+     "id": "a",
+     "text": "Dagom provou ser mais forte que a arca"
+    },
+    {
+     "id": "b",
+     "text": "O Senhor perdeu força em terra estranha"
+    },
+    {
+     "id": "c",
+     "text": "O ídolo não se sustenta diante do Senhor"
+    },
+    {
+     "id": "d",
+     "text": "A arca precisou de Israel para agir"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "diante da arca do SENHOR",
+   "feedbackCorrect": "Dagom cai duas vezes diante da arca.",
+   "feedbackWrong": {
+    "a": "Dagom cai diante da arca.",
+    "b": "O Senhor age em Asdode.",
+    "d": "Israel nem estava lá."
+   },
+   "hint": "Pense em quem cai diante de quem.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (5:3–4).",
+   "evidence": [
+    "1 Samuel 5:3–4"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de 1 Samuel 5:4–5?",
+   "verseRef": "1 Samuel 5:4–5",
+   "options": [
+    {
+     "id": "a",
+     "text": "Os sacerdotes evitam o chão do ídolo"
+    },
+    {
+     "id": "b",
+     "text": "Dagom perde cabeça e mãos"
+    },
+    {
+     "id": "c",
+     "text": "O costume dura gerações"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "a",
+    "c"
+   ],
+   "evidenceSpan": "até os dias atuais",
+   "feedbackCorrect": "Queda, medo e memória.",
+   "feedbackWrong": {
+    "default": "O costume vem depois da queda."
+   },
+   "hint": "Pense no que a queda deixou em Asdode.",
+   "learningObjective": "Reconhecer a sequência do texto (5:4–5).",
+   "evidence": [
+    "1 Samuel 5:4–5"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em 1 Samuel 5:5: \"Por isso, os sacerdotes de Dagom e todos os que entram na casa de Dagom não pisam o chão onde está o ___ de Dagom em Asdode...\"",
+   "verseRef": "1 Samuel 5:5",
+   "options": [
+    {
+     "id": "a",
+     "text": "limiar"
+    },
+    {
+     "id": "b",
+     "text": "altar"
+    },
+    {
+     "id": "c",
+     "text": "trono"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "onde está o limiar de Dagom",
+   "feedbackCorrect": "O lugar da queda virou tabu.",
+   "feedbackWrong": {
+    "b": "O altar não é onde Dagom caiu.",
+    "c": "Dagom não tinha trono no relato."
+   },
+   "hint": "Pense no lugar onde caíram a cabeça e as mãos.",
+   "learningObjective": "Lembrar a palavra exata do versículo (5:5).",
+   "evidence": [
+    "1 Samuel 5:5"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga 1 Samuel 5:3 a Êxodo 12:12?",
+   "verseRef": "1 Samuel 5:3",
+   "passageA": {
+    "ref": "1 Samuel 5:3",
+    "text": "Dagom estava caído com o rosto em terra"
+   },
+   "passageB": {
+    "ref": "Êxodo 12:12"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Os deuses do Egito vencem"
+    },
+    {
+     "id": "b",
+     "text": "Deus julga os deuses das nações"
+    },
+    {
+     "id": "c",
+     "text": "Deus respeita outros deuses"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "diante da arca do Senhor",
+   "feedbackCorrect": "Em Asdode e no Egito, Deus julga os ídolos.",
+   "feedbackWrong": {
+    "a": "Os deuses do Egito são julgados.",
+    "c": "Ele executa juízo sobre eles."
+   },
+   "hint": "Veja o anúncio de Deus na noite da Páscoa.",
+   "learningObjective": "Ligar o versículo ao seu contexto (5:3).",
+   "evidence": [
+    "1 Samuel 5:3",
+    "Êxodo 12:12"
+   ]
+  }
+ ]
 }

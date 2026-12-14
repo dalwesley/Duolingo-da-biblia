@@ -193,34 +193,34 @@
       "difficulty": "semente",
       "type": "find_in_text",
       "skill": "observe",
-      "question": "Em 2 Reis 4:3, toque como devem ser as vasilhas pedidas.",
-      "prompt": "Em 2 Reis 4:3, toque como devem ser as vasilhas pedidas.",
-      "cue": "Em 2 Reis 4:3, toque como devem ser as vasilhas pedidas.",
+      "question": "Em 2 Reis 4:3, toque o que Eliseu manda pedir aos vizinhos.",
+      "prompt": "Em 2 Reis 4:3, toque o que Eliseu manda pedir aos vizinhos.",
+      "cue": "Em 2 Reis 4:3, toque o que Eliseu manda pedir aos vizinhos.",
       "verseRef": "2 Reis 4:3",
       "passageText": "Então, ele disse: Vá, peça emprestadas vasilhas a todos os seus vizinhos; vasilhas vazias, não em pouca quantidade.",
       "options": [
         {
           "id": "a",
-          "text": "vazias"
+          "text": "quantidade"
         },
         {
           "id": "b",
-          "text": "peça"
+          "text": "vasilhas"
         },
         {
           "id": "c",
-          "text": "emprestadas"
+          "text": "vizinhos"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "vazias",
-      "feedbackCorrect": "Isso: \"vazias\" é o que o versículo diz.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "peça emprestadas vasilhas",
+      "feedbackCorrect": "Preparo.",
       "feedbackWrong": {
-        "b": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
+        "a": "\"quantidade\" é quanto.",
+        "c": "\"vizinhos\" emprestam."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Pense em recipientes vazios.",
       "learningObjective": "Identificar as vasilhas vazias.",
       "evidence": [
         "2 Reis 4:3"
@@ -458,22 +458,22 @@
         },
         {
           "id": "b",
-          "text": "Porém"
+          "text": "cheios"
         },
         {
           "id": "c",
-          "text": "estavam"
+          "text": "Porém"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "Porém",
-      "feedbackCorrect": "Isso: \"Porém\" é o que o versículo diz.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "Porém, ele respondeu: Não há mais vasos",
+      "feedbackCorrect": "Limite.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
+        "a": "\"vasos\" acabaram.",
+        "b": "\"cheios\" estavam."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Pense na resposta do filho.",
       "learningObjective": "Tocar o marcador de contraste.",
       "evidence": [
         "2 Reis 4:6"
@@ -709,26 +709,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Deus"
+          "text": "azeite"
         },
         {
           "id": "b",
-          "text": "homem"
+          "text": "dívida"
         },
         {
           "id": "c",
-          "text": "dívida"
+          "text": "filhos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "dívida",
-      "feedbackCorrect": "Isso: \"dívida\" é o que o versículo diz.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "pague sua dívida",
+      "feedbackCorrect": "Provisão.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "b": "Essa opção não é o trecho pedido."
+        "a": "\"azeite\" é vendido.",
+        "c": "\"filhos\" vivem da sobra."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Pense no credor que ameaçava a casa.",
       "learningObjective": "Sustentar o propósito do milagre.",
       "evidence": [
         "2 Reis 4:7"
@@ -741,15 +741,15 @@
       "difficulty": "profundezas",
       "type": "choice",
       "skill": "interpret",
-      "question": "Que leitura 2 Reis 4:1–7 sustenta sobre a provisão?",
-      "prompt": "Que leitura 2 Reis 4:1–7 sustenta sobre a provisão?",
-      "cue": "Que leitura 2 Reis 4:1–7 sustenta sobre a provisão?",
+      "question": "Que leitura 2 Reis 4:6 sustenta sobre a provisão?",
+      "prompt": "Que leitura 2 Reis 4:6 sustenta sobre a provisão?",
+      "cue": "Que leitura 2 Reis 4:6 sustenta sobre a provisão?",
       "verseRef": "2 Reis 4:6",
       "passageText": "E ocorreu que, quando os vasos estavam cheios, ela disse a seu filho: Traze-me mais um vaso. Porém, ele respondeu: Não há mais vasos. E o azeite cessou.",
       "options": [
         {
           "id": "a",
-          "text": "Eliseu manda não pagar a dívida"
+          "text": "Eliseu manda a viúva não pagar a dívida"
         },
         {
           "id": "b",
@@ -757,11 +757,11 @@
         },
         {
           "id": "c",
-          "text": "O azeite para porque Deus se cansa"
+          "text": "O azeite para porque Deus se cansa de dar"
         },
         {
           "id": "d",
-          "text": "O milagre exige estoque grande em casa"
+          "text": "O milagre exige um grande estoque guardado em casa"
         }
       ],
       "correctOptionId": "b",
@@ -830,38 +830,38 @@
       "difficulty": "profundezas",
       "type": "complete",
       "skill": "interpret",
-      "question": "Em 2 Reis 4:3, complete: peça emprestadas ___ a todos os seus vizinhos.",
-      "prompt": "Em 2 Reis 4:3, complete: peça emprestadas ___ a todos os seus vizinhos.",
-      "cue": "Em 2 Reis 4:3, complete: peça emprestadas ___ a todos os seus vizinhos.",
-      "verseRef": "2 Reis 4:3",
-      "passageText": "Então, ele disse: Vá, peça emprestadas vasilhas a todos os seus vizinhos; vasilhas vazias, não em pouca quantidade.",
-      "template": "Então, ele disse: Vá, peça emprestadas ___ a todos os seus vizinhos; vasilhas vazias, não em pouca quantidade.",
+      "question": "Em 2 Reis 4:7: \"você e seus filhos viverão do que ___\"",
+      "prompt": "Em 2 Reis 4:7: \"você e seus filhos viverão do que ___\"",
+      "cue": "Em 2 Reis 4:7: \"você e seus filhos viverão do que ___\"",
+      "verseRef": "2 Reis 4:7",
+      "passageText": "Então ela foi e fez saber ao homem de Deus; ele disse: Vá, venda o azeite, pague sua dívida e você e seus filhos viverão do que sobrar.",
+      "template": "Então ela foi e fez saber ao homem de Deus; ele disse: Vá, venda o azeite, pague sua dívida e você e seus filhos viverão do que ___.",
       "options": [
         {
           "id": "a",
-          "text": "moedas"
+          "text": "colher"
         },
         {
           "id": "b",
-          "text": "ovelhas"
+          "text": "pedir"
         },
         {
           "id": "c",
-          "text": "vasilhas"
+          "text": "sobrar"
         }
       ],
       "correctOptionId": "c",
       "correctAnswer": "c",
-      "evidenceSpan": "peça emprestadas vasilhas a todos os seus vizinhos",
-      "feedbackCorrect": "Vasilhas são o espaço da multiplicação.",
+      "evidenceSpan": "viverão do que sobrar",
+      "feedbackCorrect": "Fartura.",
       "feedbackWrong": {
-        "a": "Volte ao texto e compare as opções.",
-        "b": "Volte ao texto e compare as opções."
+        "a": "Colher muda o sentido.",
+        "b": "Pedir muda o sentido."
       },
-      "hint": "O que pedir emprestado?",
+      "hint": "Lembre a dívida paga.",
       "learningObjective": "Lembrar o termo vasilhas.",
       "evidence": [
-        "2 Reis 4:3"
+        "2 Reis 4:7"
       ]
     },
     {

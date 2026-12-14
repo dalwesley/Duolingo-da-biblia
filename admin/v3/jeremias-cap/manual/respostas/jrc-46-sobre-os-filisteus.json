@@ -1,707 +1,711 @@
 {
-  "study": {
-    "passageRef": "Jeremias 47:1–6",
-    "passages": [
-      {
-        "ref": "Jeremias 47:1–6"
-      }
-    ],
-    "context": "Neste trecho, a palavra do Senhor alcança o povo com juízo e esperança. Observe o que o texto afirma antes de interpretar.",
-    "keyword": "palavra",
-    "keywordGloss": "Termo do trecho ligado ao sentido da cena.",
-    "focusQuestion": "O que este trecho pede de você diante do Senhor?",
-    "reflectionPrompts": [
-      "Ouvir a palavra",
-      "Confiar no Senhor",
-      "Responder com fé"
-    ],
-    "facts": [
-      {
-        "text": "Em Jeremias 47:1, o texto registra: A palavra do Senhor que veio a Jeremias,.",
-        "evidenceRef": "Jeremias 47:1",
-        "evidenceSpan": "A palavra do Senhor que veio a Jeremias,"
-      },
-      {
-        "text": "Em Jeremias 47:2, o texto registra: Assim diz o Senhor: Eis que as águas.",
-        "evidenceRef": "Jeremias 47:2",
-        "evidenceSpan": "Assim diz o Senhor: Eis que as águas"
-      },
-      {
-        "text": "Em Jeremias 47:3, o texto registra: Por causa do ruído estrondoso das patas de.",
-        "evidenceRef": "Jeremias 47:3",
-        "evidenceSpan": "Por causa do ruído estrondoso das patas de"
-      },
-      {
-        "text": "Em Jeremias 47:4, o texto registra: Por causa do dia que se aproxima destinado.",
-        "evidenceRef": "Jeremias 47:4",
-        "evidenceSpan": "Por causa do dia que se aproxima destinado"
-      },
-      {
-        "text": "Em Jeremias 47:5, o texto registra: A calvície veio sobre Gaza, Ascalon foi desarraigada,.",
-        "evidenceRef": "Jeremias 47:5",
-        "evidenceSpan": "A calvície veio sobre Gaza, Ascalon foi desarraigada,"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "palavra",
-        "gloss": "Termo do trecho ligado ao sentido da cena."
-      },
-      {
-        "term": "Senhor",
-        "gloss": "Termo do trecho ligado ao sentido da cena."
-      },
-      {
-        "term": "veio",
-        "gloss": "Termo do trecho ligado ao sentido da cena."
-      }
-    ],
-    "structure": [
-      {
-        "label": "palavra Senhor veio Jeremias",
-        "evidenceRef": "Jeremias 47:1"
-      },
-      {
-        "label": "Senhor águas Norte levantam",
-        "evidenceRef": "Jeremias 47:2"
-      },
-      {
-        "label": "causa ruído estrondoso patas",
-        "evidenceRef": "Jeremias 47:3"
-      },
-      {
-        "label": "causa aproxima destinado destruir",
-        "evidenceRef": "Jeremias 47:4"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "causa",
-        "text": "Relação de causa presente em Jeremias 47:4.",
-        "marker": "porque",
-        "evidenceRef": "Jeremias 47:4"
-      },
-      {
-        "kind": "contraste",
-        "text": "Relação de contraste presente em Jeremias 47:2.",
-        "marker": null,
-        "evidenceRef": "Jeremias 47:2"
-      },
-      {
-        "kind": "resultado",
-        "text": "Relação de resultado presente em Jeremias 47:3.",
-        "marker": null,
-        "evidenceRef": "Jeremias 47:3"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "Isaías 6:8",
-        "bridge": "Envio do profeta"
-      },
-      {
-        "ref": "Salmos 51:10",
-        "bridge": "Coração puro pedido"
-      },
-      {
-        "ref": "Deuteronômio 30:2",
-        "bridge": "Voltar ao Senhor"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O trecho não exige mudança concreta de vida.",
-        "why": "A palavra do Senhor chama a ouvir e agir."
-      },
-      {
-        "text": "A mensagem vale só para lideranças, nunca para o povo.",
-        "why": "O endereço do texto alcança o povo e a cidade."
-      },
-      {
-        "text": "O Senhor anuncia sem compromisso com o cumprimento.",
-        "why": "O texto liga a palavra de Deus ao que Ele faz."
-      }
-    ],
-    "centralInsight": "Ai! Espada do Senhor, até quando não te aquietarás? Volta para a tua bainha.",
-    "anchorQuestion": "O que Jeremias 47:1 afirma de modo claro?"
+ "study": {
+  "passageRef": "Jeremias 47:1–6",
+  "passages": [
+   {
+    "ref": "Jeremias 47:1–6"
+   },
+   {
+    "ref": "Jeremias 47:7"
+   }
+  ],
+  "context": "Jeremias anuncia o juízo sobre os filisteus, vizinhos de Judá na costa. As águas do norte vão inundar a terra.",
+  "keyword": "espada do Senhor",
+  "keywordGloss": "Imagem do juízo de Deus que não descansa até cumprir a ordem.",
+  "focusQuestion": "Que parte da justiça de Deus você tem dificuldade de aceitar?",
+  "reflectionPrompts": [
+   "Águas do Norte",
+   "Pais sem forças",
+   "Espada sem repouso"
+  ],
+  "facts": [
+   {
+    "text": "A palavra veio antes que o faraó ferisse Gaza.",
+    "evidenceRef": "Jeremias 47:1",
+    "evidenceSpan": "antes que o faraó ferisse Gaza"
+   },
+   {
+    "text": "As águas do Norte inundarão a terra.",
+    "evidenceRef": "Jeremias 47:2",
+    "evidenceSpan": "as águas do Norte se levantam"
+   },
+   {
+    "text": "Os pais não atendem aos filhos.",
+    "evidenceRef": "Jeremias 47:3",
+    "evidenceSpan": "os pais não atendem aos filhos"
+   },
+   {
+    "text": "A calvície veio sobre Gaza.",
+    "evidenceRef": "Jeremias 47:5",
+    "evidenceSpan": "A calvície veio sobre Gaza"
+   },
+   {
+    "text": "A espada do Senhor não tem repouso.",
+    "evidenceRef": "Jeremias 47:6",
+    "evidenceSpan": "até quando permanecerás sem repouso"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "filisteus",
+    "gloss": "Povo da costa, inimigo antigo de Israel."
+   },
+   {
+    "term": "calvície",
+    "gloss": "Cabeça raspada, sinal de luto."
+   },
+   {
+    "term": "bainha",
+    "gloss": "Estojo onde se guarda a espada."
+   }
+  ],
+  "structure": [
+   {
+    "label": "As águas do Norte",
+    "evidenceRef": "Jeremias 47:1–2"
+   },
+   {
+    "label": "Pais sem forças",
+    "evidenceRef": "Jeremias 47:3–4"
+   },
+   {
+    "label": "Luto em Gaza",
+    "evidenceRef": "Jeremias 47:5"
+   },
+   {
+    "label": "A espada do Senhor",
+    "evidenceRef": "Jeremias 47:6–7"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "causa",
+    "text": "Pais não atendem filhos por causa do estrondo.",
+    "marker": "Por causa",
+    "evidenceRef": "Jeremias 47:3"
+   },
+   {
+    "kind": "causa",
+    "text": "O Senhor exterminará os filisteus.",
+    "marker": "porque",
+    "evidenceRef": "Jeremias 47:4"
+   },
+   {
+    "kind": "contraste",
+    "text": "Pedem descanso, mas a espada tem ordens.",
+    "marker": "Mas",
+    "evidenceRef": "Jeremias 47:7"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "Amós 1:8",
+    "bridge": "Juízo sobre Ascalom"
+   },
+   {
+    "ref": "Sofonias 2:4",
+    "bridge": "Gaza será desamparada"
+   },
+   {
+    "ref": "Ezequiel 21:3",
+    "bridge": "Tirarei a espada da bainha"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "O juízo das nações foge do controle de Deus.",
+    "why": "\"o SENHOR te deu ordens\" (47:7)."
+   },
+   {
+    "text": "A espada pode parar quando quiser.",
+    "why": "\"Como podes ficar em silêncio\" (47:7)."
+   },
+   {
+    "text": "Só Judá era julgado.",
+    "why": "\"destruir todos os filisteus\" (47:4)."
+   }
+  ],
+  "centralInsight": "Ai! Espada do Senhor, até quando não te aquietarás? Volta para a tua bainha.",
+  "anchorQuestion": "Por que a espada do Senhor não podia descansar?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Jeremias 47:2, as águas do Norte inundam a terra e os moradores se lamentam.",
+   "verseRef": "Jeremias 47:2",
+   "correctOptionId": "true",
+   "evidenceSpan": "todos os moradores da terra se lamentarão",
+   "feedbackCorrect": "A invasão vem como enchente.",
+   "feedbackWrong": {
+    "false": "O verso fala da inundação e do lamento."
+   },
+   "hint": "Veja o que acontece com os moradores.",
+   "learningObjective": "Julgar uma afirmação pelo texto (47:2).",
+   "evidence": [
+    "Jeremias 47:2"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Jeremias 47:5, toque a cidade sobre a qual veio a calvície.",
+   "verseRef": "Jeremias 47:5",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Em Jeremias 47:1, o versículo nega tudo o que ele próprio afirma.",
-      "verseRef": "Jeremias 47:1",
-      "correctOptionId": "false",
-      "evidenceSpan": "A palavra do Senhor que veio a Jeremias, o profeta,",
-      "feedbackCorrect": "O versículo não sustenta essa negação total.",
-      "feedbackWrong": {
-        "true": "A afirmação contradiz o versículo."
-      },
-      "hint": "Compare a frase com o versículo.",
-      "learningObjective": "Avaliar a afirmação com Jeremias 47:1.",
-      "evidence": [
-        "Jeremias 47:1"
-      ]
+     "id": "a",
+     "text": "Gaza"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Jeremias 47:2, toque a expressão pedida no versículo.",
-      "verseRef": "Jeremias 47:2",
-      "options": [
-        {
-          "id": "a",
-          "text": "Senhor"
-        },
-        {
-          "id": "b",
-          "text": "águas"
-        },
-        {
-          "id": "c",
-          "text": "Norte"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "m diz o Senhor: Eis qu",
-      "feedbackCorrect": "A expressão está no texto.",
-      "feedbackWrong": {
-        "b": "Não é o trecho pedido.",
-        "c": "Não é o trecho pedido."
-      },
-      "hint": "Procure no versículo a expressão que responde.",
-      "learningObjective": "Tocar a expressão em Jeremias 47:2.",
-      "evidence": [
-        "Jeremias 47:2"
-      ]
+     "id": "b",
+     "text": "Ascalon"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Jeremias 47:3, qual leitura o texto sustenta?",
-      "verseRef": "Jeremias 47:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "Por causa do ruído estrondoso das patas"
-        },
-        {
-          "id": "b",
-          "text": "O Senhor permanece em silêncio absoluto"
-        },
-        {
-          "id": "c",
-          "text": "O povo já cumpriu tudo sem falha"
-        },
-        {
-          "id": "d",
-          "text": "Não há chamada prática no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Por causa do ruído estrondoso das patas",
-      "feedbackCorrect": "Essa opção acompanha o que o versículo sustenta.",
-      "feedbackWrong": {
-        "b": "O texto mostra Deus falando e agindo.",
-        "c": "O trecho confronta falhas, não perfeição.",
-        "d": "Há exigência e conteúdo claros."
-      },
-      "hint": "Fique com o que o versículo realmente afirma.",
-      "learningObjective": "Escolher a leitura de Jeremias 47:3.",
-      "evidence": [
-        "Jeremias 47:3"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Ordene o movimento de Jeremias 47:4.",
-      "verseRef": "Jeremias 47:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "Por causa do dia que se aproxima destinado a destruir todos os filiste"
-        },
-        {
-          "id": "b",
-          "text": "para eliminar de Tiro e de Sidom todo o que os socorra; porque o SENHO"
-        },
-        {
-          "id": "c",
-          "text": "o restante da terra de Caphtor."
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Por causa do dia que se aproxima destinado a destr",
-      "feedbackCorrect": "Essa é a ordem do trecho.",
-      "feedbackWrong": {
-        "default": "Releia e siga a sequência do texto."
-      },
-      "hint": "Siga a ordem das ideias no versículo.",
-      "learningObjective": "Ordenar Jeremias 47:4.",
-      "evidence": [
-        "Jeremias 47:4"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Jeremias 47:5, qual palavra completa o sentido do versículo?",
-      "verseRef": "Jeremias 47:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "calvície"
-        },
-        {
-          "id": "b",
-          "text": "veio"
-        },
-        {
-          "id": "c",
-          "text": "sobre"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "A calvície veio sobr",
-      "feedbackCorrect": "A palavra do texto é calvície.",
-      "feedbackWrong": {
-        "b": "Não é a palavra retirada.",
-        "c": "Não é a palavra retirada."
-      },
-      "hint": "A palavra certa aparece no versículo.",
-      "learningObjective": "Completar Jeremias 47:5.",
-      "evidence": [
-        "Jeremias 47:5"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Jeremias 47:6 comunica que se liga a este contexto?",
-      "verseRef": "Jeremias 47:6",
-      "passageA": {
-        "ref": "Jeremias 47:6",
-        "text": "Ah! espada do Senhor, até quando permanecerás sem repouso? Retorna para a tua ba"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "O Senhor dirige a palavra ao seu povo neste trecho."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Palavra ao povo"
-        },
-        {
-          "id": "b",
-          "text": "Silêncio total"
-        },
-        {
-          "id": "c",
-          "text": "Sem chamado"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Ah! espada do Senhor, até quando permanecerás sem ",
-      "feedbackCorrect": "A ponte correta nomeia o tema comum.",
-      "feedbackWrong": {
-        "b": "Há ligação temática.",
-        "c": "A ponte descreve o tema compartilhado."
-      },
-      "hint": "Pense no tema compartilhado entre os lados.",
-      "learningObjective": "Conectar Jeremias 47:6.",
-      "evidence": [
-        "Jeremias 47:6"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Jeremias 47:3, o texto inclui a ideia de Por causa do ruído estrondoso das.",
-      "verseRef": "Jeremias 47:3",
-      "correctOptionId": "true",
-      "evidenceSpan": "Por causa do ruído estrondoso das patas de seus poderosos",
-      "feedbackCorrect": "A afirmação acompanha o que o texto diz.",
-      "feedbackWrong": {
-        "false": "O versículo sustenta essa afirmação."
-      },
-      "hint": "Compare a frase com o versículo.",
-      "learningObjective": "Avaliar a afirmação com Jeremias 47:3.",
-      "evidence": [
-        "Jeremias 47:3"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Jeremias 47:4, toque a expressão pedida no versículo.",
-      "verseRef": "Jeremias 47:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "causa"
-        },
-        {
-          "id": "b",
-          "text": "aproxima"
-        },
-        {
-          "id": "c",
-          "text": "destinado"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Por causa do dia",
-      "feedbackCorrect": "A expressão está no texto.",
-      "feedbackWrong": {
-        "b": "Não é o trecho pedido.",
-        "c": "Não é o trecho pedido."
-      },
-      "hint": "Procure no versículo a expressão que responde.",
-      "learningObjective": "Tocar a expressão em Jeremias 47:4.",
-      "evidence": [
-        "Jeremias 47:4"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Segundo Jeremias 47:5, qual leitura o texto sustenta?",
-      "verseRef": "Jeremias 47:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "O Senhor age conforme a sua palavra neste trecho"
-        },
-        {
-          "id": "b",
-          "text": "O Senhor permanece em silêncio absoluto"
-        },
-        {
-          "id": "c",
-          "text": "O povo já cumpriu tudo sem falha"
-        },
-        {
-          "id": "d",
-          "text": "Não há chamada prática no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "A calvície veio sobre Gaza, Ascalon foi desarraigada,",
-      "feedbackCorrect": "Essa opção acompanha o que o versículo sustenta.",
-      "feedbackWrong": {
-        "b": "O texto mostra Deus falando e agindo.",
-        "c": "O trecho confronta falhas, não perfeição.",
-        "d": "Há exigência e conteúdo claros."
-      },
-      "hint": "Fique com o que o versículo realmente afirma.",
-      "learningObjective": "Escolher a leitura de Jeremias 47:5.",
-      "evidence": [
-        "Jeremias 47:5"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Ordene o movimento de Jeremias 47:6.",
-      "verseRef": "Jeremias 47:6",
-      "options": [
-        {
-          "id": "a",
-          "text": "espada Senhor"
-        },
-        {
-          "id": "b",
-          "text": "permanecerás repouso Retorna"
-        },
-        {
-          "id": "c",
-          "text": "bainha descansa"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Ah! espada do Senhor, até quando permanecerás sem ",
-      "feedbackCorrect": "Essa é a ordem do trecho.",
-      "feedbackWrong": {
-        "default": "Releia e siga a sequência do texto."
-      },
-      "hint": "Siga a ordem das ideias no versículo.",
-      "learningObjective": "Ordenar Jeremias 47:6.",
-      "evidence": [
-        "Jeremias 47:6"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Jeremias 47:1, qual palavra completa o sentido do versículo?",
-      "verseRef": "Jeremias 47:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "palavra"
-        },
-        {
-          "id": "b",
-          "text": "veio"
-        },
-        {
-          "id": "c",
-          "text": "Jeremias"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "A palavra do Senhor",
-      "feedbackCorrect": "A palavra do texto é palavra.",
-      "feedbackWrong": {
-        "b": "Não é a palavra retirada.",
-        "c": "Não é a palavra retirada."
-      },
-      "hint": "Olhe com atenção o versículo indicado no palco.",
-      "learningObjective": "Completar Jeremias 47:1.",
-      "evidence": [
-        "Jeremias 47:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Jeremias 47:2 a Isaías 6:8?",
-      "verseRef": "Jeremias 47:2",
-      "passageA": {
-        "ref": "Jeremias 47:2",
-        "text": "Assim diz o Senhor: Eis que as águas do Norte se levantam e se tornarão em torre"
-      },
-      "passageB": {
-        "ref": "Isaías 6:8"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Envio do profeta"
-        },
-        {
-          "id": "b",
-          "text": "Nada em comum"
-        },
-        {
-          "id": "c",
-          "text": "Só coincidência"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Assim diz o Senhor: Eis que as águas do Norte se l",
-      "feedbackCorrect": "A ponte correta nomeia o tema comum.",
-      "feedbackWrong": {
-        "b": "Há ligação temática.",
-        "c": "A ponte descreve o tema compartilhado."
-      },
-      "hint": "Pense no tema compartilhado entre os lados.",
-      "learningObjective": "Conectar Jeremias 47:2.",
-      "evidence": [
-        "Jeremias 47:2"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "Em Jeremias 47:5, o texto inclui a ideia de A calvície veio sobre Gaza, Ascalon.",
-      "verseRef": "Jeremias 47:5",
-      "correctOptionId": "true",
-      "evidenceSpan": "A calvície veio sobre Gaza, Ascalon foi desarraigada, com o",
-      "feedbackCorrect": "A afirmação acompanha o que o texto diz.",
-      "feedbackWrong": {
-        "false": "O versículo sustenta essa afirmação."
-      },
-      "hint": "Compare a frase com o versículo.",
-      "learningObjective": "Avaliar a afirmação com Jeremias 47:5.",
-      "evidence": [
-        "Jeremias 47:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Jeremias 47:6, toque a expressão pedida no versículo.",
-      "verseRef": "Jeremias 47:6",
-      "options": [
-        {
-          "id": "a",
-          "text": "espada"
-        },
-        {
-          "id": "b",
-          "text": "permanecerás"
-        },
-        {
-          "id": "c",
-          "text": "repouso"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Ah! espada do Senh",
-      "feedbackCorrect": "A expressão está no texto.",
-      "feedbackWrong": {
-        "b": "Não é o trecho pedido.",
-        "c": "Não é o trecho pedido."
-      },
-      "hint": "Procure no versículo a expressão que responde.",
-      "learningObjective": "Tocar a expressão em Jeremias 47:6.",
-      "evidence": [
-        "Jeremias 47:6"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Segundo Jeremias 47:1, qual leitura o texto sustenta?",
-      "verseRef": "Jeremias 47:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "O Senhor age conforme a sua palavra neste trecho"
-        },
-        {
-          "id": "b",
-          "text": "O Senhor permanece em silêncio absoluto"
-        },
-        {
-          "id": "c",
-          "text": "O povo já cumpriu tudo sem falha"
-        },
-        {
-          "id": "d",
-          "text": "Não há chamada prática no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "A palavra do Senhor que veio a Jeremias,",
-      "feedbackCorrect": "Essa opção acompanha o que o versículo sustenta.",
-      "feedbackWrong": {
-        "b": "O texto mostra Deus falando e agindo.",
-        "c": "O trecho confronta falhas, não perfeição.",
-        "d": "Há exigência e conteúdo claros."
-      },
-      "hint": "Fique com o que o versículo realmente afirma.",
-      "learningObjective": "Escolher a leitura de Jeremias 47:1.",
-      "evidence": [
-        "Jeremias 47:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Ordene o movimento de Jeremias 47:2.",
-      "verseRef": "Jeremias 47:2",
-      "options": [
-        {
-          "id": "a",
-          "text": "Senhor águas Norte levantam"
-        },
-        {
-          "id": "b",
-          "text": "inundando terra plenitude"
-        },
-        {
-          "id": "c",
-          "text": "cidade habitantes homens clamarão"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Assim diz o Senhor: Eis que as águas do Norte se l",
-      "feedbackCorrect": "Essa é a ordem do trecho.",
-      "feedbackWrong": {
-        "default": "Releia e siga a sequência do texto."
-      },
-      "hint": "Siga a ordem das ideias no versículo.",
-      "learningObjective": "Ordenar Jeremias 47:2.",
-      "evidence": [
-        "Jeremias 47:2"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Jeremias 47:3, qual palavra completa o sentido do versículo?",
-      "verseRef": "Jeremias 47:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "ruído"
-        },
-        {
-          "id": "b",
-          "text": "estrondoso"
-        },
-        {
-          "id": "c",
-          "text": "patas"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "causa do ruído estrondos",
-      "feedbackCorrect": "A palavra do texto é ruído.",
-      "feedbackWrong": {
-        "b": "Não é a palavra retirada.",
-        "c": "Não é a palavra retirada."
-      },
-      "hint": "A palavra certa aparece no versículo.",
-      "learningObjective": "Completar Jeremias 47:3.",
-      "evidence": [
-        "Jeremias 47:3"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Jeremias 47:4 a Salmos 51:10?",
-      "verseRef": "Jeremias 47:4",
-      "passageA": {
-        "ref": "Jeremias 47:4",
-        "text": "Por causa do dia que se aproxima destinado a destruir todos os filisteus, para e"
-      },
-      "passageB": {
-        "ref": "Salmos 51:10"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Coração puro pedido"
-        },
-        {
-          "id": "b",
-          "text": "Nada em comum"
-        },
-        {
-          "id": "c",
-          "text": "Só coincidência"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Por causa do dia que se aproxima destinado a destr",
-      "feedbackCorrect": "A ponte correta nomeia o tema comum.",
-      "feedbackWrong": {
-        "b": "Há ligação temática.",
-        "c": "A ponte descreve o tema compartilhado."
-      },
-      "hint": "Pense no tema compartilhado entre os lados.",
-      "learningObjective": "Conectar Jeremias 47:4.",
-      "evidence": [
-        "Jeremias 47:4"
-      ]
+     "id": "c",
+     "text": "planície"
     }
-  ]
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "A calvície veio sobre Gaza",
+   "feedbackCorrect": "Gaza fica de luto.",
+   "feedbackWrong": {
+    "b": "Ascalon foi desarraigada.",
+    "c": "A planície é o que restou."
+   },
+   "hint": "Veja onde veio a calvície.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (47:5).",
+   "evidence": [
+    "Jeremias 47:5"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Jeremias 47:3, por que os pais não atendem aos filhos?",
+   "verseRef": "Jeremias 47:3",
+   "options": [
+    {
+     "id": "a",
+     "text": "Porque fugiram para o Egito"
+    },
+    {
+     "id": "b",
+     "text": "Pelo enfraquecimento das mãos"
+    },
+    {
+     "id": "c",
+     "text": "Porque estavam dormindo"
+    },
+    {
+     "id": "d",
+     "text": "Porque não ouviram o choro"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "devido ao enfraquecimento de suas mãos",
+   "feedbackCorrect": "O terror tira a força.",
+   "feedbackWrong": {
+    "a": "Não fugiram aqui.",
+    "c": "Não dormiam.",
+    "d": "O motivo é a fraqueza."
+   },
+   "hint": "Veja o motivo dado.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (47:3).",
+   "evidence": [
+    "Jeremias 47:3"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Jeremias 47:2 na ordem do texto.",
+   "verseRef": "Jeremias 47:2",
+   "options": [
+    {
+     "id": "a",
+     "text": "e se tornarão em torrentes transbordantes"
+    },
+    {
+     "id": "b",
+     "text": "Eis que as águas do Norte se levantam"
+    },
+    {
+     "id": "c",
+     "text": "os homens clamarão"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "a",
+    "c"
+   ],
+   "evidenceSpan": "e se tornarão em torrentes transbordantes",
+   "feedbackCorrect": "Subida, enchente e clamor.",
+   "feedbackWrong": {
+    "default": "O clamor vem por último."
+   },
+   "hint": "Pense na imagem da enchente.",
+   "learningObjective": "Reconhecer a sequência do texto (47:2).",
+   "evidence": [
+    "Jeremias 47:2"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Jeremias 47:6: \"Ah! espada do Senhor, até quando permanecerás sem repouso? Retorna para a tua ___, descansa e aquieta-te.\"",
+   "verseRef": "Jeremias 47:6",
+   "options": [
+    {
+     "id": "a",
+     "text": "bainha"
+    },
+    {
+     "id": "b",
+     "text": "casa"
+    },
+    {
+     "id": "c",
+     "text": "cidade"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "Retorna para a tua bainha",
+   "feedbackCorrect": "A espada volta ao estojo.",
+   "feedbackWrong": {
+    "b": "Casa não guarda espada.",
+    "c": "Cidade não guarda espada."
+   },
+   "hint": "Pense onde se guarda a espada.",
+   "learningObjective": "Lembrar a palavra exata do versículo (47:6).",
+   "evidence": [
+    "Jeremias 47:6"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Jeremias 47:1 mostra?",
+   "verseRef": "Jeremias 47:1",
+   "passageA": {
+    "ref": "Jeremias 47:1"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "Gaza, Ascalom, Asdode, Ecrom e Gate eram as cidades dos filisteus, na costa do Mediterrâneo."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Os filisteus viviam no deserto"
+    },
+    {
+     "id": "b",
+     "text": "Gaza ficava no Egito"
+    },
+    {
+     "id": "c",
+     "text": "Os filisteus viviam na costa"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "a respeito dos filisteus, antes que o faraó ferisse Gaza",
+   "feedbackCorrect": "Gaza era cidade filisteia.",
+   "feedbackWrong": {
+    "a": "Viviam na costa.",
+    "b": "Gaza era filisteia."
+   },
+   "hint": "Veja que cidade é citada.",
+   "learningObjective": "Ligar o versículo ao seu contexto (47:1).",
+   "evidence": [
+    "Jeremias 47:1"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Jeremias 47:3, o estrondo dos cavalos e carros enfraquece as mãos dos pais.",
+   "verseRef": "Jeremias 47:3",
+   "correctOptionId": "true",
+   "evidenceSpan": "Por causa do ruído estrondoso das patas",
+   "feedbackCorrect": "O barulho da invasão paralisa.",
+   "feedbackWrong": {
+    "false": "O verso dá esse motivo."
+   },
+   "hint": "Veja a causa da fraqueza.",
+   "learningObjective": "Julgar uma afirmação pelo texto (47:3).",
+   "evidence": [
+    "Jeremias 47:3"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Jeremias 47:7, toque a palavra que responde ao pedido de descanso da espada.",
+   "verseRef": "Jeremias 47:7",
+   "options": [
+    {
+     "id": "a",
+     "text": "ordens"
+    },
+    {
+     "id": "b",
+     "text": "Ascalom"
+    },
+    {
+     "id": "c",
+     "text": "Mas"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "Mas como podes ficar em silêncio",
+   "feedbackCorrect": "A palavra mostra que não há descanso.",
+   "feedbackWrong": {
+    "a": "\"Ordens\" é o motivo.",
+    "b": "\"Ascalom\" é o alvo."
+   },
+   "hint": "Veja a resposta ao pedido.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (47:7).",
+   "evidence": [
+    "Jeremias 47:7"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Em Jeremias 47:4, quem exterminará os filisteus?",
+   "verseRef": "Jeremias 47:4",
+   "options": [
+    {
+     "id": "a",
+     "text": "O faraó do Egito"
+    },
+    {
+     "id": "b",
+     "text": "Os reis de Tiro"
+    },
+    {
+     "id": "c",
+     "text": "Os moradores de Gaza"
+    },
+    {
+     "id": "d",
+     "text": "O próprio Senhor"
+    }
+   ],
+   "correctOptionId": "d",
+   "evidenceSpan": "porque o SENHOR exterminará os filisteus",
+   "feedbackCorrect": "Deus é o juiz das nações.",
+   "feedbackWrong": {
+    "a": "O faraó só fere Gaza.",
+    "b": "Tiro perde socorro.",
+    "c": "Gaza sofre."
+   },
+   "hint": "Veja quem age no verso.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (47:4).",
+   "evidence": [
+    "Jeremias 47:4"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Jeremias 47:6–7?",
+   "verseRef": "Jeremias 47:6–7",
+   "options": [
+    {
+     "id": "a",
+     "text": "Mas ela não pode calar"
+    },
+    {
+     "id": "b",
+     "text": "O Senhor a enviou contra Ascalom"
+    },
+    {
+     "id": "c",
+     "text": "Pede-se que a espada descanse"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "a",
+    "b"
+   ],
+   "evidenceSpan": "É para onde Ele te direciona",
+   "feedbackCorrect": "Pedido, objeção e ordem.",
+   "feedbackWrong": {
+    "default": "A ordem vem por último."
+   },
+   "hint": "Pense em quem manda na espada.",
+   "learningObjective": "Reconhecer a sequência do texto (47:6–7).",
+   "evidence": [
+    "Jeremias 47:6–7"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Jeremias 47:4: \"...para eliminar de Tiro e de Sidom todo o que os ___...\"",
+   "verseRef": "Jeremias 47:4",
+   "options": [
+    {
+     "id": "a",
+     "text": "ataque"
+    },
+    {
+     "id": "b",
+     "text": "venda"
+    },
+    {
+     "id": "c",
+     "text": "socorra"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "todo o que os socorra",
+   "feedbackCorrect": "Os aliados perdem o poder de ajudar.",
+   "feedbackWrong": {
+    "a": "Atacar não é ajudar.",
+    "b": "Vender não cabe aqui."
+   },
+   "hint": "Pense nos aliados dos filisteus.",
+   "learningObjective": "Lembrar a palavra exata do versículo (47:4).",
+   "evidence": [
+    "Jeremias 47:4"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Jeremias 47:6 a Ezequiel 21:3?",
+   "verseRef": "Jeremias 47:6",
+   "passageA": {
+    "ref": "Jeremias 47:6",
+    "text": "espada do Senhor"
+   },
+   "passageB": {
+    "ref": "Ezequiel 21:3"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "A espada nunca sai"
+    },
+    {
+     "id": "b",
+     "text": "A espada sai da bainha"
+    },
+    {
+     "id": "c",
+     "text": "Ezequiel não fala de espada"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "espada do Senhor",
+   "feedbackCorrect": "Ezequiel também fala da espada tirada da bainha.",
+   "feedbackWrong": {
+    "a": "Ela sai.",
+    "c": "Ele fala."
+   },
+   "hint": "Veja o que Deus tira da bainha.",
+   "learningObjective": "Ligar o versículo ao seu contexto (47:6).",
+   "evidence": [
+    "Jeremias 47:6",
+    "Ezequiel 21:3"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Jeremias 47:7, a espada pode parar quando quiser, sem ordem de ninguém.",
+   "verseRef": "Jeremias 47:7",
+   "correctOptionId": "false",
+   "evidenceSpan": "o SENHOR te deu ordens",
+   "feedbackCorrect": "A espada obedece a Deus.",
+   "feedbackWrong": {
+    "true": "O verso fala das ordens do Senhor."
+   },
+   "hint": "Veja por que a espada não para.",
+   "learningObjective": "Julgar uma afirmação pelo texto (47:7).",
+   "evidence": [
+    "Jeremias 47:7"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Jeremias 47:2, toque de onde vêm as águas que inundam a terra.",
+   "verseRef": "Jeremias 47:2",
+   "options": [
+    {
+     "id": "a",
+     "text": "Norte"
+    },
+    {
+     "id": "b",
+     "text": "terra"
+    },
+    {
+     "id": "c",
+     "text": "cidade"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "as águas do Norte",
+   "feedbackCorrect": "O invasor vem do norte, Babilônia.",
+   "feedbackWrong": {
+    "b": "\"Terra\" é o que inundam.",
+    "c": "\"Cidade\" é o alvo."
+   },
+   "hint": "Veja a direção das águas.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (47:2).",
+   "evidence": [
+    "Jeremias 47:2"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura Jeremias 47:6–7 sustenta?",
+   "verseRef": "Jeremias 47:6–7",
+   "options": [
+    {
+     "id": "a",
+     "text": "A espada age sem ninguém a enviar"
+    },
+    {
+     "id": "b",
+     "text": "Deus não julga as outras nações"
+    },
+    {
+     "id": "c",
+     "text": "O juízo segue até cumprir a ordem de Deus"
+    },
+    {
+     "id": "d",
+     "text": "O profeta pode parar a espada"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "o SENHOR te deu ordens contra Ascalom",
+   "feedbackCorrect": "O juízo das nações está nas mãos de Deus.",
+   "feedbackWrong": {
+    "a": "Deus a envia.",
+    "b": "Ele julga.",
+    "d": "Só Deus manda."
+   },
+   "hint": "Ligue o pedido de descanso às ordens.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (47:6–7).",
+   "evidence": [
+    "Jeremias 47:6–7"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de Jeremias 47:3–4?",
+   "verseRef": "Jeremias 47:3–4",
+   "options": [
+    {
+     "id": "a",
+     "text": "O dia de destruir chega"
+    },
+    {
+     "id": "b",
+     "text": "Os pais perdem as forças"
+    },
+    {
+     "id": "c",
+     "text": "O estrondo dos carros assusta"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "b",
+    "a"
+   ],
+   "evidenceSpan": "destinado a destruir todos os filisteus",
+   "feedbackCorrect": "Barulho, fraqueza e fim.",
+   "feedbackWrong": {
+    "default": "O dia de destruição vem por último."
+   },
+   "hint": "Pense no avanço do juízo.",
+   "learningObjective": "Reconhecer a sequência do texto (47:3–4).",
+   "evidence": [
+    "Jeremias 47:3–4"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Jeremias 47:5: \"A ___ veio sobre Gaza, Ascalon foi desarraigada...\"",
+   "verseRef": "Jeremias 47:5",
+   "options": [
+    {
+     "id": "a",
+     "text": "chuva"
+    },
+    {
+     "id": "b",
+     "text": "colheita"
+    },
+    {
+     "id": "c",
+     "text": "calvície"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "A calvície veio sobre Gaza",
+   "feedbackCorrect": "Cabeça raspada é sinal de luto.",
+   "feedbackWrong": {
+    "a": "Chuva não é luto.",
+    "b": "Colheita não é luto."
+   },
+   "hint": "Pense no luto da cidade.",
+   "learningObjective": "Lembrar a palavra exata do versículo (47:5).",
+   "evidence": [
+    "Jeremias 47:5"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Jeremias 47:5 a Amós 1:8?",
+   "verseRef": "Jeremias 47:5",
+   "passageA": {
+    "ref": "Jeremias 47:5",
+    "text": "Ascalon foi desarraigada"
+   },
+   "passageB": {
+    "ref": "Amós 1:8"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Amós também julga Ascalom"
+    },
+    {
+     "id": "b",
+     "text": "Amós salva Ascalom"
+    },
+    {
+     "id": "c",
+     "text": "Amós não cita filisteus"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "Ascalon foi desarraigada",
+   "feedbackCorrect": "Amós já anunciava juízo sobre Ascalom.",
+   "feedbackWrong": {
+    "b": "Ele julga.",
+    "c": "Ele cita."
+   },
+   "hint": "Veja o que Amós diz de Ascalom.",
+   "learningObjective": "Ligar o versículo ao seu contexto (47:5).",
+   "evidence": [
+    "Jeremias 47:5",
+    "Amós 1:8"
+   ]
+  }
+ ]
 }

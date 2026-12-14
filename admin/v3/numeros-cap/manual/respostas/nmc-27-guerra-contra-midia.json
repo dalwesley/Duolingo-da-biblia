@@ -1,712 +1,701 @@
 {
-  "study": {
-    "passageRef": "Números 31:1–6",
-    "passages": [
-      {
-        "ref": "Números 31:1–6"
-      },
-      {
-        "ref": "Números 31:7–12"
-      }
-    ],
-    "context": "Cena de Guerra contra Midiã: o Senhor instrui Israel sobre culto, pureza e vida santa.",
-    "keyword": "Senhor",
-    "keywordGloss": "Nome ou título central neste trecho.",
-    "focusQuestion": "O que esta cena pede de você diante de Deus?",
-    "reflectionPrompts": [
-      "Guerra contra Midiã",
-      "Fidelidade",
-      "Decisão"
-    ],
-    "facts": [
-      {
-        "text": "E o Senhor disse a Moisés.",
-        "evidenceRef": "Números 31:1",
-        "evidenceSpan": "E o Senhor disse a Moisés"
-      },
-      {
-        "text": "Vinga os filhos de Israel contra os midianitas.",
-        "evidenceRef": "Números 31:2",
-        "evidenceSpan": "Vinga os filhos de Israel contra os midianitas"
-      },
-      {
-        "text": "Então.",
-        "evidenceRef": "Números 31:3",
-        "evidenceSpan": "Então"
-      },
-      {
-        "text": "Envie mil homens de cada tribo entre todas.",
-        "evidenceRef": "Números 31:4",
-        "evidenceSpan": "Envie mil homens de cada tribo entre todas"
-      },
-      {
-        "text": "Assim.",
-        "evidenceRef": "Números 31:5",
-        "evidenceSpan": "Assim"
-      },
-      {
-        "text": "E Moisés enviou à guerra mil de cada.",
-        "evidenceRef": "Números 31:6",
-        "evidenceSpan": "E Moisés enviou à guerra mil de cada"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "Senhor",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "Moisés",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "povo",
-        "gloss": "Nome ou título central neste trecho."
-      }
-    ],
-    "structure": [
-      {
-        "label": "E o senhor disse a moisés",
-        "evidenceRef": "Números 31:1"
-      },
-      {
-        "label": "Vinga os filhos de israel contra",
-        "evidenceRef": "Números 31:2"
-      },
-      {
-        "label": "Então moisés falou ao povo dizendo",
-        "evidenceRef": "Números 31:3"
-      },
-      {
-        "label": "Envie mil homens de cada tribo",
-        "evidenceRef": "Números 31:4"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "resultado",
-        "text": "O texto liga as partes com \"Então\".",
-        "marker": "Então",
-        "evidenceRef": "Números 31:3"
-      },
-      {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"também\".",
-        "marker": "também",
-        "evidenceRef": "Números 31:8"
-      },
-      {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"também\".",
-        "marker": "também",
-        "evidenceRef": "Números 31:9"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "Apocalipse 2:14",
-        "bridge": "Doutrina de Balaão"
-      },
-      {
-        "ref": "Josué 20:2–3",
-        "bridge": "Cidades de refúgio"
-      },
-      {
-        "ref": "Deuteronômio 10:8",
-        "bridge": "Levi separado para servir"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O culto é só formalidade; o Senhor não se importa com o detalhe.",
-        "why": "O texto detalha oferta, sangue e altar com precisão."
-      },
-      {
-        "text": "Qualquer animal ou gesto serve, mesmo contra a regra do texto.",
-        "why": "Há exigências claras: sem defeito, lugar e rito definidos."
-      },
-      {
-        "text": "Santidade é só sentimento, sem distinção prática.",
-        "why": "O texto exige distinguir limpo e imundo, santo e profano."
-      }
-    ],
-    "centralInsight": "A guerra cumpre a sentença de Deus contra quem seduziu Israel.",
-    "anchorQuestion": "O que Números 31:1 destaca neste trecho?"
+ "study": {
+  "passageRef": "Números 31:1–6",
+  "passages": [
+   {
+    "ref": "Números 31:1–6"
+   },
+   {
+    "ref": "Números 31:7–12"
+   }
+  ],
+  "context": "Os midianitas tinham seduzido Israel à idolatria em Peor. Antes de morrer, Moisés recebe a ordem de executar a sentença de Deus contra eles.",
+  "keyword": "Vingança do Senhor",
+  "keywordGloss": "Juízo que Deus executa contra quem fez Israel pecar.",
+  "focusQuestion": "Você deixa o juízo nas mãos de Deus?",
+  "reflectionPrompts": [
+   "A última ordem a Moisés",
+   "Mil de cada tribo",
+   "Balaão também cai"
+  ],
+  "facts": [
+   {
+    "text": "Moisés seria recolhido ao seu povo depois da guerra.",
+    "evidenceRef": "Números 31:2",
+    "evidenceSpan": "você será recolhido ao seu povo"
+   },
+   {
+    "text": "Foram mil homens de cada tribo.",
+    "evidenceRef": "Números 31:4",
+    "evidenceSpan": "mil homens de cada tribo"
+   },
+   {
+    "text": "Eram doze mil armados para a guerra.",
+    "evidenceRef": "Números 31:5",
+    "evidenceSpan": "doze mil ao todo"
+   },
+   {
+    "text": "Finéias levava as trombetas.",
+    "evidenceRef": "Números 31:6",
+    "evidenceSpan": "as trombetas para o toque de rebate"
+   },
+   {
+    "text": "Balaão foi morto à espada.",
+    "evidenceRef": "Números 31:8",
+    "evidenceSpan": "mataram à espada Balaão"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "rebate",
+    "gloss": "Toque de alarme para a batalha."
+   },
+   {
+    "term": "despojo",
+    "gloss": "Bens tomados do inimigo."
+   },
+   {
+    "term": "recolhido ao seu povo",
+    "gloss": "Expressão para a morte."
+   }
+  ],
+  "structure": [
+   {
+    "label": "A ordem de Deus",
+    "evidenceRef": "Números 31:1–2"
+   },
+   {
+    "label": "Mil de cada tribo",
+    "evidenceRef": "Números 31:3–6"
+   },
+   {
+    "label": "A vitória",
+    "evidenceRef": "Números 31:7–8"
+   },
+   {
+    "label": "O despojo trazido",
+    "evidenceRef": "Números 31:9–12"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "sequência",
+    "text": "Depois da vingança, Moisés seria recolhido ao seu povo.",
+    "marker": "depois",
+    "evidenceRef": "Números 31:2"
+   },
+   {
+    "kind": "propósito",
+    "text": "Os homens saem para realizar a vingança do Senhor.",
+    "marker": "para realizarem",
+    "evidenceRef": "Números 31:3"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "Deuteronômio 32:35",
+    "bridge": "A vingança pertence ao Senhor"
+   },
+   {
+    "ref": "2 Pedro 2:15",
+    "bridge": "O caminho de Balaão"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "A guerra era vingança pessoal de Moisés.",
+    "why": "É \"a vingança do Senhor\" (31:3)."
+   },
+   {
+    "text": "Todo Israel foi à guerra.",
+    "why": "Foram mil de cada tribo (31:4)."
+   },
+   {
+    "text": "Balaão saiu ileso.",
+    "why": "Foi morto à espada (31:8)."
+   }
+  ],
+  "centralInsight": "A guerra cumpre a sentença de Deus contra quem seduziu Israel.",
+  "anchorQuestion": "Quantos homens Israel enviou contra Midiã?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Números 31:5, a soma de mil por tribo deu doze mil homens armados.",
+   "verseRef": "Números 31:5",
+   "correctOptionId": "true",
+   "evidenceSpan": "doze mil ao todo",
+   "feedbackCorrect": "Doze tribos, mil de cada.",
+   "feedbackWrong": {
+    "false": "O verso dá o total."
+   },
+   "hint": "Veja o total do verso.",
+   "learningObjective": "Julgar uma afirmação pelo texto (31:5).",
+   "evidence": [
+    "Números 31:5"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Números 31:6, toque o que Finéias levava para o rebate.",
+   "verseRef": "Números 31:6",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Em Números 31:1, o texto inclui E o Senhor disse a Moisés.",
-      "verseRef": "Números 31:1",
-      "correctOptionId": "true",
-      "evidenceSpan": "E o Senhor disse a Moisés",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Números 31:1 afirma.",
-      "evidence": [
-        "Números 31:1"
-      ]
+     "id": "a",
+     "text": "guerra"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Números 31:1, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Números 31:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Senhor"
-        },
-        {
-          "id": "b",
-          "text": "disse"
-        },
-        {
-          "id": "c",
-          "text": "Moisés"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Senhor",
-      "feedbackCorrect": "O versículo destaca Senhor.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Números 31:1"
-      ]
+     "id": "b",
+     "text": "tribo"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Números 31:3, o que o texto apresenta com clareza.",
-      "verseRef": "Números 31:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "Então"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total sem nenhuma fala"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer personagem"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de agir no relato"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Números 31:3"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Números 31:2 na ordem do texto.",
-      "verseRef": "Números 31:2",
-      "options": [
-        {
-          "id": "a",
-          "text": "Vinga os filhos"
-        },
-        {
-          "id": "b",
-          "text": "Israel contra os midianitas"
-        },
-        {
-          "id": "c",
-          "text": "depois"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Vinga os filhos",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Números 31:2"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Números 31:4, complete a palavra que o texto usa com peso.",
-      "verseRef": "Números 31:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "Envie"
-        },
-        {
-          "id": "b",
-          "text": "Senhor"
-        },
-        {
-          "id": "c",
-          "text": "disse"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Envie",
-      "feedbackCorrect": "A palavra do versículo é Envie.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Números 31:4"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Números 31:1 comunica que se liga a este contexto.",
-      "verseRef": "Números 31:1",
-      "passageA": {
-        "ref": "Números 31:1"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Cena de Guerra contra Midiã: o Senhor instrui Israel sobre culto, pureza e vida santa."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Relato ligado ao contexto"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "O versículo conversa com o contexto da cena.",
-      "feedbackWrong": {
-        "b": "O texto chama a enfrentar, não a fugir.",
-        "c": "O texto fala no meio da história, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Números 31:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Números 31:3, o texto trata as ideias como desconexas, sem ligação.",
-      "verseRef": "Números 31:3",
-      "correctOptionId": "false",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Números 31:3 afirma.",
-      "evidence": [
-        "Números 31:3"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Números 31:3, toque a palavra que marca a relação no texto.",
-      "verseRef": "Números 31:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "Então"
-        },
-        {
-          "id": "b",
-          "text": "Moisés"
-        },
-        {
-          "id": "c",
-          "text": "falou"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo destaca Então.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Números 31:3"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Segundo Números 31:4, o que o texto apresenta com clareza.",
-      "verseRef": "Números 31:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto afirma que envie mil homens de cada tribo entre todas as tribos de Israel"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Envie mil homens de cada tribo entre todas",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Números 31:4"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Como avança o movimento desta cena.",
-      "verseRef": "Números 31:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "E o senhor disse a moisés"
-        },
-        {
-          "id": "b",
-          "text": "Vinga os filhos de israel contra"
-        },
-        {
-          "id": "c",
-          "text": "Então moisés falou ao povo dizendo"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "E",
-      "feedbackCorrect": "Os movimentos seguem a ordem do texto.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do texto.",
-      "evidence": [
-        "Números 31:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Números 31:5, complete a palavra que o texto usa com peso.",
-      "verseRef": "Números 31:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "Assim"
-        },
-        {
-          "id": "b",
-          "text": "Senhor"
-        },
-        {
-          "id": "c",
-          "text": "disse"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Assim",
-      "feedbackCorrect": "A palavra do versículo é Assim.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Números 31:5"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Números 31:1 a Apocalipse 2:14.",
-      "verseRef": "Números 31:1",
-      "passageA": {
-        "ref": "Números 31:1"
-      },
-      "passageB": {
-        "ref": "Apocalipse 2:14"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Doutrina de Balaão"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Números 31:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "O texto permite concluir que Deus está ausente e indiferente.",
-      "verseRef": "Números 31:12",
-      "correctOptionId": "false",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Números 31:12 afirma.",
-      "evidence": [
-        "Números 31:12"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Números 31:6, toque o trecho que sustenta a leitura do texto.",
-      "verseRef": "Números 31:6",
-      "options": [
-        {
-          "id": "a",
-          "text": "Moisés"
-        },
-        {
-          "id": "b",
-          "text": "enviou"
-        },
-        {
-          "id": "c",
-          "text": "guerra"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Moisés",
-      "feedbackCorrect": "O versículo destaca Moisés.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Números 31:6"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Segundo Números 31:5, o que o texto apresenta com clareza.",
-      "verseRef": "Números 31:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto afirma que assim, foram designados dos milhares de Israel, mil de cada tribo:"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Assim",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Números 31:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência mostra a lógica do texto.",
-      "verseRef": "Números 31:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "A cena apresenta a situação"
-        },
-        {
-          "id": "b",
-          "text": "Alguém age ou decide no relato"
-        },
-        {
-          "id": "c",
-          "text": "O trecho chega ao desfecho"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "E",
-      "feedbackCorrect": "A lógica vai da situação ao desfecho.",
-      "feedbackWrong": {
-        "default": "Comece pela situação do relato."
-      },
-      "hint": "Da situação ao desfecho.",
-      "learningObjective": "Ver o encadeamento do texto.",
-      "evidence": [
-        "Números 31:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Números 31:5, qual palavra completa o sentido do trecho.",
-      "verseRef": "Números 31:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "designados"
-        },
-        {
-          "id": "b",
-          "text": "Senhor"
-        },
-        {
-          "id": "c",
-          "text": "disse"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "designados",
-      "feedbackCorrect": "A palavra do versículo é designados.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Números 31:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Números 31:1 a Josué 20:2–3.",
-      "verseRef": "Números 31:1",
-      "passageA": {
-        "ref": "Números 31:1"
-      },
-      "passageB": {
-        "ref": "Josué 20:2–3"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Cidades de refúgio"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Números 31:1"
-      ]
+     "id": "c",
+     "text": "trombetas"
     }
-  ]
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "as trombetas para o toque de rebate",
+   "feedbackCorrect": "As trombetas davam o sinal.",
+   "feedbackWrong": {
+    "a": "Guerra é o destino.",
+    "b": "Tribo é a origem dos soldados."
+   },
+   "hint": "Veja os utensílios sagrados.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (31:6).",
+   "evidence": [
+    "Números 31:6"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Números 31:8, quem foi morto à espada com os reis de Midiã?",
+   "verseRef": "Números 31:8",
+   "options": [
+    {
+     "id": "a",
+     "text": "Balaque, filho de Zipor"
+    },
+    {
+     "id": "b",
+     "text": "Balaão, filho de Beor"
+    },
+    {
+     "id": "c",
+     "text": "Corá, filho de Isar"
+    },
+    {
+     "id": "d",
+     "text": "Hobabe, filho de Reuel"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "mataram à espada Balaão, filho de Beor",
+   "feedbackCorrect": "O profeta que aconselhou Midiã caiu.",
+   "feedbackWrong": {
+    "a": "Balaque não é citado.",
+    "c": "Corá morreu antes.",
+    "d": "Hobabe não aparece."
+   },
+   "hint": "Veja o nome junto dos cinco reis.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (31:8).",
+   "evidence": [
+    "Números 31:8"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Números 31:7 na ordem do texto.",
+   "verseRef": "Números 31:7",
+   "options": [
+    {
+     "id": "a",
+     "text": "e exterminaram todos os homens."
+    },
+    {
+     "id": "b",
+     "text": "E combateram os midianitas"
+    },
+    {
+     "id": "c",
+     "text": "conforme o Senhor ordenara a Moisés"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "c",
+    "a"
+   ],
+   "evidenceSpan": "conforme o Senhor ordenara a Moisés",
+   "feedbackCorrect": "Combate, ordem, resultado.",
+   "feedbackWrong": {
+    "default": "O resultado fecha o verso."
+   },
+   "hint": "Pense no que obedece à ordem.",
+   "learningObjective": "Reconhecer a sequência do texto (31:7).",
+   "evidence": [
+    "Números 31:7"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Números 31:2: \"Vinga os filhos de Israel contra os midianitas; depois, você será ___ ao seu povo.\"",
+   "verseRef": "Números 31:2",
+   "options": [
+    {
+     "id": "a",
+     "text": "vendido"
+    },
+    {
+     "id": "b",
+     "text": "mostrado"
+    },
+    {
+     "id": "c",
+     "text": "recolhido"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "você será recolhido ao seu povo",
+   "feedbackCorrect": "É a morte de Moisés anunciada.",
+   "feedbackWrong": {
+    "a": "Vendido não cabe.",
+    "b": "Mostrado não cabe."
+   },
+   "hint": "Pense no fim da vida de Moisés anunciado aqui.",
+   "learningObjective": "Lembrar a palavra exata do versículo (31:2).",
+   "evidence": [
+    "Números 31:2"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Números 31:2 mostra?",
+   "verseRef": "Números 31:2",
+   "passageA": {
+    "ref": "Números 31:2"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "Os midianitas tinham levado Israel à idolatria e à imoralidade em Peor."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Deus manda punir quem seduziu o povo"
+    },
+    {
+     "id": "b",
+     "text": "Deus manda fazer aliança com Midiã"
+    },
+    {
+     "id": "c",
+     "text": "Deus manda Israel fugir de Midiã"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "Vinga os filhos de Israel contra os midianitas",
+   "feedbackCorrect": "A ordem responde ao pecado de Peor.",
+   "feedbackWrong": {
+    "b": "Não há aliança.",
+    "c": "Israel ataca."
+   },
+   "hint": "Lembre o que Midiã fez em Peor.",
+   "learningObjective": "Ligar o versículo ao seu contexto (31:2).",
+   "evidence": [
+    "Números 31:2"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Números 31:3, Moisés chama a guerra de vingança pessoal contra os midianitas.",
+   "verseRef": "Números 31:3",
+   "correctOptionId": "false",
+   "evidenceSpan": "a vingança do Senhor contra eles",
+   "feedbackCorrect": "É vingança do Senhor.",
+   "feedbackWrong": {
+    "true": "O verso diz de quem é a vingança."
+   },
+   "hint": "Veja de quem é a vingança.",
+   "learningObjective": "Julgar uma afirmação pelo texto (31:3).",
+   "evidence": [
+    "Números 31:3"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Números 31:2, toque a palavra que liga a guerra à morte de Moisés.",
+   "verseRef": "Números 31:2",
+   "options": [
+    {
+     "id": "a",
+     "text": "depois"
+    },
+    {
+     "id": "b",
+     "text": "Vinga"
+    },
+    {
+     "id": "c",
+     "text": "povo"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "depois, você será recolhido",
+   "feedbackCorrect": "\"Depois\" marca a sequência.",
+   "feedbackWrong": {
+    "b": "\"Vinga\" é a ordem.",
+    "c": "\"Povo\" é para onde ele vai."
+   },
+   "hint": "Procure a palavra de tempo.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (31:2).",
+   "evidence": [
+    "Números 31:2"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Em Números 31:6, como Finéias se liga ao exército?",
+   "verseRef": "Números 31:6",
+   "options": [
+    {
+     "id": "a",
+     "text": "Comanda sozinho o exército inteiro"
+    },
+    {
+     "id": "b",
+     "text": "Vai com eles levando as trombetas sagradas"
+    },
+    {
+     "id": "c",
+     "text": "Fica no arraial orando por eles"
+    },
+    {
+     "id": "d",
+     "text": "Leva a arca à frente das tropas"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "junto com eles Finéias",
+   "feedbackCorrect": "O sacerdote acompanha a guerra santa.",
+   "feedbackWrong": {
+    "a": "Ele não comanda.",
+    "c": "Ele vai junto.",
+    "d": "O verso fala de trombetas."
+   },
+   "hint": "Veja o que Finéias leva.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (31:6).",
+   "evidence": [
+    "Números 31:6"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Números 31:4–5?",
+   "verseRef": "Números 31:4–5",
+   "options": [
+    {
+     "id": "a",
+     "text": "Os homens são escolhidos entre os milhares"
+    },
+    {
+     "id": "b",
+     "text": "Doze mil saem armados"
+    },
+    {
+     "id": "c",
+     "text": "Moisés manda mil de cada tribo"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "a",
+    "b"
+   ],
+   "evidenceSpan": "doze mil ao todo",
+   "feedbackCorrect": "Ordem, escolha, total.",
+   "feedbackWrong": {
+    "default": "O total vem por último."
+   },
+   "hint": "Pense em como se chega a doze mil.",
+   "learningObjective": "Reconhecer a sequência do texto (31:4–5).",
+   "evidence": [
+    "Números 31:4–5"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Números 31:6: \"que levava os utensílios sagrados, isto é, as trombetas para o toque de ___.\"",
+   "verseRef": "Números 31:6",
+   "options": [
+    {
+     "id": "a",
+     "text": "festa"
+    },
+    {
+     "id": "b",
+     "text": "sábado"
+    },
+    {
+     "id": "c",
+     "text": "rebate"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "o toque de rebate",
+   "feedbackCorrect": "As trombetas chamam à batalha.",
+   "feedbackWrong": {
+    "a": "Festa não é guerra.",
+    "b": "Sábado não é guerra."
+   },
+   "hint": "Ligue ao \"enviou à guerra\" do mesmo verso.",
+   "learningObjective": "Lembrar a palavra exata do versículo (31:6).",
+   "evidence": [
+    "Números 31:6"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Números 31:3 a Deuteronômio 32:35?",
+   "verseRef": "Números 31:3",
+   "passageA": {
+    "ref": "Números 31:3",
+    "text": "a vingança do Senhor"
+   },
+   "passageB": {
+    "ref": "Deuteronômio 32:35"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Cada um vinga a si mesmo"
+    },
+    {
+     "id": "b",
+     "text": "A vingança pertence ao Senhor"
+    },
+    {
+     "id": "c",
+     "text": "Deus não julga ninguém"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "a vingança do Senhor",
+   "feedbackCorrect": "Moisés executa o juízo que é de Deus.",
+   "feedbackWrong": {
+    "a": "A vingança não é pessoal.",
+    "c": "Deus julga."
+   },
+   "hint": "Veja de quem é a vingança.",
+   "learningObjective": "Ligar o versículo ao seu contexto (31:3).",
+   "evidence": [
+    "Números 31:3",
+    "Deuteronômio 32:35"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Números 31:7, Israel luta contra Midiã por conta própria, sem ordem do Senhor.",
+   "verseRef": "Números 31:7",
+   "correctOptionId": "false",
+   "evidenceSpan": "conforme o Senhor ordenara a Moisés",
+   "feedbackCorrect": "Houve ordem.",
+   "feedbackWrong": {
+    "true": "O verso cita a ordem."
+   },
+   "hint": "Veja quem ordenou a guerra.",
+   "learningObjective": "Julgar uma afirmação pelo texto (31:7).",
+   "evidence": [
+    "Números 31:7"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Números 31:8, toque quem caiu com os reis, o conselheiro do mal.",
+   "verseRef": "Números 31:8",
+   "options": [
+    {
+     "id": "a",
+     "text": "Balaão"
+    },
+    {
+     "id": "b",
+     "text": "Evi"
+    },
+    {
+     "id": "c",
+     "text": "Reba"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "mataram à espada Balaão",
+   "feedbackCorrect": "Balaão aconselhou Midiã.",
+   "feedbackWrong": {
+    "b": "Evi é rei.",
+    "c": "Reba é rei."
+   },
+   "hint": "Pense em quem não era rei.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (31:8).",
+   "evidence": [
+    "Números 31:8"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura Números 31:3 sustenta?",
+   "verseRef": "Números 31:3",
+   "options": [
+    {
+     "id": "a",
+     "text": "A guerra satisfaz o ódio pessoal de Moisés"
+    },
+    {
+     "id": "b",
+     "text": "A guerra cumpre o juízo de Deus sobre Midiã"
+    },
+    {
+     "id": "c",
+     "text": "Israel ataca Midiã só para ficar rico"
+    },
+    {
+     "id": "d",
+     "text": "A guerra é contra todos os povos vizinhos"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "para realizarem a vingança do Senhor",
+   "feedbackCorrect": "A guerra é sentença divina.",
+   "feedbackWrong": {
+    "a": "Não é ódio pessoal.",
+    "c": "O alvo não é riqueza.",
+    "d": "O alvo é Midiã."
+   },
+   "hint": "Veja o propósito dito no verso.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (31:3).",
+   "evidence": [
+    "Números 31:3"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de Números 31:2–3?",
+   "verseRef": "Números 31:2–3",
+   "options": [
+    {
+     "id": "a",
+     "text": "Deus manda vingar Israel contra Midiã"
+    },
+    {
+     "id": "b",
+     "text": "Eles saem para executar o juízo do Senhor"
+    },
+    {
+     "id": "c",
+     "text": "Moisés convoca homens para a guerra"
+    }
+   ],
+   "correctOrder": [
+    "a",
+    "c",
+    "b"
+   ],
+   "evidenceSpan": "Então Moisés falou ao povo",
+   "feedbackCorrect": "Ordem divina, convocação, execução.",
+   "feedbackWrong": {
+    "default": "A execução depende da ordem."
+   },
+   "hint": "Pense em quem fala primeiro.",
+   "learningObjective": "Reconhecer a sequência do texto (31:2–3).",
+   "evidence": [
+    "Números 31:2–3"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Números 31:3: \"para realizarem a ___ do Senhor contra eles.\"",
+   "verseRef": "Números 31:3",
+   "options": [
+    {
+     "id": "a",
+     "text": "paz"
+    },
+    {
+     "id": "b",
+     "text": "vingança"
+    },
+    {
+     "id": "c",
+     "text": "festa"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "a vingança do Senhor",
+   "feedbackCorrect": "É o juízo de Deus.",
+   "feedbackWrong": {
+    "a": "Paz não cabe numa guerra.",
+    "c": "Festa não cabe."
+   },
+   "hint": "Ligue à ordem dada no verso 2.",
+   "learningObjective": "Lembrar a palavra exata do versículo (31:3).",
+   "evidence": [
+    "Números 31:3"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Números 31:8 a 2 Pedro 2:15?",
+   "verseRef": "Números 31:8",
+   "passageA": {
+    "ref": "Números 31:8",
+    "text": "mataram à espada Balaão"
+   },
+   "passageB": {
+    "ref": "2 Pedro 2:15"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "A fidelidade de Balaão"
+    },
+    {
+     "id": "b",
+     "text": "Balaão, profeta exemplar"
+    },
+    {
+     "id": "c",
+     "text": "O caminho de Balaão"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "Balaão, filho de Beor",
+   "feedbackCorrect": "Pedro aponta Balaão como alerta.",
+   "feedbackWrong": {
+    "a": "Balaão não foi fiel.",
+    "b": "Ele é exemplo negativo."
+   },
+   "hint": "Veja como Pedro fala de Balaão.",
+   "learningObjective": "Ligar o versículo ao seu contexto (31:8).",
+   "evidence": [
+    "Números 31:8",
+    "2 Pedro 2:15"
+   ]
+  }
+ ]
 }

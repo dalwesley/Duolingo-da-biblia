@@ -695,35 +695,35 @@
       "difficulty": "profundezas",
       "type": "find_in_text",
       "skill": "interpret",
-      "question": "Em 2 Samuel 19:6, toque o trecho que sustenta a leitura do episódio.",
-      "prompt": "Em 2 Samuel 19:6, toque o trecho que sustenta a leitura do episódio.",
-      "cue": "Em 2 Samuel 19:6, toque o trecho que sustenta a leitura do episódio.",
+      "question": "Em 2 Samuel 19:6, toque quem Davi ama, segundo Joabe.",
+      "prompt": "Em 2 Samuel 19:6, toque quem Davi ama, segundo Joabe.",
+      "cue": "Em 2 Samuel 19:6, toque quem Davi ama, segundo Joabe.",
       "verseRef": "2 Samuel 19:6",
       "passageText": "Amando os que te odeiam e odiando os que te amam; hoje tu dás a entender que tanto príncipes quanto servos não valem nada para ti; porque percebo que, se Absalão estivesse vivo e todos nós mortos, isso te agradaria.",
       "options": [
         {
           "id": "a",
-          "text": "odeiam"
+          "text": "te amam"
         },
         {
           "id": "b",
-          "text": "odiando"
+          "text": "príncipes"
         },
         {
           "id": "c",
-          "text": "Amando"
+          "text": "te odeiam"
         }
       ],
       "correctOptionId": "c",
       "correctAnswer": "c",
-      "evidenceSpan": "Amando",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
+      "evidenceSpan": "te odeiam",
+      "feedbackCorrect": "Joabe acusa Davi de amar os que o odeiam, chorando Absalão e esquecendo os fiéis.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "b": "Essa opção não é o trecho pedido."
+        "a": "Os que o amam são os que Davi odeia, diz Joabe.",
+        "b": "Príncipes e servos são os que Davi faz parecer sem valor."
       },
-      "hint": "Procure no versículo o trecho pedido.",
-      "learningObjective": "Localizar no texto.",
+      "hint": "Joabe vira o amor de Davi do avesso.",
+      "learningObjective": "Entender a repreensão de Joabe após a morte de Absalão.",
       "evidence": [
         "2 Samuel 19:6"
       ]

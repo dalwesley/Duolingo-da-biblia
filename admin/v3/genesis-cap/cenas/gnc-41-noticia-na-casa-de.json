@@ -13,144 +13,135 @@
         "text": "A cada um deu vestes festivas, mas a Benjamim deu trezentas moedas de prata e cinco vestes festivas E a seu pai enviou também dez jumentos carregados com as melhores coisas do Egito, e dez jumentos carregados de cereais, pão e provisão para seu pai, para a jornada E despediu seus irmãos. Ao partirem, disse-lhes: Não contendais pelo caminho. E subiram do Egito e foram à terra de Canaã, onde estava Jacó, seu pai."
       }
     ],
-    "context": "Faraó se alegra; José manda carros e provisão para trazer o pai.",
-    "keyword": "notícia",
-    "keywordGloss": "Termo literal do trecho desta cena.",
-    "focusQuestion": "O que este trecho pede de você diante de Deus?",
+    "context": "José se revelou aos irmãos, chorou com eles e disse que Deus o tinha enviado adiante para preservar vidas. A notícia logo chegou ao palácio.",
+    "keyword": "Fartura",
+    "keywordGloss": "A abundância do Egito que Faraó oferece à família de José.",
+    "focusQuestion": "Como você recebe um convite de reconciliação e de cuidado?",
     "reflectionPrompts": [
-      "Notícia na casa de Faraó",
-      "Confiança",
-      "Obediência"
+      "A notícia agradável",
+      "Carros para a família",
+      "Não contendais"
     ],
     "facts": [
       {
-        "text": "Notícia ouvida casa faraó dizendo irmãos.",
+        "text": "A notícia foi agradável aos olhos de Faraó.",
         "evidenceRef": "Gênesis 45:16",
-        "evidenceSpan": "a notícia foi ouvida na casa de Faraó"
+        "evidenceSpan": "isso foi agradável aos olhos de Faraó"
       },
       {
-        "text": "Disse faraó josé diga irmãos façam.",
-        "evidenceRef": "Gênesis 45:17",
-        "evidenceSpan": "carreguem os seus animais e partam"
-      },
-      {
-        "text": "Voltem pai famílias venham mim eu.",
+        "text": "Faraó prometeu o melhor da terra do Egito.",
         "evidenceRef": "Gênesis 45:18",
-        "evidenceSpan": "Então voltem para seu pai e suas famílias"
+        "evidenceSpan": "eu lhes darei o melhor da terra do Egito"
       },
       {
-        "text": "Portanto está ordenado vocês façam seguinte.",
+        "text": "Faraó mandou levar carros para os filhos e as mulheres.",
         "evidenceRef": "Gênesis 45:19",
-        "evidenceSpan": "está ordenado a vocês que façam o seguinte"
+        "evidenceSpan": "levem do Egito carros para seus filhos e para suas mulheres"
       },
       {
-        "text": "Preocupem nada possuem melhor toda terra.",
-        "evidenceRef": "Gênesis 45:20",
-        "evidenceSpan": "Não se preocupem com nada do que possuem"
+        "text": "Benjamim recebeu trezentas moedas de prata.",
+        "evidenceRef": "Gênesis 45:22",
+        "evidenceSpan": "trezentas moedas de prata"
       },
       {
-        "text": "Filhos israel fizeram josé deu carruagens.",
-        "evidenceRef": "Gênesis 45:21",
-        "evidenceSpan": "E os filhos de Israel fizeram assim"
+        "text": "José disse aos irmãos que não brigassem pelo caminho.",
+        "evidenceRef": "Gênesis 45:24",
+        "evidenceSpan": "Não contendais pelo caminho"
       }
     ],
     "keyTerms": [
       {
-        "term": "notícia",
-        "gloss": "Termo literal do trecho desta cena."
+        "term": "oficiais",
+        "gloss": "Os servos de alto posto de Faraó."
       },
       {
-        "term": "ouvida",
-        "gloss": "Termo literal do trecho desta cena."
+        "term": "carruagens",
+        "gloss": "Carros puxados por animais."
       },
       {
-        "term": "casa",
-        "gloss": "Termo literal do trecho desta cena."
+        "term": "contendais",
+        "gloss": "Briguem, discutam."
       }
     ],
     "structure": [
       {
-        "label": "Notícia ouvida casa faraó dizendo",
-        "evidenceRef": "Gênesis 45:16"
+        "label": "A ordem de Faraó",
+        "evidenceRef": "Gênesis 45:16–20"
       },
       {
-        "label": "Disse faraó josé diga irmãos",
-        "evidenceRef": "Gênesis 45:17"
+        "label": "Os presentes de José",
+        "evidenceRef": "Gênesis 45:21–23"
       },
       {
-        "label": "Voltem pai famílias venham mim",
-        "evidenceRef": "Gênesis 45:18"
-      },
-      {
-        "label": "Portanto está ordenado vocês façam",
-        "evidenceRef": "Gênesis 45:19"
+        "label": "A despedida e a volta",
+        "evidenceRef": "Gênesis 45:24–25"
       }
     ],
     "relations": [
       {
-        "kind": "resultado",
-        "text": "O marcador \"Então\" liga o fluxo do relato neste versículo.",
-        "marker": "Então",
-        "evidenceRef": "Gênesis 45:18"
-      },
-      {
         "kind": "causa",
-        "text": "O marcador \"pois\" liga o fluxo do relato neste versículo.",
+        "text": "Não precisam se preocupar, pois o melhor do Egito será deles.",
         "marker": "pois",
         "evidenceRef": "Gênesis 45:20"
       },
       {
+        "kind": "contraste",
+        "text": "Todos ganham vestes, mas Benjamim recebe mais.",
+        "marker": "mas",
+        "evidenceRef": "Gênesis 45:22"
+      },
+      {
         "kind": "sequência",
-        "text": "O marcador \"também\" liga o fluxo do relato neste versículo.",
-        "marker": "também",
+        "text": "Faraó dá a ordem, e os filhos de Israel fazem assim.",
+        "marker": "E os filhos de Israel fizeram assim",
         "evidenceRef": "Gênesis 45:21"
       }
     ],
     "crossRefs": [
       {
-        "ref": "Gênesis 45:8",
-        "bridge": "Deus enviou José",
-        "text": "Assim, não foram vocês que me enviaram para cá, mas Deus, que me estabeleceu como pai de Faraó, senhor de toda a sua casa, e governador de toda a terra do Egito."
+        "ref": "Gênesis 45:5",
+        "bridge": "Deus me enviou adiante",
+        "text": "Agora, portanto, não fiquem tristes nem permitam que isso cause angústia nos seus corações por me haverem vendido para cá; pois foi para a preservação da vida que Deus me enviou à frente de vocês."
       },
       {
-        "ref": "Gênesis 50:20",
-        "bridge": "Deus tornou em bem",
-        "text": "Vocês, na verdade, intentaram o mal contra mim; contudo, Deus o transformou em bem, para realizar, como vocês veem agora, que se conservem muitos em vida."
+        "ref": "Lucas 15:22",
+        "bridge": "A melhor roupa ao filho",
+        "text": "Mas o pai disse aos seus servos: Trazei rapidamente a melhor roupa, vesti-o, ponde-lhe um anel em sua mão e sandálias nos seus pés."
       },
       {
-        "ref": "Gênesis 32:28",
-        "bridge": "Nome Israel",
-        "text": "Então, disse: Não te chamarás mais Jacó, mas sim Israel; pois como príncipe lutaste com Deus e com os homens, e prevaleceste."
+        "ref": "Salmos 133:1",
+        "bridge": "Irmãos em união",
+        "text": "Como é bom e agradável que os irmãos habitem unidos"
       }
     ],
     "misreadings": [
       {
-        "text": "Deus está ausente e o texto só registra acaso humano.",
-        "why": "O relato nomeia a ação ou a palavra de Deus no trecho."
+        "text": "Faraó só tolera a família de José.",
+        "why": "A notícia lhe foi agradável (45:16)."
       },
       {
-        "text": "O trecho autoriza qualquer conduta sem juízo moral.",
-        "why": "As ações humanas são narradas com consequências claras."
+        "text": "José manda os irmãos de mãos vazias.",
+        "why": "Ele dá carruagens, vestes e suprimentos (45:21–23)."
       },
       {
-        "text": "A promessa de Deus falhou e o texto admite derrota final.",
-        "why": "A reconciliação se torna convite: toda a família é chamada ao Egito."
+        "text": "Só os irmãos são chamados ao Egito.",
+        "why": "Faraó chama o pai, as mulheres e os filhos (45:19)."
       }
     ],
     "centralInsight": "A reconciliação se torna convite: toda a família é chamada ao Egito.",
-    "anchorQuestion": "O que Gênesis 45:16 destaca nesta cena?",
+    "anchorQuestion": "Quem Faraó manda trazer ao Egito?",
     "relatedVerses": [
       {
-        "reference": "Gênesis 45:8",
-        "reason": "Deus enviou José"
+        "reference": "Gênesis 45:5",
+        "reason": "Deus me enviou adiante"
       },
       {
-        "reference": "Gênesis 50:20",
-        "reason": "Deus tornou em bem"
+        "reference": "Lucas 15:22",
+        "reason": "A melhor roupa ao filho"
       },
       {
-        "reference": "Gênesis 32:28",
-        "reason": "Nome Israel"
+        "reference": "Salmos 133:1",
+        "reason": "Irmãos em união"
       }
     ]
   },
@@ -162,11 +153,11 @@
       "difficulty": "semente",
       "type": "true_false",
       "skill": "observe",
-      "question": "Segundo Gênesis 45:16, a notícia foi ouvida na casa de Faraó.",
-      "prompt": "Segundo Gênesis 45:16, a notícia foi ouvida na casa de Faraó.",
-      "cue": "Segundo Gênesis 45:16, a notícia foi ouvida na casa de Faraó.",
-      "verseRef": "Gênesis 45:16",
-      "passageText": "E a notícia foi ouvida na casa de Faraó, dizendo: \"Os irmãos de José chegaram\"; e isso foi agradável aos olhos de Faraó e de seus oficiais.",
+      "question": "Em Gênesis 45:22, Benjamim recebeu trezentas moedas de prata.",
+      "prompt": "Em Gênesis 45:22, Benjamim recebeu trezentas moedas de prata.",
+      "cue": "Em Gênesis 45:22, Benjamim recebeu trezentas moedas de prata.",
+      "verseRef": "Gênesis 45:22",
+      "passageText": "A cada um deu vestes festivas, mas a Benjamim deu trezentas moedas de prata e cinco vestes festivas",
       "options": [
         {
           "id": "true",
@@ -179,15 +170,15 @@
       ],
       "correctOptionId": "true",
       "correctAnswer": "true",
-      "evidenceSpan": "a notícia foi ouvida na casa de Faraó",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
+      "evidenceSpan": "trezentas moedas de prata",
+      "feedbackCorrect": "Benjamim recebe um presente maior.",
       "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
+        "false": "O texto diz trezentas."
       },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Gênesis 45:16 afirma.",
+      "hint": "Veja o presente de Benjamim.",
+      "learningObjective": "Julgar uma afirmação pelo texto (45:22).",
       "evidence": [
-        "Gênesis 45:16"
+        "Gênesis 45:22"
       ]
     },
     {
@@ -197,37 +188,37 @@
       "difficulty": "semente",
       "type": "find_in_text",
       "skill": "observe",
-      "question": "Em Gênesis 45:16, toque quem ou o quê o versículo destaca.",
-      "prompt": "Em Gênesis 45:16, toque quem ou o quê o versículo destaca.",
-      "cue": "Em Gênesis 45:16, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Gênesis 45:16",
-      "passageText": "E a notícia foi ouvida na casa de Faraó, dizendo: \"Os irmãos de José chegaram\"; e isso foi agradável aos olhos de Faraó e de seus oficiais.",
+      "question": "Em Gênesis 45:23, toque os animais que José enviou ao pai.",
+      "prompt": "Em Gênesis 45:23, toque os animais que José enviou ao pai.",
+      "cue": "Em Gênesis 45:23, toque os animais que José enviou ao pai.",
+      "verseRef": "Gênesis 45:23",
+      "passageText": "E a seu pai enviou também dez jumentos carregados com as melhores coisas do Egito, e dez jumentos carregados de cereais, pão e provisão para seu pai, para a jornada",
       "options": [
         {
           "id": "a",
-          "text": "notícia"
+          "text": "cereais"
         },
         {
           "id": "b",
-          "text": "ouvida"
+          "text": "jumentos"
         },
         {
           "id": "c",
-          "text": "casa"
+          "text": "jornada"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "notícia",
-      "feedbackCorrect": "O versículo destaca essa expressão no texto.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "dez jumentos carregados",
+      "feedbackCorrect": "Os jumentos levam o melhor do Egito.",
       "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
+        "a": "\"Cereais\" é a carga.",
+        "c": "\"Jornada\" é a viagem."
       },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
+      "hint": "Procure os animais.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (45:23).",
       "evidence": [
-        "Gênesis 45:16"
+        "Gênesis 45:23"
       ]
     },
     {
@@ -237,42 +228,42 @@
       "difficulty": "semente",
       "type": "choice",
       "skill": "observe",
-      "question": "Segundo Gênesis 45:18, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Gênesis 45:18, o que o texto apresenta com clareza.",
-      "cue": "Segundo Gênesis 45:18, o que o texto apresenta com clareza.",
-      "verseRef": "Gênesis 45:18",
-      "passageText": "\"Então voltem para seu pai e suas famílias, e venham até mim; eu lhes darei o melhor da terra do Egito, e vocês desfrutarão da fartura da terra.\"",
+      "question": "Segundo Gênesis 45:19, para que eram os carros do Egito?",
+      "prompt": "Segundo Gênesis 45:19, para que eram os carros do Egito?",
+      "cue": "Segundo Gênesis 45:19, para que eram os carros do Egito?",
+      "verseRef": "Gênesis 45:19",
+      "passageText": "Portanto, está ordenado a vocês que façam o seguinte: levem do Egito carros para seus filhos e para suas mulheres, tragam seu pai e venham.",
       "options": [
         {
           "id": "a",
-          "text": "Nada acontece neste versículo"
+          "text": "Para os soldados de Faraó irem juntos"
         },
         {
           "id": "b",
-          "text": "O texto só lista números sem ação"
+          "text": "Para os filhos e as mulheres virem"
         },
         {
           "id": "c",
-          "text": "O relato omite qualquer personagem"
+          "text": "Para vender o cereal em outras terras"
         },
         {
           "id": "d",
-          "text": "Há voltem pai famílias venham no relato"
+          "text": "Para levar ouro do Egito a Canaã"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
-      "evidenceSpan": "Então voltem para seu",
-      "feedbackCorrect": "Essa opção resume o que o versículo sustenta.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "levem do Egito carros para seus filhos e para suas mulheres",
+      "feedbackCorrect": "Faraó facilita a viagem da família.",
       "feedbackWrong": {
-        "a": "Releia o versículo, o relato diz outra coisa.",
-        "b": "Essa opção não encontra apoio no texto.",
-        "c": "O texto não sustenta essa leitura."
+        "a": "Não há soldados.",
+        "c": "Não é venda.",
+        "d": "Não fala de ouro."
       },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
+      "hint": "Veja para quem eram os carros.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (45:19).",
       "evidence": [
-        "Gênesis 45:18"
+        "Gênesis 45:19"
       ]
     },
     {
@@ -282,41 +273,41 @@
       "difficulty": "semente",
       "type": "order",
       "skill": "observe",
-      "question": "Monte Gênesis 45:16 na ordem do texto.",
-      "prompt": "Monte Gênesis 45:16 na ordem do texto.",
-      "cue": "Monte Gênesis 45:16 na ordem do texto.",
-      "verseRef": "Gênesis 45:16",
-      "passageText": "E a notícia foi ouvida na casa de Faraó, dizendo: \"Os irmãos de José chegaram\"; e isso foi agradável aos olhos de Faraó e de seus oficiais.",
+      "question": "Monte Gênesis 45:17 na ordem do texto.",
+      "prompt": "Monte Gênesis 45:17 na ordem do texto.",
+      "cue": "Monte Gênesis 45:17 na ordem do texto.",
+      "verseRef": "Gênesis 45:17",
+      "passageText": "E disse Faraó a José: Diga a seus irmãos: Façam o seguinte: carreguem os seus animais e partam; regressem à terra de Canaã.",
       "options": [
         {
           "id": "a",
-          "text": "E a notícia"
+          "text": "Façam o seguinte: carreguem os seus animais e partam"
         },
         {
           "id": "b",
-          "text": "foi ouvida na"
+          "text": "E disse Faraó a José: Diga a seus irmãos"
         },
         {
           "id": "c",
-          "text": "casa de Faraó"
+          "text": "regressem à terra de Canaã."
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "b",
       "correctOrder": [
-        "a",
         "b",
+        "a",
         "c"
       ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "E a notícia",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
+      "correctAnswer": "b,a,c",
+      "evidenceSpan": "carreguem os seus animais",
+      "feedbackCorrect": "Ordem, carga, volta.",
       "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
+        "default": "A volta vem por último."
       },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
+      "hint": "Comece por quem fala.",
+      "learningObjective": "Reconhecer a sequência do texto (45:17).",
       "evidence": [
-        "Gênesis 45:16"
+        "Gênesis 45:17"
       ]
     },
     {
@@ -326,38 +317,38 @@
       "difficulty": "semente",
       "type": "complete",
       "skill": "observe",
-      "question": "Em Gênesis 45:16, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Gênesis 45:16, complete a palavra que o texto usa com peso.",
-      "cue": "Em Gênesis 45:16, complete a palavra que o texto usa com peso.",
-      "verseRef": "Gênesis 45:16",
-      "passageText": "E a notícia foi ouvida na casa de Faraó, dizendo: \"Os irmãos de José chegaram\"; e isso foi agradável aos olhos de Faraó e de seus oficiais.",
-      "template": "E a notícia foi ___ na casa de Faraó, dizendo: \"Os irmãos de José chegaram\"; e isso foi agradável aos olhos de Faraó e de seus oficiais.",
+      "question": "Em Gênesis 45:24, José pede que não contendam por onde?",
+      "prompt": "Em Gênesis 45:24, José pede que não contendam por onde?",
+      "cue": "Em Gênesis 45:24, José pede que não contendam por onde?",
+      "verseRef": "Gênesis 45:24",
+      "passageText": "E despediu seus irmãos. Ao partirem, disse-lhes: Não contendais pelo caminho.",
+      "template": "E despediu seus irmãos. Ao partirem, disse-lhes: Não contendais pelo ___.",
       "options": [
         {
           "id": "a",
-          "text": "casa"
+          "text": "caminho"
         },
         {
           "id": "b",
-          "text": "ouvida"
+          "text": "mercado"
         },
         {
           "id": "c",
-          "text": "notícia"
+          "text": "palácio"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "ouvida",
-      "feedbackCorrect": "Essa é a palavra que o versículo usa.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "Não contendais pelo caminho",
+      "feedbackCorrect": "José conhece a família.",
       "feedbackWrong": {
-        "a": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
+        "b": "Não é mercado.",
+        "c": "Não é palácio."
       },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
+      "hint": "Veja o conselho de José aos irmãos ao partirem.",
+      "learningObjective": "Lembrar a palavra exata do versículo (45:24).",
       "evidence": [
-        "Gênesis 45:16"
+        "Gênesis 45:24"
       ]
     },
     {
@@ -367,9 +358,9 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Gênesis 45:16 comunica que se liga a este contexto.",
-      "prompt": "O que Gênesis 45:16 comunica que se liga a este contexto.",
-      "cue": "O que Gênesis 45:16 comunica que se liga a este contexto.",
+      "question": "Diante disso, o que Gênesis 45:16 mostra?",
+      "prompt": "Diante disso, o que Gênesis 45:16 mostra?",
+      "cue": "Diante disso, o que Gênesis 45:16 mostra?",
       "verseRef": "Gênesis 45:16",
       "passageText": "E a notícia foi ouvida na casa de Faraó, dizendo: \"Os irmãos de José chegaram\"; e isso foi agradável aos olhos de Faraó e de seus oficiais.",
       "passageA": {
@@ -378,32 +369,32 @@
       },
       "passageB": {
         "ref": "Contexto",
-        "text": "Faraó se alegra; José manda carros e provisão para trazer o pai."
+        "text": "José tinha sido vendido como escravo e chegou ao Egito sem família."
       },
       "options": [
         {
           "id": "a",
-          "text": "Fuga de toda oração"
+          "text": "Faraó expulsa os irmãos de José"
         },
         {
           "id": "b",
-          "text": "Fato ligado ao relato"
+          "text": "Agora os irmãos são vendidos também"
         },
         {
           "id": "c",
-          "text": "Silêncio sem Deus"
+          "text": "Agora o Egito recebe com alegria os irmãos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "O versículo conversa com o contexto da cena.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "isso foi agradável aos olhos de Faraó",
+      "feedbackCorrect": "A história muda de dor para acolhida.",
       "feedbackWrong": {
-        "a": "O texto chama à confiança, não à fuga.",
-        "c": "O texto fala de Deus, não de silêncio vazio."
+        "a": "Faraó convida.",
+        "b": "Eles são bem recebidos."
       },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
+      "hint": "Compare a chegada de José e a dos irmãos.",
+      "learningObjective": "Ligar o versículo ao seu contexto (45:16).",
       "evidence": [
         "Gênesis 45:16"
       ]
@@ -415,11 +406,11 @@
       "difficulty": "caminhada",
       "type": "true_false",
       "skill": "understand",
-      "question": "Em Gênesis 45:18, o marcador Então une ideias no fluxo do texto.",
-      "prompt": "Em Gênesis 45:18, o marcador Então une ideias no fluxo do texto.",
-      "cue": "Em Gênesis 45:18, o marcador Então une ideias no fluxo do texto.",
-      "verseRef": "Gênesis 45:18",
-      "passageText": "\"Então voltem para seu pai e suas famílias, e venham até mim; eu lhes darei o melhor da terra do Egito, e vocês desfrutarão da fartura da terra.\"",
+      "question": "Em Gênesis 45:20, Faraó diz que não se preocupem com o que possuem.",
+      "prompt": "Em Gênesis 45:20, Faraó diz que não se preocupem com o que possuem.",
+      "cue": "Em Gênesis 45:20, Faraó diz que não se preocupem com o que possuem.",
+      "verseRef": "Gênesis 45:20",
+      "passageText": "Não se preocupem com nada do que possuem, pois o melhor de toda a terra do Egito será de vocês.",
       "options": [
         {
           "id": "true",
@@ -432,15 +423,15 @@
       ],
       "correctOptionId": "true",
       "correctAnswer": "true",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
+      "evidenceSpan": "Não se preocupem com nada do que possuem",
+      "feedbackCorrect": "O melhor do Egito será deles.",
       "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
+        "false": "O texto diz isso."
       },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Gênesis 45:18 afirma.",
+      "hint": "Veja o que Faraó diz dos bens.",
+      "learningObjective": "Julgar uma afirmação pelo texto (45:20).",
       "evidence": [
-        "Gênesis 45:18"
+        "Gênesis 45:20"
       ]
     },
     {
@@ -450,37 +441,37 @@
       "difficulty": "caminhada",
       "type": "find_in_text",
       "skill": "understand",
-      "question": "Em Gênesis 45:18, toque a palavra que marca a relação no texto.",
-      "prompt": "Em Gênesis 45:18, toque a palavra que marca a relação no texto.",
-      "cue": "Em Gênesis 45:18, toque a palavra que marca a relação no texto.",
-      "verseRef": "Gênesis 45:18",
-      "passageText": "\"Então voltem para seu pai e suas famílias, e venham até mim; eu lhes darei o melhor da terra do Egito, e vocês desfrutarão da fartura da terra.\"",
+      "question": "Em Gênesis 45:20, toque a palavra que dá o motivo de não se preocuparem.",
+      "prompt": "Em Gênesis 45:20, toque a palavra que dá o motivo de não se preocuparem.",
+      "cue": "Em Gênesis 45:20, toque a palavra que dá o motivo de não se preocuparem.",
+      "verseRef": "Gênesis 45:20",
+      "passageText": "Não se preocupem com nada do que possuem, pois o melhor de toda a terra do Egito será de vocês.",
       "options": [
         {
           "id": "a",
-          "text": "pai"
+          "text": "toda"
         },
         {
           "id": "b",
-          "text": "Então"
+          "text": "pois"
         },
         {
           "id": "c",
-          "text": "voltem"
+          "text": "nada"
         }
       ],
       "correctOptionId": "b",
       "correctAnswer": "b",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo destaca essa expressão no texto.",
+      "evidenceSpan": "pois o melhor de toda a terra do Egito será de vocês",
+      "feedbackCorrect": "\"Pois\" traz a promessa de Faraó.",
       "feedbackWrong": {
-        "a": "Essa opção aparece no texto, mas não é o alvo.",
-        "c": "Essa opção aparece no texto, mas não responde ao pedido."
+        "a": "\"Toda\" fala da terra.",
+        "c": "\"Nada\" é do que não se preocupar."
       },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
+      "hint": "Pense no porquê.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (45:20).",
       "evidence": [
-        "Gênesis 45:18"
+        "Gênesis 45:20"
       ]
     },
     {
@@ -490,42 +481,42 @@
       "difficulty": "caminhada",
       "type": "choice",
       "skill": "understand",
-      "question": "Segundo Gênesis 45:19, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Gênesis 45:19, o que o texto apresenta com clareza.",
-      "cue": "Segundo Gênesis 45:19, o que o texto apresenta com clareza.",
-      "verseRef": "Gênesis 45:19",
-      "passageText": "Portanto, está ordenado a vocês que façam o seguinte: levem do Egito carros para seus filhos e para suas mulheres, tragam seu pai e venham.",
+      "question": "Em Gênesis 45:18, o que Faraó promete à família?",
+      "prompt": "Em Gênesis 45:18, o que Faraó promete à família?",
+      "cue": "Em Gênesis 45:18, o que Faraó promete à família?",
+      "verseRef": "Gênesis 45:18",
+      "passageText": "\"Então voltem para seu pai e suas famílias, e venham até mim; eu lhes darei o melhor da terra do Egito, e vocês desfrutarão da fartura da terra.\"",
       "options": [
         {
           "id": "a",
-          "text": "O texto só repete o mesmo ato"
+          "text": "Uma casa simples na terra de Canaã"
         },
         {
           "id": "b",
-          "text": "Não há avanço entre as falas"
+          "text": "O perdão de todas as dívidas antigas"
         },
         {
           "id": "c",
-          "text": "As ideias ficam soltas sem relação"
+          "text": "Um cargo para cada irmão no palácio"
         },
         {
           "id": "d",
-          "text": "As partes do texto se ligam no fluxo do relato"
+          "text": "O melhor do Egito e a fartura da terra"
         }
       ],
       "correctOptionId": "d",
       "correctAnswer": "d",
-      "evidenceSpan": "Portanto",
-      "feedbackCorrect": "Essa opção resume o que o versículo sustenta.",
+      "evidenceSpan": "eu lhes darei o melhor da terra do Egito",
+      "feedbackCorrect": "O convite é de abundância.",
       "feedbackWrong": {
-        "a": "Releia o versículo, o relato diz outra coisa.",
-        "b": "Essa opção não encontra apoio no texto.",
-        "c": "O texto não sustenta essa leitura."
+        "a": "Ele os chama ao Egito.",
+        "b": "Não há dívidas.",
+        "c": "Não fala de cargos."
       },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
+      "hint": "Veja a promessa de Faraó.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (45:18).",
       "evidence": [
-        "Gênesis 45:19"
+        "Gênesis 45:18"
       ]
     },
     {
@@ -535,41 +526,41 @@
       "difficulty": "caminhada",
       "type": "order",
       "skill": "understand",
-      "question": "Como avança o movimento desta cena.",
-      "prompt": "Como avança o movimento desta cena.",
-      "cue": "Como avança o movimento desta cena.",
-      "verseRef": "Gênesis 45:16",
-      "passageText": "E a notícia foi ouvida na casa de Faraó, dizendo: \"Os irmãos de José chegaram\"; e isso foi agradável aos olhos de Faraó e de seus oficiais.",
+      "question": "Como avança Gênesis 45:21–22?",
+      "prompt": "Como avança Gênesis 45:21–22?",
+      "cue": "Como avança Gênesis 45:21–22?",
+      "verseRef": "Gênesis 45:21–22",
+      "passageText": "E os filhos de Israel fizeram assim. José lhes deu carruagens, conforme o mandado de Faraó; também lhes deu suprimento para a viagem A cada um deu vestes festivas, mas a Benjamim deu trezentas moedas de prata e cinco vestes festivas",
       "options": [
         {
           "id": "a",
-          "text": "Notícia ouvida casa faraó dizendo"
+          "text": "José dá carruagens e suprimento"
         },
         {
           "id": "b",
-          "text": "Disse faraó josé diga irmãos"
+          "text": "Benjamim recebe presentes maiores"
         },
         {
           "id": "c",
-          "text": "Voltem pai famílias venham mim"
+          "text": "Os irmãos obedecem a Faraó"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "c",
       "correctOrder": [
+        "c",
         "a",
-        "b",
-        "c"
+        "b"
       ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "Os movimentos seguem a ordem do texto.",
+      "correctAnswer": "c,a,b",
+      "evidenceSpan": "cinco vestes festivas",
+      "feedbackCorrect": "Obediência, provisão, presente.",
       "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
+        "default": "Benjamim vem por último."
       },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do texto.",
+      "hint": "Pense em quem recebe mais.",
+      "learningObjective": "Reconhecer a sequência do texto (45:21–22).",
       "evidence": [
-        "Gênesis 45:16"
+        "Gênesis 45:21–22"
       ]
     },
     {
@@ -579,38 +570,38 @@
       "difficulty": "caminhada",
       "type": "complete",
       "skill": "understand",
-      "question": "Em Gênesis 45:18, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Gênesis 45:18, complete a palavra que o texto usa com peso.",
-      "cue": "Em Gênesis 45:18, complete a palavra que o texto usa com peso.",
-      "verseRef": "Gênesis 45:18",
-      "passageText": "\"Então voltem para seu pai e suas famílias, e venham até mim; eu lhes darei o melhor da terra do Egito, e vocês desfrutarão da fartura da terra.\"",
-      "template": "\"Então ___ para seu pai e suas famílias, e venham até mim; eu lhes darei o melhor da terra do Egito, e vocês desfrutarão da fartura da terra.\"",
+      "question": "Em Gênesis 45:16, onde a notícia foi ouvida?",
+      "prompt": "Em Gênesis 45:16, onde a notícia foi ouvida?",
+      "cue": "Em Gênesis 45:16, onde a notícia foi ouvida?",
+      "verseRef": "Gênesis 45:16",
+      "passageText": "E a notícia foi ouvida na casa de Faraó, dizendo: \"Os irmãos de José chegaram\"; e isso foi agradável aos olhos de Faraó e de seus oficiais.",
+      "template": "E a notícia foi ouvida na ___ de Faraó, dizendo: \"Os irmãos de José chegaram\"; e isso foi agradável aos olhos de Faraó e de seus oficiais.",
       "options": [
         {
           "id": "a",
-          "text": "ouvida"
+          "text": "cidade"
         },
         {
           "id": "b",
-          "text": "notícia"
+          "text": "rua"
         },
         {
           "id": "c",
-          "text": "voltem"
+          "text": "casa"
         }
       ],
       "correctOptionId": "c",
       "correctAnswer": "c",
-      "evidenceSpan": "voltem",
-      "feedbackCorrect": "Essa é a palavra que o versículo usa.",
+      "evidenceSpan": "na casa de Faraó",
+      "feedbackCorrect": "A notícia chega ao palácio.",
       "feedbackWrong": {
-        "a": "Essa palavra não é a que o versículo usa aqui.",
-        "b": "Essa palavra não é a que o versículo usa aqui."
+        "a": "Não é cidade.",
+        "b": "Não é rua."
       },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
+      "hint": "Veja quem se alegrou com a notícia: Faraó e seus oficiais.",
+      "learningObjective": "Lembrar a palavra exata do versículo (45:16).",
       "evidence": [
-        "Gênesis 45:18"
+        "Gênesis 45:16"
       ]
     },
     {
@@ -620,46 +611,46 @@
       "difficulty": "caminhada",
       "type": "connect",
       "skill": "understand",
-      "question": "O que liga Gênesis 45:16 a Gênesis 45:8.",
-      "prompt": "O que liga Gênesis 45:16 a Gênesis 45:8.",
-      "cue": "O que liga Gênesis 45:16 a Gênesis 45:8.",
-      "verseRef": "Gênesis 45:16",
-      "passageText": "E a notícia foi ouvida na casa de Faraó, dizendo: \"Os irmãos de José chegaram\"; e isso foi agradável aos olhos de Faraó e de seus oficiais.",
+      "question": "O que liga Gênesis 45:22 a Lucas 15:22?",
+      "prompt": "O que liga Gênesis 45:22 a Lucas 15:22?",
+      "cue": "O que liga Gênesis 45:22 a Lucas 15:22?",
+      "verseRef": "Gênesis 45:22",
+      "passageText": "A cada um deu vestes festivas, mas a Benjamim deu trezentas moedas de prata e cinco vestes festivas",
       "passageA": {
-        "ref": "Gênesis 45:16",
-        "text": "E a notícia foi ouvida na casa de Faraó, dizendo: \"Os irmãos de José chegaram\"; e isso foi agradável aos olhos de Faraó e de seus oficiais."
+        "ref": "Gênesis 45:22",
+        "text": "A cada um deu vestes festivas"
       },
       "passageB": {
-        "ref": "Gênesis 45:8",
-        "text": "Assim, não foram vocês que me enviaram para cá, mas Deus, que me estabeleceu como pai de Faraó, senhor de toda a sua casa, e governador de toda a terra do Egito."
+        "ref": "Lucas 15:22",
+        "text": "Mas o pai disse aos seus servos: Trazei rapidamente a melhor roupa, vesti-o, ponde-lhe um anel em sua mão e sandálias nos seus pés."
       },
       "options": [
         {
           "id": "a",
-          "text": "Deus enviou José"
+          "text": "Roupa nova de acolhida"
         },
         {
           "id": "b",
-          "text": "Tema de guerra só"
+          "text": "Roupa velha de castigo"
         },
         {
           "id": "c",
-          "text": "Contradição sem ponte"
+          "text": "Sem roupa nenhuma"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "Os textos se encontram nesse tema.",
+      "evidenceSpan": "A cada um deu vestes festivas",
+      "feedbackCorrect": "O pai do filho pródigo também manda trazer a melhor roupa.",
       "feedbackWrong": {
-        "b": "A ponte não é só guerra.",
-        "c": "Há ponte temática entre os textos."
+        "b": "É acolhida.",
+        "c": "Ele dá roupa."
       },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a um cruzamento bíblico.",
+      "hint": "Veja o que o pai manda trazer.",
+      "learningObjective": "Ligar o versículo ao seu contexto (45:22).",
       "evidence": [
-        "Gênesis 45:16",
-        "Gênesis 45:8"
+        "Gênesis 45:22",
+        "Lucas 15:22"
       ]
     },
     {
@@ -669,11 +660,11 @@
       "difficulty": "profundezas",
       "type": "true_false",
       "skill": "interpret",
-      "question": "O texto permite concluir que Deus está ausente e indiferente nesta cena.",
-      "prompt": "O texto permite concluir que Deus está ausente e indiferente nesta cena.",
-      "cue": "O texto permite concluir que Deus está ausente e indiferente nesta cena.",
-      "verseRef": "Gênesis 45:25",
-      "passageText": "E subiram do Egito e foram à terra de Canaã, onde estava Jacó, seu pai.",
+      "question": "Em Gênesis 45:19, Faraó chama só os irmãos, sem o pai.",
+      "prompt": "Em Gênesis 45:19, Faraó chama só os irmãos, sem o pai.",
+      "cue": "Em Gênesis 45:19, Faraó chama só os irmãos, sem o pai.",
+      "verseRef": "Gênesis 45:19",
+      "passageText": "Portanto, está ordenado a vocês que façam o seguinte: levem do Egito carros para seus filhos e para suas mulheres, tragam seu pai e venham.",
       "options": [
         {
           "id": "true",
@@ -686,15 +677,15 @@
       ],
       "correctOptionId": "false",
       "correctAnswer": "false",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
+      "evidenceSpan": "tragam seu pai e venham",
+      "feedbackCorrect": "Faraó chama toda a família, com o pai.",
       "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
+        "true": "O texto manda trazer o pai."
       },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Gênesis 45:25 afirma.",
+      "hint": "Veja quem deve vir.",
+      "learningObjective": "Julgar uma afirmação pelo texto (45:19).",
       "evidence": [
-        "Gênesis 45:25"
+        "Gênesis 45:19"
       ]
     },
     {
@@ -704,37 +695,37 @@
       "difficulty": "profundezas",
       "type": "find_in_text",
       "skill": "interpret",
-      "question": "Em Gênesis 45:20, toque o trecho que sustenta a leitura do texto.",
-      "prompt": "Em Gênesis 45:20, toque o trecho que sustenta a leitura do texto.",
-      "cue": "Em Gênesis 45:20, toque o trecho que sustenta a leitura do texto.",
-      "verseRef": "Gênesis 45:20",
-      "passageText": "Não se preocupem com nada do que possuem, pois o melhor de toda a terra do Egito será de vocês.",
+      "question": "Em Gênesis 45:21, toque o que José deu para a viagem além das carruagens.",
+      "prompt": "Em Gênesis 45:21, toque o que José deu para a viagem além das carruagens.",
+      "cue": "Em Gênesis 45:21, toque o que José deu para a viagem além das carruagens.",
+      "verseRef": "Gênesis 45:21",
+      "passageText": "E os filhos de Israel fizeram assim. José lhes deu carruagens, conforme o mandado de Faraó; também lhes deu suprimento para a viagem",
       "options": [
         {
           "id": "a",
-          "text": "preocupem"
+          "text": "filhos"
         },
         {
           "id": "b",
-          "text": "possuem"
+          "text": "mandado"
         },
         {
           "id": "c",
-          "text": "nada"
+          "text": "suprimento"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "preocupem",
-      "feedbackCorrect": "O versículo destaca essa expressão no texto.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "também lhes deu suprimento para a viagem",
+      "feedbackCorrect": "José cuida de tudo.",
       "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não é o alvo.",
-        "c": "Essa opção aparece no texto, mas não responde ao pedido."
+        "a": "\"Filhos\" são de Israel.",
+        "b": "\"Mandado\" é a ordem."
       },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
+      "hint": "Procure a comida da viagem.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (45:21).",
       "evidence": [
-        "Gênesis 45:20"
+        "Gênesis 45:21"
       ]
     },
     {
@@ -744,42 +735,42 @@
       "difficulty": "profundezas",
       "type": "choice",
       "skill": "interpret",
-      "question": "Segundo Gênesis 45:20, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Gênesis 45:20, o que o texto apresenta com clareza.",
-      "cue": "Segundo Gênesis 45:20, o que o texto apresenta com clareza.",
-      "verseRef": "Gênesis 45:20",
-      "passageText": "Não se preocupem com nada do que possuem, pois o melhor de toda a terra do Egito será de vocês.",
+      "question": "Que leitura Gênesis 45:18–19 sustenta?",
+      "prompt": "Que leitura Gênesis 45:18–19 sustenta?",
+      "cue": "Que leitura Gênesis 45:18–19 sustenta?",
+      "verseRef": "Gênesis 45:18–19",
+      "passageText": "\"Então voltem para seu pai e suas famílias, e venham até mim; eu lhes darei o melhor da terra do Egito, e vocês desfrutarão da fartura da terra.\" Portanto, está ordenado a vocês que façam o seguinte: levem do Egito carros para seus filhos e para suas mulheres, tragam seu pai e venham.",
       "options": [
         {
           "id": "a",
-          "text": "Qualquer leitura vale igualmente"
+          "text": "José quer afastar a família do pai"
         },
         {
           "id": "b",
-          "text": "O texto anula toda promessa anterior"
+          "text": "A reconciliação vira convite a toda a família"
         },
         {
           "id": "c",
-          "text": "A leitura firme segue o que o texto afirma"
+          "text": "Faraó quer os irmãos como escravos seus"
         },
         {
           "id": "d",
-          "text": "Deus some e o acaso governa a cena"
+          "text": "Faraó só quer comprar o gado de Jacó"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "Não se preocupem com",
-      "feedbackCorrect": "Essa opção resume o que o versículo sustenta.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "tragam seu pai e venham",
+      "feedbackCorrect": "O perdão abre a porta para todos.",
       "feedbackWrong": {
-        "a": "Essa opção não encontra apoio no texto.",
-        "b": "Releia o versículo, o relato diz outra coisa.",
-        "d": "O texto não sustenta essa leitura."
+        "a": "Ele chama o pai.",
+        "c": "Ele dá o melhor.",
+        "d": "Não fala de compra."
       },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
+      "hint": "Repare em quem é chamado.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (45:18–19).",
       "evidence": [
-        "Gênesis 45:20"
+        "Gênesis 45:18–19"
       ]
     },
     {
@@ -789,41 +780,41 @@
       "difficulty": "profundezas",
       "type": "order",
       "skill": "interpret",
-      "question": "Qual sequência mostra a lógica do texto.",
-      "prompt": "Qual sequência mostra a lógica do texto.",
-      "cue": "Qual sequência mostra a lógica do texto.",
-      "verseRef": "Gênesis 45:16",
-      "passageText": "E a notícia foi ouvida na casa de Faraó, dizendo: \"Os irmãos de José chegaram\"; e isso foi agradável aos olhos de Faraó e de seus oficiais.",
+      "question": "Siga o encadeamento de Gênesis 45:24–25.",
+      "prompt": "Siga o encadeamento de Gênesis 45:24–25.",
+      "cue": "Siga o encadeamento de Gênesis 45:24–25.",
+      "verseRef": "Gênesis 45:24–25",
+      "passageText": "E despediu seus irmãos. Ao partirem, disse-lhes: Não contendais pelo caminho. E subiram do Egito e foram à terra de Canaã, onde estava Jacó, seu pai.",
       "options": [
         {
           "id": "a",
-          "text": "A cena apresenta a situação dos personagens"
+          "text": "Eles chegam a Jacó em Canaã"
         },
         {
           "id": "b",
-          "text": "Deus ou o personagem age no relato"
+          "text": "Pede que não briguem no caminho"
         },
         {
           "id": "c",
-          "text": "O relato chega ao desfecho do trecho"
+          "text": "José despede os irmãos"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "c",
       "correctOrder": [
-        "a",
+        "c",
         "b",
-        "c"
+        "a"
       ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "A lógica vai da situação ao desfecho.",
+      "correctAnswer": "c,b,a",
+      "evidenceSpan": "onde estava Jacó, seu pai",
+      "feedbackCorrect": "Despedida, conselho, chegada.",
       "feedbackWrong": {
-        "default": "Comece pela situação e avance ao fim."
+        "default": "A chegada vem por último."
       },
-      "hint": "Da situação ao desfecho.",
-      "learningObjective": "Ver o encadeamento do texto.",
+      "hint": "Pense no destino.",
+      "learningObjective": "Reconhecer a sequência do texto (45:24–25).",
       "evidence": [
-        "Gênesis 45:16"
+        "Gênesis 45:24–25"
       ]
     },
     {
@@ -833,38 +824,38 @@
       "difficulty": "profundezas",
       "type": "complete",
       "skill": "interpret",
-      "question": "Em Gênesis 45:20, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Gênesis 45:20, complete a palavra que o texto usa com peso.",
-      "cue": "Em Gênesis 45:20, complete a palavra que o texto usa com peso.",
-      "verseRef": "Gênesis 45:20",
-      "passageText": "Não se preocupem com nada do que possuem, pois o melhor de toda a terra do Egito será de vocês.",
-      "template": "Não se preocupem com ___ do que possuem, pois o melhor de toda a terra do Egito será de vocês.",
+      "question": "Em Gênesis 45:22, quantas vestes de festa Benjamim recebeu?",
+      "prompt": "Em Gênesis 45:22, quantas vestes de festa Benjamim recebeu?",
+      "cue": "Em Gênesis 45:22, quantas vestes de festa Benjamim recebeu?",
+      "verseRef": "Gênesis 45:22",
+      "passageText": "A cada um deu vestes festivas, mas a Benjamim deu trezentas moedas de prata e cinco vestes festivas",
+      "template": "A cada um deu vestes festivas, mas a Benjamim deu trezentas moedas de prata e ___ vestes festivas",
       "options": [
         {
           "id": "a",
-          "text": "notícia"
+          "text": "cinco"
         },
         {
           "id": "b",
-          "text": "nada"
+          "text": "dez"
         },
         {
           "id": "c",
-          "text": "ouvida"
+          "text": "duas"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "nada",
-      "feedbackCorrect": "Essa é a palavra que o versículo usa.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "cinco vestes festivas",
+      "feedbackCorrect": "Benjamim é honrado acima dos outros.",
       "feedbackWrong": {
-        "a": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
+        "b": "Dez são os jumentos.",
+        "c": "Não foram duas."
       },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
+      "hint": "Pense num número maior que o dos irmãos.",
+      "learningObjective": "Lembrar a palavra exata do versículo (45:22).",
       "evidence": [
-        "Gênesis 45:20"
+        "Gênesis 45:22"
       ]
     },
     {
@@ -874,46 +865,46 @@
       "difficulty": "profundezas",
       "type": "connect",
       "skill": "interpret",
-      "question": "O que liga Gênesis 45:16 a Gênesis 50:20.",
-      "prompt": "O que liga Gênesis 45:16 a Gênesis 50:20.",
-      "cue": "O que liga Gênesis 45:16 a Gênesis 50:20.",
-      "verseRef": "Gênesis 45:16",
-      "passageText": "E a notícia foi ouvida na casa de Faraó, dizendo: \"Os irmãos de José chegaram\"; e isso foi agradável aos olhos de Faraó e de seus oficiais.",
+      "question": "O que liga Gênesis 45:24 a Salmos 133:1?",
+      "prompt": "O que liga Gênesis 45:24 a Salmos 133:1?",
+      "cue": "O que liga Gênesis 45:24 a Salmos 133:1?",
+      "verseRef": "Gênesis 45:24",
+      "passageText": "E despediu seus irmãos. Ao partirem, disse-lhes: Não contendais pelo caminho.",
       "passageA": {
-        "ref": "Gênesis 45:16",
-        "text": "E a notícia foi ouvida na casa de Faraó, dizendo: \"Os irmãos de José chegaram\"; e isso foi agradável aos olhos de Faraó e de seus oficiais."
+        "ref": "Gênesis 45:24",
+        "text": "Não contendais pelo caminho"
       },
       "passageB": {
-        "ref": "Gênesis 50:20",
-        "text": "Vocês, na verdade, intentaram o mal contra mim; contudo, Deus o transformou em bem, para realizar, como vocês veem agora, que se conservem muitos em vida."
+        "ref": "Salmos 133:1",
+        "text": "Como é bom e agradável que os irmãos habitem unidos"
       },
       "options": [
         {
           "id": "a",
-          "text": "Contradição sem ponte"
+          "text": "Irmãos separados"
         },
         {
           "id": "b",
-          "text": "Deus tornou em bem"
+          "text": "Irmãos em guerra"
         },
         {
           "id": "c",
-          "text": "Tema de guerra só"
+          "text": "Irmãos em união"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "E",
-      "feedbackCorrect": "Os textos se encontram nesse tema.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "Não contendais pelo caminho",
+      "feedbackCorrect": "O salmo diz como é bom os irmãos viverem unidos.",
       "feedbackWrong": {
-        "a": "Há ponte temática entre os textos.",
-        "c": "A ponte não é só guerra."
+        "a": "Eles estão juntos.",
+        "b": "É união."
       },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a um cruzamento bíblico.",
+      "hint": "Veja o que o salmo celebra.",
+      "learningObjective": "Ligar o versículo ao seu contexto (45:24).",
       "evidence": [
-        "Gênesis 45:16",
-        "Gênesis 50:20"
+        "Gênesis 45:24",
+        "Salmos 133:1"
       ]
     }
   ]

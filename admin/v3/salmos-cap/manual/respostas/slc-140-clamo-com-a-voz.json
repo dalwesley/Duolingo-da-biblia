@@ -1,712 +1,703 @@
 {
-  "study": {
-    "passageRef": "Salmos 142:1–6",
-    "passages": [
-      {
-        "ref": "Salmos 142:1–6"
-      },
-      {
-        "ref": "Salmos 142:7"
-      }
-    ],
-    "context": "Com a minha voz clamo ao Senhor; não há quem cuide da minha alma. Tu és o meu refúgio.",
-    "keyword": "Senhor",
-    "keywordGloss": "Palavra central neste trecho do salmo.",
-    "focusQuestion": "Como este salmo orienta a sua oração hoje?",
-    "reflectionPrompts": [
-      "Clamo com a voz",
-      "Confiança",
-      "Oração"
-    ],
-    "facts": [
-      {
-        "text": "Com a minha voz clamei ao Senhor.",
-        "evidenceRef": "Salmos 142:1",
-        "evidenceSpan": "Com a minha voz clamei ao Senhor"
-      },
-      {
-        "text": "Derramei a minha queixa perante ele.",
-        "evidenceRef": "Salmos 142:2",
-        "evidenceSpan": "Derramei a minha queixa perante ele"
-      },
-      {
-        "text": "Quando meu espírito se esmorece dentro de mim.",
-        "evidenceRef": "Salmos 142:3",
-        "evidenceSpan": "Quando meu espírito se esmorece dentro de mim"
-      },
-      {
-        "text": "Olhei para a minha direita e vi que.",
-        "evidenceRef": "Salmos 142:4",
-        "evidenceSpan": "Olhei para a minha direita e vi que"
-      },
-      {
-        "text": "A ti, Senhor, clamei e declarei: Tu és o meu refúgio e a minha porção na terra dos vivos.",
-        "evidenceRef": "Salmos 142:5",
-        "evidenceSpan": "A ti"
-      },
-      {
-        "text": "Atende ao meu clamor.",
-        "evidenceRef": "Salmos 142:6",
-        "evidenceSpan": "Atende ao meu clamor"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "Senhor",
-        "gloss": "Palavra central neste trecho do salmo."
-      },
-      {
-        "term": "minha",
-        "gloss": "Termo que carrega o sentido deste salmo."
-      },
-      {
-        "term": "clamei",
-        "gloss": "Termo que carrega o sentido deste salmo."
-      }
-    ],
-    "structure": [
-      {
-        "label": "Com a minha voz clamei ao",
-        "evidenceRef": "Salmos 142:1"
-      },
-      {
-        "label": "Derramei a minha queixa perante ele",
-        "evidenceRef": "Salmos 142:2"
-      },
-      {
-        "label": "Quando meu espírito se esmorece dentro",
-        "evidenceRef": "Salmos 142:3"
-      },
-      {
-        "label": "Olhei para a minha direita e",
-        "evidenceRef": "Salmos 142:4"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"Quando\".",
-        "marker": "Quando",
-        "evidenceRef": "Salmos 142:3"
-      },
-      {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"se\".",
-        "marker": "se",
-        "evidenceRef": "Salmos 142:4"
-      },
-      {
-        "kind": "causa",
-        "text": "O texto liga as partes com \"pois\".",
-        "marker": "pois",
-        "evidenceRef": "Salmos 142:6"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "Tiago 1:2",
-        "bridge": "Alegria na prova"
-      },
-      {
-        "ref": "Salmos 27:1",
-        "bridge": "Luz e salvação"
-      },
-      {
-        "ref": "Salmos 90:1",
-        "bridge": "Morada em todas as gerações"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O salmo só fala de emoção humana, sem relação com Deus.",
-        "why": "O texto dirige-se a Deus e fala da sua ação."
-      },
-      {
-        "text": "Tudo no trecho é ameaça sem esperança.",
-        "why": "Solidão na caverna: Deus conhece a vereda e tira da prisão para louvor."
-      },
-      {
-        "text": "O texto permite qualquer leitura, sem apoiar-se nas palavras.",
-        "why": "As afirmações do salmo são concretas e verificáveis no versículo."
-      }
-    ],
-    "centralInsight": "Solidão na caverna: Deus conhece a vereda e tira da prisão para louvor.",
-    "anchorQuestion": "O que Salmos 142:1 destaca neste salmo?"
+ "study": {
+  "passageRef": "Salmos 142:1–6",
+  "passages": [
+   {
+    "ref": "Salmos 142:1–6"
+   },
+   {
+    "ref": "Salmos 142:7"
+   }
+  ],
+  "context": "Na caverna, sem ninguém que o reconheça, Davi derrama a queixa diante de Deus e declara: tu és o meu refúgio; pede libertação para poder louvar.",
+  "keyword": "porção",
+  "keywordGloss": "Parte da herança.",
+  "focusQuestion": "Quando ninguém se interessa por você, a quem você clama?",
+  "reflectionPrompts": [
+   "Clamei com a voz",
+   "Ninguém me reconhece",
+   "Tu és o meu refúgio"
+  ],
+  "facts": [
+   {
+    "text": "Clama com a voz.",
+    "evidenceRef": "Salmos 142:1",
+    "evidenceSpan": "Com a minha voz clamei ao Senhor"
+   },
+   {
+    "text": "Derrama a queixa.",
+    "evidenceRef": "Salmos 142:2",
+    "evidenceSpan": "Derramei a minha queixa perante ele"
+   },
+   {
+    "text": "Deus conhece a vereda.",
+    "evidenceRef": "Salmos 142:3",
+    "evidenceSpan": "tu conheces a minha vereda"
+   },
+   {
+    "text": "Ninguém se interessou.",
+    "evidenceRef": "Salmos 142:4",
+    "evidenceSpan": "ninguém se interessou por mim"
+   },
+   {
+    "text": "Deus é refúgio e porção.",
+    "evidenceRef": "Salmos 142:5",
+    "evidenceSpan": "Tu és o meu refúgio e a minha porção"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "vereda",
+    "gloss": "Caminho estreito."
+   },
+   {
+    "term": "esmorece",
+    "gloss": "Perde as forças."
+   },
+   {
+    "term": "perseguidores",
+    "gloss": "Os que caçam alguém."
+   }
+  ],
+  "structure": [
+   {
+    "label": "Clamor e queixa",
+    "evidenceRef": "Salmos 142:1–2"
+   },
+   {
+    "label": "Sozinho",
+    "evidenceRef": "Salmos 142:3–4"
+   },
+   {
+    "label": "Refúgio e libertação",
+    "evidenceRef": "Salmos 142:5–7"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "causa",
+    "text": "Livra-me porque são mais fortes.",
+    "marker": "porque",
+    "evidenceRef": "Salmos 142:6"
+   },
+   {
+    "kind": "propósito",
+    "text": "Liberta para que eu te louve.",
+    "marker": "para que",
+    "evidenceRef": "Salmos 142:7"
+   },
+   {
+    "kind": "contraste",
+    "text": "Ninguém se importa; Deus conhece a vereda.",
+    "marker": null,
+    "evidenceRef": "Salmos 142:3"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "1 Samuel 22:1",
+    "bridge": "Davi na caverna de Adulão"
+   },
+   {
+    "ref": "2 Timóteo 4:16",
+    "bridge": "Todos me abandonaram"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "Davi esconde a queixa de Deus.",
+    "why": "\"Derramei a minha queixa perante ele\" (142:2)."
+   },
+   {
+    "text": "Deus não conhece o caminho de Davi.",
+    "why": "\"tu conheces a minha vereda\" (142:3)."
+   },
+   {
+    "text": "A libertação é só para Davi.",
+    "why": "\"os justos me rodearão\" (142:7)."
+   }
+  ],
+  "centralInsight": "Solidão na caverna: Deus conhece a vereda e tira da prisão para louvor.",
+  "anchorQuestion": "Que queixa você pode derramar diante de Deus hoje?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Salmos 142:5, Davi declara que Deus é o seu refúgio.",
+   "verseRef": "Salmos 142:5",
+   "correctOptionId": "true",
+   "evidenceSpan": "Tu és o meu refúgio",
+   "feedbackCorrect": "Refúgio.",
+   "feedbackWrong": {
+    "false": "O verso diz isso."
+   },
+   "hint": "Repare no que Davi declara a Deus.",
+   "learningObjective": "Julgar uma afirmação pelo texto (142:5).",
+   "evidence": [
+    "Salmos 142:5"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Salmos 142:2, toque o que Davi derramou.",
+   "verseRef": "Salmos 142:2",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Segundo Salmos 142:1, com a minha voz clamei ao Senhor.",
-      "verseRef": "Salmos 142:1",
-      "correctOptionId": "true",
-      "evidenceSpan": "Com a minha voz clamei ao Senhor",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
-      "feedbackWrong": {
-        "false": "Releia o versículo: o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 142:1 afirma.",
-      "evidence": [
-        "Salmos 142:1"
-      ]
+     "id": "a",
+     "text": "tribulação"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Salmos 142:1, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Salmos 142:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Com"
-        },
-        {
-          "id": "b",
-          "text": "minha"
-        },
-        {
-          "id": "c",
-          "text": "voz"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Com",
-      "feedbackCorrect": "O versículo destaca «minha».",
-      "feedbackWrong": {
-        "b": "Não é o alvo.",
-        "c": "Não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Salmos 142:1"
-      ]
+     "id": "b",
+     "text": "queixa"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Salmos 142:3, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 142:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "Quando meu espírito se esmorece dentro de mim"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer orante no texto"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de louvar o Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Quando meu espírito se esmorece dentro de mim",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Salmos 142:3"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Salmos 142:1 na ordem do texto.",
-      "verseRef": "Salmos 142:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Com"
-        },
-        {
-          "id": "b",
-          "text": "a"
-        },
-        {
-          "id": "c",
-          "text": "minha"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Com",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Salmos 142:1"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Salmos 142:4, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 142:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "Olhei"
-        },
-        {
-          "id": "b",
-          "text": "Com"
-        },
-        {
-          "id": "c",
-          "text": "minha"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Olhei",
-      "feedbackCorrect": "A palavra do versículo é «Olhei».",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Salmos 142:4"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Salmos 142:1 comunica que se liga a este contexto.",
-      "verseRef": "Salmos 142:1",
-      "passageA": {
-        "ref": "Salmos 142:1"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Com a minha voz clamo ao Senhor; não há quem cuide da minha alma. Tu és o meu refúgio."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Oração ligada ao salmo"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda oração"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Com",
-      "feedbackCorrect": "O versículo conversa com o contexto do salmo.",
-      "feedbackWrong": {
-        "b": "O salmo chama à oração, não à fuga.",
-        "c": "O texto fala a Deus, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Salmos 142:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Salmos 142:3, o marcador Quando une ideias no fluxo do texto.",
-      "verseRef": "Salmos 142:3",
-      "correctOptionId": "true",
-      "evidenceSpan": "Quando",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
-      "feedbackWrong": {
-        "false": "Releia o versículo: o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 142:3 afirma.",
-      "evidence": [
-        "Salmos 142:3"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Salmos 142:3, toque a palavra que marca a relação no texto.",
-      "verseRef": "Salmos 142:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "Quando"
-        },
-        {
-          "id": "b",
-          "text": "meu"
-        },
-        {
-          "id": "c",
-          "text": "espírito"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Quando",
-      "feedbackCorrect": "O versículo destaca «Quando».",
-      "feedbackWrong": {
-        "b": "Não é o alvo.",
-        "c": "Não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Salmos 142:3"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Segundo Salmos 142:4, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 142:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto liga a ação de Deus ao orante"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer orante no texto"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de louvar o Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Olhei para a minha direita e vi que",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Salmos 142:4"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "O texto mostra avança o movimento deste salmo.",
-      "verseRef": "Salmos 142:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Com a minha voz clamei ao Senhor"
-        },
-        {
-          "id": "b",
-          "text": "Derramei a minha queixa perante ele"
-        },
-        {
-          "id": "c",
-          "text": "Quando meu espírito se esmorece"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Com",
-      "feedbackCorrect": "Os movimentos seguem a ordem do salmo.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do salmo.",
-      "evidence": [
-        "Salmos 142:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Salmos 142:5, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 142:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "Senhor"
-        },
-        {
-          "id": "b",
-          "text": "Com"
-        },
-        {
-          "id": "c",
-          "text": "minha"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Senhor",
-      "feedbackCorrect": "A palavra do versículo é «Senhor».",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Salmos 142:5"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Salmos 142:1 a Tiago 1:2.",
-      "verseRef": "Salmos 142:1",
-      "passageA": {
-        "ref": "Salmos 142:1"
-      },
-      "passageB": {
-        "ref": "Tiago 1:2"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Alegria na prova"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de oração"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Com",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o salmo a outro texto.",
-      "evidence": [
-        "Salmos 142:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "O salmo permite concluir que Deus está ausente e indiferente ao orante.",
-      "verseRef": "Salmos 142:7",
-      "correctOptionId": "false",
-      "evidenceSpan": "Liberta",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
-      "feedbackWrong": {
-        "true": "Releia o versículo: o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 142:7 afirma.",
-      "evidence": [
-        "Salmos 142:7"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Salmos 142:7, toque o trecho que sustenta a leitura do salmo.",
-      "verseRef": "Salmos 142:7",
-      "options": [
-        {
-          "id": "a",
-          "text": "Liberta"
-        },
-        {
-          "id": "b",
-          "text": "minha"
-        },
-        {
-          "id": "c",
-          "text": "alma"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Liberta",
-      "feedbackCorrect": "O versículo destaca «Liberta».",
-      "feedbackWrong": {
-        "b": "Não é o alvo.",
-        "c": "Não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Salmos 142:7"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Segundo Salmos 142:5, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 142:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto liga a ação de Deus ao orante"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer orante no texto"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de louvar o Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "A ti",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Salmos 142:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência mostra a lógica do salmo.",
-      "verseRef": "Salmos 142:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "O orante apresenta sua situação a Deus"
-        },
-        {
-          "id": "b",
-          "text": "O texto afirma a ação ou o caráter de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Surge confiança, louvor ou pedido final"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Com",
-      "feedbackCorrect": "A lógica vai da situação à resposta de fé.",
-      "feedbackWrong": {
-        "default": "Comece pela situação do orante."
-      },
-      "hint": "Do clamor à confiança.",
-      "learningObjective": "Ver o encadeamento do salmo.",
-      "evidence": [
-        "Salmos 142:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Salmos 142:5, complete a palavra que o texto usa com peso (pro).",
-      "verseRef": "Salmos 142:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "clamei"
-        },
-        {
-          "id": "b",
-          "text": "Com"
-        },
-        {
-          "id": "c",
-          "text": "minha"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "clamei",
-      "feedbackCorrect": "A palavra do versículo é «clamei».",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Salmos 142:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Salmos 142:1 a Salmos 27:1.",
-      "verseRef": "Salmos 142:1",
-      "passageA": {
-        "ref": "Salmos 142:1"
-      },
-      "passageB": {
-        "ref": "Salmos 27:1"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Luz e salvação"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de oração"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Com",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o salmo a outro texto.",
-      "evidence": [
-        "Salmos 142:1"
-      ]
+     "id": "c",
+     "text": "presença"
     }
-  ]
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "Derramei a minha queixa",
+   "feedbackCorrect": "Desabafo.",
+   "feedbackWrong": {
+    "a": "\"Tribulação\" foi exposta.",
+    "c": "\"Presença\" é onde."
+   },
+   "hint": "Compare com a tribulação exposta.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (142:2).",
+   "evidence": [
+    "Salmos 142:2"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Salmos 142:4, o que Davi viu à direita?",
+   "verseRef": "Salmos 142:4",
+   "options": [
+    {
+     "id": "a",
+     "text": "Um grande exército"
+    },
+    {
+     "id": "b",
+     "text": "Ninguém por ele"
+    },
+    {
+     "id": "c",
+     "text": "Um anjo de luz"
+    },
+    {
+     "id": "d",
+     "text": "Seu filho Absalão"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "não havia quem me reconhecesse",
+   "feedbackCorrect": "Solidão.",
+   "feedbackWrong": {
+    "a": "Não exército.",
+    "c": "Não anjo.",
+    "d": "Não filho."
+   },
+   "hint": "Pense no lugar de refúgio que faltou.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (142:4).",
+   "evidence": [
+    "Salmos 142:4"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Salmos 142:7 na ordem do texto.",
+   "verseRef": "Salmos 142:7",
+   "options": [
+    {
+     "id": "a",
+     "text": "os justos me rodearão quando me fizeres esse bem"
+    },
+    {
+     "id": "b",
+     "text": "para que eu te louve"
+    },
+    {
+     "id": "c",
+     "text": "Liberta minha alma da prisão"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "b",
+    "a"
+   ],
+   "evidenceSpan": "os justos me rodearão quando me fizeres esse bem",
+   "feedbackCorrect": "Prisão e louvor.",
+   "feedbackWrong": {
+    "default": "Os justos vêm por último."
+   },
+   "hint": "Repare na prisão e no louvor.",
+   "learningObjective": "Reconhecer a sequência do texto (142:7).",
+   "evidence": [
+    "Salmos 142:7"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Salmos 142:1: \"Com a minha voz clamei ao Senhor; com a minha voz ___ ao Senhor.\"",
+   "verseRef": "Salmos 142:1",
+   "options": [
+    {
+     "id": "a",
+     "text": "suplico"
+    },
+    {
+     "id": "b",
+     "text": "minto"
+    },
+    {
+     "id": "c",
+     "text": "devo"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "com a minha voz suplico",
+   "feedbackCorrect": "Pedido.",
+   "feedbackWrong": {
+    "b": "Minto muda o sentido.",
+    "c": "Devo muda o sentido."
+   },
+   "hint": "Lembre a voz que clama.",
+   "learningObjective": "Lembrar a palavra exata do versículo (142:1).",
+   "evidence": [
+    "Salmos 142:1"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Salmos 142:1 mostra?",
+   "verseRef": "Salmos 142:1",
+   "passageA": {
+    "ref": "Salmos 142:1"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "Davi fugia de Saul e se escondia numa caverna."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Na caverna, Davi desiste"
+    },
+    {
+     "id": "b",
+     "text": "Na caverna, Davi clama a Deus"
+    },
+    {
+     "id": "c",
+     "text": "Davi luta contra Saul ali"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "Com a minha voz clamei ao Senhor",
+   "feedbackCorrect": "Oração escondida.",
+   "feedbackWrong": {
+    "a": "Clama.",
+    "c": "Ora."
+   },
+   "hint": "Veja o que Davi faz escondido.",
+   "learningObjective": "Ligar o versículo ao seu contexto (142:1).",
+   "evidence": [
+    "Salmos 142:1"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Salmos 142:6, Davi admite que os perseguidores são mais fortes.",
+   "verseRef": "Salmos 142:6",
+   "correctOptionId": "true",
+   "evidenceSpan": "porque são mais fortes do que eu",
+   "feedbackCorrect": "Honestidade.",
+   "feedbackWrong": {
+    "false": "O verso diz isso."
+   },
+   "hint": "Repare na força dos perseguidores.",
+   "learningObjective": "Julgar uma afirmação pelo texto (142:6).",
+   "evidence": [
+    "Salmos 142:6"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Salmos 142:3, toque o que Deus conhece.",
+   "verseRef": "Salmos 142:3",
+   "options": [
+    {
+     "id": "a",
+     "text": "vereda"
+    },
+    {
+     "id": "b",
+     "text": "espírito"
+    },
+    {
+     "id": "c",
+     "text": "cilada"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "tu conheces a minha vereda",
+   "feedbackCorrect": "Caminho conhecido.",
+   "feedbackWrong": {
+    "b": "\"Espírito\" esmorece.",
+    "c": "\"Cilada\" foi armada."
+   },
+   "hint": "Compare com a cilada armada.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (142:3).",
+   "evidence": [
+    "Salmos 142:3"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Em Salmos 142:3, o que armaram no caminho?",
+   "verseRef": "Salmos 142:3",
+   "options": [
+    {
+     "id": "a",
+     "text": "Uma tenda nova"
+    },
+    {
+     "id": "b",
+     "text": "Uma armadilha"
+    },
+    {
+     "id": "c",
+     "text": "Uma grande festa"
+    },
+    {
+     "id": "d",
+     "text": "Um altar"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "armaram uma cilada",
+   "feedbackCorrect": "Perigo.",
+   "feedbackWrong": {
+    "a": "Não tenda.",
+    "c": "Não festa.",
+    "d": "Não altar."
+   },
+   "hint": "Pense no espírito que esmorece.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (142:3).",
+   "evidence": [
+    "Salmos 142:3"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Salmos 142:4–5?",
+   "verseRef": "Salmos 142:4–5",
+   "options": [
+    {
+     "id": "a",
+     "text": "Clama: tu és o meu refúgio"
+    },
+    {
+     "id": "b",
+     "text": "Davi olha e não vê ninguém"
+    },
+    {
+     "id": "c",
+     "text": "Não há refúgio humano"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "c",
+    "a"
+   ],
+   "evidenceSpan": "Tu és o meu refúgio",
+   "feedbackCorrect": "Solidão e confissão.",
+   "feedbackWrong": {
+    "default": "A confissão vem por último."
+   },
+   "hint": "Pense na solidão que vira confissão.",
+   "learningObjective": "Reconhecer a sequência do texto (142:4–5).",
+   "evidence": [
+    "Salmos 142:4–5"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Salmos 142:5: \"A ti, Senhor, clamei e declarei: Tu és o meu refúgio e a minha ___ na terra dos vivos.\"",
+   "verseRef": "Salmos 142:5",
+   "options": [
+    {
+     "id": "a",
+     "text": "prisão"
+    },
+    {
+     "id": "b",
+     "text": "dívida"
+    },
+    {
+     "id": "c",
+     "text": "porção"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "a minha porção",
+   "feedbackCorrect": "Herança.",
+   "feedbackWrong": {
+    "a": "Prisão inverte o sentido.",
+    "b": "Dívida muda o sentido."
+   },
+   "hint": "Lembre o refúgio declarado.",
+   "learningObjective": "Lembrar a palavra exata do versículo (142:5).",
+   "evidence": [
+    "Salmos 142:5"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Salmos 142:4 a 2 Timóteo 4:16?",
+   "verseRef": "Salmos 142:4",
+   "passageA": {
+    "ref": "Salmos 142:4",
+    "text": "ninguém se interessou por mim"
+   },
+   "passageB": {
+    "ref": "2 Timóteo 4:16"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Todos me ajudaram"
+    },
+    {
+     "id": "b",
+     "text": "Todos me abandonaram"
+    },
+    {
+     "id": "c",
+     "text": "Ninguém me julgou"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "ninguém se interessou",
+   "feedbackCorrect": "Paulo ecoa.",
+   "feedbackWrong": {
+    "a": "Abandono.",
+    "c": "Sozinho."
+   },
+   "hint": "Pense em Paulo na primeira defesa.",
+   "learningObjective": "Ligar o versículo ao seu contexto (142:4).",
+   "evidence": [
+    "Salmos 142:4",
+    "2 Timóteo 4:16"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Salmos 142:7, Davi quer ser livre só para descansar.",
+   "verseRef": "Salmos 142:7",
+   "correctOptionId": "false",
+   "evidenceSpan": "para que eu te louve",
+   "feedbackCorrect": "Livre para louvar.",
+   "feedbackWrong": {
+    "true": "É para louvar."
+   },
+   "hint": "Repare no motivo da libertação.",
+   "learningObjective": "Julgar uma afirmação pelo texto (142:7).",
+   "evidence": [
+    "Salmos 142:7"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Salmos 142:7, toque de onde a alma deve ser liberta.",
+   "verseRef": "Salmos 142:7",
+   "options": [
+    {
+     "id": "a",
+     "text": "alma"
+    },
+    {
+     "id": "b",
+     "text": "justos"
+    },
+    {
+     "id": "c",
+     "text": "prisão"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "Liberta minha alma da prisão",
+   "feedbackCorrect": "Cativeiro.",
+   "feedbackWrong": {
+    "a": "\"Alma\" é liberta.",
+    "b": "\"Justos\" rodearão."
+   },
+   "hint": "Compare com os justos que rodearão.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (142:7).",
+   "evidence": [
+    "Salmos 142:7"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura Salmos 142:6–7 sustenta?",
+   "verseRef": "Salmos 142:6–7",
+   "options": [
+    {
+     "id": "a",
+     "text": "Davi vence sozinho"
+    },
+    {
+     "id": "b",
+     "text": "Os justos abandonam Davi na prisão"
+    },
+    {
+     "id": "c",
+     "text": "A prisão é para sempre"
+    },
+    {
+     "id": "d",
+     "text": "A fraqueza vira pedido e louvor"
+    }
+   ],
+   "correctOptionId": "d",
+   "evidenceSpan": "para que eu te louve",
+   "feedbackCorrect": "Da fraqueza ao louvor.",
+   "feedbackWrong": {
+    "a": "Deus livra.",
+    "b": "Rodearão.",
+    "c": "Será liberto."
+   },
+   "hint": "Pense nos perseguidores e nos justos ao redor.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (142:6–7).",
+   "evidence": [
+    "Salmos 142:6–7"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de Salmos 142:2–3?",
+   "verseRef": "Salmos 142:2–3",
+   "options": [
+    {
+     "id": "a",
+     "text": "Expõe a tribulação"
+    },
+    {
+     "id": "b",
+     "text": "Davi derrama a queixa"
+    },
+    {
+     "id": "c",
+     "text": "Lembra que Deus conhece o caminho"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "a",
+    "c"
+   ],
+   "evidenceSpan": "tu conheces a minha vereda",
+   "feedbackCorrect": "Queixa acolhida.",
+   "feedbackWrong": {
+    "default": "A vereda vem por último."
+   },
+   "hint": "Pense na queixa que encontra quem a conhece.",
+   "learningObjective": "Reconhecer a sequência do texto (142:2–3).",
+   "evidence": [
+    "Salmos 142:2–3"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Salmos 142:6: \"Atende ao meu ___, pois me vejo muito fraco; livra-me dos meus perseguidores, porque são mais fortes do que eu.\"",
+   "verseRef": "Salmos 142:6",
+   "options": [
+    {
+     "id": "a",
+     "text": "inimigo"
+    },
+    {
+     "id": "b",
+     "text": "orgulho"
+    },
+    {
+     "id": "c",
+     "text": "clamor"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "Atende ao meu clamor",
+   "feedbackCorrect": "Pedido.",
+   "feedbackWrong": {
+    "a": "Inimigo muda o sentido.",
+    "b": "Orgulho muda o sentido."
+   },
+   "hint": "Lembre a fraqueza de Davi.",
+   "learningObjective": "Lembrar a palavra exata do versículo (142:6).",
+   "evidence": [
+    "Salmos 142:6"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Salmos 142:1 a 1 Samuel 22:1?",
+   "verseRef": "Salmos 142:1",
+   "passageA": {
+    "ref": "Salmos 142:1",
+    "text": "Com a minha voz clamei"
+   },
+   "passageB": {
+    "ref": "1 Samuel 22:1"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Davi foge para a caverna"
+    },
+    {
+     "id": "b",
+     "text": "Davi vira rei"
+    },
+    {
+     "id": "c",
+     "text": "Davi vence Golias"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "clamei",
+   "feedbackCorrect": "Samuel conta.",
+   "feedbackWrong": {
+    "b": "Caverna.",
+    "c": "Fugitivo."
+   },
+   "hint": "Pense na caverna de Adulão.",
+   "learningObjective": "Ligar o versículo ao seu contexto (142:1).",
+   "evidence": [
+    "Salmos 142:1",
+    "1 Samuel 22:1"
+   ]
+  }
+ ]
 }

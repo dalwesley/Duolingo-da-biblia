@@ -1,712 +1,703 @@
 {
-  "study": {
-    "passageRef": "Salmos 129:1–6",
-    "passages": [
-      {
-        "ref": "Salmos 129:1–6"
-      },
-      {
-        "ref": "Salmos 129:7–8"
-      }
-    ],
-    "context": "Muitas vezes me angustiaram desde a minha mocidade; o Senhor é justo e corta as cordas dos ímpios.",
-    "keyword": "Senhor",
-    "keywordGloss": "Palavra central neste trecho do salmo.",
-    "focusQuestion": "Como este salmo orienta a sua oração hoje?",
-    "reflectionPrompts": [
-      "Muitas vezes me angustiaram",
-      "Confiança",
-      "Oração"
-    ],
-    "facts": [
-      {
-        "text": "Desde a minha juventude muitas vezes me angustiaram.",
-        "evidenceRef": "Salmos 129:1",
-        "evidenceSpan": "Desde a minha juventude muitas vezes me angustiaram"
-      },
-      {
-        "text": "Desde a minha juventude.",
-        "evidenceRef": "Salmos 129:2",
-        "evidenceSpan": "Desde a minha juventude"
-      },
-      {
-        "text": "Os lavradores araram meu dorso.",
-        "evidenceRef": "Salmos 129:3",
-        "evidenceSpan": "Os lavradores araram meu dorso"
-      },
-      {
-        "text": "O Senhor é justo.",
-        "evidenceRef": "Salmos 129:4",
-        "evidenceSpan": "O Senhor é justo"
-      },
-      {
-        "text": "Sejam envergonhados e afastem-se todos os que aborrecem.",
-        "evidenceRef": "Salmos 129:5",
-        "evidenceSpan": "Sejam envergonhados e afastem-se todos os que aborrecem"
-      },
-      {
-        "text": "Sejam como a grama dos telhados.",
-        "evidenceRef": "Salmos 129:6",
-        "evidenceSpan": "Sejam como a grama dos telhados"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "Senhor",
-        "gloss": "Palavra central neste trecho do salmo."
-      },
-      {
-        "term": "Desde",
-        "gloss": "Termo que carrega o sentido deste salmo."
-      },
-      {
-        "term": "minha",
-        "gloss": "Termo que carrega o sentido deste salmo."
-      }
-    ],
-    "structure": [
-      {
-        "label": "Desde a minha juventude muitas vezes",
-        "evidenceRef": "Salmos 129:1"
-      },
-      {
-        "label": "Desde a minha juventude frequentemente me",
-        "evidenceRef": "Salmos 129:2"
-      },
-      {
-        "label": "Os lavradores araram meu dorso abriram",
-        "evidenceRef": "Salmos 129:3"
-      },
-      {
-        "label": "O senhor é justo cortou as",
-        "evidenceRef": "Salmos 129:4"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "contraste",
-        "text": "O texto liga as partes com \"mas\".",
-        "marker": "mas",
-        "evidenceRef": "Salmos 129:2"
-      },
-      {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"Se\".",
-        "marker": null,
-        "evidenceRef": "Salmos 129:5"
-      },
-      {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"antes\".",
-        "marker": "antes",
-        "evidenceRef": "Salmos 129:6"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "Salmos 51:10",
-        "bridge": "Coração puro"
-      },
-      {
-        "ref": "Salmos 119:105",
-        "bridge": "Lâmpada para os pés"
-      },
-      {
-        "ref": "Isaías 40:31",
-        "bridge": "Renovam as forças"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O salmo só fala de emoção humana, sem relação com Deus.",
-        "why": "O texto dirige-se a Deus e fala da sua ação."
-      },
-      {
-        "text": "Tudo no trecho é ameaça sem esperança.",
-        "why": "A história de opressão não apaga a justiça: Sião não é colhida pelos que odeiam."
-      },
-      {
-        "text": "O texto permite qualquer leitura, sem apoiar-se nas palavras.",
-        "why": "As afirmações do salmo são concretas e verificáveis no versículo."
-      }
-    ],
-    "centralInsight": "A história de opressão não apaga a justiça: Sião não é colhida pelos que odeiam.",
-    "anchorQuestion": "O que Salmos 129:1 destaca neste salmo?"
+ "study": {
+  "passageRef": "Salmos 129:1–6",
+  "passages": [
+   {
+    "ref": "Salmos 129:1–6"
+   },
+   {
+    "ref": "Salmos 129:7–8"
+   }
+  ],
+  "context": "Israel lembra uma longa história de opressão, mas confessa que os inimigos não prevaleceram, porque o Senhor justo cortou as cordas dos ímpios.",
+  "keyword": "sulcos",
+  "keywordGloss": "Valas abertas pelo arado.",
+  "focusQuestion": "Que luta antiga Deus já não deixou prevalecer sobre você?",
+  "reflectionPrompts": [
+   "Muitas vezes angustiado",
+   "Cordas cortadas",
+   "Grama do telhado"
+  ],
+  "facts": [
+   {
+    "text": "Angustiado desde a juventude.",
+    "evidenceRef": "Salmos 129:1",
+    "evidenceSpan": "Desde a minha juventude muitas vezes me angustiaram"
+   },
+   {
+    "text": "Não prevaleceram.",
+    "evidenceRef": "Salmos 129:2",
+    "evidenceSpan": "mas não conseguiram prevalecer sobre mim"
+   },
+   {
+    "text": "Araram suas costas.",
+    "evidenceRef": "Salmos 129:3",
+    "evidenceSpan": "Os lavradores araram meu dorso"
+   },
+   {
+    "text": "Deus cortou as cordas.",
+    "evidenceRef": "Salmos 129:4",
+    "evidenceSpan": "cortou as cordas dos ímpios"
+   },
+   {
+    "text": "Como grama do telhado.",
+    "evidenceRef": "Salmos 129:6",
+    "evidenceSpan": "Sejam como a grama dos telhados"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "dorso",
+    "gloss": "Costas."
+   },
+   {
+    "term": "segador",
+    "gloss": "Quem corta o trigo."
+   },
+   {
+    "term": "aborrecem",
+    "gloss": "Odeiam."
+   }
+  ],
+  "structure": [
+   {
+    "label": "Longa opressão",
+    "evidenceRef": "Salmos 129:1–3"
+   },
+   {
+    "label": "Deus justo",
+    "evidenceRef": "Salmos 129:4"
+   },
+   {
+    "label": "Fim dos que odeiam",
+    "evidenceRef": "Salmos 129:5–8"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "contraste",
+    "text": "Angustiaram, mas não prevaleceram.",
+    "marker": "mas",
+    "evidenceRef": "Salmos 129:2"
+   },
+   {
+    "kind": "causa",
+    "text": "Deus é justo e cortou as cordas.",
+    "marker": null,
+    "evidenceRef": "Salmos 129:4"
+   },
+   {
+    "kind": "resultado",
+    "text": "Secam antes de brotar.",
+    "marker": null,
+    "evidenceRef": "Salmos 129:6"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "João 16:33",
+    "bridge": "Eu venci o mundo"
+   },
+   {
+    "ref": "2 Coríntios 4:9",
+    "bridge": "Abatidos, mas não destruídos"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "Os inimigos venceram Israel.",
+    "why": "\"não conseguiram prevalecer sobre mim\" (129:2)."
+   },
+   {
+    "text": "A opressão foi rápida.",
+    "why": "\"Desde a minha juventude\" (129:1)."
+   },
+   {
+    "text": "Os que odeiam Sião prosperam.",
+    "why": "\"que seca antes de brotar\" (129:6)."
+   }
+  ],
+  "centralInsight": "A história de opressão não apaga a justiça: Sião não é colhida pelos que odeiam.",
+  "anchorQuestion": "Onde você vê que o mal não prevaleceu?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Salmos 129:2, os inimigos não conseguiram vencer Israel.",
+   "verseRef": "Salmos 129:2",
+   "correctOptionId": "true",
+   "evidenceSpan": "mas não conseguiram prevalecer sobre mim",
+   "feedbackCorrect": "Resistência.",
+   "feedbackWrong": {
+    "false": "O verso diz isso."
+   },
+   "hint": "Repare no que os inimigos não conseguiram.",
+   "learningObjective": "Julgar uma afirmação pelo texto (129:2).",
+   "evidence": [
+    "Salmos 129:2"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Salmos 129:3, toque quem arou o dorso.",
+   "verseRef": "Salmos 129:3",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Segundo Salmos 129:1, desde a minha juventude muitas vezes me angustiaram.",
-      "verseRef": "Salmos 129:1",
-      "correctOptionId": "true",
-      "evidenceSpan": "Desde a minha juventude muitas vezes me angustiaram",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
-      "feedbackWrong": {
-        "false": "Releia o versículo: o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 129:1 afirma.",
-      "evidence": [
-        "Salmos 129:1"
-      ]
+     "id": "a",
+     "text": "lavradores"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Salmos 129:1, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Salmos 129:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Desde"
-        },
-        {
-          "id": "b",
-          "text": "minha"
-        },
-        {
-          "id": "c",
-          "text": "juventude"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Desde",
-      "feedbackCorrect": "O versículo destaca «Desde».",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Salmos 129:1"
-      ]
+     "id": "b",
+     "text": "sulcos"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Salmos 129:3, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 129:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "Os lavradores araram meu dorso"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer orante no texto"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de louvar o Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Os lavradores araram meu dorso",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Salmos 129:3"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Salmos 129:1 na ordem do texto.",
-      "verseRef": "Salmos 129:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Desde a minha juventude"
-        },
-        {
-          "id": "b",
-          "text": "muitas vezes me angustiaram"
-        },
-        {
-          "id": "c",
-          "text": "que Israel o declare"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Desde a minha juventude",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Salmos 129:1"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Salmos 129:4, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 129:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "Senhor"
-        },
-        {
-          "id": "b",
-          "text": "Desde"
-        },
-        {
-          "id": "c",
-          "text": "minha"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Senhor",
-      "feedbackCorrect": "A palavra do versículo é «Senhor».",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Salmos 129:4"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Salmos 129:1 comunica que se liga a este contexto.",
-      "verseRef": "Salmos 129:1",
-      "passageA": {
-        "ref": "Salmos 129:1"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Muitas vezes me angustiaram desde a minha mocidade; o Senhor é justo e corta as cordas dos ímpios."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Oração ligada ao salmo"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda oração"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Desde",
-      "feedbackCorrect": "O versículo conversa com o contexto do salmo.",
-      "feedbackWrong": {
-        "b": "O salmo chama à oração, não à fuga.",
-        "c": "O texto fala a Deus, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Salmos 129:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Salmos 129:2, o marcador mas une ideias no fluxo do texto.",
-      "verseRef": "Salmos 129:2",
-      "correctOptionId": "true",
-      "evidenceSpan": "mas",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
-      "feedbackWrong": {
-        "false": "Releia o versículo: o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 129:2 afirma.",
-      "evidence": [
-        "Salmos 129:2"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Salmos 129:2, toque a palavra que marca a relação no texto.",
-      "verseRef": "Salmos 129:2",
-      "options": [
-        {
-          "id": "a",
-          "text": "mas"
-        },
-        {
-          "id": "b",
-          "text": "Desde"
-        },
-        {
-          "id": "c",
-          "text": "minha"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "mas",
-      "feedbackCorrect": "O versículo destaca «mas».",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Salmos 129:2"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Segundo Salmos 129:4, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 129:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto liga a ação de Deus ao orante"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer orante no texto"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de louvar o Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "O Senhor é justo",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Salmos 129:4"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "O texto mostra avança o movimento deste salmo.",
-      "verseRef": "Salmos 129:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Desde a minha juventude muitas vezes"
-        },
-        {
-          "id": "b",
-          "text": "Desde a minha juventude frequentemente me"
-        },
-        {
-          "id": "c",
-          "text": "Os lavradores araram meu dorso abriram"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Desde",
-      "feedbackCorrect": "Os movimentos seguem a ordem do salmo.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do salmo.",
-      "evidence": [
-        "Salmos 129:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Salmos 129:3, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 129:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "lavradores"
-        },
-        {
-          "id": "b",
-          "text": "Desde"
-        },
-        {
-          "id": "c",
-          "text": "minha"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "lavradores",
-      "feedbackCorrect": "A palavra do versículo é «lavradores».",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Salmos 129:3"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Salmos 129:1 a Salmos 51:10.",
-      "verseRef": "Salmos 129:1",
-      "passageA": {
-        "ref": "Salmos 129:1"
-      },
-      "passageB": {
-        "ref": "Salmos 51:10"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Coração puro"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de oração"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Desde",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o salmo a outro texto.",
-      "evidence": [
-        "Salmos 129:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "O salmo permite concluir que Deus está ausente e indiferente ao orante.",
-      "verseRef": "Salmos 129:8",
-      "correctOptionId": "false",
-      "evidenceSpan": "Nem",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
-      "feedbackWrong": {
-        "true": "Releia o versículo: o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 129:8 afirma.",
-      "evidence": [
-        "Salmos 129:8"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Salmos 129:8, toque o trecho que sustenta a leitura do salmo.",
-      "verseRef": "Salmos 129:8",
-      "options": [
-        {
-          "id": "a",
-          "text": "Nem"
-        },
-        {
-          "id": "b",
-          "text": "tampouco"
-        },
-        {
-          "id": "c",
-          "text": "passam"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Nem",
-      "feedbackCorrect": "O versículo destaca «Nem».",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Salmos 129:8"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Segundo Salmos 129:5, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 129:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto liga a ação de Deus ao orante"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer orante no texto"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de louvar o Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Sejam envergonhados e afastem-se todos os que aborrecem",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Salmos 129:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência mostra a lógica do salmo.",
-      "verseRef": "Salmos 129:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "O orante apresenta sua situação a Deus"
-        },
-        {
-          "id": "b",
-          "text": "O texto afirma a ação ou o caráter de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Surge confiança, louvor ou pedido final"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Desde",
-      "feedbackCorrect": "A lógica vai da situação à resposta de fé.",
-      "feedbackWrong": {
-        "default": "Comece pela situação do orante."
-      },
-      "hint": "Do clamor à confiança.",
-      "learningObjective": "Ver o encadeamento do salmo.",
-      "evidence": [
-        "Salmos 129:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Salmos 129:5, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 129:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "Sejam"
-        },
-        {
-          "id": "b",
-          "text": "Desde"
-        },
-        {
-          "id": "c",
-          "text": "minha"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Sejam",
-      "feedbackCorrect": "A palavra do versículo é «Sejam».",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Salmos 129:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Salmos 129:1 a Salmos 119:105.",
-      "verseRef": "Salmos 129:1",
-      "passageA": {
-        "ref": "Salmos 129:1"
-      },
-      "passageB": {
-        "ref": "Salmos 119:105"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Lâmpada para os pés"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de oração"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Desde",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o salmo a outro texto.",
-      "evidence": [
-        "Salmos 129:1"
-      ]
+     "id": "c",
+     "text": "dorso"
     }
-  ]
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "Os lavradores araram meu dorso",
+   "feedbackCorrect": "Opressão dura.",
+   "feedbackWrong": {
+    "b": "\"Sulcos\" foram abertos.",
+    "c": "\"Dorso\" foi arado."
+   },
+   "hint": "Compare com os sulcos abertos.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (129:3).",
+   "evidence": [
+    "Salmos 129:3"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Salmos 129:4, o que Deus cortou?",
+   "verseRef": "Salmos 129:4",
+   "options": [
+    {
+     "id": "a",
+     "text": "As vinhas dos pobres"
+    },
+    {
+     "id": "b",
+     "text": "As amarras dos maus"
+    },
+    {
+     "id": "c",
+     "text": "As árvores do campo"
+    },
+    {
+     "id": "d",
+     "text": "O pão dos filhos"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "cortou as cordas dos ímpios",
+   "feedbackCorrect": "Libertação.",
+   "feedbackWrong": {
+    "a": "Não vinhas.",
+    "c": "Não árvores.",
+    "d": "Não pão."
+   },
+   "hint": "Pense no Senhor justo.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (129:4).",
+   "evidence": [
+    "Salmos 129:4"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Salmos 129:6 na ordem do texto.",
+   "verseRef": "Salmos 129:6",
+   "options": [
+    {
+     "id": "a",
+     "text": "Sejam como a grama dos telhados"
+    },
+    {
+     "id": "b",
+     "text": "antes de brotar"
+    },
+    {
+     "id": "c",
+     "text": "que seca"
+    }
+   ],
+   "correctOrder": [
+    "a",
+    "c",
+    "b"
+   ],
+   "evidenceSpan": "antes de brotar",
+   "feedbackCorrect": "Planta sem futuro.",
+   "feedbackWrong": {
+    "default": "O brotar vem por último."
+   },
+   "hint": "Repare na planta sem futuro.",
+   "learningObjective": "Reconhecer a sequência do texto (129:6).",
+   "evidence": [
+    "Salmos 129:6"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Salmos 129:5: \"Sejam envergonhados e afastem-se todos os que aborrecem ___!\"",
+   "verseRef": "Salmos 129:5",
+   "options": [
+    {
+     "id": "a",
+     "text": "Sião"
+    },
+    {
+     "id": "b",
+     "text": "Moabe"
+    },
+    {
+     "id": "c",
+     "text": "Edom"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "os que aborrecem Sião",
+   "feedbackCorrect": "Cidade de Deus.",
+   "feedbackWrong": {
+    "b": "Moabe muda o sentido.",
+    "c": "Edom muda o sentido."
+   },
+   "hint": "Lembre os envergonhados.",
+   "learningObjective": "Lembrar a palavra exata do versículo (129:5).",
+   "evidence": [
+    "Salmos 129:5"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Salmos 129:3 mostra?",
+   "verseRef": "Salmos 129:3",
+   "passageA": {
+    "ref": "Salmos 129:3"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "Escravos e prisioneiros às vezes eram açoitados nas costas."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Israel nunca sofreu"
+    },
+    {
+     "id": "b",
+     "text": "Os lavradores eram amigos"
+    },
+    {
+     "id": "c",
+     "text": "Israel sofreu feridas profundas"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "Os lavradores araram meu dorso",
+   "feedbackCorrect": "Dor real.",
+   "feedbackWrong": {
+    "a": "Sofreu.",
+    "b": "Eram opressores."
+   },
+   "hint": "Veja a imagem do arado nas costas.",
+   "learningObjective": "Ligar o versículo ao seu contexto (129:3).",
+   "evidence": [
+    "Salmos 129:3"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Salmos 129:1, a opressão começou cedo na história de Israel.",
+   "verseRef": "Salmos 129:1",
+   "correctOptionId": "true",
+   "evidenceSpan": "Desde a minha juventude",
+   "feedbackCorrect": "Desde o início.",
+   "feedbackWrong": {
+    "false": "O verso diz isso."
+   },
+   "hint": "Repare desde que fase da vida.",
+   "learningObjective": "Julgar uma afirmação pelo texto (129:1).",
+   "evidence": [
+    "Salmos 129:1"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Salmos 129:6, toque onde nasce a grama.",
+   "verseRef": "Salmos 129:6",
+   "options": [
+    {
+     "id": "a",
+     "text": "grama"
+    },
+    {
+     "id": "b",
+     "text": "telhados"
+    },
+    {
+     "id": "c",
+     "text": "brotar"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "a grama dos telhados",
+   "feedbackCorrect": "Sem raiz.",
+   "feedbackWrong": {
+    "a": "\"Grama\" é a planta.",
+    "c": "\"Brotar\" não chega."
+   },
+   "hint": "Compare com a grama que seca.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (129:6).",
+   "evidence": [
+    "Salmos 129:6"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Em Salmos 129:7, o que o segador faz com essa grama?",
+   "verseRef": "Salmos 129:7",
+   "options": [
+    {
+     "id": "a",
+     "text": "Faz um grande feixe"
+    },
+    {
+     "id": "b",
+     "text": "Leva ao celeiro"
+    },
+    {
+     "id": "c",
+     "text": "Vende no mercado"
+    },
+    {
+     "id": "d",
+     "text": "Fica de mão vazia"
+    }
+   ],
+   "correctOptionId": "d",
+   "evidenceSpan": "o segador não enche a mão",
+   "feedbackCorrect": "Sem colheita.",
+   "feedbackWrong": {
+    "a": "Sem feixe.",
+    "b": "Sem celeiro.",
+    "c": "Sem venda."
+   },
+   "hint": "Pense nos braços sem feixes.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (129:7).",
+   "evidence": [
+    "Salmos 129:7"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Salmos 129:1–2?",
+   "verseRef": "Salmos 129:1–2",
+   "options": [
+    {
+     "id": "a",
+     "text": "Desde jovem foi atacado"
+    },
+    {
+     "id": "b",
+     "text": "Os inimigos não prevaleceram"
+    },
+    {
+     "id": "c",
+     "text": "Israel declara a longa angústia"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "a",
+    "b"
+   ],
+   "evidenceSpan": "não conseguiram prevalecer sobre mim",
+   "feedbackCorrect": "Luta não perdida.",
+   "feedbackWrong": {
+    "default": "A vitória vem por último."
+   },
+   "hint": "Pense na luta que não foi perdida.",
+   "learningObjective": "Reconhecer a sequência do texto (129:1–2).",
+   "evidence": [
+    "Salmos 129:1–2"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Salmos 129:3: \"Os lavradores araram meu dorso; abriram longos ___ nele.\"",
+   "verseRef": "Salmos 129:3",
+   "options": [
+    {
+     "id": "a",
+     "text": "sulcos"
+    },
+    {
+     "id": "b",
+     "text": "caminhos"
+    },
+    {
+     "id": "c",
+     "text": "portões"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "abriram longos sulcos nele",
+   "feedbackCorrect": "Feridas fundas.",
+   "feedbackWrong": {
+    "b": "Caminhos muda o sentido.",
+    "c": "Portões muda o sentido."
+   },
+   "hint": "Lembre o arado nas costas.",
+   "learningObjective": "Lembrar a palavra exata do versículo (129:3).",
+   "evidence": [
+    "Salmos 129:3"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Salmos 129:2 a 2 Coríntios 4:9?",
+   "verseRef": "Salmos 129:2",
+   "passageA": {
+    "ref": "Salmos 129:2",
+    "text": "não conseguiram prevalecer"
+   },
+   "passageB": {
+    "ref": "2 Coríntios 4:9"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Abatidos, mas não destruídos"
+    },
+    {
+     "id": "b",
+     "text": "Destruídos para sempre"
+    },
+    {
+     "id": "c",
+     "text": "Nunca abatidos"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "não conseguiram prevalecer sobre mim",
+   "feedbackCorrect": "Paulo ecoa.",
+   "feedbackWrong": {
+    "b": "Não destruídos.",
+    "c": "Abatidos sim."
+   },
+   "hint": "Pense em Paulo perseguido mas não abandonado.",
+   "learningObjective": "Ligar o versículo ao seu contexto (129:2).",
+   "evidence": [
+    "Salmos 129:2",
+    "2 Coríntios 4:9"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Salmos 129:8, quem passa abençoa os que odeiam Sião.",
+   "verseRef": "Salmos 129:8",
+   "correctOptionId": "false",
+   "evidenceSpan": "Nem tampouco os que passam digam",
+   "feedbackCorrect": "Sem bênção.",
+   "feedbackWrong": {
+    "true": "Não abençoam."
+   },
+   "hint": "Repare na bênção que os passantes não dão.",
+   "learningObjective": "Julgar uma afirmação pelo texto (129:8).",
+   "evidence": [
+    "Salmos 129:8"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Salmos 129:7, toque o que não enche os braços de quem amarra.",
+   "verseRef": "Salmos 129:7",
+   "options": [
+    {
+     "id": "a",
+     "text": "mão"
+    },
+    {
+     "id": "b",
+     "text": "feixes"
+    },
+    {
+     "id": "c",
+     "text": "segador"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "nem o que amarra os feixes enche os braços",
+   "feedbackCorrect": "Colheita vazia.",
+   "feedbackWrong": {
+    "a": "\"Mão\" é do segador.",
+    "c": "\"Segador\" não enche a mão."
+   },
+   "hint": "Compare com a mão do segador.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (129:7).",
+   "evidence": [
+    "Salmos 129:7"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura Salmos 129:4–5 sustenta?",
+   "verseRef": "Salmos 129:4–5",
+   "options": [
+    {
+     "id": "a",
+     "text": "Deus ignora os ímpios"
+    },
+    {
+     "id": "b",
+     "text": "Os inimigos de Sião vencem"
+    },
+    {
+     "id": "c",
+     "text": "A justiça vem dos homens"
+    },
+    {
+     "id": "d",
+     "text": "Deus justo põe fim à opressão"
+    }
+   ],
+   "correctOptionId": "d",
+   "evidenceSpan": "O Senhor é justo; cortou as cordas dos ímpios",
+   "feedbackCorrect": "Justiça divina.",
+   "feedbackWrong": {
+    "a": "Não ignora.",
+    "b": "São envergonhados.",
+    "c": "Vem de Deus."
+   },
+   "hint": "Pense nas cordas e na vergonha.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (129:4–5).",
+   "evidence": [
+    "Salmos 129:4–5"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de Salmos 129:5–6?",
+   "verseRef": "Salmos 129:5–6",
+   "options": [
+    {
+     "id": "a",
+     "text": "Secam antes de brotar"
+    },
+    {
+     "id": "b",
+     "text": "Os que odeiam Sião são envergonhados"
+    },
+    {
+     "id": "c",
+     "text": "São como grama no telhado"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "c",
+    "a"
+   ],
+   "evidenceSpan": "que seca antes de brotar",
+   "feedbackCorrect": "Fim de quem odeia.",
+   "feedbackWrong": {
+    "default": "O secar vem por último."
+   },
+   "hint": "Pense no fim de quem odeia.",
+   "learningObjective": "Reconhecer a sequência do texto (129:5–6).",
+   "evidence": [
+    "Salmos 129:5–6"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Salmos 129:4: \"O Senhor é ___; cortou as cordas dos ímpios.\"",
+   "verseRef": "Salmos 129:4",
+   "options": [
+    {
+     "id": "a",
+     "text": "justo"
+    },
+    {
+     "id": "b",
+     "text": "distante"
+    },
+    {
+     "id": "c",
+     "text": "cruel"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "O Senhor é justo",
+   "feedbackCorrect": "Justiça.",
+   "feedbackWrong": {
+    "b": "Distante inverte o sentido.",
+    "c": "Cruel inverte o sentido."
+   },
+   "hint": "Lembre as cordas cortadas.",
+   "learningObjective": "Lembrar a palavra exata do versículo (129:4).",
+   "evidence": [
+    "Salmos 129:4"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Salmos 129:4 a João 16:33?",
+   "verseRef": "Salmos 129:4",
+   "passageA": {
+    "ref": "Salmos 129:4",
+    "text": "cortou as cordas dos ímpios"
+   },
+   "passageB": {
+    "ref": "João 16:33"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "O mundo venceu"
+    },
+    {
+     "id": "b",
+     "text": "Não há vitória"
+    },
+    {
+     "id": "c",
+     "text": "Eu venci o mundo"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "cortou as cordas",
+   "feedbackCorrect": "Jesus vence.",
+   "feedbackWrong": {
+    "a": "Venceu.",
+    "b": "Há vitória."
+   },
+   "hint": "Pense no bom ânimo nas aflições.",
+   "learningObjective": "Ligar o versículo ao seu contexto (129:4).",
+   "evidence": [
+    "Salmos 129:4",
+    "João 16:33"
+   ]
+  }
+ ]
 }

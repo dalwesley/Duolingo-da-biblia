@@ -213,26 +213,26 @@
       "options": [
         {
           "id": "a",
-          "text": "terremoto"
-        },
-        {
-          "id": "b",
           "text": "cicio"
         },
         {
+          "id": "b",
+          "text": "terremoto"
+        },
+        {
           "id": "c",
-          "text": "veio"
+          "text": "fogo"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "cicio",
-      "feedbackCorrect": "Isso: \"cicio\" é o que o versículo diz.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "um cicio tranquilo e suave",
+      "feedbackCorrect": "Deus fala no sussurro.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
+        "b": "\"terremoto\" veio antes.",
+        "c": "\"fogo\" não trazia o Senhor."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "O terremoto e o fogo vieram antes; ache o que se ouviu.",
       "learningObjective": "Identificar o cicio.",
       "evidence": [
         "1 Reis 19:12"
@@ -277,7 +277,7 @@
         "c": "Volte ao texto e compare as opções.",
         "d": "Volte ao texto e compare as opções."
       },
-      "hint": "Leia o fim do versículo.",
+      "hint": "Pense no acordo de Acabe com o rei vencido.",
       "learningObjective": "Observar a aliança.",
       "evidence": [
         "1 Reis 20:34"
@@ -321,7 +321,7 @@
       "feedbackWrong": {
         "default": "Comece pelo homem que arma o arco."
       },
-      "hint": "Quem age primeiro?",
+      "hint": "Um disparo sem cuidado decide a batalha.",
       "learningObjective": "Seguir a ordem do verso.",
       "evidence": [
         "1 Reis 22:34"
@@ -334,35 +334,35 @@
       "difficulty": "semente",
       "type": "complete",
       "skill": "observe",
-      "question": "Em 1 Reis 21:19, complete: os cães lamberão o teu ___.",
-      "prompt": "Em 1 Reis 21:19, complete: os cães lamberão o teu ___.",
-      "cue": "Em 1 Reis 21:19, complete: os cães lamberão o teu ___.",
+      "question": "Em 1 Reis 21:19: \"Você não apenas matou como também tomou a ___?\"",
+      "prompt": "Em 1 Reis 21:19: \"Você não apenas matou como também tomou a ___?\"",
+      "cue": "Em 1 Reis 21:19: \"Você não apenas matou como também tomou a ___?\"",
       "verseRef": "1 Reis 21:19",
       "passageText": "E você lhe dirá: Assim diz o Senhor: Você não apenas matou como também tomou a herança? Dirás ainda: Assim diz o Senhor: No lugar onde os cães lamberam o sangue de Nabote, os cães lamberão o teu sangue, o teu mesmo.",
-      "template": "E você lhe dirá: Assim diz o Senhor: Você não apenas matou como também tomou a herança? Dirás ainda: Assim diz o Senhor: No lugar onde os cães lamberam o ___ de Nabote, os cães lamberão o teu sangue, o teu mesmo.",
+      "template": "E você lhe dirá: Assim diz o Senhor: Você não apenas matou como também tomou a ___? Dirás ainda: Assim diz o Senhor: No lugar onde os cães lamberam o sangue de Nabote, os cães lamberão o teu sangue, o teu mesmo.",
       "options": [
         {
           "id": "a",
-          "text": "sangue"
+          "text": "casa"
         },
         {
           "id": "b",
-          "text": "carro"
+          "text": "herança"
         },
         {
           "id": "c",
-          "text": "trono"
+          "text": "vinha"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "os cães lamberão o teu sangue, o teu mesmo",
-      "feedbackCorrect": "Sangue por sangue no mesmo lugar.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "tomou a herança",
+      "feedbackCorrect": "Acabe tomou a herança de Nabote.",
       "feedbackWrong": {
-        "b": "Volte ao texto e compare as opções.",
-        "c": "Volte ao texto e compare as opções."
+        "a": "Casa muda o sentido.",
+        "c": "Vinha muda a palavra."
       },
-      "hint": "O que os cães lamberão?",
+      "hint": "Pense no que Nabote não quis vender.",
       "learningObjective": "Lembrar o sangue anunciado.",
       "evidence": [
         "1 Reis 21:19"
@@ -435,22 +435,22 @@
         },
         {
           "id": "b",
-          "text": "cintura"
+          "text": "irmão"
         },
         {
           "id": "c",
-          "text": "irmão"
+          "text": "servo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "irmão",
-      "feedbackCorrect": "Isso: \"irmão\" é o que o versículo diz.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "É meu irmão",
+      "feedbackCorrect": "Acabe trata o inimigo como irmão.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "b": "Essa opção não é o trecho pedido."
+        "a": "\"sacos\" cobriam os servos.",
+        "c": "\"servo\" é como Ben-Hadade se diz."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Os sírios dizem \"teu servo\"; ache como Acabe responde.",
       "learningObjective": "Observar o tratamento de irmão.",
       "evidence": [
         "1 Reis 20:32"
@@ -550,26 +550,26 @@
       "options": [
         {
           "id": "a",
-          "text": "conforme"
+          "text": "tanque"
         },
         {
           "id": "b",
-          "text": "tanque"
+          "text": "conforme"
         },
         {
           "id": "c",
           "text": "carruagem"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "conforme",
-      "feedbackCorrect": "Isso: \"conforme\" é o que o versículo diz.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "conforme a palavra que o Senhor tinha dito",
+      "feedbackCorrect": "Conforme liga o fato à profecia.",
       "feedbackWrong": {
-        "b": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
+        "a": "\"tanque\" é o lugar.",
+        "c": "\"carruagem\" foi lavada."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Pense nos cães e na palavra dita antes.",
       "learningObjective": "Tocar o conforme.",
       "evidence": [
         "1 Reis 22:38"
@@ -658,7 +658,7 @@
       "feedbackWrong": {
         "default": "Comece pelo Horebe; feche com a flecha."
       },
-      "hint": "O que abre o bloco?",
+      "hint": "Siga a ordem em que os capítulos contam esses fatos.",
       "learningObjective": "Ordenar a estrutura do bloco.",
       "evidence": [
         "1 Reis 19:12",
@@ -783,13 +783,13 @@
       ],
       "correctOptionId": "c",
       "correctAnswer": "c",
-      "evidenceSpan": "porém",
-      "feedbackCorrect": "Isso: \"porém\" é o que o versículo diz.",
+      "evidenceSpan": "você, porém, traje suas vestes",
+      "feedbackCorrect": "Porém separa o disfarce das vestes reais.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "b": "Essa opção não é o trecho pedido."
+        "a": "Josafá é o outro rei.",
+        "b": "\"disse\" é a fala."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Pense no disfarce de um e nas vestes do outro.",
       "learningObjective": "Tocar o porém do disfarce.",
       "evidence": [
         "1 Reis 22:30"
@@ -833,7 +833,7 @@
       "feedbackWrong": {
         "default": "Comece pelo tratamento de irmão."
       },
-      "hint": "O que Acabe diz antes de liberar?",
+      "hint": "A gentileza de Acabe com o inimigo tem um preço alto.",
       "learningObjective": "Ordenar juízo após a aliança.",
       "evidence": [
         "1 Reis 20:32",
@@ -890,26 +890,26 @@
       "options": [
         {
           "id": "a",
-          "text": "homem"
+          "text": "ao acaso"
         },
         {
           "id": "b",
-          "text": "arco"
+          "text": "armou"
         },
         {
           "id": "c",
-          "text": "armou"
+          "text": "arco"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
-      "evidenceSpan": "homem",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
+      "evidenceSpan": "atirando ao acaso",
+      "feedbackCorrect": "O acaso humano cumpre o juízo de Deus.",
       "feedbackWrong": {
-        "b": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
+        "b": "\"armou\" é preparar.",
+        "c": "\"arco\" é a arma."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Armou e arco descrevem o preparo; ache a palavra que torna o tiro casual.",
       "learningObjective": "Tocar o acaso.",
       "evidence": [
         "1 Reis 22:34"
@@ -1013,35 +1013,35 @@
       "difficulty": "profundezas",
       "type": "complete",
       "skill": "interpret",
-      "question": "Em 1 Reis 20:34, complete: fez com ele uma ___.",
-      "prompt": "Em 1 Reis 20:34, complete: fez com ele uma ___.",
-      "cue": "Em 1 Reis 20:34, complete: fez com ele uma ___.",
+      "question": "Em 1 Reis 20:34: \"monta os teus bazares em ___\".",
+      "prompt": "Em 1 Reis 20:34: \"monta os teus bazares em ___\".",
+      "cue": "Em 1 Reis 20:34: \"monta os teus bazares em ___\".",
       "verseRef": "1 Reis 20:34",
       "passageText": "E ele lhe disse: As cidades que meu pai tomou do teu pai, eu as restituirei; monta os teus bazares em Damasco, como meu pai fez em Samaria. E Acabe respondeu: Com esta aliança, eu te deixarei ir. Assim, fez com ele uma aliança e o despediu.",
-      "template": "E ele lhe disse: As cidades que meu pai tomou do teu pai, eu as restituirei; monta os teus bazares em Damasco, como meu pai fez em Samaria. E Acabe respondeu: Com esta ___, eu te deixarei ir. Assim, fez com ele uma aliança e o despediu.",
+      "template": "E ele lhe disse: As cidades que meu pai tomou do teu pai, eu as restituirei; monta os teus bazares em ___, como meu pai fez em Samaria. E Acabe respondeu: Com esta aliança, eu te deixarei ir. Assim, fez com ele uma aliança e o despediu.",
       "options": [
         {
           "id": "a",
-          "text": "aliança"
+          "text": "Tiro"
         },
         {
           "id": "b",
-          "text": "festa"
+          "text": "Damasco"
         },
         {
           "id": "c",
-          "text": "oração"
+          "text": "Nínive"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "fez com ele uma aliança",
-      "feedbackCorrect": "Aliança é o termo da liberação ilegítima.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "bazares em Damasco",
+      "feedbackCorrect": "Ben-Hadade oferece comércio em Damasco.",
       "feedbackWrong": {
-        "b": "Volte ao texto e compare as opções.",
-        "c": "Volte ao texto e compare as opções."
+        "a": "Tiro muda a cidade.",
+        "c": "Nínive muda a cidade."
       },
-      "hint": "O que Acabe faz com Ben-Hadade?",
+      "hint": "Ben-Hadade compara com o que seu pai fez em Samaria.",
       "learningObjective": "Lembrar a aliança.",
       "evidence": [
         "1 Reis 20:34"
@@ -1103,37 +1103,37 @@
       "difficulty": "profundezas",
       "type": "find_in_text",
       "skill": "interpret",
-      "question": "Em 1 Reis 20:42, toque o ato que sustenta a sentença contra Acabe.",
-      "prompt": "Em 1 Reis 20:42, toque o ato que sustenta a sentença contra Acabe.",
-      "cue": "Em 1 Reis 20:42, toque o ato que sustenta a sentença contra Acabe.",
-      "verseRef": "1 Reis 20:42",
-      "passageText": "E disse-lhe: Assim diz o Senhor: Por teres libertado das mãos o homem que eu havia condenado, a tua vida será em lugar da sua vida, e o teu povo em lugar do seu povo.",
+      "question": "Em 1 Reis 21:20, toque o motivo da sentença contra Acabe.",
+      "prompt": "Em 1 Reis 21:20, toque o motivo da sentença contra Acabe.",
+      "cue": "Em 1 Reis 21:20, toque o motivo da sentença contra Acabe.",
+      "verseRef": "1 Reis 21:20",
+      "passageText": "E Acabe disse a Elias: Você me encontrou, inimigo meu? Elias respondeu: Sim, te encontrei, pois te vendeste para fazer o que é mal aos olhos do SENHOR.",
       "options": [
         {
           "id": "a",
-          "text": "teres"
+          "text": "encontrou"
         },
         {
           "id": "b",
-          "text": "libertado"
+          "text": "inimigo"
         },
         {
           "id": "c",
-          "text": "Senhor"
+          "text": "te vendeste"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
-      "evidenceSpan": "libertado",
-      "feedbackCorrect": "Isso: \"libertado\" é o que o versículo diz.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "te vendeste para fazer o que é mal",
+      "feedbackCorrect": "Acabe se vendeu para fazer o mal.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "c": "Essa opção não é o trecho pedido."
+        "a": "\"encontrou\" é o encontro.",
+        "b": "\"inimigo\" é como chama Elias."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Pense em quem se entrega ao mal como mercadoria.",
       "learningObjective": "Tocar o ato julgado.",
       "evidence": [
-        "1 Reis 20:42"
+        "1 Reis 21:20"
       ]
     },
     {
@@ -1174,7 +1174,7 @@
       "feedbackWrong": {
         "default": "Comece pelo cicio; feche com a flecha."
       },
-      "hint": "Siga Horebe, Acabe e Samaria.",
+      "hint": "Pense na sequência dos capítulos de 1 Reis.",
       "learningObjective": "Encadear o arco do bloco.",
       "evidence": [
         "1 Reis 19:12",

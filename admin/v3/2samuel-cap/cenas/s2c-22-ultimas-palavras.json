@@ -695,35 +695,35 @@
       "difficulty": "profundezas",
       "type": "find_in_text",
       "skill": "interpret",
-      "question": "Em 2 Samuel 23:7, toque o trecho que sustenta a leitura do episódio.",
-      "prompt": "Em 2 Samuel 23:7, toque o trecho que sustenta a leitura do episódio.",
-      "cue": "Em 2 Samuel 23:7, toque o trecho que sustenta a leitura do episódio.",
+      "question": "Em 2 Samuel 23:7, toque o fim dos ímpios nas últimas palavras de Davi.",
+      "prompt": "Em 2 Samuel 23:7, toque o fim dos ímpios nas últimas palavras de Davi.",
+      "cue": "Em 2 Samuel 23:7, toque o fim dos ímpios nas últimas palavras de Davi.",
       "verseRef": "2 Samuel 23:7",
       "passageText": "Mas quem os tocar se armará de ferro e da haste de uma lança; e a fogo será totalmente queimado no seu lugar.",
       "options": [
         {
           "id": "a",
-          "text": "tocar"
+          "text": "queimado"
         },
         {
           "id": "b",
-          "text": "armará"
+          "text": "ferro"
         },
         {
           "id": "c",
-          "text": "quem"
+          "text": "lança"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "quem",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "queimado",
+      "feedbackCorrect": "Os ímpios, como espinhos, acabam queimados no fogo.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "b": "Essa opção não é o trecho pedido."
+        "b": "O ferro é a ferramenta de quem os toca, não o fim deles.",
+        "c": "A haste da lança é ferramenta, não o fim dos ímpios."
       },
-      "hint": "Procure no versículo o trecho pedido.",
-      "learningObjective": "Localizar no texto.",
+      "hint": "Os espinhos do verso anterior terminam como?",
+      "learningObjective": "Ver o destino dos ímpios nas últimas palavras de Davi.",
       "evidence": [
         "2 Samuel 23:7"
       ]

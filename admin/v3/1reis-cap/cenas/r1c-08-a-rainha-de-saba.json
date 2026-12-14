@@ -205,26 +205,26 @@
       "options": [
         {
           "id": "a",
-          "text": "rainha"
+          "text": "Salomão"
         },
         {
           "id": "b",
-          "text": "Sabá"
+          "text": "rainha de Sabá"
         },
         {
           "id": "c",
-          "text": "ouvindo"
+          "text": "fama"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "rainha",
-      "feedbackCorrect": "Isso: \"rainha\" é o que o versículo diz.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "a rainha de Sabá",
+      "feedbackCorrect": "A rainha veio com perguntas difíceis.",
       "feedbackWrong": {
-        "b": "Essa opção não é o trecho pedido.",
-        "c": "\"ouvindo\" está no versículo, mas não responde à pergunta."
+        "a": "Salomão é quem foi provado.",
+        "c": "\"fama\" é o que ela ouviu."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Pense na visitante de uma terra distante.",
       "learningObjective": "Identificar a visitante.",
       "evidence": [
         "1 Reis 10:1"
@@ -245,19 +245,19 @@
       "options": [
         {
           "id": "a",
-          "text": "Pediu que ela voltasse depois"
+          "text": "Recusou responder às mais difíceis"
         },
         {
           "id": "b",
-          "text": "Só respondeu sobre ouro"
+          "text": "Só respondeu sobre ouro e prata"
         },
         {
           "id": "c",
-          "text": "Recusou responder as difíceis"
+          "text": "Pediu que ela voltasse outro dia"
         },
         {
           "id": "d",
-          "text": "Respondeu a todas; nada ficou sem esclarecer"
+          "text": "Respondeu a todas, sem deixar nenhuma"
         }
       ],
       "correctOptionId": "d",
@@ -313,7 +313,7 @@
       "feedbackWrong": {
         "default": "Comece por Eu não acreditava."
       },
-      "hint": "O que ela diz primeiro?",
+      "hint": "A visita muda a opinião da rainha sobre o que tinha ouvido.",
       "learningObjective": "Seguir a ordem da confissão.",
       "evidence": [
         "1 Reis 10:7"
@@ -402,7 +402,7 @@
         "b": "Volte ao texto e compare as opções.",
         "c": "Volte ao texto e compare as opções."
       },
-      "hint": "Por que ela veio?",
+      "hint": "Ela ouviu algo sobre Salomão ligado ao nome do Senhor.",
       "learningObjective": "Ligar verso e contexto.",
       "evidence": [
         "1 Reis 10:1"
@@ -458,26 +458,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Senhor"
+          "text": "para que"
         },
         {
           "id": "b",
-          "text": "Deus"
+          "text": "Senhor"
         },
         {
           "id": "c",
-          "text": "para que"
+          "text": "trono"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "para que",
-      "feedbackCorrect": "Isso: \"para que\" é o que o versículo diz.",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
+      "evidenceSpan": "para que tu exerças juízo e justiça",
+      "feedbackCorrect": "Para que mostra o fim do reinado.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "b": "Essa opção não é o trecho pedido."
+        "b": "O Senhor é quem constitui.",
+        "c": "\"trono\" é o lugar."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Pense em juízo e justiça.",
       "learningObjective": "Tocar o marcador de propósito.",
       "evidence": [
         "1 Reis 10:9"
@@ -566,7 +566,7 @@
       "feedbackWrong": {
         "default": "Comece pela chegada para provar."
       },
-      "hint": "O que abre a cena?",
+      "hint": "A curiosidade da rainha vira reconhecimento de Deus.",
       "learningObjective": "Ordenar a estrutura da visita.",
       "evidence": [
         "1 Reis 10:1",
@@ -717,22 +717,22 @@
         },
         {
           "id": "b",
-          "text": "nessas"
+          "text": "nem a metade"
         },
         {
           "id": "c",
-          "text": "superas"
+          "text": "olhos"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "superas",
-      "feedbackCorrect": "Isso: \"superas\" é o que o versículo diz.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "não me contaram nem a metade",
+      "feedbackCorrect": "Contaram menos do que era.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "b": "Essa opção não é o trecho pedido."
+        "a": "\"palavras\" ela não cria.",
+        "c": "\"olhos\" viram."
       },
-      "hint": "Procure no versículo o trecho pedido.",
+      "hint": "Palavras e olhos são meios; ache a medida da diferença.",
       "learningObjective": "Tocar o termo da superação.",
       "evidence": [
         "1 Reis 10:7"
@@ -753,28 +753,28 @@
       "options": [
         {
           "id": "a",
-          "text": "A rainha ignora a Deus no fim"
+          "text": "A rainha ignora a Deus do início ao fim"
         },
         {
           "id": "b",
-          "text": "Salomão não respondeu às perguntas"
+          "text": "A fama do Senhor atrai e a sabedoria a supera"
         },
         {
           "id": "c",
-          "text": "A fama ligada ao Senhor atrai e a sabedoria supera o ouvido"
+          "text": "Salomão não respondeu às perguntas dela"
         },
         {
           "id": "d",
-          "text": "A fama era falsa e só política"
+          "text": "A fama era falsa e só política vazia"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "relacionada ao nome do Senhor",
       "feedbackCorrect": "Fama do Senhor, resposta plena e louvor.",
       "feedbackWrong": {
         "a": "Volte ao texto e compare as opções.",
-        "b": "Volte ao texto e compare as opções.",
+        "c": "Volte ao texto e compare as opções.",
         "d": "Volte ao texto e compare as opções."
       },
       "hint": "Una o verso 1 e o 7.",
@@ -821,7 +821,7 @@
       "feedbackWrong": {
         "default": "Comece pelo dom da sabedoria."
       },
-      "hint": "O que vem antes da fama?",
+      "hint": "A sabedoria de Salomão aponta para além dele mesmo.",
       "learningObjective": "Encadear dom e testemunho.",
       "evidence": [
         "1 Reis 10:1",

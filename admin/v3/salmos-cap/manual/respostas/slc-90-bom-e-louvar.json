@@ -1,712 +1,707 @@
 {
-  "study": {
-    "passageRef": "Salmos 92:1–6",
-    "passages": [
-      {
-        "ref": "Salmos 92:1–6"
-      },
-      {
-        "ref": "Salmos 92:7–12"
-      }
-    ],
-    "context": "Bom é louvar ao Senhor e cantar louvores; o justo florescerá como a palmeira.",
-    "keyword": "Senhor",
-    "keywordGloss": "Palavra central neste trecho do salmo.",
-    "focusQuestion": "Como este salmo orienta a sua oração hoje?",
-    "reflectionPrompts": [
-      "Bom é louvar",
-      "Confiança",
-      "Oração"
-    ],
-    "facts": [
-      {
-        "text": "É bom render graças ao Senhor e entoar.",
-        "evidenceRef": "Salmos 92:1",
-        "evidenceSpan": "É bom render graças ao Senhor e entoar"
-      },
-      {
-        "text": "É bom anunciar pela manhã a tua misericórdia.",
-        "evidenceRef": "Salmos 92:2",
-        "evidenceSpan": "É bom anunciar pela manhã a tua misericórdia"
-      },
-      {
-        "text": "Sobre um instrumento de dez cordas.",
-        "evidenceRef": "Salmos 92:3",
-        "evidenceSpan": "Sobre um instrumento de dez cordas"
-      },
-      {
-        "text": "Pois Tu, Senhor, me alegraste com os Teus feitos; exultarei nas obras de Tuas mãos.",
-        "evidenceRef": "Salmos 92:4",
-        "evidenceSpan": "Pois Tu"
-      },
-      {
-        "text": "Quão grandes são.",
-        "evidenceRef": "Salmos 92:5",
-        "evidenceSpan": "Quão grandes são"
-      },
-      {
-        "text": "O insensato não compreende.",
-        "evidenceRef": "Salmos 92:6",
-        "evidenceSpan": "O insensato não compreende"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "Senhor",
-        "gloss": "Palavra central neste trecho do salmo."
-      },
-      {
-        "term": "render",
-        "gloss": "Termo que carrega o sentido deste salmo."
-      },
-      {
-        "term": "graças",
-        "gloss": "Termo que carrega o sentido deste salmo."
-      }
-    ],
-    "structure": [
-      {
-        "label": "É bom render graças ao senhor",
-        "evidenceRef": "Salmos 92:1"
-      },
-      {
-        "label": "É bom anunciar pela manhã a",
-        "evidenceRef": "Salmos 92:2"
-      },
-      {
-        "label": "Sobre um instrumento de dez cordas",
-        "evidenceRef": "Salmos 92:3"
-      },
-      {
-        "label": "Pois tu senhor me alegraste com",
-        "evidenceRef": "Salmos 92:4"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "causa",
-        "text": "O texto liga as partes com \"Pois\".",
-        "marker": "Pois",
-        "evidenceRef": "Salmos 92:4"
-      },
-      {
-        "kind": "contraste",
-        "text": "O texto liga as partes com \"porém\".",
-        "marker": "porém",
-        "evidenceRef": "Salmos 92:8"
-      },
-      {
-        "kind": "contraste",
-        "text": "O texto liga as partes com \"Mas\".",
-        "marker": "Mas",
-        "evidenceRef": "Salmos 92:10"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "Salmos 46:1",
-        "bridge": "Refúgio e fortaleza"
-      },
-      {
-        "ref": "Salmos 103:1",
-        "bridge": "Bendize a alma"
-      },
-      {
-        "ref": "Salmos 139:14",
-        "bridge": "Feitos de modo admirável"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O salmo só fala de emoção humana, sem relação com Deus.",
-        "why": "O texto dirige-se a Deus e fala da sua ação."
-      },
-      {
-        "text": "Tudo no trecho é ameaça sem esperança.",
-        "why": "Louvor de manhã e à noite: na velhice o justo ainda dá fruto."
-      },
-      {
-        "text": "O texto permite qualquer leitura, sem apoiar-se nas palavras.",
-        "why": "As afirmações do salmo são concretas e verificáveis no versículo."
-      }
-    ],
-    "centralInsight": "Louvor de manhã e à noite: na velhice o justo ainda dá fruto.",
-    "anchorQuestion": "O que Salmos 92:1 destaca neste salmo?"
+ "study": {
+  "passageRef": "Salmos 92:1–6",
+  "passages": [
+   {
+    "ref": "Salmos 92:1–6"
+   },
+   {
+    "ref": "Salmos 92:7–12"
+   }
+  ],
+  "context": "Um cântico para o sábado: é bom louvar a Deus de manhã e à noite; os ímpios brotam como erva e passam, mas o justo floresce como palmeira.",
+  "keyword": "saltério",
+  "keywordGloss": "Instrumento de cordas.",
+  "focusQuestion": "Que hora do seu dia pode virar louvor?",
+  "reflectionPrompts": [
+   "Manhã e noite",
+   "Erva que passa",
+   "Palmeira e cedro"
+  ],
+  "facts": [
+   {
+    "text": "É bom render graças ao Senhor.",
+    "evidenceRef": "Salmos 92:1",
+    "evidenceSpan": "É bom render graças ao Senhor"
+   },
+   {
+    "text": "Anunciar a misericórdia pela manhã.",
+    "evidenceRef": "Salmos 92:2",
+    "evidenceSpan": "anunciar pela manhã a tua misericórdia"
+   },
+   {
+    "text": "Os pensamentos de Deus são profundos.",
+    "evidenceRef": "Salmos 92:5",
+    "evidenceSpan": "Quão profundos são os Teus pensamentos!"
+   },
+   {
+    "text": "Os ímpios serão destruídos para sempre.",
+    "evidenceRef": "Salmos 92:7",
+    "evidenceSpan": "serão, contudo, destruídos para sempre"
+   },
+   {
+    "text": "O justo florescerá como a palmeira.",
+    "evidenceRef": "Salmos 92:12",
+    "evidenceSpan": "O justo florescerá como a palmeira"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "insensato",
+    "gloss": "Quem não usa o juízo."
+   },
+   {
+    "term": "cedro",
+    "gloss": "Árvore grande e forte do Líbano."
+   },
+   {
+    "term": "espreitam",
+    "gloss": "Vigiam escondidos."
+   }
+  ],
+  "structure": [
+   {
+    "label": "Bom é louvar",
+    "evidenceRef": "Salmos 92:1–4"
+   },
+   {
+    "label": "Obras profundas",
+    "evidenceRef": "Salmos 92:5–6"
+   },
+   {
+    "label": "Fim dos ímpios",
+    "evidenceRef": "Salmos 92:7–9"
+   },
+   {
+    "label": "Força do justo",
+    "evidenceRef": "Salmos 92:10–12"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "causa",
+    "text": "Exulta pois Deus o alegrou com feitos.",
+    "marker": "Pois",
+    "evidenceRef": "Salmos 92:4"
+   },
+   {
+    "kind": "contraste",
+    "text": "Os ímpios brotam, contudo serão destruídos.",
+    "marker": "contudo",
+    "evidenceRef": "Salmos 92:7"
+   },
+   {
+    "kind": "contraste",
+    "text": "Os inimigos perecem, mas Deus exalta a força do salmista.",
+    "marker": "Mas",
+    "evidenceRef": "Salmos 92:10"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "Jeremias 17:8",
+    "bridge": "Árvore junto às águas"
+   },
+   {
+    "ref": "Salmos 1:3",
+    "bridge": "Árvore plantada junto a ribeiros"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "Louvar é só para o sábado de manhã.",
+    "why": "\"pela manhã… e, durante a noite\" (92:2)."
+   },
+   {
+    "text": "O sucesso dos ímpios dura para sempre.",
+    "why": "\"serão, contudo, destruídos para sempre\" (92:7)."
+   },
+   {
+    "text": "O tolo entende as obras de Deus.",
+    "why": "\"O insensato não compreende\" (92:6)."
+   }
+  ],
+  "centralInsight": "Louvor de manhã e à noite: na velhice o justo ainda dá fruto.",
+  "anchorQuestion": "Por que o justo é comparado a árvores e não à erva?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Salmos 92:6, o insensato entende bem as obras de Deus.",
+   "verseRef": "Salmos 92:6",
+   "correctOptionId": "false",
+   "evidenceSpan": "O insensato não compreende",
+   "feedbackCorrect": "O tolo não percebe.",
+   "feedbackWrong": {
+    "true": "Ele não compreende."
+   },
+   "hint": "Repare no que o insensato não faz.",
+   "learningObjective": "Julgar uma afirmação pelo texto (92:6).",
+   "evidence": [
+    "Salmos 92:6"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Salmos 92:12, toque a árvore que está no Líbano.",
+   "verseRef": "Salmos 92:12",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Segundo Salmos 92:1, é bom render graças ao Senhor e entoar.",
-      "verseRef": "Salmos 92:1",
-      "correctOptionId": "true",
-      "evidenceSpan": "É bom render graças ao Senhor e entoar",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
-      "feedbackWrong": {
-        "false": "Releia o versículo: o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 92:1 afirma.",
-      "evidence": [
-        "Salmos 92:1"
-      ]
+     "id": "a",
+     "text": "palmeira"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Salmos 92:1, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Salmos 92:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "bom"
-        },
-        {
-          "id": "b",
-          "text": "render"
-        },
-        {
-          "id": "c",
-          "text": "graças"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "bom",
-      "feedbackCorrect": "O versículo destaca «bom».",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Salmos 92:1"
-      ]
+     "id": "b",
+     "text": "Líbano"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Salmos 92:3, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 92:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "Sobre um instrumento de dez cordas"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer orante no texto"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de louvar o Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Sobre um instrumento de dez cordas",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Salmos 92:3"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Salmos 92:1 na ordem do texto.",
-      "verseRef": "Salmos 92:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "É bom"
-        },
-        {
-          "id": "b",
-          "text": "render graças"
-        },
-        {
-          "id": "c",
-          "text": "ao Senhor"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "É bom",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Salmos 92:1"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Salmos 92:4, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 92:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "Senhor"
-        },
-        {
-          "id": "b",
-          "text": "bom"
-        },
-        {
-          "id": "c",
-          "text": "render"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Senhor",
-      "feedbackCorrect": "A palavra do versículo é «Senhor».",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Salmos 92:4"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Salmos 92:1 comunica que se liga a este contexto.",
-      "verseRef": "Salmos 92:1",
-      "passageA": {
-        "ref": "Salmos 92:1"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Bom é louvar ao Senhor e cantar louvores; o justo florescerá como a palmeira."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Oração ligada ao salmo"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda oração"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "É",
-      "feedbackCorrect": "O versículo conversa com o contexto do salmo.",
-      "feedbackWrong": {
-        "b": "O salmo chama à oração, não à fuga.",
-        "c": "O texto fala a Deus, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Salmos 92:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Salmos 92:4, o salmo trata as ideias como desconexas, sem qualquer ligação.",
-      "verseRef": "Salmos 92:4",
-      "correctOptionId": "false",
-      "evidenceSpan": "Pois",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
-      "feedbackWrong": {
-        "true": "Releia o versículo: o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 92:4 afirma.",
-      "evidence": [
-        "Salmos 92:4"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Salmos 92:4, toque a palavra que marca a relação no texto.",
-      "verseRef": "Salmos 92:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "Pois"
-        },
-        {
-          "id": "b",
-          "text": "Senhor"
-        },
-        {
-          "id": "c",
-          "text": "alegraste"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Pois",
-      "feedbackCorrect": "O versículo destaca «Pois».",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Salmos 92:4"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Segundo Salmos 92:4, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 92:4",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto liga a ação de Deus ao orante"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer orante no texto"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de louvar o Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Pois Tu",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Salmos 92:4"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "O texto mostra avança o movimento deste salmo.",
-      "verseRef": "Salmos 92:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "É bom render graças ao senhor"
-        },
-        {
-          "id": "b",
-          "text": "É bom anunciar pela manhã"
-        },
-        {
-          "id": "c",
-          "text": "Sobre um instrumento de dez cordas"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "É",
-      "feedbackCorrect": "Os movimentos seguem a ordem do salmo.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do salmo.",
-      "evidence": [
-        "Salmos 92:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Salmos 92:3, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 92:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "instrumento"
-        },
-        {
-          "id": "b",
-          "text": "bom"
-        },
-        {
-          "id": "c",
-          "text": "render"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "instrumento",
-      "feedbackCorrect": "A palavra do versículo é «instrumento».",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Salmos 92:3"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Salmos 92:1 a Salmos 46:1.",
-      "verseRef": "Salmos 92:1",
-      "passageA": {
-        "ref": "Salmos 92:1"
-      },
-      "passageB": {
-        "ref": "Salmos 46:1"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Refúgio e fortaleza"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de oração"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "É",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o salmo a outro texto.",
-      "evidence": [
-        "Salmos 92:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "O salmo permite concluir que Deus está ausente e indiferente ao orante.",
-      "verseRef": "Salmos 92:12",
-      "correctOptionId": "false",
-      "evidenceSpan": "O",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
-      "feedbackWrong": {
-        "true": "Releia o versículo: o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 92:12 afirma.",
-      "evidence": [
-        "Salmos 92:12"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Salmos 92:12, toque o trecho que sustenta a leitura do salmo.",
-      "verseRef": "Salmos 92:12",
-      "options": [
-        {
-          "id": "a",
-          "text": "justo"
-        },
-        {
-          "id": "b",
-          "text": "florescerá"
-        },
-        {
-          "id": "c",
-          "text": "palmeira"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "justo",
-      "feedbackCorrect": "O versículo destaca «justo».",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Salmos 92:12"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Segundo Salmos 92:5, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 92:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto liga a ação de Deus ao orante"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer orante no texto"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de louvar o Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Quão grandes são",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Salmos 92:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência mostra a lógica do salmo.",
-      "verseRef": "Salmos 92:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "O orante apresenta sua situação a Deus"
-        },
-        {
-          "id": "b",
-          "text": "O texto afirma a ação ou o caráter de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Surge confiança, louvor ou pedido final"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "É",
-      "feedbackCorrect": "A lógica vai da situação à resposta de fé.",
-      "feedbackWrong": {
-        "default": "Comece pela situação do orante."
-      },
-      "hint": "Do clamor à confiança.",
-      "learningObjective": "Ver o encadeamento do salmo.",
-      "evidence": [
-        "Salmos 92:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Salmos 92:5, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 92:5",
-      "options": [
-        {
-          "id": "a",
-          "text": "Quão"
-        },
-        {
-          "id": "b",
-          "text": "bom"
-        },
-        {
-          "id": "c",
-          "text": "render"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Quão",
-      "feedbackCorrect": "A palavra do versículo é «Quão».",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Salmos 92:5"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Salmos 92:1 a Salmos 103:1.",
-      "verseRef": "Salmos 92:1",
-      "passageA": {
-        "ref": "Salmos 92:1"
-      },
-      "passageB": {
-        "ref": "Salmos 103:1"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Bendize a alma"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de oração"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "É",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o salmo a outro texto.",
-      "evidence": [
-        "Salmos 92:1"
-      ]
+     "id": "c",
+     "text": "cedro"
     }
-  ]
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "crescerá como o cedro que está no Líbano",
+   "feedbackCorrect": "O justo cresce forte.",
+   "feedbackWrong": {
+    "a": "\"Palmeira\" é a outra árvore.",
+    "b": "\"Líbano\" é o lugar."
+   },
+   "hint": "Compare com a árvore do justo que floresce.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (92:12).",
+   "evidence": [
+    "Salmos 92:12"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Salmos 92:2, o que se anuncia pela manhã?",
+   "verseRef": "Salmos 92:2",
+   "options": [
+    {
+     "id": "a",
+     "text": "A força do rei"
+    },
+    {
+     "id": "b",
+     "text": "O preço do trigo"
+    },
+    {
+     "id": "c",
+     "text": "A queda dos maus"
+    },
+    {
+     "id": "d",
+     "text": "A bondade de Deus"
+    }
+   ],
+   "correctOptionId": "d",
+   "evidenceSpan": "anunciar pela manhã a tua misericórdia",
+   "feedbackCorrect": "O dia começa com louvor.",
+   "feedbackWrong": {
+    "a": "Não é o rei.",
+    "b": "Não é o trigo.",
+    "c": "Não é a queda."
+   },
+   "hint": "Pense no que se anuncia à noite.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (92:2).",
+   "evidence": [
+    "Salmos 92:2"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Salmos 92:5 na ordem do texto.",
+   "verseRef": "Salmos 92:5",
+   "options": [
+    {
+     "id": "a",
+     "text": "Senhor, as Tuas obras!"
+    },
+    {
+     "id": "b",
+     "text": "Quão profundos são os Teus pensamentos!"
+    },
+    {
+     "id": "c",
+     "text": "Quão grandes são"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "a",
+    "b"
+   ],
+   "evidenceSpan": "Quão profundos são os Teus pensamentos!",
+   "feedbackCorrect": "Obras e pensamentos.",
+   "feedbackWrong": {
+    "default": "Os pensamentos vêm por último."
+   },
+   "hint": "Repare no espanto do salmista.",
+   "learningObjective": "Reconhecer a sequência do texto (92:5).",
+   "evidence": [
+    "Salmos 92:5"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Salmos 92:1: \"É bom render ___ ao Senhor e entoar louvores ao Seu nome, ó Altíssimo,\"",
+   "verseRef": "Salmos 92:1",
+   "options": [
+    {
+     "id": "a",
+     "text": "contas"
+    },
+    {
+     "id": "b",
+     "text": "armas"
+    },
+    {
+     "id": "c",
+     "text": "graças"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "É bom render graças ao Senhor",
+   "feedbackCorrect": "Agradecer é bom.",
+   "feedbackWrong": {
+    "a": "Contas muda o sentido.",
+    "b": "Armas muda o sentido."
+   },
+   "hint": "Lembre o louvor de manhã e à noite.",
+   "learningObjective": "Lembrar a palavra exata do versículo (92:1).",
+   "evidence": [
+    "Salmos 92:1"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Salmos 92:7 mostra?",
+   "verseRef": "Salmos 92:7",
+   "passageA": {
+    "ref": "Salmos 92:7"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "Às vezes os maus parecem prosperar muito."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Prosperam para sempre"
+    },
+    {
+     "id": "b",
+     "text": "Brotam como erva, mas serão destruídos"
+    },
+    {
+     "id": "c",
+     "text": "São iguais ao justo"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "serão, contudo, destruídos para sempre",
+   "feedbackCorrect": "O sucesso deles passa.",
+   "feedbackWrong": {
+    "a": "Não dura.",
+    "c": "São diferentes."
+   },
+   "hint": "Veja o fim da erva.",
+   "learningObjective": "Ligar o versículo ao seu contexto (92:7).",
+   "evidence": [
+    "Salmos 92:7"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Salmos 92:8, o Senhor é Altíssimo apenas por um tempo.",
+   "verseRef": "Salmos 92:8",
+   "correctOptionId": "false",
+   "evidenceSpan": "és o Altíssimo eternamente",
+   "feedbackCorrect": "Deus é eterno.",
+   "feedbackWrong": {
+    "true": "É eternamente."
+   },
+   "hint": "Repare em por quanto tempo.",
+   "learningObjective": "Julgar uma afirmação pelo texto (92:8).",
+   "evidence": [
+    "Salmos 92:8"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Salmos 92:10, toque o animal cuja força é comparada.",
+   "verseRef": "Salmos 92:10",
+   "options": [
+    {
+     "id": "a",
+     "text": "óleo"
+    },
+    {
+     "id": "b",
+     "text": "boi selvagem"
+    },
+    {
+     "id": "c",
+     "text": "força"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "como a do boi selvagem",
+   "feedbackCorrect": "Deus dá vigor.",
+   "feedbackWrong": {
+    "a": "\"Óleo\" é derramado.",
+    "c": "\"Força\" é o que se compara."
+   },
+   "hint": "Compare com o óleo fresco derramado.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (92:10).",
+   "evidence": [
+    "Salmos 92:10"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Em Salmos 92:4, por que o salmista se alegra?",
+   "verseRef": "Salmos 92:4",
+   "options": [
+    {
+     "id": "a",
+     "text": "Pelos feitos de Deus"
+    },
+    {
+     "id": "b",
+     "text": "Pela queda do inimigo"
+    },
+    {
+     "id": "c",
+     "text": "Pelo próprio esforço"
+    },
+    {
+     "id": "d",
+     "text": "Pela riqueza ganha"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "me alegraste com os Teus feitos",
+   "feedbackCorrect": "Deus é a causa.",
+   "feedbackWrong": {
+    "b": "Não é a queda.",
+    "c": "Não é esforço.",
+    "d": "Não é riqueza."
+   },
+   "hint": "Pense nas obras das mãos de Deus.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (92:4).",
+   "evidence": [
+    "Salmos 92:4"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Salmos 92:1–2?",
+   "verseRef": "Salmos 92:1–2",
+   "options": [
+    {
+     "id": "a",
+     "text": "É bom anunciar de manhã a misericórdia"
+    },
+    {
+     "id": "b",
+     "text": "À noite se anuncia a fidelidade"
+    },
+    {
+     "id": "c",
+     "text": "É bom dar graças ao Senhor"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "a",
+    "b"
+   ],
+   "evidenceSpan": "durante a noite, a tua fidelidade",
+   "feedbackCorrect": "Louvor do dia todo.",
+   "feedbackWrong": {
+    "default": "A noite vem por último."
+   },
+   "hint": "Pense no louvor que dura o dia.",
+   "learningObjective": "Reconhecer a sequência do texto (92:1–2).",
+   "evidence": [
+    "Salmos 92:1–2"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Salmos 92:12: \"O justo florescerá como a ___, crescerá como o cedro que está no Líbano.\"",
+   "verseRef": "Salmos 92:12",
+   "options": [
+    {
+     "id": "a",
+     "text": "erva"
+    },
+    {
+     "id": "b",
+     "text": "palmeira"
+    },
+    {
+     "id": "c",
+     "text": "poeira"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "O justo florescerá como a palmeira",
+   "feedbackCorrect": "O justo é firme.",
+   "feedbackWrong": {
+    "a": "Erva é imagem dos ímpios.",
+    "c": "Poeira muda o sentido."
+   },
+   "hint": "Lembre o cedro que cresce.",
+   "learningObjective": "Lembrar a palavra exata do versículo (92:12).",
+   "evidence": [
+    "Salmos 92:12"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Salmos 92:12 a Salmos 1:3?",
+   "verseRef": "Salmos 92:12",
+   "passageA": {
+    "ref": "Salmos 92:12",
+    "text": "O justo florescerá como a palmeira"
+   },
+   "passageB": {
+    "ref": "Salmos 1:3"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Palha que o vento leva"
+    },
+    {
+     "id": "b",
+     "text": "Árvore plantada junto a ribeiros"
+    },
+    {
+     "id": "c",
+     "text": "Erva que seca"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "O justo florescerá",
+   "feedbackCorrect": "O Salmo 1 usa a mesma imagem.",
+   "feedbackWrong": {
+    "a": "É do ímpio.",
+    "c": "É do ímpio."
+   },
+   "hint": "Veja a árvore do Salmo 1.",
+   "learningObjective": "Ligar o versículo ao seu contexto (92:12).",
+   "evidence": [
+    "Salmos 92:12",
+    "Salmos 1:3"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Salmos 92:7, o sucesso dos ímpios é rápido e acaba em ruína.",
+   "verseRef": "Salmos 92:7",
+   "correctOptionId": "true",
+   "evidenceSpan": "serão, contudo, destruídos para sempre",
+   "feedbackCorrect": "O brotar é breve.",
+   "feedbackWrong": {
+    "false": "O verso diz isso."
+   },
+   "hint": "Repare no destino dos que brotam como erva.",
+   "learningObjective": "Julgar uma afirmação pelo texto (92:7).",
+   "evidence": [
+    "Salmos 92:7"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Salmos 92:11, toque o que se satisfará em ouvir.",
+   "verseRef": "Salmos 92:11",
+   "options": [
+    {
+     "id": "a",
+     "text": "ouvidos"
+    },
+    {
+     "id": "b",
+     "text": "olhos"
+    },
+    {
+     "id": "c",
+     "text": "malfeitores"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "meus ouvidos se satisfarão em ouvir",
+   "feedbackCorrect": "O justo verá a justiça.",
+   "feedbackWrong": {
+    "b": "\"Olhos\" verão.",
+    "c": "\"Malfeitores\" são o assunto."
+   },
+   "hint": "Compare com o que verá com alegria.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (92:11).",
+   "evidence": [
+    "Salmos 92:11"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura Salmos 92:5–6 sustenta?",
+   "verseRef": "Salmos 92:5–6",
+   "options": [
+    {
+     "id": "a",
+     "text": "As obras de Deus são simples e todos as entendem"
+    },
+    {
+     "id": "b",
+     "text": "As obras de Deus são profundas e o tolo não as percebe"
+    },
+    {
+     "id": "c",
+     "text": "O tolo entende melhor que o sábio"
+    },
+    {
+     "id": "d",
+     "text": "Deus não tem planos nem pensamentos"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "o tolo não percebe isso",
+   "feedbackCorrect": "Só quem busca vê.",
+   "feedbackWrong": {
+    "a": "São profundas.",
+    "c": "O tolo não entende.",
+    "d": "Tem pensamentos profundos."
+   },
+   "hint": "Pense no espanto e na cegueira do tolo.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (92:5–6).",
+   "evidence": [
+    "Salmos 92:5–6"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de Salmos 92:9–10?",
+   "verseRef": "Salmos 92:9–10",
+   "options": [
+    {
+     "id": "a",
+     "text": "Os maus serão dispersos"
+    },
+    {
+     "id": "b",
+     "text": "Deus exalta a força do justo"
+    },
+    {
+     "id": "c",
+     "text": "Os inimigos de Deus perecerão"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "a",
+    "b"
+   ],
+   "evidenceSpan": "Mas tu exaltas a minha força",
+   "feedbackCorrect": "Queda e força.",
+   "feedbackWrong": {
+    "default": "A força vem por último."
+   },
+   "hint": "Pense na queda que contrasta com a força.",
+   "learningObjective": "Reconhecer a sequência do texto (92:9–10).",
+   "evidence": [
+    "Salmos 92:9–10"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Salmos 92:10: \"Mas tu exaltas a minha força como a do boi selvagem; derramas sobre mim ___ fresco.\"",
+   "verseRef": "Salmos 92:10",
+   "options": [
+    {
+     "id": "a",
+     "text": "fogo"
+    },
+    {
+     "id": "b",
+     "text": "óleo"
+    },
+    {
+     "id": "c",
+     "text": "vinagre"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "derramas sobre mim óleo fresco",
+   "feedbackCorrect": "Deus honra o justo.",
+   "feedbackWrong": {
+    "a": "Fogo muda o sentido.",
+    "c": "Vinagre muda o sentido."
+   },
+   "hint": "Lembre a força que Deus exalta.",
+   "learningObjective": "Lembrar a palavra exata do versículo (92:10).",
+   "evidence": [
+    "Salmos 92:10"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Salmos 92:12 a Jeremias 17:8?",
+   "verseRef": "Salmos 92:12",
+   "passageA": {
+    "ref": "Salmos 92:12",
+    "text": "crescerá como o cedro"
+   },
+   "passageB": {
+    "ref": "Jeremias 17:8"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Arbusto no deserto"
+    },
+    {
+     "id": "b",
+     "text": "Árvore sem raiz"
+    },
+    {
+     "id": "c",
+     "text": "Árvore junto às águas"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "crescerá como o cedro",
+   "feedbackCorrect": "Jeremias repete a imagem.",
+   "feedbackWrong": {
+    "a": "É de quem não confia.",
+    "b": "Tem raiz."
+   },
+   "hint": "Veja quem confia em Jeremias 17.",
+   "learningObjective": "Ligar o versículo ao seu contexto (92:12).",
+   "evidence": [
+    "Salmos 92:12",
+    "Jeremias 17:8"
+   ]
+  }
+ ]
 }

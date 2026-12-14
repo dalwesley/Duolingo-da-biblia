@@ -695,35 +695,35 @@
       "difficulty": "profundezas",
       "type": "find_in_text",
       "skill": "interpret",
-      "question": "Em 2 Samuel 15:15, toque o trecho que sustenta a leitura do episódio.",
-      "prompt": "Em 2 Samuel 15:15, toque o trecho que sustenta a leitura do episódio.",
-      "cue": "Em 2 Samuel 15:15, toque o trecho que sustenta a leitura do episódio.",
+      "question": "Em 2 Samuel 15:15, toque a palavra que mostra a lealdade dos servos a Davi na fuga.",
+      "prompt": "Em 2 Samuel 15:15, toque a palavra que mostra a lealdade dos servos a Davi na fuga.",
+      "cue": "Em 2 Samuel 15:15, toque a palavra que mostra a lealdade dos servos a Davi na fuga.",
       "verseRef": "2 Samuel 15:15",
       "passageText": "Os servos do rei disseram ao rei: Aqui estão os teus servos, prontos para realizar tudo o que o rei, nosso senhor, determinar.",
       "options": [
         {
           "id": "a",
-          "text": "Aqui"
-        },
-        {
-          "id": "b",
           "text": "disseram"
         },
         {
+          "id": "b",
+          "text": "prontos"
+        },
+        {
           "id": "c",
-          "text": "servos"
+          "text": "determinar"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
-      "evidenceSpan": "servos",
-      "feedbackCorrect": "O texto aponta para esse trecho.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "prontos",
+      "feedbackCorrect": "Na fuga, os servos se dizem prontos para tudo o que o rei determinar.",
       "feedbackWrong": {
-        "a": "Essa opção não é o trecho pedido.",
-        "b": "Essa opção não é o trecho pedido."
+        "a": "Disseram só abre a fala; a lealdade está no que eles dizem.",
+        "c": "Determinar é o que o rei faz; a palavra dos servos é outra."
       },
-      "hint": "Procure no versículo o trecho pedido.",
-      "learningObjective": "Localizar no texto.",
+      "hint": "Procure como os servos se descrevem.",
+      "learningObjective": "Ver a lealdade dos servos a Davi na hora da fuga.",
       "evidence": [
         "2 Samuel 15:15"
       ]

@@ -1,712 +1,701 @@
 {
-  "study": {
-    "passageRef": "Números 21:21–26",
-    "passages": [
-      {
-        "ref": "Números 21:21–26"
-      },
-      {
-        "ref": "Números 21:27–31"
-      }
-    ],
-    "context": "Cena de Vitória sobre Seom: o Senhor instrui Israel sobre culto, pureza e vida santa.",
-    "keyword": "terra",
-    "keywordGloss": "Nome ou título central neste trecho.",
-    "focusQuestion": "O que esta cena pede de você diante de Deus?",
-    "reflectionPrompts": [
-      "Vitória sobre Seom",
-      "Fidelidade",
-      "Decisão"
-    ],
-    "facts": [
-      {
-        "text": "Então.",
-        "evidenceRef": "Números 21:21",
-        "evidenceSpan": "Então"
-      },
-      {
-        "text": "Deixa.",
-        "evidenceRef": "Números 21:22",
-        "evidenceSpan": "Deixa"
-      },
-      {
-        "text": "Porém.",
-        "evidenceRef": "Números 21:23",
-        "evidenceSpan": "Porém"
-      },
-      {
-        "text": "Mas Israel o feriu a fio de espada.",
-        "evidenceRef": "Números 21:24",
-        "evidenceSpan": "Mas Israel o feriu a fio de espada"
-      },
-      {
-        "text": "Assim.",
-        "evidenceRef": "Números 21:25",
-        "evidenceSpan": "Assim"
-      },
-      {
-        "text": "Porque.",
-        "evidenceRef": "Números 21:26",
-        "evidenceSpan": "Porque"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "terra",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "povo",
-        "gloss": "Nome ou título central neste trecho."
-      },
-      {
-        "term": "Israel",
-        "gloss": "Nome ou título central neste trecho."
-      }
-    ],
-    "structure": [
-      {
-        "label": "Então israel enviou mensageiros a seom",
-        "evidenceRef": "Números 21:21"
-      },
-      {
-        "label": "Deixa me passar pela sua terra",
-        "evidenceRef": "Números 21:22"
-      },
-      {
-        "label": "Porém seom não permitiu que israel",
-        "evidenceRef": "Números 21:23"
-      },
-      {
-        "label": "Mas israel o feriu a fio",
-        "evidenceRef": "Números 21:24"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "resultado",
-        "text": "O texto liga as partes com \"Então\".",
-        "marker": "Então",
-        "evidenceRef": "Números 21:21"
-      },
-      {
-        "kind": "contraste",
-        "text": "O texto liga as partes com \"nem\".",
-        "marker": "nem",
-        "evidenceRef": "Números 21:22"
-      },
-      {
-        "kind": "contraste",
-        "text": "O texto liga as partes com \"Porém\".",
-        "marker": "Porém",
-        "evidenceRef": "Números 21:23"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "Hebreus 3:7–8",
-        "bridge": "Não endureçam o coração"
-      },
-      {
-        "ref": "Hebreus 9:13–14",
-        "bridge": "Purificação maior"
-      },
-      {
-        "ref": "Salmos 95:8–9",
-        "bridge": "Meribá e Massá"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O culto é só formalidade; o Senhor não se importa com o detalhe.",
-        "why": "O texto detalha oferta, sangue e altar com precisão."
-      },
-      {
-        "text": "Qualquer animal ou gesto serve, mesmo contra a regra do texto.",
-        "why": "Há exigências claras: sem defeito, lugar e rito definidos."
-      },
-      {
-        "text": "Santidade é só sentimento, sem distinção prática.",
-        "why": "O texto exige distinguir limpo e imundo, santo e profano."
-      }
-    ],
-    "centralInsight": "O Senhor entrega o inimigo que se opõe ao caminho do povo.",
-    "anchorQuestion": "O que Números 21:21 destaca neste trecho?"
+ "study": {
+  "passageRef": "Números 21:21–26",
+  "passages": [
+   {
+    "ref": "Números 21:21–26"
+   },
+   {
+    "ref": "Números 21:27–31"
+   }
+  ],
+  "context": "A caminho de Canaã, Israel pede passagem pacífica pela terra dos amorreus. O rei Seom recusa e sai para a guerra.",
+  "keyword": "Seom",
+  "keywordGloss": "Rei dos amorreus que recusou a passagem de Israel.",
+  "focusQuestion": "Quando o caminho é bloqueado, você confia que Deus abre passagem?",
+  "reflectionPrompts": [
+   "Pedido de passagem",
+   "A recusa de Seom",
+   "Terra tomada"
+  ],
+  "facts": [
+   {
+    "text": "Israel enviou mensageiros a Seom.",
+    "evidenceRef": "Números 21:21",
+    "evidenceSpan": "Israel enviou mensageiros a Seom"
+   },
+   {
+    "text": "Israel prometeu ir pela estrada real.",
+    "evidenceRef": "Números 21:22",
+    "evidenceSpan": "iremos pela estrada real"
+   },
+   {
+    "text": "Seom saiu para lutar em Jaza.",
+    "evidenceRef": "Números 21:23",
+    "evidenceSpan": "indo até Jaza"
+   },
+   {
+    "text": "Israel tomou a terra do Arnom ao Jaboque.",
+    "evidenceRef": "Números 21:24",
+    "evidenceSpan": "desde o Arnom até o Jaboque"
+   },
+   {
+    "text": "Israel habitou nas cidades dos amorreus.",
+    "evidenceRef": "Números 21:25",
+    "evidenceSpan": "habitou nelas em Hesbom"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "Seom",
+    "gloss": "Rei dos amorreus."
+   },
+   {
+    "term": "Hesbom",
+    "gloss": "Cidade de Seom."
+   },
+   {
+    "term": "estrada real",
+    "gloss": "Rota principal de viagem pela região."
+   }
+  ],
+  "structure": [
+   {
+    "label": "O pedido pacífico",
+    "evidenceRef": "Números 21:21–22"
+   },
+   {
+    "label": "A guerra",
+    "evidenceRef": "Números 21:23–24"
+   },
+   {
+    "label": "As cidades tomadas",
+    "evidenceRef": "Números 21:25–26"
+   },
+   {
+    "label": "O canto sobre Hesbom",
+    "evidenceRef": "Números 21:27–31"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "contraste",
+    "text": "Israel pede paz, porém Seom sai para a guerra.",
+    "marker": "Porém",
+    "evidenceRef": "Números 21:23"
+   },
+   {
+    "kind": "resultado",
+    "text": "Assim, Israel tomou as cidades dos amorreus.",
+    "marker": "Assim",
+    "evidenceRef": "Números 21:25"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "Deuteronômio 2:30",
+    "bridge": "Deus endurece o espírito de Seom"
+   },
+   {
+    "ref": "Salmos 136:19",
+    "bridge": "Misericórdia de Deus venceu Seom"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "Israel atacou Seom sem motivo.",
+    "why": "Pediu passagem pacífica (21:22)."
+   },
+   {
+    "text": "Israel queria saquear os campos.",
+    "why": "Prometeu não tocar campos nem vinhas (21:22)."
+   },
+   {
+    "text": "Hesbom sempre foi de Moabe.",
+    "why": "Seom a tinha tomado dos moabitas (21:26)."
+   }
+  ],
+  "centralInsight": "O Senhor entrega o inimigo que se opõe ao caminho do povo.",
+  "anchorQuestion": "O que Israel pediu a Seom antes da guerra?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Números 21:22, Israel promete não beber da água dos poços ao passar pela terra.",
+   "verseRef": "Números 21:22",
+   "correctOptionId": "true",
+   "evidenceSpan": "das águas dos poços não beberemos",
+   "feedbackCorrect": "O pedido era de passagem sem prejuízo.",
+   "feedbackWrong": {
+    "false": "O verso traz essa promessa."
+   },
+   "hint": "Veja o que Israel promete sobre os poços.",
+   "learningObjective": "Julgar uma afirmação pelo texto (21:22).",
+   "evidence": [
+    "Números 21:22"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Números 21:23, toque o lugar onde Seom foi pelejar contra Israel.",
+   "verseRef": "Números 21:23",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Em Números 21:21, o texto inclui Então.",
-      "verseRef": "Números 21:21",
-      "correctOptionId": "true",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Números 21:21 afirma.",
-      "evidence": [
-        "Números 21:21"
-      ]
+     "id": "a",
+     "text": "deserto"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Números 21:21, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Números 21:21",
-      "options": [
-        {
-          "id": "a",
-          "text": "Então"
-        },
-        {
-          "id": "b",
-          "text": "Israel"
-        },
-        {
-          "id": "c",
-          "text": "enviou"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo destaca Então.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Números 21:21"
-      ]
+     "id": "b",
+     "text": "território"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Números 21:23, o que o texto apresenta com clareza.",
-      "verseRef": "Números 21:23",
-      "options": [
-        {
-          "id": "a",
-          "text": "Porém"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total sem nenhuma fala"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer personagem"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de agir no relato"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Porém",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Números 21:23"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Números 21:22 na ordem do texto.",
-      "verseRef": "Números 21:22",
-      "options": [
-        {
-          "id": "a",
-          "text": "Deixa"
-        },
-        {
-          "id": "b",
-          "text": "sua terra"
-        },
-        {
-          "id": "c",
-          "text": "desviaremos pelos campos nem pelas vinhas"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Deixa",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Números 21:22"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Números 21:24, complete a palavra que o texto usa com peso.",
-      "verseRef": "Números 21:24",
-      "options": [
-        {
-          "id": "a",
-          "text": "Israel"
-        },
-        {
-          "id": "b",
-          "text": "Então"
-        },
-        {
-          "id": "c",
-          "text": "enviou"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Israel",
-      "feedbackCorrect": "A palavra do versículo é Israel.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Números 21:24"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Números 21:21 comunica que se liga a este contexto.",
-      "verseRef": "Números 21:21",
-      "passageA": {
-        "ref": "Números 21:21"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Cena de Vitória sobre Seom: o Senhor instrui Israel sobre culto, pureza e vida santa."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Relato ligado ao contexto"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo conversa com o contexto da cena.",
-      "feedbackWrong": {
-        "b": "O texto chama a enfrentar, não a fugir.",
-        "c": "O texto fala no meio da história, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Números 21:21"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Números 21:21, a palavra Então liga ideias no fluxo do texto.",
-      "verseRef": "Números 21:21",
-      "correctOptionId": "true",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "false": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Números 21:21 afirma.",
-      "evidence": [
-        "Números 21:21"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Números 21:21, toque a palavra que marca a relação no texto.",
-      "verseRef": "Números 21:21",
-      "options": [
-        {
-          "id": "a",
-          "text": "enviou"
-        },
-        {
-          "id": "b",
-          "text": "Então"
-        },
-        {
-          "id": "c",
-          "text": "Israel"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "enviou",
-      "feedbackCorrect": "O versículo destaca enviou.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Números 21:21"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Segundo Números 21:24, o que o texto apresenta com clareza.",
-      "verseRef": "Números 21:24",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto mostra: mas Israel o feriu a fio de espada e tomou posse de sua"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Mas Israel o feriu a fio de espada",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Números 21:24"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Como avança o movimento desta cena.",
-      "verseRef": "Números 21:21",
-      "options": [
-        {
-          "id": "a",
-          "text": "Então israel enviou mensageiros a seom"
-        },
-        {
-          "id": "b",
-          "text": "Deixa me passar pela sua terra"
-        },
-        {
-          "id": "c",
-          "text": "Porém seom não permitiu que israel"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "Os movimentos seguem a ordem do texto.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do texto.",
-      "evidence": [
-        "Números 21:21"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Números 21:23, complete a palavra que o texto usa com peso.",
-      "verseRef": "Números 21:23",
-      "options": [
-        {
-          "id": "a",
-          "text": "Seom"
-        },
-        {
-          "id": "b",
-          "text": "Então"
-        },
-        {
-          "id": "c",
-          "text": "Israel"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Seom",
-      "feedbackCorrect": "A palavra do versículo é Seom.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Números 21:23"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Números 21:21 a Hebreus 3:7–8.",
-      "verseRef": "Números 21:21",
-      "passageA": {
-        "ref": "Números 21:21"
-      },
-      "passageB": {
-        "ref": "Hebreus 3:7–8"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Não endureçam o coração"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Números 21:21"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "O texto permite concluir que Deus está ausente e indiferente.",
-      "verseRef": "Números 21:31",
-      "correctOptionId": "false",
-      "evidenceSpan": "Assim",
-      "feedbackCorrect": "O versículo sustenta essa leitura do texto.",
-      "feedbackWrong": {
-        "true": "Releia o versículo, o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Números 21:31 afirma.",
-      "evidence": [
-        "Números 21:31"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Números 21:26, toque o trecho que sustenta a leitura do texto.",
-      "verseRef": "Números 21:26",
-      "options": [
-        {
-          "id": "a",
-          "text": "Hesbom"
-        },
-        {
-          "id": "b",
-          "text": "era"
-        },
-        {
-          "id": "c",
-          "text": "cidade"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Hesbom",
-      "feedbackCorrect": "O versículo destaca Hesbom.",
-      "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Números 21:26"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Segundo Números 21:25, o que o texto apresenta com clareza.",
-      "verseRef": "Números 21:25",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto afirma que assim, Israel tomou todas essas cidades dos amorreus e habitou"
-        },
-        {
-          "id": "b",
-          "text": "Os personagens fogem de toda decisão"
-        },
-        {
-          "id": "c",
-          "text": "O texto apaga o nome de Deus da cena"
-        },
-        {
-          "id": "d",
-          "text": "Nada de concreto acontece no trecho"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Assim",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta essa leitura.",
-        "c": "O texto não sustenta essa leitura.",
-        "d": "O texto não sustenta essa leitura."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Números 21:25"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência mostra a lógica do texto.",
-      "verseRef": "Números 21:21",
-      "options": [
-        {
-          "id": "a",
-          "text": "A cena apresenta a situação"
-        },
-        {
-          "id": "b",
-          "text": "Alguém age ou decide no relato"
-        },
-        {
-          "id": "c",
-          "text": "O trecho chega ao desfecho"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "A lógica vai da situação ao desfecho.",
-      "feedbackWrong": {
-        "default": "Comece pela situação do relato."
-      },
-      "hint": "Da situação ao desfecho.",
-      "learningObjective": "Ver o encadeamento do texto.",
-      "evidence": [
-        "Números 21:21"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Números 21:25, complete a palavra que o texto usa com peso.",
-      "verseRef": "Números 21:25",
-      "options": [
-        {
-          "id": "a",
-          "text": "Assim"
-        },
-        {
-          "id": "b",
-          "text": "Então"
-        },
-        {
-          "id": "c",
-          "text": "Israel"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Assim",
-      "feedbackCorrect": "A palavra do versículo é Assim.",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Números 21:25"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Números 21:21 a Hebreus 9:13–14.",
-      "verseRef": "Números 21:21",
-      "passageA": {
-        "ref": "Números 21:21"
-      },
-      "passageB": {
-        "ref": "Hebreus 9:13–14"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Purificação maior"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de sentido"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Então",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o texto a outro texto.",
-      "evidence": [
-        "Números 21:21"
-      ]
+     "id": "c",
+     "text": "Jaza"
     }
-  ]
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "indo até Jaza",
+   "feedbackCorrect": "Seom foi até Jaza para a batalha.",
+   "feedbackWrong": {
+    "a": "O deserto é a região.",
+    "b": "\"Território\" é a terra de Seom."
+   },
+   "hint": "Veja o nome da cidade da batalha.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (21:23).",
+   "evidence": [
+    "Números 21:23"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Números 21:24, que faixa de terra Israel tomou?",
+   "verseRef": "Números 21:24",
+   "options": [
+    {
+     "id": "a",
+     "text": "Do Jordão ao mar"
+    },
+    {
+     "id": "b",
+     "text": "De Hesbom a Dibon"
+    },
+    {
+     "id": "c",
+     "text": "Do Egito ao Sinai"
+    },
+    {
+     "id": "d",
+     "text": "Do Arnom ao Jaboque"
+    }
+   ],
+   "correctOptionId": "d",
+   "evidenceSpan": "desde o Arnom até o Jaboque",
+   "feedbackCorrect": "A terra ia do Arnom ao Jaboque.",
+   "feedbackWrong": {
+    "a": "O mar não é citado.",
+    "b": "Dibon aparece só no canto.",
+    "c": "O Egito ficou para trás."
+   },
+   "hint": "Veja os dois rios citados.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (21:24).",
+   "evidence": [
+    "Números 21:24"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Números 21:22 na ordem do texto.",
+   "verseRef": "Números 21:22",
+   "options": [
+    {
+     "id": "a",
+     "text": "iremos pela estrada real"
+    },
+    {
+     "id": "b",
+     "text": "não nos desviaremos pelos campos nem pelas vinhas"
+    },
+    {
+     "id": "c",
+     "text": "Deixa-me passar pela sua terra"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "b",
+    "a"
+   ],
+   "evidenceSpan": "iremos pela estrada real",
+   "feedbackCorrect": "Pedido, promessa, rota.",
+   "feedbackWrong": {
+    "default": "A rota vem depois das promessas."
+   },
+   "hint": "Pense no que Israel pede e no que garante.",
+   "learningObjective": "Reconhecer a sequência do texto (21:22).",
+   "evidence": [
+    "Números 21:22"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Números 21:25: \"Assim, Israel tomou todas essas cidades dos amorreus e habitou nelas em ___ e em todas as suas aldeias.\"",
+   "verseRef": "Números 21:25",
+   "options": [
+    {
+     "id": "a",
+     "text": "Hesbom"
+    },
+    {
+     "id": "b",
+     "text": "Jericó"
+    },
+    {
+     "id": "c",
+     "text": "Gileade"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "habitou nelas em Hesbom",
+   "feedbackCorrect": "Hesbom era a cidade de Seom.",
+   "feedbackWrong": {
+    "b": "Jericó fica do outro lado do Jordão.",
+    "c": "Gileade não é citada aqui."
+   },
+   "hint": "Lembre a cidade do rei Seom.",
+   "learningObjective": "Lembrar a palavra exata do versículo (21:25).",
+   "evidence": [
+    "Números 21:25"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Números 21:21 mostra?",
+   "verseRef": "Números 21:21",
+   "passageA": {
+    "ref": "Números 21:21"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "Pouco antes, Edom tinha negado passagem a Israel."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Israel ataca Seom sem aviso"
+    },
+    {
+     "id": "b",
+     "text": "Israel pede passagem a outro rei, Seom"
+    },
+    {
+     "id": "c",
+     "text": "Israel desiste de seguir viagem"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "enviou mensageiros a Seom",
+   "feedbackCorrect": "Israel tenta a paz de novo.",
+   "feedbackWrong": {
+    "a": "Israel manda mensageiros primeiro.",
+    "c": "Israel segue viagem."
+   },
+   "hint": "Veja o que Israel faz antes de tudo.",
+   "learningObjective": "Ligar o versículo ao seu contexto (21:21).",
+   "evidence": [
+    "Números 21:21"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Números 21:23, Seom deixa Israel passar e depois ataca pelas costas.",
+   "verseRef": "Números 21:23",
+   "correctOptionId": "false",
+   "evidenceSpan": "Seom não permitiu que Israel passasse",
+   "feedbackCorrect": "Seom recusou a passagem e saiu ao encontro de Israel.",
+   "feedbackWrong": {
+    "true": "Ele não permitiu a passagem."
+   },
+   "hint": "Veja a resposta de Seom ao pedido.",
+   "learningObjective": "Julgar uma afirmação pelo texto (21:23).",
+   "evidence": [
+    "Números 21:23"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Números 21:23, toque a palavra que marca a recusa de Seom ao pedido.",
+   "verseRef": "Números 21:23",
+   "options": [
+    {
+     "id": "a",
+     "text": "reuniu"
+    },
+    {
+     "id": "b",
+     "text": "Porém"
+    },
+    {
+     "id": "c",
+     "text": "deserto"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "Porém, Seom não permitiu",
+   "feedbackCorrect": "\"Porém\" vira o pedido de paz em guerra.",
+   "feedbackWrong": {
+    "a": "\"Reuniu\" é a ação seguinte.",
+    "c": "\"Deserto\" é o lugar."
+   },
+   "hint": "Procure a palavra que muda o rumo do pedido.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (21:23).",
+   "evidence": [
+    "Números 21:23"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Em Números 21:26, por que o texto explica de quem era Hesbom?",
+   "verseRef": "Números 21:26",
+   "options": [
+    {
+     "id": "a",
+     "text": "Mostra que Hesbom era de Seom, não de Moabe"
+    },
+    {
+     "id": "b",
+     "text": "Mostra que Israel tomou terra de Moabe"
+    },
+    {
+     "id": "c",
+     "text": "Mostra que Moabe deu a cidade a Israel"
+    },
+    {
+     "id": "d",
+     "text": "Mostra que Hesbom nunca teve rei"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "Porque Hesbom era cidade de Seom",
+   "feedbackCorrect": "Israel não tomou terra de Moabe.",
+   "feedbackWrong": {
+    "b": "Era de Seom.",
+    "c": "Moabe já a perdera.",
+    "d": "Seom era o rei."
+   },
+   "hint": "Repare no \"Porque\" que abre o verso.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (21:26).",
+   "evidence": [
+    "Números 21:26"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Números 21:23–24?",
+   "verseRef": "Números 21:23–24",
+   "options": [
+    {
+     "id": "a",
+     "text": "Ele sai para lutar em Jaza"
+    },
+    {
+     "id": "b",
+     "text": "Seom recusa a passagem"
+    },
+    {
+     "id": "c",
+     "text": "Israel o fere e toma a terra"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "a",
+    "c"
+   ],
+   "evidenceSpan": "tomou posse de sua terra",
+   "feedbackCorrect": "Recusa, ataque, vitória.",
+   "feedbackWrong": {
+    "default": "A vitória vem depois do ataque."
+   },
+   "hint": "Pense em quem começa a guerra.",
+   "learningObjective": "Reconhecer a sequência do texto (21:23–24).",
+   "evidence": [
+    "Números 21:23–24"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Números 21:24: \"Mas Israel o feriu a fio de ___ e tomou posse de sua terra\"",
+   "verseRef": "Números 21:24",
+   "options": [
+    {
+     "id": "a",
+     "text": "pedra"
+    },
+    {
+     "id": "b",
+     "text": "espada"
+    },
+    {
+     "id": "c",
+     "text": "fogo"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "a fio de espada",
+   "feedbackCorrect": "A vitória veio na batalha.",
+   "feedbackWrong": {
+    "a": "Pedra não tem fio.",
+    "c": "Fogo não tem fio."
+   },
+   "hint": "Pense na arma que tem fio.",
+   "learningObjective": "Lembrar a palavra exata do versículo (21:24).",
+   "evidence": [
+    "Números 21:24"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Números 21:23 a Deuteronômio 2:30?",
+   "verseRef": "Números 21:23",
+   "passageA": {
+    "ref": "Números 21:23",
+    "text": "Seom não permitiu que Israel passasse"
+   },
+   "passageB": {
+    "ref": "Deuteronômio 2:30"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Seom aceita a paz de Israel"
+    },
+    {
+     "id": "b",
+     "text": "Moisés engana o rei Seom"
+    },
+    {
+     "id": "c",
+     "text": "Deus endurece o espírito de Seom"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "Seom não permitiu",
+   "feedbackCorrect": "Deuteronômio mostra Deus agindo na recusa.",
+   "feedbackWrong": {
+    "a": "Seom recusou.",
+    "b": "Moisés pediu com honestidade."
+   },
+   "hint": "Veja o que Deus fez com Seom.",
+   "learningObjective": "Ligar o versículo ao seu contexto (21:23).",
+   "evidence": [
+    "Números 21:23",
+    "Deuteronômio 2:30"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Números 21:22–23, Israel só luta depois de ter pedido passagem em paz.",
+   "verseRef": "Números 21:22–23",
+   "correctOptionId": "true",
+   "evidenceSpan": "Deixa-me passar pela sua terra",
+   "feedbackCorrect": "A guerra veio da recusa de Seom.",
+   "feedbackWrong": {
+    "false": "O pedido pacífico vem antes."
+   },
+   "hint": "Veja o que Israel tentou antes da guerra.",
+   "learningObjective": "Julgar uma afirmação pelo texto (21:22–23).",
+   "evidence": [
+    "Números 21:22–23"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Números 21:29, toque o deus de Moabe citado no canto.",
+   "verseRef": "Números 21:29",
+   "options": [
+    {
+     "id": "a",
+     "text": "Moabe"
+    },
+    {
+     "id": "b",
+     "text": "Seom"
+    },
+    {
+     "id": "c",
+     "text": "Quemos"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "povo de Quemos",
+   "feedbackCorrect": "Moabe é chamado povo de Quemos.",
+   "feedbackWrong": {
+    "a": "Moabe é o povo.",
+    "b": "Seom é o rei."
+   },
+   "hint": "Veja de quem Moabe é chamado povo.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (21:29).",
+   "evidence": [
+    "Números 21:29"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura o canto de Números 21:27–28 sustenta?",
+   "verseRef": "Números 21:27–28",
+   "options": [
+    {
+     "id": "a",
+     "text": "Os poetas lamentam a derrota de Israel"
+    },
+    {
+     "id": "b",
+     "text": "O canto pede paz entre Moabe e Seom"
+    },
+    {
+     "id": "c",
+     "text": "O fogo de Hesbom queima Israel"
+    },
+    {
+     "id": "d",
+     "text": "Quem venceu Moabe agora cai diante de Israel"
+    }
+   ],
+   "correctOptionId": "d",
+   "evidenceSpan": "fogo saiu de Hesbom",
+   "feedbackCorrect": "O canto lembra a força de Seom, agora vencido.",
+   "feedbackWrong": {
+    "a": "Israel venceu.",
+    "b": "Não há pedido de paz.",
+    "c": "O fogo queimou Moabe."
+   },
+   "hint": "Veja quem o fogo de Hesbom consumiu.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (21:27–28).",
+   "evidence": [
+    "Números 21:27–28"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de Números 21:30–31?",
+   "verseRef": "Números 21:30–31",
+   "options": [
+    {
+     "id": "a",
+     "text": "As cidades ficam arrasadas até Dibon"
+    },
+    {
+     "id": "b",
+     "text": "Israel derrota os amorreus"
+    },
+    {
+     "id": "c",
+     "text": "Israel passa a morar na terra"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "a",
+    "c"
+   ],
+   "evidenceSpan": "Assim, Israel residiu",
+   "feedbackCorrect": "Vitória, devastação, morada.",
+   "feedbackWrong": {
+    "default": "A morada fecha a vitória."
+   },
+   "hint": "Pense no fim da guerra.",
+   "learningObjective": "Reconhecer a sequência do texto (21:30–31).",
+   "evidence": [
+    "Números 21:30–31"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Números 21:28: \"Porque ___ saiu de Hesbom, e uma chama da cidade de Seom\"",
+   "verseRef": "Números 21:28",
+   "options": [
+    {
+     "id": "a",
+     "text": "fogo"
+    },
+    {
+     "id": "b",
+     "text": "água"
+    },
+    {
+     "id": "c",
+     "text": "vento"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "Porque fogo saiu de Hesbom",
+   "feedbackCorrect": "O fogo é imagem da guerra de Seom.",
+   "feedbackWrong": {
+    "b": "Água não combina com chama.",
+    "c": "Vento não combina com chama."
+   },
+   "hint": "Ligue à \"chama\" na mesma frase.",
+   "learningObjective": "Lembrar a palavra exata do versículo (21:28).",
+   "evidence": [
+    "Números 21:28"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Números 21:24 a Salmos 136:19?",
+   "verseRef": "Números 21:24",
+   "passageA": {
+    "ref": "Números 21:24",
+    "text": "tomou posse de sua terra"
+   },
+   "passageB": {
+    "ref": "Salmos 136:19"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Seom venceu Israel"
+    },
+    {
+     "id": "b",
+     "text": "Misericórdia de Deus venceu Seom"
+    },
+    {
+     "id": "c",
+     "text": "Vitória sem Deus"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "tomou posse",
+   "feedbackCorrect": "O salmo canta a vitória sobre Seom como misericórdia.",
+   "feedbackWrong": {
+    "a": "Israel venceu.",
+    "c": "O salmo louva a Deus."
+   },
+   "hint": "Veja por que o salmo lembra Seom.",
+   "learningObjective": "Ligar o versículo ao seu contexto (21:24).",
+   "evidence": [
+    "Números 21:24",
+    "Salmos 136:19"
+   ]
+  }
+ ]
 }

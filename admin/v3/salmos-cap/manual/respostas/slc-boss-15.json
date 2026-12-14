@@ -1,922 +1,947 @@
 {
-  "study": {
-    "passageRef": "Salmos 127:1–3",
-    "passages": [
-      {
-        "ref": "Salmos 127:1–3"
-      },
-      {
-        "ref": "Salmos 128:1–3"
-      },
-      {
-        "ref": "Salmos 129:1–3"
-      },
-      {
-        "ref": "Salmos 130:1–3"
-      },
-      {
-        "ref": "Salmos 131:1–2"
-      }
-    ],
-    "context": "Revise os salmos desta etapa (se o senhor não edificar, temor e mesa, muitas vezes me angustiaram…).",
-    "keyword": "Senhor",
-    "keywordGloss": "Palavra central neste trecho do salmo.",
-    "focusQuestion": "Como este salmo orienta a sua oração hoje?",
-    "reflectionPrompts": [
-      "Travessia: Livro V 127–136",
-      "Confiança",
-      "Oração"
-    ],
-    "facts": [
-      {
-        "text": "Se o Senhor não edificar a casa.",
-        "evidenceRef": "Salmos 127:1",
-        "evidenceSpan": "Se o Senhor não edificar a casa"
-      },
-      {
-        "text": "Os filhos são a herança do Senhor e.",
-        "evidenceRef": "Salmos 127:3",
-        "evidenceSpan": "Os filhos são a herança do Senhor e"
-      },
-      {
-        "text": "Bem-aventurado é aquele que teme ao Senhor e.",
-        "evidenceRef": "Salmos 128:1",
-        "evidenceSpan": "Bem-aventurado é aquele que teme ao Senhor e"
-      },
-      {
-        "text": "A sua esposa, no interior da sua casa, será como a videira frutífera; seus filhos serão como rebent…",
-        "evidenceRef": "Salmos 128:3",
-        "evidenceSpan": "A sua esposa"
-      },
-      {
-        "text": "Desde a minha juventude muitas vezes me angustiaram.",
-        "evidenceRef": "Salmos 129:1",
-        "evidenceSpan": "Desde a minha juventude muitas vezes me angustiaram"
-      },
-      {
-        "text": "Os lavradores araram meu dorso.",
-        "evidenceRef": "Salmos 129:3",
-        "evidenceSpan": "Os lavradores araram meu dorso"
-      }
-    ],
-    "keyTerms": [
-      {
-        "term": "Senhor",
-        "gloss": "Palavra central neste trecho do salmo."
-      },
-      {
-        "term": "edificar",
-        "gloss": "Termo que carrega o sentido deste salmo."
-      },
-      {
-        "term": "casa",
-        "gloss": "Termo que carrega o sentido deste salmo."
-      }
-    ],
-    "structure": [
-      {
-        "label": "Se o senhor não edificar a",
-        "evidenceRef": "Salmos 127:1"
-      },
-      {
-        "label": "Os filhos são a herança do",
-        "evidenceRef": "Salmos 127:3"
-      },
-      {
-        "label": "Bem-aventurado é aquele que teme ao",
-        "evidenceRef": "Salmos 128:1"
-      },
-      {
-        "label": "A sua esposa no interior da",
-        "evidenceRef": "Salmos 128:3"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"Se\".",
-        "marker": "Se",
-        "evidenceRef": "Salmos 127:1"
-      },
-      {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"Se\".",
-        "marker": "Se",
-        "evidenceRef": "Salmos 130:3"
-      },
-      {
-        "kind": "contraste",
-        "text": "O texto liga as partes com \"nem\".",
-        "marker": "nem",
-        "evidenceRef": "Salmos 131:1"
-      }
-    ],
-    "crossRefs": [
-      {
-        "ref": "Salmos 27:1",
-        "bridge": "Luz e salvação"
-      },
-      {
-        "ref": "Salmos 90:1",
-        "bridge": "Morada em todas as gerações"
-      },
-      {
-        "ref": "Salmos 121:2",
-        "bridge": "Socorro vem do Senhor"
-      }
-    ],
-    "misreadings": [
-      {
-        "text": "O salmo só fala de emoção humana, sem relação com Deus.",
-        "why": "O texto dirige-se a Deus e fala da sua ação."
-      },
-      {
-        "text": "Tudo no trecho é ameaça sem esperança.",
-        "why": "Nesta fatia do saltério, a oração do povo segue firme diante de Deus"
-      },
-      {
-        "text": "O texto permite qualquer leitura, sem apoiar-se nas palavras.",
-        "why": "As afirmações do salmo são concretas e verificáveis no versículo."
-      }
-    ],
-    "centralInsight": "Deus sustenta a oração do povo nestes salmos: Se o Senhor não edificar, Temor e mesa, Muitas vezes me angustiaram",
-    "anchorQuestion": "O que Salmos 127:1 destaca neste salmo?"
+ "study": {
+  "passageRef": "Salmos 131:1–3",
+  "passages": [
+   {
+    "ref": "Salmos 131:1–3"
+   },
+   {
+    "ref": "Salmos 127:1–5"
+   },
+   {
+    "ref": "Salmos 128:1–6"
+   },
+   {
+    "ref": "Salmos 129:1–6"
+   },
+   {
+    "ref": "Salmos 129:7–8"
+   },
+   {
+    "ref": "Salmos 130:1–6"
+   },
+   {
+    "ref": "Salmos 130:7–8"
+   },
+   {
+    "ref": "Salmos 132:1–6"
+   },
+   {
+    "ref": "Salmos 132:7–12"
+   },
+   {
+    "ref": "Salmos 133:1–3"
+   },
+   {
+    "ref": "Salmos 134:1–3"
+   },
+   {
+    "ref": "Salmos 135:1–6"
+   },
+   {
+    "ref": "Salmos 135:7"
+   },
+   {
+    "ref": "Salmos 136:1–6"
+   },
+   {
+    "ref": "Salmos 136:7–9"
+   }
+  ],
+  "context": "Revisão dos salmos 127 a 136: a casa que Deus edifica, a mesa abençoada, o povo que não foi vencido, o clamor das profundezas, a alma quieta, o juramento de Davi, a unidade, o louvor noturno e a misericórdia que dura para sempre.",
+  "keyword": "perdão",
+  "keywordGloss": "Cancelamento da culpa.",
+  "focusQuestion": "Qual destes salmos você quer guardar no coração?",
+  "reflectionPrompts": [
+   "Casa edificada",
+   "Das profundezas",
+   "Misericórdia eterna"
+  ],
+  "facts": [
+   {
+    "text": "Sem Deus, em vão se edifica.",
+    "evidenceRef": "Salmos 127:1",
+    "evidenceSpan": "em vão trabalham os que a edificam"
+   },
+   {
+    "text": "Não prevaleceram.",
+    "evidenceRef": "Salmos 129:2",
+    "evidenceSpan": "não conseguiram prevalecer sobre mim"
+   },
+   {
+    "text": "Com Deus há perdão.",
+    "evidenceRef": "Salmos 130:4",
+    "evidenceSpan": "Contigo, porém, está o perdão"
+   },
+   {
+    "text": "Alma quieta como criança.",
+    "evidenceRef": "Salmos 131:2",
+    "evidenceSpan": "como uma criança desmamada"
+   },
+   {
+    "text": "Misericórdia para sempre.",
+    "evidenceRef": "Salmos 136:1",
+    "evidenceSpan": "a sua misericórdia dura para sempre"
+   }
+  ],
+  "keyTerms": [
+   {
+    "term": "sentinela",
+    "gloss": "Vigia."
+   },
+   {
+    "term": "desmamada",
+    "gloss": "Que já não mama."
+   },
+   {
+    "term": "orvalho",
+    "gloss": "Gotas da madrugada."
+   }
+  ],
+  "structure": [
+   {
+    "label": "Casa e família",
+    "evidenceRef": "Salmos 127:1–4"
+   },
+   {
+    "label": "Clamor e perdão",
+    "evidenceRef": "Salmos 130:1–4"
+   },
+   {
+    "label": "Unidade",
+    "evidenceRef": "Salmos 133:1–3"
+   },
+   {
+    "label": "Louvor eterno",
+    "evidenceRef": "Salmos 136:1–4"
+   }
+  ],
+  "relations": [
+   {
+    "kind": "contraste",
+    "text": "Angustiaram, mas não prevaleceram.",
+    "marker": "mas",
+    "evidenceRef": "Salmos 129:2"
+   },
+   {
+    "kind": "propósito",
+    "text": "Perdão para que te respeitem.",
+    "marker": "para que",
+    "evidenceRef": "Salmos 130:4"
+   },
+   {
+    "kind": "causa",
+    "text": "Rendei graças porque ele é bom.",
+    "marker": "porque",
+    "evidenceRef": "Salmos 136:1"
+   }
+  ],
+  "crossRefs": [
+   {
+    "ref": "Mateus 18:3",
+    "bridge": "Ser como criança"
+   },
+   {
+    "ref": "João 17:21",
+    "bridge": "Que todos sejam um"
+   }
+  ],
+  "misreadings": [
+   {
+    "text": "O esforço humano basta.",
+    "why": "\"em vão trabalham os que a edificam\" (127:1)."
+   },
+   {
+    "text": "Ninguém precisa de perdão.",
+    "why": "\"quem poderá subsistir?\" (130:3)."
+   },
+   {
+    "text": "A misericórdia acaba.",
+    "why": "\"dura para sempre\" (136:1)."
+   }
+  ],
+  "centralInsight": "Nesta fatia do saltério, a oração do povo segue firme diante de Deus",
+  "anchorQuestion": "Que verdade deste bloco você leva para a semana?"
+ },
+ "questions": [
+  {
+   "difficulty": "semente",
+   "type": "true_false",
+   "question": "Em Salmos 129:4, o Senhor justo libertou o povo das cordas.",
+   "verseRef": "Salmos 129:4",
+   "correctOptionId": "true",
+   "evidenceSpan": "cortou as cordas dos ímpios",
+   "feedbackCorrect": "Libertação.",
+   "feedbackWrong": {
+    "false": "O verso diz isso."
+   },
+   "hint": "Repare no que o Senhor justo cortou.",
+   "learningObjective": "Julgar uma afirmação pelo texto (129:4).",
+   "evidence": [
+    "Salmos 129:4"
+   ]
   },
-  "questions": [
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Salmos 128:3, toque a planta dos filhos.",
+   "verseRef": "Salmos 128:3",
+   "options": [
     {
-      "difficulty": "semente",
-      "type": "true_false",
-      "question": "Segundo Salmos 127:1, se o Senhor não edificar a casa.",
-      "verseRef": "Salmos 127:1",
-      "correctOptionId": "true",
-      "evidenceSpan": "Se o Senhor não edificar a casa",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
-      "feedbackWrong": {
-        "false": "Releia o versículo: o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 127:1 afirma.",
-      "evidence": [
-        "Salmos 127:1"
-      ]
+     "id": "a",
+     "text": "videira"
     },
     {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Salmos 127:1, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Salmos 127:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Senhor"
-        },
-        {
-          "id": "b",
-          "text": "não"
-        },
-        {
-          "id": "c",
-          "text": "edificar"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Senhor",
-      "feedbackCorrect": "O versículo destaca «Senhor».",
-      "feedbackWrong": {
-        "b": "Não é o alvo.",
-        "c": "Não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Salmos 127:1"
-      ]
+     "id": "b",
+     "text": "oliveira"
     },
     {
-      "difficulty": "semente",
-      "type": "choice",
-      "question": "Segundo Salmos 128:1, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 128:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Bem-aventurado é aquele que teme ao Senhor"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer orante no texto"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de louvar o Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Bem-aventurado é aquele que teme ao Senhor e",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Salmos 128:1"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Salmos 127:1 na ordem do texto.",
-      "verseRef": "Salmos 127:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Se"
-        },
-        {
-          "id": "b",
-          "text": "o"
-        },
-        {
-          "id": "c",
-          "text": "Senhor"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Se",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
-      },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
-      "evidence": [
-        "Salmos 127:1"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "complete",
-      "question": "Em Salmos 128:3, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 128:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "esposa"
-        },
-        {
-          "id": "b",
-          "text": "Senhor"
-        },
-        {
-          "id": "c",
-          "text": "não"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "esposa",
-      "feedbackCorrect": "A palavra do versículo é «esposa».",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Salmos 128:3"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "connect",
-      "question": "O que Salmos 127:1 comunica que se liga a este contexto.",
-      "verseRef": "Salmos 127:1",
-      "passageA": {
-        "ref": "Salmos 127:1"
-      },
-      "passageB": {
-        "ref": "Contexto",
-        "text": "Revise os salmos desta etapa (se o senhor não edificar, temor e mesa, muitas vezes me angustiaram…)."
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Oração ligada ao salmo"
-        },
-        {
-          "id": "b",
-          "text": "Fuga de toda oração"
-        },
-        {
-          "id": "c",
-          "text": "Silêncio sem Deus"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Se",
-      "feedbackCorrect": "O versículo conversa com o contexto do salmo.",
-      "feedbackWrong": {
-        "b": "O salmo chama à oração, não à fuga.",
-        "c": "O texto fala a Deus, não de silêncio vazio."
-      },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
-      "evidence": [
-        "Salmos 127:1"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "find_in_text",
-      "question": "Em Salmos 130:1, toque outra palavra central do trecho.",
-      "verseRef": "Salmos 130:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Das"
-        },
-        {
-          "id": "b",
-          "text": "profundezas"
-        },
-        {
-          "id": "c",
-          "text": "clamo"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Das",
-      "feedbackCorrect": "O trecho destaca «profundezas».",
-      "feedbackWrong": {
-        "b": "Não é o alvo.",
-        "c": "Não é o alvo."
-      },
-      "hint": "Busque outra palavra forte no versículo.",
-      "learningObjective": "Identificar mais um trecho do bloco.",
-      "evidence": [
-        "Salmos 130:1"
-      ]
-    },
-    {
-      "difficulty": "semente",
-      "type": "order",
-      "question": "Monte Salmos 131:1 na ordem do texto.",
-      "verseRef": "Salmos 131:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Senhor"
-        },
-        {
-          "id": "b",
-          "text": "meu"
-        },
-        {
-          "id": "c",
-          "text": "coração"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Senhor",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
-      "feedbackWrong": {
-        "default": "Siga a sequência do versículo."
-      },
-      "hint": "Comece pelo início.",
-      "learningObjective": "Ordenar outro trecho do bloco.",
-      "evidence": [
-        "Salmos 131:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "true_false",
-      "question": "Em Salmos 127:1, o marcador Se une ideias no fluxo do texto.",
-      "verseRef": "Salmos 127:1",
-      "correctOptionId": "true",
-      "evidenceSpan": "Se",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
-      "feedbackWrong": {
-        "false": "Releia o versículo: o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 127:1 afirma.",
-      "evidence": [
-        "Salmos 127:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Salmos 127:1, toque a palavra que marca a relação no texto.",
-      "verseRef": "Salmos 127:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "não"
-        },
-        {
-          "id": "b",
-          "text": "Se"
-        },
-        {
-          "id": "c",
-          "text": "edificar"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "não",
-      "feedbackCorrect": "O versículo destaca «Se».",
-      "feedbackWrong": {
-        "b": "Não é o alvo.",
-        "c": "Não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Salmos 127:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "choice",
-      "question": "Segundo Salmos 128:3, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 128:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto liga a ação de Deus ao orante"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer orante no texto"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de louvar o Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "A sua esposa",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Salmos 128:3"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "O texto mostra avança o movimento deste salmo.",
-      "verseRef": "Salmos 127:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Se o Senhor não edificar"
-        },
-        {
-          "id": "b",
-          "text": "Os filhos são a herança"
-        },
-        {
-          "id": "c",
-          "text": "Bem-aventurado é aquele que teme ao Senhor"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Se",
-      "feedbackCorrect": "Os movimentos seguem a ordem do salmo.",
-      "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
-      },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do salmo.",
-      "evidence": [
-        "Salmos 127:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "complete",
-      "question": "Em Salmos 128:1, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 128:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Bem-aventurado"
-        },
-        {
-          "id": "b",
-          "text": "Senhor"
-        },
-        {
-          "id": "c",
-          "text": "não"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Bem-aventurado",
-      "feedbackCorrect": "A palavra do versículo é «Bem-aventurado».",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Salmos 128:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "connect",
-      "question": "O que liga Salmos 127:1 a Salmos 27:1.",
-      "verseRef": "Salmos 127:1",
-      "passageA": {
-        "ref": "Salmos 127:1"
-      },
-      "passageB": {
-        "ref": "Salmos 27:1"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Luz e salvação"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de oração"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Se",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o salmo a outro texto.",
-      "evidence": [
-        "Salmos 127:1"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "find_in_text",
-      "question": "Em Salmos 130:3, toque outra palavra central do trecho.",
-      "verseRef": "Salmos 130:3",
-      "options": [
-        {
-          "id": "a",
-          "text": "você"
-        },
-        {
-          "id": "b",
-          "text": "Senhor"
-        },
-        {
-          "id": "c",
-          "text": "observar"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "você",
-      "feedbackCorrect": "O trecho destaca «você».",
-      "feedbackWrong": {
-        "b": "Não é o alvo.",
-        "c": "Não é o alvo."
-      },
-      "hint": "Busque outra palavra forte no versículo.",
-      "learningObjective": "Identificar mais um trecho do bloco.",
-      "evidence": [
-        "Salmos 130:3"
-      ]
-    },
-    {
-      "difficulty": "caminhada",
-      "type": "order",
-      "question": "Ordene o movimento deste trecho do bloco.",
-      "verseRef": "Salmos 131:2",
-      "options": [
-        {
-          "id": "a",
-          "text": "Surge o clamor ou a cena do salmo"
-        },
-        {
-          "id": "b",
-          "text": "Deus é lembrado em seu caráter"
-        },
-        {
-          "id": "c",
-          "text": "O povo responde com fé ou louvor"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Aquietei-me",
-      "feedbackCorrect": "O bloco caminha do clamor à resposta.",
-      "feedbackWrong": {
-        "default": "Comece pelo clamor."
-      },
-      "hint": "Do clamor ao louvor.",
-      "learningObjective": "Ordenar a lógica do bloco.",
-      "evidence": [
-        "Salmos 131:2"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "true_false",
-      "question": "O salmo permite concluir que Deus está ausente e indiferente ao orante.",
-      "verseRef": "Salmos 131:2",
-      "correctOptionId": "false",
-      "evidenceSpan": "Aquietei-me",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
-      "feedbackWrong": {
-        "true": "Releia o versículo: o texto aponta outra direção."
-      },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 131:2 afirma.",
-      "evidence": [
-        "Salmos 131:2"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Salmos 131:2, toque o trecho que sustenta a leitura do salmo.",
-      "verseRef": "Salmos 131:2",
-      "options": [
-        {
-          "id": "a",
-          "text": "Aquietei-me"
-        },
-        {
-          "id": "b",
-          "text": "sosseguei"
-        },
-        {
-          "id": "c",
-          "text": "como"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Aquietei-me",
-      "feedbackCorrect": "O versículo destaca «Aquietei-me».",
-      "feedbackWrong": {
-        "b": "Não é o alvo.",
-        "c": "Não é o alvo."
-      },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
-      "evidence": [
-        "Salmos 131:2"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "choice",
-      "question": "Segundo Salmos 129:1, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 129:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "O texto liga a ação de Deus ao orante"
-        },
-        {
-          "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
-        },
-        {
-          "id": "c",
-          "text": "A ausência de qualquer orante no texto"
-        },
-        {
-          "id": "d",
-          "text": "A proibição de louvar o Senhor"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Desde a minha juventude muitas vezes me angustiaram",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
-      "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
-      },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
-      "evidence": [
-        "Salmos 129:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Qual sequência mostra a lógica do salmo.",
-      "verseRef": "Salmos 127:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "O orante apresenta sua situação a Deus"
-        },
-        {
-          "id": "b",
-          "text": "O texto afirma a ação ou o caráter de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Surge confiança, louvor ou pedido final"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Se",
-      "feedbackCorrect": "A lógica vai da situação à resposta de fé.",
-      "feedbackWrong": {
-        "default": "Comece pela situação do orante."
-      },
-      "hint": "Do clamor à confiança.",
-      "learningObjective": "Ver o encadeamento do salmo.",
-      "evidence": [
-        "Salmos 127:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "complete",
-      "question": "Em Salmos 129:1, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 129:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Desde"
-        },
-        {
-          "id": "b",
-          "text": "Senhor"
-        },
-        {
-          "id": "c",
-          "text": "não"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Desde",
-      "feedbackCorrect": "A palavra do versículo é «Desde».",
-      "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
-      },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
-      "evidence": [
-        "Salmos 129:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "connect",
-      "question": "O que liga Salmos 127:1 a Salmos 90:1.",
-      "verseRef": "Salmos 127:1",
-      "passageA": {
-        "ref": "Salmos 127:1"
-      },
-      "passageB": {
-        "ref": "Salmos 90:1"
-      },
-      "options": [
-        {
-          "id": "a",
-          "text": "Morada em todas as gerações"
-        },
-        {
-          "id": "b",
-          "text": "Negação de Deus"
-        },
-        {
-          "id": "c",
-          "text": "Ausência de oração"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "Se",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
-      "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
-      },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o salmo a outro texto.",
-      "evidence": [
-        "Salmos 127:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "find_in_text",
-      "question": "Em Salmos 131:1, toque outra palavra central do trecho.",
-      "verseRef": "Salmos 131:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "meu"
-        },
-        {
-          "id": "b",
-          "text": "Senhor"
-        },
-        {
-          "id": "c",
-          "text": "coração"
-        }
-      ],
-      "correctOptionId": "a",
-      "evidenceSpan": "meu",
-      "feedbackCorrect": "O trecho destaca «meu».",
-      "feedbackWrong": {
-        "b": "Não é o alvo.",
-        "c": "Não é o alvo."
-      },
-      "hint": "Busque outra palavra forte no versículo.",
-      "learningObjective": "Identificar mais um trecho do bloco.",
-      "evidence": [
-        "Salmos 131:1"
-      ]
-    },
-    {
-      "difficulty": "profundezas",
-      "type": "order",
-      "question": "Ordene o movimento deste trecho do bloco (pro).",
-      "verseRef": "Salmos 132:1",
-      "options": [
-        {
-          "id": "a",
-          "text": "Surge o clamor ou a cena do salmo no salmo"
-        },
-        {
-          "id": "b",
-          "text": "Deus é lembrado em seu caráter no salmo"
-        },
-        {
-          "id": "c",
-          "text": "O povo responde com fé ou louvor no salmo"
-        }
-      ],
-      "correctOrder": [
-        "a",
-        "b",
-        "c"
-      ],
-      "evidenceSpan": "Lembra-te",
-      "feedbackCorrect": "O bloco caminha do clamor à resposta.",
-      "feedbackWrong": {
-        "default": "Comece pelo clamor."
-      },
-      "hint": "Do clamor ao louvor.",
-      "learningObjective": "Ordenar a lógica do bloco.",
-      "evidence": [
-        "Salmos 132:1"
-      ]
+     "id": "c",
+     "text": "mesa"
     }
-  ]
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "rebentos da oliveira",
+   "feedbackCorrect": "Filhos que brotam.",
+   "feedbackWrong": {
+    "a": "\"Videira\" é a esposa.",
+    "c": "\"Mesa\" é onde estão."
+   },
+   "hint": "Compare com a videira da esposa.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (128:3).",
+   "evidence": [
+    "Salmos 128:3"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "choice",
+   "question": "Segundo Salmos 134:2, para onde se levantam as mãos?",
+   "verseRef": "Salmos 134:2",
+   "options": [
+    {
+     "id": "a",
+     "text": "Para o alto mar"
+    },
+    {
+     "id": "b",
+     "text": "Para os montes"
+    },
+    {
+     "id": "c",
+     "text": "Para o trono do rei"
+    },
+    {
+     "id": "d",
+     "text": "Para o lugar santo"
+    }
+   ],
+   "correctOptionId": "d",
+   "evidenceSpan": "Levantai as mãos para o santuário",
+   "feedbackCorrect": "Gesto ao templo.",
+   "feedbackWrong": {
+    "a": "Não mar.",
+    "b": "Não montes.",
+    "c": "Não rei."
+   },
+   "hint": "Pense nos servos da noite.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (134:2).",
+   "evidence": [
+    "Salmos 134:2"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Salmos 130:2 na ordem do texto.",
+   "verseRef": "Salmos 130:2",
+   "options": [
+    {
+     "id": "a",
+     "text": "que os teus ouvidos estejam atentos"
+    },
+    {
+     "id": "b",
+     "text": "Senhor, escuta a minha voz"
+    },
+    {
+     "id": "c",
+     "text": "às minhas súplicas"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "a",
+    "c"
+   ],
+   "evidenceSpan": "às minhas súplicas",
+   "feedbackCorrect": "Pedido de escuta.",
+   "feedbackWrong": {
+    "default": "As súplicas vêm por último."
+   },
+   "hint": "Repare no pedido de ser ouvido.",
+   "learningObjective": "Reconhecer a sequência do texto (130:2).",
+   "evidence": [
+    "Salmos 130:2"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "complete",
+   "question": "Em Salmos 133:1: \"Como é bom e agradável que os irmãos habitem ___\"",
+   "verseRef": "Salmos 133:1",
+   "options": [
+    {
+     "id": "a",
+     "text": "longe"
+    },
+    {
+     "id": "b",
+     "text": "sozinhos"
+    },
+    {
+     "id": "c",
+     "text": "unidos"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "habitem unidos",
+   "feedbackCorrect": "Unidade.",
+   "feedbackWrong": {
+    "a": "Longe inverte o sentido.",
+    "b": "Sozinhos inverte o sentido."
+   },
+   "hint": "Lembre o óleo sobre Arão.",
+   "learningObjective": "Lembrar a palavra exata do versículo (133:1).",
+   "evidence": [
+    "Salmos 133:1"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "connect",
+   "question": "Diante disso, o que Salmos 127:1 mostra?",
+   "verseRef": "Salmos 127:1",
+   "passageA": {
+    "ref": "Salmos 127:1"
+   },
+   "passageB": {
+    "ref": "Contexto",
+    "text": "Muralhas e vigias eram a segurança das cidades antigas."
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Os muros bastam sozinhos"
+    },
+    {
+     "id": "b",
+     "text": "A cidade não precisa de Deus"
+    },
+    {
+     "id": "c",
+     "text": "Sem Deus, nenhuma vigia basta"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "em vão vigia a sentinela",
+   "feedbackCorrect": "Deus guarda.",
+   "feedbackWrong": {
+    "a": "Não bastam.",
+    "b": "Precisa."
+   },
+   "hint": "Veja quem guarda a cidade de verdade.",
+   "learningObjective": "Ligar o versículo ao seu contexto (127:1).",
+   "evidence": [
+    "Salmos 127:1"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "find_in_text",
+   "question": "Em Salmos 132:4, toque o que não terá repouso.",
+   "verseRef": "Salmos 132:4",
+   "options": [
+    {
+     "id": "a",
+     "text": "olhos"
+    },
+    {
+     "id": "b",
+     "text": "pálpebras"
+    },
+    {
+     "id": "c",
+     "text": "sono"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "nem repouso às minhas pálpebras",
+   "feedbackCorrect": "Vigília.",
+   "feedbackWrong": {
+    "a": "\"Olhos\" não terão sono.",
+    "c": "\"Sono\" é negado."
+   },
+   "hint": "Compare com o sono negado aos olhos.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (132:4).",
+   "evidence": [
+    "Salmos 132:4"
+   ]
+  },
+  {
+   "difficulty": "semente",
+   "type": "order",
+   "question": "Monte Salmos 136:4 na ordem do texto.",
+   "verseRef": "Salmos 136:4",
+   "options": [
+    {
+     "id": "a",
+     "text": "pois a sua misericórdia"
+    },
+    {
+     "id": "b",
+     "text": "Aquele que realiza grandes maravilhas"
+    },
+    {
+     "id": "c",
+     "text": "é eterna"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "a",
+    "c"
+   ],
+   "evidenceSpan": "é eterna",
+   "feedbackCorrect": "Maravilhas e motivo.",
+   "feedbackWrong": {
+    "default": "O eterno vem por último."
+   },
+   "hint": "Repare nas maravilhas e no motivo.",
+   "learningObjective": "Reconhecer a sequência do texto (136:4).",
+   "evidence": [
+    "Salmos 136:4"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "true_false",
+   "question": "Em Salmos 131:1, o coração de Davi não se encheu de orgulho.",
+   "verseRef": "Salmos 131:1",
+   "correctOptionId": "true",
+   "evidenceSpan": "meu coração não se exaltou",
+   "feedbackCorrect": "Humildade.",
+   "feedbackWrong": {
+    "false": "O verso diz isso."
+   },
+   "hint": "Repare no coração de Davi.",
+   "learningObjective": "Julgar uma afirmação pelo texto (131:1).",
+   "evidence": [
+    "Salmos 131:1"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Salmos 127:2, toque o que Deus dá aos amados.",
+   "verseRef": "Salmos 127:2",
+   "options": [
+    {
+     "id": "a",
+     "text": "sono"
+    },
+    {
+     "id": "b",
+     "text": "pão"
+    },
+    {
+     "id": "c",
+     "text": "madrugada"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "ele dá o sono",
+   "feedbackCorrect": "Descanso.",
+   "feedbackWrong": {
+    "b": "\"Pão\" é da aflição.",
+    "c": "\"Madrugada\" é o esforço."
+   },
+   "hint": "Compare com o pão da aflição.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (127:2).",
+   "evidence": [
+    "Salmos 127:2"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "choice",
+   "question": "Em Salmos 129:3, o que os lavradores fizeram?",
+   "verseRef": "Salmos 129:3",
+   "options": [
+    {
+     "id": "a",
+     "text": "Plantaram muito trigo"
+    },
+    {
+     "id": "b",
+     "text": "Colheram uvas"
+    },
+    {
+     "id": "c",
+     "text": "Fizeram pão de cevada"
+    },
+    {
+     "id": "d",
+     "text": "Feriram as costas"
+    }
+   ],
+   "correctOptionId": "d",
+   "evidenceSpan": "Os lavradores araram meu dorso",
+   "feedbackCorrect": "Opressão.",
+   "feedbackWrong": {
+    "a": "Não trigo.",
+    "b": "Não uvas.",
+    "c": "Não pão."
+   },
+   "hint": "Pense nos sulcos longos.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (129:3).",
+   "evidence": [
+    "Salmos 129:3"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Salmos 128:1–2?",
+   "verseRef": "Salmos 128:1–2",
+   "options": [
+    {
+     "id": "a",
+     "text": "Come do fruto das mãos"
+    },
+    {
+     "id": "b",
+     "text": "Feliz quem teme ao Senhor"
+    },
+    {
+     "id": "c",
+     "text": "Tudo vai bem"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "a",
+    "c"
+   ],
+   "evidenceSpan": "tudo te irá bem",
+   "feedbackCorrect": "Temor e fruto.",
+   "feedbackWrong": {
+    "default": "O bem vem por último."
+   },
+   "hint": "Pense no temor que dá fruto.",
+   "learningObjective": "Reconhecer a sequência do texto (128:1–2).",
+   "evidence": [
+    "Salmos 128:1–2"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "complete",
+   "question": "Em Salmos 130:2: \"Senhor, escuta a minha voz; que os teus ___ estejam atentos às minhas súplicas.\"",
+   "verseRef": "Salmos 130:2",
+   "options": [
+    {
+     "id": "a",
+     "text": "pés"
+    },
+    {
+     "id": "b",
+     "text": "ouvidos"
+    },
+    {
+     "id": "c",
+     "text": "portões"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "que os teus ouvidos estejam atentos",
+   "feedbackCorrect": "Deus escuta.",
+   "feedbackWrong": {
+    "a": "Pés muda o sentido.",
+    "c": "Portões muda o sentido."
+   },
+   "hint": "Lembre a voz que clama.",
+   "learningObjective": "Lembrar a palavra exata do versículo (130:2).",
+   "evidence": [
+    "Salmos 130:2"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "connect",
+   "question": "O que liga Salmos 131:2 a Mateus 18:3?",
+   "verseRef": "Salmos 131:2",
+   "passageA": {
+    "ref": "Salmos 131:2",
+    "text": "como uma criança desmamada"
+   },
+   "passageB": {
+    "ref": "Mateus 18:3"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Ser adulto orgulhoso"
+    },
+    {
+     "id": "b",
+     "text": "Crianças ficam fora"
+    },
+    {
+     "id": "c",
+     "text": "Ser como criança para entrar"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "como uma criança",
+   "feedbackCorrect": "Jesus ensina.",
+   "feedbackWrong": {
+    "a": "Como criança.",
+    "b": "Entram."
+   },
+   "hint": "Pense em quem é o maior no Reino.",
+   "learningObjective": "Ligar o versículo ao seu contexto (131:2).",
+   "evidence": [
+    "Salmos 131:2",
+    "Mateus 18:3"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "find_in_text",
+   "question": "Em Salmos 135:4, toque quem o Senhor escolheu junto com Israel.",
+   "verseRef": "Salmos 135:4",
+   "options": [
+    {
+     "id": "a",
+     "text": "Jacó"
+    },
+    {
+     "id": "b",
+     "text": "possessão"
+    },
+    {
+     "id": "c",
+     "text": "Senhor"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "escolheu para si Jacó",
+   "feedbackCorrect": "Povo escolhido.",
+   "feedbackWrong": {
+    "b": "\"Possessão\" é o que Israel é.",
+    "c": "\"Senhor\" escolhe."
+   },
+   "hint": "Compare com a possessão do Senhor.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (135:4).",
+   "evidence": [
+    "Salmos 135:4"
+   ]
+  },
+  {
+   "difficulty": "caminhada",
+   "type": "order",
+   "question": "Como avança Salmos 133:2–3?",
+   "verseRef": "Salmos 133:2–3",
+   "options": [
+    {
+     "id": "a",
+     "text": "O orvalho desce sobre Sião"
+    },
+    {
+     "id": "b",
+     "text": "Deus ordena ali a vida"
+    },
+    {
+     "id": "c",
+     "text": "O óleo desce sobre a barba de Arão"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "a",
+    "b"
+   ],
+   "evidenceSpan": "a vida para sempre",
+   "feedbackCorrect": "O que desce do alto.",
+   "feedbackWrong": {
+    "default": "A vida vem por último."
+   },
+   "hint": "Pense no que desce do alto.",
+   "learningObjective": "Reconhecer a sequência do texto (133:2–3).",
+   "evidence": [
+    "Salmos 133:2–3"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "true_false",
+   "question": "Em Salmos 136:3, a misericórdia de Deus tem fim.",
+   "verseRef": "Salmos 136:3",
+   "correctOptionId": "false",
+   "evidenceSpan": "a sua misericórdia é para sempre",
+   "feedbackCorrect": "Sem fim.",
+   "feedbackWrong": {
+    "true": "É para sempre."
+   },
+   "hint": "Repare no Senhor dos senhores.",
+   "learningObjective": "Julgar uma afirmação pelo texto (136:3).",
+   "evidence": [
+    "Salmos 136:3"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Salmos 130:3, toque o que Deus poderia observar.",
+   "verseRef": "Salmos 130:3",
+   "options": [
+    {
+     "id": "a",
+     "text": "Senhor"
+    },
+    {
+     "id": "b",
+     "text": "subsistir"
+    },
+    {
+     "id": "c",
+     "text": "iniquidades"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "observar as iniquidades",
+   "feedbackCorrect": "Pecados.",
+   "feedbackWrong": {
+    "a": "\"Senhor\" observaria.",
+    "b": "\"Subsistir\" é o que ninguém pode."
+   },
+   "hint": "Compare com quem poderá subsistir.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (130:3).",
+   "evidence": [
+    "Salmos 130:3"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "choice",
+   "question": "Que leitura Salmos 127:3–4 sustenta?",
+   "verseRef": "Salmos 127:3–4",
+   "options": [
+    {
+     "id": "a",
+     "text": "Filhos são dom e força de Deus"
+    },
+    {
+     "id": "b",
+     "text": "Filhos são peso para os pais"
+    },
+    {
+     "id": "c",
+     "text": "Os filhos vêm por acaso"
+    },
+    {
+     "id": "d",
+     "text": "Guerreiros não têm filhos"
+    }
+   ],
+   "correctOptionId": "a",
+   "evidenceSpan": "Os filhos são a herança do Senhor",
+   "feedbackCorrect": "Herança e força.",
+   "feedbackWrong": {
+    "b": "Não peso.",
+    "c": "Vêm de Deus.",
+    "d": "São flechas."
+   },
+   "hint": "Pense na herança e nas flechas.",
+   "learningObjective": "Escolher a leitura que o texto sustenta (127:3–4).",
+   "evidence": [
+    "Salmos 127:3–4"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de Salmos 132:3–4?",
+   "verseRef": "Salmos 132:3–4",
+   "options": [
+    {
+     "id": "a",
+     "text": "Nega sono aos olhos"
+    },
+    {
+     "id": "b",
+     "text": "Davi recusa a própria tenda"
+    },
+    {
+     "id": "c",
+     "text": "Não deita no leito"
+    }
+   ],
+   "correctOrder": [
+    "b",
+    "c",
+    "a"
+   ],
+   "evidenceSpan": "Não darei sono aos meus olhos",
+   "feedbackCorrect": "Conforto deixado.",
+   "feedbackWrong": {
+    "default": "O sono vem por último."
+   },
+   "hint": "Pense no conforto deixado por Deus.",
+   "learningObjective": "Reconhecer a sequência do texto (132:3–4).",
+   "evidence": [
+    "Salmos 132:3–4"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "complete",
+   "question": "Em Salmos 134:1: \"Bendizei ao Senhor, vós todos, servos do Senhor, que assistis na Casa do Senhor nas horas da ___.\"",
+   "verseRef": "Salmos 134:1",
+   "options": [
+    {
+     "id": "a",
+     "text": "festa"
+    },
+    {
+     "id": "b",
+     "text": "colheita"
+    },
+    {
+     "id": "c",
+     "text": "noite"
+    }
+   ],
+   "correctOptionId": "c",
+   "evidenceSpan": "nas horas da noite",
+   "feedbackCorrect": "Plantão.",
+   "feedbackWrong": {
+    "a": "Festa muda o sentido.",
+    "b": "Colheita muda o sentido."
+   },
+   "hint": "Lembre os servos de plantão.",
+   "learningObjective": "Lembrar a palavra exata do versículo (134:1).",
+   "evidence": [
+    "Salmos 134:1"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "connect",
+   "question": "O que liga Salmos 133:1 a João 17:21?",
+   "verseRef": "Salmos 133:1",
+   "passageA": {
+    "ref": "Salmos 133:1",
+    "text": "habitem unidos"
+   },
+   "passageB": {
+    "ref": "João 17:21"
+   },
+   "options": [
+    {
+     "id": "a",
+     "text": "Jesus quer divisão"
+    },
+    {
+     "id": "b",
+     "text": "Jesus ora para que sejam um"
+    },
+    {
+     "id": "c",
+     "text": "Cada um por si"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "habitem unidos",
+   "feedbackCorrect": "Jesus ora.",
+   "feedbackWrong": {
+    "a": "Unidade.",
+    "c": "Juntos."
+   },
+   "hint": "Pense na oração de Jesus pela igreja.",
+   "learningObjective": "Ligar o versículo ao seu contexto (133:1).",
+   "evidence": [
+    "Salmos 133:1",
+    "João 17:21"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "find_in_text",
+   "question": "Em Salmos 129:1, toque quem deve declarar a angústia.",
+   "verseRef": "Salmos 129:1",
+   "options": [
+    {
+     "id": "a",
+     "text": "juventude"
+    },
+    {
+     "id": "b",
+     "text": "Israel"
+    },
+    {
+     "id": "c",
+     "text": "vezes"
+    }
+   ],
+   "correctOptionId": "b",
+   "evidenceSpan": "que Israel o declare",
+   "feedbackCorrect": "Povo testemunha.",
+   "feedbackWrong": {
+    "a": "\"Juventude\" é o tempo.",
+    "c": "\"Vezes\" conta."
+   },
+   "hint": "Compare com a juventude citada.",
+   "learningObjective": "Localizar no versículo o que a pergunta pede (129:1).",
+   "evidence": [
+    "Salmos 129:1"
+   ]
+  },
+  {
+   "difficulty": "profundezas",
+   "type": "order",
+   "question": "Qual sequência mostra a lógica de Salmos 135:3–4?",
+   "verseRef": "Salmos 135:3–4",
+   "options": [
+    {
+     "id": "a",
+     "text": "Cantem ao seu nome"
+    },
+    {
+     "id": "b",
+     "text": "Deus escolheu Jacó"
+    },
+    {
+     "id": "c",
+     "text": "Louvem porque Deus é bom"
+    }
+   ],
+   "correctOrder": [
+    "c",
+    "a",
+    "b"
+   ],
+   "evidenceSpan": "escolheu para si Jacó",
+   "feedbackCorrect": "Louvor e escolha.",
+   "feedbackWrong": {
+    "default": "A escolha vem por último."
+   },
+   "hint": "Pense no louvor e no motivo da escolha.",
+   "learningObjective": "Reconhecer a sequência do texto (135:3–4).",
+   "evidence": [
+    "Salmos 135:3–4"
+   ]
+  }
+ ]
 }

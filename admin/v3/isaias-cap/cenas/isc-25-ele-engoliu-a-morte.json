@@ -205,26 +205,26 @@
       "options": [
         {
           "id": "a",
-          "text": "lágrimas"
+          "text": "morte"
         },
         {
           "id": "b",
-          "text": "morte"
+          "text": "lágrimas"
         },
         {
           "id": "c",
           "text": "opróbrio"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "Destruirá a morte para sempre",
       "feedbackCorrect": "O versículo abre com a destruição da morte para sempre.",
       "feedbackWrong": {
-        "a": "As lágrimas são enxugadas; o que é destruído para sempre é a morte.",
+        "b": "As lágrimas são enxugadas; o que é destruído para sempre é a morte.",
         "c": "O opróbrio é tirado; a destruição definitiva é da morte."
       },
-      "hint": "Olhe o começo do versículo.",
+      "hint": "É o inimigo final que Deus engole, como num banquete.",
       "learningObjective": "Identificar o que o Senhor destrói para sempre.",
       "evidence": [
         "Isaías 25:8"
@@ -245,7 +245,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Apenas para os estrangeiros"
+          "text": "Para todos os povos"
         },
         {
           "id": "b",
@@ -253,21 +253,21 @@
         },
         {
           "id": "c",
-          "text": "Só para os príncipes de Judá"
+          "text": "Apenas para os estrangeiros"
         },
         {
           "id": "d",
-          "text": "Para todos os povos"
+          "text": "Só para os príncipes de Judá"
         }
       ],
-      "correctOptionId": "d",
-      "correctAnswer": "d",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "um banquete para todos os povos",
       "feedbackCorrect": "O banquete no monte é aberto a todos os povos.",
       "feedbackWrong": {
-        "a": "Estrangeiros aparecem na ruína da cidade forte, não como únicos convidados.",
         "b": "O cântico dos tiranos é aniquilado, não celebrado.",
-        "c": "O texto não limita o banquete a Judá."
+        "c": "Estrangeiros aparecem na ruína da cidade forte, não como únicos convidados.",
+        "d": "O texto não limita o banquete a Judá."
       },
       "hint": "Veja para quem é o banquete.",
       "learningObjective": "Observar o alcance do banquete no monte.",
@@ -335,24 +335,24 @@
       "options": [
         {
           "id": "a",
-          "text": "tempestade"
-        },
-        {
-          "id": "b",
           "text": "véu"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "banquete"
+        },
+        {
+          "id": "c",
+          "text": "tempestade"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "preparará neste monte um banquete",
       "feedbackCorrect": "No monte, o Senhor prepara um banquete para todos os povos.",
       "feedbackWrong": {
-        "a": "A tempestade é imagem da opressão dos tiranos, não o que Ele prepara.",
-        "b": "O véu é removido no versículo seguinte; aqui é o banquete."
+        "a": "O véu é removido no versículo seguinte; aqui é o banquete.",
+        "c": "A tempestade é imagem da opressão dos tiranos, não o que Ele prepara."
       },
       "hint": "O que Ele prepara para os povos?",
       "learningObjective": "Lembrar o banquete preparado no monte.",
@@ -383,23 +383,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Ruína do pobre"
+          "text": "Abrigo para o necessitado"
         },
         {
           "id": "b",
-          "text": "Abrigo para o necessitado"
+          "text": "Ruína do pobre"
         },
         {
           "id": "c",
           "text": "Proteção só aos tiranos"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "fortaleza do pobre e a fortaleza do necessitado",
       "feedbackCorrect": "Ele se torna refúgio do pobre e do necessitado em angústia.",
       "feedbackWrong": {
-        "a": "O texto fala de fortaleza para o pobre, não de ruína dele.",
+        "b": "O texto fala de fortaleza para o pobre, não de ruína dele.",
         "c": "Os tiranos sofrem o aniquilar do cântico, não o abrigo."
       },
       "hint": "Veja de quem Ele se torna fortaleza.",
@@ -498,29 +498,29 @@
       "options": [
         {
           "id": "a",
-          "text": "O véu cobre só o povo de Israel no banquete"
-        },
-        {
-          "id": "b",
           "text": "No mesmo monte, o Senhor também remove o véu das nações"
         },
         {
+          "id": "b",
+          "text": "A cobertura é colocada de novo sobre os povos"
+        },
+        {
           "id": "c",
-          "text": "O banquete cancela a remoção da cobertura"
+          "text": "O véu cobre só o povo de Israel no banquete"
         },
         {
           "id": "d",
-          "text": "A cobertura é colocada de novo sobre os povos"
+          "text": "O banquete cancela a remoção da cobertura"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "E neste monte, Ele removerá a cobertura",
       "feedbackCorrect": "No mesmo monte do banquete, Ele remove a cobertura de todos os povos.",
       "feedbackWrong": {
-        "a": "A cobertura envolve todos os povos, não só Israel.",
-        "c": "O texto une banquete e remoção, sem cancelamento.",
-        "d": "Ele remove a cobertura; não a recoloca."
+        "b": "Ele remove a cobertura; não a recoloca.",
+        "c": "A cobertura envolve todos os povos, não só Israel.",
+        "d": "O texto une banquete e remoção, sem cancelamento."
       },
       "hint": "Repare na expressão \"neste monte\".",
       "learningObjective": "Relacionar banquete e remoção do véu no mesmo monte.",
@@ -588,7 +588,7 @@
       "options": [
         {
           "id": "a",
-          "text": "esquecerá"
+          "text": "salvará"
         },
         {
           "id": "b",
@@ -596,18 +596,18 @@
         },
         {
           "id": "c",
-          "text": "salvará"
+          "text": "esquecerá"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "ele nos salvará",
       "feedbackCorrect": "A confissão do dia é: o Deus esperado nos salvará.",
       "feedbackWrong": {
-        "a": "O texto afirma salvação, não esquecimento.",
-        "b": "O versículo fala de salvação e alegria, não de juízo aqui."
+        "b": "O versículo fala de salvação e alegria, não de juízo aqui.",
+        "c": "O texto afirma salvação, não esquecimento."
       },
-      "hint": "Veja o verbo depois de \"ele nos\".",
+      "hint": "É o que o povo diz que o Deus esperado fará por ele.",
       "learningObjective": "Compreender a confissão de salvação no dia do Senhor.",
       "evidence": [
         "Isaías 25:9"
@@ -636,24 +636,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Vitória sem corpo"
-        },
-        {
-          "id": "b",
           "text": "Morte apenas adiada"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Morte engolida na vitória"
+        },
+        {
+          "id": "c",
+          "text": "Vitória sem corpo"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "Destruirá a morte para sempre",
       "feedbackCorrect": "Paulo ecoa a promessa: a morte é engolida na vitória.",
       "feedbackWrong": {
-        "a": "Paulo fala da ressurreição; a morte é vencida de fato.",
-        "b": "Os dois textos falam de vitória definitiva sobre a morte."
+        "a": "Os dois textos falam de vitória definitiva sobre a morte.",
+        "c": "Paulo fala da ressurreição; a morte é vencida de fato."
       },
       "hint": "Compare o destino da morte nos dois textos.",
       "learningObjective": "Relacionar a promessa de Isaías à vitória em Cristo.",
@@ -712,24 +712,24 @@
       "options": [
         {
           "id": "a",
-          "text": "o Senhor falou"
-        },
-        {
-          "id": "b",
           "text": "todos os rostos"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "toda a terra"
+        },
+        {
+          "id": "c",
+          "text": "o Senhor falou"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "porque o Senhor falou",
       "feedbackCorrect": "A base da promessa é a palavra: porque o Senhor falou.",
       "feedbackWrong": {
-        "b": "\"Todos os rostos\" diz o alcance; a garantia está no fim.",
-        "c": "\"Toda a terra\" marca o alcance do opróbrio tirado, não a garantia."
+        "a": "\"Todos os rostos\" diz o alcance; a garantia está no fim.",
+        "b": "\"Toda a terra\" marca o alcance do opróbrio tirado, não a garantia."
       },
       "hint": "Olhe a cláusula final do versículo.",
       "learningObjective": "Sustentar a promessa na palavra do Senhor.",
@@ -756,11 +756,11 @@
         },
         {
           "id": "b",
-          "text": "Só Israel entra; as nações ficam de fora"
+          "text": "O banquete é só para os tiranos vitoriosos"
         },
         {
           "id": "c",
-          "text": "O banquete é só para os tiranos vitoriosos"
+          "text": "Só Israel entra; as nações ficam de fora"
         },
         {
           "id": "d",
@@ -773,8 +773,8 @@
       "feedbackCorrect": "Banquete para todos os povos e morte destruída para sempre.",
       "feedbackWrong": {
         "a": "A morte é destruída para sempre, não apenas suavizada.",
-        "b": "O texto fala de todos os povos e todas as nações.",
-        "c": "O cântico dos tiranos é aniquilado; o banquete é para os povos."
+        "b": "O cântico dos tiranos é aniquilado; o banquete é para os povos.",
+        "c": "O texto fala de todos os povos e todas as nações."
       },
       "hint": "Compare alcance do banquete e destino da morte.",
       "learningObjective": "Escolher a interpretação que o texto sustenta sobre o monte.",
@@ -844,24 +844,24 @@
       "options": [
         {
           "id": "a",
-          "text": "cobertura"
-        },
-        {
-          "id": "b",
           "text": "banquete"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "fortaleza"
+        },
+        {
+          "id": "c",
+          "text": "cobertura"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "removerá a cobertura que envolve todos os povos",
       "feedbackCorrect": "No monte, Ele remove a cobertura que envolve todos os povos.",
       "feedbackWrong": {
-        "b": "O banquete é preparado; o que se remove é a cobertura.",
-        "c": "Fortaleza descreve o abrigo do pobre, não o que se remove."
+        "a": "O banquete é preparado; o que se remove é a cobertura.",
+        "b": "Fortaleza descreve o abrigo do pobre, não o que se remove."
       },
       "hint": "O que envolve todos os povos e será removido?",
       "learningObjective": "Lembrar o termo da remoção do véu das nações.",
@@ -892,24 +892,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Lágrimas enxugadas para sempre"
+          "text": "Morte ainda reinando"
         },
         {
           "id": "b",
-          "text": "Lágrimas só de Israel"
+          "text": "Lágrimas enxugadas para sempre"
         },
         {
           "id": "c",
-          "text": "Morte ainda reinando"
+          "text": "Lágrimas só de Israel"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "enxugará as lágrimas de todos os rostos",
       "feedbackCorrect": "Apocalipse ecoa Isaías: Deus enxuga toda lágrima.",
       "feedbackWrong": {
-        "b": "Isaías fala de todos os rostos; Apocalipse, de toda lágrima.",
-        "c": "Nos dois textos a morte é vencida e as lágrimas cessam."
+        "a": "Nos dois textos a morte é vencida e as lágrimas cessam.",
+        "c": "Isaías fala de todos os rostos; Apocalipse, de toda lágrima."
       },
       "hint": "Compare o que Deus faz com as lágrimas.",
       "learningObjective": "Ligar a promessa de Isaías ao fim das lágrimas.",

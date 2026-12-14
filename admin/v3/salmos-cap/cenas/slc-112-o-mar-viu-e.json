@@ -13,138 +13,130 @@
         "text": "Treme, ó terra, na presença do Senhor, na presença do Deus de Jacó. Ele converteu a rocha em um lençol de água e a pedra em um manancial."
       }
     ],
-    "context": "Quando Israel saiu do Egito, o mar viu e fugiu; a terra estremeceu diante de Deus.",
-    "keyword": "Senhor",
-    "keywordGloss": "Palavra central neste trecho do salmo.",
-    "focusQuestion": "Como este salmo orienta a sua oração hoje?",
+    "context": "Quando Israel saiu do Egito, a criação reagiu: o mar fugiu, o Jordão voltou, os montes saltaram; a terra treme diante do Deus de Jacó.",
+    "keyword": "Jordão",
+    "keywordGloss": "Rio que Israel atravessou para entrar em Canaã.",
+    "focusQuestion": "Como a presença de Deus abala o que parecia firme?",
     "reflectionPrompts": [
-      "O mar viu e fugiu",
-      "Confiança",
-      "Oração"
+      "Saída do Egito",
+      "O mar fugiu",
+      "Rocha em água"
     ],
     "facts": [
       {
-        "text": "Quando Israel saiu do Egito.",
+        "text": "Israel saiu do Egito.",
         "evidenceRef": "Salmos 114:1",
         "evidenceSpan": "Quando Israel saiu do Egito"
       },
       {
-        "text": "Judá se tornou o seu santuário.",
+        "text": "Judá se tornou o santuário.",
         "evidenceRef": "Salmos 114:2",
         "evidenceSpan": "Judá se tornou o seu santuário"
       },
       {
-        "text": "O mar viu isso e fugiu.",
+        "text": "O mar viu e fugiu.",
         "evidenceRef": "Salmos 114:3",
         "evidenceSpan": "O mar viu isso e fugiu"
       },
       {
-        "text": "Os montes saltavam como carneiros.",
-        "evidenceRef": "Salmos 114:4",
-        "evidenceSpan": "Os montes saltavam como carneiros"
+        "text": "A terra deve tremer diante do Senhor.",
+        "evidenceRef": "Salmos 114:7",
+        "evidenceSpan": "Treme, ó terra, na presença do Senhor"
       },
       {
-        "text": "Que tens, ó mar, que assim fugiste? E tu, ó Jordão, por que retrocedeste?",
-        "evidenceRef": "Salmos 114:5",
-        "evidenceSpan": "Que tens"
-      },
-      {
-        "text": "Montes, por que saltastes como carneiros? E vós, colinas, como cordeiros do rebanho?",
-        "evidenceRef": "Salmos 114:6",
-        "evidenceSpan": "Montes"
+        "text": "Ele converteu a rocha em água.",
+        "evidenceRef": "Salmos 114:8",
+        "evidenceSpan": "Ele converteu a rocha em um lençol de água"
       }
     ],
     "keyTerms": [
       {
-        "term": "Senhor",
-        "gloss": "Palavra central neste trecho do salmo."
+        "term": "manancial",
+        "gloss": "Fonte de água."
       },
       {
-        "term": "Deus",
-        "gloss": "Palavra central neste trecho do salmo."
+        "term": "retrocedeste",
+        "gloss": "Voltaste atrás."
       },
       {
-        "term": "Israel",
-        "gloss": "Termo que carrega o sentido deste salmo."
+        "term": "colinas",
+        "gloss": "Morros baixos."
       }
     ],
     "structure": [
       {
-        "label": "Quando israel saiu do egito e",
-        "evidenceRef": "Salmos 114:1"
+        "label": "Saída",
+        "evidenceRef": "Salmos 114:1–2"
       },
       {
-        "label": "Judá se tornou o seu santuário",
-        "evidenceRef": "Salmos 114:2"
+        "label": "A criação reage",
+        "evidenceRef": "Salmos 114:3–4"
       },
       {
-        "label": "O mar viu isso e fugiu",
-        "evidenceRef": "Salmos 114:3"
+        "label": "Perguntas",
+        "evidenceRef": "Salmos 114:5–6"
       },
       {
-        "label": "Os montes saltavam como carneiros e",
-        "evidenceRef": "Salmos 114:4"
+        "label": "Treme, ó terra",
+        "evidenceRef": "Salmos 114:7–8"
       }
     ],
     "relations": [
       {
-        "kind": "sequência",
-        "text": "O texto liga as partes com \"Quando\".",
-        "marker": "Quando",
-        "evidenceRef": "Salmos 114:1"
+        "kind": "resultado",
+        "text": "O mar viu e fugiu.",
+        "marker": null,
+        "evidenceRef": "Salmos 114:3"
+      },
+      {
+        "kind": "causa",
+        "text": "A terra treme na presença do Senhor.",
+        "marker": null,
+        "evidenceRef": "Salmos 114:7"
       },
       {
         "kind": "sequência",
-        "text": "O texto liga as partes com \"se\".",
-        "marker": "se",
+        "text": "Saem do Egito e Judá vira santuário.",
+        "marker": null,
         "evidenceRef": "Salmos 114:2"
       }
     ],
     "crossRefs": [
       {
-        "ref": "Salmos 119:105",
-        "bridge": "Lâmpada para os pés",
-        "text": "A tua palavra é lâmpada para os meus pés e luz para o meu caminho"
+        "ref": "Êxodo 14:21",
+        "bridge": "O mar se dividiu",
+        "text": "Então, Moisés estendeu a mão sobre o mar, e o SENHOR, por um forte vento oriental que soprou toda aquela noite, fez o mar retirar-se, transformando-se em terra seca, e as águas foram divididas."
       },
       {
-        "ref": "Isaías 40:31",
-        "bridge": "Renovam as forças",
-        "text": "Mas os que esperam no Senhor renovam suas forças; sobem com asas como águias; correm e não se cansam; caminham e não se fatigam."
-      },
-      {
-        "ref": "1 Pedro 5:7",
-        "bridge": "Lançar o cuidado",
-        "text": "Lancem sobre ele toda a sua preocupação porque ele se importa com vocês."
+        "ref": "Números 20:11",
+        "bridge": "Água sai da rocha",
+        "text": "Então Moisés levantou a mão e feriu a rocha duas vezes com sua vara; saíram muitas águas, e a congregação e os seus animais beberam."
       }
     ],
     "misreadings": [
       {
-        "text": "O salmo só fala de emoção humana, sem relação com Deus.",
-        "why": "O texto dirige-se a Deus e fala da sua ação."
+        "text": "Israel saiu do Egito sozinho.",
+        "why": "\"Judá se tornou o seu santuário\" (114:2)."
       },
       {
-        "text": "Tudo no trecho é ameaça sem esperança.",
-        "why": "O êxodo ainda ecoa: a criação reage à presença do Deus de Jacó."
+        "text": "O mar ficou parado.",
+        "why": "\"O mar viu isso e fugiu\" (114:3)."
       },
       {
-        "text": "O texto permite qualquer leitura, sem apoiar-se nas palavras.",
-        "why": "As afirmações do salmo são concretas e verificáveis no versículo."
+        "text": "Do deserto não sai água.",
+        "why": "\"a pedra em um manancial\" (114:8)."
       }
     ],
     "centralInsight": "O êxodo ainda ecoa: a criação reage à presença do Deus de Jacó.",
-    "anchorQuestion": "O que Salmos 114:1 destaca neste salmo?",
+    "anchorQuestion": "Que \"mar\" em sua vida precisa ver a presença de Deus?",
     "relatedVerses": [
       {
-        "reference": "Salmos 119:105",
-        "reason": "Lâmpada para os pés"
+        "reference": "Êxodo 14:21",
+        "reason": "O mar se dividiu"
       },
       {
-        "reference": "Isaías 40:31",
-        "reason": "Renovam as forças"
-      },
-      {
-        "reference": "1 Pedro 5:7",
-        "reason": "Lançar o cuidado"
+        "reference": "Números 20:11",
+        "reason": "Água sai da rocha"
       }
     ]
   },
@@ -156,11 +148,11 @@
       "difficulty": "semente",
       "type": "true_false",
       "skill": "observe",
-      "question": "Segundo Salmos 114:1, quando Israel saiu do Egito.",
-      "prompt": "Segundo Salmos 114:1, quando Israel saiu do Egito.",
-      "cue": "Segundo Salmos 114:1, quando Israel saiu do Egito.",
-      "verseRef": "Salmos 114:1",
-      "passageText": "Quando Israel saiu do Egito, e a casa de Jacó, do meio de um povo de língua estranha",
+      "question": "Em Salmos 114:3, o Jordão continuou correndo normalmente.",
+      "prompt": "Em Salmos 114:3, o Jordão continuou correndo normalmente.",
+      "cue": "Em Salmos 114:3, o Jordão continuou correndo normalmente.",
+      "verseRef": "Salmos 114:3",
+      "passageText": "O mar viu isso e fugiu; o Jordão tornou atrás.",
       "options": [
         {
           "id": "true",
@@ -171,17 +163,17 @@
           "text": "Falso"
         }
       ],
-      "correctOptionId": "true",
-      "correctAnswer": "true",
-      "evidenceSpan": "Quando Israel saiu do Egito",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
+      "correctOptionId": "false",
+      "correctAnswer": "false",
+      "evidenceSpan": "o Jordão tornou atrás",
+      "feedbackCorrect": "O rio voltou.",
       "feedbackWrong": {
-        "false": "Releia o versículo: o texto aponta outra direção."
+        "true": "Ele tornou atrás."
       },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 114:1 afirma.",
+      "hint": "Repare no que o Jordão fez.",
+      "learningObjective": "Julgar uma afirmação pelo texto (114:3).",
       "evidence": [
-        "Salmos 114:1"
+        "Salmos 114:3"
       ]
     },
     {
@@ -191,37 +183,37 @@
       "difficulty": "semente",
       "type": "find_in_text",
       "skill": "observe",
-      "question": "Em Salmos 114:1, toque quem ou o quê o versículo destaca.",
-      "prompt": "Em Salmos 114:1, toque quem ou o quê o versículo destaca.",
-      "cue": "Em Salmos 114:1, toque quem ou o quê o versículo destaca.",
-      "verseRef": "Salmos 114:1",
-      "passageText": "Quando Israel saiu do Egito, e a casa de Jacó, do meio de um povo de língua estranha",
+      "question": "Em Salmos 114:4, toque o que saltava como carneiros.",
+      "prompt": "Em Salmos 114:4, toque o que saltava como carneiros.",
+      "cue": "Em Salmos 114:4, toque o que saltava como carneiros.",
+      "verseRef": "Salmos 114:4",
+      "passageText": "Os montes saltavam como carneiros, e as colinas, como cordeiros do rebanho.",
       "options": [
         {
           "id": "a",
-          "text": "Israel"
+          "text": "montes"
         },
         {
           "id": "b",
-          "text": "saiu"
+          "text": "cordeiros"
         },
         {
           "id": "c",
-          "text": "Egito"
+          "text": "colinas"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
-      "evidenceSpan": "Israel",
-      "feedbackCorrect": "O versículo destaca «Israel».",
+      "evidenceSpan": "Os montes saltavam como carneiros",
+      "feedbackCorrect": "A criação dança.",
       "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
+        "b": "\"Cordeiros\" são a imagem.",
+        "c": "\"Colinas\" são como cordeiros."
       },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
+      "hint": "Compare com as colinas como cordeiros.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (114:4).",
       "evidence": [
-        "Salmos 114:1"
+        "Salmos 114:4"
       ]
     },
     {
@@ -231,42 +223,42 @@
       "difficulty": "semente",
       "type": "choice",
       "skill": "observe",
-      "question": "Segundo Salmos 114:3, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Salmos 114:3, o que o texto apresenta com clareza.",
-      "cue": "Segundo Salmos 114:3, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 114:3",
-      "passageText": "O mar viu isso e fugiu; o Jordão tornou atrás.",
+      "question": "Segundo Salmos 114:8, em que Deus converteu a rocha?",
+      "prompt": "Segundo Salmos 114:8, em que Deus converteu a rocha?",
+      "cue": "Segundo Salmos 114:8, em que Deus converteu a rocha?",
+      "verseRef": "Salmos 114:8",
+      "passageText": "Ele converteu a rocha em um lençol de água e a pedra em um manancial.",
       "options": [
         {
           "id": "a",
-          "text": "O mar viu isso e fugiu"
+          "text": "Em areia"
         },
         {
           "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
+          "text": "Em pão"
         },
         {
           "id": "c",
-          "text": "A ausência de qualquer orante no texto"
+          "text": "Em água"
         },
         {
           "id": "d",
-          "text": "A proibição de louvar o Senhor"
+          "text": "Em ouro"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "O mar viu isso e fugiu",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "Ele converteu a rocha em um lençol de água",
+      "feedbackCorrect": "Deus dá água.",
       "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
+        "a": "Não areia.",
+        "b": "Não pão.",
+        "d": "Não ouro."
       },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
+      "hint": "Pense na sede no deserto.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (114:8).",
       "evidence": [
-        "Salmos 114:3"
+        "Salmos 114:8"
       ]
     },
     {
@@ -284,31 +276,31 @@
       "options": [
         {
           "id": "a",
-          "text": "Quando Israel"
+          "text": "e a casa de Jacó"
         },
         {
           "id": "b",
-          "text": "saiu"
+          "text": "Quando Israel saiu do Egito"
         },
         {
           "id": "c",
-          "text": "Egito"
+          "text": "do meio de um povo de língua estranha"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "b",
       "correctOrder": [
-        "a",
         "b",
+        "a",
         "c"
       ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "Quando Israel",
-      "feedbackCorrect": "Essa é a ordem do versículo.",
+      "correctAnswer": "b,a,c",
+      "evidenceSpan": "do meio de um povo de língua estranha",
+      "feedbackCorrect": "Saída e povo.",
       "feedbackWrong": {
-        "default": "Siga a sequência das frases no versículo."
+        "default": "A língua estranha vem por último."
       },
-      "hint": "Comece pelo início do versículo.",
-      "learningObjective": "Ordenar o texto do versículo.",
+      "hint": "Repare na saída e em quem saiu.",
+      "learningObjective": "Reconhecer a sequência do texto (114:1).",
       "evidence": [
         "Salmos 114:1"
       ]
@@ -320,38 +312,38 @@
       "difficulty": "semente",
       "type": "complete",
       "skill": "observe",
-      "question": "Em Salmos 114:4, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Salmos 114:4, complete a palavra que o texto usa com peso.",
-      "cue": "Em Salmos 114:4, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 114:4",
-      "passageText": "Os montes saltavam como carneiros, e as colinas, como cordeiros do rebanho.",
-      "template": "Os ___ saltavam como carneiros, e as colinas, como cordeiros do rebanho.",
+      "question": "Em Salmos 114:2: \"Judá se tornou o seu ___, e Israel, o seu domínio.\"",
+      "prompt": "Em Salmos 114:2: \"Judá se tornou o seu ___, e Israel, o seu domínio.\"",
+      "cue": "Em Salmos 114:2: \"Judá se tornou o seu ___, e Israel, o seu domínio.\"",
+      "verseRef": "Salmos 114:2",
+      "passageText": "Judá se tornou o seu santuário, e Israel, o seu domínio.",
+      "template": "Judá se tornou o seu ___, e Israel, o seu domínio.",
       "options": [
         {
           "id": "a",
-          "text": "montes"
+          "text": "santuário"
         },
         {
           "id": "b",
-          "text": "Quando"
+          "text": "deserto"
         },
         {
           "id": "c",
-          "text": "Israel"
+          "text": "inimigo"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
-      "evidenceSpan": "montes",
-      "feedbackCorrect": "A palavra do versículo é «montes».",
+      "evidenceSpan": "Judá se tornou o seu santuário",
+      "feedbackCorrect": "Deus habita no povo.",
       "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
+        "b": "Deserto muda o sentido.",
+        "c": "Inimigo inverte o sentido."
       },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
+      "hint": "Lembre o domínio de Deus em Israel.",
+      "learningObjective": "Lembrar a palavra exata do versículo (114:2).",
       "evidence": [
-        "Salmos 114:4"
+        "Salmos 114:2"
       ]
     },
     {
@@ -361,45 +353,45 @@
       "difficulty": "semente",
       "type": "connect",
       "skill": "observe",
-      "question": "O que Salmos 114:1 comunica que se liga a este contexto.",
-      "prompt": "O que Salmos 114:1 comunica que se liga a este contexto.",
-      "cue": "O que Salmos 114:1 comunica que se liga a este contexto.",
-      "verseRef": "Salmos 114:1",
-      "passageText": "Quando Israel saiu do Egito, e a casa de Jacó, do meio de um povo de língua estranha",
+      "question": "Diante disso, o que Salmos 114:5 mostra?",
+      "prompt": "Diante disso, o que Salmos 114:5 mostra?",
+      "cue": "Diante disso, o que Salmos 114:5 mostra?",
+      "verseRef": "Salmos 114:5",
+      "passageText": "Que tens, ó mar, que assim fugiste? E tu, ó Jordão, por que retrocedeste?",
       "passageA": {
-        "ref": "Salmos 114:1",
-        "text": "Quando Israel saiu do Egito, e a casa de Jacó, do meio de um povo de língua estranha"
+        "ref": "Salmos 114:5",
+        "text": "Que tens, ó mar, que assim fugiste? E tu, ó Jordão, por que retrocedeste?"
       },
       "passageB": {
         "ref": "Contexto",
-        "text": "Quando Israel saiu do Egito, o mar viu e fugiu; a terra estremeceu diante de Deus."
+        "text": "O mar e o rio pareciam forças que ninguém controlava."
       },
       "options": [
         {
           "id": "a",
-          "text": "Oração ligada ao salmo"
+          "text": "O mar fugiu diante do Senhor"
         },
         {
           "id": "b",
-          "text": "Fuga de toda oração"
+          "text": "O rio afogou o povo"
         },
         {
           "id": "c",
-          "text": "Silêncio sem Deus"
+          "text": "O mar venceu Israel"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
-      "evidenceSpan": "Quando",
-      "feedbackCorrect": "O versículo conversa com o contexto do salmo.",
+      "evidenceSpan": "Que tens, ó mar, que assim fugiste?",
+      "feedbackCorrect": "Deus manda no mar.",
       "feedbackWrong": {
-        "b": "O salmo chama à oração, não à fuga.",
-        "c": "O texto fala a Deus, não de silêncio vazio."
+        "b": "O povo passou.",
+        "c": "Israel passou."
       },
-      "hint": "Ligue o versículo ao contexto dado.",
-      "learningObjective": "Conectar versículo e contexto.",
+      "hint": "Veja a pergunta feita ao mar.",
+      "learningObjective": "Ligar o versículo ao seu contexto (114:5).",
       "evidence": [
-        "Salmos 114:1"
+        "Salmos 114:5"
       ]
     },
     {
@@ -409,11 +401,11 @@
       "difficulty": "caminhada",
       "type": "true_false",
       "skill": "understand",
-      "question": "Em Salmos 114:1, o salmo trata as ideias como desconexas, sem qualquer ligação.",
-      "prompt": "Em Salmos 114:1, o salmo trata as ideias como desconexas, sem qualquer ligação.",
-      "cue": "Em Salmos 114:1, o salmo trata as ideias como desconexas, sem qualquer ligação.",
-      "verseRef": "Salmos 114:1",
-      "passageText": "Quando Israel saiu do Egito, e a casa de Jacó, do meio de um povo de língua estranha",
+      "question": "Em Salmos 114:7, a terra fica indiferente à presença de Deus.",
+      "prompt": "Em Salmos 114:7, a terra fica indiferente à presença de Deus.",
+      "cue": "Em Salmos 114:7, a terra fica indiferente à presença de Deus.",
+      "verseRef": "Salmos 114:7",
+      "passageText": "Treme, ó terra, na presença do Senhor, na presença do Deus de Jacó.",
       "options": [
         {
           "id": "true",
@@ -426,15 +418,15 @@
       ],
       "correctOptionId": "false",
       "correctAnswer": "false",
-      "evidenceSpan": "Quando",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
+      "evidenceSpan": "Treme, ó terra, na presença do Senhor",
+      "feedbackCorrect": "A terra treme.",
       "feedbackWrong": {
-        "true": "Releia o versículo: o texto aponta outra direção."
+        "true": "Ela deve tremer."
       },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 114:1 afirma.",
+      "hint": "Repare na ordem dada à terra.",
+      "learningObjective": "Julgar uma afirmação pelo texto (114:7).",
       "evidence": [
-        "Salmos 114:1"
+        "Salmos 114:7"
       ]
     },
     {
@@ -444,37 +436,37 @@
       "difficulty": "caminhada",
       "type": "find_in_text",
       "skill": "understand",
-      "question": "Em Salmos 114:1, toque a palavra que marca a relação no texto.",
-      "prompt": "Em Salmos 114:1, toque a palavra que marca a relação no texto.",
-      "cue": "Em Salmos 114:1, toque a palavra que marca a relação no texto.",
-      "verseRef": "Salmos 114:1",
-      "passageText": "Quando Israel saiu do Egito, e a casa de Jacó, do meio de um povo de língua estranha",
+      "question": "Em Salmos 114:3, toque o rio que tornou atrás.",
+      "prompt": "Em Salmos 114:3, toque o rio que tornou atrás.",
+      "cue": "Em Salmos 114:3, toque o rio que tornou atrás.",
+      "verseRef": "Salmos 114:3",
+      "passageText": "O mar viu isso e fugiu; o Jordão tornou atrás.",
       "options": [
         {
           "id": "a",
-          "text": "Quando"
+          "text": "Jordão"
         },
         {
           "id": "b",
-          "text": "Israel"
+          "text": "mar"
         },
         {
           "id": "c",
-          "text": "saiu"
+          "text": "isso"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
-      "evidenceSpan": "Quando",
-      "feedbackCorrect": "O versículo destaca «Quando».",
+      "evidenceSpan": "o Jordão tornou atrás",
+      "feedbackCorrect": "Até rios obedecem.",
       "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
+        "b": "\"Mar\" fugiu.",
+        "c": "\"Isso\" é o que viu."
       },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
+      "hint": "Compare com o mar que fugiu.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (114:3).",
       "evidence": [
-        "Salmos 114:1"
+        "Salmos 114:3"
       ]
     },
     {
@@ -484,42 +476,42 @@
       "difficulty": "caminhada",
       "type": "choice",
       "skill": "understand",
-      "question": "Segundo Salmos 114:4, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Salmos 114:4, o que o texto apresenta com clareza.",
-      "cue": "Segundo Salmos 114:4, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 114:4",
-      "passageText": "Os montes saltavam como carneiros, e as colinas, como cordeiros do rebanho.",
+      "question": "Em Salmos 114:6, o que se pergunta aos montes?",
+      "prompt": "Em Salmos 114:6, o que se pergunta aos montes?",
+      "cue": "Em Salmos 114:6, o que se pergunta aos montes?",
+      "verseRef": "Salmos 114:6",
+      "passageText": "Montes, por que saltastes como carneiros? E vós, colinas, como cordeiros do rebanho?",
       "options": [
         {
           "id": "a",
-          "text": "O texto liga a ação de Deus ao orante"
+          "text": "Por que caíram"
         },
         {
           "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
+          "text": "Por que cantaram"
         },
         {
           "id": "c",
-          "text": "A ausência de qualquer orante no texto"
+          "text": "Por que choraram"
         },
         {
           "id": "d",
-          "text": "A proibição de louvar o Senhor"
+          "text": "Por que saltaram"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Os montes saltavam como carneiros",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
+      "correctOptionId": "d",
+      "correctAnswer": "d",
+      "evidenceSpan": "Montes, por que saltastes como carneiros?",
+      "feedbackCorrect": "Pergunta poética.",
       "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
+        "a": "Não caíram.",
+        "b": "Não cantaram.",
+        "c": "Não choraram."
       },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
+      "hint": "Pense nos carneiros e cordeiros.",
+      "learningObjective": "Escolher a leitura que o texto sustenta (114:6).",
       "evidence": [
-        "Salmos 114:4"
+        "Salmos 114:6"
       ]
     },
     {
@@ -529,41 +521,41 @@
       "difficulty": "caminhada",
       "type": "order",
       "skill": "understand",
-      "question": "O texto mostra avança o movimento deste salmo.",
-      "prompt": "O texto mostra avança o movimento deste salmo.",
-      "cue": "O texto mostra avança o movimento deste salmo.",
-      "verseRef": "Salmos 114:1",
-      "passageText": "Quando Israel saiu do Egito, e a casa de Jacó, do meio de um povo de língua estranha",
+      "question": "Como avança Salmos 114:3–4?",
+      "prompt": "Como avança Salmos 114:3–4?",
+      "cue": "Como avança Salmos 114:3–4?",
+      "verseRef": "Salmos 114:3–4",
+      "passageText": "O mar viu isso e fugiu; o Jordão tornou atrás. Os montes saltavam como carneiros, e as colinas, como cordeiros do rebanho.",
       "options": [
         {
           "id": "a",
-          "text": "Quando israel saiu do egito"
+          "text": "Os montes saltam como carneiros"
         },
         {
           "id": "b",
-          "text": "Judá se tornou o seu santuário"
+          "text": "O Jordão volta atrás"
         },
         {
           "id": "c",
-          "text": "O mar viu isso e fugiu"
+          "text": "O mar vê e foge"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "c",
       "correctOrder": [
-        "a",
+        "c",
         "b",
-        "c"
+        "a"
       ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "Quando",
-      "feedbackCorrect": "Os movimentos seguem a ordem do salmo.",
+      "correctAnswer": "c,b,a",
+      "evidenceSpan": "Os montes saltavam como carneiros",
+      "feedbackCorrect": "Criação em movimento.",
       "feedbackWrong": {
-        "default": "Reordene conforme o avanço do texto."
+        "default": "Os montes vêm por último."
       },
-      "hint": "Pense no começo, meio e fim do trecho.",
-      "learningObjective": "Ordenar os movimentos do salmo.",
+      "hint": "Pense na criação em movimento.",
+      "learningObjective": "Reconhecer a sequência do texto (114:3–4).",
       "evidence": [
-        "Salmos 114:1"
+        "Salmos 114:3–4"
       ]
     },
     {
@@ -573,38 +565,38 @@
       "difficulty": "caminhada",
       "type": "complete",
       "skill": "understand",
-      "question": "Em Salmos 114:3, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Salmos 114:3, complete a palavra que o texto usa com peso.",
-      "cue": "Em Salmos 114:3, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 114:3",
-      "passageText": "O mar viu isso e fugiu; o Jordão tornou atrás.",
-      "template": "O mar viu ___ e fugiu; o Jordão tornou atrás.",
+      "question": "Em Salmos 114:8: \"Ele converteu a ___ em um lençol de água e a pedra em um manancial.\"",
+      "prompt": "Em Salmos 114:8: \"Ele converteu a ___ em um lençol de água e a pedra em um manancial.\"",
+      "cue": "Em Salmos 114:8: \"Ele converteu a ___ em um lençol de água e a pedra em um manancial.\"",
+      "verseRef": "Salmos 114:8",
+      "passageText": "Ele converteu a rocha em um lençol de água e a pedra em um manancial.",
+      "template": "Ele converteu a ___ em um lençol de água e a pedra em um manancial.",
       "options": [
         {
           "id": "a",
-          "text": "isso"
+          "text": "rocha"
         },
         {
           "id": "b",
-          "text": "Quando"
+          "text": "nuvem"
         },
         {
           "id": "c",
-          "text": "Israel"
+          "text": "chuva"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
-      "evidenceSpan": "isso",
-      "feedbackCorrect": "A palavra do versículo é «isso».",
+      "evidenceSpan": "Ele converteu a rocha",
+      "feedbackCorrect": "Milagre no deserto.",
       "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
+        "b": "Nuvem muda o sentido.",
+        "c": "Chuva muda o sentido."
       },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
+      "hint": "Lembre a pedra que vira fonte.",
+      "learningObjective": "Lembrar a palavra exata do versículo (114:8).",
       "evidence": [
-        "Salmos 114:3"
+        "Salmos 114:8"
       ]
     },
     {
@@ -614,45 +606,46 @@
       "difficulty": "caminhada",
       "type": "connect",
       "skill": "understand",
-      "question": "O que liga Salmos 114:1 a Salmos 119:105.",
-      "prompt": "O que liga Salmos 114:1 a Salmos 119:105.",
-      "cue": "O que liga Salmos 114:1 a Salmos 119:105.",
-      "verseRef": "Salmos 114:1",
-      "passageText": "Quando Israel saiu do Egito, e a casa de Jacó, do meio de um povo de língua estranha",
+      "question": "O que liga Salmos 114:3 a Êxodo 14:21?",
+      "prompt": "O que liga Salmos 114:3 a Êxodo 14:21?",
+      "cue": "O que liga Salmos 114:3 a Êxodo 14:21?",
+      "verseRef": "Salmos 114:3",
+      "passageText": "O mar viu isso e fugiu; o Jordão tornou atrás.",
       "passageA": {
-        "ref": "Salmos 114:1",
-        "text": "Quando Israel saiu do Egito, e a casa de Jacó, do meio de um povo de língua estranha"
+        "ref": "Salmos 114:3",
+        "text": "O mar viu isso e fugiu"
       },
       "passageB": {
-        "ref": "Salmos 119:105",
-        "text": "A tua palavra é lâmpada para os meus pés e luz para o meu caminho"
+        "ref": "Êxodo 14:21",
+        "text": "Então, Moisés estendeu a mão sobre o mar, e o SENHOR, por um forte vento oriental que soprou toda aquela noite, fez o mar retirar-se, transformando-se em terra seca, e as águas foram divididas."
       },
       "options": [
         {
           "id": "a",
-          "text": "Lâmpada para os pés"
+          "text": "Moisés voltou"
         },
         {
           "id": "b",
-          "text": "Negação de Deus"
+          "text": "O mar engoliu Israel"
         },
         {
           "id": "c",
-          "text": "Ausência de oração"
+          "text": "O mar se dividiu"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Quando",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "O mar viu isso e fugiu",
+      "feedbackCorrect": "Êxodo conta o fato.",
       "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
+        "a": "Seguiu.",
+        "b": "Israel passou."
       },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o salmo a outro texto.",
+      "hint": "Pense no cajado estendido sobre as águas.",
+      "learningObjective": "Ligar o versículo ao seu contexto (114:3).",
       "evidence": [
-        "Salmos 114:1"
+        "Salmos 114:3",
+        "Êxodo 14:21"
       ]
     },
     {
@@ -662,11 +655,11 @@
       "difficulty": "profundezas",
       "type": "true_false",
       "skill": "interpret",
-      "question": "O salmo permite concluir que Deus está ausente e indiferente ao orante.",
-      "prompt": "O salmo permite concluir que Deus está ausente e indiferente ao orante.",
-      "cue": "O salmo permite concluir que Deus está ausente e indiferente ao orante.",
-      "verseRef": "Salmos 114:8",
-      "passageText": "Ele converteu a rocha em um lençol de água e a pedra em um manancial.",
+      "question": "Em Salmos 114:2, o povo inteiro passou a ser lugar da presença de Deus.",
+      "prompt": "Em Salmos 114:2, o povo inteiro passou a ser lugar da presença de Deus.",
+      "cue": "Em Salmos 114:2, o povo inteiro passou a ser lugar da presença de Deus.",
+      "verseRef": "Salmos 114:2",
+      "passageText": "Judá se tornou o seu santuário, e Israel, o seu domínio.",
       "options": [
         {
           "id": "true",
@@ -677,17 +670,17 @@
           "text": "Falso"
         }
       ],
-      "correctOptionId": "false",
-      "correctAnswer": "false",
-      "evidenceSpan": "Ele",
-      "feedbackCorrect": "O versículo sustenta essa leitura do salmo.",
+      "correctOptionId": "true",
+      "correctAnswer": "true",
+      "evidenceSpan": "Judá se tornou o seu santuário",
+      "feedbackCorrect": "Deus habita no povo.",
       "feedbackWrong": {
-        "true": "Releia o versículo: o texto aponta outra direção."
+        "false": "O verso diz isso."
       },
-      "hint": "Olhe com atenção as palavras do versículo.",
-      "learningObjective": "Observar o que Salmos 114:8 afirma.",
+      "hint": "Repare no que Judá se tornou.",
+      "learningObjective": "Julgar uma afirmação pelo texto (114:2).",
       "evidence": [
-        "Salmos 114:8"
+        "Salmos 114:2"
       ]
     },
     {
@@ -697,37 +690,37 @@
       "difficulty": "profundezas",
       "type": "find_in_text",
       "skill": "interpret",
-      "question": "Em Salmos 114:8, toque o trecho que sustenta a leitura do salmo.",
-      "prompt": "Em Salmos 114:8, toque o trecho que sustenta a leitura do salmo.",
-      "cue": "Em Salmos 114:8, toque o trecho que sustenta a leitura do salmo.",
-      "verseRef": "Salmos 114:8",
-      "passageText": "Ele converteu a rocha em um lençol de água e a pedra em um manancial.",
+      "question": "Em Salmos 114:1, toque de onde Israel saiu.",
+      "prompt": "Em Salmos 114:1, toque de onde Israel saiu.",
+      "cue": "Em Salmos 114:1, toque de onde Israel saiu.",
+      "verseRef": "Salmos 114:1",
+      "passageText": "Quando Israel saiu do Egito, e a casa de Jacó, do meio de um povo de língua estranha",
       "options": [
         {
           "id": "a",
-          "text": "Ele"
+          "text": "Egito"
         },
         {
           "id": "b",
-          "text": "converteu"
+          "text": "língua"
         },
         {
           "id": "c",
-          "text": "rocha"
+          "text": "Jacó"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
-      "evidenceSpan": "Ele",
-      "feedbackCorrect": "O versículo destaca «Ele».",
+      "evidenceSpan": "Quando Israel saiu do Egito",
+      "feedbackCorrect": "Libertação.",
       "feedbackWrong": {
-        "b": "Essa opção aparece no texto, mas não responde ao pedido.",
-        "c": "Essa opção aparece no texto, mas não é o alvo."
+        "b": "\"Língua\" era estranha.",
+        "c": "\"Jacó\" é a casa."
       },
-      "hint": "Procure no versículo a palavra pedida.",
-      "learningObjective": "Identificar o trecho no versículo.",
+      "hint": "Pense no povo de língua estranha.",
+      "learningObjective": "Localizar no versículo o que a pergunta pede (114:1).",
       "evidence": [
-        "Salmos 114:8"
+        "Salmos 114:1"
       ]
     },
     {
@@ -737,42 +730,42 @@
       "difficulty": "profundezas",
       "type": "choice",
       "skill": "interpret",
-      "question": "Segundo Salmos 114:5, o que o texto apresenta com clareza.",
-      "prompt": "Segundo Salmos 114:5, o que o texto apresenta com clareza.",
-      "cue": "Segundo Salmos 114:5, o que o texto apresenta com clareza.",
-      "verseRef": "Salmos 114:5",
-      "passageText": "Que tens, ó mar, que assim fugiste? E tu, ó Jordão, por que retrocedeste?",
+      "question": "Que leitura Salmos 114:6–7 sustenta?",
+      "prompt": "Que leitura Salmos 114:6–7 sustenta?",
+      "cue": "Que leitura Salmos 114:6–7 sustenta?",
+      "verseRef": "Salmos 114:6–7",
+      "passageText": "Montes, por que saltastes como carneiros? E vós, colinas, como cordeiros do rebanho? Treme, ó terra, na presença do Senhor, na presença do Deus de Jacó.",
       "options": [
         {
           "id": "a",
-          "text": "O texto liga a ação de Deus ao orante"
+          "text": "Os montes fogem do mar bravo"
         },
         {
           "id": "b",
-          "text": "O silêncio total de Deus sem palavras"
+          "text": "A presença de Deus faz tudo tremer"
         },
         {
           "id": "c",
-          "text": "A ausência de qualquer orante no texto"
+          "text": "Os montes saltam só por diversão"
         },
         {
           "id": "d",
-          "text": "A proibição de louvar o Senhor"
+          "text": "A terra fica calma diante de Deus"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "Que tens",
-      "feedbackCorrect": "Essa opção resume o que o versículo diz.",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
+      "evidenceSpan": "Treme, ó terra, na presença do Senhor",
+      "feedbackCorrect": "Reação à presença.",
       "feedbackWrong": {
-        "b": "O texto não sustenta silêncio total de Deus.",
-        "c": "Há orante e conteúdo no salmo.",
-        "d": "O salmo não proíbe o louvor."
+        "a": "Saltam por Deus.",
+        "c": "É por Deus.",
+        "d": "Ela treme."
       },
-      "hint": "Volte às palavras concretas do versículo.",
-      "learningObjective": "Escolher o que o texto afirma.",
+      "hint": "Pense nas perguntas e no \"Treme\".",
+      "learningObjective": "Escolher a leitura que o texto sustenta (114:6–7).",
       "evidence": [
-        "Salmos 114:5"
+        "Salmos 114:6–7"
       ]
     },
     {
@@ -782,41 +775,41 @@
       "difficulty": "profundezas",
       "type": "order",
       "skill": "interpret",
-      "question": "Qual sequência mostra a lógica do salmo.",
-      "prompt": "Qual sequência mostra a lógica do salmo.",
-      "cue": "Qual sequência mostra a lógica do salmo.",
-      "verseRef": "Salmos 114:1",
-      "passageText": "Quando Israel saiu do Egito, e a casa de Jacó, do meio de um povo de língua estranha",
+      "question": "Qual sequência mostra a lógica de Salmos 114:7–8?",
+      "prompt": "Qual sequência mostra a lógica de Salmos 114:7–8?",
+      "cue": "Qual sequência mostra a lógica de Salmos 114:7–8?",
+      "verseRef": "Salmos 114:7–8",
+      "passageText": "Treme, ó terra, na presença do Senhor, na presença do Deus de Jacó. Ele converteu a rocha em um lençol de água e a pedra em um manancial.",
       "options": [
         {
           "id": "a",
-          "text": "O orante apresenta sua situação a Deus"
+          "text": "O Deus de Jacó está presente"
         },
         {
           "id": "b",
-          "text": "O texto afirma a ação ou o caráter de Deus"
+          "text": "A terra treme diante do Senhor"
         },
         {
           "id": "c",
-          "text": "Surge confiança, louvor ou pedido final"
+          "text": "A rocha vira lençol de água"
         }
       ],
-      "correctOptionId": "a",
+      "correctOptionId": "b",
       "correctOrder": [
-        "a",
         "b",
+        "a",
         "c"
       ],
-      "correctAnswer": "a,b,c",
-      "evidenceSpan": "Quando",
-      "feedbackCorrect": "A lógica vai da situação à resposta de fé.",
+      "correctAnswer": "b,a,c",
+      "evidenceSpan": "a pedra em um manancial",
+      "feedbackCorrect": "Tremor e fonte.",
       "feedbackWrong": {
-        "default": "Comece pela situação do orante."
+        "default": "A água vem por último."
       },
-      "hint": "Do clamor à confiança.",
-      "learningObjective": "Ver o encadeamento do salmo.",
+      "hint": "Pense no tremor que vira fonte.",
+      "learningObjective": "Reconhecer a sequência do texto (114:7–8).",
       "evidence": [
-        "Salmos 114:1"
+        "Salmos 114:7–8"
       ]
     },
     {
@@ -826,38 +819,38 @@
       "difficulty": "profundezas",
       "type": "complete",
       "skill": "interpret",
-      "question": "Em Salmos 114:5, complete a palavra que o texto usa com peso.",
-      "prompt": "Em Salmos 114:5, complete a palavra que o texto usa com peso.",
-      "cue": "Em Salmos 114:5, complete a palavra que o texto usa com peso.",
-      "verseRef": "Salmos 114:5",
-      "passageText": "Que tens, ó mar, que assim fugiste? E tu, ó Jordão, por que retrocedeste?",
-      "template": "Que ___, ó mar, que assim fugiste? E tu, ó Jordão, por que retrocedeste?",
+      "question": "Em Salmos 114:4: \"Os montes saltavam como ___, e as colinas, como cordeiros do rebanho.\"",
+      "prompt": "Em Salmos 114:4: \"Os montes saltavam como ___, e as colinas, como cordeiros do rebanho.\"",
+      "cue": "Em Salmos 114:4: \"Os montes saltavam como ___, e as colinas, como cordeiros do rebanho.\"",
+      "verseRef": "Salmos 114:4",
+      "passageText": "Os montes saltavam como carneiros, e as colinas, como cordeiros do rebanho.",
+      "template": "Os montes saltavam como ___, e as colinas, como cordeiros do rebanho.",
       "options": [
         {
           "id": "a",
-          "text": "tens"
+          "text": "pedras"
         },
         {
           "id": "b",
-          "text": "Quando"
+          "text": "soldados"
         },
         {
           "id": "c",
-          "text": "Israel"
+          "text": "carneiros"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
-      "evidenceSpan": "tens",
-      "feedbackCorrect": "A palavra do versículo é «tens».",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
+      "evidenceSpan": "saltavam como carneiros",
+      "feedbackCorrect": "Montes em festa.",
       "feedbackWrong": {
-        "b": "Essa palavra não é a que o versículo usa aqui.",
-        "c": "Essa palavra não é a que o versículo usa aqui."
+        "a": "Pedras muda o sentido.",
+        "b": "Soldados muda o sentido."
       },
-      "hint": "Lembre a palavra concreta do versículo.",
-      "learningObjective": "Recordar a palavra-chave do trecho.",
+      "hint": "Lembre os cordeiros do rebanho.",
+      "learningObjective": "Lembrar a palavra exata do versículo (114:4).",
       "evidence": [
-        "Salmos 114:5"
+        "Salmos 114:4"
       ]
     },
     {
@@ -867,45 +860,46 @@
       "difficulty": "profundezas",
       "type": "connect",
       "skill": "interpret",
-      "question": "O que liga Salmos 114:1 a Isaías 40:31.",
-      "prompt": "O que liga Salmos 114:1 a Isaías 40:31.",
-      "cue": "O que liga Salmos 114:1 a Isaías 40:31.",
-      "verseRef": "Salmos 114:1",
-      "passageText": "Quando Israel saiu do Egito, e a casa de Jacó, do meio de um povo de língua estranha",
+      "question": "O que liga Salmos 114:8 a Números 20:11?",
+      "prompt": "O que liga Salmos 114:8 a Números 20:11?",
+      "cue": "O que liga Salmos 114:8 a Números 20:11?",
+      "verseRef": "Salmos 114:8",
+      "passageText": "Ele converteu a rocha em um lençol de água e a pedra em um manancial.",
       "passageA": {
-        "ref": "Salmos 114:1",
-        "text": "Quando Israel saiu do Egito, e a casa de Jacó, do meio de um povo de língua estranha"
+        "ref": "Salmos 114:8",
+        "text": "Ele converteu a rocha em um lençol de água"
       },
       "passageB": {
-        "ref": "Isaías 40:31",
-        "text": "Mas os que esperam no Senhor renovam suas forças; sobem com asas como águias; correm e não se cansam; caminham e não se fatigam."
+        "ref": "Números 20:11",
+        "text": "Então Moisés levantou a mão e feriu a rocha duas vezes com sua vara; saíram muitas águas, e a congregação e os seus animais beberam."
       },
       "options": [
         {
           "id": "a",
-          "text": "Renovam as forças"
+          "text": "Água sai da rocha"
         },
         {
           "id": "b",
-          "text": "Negação de Deus"
+          "text": "Moisés cava um poço"
         },
         {
           "id": "c",
-          "text": "Ausência de oração"
+          "text": "A rocha fica seca"
         }
       ],
       "correctOptionId": "a",
       "correctAnswer": "a",
-      "evidenceSpan": "Quando",
-      "feedbackCorrect": "A ponte entre os textos é esse tema.",
+      "evidenceSpan": "converteu a rocha",
+      "feedbackCorrect": "O deserto lembra.",
       "feedbackWrong": {
-        "b": "Os textos não sustentam essa ponte.",
-        "c": "Os textos não sustentam essa ponte."
+        "b": "Saiu da rocha.",
+        "c": "Saiu água."
       },
-      "hint": "Nomeie a ponte em poucas palavras.",
-      "learningObjective": "Ligar o salmo a outro texto.",
+      "hint": "Pense em Meribá e no cajado.",
+      "learningObjective": "Ligar o versículo ao seu contexto (114:8).",
       "evidence": [
-        "Salmos 114:1"
+        "Salmos 114:8",
+        "Números 20:11"
       ]
     }
   ]

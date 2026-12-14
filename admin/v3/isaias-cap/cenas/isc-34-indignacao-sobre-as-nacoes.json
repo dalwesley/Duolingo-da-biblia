@@ -249,15 +249,15 @@
         },
         {
           "id": "b",
-          "text": "Como um escudo"
-        },
-        {
-          "id": "c",
           "text": "Como um manto real"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Como uma nuvem leve"
+        },
+        {
+          "id": "d",
+          "text": "Como um escudo"
         }
       ],
       "correctOptionId": "a",
@@ -265,9 +265,9 @@
       "evidenceSpan": "os céus se enrolarão como um pergaminho",
       "feedbackCorrect": "A imagem é de pergaminho enrolado.",
       "feedbackWrong": {
-        "b": "Não é escudo.",
-        "c": "Não é manto.",
-        "d": "Não é nuvem."
+        "b": "Não é manto.",
+        "c": "Não é nuvem.",
+        "d": "Não é escudo."
       },
       "hint": "Leia a comparação dos céus.",
       "learningObjective": "Notar a imagem cósmica.",
@@ -335,24 +335,24 @@
       "options": [
         {
           "id": "a",
-          "text": "colheita"
-        },
-        {
-          "id": "b",
           "text": "aliança"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "vingança"
+        },
+        {
+          "id": "c",
+          "text": "colheita"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "será o dia da vingança do Senhor",
       "feedbackCorrect": "Vingança nomeia o dia do Senhor.",
       "feedbackWrong": {
-        "a": "Colheita não aparece.",
-        "b": "Aliança não é o termo aqui."
+        "a": "Aliança não é o termo aqui.",
+        "c": "Colheita não aparece."
       },
       "hint": "Veja o dia da… do Senhor.",
       "learningObjective": "Lembrar o nome do dia.",
@@ -383,7 +383,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Vingança pela causa de Sião"
+          "text": "Paz eterna para Edom"
         },
         {
           "id": "b",
@@ -391,16 +391,16 @@
         },
         {
           "id": "c",
-          "text": "Paz eterna para Edom"
+          "text": "Vingança pela causa de Sião"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "o ano de retribuições pela causa de Sião",
       "feedbackCorrect": "O dia e o ano servem à causa de Sião.",
       "feedbackWrong": {
-        "b": "Há causa explícita: Sião.",
-        "c": "Edom recebe a espada."
+        "a": "Edom recebe a espada.",
+        "b": "Há causa explícita: Sião."
       },
       "hint": "Veja pela causa de.",
       "learningObjective": "Ligar a vingança ao contexto.",
@@ -458,24 +458,24 @@
       "options": [
         {
           "id": "a",
-          "text": "exército"
+          "text": "matança"
         },
         {
           "id": "b",
-          "text": "Porque"
+          "text": "exército"
         },
         {
           "id": "c",
-          "text": "matança"
+          "text": "Porque"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "Porque a indignação do Senhor está contra todas as nações",
       "feedbackCorrect": "Porque marca a causa da convocação.",
       "feedbackWrong": {
-        "a": "Exército é o alvo.",
-        "c": "Matança é o destino."
+        "a": "Matança é o destino.",
+        "b": "Exército é o alvo."
       },
       "hint": "É a primeira palavra.",
       "learningObjective": "Tocar o marcador de causa.",
@@ -498,29 +498,29 @@
       "options": [
         {
           "id": "a",
-          "text": "Sião e Edom recebem a mesma bênção"
+          "text": "A espada cai sobre Edom pela causa de Sião"
         },
         {
           "id": "b",
-          "text": "A espada cai sobre Edom no dia de vingança pela causa de Sião"
+          "text": "Não existe ligação entre Edom e Sião"
         },
         {
           "id": "c",
-          "text": "Não há ligação entre Edom e Sião"
+          "text": "Edom é poupado por amor ao povo de Sião"
         },
         {
           "id": "d",
-          "text": "Edom é poupado por amor a Sião"
+          "text": "Sião e Edom recebem a mesma bênção no fim"
         }
       ],
-      "correctOptionId": "b",
-      "correctAnswer": "b",
+      "correctOptionId": "a",
+      "correctAnswer": "a",
       "evidenceSpan": "ela descerá sobre Edom",
       "feedbackCorrect": "Edom é alvo; Sião é a causa da retribuição.",
       "feedbackWrong": {
-        "a": "Edom recebe matança.",
-        "c": "O v.8 liga à causa de Sião.",
-        "d": "A espada desce sobre Edom."
+        "b": "O v.8 liga à causa de Sião.",
+        "c": "A espada desce sobre Edom.",
+        "d": "Edom recebe matança."
       },
       "hint": "Una o alvo Edom à causa de Sião.",
       "learningObjective": "Relacionar juízo e causa.",
@@ -590,24 +590,24 @@
       "options": [
         {
           "id": "a",
-          "text": "Bozra"
+          "text": "Laquis"
         },
         {
           "id": "b",
-          "text": "Sião"
+          "text": "Bozra"
         },
         {
           "id": "c",
-          "text": "Laquis"
+          "text": "Sião"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "o Senhor tem um sacrifício em Bozra",
       "feedbackCorrect": "Bozra é o lugar do sacrifício anunciado.",
       "feedbackWrong": {
-        "b": "Sião é a causa, não o local aqui.",
-        "c": "Laquis não aparece neste capítulo."
+        "a": "Laquis não aparece neste capítulo.",
+        "c": "Sião é a causa, não o local aqui."
       },
       "hint": "Veja o lugar do sacrifício.",
       "learningObjective": "Lembrar o lugar Bozra.",
@@ -642,20 +642,20 @@
         },
         {
           "id": "b",
-          "text": "Só chuva suave"
+          "text": "Céu enrolado como pergaminho"
         },
         {
           "id": "c",
-          "text": "Céu enrolado como pergaminho"
+          "text": "Só chuva suave"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "os céus se enrolarão como um pergaminho",
       "feedbackCorrect": "A mesma imagem cósmica ecoa no Apocalipse.",
       "feedbackWrong": {
         "a": "Os dois textos falam de juízo.",
-        "b": "A imagem é de céus enrolados."
+        "c": "A imagem é de céus enrolados."
       },
       "hint": "Compare a imagem do céu.",
       "learningObjective": "Ligar a imagem ao Apocalipse.",
@@ -715,7 +715,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Sião"
+          "text": "vingança"
         },
         {
           "id": "b",
@@ -723,18 +723,18 @@
         },
         {
           "id": "c",
-          "text": "vingança"
+          "text": "Sião"
         }
       ],
-      "correctOptionId": "a",
-      "correctAnswer": "a",
+      "correctOptionId": "c",
+      "correctAnswer": "c",
       "evidenceSpan": "pela causa de Sião",
       "feedbackCorrect": "A causa explícita é Sião.",
       "feedbackWrong": {
-        "b": "Retribuições são o ano.",
-        "c": "Vingança nomeia o dia."
+        "a": "Vingança nomeia o dia.",
+        "b": "Retribuições são o ano."
       },
-      "hint": "Veja o fim do versículo.",
+      "hint": "É a cidade cuja causa o Senhor defende no ano de retribuições.",
       "learningObjective": "Sustentar a causa de Sião.",
       "evidence": [
         "Isaías 34:8"
@@ -759,15 +759,15 @@
         },
         {
           "id": "b",
-          "text": "Não há dia de vingança anunciado"
+          "text": "As nações são só espectadoras sem juízo"
         },
         {
           "id": "c",
-          "text": "Edom escapa da espada do Senhor"
+          "text": "Não há dia de vingança anunciado"
         },
         {
           "id": "d",
-          "text": "As nações são só espectadoras sem juízo"
+          "text": "Edom escapa da espada do Senhor"
         }
       ],
       "correctOptionId": "a",
@@ -775,9 +775,9 @@
       "evidenceSpan": "a indignação do Senhor está contra todas as nações",
       "feedbackCorrect": "Convocação, espada e vingança por Sião formam o arco.",
       "feedbackWrong": {
-        "b": "O v.8 anuncia o dia.",
-        "c": "A espada desce sobre Edom.",
-        "d": "Há indignação e matança."
+        "b": "Há indignação e matança.",
+        "c": "O v.8 anuncia o dia.",
+        "d": "A espada desce sobre Edom."
       },
       "hint": "Una indignação, Edom e Sião.",
       "learningObjective": "Escolher a leitura do juízo.",
@@ -847,24 +847,24 @@
       "options": [
         {
           "id": "a",
-          "text": "misericórdia"
-        },
-        {
-          "id": "b",
           "text": "aliança"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "indignação"
+        },
+        {
+          "id": "c",
+          "text": "misericórdia"
         }
       ],
-      "correctOptionId": "c",
-      "correctAnswer": "c",
+      "correctOptionId": "b",
+      "correctAnswer": "b",
       "evidenceSpan": "a indignação do Senhor está contra todas as nações",
       "feedbackCorrect": "Indignação é o termo do juízo.",
       "feedbackWrong": {
-        "a": "Misericórdia não é o termo aqui.",
-        "b": "Aliança não aparece."
+        "a": "Aliança não aparece.",
+        "c": "Misericórdia não é o termo aqui."
       },
       "hint": "Veja o sujeito da frase contra as nações.",
       "learningObjective": "Lembrar o termo do furor.",
@@ -899,11 +899,11 @@
         },
         {
           "id": "b",
-          "text": "Edom como salvador"
+          "text": "Paz eterna em Edom"
         },
         {
           "id": "c",
-          "text": "Paz eterna em Edom"
+          "text": "Edom como salvador"
         }
       ],
       "correctOptionId": "a",
@@ -911,8 +911,8 @@
       "evidenceSpan": "ela descerá sobre Edom",
       "feedbackCorrect": "Os dois anunciam o dia do Senhor contra Edom.",
       "feedbackWrong": {
-        "b": "Edom é alvo, não salvador.",
-        "c": "Há juízo, não paz eterna."
+        "b": "Há juízo, não paz eterna.",
+        "c": "Edom é alvo, não salvador."
       },
       "hint": "Compare Edom e o dia.",
       "learningObjective": "Ligar Isaías a Obadias.",
