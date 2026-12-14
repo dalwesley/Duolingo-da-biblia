@@ -22528,7 +22528,7 @@ abstract class AppLocalizations {
   /// No description provided for @whatsNew110CompanionBody.
   ///
   /// In pt, this message translates to:
-  /// **'Cena feita pelos dois no dia: +5 passos pra cada. Marcos de 7 a 365 dias pagam até +1.000.'**
+  /// **'Cena feita pelos dois no dia: +5 passos para cada. Marcos de 7 a 365 dias pagam até +1.000.'**
   String get whatsNew110CompanionBody;
 
   /// No description provided for @whatsNew110CompanionTitle.
@@ -22564,7 +22564,7 @@ abstract class AppLocalizations {
   /// No description provided for @whatsNew110InviteBody.
   ///
   /// In pt, this message translates to:
-  /// **'Alguém entrou pelo seu link e fez a primeira cena? +150 passos pra você.'**
+  /// **'Alguém entrou pelo seu link e fez a primeira cena? +150 passos para você.'**
   String get whatsNew110InviteBody;
 
   /// No description provided for @whatsNew110InviteTitle.
@@ -22588,7 +22588,7 @@ abstract class AppLocalizations {
   /// No description provided for @whatsNew110OriginalBody.
   ///
   /// In pt, this message translates to:
-  /// **'Toque nas palavras sublinhadas pra ver o hebraico ou grego por trás.'**
+  /// **'Toque nas palavras sublinhadas para ver o hebraico ou grego por trás.'**
   String get whatsNew110OriginalBody;
 
   /// No description provided for @whatsNew110OriginalTitle.
@@ -22612,7 +22612,7 @@ abstract class AppLocalizations {
   /// No description provided for @whatsNew110ScenesBody.
   ///
   /// In pt, this message translates to:
-  /// **'+10 por acerto de primeira, +5 por lâmpada acesa. Compreensão paga 1,5× e Interpretação 2×.'**
+  /// **'+10 por acerto de primeira. Compreensão paga 1,5× e Interpretação 2×.'**
   String get whatsNew110ScenesBody;
 
   /// No description provided for @whatsNew110ScenesTitle.
@@ -22621,11 +22621,29 @@ abstract class AppLocalizations {
   /// **'Cenas: 125 a 250 passos'**
   String get whatsNew110ScenesTitle;
 
-  /// No description provided for @whatsNewAnanLine.
+  /// No description provided for @whatsNew111LampsBody.
   ///
   /// In pt, this message translates to:
-  /// **'Preparei umas surpresas pra você. Vem ver:'**
-  String get whatsNewAnanLine;
+  /// **'Todo erro apaga uma, até no tentar de novo. Cada lâmpada acesa no fim da cena vale +5 passos.'**
+  String get whatsNew111LampsBody;
+
+  /// No description provided for @whatsNew111LampsTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Lâmpadas: +5 passos cada'**
+  String get whatsNew111LampsTitle;
+
+  /// No description provided for @whatsNew111PlansBody.
+  ///
+  /// In pt, this message translates to:
+  /// **'Escolha pelo seu porquê e leia o capítulo do dia, na aba Bíblia.'**
+  String get whatsNew111PlansBody;
+
+  /// No description provided for @whatsNew111PlansTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Planos de leitura'**
+  String get whatsNew111PlansTitle;
 
   /// No description provided for @whatsNewEyebrow.
   ///
@@ -22636,7 +22654,7 @@ abstract class AppLocalizations {
   /// No description provided for @whatsNewTitle.
   ///
   /// In pt, this message translates to:
-  /// **'Olha o que chegou no caminho!'**
+  /// **'Olhe o que chegou no caminho'**
   String get whatsNewTitle;
 
   /// No description provided for @widgetBackToTrail.

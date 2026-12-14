@@ -14724,20 +14724,30 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get whatsNew110ScenesBody =>
-      '+10 per first-try answer, +5 per lamp still lit. Understanding pays 1.5× and Interpretation 2×.';
+      '+10 per first-try answer. Understanding pays 1.5× and Interpretation 2×.';
 
   @override
   String get whatsNew110ScenesTitle => 'Scenes: 125 to 250 steps';
 
   @override
-  String get whatsNewAnanLine =>
-      'I got some surprises ready for you. Come see:';
+  String get whatsNew111LampsBody =>
+      'Every mistake puts one out, even on a retry. Each lamp still lit at the end of the scene is worth +5 steps.';
+
+  @override
+  String get whatsNew111LampsTitle => 'Lamps: +5 steps each';
+
+  @override
+  String get whatsNew111PlansBody =>
+      'Pick one by your why and read the day\'s chapter, in the Bible tab.';
+
+  @override
+  String get whatsNew111PlansTitle => 'Reading plans';
 
   @override
   String get whatsNewEyebrow => 'What\'s new';
 
   @override
-  String get whatsNewTitle => 'Look what just arrived on the path!';
+  String get whatsNewTitle => 'Look what arrived on the path';
 
   @override
   String get widgetBackToTrail => 'Back to the trail';

@@ -19,6 +19,40 @@ Versionamento do app: `trilha_app/pubspec.yaml` (`1.0.x+build`).
 ### Changed
 - Docs de monetização conferidas contra o código (26/11): `MONETIZATION.md`, `ROADMAP.md`, `README.md`, `docs/PRODUTO.md`, `docs/TECNICA.md`, `docs/MEDALHAS_CALIBRATION.md`, `docs/PITCH_NOS_VS_ELES.md`, `trilha_app/README.md`
 
+### Banco (admin, nada publicado no Firestore)
+- Trilhas `-cap` refeitas (rodadas até 5), conferidas, embaralhadas e validadas; `questions_v3`/`studies_v3` juntados para Rute, Ester, Esdras, Neemias, Gênesis, Números, Deuteronômio, Jeremias, 1 Samuel e Levítico
+- `admin/scripts/_v3_junk.mjs`: novas checagens de qualidade (dica genérica com palavra entre aspas, dica de Ordenar que lista as peças ou diz a última, dica que repete a pergunta, V/F que copia o versículo). Notas de correção para o Grok em `admin/v3/_grok`
+
+## [1.1.1] — 2026-12-14 (build 10101, Android e iOS)
+
+Só app, sem deploy do servidor. Se a 1.1.0 não chegou às lojas, a 1.1.1 leva tudo dela (deploy do servidor e `backfill_brought_people.mjs` continuam valendo); depois da publicação, `minBuild` vai para 10101.
+
+### Added
+- Planos de leitura (aba Bíblia › Planos): escolha por um porquê (cartões pintados, Bíblia inteira grátis primeiro, Peregrino+ marcado), folha do porquê só com os planos dele ("3 dias grátis" nos guiados) e prévia do plano (duração, por dia, dias grátis, primeiros dias). Um plano por vez
+- Hoje do plano: cartão nas cores da aba com "Ler <capítulo>", que abre o capítulo no leitor e marca o dia quando a porção inteira é lida
+- Sua Bíblia: mapa dos 1.189 capítulos. "Ler junto" chama alguém com o link pessoal
+- Tela do plano ativo: pintura do dia com a introdução do livro, dias que revelam a arte e ganham check, botão "Encerrar plano"
+- Cena parada: ao voltar ao app, a folha do Anan lembra onde a cena parou e leva de volta (1× por abertura); card no Explorar com a cena do meio. Quem começou uma cena antes de a trilha virar Peregrino+ termina a cena
+- Ajustes › Ajuda: rever a introdução, rever o guia da cena e relatar um problema
+- Bíblia: cartão "Continuar" no topo da aba
+
+### Changed
+- Cena: lâmpadas numa oval no topo (uma por pergunta + as de folga; o número cai a cada erro e fica vermelho na última). Todo erro apaga uma lâmpada, inclusive tentar de novo e a volta no fim. Barra de atos fina (acerto verde, erro vermelho, atual laranja); acerto depois do erro também pinta verde
+- Cena: passos da cena logo abaixo da barra do topo; o texto da cena e a dica ficam no balão do Anan; etiqueta única no topo do palco para versículo, Ouvir e Original
+- Pergunta bônus paga na celebração, junto com o resto (10 × acertos de primeira; um erro, metade)
+- Painel de resposta e folha de feedback refeitos
+- Intros da Fornalha e do Juntos numa página só
+- Lembretes: um por dia na hora da pessoa (a Fornalha vai junto); se o app não abrir, mais dois dias só com a próxima cena e um último aviso no 3º dia, depois silêncio. Saíram os lembretes de 15h, 19h, 20h30, sábado e D+1/D+2 e todo número ou contagem regressiva nos pushes; os antigos agendados são cancelados
+- Voz do Anan e do Esh: nunca no lugar de Deus (intros reescritas); convites da Fornalha viram chamado ("Entra comigo na de hoje")
+- Volta depois de dias fora: "Que bom te ver de volta", sem ameaça de perder a sequência
+- "Fiel" vira "Constante" (selo do grupo, retrospectiva)
+- Planos do grupo em cartões novos
+- Abertura mais rápida em aparelho fraco: Explorar e Bíblia só montam depois que a Home pinta
+- Novidades da versão: folha da 1.1.1 com Planos de leitura e Lâmpadas (+5 passos cada); quem não viu a folha da 1.1.0 recebe as dela logo abaixo. Fornalha, Desafio e Companhia só aparecem com a flag do Remote Config ligada. Título sem "!" e sem a fala de abertura do Anan; "pra" vira "para"
+
+### Removed
+- Chama de acertos seguidos no topo da cena (a da 1.1.0)
+
 ## [1.1.0] — 2026-12-10 (build 10100, Android e iOS)
 
 Pede deploy do servidor junto (functions + rules + hosting:app): economia de passos v2, Fornalha com multiplicador, Cordão, Convite e link pessoal dependem dele. Depois da publicação: subir `minBuild` para 10100 e rodar `admin/scripts/backfill_brought_people.mjs`.

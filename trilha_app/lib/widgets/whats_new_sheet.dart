@@ -6,6 +6,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import '../l10n/app_language.dart';
 import '../services/progress_service.dart';
+import '../services/remote_config_service.dart';
 import '../theme/app_theme.dart';
 import '../utils/appearance.dart';
 import '../utils/layout_utils.dart';
@@ -22,45 +23,103 @@ import 'ui_primitives.dart';
 class WhatsNew {
   WhatsNew._();
 
-  static const _release = '1.1.0';
+  static const _release = '1.1.1';
   static const _key = 'whats_new_seen';
 
-  // 1.1.0: o que dá passos, nome do recurso no título.
-  // Cada item: ícone, título curto e uma linha.
-  static List<(CinematicGlyph, String, String)> _items(AppLocalizations l) => [
+  /// Folha anterior. Quem não a viu (veio de 1.0.50 ou antes, ou a 1.1.0
+  /// nem chegou à loja) recebe as novidades dela depois das desta versão.
+  static const _previous = '1.1.0';
+
+  // Cada item: ícone, cor (ícone e cartão), título curto e uma linha.
+  // Recompensa em passos sempre no título ou na linha.
+  // Recurso atrás de flag só entra com a flag ligada (não anunciar o que a
+  // pessoa não consegue abrir).
+  static List<(CinematicGlyph, Color, String, String)> _items(
+    AppLocalizations l, {
+    required bool withPrevious,
+    required RemoteConfigService rc,
+  }) => [
+    // 1.1.1
     (
-      CinematicGlyph.flame,
-      l.whatsNew110FornalhaTitle,
-      l.whatsNew110FornalhaBody,
+      CinematicGlyph.book,
+      AppRoles.navBible,
+      l.whatsNew111PlansTitle,
+      l.whatsNew111PlansBody,
     ),
-    (CinematicGlyph.target, l.whatsNew110DuelTitle, l.whatsNew110DuelBody),
-    (CinematicGlyph.gem, l.whatsNew110ScenesTitle, l.whatsNew110ScenesBody),
     (
-      CinematicGlyph.heart,
-      l.whatsNew110CompanionTitle,
-      l.whatsNew110CompanionBody,
+      CinematicGlyph.lamp,
+      AppRoles.lamp,
+      l.whatsNew111LampsTitle,
+      l.whatsNew111LampsBody,
     ),
-    (CinematicGlyph.share, l.whatsNew110InviteTitle, l.whatsNew110InviteBody),
-    (
-      CinematicGlyph.mountain,
-      l.whatsNew110JourneyTitle,
-      l.whatsNew110JourneyBody,
-    ),
-    (CinematicGlyph.bookmark, l.whatsNew110SavedTitle, l.whatsNew110SavedBody),
-    (
-      CinematicGlyph.scroll,
-      l.whatsNew110OriginalTitle,
-      l.whatsNew110OriginalBody,
-    ),
+    if (withPrevious) ...[
+      // 1.1.0: o que dá passos, nome do recurso no título.
+      if (rc.fornalhaEnabled)
+        (
+          CinematicGlyph.flame,
+          AppRoles.streak,
+          l.whatsNew110FornalhaTitle,
+          l.whatsNew110FornalhaBody,
+        ),
+      if (rc.fornalhaEnabled && rc.challengeEnabled)
+        (
+          CinematicGlyph.target,
+          AppRoles.duel,
+          l.whatsNew110DuelTitle,
+          l.whatsNew110DuelBody,
+        ),
+      (
+        CinematicGlyph.gem,
+        AppRoles.comprehension,
+        l.whatsNew110ScenesTitle,
+        l.whatsNew110ScenesBody,
+      ),
+      if (rc.companionEnabled)
+        (
+          CinematicGlyph.heart,
+          AppRoles.heart,
+          l.whatsNew110CompanionTitle,
+          l.whatsNew110CompanionBody,
+        ),
+      (
+        CinematicGlyph.share,
+        AppRoles.reward,
+        l.whatsNew110InviteTitle,
+        l.whatsNew110InviteBody,
+      ),
+      (
+        CinematicGlyph.mountain,
+        AppRoles.navTrails,
+        l.whatsNew110JourneyTitle,
+        l.whatsNew110JourneyBody,
+      ),
+      (
+        CinematicGlyph.bookmark,
+        AppRoles.success,
+        l.whatsNew110SavedTitle,
+        l.whatsNew110SavedBody,
+      ),
+      (
+        CinematicGlyph.scroll,
+        AppRoles.interpretation,
+        l.whatsNew110OriginalTitle,
+        l.whatsNew110OriginalBody,
+      ),
+    ],
   ];
 
   /// Laboratório: abre a folha agora, sem mexer na marca.
-  static Future<void> preview(BuildContext context) => _open(context);
+  /// Mostra também as da versão anterior.
+  static Future<void> preview(BuildContext context) =>
+      _open(context, withPrevious: true);
 
-  static Future<void> _open(BuildContext context) => Navigator.of(context).push(
+  static Future<void> _open(
+    BuildContext context, {
+    required bool withPrevious,
+  }) => Navigator.of(context).push(
     MaterialPageRoute<void>(
       fullscreenDialog: true,
-      builder: (_) => const _WhatsNewScreen(),
+      builder: (_) => _WhatsNewScreen(withPrevious: withPrevious),
     ),
   );
 
@@ -103,24 +162,14 @@ class WhatsNew {
     await prefs.setString(_key, _release);
     if (seen == null && !walked) return;
     if (!context.mounted) return;
-    await _open(context);
+    await _open(context, withPrevious: seen != _previous);
   }
 }
 
 class _WhatsNewScreen extends StatelessWidget {
-  const _WhatsNewScreen();
+  final bool withPrevious;
 
-  // Uma cor por novidade: o ícone e o cartão dele.
-  static const _tones = [
-    AppRoles.streak, // Fornalha
-    AppRoles.duel, // Desafio na Fornalha
-    AppRoles.comprehension, // cenas e modos
-    AppRoles.heart, // Companhia
-    AppRoles.reward, // Convite
-    AppRoles.navTrails, // Jornada
-    AppRoles.success, // cena guardada
-    AppRoles.navBible, // Original
-  ];
+  const _WhatsNewScreen({required this.withPrevious});
 
   @override
   Widget build(BuildContext context) {
@@ -129,7 +178,11 @@ class _WhatsNewScreen extends StatelessWidget {
     final a = AppearanceStyle.resolve(mode);
     final top = MediaQuery.viewPaddingOf(context).top;
     final bottom = MediaQuery.viewPaddingOf(context).bottom;
-    final items = WhatsNew._items(l10n);
+    final items = WhatsNew._items(
+      l10n,
+      withPrevious: withPrevious,
+      rc: context.watch<RemoteConfigService>(),
+    );
 
     // A tela inteira rola: Anan, novidades e o botão no fim.
     return ImmersiveScaffold(
@@ -183,16 +236,6 @@ class _WhatsNewScreen extends StatelessWidget {
                       color: AnanSpeechBubble.ink,
                     ),
                   ),
-                  const SizedBox(height: AppSpace.sm),
-                  Text(
-                    l10n.whatsNewAnanLine,
-                    textAlign: TextAlign.center,
-                    style: AppTypography.body(
-                      size: 14,
-                      height: 1.45,
-                      color: AnanSpeechBubble.muted,
-                    ),
-                  ),
                 ],
               ),
             ),
@@ -200,9 +243,9 @@ class _WhatsNewScreen extends StatelessWidget {
             for (var i = 0; i < items.length; i++)
               _WhatsNewRow(
                 glyph: items[i].$1,
-                title: items[i].$2,
-                text: items[i].$3,
-                tone: _tones[i % _tones.length],
+                tone: items[i].$2,
+                title: items[i].$3,
+                text: items[i].$4,
                 textColor: a.text,
                 fill: a.cardFill,
               ),

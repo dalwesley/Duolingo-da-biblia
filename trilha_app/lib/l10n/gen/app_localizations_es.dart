@@ -14779,19 +14779,30 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get whatsNew110ScenesBody =>
-      '+10 por acierto a la primera, +5 por lámpara encendida. Comprensión paga 1,5× e Interpretación 2×.';
+      '+10 por acierto a la primera. Comprensión paga 1,5× e Interpretación 2×.';
 
   @override
   String get whatsNew110ScenesTitle => 'Escenas: 125 a 250 pasos';
 
   @override
-  String get whatsNewAnanLine => 'Te preparé unas sorpresas. Ven a ver:';
+  String get whatsNew111LampsBody =>
+      'Cada error apaga una, incluso al intentar de nuevo. Cada lámpara encendida al final de la escena vale +5 pasos.';
+
+  @override
+  String get whatsNew111LampsTitle => 'Lámparas: +5 pasos cada una';
+
+  @override
+  String get whatsNew111PlansBody =>
+      'Elige por tu porqué y lee el capítulo del día, en la pestaña Biblia.';
+
+  @override
+  String get whatsNew111PlansTitle => 'Planes de lectura';
 
   @override
   String get whatsNewEyebrow => 'Novedades';
 
   @override
-  String get whatsNewTitle => '¡Mira lo que llegó al camino!';
+  String get whatsNewTitle => 'Mira lo que llegó al camino';
 
   @override
   String get widgetBackToTrail => 'Vuelve a la ruta';

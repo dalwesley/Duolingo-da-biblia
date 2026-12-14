@@ -14697,7 +14697,7 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get whatsNew110CompanionBody =>
-      'Cena feita pelos dois no dia: +5 passos pra cada. Marcos de 7 a 365 dias pagam até +1.000.';
+      'Cena feita pelos dois no dia: +5 passos para cada. Marcos de 7 a 365 dias pagam até +1.000.';
 
   @override
   String get whatsNew110CompanionTitle => 'Companhia';
@@ -14718,7 +14718,7 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get whatsNew110InviteBody =>
-      'Alguém entrou pelo seu link e fez a primeira cena? +150 passos pra você.';
+      'Alguém entrou pelo seu link e fez a primeira cena? +150 passos para você.';
 
   @override
   String get whatsNew110InviteTitle => 'Convite: +150 passos';
@@ -14732,7 +14732,7 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get whatsNew110OriginalBody =>
-      'Toque nas palavras sublinhadas pra ver o hebraico ou grego por trás.';
+      'Toque nas palavras sublinhadas para ver o hebraico ou grego por trás.';
 
   @override
   String get whatsNew110OriginalTitle => 'Original';
@@ -14746,19 +14746,30 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get whatsNew110ScenesBody =>
-      '+10 por acerto de primeira, +5 por lâmpada acesa. Compreensão paga 1,5× e Interpretação 2×.';
+      '+10 por acerto de primeira. Compreensão paga 1,5× e Interpretação 2×.';
 
   @override
   String get whatsNew110ScenesTitle => 'Cenas: 125 a 250 passos';
 
   @override
-  String get whatsNewAnanLine => 'Preparei umas surpresas pra você. Vem ver:';
+  String get whatsNew111LampsBody =>
+      'Todo erro apaga uma, até no tentar de novo. Cada lâmpada acesa no fim da cena vale +5 passos.';
+
+  @override
+  String get whatsNew111LampsTitle => 'Lâmpadas: +5 passos cada';
+
+  @override
+  String get whatsNew111PlansBody =>
+      'Escolha pelo seu porquê e leia o capítulo do dia, na aba Bíblia.';
+
+  @override
+  String get whatsNew111PlansTitle => 'Planos de leitura';
 
   @override
   String get whatsNewEyebrow => 'Novidades';
 
   @override
-  String get whatsNewTitle => 'Olha o que chegou no caminho!';
+  String get whatsNewTitle => 'Olhe o que chegou no caminho';
 
   @override
   String get widgetBackToTrail => 'Volte para a trilha';
