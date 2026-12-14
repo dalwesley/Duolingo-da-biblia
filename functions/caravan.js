@@ -12,7 +12,7 @@
  * soma a coleção do mês (agregação), sem estimativa e sem o cliente poder
  * inflar.
  *
- * Passos (1.0.51+): o app grava `sceneLog` = { "slug@modo": { d, c, t, s } }
+ * Passos (1.1.0+): o app grava `sceneLog` = { "slug@modo": { d, c, t, s } }
  * (dia, acertos, total, passos que o app deu) para cada cena nova. O
  * servidor aceita cada chave uma vez só, em `users/{uid}/server/sceneSteps`
  * (o cliente não lê nem grava), e recalcula o teto da cena com a base do

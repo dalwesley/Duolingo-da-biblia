@@ -19,6 +19,39 @@ Versionamento do app: `trilha_app/pubspec.yaml` (`1.0.x+build`).
 ### Changed
 - Docs de monetização conferidas contra o código (26/11): `MONETIZATION.md`, `ROADMAP.md`, `README.md`, `docs/PRODUTO.md`, `docs/TECNICA.md`, `docs/MEDALHAS_CALIBRATION.md`, `docs/PITCH_NOS_VS_ELES.md`, `trilha_app/README.md`
 
+## [1.1.0] — 2026-12-10 (build 10100, Android e iOS)
+
+Pede deploy do servidor junto (functions + rules + hosting:app): economia de passos v2, Fornalha com multiplicador, Cordão, Convite e link pessoal dependem dele. Depois da publicação: subir `minBuild` para 10100 e rodar `admin/scripts/backfill_brought_people.mjs`.
+
+### Added
+- Fornalha: Esh, a coluna de fogo, traz 3 perguntas por dia (+10 por acerto) e 6 no domingo (+20 cada), mais a pergunta de fogo, que vale 20 × o multiplicador da semana (até 7×, +140; errou, metade). Folha do dia, faixa da semana com os dias jogados, cartão para compartilhar e medalha rara "Sem cheiro de fumaça" (7 domingos seguidos a 7×)
+- Desafio na Fornalha: desafia alguém da Caravana para a Fornalha de amanhã valendo os passos do dia. Ganhou, dobra; perdeu, fica com a metade e pode pedir Revanche. Um Desafio de cenas por semana mais um da Fornalha aberto por vez; cartão "sua vez" e placar entre os dois
+- Companhia: Cordão (Ec 4:12) entre os dois. Cada dia juntos +5 para cada um, bônus no começo de cada mês juntos (10 × o mês, até +100), marcos de 7/30/100/365 dias (+30/+100/+300/+1.000), reatar uma vez por mês, lembrete às 20h. Passos só na Jornada, não na Caravana
+- Convite: link pessoal (`stway.com.br/i/CODE`), lido também pelo Install Referrer no Android. Card "Quem você trouxe" no Perfil e medalha Convite (1, 10, 100 pessoas). +150 passos quando o convidado faz a primeira cena (Remote Config)
+- Jornada: os passos da vida toda andam por 26 paradas, do Éden à Nova Jerusalém. Faixa no Perfil, folha com todas as paradas e "Nova parada da jornada" na celebração
+- Cena guardada: sair no meio guarda as respostas e a cena continua de onde parou
+- Original: palavras com hebraico ou grego por trás aparecem sublinhadas na leitura
+- Cena com cara de jogo: chama de acertos seguidos no topo, pedras na cor do modo no mapa no lugar das bolinhas, chegada animada na próxima cena
+- Onboarding pela dor; o pedido de notificação vem logo depois do compromisso
+- Avisos de moderação numa folha do Anan; login desativado diz que a conta está suspensa
+
+### Changed
+- Economia de passos v2 (`functions/steps_rules.json` como fonte única, `steps_rules.g.dart` gerado): acerto de primeira +10, acerto depois do erro +5, lâmpada acesa +5, pergunta bônus 10 × acertos de primeira; Compreensão ×1,5 e Interpretação ×2. Cena perfeita: 125 a 250 passos. Meta do dia escalona (100% até a meta, 50% até o dobro, 10% depois)
+- Mapa da trilha: "N de 3 leituras" por cena e folha para refazer num modo mais fundo; barra e borda na cor do modo mais fundo lido
+- Panorama passa para o Peregrino+
+- Retrospectiva: fecha 15 dias depois da primeira abertura (até 31/01); todos os slides grátis, só o vídeo é Peregrino+
+- Caravana: top 10, você e os 10 logo abaixo. Ranking, dias no topo e acerto no Perfil não podem mais ser escondidos
+- Novidades da versão: folha da 1.1.0 com Fornalha, Desafio, Cenas, Companhia, Convite, Jornada, Cena guardada e Original, cada uma com os passos que dá
+- Versão 1.1.0 (10100, Android e iOS no mesmo número). Build passa a ser a versão com dois dígitos por parte (1.1.0 → 10100, 1.2.0 → 10200, 1.1.10 → 10110), sempre crescente; extensão do widget iOS com `MARKETING_VERSION` 1.1.0 (era 1.0.51 no código, nunca publicada)
+
+### Fixed
+- Trilhas `-cap` (só no banco publicado) não gravavam o modo da cena e ficavam sempre em "1 de 3"
+- Celebração dizia "Refeita · 35%" numa leitura nova que pagou cheio
+- Cena guardada: mantém acertos tardios, não paga de novo pergunta já respondida, 0 lâmpadas continua cena perdida; toque duplo em Continuar não pula mais a revisão
+- Desafio na Fornalha: aposta usa os passos reais do dia (com a pergunta de fogo no domingo), limitada ao máximo do dia; convite nunca aceito é cancelado sem W.O.
+- Grupos: quando a contagem de membros do servidor fica atrás, o app pede recontagem e tenta de novo (propósito, estudo, leitura e fechamentos não são mais recusados com 3+ pessoas)
+- Fornalha: folha vira à meia-noite; leitura que falhou não conta como dia perdido
+
 ## [1.0.50] — 2026-11-25 (build 51, iOS 1051)
 
 Primeira versão nas lojas desde a 1.0.49. Junta o corte de 24/11 (build 50, não publicado) com planos novos e uma rodada de correções e desempenho.

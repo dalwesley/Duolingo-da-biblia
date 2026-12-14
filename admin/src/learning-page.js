@@ -100,7 +100,7 @@ function render(root, { priv, users, reports, titles }) {
   }
   const stopRows = Object.entries(stop).sort((a, b) => b[1].n - a[1].n).slice(0, 20);
 
-  // Saída no meio da cena (app 1.0.51+): private/data.sceneExits, somado no funnelPrivate.
+  // Saída no meio da cena (app 1.1.0+): private/data.sceneExits, somado no funnelPrivate.
   const exits = priv?.exits || {};
   const exitRows = Object.entries(exits).sort((a, b) => b[1].people - a[1].people).slice(0, 20);
   const topAct = (acts) => {
