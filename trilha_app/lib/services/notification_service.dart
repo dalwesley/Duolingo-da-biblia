@@ -18,7 +18,6 @@ import '../models/caravan_pilgrim_profile.dart';
 import '../models/daily_quest.dart';
 import '../models/pilgrim_medals.dart';
 import '../models/room_plan.dart';
-import '../utils/dust_copy.dart';
 import '../utils/quiet_error.dart';
 import 'analytics_service.dart';
 import 'fornalha_service.dart';
@@ -104,12 +103,17 @@ class NotificationService {
   static String get _channelName => L10n.current.notifChannelName;
   static String get _channelDesc => L10n.current.notifChannelDesc;
 
+  /// Um lembrete de cena por dia; os dois seguintes só tocam se o app não
+  /// abrir, e o 3º dia leva o último aviso.
   static const _idMorning = 100;
-  static const _idAfternoon = 101;
-  static const _idEvening = 102;
+  static const _idDay1 = 101;
+  static const _idDay2 = 102;
+  static const _idLastCall = 105;
+
+  /// Ids antigos (15h, 19h, 20h30, sábado, D+2): ficam na lista para o
+  /// [_cancelAll] limpar o que versões anteriores agendaram.
   static const _idWeekly = 103;
   static const _idSoft = 104;
-  static const _idLost1 = 105;
   static const _idLost2 = 106;
   static const _idRemote = 107;
   static const _idTrialEnding = 108;
@@ -121,11 +125,11 @@ class NotificationService {
   static const _allIds = [
     _legacyDaily,
     _idMorning,
-    _idAfternoon,
-    _idEvening,
+    _idDay1,
+    _idDay2,
     _idWeekly,
     _idSoft,
-    _idLost1,
+    _idLastCall,
     _idLost2,
     _idWeeklyReview,
     _idReadingPlan,
@@ -341,69 +345,67 @@ class NotificationService {
     // lembretes desligados. Quem cancela é a assinatura (SubscriptionService).
     if (!enabled) return;
 
+    // Um lembrete de cena por dia, na hora que a pessoa escolheu, com o
+    // gancho mais forte do momento. Se o app não abrir, ele volta nos dois
+    // dias seguintes com a próxima cena (sem contar faltas nem horas), e no
+    // 3º dia vai um último aviso; depois, silêncio até a pessoa voltar.
+    // Cada abertura reagenda tudo do zero. Nada de contagem regressiva nem
+    // de "faz N dias" (missional.design, Notifications: depois do silêncio,
+    // pergunte uma vez e pare; nunca conte o que faltou).
     final hooks = _buildHooks(progress, medal: await _nearMedal(progress));
-    if (hooks.isEmpty) {
-      await _schedule(
-        id: _idMorning,
-        when: _nextSlot(progress.settings.reminderHour.clamp(6, 22), 0),
-        copy: _ReminderCopy(
-          title: (progress.nextSceneTitle ?? '').trim().isEmpty
-              ? L10n.current.notifSceneWaitingTitle
-              : L10n.current.notifTomorrowTitle,
-          body: (progress.nextSceneTitle ?? '').trim().isEmpty
-              ? L10n.current.notifSceneWaitingBody
-              : '${progress.nextSceneTitle}. ${progress.nextSceneTease ?? ''}'
-                    .trim(),
-          action: ReminderAction.home,
-          priority: 1,
-        ),
-        daily: true,
-      );
-      await _scheduleWeeklyReview(progress);
-      await _scheduleReadingPlan(progress);
-      await _scheduleLostLearner(progress);
-      await _scheduleWalkStart(progress);
-      return;
-    }
-
     hooks.sort((a, b) => b.priority.compareTo(a.priority));
-
-    final slots = <(int id, tz.TZDateTime when)>[
-      (_idMorning, _nextSlot(progress.settings.reminderHour.clamp(6, 22), 0)),
-      (_idAfternoon, _nextSlot(15, 0)),
-      (_idEvening, _nextSlot(19, 0)),
-    ];
-
-    if (hooks.length >= 4) {
-      slots.add((_idSoft, _nextSlot(20, 30)));
-    }
-
-    for (var i = 0; i < slots.length && i < hooks.length; i++) {
-      final (id, at) = slots[i];
-      // Slots principais repetem diariamente — não morrem se o app não abrir.
-      final daily = id == _idMorning || id == _idAfternoon || id == _idEvening;
-      await _schedule(id: id, when: at, copy: hooks[i], daily: daily);
-    }
-
-    final weeklyIncomplete =
-        progress.weeklyQuestsCompleted < WeeklyQuestDefs.all.length;
-    if (weeklyIncomplete) {
-      await _schedule(
-        id: _idWeekly,
-        when: _nextWeekday(DateTime.saturday, 11, 0),
-        copy: _ReminderCopy(
-          title: L10n.current.notifWeeklyStepsTitle,
-          body: L10n.current.notifWeeklyStepsBody,
-          action: ReminderAction.weekly,
-          priority: 4,
-        ),
-      );
-    }
+    var first = _nextSlot(progress.settings.reminderHour.clamp(6, 22), 0);
+    final now = tz.TZDateTime.now(tz.local);
+    final firstIsToday =
+        first.year == now.year &&
+        first.month == now.month &&
+        first.day == now.day;
+    // Meta de hoje já feita: o próximo lembrete é o de amanhã.
+    if (progress.dailyGoalMet && firstIsToday) first = _plusDays(first, 1);
+    // Os ganchos falam de hoje (meta, tarefas, Fornalha de hoje); para um
+    // dia que ainda não começou vai só a próxima cena.
+    final forToday = firstIsToday && !progress.dailyGoalMet;
+    final quiet = _quietCopy(progress);
+    final l = L10n.current;
+    await _schedule(
+      id: _idMorning,
+      when: first,
+      copy: forToday && hooks.isNotEmpty ? hooks.first : quiet,
+    );
+    await _schedule(id: _idDay1, when: _plusDays(first, 1), copy: quiet);
+    await _schedule(id: _idDay2, when: _plusDays(first, 2), copy: quiet);
+    await _schedule(
+      id: _idLastCall,
+      when: _plusDays(first, 3),
+      copy: _ReminderCopy(
+        title: l.notifLastCallTitle,
+        body: l.notifLastCallBody,
+        action: ReminderAction.home,
+        priority: 0,
+      ),
+    );
 
     await _scheduleWeeklyReview(progress);
     await _scheduleReadingPlan(progress);
-    await _scheduleLostLearner(progress);
     await _scheduleWalkStart(progress);
+  }
+
+  /// Lembrete de um dia que ainda não começou: a próxima cena, sem números.
+  /// Cada dia tem Fornalha nova, então ela vai junto quando a pessoa joga.
+  _ReminderCopy _quietCopy(ProgressService progress) {
+    final l = L10n.current;
+    final title = (progress.nextSceneTitle ?? '').trim();
+    final tease = (progress.nextSceneTease ?? '').trim();
+    final body = tease.isEmpty ? l.notifQuietBody : tease;
+    final fornalha =
+        RemoteConfigService.instance.fornalhaEnabled &&
+        FirebaseAuth.instance.currentUser != null;
+    return _ReminderCopy(
+      title: title.isEmpty ? l.notifSceneWaitingTitle : title,
+      body: fornalha ? '$body ${l.notifFornalhaTomorrowAlso}' : body,
+      action: ReminderAction.home,
+      priority: 1,
+    );
   }
 
   /// Lembrete diário do plano de leitura, na hora escolhida. Se o dia já foi
@@ -486,71 +488,6 @@ class NotificationService {
     );
   }
 
-  /// D+1 / D+2 — copy de ausência mesmo sem reabrir o app.
-  Future<void> _scheduleLostLearner(ProgressService progress) async {
-    if (progress.walkedToday) return;
-    if (progress.lastPlayedDate == null) return;
-
-    final daysAway = progress.daysSinceLastPlayed;
-    final name = progress.publicUserName.split(' ').first;
-    final streak = progress.streak;
-
-    // Já ausente ≥1 dia: agenda amanhã (D+1 a partir de agora) e depois.
-    if (daysAway >= 1) {
-      await _schedule(
-        id: _idLost1,
-        when: _daysFromNow(1, 10, 15),
-        copy: _ReminderCopy(
-          title: DustCopy.lostAwayTitle(daysAway: daysAway),
-          body: DustCopy.lostAwayBody(
-            name: name,
-            streak: streak,
-            daysAway: daysAway,
-            hasFreeze: progress.hasStreakFreeze,
-          ),
-          action: ReminderAction.home,
-          priority: 110,
-        ),
-      );
-    }
-
-    if (daysAway >= 1) {
-      await _schedule(
-        id: _idLost2,
-        when: _daysFromNow(2, 19, 0),
-        copy: _ReminderCopy(
-          title: DustCopy.lostAwayTitle(daysAway: daysAway + 1),
-          body: DustCopy.lostAwayBody(
-            name: name,
-            streak: streak,
-            daysAway: daysAway + 1,
-            hasFreeze: progress.hasStreakFreeze,
-          ),
-          action: ReminderAction.home,
-          priority: 105,
-        ),
-      );
-    }
-
-    // Ainda no dia em risco (jogou ontem): reforço noturno one-shot.
-    if (progress.isStreakAtRisk && daysAway == 1) {
-      await _schedule(
-        id: _idSoft,
-        when: _nextSlot(20, 30),
-        copy: _ReminderCopy(
-          title: DustCopy.atRiskTitle(lateEvening: true),
-          body: DustCopy.eveningSoftBody(
-            name: name,
-            countdown: progress.streakRiskCountdown,
-            hasFreeze: progress.hasStreakFreeze,
-          ),
-          action: ReminderAction.home,
-          priority: 130,
-        ),
-      );
-    }
-  }
-
   /// Medalha a 1–3 passos de distância (a mesma linha do Hoje).
   Future<PilgrimTrackProximity?> _nearMedal(ProgressService progress) async {
     try {
@@ -587,39 +524,24 @@ class NotificationService {
         .length;
     final favs = progress.parseBookmarks().length;
 
+    final fornalhaPending =
+        RemoteConfigService.instance.fornalhaEnabled &&
+        FirebaseAuth.instance.currentUser != null &&
+        progress.lastFornalhaDay != FornalhaService.dayKey();
+
     if (!progress.dailyGoalMet) {
       final left = (goal - done).clamp(1, goal);
-      final atRisk = progress.isStreakAtRisk;
-      final returning = progress.isReturningAfterGap;
+      final next = (progress.nextSceneTitle ?? '').trim();
+      final body = next.isNotEmpty
+          ? l.notifSceneWaitsBody(name, next)
+          : l.notifGoalLeftBody(left);
       hooks.add(
         _ReminderCopy(
-          title: atRisk
-              ? DustCopy.atRiskTitle(lateEvening: DateTime.now().hour >= 19)
-              : returning
-              ? l.notifResumeTitle
-              : streak > 0
-              ? l.notifContinueTitle
-              : l.notifTodayGoalTitle,
-          body: atRisk
-              ? DustCopy.atRiskBody(
-                  name: name,
-                  countdown: progress.streakRiskCountdown,
-                  hasFreeze: progress.hasStreakFreeze,
-                  streak: streak,
-                )
-              : returning
-              ? l.notifReturningBody(name, progress.daysSinceLastPlayed)
-              : (progress.nextSceneTitle ?? '').trim().isNotEmpty
-              ? l.notifSceneWaitsBody(name, progress.nextSceneTitle!)
-              : streak > 0
-              ? l.notifStreakLeftBody(name, streak, left)
-              : l.notifGoalLeftBody(left),
+          title: streak > 0 ? l.notifContinueTitle : l.notifTodayGoalTitle,
+          // Um aviso por dia: a Fornalha pendente vai junto no da cena.
+          body: fornalhaPending ? '$body ${l.notifFornalhaAlso}' : body,
           action: ReminderAction.home,
-          priority: atRisk
-              ? 120
-              : returning
-              ? 115
-              : 100,
+          priority: 100,
         ),
       );
     }
@@ -640,9 +562,7 @@ class NotificationService {
     // Fornalha do dia ainda não feita (só com conta; a entrega pede login).
     // Entra entre os ganchos do dia, sem push próprio: um aviso a mais por
     // dia faria a pessoa desligar tudo.
-    if (RemoteConfigService.instance.fornalhaEnabled &&
-        FirebaseAuth.instance.currentUser != null &&
-        progress.lastFornalhaDay != FornalhaService.dayKey()) {
+    if (fornalhaPending) {
       hooks.add(
         _ReminderCopy(
           title: l.notifFornalhaTitle,
@@ -707,20 +627,6 @@ class NotificationService {
               ? ReminderAction.memory
               : ReminderAction.home,
           priority: 85,
-        ),
-      );
-    }
-
-    if (progress.dailyGoalMet) {
-      final title = (progress.nextSceneTitle ?? '').trim();
-      hooks.add(
-        _ReminderCopy(
-          title: title.isEmpty ? l.notifSeeYouTomorrowTitle : title,
-          body: (progress.nextSceneTease ?? '').trim().isEmpty
-              ? l.notifGoalDoneBody
-              : progress.nextSceneTease!.trim(),
-          action: ReminderAction.home,
-          priority: 90,
         ),
       );
     }
@@ -943,22 +849,6 @@ class NotificationService {
       now.year,
       now.month,
       now.day,
-      hour,
-      minute,
-    );
-    if (!scheduled.isAfter(now.add(const Duration(minutes: 2)))) {
-      scheduled = _plusDays(scheduled, 1);
-    }
-    return scheduled;
-  }
-
-  tz.TZDateTime _daysFromNow(int days, int hour, int minute) {
-    final now = tz.TZDateTime.now(tz.local);
-    var scheduled = tz.TZDateTime(
-      tz.local,
-      now.year,
-      now.month,
-      now.day + days,
       hour,
       minute,
     );

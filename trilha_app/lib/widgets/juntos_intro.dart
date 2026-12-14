@@ -17,6 +17,7 @@ import '../utils/appearance.dart';
 import 'cinematic_icon.dart';
 import 'cloud_mascot.dart';
 import 'intro_dismiss_check.dart';
+import 'intro_one_page.dart';
 import 'juntos_stage.dart';
 import 'ui_primitives.dart';
 
@@ -396,133 +397,98 @@ class _JuntosIntroScreenState extends State<JuntosIntroScreen>
                     ),
                   ),
                   Expanded(
-                    child: LayoutBuilder(
-                      builder: (context, box) {
-                        // Telas baixas (iPhone SE e afins): Anan e título menores.
-                        final compact = box.maxHeight < 600;
-                        return SingleChildScrollView(
-                          padding: const EdgeInsets.fromLTRB(
-                            AppSpace.screen + 4,
-                            AppSpace.sm,
-                            AppSpace.screen + 4,
-                            AppSpace.md,
-                          ),
-                          child: ConstrainedBox(
-                            constraints: BoxConstraints(
-                              minHeight:
-                                  (box.maxHeight - AppSpace.sm - AppSpace.md)
-                                      .clamp(0.0, double.infinity),
+                    child: IntroOnePage(
+                      padding: const EdgeInsets.fromLTRB(
+                        AppSpace.screen + 4,
+                        AppSpace.sm,
+                        AppSpace.screen + 4,
+                        AppSpace.lg,
+                      ),
+                      // Tela baixa: Anan e título menores.
+                      children: (context, compact) => [
+                        _rise(
+                          0,
+                          Align(
+                            alignment: Alignment.centerLeft,
+                            child: _Kicker(
+                              glyph: copy.kickerGlyph,
+                              text: copy.kicker,
+                              accent: accent,
                             ),
-                            child: IntrinsicHeight(
-                              child: Column(
-                                crossAxisAlignment: CrossAxisAlignment.stretch,
-                                children: [
-                                  _rise(
-                                    0,
-                                    Align(
-                                      alignment: Alignment.centerLeft,
-                                      child: _Kicker(
-                                        glyph: copy.kickerGlyph,
-                                        text: copy.kicker,
-                                        accent: accent,
-                                      ),
-                                    ),
-                                  ),
-                                  const SizedBox(height: 12),
-                                  _rise(
-                                    1,
-                                    Row(
-                                      children: [
-                                        CloudMascot(
-                                          face: CloudFace.feliz,
-                                          size: compact ? 64 : 80,
-                                          reactDelay: const Duration(
-                                            milliseconds: 500,
-                                          ),
-                                        ),
-                                        const SizedBox(width: 12),
-                                        Expanded(
-                                          child: Text(
-                                            copy.headline,
-                                            style: AppTypography.display(
-                                              size: compact ? 29 : 34,
-                                              color: ink.text,
-                                              height: 1.04,
-                                            ),
-                                          ),
-                                        ),
-                                      ],
-                                    ),
-                                  ),
-                                  const SizedBox(height: 6),
-                                  _rise(
-                                    2,
-                                    _AnanSays(
-                                      text: copy.anan,
-                                      accent: accent,
-                                      ink: ink,
-                                    ),
-                                  ),
-                                  const SizedBox(height: 12),
-                                  _rise(
-                                    2,
-                                    Text(
-                                      copy.lead,
-                                      style: AppTypography.body(
-                                        size: 15,
-                                        height: 1.35,
-                                        color: ink.textSecondary,
-                                      ),
-                                    ),
-                                  ),
-                                  SizedBox(height: compact ? 12 : 16),
-                                  const Spacer(),
-                                  _rise(
-                                    3,
-                                    StageSteps(
-                                      steps: copy.tiles,
-                                      details: copy.details,
-                                    ),
-                                  ),
-                                  const SizedBox(height: 20),
-                                  _rise(
-                                    4,
-                                    _LightDemo(
-                                      label: copy.demoLabel,
-                                      cells: copy.cells,
-                                      readout: copy.readout,
-                                      accent: accent,
-                                      ink: ink,
-                                    ),
-                                  ),
-                                  const SizedBox(height: 12),
-                                  const Spacer(),
-                                ],
+                          ),
+                        ),
+                        const SizedBox(height: 12),
+                        _rise(
+                          1,
+                          Row(
+                            children: [
+                              CloudMascot(
+                                face: CloudFace.feliz,
+                                size: compact ? 64 : 80,
+                                reactDelay: const Duration(milliseconds: 500),
                               ),
+                              const SizedBox(width: 12),
+                              Expanded(
+                                child: Text(
+                                  copy.headline,
+                                  style: AppTypography.display(
+                                    size: compact ? 29 : 34,
+                                    color: ink.text,
+                                    height: 1.04,
+                                  ),
+                                ),
+                              ),
+                            ],
+                          ),
+                        ),
+                        const SizedBox(height: 6),
+                        _rise(
+                          2,
+                          _AnanSays(text: copy.anan, accent: accent, ink: ink),
+                        ),
+                        const SizedBox(height: 12),
+                        _rise(
+                          2,
+                          Text(
+                            copy.lead,
+                            style: AppTypography.body(
+                              size: 15,
+                              height: 1.35,
+                              color: ink.textSecondary,
                             ),
                           ),
-                        );
-                      },
-                    ),
-                  ),
-                  Padding(
-                    padding: const EdgeInsets.fromLTRB(
-                      AppSpace.screen,
-                      AppSpace.sm,
-                      AppSpace.screen,
-                      AppSpace.lg,
-                    ),
-                    child: _rise(
-                      6,
-                      Column(
-                        mainAxisSize: MainAxisSize.min,
-                        crossAxisAlignment: CrossAxisAlignment.stretch,
-                        children: [
+                        ),
+                        // Sobra de altura dividida igual nos três vãos.
+                        const SizedBox(height: 16),
+                        const Spacer(),
+                        _rise(
+                          3,
+                          StageSteps(steps: copy.tiles, details: copy.details),
+                        ),
+                        const SizedBox(height: 16),
+                        const Spacer(),
+                        _rise(
+                          4,
+                          _LightDemo(
+                            label: copy.demoLabel,
+                            cells: copy.cells,
+                            readout: copy.readout,
+                            accent: accent,
+                            ink: ink,
+                          ),
+                        ),
+                        const SizedBox(height: 16),
+                        const Spacer(),
+                        _rise(
+                          6,
                           IntroDismissCheck(
                             intro: widget.kind.intro,
                             accent: accent,
                           ),
-                          const SizedBox(height: AppSpace.sm),
+                        ),
+                        const SizedBox(height: AppSpace.sm),
+                        _rise(
+                          6,
                           CopperCta(
                             label: l10n.juntosIntroCta,
                             leading: CinematicGlyph.people,
@@ -530,8 +496,8 @@ class _JuntosIntroScreenState extends State<JuntosIntroScreen>
                             expanded: true,
                             onTap: () => Navigator.of(context).maybePop(),
                           ),
-                        ],
-                      ),
+                        ),
+                      ],
                     ),
                   ),
                 ],
@@ -635,7 +601,7 @@ class _AnanSays extends StatelessWidget {
             padding: const EdgeInsets.fromLTRB(13, 9, 13, 10),
             decoration: BoxDecoration(
               color: _fill,
-              borderRadius: BorderRadius.circular(14),
+              borderRadius: BorderRadius.circular(AppRadii.scene),
               border: Border.all(color: border),
               boxShadow: [
                 BoxShadow(

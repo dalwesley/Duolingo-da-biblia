@@ -24,7 +24,7 @@ class BonusIntro extends StatefulWidget {
     required this.marks,
     required this.base,
     required this.steps,
-    required this.missSteps,
+    required this.halfSteps,
     required this.onDone,
     this.modeLabel,
     this.modeMultiplier = 1,
@@ -40,8 +40,9 @@ class BonusIntro extends StatefulWidget {
   /// Valor cheio da bônus, já com o modo.
   final int steps;
 
-  /// Valor se errar (metade), já com o modo.
-  final int missSteps;
+  /// Valor com uma lacuna errada (metade), já com o modo.
+  final int halfSteps;
+
   final String? modeLabel;
   final double modeMultiplier;
 
@@ -202,7 +203,7 @@ class _BonusIntroState extends State<BonusIntro> with TickerProviderStateMixin {
     padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
     decoration: BoxDecoration(
       color: color.withValues(alpha: 0.12),
-      borderRadius: BorderRadius.circular(999),
+      borderRadius: BorderRadius.circular(AppRadii.scene),
       border: Border.all(color: color.withValues(alpha: 0.35)),
     ),
     child: Row(
@@ -303,7 +304,9 @@ class _BonusIntroState extends State<BonusIntro> with TickerProviderStateMixin {
                                 vertical: 6,
                               ),
                               decoration: BoxDecoration(
-                                borderRadius: BorderRadius.circular(999),
+                                borderRadius: BorderRadius.circular(
+                                  AppRadii.scene,
+                                ),
                                 color: AppRoles.reward.withValues(alpha: 0.16),
                                 border: Border.all(
                                   color: AppRoles.reward.withValues(alpha: 0.5),
@@ -346,7 +349,9 @@ class _BonusIntroState extends State<BonusIntro> with TickerProviderStateMixin {
                                   Colors.white.withValues(alpha: 0.04),
                                 ],
                               ),
-                              borderRadius: BorderRadius.circular(20),
+                              borderRadius: BorderRadius.circular(
+                                AppRadii.scene,
+                              ),
                               border: Border.all(
                                 color: AppRoles.reward.withValues(alpha: 0.25),
                               ),
@@ -450,7 +455,9 @@ class _BonusIntroState extends State<BonusIntro> with TickerProviderStateMixin {
                                     10,
                                   ),
                                   decoration: BoxDecoration(
-                                    borderRadius: BorderRadius.circular(999),
+                                    borderRadius: BorderRadius.circular(
+                                      AppRadii.scene,
+                                    ),
                                     gradient: const LinearGradient(
                                       colors: [_goldTop, AppRoles.reward],
                                       begin: Alignment.topCenter,
@@ -514,8 +521,13 @@ class _BonusIntroState extends State<BonusIntro> with TickerProviderStateMixin {
                                 AppRoles.reward,
                               ),
                               _chip(
+                                Icons.adjust_rounded,
+                                l10n.bonusIntroAlmost(widget.halfSteps),
+                                AppRoles.reward.withValues(alpha: 0.7),
+                              ),
+                              _chip(
                                 Icons.close_rounded,
-                                l10n.bonusIntroWrong(widget.missSteps),
+                                l10n.bonusIntroWrong,
                                 Colors.white.withValues(alpha: 0.7),
                               ),
                             ],
@@ -547,7 +559,7 @@ class _BonusIntroState extends State<BonusIntro> with TickerProviderStateMixin {
                     ConstrainedBox(
                       constraints: const BoxConstraints(maxWidth: 200),
                       child: ClipRRect(
-                        borderRadius: BorderRadius.circular(999),
+                        borderRadius: BorderRadius.circular(AppRadii.scene),
                         child: AnimatedBuilder(
                           animation: _bar,
                           builder: (context, _) => LinearProgressIndicator(

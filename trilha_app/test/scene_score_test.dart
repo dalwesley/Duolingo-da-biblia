@@ -2,14 +2,19 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:trilha_app/models/scene_score.dart';
 
 void main() {
-  SceneScore s(int first, int late, {bool? bonus, String? mode}) => SceneScore(
-    firstTry: first,
-    late: late,
-    lampsLit: first,
-    bonusAsked: bonus != null,
-    bonusRight: bonus ?? false,
-    mode: mode,
-  );
+  SceneScore s(int first, int late, {Object? bonus, String? mode}) =>
+      SceneScore(
+        firstTry: first,
+        late: late,
+        lampsLit: first,
+        bonus: switch (bonus) {
+          true => BonusResult.right,
+          false => BonusResult.wrong,
+          BonusResult b => b,
+          _ => null,
+        },
+        mode: mode,
+      );
 
   test('cena de 5 em Observação: 125 perfeita, 20 a menos por erro', () {
     expect(s(5, 0, bonus: true).total, 125);
@@ -19,10 +24,28 @@ void main() {
     expect(s(0, 5, bonus: true).total, 35);
   });
 
-  test('errou a bônus: metade', () {
-    expect(s(5, 0, bonus: false).total, 100);
-    expect(s(4, 1, bonus: false).total, 85);
-    expect(s(0, 5, bonus: false).total, 30);
+  test('errou a bônus (2+ lacunas): nada', () {
+    expect(s(5, 0, bonus: false).total, 75);
+    expect(s(4, 1, bonus: false).total, 65);
+    expect(s(0, 5, bonus: false).total, 25);
+  });
+
+  test('bônus com um erro: metade', () {
+    expect(s(5, 0, bonus: BonusResult.almost).total, 100);
+    expect(s(4, 1, bonus: BonusResult.almost).total, 85);
+    expect(s(0, 5, bonus: BonusResult.almost).total, 30);
+    expect(SceneScore.bonusHalfValue(4, 'profundezas'), 40);
+  });
+
+  test('resultado da bônus pelas lacunas erradas', () {
+    BonusResult r(int misses, int blanks) =>
+        BonusResult.of(misses: misses, blanks: blanks);
+    expect(r(0, 3), BonusResult.right);
+    expect(r(1, 3), BonusResult.almost);
+    expect(r(2, 3), BonusResult.wrong);
+    expect(r(3, 3), BonusResult.wrong);
+    expect(r(1, 2), BonusResult.almost);
+    expect(r(1, 1), BonusResult.wrong);
   });
 
   test('modo multiplica tudo', () {

@@ -10,6 +10,7 @@ import '../services/bible_service.dart';
 import '../services/bible_study_service.dart';
 import '../theme/app_theme.dart';
 import '../utils/appearance.dart';
+import '../utils/study_gloss.dart';
 import 'act_feel.dart';
 import 'anan_speech.dart';
 import 'app_sheet.dart';
@@ -52,9 +53,18 @@ Future<void> showVerseCompareSheet(
 
 typedef _Row = ({BibleTranslation translation, String? text});
 
+typedef _OriginalWord = ({
+  String surface,
+  String translit,
+  String strong,
+  String morph,
+  String gloss,
+  String definition,
+});
+
 class _Original {
   final bool hebrew;
-  final List<({String surface, String translit})> words;
+  final List<_OriginalWord> words;
 
   const _Original({required this.hebrew, required this.words});
 
@@ -172,11 +182,26 @@ class _VerseCompareSheetState extends State<_VerseCompareSheet> {
       );
       final tokens = study.tokens.where((t) => t.surface.trim().isNotEmpty);
       if (tokens.isEmpty) return null;
+      // Definições acham a palavra quando o texto usa outro sinônimo
+      // ("trevas" para o gloss "escuridão", "face" para "rosto").
+      var defs = const <String, String>{};
+      try {
+        defs = await BibleStudyService.instance.definitionsFor(
+          tokens.map((t) => t.strong),
+        );
+      } catch (_) {}
       return _Original(
         hebrew: tokens.first.strong.toUpperCase().startsWith('H'),
         words: [
           for (final t in tokens)
-            (surface: t.surface.trim(), translit: t.translit.trim()),
+            (
+              surface: t.surface.trim(),
+              translit: t.translit.trim(),
+              strong: t.strong,
+              morph: t.morph,
+              gloss: t.gloss,
+              definition: defs[t.strong] ?? '',
+            ),
         ],
       );
     } catch (e) {
@@ -453,7 +478,7 @@ class _VerseStepper extends StatelessWidget {
             ),
           ),
           arrow(
-            CinematicGlyph.forward,
+            CinematicGlyph.chevron,
             1,
             context.l10n.bibleCompareNextVerse,
             verse < total,
@@ -493,6 +518,7 @@ class _CompareBody extends StatelessWidget {
             padding: const EdgeInsets.symmetric(horizontal: 6),
             child: _OriginalBlock(
               future: original,
+              verseText: _portugueseText(rows),
               onCopy: onCopy,
               onStudy: onStudy,
             ),
@@ -506,6 +532,54 @@ class _CompareBody extends StatelessWidget {
       ),
     );
   }
+}
+
+/// Texto em português do versículo (a versão em leitura vem primeiro): o
+/// sentido de cada palavra do original segue a palavra que ele usa.
+String _portugueseText(List<_Row> rows) {
+  for (final r in rows) {
+    final text = r.text;
+    if (r.translation.language == 'pt' && text != null && text.isNotEmpty) {
+      return text;
+    }
+  }
+  return '';
+}
+
+/// Sentido da palavra do original neste versículo, curto, para ir em cima
+/// dela ("criou", "céus"). O "e" grudado no começo (וְ) entra na frente.
+/// `את` só marca o objeto, não se traduz: fica vazio (ou só "e" em `וְאֵת`).
+String _wordGloss(_OriginalWord w, String verseText, bool hebrew) {
+  final and = hebrew && w.morph.toUpperCase().startsWith('HC/');
+  if (w.strong.toUpperCase() == 'H0853') return and ? 'e' : '';
+  if (w.gloss.trim().isEmpty) return '';
+  final view = buildTokenStudyView(
+    strong: w.strong,
+    morph: w.morph,
+    tokenGloss: w.gloss,
+    definition: w.definition,
+    verseText: verseText,
+    hebrew: hebrew,
+  );
+  final gloss = view.gloss.trim();
+  if (gloss.isEmpty) return '';
+  return and ? 'e $gloss' : gloss;
+}
+
+/// Sentidos em fila, na ordem do original lida em português: "E terra havia
+/// sem forma e vazia e trevas sobre face abismo, e Espírito Deus pairava…".
+/// O atnach (֑), a pausa maior do versículo, vira vírgula.
+String _literalLine(List<_OriginalWord> words, List<String?> glosses) {
+  final parts = <String>[];
+  for (var i = 0; i < words.length; i++) {
+    final g = glosses[i]?.trim() ?? '';
+    if (g.isEmpty) continue;
+    parts.add(words[i].surface.contains('\u0591') ? '$g,' : g);
+  }
+  if (parts.isEmpty) return '';
+  var line = parts.join(' ');
+  if (line.endsWith(',')) line = line.substring(0, line.length - 1);
+  return '${line[0].toUpperCase()}${line.substring(1)}.';
 }
 
 /// Sigla da versão + língua, na cor da língua: "BSB · EN".
@@ -559,7 +633,7 @@ class _VersionBlock extends StatelessWidget {
       child: Container(
         padding: const EdgeInsets.fromLTRB(16, 12, 16, 14),
         decoration: BoxDecoration(
-          borderRadius: BorderRadius.circular(18),
+          borderRadius: BorderRadius.circular(AppRadii.scene),
           color: tone.withValues(alpha: a.onDark ? 0.07 : 0.06),
           border: Border.all(color: tone.withValues(alpha: 0.2)),
         ),
@@ -569,15 +643,18 @@ class _VersionBlock extends StatelessWidget {
   }
 }
 
-/// Original: palavras com a transliteração embaixo (hebraico da direita para
-/// a esquerda). Tocar numa palavra ou no link abre o estudo.
+/// Original: o sentido em cima de cada palavra, a transliteração embaixo
+/// (hebraico da direita para a esquerda). Tocar numa palavra ou no link abre
+/// o estudo.
 class _OriginalBlock extends StatelessWidget {
   final Future<_Original?> future;
+  final String verseText;
   final Future<void> Function(String label, String text) onCopy;
   final VoidCallback onStudy;
 
   const _OriginalBlock({
     required this.future,
+    required this.verseText,
     required this.onCopy,
     required this.onStudy,
   });
@@ -614,9 +691,20 @@ class _OriginalBlock extends StatelessWidget {
             ],
           );
         }
+        // Os sentidos vêm do léxico em português: só com o app em português.
+        final glossed = Localizations.localeOf(context).languageCode == 'pt';
         final language = o.hebrew
             ? context.l10n.bibleCompareHebrew
             : context.l10n.bibleCompareGreek;
+        final glosses = [
+          for (final w in o.words)
+            glossed ? _wordGloss(w, verseText, o.hebrew) : null,
+        ];
+        // Hebraico corre da direita para a esquerda: a linha literal devolve
+        // os sentidos na ordem de leitura do português.
+        final literal = glossed && o.hebrew
+            ? _literalLine(o.words, glosses)
+            : '';
         return GestureDetector(
           behavior: HitTestBehavior.opaque,
           onLongPress: () => onCopy(language, o.text),
@@ -626,22 +714,53 @@ class _OriginalBlock extends StatelessWidget {
               Center(
                 child: _Tag(text: language.toUpperCase(), color: a.textFaint),
               ),
+              if (o.hebrew) ...[
+                const SizedBox(height: 3),
+                Text(
+                  context.l10n.bibleCompareRtlHint,
+                  textAlign: TextAlign.center,
+                  style: AppTypography.body(
+                    size: 11,
+                    color: a.textFaint,
+                  ).copyWith(fontStyle: FontStyle.italic),
+                ),
+              ],
               const SizedBox(height: 8),
               Wrap(
                 alignment: WrapAlignment.center,
                 textDirection: o.hebrew ? TextDirection.rtl : TextDirection.ltr,
                 spacing: 14,
-                runSpacing: 10,
+                runSpacing: glossed ? 14 : 10,
                 children: [
-                  for (final w in o.words)
+                  for (var i = 0; i < o.words.length; i++)
                     _Word(
-                      surface: w.surface,
-                      translit: w.translit,
+                      surface: o.words[i].surface,
+                      translit: o.words[i].translit,
+                      gloss: glosses[i],
                       hebrew: o.hebrew,
                       onTap: onStudy,
                     ),
                 ],
               ),
+              if (literal.isNotEmpty) ...[
+                const SizedBox(height: 14),
+                Center(
+                  child: _Tag(
+                    text: context.l10n.bibleCompareLiteral.toUpperCase(),
+                    color: a.textFaint,
+                  ),
+                ),
+                const SizedBox(height: 4),
+                Text(
+                  literal,
+                  textAlign: TextAlign.center,
+                  style: AppTypography.body(
+                    size: 14,
+                    height: 1.4,
+                    color: a.text,
+                  ),
+                ),
+              ],
               const SizedBox(height: 10),
               Align(
                 child: InkWell(
@@ -683,12 +802,16 @@ class _OriginalBlock extends StatelessWidget {
 class _Word extends StatelessWidget {
   final String surface;
   final String translit;
+
+  /// null = sem linha de sentido; vazio = linha em branco (mantém o alinhamento).
+  final String? gloss;
   final bool hebrew;
   final VoidCallback onTap;
 
   const _Word({
     required this.surface,
     required this.translit,
+    required this.gloss,
     required this.hebrew,
     required this.onTap,
   });
@@ -701,6 +824,22 @@ class _Word extends StatelessWidget {
       child: Column(
         mainAxisSize: MainAxisSize.min,
         children: [
+          if (gloss case final gloss?)
+            ConstrainedBox(
+              constraints: const BoxConstraints(maxWidth: 112),
+              child: Text(
+                gloss.isEmpty ? ' ' : gloss,
+                textAlign: TextAlign.center,
+                maxLines: 2,
+                overflow: TextOverflow.ellipsis,
+                style: AppTypography.body(
+                  size: 12,
+                  height: 1.15,
+                  weight: FontWeight.w700,
+                  color: a.ink(AppColors.sand),
+                ),
+              ),
+            ),
           Text(
             surface,
             textDirection: hebrew ? TextDirection.rtl : TextDirection.ltr,

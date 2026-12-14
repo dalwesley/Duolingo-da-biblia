@@ -1,6 +1,5 @@
 import 'dart:math' as math;
 
-import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 
@@ -15,19 +14,25 @@ import 'app_sheet.dart';
 import 'cinematic_icon.dart';
 import 'cloud_mascot.dart';
 import 'stage_plate.dart';
+import 'stage_tag.dart';
 import 'relic_panel.dart';
 import 'ui_primitives.dart';
 
 /// Player dos micro-atos — palco direto no fundo, sem card.
 class _ActSkin {
-  static const radius = AppRadii.xl;
+  static const radius = AppRadii.scene;
   static const gap = AppSpace.sm;
   // Cormorant tem olho pequeno: 25 lê como ~21 num serifado comum.
   static const verseSize = 24.0; // degrau da escala de versículo
   // Abaixo disso o palco encolhido ganha a lupa.
   static const zoomBelow = 21.0;
   // Teto do palco: versículo curto cresce até aqui para ocupar a cena.
-  static const verseMax = 36.0;
+  // Mais alto que isso, a frase quebrava em pedaços ("criou." sozinho).
+  static const verseMax = 30.0;
+  // Versículo com palavras-peça: as pílulas já ocupam altura.
+  static const chipVerseMax = 28.0;
+  // Abaixo desta altura o palco com moldura usa o arranjo de cantos.
+  static const roomyStage = 240.0;
   static const noteSize = 16.0;
 
   /// Placa de opção com letra: idle ganha um degradê da luz do modo, sem
@@ -80,9 +85,10 @@ class _ActSkin {
   static Color idleInk(AppearanceStyle a) => a.text;
 
   /// Seleção: branco no céu escuro; no papel claro (onde idle já é branco)
-  /// um marfim quente. Acerto: ouro. Erro: vermelho.
+  /// um âmbar claro — marfim sumia ao lado do papel. Acerto: ouro. Erro:
+  /// vermelho.
   static Color selectedFill(AppearanceStyle a) =>
-      a.onDark ? AppColors.card : const Color(0xFFFFF3D6);
+      a.onDark ? AppColors.card : const Color(0xFFFFE3A6);
 
   /// Tinta escura sobre placa clara (branco / ouro).
   static const ink = AppColors.night;
@@ -91,15 +97,19 @@ class _ActSkin {
     final idleFill = _ActSkin.idleFill(a);
     final idleInk = _ActSkin.idleInk(a);
     return switch (state) {
+      // No claro a placa idle já é branca: a seleção ganha selo ouro cheio
+      // e friso mais grosso para não se confundir com as vizinhas.
       _OptState.picked => (
         fill: selectedFill(a),
-        well: Colors.transparent,
-        wellFg: ink,
-        wellBorder: ink.withValues(alpha: 0.22),
+        well: a.onDark ? Colors.transparent : AppRoles.action,
+        wellFg: a.onDark ? ink : AppRoles.onAction,
+        wellBorder: a.onDark ? ink.withValues(alpha: 0.22) : AppRoles.action,
         text: ink,
         outline: Border.all(
-          color: AppRoles.action.withValues(alpha: 0.85),
-          width: 2,
+          color: a.onDark
+              ? AppRoles.action.withValues(alpha: 0.85)
+              : AppRoles.action,
+          width: a.onDark ? 2 : 2.5,
         ),
         hot: true,
       ),
@@ -336,6 +346,9 @@ class _ExercisePanelState extends State<ExercisePanel>
   bool _confirming = false;
   final Map<String, String> _pairs = {};
   late List<QuestionOption> _shuffledOrderItems;
+
+  /// Cor de cada peça do Ordenar, pela posição em que saiu do embaralho:
+  /// a cor viaja com a peça e não diz nada sobre a ordem certa.
   late List<QuestionOption> _shuffledMatchRight;
 
   bool get _lit => widget.isCorrect == true;
@@ -523,6 +536,7 @@ class _ExercisePanelState extends State<ExercisePanel>
 
     return _StageArt(
       path: widget.stageArt,
+      missed: widget.isCorrect == false,
       child: Padding(
         padding: const EdgeInsets.fromLTRB(
           AppSpace.screen,
@@ -542,6 +556,7 @@ class _ExercisePanelState extends State<ExercisePanel>
                     title: ex.displayCue.trim().isNotEmpty
                         ? ex.displayCue
                         : ex.instructionTitle,
+                    reference: _witnessRef(ex),
                     isPrompt: ex.showsStagePrompt,
                     picked: widget.selected ?? _picked,
                     hint: widget.hintText,
@@ -802,7 +817,8 @@ class _ExercisePanelState extends State<ExercisePanel>
               Expanded(
                 child: _VfSlab(
                   label: context.l10n.exerciseTrue,
-                  mark: context.l10n.exerciseTrueMark,
+                  icon: Icons.check_rounded,
+                  tone: _vfTrueTone,
                   state: _state('true'),
                   accent: widget.accent,
                   onTap: _locked ? null : () => _pickChoice('true'),
@@ -812,7 +828,8 @@ class _ExercisePanelState extends State<ExercisePanel>
               Expanded(
                 child: _VfSlab(
                   label: context.l10n.exerciseFalse,
-                  mark: context.l10n.exerciseFalseMark,
+                  icon: Icons.close_rounded,
+                  tone: AppRoles.error,
                   state: _state('false'),
                   accent: widget.accent,
                   onTap: _locked ? null : () => _pickChoice('false'),
@@ -1108,6 +1125,7 @@ class _ExercisePanelState extends State<ExercisePanel>
               Transform.scale(scale: scale, child: child),
           child: CopperCta(
             label: context.l10n.exerciseCheck,
+            radius: _ActSkin.radius,
             onTap: canConfirm && !waiting ? _confirmChoice : null,
             trailing: null,
             // Sem escolha: desligado à vista (vidro fosco). Conferindo: segue
@@ -1170,6 +1188,9 @@ TextStyle _filledWordStyle(TextStyle base, _OptState state) {
 /// O primeiro verso dispara [onRevealHint].
 class _GestureSeal extends StatefulWidget {
   final String title;
+
+  /// Referência do trecho: acende no enunciado e liga a fala ao palco.
+  final String? reference;
   final bool isPrompt;
   final String? picked;
   final String? hint;
@@ -1184,6 +1205,7 @@ class _GestureSeal extends StatefulWidget {
   const _GestureSeal({
     required this.title,
     required this.isPrompt,
+    this.reference,
     this.picked,
     this.hint,
     this.onRevealHint,
@@ -1222,6 +1244,9 @@ class _GestureSealState extends State<_GestureSeal> {
     final tip = _tip;
     final invite = widget.caption?.trim() ?? '';
     return AnanSideSpeech(
+      // Balão justo: a letra fica do mesmo corpo, sobra altura para o palco.
+      bubblePadding: AnanSideSpeech.compactPadding,
+      radius: _ActSkin.radius,
       hop: widget.picked,
       mascot: widget.speaker,
       onAnanTap: widget.onAnan,
@@ -1248,13 +1273,13 @@ class _GestureSealState extends State<_GestureSeal> {
         crossAxisAlignment: CrossAxisAlignment.start,
         mainAxisSize: MainAxisSize.min,
         children: [
-          Text(
-            cue,
+          Text.rich(
+            TextSpan(children: _cueSpans(cue, widget.reference)),
             maxLines: 6,
             overflow: TextOverflow.ellipsis,
             style: AppTypography.title(
               size: cue.length > 90 ? 16 : (widget.isPrompt ? 18 : 17),
-              height: 1.15,
+              height: 1.08,
               color: ink,
             ),
           ),
@@ -1269,11 +1294,46 @@ class _GestureSealState extends State<_GestureSeal> {
     );
   }
 
+  static final _refPattern = RegExp(
+    r'(?:[1-3]\s?)?[A-ZÀ-Ý][a-zà-ÿ]+(?:\s(?:dos|de|da|do)\s[A-ZÀ-Ý][a-zà-ÿ]+)?\s\d+:\d+(?:[-–]\d+)?',
+  );
+
+  /// O enunciado com a referência acesa (ex.: "Em **Gênesis 1:27**, toque…").
+  /// Procura a referência do trecho; sem ela, a primeira no feitio
+  /// "Livro 1:2".
+  static List<TextSpan> _cueSpans(String cue, String? reference) {
+    final ref = (reference ?? '').trim();
+    var start = -1, end = -1;
+    if (ref.isNotEmpty) {
+      start = cue.toLowerCase().indexOf(ref.toLowerCase());
+      if (start >= 0) end = start + ref.length;
+    }
+    if (start < 0) {
+      final m = _refPattern.firstMatch(cue);
+      if (m != null) {
+        start = m.start;
+        end = m.end;
+      }
+    }
+    if (start < 0) return [TextSpan(text: cue)];
+    return [
+      if (start > 0) TextSpan(text: cue.substring(0, start)),
+      TextSpan(
+        text: cue.substring(start, end),
+        style: const TextStyle(
+          color: AnanSpeechBubble.mark,
+          fontWeight: FontWeight.w900,
+        ),
+      ),
+      if (end < cue.length) TextSpan(text: cue.substring(end)),
+    ];
+  }
+
   /// Rodapé da frente do balão: aponta para o Anan e diz que ele atende.
   /// Só texto: o toque no balão continua virando pergunta ↔ dica.
   Widget _ananInvite(String label) {
     return Padding(
-      padding: const EdgeInsets.only(top: 10),
+      padding: const EdgeInsets.only(top: 5),
       child: Row(
         children: [
           const CinematicIcon(
@@ -1305,7 +1365,7 @@ class _GestureSealState extends State<_GestureSeal> {
   /// Rodapé dos dois lados do balão: diz que ele vira com um toque.
   Widget _turnCue(String label) {
     return Padding(
-      padding: const EdgeInsets.only(top: 8),
+      padding: const EdgeInsets.only(top: 4),
       child: Row(
         children: [
           const CinematicIcon(
@@ -1346,14 +1406,14 @@ class _GestureSealState extends State<_GestureSeal> {
             color: AnanSpeechBubble.mark,
           ),
         ),
-        const SizedBox(height: 4),
+        const SizedBox(height: 2),
         Text(
           tip,
           maxLines: 3,
           overflow: TextOverflow.ellipsis,
           style: AppTypography.title(
             size: 17,
-            height: 1.2,
+            height: 1.08,
             color: AnanSpeechBubble.ink,
           ),
         ),
@@ -1400,32 +1460,6 @@ class _ContextNote extends StatelessWidget {
   }
 }
 
-class _RefLabel extends StatelessWidget {
-  final String reference;
-
-  /// Luz do modo; sem ela, o rótulo neutro de seção.
-  final Color? color;
-
-  const _RefLabel({required this.reference, this.color});
-
-  @override
-  Widget build(BuildContext context) {
-    final ref = reference.trim();
-    if (ref.isEmpty) return const SizedBox.shrink();
-    final meta = color ?? Appearance.of(context).sectionLabel;
-    return Center(
-      child: Row(
-        mainAxisSize: MainAxisSize.min,
-        children: [
-          Icon(Icons.menu_book_rounded, size: 18, color: meta),
-          const SizedBox(width: 8),
-          Flexible(child: SectionLabel(ref, color: meta, size: 13)),
-        ],
-      ),
-    );
-  }
-}
-
 class _Manuscript extends StatefulWidget {
   final Color accent;
   final Widget child;
@@ -1441,6 +1475,9 @@ class _Manuscript extends StatefulWidget {
   /// Corpo de origem do texto no palco, antes de encolher.
   final double verseSize;
 
+  /// Teto do corpo quando o versículo cresce para ocupar o palco.
+  final double maxSize;
+
   /// false: o filho se diagrama sozinho na altura do palco (sem escala do
   /// conjunto); a lupa fica sempre à mão.
   final bool fit;
@@ -1455,6 +1492,7 @@ class _Manuscript extends StatefulWidget {
     this.lit = false,
     this.zoom = const [],
     this.verseSize = _ActSkin.verseSize,
+    this.maxSize = _ActSkin.verseMax,
     this.note,
   });
 
@@ -1475,14 +1513,7 @@ class _ManuscriptState extends State<_Manuscript> {
   bool get framed => widget.framed;
   bool get fill => widget.fill;
   bool get lit => widget.lit;
-
-  BoxDecoration _plate(BuildContext context) => StagePlate.decoration(
-    // Acerto = glow de ouro no rim do palco; idle = luz do modo.
-    accent: lit ? AppRoles.action : accent,
-    lit: lit,
-    tint: true,
-    style: Appearance.of(context),
-  );
+  bool get missed => !lit && _StageArt.missedOf(context);
 
   /// O palco mostra o trecho inteiro, no maior corpo que cabe: versículo
   /// curto cresce até [_ActSkin.verseMax] e ocupa o palco; longo encolhe —
@@ -1490,7 +1521,7 @@ class _ManuscriptState extends State<_Manuscript> {
   Widget _filledStage() {
     if (!widget.fit) return child;
     return _StageFit(
-      maxScale: math.max(1, _ActSkin.verseMax / widget.verseSize),
+      maxScale: math.max(1, widget.maxSize / widget.verseSize),
       minScale: _ActSkin.zoomBelow / widget.verseSize,
       onSmall: widget.zoom.isEmpty
           ? null
@@ -1516,165 +1547,98 @@ class _ManuscriptState extends State<_Manuscript> {
   @override
   void dispose() {
     // Ouvir do palco não segue para a próxima pergunta.
-    if (TtsService.instance.sequenceKey == _StageListenButton.ttsKey) {
+    if (TtsService.instance.sequenceKey == ListenTag.ttsKey) {
       TtsService.instance.stop();
     }
     super.dispose();
   }
 
-  /// Cantos do palco: Ouvir à esquerda (sempre que há texto); lupa à
-  /// direita, só quando o texto ficou pequeno.
-  /// Sem moldura ([listen] false), só a lupa.
-  /// Placa do palco. Com pintura da trilha: ela fica entre o fundo e o
-  /// texto, no canto direito, sumindo para a esquerda (véu leve: a nitidez
-  /// fica para o postal do fim da cena).
+  /// Placa do palco: [StagePlate] com a pintura da trilha (véu na cor do
+  /// look; a nitidez fica para o postal do fim da cena).
   Widget _plated({
-    double width = double.infinity,
     double? height,
     required EdgeInsetsGeometry padding,
     required Widget child,
   }) {
-    final art = _StageArt.of(context);
-    final look = Appearance.of(context);
-    // Tom médio do palco (o degradê da luz do modo), para o sumiço.
-    final base = Color.lerp(look.stageFill, accent, look.onDark ? 0.14 : 0.06)!;
-    if (art == null) {
-      return Container(
-        width: width,
-        height: height,
-        padding: padding,
-        decoration: _plate(context),
-        child: child,
-      );
-    }
-    return DecoratedBox(
-      decoration: _plate(context),
-      child: SizedBox(
-        width: width,
-        height: height,
-        child: Stack(
-          children: [
-            // Pintura e sumiço em degradê pintado por cima, na cor do
-            // palco (sem ShaderMask: nada de camada extra por quadro).
-            Positioned.fill(
-              child: IgnorePointer(
-                child: DecoratedBox(
-                  decoration: BoxDecoration(
-                    borderRadius: BorderRadius.circular(StagePlate.radius),
-                    image: DecorationImage(
-                      image: ResizeImage(AssetImage(art), width: 600),
-                      fit: BoxFit.cover,
-                      alignment: Alignment.topRight,
-                      opacity: 0.95,
-                    ),
-                  ),
-                  child: DecoratedBox(
-                    decoration: BoxDecoration(
-                      borderRadius: BorderRadius.circular(StagePlate.radius),
-                      gradient: LinearGradient(
-                        begin: Alignment.topRight,
-                        end: Alignment.bottomLeft,
-                        colors: [
-                          base.withValues(alpha: 0),
-                          base.withValues(alpha: 0.45),
-                          base.withValues(alpha: 0.8),
-                        ],
-                        stops: const [0.0, 0.45, 1.0],
-                      ),
-                    ),
-                  ),
-                ),
-              ),
-            ),
-            // Véu escuro do lado do texto: leitura acima da pintura.
-            Positioned.fill(
-              child: IgnorePointer(
-                child: DecoratedBox(
-                  decoration: BoxDecoration(
-                    borderRadius: BorderRadius.circular(StagePlate.radius),
-                    gradient: LinearGradient(
-                      begin: Alignment.centerLeft,
-                      end: Alignment.centerRight,
-                      colors: [
-                        AppColors.night.withValues(alpha: 0.68),
-                        AppColors.night.withValues(alpha: 0.28),
-                      ],
-                    ),
-                  ),
-                ),
-              ),
-            ),
-            Padding(padding: padding, child: child),
-            // Contorno na cor do modo por cima da pintura (ela cobria a
-            // borda do palco).
-            Positioned.fill(
-              child: IgnorePointer(
-                child: DecoratedBox(
-                  decoration: BoxDecoration(
-                    borderRadius: BorderRadius.circular(StagePlate.radius),
-                    border: _plate(context).border,
-                  ),
-                ),
-              ),
-            ),
-          ],
-        ),
-      ),
+    return StagePlate(
+      // Acerto = glow de ouro no rim do palco; erro = rim vermelho;
+      // idle = luz do modo.
+      accent: lit
+          ? AppRoles.action
+          : missed
+          ? AppRoles.error
+          : accent,
+      lit: lit || missed,
+      tint: true,
+      radius: _ActSkin.radius,
+      art: _StageArt.of(context),
+      height: height,
+      padding: padding,
+      child: child,
     );
   }
 
-  Widget _withCorners(Widget plate, {bool listen = true}) {
-    final parts = listen ? _listenParts : const <String>[];
-    final zoom = (_small || !widget.fit) && widget.zoom.isNotEmpty;
-    if (parts.isEmpty && !zoom) return plate;
-    return Stack(
+  /// Abre o trecho em letra de leitura (lupa). Nulo sem texto para abrir.
+  VoidCallback? get _openReading => widget.zoom.isEmpty
+      ? null
+      : () {
+          ActHaptics.tap();
+          _showStageZoom(context, widget.zoom, widget.accent);
+        };
+
+  /// Texto pequeno demais no palco: a etiqueta do versículo vira lupa.
+  bool get _wantsZoom => (_small || !widget.fit) && widget.zoom.isNotEmpty;
+
+  /// Cabeçalho único de todo palco, no mesmo lugar em todo gesto:
+  /// etiqueta do versículo no canto superior esquerdo (toque abre a folha
+  /// com o trecho completo) e Ouvir no canto superior direito.
+  /// Igual em todo gesto, palco alto ou baixo: [VerseTag] e [ListenTag].
+  Widget? _stageHeader(String ref) {
+    final parts = _listenParts;
+    final zoom = _wantsZoom;
+    if (ref.isEmpty && parts.isEmpty && !zoom) return null;
+    // Sem referência, só o ícone de abrir, no mesmo canto e formato.
+    final Widget start = ref.isNotEmpty || zoom
+        ? VerseTag(reference: ref, onTap: _openReading)
+        : const SizedBox.shrink();
+    return Row(
       children: [
-        plate,
-        if (parts.isNotEmpty)
-          PositionedDirectional(
-            top: 10,
-            start: 10,
-            child: _StageListenButton(parts: parts, accent: accent),
+        Expanded(
+          child: Align(
+            alignment: AlignmentDirectional.centerStart,
+            child: start,
           ),
-        if (zoom)
-          PositionedDirectional(
-            top: 10,
-            end: 10,
-            child: _ZoomButton(
-              onTap: () {
-                ActHaptics.tap();
-                _showStageZoom(context, widget.zoom, widget.accent);
-              },
-            ),
-          ),
+        ),
+        if (parts.isNotEmpty) ...[
+          const SizedBox(width: 8),
+          ListenTag(parts: parts),
+        ],
       ],
     );
   }
 
-  /// Contexto no topo do palco: rótulo ao lado do Ouvir (canto esquerdo),
-  /// com fio até a borda; o texto embaixo e um fio antes do versículo.
-  List<Widget> _noteHead(ExercisePassage note) {
+  /// Contexto no topo do palco, abaixo do cabeçalho: rótulo com fio até a
+  /// borda; o texto embaixo e um fio antes do versículo.
+  List<Widget> _noteHead(ExercisePassage? note) {
+    if (note == null) return const [];
     final look = Appearance.of(context);
     final label = note.ref.trim();
     return [
       if (label.isNotEmpty) ...[
         SizedBox(
           height: 24,
-          child: Padding(
-            padding: EdgeInsetsDirectional.only(start: framed ? 44 : 0),
-            child: Row(
-              children: [
-                SectionLabel(label, color: accent, size: 13),
-                const SizedBox(width: 10),
-                Expanded(
-                  child: Divider(
-                    height: 1,
-                    thickness: 1,
-                    color: accent.withValues(alpha: 0.25),
-                  ),
+          child: Row(
+            children: [
+              SectionLabel(label, color: accent, size: 13),
+              const SizedBox(width: 10),
+              Expanded(
+                child: Divider(
+                  height: 1,
+                  thickness: 1,
+                  color: accent.withValues(alpha: 0.25),
                 ),
-              ],
-            ),
+              ),
+            ],
           ),
         ),
         const SizedBox(height: 8),
@@ -1694,29 +1658,42 @@ class _ManuscriptState extends State<_Manuscript> {
     ];
   }
 
+  /// Cabeçalho, contexto e o palco; [body] já vem com o espaço resolvido
+  /// (Expanded no palco cheio, solto no palco que rola).
+  List<Widget> _stack(
+    String ref,
+    ExercisePassage? note,
+    Widget body, {
+    bool compact = false,
+  }) {
+    final header = _stageHeader(ref);
+    // Com pintura, as etiquetas ficam na janela do topo e o texto começa
+    // abaixo dela, já no papel (ver [StagePlate.artWindow]).
+    final window = framed && _StageArt.of(context) != null;
+    final gap = window ? (compact ? 30.0 : 36.0) : (compact ? 10.0 : 14.0);
+    return [
+      if (header != null) ...[header, SizedBox(height: gap)],
+      if (header == null && window)
+        const SizedBox(height: StagePlate.artWindow * 0.8),
+      ..._noteHead(note),
+      body,
+    ];
+  }
+
   @override
   Widget build(BuildContext context) {
     final ref = (reference ?? '').trim();
     final note = widget.note ?? _StageNote.of(context);
-    final head = note == null ? const <Widget>[] : _noteHead(note);
 
     if (!fill) {
       final content = Column(
         mainAxisSize: MainAxisSize.min,
         crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: [
-          ...head,
-          if (ref.isNotEmpty) ...[
-            _RefLabel(reference: ref, color: accent),
-            const SizedBox(height: 14),
-          ],
-          child,
-        ],
+        children: _stack(ref, note, child),
       );
       final plate = framed
           ? _plated(
-              width: double.infinity,
-              padding: const EdgeInsets.fromLTRB(18, 18, 18, 22),
+              padding: const EdgeInsets.fromLTRB(16, 14, 16, 22),
               child: content,
             )
           : content;
@@ -1735,49 +1712,33 @@ class _ManuscriptState extends State<_Manuscript> {
     final stage = _filledStage();
 
     if (framed) {
-      return _withCorners(
-        _plated(
-          height: double.infinity,
-          padding: const EdgeInsets.fromLTRB(22, 20, 22, 22),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.stretch,
-            children: [
-              ...head,
-              if (ref.isNotEmpty) ...[
-                // Folga dos cantos (Ouvir e lupa), quando a referência abre
-                // o palco.
-                Padding(
-                  padding: EdgeInsets.symmetric(
-                    horizontal: head.isEmpty ? 30 : 0,
-                  ),
-                  child: _RefLabel(reference: ref, color: accent),
-                ),
-                const SizedBox(height: 14),
-              ],
-              Expanded(child: stage),
-            ],
-          ),
-        ),
+      return LayoutBuilder(
+        builder: (context, box) {
+          // Palco baixo (telefone pequeno, ponte com frases): mesmo
+          // cabeçalho, respiro menor para sobrar altura ao versículo.
+          final compact = box.maxHeight < _ActSkin.roomyStage;
+          return _plated(
+            height: double.infinity,
+            padding: compact
+                ? const EdgeInsets.fromLTRB(14, 12, 14, 18)
+                : const EdgeInsets.fromLTRB(16, 14, 16, 22),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: _stack(
+                ref,
+                note,
+                Expanded(child: stage),
+                compact: compact,
+              ),
+            ),
+          );
+        },
       );
     }
 
-    if (ref.isEmpty && head.isEmpty) {
-      return _withCorners(stage, listen: false);
-    }
-
-    return _withCorners(
-      Column(
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: [
-          ...head,
-          if (ref.isNotEmpty) ...[
-            _RefLabel(reference: ref, color: accent),
-            const SizedBox(height: 14),
-          ],
-          Expanded(child: stage),
-        ],
-      ),
-      listen: false,
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: _stack(ref, note, Expanded(child: stage)),
     );
   }
 }
@@ -1965,104 +1926,15 @@ class _RenderStageFit extends RenderProxyBox {
   Size computeDryLayout(BoxConstraints constraints) => constraints.biggest;
 }
 
-/// Ouvir no canto do palco: lê o trecho em voz PT (JFAAL); toque de novo para.
-class _StageListenButton extends StatelessWidget {
-  final List<String> parts;
-  final Color accent;
-
-  const _StageListenButton({required this.parts, required this.accent});
-
-  static const ttsKey = 'stage';
-
-  void _toggle() {
-    ActHaptics.tap();
-    final tts = TtsService.instance;
-    if (tts.isSpeaking) {
-      tts.stop();
-      return;
-    }
-    tts.speakSequence(parts, key: ttsKey);
-  }
-
-  @override
-  Widget build(BuildContext context) {
-    final a = Appearance.of(context);
-    return ListenableBuilder(
-      listenable: TtsService.instance,
-      builder: (context, _) {
-        final speaking =
-            TtsService.instance.sequenceKey == ttsKey &&
-            TtsService.instance.isSpeaking;
-        return Semantics(
-          button: true,
-          label: speaking
-              ? context.l10n.lessonListenStop
-              : context.l10n.lessonListen,
-          child: GestureDetector(
-            onTap: _toggle,
-            behavior: HitTestBehavior.opaque,
-            child: Padding(
-              padding: const EdgeInsets.all(4),
-              child: Container(
-                width: 36,
-                height: 36,
-                alignment: Alignment.center,
-                decoration: BoxDecoration(
-                  shape: BoxShape.circle,
-                  color: Color.lerp(a.stageFill, accent, 0.14),
-                  border: Border.all(color: accent.withValues(alpha: 0.45)),
-                ),
-                child: CinematicIcon(
-                  glyph: speaking ? CinematicGlyph.stop : CinematicGlyph.echo,
-                  size: 18,
-                  accent: accent,
-                  framed: false,
-                ),
-              ),
-            ),
-          ),
-        );
-      },
-    );
-  }
-}
-
-class _ZoomButton extends StatelessWidget {
-  final VoidCallback onTap;
-
-  const _ZoomButton({required this.onTap});
-
-  @override
-  Widget build(BuildContext context) {
-    final a = Appearance.of(context);
-    return Semantics(
-      button: true,
-      label: context.l10n.exerciseZoomStage,
-      child: GestureDetector(
-        onTap: onTap,
-        behavior: HitTestBehavior.opaque,
-        child: Padding(
-          padding: const EdgeInsets.all(4),
-          child: Container(
-            width: 36,
-            height: 36,
-            alignment: Alignment.center,
-            decoration: BoxDecoration(
-              shape: BoxShape.circle,
-              color: a.stageFill,
-              border: Border.all(color: a.divider),
-            ),
-            child: CinematicIcon(
-              glyph: CinematicGlyph.search,
-              size: 18,
-              accent: a.sectionLabel,
-              framed: false,
-            ),
-          ),
-        ),
-      ),
-    );
-  }
+/// Abre o trecho do palco em corpo de leitura (a folha da etiqueta do
+/// versículo). Para palcos fora do gesto, como a abertura da cena.
+Future<void> showStageReading(
+  BuildContext context,
+  List<ExercisePassage> passages,
+  Color accent,
+) {
+  ActHaptics.tap();
+  return _showStageZoom(context, passages, accent);
 }
 
 /// O texto do palco em corpo de leitura, com a referência de cada trecho.
@@ -2172,12 +2044,13 @@ class _StageZoomSheetState extends State<_StageZoomSheet> {
                       StagePlate(
                         accent: accent,
                         tint: true,
+                        radius: _ActSkin.radius,
                         padding: const EdgeInsets.fromLTRB(20, 18, 20, 22),
                         child: Column(
                           crossAxisAlignment: CrossAxisAlignment.stretch,
                           children: [
                             if (p.ref.trim().isNotEmpty) ...[
-                              _RefLabel(reference: p.ref),
+                              Center(child: VerseTag(reference: p.ref)),
                               const SizedBox(height: 12),
                             ],
                             Text(
@@ -2199,10 +2072,10 @@ class _StageZoomSheetState extends State<_StageZoomSheet> {
             ),
           ),
           const SizedBox(height: AppSpace.lg),
-          GhostCta(
+          CopperCta(
             label: context.l10n.commonClose,
-            expanded: true,
-            matchCopper: true,
+            radius: _ActSkin.radius,
+            trailing: null,
             onTap: () => Navigator.of(context).pop(),
           ),
         ],
@@ -2245,7 +2118,7 @@ class _SizeStep extends StatelessWidget {
             height: 40,
             alignment: Alignment.center,
             decoration: BoxDecoration(
-              shape: BoxShape.circle,
+              borderRadius: BorderRadius.circular(_ActSkin.radius),
               color: a.insetFill,
               border: Border.all(color: a.insetBorder),
             ),
@@ -2322,45 +2195,39 @@ class _CompleteVerse extends StatefulWidget {
 
 class _CompleteVerseState extends State<_CompleteVerse> {
   static final _blank = RegExp(r'_{3,}');
-  TapGestureRecognizer? _clear;
-
-  @override
-  void initState() {
-    super.initState();
-    _bindClear();
-  }
-
-  @override
-  void didUpdateWidget(covariant _CompleteVerse oldWidget) {
-    super.didUpdateWidget(oldWidget);
-    if (oldWidget.onClear != widget.onClear) _bindClear();
-  }
-
-  @override
-  void dispose() {
-    _clear?.dispose();
-    super.dispose();
-  }
-
-  void _bindClear() {
-    if (widget.onClear == null) {
-      _clear?.dispose();
-      _clear = null;
-      return;
-    }
-    _clear ??= TapGestureRecognizer();
-    _clear!.onTap = widget.onClear;
-  }
 
   InlineSpan _blankSpan(TextStyle style) {
     final filled = (widget.filled ?? '').trim();
-    // Palavra preenchida fica no mesmo recorte do versículo — mesma
-    // família/peso/corpo; só a cor marca a lacuna.
+    // Palavra posta na lacuna: o mesmo traço da palavra tocada no
+    // versículo (escolhida = ouro e negrito; acerto = pílula de ouro).
+    // Toque devolve ao banco.
     if (filled.isNotEmpty && widget.state != _OptState.wrong) {
-      return TextSpan(
-        text: widget.filled,
-        style: _filledWordStyle(style, widget.state),
-        recognizer: _clear,
+      final size = style.fontSize ?? _ActSkin.verseSize;
+      // Palavra na lacuna é sempre escolha (nunca peça à espera).
+      final state = widget.state == _OptState.correct
+          ? _OptState.correct
+          : _OptState.picked;
+      return WidgetSpan(
+        alignment: PlaceholderAlignment.baseline,
+        baseline: TextBaseline.alphabetic,
+        child: GestureDetector(
+          onTap: widget.onClear,
+          behavior: HitTestBehavior.opaque,
+          child: _VerseChip(
+            state: state,
+            accent: widget.accent,
+            size: size,
+            child: Text(
+              filled,
+              style: _verseWordStyle(
+                color: _VerseChip.inkOf(state, Appearance.of(context)),
+                weight: FontWeight.w700,
+                size: size,
+                height: 1.2,
+              ),
+            ),
+          ),
+        ),
       );
     }
     return WidgetSpan(
@@ -2459,17 +2326,27 @@ class _BlankGap extends StatelessWidget {
     final minW = math.min(260.0, math.max(72.0, probe.width + 8));
     probe.dispose();
 
+    // Erro: a mesma pílula da palavra, em vermelho e riscada.
     if (has && state == _OptState.wrong) {
       return ConstrainedBox(
         constraints: const BoxConstraints(maxWidth: 260),
-        child: Text(
-          filled!,
-          textAlign: TextAlign.center,
-          maxLines: 2,
-          overflow: TextOverflow.ellipsis,
-          style: probeStyle
-              .copyWith(color: AppRoles.error, height: 1)
-              .copyWith(decoration: TextDecoration.lineThrough),
+        child: _VerseChip(
+          state: state,
+          accent: accent,
+          size: size,
+          child: Text(
+            filled!,
+            textAlign: TextAlign.center,
+            maxLines: 2,
+            overflow: TextOverflow.ellipsis,
+            style: probeStyle.copyWith(
+              color: AppColors.textOnDark,
+              height: 1.2,
+              fontWeight: FontWeight.w700,
+              decoration: TextDecoration.lineThrough,
+              decorationColor: AppColors.textOnDark,
+            ),
+          ),
         ),
       );
     }
@@ -2566,6 +2443,12 @@ class _BridgePassages extends StatelessWidget {
     this.onClear,
   });
 
+  /// Referências dos trechos, na ordem, para o cabeçalho do palco.
+  String get _refs => [
+    passageA?.ref,
+    passageB?.ref,
+  ].map((r) => (r ?? '').trim()).where((r) => r.isNotEmpty).toSet().join(' · ');
+
   @override
   Widget build(BuildContext context) {
     final size = _verseSizeFor(
@@ -2575,6 +2458,9 @@ class _BridgePassages extends StatelessWidget {
     if (contextNote && both) return _contextLayout(context, size);
     return _Manuscript(
       accent: accent,
+      // Referência no cabeçalho do palco, como em todo gesto; as margens
+      // da ponte seguem na ordem dela.
+      reference: _refs,
       framed: true,
       fill: fill,
       lit: lit,
@@ -2645,6 +2531,7 @@ class _BridgePassages extends StatelessWidget {
       fit: false,
       lit: lit,
       verseSize: size,
+      reference: passageA!.ref,
       zoom: [passageA!],
       note: passageB,
       // Só o versículo se ajusta ao espaço que sobra.
@@ -2751,7 +2638,7 @@ class _BridgePlank extends StatelessWidget {
         padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 13),
         decoration: BoxDecoration(
           color: skin.fill,
-          borderRadius: BorderRadius.circular(AppRadii.pill),
+          borderRadius: BorderRadius.circular(_ActSkin.radius),
           border: skin.outline,
           boxShadow: _ActSkin.lipOf(Appearance.of(context)),
         ),
@@ -2783,7 +2670,7 @@ class _DashedPillPainter extends CustomPainter {
     final rect = (Offset.zero & size).deflate(1);
     final pill = RRect.fromRectAndRadius(
       rect,
-      Radius.circular(rect.height / 2),
+      const Radius.circular(_ActSkin.radius),
     );
     canvas.drawRRect(pill, Paint()..color = color.withValues(alpha: 0.08));
     final path = Path()..addRRect(pill);
@@ -2807,7 +2694,7 @@ class _DashedPillPainter extends CustomPainter {
   bool shouldRepaint(_DashedPillPainter old) => old.color != color;
 }
 
-/// Cada trecho com a própria referência em cima — como todo palco.
+/// Um trecho da ponte. A referência mora no cabeçalho do palco.
 Widget _connectStanza(
   BuildContext context,
   ExercisePassage passage,
@@ -2815,14 +2702,9 @@ Widget _connectStanza(
   double size, {
   bool italic = false,
 }) {
-  final ref = passage.ref.trim();
   return Column(
     mainAxisSize: MainAxisSize.min,
     children: [
-      if (ref.isNotEmpty) ...[
-        _RefLabel(reference: ref, color: accent),
-        const SizedBox(height: 10),
-      ],
       Text(
         passage.text.trim(),
         textAlign: TextAlign.center,
@@ -2968,7 +2850,8 @@ class _PassageBlock extends StatelessWidget {
     final size = _verseSizeFor(text);
     final style = _verseWordStyle(
       color: Appearance.of(context).text,
-      height: 1.45,
+      // Pílulas pedem um pouco mais de entrelinha.
+      height: tappable ? 1.6 : 1.45,
       size: size,
     );
     // A marca tem margem interna; a pontuação seguinte vai junto dela,
@@ -2990,6 +2873,7 @@ class _PassageBlock extends StatelessWidget {
       fill: fill,
       lit: lit,
       verseSize: size,
+      maxSize: tappable ? _ActSkin.chipVerseMax : _ActSkin.verseMax,
       zoom: [ExercisePassage(ref: reference ?? '', text: text)],
       child: tappable
           ? Text.rich(
@@ -3092,45 +2976,21 @@ class _VerseMark extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final a = Appearance.of(context);
-    final hot =
-        state == _OptState.correct ||
-        state == _OptState.picked ||
-        state == _OptState.wrong;
-    // Marca-texto: escolhida ganha um traço de caneta que pinta da esquerda
-    // para a direita atrás da palavra; idle só um pontilhado discreto.
-    final (stroke, ink) = switch (state) {
-      // Escolhida: só negrito na cor do botão, sem traço.
-      _OptState.picked => (Colors.transparent, AppRoles.action),
-      _OptState.correct => (AppRoles.action, AppRoles.onAction),
-      _OptState.wrong => (AppRoles.error, AppColors.textOnDark),
-      _OptState.dimmed => (Colors.transparent, a.text.withValues(alpha: 0.38)),
-      _OptState.idle => (Colors.transparent, a.text),
-    };
-
-    final mark = TweenAnimationBuilder<double>(
-      tween: Tween(end: hot ? 1 : 0),
-      duration: const Duration(milliseconds: 260),
-      curve: Curves.easeOutCubic,
-      builder: (context, t, child) => CustomPaint(
-        painter: _HighlighterPainter(
-          progress: t,
-          color: stroke,
-          dots: state == _OptState.idle ? accent.withValues(alpha: 0.75) : null,
-          glow: state == _OptState.correct,
+    final mark = _VerseChip(
+      state: state,
+      accent: accent,
+      size: size,
+      child: AnimatedDefaultTextStyle(
+        duration: _ActSkin.anim,
+        style: _verseWordStyle(
+          color: _VerseChip.inkOf(state, a),
+          weight: state == _OptState.idle || state == _OptState.dimmed
+              ? FontWeight.w600
+              : FontWeight.w700,
+          size: size,
+          height: 1.2,
         ),
-        child: child,
-      ),
-      child: Padding(
-        padding: const EdgeInsets.fromLTRB(5, 2, 5, 4),
-        child: AnimatedDefaultTextStyle(
-          duration: _ActSkin.anim,
-          style: _verseWordStyle(
-            color: ink,
-            weight: hot ? FontWeight.w700 : FontWeight.w600,
-            size: size,
-          ),
-          child: Text(text, textAlign: TextAlign.center),
-        ),
+        child: Text(text, textAlign: TextAlign.center),
       ),
     );
     final punct = tail;
@@ -3143,12 +3003,92 @@ class _VerseMark extends StatelessWidget {
         mark,
         Text(
           punct,
-          style: _verseWordStyle(
-            color: Appearance.of(context).text,
-            size: size,
-          ),
+          style: _verseWordStyle(color: a.text, size: size),
         ),
       ],
+    );
+  }
+}
+
+/// Palavra-peça dentro do versículo (tocar a palavra, lacuna preenchida):
+/// à espera, só um sublinhado na luz do modo, sem caixa — o versículo segue
+/// lendo como texto. Escolhida (palavra tocada ou posta na lacuna): sem
+/// pílula, texto em ouro e negrito com sublinhado de ouro. Acerto enche de
+/// ouro; erro, de vermelho. Mesmas medidas em todos os estados (o texto não
+/// pula ao trocar).
+class _VerseChip extends StatelessWidget {
+  final _OptState state;
+  final Color accent;
+  final double size;
+  final Widget child;
+
+  const _VerseChip({
+    required this.state,
+    required this.accent,
+    required this.size,
+    required this.child,
+  });
+
+  static Color inkOf(_OptState state, AppearanceStyle a) => switch (state) {
+    _OptState.picked => AppRoles.action,
+    _OptState.correct => AppRoles.onAction,
+    _OptState.wrong => AppColors.textOnDark,
+    _OptState.dimmed => a.text.withValues(alpha: 0.38),
+    _OptState.idle => a.text,
+  };
+
+  @override
+  Widget build(BuildContext context) {
+    final a = Appearance.of(context);
+    final (fill, rim, glow) = switch (state) {
+      _OptState.idle => (Colors.transparent, Colors.transparent, null),
+      _OptState.picked => (Colors.transparent, Colors.transparent, null),
+      _OptState.correct => (AppRoles.action, AppRoles.action, AppRoles.action),
+      _OptState.wrong => (
+        AppRoles.error.withValues(alpha: 0.92),
+        AppRoles.error,
+        AppRoles.error,
+      ),
+      _OptState.dimmed => (Colors.transparent, Colors.transparent, null),
+    };
+    // Sublinhado à espera (luz do modo) e na escolhida (ouro); acerto e
+    // erro ficam com a pílula cheia.
+    final underline = switch (state) {
+      _OptState.idle => accent.withValues(alpha: a.onDark ? 0.75 : 0.8),
+      _OptState.picked => AppRoles.action,
+      _ => Colors.transparent,
+    };
+    return AnimatedContainer(
+      duration: _ActSkin.anim,
+      curve: AppMotion.enter,
+      margin: EdgeInsets.symmetric(horizontal: 2, vertical: size * 0.08),
+      padding: EdgeInsets.fromLTRB(
+        size * 0.34,
+        size * 0.06,
+        size * 0.34,
+        size * 0.06,
+      ),
+      decoration: BoxDecoration(
+        color: fill,
+        borderRadius: BorderRadius.circular(size * 0.45),
+        border: Border.all(color: rim, width: 1.5),
+        boxShadow: glow == null
+            ? null
+            : [BoxShadow(color: glow.withValues(alpha: 0.42), blurRadius: 14)],
+      ),
+      // O sublinhado abraça a palavra (não a pílula inteira).
+      child: AnimatedContainer(
+        duration: _ActSkin.anim,
+        curve: AppMotion.enter,
+        padding: EdgeInsets.only(bottom: size * 0.06),
+        decoration: BoxDecoration(
+          border: Border(
+            // Largura fixa: trocar de estado não mexe na linha.
+            bottom: BorderSide(color: underline, width: 1.8),
+          ),
+        ),
+        child: child,
+      ),
     );
   }
 }
@@ -3218,16 +3158,24 @@ class _WordChip extends StatelessWidget {
   }
 }
 
+/// Verde do selo de Verdadeiro: lê no céu escuro e no papel claro.
+const _vfTrueTone = Color(0xFF3FB56A);
+
 class _VfSlab extends StatelessWidget {
   final String label;
-  final String mark;
+  final IconData icon;
+
+  /// Cor do selo (verde no Verdadeiro, vermelho no Falso) enquanto a placa
+  /// espera ou está escolhida; acerto e erro seguem a tinta da placa.
+  final Color tone;
   final _OptState state;
   final Color accent;
   final VoidCallback? onTap;
 
   const _VfSlab({
     required this.label,
-    required this.mark,
+    required this.icon,
+    required this.tone,
     required this.state,
     required this.accent,
     this.onTap,
@@ -3245,6 +3193,19 @@ class _VfSlab extends StatelessWidget {
     final hotMark = pickedWell
         ? AppColors.textOnDark
         : skin.fill.withValues(alpha: 1);
+    // Espera: poço tingido e ícone na cor; escolhida: poço cheio na cor.
+    final tinted = state == _OptState.idle || state == _OptState.picked;
+    final picked = state == _OptState.picked;
+    final wellColor = !tinted
+        ? (skin.hot ? hotWell : skin.well)
+        : picked
+        ? tone
+        : tone.withValues(alpha: a.onDark ? 0.18 : 0.12);
+    final iconColor = !tinted
+        ? (skin.hot ? hotMark : skin.wellFg)
+        : picked
+        ? Colors.white
+        : tone;
 
     return _ActTile(
       state: state,
@@ -3264,19 +3225,16 @@ class _VfSlab extends StatelessWidget {
             // Aceso: o selo inverte (poço cheio na tinta da placa) — o
             // contorno fino sumia na placa clara da seleção.
             decoration: BoxDecoration(
-              shape: BoxShape.circle,
-              color: skin.hot ? hotWell : skin.well,
+              borderRadius: BorderRadius.circular(_ActSkin.radius),
+              color: wellColor,
               border: skin.hot
                   ? null
-                  : Border.all(color: wellBorder, width: 1.6),
+                  : Border.all(
+                      color: tinted ? tone.withValues(alpha: 0.7) : wellBorder,
+                      width: 1.6,
+                    ),
             ),
-            child: Text(
-              mark,
-              style: AppTypography.title(
-                size: 14,
-                color: skin.hot ? hotMark : skin.wellFg,
-              ),
-            ),
+            child: Icon(icon, size: 20, color: iconColor),
           ),
           const SizedBox(height: 8),
           Text(
@@ -3290,19 +3248,10 @@ class _VfSlab extends StatelessWidget {
   }
 }
 
-/// Tom de cada letra (A azul, B violeta, C turquesa, D rosa). Fora do
-/// verde e do ouro, que são acerto e ação.
-const _letterHues = [
-  Color(0xFF4F8DFF),
-  Color(0xFF9B6BFF),
-  Color(0xFF22B8A8),
-  Color(0xFFE0609A),
-];
-
 String _optionLetter(int i) => String.fromCharCode(0x41 + i);
 
-/// Selo redondo com a letra da opção: contorno da luz do modo à espera;
-/// na seleção, acerto e erro segue a tinta da placa.
+/// Selo com a letra da opção: à espera, contorno fino e letra na luz do
+/// modo, sem fundo; na seleção, acerto e erro segue a tinta da placa.
 class _OptionLetter extends StatelessWidget {
   final String letter;
   final _OptState state;
@@ -3316,39 +3265,30 @@ class _OptionLetter extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final skin = _ActSkin.paint(state, accent, Appearance.of(context));
+    final look = Appearance.of(context);
+    final skin = _ActSkin.paint(state, accent, look);
     final idle = state == _OptState.idle;
     final compact = _ActSkin.optionSize(context) < 16;
-    final hue = _letterHues[(letter.codeUnitAt(0) - 0x41) % _letterHues.length];
-    final ring = idle ? hue : skin.wellBorder;
+    final ink = look.ink(accent);
     return AnimatedContainer(
       duration: _ActSkin.anim,
       width: compact ? 28 : 34,
       height: compact ? 28 : 34,
       alignment: Alignment.center,
       decoration: BoxDecoration(
-        shape: BoxShape.circle,
-        color: idle ? null : skin.well,
-        gradient: idle
-            ? RadialGradient(
-                center: const Alignment(-0.3, -0.4),
-                colors: [
-                  Color.lerp(hue, Colors.white, 0.25)!,
-                  Color.lerp(hue, Colors.black, 0.25)!,
-                ],
-              )
-            : null,
-        border: Border.all(color: ring, width: 1.6),
-        boxShadow: idle
-            ? [BoxShadow(color: hue.withValues(alpha: 0.45), blurRadius: 10)]
-            : null,
+        borderRadius: BorderRadius.circular(_ActSkin.radius),
+        color: idle ? accent.withValues(alpha: 0.10) : skin.well,
+        border: Border.all(
+          color: idle ? accent.withValues(alpha: 0.45) : skin.wellBorder,
+          width: 1.4,
+        ),
       ),
       child: Text(
         letter,
         style: AppTypography.title(
           size: compact ? 14 : 16,
-          weight: FontWeight.w900,
-          color: idle ? AppColors.textOnDark : skin.wellFg,
+          weight: FontWeight.w800,
+          color: idle ? ink : skin.wellFg,
         ),
       ),
     );
@@ -3497,14 +3437,50 @@ class _OrderPiece extends StatelessWidget {
               ),
             ),
           ),
-          Icon(
-            Icons.drag_indicator_rounded,
-            size: AppMetrics.iconLg,
-            color: locked
-                ? skin.text.withValues(alpha: 0.18)
-                : skin.text.withValues(alpha: 0.55),
-          ),
+          const SizedBox(width: 10),
+          _OrderGrip(state: state, accent: accent, locked: locked),
         ],
+      ),
+    );
+  }
+}
+
+/// Alça de arrastar: só os pontos, na luz do modo à espera (sem selo em
+/// volta); depois de verificar, segue a tinta da placa.
+class _OrderGrip extends StatelessWidget {
+  final _OptState state;
+  final Color accent;
+  final bool locked;
+
+  const _OrderGrip({
+    required this.state,
+    required this.accent,
+    required this.locked,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final a = Appearance.of(context);
+    final skin = _ActSkin.paint(state, accent, a);
+    final idle = state == _OptState.idle;
+    final compact = _ActSkin.optionSize(context) < 16;
+    final size = compact ? 28.0 : 34.0;
+    return SizedBox.square(
+      dimension: size,
+      child: Center(
+        child: TweenAnimationBuilder<Color?>(
+          duration: _ActSkin.anim,
+          tween: ColorTween(
+            end: idle
+                ? a.ink(accent)
+                : skin.wellFg.withValues(alpha: locked ? 0.7 : 1),
+          ),
+          builder: (context, color, _) => Icon(
+            Icons.drag_indicator_rounded,
+            size: compact ? 22 : 26,
+            color: color,
+          ),
+        ),
       ),
     );
   }
@@ -3527,7 +3503,7 @@ class _MatchStepper extends StatelessWidget {
             height: 22,
             alignment: Alignment.center,
             decoration: BoxDecoration(
-              shape: BoxShape.circle,
+              borderRadius: BorderRadius.circular(AppRadii.xs),
               color: on ? AppRoles.action : a.divider,
             ),
             child: Text(
@@ -3567,58 +3543,6 @@ class _MatchStepper extends StatelessWidget {
 
 /// Traço de marca-texto atrás da palavra: levemente inclinado, pontas
 /// irregulares, pintado até [progress]. [dots]: pontilhado de "tocável".
-class _HighlighterPainter extends CustomPainter {
-  final double progress;
-  final Color color;
-  final Color? dots;
-  final bool glow;
-
-  const _HighlighterPainter({
-    required this.progress,
-    required this.color,
-    this.dots,
-    this.glow = false,
-  });
-
-  @override
-  void paint(Canvas canvas, Size size) {
-    final d = dots;
-    if (d != null && progress < 1) {
-      final p = Paint()..color = d.withValues(alpha: d.a * (1 - progress));
-      final y = size.height - 2;
-      for (var x = 4.0; x < size.width - 3; x += 6) {
-        canvas.drawCircle(Offset(x, y), 1.3, p);
-      }
-    }
-    if (progress <= 0 || color.a == 0) return;
-    final w = size.width * progress;
-    final top = size.height * 0.16, bottom = size.height * 0.92;
-    final path = Path()
-      ..moveTo(2, top + 3)
-      ..quadraticBezierTo(w * 0.5, top - 1, w - 1, top + 1)
-      ..quadraticBezierTo(w + 3, (top + bottom) / 2, w - 2, bottom - 2)
-      ..quadraticBezierTo(w * 0.5, bottom + 2, 3, bottom)
-      ..quadraticBezierTo(-2, (top + bottom) / 2, 2, top + 3)
-      ..close();
-    if (glow) {
-      canvas.drawPath(
-        path,
-        Paint()
-          ..color = color.withValues(alpha: 0.5)
-          ..maskFilter = const MaskFilter.blur(BlurStyle.normal, 10),
-      );
-    }
-    canvas.drawPath(path, Paint()..color = color.withValues(alpha: 0.92));
-  }
-
-  @override
-  bool shouldRepaint(_HighlighterPainter old) =>
-      old.progress != progress ||
-      old.color != color ||
-      old.dots != dots ||
-      old.glow != glow;
-}
-
 /// Pintura do palco, descida do [ExercisePanel] até o [_Manuscript].
 /// Nota de contexto do exercício para o palco abaixo: o [_Manuscript] a
 /// desenha no topo, ao lado do Ouvir (mesmo arranjo em todo gesto).
@@ -3638,11 +3562,22 @@ class _StageNote extends InheritedWidget {
 class _StageArt extends InheritedWidget {
   final String? path;
 
-  const _StageArt({required this.path, required super.child});
+  /// Resposta errada: o rim do palco fica vermelho (o acerto fica ouro).
+  final bool missed;
+
+  const _StageArt({
+    required this.path,
+    this.missed = false,
+    required super.child,
+  });
 
   static String? of(BuildContext context) =>
       context.dependOnInheritedWidgetOfExactType<_StageArt>()?.path;
 
+  static bool missedOf(BuildContext context) =>
+      context.dependOnInheritedWidgetOfExactType<_StageArt>()?.missed ?? false;
+
   @override
-  bool updateShouldNotify(_StageArt old) => old.path != path;
+  bool updateShouldNotify(_StageArt old) =>
+      old.path != path || old.missed != missed;
 }

@@ -58,7 +58,6 @@ import '../widgets/share_insight_card.dart';
 import '../widgets/postcard_share.dart';
 import '../widgets/today_stage.dart';
 import '../widgets/exercise_panel.dart';
-import '../widgets/combo_flame.dart';
 import '../widgets/lamps_bar.dart';
 import '../widgets/brand_flip_card.dart';
 import '../widgets/stage_plate.dart';
@@ -72,6 +71,7 @@ import '../screens/main_shell.dart';
 import '../services/tts_service.dart';
 import '../widgets/set_piece.dart';
 import '../widgets/verse_study_sheet.dart';
+import '../widgets/stage_tag.dart';
 import '../screens/difficulty_picker_screen.dart';
 
 /// Sessão única: entrada → atos → (micro) → insight → (prática) → saída.
@@ -168,7 +168,7 @@ class _LessonScreenState extends State<LessonScreen>
   int _lateRights = 0;
 
   /// Pergunta bônus: null = não apareceu; true/false = acertou ou não.
-  bool? _bonusRight;
+  BonusResult? _bonus;
 
   /// Erros no ato atual: o 1º pede tentar de novo; o 2º oferece pular
   /// (a pergunta volta no fim da cena, sem revelar a resposta).
@@ -188,7 +188,8 @@ class _LessonScreenState extends State<LessonScreen>
   bool _busy = false;
   int _lamps = ProgressService.maxLamps;
 
-  /// Uma lamparina por pergunta da cena (a revisão extra não acende outra).
+  /// Uma lâmpada por pergunta da cena + [ProgressService.spareLamps] de
+  /// folga (a revisão extra não acende outra). Todo erro apaga uma.
   int _lampCount = ProgressService.maxLamps;
   bool _hintUsed = false;
   Set<String> _eliminated = {};
@@ -227,9 +228,13 @@ class _LessonScreenState extends State<LessonScreen>
   /// Índice da lâmpada que acabou de apagar — flash vermelho no HUD.
   int? _lampFlashOff;
 
-  /// Primeira tentativa de cada ato (true acertou, false errou) — pinta a
-  /// barra de progresso segmentada.
+  /// Primeira tentativa de cada ato (true acertou, false errou): placar,
+  /// bônus e revisão contam só ela.
   final Map<int, bool> _results = {};
+
+  /// Atos acertados depois de errar (na hora ou na volta do fim): a barra
+  /// pinta de verde, porque o custo do erro já saiu nas lâmpadas.
+  final Set<int> _solved = {};
 
   /// "Acertou!" em cena por um instante antes do próximo ato.
   final bool _insightOnConnect = false;
@@ -249,6 +254,21 @@ class _LessonScreenState extends State<LessonScreen>
       widget.missionOverride == null &&
       !widget.startAtInsight;
 
+  /// Flags de entrada da parada desta cena (ver [_load]): quem volta pelo
+  /// cartão "cena parada" entra pela rota comum, sem elas.
+  bool _resumedSkipLock = false;
+  bool _resumedPlusGate = false;
+  bool _resumedSeasonWalk = false;
+
+  /// Volta a uma cena parada no meio. Quem já começou a cena termina a
+  /// cena, mesmo que a trilha tenha virado Peregrino+ depois (Panorama).
+  /// A cena seguinte pede o Plus normalmente.
+  bool _resumedMidScene = false;
+
+  bool get _skipTrailLock => widget.skipTrailLock || _resumedSkipLock;
+  bool get _plusGateDone => widget.plusGateDone || _resumedPlusGate;
+  bool get _fromSeasonWalk => widget.fromSeasonWalk || _resumedSeasonWalk;
+
   void _saveCheckpoint() {
     if (!_resumable || _exercises.isEmpty || _questionIndex <= 0) return;
     unawaited(
@@ -260,12 +280,16 @@ class _LessonScreenState extends State<LessonScreen>
           exerciseIds: _exercises.map((e) => e.id).toList(),
           index: _questionIndex,
           results: Map.of(_results),
+          solved: Set.of(_solved),
           requeued: Set.of(_requeuedSlots),
           lamps: _lamps,
           late: _lateRights,
           mistake: _mistakeInSession,
           reviewInserted: _reviewInserted,
           savedAtMs: DateTime.now().millisecondsSinceEpoch,
+          skipTrailLock: _skipTrailLock,
+          plusGateDone: _plusGateDone,
+          fromSeasonWalk: _fromSeasonWalk,
         ),
       ),
     );
@@ -441,7 +465,21 @@ class _LessonScreenState extends State<LessonScreen>
     final curatedIds = await CuratedTrails.prepareQuestions(mission.slug);
     if (!mounted) return;
 
-    if (widget.skipTrailLock) {
+    // Cena parada no meio: já passou pela trava quando começou. Volta com
+    // as mesmas flags de entrada (Caminhada, Desafio, grupo, repetir).
+    if (_resumable) {
+      final parked = await SceneCheckpointService.instance.load(
+        widget.missionSlug,
+      );
+      if (!mounted) return;
+      if (parked != null) {
+        _resumedSkipLock = parked.skipTrailLock;
+        _resumedPlusGate = parked.plusGateDone;
+        _resumedSeasonWalk = parked.fromSeasonWalk;
+        _resumedMidScene = true;
+      }
+    }
+    if (_skipTrailLock) {
       PlusLog.log(
         'trava',
         'cena ${widget.missionSlug} aberta por fluxo próprio '
@@ -476,7 +514,7 @@ class _LessonScreenState extends State<LessonScreen>
         final playedHere =
             alreadyDone &&
             !progress.borrowedMissions.contains(widget.missionSlug);
-        if (!widget.skipTrailLock && corner == null && roomStudy == null) {
+        if (!_skipTrailLock && corner == null && roomStudy == null) {
           final unlockedTrail = TrailProgress.isTrailUnlocked(
             trail,
             trails,
@@ -502,9 +540,18 @@ class _LessonScreenState extends State<LessonScreen>
         }
         // Trilha temática: da 2ª cena em diante só com o Peregrino+, em
         // qualquer caminho (mapa, Home, deep link, grupo, Travessia). Fica
-        // de fora o que o fluxo já decidiu (Caminhada, [requiresPlus]) e a
-        // cena já feita, que sempre se pode repetir.
-        if (!widget.plusGateDone &&
+        // de fora o que o fluxo já decidiu (Caminhada, [requiresPlus]), a
+        // cena já feita, que sempre se pode repetir, e a cena parada no
+        // meio, que se pode terminar.
+        if (_resumedMidScene && !_plusGateDone) {
+          PlusLog.log(
+            'trava',
+            'cena ${widget.missionSlug} parada no meio: termina sem a trava '
+                'do Peregrino+',
+          );
+        }
+        if (!_plusGateDone &&
+            !_resumedMidScene &&
             !widget.requiresPlus &&
             !playedHere &&
             !await _plusAllows(trail, corner: corner, roomStudy: roomStudy)) {
@@ -521,8 +568,8 @@ class _LessonScreenState extends State<LessonScreen>
         // pede a vaga do grátis. Fica de fora o que outro fluxo abriu
         // (Caminhada, grupo, Desafio).
         _choosesTrail =
-            !widget.skipTrailLock &&
-            !widget.plusGateDone &&
+            !_skipTrailLock &&
+            !_plusGateDone &&
             !widget.requiresPlus &&
             corner == null &&
             roomStudy == null;
@@ -668,16 +715,18 @@ class _LessonScreenState extends State<LessonScreen>
       _mistakeInSession = false;
       _reviewInserted = false;
       _difficultyMeta = plan.difficultyMeta;
-      _lampCount = plan.acts
-          .where((e) => !e.type.isRevealOnly)
-          .length
-          .clamp(1, 99);
+      _lampCount =
+          plan.acts.where((e) => !e.type.isRevealOnly).length.clamp(1, 99) +
+          ProgressService.spareLamps;
       _lamps = _lampCount;
       if (restored != null && resume != null) {
         _questionIndex = resume.index;
         _results
           ..clear()
           ..addAll(resume.results);
+        _solved
+          ..clear()
+          ..addAll(resume.solved);
         _requeuedSlots
           ..clear()
           ..addAll(resume.requeued);
@@ -1022,8 +1071,7 @@ class _LessonScreenState extends State<LessonScreen>
       firstTry: first,
       late: _lateRights,
       lampsLit: withLamps ? _lamps.clamp(0, first) : 0,
-      bonusAsked: _bonusRight != null,
-      bonusRight: _bonusRight ?? false,
+      bonus: _bonus,
       mode: _modeId,
       rate: full ? 1 : _rate,
     );
@@ -1056,9 +1104,15 @@ class _LessonScreenState extends State<LessonScreen>
       isReplay: _isReplayRun(progress),
       mode: _modeId,
     );
+    // Passos exatos (todas de primeira, lâmpadas acesas, bônus certa),
+    // com a regra em % ao lado.
+    final questions = _scoredItemCount > 0
+        ? _scoredItemCount
+        : SceneScore.sceneQuestions;
+    final steps = (SceneScore.maxSteps(questions, _modeId) * r).round();
     return replay && r == StepsRules.replayFactor
-        ? context.l10n.lessonRateReplay(pct)
-        : context.l10n.lessonRateExtra(pct);
+        ? context.l10n.lessonRateReplay(steps, pct)
+        : context.l10n.lessonRateExtra(steps, pct);
   }
 
   /// Passos que o último acerto rendeu: diferença do total da cena antes
@@ -1092,15 +1146,17 @@ class _LessonScreenState extends State<LessonScreen>
       .where((e) => e.value && !_requeuedSlots.contains(e.key))
       .length;
 
-  /// ×N alcançado em cada acerto de primeira (contagem acumulada).
-  Map<int, int> get _multipliers {
-    final out = <int, int>{};
-    var n = 0;
-    final keys = _results.keys.toList()..sort();
-    for (final k in keys) {
-      if (_results[k] == true && !_requeuedSlots.contains(k)) out[k] = ++n;
+  /// Ato de onde saiu a volta no fim [slot] (a mesma pergunta, antes).
+  int? _requeueOrigin(int slot) {
+    final ex = _exercises[slot];
+    for (var i = 0; i < slot; i++) {
+      if (_requeuedSlots.contains(i)) continue;
+      final other = _exercises[i];
+      if (identical(other, ex) || (ex.id.isNotEmpty && other.id == ex.id)) {
+        return i;
+      }
     }
-    return out;
+    return null;
   }
 
   Exercise get _exercise => _exercises[_questionIndex];
@@ -1278,6 +1334,12 @@ class _LessonScreenState extends State<LessonScreen>
     final attempt = _wrongsHere + 1;
     _results.putIfAbsent(slot, () => correct);
     if (correct && !alreadyRight && (!firstTry || requeued)) _lateRights++;
+    if (correct && !firstTry) _solved.add(slot);
+    // A volta no fim acertada pinta também o passo de onde a pergunta saiu.
+    if (correct && requeued) {
+      final origin = _requeueOrigin(slot);
+      if (origin != null) _solved.add(origin);
+    }
     _lastFirstTry = correct && firstTry && !requeued;
     _lastPaid = correct && !alreadyRight;
     if (correct) {
@@ -1309,8 +1371,9 @@ class _LessonScreenState extends State<LessonScreen>
       _isCorrect = correct;
       _revealNow = reveal;
       _skipNow = skip;
-      // Só o primeiro erro de cada pergunta apaga lâmpada.
-      if (!correct && firstTry && !requeued) {
+      // Todo erro apaga lâmpada: tentar de novo e a volta no fim também
+      // custam (sem isso, o 2º chute saía de graça).
+      if (!correct) {
         final lost = _lamps - 1;
         _lamps = (_lamps - 1).clamp(0, _maxLamps);
         if (lost >= 0) _lampFlashOff = lost;
@@ -1328,7 +1391,7 @@ class _LessonScreenState extends State<LessonScreen>
     }
 
     final progress = context.read<ProgressService>();
-    if (!correct && firstTry && !requeued && progress.takeLampsTeach()) {
+    if (!correct && progress.takeLampsTeach()) {
       final left = _lamps;
       final msg = context.l10n.lessonLampsLeft(left <= 0 ? 0 : left);
       showAppToastFor(context, message: msg, glyph: CinematicGlyph.lamp);
@@ -1392,16 +1455,7 @@ class _LessonScreenState extends State<LessonScreen>
 
     // Acerto e erro caem no mesmo painel: o acerto espera a faísca subir,
     // e mostra o porquê (feedbackCorrect) em vez de sumir sozinho.
-    // Acerto com passos: o placar fica na tela antes do painel.
-    await Future.delayed(
-      Duration(
-        milliseconds: correct && _lastAnswerSteps > 0 && !_outOfLamps
-            ? 2400
-            : correct
-            ? 520
-            : 420,
-      ),
-    );
+    await Future.delayed(Duration(milliseconds: correct ? 520 : 420));
     _busy = false;
     if (mounted) setState(() => _showFeedback = true);
   }
@@ -1590,7 +1644,7 @@ class _LessonScreenState extends State<LessonScreen>
           sceneTitle: _mission!.title,
           postcardRef: widget.practiceMode ? null : postcardRef,
           choosesTrail: _choosesTrail,
-          fromSeasonWalk: widget.fromSeasonWalk,
+          fromSeasonWalk: _fromSeasonWalk,
           takeaways: SceneTakeaway.fromSession(
             exercises: _exercises,
             results: _results,
@@ -1645,12 +1699,12 @@ class _LessonScreenState extends State<LessonScreen>
     return null;
   }
 
-  Future<void> _completeMicro(bool correct) async {
+  Future<void> _completeMicro(BonusResult result) async {
     if (_microDone) return;
     _microDone = true;
-    // A bônus entra nos passos da cena (10 × acertos de primeira; errou,
-    // metade) — paga na festa, junto com o resto.
-    setState(() => _bonusRight = correct);
+    // A bônus entra nos passos da cena (10 × acertos de primeira; um erro,
+    // metade; mais, nada) — paga na festa, junto com o resto.
+    setState(() => _bonus = result);
     if (!mounted) return;
     // Micro → insight → (prática) → saída.
     if (_closingInsight.trim().isNotEmpty && !_insightOnConnect) {
@@ -1923,6 +1977,8 @@ class _LessonScreenState extends State<LessonScreen>
     );
     if (leave != true || !mounted) return;
     _saveCheckpoint();
+    // Saiu por conta própria: a folha "cena parada" espera a próxima volta.
+    SceneCheckpointService.instance.markNudged();
     unawaited(
       SceneCheckpointService.instance.recordExit(
         widget.missionSlug,
@@ -2031,83 +2087,77 @@ class _LessonScreenState extends State<LessonScreen>
                           AppSpace.screen,
                           0,
                         ),
+                        // O guia acende barra + faixa de passos juntas: a
+                        // fala cita os dois.
                         child: Column(
+                          key: _gBar,
                           children: [
-                            KeyedSubtree(
-                              key: _gBar,
-                              child: TopBar(
-                                inline: true,
-                                immersive: true,
-                                dark: true,
-                                title: switch (_phase) {
-                                  _Phase.intro => modeLabel,
-                                  // O tipo do gesto; o passo já está na faixa.
-                                  _Phase.quiz => _exercise.taskPromptLabel,
-                                  _Phase.micro => context.l10n.lessonBonusValue(
-                                    SceneScore.bonusValue(
-                                      _correctCount,
-                                      _modeId,
-                                      rate: _rate,
-                                    ),
+                            TopBar(
+                              inline: true,
+                              immersive: true,
+                              dark: true,
+                              title: switch (_phase) {
+                                _Phase.intro => modeLabel,
+                                // O tipo do gesto; o passo já está na faixa.
+                                _Phase.quiz => _exercise.taskPromptLabel,
+                                _Phase.micro => context.l10n.lessonBonusValue(
+                                  SceneScore.bonusValue(
+                                    _correctCount,
+                                    _modeId,
+                                    rate: _rate,
                                   ),
-                                  _Phase.insight => context.l10n.commonToday,
-                                  _Phase.life => context.l10n.lessonLifeEyebrow,
-                                },
-                                subtitle: switch (_phase) {
-                                  _Phase.intro => _address,
-                                  _Phase.quiz => null,
-                                  // O pedido já está no balão do Anan.
-                                  _Phase.micro => null,
-                                  _Phase.insight =>
-                                    context.l10n.lessonInsightSubtitle,
-                                  _Phase.life =>
-                                    context.l10n.lessonLifeSubtitle,
-                                },
-                                onBack: _confirmExit,
-                                leadingGlyph: CinematicGlyphResolver.forMission(
-                                  mission.title,
-                                  isBoss: mission.isBoss,
                                 ),
-                                // No gesto, título e voltar acendem na luz
-                                // do modo (rótulo do gesto).
-                                chromeAccent: _phase == _Phase.quiz
-                                    ? _modeLight
-                                    : accent,
-                                titleColor: _phase == _Phase.quiz
-                                    ? _modeLight
-                                    : null,
-                                // Passos da cena no lugar do título: a
-                                // altura da faixa volta para o palco.
-                                // O texto da cena e a dica moram no Anan.
-                                trailing: _phase == _Phase.quiz
-                                    ? Padding(
-                                        padding: const EdgeInsets.only(
-                                          right: 8,
-                                        ),
-                                        child: Row(
-                                          mainAxisSize: MainAxisSize.min,
-                                          children: [
-                                            ComboFlame(combo: _combo),
-                                            const SizedBox(width: 8),
-                                            LampsBar(
-                                              current: _lamps,
-                                              max: _maxLamps,
-                                              accent: AppRoles.presence,
-                                              flame: AppRoles.lamp,
-                                              compact: true,
-                                              atRisk:
-                                                  _lamps <= 1 && !_outOfLamps,
-                                              flashOffIndex: _lampFlashOff,
-                                            ),
-                                          ],
-                                        ),
-                                      )
-                                    : null,
+                                _Phase.insight => context.l10n.commonToday,
+                                _Phase.life => context.l10n.lessonLifeEyebrow,
+                              },
+                              subtitle: switch (_phase) {
+                                _Phase.intro => _address,
+                                // Modo sob o gesto (Observação…): diz
+                                // onde a pessoa está, como no rótulo de
+                                // seção.
+                                _Phase.quiz => modeLabel,
+                                // O pedido já está no balão do Anan.
+                                _Phase.micro => null,
+                                _Phase.insight =>
+                                  context.l10n.lessonInsightSubtitle,
+                                _Phase.life => context.l10n.lessonLifeSubtitle,
+                              },
+                              onBack: _confirmExit,
+                              leadingGlyph: CinematicGlyphResolver.forMission(
+                                mission.title,
+                                isBoss: mission.isBoss,
                               ),
+                              // No gesto, só o título acende na luz do
+                              // modo; o voltar fica no chrome neutro do
+                              // app (amarelo é ação, verde gritava).
+                              chromeAccent: _phase == _Phase.quiz
+                                  ? null
+                                  : accent,
+                              // Bônus: o título é o valor em passos,
+                              // em ouro (recompensa).
+                              titleColor: switch (_phase) {
+                                _Phase.quiz => _modeLight,
+                                _Phase.micro => AppRoles.reward,
+                                _ => null,
+                              },
+                              // Passos da cena no lugar do título: a
+                              // altura da faixa volta para o palco.
+                              // O texto da cena e a dica moram no Anan.
+                              // Sem recuo extra: o cartão fica à mesma
+                              // distância da borda que o voltar.
+                              trailing: _phase == _Phase.quiz
+                                  ? LampCounter(
+                                      current: _lamps,
+                                      max: _maxLamps,
+                                      accent: AppRoles.presence,
+                                      flame: AppRoles.lamp,
+                                      atRisk: _lamps <= 1 && !_outOfLamps,
+                                      flashing: _lampFlashOff != null,
+                                    )
+                                  : null,
                             ),
                             const SizedBox(height: 8),
-                            // Passos da cena logo abaixo da barra do topo,
-                            // com o ×N de cada acerto de primeira.
+                            // Passos da cena logo abaixo da barra do topo.
                             if (_phase == _Phase.quiz)
                               Padding(
                                 padding: const EdgeInsets.symmetric(
@@ -2117,9 +2167,7 @@ class _LessonScreenState extends State<LessonScreen>
                                   total: total,
                                   index: _questionIndex,
                                   results: _results,
-                                  multipliers: widget.practiceMode
-                                      ? const {}
-                                      : _multipliers,
+                                  solved: _solved,
                                   accent: _modeLight,
                                 ),
                               ),
@@ -2230,7 +2278,7 @@ class _LessonScreenState extends State<LessonScreen>
                                   _modeId,
                                   rate: _rate,
                                 ),
-                                missSteps: SceneScore.bonusMissValue(
+                                halfSteps: SceneScore.bonusHalfValue(
                                   _correctCount,
                                   _modeId,
                                   rate: _rate,
@@ -2304,26 +2352,7 @@ class _LessonScreenState extends State<LessonScreen>
                       ),
                     ),
                   ),
-                if (_phase == _Phase.quiz &&
-                    !_showFeedback &&
-                    _isCorrect == true &&
-                    _lastAnswerSteps > 0 &&
-                    !_outOfLamps)
-                  Positioned.fill(
-                    child: StepsImpact(
-                      steps: _lastAnswerSteps,
-                      combo: _combo,
-                      bonus: _lastFirstTry && !widget.practiceMode
-                          ? context.l10n.lessonBonusMultiplierHint(
-                              _correctCount,
-                            )
-                          : null,
-                      sceneTotal: context.l10n.lessonStepsSceneTotal(
-                        _sceneScore(withLamps: false).questionSteps,
-                      ),
-                    ),
-                  )
-                else if (_phase == _Phase.quiz)
+                if (_phase == _Phase.quiz)
                   AnimatedBuilder(
                     animation: _impactFlash,
                     builder: (context, _) {
@@ -2369,8 +2398,7 @@ class _LessonScreenState extends State<LessonScreen>
                           (_isCorrect == true && _questionIndex >= total - 1),
                       accent: accent,
                       combo: _combo,
-                      stepsSoFar: 0, // já mostrados no placar do acerto
-                      sceneSteps: _sceneScore(withLamps: false).questionSteps,
+                      stepsSoFar: _isCorrect == true ? _lastAnswerSteps : 0,
                       bonusMultiplier:
                           _isCorrect == true &&
                               _lastFirstTry &&
@@ -2406,7 +2434,7 @@ class _LessonScreenState extends State<LessonScreen>
                         _modeId,
                         rate: _rate,
                       ),
-                      missSteps: SceneScore.bonusMissValue(
+                      halfSteps: SceneScore.bonusHalfValue(
                         _correctCount,
                         _modeId,
                         rate: _rate,
@@ -2439,22 +2467,27 @@ class _LessonScreenState extends State<LessonScreen>
   }
 }
 
-/// Barra de atos: ouro se acertou de primeira, vermelho se errou,
-/// o atual aceso na cor do modo; o trilho leva um eco dela.
+/// Barra de atos, fina: acerto verde, erro vermelho, passo atual laranja.
 class _ActProgress extends StatelessWidget {
   final int total;
   final int index;
   final Map<int, bool> results;
-  final Map<int, int> multipliers;
+
+  /// Atos acertados depois de errar: verde como o acerto de primeira.
+  final Set<int> solved;
   final Color accent;
 
   const _ActProgress({
     required this.total,
     required this.index,
     required this.results,
+    required this.solved,
     required this.accent,
-    this.multipliers = const {},
   });
+
+  static const _current = Color(0xFFFF9F1C);
+  // AppRoles.success é azul; acerto aqui é verde vivo.
+  static const _right = Color(0xFF5CC97E);
 
   @override
   Widget build(BuildContext context) {
@@ -2469,55 +2502,20 @@ class _ActProgress extends StatelessWidget {
             Expanded(
               child: Builder(
                 builder: (context) {
-                  // Acerto verde, erro vermelho, passo atual laranja.
-                  final c = switch (results[i]) {
-                    // AppRoles.success é azul; acerto aqui é verde vivo.
-                    true => const Color(0xFF5CC97E),
+                  final state = solved.contains(i) ? true : results[i];
+                  final c = switch (state) {
+                    true => _right,
                     false => AppRoles.error,
                     // Laranja puro: o ember (#FF7A45) lia como vermelho.
-                    null => i == index ? const Color(0xFFFF9F1C) : track,
+                    null => i == index ? _current : track,
                   };
-                  final lit = results[i] != null || i == index;
-                  final mult = multipliers[i];
-                  // ×N dentro da própria barra do passo.
                   final bar = AnimatedContainer(
                     duration: AppMotion.gentle,
                     curve: AppMotion.enter,
-                    height: 11,
-                    alignment: Alignment.center,
+                    height: 6,
                     decoration: BoxDecoration(
                       borderRadius: BorderRadius.circular(AppRadii.pill),
                       color: c,
-                      boxShadow: lit
-                          ? [
-                              BoxShadow(
-                                color: c.withValues(alpha: 0.5),
-                                blurRadius: 6,
-                              ),
-                            ]
-                          : null,
-                    ),
-                    child: AnimatedSwitcher(
-                      duration: AppMotion.gentle,
-                      transitionBuilder: (child, anim) => ScaleTransition(
-                        scale: CurvedAnimation(
-                          parent: anim,
-                          curve: Curves.easeOutBack,
-                        ),
-                        child: FadeTransition(opacity: anim, child: child),
-                      ),
-                      child: mult == null
-                          ? const SizedBox.shrink()
-                          : Text(
-                              '×$mult',
-                              key: ValueKey(mult),
-                              style: AppTypography.display(
-                                size: 10,
-                                height: 1,
-                                exact: true,
-                                color: AppColors.night,
-                              ),
-                            ),
                     ),
                   );
                   // Passo em jogo pisca até a resposta; a resposta que
@@ -2525,9 +2523,9 @@ class _ActProgress extends StatelessWidget {
                   if (i == index && results[i] == null) {
                     return _StepBlink(child: bar);
                   }
-                  if (results[i] == null) return bar;
+                  if (state == null) return bar;
                   return _SegmentPop(
-                    key: ValueKey('seg-$i-${results[i]}'),
+                    key: ValueKey('seg-$i-$state'),
                     child: bar,
                   );
                 },
@@ -2832,7 +2830,7 @@ class _IntroPanel extends StatelessWidget {
                     ),
                     decoration: BoxDecoration(
                       color: AppColors.accent.withValues(alpha: 0.22),
-                      borderRadius: BorderRadius.circular(999),
+                      borderRadius: BorderRadius.circular(AppRadii.scene),
                     ),
                     child: Text(
                       rateNote!,
@@ -2875,6 +2873,11 @@ class _IntroPanel extends StatelessWidget {
                             studyKey: guide?.study,
                             flipSignal: stageFlip,
                             onStudy: ref.isEmpty ? null : onStudyRef,
+                            onOpenReading: ref.isEmpty
+                                ? null
+                                : () => showStageReading(context, [
+                                    ExercisePassage(ref: ref, text: stageText),
+                                  ], accent),
                             // Versículo como nos gestos: centrado, letra
                             // de leitura nítida (mesmo estilo do palco).
                             child: Text(
@@ -3359,6 +3362,9 @@ class _WitnessPlate extends StatelessWidget {
   final Widget child;
   final bool brandBack;
   final VoidCallback? onStudy;
+
+  /// Toque na etiqueta do versículo: abre o trecho em corpo de leitura.
+  final VoidCallback? onOpenReading;
   final GlobalKey? studyKey;
   final int flipSignal;
 
@@ -3368,6 +3374,7 @@ class _WitnessPlate extends StatelessWidget {
     this.reference,
     this.brandBack = false,
     this.onStudy,
+    this.onOpenReading,
     this.studyKey,
     this.flipSignal = 0,
   });
@@ -3381,8 +3388,8 @@ class _WitnessPlate extends StatelessWidget {
 
   Widget _face(BuildContext context) {
     final ref = (reference ?? '').trim();
-    // Mesmo palco dos gestos: luz do modo, referência neutra.
-    final meta = Appearance.of(context).sectionLabel;
+    // Mesmo palco dos gestos: a mesma etiqueta e o mesmo toque.
+    final tag = VerseTag(reference: ref, onTap: onOpenReading);
     return StagePlate(
       accent: accent,
       tint: true,
@@ -3392,28 +3399,38 @@ class _WitnessPlate extends StatelessWidget {
         children: [
           if (ref.isNotEmpty) ...[
             onStudy == null
-                ? Center(child: SectionLabel(ref, size: 13, color: meta))
+                ? Center(child: tag)
                 : Row(
                     children: [
                       Expanded(
-                        child: SectionLabel(
-                          ref,
-                          size: 13,
-                          color: meta,
-                          textAlign: TextAlign.start,
+                        child: Align(
+                          alignment: AlignmentDirectional.centerStart,
+                          child: tag,
                         ),
                       ),
                       const SizedBox(width: 12),
-                      GestureDetector(
+                      // Mesmo formato da etiqueta do versículo; amarelo =
+                      // ação (Original abre o Strong).
+                      KeyedSubtree(
                         key: studyKey,
-                        onTap: onStudy,
-                        behavior: HitTestBehavior.opaque,
-                        child: SoftBadge(
-                          text: context.l10n.lessonStudyRefCta,
-                          glyph: CinematicGlyph.book,
-                          // Amarelo = ação (Estudar abre o Strong).
-                          accent: AppColors.accent,
-                          solid: true,
+                        child: Builder(
+                          builder: (context) {
+                            final ink = Appearance.of(
+                              context,
+                            ).ink(AppRoles.action);
+                            return StageTag(
+                              icon: CinematicIcon(
+                                glyph: CinematicGlyph.book,
+                                size: 15,
+                                accent: ink,
+                                framed: false,
+                              ),
+                              label: context.l10n.lessonStudyRefCta,
+                              color: ink,
+                              lit: true,
+                              onTap: onStudy,
+                            );
+                          },
                         ),
                       ),
                     ],

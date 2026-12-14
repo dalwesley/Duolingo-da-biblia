@@ -400,15 +400,12 @@ class _BibleReaderScreenState extends State<BibleReaderScreen> {
       );
       return;
     }
-    final next = _next;
+    // "Entendi" só fecha: o próximo capítulo fica no card "A seguir".
     await showAppToastFor(
       context,
       message: context.l10n.bibleReaderChapterReadToast(book.name, chapter),
       glyph: CinematicGlyph.book,
     );
-    if (next != null && mounted && _chapter == chapter) {
-      _goTo(next.bookIndex, next.chapter);
-    }
   }
 
   @override
@@ -542,10 +539,8 @@ class _BibleReaderScreenState extends State<BibleReaderScreen> {
                       inline: true,
                       immersive: true,
                       title: book.name,
-                      subtitle: context.l10n.bibleReaderSubtitle(
-                        _chapter,
-                        BibleService.byId(translationId).shortName,
-                      ),
+                      // A versão fica embaixo do capítulo, na página.
+                      subtitle: context.l10n.bibleChapterLabel(_chapter),
                       onBack: () => Navigator.of(context).pop(),
                       showLeading: false,
                       chromeAccent: reading.ink,
@@ -805,6 +800,10 @@ class _ChapterPageState extends State<_ChapterPage> {
         });
         final out = <int, List<VerseWordLink>>{};
         for (var i = 0; i < verses.length; i++) {
+          // A few ms per verse on a slow phone: hand the frame back between
+          // verses, or opening a chapter froze the reader.
+          await Future<void>.delayed(Duration.zero);
+          if (!mounted || _linksFor != want) return;
           final tokens = byVerse[i + 1];
           if (tokens == null || tokens.isEmpty) continue;
           final links = verseStudyLinks(verses[i], tokens, definitions: defs);
@@ -914,6 +913,12 @@ class _ChapterPageState extends State<_ChapterPage> {
       return BibleService.byId(id).language == 'pt';
     });
     _syncStrongLinks(strongMarks);
+    final translationId = context.select(
+      (ProgressService p) => BibleService.effectiveId(
+        p.settings.bibleTranslationId,
+        context.l10n.localeName,
+      ),
+    );
     // Capítulo da leitura do grupo vale só se lido nesta semana: o lido
     // de antes volta a pedir "Concluir capítulo".
     final group = context.select((RoomService r) => r.currentReading);
@@ -975,33 +980,60 @@ class _ChapterPageState extends State<_ChapterPage> {
           return Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
-              Text(
-                _book.name,
-                textAlign: TextAlign.center,
-                style: AppTypography.display(size: 28, color: reading.ink),
-              ),
-              const SizedBox(height: AppSpace.xs),
-              Text(
-                context.l10n.bibleChapterLabel(widget.chapter),
-                textAlign: TextAlign.center,
-                style: AppTypography.title(
-                  size: 16,
-                  color: reading.verseNumber,
+              // Capítulo grande (✓ ao lado se já lido); embaixo versículos ·
+              // tempo e a versão aberta — tocar troca.
+              Semantics(
+                label: [
+                  context.l10n.bibleChapterLabel(widget.chapter),
+                  if (alreadyRead) context.l10n.bibleReaderReadTag,
+                ].join(', '),
+                excludeSemantics: true,
+                child: Row(
+                  mainAxisAlignment: MainAxisAlignment.center,
+                  children: [
+                    Flexible(
+                      child: Text(
+                        context.l10n.bibleChapterLabel(widget.chapter),
+                        textAlign: TextAlign.center,
+                        style: AppTypography.display(
+                          size: 28,
+                          color: reading.ink,
+                        ),
+                      ),
+                    ),
+                    if (alreadyRead) ...[
+                      const SizedBox(width: 8),
+                      const CinematicIcon(
+                        glyph: CinematicGlyph.check,
+                        size: AppMetrics.iconMd,
+                        accent: AppRoles.success,
+                        framed: false,
+                      ),
+                    ],
+                  ],
                 ),
               ),
-              const SizedBox(height: AppSpace.sm),
+              const SizedBox(height: AppSpace.xs),
               Text(
                 [
                   context.l10n.bibleVerseCount(verses.length),
                   context.l10n.planMinutes(minutes),
-                  if (alreadyRead) context.l10n.bibleReaderReadTag,
                 ].join(' · '),
                 textAlign: TextAlign.center,
                 style: reading.metaStyle,
               ),
-              const SizedBox(height: AppSpace.md),
+              const SizedBox(height: 6),
+              Center(
+                child: _VersionButton(
+                  translation: BibleService.byId(translationId),
+                  reading: reading,
+                ),
+              ),
+              // Embaixo da barra o 1º versículo já traz folga (padding 6 +
+              // entrelinha 1.72 ≈ 14): o espaço vai todo em cima, para o vão
+              // ficar igual dos dois lados.
+              const SizedBox(height: AppSpace.md + 2),
               _InlineTextSize(reading: reading),
-              const SizedBox(height: AppSpace.lg),
             ],
           );
         }
@@ -1056,8 +1088,9 @@ class _VerseBlock extends StatelessWidget {
   /// Cor do tema da anotação — pinta fundo e fio, por cima do favorito.
   final Color? noteColor;
 
-  /// Versículo de uma cena com postal: sublinhado; o primeiro leva o
-  /// selinho ([pin]), que abre o postal.
+  /// Versículo de uma cena com postal: fio dourado na margem esquerda, fora
+  /// do bloco (o sublinhado é só do Strong; a borda do bloco é da anotação e
+  /// do favorito). O primeiro leva o selinho ([pin]), que abre o postal.
   final Postcard? postcard;
   final bool pin;
   final VoidCallback? onPostcardTap;
@@ -1098,43 +1131,63 @@ class _VerseBlock extends StatelessWidget {
         : reading.page.withValues(alpha: 0);
     final motion = MediaQuery.disableAnimationsOf(context);
 
+    final block = GestureDetector(
+      behavior: HitTestBehavior.opaque,
+      onTap: onTap,
+      onLongPress: onTap,
+      child: AnimatedContainer(
+        duration: motion ? Duration.zero : const Duration(milliseconds: 260),
+        curve: AppMotion.enter,
+        margin: const EdgeInsets.only(bottom: 2),
+        padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 6),
+        decoration: BoxDecoration(
+          color: fill,
+          borderRadius: BorderRadius.circular(AppRadii.sm),
+          border: Border(
+            left: BorderSide(
+              width: note != null ? 3 : 2,
+              color:
+                  note ??
+                  (saved
+                      ? reading.verseNumber
+                      : reading.verseNumber.withValues(alpha: 0)),
+            ),
+          ),
+        ),
+        // Lendo em voz alta: só este bloco escuta a palavra falada.
+        child: speaking
+            ? ValueListenableBuilder<({int start, int end})?>(
+                valueListenable: TtsService.instance.wordRange,
+                builder: (context, range, _) =>
+                    _verseText(context, motion, range),
+              )
+            : _verseText(context, motion, null),
+      ),
+    );
+
     return Semantics(
       button: true,
       label: context.l10n.bibleVerseSemantics(number, text),
       excludeSemantics: true,
-      child: GestureDetector(
-        behavior: HitTestBehavior.opaque,
-        onTap: onTap,
-        onLongPress: onTap,
-        child: AnimatedContainer(
-          duration: motion ? Duration.zero : const Duration(milliseconds: 260),
-          curve: AppMotion.enter,
-          margin: const EdgeInsets.only(bottom: 2),
-          padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 6),
-          decoration: BoxDecoration(
-            color: fill,
-            borderRadius: BorderRadius.circular(AppRadii.sm),
-            border: Border(
-              left: BorderSide(
-                width: note != null ? 3 : 2,
-                color:
-                    note ??
-                    (saved
-                        ? reading.verseNumber
-                        : reading.verseNumber.withValues(alpha: 0)),
-              ),
+      child: postcard == null
+          ? block
+          : Stack(
+              clipBehavior: Clip.none,
+              children: [
+                block,
+                // Cobre a margem de baixo também: versículos seguidos do
+                // mesmo postal formam um fio só.
+                Positioned(
+                  left: -10,
+                  top: 0,
+                  bottom: 0,
+                  width: 2.5,
+                  child: ColoredBox(
+                    color: AppRoles.reward.withValues(alpha: 0.7),
+                  ),
+                ),
+              ],
             ),
-          ),
-          // Lendo em voz alta: só este bloco escuta a palavra falada.
-          child: speaking
-              ? ValueListenableBuilder<({int start, int end})?>(
-                  valueListenable: TtsService.instance.wordRange,
-                  builder: (context, range, _) =>
-                      _verseText(context, motion, range),
-                )
-              : _verseText(context, motion, null),
-        ),
-      ),
     );
   }
 
@@ -1206,18 +1259,18 @@ class _VerseTextState extends State<_VerseText> {
     super.dispose();
   }
 
-  /// Texto com as palavras do original marcadas: cor do leitor e um
-  /// pontilhado discreto. Toque abre o estudo já nessa palavra.
+  /// Texto com as palavras do original marcadas: texto na tinta normal,
+  /// só um sublinhado cheio na tinta de link do papel. Toque abre o Original já nessa palavra.
   List<InlineSpan> _linked(TextStyle base) {
     final reading = widget.reading;
     final text = widget.text;
     final tap = widget.onWordTap!;
+    // Sublinhado fino e meio apagado: avisa que dá para tocar sem brigar
+    // com a leitura (grosso e cheio, metade das palavras gritava).
     final marked = base.copyWith(
-      color: reading.verseNumber,
       decoration: TextDecoration.underline,
-      decorationStyle: TextDecorationStyle.dotted,
-      decorationColor: reading.verseNumber.withValues(alpha: 0.55),
-      decorationThickness: 1.2,
+      decorationColor: reading.linkInk.withValues(alpha: 0.5),
+      decorationThickness: 1.3,
     );
     final out = <InlineSpan>[];
     var cursor = 0;
@@ -1249,22 +1302,13 @@ class _VerseTextState extends State<_VerseText> {
     final reading = widget.reading;
     final text = widget.text;
     final postcard = widget.postcard;
-    final base = postcard == null
-        ? reading.verseStyle
-        : reading.verseStyle.copyWith(
-            decoration: TextDecoration.underline,
-            decorationColor: AppRoles.reward.withValues(alpha: 0.7),
-            decorationThickness: 1.4,
-          );
+    // O postal marca na margem (ver _VerseBlock): o sublinhado é só do Strong.
+    final base = reading.verseStyle;
     final r = widget.range;
     final valid = r != null && r.start >= 0 && r.end <= text.length;
-    // Lendo em voz alta, a marca da palavra falada manda; sem postal por
-    // cima (o sublinhado dele já ocupa o lugar).
+    // Lendo em voz alta, a marca da palavra falada manda.
     final linked =
-        !valid &&
-        postcard == null &&
-        widget.links.isNotEmpty &&
-        widget.onWordTap != null;
+        !valid && widget.links.isNotEmpty && widget.onWordTap != null;
     return Text.rich(
       TextSpan(
         children: [
@@ -1579,7 +1623,7 @@ class _ReaderDock extends StatelessWidget {
                       reading: reading,
                       onTap: onNext,
                       child: CinematicIcon(
-                        glyph: CinematicGlyph.forward,
+                        glyph: CinematicGlyph.chevron,
                         size: AppMetrics.iconMd,
                         accent: reading.ink,
                         framed: false,
@@ -2342,50 +2386,7 @@ Future<void> _showReadingSettings(BuildContext context) {
                     color: a.sectionLabel,
                   ),
                   const SizedBox(height: AppSpace.sm),
-                  // Todas as línguas numa faixa só: dá para ler a BSB com o
-                  // app em PT. A escolha fica guardada por idioma do app.
-                  // Sem "em breve": a versão que falta abre a folha de doar.
-                  AppChipGrid(
-                    columns: 3,
-                    children: [
-                      for (final lang in BibleService.textLanguages)
-                        for (final t in BibleService.translationsIn(lang))
-                          AppSelectChip(
-                            label: '${t.shortName} · ${lang.toUpperCase()}',
-                            selected: t.id == activeId,
-                            fill: true,
-                            fontSize: 12,
-                            padding: const EdgeInsets.symmetric(
-                              vertical: 12,
-                              horizontal: 8,
-                            ),
-                            borderRadius: const BorderRadius.all(
-                              Radius.circular(AppRadii.md),
-                            ),
-                            onTap: () => _applyTranslation(ctx, t),
-                          ),
-                    ],
-                  ),
-                  const SizedBox(height: AppSpace.sm),
-                  Text(
-                    active.name,
-                    style: AppTypography.body(
-                      size: 13,
-                      weight: FontWeight.w700,
-                      color: a.textSecondary,
-                    ),
-                  ),
-                  if (active.attribution != null) ...[
-                    const SizedBox(height: 2),
-                    Text(
-                      active.attribution!,
-                      style: AppTypography.body(
-                        size: 11,
-                        height: 1.35,
-                        color: a.textFaint,
-                      ),
-                    ),
-                  ],
+                  _VersionPicker(activeId: activeId),
                   const SizedBox(height: AppSpace.xl),
                   // Velocidade e voz do "Ouvir", na língua da versão aberta.
                   TtsVoiceSettings(
@@ -2400,6 +2401,139 @@ Future<void> _showReadingSettings(BuildContext context) {
       },
     ),
   );
+}
+
+/// Versão aberta embaixo do capítulo ("João Ferreira de Almeida…⌄"): tocar
+/// abre a folha só das versões.
+class _VersionButton extends StatelessWidget {
+  final BibleTranslation translation;
+  final BibleReadingStyle reading;
+
+  const _VersionButton({required this.translation, required this.reading});
+
+  @override
+  Widget build(BuildContext context) {
+    return Semantics(
+      button: true,
+      label: '${context.l10n.bibleReaderVersion}: ${translation.name}',
+      excludeSemantics: true,
+      child: InkWell(
+        onTap: () {
+          ActHaptics.tap();
+          _showVersionSheet(context);
+        },
+        borderRadius: BorderRadius.circular(AppRadii.sm),
+        child: Padding(
+          padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+          child: Row(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              Flexible(
+                child: Text(
+                  translation.name,
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                  style: reading.metaStyle,
+                ),
+              ),
+              const SizedBox(width: 2),
+              RotatedBox(
+                quarterTurns: 1,
+                child: ListChevron(size: 14, color: reading.inkMuted),
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/// Folha só das versões (aberta pelo nome da versão no topo do capítulo).
+Future<void> _showVersionSheet(BuildContext context) {
+  return showAppSheet<void>(
+    context,
+    builder: (ctx) => Consumer<ProgressService>(
+      builder: (ctx, progress, _) {
+        final activeId = BibleService.effectiveId(
+          progress.settings.bibleTranslationId,
+          ctx.l10n.localeName,
+        );
+        return AppSheetPanel(
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              AppSheetHeader(title: ctx.l10n.bibleReaderVersion),
+              const SizedBox(height: AppSpace.md),
+              _VersionPicker(activeId: activeId),
+            ],
+          ),
+        );
+      },
+    ),
+  );
+}
+
+/// Todas as línguas numa faixa só: dá para ler a BSB com o app em PT. A
+/// escolha fica guardada por idioma do app. Sem "em breve": a versão que
+/// falta abre a folha de doar.
+class _VersionPicker extends StatelessWidget {
+  final String activeId;
+
+  const _VersionPicker({required this.activeId});
+
+  @override
+  Widget build(BuildContext context) {
+    final a = Appearance.of(context);
+    final active = BibleService.byId(activeId);
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        AppChipGrid(
+          columns: 3,
+          children: [
+            for (final lang in BibleService.textLanguages)
+              for (final t in BibleService.translationsIn(lang))
+                AppSelectChip(
+                  label: '${t.shortName} · ${lang.toUpperCase()}',
+                  selected: t.id == activeId,
+                  fill: true,
+                  fontSize: 12,
+                  padding: const EdgeInsets.symmetric(
+                    vertical: 12,
+                    horizontal: 8,
+                  ),
+                  borderRadius: const BorderRadius.all(
+                    Radius.circular(AppRadii.md),
+                  ),
+                  onTap: () => _applyTranslation(context, t),
+                ),
+          ],
+        ),
+        const SizedBox(height: AppSpace.sm),
+        Text(
+          active.name,
+          style: AppTypography.body(
+            size: 13,
+            weight: FontWeight.w700,
+            color: a.textSecondary,
+          ),
+        ),
+        if (active.attribution != null) ...[
+          const SizedBox(height: 2),
+          Text(
+            active.attribution!,
+            style: AppTypography.body(
+              size: 11,
+              height: 1.35,
+              color: a.textFaint,
+            ),
+          ),
+        ],
+      ],
+    );
+  }
 }
 
 /// Salmo 119:105 na versão escolhida, no papel e no tamanho escolhidos.
@@ -2554,47 +2688,44 @@ class _InlineTextSize extends StatelessWidget {
       );
     }
 
+    // Letras alinhadas à margem dos versículos (padding 8 do bloco).
     Widget button(String label, bool enabled, double delta) => Semantics(
       button: true,
       label: '${context.l10n.bibleReaderTextSize} $label',
       child: InkWell(
         onTap: enabled ? () => setScale(delta) : null,
         borderRadius: BorderRadius.circular(AppRadii.md),
-        child: SizedBox(
+        child: Container(
           width: 44,
           height: 36,
-          child: Center(
-            child: Text(
-              label,
-              style: AppTypography.title(
-                size: label == 'A+' ? 17 : 13,
-                color: enabled
-                    ? reading.verseNumber
-                    : reading.verseNumber.withValues(alpha: 0.35),
-              ),
+          padding: const EdgeInsets.symmetric(horizontal: 8),
+          alignment: delta < 0 ? Alignment.centerLeft : Alignment.centerRight,
+          child: Text(
+            label,
+            style: AppTypography.title(
+              size: label == 'A+' ? 17 : 13,
+              color: enabled
+                  ? reading.verseNumber
+                  : reading.verseNumber.withValues(alpha: 0.35),
             ),
           ),
         ),
       ),
     );
 
-    return Center(
-      child: ConstrainedBox(
-        constraints: const BoxConstraints(maxWidth: 280),
-        child: Row(
-          children: [
-            button('A−', scale > 0.86, -0.1),
-            Expanded(
-              child: AppProgressBar(
-                value: (scale - 0.85) / 0.5,
-                height: 4,
-                color: reading.verseNumber,
-              ),
-            ),
-            button('A+', scale < 1.34, 0.1),
-          ],
+    // Largura toda da coluna de leitura, como os versículos.
+    return Row(
+      children: [
+        button('A−', scale > 0.86, -0.1),
+        Expanded(
+          child: AppProgressBar(
+            value: (scale - 0.85) / 0.5,
+            height: 4,
+            color: reading.verseNumber,
+          ),
         ),
-      ),
+        button('A+', scale < 1.34, 0.1),
+      ],
     );
   }
 }

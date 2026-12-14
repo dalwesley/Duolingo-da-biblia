@@ -261,7 +261,7 @@ class _LayerRow extends StatelessWidget {
     final pill = Container(
       padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
       decoration: BoxDecoration(
-        borderRadius: BorderRadius.circular(999),
+        borderRadius: BorderRadius.circular(AppRadii.scene),
         color: AppRoles.reward.withValues(alpha: 0.14),
         border: Border.all(color: AppRoles.reward.withValues(alpha: 0.5)),
       ),

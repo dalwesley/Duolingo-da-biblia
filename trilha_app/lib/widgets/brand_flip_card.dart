@@ -117,7 +117,7 @@ class _BrandBack extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final radius = BorderRadius.circular(StagePlate.radius);
+    final radius = BorderRadius.circular(StagePlate.defaultRadius);
     return DecoratedBox(
       decoration: StagePlate.decoration(
         accent: accent,

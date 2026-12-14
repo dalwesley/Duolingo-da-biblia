@@ -10,6 +10,7 @@ import '../services/league_service.dart';
 import '../services/progress_service.dart';
 import '../services/room_service.dart';
 import '../theme/app_theme.dart';
+import '../utils/boot_clock.dart';
 import '../utils/appearance.dart';
 import '../widgets/act_feel.dart';
 import '../widgets/cloud_mascot.dart';
@@ -76,6 +77,7 @@ class _SplashScreenState extends State<SplashScreen>
 
     final load = progress.isLoaded ? Future<void>.value() : progress.load();
     await load;
+    BootClock.mark('splash: progresso local');
     if (!mounted) return;
 
     _isReturnVisit = progress.hasSeenSplash;
@@ -101,13 +103,17 @@ class _SplashScreenState extends State<SplashScreen>
               const Duration(seconds: 10),
               onTimeout: () => BackendService.hydrateFailed,
             );
+        BootClock.mark('splash: hydrate da nuvem');
       } catch (e) {
         debugPrint('Splash hydrate failed: $e');
         hydrateResult = BackendService.hydrateFailed;
       }
     }();
 
-    await Future.wait<void>([_master.forward(), hydrateJob]);
+    await Future.wait<void>([
+      _master.forward().then((_) => BootClock.mark('splash: animação')),
+      hydrateJob,
+    ]);
 
     if (!mounted) return;
     if (!progress.hasSeenSplash) await progress.setHasSeenSplash(true);
@@ -226,6 +232,7 @@ class _SplashScreenState extends State<SplashScreen>
     }
 
     if (!mounted) return;
+    BootClock.mark('splash: sai');
     // Mantém a splash visível por baixo do fade — evita flash do
     // windowBackground nativo (verde/teal) entre splash e onboarding.
     await Navigator.of(context).pushReplacement(

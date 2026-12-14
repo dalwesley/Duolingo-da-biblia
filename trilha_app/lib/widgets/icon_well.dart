@@ -2,7 +2,8 @@ import 'package:flutter/material.dart';
 import '../theme/app_theme.dart';
 import '../utils/appearance.dart';
 
-/// Poço circular — fill tingido suave + contorno fino quase invisível.
+/// Selo do ícone — fill tingido suave + contorno fino quase invisível.
+/// Cantos na curvatura do app ([AppRadii.scene]); `radius: null` = círculo.
 class IconWell extends StatelessWidget {
   final double size;
   final Color? accent;
@@ -12,6 +13,9 @@ class IconWell extends StatelessWidget {
   /// Papel atrás do poço; nulo = lê de [Appearance].
   final bool? onDark;
 
+  /// Cantos do selo; nulo = círculo.
+  final double? radius;
+
   const IconWell({
     super.key,
     required this.size,
@@ -19,6 +23,7 @@ class IconWell extends StatelessWidget {
     this.accent,
     this.glowing = false,
     this.onDark,
+    this.radius = AppRadii.scene,
   });
 
   /// Tons pastel (lavanda, menta…) apagam o glifo branco: o selo desce a
@@ -39,12 +44,14 @@ class IconWell extends StatelessWidget {
     Color? accent,
     bool glowing = false,
     bool onDark = true,
+    double? radius = AppRadii.scene,
   }) {
     // Selo sólido na cor do glifo, borda um tom mais clara, glifo branco
     // (padrão dos passos do Juntos).
     final base = vivid(accent ?? AppColors.accent);
     return BoxDecoration(
-      shape: BoxShape.circle,
+      shape: radius == null ? BoxShape.circle : BoxShape.rectangle,
+      borderRadius: radius == null ? null : BorderRadius.circular(radius),
       color: base,
       border: Border.all(
         color: Color.lerp(base, Colors.white, 0.35)!,
@@ -64,6 +71,7 @@ class IconWell extends StatelessWidget {
         accent: accent,
         glowing: glowing,
         onDark: onDark ?? Appearance.of(context).onDark,
+        radius: radius,
       ),
       child: child,
     );

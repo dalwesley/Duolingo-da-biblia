@@ -51,7 +51,7 @@ class FornalhaShareCard extends StatelessWidget {
     return l10n.fornalhaShareDareLow;
   }
 
-  /// Texto que acompanha a imagem: placar, provocação pelo placar, onde
+  /// Texto que acompanha a imagem: placar, convite pelo placar, onde
   /// as regras do dia, o domingo mais quente e o link.
   static String shareText(
     BuildContext context, {

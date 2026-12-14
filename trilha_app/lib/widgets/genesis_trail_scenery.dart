@@ -195,7 +195,7 @@ class _ChapterTitleCard extends StatelessWidget {
       duration: AppMotion.gentle,
       curve: AppMotion.enter,
       decoration: BoxDecoration(
-        borderRadius: BorderRadius.circular(StagePlate.radius),
+        borderRadius: BorderRadius.circular(StagePlate.defaultRadius),
         color: a.cardFill,
         border: Border.all(
           color: highlighted
@@ -205,7 +205,7 @@ class _ChapterTitleCard extends StatelessWidget {
         ),
       ),
       child: ClipRRect(
-        borderRadius: BorderRadius.circular(StagePlate.radius),
+        borderRadius: BorderRadius.circular(StagePlate.defaultRadius),
         child: Stack(
           children: [
             if (art != null) ...[

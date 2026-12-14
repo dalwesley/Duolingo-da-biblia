@@ -6,15 +6,15 @@ import 'act_feel.dart';
 import 'ui_primitives.dart';
 
 /// Header of a list/section that folds open or closed on tap: card title
-/// ([CardHeader] stroke), optional [whisper] line, count badge and a chevron
-/// that turns down when [expanded].
+/// ([CardHeader] stroke), optional [whisper] line and a chevron that turns
+/// down when [expanded]. Counts go in [whisper] with their unit ("39 livros"),
+/// never as a bare number badge.
 class FoldHeader extends StatelessWidget {
   final String title;
-  final int count;
   final bool expanded;
   final VoidCallback onToggle;
 
-  /// Stroke and count tone. Null: place stroke, presence count.
+  /// Stroke tone. Null: place stroke.
   final Color? accent;
 
   /// Supporting line under the title.
@@ -29,7 +29,6 @@ class FoldHeader extends StatelessWidget {
   const FoldHeader({
     super.key,
     required this.title,
-    required this.count,
     required this.expanded,
     required this.onToggle,
     this.accent,
@@ -83,12 +82,6 @@ class FoldHeader extends StatelessWidget {
                           ),
                       ],
                     ),
-                  ),
-                  const SizedBox(width: AppSpace.sm),
-                  CountBadge(
-                    '$count',
-                    filled: false,
-                    color: accent ?? AppRoles.presence,
                   ),
                   const SizedBox(width: AppSpace.sm),
                   AnimatedRotation(

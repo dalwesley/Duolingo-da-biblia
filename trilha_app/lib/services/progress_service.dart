@@ -219,6 +219,10 @@ class ProgressService extends ChangeNotifier {
 
   static const maxLamps = 5;
 
+  /// Lâmpadas de folga além de uma por pergunta: todo erro apaga uma, então
+  /// a cena aguenta alguns erros a mais que o número de perguntas.
+  static const spareLamps = 2;
+
   /// Cena comum: 5 gestos + Bônus (um gesto descansa por cena, ver
   /// [SessionComposer.withRestingGesture]).
   static const normalQuestionCount = 5;
@@ -2349,12 +2353,21 @@ class ProgressService extends ChangeNotifier {
     final today = _todayKey();
     lastBibleReadDate = today;
     final already = bibleReadingPlan.lastCompletedDay == today;
+    final history = bibleReadingPlan.history;
     bibleReadingPlan = bibleReadingPlan.copyWith(
       cursor: toCursor,
       lastCompletedDay: today,
       completedDays: already
           ? bibleReadingPlan.completedDays
           : bibleReadingPlan.completedDays + 1,
+      history: history.contains(today)
+          ? history
+          : [
+              ...history.skip(
+                math.max(0, history.length + 1 - BibleReadingPlan.historyCap),
+              ),
+              today,
+            ],
     );
     // Amostra por plano: quanto deste guiado já foi usado fica gravado
     // fora do plano ativo, para recomeçar não renovar os dias grátis.
@@ -2366,6 +2379,22 @@ class ProgressService extends ChangeNotifier {
         guidedId: bibleReadingPlan.completedDays,
       };
     }
+    await _save();
+    notifyListeners();
+  }
+
+  /// Porquê do plano ativo: um dos motivos do catálogo e, se quiser, uma
+  /// frase própria. [why] vazio apaga a frase.
+  Future<void> setBibleReadingPlanWhy({String? motive, String? why}) async {
+    if (!bibleReadingPlan.active) return;
+    final note = why?.trim();
+    bibleReadingPlan = bibleReadingPlan.copyWith(
+      motive: motive,
+      why: note == null || note.isEmpty
+          ? null
+          : note.substring(0, math.min(note.length, 120)),
+      clearWhy: why != null && note!.isEmpty,
+    );
     await _save();
     notifyListeners();
   }
@@ -5379,13 +5408,10 @@ class ProgressService extends ChangeNotifier {
     final repairBefore = streakRepairAvailable;
     _ensureStreakRepairMonth();
     await _autoClaimCompletedQuests();
-    // Fixa a tradução na hora; o texto (~4 MB, parse em isolate) carrega
-    // em paralelo — a splash não espera por ele. Quem lê aguarda books().
-    unawaited(
-      BibleService.instance
-          .setTranslation(settings.bibleTranslationId)
-          .catchError((Object e) => debugPrint('Bíblia não carregou: $e')),
-    );
+    // Fixa a tradução na hora, sem o texto (~4 MB): carregar no boot
+    // disputava CPU com o catálogo e segurava a Home. Quem lê aguarda
+    // books(); a aba Bíblia aquece depois que a Home pinta.
+    BibleService.instance.selectTranslation(settings.bibleTranslationId);
     _loaded = true;
     if (freezeApplied ||
         freezeBefore != streakFreezeAvailable ||

@@ -88,19 +88,19 @@
     "es": "El fuego de hoy me atrapó."
   },
   "fornalhaShareDarePerfect": {
-    "pt": "Duvido você fazer igual.",
-    "en": "I dare you to match it.",
-    "es": "Te reto a hacer lo mismo."
+    "pt": "Entra comigo na de hoje.",
+    "en": "Come take today's with me.",
+    "es": "Entra conmigo en la de hoy."
   },
   "fornalhaShareDareGood": {
-    "pt": "Duvido você passar de mim.",
-    "en": "I dare you to beat me.",
-    "es": "Te reto a superarme."
+    "pt": "Vem encarar a de hoje também.",
+    "en": "Come take on today's too.",
+    "es": "Ven a enfrentar la de hoy también."
   },
   "fornalhaShareDareLow": {
-    "pt": "Quero ver você fazer melhor.",
-    "en": "Let's see you do better.",
-    "es": "Quiero verte hacerlo mejor."
+    "pt": "Amanhã tem outra. Vamos juntos?",
+    "en": "There's another tomorrow. Join me?",
+    "es": "Mañana hay otra. ¿Vamos juntos?"
   },
   "fornalhaShareHeat": {
     "pt": "E você, aguenta o calor?",
@@ -418,6 +418,14 @@
     "en": "Your week in the furnace",
     "es": "Tu semana en el horno"
   },
+  "fornalhaWeekDemoFull": {
+    "pt": "Semana toda: +{max} passos",
+    "en": "Whole week: +{max} steps",
+    "es": "Semana entera: +{max} pasos",
+    "placeholders": {
+      "max": "int"
+    }
+  },
   "fornalhaHoldEnter": {
     "pt": "Segure para entrar na fornalha",
     "en": "Hold to step into the furnace",
@@ -561,9 +569,9 @@
     }
   },
   "fornalhaEshHello": {
-    "pt": "Sou o Esh, o fogo que caminhava com o povo no deserto. Aqui não tem lâmpada nem segunda chance.",
-    "en": "I'm Esh, the fire that walked with the people in the desert. Here there are no lamps and no second tries.",
-    "es": "Soy Esh, el fuego que caminaba con el pueblo en el desierto. Aquí no hay lámparas ni segunda oportunidad."
+    "pt": "Sou o Esh: em hebraico, fogo, como o fogo em que Deus iluminava o povo à noite. Aqui não tem lâmpada nem segunda chance.",
+    "en": "I'm Esh, Hebrew for fire, like the fire in which God lit His people's way at night. Here there are no lamps and no second tries.",
+    "es": "Soy Esh: en hebreo, fuego, como el fuego en el que Dios alumbraba a su pueblo de noche. Aquí no hay lámparas ni segunda oportunidad."
   },
   "fornalhaDoneLit": {
     "pt": "Dia aceso",
@@ -713,6 +721,55 @@
     "es": "7 días encendidos: +{max} pasos",
     "placeholders": {
       "max": "int"
+    }
+  },
+  "fornalhaCardQuestions": {
+    "pt": "{count} Perguntas",
+    "en": "{count} Questions",
+    "es": "{count} Preguntas",
+    "placeholders": {
+      "count": "int"
+    }
+  },
+  "fornalhaCardQuestionsDetail": {
+    "pt": "*1 tentativa* em cada. Trecho diário igual para todos.",
+    "en": "*1 try* each. Same daily passage for everyone.",
+    "es": "*1 intento* en cada una. Pasaje diario igual para todos."
+  },
+  "fornalhaCardGoal": {
+    "pt": "Acerte {goal}+",
+    "en": "Get {goal}+ right",
+    "es": "Acierta {goal}+",
+    "placeholders": {
+      "goal": "int"
+    }
+  },
+  "fornalhaCardGoalDetail": {
+    "pt": "Acende o dia e sobe seu multiplicador *(+1×)*.",
+    "en": "Lights the day and raises your multiplier *(+1×)*.",
+    "es": "Enciende el día y sube tu multiplicador *(+1×)*."
+  },
+  "fornalhaCardRewards": {
+    "pt": "Prêmios",
+    "en": "Rewards",
+    "es": "Premios"
+  },
+  "fornalhaCardRewardsDetail": {
+    "pt": "*+{steps} passos* por acerto. Domingo vale *{fire}×*.",
+    "en": "*+{steps} steps* per right answer. Sunday is worth *{fire}×*.",
+    "es": "*+{steps} pasos* por acierto. El domingo vale *{fire}×*.",
+    "placeholders": {
+      "steps": "int",
+      "fire": "int"
+    }
+  },
+  "fornalhaCardRewardsDetailHot": {
+    "pt": "*+{steps} passos* por acerto. Hoje a pergunta de fogo vale *{fire}×*.",
+    "en": "*+{steps} steps* per right answer. Today the fire question is worth *{fire}×*.",
+    "es": "*+{steps} pasos* por acierto. Hoy la pregunta de fuego vale *{fire}×*.",
+    "placeholders": {
+      "steps": "int",
+      "fire": "int"
     }
   },
   "fornalhaChallengeCta": {

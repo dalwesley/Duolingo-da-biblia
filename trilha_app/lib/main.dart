@@ -32,10 +32,16 @@ import 'services/subscription_service.dart';
 import 'services/sync_service.dart';
 import 'theme/app_theme.dart';
 import 'utils/appearance.dart';
+import 'utils/boot_clock.dart';
 import 'utils/day_phase.dart';
 
 void main() {
+  BootClock.start();
   WidgetsFlutterBinding.ensureInitialized();
+  SystemChrome.setPreferredOrientations(const [
+    DeviceOrientation.portraitUp,
+    DeviceOrientation.portraitDown,
+  ]);
   SystemChrome.setSystemUIOverlayStyle(
     const SystemUiOverlayStyle(statusBarColor: Colors.transparent),
   );

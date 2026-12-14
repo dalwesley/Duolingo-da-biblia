@@ -22,6 +22,7 @@ import '../models/trail_gift.dart';
 import '../models/companion_invite.dart';
 import '../models/walk_companion.dart';
 import '../models/portrait_style.dart';
+import '../utils/boot_clock.dart';
 import '../utils/quiet_error.dart';
 import '../utils/plus_access.dart';
 import '../utils/test_device.dart';
@@ -287,10 +288,12 @@ class BackendService extends ChangeNotifier {
         );
       }
       _firebaseReady = true;
+      BootClock.mark('backend: firebase');
       await AnalyticsService.instance.init();
       await AnalyticsService.instance.setUserId(
         FirebaseAuth.instance.currentUser?.uid,
       );
+      BootClock.mark('backend: analytics');
       // Google Sign-In só na hora do botão — não bloqueia cold start autenticado.
 
       final auth = FirebaseAuth.instance;
@@ -319,6 +322,7 @@ class BackendService extends ChangeNotifier {
       debugPrint('Backend indisponível (modo offline): $e');
     }
     _initializing = false;
+    BootClock.mark('backend: pronto');
     notifyListeners();
     unawaited(ensureAccountPhoto());
   }
@@ -1419,7 +1423,12 @@ class BackendService extends ChangeNotifier {
     progress.bindCacheUid(_uid);
     progress.markCloudNotReady();
     try {
+      BootClock.mark('hydrate: começa');
+      // Passes junto com o backup: em série eram mais uma ida à rede
+      // segurando a splash. Não lança (falha vira lista vazia).
+      final giftedRead = fetchGiftedTrails();
       final backup = await fetchBackupResult();
+      BootClock.mark('hydrate: backup da nuvem');
       if (backup.isError) {
         _authLog('hydrate FAILED (fetch error): ${backup.error}');
         // Tenta espelho local da MESMA conta — não marca ready para nuvem.
@@ -1450,6 +1459,7 @@ class BackendService extends ChangeNotifier {
           'userName=${data['userName']}',
         );
         await progress.applyFromCloud(data);
+        BootClock.mark('hydrate: aplicou nuvem');
         // Se a nuvem veio vazia/atrasada, recupera espelho local mais rico (mesmo uid).
         final local = await progress.readLocalCache(forUid: _uid);
         if (local != null && _localCacheRicher(local, progress)) {
@@ -1465,13 +1475,17 @@ class BackendService extends ChangeNotifier {
         }
         // Entitlements de passe (subcoleção): o private legado pode ter
         // a cópia antiga; a subcoleção é a fonte que o cliente não forja.
-        final gifted = await fetchGiftedTrails();
+        BootClock.mark('hydrate: cache local');
+        final gifted = await giftedRead;
+        BootClock.mark('hydrate: passes');
         if (gifted.isNotEmpty) {
           progress.giftedTrails = {...gifted, ...progress.giftedTrails};
         }
         if (league != null) await league.applyFromCloud(data);
+        BootClock.mark('hydrate: liga');
         await progress.clearLegacyLocalPrefs();
         await progress.persistLocalCache();
+        BootClock.mark('hydrate: gravou local');
         final restored = await progress.ensureUserNameFromAuth(userDisplayName);
         progress.markCloudHydrated();
         _hydratedUid = _uid;
@@ -2324,23 +2338,30 @@ class BackendService extends ChangeNotifier {
     if (!isActive) {
       return const UserBackupResult.error('backend inactive');
     }
+    // Público e privado ao mesmo tempo: em série eram duas idas à rede
+    // antes da Home. O erro do privado fica guardado até ser lido.
+    final privateRead =
+        Future.sync(
+          () =>
+              _db.doc(_privatePath).get().timeout(const Duration(seconds: 10)),
+        ).then<(Map<String, dynamic>?, Object?, StackTrace?)>(
+          (snap) => (snap.data(), null, null),
+          onError: (Object e, StackTrace st) => (null, e, st),
+        );
     final public = await fetchPilgrimProfile(_uid!);
     if (public.isError) return public;
-    Map<String, dynamic>? private;
-    try {
-      private =
-          (await _db
-                  .doc(_privatePath)
-                  .get()
-                  .timeout(const Duration(seconds: 10)))
-              .data();
-    } catch (e, st) {
+    final (private, privateError, privateStack) = await privateRead;
+    if (privateError != null) {
       // Sem o privado não dá para seguir só com o público: erros, favoritos,
       // anotações e o histórico por cena moram só lá, e o próximo save os
       // gravaria vazios. Trata como falha de leitura (fica o espelho local).
-      _authLog('fetch private FAILED uid=$_uid: $e');
-      quietError(e, st, 'sync:fetch-private');
-      return UserBackupResult.error('private: $e');
+      _authLog('fetch private FAILED uid=$_uid: $privateError');
+      quietError(
+        privateError,
+        privateStack ?? StackTrace.current,
+        'sync:fetch-private',
+      );
+      return UserBackupResult.error('private: $privateError');
     }
     if (private == null || private.isEmpty) return public;
     return UserBackupResult.found({...?public.data, ...private});

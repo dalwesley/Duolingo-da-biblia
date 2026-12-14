@@ -579,19 +579,19 @@ class _NaPalavraLine extends StatelessWidget {
     final lists = [
       (
         l10n.profileSavedVerses,
-        progress.parseBookmarks().length,
+        l10n.bibleVerseCount(progress.parseBookmarks().length),
         const _FavoritesSection(embedded: true, listOnly: true),
       ),
       // Anotações sem nenhuma não tem estado vazio: a linha some.
       if (progress.parseNotes().isNotEmpty)
         (
           l10n.profileNotes,
-          progress.parseNotes().length,
+          l10n.profileWordNotes(progress.parseNotes().length),
           const _NotesSection(listOnly: true),
         ),
       (
         l10n.profileSharedVerses,
-        progress.sharedVerses.length,
+        l10n.bibleVerseCount(progress.sharedVerses.length),
         const _SharedVersesSection(embedded: true, listOnly: true),
       ),
     ];
@@ -603,7 +603,7 @@ class _NaPalavraLine extends StatelessWidget {
           if (i > 0) const RelicHairline(),
           FoldHeader(
             title: label,
-            count: count,
+            whisper: count,
             expanded: false,
             onToggle: () => openList(label, list),
           ),
@@ -795,7 +795,7 @@ class _FavoritesSectionState extends State<_FavoritesSection> {
         else
           FoldHeader(
             title: context.l10n.profileSavedVerses,
-            count: all.length,
+            whisper: context.l10n.bibleVerseCount(all.length),
             expanded: _open,
             onToggle: () => setState(() => _open = !_open),
           ),
@@ -890,7 +890,7 @@ class _NotesSectionState extends State<_NotesSection> {
         if (!widget.listOnly)
           FoldHeader(
             title: context.l10n.profileNotes,
-            count: all.length,
+            whisper: context.l10n.profileWordNotes(all.length),
             expanded: _open,
             onToggle: () => setState(() => _open = !_open),
           ),
@@ -1088,7 +1088,7 @@ class _SharedVersesSectionState extends State<_SharedVersesSection> {
         else
           FoldHeader(
             title: context.l10n.profileSharedVerses,
-            count: all.length,
+            whisper: context.l10n.bibleVerseCount(all.length),
             expanded: _open,
             onToggle: () => setState(() => _open = !_open),
           ),

@@ -12,6 +12,7 @@ import '../data/curated_trails.dart';
 import '../models/difficulty.dart';
 import '../models/trail.dart';
 import '../models/trail_catalog.dart';
+import '../utils/boot_clock.dart';
 
 /// Currículo via Firestore + cache em disco.
 class ContentCatalogService {
@@ -50,6 +51,7 @@ class ContentCatalogService {
   Directory? _cacheDir;
 
   Future<void>? _diskJob;
+  Future<void>? _trailsDiskJob;
   Future<void>? _refreshJob;
   Completer<void>? _trailsReady;
   bool _refreshInFlight = false;
@@ -100,7 +102,13 @@ class ContentCatalogService {
     return gate;
   }
 
-  Future<void> _loadDisk() => _diskJob ??= _loadFromPrefs();
+  /// Cache em disco inteiro: trilhas, depois banco, estudos e versículos.
+  Future<void> _loadDisk() =>
+      _diskJob ??= _loadTrailsDisk().then((_) => _loadRestFromDisk());
+
+  /// Só a parte que a Home precisa (trilhas e cards). O banco (MBs) vem
+  /// atrás em [_loadDisk]; quem abre cena espera por ele.
+  Future<void> _loadTrailsDisk() => _trailsDiskJob ??= _loadTrailsFromDisk();
 
   /// Aguarda Firebase.initializeApp (BackendService) — evita corrida no cold start.
   Future<bool> _waitForFirebase({
@@ -287,11 +295,14 @@ class ContentCatalogService {
 
   /// Só as trilhas — suficiente para splash/home. Banco segue em background.
   Future<List<Trail>> getTrails({bool forceRefresh = false}) async {
-    await _loadDisk();
+    await _loadTrailsDisk();
     if (_hasTrails && !forceRefresh) {
-      unawaited(_kickRefresh());
+      // A checagem de versão olha o banco (dificuldades): só depois do
+      // disco inteiro, senão baixaria o catálogo de novo à toa.
+      unawaited(_loadDisk().then((_) => _kickRefresh()));
       return List.unmodifiable(_trails!);
     }
+    await _loadDisk();
 
     final refresh = _kickRefresh(force: forceRefresh);
     // Libera a Home assim que as trilhas chegarem (banco continua no mesmo job).
@@ -397,13 +408,16 @@ class ContentCatalogService {
   }
 
   // Cache do banco passa de MB: parse/serialização fora do isolate da UI.
-  static Future<Object?> _decodeJson(String raw) =>
-      compute<String, Object?>(jsonDecode, raw);
+  // Arquivo pequeno (cards, linhas) decodifica aqui: subir um isolate
+  // custa mais que o parse.
+  static Future<Object?> _decodeJson(String raw) => raw.length < 32 * 1024
+      ? Future.value(jsonDecode(raw))
+      : compute<String, Object?>(jsonDecode, raw);
 
   static Future<String> _encodeJson(Object? value) =>
       compute<Object?, String>(jsonEncode, value);
 
-  Future<void> _loadFromPrefs() async {
+  Future<void> _loadTrailsFromDisk() async {
     try {
       final prefs = await SharedPreferences.getInstance();
       _version = prefs.getInt(_prefsVersionKey);
@@ -425,16 +439,21 @@ class ContentCatalogService {
 
       final trailsRaw = await _readCacheFile(_fileTrails);
       if (trailsRaw != null && trailsRaw.isNotEmpty) {
-        final list = await _decodeJson(trailsRaw) as List;
-        _trails =
-            list
-                .map((e) => Trail.fromJson(Map<String, dynamic>.from(e as Map)))
-                .toList()
-              ..sort((a, b) => a.order.compareTo(b.order));
+        // Decode + fromJson no isolate: são milhares de cenas, e montar os
+        // objetos na UI thread segurava a Home em aparelho fraco.
+        _trails = await compute(_decodeTrailsCache, trailsRaw);
         CuratedTrails.attach(_trails!);
       }
+    } catch (e) {
+      debugPrint('ContentCatalog trails cache load failed: $e');
+    } finally {
+      BootClock.mark('catálogo: trilhas do disco');
       _signalTrails();
+    }
+  }
 
+  Future<void> _loadRestFromDisk() async {
+    try {
       final bankRaw = await _readCacheFile(_fileBank);
       if (bankRaw != null && bankRaw.isNotEmpty) {
         // Decode + fromJson do banco inteiro no isolate (volta sem cópia).
@@ -461,7 +480,7 @@ class ContentCatalogService {
     } catch (e) {
       debugPrint('ContentCatalog cache load failed: $e');
     } finally {
-      _signalTrails();
+      BootClock.mark('catálogo: disco completo');
     }
   }
 
@@ -765,6 +784,14 @@ class ContentCatalogService {
       debugPrint('ContentCatalog cache persist failed: $e');
     }
   }
+}
+
+List<Trail> _decodeTrailsCache(String raw) {
+  final list = jsonDecode(raw) as List;
+  return list
+      .map((e) => Trail.fromJson(Map<String, dynamic>.from(e as Map)))
+      .toList()
+    ..sort((a, b) => a.order.compareTo(b.order));
 }
 
 ({List<DifficultyMeta> difficulties, List<BankQuestion>? questions})

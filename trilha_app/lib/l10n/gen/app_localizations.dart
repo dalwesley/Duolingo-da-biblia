@@ -400,6 +400,12 @@ abstract class AppLocalizations {
   /// **'Abrir perfil'**
   String get avatarOpenProfile;
 
+  /// No description provided for @bibleBookCount.
+  ///
+  /// In pt, this message translates to:
+  /// **'{count, plural, =1{1 livro} other{{count} livros}}'**
+  String bibleBookCount(int count);
+
   /// No description provided for @bibleBookFallback.
   ///
   /// In pt, this message translates to:
@@ -478,6 +484,12 @@ abstract class AppLocalizations {
   /// **'Hebraico'**
   String get bibleCompareHebrew;
 
+  /// No description provided for @bibleCompareLiteral.
+  ///
+  /// In pt, this message translates to:
+  /// **'Literal'**
+  String get bibleCompareLiteral;
+
   /// No description provided for @bibleCompareLoading.
   ///
   /// In pt, this message translates to:
@@ -514,6 +526,12 @@ abstract class AppLocalizations {
   /// **'em leitura'**
   String get bibleCompareReading;
 
+  /// No description provided for @bibleCompareRtlHint.
+  ///
+  /// In pt, this message translates to:
+  /// **'lê-se da direita para a esquerda ←'**
+  String get bibleCompareRtlHint;
+
   /// No description provided for @bibleCompareStudyCta.
   ///
   /// In pt, this message translates to:
@@ -543,6 +561,30 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Jesus, a Palavra que se fez carne — um bom começo.'**
   String get bibleHeroFreshBlurb;
+
+  /// Link sob o botão do plano no topo da aba Bíblia: retoma a leitura livre
+  ///
+  /// In pt, this message translates to:
+  /// **'ou continuar {reference}'**
+  String bibleHeroOrContinue(String reference);
+
+  /// Linha no card Continuar leitura quando a leitura do plano de hoje já foi feita
+  ///
+  /// In pt, this message translates to:
+  /// **'Plano: leitura de hoje feita'**
+  String get bibleHeroPlanDoneToday;
+
+  /// Rótulo do card do topo da aba Bíblia quando mostra o capítulo do plano de hoje
+  ///
+  /// In pt, this message translates to:
+  /// **'Leitura do plano'**
+  String get bibleHeroPlanReading;
+
+  /// Rodapé do card do plano na aba Bíblia: a porção de hoje e o tempo
+  ///
+  /// In pt, this message translates to:
+  /// **'Hoje: {portion} · ~{minutes} min'**
+  String bibleHeroPlanTodayLine(String portion, int minutes);
 
   /// No description provided for @bibleHeroStartHere.
   ///
@@ -1108,6 +1150,12 @@ abstract class AppLocalizations {
   /// **'Bônus da cena'**
   String get bonusEarnedLabel;
 
+  /// Chip da tela da bônus: uma lacuna errada paga metade
+  ///
+  /// In pt, this message translates to:
+  /// **'Errou 1 palavra: +{steps}'**
+  String bonusIntroAlmost(int steps);
+
   /// No description provided for @bonusIntroFirstTry.
   ///
   /// In pt, this message translates to:
@@ -1129,13 +1177,13 @@ abstract class AppLocalizations {
   /// No description provided for @bonusIntroRight.
   ///
   /// In pt, this message translates to:
-  /// **'Acertou +{steps}'**
+  /// **'Tudo certo: +{steps}'**
   String bonusIntroRight(int steps);
 
   /// No description provided for @bonusIntroRule.
   ///
   /// In pt, this message translates to:
-  /// **'Acertou vale tudo. Errou, metade.'**
+  /// **'Tudo certo vale tudo. Um erro, metade. Mais, nada.'**
   String get bonusIntroRule;
 
   /// Selo da tela da bônus: quanto a pergunta vale cheia
@@ -1156,17 +1204,23 @@ abstract class AppLocalizations {
   /// **'Pergunta bônus!'**
   String get bonusIntroTitle;
 
-  /// No description provided for @bonusIntroWrong.
+  /// Chip da tela da bônus: duas ou mais lacunas erradas não pagam
   ///
   /// In pt, this message translates to:
-  /// **'Errou +{steps}'**
-  String bonusIntroWrong(int steps);
+  /// **'Errou 2 ou mais: 0 passos'**
+  String get bonusIntroWrong;
 
   /// No description provided for @bonusStepsUnit.
   ///
   /// In pt, this message translates to:
   /// **'passos'**
   String get bonusStepsUnit;
+
+  /// No description provided for @bonusWrongTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Errou'**
+  String get bonusWrongTitle;
 
   /// Selo do livro concluído
   ///
@@ -3700,100 +3754,16 @@ abstract class AppLocalizations {
   /// **'Entre com a mesma conta que você quer excluir.'**
   String get deleteAccountWrongUser;
 
-  /// No description provided for @dustAwayManyFreeze.
-  ///
-  /// In pt, this message translates to:
-  /// **'{name}, {daysAway, plural, =1{1 dia sem caminhar} other{{daysAway} dias sem caminhar}}. O gelo ainda cobre 1 falta — continue a jornada.'**
-  String dustAwayManyFreeze(String name, int daysAway);
-
-  /// No description provided for @dustAwayManyNoFreeze.
-  ///
-  /// In pt, this message translates to:
-  /// **'{name}, {daysAway, plural, =1{1 dia sem caminhar} other{{daysAway} dias sem caminhar}}. Uma cena recomeça o caminho.'**
-  String dustAwayManyNoFreeze(String name, int daysAway);
-
-  /// No description provided for @dustAwayNoStreak.
-  ///
-  /// In pt, this message translates to:
-  /// **'{name}, a trilha espera. Uma cena basta para continuar.'**
-  String dustAwayNoStreak(String name);
-
-  /// No description provided for @dustAwayStreak.
-  ///
-  /// In pt, this message translates to:
-  /// **'{name}, {streak, plural, =1{1 dia de sequência espera} other{{streak} dias de sequência esperam}}. Uma cena e você retoma.'**
-  String dustAwayStreak(String name, int streak);
-
-  /// No description provided for @dustAwayTwoFreeze.
-  ///
-  /// In pt, this message translates to:
-  /// **'{name}, dois dias sem caminhar. O gelo ainda pode salvar 1 dia — volte hoje.'**
-  String dustAwayTwoFreeze(String name);
-
-  /// No description provided for @dustAwayTwoNoFreeze.
-  ///
-  /// In pt, this message translates to:
-  /// **'{name}, dois dias sem caminhar. Uma cena e você volta ao caminho.'**
-  String dustAwayTwoNoFreeze(String name);
-
-  /// No description provided for @dustCanReturn.
-  ///
-  /// In pt, this message translates to:
-  /// **'Dá para voltar'**
-  String get dustCanReturn;
-
-  /// No description provided for @dustComeBackToday.
-  ///
-  /// In pt, this message translates to:
-  /// **'Volte hoje'**
-  String get dustComeBackToday;
-
-  /// No description provided for @dustContinueWhere.
-  ///
-  /// In pt, this message translates to:
-  /// **'Continue de onde parou'**
-  String get dustContinueWhere;
-
-  /// No description provided for @dustDayEnding.
-  ///
-  /// In pt, this message translates to:
-  /// **'O dia está acabando'**
-  String get dustDayEnding;
-
-  /// No description provided for @dustEveningFreeze1.
-  ///
-  /// In pt, this message translates to:
-  /// **'{name}, o dia fecha. Faltam {countdown} — caminhe, ou o gelo cobre 1 dia.'**
-  String dustEveningFreeze1(String name, String countdown);
-
-  /// No description provided for @dustEveningFreeze2.
-  ///
-  /// In pt, this message translates to:
-  /// **'Últimas {countdown}. Continue a jornada — o gelo ainda cobre 1 dia.'**
-  String dustEveningFreeze2(String countdown);
-
-  /// No description provided for @dustEveningNoFreeze2.
-  ///
-  /// In pt, this message translates to:
-  /// **'Noite fechando. Faltam {countdown} — continue a jornada agora.'**
-  String dustEveningNoFreeze2(String countdown);
-
-  /// No description provided for @dustFewHours.
-  ///
-  /// In pt, this message translates to:
-  /// **'Poucas horas'**
-  String get dustFewHours;
-
   /// No description provided for @dustHeroGapFreeze.
   ///
   /// In pt, this message translates to:
-  /// **'Ontem ficou vazio. Faça a cena hoje — o gelo ainda salva 1 dia.'**
+  /// **'Que bom te ver de volta. Faça a cena hoje e o gelo cobre ontem.'**
   String get dustHeroGapFreeze;
 
   /// No description provided for @dustHeroGapNoFreeze.
   ///
   /// In pt, this message translates to:
-  /// **'Ontem ficou vazio. Faça a cena hoje para não perder a sequência.'**
+  /// **'Que bom te ver de volta. A cena de hoje segue de onde você parou.'**
   String get dustHeroGapNoFreeze;
 
   /// No description provided for @dustHeroRiskFreeze.
@@ -3807,96 +3777,6 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'{streak, plural, =0{Faltam {countdown} para a sequência cair. Faça a cena hoje.} =1{Faltam {countdown} para a sequência cair. Faça a cena hoje.} other{Faltam {countdown} para a sequência de {streak} dias cair. Faça a cena hoje.}}'**
   String dustHeroRiskNoFreeze(int streak, String countdown);
-
-  /// No description provided for @dustNextSceneWaits.
-  ///
-  /// In pt, this message translates to:
-  /// **'A próxima cena espera'**
-  String get dustNextSceneWaits;
-
-  /// No description provided for @dustOneDay.
-  ///
-  /// In pt, this message translates to:
-  /// **'Um dia'**
-  String get dustOneDay;
-
-  /// No description provided for @dustRiskBodyFreeze1.
-  ///
-  /// In pt, this message translates to:
-  /// **'{name} · faltam {countdown}. Uma cena protege a sequência — o gelo cobre 1 dia.'**
-  String dustRiskBodyFreeze1(String name, String countdown);
-
-  /// No description provided for @dustRiskBodyFreeze3.
-  ///
-  /// In pt, this message translates to:
-  /// **'Faltam {countdown}. Continue a jornada — o gelo cobre 1 dia.'**
-  String dustRiskBodyFreeze3(String countdown);
-
-  /// No description provided for @dustRiskBodyNoFreeze1.
-  ///
-  /// In pt, this message translates to:
-  /// **'{name} · sem gelo. Faltam {countdown}. Uma cena e você fica.'**
-  String dustRiskBodyNoFreeze1(String name, String countdown);
-
-  /// No description provided for @dustRiskBodyNoFreeze2.
-  ///
-  /// In pt, this message translates to:
-  /// **'{streak, plural, =1{1 dia em risco. Faltam {countdown} — caminhe agora.} other{{streak} dias em risco. Faltam {countdown} — caminhe agora.}}'**
-  String dustRiskBodyNoFreeze2(int streak, String countdown);
-
-  /// No description provided for @dustRiskBodyNoFreeze3.
-  ///
-  /// In pt, this message translates to:
-  /// **'Sem gelo. Faltam {countdown} — caminhe agora.'**
-  String dustRiskBodyNoFreeze3(String countdown);
-
-  /// No description provided for @dustRiskBodyStreak.
-  ///
-  /// In pt, this message translates to:
-  /// **'{streak, plural, =1{Sequência de 1 dia ainda em jogo. Faltam {countdown}.} other{Sequência de {streak} dias ainda em jogo. Faltam {countdown}.}}'**
-  String dustRiskBodyStreak(int streak, String countdown);
-
-  /// No description provided for @dustSceneToday.
-  ///
-  /// In pt, this message translates to:
-  /// **'Uma cena hoje'**
-  String get dustSceneToday;
-
-  /// No description provided for @dustSceneTodayWaits.
-  ///
-  /// In pt, this message translates to:
-  /// **'A cena de hoje espera'**
-  String get dustSceneTodayWaits;
-
-  /// No description provided for @dustSceneWaits.
-  ///
-  /// In pt, this message translates to:
-  /// **'A cena espera'**
-  String get dustSceneWaits;
-
-  /// No description provided for @dustStillTime.
-  ///
-  /// In pt, this message translates to:
-  /// **'Ainda dá tempo'**
-  String get dustStillTime;
-
-  /// No description provided for @dustStreakWaits.
-  ///
-  /// In pt, this message translates to:
-  /// **'A sequência espera'**
-  String get dustStreakWaits;
-
-  /// No description provided for @dustTrailWaits.
-  ///
-  /// In pt, this message translates to:
-  /// **'A trilha espera'**
-  String get dustTrailWaits;
-
-  /// No description provided for @dustTwoDays.
-  ///
-  /// In pt, this message translates to:
-  /// **'Dois dias'**
-  String get dustTwoDays;
 
   /// No description provided for @dustUiFreeze1.
   ///
@@ -4654,12 +4534,6 @@ abstract class AppLocalizations {
   /// **'Falso'**
   String get exerciseFalse;
 
-  /// Inicial de Falso no botão
-  ///
-  /// In pt, this message translates to:
-  /// **'F'**
-  String get exerciseFalseMark;
-
   /// No description provided for @exerciseHint.
   ///
   /// In pt, this message translates to:
@@ -4773,12 +4647,6 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Verdadeiro'**
   String get exerciseTrue;
-
-  /// Inicial de Verdadeiro no botão
-  ///
-  /// In pt, this message translates to:
-  /// **'V'**
-  String get exerciseTrueMark;
 
   /// Tipo de pergunta (não o modo)
   ///
@@ -5458,6 +5326,18 @@ abstract class AppLocalizations {
   /// **'Ninguém entrou ainda. Seja o primeiro.'**
   String get fornalhaCardFirst;
 
+  /// No description provided for @fornalhaCardGoal.
+  ///
+  /// In pt, this message translates to:
+  /// **'Acerte {goal}+'**
+  String fornalhaCardGoal(int goal);
+
+  /// No description provided for @fornalhaCardGoalDetail.
+  ///
+  /// In pt, this message translates to:
+  /// **'Acende o dia e sobe seu multiplicador *(+1×)*.'**
+  String get fornalhaCardGoalDetail;
+
   /// No description provided for @fornalhaCardKicker.
   ///
   /// In pt, this message translates to:
@@ -5475,6 +5355,36 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'{count} pessoas já entraram hoje'**
   String fornalhaCardPlayers(int count);
+
+  /// No description provided for @fornalhaCardQuestions.
+  ///
+  /// In pt, this message translates to:
+  /// **'{count} Perguntas'**
+  String fornalhaCardQuestions(int count);
+
+  /// No description provided for @fornalhaCardQuestionsDetail.
+  ///
+  /// In pt, this message translates to:
+  /// **'*1 tentativa* em cada. Trecho diário igual para todos.'**
+  String get fornalhaCardQuestionsDetail;
+
+  /// No description provided for @fornalhaCardRewards.
+  ///
+  /// In pt, this message translates to:
+  /// **'Prêmios'**
+  String get fornalhaCardRewards;
+
+  /// No description provided for @fornalhaCardRewardsDetail.
+  ///
+  /// In pt, this message translates to:
+  /// **'*+{steps} passos* por acerto. Domingo vale *{fire}×*.'**
+  String fornalhaCardRewardsDetail(int steps, int fire);
+
+  /// No description provided for @fornalhaCardRewardsDetailHot.
+  ///
+  /// In pt, this message translates to:
+  /// **'*+{steps} passos* por acerto. Hoje a pergunta de fogo vale *{fire}×*.'**
+  String fornalhaCardRewardsDetailHot(int steps, int fire);
 
   /// No description provided for @fornalhaCardRule.
   ///
@@ -5539,7 +5449,7 @@ abstract class AppLocalizations {
   /// No description provided for @fornalhaEshHello.
   ///
   /// In pt, this message translates to:
-  /// **'Sou o Esh, o fogo que caminhava com o povo no deserto. Aqui não tem lâmpada nem segunda chance.'**
+  /// **'Sou o Esh: em hebraico, fogo, como o fogo em que Deus iluminava o povo à noite. Aqui não tem lâmpada nem segunda chance.'**
   String get fornalhaEshHello;
 
   /// No description provided for @fornalhaFireAt.
@@ -5809,19 +5719,19 @@ abstract class AppLocalizations {
   /// No description provided for @fornalhaShareDareGood.
   ///
   /// In pt, this message translates to:
-  /// **'Duvido você passar de mim.'**
+  /// **'Vem encarar a de hoje também.'**
   String get fornalhaShareDareGood;
 
   /// No description provided for @fornalhaShareDareLow.
   ///
   /// In pt, this message translates to:
-  /// **'Quero ver você fazer melhor.'**
+  /// **'Amanhã tem outra. Vamos juntos?'**
   String get fornalhaShareDareLow;
 
   /// No description provided for @fornalhaShareDarePerfect.
   ///
   /// In pt, this message translates to:
-  /// **'Duvido você fazer igual.'**
+  /// **'Entra comigo na de hoje.'**
   String get fornalhaShareDarePerfect;
 
   /// No description provided for @fornalhaShareDays.
@@ -6039,6 +5949,12 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'A Fornalha ainda está acendendo'**
   String get fornalhaUnavailableTitle;
+
+  /// No description provided for @fornalhaWeekDemoFull.
+  ///
+  /// In pt, this message translates to:
+  /// **'Semana toda: +{max} passos'**
+  String fornalhaWeekDemoFull(int max);
 
   /// No description provided for @fornalhaWeekDemoLabel.
   ///
@@ -6634,11 +6550,17 @@ abstract class AppLocalizations {
   /// **'Atos em 28 dias'**
   String get guidedPlanActsTitle;
 
-  /// Título da lista completa de dias na prévia do plano
+  /// No description provided for @guidedPlanComfortSubtitle.
   ///
   /// In pt, this message translates to:
-  /// **'Dia a dia'**
-  String get guidedPlanAllDays;
+  /// **'7 capítulos para luto e perda'**
+  String get guidedPlanComfortSubtitle;
+
+  /// No description provided for @guidedPlanComfortTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Consolo na dor'**
+  String get guidedPlanComfortTitle;
 
   /// No description provided for @guidedPlanDayOf.
   ///
@@ -6646,41 +6568,29 @@ abstract class AppLocalizations {
   /// **'Dia {day} de {total}'**
   String guidedPlanDayOf(int day, int total);
 
-  /// No description provided for @guidedPlanDayShort.
-  ///
-  /// In pt, this message translates to:
-  /// **'Dia {day}'**
-  String guidedPlanDayShort(int day);
-
-  /// No description provided for @guidedPlanDaysCount.
-  ///
-  /// In pt, this message translates to:
-  /// **'{count, plural, =1{1 dia} other{{count} dias}}'**
-  String guidedPlanDaysCount(int count);
-
-  /// Unidade embaixo do número no selo do plano
-  ///
-  /// In pt, this message translates to:
-  /// **'dias'**
-  String get guidedPlanDaysUnit;
-
   /// No description provided for @guidedPlanFinished.
   ///
   /// In pt, this message translates to:
   /// **'Você concluiu «{plan}».'**
   String guidedPlanFinished(String plan);
 
-  /// No description provided for @guidedPlanFirstDays.
-  ///
-  /// In pt, this message translates to:
-  /// **'Primeiros dias'**
-  String get guidedPlanFirstDays;
-
   /// No description provided for @guidedPlanFreeNote.
   ///
   /// In pt, this message translates to:
   /// **'Os primeiros {count} dias são grátis; depois, Peregrino+.'**
   String guidedPlanFreeNote(int count);
+
+  /// No description provided for @guidedPlanFreshStartSubtitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'7 capítulos sobre voltar'**
+  String get guidedPlanFreshStartSubtitle;
+
+  /// No description provided for @guidedPlanFreshStartTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Recomeço'**
+  String get guidedPlanFreshStartTitle;
 
   /// No description provided for @guidedPlanGenesisSubtitle.
   ///
@@ -6706,17 +6616,17 @@ abstract class AppLocalizations {
   /// **'Evangelhos em 30 dias'**
   String get guidedPlanGospelsTitle;
 
-  /// No description provided for @guidedPlanMeta.
+  /// No description provided for @guidedPlanJohnSubtitle.
   ///
   /// In pt, this message translates to:
-  /// **'{subtitle} · ~{minutes} min/dia'**
-  String guidedPlanMeta(String subtitle, int minutes);
+  /// **'Um capítulo por dia, para conhecer Jesus'**
+  String get guidedPlanJohnSubtitle;
 
-  /// No description provided for @guidedPlanMinutesPerDay.
+  /// No description provided for @guidedPlanJohnTitle.
   ///
   /// In pt, this message translates to:
-  /// **'~{minutes} min/dia'**
-  String guidedPlanMinutesPerDay(int minutes);
+  /// **'João em 21 dias'**
+  String get guidedPlanJohnTitle;
 
   /// No description provided for @guidedPlanNewTestamentSubtitle.
   ///
@@ -6730,6 +6640,36 @@ abstract class AppLocalizations {
   /// **'Novo Testamento em 90 dias'**
   String get guidedPlanNewTestamentTitle;
 
+  /// No description provided for @guidedPlanPeaceSubtitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'7 capítulos para dias pesados'**
+  String get guidedPlanPeaceSubtitle;
+
+  /// No description provided for @guidedPlanPeaceTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Paz na ansiedade'**
+  String get guidedPlanPeaceTitle;
+
+  /// No description provided for @guidedPlanPerDay.
+  ///
+  /// In pt, this message translates to:
+  /// **'~{minutes} min/dia'**
+  String guidedPlanPerDay(int minutes);
+
+  /// No description provided for @guidedPlanProverbsSubtitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Um capítulo por dia do mês'**
+  String get guidedPlanProverbsSubtitle;
+
+  /// No description provided for @guidedPlanProverbsTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Provérbios em 31 dias'**
+  String get guidedPlanProverbsTitle;
+
   /// No description provided for @guidedPlanPsalmsSubtitle.
   ///
   /// In pt, this message translates to:
@@ -6742,11 +6682,29 @@ abstract class AppLocalizations {
   /// **'Salmos e Provérbios em 31 dias'**
   String get guidedPlanPsalmsTitle;
 
-  /// No description provided for @guidedPlanStart.
+  /// No description provided for @guidedPlanRomansSubtitle.
   ///
   /// In pt, this message translates to:
-  /// **'Começar plano'**
-  String get guidedPlanStart;
+  /// **'O evangelho explicado, carta por carta'**
+  String get guidedPlanRomansSubtitle;
+
+  /// No description provided for @guidedPlanRomansTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Romanos em 16 dias'**
+  String get guidedPlanRomansTitle;
+
+  /// No description provided for @guidedPlanYearSubtitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Gênesis a Apocalipse, uns 3 capítulos por dia'**
+  String get guidedPlanYearSubtitle;
+
+  /// No description provided for @guidedPlanYearTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Bíblia em 1 ano'**
+  String get guidedPlanYearTitle;
 
   /// No description provided for @heroEndAllBody.
   ///
@@ -8581,7 +8539,7 @@ abstract class AppLocalizations {
   /// No description provided for @juntosIntroGroupsTileSeal.
   ///
   /// In pt, this message translates to:
-  /// **'Selo de fiel'**
+  /// **'Selo de constância'**
   String get juntosIntroGroupsTileSeal;
 
   /// No description provided for @juntosIntroGroupsTileSealDetail.
@@ -9507,18 +9465,6 @@ abstract class AppLocalizations {
   /// **'Travessia'**
   String get lessonBoss;
 
-  /// No description provided for @lessonComboLabel.
-  ///
-  /// In pt, this message translates to:
-  /// **'{count} acertos seguidos'**
-  String lessonComboLabel(int count);
-
-  /// No description provided for @lessonComboLine.
-  ///
-  /// In pt, this message translates to:
-  /// **'{count} seguidos'**
-  String lessonComboLine(int count);
-
   /// Duração estimada da cena
   ///
   /// In pt, this message translates to:
@@ -9750,26 +9696,20 @@ abstract class AppLocalizations {
   /// Entrada da cena depois da meta do dia: quanto ela paga
   ///
   /// In pt, this message translates to:
-  /// **'Cena extra · vale {pct}% dos passos'**
-  String lessonRateExtra(int pct);
+  /// **'Cena extra · até {steps} passos ({pct}%)'**
+  String lessonRateExtra(int steps, int pct);
 
   /// Entrada da cena já feita neste modo: quanto ela paga
   ///
   /// In pt, this message translates to:
-  /// **'Cena refeita · vale {pct}% dos passos'**
-  String lessonRateReplay(int pct);
+  /// **'Cena refeita · até {steps} passos ({pct}%)'**
+  String lessonRateReplay(int steps, int pct);
 
   /// No description provided for @lessonResumeToast.
   ///
   /// In pt, this message translates to:
   /// **'Continuando da pergunta {act} de {total}.'**
   String lessonResumeToast(int act, int total);
-
-  /// Selo de passos do acerto: total da cena até aqui, pequeno ao lado
-  ///
-  /// In pt, this message translates to:
-  /// **'{steps} passos na cena'**
-  String lessonStepsSceneTotal(int steps);
 
   /// No description provided for @lessonStepsSoFar.
   ///
@@ -12518,6 +12458,90 @@ abstract class AppLocalizations {
   /// **'passiva deponente'**
   String get morphVoicePassiveDeponent;
 
+  /// No description provided for @motiveComfortLabel.
+  ///
+  /// In pt, this message translates to:
+  /// **'Consolo na dor'**
+  String get motiveComfortLabel;
+
+  /// No description provided for @motiveComfortLine.
+  ///
+  /// In pt, this message translates to:
+  /// **'Para dias de luto, perda ou cansaço.'**
+  String get motiveComfortLine;
+
+  /// No description provided for @motiveFaithLabel.
+  ///
+  /// In pt, this message translates to:
+  /// **'Firmar a fé'**
+  String get motiveFaithLabel;
+
+  /// No description provided for @motiveFaithLine.
+  ///
+  /// In pt, this message translates to:
+  /// **'Entender o que você crê, e por quê.'**
+  String get motiveFaithLine;
+
+  /// No description provided for @motiveFreshStartLabel.
+  ///
+  /// In pt, this message translates to:
+  /// **'Recomeçar'**
+  String get motiveFreshStartLabel;
+
+  /// No description provided for @motiveFreshStartLine.
+  ///
+  /// In pt, this message translates to:
+  /// **'Voltar para Deus, ou voltar a ler.'**
+  String get motiveFreshStartLine;
+
+  /// No description provided for @motiveJesusLabel.
+  ///
+  /// In pt, this message translates to:
+  /// **'Conhecer Jesus'**
+  String get motiveJesusLabel;
+
+  /// No description provided for @motiveJesusLine.
+  ///
+  /// In pt, this message translates to:
+  /// **'Ver quem ele é, contado por quem andou com ele.'**
+  String get motiveJesusLine;
+
+  /// No description provided for @motivePeaceLabel.
+  ///
+  /// In pt, this message translates to:
+  /// **'Paz na ansiedade'**
+  String get motivePeaceLabel;
+
+  /// No description provided for @motivePeaceLine.
+  ///
+  /// In pt, this message translates to:
+  /// **'Trocar o peso do dia por palavras que acalmam.'**
+  String get motivePeaceLine;
+
+  /// No description provided for @motiveWholeLabel.
+  ///
+  /// In pt, this message translates to:
+  /// **'A história inteira'**
+  String get motiveWholeLabel;
+
+  /// No description provided for @motiveWholeLine.
+  ///
+  /// In pt, this message translates to:
+  /// **'Do começo ao fim, para ver o fio todo.'**
+  String get motiveWholeLine;
+
+  /// No description provided for @motiveWisdomLabel.
+  ///
+  /// In pt, this message translates to:
+  /// **'Sabedoria'**
+  String get motiveWisdomLabel;
+
+  /// No description provided for @motiveWisdomLine.
+  ///
+  /// In pt, this message translates to:
+  /// **'Conselho antigo para as escolhas de hoje.'**
+  String get motiveWisdomLine;
+
   /// No description provided for @myTrailsGift.
   ///
   /// In pt, this message translates to:
@@ -12758,6 +12782,12 @@ abstract class AppLocalizations {
   /// **'Seus favoritos'**
   String get notifFavoritesTitle;
 
+  /// No description provided for @notifFornalhaAlso.
+  ///
+  /// In pt, this message translates to:
+  /// **'A Fornalha de hoje também está acesa.'**
+  String get notifFornalhaAlso;
+
   /// No description provided for @notifFornalhaBody.
   ///
   /// In pt, this message translates to:
@@ -12770,17 +12800,29 @@ abstract class AppLocalizations {
   /// **'A Fornalha de hoje está acesa'**
   String get notifFornalhaTitle;
 
-  /// No description provided for @notifGoalDoneBody.
+  /// No description provided for @notifFornalhaTomorrowAlso.
   ///
   /// In pt, this message translates to:
-  /// **'Meta feita. A sequência continua amanhã.'**
-  String get notifGoalDoneBody;
+  /// **'E tem Fornalha nova.'**
+  String get notifFornalhaTomorrowAlso;
 
   /// No description provided for @notifGoalLeftBody.
   ///
   /// In pt, this message translates to:
   /// **'{left, plural, =1{Falta 1 cena} other{Faltam {left} cenas}} para fechar a meta de hoje.'**
   String notifGoalLeftBody(int left);
+
+  /// No description provided for @notifLastCallBody.
+  ///
+  /// In pt, this message translates to:
+  /// **'Paramos os lembretes de cena até você voltar. A próxima cena fica no mesmo lugar.'**
+  String get notifLastCallBody;
+
+  /// No description provided for @notifLastCallTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'O caminho fica aqui'**
+  String get notifLastCallTitle;
 
   /// No description provided for @notifMedalNearTitle.
   ///
@@ -12836,6 +12878,12 @@ abstract class AppLocalizations {
   /// **'{count, plural, =1{Sobrou 1 tarefa. Mais uma e o dia fecha.} other{Ainda faltam {count} tarefas do dia.}}'**
   String notifQuestsLeftBody(int count);
 
+  /// No description provided for @notifQuietBody.
+  ///
+  /// In pt, this message translates to:
+  /// **'Alguns minutos no texto de hoje.'**
+  String get notifQuietBody;
+
   /// No description provided for @notifReadingPlanBody.
   ///
   /// In pt, this message translates to:
@@ -12854,24 +12902,6 @@ abstract class AppLocalizations {
   /// **'Hora da leitura'**
   String get notifReadingPlanTitle;
 
-  /// No description provided for @notifResumeTitle.
-  ///
-  /// In pt, this message translates to:
-  /// **'Hora de continuar'**
-  String get notifResumeTitle;
-
-  /// No description provided for @notifReturningBody.
-  ///
-  /// In pt, this message translates to:
-  /// **'{name}, faz {count, plural, =1{1 dia} other{{count} dias}} sem caminhar. Uma cena retoma a sequência.'**
-  String notifReturningBody(String name, int count);
-
-  /// No description provided for @notifSceneWaitingBody.
-  ///
-  /// In pt, this message translates to:
-  /// **'Uma cena por dia. A sequência continua amanhã.'**
-  String get notifSceneWaitingBody;
-
   /// No description provided for @notifSceneWaitingTitle.
   ///
   /// In pt, this message translates to:
@@ -12884,35 +12914,17 @@ abstract class AppLocalizations {
   /// **'{name}, {title} espera.'**
   String notifSceneWaitsBody(String name, String title);
 
-  /// No description provided for @notifSeeYouTomorrowTitle.
-  ///
-  /// In pt, this message translates to:
-  /// **'Até amanhã'**
-  String get notifSeeYouTomorrowTitle;
-
   /// No description provided for @notifSignature.
   ///
   /// In pt, this message translates to:
   /// **'O Peregrino'**
   String get notifSignature;
 
-  /// No description provided for @notifStreakLeftBody.
-  ///
-  /// In pt, this message translates to:
-  /// **'{name}, você já anda há {streak, plural, =1{1 dia} other{{streak} dias}}. {left, plural, =1{Falta 1 cena} other{Faltam {left} cenas}} para acompanhar.'**
-  String notifStreakLeftBody(String name, int streak, int left);
-
   /// No description provided for @notifTodayGoalTitle.
   ///
   /// In pt, this message translates to:
   /// **'Meta de hoje'**
   String get notifTodayGoalTitle;
-
-  /// No description provided for @notifTomorrowTitle.
-  ///
-  /// In pt, this message translates to:
-  /// **'Amanhã'**
-  String get notifTomorrowTitle;
 
   /// No description provided for @notifTrialEndingBody.
   ///
@@ -12955,12 +12967,6 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Sua revisão da semana está pronta'**
   String get notifWeeklyReviewTitle;
-
-  /// No description provided for @notifWeeklyStepsBody.
-  ///
-  /// In pt, this message translates to:
-  /// **'Ainda dá tempo de fechar a semana.'**
-  String get notifWeeklyStepsBody;
 
   /// No description provided for @notifWeeklyStepsTitle.
   ///
@@ -13274,12 +13280,6 @@ abstract class AppLocalizations {
   /// **'Quem criou o mundo?'**
   String get onboardingFirstSceneTitle;
 
-  /// No description provided for @onboardingFiveLamps.
-  ///
-  /// In pt, this message translates to:
-  /// **'5 lâmpadas'**
-  String get onboardingFiveLamps;
-
   /// Link no 1º passo do onboarding para quem reinstalou entrar direto
   ///
   /// In pt, this message translates to:
@@ -13340,6 +13340,12 @@ abstract class AppLocalizations {
   /// **'Entender a Bíblia'**
   String get onboardingIntentUnderstandTitle;
 
+  /// Selo da primeira cena: quantas lâmpadas (vidas) ela tem
+  ///
+  /// In pt, this message translates to:
+  /// **'{count} lâmpadas'**
+  String onboardingLamps(int count);
+
   /// No description provided for @onboardingLetThereBeLight.
   ///
   /// In pt, this message translates to:
@@ -13349,7 +13355,7 @@ abstract class AppLocalizations {
   /// No description provided for @onboardingLightAnan.
   ///
   /// In pt, this message translates to:
-  /// **'Eu sou o Anan, a nuvem que guiou o povo no deserto. Vou te guiar nesse caminho.'**
+  /// **'Eu sou o Anan: em hebraico, nuvem, como a nuvem em que Deus guiava o povo no deserto. Vou caminhar com você.'**
   String get onboardingLightAnan;
 
   /// No description provided for @onboardingLightLine.
@@ -13403,7 +13409,7 @@ abstract class AppLocalizations {
   /// No description provided for @onboardingPainFarDetail.
   ///
   /// In pt, this message translates to:
-  /// **'Quem Deus é, pelo que Ele mesmo revela. Depois, Jesus nos Evangelhos. O caminho de volta começa aqui.'**
+  /// **'Quem Deus é, pelo que Ele mesmo revela. Depois, Jesus nos Evangelhos. Um primeiro passo de volta para Ele.'**
   String get onboardingPainFarDetail;
 
   /// No description provided for @onboardingPainHint.
@@ -13645,6 +13651,42 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Sua leitura segue de graça'**
   String get panoramaMoveTitle;
+
+  /// No description provided for @pausedSceneBody.
+  ///
+  /// In pt, this message translates to:
+  /// **'Você parou na pergunta {act} de {total}. Continue de onde saiu: lâmpadas e acertos estão guardados.'**
+  String pausedSceneBody(int act, int total);
+
+  /// No description provided for @pausedSceneBodyTrail.
+  ///
+  /// In pt, this message translates to:
+  /// **'Em {trail}, você parou na pergunta {act} de {total}. Continue de onde saiu: lâmpadas e acertos estão guardados.'**
+  String pausedSceneBodyTrail(int act, int total, String trail);
+
+  /// No description provided for @pausedSceneCardSemantics.
+  ///
+  /// In pt, this message translates to:
+  /// **'Continuar a cena {title}'**
+  String pausedSceneCardSemantics(String title);
+
+  /// No description provided for @pausedSceneCardSubtitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Pergunta {act} de {total} · {trail}'**
+  String pausedSceneCardSubtitle(int act, int total, String trail);
+
+  /// No description provided for @pausedSceneCta.
+  ///
+  /// In pt, this message translates to:
+  /// **'Continuar a cena'**
+  String get pausedSceneCta;
+
+  /// Folha e card: cena que ficou no meio (ponto de parada guardado)
+  ///
+  /// In pt, this message translates to:
+  /// **'Cena parada no meio'**
+  String get pausedSceneEyebrow;
 
   /// No description provided for @paywallAlreadyPlus.
   ///
@@ -14594,6 +14636,12 @@ abstract class AppLocalizations {
   /// **'Já lidos'**
   String get planAlreadyRead;
 
+  /// Ação secundária sob o botão de ler
+  ///
+  /// In pt, this message translates to:
+  /// **'Já li, marcar o dia'**
+  String get planAlreadyReadMark;
+
   /// No description provided for @planAnswerCta.
   ///
   /// In pt, this message translates to:
@@ -14621,7 +14669,7 @@ abstract class AppLocalizations {
   /// No description provided for @planAnswerEmpty.
   ///
   /// In pt, this message translates to:
-  /// **'Ninguém mais respondeu ainda.'**
+  /// **'Você abriu a roda. Agora é a vez do grupo.'**
   String get planAnswerEmpty;
 
   /// No description provided for @planAnswerError.
@@ -14786,6 +14834,12 @@ abstract class AppLocalizations {
   /// **'Comece a corrente'**
   String get planChainZero;
 
+  /// No description provided for @planChaptersReadOnDay.
+  ///
+  /// In pt, this message translates to:
+  /// **'{count, plural, =0{Sem leitura neste dia} =1{1 capítulo lido} other{{count} capítulos lidos}}'**
+  String planChaptersReadOnDay(int count);
+
   /// No description provided for @planChaptersSkipped.
   ///
   /// In pt, this message translates to:
@@ -14852,6 +14906,12 @@ abstract class AppLocalizations {
   /// **'{count, plural, =1{1 dia} other{{count} dias}} · {from} a {to}'**
   String planDateRange(int count, String from, String to);
 
+  /// Dia futuro do plano guiado, na legenda da bolinha tocada
+  ///
+  /// In pt, this message translates to:
+  /// **'Ainda vem'**
+  String get planDayAhead;
+
   /// No description provided for @planDayDate.
   ///
   /// In pt, this message translates to:
@@ -14906,6 +14966,12 @@ abstract class AppLocalizations {
   /// **'Pergunta: {text}'**
   String planDayQuestionLine(String text);
 
+  /// No description provided for @planDaysRead.
+  ///
+  /// In pt, this message translates to:
+  /// **'Dias lidos'**
+  String get planDaysRead;
+
   /// No description provided for @planDeadlineBody.
   ///
   /// In pt, this message translates to:
@@ -14935,6 +15001,12 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'{years} e {months}'**
   String planDeadlineYearsMonths(String years, String months);
+
+  /// No description provided for @planDecreaseTime.
+  ///
+  /// In pt, this message translates to:
+  /// **'Menos tempo'**
+  String get planDecreaseTime;
 
   /// No description provided for @planDone.
   ///
@@ -15241,6 +15313,12 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Começa em'**
   String get planHearthStarts;
+
+  /// No description provided for @planIncreaseTime.
+  ///
+  /// In pt, this message translates to:
+  /// **'Mais tempo'**
+  String get planIncreaseTime;
 
   /// No description provided for @planInviteBody.
   ///
@@ -15602,6 +15680,12 @@ abstract class AppLocalizations {
   /// **'Pergunta de hoje'**
   String get planQuestionTodayTitle;
 
+  /// Botão do card de hoje no plano: abre o próximo capítulo
+  ///
+  /// In pt, this message translates to:
+  /// **'Ler {chapter}'**
+  String planReadChapter(String chapter);
+
   /// No description provided for @planReadingDays.
   ///
   /// In pt, this message translates to:
@@ -15683,7 +15767,7 @@ abstract class AppLocalizations {
   /// No description provided for @planRevealFaithfulTitle.
   ///
   /// In pt, this message translates to:
-  /// **'Fiéis no propósito'**
+  /// **'Constantes no propósito'**
   String get planRevealFaithfulTitle;
 
   /// No description provided for @planRevealGroupLine.
@@ -15701,7 +15785,7 @@ abstract class AppLocalizations {
   /// No description provided for @planRevealYourSeal.
   ///
   /// In pt, this message translates to:
-  /// **'Você ganhou o selo Fiel. Ele fica ao lado do seu nome no grupo.'**
+  /// **'Você ganhou o selo Constante. Ele fica ao lado do seu nome no grupo.'**
   String get planRevealYourSeal;
 
   /// Person sheet: day label above one answer.
@@ -15926,6 +16010,12 @@ abstract class AppLocalizations {
   /// **'Cena'**
   String get planStepScene;
 
+  /// No description provided for @planStreakDays.
+  ///
+  /// In pt, this message translates to:
+  /// **'{count, plural, =0{Comece a sequência hoje} =1{1 dia seguido} other{{count} dias seguidos}}'**
+  String planStreakDays(int count);
+
   /// No description provided for @planSuggestGeneral.
   ///
   /// In pt, this message translates to:
@@ -15961,6 +16051,12 @@ abstract class AppLocalizations {
   /// In pt, this message translates to:
   /// **'Trocar de plano?'**
   String get planSwitchTitle;
+
+  /// No description provided for @planThisWeek.
+  ///
+  /// In pt, this message translates to:
+  /// **'Esta semana'**
+  String get planThisWeek;
 
   /// No description provided for @planTimePerDay.
   ///
@@ -15998,29 +16094,413 @@ abstract class AppLocalizations {
   /// **'Você cumpriu {done} de {total} dias'**
   String planYouDid(int done, int total);
 
-  /// No description provided for @plansCatalogBody.
+  /// No description provided for @planYourTurn.
   ///
   /// In pt, this message translates to:
-  /// **'Cada dia já vem pronto; perdeu um, continua de onde parou.'**
-  String get plansCatalogBody;
+  /// **'Sua vez'**
+  String get planYourTurn;
 
-  /// No description provided for @plansCatalogHeader.
+  /// No description provided for @planYourTurnHint.
   ///
   /// In pt, this message translates to:
-  /// **'Planos de leitura'**
-  String get plansCatalogHeader;
+  /// **'Toque e escreva a sua.'**
+  String get planYourTurnHint;
 
-  /// No description provided for @plansGuidedPlusNote.
+  /// No description provided for @plansChooseNext.
   ///
   /// In pt, this message translates to:
-  /// **'A Bíblia inteira é grátis, sempre. Nos guiados, os primeiros 3 dias são grátis; depois, Peregrino+.'**
-  String get plansGuidedPlusNote;
+  /// **'Escolher o próximo plano'**
+  String get plansChooseNext;
+
+  /// No description provided for @plansContinueWithPlus.
+  ///
+  /// In pt, this message translates to:
+  /// **'Continuar com o Peregrino+'**
+  String get plansContinueWithPlus;
+
+  /// No description provided for @plansDays.
+  ///
+  /// In pt, this message translates to:
+  /// **'{count, plural, =1{1 dia} other{{count} dias}}'**
+  String plansDays(int count);
+
+  /// No description provided for @plansFinishDaily.
+  ///
+  /// In pt, this message translates to:
+  /// **'Lendo todo dia, termina em {date}'**
+  String plansFinishDaily(String date);
+
+  /// No description provided for @plansFinishPace.
+  ///
+  /// In pt, this message translates to:
+  /// **'No seu ritmo ({days}x por semana), termina perto de {date}'**
+  String plansFinishPace(String date, int days);
+
+  /// Trecho em destaque dentro de plansTileFreeDetail
+  ///
+  /// In pt, this message translates to:
+  /// **'{days} dias grátis'**
+  String plansFreeDaysShort(int days);
+
+  /// Uma linha sob o título do catálogo, para quem não tem Plus
+  ///
+  /// In pt, this message translates to:
+  /// **'Guiados: 3 dias grátis, depois Peregrino+'**
+  String get plansGuidedFreeShort;
+
+  /// No description provided for @plansIntroBody.
+  ///
+  /// In pt, this message translates to:
+  /// **'Escolha o motivo abaixo. O plano vem pronto: um pouco por dia, do começo ao fim.'**
+  String get plansIntroBody;
+
+  /// No description provided for @plansIntroDays.
+  ///
+  /// In pt, this message translates to:
+  /// **'De {min} a {max} dias'**
+  String plansIntroDays(int min, int max);
+
+  /// No description provided for @plansIntroTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Por que você quer ler?'**
+  String get plansIntroTitle;
+
+  /// No description provided for @plansInviteCta.
+  ///
+  /// In pt, this message translates to:
+  /// **'Convidar para este plano'**
+  String get plansInviteCta;
+
+  /// No description provided for @plansInviteSubject.
+  ///
+  /// In pt, this message translates to:
+  /// **'Lê comigo?'**
+  String get plansInviteSubject;
+
+  /// No description provided for @plansInviteText.
+  ///
+  /// In pt, this message translates to:
+  /// **'Comecei «{plan}» no Stway, um pouco por dia. Lê comigo? Cada um no seu celular, e a gente conversa sobre o que leu: {link}'**
+  String plansInviteText(String plan, String link);
+
+  /// No description provided for @plansMapCaption.
+  ///
+  /// In pt, this message translates to:
+  /// **'Cada capítulo lido no app, em plano ou não'**
+  String get plansMapCaption;
+
+  /// No description provided for @plansMapCount.
+  ///
+  /// In pt, this message translates to:
+  /// **'{read} de {total} capítulos lidos'**
+  String plansMapCount(int read, int total);
+
+  /// No description provided for @plansMapTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Sua Bíblia'**
+  String get plansMapTitle;
+
+  /// No description provided for @plansMotiveCount.
+  ///
+  /// In pt, this message translates to:
+  /// **'{count, plural, =1{1 plano} other{{count} planos}}'**
+  String plansMotiveCount(int count);
+
+  /// No description provided for @plansMotivePlansLabel.
+  ///
+  /// In pt, this message translates to:
+  /// **'{count, plural, =1{1 plano para isso} other{{count} planos para isso}}'**
+  String plansMotivePlansLabel(int count);
+
+  /// No description provided for @plansNextMilestone.
+  ///
+  /// In pt, this message translates to:
+  /// **'{left, plural, =1{Falta 1 capítulo para terminar {book}} other{Faltam {left} capítulos para terminar {book}}}'**
+  String plansNextMilestone(int left, String book);
+
+  /// No description provided for @plansOpenPlan.
+  ///
+  /// In pt, this message translates to:
+  /// **'Abrir o plano'**
+  String get plansOpenPlan;
+
+  /// No description provided for @plansOtherWhyTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Ler por outro porquê'**
+  String get plansOtherWhyTitle;
+
+  /// No description provided for @plansPercentDone.
+  ///
+  /// In pt, this message translates to:
+  /// **'{percent}% feito'**
+  String plansPercentDone(int percent);
+
+  /// No description provided for @plansPreviewFirstDays.
+  ///
+  /// In pt, this message translates to:
+  /// **'Primeiros dias'**
+  String get plansPreviewFirstDays;
+
+  /// No description provided for @plansPreviewLengthTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Duração'**
+  String get plansPreviewLengthTitle;
+
+  /// No description provided for @plansPreviewReplaces.
+  ///
+  /// In pt, this message translates to:
+  /// **'Começar este plano encerra «{plan}». O que você já leu continua contando.'**
+  String plansPreviewReplaces(String plan);
+
+  /// No description provided for @plansPreviewRhythm.
+  ///
+  /// In pt, this message translates to:
+  /// **'Ler {goal} dias por semana já é um bom ritmo. Sem atraso: o dia só avança quando você lê.'**
+  String plansPreviewRhythm(int goal);
+
+  /// Terceira ficha da prévia do plano, para quem já tem Plus
+  ///
+  /// In pt, this message translates to:
+  /// **'{goal} dias por semana'**
+  String plansPreviewRhythmDetail(int goal);
+
+  /// No description provided for @plansPreviewRhythmTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Seu ritmo'**
+  String get plansPreviewRhythmTitle;
+
+  /// Trecho em destaque dentro de plansIntroDays e plansTileMinutesDetail
+  ///
+  /// In pt, this message translates to:
+  /// **'{min} a {max}'**
+  String plansRangeShort(int min, int max);
+
+  /// No description provided for @plansResumeCta.
+  ///
+  /// In pt, this message translates to:
+  /// **'Retomar plano'**
+  String get plansResumeCta;
+
+  /// No description provided for @plansShareAchievement.
+  ///
+  /// In pt, this message translates to:
+  /// **'Compartilhar'**
+  String get plansShareAchievement;
+
+  /// No description provided for @plansShareCardBibleTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'{percent}% da Bíblia lida'**
+  String plansShareCardBibleTitle(int percent);
+
+  /// No description provided for @plansShareCardEyebrowBible.
+  ///
+  /// In pt, this message translates to:
+  /// **'Minha Bíblia'**
+  String get plansShareCardEyebrowBible;
+
+  /// No description provided for @plansShareCardEyebrowPlan.
+  ///
+  /// In pt, this message translates to:
+  /// **'Meu plano de leitura'**
+  String get plansShareCardEyebrowPlan;
+
+  /// No description provided for @plansShareCardMapLine.
+  ///
+  /// In pt, this message translates to:
+  /// **'{read} de {total} capítulos'**
+  String plansShareCardMapLine(int read, int total);
+
+  /// No description provided for @plansShareCardWhy.
+  ///
+  /// In pt, this message translates to:
+  /// **'Por quê: {why}'**
+  String plansShareCardWhy(String why);
+
+  /// No description provided for @plansShareCta.
+  ///
+  /// In pt, this message translates to:
+  /// **'Compartilhar meu progresso'**
+  String get plansShareCta;
+
+  /// No description provided for @plansShareTextBible.
+  ///
+  /// In pt, this message translates to:
+  /// **'{count, plural, =1{Já li 1 capítulo da Bíblia no Stway.} other{Já li {count} capítulos da Bíblia no Stway.}}'**
+  String plansShareTextBible(int count);
+
+  /// No description provided for @plansShareTextPlan.
+  ///
+  /// In pt, this message translates to:
+  /// **'Estou lendo «{plan}» no Stway.'**
+  String plansShareTextPlan(String plan);
+
+  /// No description provided for @plansStartCta.
+  ///
+  /// In pt, this message translates to:
+  /// **'Começar plano'**
+  String get plansStartCta;
+
+  /// No description provided for @plansStatusActive.
+  ///
+  /// In pt, this message translates to:
+  /// **'Em andamento'**
+  String get plansStatusActive;
+
+  /// No description provided for @plansStatusDone.
+  ///
+  /// In pt, this message translates to:
+  /// **'Concluído'**
+  String get plansStatusDone;
+
+  /// No description provided for @plansStatusResume.
+  ///
+  /// In pt, this message translates to:
+  /// **'Retomar no dia {day}'**
+  String plansStatusResume(int day);
+
+  /// No description provided for @plansTileEndTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Com fim'**
+  String get plansTileEndTitle;
+
+  /// Selo no plano da Bíblia inteira, para quem não tem Plus
+  ///
+  /// In pt, this message translates to:
+  /// **'Grátis'**
+  String get plansTileFreeBadge;
+
+  /// No description provided for @plansTileFreeDetail.
+  ///
+  /// In pt, this message translates to:
+  /// **'{days} dias grátis em cada plano guiado'**
+  String plansTileFreeDetail(int days);
+
+  /// No description provided for @plansTileFreeTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Para provar'**
+  String get plansTileFreeTitle;
+
+  /// No description provided for @plansTileMinutesDetail.
+  ///
+  /// In pt, this message translates to:
+  /// **'{min} a {max} min de leitura'**
+  String plansTileMinutesDetail(int min, int max);
+
+  /// No description provided for @plansTileMinutesTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Por dia'**
+  String get plansTileMinutesTitle;
+
+  /// Selo no plano guiado, para quem não tem Plus (os 3 primeiros dias são grátis)
+  ///
+  /// In pt, this message translates to:
+  /// **'Peregrino+'**
+  String get plansTilePlusBadge;
+
+  /// No description provided for @plansTileWhyDetail.
+  ///
+  /// In pt, this message translates to:
+  /// **'No topo da leitura, todo dia'**
+  String get plansTileWhyDetail;
+
+  /// No description provided for @plansTileWhyTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Seu porquê'**
+  String get plansTileWhyTitle;
+
+  /// No description provided for @plansTogetherBody.
+  ///
+  /// In pt, this message translates to:
+  /// **'Quem lê com alguém volta mais. Chame uma pessoa para o mesmo plano: cada um no seu celular, e vocês conversam sobre o que leram.'**
+  String get plansTogetherBody;
+
+  /// No description provided for @plansTogetherBodyNoPlan.
+  ///
+  /// In pt, this message translates to:
+  /// **'Mostre quanto da Bíblia você já leu e chame alguém para ler também.'**
+  String get plansTogetherBodyNoPlan;
+
+  /// No description provided for @plansTogetherTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Ler junto'**
+  String get plansTogetherTitle;
+
+  /// No description provided for @plansWholeBibleMeta.
+  ///
+  /// In pt, this message translates to:
+  /// **'Você escolhe os minutos por dia'**
+  String get plansWholeBibleMeta;
+
+  /// No description provided for @plansWholeBibleSubtitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Canônica ou cronológica, no tempo que você tem'**
+  String get plansWholeBibleSubtitle;
 
   /// No description provided for @plansWholeBibleTitle.
   ///
   /// In pt, this message translates to:
   /// **'Bíblia inteira'**
   String get plansWholeBibleTitle;
+
+  /// No description provided for @plansWhyAskBody.
+  ///
+  /// In pt, this message translates to:
+  /// **'Um porquê ajuda a voltar nos dias difíceis.'**
+  String get plansWhyAskBody;
+
+  /// No description provided for @plansWhyAskTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Por que você quer ler?'**
+  String get plansWhyAskTitle;
+
+  /// No description provided for @plansWhyEyebrow.
+  ///
+  /// In pt, this message translates to:
+  /// **'Seu porquê'**
+  String get plansWhyEyebrow;
+
+  /// No description provided for @plansWhyOwnHint.
+  ///
+  /// In pt, this message translates to:
+  /// **'Ex.: quero ler com minha filha'**
+  String get plansWhyOwnHint;
+
+  /// No description provided for @plansWhyOwnLabel.
+  ///
+  /// In pt, this message translates to:
+  /// **'Com suas palavras (opcional)'**
+  String get plansWhyOwnLabel;
+
+  /// No description provided for @plansWhySave.
+  ///
+  /// In pt, this message translates to:
+  /// **'Guardar'**
+  String get plansWhySave;
+
+  /// No description provided for @plansWhySheetBody.
+  ///
+  /// In pt, this message translates to:
+  /// **'Ele fica no topo do plano, todo dia.'**
+  String get plansWhySheetBody;
+
+  /// No description provided for @plansWhySheetTitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Seu porquê'**
+  String get plansWhySheetTitle;
 
   /// No description provided for @plusBillingHomeAction.
   ///
@@ -16733,7 +17213,7 @@ abstract class AppLocalizations {
   /// No description provided for @profileSectionGroupSealsHint.
   ///
   /// In pt, this message translates to:
-  /// **'Selos \"Fiel na semana\" dos grupos'**
+  /// **'Selos \"Constante na semana\" dos grupos'**
   String get profileSectionGroupSealsHint;
 
   /// No description provided for @profileSectionLastScene.
@@ -18149,7 +18629,7 @@ abstract class AppLocalizations {
   /// No description provided for @roomCloseWeekHint.
   ///
   /// In pt, this message translates to:
-  /// **'Faça na reunião: o grupo vê junto quem foi fiel na semana.'**
+  /// **'Faça na reunião: o grupo vê junto quem caminhou a semana toda.'**
   String get roomCloseWeekHint;
 
   /// No description provided for @roomClosedNotice.
@@ -18533,7 +19013,7 @@ abstract class AppLocalizations {
   /// No description provided for @roomRevealAnanSeal.
   ///
   /// In pt, this message translates to:
-  /// **'O selo Fiel é seu! Ele já brilha ao lado do seu nome.'**
+  /// **'O selo Constante é seu! Ele já brilha ao lado do seu nome.'**
   String get roomRevealAnanSeal;
 
   /// No description provided for @roomRevealConstantBody.
@@ -18581,13 +19061,13 @@ abstract class AppLocalizations {
   /// No description provided for @roomRevealFaithfulSeal.
   ///
   /// In pt, this message translates to:
-  /// **'Cada uma leva o selo Fiel para o perfil.'**
+  /// **'Cada uma leva o selo Constante para o perfil.'**
   String get roomRevealFaithfulSeal;
 
   /// No description provided for @roomRevealFaithfulTitle.
   ///
   /// In pt, this message translates to:
-  /// **'Fiéis na semana'**
+  /// **'Constantes na semana'**
   String get roomRevealFaithfulTitle;
 
   /// No description provided for @roomRevealGiftCta.
@@ -18677,13 +19157,13 @@ abstract class AppLocalizations {
   /// No description provided for @roomRevealYourSeal.
   ///
   /// In pt, this message translates to:
-  /// **'Você ganhou o selo Fiel na semana. Ele fica ao lado do seu nome no grupo.'**
+  /// **'Você ganhou o selo Constante na semana. Ele fica ao lado do seu nome no grupo.'**
   String get roomRevealYourSeal;
 
   /// No description provided for @roomSealCount.
   ///
   /// In pt, this message translates to:
-  /// **'{count, plural, =1{1 selo Fiel na semana} other{{count} selos Fiel na semana}}'**
+  /// **'{count, plural, =1{1 selo Constante na semana} other{{count} selos Constante na semana}}'**
   String roomSealCount(int count);
 
   /// No description provided for @roomShareConstant.
@@ -18695,7 +19175,7 @@ abstract class AppLocalizations {
   /// No description provided for @roomShareFaithful.
   ///
   /// In pt, this message translates to:
-  /// **'Fiéis (ganharam o selo): {names}'**
+  /// **'Constantes (ganharam o selo): {names}'**
   String roomShareFaithful(String names);
 
   /// No description provided for @roomShareFooter.
@@ -19598,6 +20078,18 @@ abstract class AppLocalizations {
   /// **'Entrar e salvar minha caminhada'**
   String get settingsGuestSignIn;
 
+  /// No description provided for @settingsHelpSubtitle.
+  ///
+  /// In pt, this message translates to:
+  /// **'Rever como tudo funciona ou contar o que deu errado.'**
+  String get settingsHelpSubtitle;
+
+  /// Settings > Preferences: card with replay intro, replay scene guide and report a problem
+  ///
+  /// In pt, this message translates to:
+  /// **'Ajuda'**
+  String get settingsHelpTitle;
+
   /// No description provided for @settingsInCloud.
   ///
   /// In pt, this message translates to:
@@ -20120,6 +20612,12 @@ abstract class AppLocalizations {
   /// **'Preparando sua jornada…'**
   String get splashPreparing;
 
+  /// Pílula do palco do gesto: ouvir o trecho em voz alta
+  ///
+  /// In pt, this message translates to:
+  /// **'Ouvir'**
+  String get stageListenShort;
+
   /// No description provided for @storeRatingBody.
   ///
   /// In pt, this message translates to:
@@ -20189,7 +20687,7 @@ abstract class AppLocalizations {
   /// No description provided for @streakRepairBody.
   ///
   /// In pt, this message translates to:
-  /// **'{broken, plural, =1{Por isso sua sequência de 1 dia recomeçou. Se recuperar, ela volta para {restored} dias. Dá para fazer isso 1× por mês.} other{Por isso sua sequência de {broken} dias recomeçou. Se recuperar, ela volta para {restored} dias. Dá para fazer isso 1× por mês.}}'**
+  /// **'{broken, plural, =1{Sua sequência de 1 dia recomeçou, e tudo bem. Se quiser, ela volta para {restored} dias. Dá para fazer isso 1× por mês.} other{Sua sequência de {broken} dias recomeçou, e tudo bem. Se quiser, ela volta para {restored} dias. Dá para fazer isso 1× por mês.}}'**
   String streakRepairBody(int broken, int restored);
 
   /// No description provided for @streakRepairCanReturn.
@@ -20219,14 +20717,8 @@ abstract class AppLocalizations {
   /// No description provided for @streakRepairTitle.
   ///
   /// In pt, this message translates to:
-  /// **'Ontem ficou em branco'**
+  /// **'Que bom te ver de volta'**
   String get streakRepairTitle;
-
-  /// No description provided for @streakRepairTitleDay.
-  ///
-  /// In pt, this message translates to:
-  /// **'{day} ficou em branco'**
-  String streakRepairTitleDay(String day);
 
   /// Share text the user sends to friends. {signature} is empty or a new line with the user's name.
   ///
@@ -22033,113 +22525,101 @@ abstract class AppLocalizations {
   /// **'Cena anterior'**
   String get weeklyReviewTodayPrev;
 
-  /// No description provided for @whatsNew150AdventBody.
+  /// No description provided for @whatsNew110CompanionBody.
   ///
   /// In pt, this message translates to:
-  /// **'Na véspera de Natal, a última cena é \"A pequena Belém\" (Mq 5:2).'**
-  String get whatsNew150AdventBody;
+  /// **'Cena feita pelos dois no dia: +5 passos pra cada. Marcos de 7 a 365 dias pagam até +1.000.'**
+  String get whatsNew110CompanionBody;
 
-  /// No description provided for @whatsNew150AdventTitle.
+  /// No description provided for @whatsNew110CompanionTitle.
   ///
   /// In pt, this message translates to:
-  /// **'O Advento termina em Belém'**
-  String get whatsNew150AdventTitle;
+  /// **'Companhia'**
+  String get whatsNew110CompanionTitle;
 
-  /// No description provided for @whatsNew150BibleBody.
+  /// No description provided for @whatsNew110DuelBody.
   ///
   /// In pt, this message translates to:
-  /// **'Planos de leitura novos, busca no topo e o mesmo versículo em outras traduções, lado a lado. E agora também em inglês e espanhol.'**
-  String get whatsNew150BibleBody;
+  /// **'Desafie alguém da Caravana. Ganhou, dobra os passos do dia. Perdeu, fica com a metade.'**
+  String get whatsNew110DuelBody;
 
-  /// No description provided for @whatsNew150BibleTitle.
+  /// No description provided for @whatsNew110DuelTitle.
   ///
   /// In pt, this message translates to:
-  /// **'Bíblia de cara nova'**
-  String get whatsNew150BibleTitle;
+  /// **'Desafio na Fornalha'**
+  String get whatsNew110DuelTitle;
 
-  /// No description provided for @whatsNew150BookBody.
+  /// No description provided for @whatsNew110FornalhaBody.
   ///
   /// In pt, this message translates to:
-  /// **'Fechou um livro da Bíblia? Ganha selo, a data fica marcada na sua Bíblia e o livro ganha lugar de honra no seu Perfil.'**
-  String get whatsNew150BookBody;
+  /// **'3 perguntas, +10 passos cada. Domingo: 6 valendo +20 e a pergunta de fogo, até +140.'**
+  String get whatsNew110FornalhaBody;
 
-  /// No description provided for @whatsNew150BookTitle.
+  /// No description provided for @whatsNew110FornalhaTitle.
   ///
   /// In pt, this message translates to:
-  /// **'Livro terminado vira festa'**
-  String get whatsNew150BookTitle;
+  /// **'Fornalha todo dia'**
+  String get whatsNew110FornalhaTitle;
 
-  /// No description provided for @whatsNew150CaravanBody.
+  /// No description provided for @whatsNew110InviteBody.
   ///
   /// In pt, this message translates to:
-  /// **'Cada cena sua empurra o grupo todo. Chegou junto, ganha postal.'**
-  String get whatsNew150CaravanBody;
+  /// **'Alguém entrou pelo seu link e fez a primeira cena? +150 passos pra você.'**
+  String get whatsNew110InviteBody;
 
-  /// No description provided for @whatsNew150CaravanTitle.
+  /// No description provided for @whatsNew110InviteTitle.
   ///
   /// In pt, this message translates to:
-  /// **'A Caravana inteira, uma meta só'**
-  String get whatsNew150CaravanTitle;
+  /// **'Convite: +150 passos'**
+  String get whatsNew110InviteTitle;
 
-  /// No description provided for @whatsNew150FamilyBody.
+  /// No description provided for @whatsNew110JourneyBody.
   ///
   /// In pt, this message translates to:
-  /// **'Planos Casal e Família, até 4 pessoas, cada uma com sua conta. E o Pioneiro agora é para sempre: paga uma vez, vale a vida toda. Só 200 vagas.'**
-  String get whatsNew150FamilyBody;
+  /// **'Cada passo te leva do Éden à Nova Jerusalém. Veja onde está no Perfil.'**
+  String get whatsNew110JourneyBody;
 
-  /// No description provided for @whatsNew150FamilyTitle.
+  /// No description provided for @whatsNew110JourneyTitle.
   ///
   /// In pt, this message translates to:
-  /// **'Peregrino+ pra casa toda'**
-  String get whatsNew150FamilyTitle;
+  /// **'Jornada: 26 paradas'**
+  String get whatsNew110JourneyTitle;
 
-  /// No description provided for @whatsNew150GiftBody.
+  /// No description provided for @whatsNew110OriginalBody.
   ///
   /// In pt, this message translates to:
-  /// **'Deu um passe de trilha? Agora você fica sabendo quando alguém resgata.'**
-  String get whatsNew150GiftBody;
+  /// **'Toque nas palavras sublinhadas pra ver o hebraico ou grego por trás.'**
+  String get whatsNew110OriginalBody;
 
-  /// No description provided for @whatsNew150GiftTitle.
+  /// No description provided for @whatsNew110OriginalTitle.
   ///
   /// In pt, this message translates to:
-  /// **'Seu presente chegou lá'**
-  String get whatsNew150GiftTitle;
+  /// **'Original'**
+  String get whatsNew110OriginalTitle;
 
-  /// No description provided for @whatsNew150ProfileBody.
+  /// No description provided for @whatsNew110SavedBody.
   ///
   /// In pt, this message translates to:
-  /// **'Espie seu perfil pelos olhos dos outros e escolha, com um toque, o que aparece. Suas notas e favoritos continuam só seus.'**
-  String get whatsNew150ProfileBody;
+  /// **'Saiu no meio? A cena continua de onde você parou.'**
+  String get whatsNew110SavedBody;
 
-  /// No description provided for @whatsNew150ProfileTitle.
+  /// No description provided for @whatsNew110SavedTitle.
   ///
   /// In pt, this message translates to:
-  /// **'Veja como a caravana te vê'**
-  String get whatsNew150ProfileTitle;
+  /// **'Cena guardada'**
+  String get whatsNew110SavedTitle;
 
-  /// No description provided for @whatsNew150VoiceBody.
+  /// No description provided for @whatsNew110ScenesBody.
   ///
   /// In pt, this message translates to:
-  /// **'Na leitura em voz alta, ajuste a voz e o ritmo do jeito que você gosta.'**
-  String get whatsNew150VoiceBody;
+  /// **'+10 por acerto de primeira, +5 por lâmpada acesa. Compreensão paga 1,5× e Interpretação 2×.'**
+  String get whatsNew110ScenesBody;
 
-  /// No description provided for @whatsNew150VoiceTitle.
+  /// No description provided for @whatsNew110ScenesTitle.
   ///
   /// In pt, this message translates to:
-  /// **'Escolha a voz que lê pra você'**
-  String get whatsNew150VoiceTitle;
-
-  /// No description provided for @whatsNew150YearBody.
-  ///
-  /// In pt, this message translates to:
-  /// **'De 28/12 a 31/01, sua retrospectiva abre sozinha: cada livro, cada marco, cada passo dado junto. No Peregrino+, vira até vídeo.'**
-  String get whatsNew150YearBody;
-
-  /// No description provided for @whatsNew150YearTitle.
-  ///
-  /// In pt, this message translates to:
-  /// **'Seu ano, contado em postais'**
-  String get whatsNew150YearTitle;
+  /// **'Cenas: 125 a 250 passos'**
+  String get whatsNew110ScenesTitle;
 
   /// No description provided for @whatsNewAnanLine.
   ///
@@ -22408,7 +22888,7 @@ abstract class AppLocalizations {
   /// Retrospectiva do ano (docs/postais.md)
   ///
   /// In pt, this message translates to:
-  /// **'Cada postal é um passo seu com Deus. Que venha {next}!'**
+  /// **'Cada postal guarda um trecho que você leu. Que venha {next}!'**
   String yearReviewEndBody(String next);
 
   /// Retrospectiva do ano (docs/postais.md)
@@ -22558,7 +23038,7 @@ abstract class AppLocalizations {
   /// Retrospectiva do ano (docs/postais.md)
   ///
   /// In pt, this message translates to:
-  /// **'Fiel do grupo'**
+  /// **'Constante no grupo'**
   String get yearReviewPersonaGroup;
 
   /// Retrospectiva do ano (docs/postais.md)
@@ -22630,7 +23110,7 @@ abstract class AppLocalizations {
   /// Retrospectiva do ano (docs/postais.md)
   ///
   /// In pt, this message translates to:
-  /// **'{count, plural, =1{selo Fiel no grupo} other{selos Fiel no grupo}}'**
+  /// **'{count, plural, =1{selo Constante no grupo} other{selos Constante no grupo}}'**
   String yearReviewSealsWord(int count);
 
   /// Retrospectiva do ano (docs/postais.md)

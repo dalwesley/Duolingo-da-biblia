@@ -92,7 +92,15 @@ class AnanSideSpeech extends StatefulWidget {
     this.ananKey,
     this.bubbleKey,
     this.mascot,
+    this.bubblePadding = padding,
+    this.radius,
   });
+
+  /// Respiro do balão. O gesto da cena usa um mais justo ([compactPadding]).
+  final EdgeInsets bubblePadding;
+
+  /// Cantos do balão, do selo Ajuda e do convite; nulo = padrão.
+  final double? radius;
 
   /// Âncoras do guia: a nuvem e o balão ao lado dela.
   final GlobalKey? ananKey;
@@ -100,6 +108,9 @@ class AnanSideSpeech extends StatefulWidget {
 
   static const ananSize = 52.0;
   static const padding = EdgeInsets.fromLTRB(16, 12, 16, 14);
+
+  /// Balão justo (pergunta da cena): mesma letra, menos papel em volta.
+  static const compactPadding = EdgeInsets.fromLTRB(14, 9, 14, 10);
 
   @override
   State<AnanSideSpeech> createState() => _AnanSideSpeechState();
@@ -182,7 +193,8 @@ class _AnanSideSpeechState extends State<AnanSideSpeech>
     if (back == null) {
       return AnanSpeechBubble(
         tail: AnanTail.left,
-        padding: AnanSideSpeech.padding,
+        padding: widget.bubblePadding,
+        radius: widget.radius,
         child: widget.child,
       );
     }
@@ -202,7 +214,8 @@ class _AnanSideSpeechState extends State<AnanSideSpeech>
               ..rotateX(angle),
             child: AnanSpeechBubble(
               tail: AnanTail.left,
-              padding: AnanSideSpeech.padding,
+              padding: widget.bubblePadding,
+              radius: widget.radius,
               child: Stack(
                 alignment: Alignment.centerLeft,
                 children: [
@@ -265,7 +278,11 @@ class _AnanSideSpeechState extends State<AnanSideSpeech>
           anan,
           Positioned(
             top: -24,
-            child: _HelpSeal(pulse: _beckon, lit: widget.beckon),
+            child: _HelpSeal(
+              pulse: _beckon,
+              lit: widget.beckon,
+              radius: widget.radius,
+            ),
           ),
         ],
       ),
@@ -295,7 +312,7 @@ class _AnanSideSpeechState extends State<AnanSideSpeech>
                     ? const SizedBox(width: AnanSideSpeech.ananSize)
                     : Padding(
                         padding: const EdgeInsets.only(top: 8),
-                        child: _Caption(text: caption),
+                        child: _Caption(text: caption, radius: widget.radius),
                       ),
               ),
             ],
@@ -309,7 +326,17 @@ class _AnanSideSpeechState extends State<AnanSideSpeech>
   Widget build(BuildContext context) {
     return Row(
       children: [
-        KeyedSubtree(key: widget.ananKey, child: _anan()),
+        KeyedSubtree(
+          key: widget.ananKey,
+          // Com o selo Ajuda (que sobe acima da nuvem), a Anan desce um
+          // pouco para o selo não encostar no que vem acima; o balão fica.
+          child: widget.onAnanTap == null
+              ? _anan()
+              : Transform.translate(
+                  offset: const Offset(0, 10),
+                  child: _anan(),
+                ),
+        ),
         const SizedBox(width: 14),
         Expanded(
           child: KeyedSubtree(key: widget.bubbleKey, child: _bubble()),
@@ -323,8 +350,9 @@ class _AnanSideSpeechState extends State<AnanSideSpeech>
 class _HelpSeal extends StatelessWidget {
   final Animation<double> pulse;
   final bool lit;
+  final double? radius;
 
-  const _HelpSeal({required this.pulse, required this.lit});
+  const _HelpSeal({required this.pulse, required this.lit, this.radius});
 
   @override
   Widget build(BuildContext context) {
@@ -335,7 +363,7 @@ class _HelpSeal extends StatelessWidget {
         return Container(
           padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
           decoration: BoxDecoration(
-            borderRadius: BorderRadius.circular(AppRadii.pill),
+            borderRadius: BorderRadius.circular(radius ?? AppRadii.pill),
             color: AnanSpeechBubble.fill,
             border: Border.all(color: AnanSpeechBubble.rim, width: 1.5),
             boxShadow: [
@@ -366,8 +394,9 @@ class _HelpSeal extends StatelessWidget {
 /// Convite curto embaixo do Anan, no mesmo papel do balão.
 class _Caption extends StatelessWidget {
   final String text;
+  final double? radius;
 
-  const _Caption({required this.text});
+  const _Caption({required this.text, this.radius});
 
   @override
   Widget build(BuildContext context) {
@@ -377,7 +406,7 @@ class _Caption extends StatelessWidget {
         padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
         decoration: BoxDecoration(
           color: AnanSpeechBubble.fill,
-          borderRadius: BorderRadius.circular(AppRadii.pill),
+          borderRadius: BorderRadius.circular(radius ?? AppRadii.pill),
           border: Border.all(color: AnanSpeechBubble.rim, width: 1),
         ),
         child: Text(
@@ -432,7 +461,11 @@ class AnanSpeechBubble extends StatelessWidget {
     this.maxWidth = double.infinity,
     this.tail = AnanTail.top,
     this.rimColor,
+    this.radius,
   });
+
+  /// Cantos do balão; nulo = padrão.
+  final double? radius;
 
   static const defaultPadding = EdgeInsets.fromLTRB(22, 20, 22, 22);
 
@@ -490,7 +523,7 @@ class AnanSpeechBubble extends StatelessWidget {
             padding: padding,
             decoration: BoxDecoration(
               color: fill,
-              borderRadius: BorderRadius.circular(AppRadii.lg),
+              borderRadius: BorderRadius.circular(radius ?? AppRadii.lg),
               border: Border.all(color: rim, width: _rimWidth),
               boxShadow: [
                 BoxShadow(

@@ -143,6 +143,14 @@
   "authTooManyRequests": "Muitas tentativas. Aguarde um pouco e tente de novo.",
   "avatarChangePortrait": "Alterar retrato",
   "avatarOpenProfile": "Abrir perfil",
+  "bibleBookCount": "{count, plural, =1{1 livro} other{{count} livros}}",
+  "@bibleBookCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "bibleBookFallback": "Livro {number}",
   "@bibleBookFallback": {
     "placeholders": {
@@ -225,12 +233,14 @@
   "bibleCompareCopyAll": "Copiar tudo",
   "bibleCompareGreek": "Grego",
   "bibleCompareHebrew": "Hebraico",
+  "bibleCompareLiteral": "Literal",
   "bibleCompareLoading": "Buscando este versículo em cada versão…",
   "bibleCompareMissing": "Esta versão não traz este versículo.",
   "bibleCompareNextVerse": "Próximo versículo",
   "bibleCompareOriginalMissing": "O original deste versículo ainda não está no app.",
   "bibleComparePrevVerse": "Versículo anterior",
   "bibleCompareReading": "em leitura",
+  "bibleCompareRtlHint": "lê-se da direita para a esquerda ←",
   "bibleCompareStudyCta": "Palavra por palavra no original",
   "bibleCompareVerseOf": "Versículo {verse} de {total}",
   "@bibleCompareVerseOf": {
@@ -246,6 +256,35 @@
   "bibleDonate": "Doar",
   "bibleHeroContinueReading": "Continuar leitura",
   "bibleHeroFreshBlurb": "Jesus, a Palavra que se fez carne — um bom começo.",
+  "bibleHeroOrContinue": "ou continuar {reference}",
+  "@bibleHeroOrContinue": {
+    "description": "Link sob o botão do plano no topo da aba Bíblia: retoma a leitura livre",
+    "placeholders": {
+      "reference": {
+        "type": "String"
+      }
+    }
+  },
+  "bibleHeroPlanDoneToday": "Plano: leitura de hoje feita",
+  "@bibleHeroPlanDoneToday": {
+    "description": "Linha no card Continuar leitura quando a leitura do plano de hoje já foi feita"
+  },
+  "bibleHeroPlanReading": "Leitura do plano",
+  "@bibleHeroPlanReading": {
+    "description": "Rótulo do card do topo da aba Bíblia quando mostra o capítulo do plano de hoje"
+  },
+  "bibleHeroPlanTodayLine": "Hoje: {portion} · ~{minutes} min",
+  "@bibleHeroPlanTodayLine": {
+    "description": "Rodapé do card do plano na aba Bíblia: a porção de hoje e o tempo",
+    "placeholders": {
+      "portion": {
+        "type": "String"
+      },
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
   "bibleHeroStartHere": "Continuar leitura",
   "bibleIntroAudience": "Para quem",
   "bibleIntroAuthorByTradition": "{author} · tradição",
@@ -480,6 +519,15 @@
   "bibleVoicePortuguese": "português",
   "bibleVoiceSpanish": "espanhol",
   "bonusEarnedLabel": "Bônus da cena",
+  "bonusIntroAlmost": "Errou 1 palavra: +{steps}",
+  "@bonusIntroAlmost": {
+    "description": "Chip da tela da bônus: uma lacuna errada paga metade",
+    "placeholders": {
+      "steps": {
+        "type": "int"
+      }
+    }
+  },
   "bonusIntroFirstTry": "{n, plural, =1{1 acerto de primeira} other{{n} acertos de primeira}}",
   "@bonusIntroFirstTry": {
     "placeholders": {
@@ -501,7 +549,7 @@
     }
   },
   "bonusIntroPerfect": "Cena perfeita! Tudo de primeira.",
-  "bonusIntroRight": "Acertou +{steps}",
+  "bonusIntroRight": "Tudo certo: +{steps}",
   "@bonusIntroRight": {
     "placeholders": {
       "steps": {
@@ -509,7 +557,7 @@
       }
     }
   },
-  "bonusIntroRule": "Acertou vale tudo. Errou, metade.",
+  "bonusIntroRule": "Tudo certo vale tudo. Um erro, metade. Mais, nada.",
   "bonusIntroStake": "Valendo {steps} passos",
   "@bonusIntroStake": {
     "description": "Selo da tela da bônus: quanto a pergunta vale cheia",
@@ -521,15 +569,12 @@
   },
   "bonusIntroTapToStart": "Toque para começar",
   "bonusIntroTitle": "Pergunta bônus!",
-  "bonusIntroWrong": "Errou +{steps}",
+  "bonusIntroWrong": "Errou 2 ou mais: 0 passos",
   "@bonusIntroWrong": {
-    "placeholders": {
-      "steps": {
-        "type": "int"
-      }
-    }
+    "description": "Chip da tela da bônus: duas ou mais lacunas erradas não pagam"
   },
   "bonusStepsUnit": "passos",
+  "bonusWrongTitle": "Errou",
   "bookFinishedBody": "Capítulo por capítulo, até o fim. O selo fica na sua Bíblia com a data de hoje.",
   "@bookFinishedBody": {
     "description": "Selo do livro concluído"
@@ -1815,97 +1860,8 @@
   "deleteAccountSubscriptionNote": "Excluir a conta não cancela a assinatura do Peregrino+. Cancele na App Store ou no Google Play.",
   "deleteAccountTitle": "Excluir conta",
   "deleteAccountWrongUser": "Entre com a mesma conta que você quer excluir.",
-  "dustAwayManyFreeze": "{name}, {daysAway, plural, =1{1 dia sem caminhar} other{{daysAway} dias sem caminhar}}. O gelo ainda cobre 1 falta — continue a jornada.",
-  "@dustAwayManyFreeze": {
-    "placeholders": {
-      "name": {
-        "type": "String"
-      },
-      "daysAway": {
-        "type": "int"
-      }
-    }
-  },
-  "dustAwayManyNoFreeze": "{name}, {daysAway, plural, =1{1 dia sem caminhar} other{{daysAway} dias sem caminhar}}. Uma cena recomeça o caminho.",
-  "@dustAwayManyNoFreeze": {
-    "placeholders": {
-      "name": {
-        "type": "String"
-      },
-      "daysAway": {
-        "type": "int"
-      }
-    }
-  },
-  "dustAwayNoStreak": "{name}, a trilha espera. Uma cena basta para continuar.",
-  "@dustAwayNoStreak": {
-    "placeholders": {
-      "name": {
-        "type": "String"
-      }
-    }
-  },
-  "dustAwayStreak": "{name}, {streak, plural, =1{1 dia de sequência espera} other{{streak} dias de sequência esperam}}. Uma cena e você retoma.",
-  "@dustAwayStreak": {
-    "placeholders": {
-      "name": {
-        "type": "String"
-      },
-      "streak": {
-        "type": "int"
-      }
-    }
-  },
-  "dustAwayTwoFreeze": "{name}, dois dias sem caminhar. O gelo ainda pode salvar 1 dia — volte hoje.",
-  "@dustAwayTwoFreeze": {
-    "placeholders": {
-      "name": {
-        "type": "String"
-      }
-    }
-  },
-  "dustAwayTwoNoFreeze": "{name}, dois dias sem caminhar. Uma cena e você volta ao caminho.",
-  "@dustAwayTwoNoFreeze": {
-    "placeholders": {
-      "name": {
-        "type": "String"
-      }
-    }
-  },
-  "dustCanReturn": "Dá para voltar",
-  "dustComeBackToday": "Volte hoje",
-  "dustContinueWhere": "Continue de onde parou",
-  "dustDayEnding": "O dia está acabando",
-  "dustEveningFreeze1": "{name}, o dia fecha. Faltam {countdown} — caminhe, ou o gelo cobre 1 dia.",
-  "@dustEveningFreeze1": {
-    "placeholders": {
-      "name": {
-        "type": "String"
-      },
-      "countdown": {
-        "type": "String"
-      }
-    }
-  },
-  "dustEveningFreeze2": "Últimas {countdown}. Continue a jornada — o gelo ainda cobre 1 dia.",
-  "@dustEveningFreeze2": {
-    "placeholders": {
-      "countdown": {
-        "type": "String"
-      }
-    }
-  },
-  "dustEveningNoFreeze2": "Noite fechando. Faltam {countdown} — continue a jornada agora.",
-  "@dustEveningNoFreeze2": {
-    "placeholders": {
-      "countdown": {
-        "type": "String"
-      }
-    }
-  },
-  "dustFewHours": "Poucas horas",
-  "dustHeroGapFreeze": "Ontem ficou vazio. Faça a cena hoje — o gelo ainda salva 1 dia.",
-  "dustHeroGapNoFreeze": "Ontem ficou vazio. Faça a cena hoje para não perder a sequência.",
+  "dustHeroGapFreeze": "Que bom te ver de volta. Faça a cena hoje e o gelo cobre ontem.",
+  "dustHeroGapNoFreeze": "Que bom te ver de volta. A cena de hoje segue de onde você parou.",
   "dustHeroRiskFreeze": "{streak, plural, =0{Faltam {countdown} para a sequência cair. Faça a cena hoje — o gelo ainda salva 1 dia.} =1{Faltam {countdown} para a sequência cair. Faça a cena hoje — o gelo ainda salva 1 dia.} other{Faltam {countdown} para a sequência de {streak} dias cair. Faça a cena hoje — o gelo ainda salva 1 dia.}}",
   "@dustHeroRiskFreeze": {
     "placeholders": {
@@ -1928,75 +1884,6 @@
       }
     }
   },
-  "dustNextSceneWaits": "A próxima cena espera",
-  "dustOneDay": "Um dia",
-  "dustRiskBodyFreeze1": "{name} · faltam {countdown}. Uma cena protege a sequência — o gelo cobre 1 dia.",
-  "@dustRiskBodyFreeze1": {
-    "placeholders": {
-      "name": {
-        "type": "String"
-      },
-      "countdown": {
-        "type": "String"
-      }
-    }
-  },
-  "dustRiskBodyFreeze3": "Faltam {countdown}. Continue a jornada — o gelo cobre 1 dia.",
-  "@dustRiskBodyFreeze3": {
-    "placeholders": {
-      "countdown": {
-        "type": "String"
-      }
-    }
-  },
-  "dustRiskBodyNoFreeze1": "{name} · sem gelo. Faltam {countdown}. Uma cena e você fica.",
-  "@dustRiskBodyNoFreeze1": {
-    "placeholders": {
-      "name": {
-        "type": "String"
-      },
-      "countdown": {
-        "type": "String"
-      }
-    }
-  },
-  "dustRiskBodyNoFreeze2": "{streak, plural, =1{1 dia em risco. Faltam {countdown} — caminhe agora.} other{{streak} dias em risco. Faltam {countdown} — caminhe agora.}}",
-  "@dustRiskBodyNoFreeze2": {
-    "placeholders": {
-      "streak": {
-        "type": "int"
-      },
-      "countdown": {
-        "type": "String"
-      }
-    }
-  },
-  "dustRiskBodyNoFreeze3": "Sem gelo. Faltam {countdown} — caminhe agora.",
-  "@dustRiskBodyNoFreeze3": {
-    "placeholders": {
-      "countdown": {
-        "type": "String"
-      }
-    }
-  },
-  "dustRiskBodyStreak": "{streak, plural, =1{Sequência de 1 dia ainda em jogo. Faltam {countdown}.} other{Sequência de {streak} dias ainda em jogo. Faltam {countdown}.}}",
-  "@dustRiskBodyStreak": {
-    "placeholders": {
-      "streak": {
-        "type": "int"
-      },
-      "countdown": {
-        "type": "String"
-      }
-    }
-  },
-  "dustSceneToday": "Uma cena hoje",
-  "dustSceneTodayWaits": "A cena de hoje espera",
-  "dustSceneWaits": "A cena espera",
-  "dustStillTime": "Ainda dá tempo",
-  "dustStreakWaits": "A sequência espera",
-  "dustTrailWaits": "A trilha espera",
-  "dustTwoDays": "Dois dias",
   "dustUiFreeze1": "Sequência em risco · gelo ainda cobre 1 dia",
   "dustUiFreeze2": "Ainda dá tempo · gelo a postos",
   "dustUiFreeze3": "Caminhe hoje · gelo cobre 1 falta",
@@ -2137,10 +2024,6 @@
   "exerciseCueOrder": "Monte a sequência.",
   "exerciseCueTap": "Toque o trecho que responde.",
   "exerciseFalse": "Falso",
-  "exerciseFalseMark": "F",
-  "@exerciseFalseMark": {
-    "description": "Inicial de Falso no botão"
-  },
   "exerciseHint": "Dica",
   "exerciseHintShowHint": "Toque para ver a dica",
   "exerciseHintShowQuestion": "Toque para ver a pergunta",
@@ -2169,10 +2052,6 @@
   "exerciseTitleTap": "Toque a palavra",
   "exerciseTitleTrueFalse": "Julgue o versículo",
   "exerciseTrue": "Verdadeiro",
-  "exerciseTrueMark": "V",
-  "@exerciseTrueMark": {
-    "description": "Inicial de Verdadeiro no botão"
-  },
   "exerciseTypeBestInterpretation": "Interpretação",
   "@exerciseTypeBestInterpretation": {
     "description": "Tipo de pergunta (não o modo)"
@@ -2460,6 +2339,15 @@
   "fornalhaCardBody": "Desafio universal",
   "fornalhaCardCta": "Entre na Fornalha no STWAY",
   "fornalhaCardFirst": "Ninguém entrou ainda. Seja o primeiro.",
+  "fornalhaCardGoal": "Acerte {goal}+",
+  "@fornalhaCardGoal": {
+    "placeholders": {
+      "goal": {
+        "type": "int"
+      }
+    }
+  },
+  "fornalhaCardGoalDetail": "Acende o dia e sobe seu multiplicador *(+1×)*.",
   "fornalhaCardKicker": "Fornalha · uma chance por dia",
   "fornalhaCardNext": "A próxima acende em {time}",
   "@fornalhaCardNext": {
@@ -2473,6 +2361,38 @@
   "@fornalhaCardPlayers": {
     "placeholders": {
       "count": {
+        "type": "int"
+      }
+    }
+  },
+  "fornalhaCardQuestions": "{count} Perguntas",
+  "@fornalhaCardQuestions": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "fornalhaCardQuestionsDetail": "*1 tentativa* em cada. Trecho diário igual para todos.",
+  "fornalhaCardRewards": "Prêmios",
+  "fornalhaCardRewardsDetail": "*+{steps} passos* por acerto. Domingo vale *{fire}×*.",
+  "@fornalhaCardRewardsDetail": {
+    "placeholders": {
+      "steps": {
+        "type": "int"
+      },
+      "fire": {
+        "type": "int"
+      }
+    }
+  },
+  "fornalhaCardRewardsDetailHot": "*+{steps} passos* por acerto. Hoje a pergunta de fogo vale *{fire}×*.",
+  "@fornalhaCardRewardsDetailHot": {
+    "placeholders": {
+      "steps": {
+        "type": "int"
+      },
+      "fire": {
         "type": "int"
       }
     }
@@ -2532,7 +2452,7 @@
       }
     }
   },
-  "fornalhaEshHello": "Sou o Esh, o fogo que caminhava com o povo no deserto. Aqui não tem lâmpada nem segunda chance.",
+  "fornalhaEshHello": "Sou o Esh: em hebraico, fogo, como o fogo em que Deus iluminava o povo à noite. Aqui não tem lâmpada nem segunda chance.",
   "fornalhaFireAt": "Com {next}×, a pergunta de fogo vale +{steps} passos.",
   "@fornalhaFireAt": {
     "placeholders": {
@@ -2662,9 +2582,9 @@
   "fornalhaShareBragLow": "O fogo de hoje me pegou.",
   "fornalhaShareBragPerfect": "Saí sem cheiro de fumaça.",
   "fornalhaShareCloses": "⏳ Fecha à meia-noite",
-  "fornalhaShareDareGood": "Duvido você passar de mim.",
-  "fornalhaShareDareLow": "Quero ver você fazer melhor.",
-  "fornalhaShareDarePerfect": "Duvido você fazer igual.",
+  "fornalhaShareDareGood": "Vem encarar a de hoje também.",
+  "fornalhaShareDareLow": "Amanhã tem outra. Vamos juntos?",
+  "fornalhaShareDarePerfect": "Entra comigo na de hoje.",
   "fornalhaShareDays": "📅 7 dias de prova",
   "fornalhaShareHeader": "🔥 FORNALHA · {date}",
   "@fornalhaShareHeader": {
@@ -2813,6 +2733,14 @@
   "fornalhaTitleWednesday": "Metade do caminho até domingo",
   "fornalhaUnavailableBody": "Não deu para carregar a de hoje. Confira a internet e tente de novo.",
   "fornalhaUnavailableTitle": "A Fornalha ainda está acendendo",
+  "fornalhaWeekDemoFull": "Semana toda: +{max} passos",
+  "@fornalhaWeekDemoFull": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
   "fornalhaWeekDemoLabel": "Sua semana na fornalha",
   "fornalhaWeekTileFull": "Semana toda",
   "fornalhaWeekTileFullDetail": "7 dias acesos: +{max} passos",
@@ -3089,10 +3017,8 @@
   "growthWhisper": "Cada dia da sequência sobe um marco: Semente, Broto, Ramo, Árvore e Fruto.",
   "guidedPlanActsSubtitle": "A igreja nasce, um capítulo por dia",
   "guidedPlanActsTitle": "Atos em 28 dias",
-  "guidedPlanAllDays": "Dia a dia",
-  "@guidedPlanAllDays": {
-    "description": "Título da lista completa de dias na prévia do plano"
-  },
+  "guidedPlanComfortSubtitle": "7 capítulos para luto e perda",
+  "guidedPlanComfortTitle": "Consolo na dor",
   "guidedPlanDayOf": "Dia {day} de {total}",
   "@guidedPlanDayOf": {
     "placeholders": {
@@ -3104,26 +3030,6 @@
       }
     }
   },
-  "guidedPlanDayShort": "Dia {day}",
-  "@guidedPlanDayShort": {
-    "placeholders": {
-      "day": {
-        "type": "int"
-      }
-    }
-  },
-  "guidedPlanDaysCount": "{count, plural, =1{1 dia} other{{count} dias}}",
-  "@guidedPlanDaysCount": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "guidedPlanDaysUnit": "dias",
-  "@guidedPlanDaysUnit": {
-    "description": "Unidade embaixo do número no selo do plano"
-  },
   "guidedPlanFinished": "Você concluiu «{plan}».",
   "@guidedPlanFinished": {
     "placeholders": {
@@ -3132,7 +3038,6 @@
       }
     }
   },
-  "guidedPlanFirstDays": "Primeiros dias",
   "guidedPlanFreeNote": "Os primeiros {count} dias são grátis; depois, Peregrino+.",
   "@guidedPlanFreeNote": {
     "placeholders": {
@@ -3141,34 +3046,34 @@
       }
     }
   },
+  "guidedPlanFreshStartSubtitle": "7 capítulos sobre voltar",
+  "guidedPlanFreshStartTitle": "Recomeço",
   "guidedPlanGenesisSubtitle": "Da criação a José, dois capítulos por dia",
   "guidedPlanGenesisTitle": "Gênesis em 25 dias",
   "guidedPlanGospelsSubtitle": "Mateus, Marcos, Lucas e João",
   "guidedPlanGospelsTitle": "Evangelhos em 30 dias",
-  "guidedPlanMeta": "{subtitle} · ~{minutes} min/dia",
-  "@guidedPlanMeta": {
-    "placeholders": {
-      "subtitle": {
-        "type": "String"
-      },
-      "minutes": {
-        "type": "int"
-      }
-    }
-  },
-  "guidedPlanMinutesPerDay": "~{minutes} min/dia",
-  "@guidedPlanMinutesPerDay": {
-    "placeholders": {
-      "minutes": {
-        "type": "int"
-      }
-    }
-  },
+  "guidedPlanJohnSubtitle": "Um capítulo por dia, para conhecer Jesus",
+  "guidedPlanJohnTitle": "João em 21 dias",
   "guidedPlanNewTestamentSubtitle": "De Mateus a Apocalipse, cerca de 3 capítulos por dia",
   "guidedPlanNewTestamentTitle": "Novo Testamento em 90 dias",
+  "guidedPlanPeaceSubtitle": "7 capítulos para dias pesados",
+  "guidedPlanPeaceTitle": "Paz na ansiedade",
+  "guidedPlanPerDay": "~{minutes} min/dia",
+  "@guidedPlanPerDay": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "guidedPlanProverbsSubtitle": "Um capítulo por dia do mês",
+  "guidedPlanProverbsTitle": "Provérbios em 31 dias",
   "guidedPlanPsalmsSubtitle": "Um capítulo de Provérbios e alguns Salmos por dia",
   "guidedPlanPsalmsTitle": "Salmos e Provérbios em 31 dias",
-  "guidedPlanStart": "Começar plano",
+  "guidedPlanRomansSubtitle": "O evangelho explicado, carta por carta",
+  "guidedPlanRomansTitle": "Romanos em 16 dias",
+  "guidedPlanYearSubtitle": "Gênesis a Apocalipse, uns 3 capítulos por dia",
+  "guidedPlanYearTitle": "Bíblia em 1 ano",
   "heroEndAllBody": "Novas trilhas chegam em breve. Enquanto isso, revise o que ficou ou leia a Bíblia.",
   "heroEndAllTitle": "Você caminhou todas as trilhas",
   "heroEndPlusBody": "As próximas trilhas são do Peregrino+. A Bíblia continua aberta para ler.",
@@ -3894,7 +3799,7 @@
   "juntosIntroGroupsAnan": "Célula, discipulado, EBD ou família: caminhando junto, ninguém fica para trás.",
   "juntosIntroGroupsDemoLabel": "Metade fez a cena, o baú abre",
   "juntosIntroGroupsLead": "Um grupo fechado, com líder que marca a cena e a leitura da semana; cada um vai no seu ritmo e o grupo vê quem já chegou.",
-  "juntosIntroGroupsTileSeal": "Selo de fiel",
+  "juntosIntroGroupsTileSeal": "Selo de constância",
   "juntosIntroGroupsTileSealDetail": "quem fez tudo o que o líder marcou ganha o selo da semana",
   "juntosIntroGroupsTileWeek": "Semana do grupo",
   "juntosIntroGroupsTileWeekDetail": "o líder marca a cena e a leitura até a reunião",
@@ -4397,22 +4302,6 @@
   "@lessonBoss": {
     "description": "Cena de revisão de etapa (boss)"
   },
-  "lessonComboLabel": "{count} acertos seguidos",
-  "@lessonComboLabel": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "lessonComboLine": "{count} seguidos",
-  "@lessonComboLine": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "lessonDuration": "~3 min",
   "@lessonDuration": {
     "description": "Duração estimada da cena"
@@ -4561,19 +4450,25 @@
       }
     }
   },
-  "lessonRateExtra": "Cena extra · vale {pct}% dos passos",
+  "lessonRateExtra": "Cena extra · até {steps} passos ({pct}%)",
   "@lessonRateExtra": {
     "description": "Entrada da cena depois da meta do dia: quanto ela paga",
     "placeholders": {
+      "steps": {
+        "type": "int"
+      },
       "pct": {
         "type": "int"
       }
     }
   },
-  "lessonRateReplay": "Cena refeita · vale {pct}% dos passos",
+  "lessonRateReplay": "Cena refeita · até {steps} passos ({pct}%)",
   "@lessonRateReplay": {
     "description": "Entrada da cena já feita neste modo: quanto ela paga",
     "placeholders": {
+      "steps": {
+        "type": "int"
+      },
       "pct": {
         "type": "int"
       }
@@ -4586,15 +4481,6 @@
         "type": "int"
       },
       "total": {
-        "type": "int"
-      }
-    }
-  },
-  "lessonStepsSceneTotal": "{steps} passos na cena",
-  "@lessonStepsSceneTotal": {
-    "description": "Selo de passos do acerto: total da cena até aqui, pequeno ao lado",
-    "placeholders": {
-      "steps": {
         "type": "int"
       }
     }
@@ -5663,6 +5549,20 @@
   "morphVoiceMiddlePassive": "médio-passiva",
   "morphVoicePassive": "passiva",
   "morphVoicePassiveDeponent": "passiva deponente",
+  "motiveComfortLabel": "Consolo na dor",
+  "motiveComfortLine": "Para dias de luto, perda ou cansaço.",
+  "motiveFaithLabel": "Firmar a fé",
+  "motiveFaithLine": "Entender o que você crê, e por quê.",
+  "motiveFreshStartLabel": "Recomeçar",
+  "motiveFreshStartLine": "Voltar para Deus, ou voltar a ler.",
+  "motiveJesusLabel": "Conhecer Jesus",
+  "motiveJesusLine": "Ver quem ele é, contado por quem andou com ele.",
+  "motivePeaceLabel": "Paz na ansiedade",
+  "motivePeaceLine": "Trocar o peso do dia por palavras que acalmam.",
+  "motiveWholeLabel": "A história inteira",
+  "motiveWholeLine": "Do começo ao fim, para ver o fio todo.",
+  "motiveWisdomLabel": "Sabedoria",
+  "motiveWisdomLine": "Conselho antigo para as escolhas de hoje.",
   "myTrailsGift": "Presente",
   "myTrailsPrincipal": "Principal",
   "myTrailsSecondary": "Secundária",
@@ -5787,9 +5687,10 @@
     }
   },
   "notifFavoritesTitle": "Seus favoritos",
+  "notifFornalhaAlso": "A Fornalha de hoje também está acesa.",
   "notifFornalhaBody": "As mesmas perguntas para todo mundo. Cada dia aceso sobe seu multiplicador.",
   "notifFornalhaTitle": "A Fornalha de hoje está acesa",
-  "notifGoalDoneBody": "Meta feita. A sequência continua amanhã.",
+  "notifFornalhaTomorrowAlso": "E tem Fornalha nova.",
   "notifGoalLeftBody": "{left, plural, =1{Falta 1 cena} other{Faltam {left} cenas}} para fechar a meta de hoje.",
   "@notifGoalLeftBody": {
     "placeholders": {
@@ -5798,6 +5699,8 @@
       }
     }
   },
+  "notifLastCallBody": "Paramos os lembretes de cena até você voltar. A próxima cena fica no mesmo lugar.",
+  "notifLastCallTitle": "O caminho fica aqui",
   "notifMedalNearTitle": "Uma medalha está perto",
   "notifMemoryBody": "{count, plural, =1{Um versículo espera por você. Dois minutos bastam.} other{{count} versículos no deck. Memorizar firma o que você leu.}}",
   "@notifMemoryBody": {
@@ -5859,6 +5762,7 @@
       }
     }
   },
+  "notifQuietBody": "Alguns minutos no texto de hoje.",
   "notifReadingPlanBody": "Sua porção da Bíblia de hoje está esperando.",
   "notifReadingPlanGuidedBody": "Dia {day} de «{plan}» está esperando.",
   "@notifReadingPlanGuidedBody": {
@@ -5872,19 +5776,6 @@
     }
   },
   "notifReadingPlanTitle": "Hora da leitura",
-  "notifResumeTitle": "Hora de continuar",
-  "notifReturningBody": "{name}, faz {count, plural, =1{1 dia} other{{count} dias}} sem caminhar. Uma cena retoma a sequência.",
-  "@notifReturningBody": {
-    "placeholders": {
-      "name": {
-        "type": "String"
-      },
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "notifSceneWaitingBody": "Uma cena por dia. A sequência continua amanhã.",
   "notifSceneWaitingTitle": "Sua cena te espera",
   "notifSceneWaitsBody": "{name}, {title} espera.",
   "@notifSceneWaitsBody": {
@@ -5897,24 +5788,8 @@
       }
     }
   },
-  "notifSeeYouTomorrowTitle": "Até amanhã",
   "notifSignature": "O Peregrino",
-  "notifStreakLeftBody": "{name}, você já anda há {streak, plural, =1{1 dia} other{{streak} dias}}. {left, plural, =1{Falta 1 cena} other{Faltam {left} cenas}} para acompanhar.",
-  "@notifStreakLeftBody": {
-    "placeholders": {
-      "name": {
-        "type": "String"
-      },
-      "streak": {
-        "type": "int"
-      },
-      "left": {
-        "type": "int"
-      }
-    }
-  },
   "notifTodayGoalTitle": "Meta de hoje",
-  "notifTomorrowTitle": "Amanhã",
   "notifTrialEndingBody": "Gerencie sua assinatura Peregrino+ nas configurações se não quiser continuar.",
   "notifTrialEndingTitle": "Seu teste grátis termina amanhã",
   "notifWalkStartsBody": "Dia 1 de {total}: hoje a estação abre para todo mundo.",
@@ -5943,7 +5818,6 @@
   },
   "notifWeeklyReviewBody": "Reveja o “Hoje:” das cenas que você fez.",
   "notifWeeklyReviewTitle": "Sua revisão da semana está pronta",
-  "notifWeeklyStepsBody": "Ainda dá tempo de fechar a semana.",
   "notifWeeklyStepsTitle": "Passos da semana",
   "nudgeAlreadySubtitle": "Você já acenou hoje. Mande também no WhatsApp, se quiser.",
   "nudgeCardCta": "Vem retomar comigo no Stway",
@@ -6054,7 +5928,6 @@
   "onboardingDemoWrong": "Quase! Leia de novo com calma.",
   "onboardingFirstSceneMeta": "Leia · responda · entenda  ·  ~3 min",
   "onboardingFirstSceneTitle": "Quem criou o mundo?",
-  "onboardingFiveLamps": "5 lâmpadas",
   "onboardingHaveAccount": "Já tenho conta",
   "@onboardingHaveAccount": {
     "description": "Link no 1º passo do onboarding para quem reinstalou entrar direto"
@@ -6068,8 +5941,17 @@
   "onboardingIntentPeaceTitle": "Paz no dia",
   "onboardingIntentUnderstandCaption": "de verdade",
   "onboardingIntentUnderstandTitle": "Entender a Bíblia",
+  "onboardingLamps": "{count} lâmpadas",
+  "@onboardingLamps": {
+    "description": "Selo da primeira cena: quantas lâmpadas (vidas) ela tem",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "onboardingLetThereBeLight": "E disse Deus: Haja luz.",
-  "onboardingLightAnan": "Eu sou o Anan, a nuvem que guiou o povo no deserto. Vou te guiar nesse caminho.",
+  "onboardingLightAnan": "Eu sou o Anan: em hebraico, nuvem, como a nuvem em que Deus guiava o povo no deserto. Vou caminhar com você.",
   "onboardingLightLine": "Todo caminho começa de onde você está.",
   "onboardingLightRef": "Salmo 119:105",
   "onboardingLightVerse": "Lâmpada para os meus pés é a tua palavra, e luz para o meu caminho.",
@@ -6078,7 +5960,7 @@
   "onboardingPainConfused": "Leio, mas não entendo",
   "onboardingPainConfusedDetail": "Como a Bíblia se organiza e como ler cada parte. Depois, Gênesis com outros olhos.",
   "onboardingPainFar": "Me afastei de Deus",
-  "onboardingPainFarDetail": "Quem Deus é, pelo que Ele mesmo revela. Depois, Jesus nos Evangelhos. O caminho de volta começa aqui.",
+  "onboardingPainFarDetail": "Quem Deus é, pelo que Ele mesmo revela. Depois, Jesus nos Evangelhos. Um primeiro passo de volta para Ele.",
   "onboardingPainHint": "Me conta o que mais pesa. Eu começo daí com você.",
   "onboardingPainOpens": "Você começa pela trilha {trail}",
   "@onboardingPainOpens": {
@@ -6174,6 +6056,58 @@
     }
   },
   "panoramaMoveTitle": "Sua leitura segue de graça",
+  "pausedSceneBody": "Você parou na pergunta {act} de {total}. Continue de onde saiu: lâmpadas e acertos estão guardados.",
+  "@pausedSceneBody": {
+    "placeholders": {
+      "act": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "pausedSceneBodyTrail": "Em {trail}, você parou na pergunta {act} de {total}. Continue de onde saiu: lâmpadas e acertos estão guardados.",
+  "@pausedSceneBodyTrail": {
+    "placeholders": {
+      "act": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      },
+      "trail": {
+        "type": "String"
+      }
+    }
+  },
+  "pausedSceneCardSemantics": "Continuar a cena {title}",
+  "@pausedSceneCardSemantics": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "pausedSceneCardSubtitle": "Pergunta {act} de {total} · {trail}",
+  "@pausedSceneCardSubtitle": {
+    "placeholders": {
+      "act": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      },
+      "trail": {
+        "type": "String"
+      }
+    }
+  },
+  "pausedSceneCta": "Continuar a cena",
+  "pausedSceneEyebrow": "Cena parada no meio",
+  "@pausedSceneEyebrow": {
+    "description": "Folha e card: cena que ficou no meio (ponto de parada guardado)"
+  },
   "paywallAlreadyPlus": "Você já é Peregrino+",
   "paywallAppleEula": "Termos da Apple (EULA)",
   "paywallAutoRenew": "Renova automaticamente pelo mesmo preço até você cancelar. Cancele quando quiser na App Store ou no Google Play, até 24 horas antes da renovação.",
@@ -6683,11 +6617,15 @@
   "pioneerBadge": "Pioneiro",
   "planAllRead": "Tudo lido",
   "planAlreadyRead": "Já lidos",
+  "planAlreadyReadMark": "Já li, marcar o dia",
+  "@planAlreadyReadMark": {
+    "description": "Ação secundária sob o botão de ler"
+  },
   "planAnswerCta": "Responder",
   "planAnswerDelete": "Apagar",
   "planAnswerDeleteBody": "Ela some para todo o grupo.",
   "planAnswerDeleteTitle": "Apagar esta resposta?",
-  "planAnswerEmpty": "Ninguém mais respondeu ainda.",
+  "planAnswerEmpty": "Você abriu a roda. Agora é a vez do grupo.",
   "planAnswerError": "Não foi possível enviar. Tente de novo.",
   "planAnswerHint": "Toque e segure uma resposta para denunciar ou apagar.",
   "planAnswerSaved": "Resposta enviada.",
@@ -6791,6 +6729,14 @@
   },
   "planChainBody": "Quando metade do grupo cumpre o dia na data, a corrente cresce.",
   "planChainZero": "Comece a corrente",
+  "planChaptersReadOnDay": "{count, plural, =0{Sem leitura neste dia} =1{1 capítulo lido} other{{count} capítulos lidos}}",
+  "@planChaptersReadOnDay": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "planChaptersSkipped": "{count, plural, =1{1 capítulo pulado} other{{count} capítulos pulados}}",
   "@planChaptersSkipped": {
     "placeholders": {
@@ -6856,6 +6802,10 @@
       }
     }
   },
+  "planDayAhead": "Ainda vem",
+  "@planDayAhead": {
+    "description": "Dia futuro do plano guiado, na legenda da bolinha tocada"
+  },
   "planDayDate": "Dia {n} · {date}",
   "@planDayDate": {
     "placeholders": {
@@ -6915,6 +6865,7 @@
       }
     }
   },
+  "planDaysRead": "Dias lidos",
   "planDeadlineBody": "Dividimos o que falta em porções iguais até o prazo — na ordem da Bíblia ou na ordem dos acontecimentos. Capítulos que você já leu são pulados.",
   "planDeadlineMonths": "{count, plural, =1{1 mês} other{{count} meses}}",
   "@planDeadlineMonths": {
@@ -6945,6 +6896,7 @@
       }
     }
   },
+  "planDecreaseTime": "Menos tempo",
   "planDone": "Feito",
   "planEditorCount": "{count, plural, =0{Nenhum dia no período} =1{1 dia com algo para fazer} other{{count} dias com algo para fazer}}",
   "@planEditorCount": {
@@ -7102,6 +7054,7 @@
   "@planHearthStarts": {
     "description": "Countdown label until the plan starts."
   },
+  "planIncreaseTime": "Mais tempo",
   "planInviteBody": "Você escolhe quando começa e quando termina. Todo dia o grupo recebe algo para fazer junto: um capítulo, uma cena e uma pergunta.",
   "planInviteTitle": "Criar um propósito",
   "planItemManual": "Marcar o dia como feito",
@@ -7375,6 +7328,15 @@
     }
   },
   "planQuestionTodayTitle": "Pergunta de hoje",
+  "planReadChapter": "Ler {chapter}",
+  "@planReadChapter": {
+    "description": "Botão do card de hoje no plano: abre o próximo capítulo",
+    "placeholders": {
+      "chapter": {
+        "type": "String"
+      }
+    }
+  },
   "planReadingDays": "{count, plural, =1{1 dia de leitura} other{{count} dias de leitura}}",
   "@planReadingDays": {
     "placeholders": {
@@ -7416,7 +7378,7 @@
     }
   },
   "planRevealFaithfulNone": "Desta vez ninguém cumpriu todos os dias. O próximo propósito é uma nova chance.",
-  "planRevealFaithfulTitle": "Fiéis no propósito",
+  "planRevealFaithfulTitle": "Constantes no propósito",
   "planRevealGroupLine": "O grupo cumpriu {pct}% dos dias do propósito.",
   "@planRevealGroupLine": {
     "placeholders": {
@@ -7426,7 +7388,7 @@
     }
   },
   "planRevealGroupPct": "dos dias do propósito, o grupo cumpriu junto",
-  "planRevealYourSeal": "Você ganhou o selo Fiel. Ele fica ao lado do seu nome no grupo.",
+  "planRevealYourSeal": "Você ganhou o selo Constante. Ele fica ao lado do seu nome no grupo.",
   "planSeatAnswerDay": "Dia {n}",
   "@planSeatAnswerDay": {
     "description": "Person sheet: day label above one answer.",
@@ -7602,12 +7564,21 @@
   },
   "planStepRead": "Leitura",
   "planStepScene": "Cena",
+  "planStreakDays": "{count, plural, =0{Comece a sequência hoje} =1{1 dia seguido} other{{count} dias seguidos}}",
+  "@planStreakDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "planSuggestGeneral": "Geral",
   "planSuggestLife": "Para a vida",
   "planSuggestText": "Sobre o texto",
   "planSuggestTitle": "Sugestões",
   "planSwitchBody": "O plano atual será encerrado. Os capítulos já lidos continuam marcados na Bíblia.",
   "planSwitchTitle": "Trocar de plano?",
+  "planThisWeek": "Esta semana",
   "planTimePerDay": "Tempo por dia",
   "planTitle": "Plano de leitura",
   "planTodayDoneBody": "Porção de hoje concluída. Volte amanhã — ou continue explorando a Bíblia livremente.",
@@ -7624,10 +7595,271 @@
       }
     }
   },
-  "plansCatalogBody": "Cada dia já vem pronto; perdeu um, continua de onde parou.",
-  "plansCatalogHeader": "Planos de leitura",
-  "plansGuidedPlusNote": "A Bíblia inteira é grátis, sempre. Nos guiados, os primeiros 3 dias são grátis; depois, Peregrino+.",
+  "planYourTurn": "Sua vez",
+  "planYourTurnHint": "Toque e escreva a sua.",
+  "plansChooseNext": "Escolher o próximo plano",
+  "plansContinueWithPlus": "Continuar com o Peregrino+",
+  "plansDays": "{count, plural, =1{1 dia} other{{count} dias}}",
+  "@plansDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "plansFinishDaily": "Lendo todo dia, termina em {date}",
+  "@plansFinishDaily": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "plansFinishPace": "No seu ritmo ({days}x por semana), termina perto de {date}",
+  "@plansFinishPace": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      },
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "plansFreeDaysShort": "{days} dias grátis",
+  "@plansFreeDaysShort": {
+    "description": "Trecho em destaque dentro de plansTileFreeDetail",
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "plansGuidedFreeShort": "Guiados: 3 dias grátis, depois Peregrino+",
+  "@plansGuidedFreeShort": {
+    "description": "Uma linha sob o título do catálogo, para quem não tem Plus"
+  },
+  "plansIntroBody": "Escolha o motivo abaixo. O plano vem pronto: um pouco por dia, do começo ao fim.",
+  "plansIntroDays": "De {min} a {max} dias",
+  "@plansIntroDays": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "plansIntroTitle": "Por que você quer ler?",
+  "plansInviteCta": "Convidar para este plano",
+  "plansInviteSubject": "Lê comigo?",
+  "plansInviteText": "Comecei «{plan}» no Stway, um pouco por dia. Lê comigo? Cada um no seu celular, e a gente conversa sobre o que leu: {link}",
+  "@plansInviteText": {
+    "placeholders": {
+      "plan": {
+        "type": "String"
+      },
+      "link": {
+        "type": "String"
+      }
+    }
+  },
+  "plansMapCaption": "Cada capítulo lido no app, em plano ou não",
+  "plansMapCount": "{read} de {total} capítulos lidos",
+  "@plansMapCount": {
+    "placeholders": {
+      "read": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "plansMapTitle": "Sua Bíblia",
+  "plansMotiveCount": "{count, plural, =1{1 plano} other{{count} planos}}",
+  "@plansMotiveCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "plansMotivePlansLabel": "{count, plural, =1{1 plano para isso} other{{count} planos para isso}}",
+  "@plansMotivePlansLabel": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "plansNextMilestone": "{left, plural, =1{Falta 1 capítulo para terminar {book}} other{Faltam {left} capítulos para terminar {book}}}",
+  "@plansNextMilestone": {
+    "placeholders": {
+      "left": {
+        "type": "int"
+      },
+      "book": {
+        "type": "String"
+      }
+    }
+  },
+  "plansOpenPlan": "Abrir o plano",
+  "plansOtherWhyTitle": "Ler por outro porquê",
+  "plansPercentDone": "{percent}% feito",
+  "@plansPercentDone": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "plansPreviewFirstDays": "Primeiros dias",
+  "plansPreviewLengthTitle": "Duração",
+  "plansPreviewReplaces": "Começar este plano encerra «{plan}». O que você já leu continua contando.",
+  "@plansPreviewReplaces": {
+    "placeholders": {
+      "plan": {
+        "type": "String"
+      }
+    }
+  },
+  "plansPreviewRhythm": "Ler {goal} dias por semana já é um bom ritmo. Sem atraso: o dia só avança quando você lê.",
+  "@plansPreviewRhythm": {
+    "placeholders": {
+      "goal": {
+        "type": "int"
+      }
+    }
+  },
+  "plansPreviewRhythmDetail": "{goal} dias por semana",
+  "@plansPreviewRhythmDetail": {
+    "description": "Terceira ficha da prévia do plano, para quem já tem Plus",
+    "placeholders": {
+      "goal": {
+        "type": "int"
+      }
+    }
+  },
+  "plansPreviewRhythmTitle": "Seu ritmo",
+  "plansRangeShort": "{min} a {max}",
+  "@plansRangeShort": {
+    "description": "Trecho em destaque dentro de plansIntroDays e plansTileMinutesDetail",
+    "placeholders": {
+      "min": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "plansResumeCta": "Retomar plano",
+  "plansShareAchievement": "Compartilhar",
+  "plansShareCardBibleTitle": "{percent}% da Bíblia lida",
+  "@plansShareCardBibleTitle": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "plansShareCardEyebrowBible": "Minha Bíblia",
+  "plansShareCardEyebrowPlan": "Meu plano de leitura",
+  "plansShareCardMapLine": "{read} de {total} capítulos",
+  "@plansShareCardMapLine": {
+    "placeholders": {
+      "read": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "plansShareCardWhy": "Por quê: {why}",
+  "@plansShareCardWhy": {
+    "placeholders": {
+      "why": {
+        "type": "String"
+      }
+    }
+  },
+  "plansShareCta": "Compartilhar meu progresso",
+  "plansShareTextBible": "{count, plural, =1{Já li 1 capítulo da Bíblia no Stway.} other{Já li {count} capítulos da Bíblia no Stway.}}",
+  "@plansShareTextBible": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "plansShareTextPlan": "Estou lendo «{plan}» no Stway.",
+  "@plansShareTextPlan": {
+    "placeholders": {
+      "plan": {
+        "type": "String"
+      }
+    }
+  },
+  "plansStartCta": "Começar plano",
+  "plansStatusActive": "Em andamento",
+  "plansStatusDone": "Concluído",
+  "plansStatusResume": "Retomar no dia {day}",
+  "@plansStatusResume": {
+    "placeholders": {
+      "day": {
+        "type": "int"
+      }
+    }
+  },
+  "plansTileEndTitle": "Com fim",
+  "plansTileFreeBadge": "Grátis",
+  "@plansTileFreeBadge": {
+    "description": "Selo no plano da Bíblia inteira, para quem não tem Plus"
+  },
+  "plansTileFreeDetail": "{days} dias grátis em cada plano guiado",
+  "@plansTileFreeDetail": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "plansTileFreeTitle": "Para provar",
+  "plansTileMinutesDetail": "{min} a {max} min de leitura",
+  "@plansTileMinutesDetail": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "plansTileMinutesTitle": "Por dia",
+  "plansTilePlusBadge": "Peregrino+",
+  "@plansTilePlusBadge": {
+    "description": "Selo no plano guiado, para quem não tem Plus (os 3 primeiros dias são grátis)"
+  },
+  "plansTileWhyDetail": "No topo da leitura, todo dia",
+  "plansTileWhyTitle": "Seu porquê",
+  "plansTogetherBody": "Quem lê com alguém volta mais. Chame uma pessoa para o mesmo plano: cada um no seu celular, e vocês conversam sobre o que leram.",
+  "plansTogetherBodyNoPlan": "Mostre quanto da Bíblia você já leu e chame alguém para ler também.",
+  "plansTogetherTitle": "Ler junto",
+  "plansWholeBibleMeta": "Você escolhe os minutos por dia",
+  "plansWholeBibleSubtitle": "Canônica ou cronológica, no tempo que você tem",
   "plansWholeBibleTitle": "Bíblia inteira",
+  "plansWhyAskBody": "Um porquê ajuda a voltar nos dias difíceis.",
+  "plansWhyAskTitle": "Por que você quer ler?",
+  "plansWhyEyebrow": "Seu porquê",
+  "plansWhyOwnHint": "Ex.: quero ler com minha filha",
+  "plansWhyOwnLabel": "Com suas palavras (opcional)",
+  "plansWhySave": "Guardar",
+  "plansWhySheetBody": "Ele fica no topo do plano, todo dia.",
+  "plansWhySheetTitle": "Seu porquê",
   "plusBillingHomeAction": "Ver meu plano",
   "plusBillingHomeBody": "A loja não conseguiu cobrar. Atualize o pagamento para não perder o acesso quando o plano vencer.",
   "plusBillingHomeTitle": "Problema no pagamento do Peregrino+",
@@ -8052,7 +8284,7 @@
   "profileSectionDaysOnTop": "Dias no topo",
   "profileSectionDaysOnTopHint": "Quantos dias ficou em 1º no ranking geral",
   "profileSectionGroupSeals": "Selos de grupo",
-  "profileSectionGroupSealsHint": "Selos \"Fiel na semana\" dos grupos",
+  "profileSectionGroupSealsHint": "Selos \"Constante na semana\" dos grupos",
   "profileSectionLastScene": "Última cena",
   "profileSectionLastSceneHint": "Nome da última cena concluída",
   "profileSectionMedals": "Medalhas",
@@ -8542,7 +8774,7 @@
   "roomCloseWeekConfirmBody": "Quem fez tudo até agora ganha o selo. Você pode fechar de novo antes de domingo se mais gente terminar.",
   "roomCloseWeekConfirmTitle": "Fechar a semana agora?",
   "roomCloseWeekFailed": "Não foi possível fechar a semana. Tente de novo.",
-  "roomCloseWeekHint": "Faça na reunião: o grupo vê junto quem foi fiel na semana.",
+  "roomCloseWeekHint": "Faça na reunião: o grupo vê junto quem caminhou a semana toda.",
   "roomClosedNotice": "O grupo «{room}» foi encerrado por {name} em {date}.",
   "@roomClosedNotice": {
     "placeholders": {
@@ -8708,7 +8940,7 @@
   "roomRevealAnanHigh": "Que caminhada! O grupo foi firme, junto, do começo ao fim.",
   "roomRevealAnanLow": "Cada passo conta. Vem aí uma nova chance de caminhar junto.",
   "roomRevealAnanMid": "Caminhamos juntos. Agora é dar o próximo passo.",
-  "roomRevealAnanSeal": "O selo Fiel é seu! Ele já brilha ao lado do seu nome.",
+  "roomRevealAnanSeal": "O selo Constante é seu! Ele já brilha ao lado do seu nome.",
   "roomRevealConstantBody": "Esteve com a Palavra o maior número de dias.",
   "roomRevealConstantTitle": "Mais constante",
   "roomRevealDone": "Amém",
@@ -8730,8 +8962,8 @@
     }
   },
   "roomRevealFaithfulNone": "Desta vez ninguém completou tudo. A próxima semana começa segunda.",
-  "roomRevealFaithfulSeal": "Cada uma leva o selo Fiel para o perfil.",
-  "roomRevealFaithfulTitle": "Fiéis na semana",
+  "roomRevealFaithfulSeal": "Cada uma leva o selo Constante para o perfil.",
+  "roomRevealFaithfulTitle": "Constantes na semana",
   "roomRevealGiftCta": "Dar um passe de trilha a alguém",
   "roomRevealGiftHint": "Seu passe do mês libera uma trilha do Peregrino+ inteira para quem você escolher.",
   "roomRevealGiftPickBody": "Escolha a trilha. Depois envie o link para quem você quer premiar.",
@@ -8753,8 +8985,8 @@
   "roomRevealShareCta": "Mandar o resumo no grupo",
   "roomRevealTapHint": "Toque para revelar",
   "roomRevealTitle": "A semana do grupo",
-  "roomRevealYourSeal": "Você ganhou o selo Fiel na semana. Ele fica ao lado do seu nome no grupo.",
-  "roomSealCount": "{count, plural, =1{1 selo Fiel na semana} other{{count} selos Fiel na semana}}",
+  "roomRevealYourSeal": "Você ganhou o selo Constante na semana. Ele fica ao lado do seu nome no grupo.",
+  "roomSealCount": "{count, plural, =1{1 selo Constante na semana} other{{count} selos Constante na semana}}",
   "@roomSealCount": {
     "placeholders": {
       "count": {
@@ -8770,7 +9002,7 @@
       }
     }
   },
-  "roomShareFaithful": "Fiéis (ganharam o selo): {names}",
+  "roomShareFaithful": "Constantes (ganharam o selo): {names}",
   "@roomShareFaithful": {
     "placeholders": {
       "names": {
@@ -9187,6 +9419,11 @@
   "@settingsGuestSignIn": {
     "description": "Botão nos Ajustes para visitante"
   },
+  "settingsHelpSubtitle": "Rever como tudo funciona ou contar o que deu errado.",
+  "settingsHelpTitle": "Ajuda",
+  "@settingsHelpTitle": {
+    "description": "Settings > Preferences: card with replay intro, replay scene guide and report a problem"
+  },
   "settingsInCloud": "Na nuvem",
   "settingsIntentHint": "Define a trilha de entrada. Depois, o app segue a última trilha que você andou.",
   "settingsIntentLabel": "Seu motivo",
@@ -9364,6 +9601,10 @@
   "shellTogetherSubtitle": "Companhia · Desafio · Caravana · Grupos",
   "shellTrailsSubtitle": "O mapa da jornada",
   "splashPreparing": "Preparando sua jornada…",
+  "stageListenShort": "Ouvir",
+  "@stageListenShort": {
+    "description": "Pílula do palco do gesto: ouvir o trecho em voz alta"
+  },
   "storeRatingBody": "Sua avaliação na loja ajuda outras pessoas a acharem o caminho. Leva menos de um minuto.",
   "storeRatingCta": "Avaliar na loja",
   "storeRatingEyebrow": "Avaliar",
@@ -9395,7 +9636,7 @@
     }
   },
   "streakRepairAction": "Recuperar",
-  "streakRepairBody": "{broken, plural, =1{Por isso sua sequência de 1 dia recomeçou. Se recuperar, ela volta para {restored} dias. Dá para fazer isso 1× por mês.} other{Por isso sua sequência de {broken} dias recomeçou. Se recuperar, ela volta para {restored} dias. Dá para fazer isso 1× por mês.}}",
+  "streakRepairBody": "{broken, plural, =1{Sua sequência de 1 dia recomeçou, e tudo bem. Se quiser, ela volta para {restored} dias. Dá para fazer isso 1× por mês.} other{Sua sequência de {broken} dias recomeçou, e tudo bem. Se quiser, ela volta para {restored} dias. Dá para fazer isso 1× por mês.}}",
   "@streakRepairBody": {
     "placeholders": {
       "broken": {
@@ -9438,15 +9679,7 @@
       }
     }
   },
-  "streakRepairTitle": "Ontem ficou em branco",
-  "streakRepairTitleDay": "{day} ficou em branco",
-  "@streakRepairTitleDay": {
-    "placeholders": {
-      "day": {
-        "type": "String"
-      }
-    }
-  },
+  "streakRepairTitle": "Que bom te ver de volta",
   "streakShareDays": "{count, plural, =1{🔥 1 dia no Stway!\n\nEstou aprendendo a Bíblia em cenas curtas — {steps} passos até agora.{signature}\n\nBaixe o Stway e venha junto.} other{🔥 {count} dias no Stway!\n\nEstou aprendendo a Bíblia em cenas curtas — {steps} passos até agora.{signature}\n\nBaixe o Stway e venha junto.}}",
   "@streakShareDays": {
     "description": "Share text the user sends to friends. {signature} is empty or a new line with the user's name.",
@@ -10345,24 +10578,22 @@
     }
   },
   "weeklyReviewTodayPrev": "Cena anterior",
-  "whatsNew150AdventBody": "Na véspera de Natal, a última cena é \"A pequena Belém\" (Mq 5:2).",
-  "whatsNew150AdventTitle": "O Advento termina em Belém",
-  "whatsNew150BibleBody": "Planos de leitura novos, busca no topo e o mesmo versículo em outras traduções, lado a lado. E agora também em inglês e espanhol.",
-  "whatsNew150BibleTitle": "Bíblia de cara nova",
-  "whatsNew150BookBody": "Fechou um livro da Bíblia? Ganha selo, a data fica marcada na sua Bíblia e o livro ganha lugar de honra no seu Perfil.",
-  "whatsNew150BookTitle": "Livro terminado vira festa",
-  "whatsNew150CaravanBody": "Cada cena sua empurra o grupo todo. Chegou junto, ganha postal.",
-  "whatsNew150CaravanTitle": "A Caravana inteira, uma meta só",
-  "whatsNew150FamilyBody": "Planos Casal e Família, até 4 pessoas, cada uma com sua conta. E o Pioneiro agora é para sempre: paga uma vez, vale a vida toda. Só 200 vagas.",
-  "whatsNew150FamilyTitle": "Peregrino+ pra casa toda",
-  "whatsNew150GiftBody": "Deu um passe de trilha? Agora você fica sabendo quando alguém resgata.",
-  "whatsNew150GiftTitle": "Seu presente chegou lá",
-  "whatsNew150ProfileBody": "Espie seu perfil pelos olhos dos outros e escolha, com um toque, o que aparece. Suas notas e favoritos continuam só seus.",
-  "whatsNew150ProfileTitle": "Veja como a caravana te vê",
-  "whatsNew150VoiceBody": "Na leitura em voz alta, ajuste a voz e o ritmo do jeito que você gosta.",
-  "whatsNew150VoiceTitle": "Escolha a voz que lê pra você",
-  "whatsNew150YearBody": "De 28/12 a 31/01, sua retrospectiva abre sozinha: cada livro, cada marco, cada passo dado junto. No Peregrino+, vira até vídeo.",
-  "whatsNew150YearTitle": "Seu ano, contado em postais",
+  "whatsNew110CompanionBody": "Cena feita pelos dois no dia: +5 passos pra cada. Marcos de 7 a 365 dias pagam até +1.000.",
+  "whatsNew110CompanionTitle": "Companhia",
+  "whatsNew110DuelBody": "Desafie alguém da Caravana. Ganhou, dobra os passos do dia. Perdeu, fica com a metade.",
+  "whatsNew110DuelTitle": "Desafio na Fornalha",
+  "whatsNew110FornalhaBody": "3 perguntas, +10 passos cada. Domingo: 6 valendo +20 e a pergunta de fogo, até +140.",
+  "whatsNew110FornalhaTitle": "Fornalha todo dia",
+  "whatsNew110InviteBody": "Alguém entrou pelo seu link e fez a primeira cena? +150 passos pra você.",
+  "whatsNew110InviteTitle": "Convite: +150 passos",
+  "whatsNew110JourneyBody": "Cada passo te leva do Éden à Nova Jerusalém. Veja onde está no Perfil.",
+  "whatsNew110JourneyTitle": "Jornada: 26 paradas",
+  "whatsNew110OriginalBody": "Toque nas palavras sublinhadas pra ver o hebraico ou grego por trás.",
+  "whatsNew110OriginalTitle": "Original",
+  "whatsNew110SavedBody": "Saiu no meio? A cena continua de onde você parou.",
+  "whatsNew110SavedTitle": "Cena guardada",
+  "whatsNew110ScenesBody": "+10 por acerto de primeira, +5 por lâmpada acesa. Compreensão paga 1,5× e Interpretação 2×.",
+  "whatsNew110ScenesTitle": "Cenas: 125 a 250 passos",
   "whatsNewAnanLine": "Preparei umas surpresas pra você. Vem ver:",
   "whatsNewEyebrow": "Novidades",
   "whatsNewTitle": "Olha o que chegou no caminho!",
@@ -10556,7 +10787,7 @@
       }
     }
   },
-  "yearReviewEndBody": "Cada postal é um passo seu com Deus. Que venha {next}!",
+  "yearReviewEndBody": "Cada postal guarda um trecho que você leu. Que venha {next}!",
   "@yearReviewEndBody": {
     "description": "Retrospectiva do ano (docs/postais.md)",
     "placeholders": {
@@ -10692,7 +10923,7 @@
       }
     }
   },
-  "yearReviewPersonaGroup": "Fiel do grupo",
+  "yearReviewPersonaGroup": "Constante no grupo",
   "@yearReviewPersonaGroup": {
     "description": "Retrospectiva do ano (docs/postais.md)"
   },
@@ -10755,7 +10986,7 @@
       }
     }
   },
-  "yearReviewSealsWord": "{count, plural, =1{selo Fiel no grupo} other{selos Fiel no grupo}}",
+  "yearReviewSealsWord": "{count, plural, =1{selo Constante no grupo} other{selos Constante no grupo}}",
   "@yearReviewSealsWord": {
     "description": "Retrospectiva do ano (docs/postais.md)",
     "placeholders": {

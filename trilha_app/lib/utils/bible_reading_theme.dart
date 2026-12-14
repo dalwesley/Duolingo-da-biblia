@@ -40,6 +40,10 @@ class BibleReadingStyle {
   final Color ink;
   final Color inkMuted;
   final Color verseNumber;
+
+  /// Palavra com o original (Strong) por trás: tinta própria do papel,
+  /// em tom distinto da tinta do texto, para ler como "toque aqui".
+  final Color linkInk;
   final Color highlightFill;
   final Color highlightBorder;
   final Color savedFill;
@@ -54,6 +58,7 @@ class BibleReadingStyle {
     required this.ink,
     required this.inkMuted,
     required this.verseNumber,
+    required this.linkInk,
     required this.highlightFill,
     required this.highlightBorder,
     required this.savedFill,
@@ -65,12 +70,16 @@ class BibleReadingStyle {
   static const baseSize = 21.0;
   static const lineHeight = 1.72;
 
+  /// Cormorant é fina: no papel escuro vai meio passo mais cheia (w600)
+  /// e num branco quente, que ofusca menos que o branco frio da interface.
   TextStyle get verseStyle => AppTypography.verse(
     size: baseSize,
     height: lineHeight,
-    weight: FontWeight.w500,
-    color: ink,
+    weight: isDay ? FontWeight.w500 : FontWeight.w600,
+    color: isDay ? ink : nightVerseInk,
   );
+
+  static const nightVerseInk = Color(0xFFE8E4DA);
 
   TextStyle get numberStyle =>
       AppTypography.label(size: 11, letterSpacing: 0.3, color: verseNumber);
@@ -94,6 +103,7 @@ class BibleReadingStyle {
         ink: ink,
         inkMuted: muted,
         verseNumber: muted,
+        linkInk: const Color(0xFFA3410B),
         highlightFill: ink.withValues(alpha: 0.1),
         highlightBorder: ink.withValues(alpha: 0.45),
         savedFill: muted.withValues(alpha: 0.08),
@@ -110,6 +120,7 @@ class BibleReadingStyle {
         ink: AppColors.text,
         inkMuted: AppColors.textMuted,
         verseNumber: AppColors.textMuted,
+        linkInk: const Color(0xFF1660C4),
         highlightFill: AppColors.text.withValues(alpha: 0.08),
         highlightBorder: AppColors.text.withValues(alpha: 0.4),
         savedFill: AppColors.textMuted.withValues(alpha: 0.08),
@@ -125,6 +136,7 @@ class BibleReadingStyle {
       ink: AppColors.textOnDark,
       inkMuted: AppColors.textMutedDark,
       verseNumber: AppColors.textMutedDark,
+      linkInk: const Color(0xFF5FB2FF),
       highlightFill: AppColors.textOnDark.withValues(alpha: 0.1),
       highlightBorder: AppColors.textOnDark.withValues(alpha: 0.45),
       savedFill: AppColors.textOnDark.withValues(alpha: 0.05),

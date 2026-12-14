@@ -5,37 +5,29 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import '../data/bible_canonical_groups.dart';
 import '../data/bible_chronology.dart';
-import '../data/guided_reading_plans.dart';
+import '../data/reading_motives.dart';
 import '../l10n/app_language.dart';
 import '../models/bible_reading_plan.dart';
-import '../services/analytics_service.dart';
-import '../services/bible_reading_plan_service.dart';
 import '../services/bible_service.dart';
 import '../services/progress_service.dart';
-import '../services/subscription_service.dart';
 import '../theme/app_theme.dart';
 import '../utils/appearance.dart';
 import '../utils/layout_utils.dart';
 import '../utils/liturgical_calendar.dart';
 import '../widgets/fold_header.dart';
 import '../widgets/act_feel.dart';
-import '../widgets/app_nav_row.dart';
-import '../widgets/app_sheet.dart';
 import '../widgets/bible_passage_picker.dart';
 import '../widgets/cloud_mascot.dart';
 import '../widgets/cinematic_icon.dart';
 import '../widgets/immersive_background.dart';
 import '../widgets/app_segmented_tabs.dart';
-import '../widgets/profile_section.dart';
-import '../widgets/juntos_stage.dart' show profileCoverSceneOf;
-import '../widgets/pilgrim_profile_cover.dart' show SceneLookup;
-import '../widgets/postcard.dart' show SceneArtImage;
+import '../widgets/bible_continue_hero.dart';
 import '../widgets/shell_tab_scope.dart';
 import '../widgets/top_bar.dart';
 import '../widgets/ui_primitives.dart';
 import 'bible_reader_screen.dart';
-import 'bible_reading_plan_screen.dart';
 import 'coming_soon_screen.dart';
+import 'reading_plans_screen.dart';
 
 export 'bible_reader_screen.dart' show BibleReaderScreen;
 
@@ -388,9 +380,6 @@ class _BibleScreenState extends State<BibleScreen> with ShellTabFreezeMixin {
       onPane: (i) => setState(() => _pane = i),
       onOpenReference: _openReference,
       onOpenBook: _openBook,
-      onOpenPlan: () => Navigator.of(context).push(
-        MaterialPageRoute<void>(builder: (_) => const BibleReadingPlanScreen()),
-      ),
       closedSections: _closedSections,
       onToggleSection: (id) {
         ActHaptics.tap();
@@ -410,7 +399,6 @@ class _BibleLibrary extends StatelessWidget {
 
   final ValueChanged<String> onOpenReference;
   final ValueChanged<int> onOpenBook;
-  final VoidCallback onOpenPlan;
   final Set<String> closedSections;
   final ValueChanged<String> onToggleSection;
 
@@ -421,7 +409,6 @@ class _BibleLibrary extends StatelessWidget {
     required this.onPane,
     required this.onOpenReference,
     required this.onOpenBook,
-    required this.onOpenPlan,
     required this.closedSections,
     required this.onToggleSection,
   });
@@ -434,6 +421,10 @@ class _BibleLibrary extends StatelessWidget {
     final planDue = context.select((ProgressService p) {
       final plan = p.bibleReadingPlan;
       return plan.active && !plan.doneToday;
+    });
+    final planDoneToday = context.select((ProgressService p) {
+      final plan = p.bibleReadingPlan;
+      return plan.active && plan.doneToday;
     });
     final topPad = MediaQuery.viewPaddingOf(context).top + AppSpace.sm;
     final booksPane = pane == 0;
@@ -468,8 +459,16 @@ class _BibleLibrary extends StatelessWidget {
           if (booksPane) ...[
             const SizedBox(height: AppSpace.md),
 
-            // Navegação livre: retoma de onde parou no leitor.
-            _ContinueHero(books: books, onOpenReference: onOpenReference),
+            // Um card só no topo: a leitura do plano de hoje, quando há;
+            // senão, retoma de onde parou no leitor.
+            BiblePlanTodayHero(
+              builder: (context, plan) => BibleContinueHero(
+                books: books,
+                onOpenReference: onOpenReference,
+                plan: plan,
+                planDoneToday: planDoneToday,
+              ),
+            ),
             const SizedBox(height: AppSpace.md),
             // Atlas em uma linha só; a estante mora em cada testamento.
             GlassCard(
@@ -546,10 +545,9 @@ class _BibleLibrary extends StatelessWidget {
     };
   }
 
-  /// Planos (Peregrino+, com dias grátis): o plano ativo e o catálogo.
-  List<Widget> _readingList() {
-    return [_PlanCard(onOpen: onOpenPlan), const _PlansCatalog()];
-  }
+  /// Planos: o porquê primeiro, o plano de hoje, o ritmo e o mapa.
+  /// Sem catálogo em lista: cada porquê abre só os planos dele.
+  List<Widget> _readingList() => const [ReadingPlansPane()];
 
   List<Widget> _group(
     String id,
@@ -600,14 +598,6 @@ class _BibleLibrary extends StatelessWidget {
     final motion = MediaQuery.disableAnimationsOf(context);
     final start = nt ? otEnd : 0;
     final end = nt ? books.length : math.min(otEnd, books.length);
-    final progress = context.watch<ProgressService>();
-    var chapters = 0;
-    var read = 0;
-    for (var i = start; i < end; i++) {
-      final n = books[i].chapters.length;
-      chapters += n;
-      read += progress.readChaptersInBook(books[i].abbrev).clamp(0, n).toInt();
-    }
     return Padding(
       // Mesmo respiro entre todos os blocos da aba (AppSpace.md).
       padding: EdgeInsets.only(top: nt ? AppSpace.sm : 0),
@@ -632,8 +622,7 @@ class _BibleLibrary extends StatelessWidget {
                   return FoldHeader(
                     title: title,
                     accent: accent,
-                    count: count,
-                    whisper: context.l10n.bibleShelfChapters(read, chapters),
+                    whisper: context.l10n.bibleBookCount(count),
                     expanded: open,
                     onToggle: () => onToggleSection(id),
                     semanticsLabel: context.l10n.bibleSectionBooksSemantics(
@@ -788,194 +777,6 @@ class _ExploreSoonRow extends StatelessWidget {
             ListChevron(color: a.textFaint, size: 16),
           ],
         ),
-      ),
-    );
-  }
-}
-
-/// Herói — onde a leitura parou.
-/// Sem histórico, convida a começar pelo Evangelho de João.
-class _ContinueHero extends StatelessWidget {
-  final List<BibleBook> books;
-  final ValueChanged<String> onOpenReference;
-
-  const _ContinueHero({required this.books, required this.onOpenReference});
-
-  @override
-  Widget build(BuildContext context) {
-    final a = Appearance.of(context);
-    final spot = context.select((ProgressService p) => p.lastBibleSpotParts);
-    var bookIndex = -1;
-    var chapter = 1;
-    if (spot != null) {
-      bookIndex = books.indexWhere(
-        (b) => b.abbrev.toLowerCase() == spot.abbrev,
-      );
-      chapter = spot.chapter;
-    }
-    final fresh = bookIndex < 0;
-    if (fresh) {
-      bookIndex = books.indexWhere((b) => b.abbrev.toLowerCase() == 'jo');
-      if (bookIndex < 0) bookIndex = 0;
-      chapter = 1;
-    }
-    final book = books[bookIndex];
-    chapter = chapter.clamp(1, book.chapters.length);
-    final total = book.chapters.length;
-    final read = context.select(
-      (ProgressService p) => p.readChaptersInBook(book.abbrev),
-    );
-    final reference = '${book.name} $chapter';
-    final verses = book.chapters.isEmpty
-        ? const <String>[]
-        : book.chapters[chapter - 1];
-    final opening = verses.isEmpty ? '' : verses.first.trim();
-
-    // O card leva a cor do gênero do livro em leitura (Evangelhos, Lei…).
-    // Cor do lugar (roxo da Bíblia), como no palco.
-    final tone = a.place;
-    final group = BibleCanonicalGroups.ofBook(bookIndex);
-    final base = ProfilePanel.baseOf(a);
-    return GlassCard(
-      radius: AppMetrics.heroRadius,
-      glow: 0,
-      tint: tone,
-      color: base,
-      borderColor: tone.withValues(alpha: 0.7),
-      onTap: () => onOpenReference(reference),
-      // Pintura de paisagem no topo, que a noite do card cobre de baixo.
-      backdrop: Stack(
-        children: [
-          // A mesma pintura do palco do Juntos: a cena de capa do peregrino.
-          Positioned.fill(
-            child: FutureBuilder<SceneLookup>(
-              future: SceneLookup.load(),
-              builder: (context, snap) {
-                final slug = profileCoverSceneOf(
-                  context.read<ProgressService>(),
-                );
-                final art = slug == null ? null : snap.data?.artOf(slug);
-                return AnimatedOpacity(
-                  opacity: art == null ? 0 : 1,
-                  duration: const Duration(milliseconds: 420),
-                  child: art == null
-                      ? const SizedBox.shrink()
-                      : SceneArtImage(
-                          art,
-                          veiled: false,
-                          alignment: const Alignment(0.3, -0.6),
-                        ),
-                );
-              },
-            ),
-          ),
-          // A noite sobe de baixo e cobre a pintura atrás do texto.
-          Positioned.fill(
-            child: DecoratedBox(
-              decoration: BoxDecoration(
-                gradient: LinearGradient(
-                  begin: Alignment.topCenter,
-                  end: Alignment.bottomCenter,
-                  colors: [
-                    base.withValues(alpha: 0),
-                    base.withValues(alpha: 0),
-                    base.withValues(alpha: 0.75),
-                    base.withValues(alpha: 0.95),
-                  ],
-                  stops: const [0, 0.38, 0.7, 1],
-                ),
-              ),
-            ),
-          ),
-        ],
-      ),
-      child: Stack(
-        children: [
-          Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              const SizedBox(height: 84),
-              CardHeader(
-                label: fresh
-                    ? context.l10n.bibleHeroStartHere
-                    : context.l10n.bibleHeroContinueReading,
-                accent: tone,
-                trailing: !fresh && read > 0
-                    ? Text(
-                        context.l10n.bibleReadOf(read, total),
-                        style: AppTypography.body(size: 12, color: a.textFaint),
-                      )
-                    : null,
-              ),
-              const SizedBox(height: AppSpace.xs),
-              Row(
-                children: [
-                  Expanded(
-                    child: Text(
-                      reference,
-                      style: AppTypography.display(size: 34, color: a.text),
-                    ),
-                  ),
-                  Container(
-                    width: 40,
-                    height: 40,
-                    decoration: BoxDecoration(
-                      shape: BoxShape.circle,
-                      color: tone.withValues(alpha: 0.18),
-                      border: Border.all(color: tone.withValues(alpha: 0.7)),
-                    ),
-                    alignment: Alignment.center,
-                    child: CinematicIcon(
-                      glyph: CinematicGlyph.chevron,
-                      size: 18,
-                      accent: Colors.white,
-                      framed: false,
-                    ),
-                  ),
-                ],
-              ),
-              if (group != null)
-                Text(
-                  group.title.toUpperCase(),
-                  style: AppTypography.label(
-                    size: 10,
-                    letterSpacing: 1.2,
-                    color: a.onDark ? tone : a.ink(tone),
-                  ),
-                ),
-              if (fresh) ...[
-                const SizedBox(height: 4),
-                Text(
-                  context.l10n.bibleHeroFreshBlurb,
-                  style: AppTypography.body(size: 13, color: a.textSecondary),
-                ),
-              ] else if (opening.isNotEmpty) ...[
-                // Primeiro versículo do capítulo: a página já entreaberta.
-                const SizedBox(height: 6),
-                Text(
-                  '“$opening”',
-                  maxLines: 2,
-                  overflow: TextOverflow.ellipsis,
-                  style: AppTypography.verse(
-                    size: 16,
-                    height: 1.4,
-                    weight: FontWeight.w500,
-                    fontStyle: FontStyle.italic,
-                    color: a.textSecondary,
-                  ),
-                ),
-              ],
-              ...[
-                const SizedBox(height: AppSpace.md),
-                AppProgressBar(
-                  value: fresh ? 0 : read / total,
-                  height: 4,
-                  color: tone,
-                ),
-              ],
-            ],
-          ),
-        ],
       ),
     );
   }
@@ -1139,490 +940,12 @@ class _OrderChips extends StatelessWidget {
   }
 }
 
-/// Plano de leitura — card inteiro, na aba Leitura.
-class _PlanCard extends StatelessWidget {
-  final VoidCallback onOpen;
-
-  const _PlanCard({required this.onOpen});
-
-  @override
-  Widget build(BuildContext context) {
-    final a = Appearance.of(context);
-    final l10n = context.l10n;
-    final plan = context.select((ProgressService p) => p.bibleReadingPlan);
-    final plusOpen = context.select(
-      (SubscriptionService s) => s.plusFeaturesOpen,
-    );
-    if (!plan.active) return const SizedBox.shrink();
-    final guided = GuidedReadingPlan.byId(plan.guidedId);
-    final done = plan.doneToday;
-    final locked = plan.lockedToday(plusOpen: plusOpen);
-    final detail = done
-        ? l10n.planCardDoneToday
-        : locked
-        ? l10n.paywallTitle
-        : guided != null
-        ? l10n.guidedPlanDayOf(
-            (plan.cursor + 1).clamp(1, guided.days),
-            guided.days,
-          )
-        : l10n.planCardToday(plan.minutesPerDay, plan.order.shortLabel);
-
-    return Padding(
-      padding: const EdgeInsets.only(bottom: AppSpace.md),
-      child: GlassCard(
-        onTap: onOpen,
-        child: Row(
-          children: [
-            CinematicIcon(
-              glyph: CinematicGlyph.calendar,
-              size: AppMetrics.leadingIcon,
-              accent: a.place,
-            ),
-            const SizedBox(width: AppSpace.md),
-            Expanded(
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  SectionLabel(l10n.commonToday),
-                  const SizedBox(height: 2),
-                  Text(
-                    guided?.title(l10n) ?? l10n.plansWholeBibleTitle,
-                    style: AppTypography.title(size: 16, color: a.text),
-                  ),
-                  const SizedBox(height: 2),
-                  Text(
-                    detail,
-                    style: AppTypography.body(size: 13, color: a.textSecondary),
-                  ),
-                ],
-              ),
-            ),
-            const SizedBox(width: AppSpace.sm),
-            if (done)
-              const CinematicIcon(
-                glyph: CinematicGlyph.check,
-                size: AppMetrics.iconMd,
-                accent: AppRoles.success,
-                framed: false,
-              )
-            else if (locked)
-              const CinematicIcon(
-                glyph: CinematicGlyph.lock,
-                size: AppMetrics.iconMd,
-                accent: AppRoles.reward,
-                framed: false,
-              )
-            else
-              ListChevron(color: a.textFaint),
-          ],
-        ),
-      ),
-    );
-  }
-}
-
-/// Catálogo de planos: a Bíblia inteira (grátis, sempre) e os guiados
-/// (3 dias grátis, depois Peregrino+). O plano em andamento leva "Ativo".
-class _PlansCatalog extends StatefulWidget {
-  const _PlansCatalog();
-
-  @override
-  State<_PlansCatalog> createState() => _PlansCatalogState();
-}
-
-class _PlansCatalogState extends State<_PlansCatalog> {
-  Map<String, double> _minutes = const {};
-
-  @override
-  void initState() {
-    super.initState();
-    _loadMinutes();
-  }
-
-  Future<void> _loadMinutes() async {
-    final out = <String, double>{
-      for (final def in GuidedReadingPlan.all)
-        def.id: await BibleReadingPlanService.instance.guidedMinutesPerDay(def),
-    };
-    if (mounted) setState(() => _minutes = out);
-  }
-
-  Future<void> _openPlan({bool setup = false}) => Navigator.of(context).push(
-    MaterialPageRoute<void>(
-      builder: (_) => BibleReadingPlanScreen(setup: setup),
-    ),
-  );
-
-  Future<void> _tapWholeBible(BibleReadingPlan plan) async {
-    if (plan.active && !plan.isGuided) return _openPlan();
-    // Troca é confirmada na própria tela, ao começar.
-    await _openPlan(setup: plan.active);
-  }
-
-  Future<void> _tapGuided(BibleReadingPlan plan, GuidedReadingPlan def) async {
-    if (plan.active && plan.guidedId == def.id) return _openPlan();
-    final progress = context.read<ProgressService>();
-    final sub = context.read<SubscriptionService>();
-    AnalyticsService.instance.logPlusFeatureOpen(
-      feature: 'guided_plan',
-      hasPlus: sub.hasPlus,
-    );
-    // Tocar só mostra o plano; começar é uma escolha explícita na prévia.
-    final start = await showAppSheet<bool>(
-      context,
-      builder: (_) => _GuidedPlanPreview(
-        def: def,
-        tone: _planTone(def.id),
-        minutes: _minutes[def.id],
-        freeNote: !sub.plusFeaturesOpen,
-      ),
-    );
-    if (start != true || !mounted) return;
-    // Sem Plus, começa igual: os primeiros dias do guiado são grátis
-    // (BibleReadingPlan.guidedFreeDays). A trava aparece no dia seguinte
-    // ao fim da amostra, dentro do plano — não na porta. A troca de plano
-    // já foi avisada na prévia.
-    await progress.startGuidedReadingPlan(def.id);
-    if (mounted) await _openPlan();
-  }
-
-  @override
-  Widget build(BuildContext context) {
-    final a = Appearance.of(context);
-    final l10n = context.l10n;
-    final plan = context.select((ProgressService p) => p.bibleReadingPlan);
-    final sub = context.watch<SubscriptionService>();
-
-    Widget badge(bool active, bool locked, Color tone) {
-      if (active) {
-        return SoftBadge(
-          text: l10n.commonActive,
-          accent: a.onDark ? tone : a.ink(tone),
-        );
-      }
-      if (locked) {
-        return CinematicIcon(
-          glyph: CinematicGlyph.lock,
-          size: AppMetrics.iconMd,
-          accent: a.textFaint,
-          framed: false,
-        );
-      }
-      return ListChevron(color: a.textFaint);
-    }
-
-    // Mesmo quadro dos Ajustes ("Sobre o Stway"): ícone, título, linhas.
-    return ProfileSection(
-      accent: a.place,
-      glyph: CinematicGlyph.calendar,
-      title: l10n.plansCatalogHeader,
-      trailing: sub.showsPlus
-          ? SoftBadge(
-              text: l10n.paywallTitle,
-              glyph: CinematicGlyph.plus,
-              accent: AppRoles.reward,
-            )
-          : null,
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: [
-          Text(
-            sub.plusFeaturesOpen
-                ? l10n.plansCatalogBody
-                : l10n.plansGuidedPlusNote,
-            style: AppTypography.body(
-              size: 13,
-              height: 1.4,
-              color: a.textSecondary,
-            ),
-          ),
-          const SizedBox(height: AppSpace.md),
-          AppNavRow(
-            title: l10n.plansWholeBibleTitle,
-            subtitle: l10n.planCardIdle,
-            glyph: _planGlyph(null),
-            accent: _planTone(null),
-            trailing: badge(
-              plan.active && !plan.isGuided,
-              false,
-              _planTone(null),
-            ),
-            onTap: () => _tapWholeBible(plan),
-          ),
-          for (final def in GuidedReadingPlan.all) ...[
-            const AppNavDivider(),
-            AppNavRow(
-              title: def.title(l10n),
-              subtitle: _minutes[def.id] == null
-                  ? def.subtitle(l10n)
-                  : l10n.guidedPlanMeta(
-                      def.subtitle(l10n),
-                      _minutes[def.id]!.round().clamp(1, 120),
-                    ),
-              glyph: _planGlyph(def.id),
-              accent: _planTone(def.id),
-              trailing: badge(
-                plan.active && plan.guidedId == def.id,
-                // Cadeado só no plano ativo com a amostra já usada.
-                !sub.plusFeaturesOpen &&
-                    plan.active &&
-                    plan.guidedId == def.id &&
-                    plan.lockedToday(plusOpen: sub.plusFeaturesOpen),
-                _planTone(def.id),
-              ),
-              onTap: () => _tapGuided(plan, def),
-            ),
-          ],
-        ],
-      ),
-    );
-  }
-}
-
-/// Ícone de cada plano, no poço redondo da linha.
-CinematicGlyph _planGlyph(String? id) => switch (id) {
-  'evangelhos-30' => CinematicGlyph.dove,
-  'salmos-proverbios-31' => CinematicGlyph.heart,
-  'atos-28' => CinematicGlyph.flame,
-  'genesis-25' => CinematicGlyph.seed,
-  'nt-90' => CinematicGlyph.path,
-  _ => CinematicGlyph.book,
-};
+/// Ícone de cada plano, no poço redondo da linha ([ReadingPlanLook]).
+CinematicGlyph planGlyphOf(String? id) => ReadingPlanLook.glyphOf(id);
 
 /// Cor de cada plano: a do gênero que ele percorre (Evangelhos cedro,
 /// Salmos rosa…). Bíblia inteira = cor da aba.
-Color _planTone(String? id) => switch (id) {
-  'evangelhos-30' => BibleCanonicalGroups.toneOf(39)!,
-  'salmos-proverbios-31' => BibleCanonicalGroups.toneOf(18)!,
-  'atos-28' => BibleCanonicalGroups.toneOf(43)!,
-  'genesis-25' => BibleCanonicalGroups.toneOf(0)!,
-  'nt-90' => BibleCanonicalGroups.toneOf(44)!,
-  _ => AppRoles.navBible,
-};
-
-/// "Mateus 1–3 · Marcos 1": capítulos seguidos do mesmo livro viram faixa.
-String _dayLabel(List<PlanChapterRef> day) {
-  final parts = <String>[];
-  var i = 0;
-  while (i < day.length) {
-    var j = i;
-    while (j + 1 < day.length &&
-        day[j + 1].bookIndex == day[i].bookIndex &&
-        day[j + 1].chapter == day[j].chapter + 1) {
-      j++;
-    }
-    parts.add(
-      j == i
-          ? day[i].label
-          : '${day[i].bookName} ${day[i].chapter}–${day[j].chapter}',
-    );
-    i = j + 1;
-  }
-  return parts.join(' · ');
-}
-
-/// Prévia de um plano guiado: o que é, quanto leva e os primeiros dias.
-/// Só "Começar plano" ativa (devolve true).
-class _GuidedPlanPreview extends StatefulWidget {
-  final GuidedReadingPlan def;
-  final Color tone;
-  final double? minutes;
-  final bool freeNote;
-
-  const _GuidedPlanPreview({
-    required this.def,
-    required this.tone,
-    required this.minutes,
-    required this.freeNote,
-  });
-
-  @override
-  State<_GuidedPlanPreview> createState() => _GuidedPlanPreviewState();
-}
-
-class _GuidedPlanPreviewState extends State<_GuidedPlanPreview> {
-  late final Future<List<List<PlanChapterRef>>> _days = BibleReadingPlanService
-      .instance
-      .guidedDays(widget.def);
-
-  @override
-  Widget build(BuildContext context) {
-    final a = Appearance.of(context);
-    final l10n = context.l10n;
-    final tone = a.onDark ? widget.tone : a.ink(widget.tone);
-    final switching = context.select(
-      (ProgressService p) => p.bibleReadingPlan.active,
-    );
-
-    Widget pill(String text) => Container(
-      padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 5),
-      decoration: BoxDecoration(
-        color: tone.withValues(alpha: 0.16),
-        borderRadius: BorderRadius.circular(AppRadii.pill),
-        border: Border.all(color: tone.withValues(alpha: 0.6)),
-      ),
-      child: Text(
-        text,
-        style: AppTypography.body(
-          size: 12,
-          weight: FontWeight.w800,
-          color: tone,
-        ),
-      ),
-    );
-
-    // Folha alta: cabeçalho e botão fixos, o plano inteiro rola no meio.
-    final height = MediaQuery.sizeOf(context).height * 0.86;
-    return AppSheetPanel(
-      tint: widget.tone,
-      child: SizedBox(
-        height: height,
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.stretch,
-          children: [
-            AppSheetHeader(
-              eyebrow: l10n.plansCatalogHeader,
-              eyebrowColor: tone,
-              title: widget.def.title(l10n),
-              subtitle: widget.def.subtitle(l10n),
-            ),
-            const SizedBox(height: AppSpace.md),
-            Wrap(
-              spacing: 8,
-              runSpacing: 8,
-              children: [
-                pill(l10n.guidedPlanDaysCount(widget.def.days)),
-                if (widget.minutes != null)
-                  pill(
-                    l10n.guidedPlanMinutesPerDay(
-                      widget.minutes!.round().clamp(1, 120),
-                    ),
-                  ),
-              ],
-            ),
-            const SizedBox(height: AppSpace.lg),
-            SectionLabel(l10n.guidedPlanAllDays),
-            const SizedBox(height: AppSpace.xs),
-            Expanded(
-              child: FutureBuilder<List<List<PlanChapterRef>>>(
-                future: _days,
-                builder: (context, snap) {
-                  final days = snap.data;
-                  if (days == null) {
-                    return const Center(child: AppSpinner(inline: true));
-                  }
-                  return ListView.separated(
-                    padding: const EdgeInsets.symmetric(vertical: AppSpace.xs),
-                    itemCount: days.length,
-                    separatorBuilder: (_, _) => const ListDivider(),
-                    itemBuilder: (context, d) => _GuidedDayRow(
-                      day: d + 1,
-                      chapters: days[d],
-                      tone: tone,
-                      // Sem Plus: depois da amostra grátis, cadeado discreto.
-                      locked:
-                          widget.freeNote &&
-                          d >= BibleReadingPlan.guidedFreeDays,
-                    ),
-                  );
-                },
-              ),
-            ),
-            if (widget.freeNote || switching) ...[
-              const SizedBox(height: AppSpace.sm),
-              Text(
-                [
-                  if (widget.freeNote)
-                    l10n.guidedPlanFreeNote(BibleReadingPlan.guidedFreeDays),
-                  if (switching) l10n.planSwitchBody,
-                ].join(' '),
-                style: AppTypography.body(
-                  size: 12,
-                  height: 1.4,
-                  color: a.textFaint,
-                ),
-              ),
-            ],
-            const SizedBox(height: AppSpace.md),
-            CopperCta(
-              label: l10n.guidedPlanStart,
-              onTap: () => Navigator.pop(context, true),
-              trailing: null,
-            ),
-          ],
-        ),
-      ),
-    );
-  }
-}
-
-/// Uma linha do plano: número do dia no poço da cor do plano, os
-/// capítulos e o tempo estimado.
-class _GuidedDayRow extends StatelessWidget {
-  final int day;
-  final List<PlanChapterRef> chapters;
-  final Color tone;
-  final bool locked;
-
-  const _GuidedDayRow({
-    required this.day,
-    required this.chapters,
-    required this.tone,
-    required this.locked,
-  });
-
-  @override
-  Widget build(BuildContext context) {
-    final a = Appearance.of(context);
-    final minutes = chapters.fold<double>(0, (m, c) => m + c.estimatedMinutes);
-    return Padding(
-      padding: const EdgeInsets.symmetric(vertical: 10),
-      child: Row(
-        children: [
-          Container(
-            width: 34,
-            height: 34,
-            alignment: Alignment.center,
-            decoration: BoxDecoration(
-              shape: BoxShape.circle,
-              color: tone.withValues(alpha: 0.16),
-              border: Border.all(color: tone.withValues(alpha: 0.55)),
-            ),
-            child: Text(
-              '$day',
-              style: AppTypography.body(
-                size: 13,
-                weight: FontWeight.w800,
-                color: tone,
-              ),
-            ),
-          ),
-          const SizedBox(width: AppSpace.md),
-          Expanded(
-            child: Text(
-              _dayLabel(chapters),
-              style: AppTypography.body(size: 14, color: a.text),
-            ),
-          ),
-          const SizedBox(width: AppSpace.sm),
-          if (locked)
-            CinematicIcon(
-              glyph: CinematicGlyph.lock,
-              size: AppMetrics.iconSm,
-              accent: a.textFaint,
-              framed: false,
-            )
-          else
-            Text(
-              context.l10n.planMinutes(math.max(1, minutes.round())),
-              style: AppTypography.body(size: 12, color: a.textFaint),
-            ),
-        ],
-      ),
-    );
-  }
-}
+Color planToneOf(String? id) => ReadingPlanLook.toneOf(id);
 
 class _SearchPane extends StatelessWidget {
   final Widget? topBar;

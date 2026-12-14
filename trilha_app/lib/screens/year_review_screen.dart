@@ -1435,11 +1435,14 @@ class _SharePill extends StatelessWidget {
     const ink = AppColors.textOnDark;
     return Material(
       color: ink.withValues(alpha: 0.1),
-      shape: StadiumBorder(
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(AppRadii.scene),
         side: BorderSide(color: ink.withValues(alpha: 0.28)),
       ),
       child: InkWell(
-        customBorder: const StadiumBorder(),
+        customBorder: RoundedRectangleBorder(
+          borderRadius: BorderRadius.circular(AppRadii.scene),
+        ),
         onTap: onTap,
         child: Padding(
           padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 9),

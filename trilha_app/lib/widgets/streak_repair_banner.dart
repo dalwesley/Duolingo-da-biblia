@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:intl/intl.dart';
 import 'package:provider/provider.dart';
 import '../services/progress_service.dart';
 import '../theme/app_theme.dart';
@@ -22,7 +21,6 @@ class StreakRepairBanner extends StatelessWidget {
         broken: p.brokenStreak,
         restored: p.streakRepairRestored,
         current: p.streak < 1 ? 1 : p.streak,
-        missed: p.streakRepairMissedDay,
       ),
     );
     if (!offer.show) return const SizedBox.shrink();
@@ -31,8 +29,8 @@ class StreakRepairBanner extends StatelessWidget {
     final a = Appearance.of(context);
     final restored = offer.restored;
 
-    // O Anan conta o que houve (triste: a sequência caiu) e oferece
-    // juntar de volta — no ouro da sequência, não no gelo do congelamento.
+    // O Anan recebe a pessoa de volta (feliz: a volta é a notícia, não a
+    // falta) e oferece juntar a sequência — no ouro, não no gelo.
     return GlassCard(
       elevated: true,
       tint: AppRoles.streak,
@@ -44,14 +42,14 @@ class StreakRepairBanner extends StatelessWidget {
           Row(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              const CloudMascot(face: CloudFace.triste, size: 52),
+              const CloudMascot(face: CloudFace.feliz, size: 52),
               const SizedBox(width: 12),
               Expanded(
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     Text(
-                      _title(context, offer.missed),
+                      context.l10n.streakRepairTitle,
                       style: AppTypography.title(size: 16, color: a.text),
                     ),
                     const SizedBox(height: 4),
@@ -102,21 +100,6 @@ class StreakRepairBanner extends StatelessWidget {
         ],
       ),
     );
-  }
-
-  /// "Ontem ficou em branco" — ou o dia da semana, se a falta já passou.
-  static String _title(BuildContext context, DateTime? missed) {
-    final now = DateTime.now();
-    final yesterday = DateTime(now.year, now.month, now.day - 1);
-    if (missed == null || DateUtils.isSameDay(missed, yesterday)) {
-      return context.l10n.streakRepairTitle;
-    }
-    final tag = Localizations.localeOf(context).toLanguageTag();
-    final day = DateFormat.EEEE(tag).format(missed);
-    final lead = Localizations.localeOf(context).languageCode == 'pt'
-        ? '${day[0].toUpperCase()}${day.substring(1)}'
-        : day;
-    return context.l10n.streakRepairTitleDay(lead);
   }
 }
 

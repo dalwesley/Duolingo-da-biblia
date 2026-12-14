@@ -108,7 +108,10 @@ Regras (gesto na cena):
 - Barra de progresso: `AppProgressBar` (6 compacto / 16 padrão). `RelicProgress`
   só como filete decorativo, nunca para o mesmo dado que outra tela mostra em barra.
 
-A nuvem se chama **Anan** ("nuvem" em hebraico), a que acompanhou o povo no deserto. É a companheira dos avisos.
+A nuvem se chama **Anan** ("nuvem" em hebraico), lembrando a nuvem em que Deus guiava o povo no deserto. É a companheira dos avisos.
+
+**Regra de voz dos mascotes:** Anan e Esh são mascotes, nunca a presença de Deus. Em Êx 13:21 é o Senhor quem vai na nuvem e no fogo; por isso nenhum dos dois diz *ser* aquela nuvem ou aquele fogo, nem "guia" no lugar de Deus, nem fala como Deus ou em nome dele. Podem citar a Escritura com a referência. Eles caminham junto; quem guia é Deus.
+
 O cartão da próxima cena fica com o clima de antes: teia quando empoeirado,
 brilho quando em dia, gelo quando congelado. O botão do herói ("Próxima cena" / "Continuar") leva o Anan à esquerda do texto, no clima do card: feliz em dia, triste com poeira, carregando (parado, esperando) no gelo.
 
@@ -149,7 +152,7 @@ afunda. Ele entra com um pop (cresce e aparece). Barra pisca de tempos em tempos
 `face` no meio anima de onde está. `react: false` mostra a cara final direto;
 com "reduzir movimento" do sistema, nada se mexe.
 
-**Esh** ("fogo" em hebraico) é a coluna de fogo que guiava o povo no deserto à noite: o rosto da Fornalha, como o Anan é o da trilha. Cada cara é uma imagem inteira (`EshMascot`, `assets/mascot/esh_<chama>_<cara>.png`): caras feliz, sorriso, serio, triste e tonto; chama vermelha no dia comum e azul no mais quente (domingo). A chama treme e flutua no laço do fogo da tela; com "reduzir movimento", fica parada. Hoje: o Ato 1 da Fornalha (`FornalhaIntroScreen`), sorriso ao lado de "Você aguenta o calor?".
+**Esh** ("fogo" em hebraico) lembra a coluna de fogo em que Deus iluminava o povo à noite no deserto: o rosto da Fornalha, como o Anan é o da trilha. Cada cara é uma imagem inteira (`EshMascot`, `assets/mascot/esh_<chama>_<cara>.png`): caras feliz, sorriso, serio, triste e tonto; chama vermelha no dia comum e azul no mais quente (domingo). A chama treme e flutua no laço do fogo da tela; com "reduzir movimento", fica parada. Hoje: o Ato 1 da Fornalha (`FornalhaIntroScreen`), sorriso ao lado de "Você aguenta o calor?".
 
 **O Anan aparece em toda interação com a pessoa:** diálogo, aviso, sheet e travessia. `AppSheetHeader` já traz a nuvem (centralizada acima do título; alinhada à esquerda, pequena ao lado), com `face` feliz por padrão e `cloud: false` só onde a nuvem já está na sheet. Na travessia (`showCrossingBurst`) ele espera em carregando, comemora (sucesso) na chegada e fica triste quando alguém sai. `AppDialog` já traz a nuvem no topo (`face`, feliz por padrão); `showAppConfirm` com `danger` fica triste; falha usa erro, espera usa carregando. Avisos abrem um diálogo com a nuvem (`showAppToastFor`): erro quando o caminho não abre, triste na lâmpada ou no que foi guardado, feliz no gesto de companhia, sucesso no resto. No veredito da cena a nuvem fica no centro, grande, e o cartão não muda de cor: acerto é a cara de sucesso, erro é a cara de erro e lâmpadas acabadas são triste. Na celebração, a contagem e a próxima cena ficam em placa clara, para acompanhar a nuvem; o céu da tela continua escuro. Spinner de botão e o flash de erro dentro da cena continuam no glifo.
 
@@ -177,8 +180,13 @@ Superfícies: `a.cardFill`, `a.cardFillSoft`, `a.cardBorder`, `a.divider`,
 | Divisória de row | `ListDivider` (`indent: ListDivider.iconIndent` com ícone) |
 | Filete decorativo | `RelicHairline` |
 
-Raios: card = `AppMetrics.cardRadius`; herói = `AppMetrics.heroRadius`;
-chip/badge = `AppRadii.sm`; seleção = `AppRadii.pill`.
+Raios: **curvatura única** (2026-12-09, levada da cena para o app):
+card, herói, botão, chip, barra, palco, balão e selo de ícone usam
+`AppRadii.scene` (12). `sm/md/lg/xl/pill` e `cardRadius/heroRadius` são
+apelidos dele. Sem pílula e sem círculo em card ou botão; círculo só em
+retrato, ponto e brilho (`radius: null` no selo). Exceções: topo da folha
+(`AppRadii.sheet`, 24), peça pequena dentro de card (`AppRadii.xs`, 8) e
+arte de compartilhar (imagem exportada).
 
 ## Ícones
 
@@ -243,13 +251,21 @@ Tudo o mais é subordinado a isso:
 - **medalha** é a recompensa; o conjunto delas é o **cofre**.
 
 Na cena (partida) o juice é **game-first** (decisão de 2026-12-09): toda
-interação responde. HUD = progresso das perguntas + chama dos acertos
-seguidos (`ComboFlame`, aparece no 2º seguido, estoura a cada acerto,
-esquenta lâmpada → sequência → recompensa, tremula a partir de 5 e racha
-no erro) + lâmpadas. O passo da barra dá um estalo quando a resposta cai
-nele. O placar de passos entra com quique e faíscas e, a partir de 3
-seguidos, mostra "N seguidos". A série não cura lâmpada nem soma passos
-extras. Erro = flash vermelho + tremida + lâmpada que apaga. Fora da cena
+interação responde. HUD = progresso das perguntas + lâmpadas. Sem chama de
+acertos seguidos no topo (removida em 2026-12-09): a contagem mora nos
+passos. Cada acerto de primeira mostra o ×N do bônus dentro do próprio passo
+da barra, todos no mesmo verde (ouro no ×N mais alto lia como o passo atual,
+laranja). O passo da barra dá um estalo quando a resposta cai nele. O
+placar de passos entra com quique e faíscas. A série não cura lâmpada nem
+soma passos extras. Erro = flash vermelho + tremida + lâmpada que apaga.
+Palco: cabeçalho fixo em todo gesto — etiqueta do versículo no canto
+superior esquerdo, Ouvir no canto superior direito; contexto e versículo
+vêm abaixo. Não há botão de lupa: a etiqueta abre a leitura grande e, quando
+o texto do palco encolhe, troca o ícone de abrir pela lupa e acende. A
+abertura da cena e o Bônus usam o mesmo palco (luz do modo + cabeçalho); na
+abertura, o canto direito é o Original (etiqueta em ouro) e o Ouvir fica no
+botão abaixo. No Bônus, a leitura grande e o Ouvir trocam a lacuna por traço
+e pausa, e o palco rola até a lacuna da vez. Fora da cena
 (Bíblia, Ajustes, leitura) continua o filme.
 
 Na celebração: contagem de passos sobe e, ao fechar, háptico + pop no cartão

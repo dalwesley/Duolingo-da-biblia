@@ -529,11 +529,7 @@ class _VerseStudySheetState extends State<_VerseStudySheet> {
                   }
 
                   final links = _verseLinks(study.tokens);
-                  final needlesByPos = <int, List<String>>{
-                    for (final t in study.tokens)
-                      if (!isPunctuationStrong(t.strong))
-                        t.pos: _viewFor(t, null).needles,
-                  };
+                  final needlesByPos = _needles;
                   final verseWordByPos = <int, String>{
                     for (final l in links)
                       l.tokenPos: widget.text.substring(l.start, l.end),
@@ -691,8 +687,26 @@ class _VerseStudySheetState extends State<_VerseStudySheet> {
   /// leitor, então as palavras marcadas lá e aqui são as mesmas.
   Map<String, String> _defs = const {};
 
-  List<VerseWordLink> _verseLinks(List<StudyToken> tokens) =>
-      verseStudyLinks(widget.text, tokens, definitions: _defs);
+  List<StudyToken>? _linksFor;
+  List<VerseWordLink> _links = const [];
+  Map<int, List<String>> _needles = const {};
+
+  /// Same tokens and definitions every build: computed once, not on each
+  /// tap (the linking is the slow part of opening the sheet).
+  void _memoLinks(List<StudyToken> tokens) {
+    if (identical(tokens, _linksFor)) return;
+    _linksFor = tokens;
+    _links = verseStudyLinks(widget.text, tokens, definitions: _defs);
+    _needles = {
+      for (final t in tokens)
+        if (!isPunctuationStrong(t.strong)) t.pos: _viewFor(t, null).needles,
+    };
+  }
+
+  List<VerseWordLink> _verseLinks(List<StudyToken> tokens) {
+    _memoLinks(tokens);
+    return _links;
+  }
 
   Widget _tabBody(
     VerseStudy study,

@@ -55,6 +55,19 @@ class BibleReadingPlan {
   /// Hora do lembrete diário (0–23); null = sem lembrete.
   final int? reminderHour;
 
+  /// Porquê escolhido ao começar ([ReadingMotive.id]); null = ainda não.
+  final String? motive;
+
+  /// Frase da própria pessoa para o porquê (opcional, até 120 letras).
+  final String? why;
+
+  /// Dias (yyyy-mm-dd) em que a porção do plano foi concluída, do mais
+  /// antigo ao mais novo. Alimenta o ritmo da semana e a previsão de fim.
+  final List<String> history;
+
+  /// Teto do [history]: um ano e pouco basta para ritmo e calendário.
+  static const historyCap = 400;
+
   bool get isGuided => guidedId != null;
 
   const BibleReadingPlan({
@@ -67,6 +80,9 @@ class BibleReadingPlan {
     required this.startedAt,
     this.guidedId,
     this.reminderHour,
+    this.motive,
+    this.why,
+    this.history = const [],
   });
 
   static const inactive = BibleReadingPlan(
@@ -118,6 +134,10 @@ class BibleReadingPlan {
     String? startedAt,
     int? reminderHour,
     bool clearReminder = false,
+    String? motive,
+    String? why,
+    bool clearWhy = false,
+    List<String>? history,
   }) {
     return BibleReadingPlan(
       active: active ?? this.active,
@@ -131,6 +151,9 @@ class BibleReadingPlan {
       startedAt: startedAt ?? this.startedAt,
       guidedId: guidedId,
       reminderHour: clearReminder ? null : (reminderHour ?? this.reminderHour),
+      motive: motive ?? this.motive,
+      why: clearWhy ? null : (why ?? this.why),
+      history: history ?? this.history,
     );
   }
 
@@ -150,6 +173,9 @@ class BibleReadingPlan {
     'startedAt': startedAt,
     'guidedId': guidedId,
     'reminderHour': reminderHour,
+    'motive': motive,
+    'why': why,
+    'history': history,
   };
 
   static BibleReadingPlan fromMap(dynamic raw) {
@@ -171,6 +197,14 @@ class BibleReadingPlan {
       startedAt: raw['startedAt']?.toString() ?? '',
       guidedId: raw['guidedId']?.toString(),
       reminderHour: (raw['reminderHour'] as num?)?.toInt().clamp(0, 23),
+      motive: raw['motive']?.toString(),
+      why: raw['why']?.toString(),
+      history: raw['history'] is List
+          ? [
+              for (final d in raw['history'] as List)
+                if (d is String && d.length == 10) d,
+            ]
+          : const [],
     );
   }
 }

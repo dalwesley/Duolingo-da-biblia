@@ -179,7 +179,7 @@ class _CornerPickSheetState extends State<_CornerPickSheet> {
   }
 
   /// Versão mínima do app que joga o duelo da Fornalha.
-  static const _fornalhaMinVersion = '1.0.51';
+  static const _fornalhaMinVersion = '1.1.0';
 
   /// Cenas buscando: quem já tem perfil lido mostra a cena; os outros
   /// aparecem esmaecidos enquanto o perfil chega.

@@ -185,10 +185,14 @@
       "goal": "int"
     }
   },
-  "onboardingFiveLamps": {
-    "pt": "5 lâmpadas",
-    "en": "5 lamps",
-    "es": "5 lámparas"
+  "onboardingLamps": {
+    "pt": "{count} lâmpadas",
+    "en": "{count} lamps",
+    "es": "{count} lámparas",
+    "placeholders": {
+      "count": "int"
+    },
+    "description": "Selo da primeira cena: quantas lâmpadas (vidas) ela tem"
   },
   "onboardingFirstSceneTitle": {
     "pt": "Quem criou o mundo?",
@@ -332,9 +336,9 @@
     "es": "Cómo se organiza la Biblia y cómo leer cada parte. Después, Génesis con otros ojos."
   },
   "onboardingPainFarDetail": {
-    "pt": "Quem Deus é, pelo que Ele mesmo revela. Depois, Jesus nos Evangelhos. O caminho de volta começa aqui.",
-    "en": "Who God is, through what He Himself reveals. Then Jesus in the Gospels. The way back starts here.",
-    "es": "Quién es Dios, por lo que Él mismo revela. Después, Jesús en los Evangelios. El camino de vuelta empieza aquí."
+    "pt": "Quem Deus é, pelo que Ele mesmo revela. Depois, Jesus nos Evangelhos. Um primeiro passo de volta para Ele.",
+    "en": "Who God is, through what He Himself reveals. Then Jesus in the Gospels. A first step back toward Him.",
+    "es": "Quién es Dios, por lo que Él mismo revela. Después, Jesús en los Evangelios. Un primer paso de vuelta hacia Él."
   },
   "onboardingPainPeaceDetail": {
     "pt": "Palavra para os dias de ansiedade: cenas curtas para entregar a Ele o que pesa. Depois, o Sermão do Monte.",
@@ -372,9 +376,9 @@
     "es": "Todo camino empieza donde estás."
   },
   "onboardingLightAnan": {
-    "pt": "Eu sou o Anan, a nuvem que guiou o povo no deserto. Vou te guiar nesse caminho.",
-    "en": "I'm Anan, the cloud that guided the people in the desert. I'll guide you along this path.",
-    "es": "Soy Anan, la nube que guió al pueblo en el desierto. Te voy a guiar en este camino."
+    "pt": "Eu sou o Anan: em hebraico, nuvem, como a nuvem em que Deus guiava o povo no deserto. Vou caminhar com você.",
+    "en": "I'm Anan, Hebrew for cloud, like the cloud in which God led His people in the desert. I'll walk with you.",
+    "es": "Soy Anan: en hebreo, nube, como la nube en la que Dios guiaba a su pueblo en el desierto. Voy a caminar contigo."
   },
   "onboardingTurnTitleStops": {
     "pt": "Parar não é falta de fé.",

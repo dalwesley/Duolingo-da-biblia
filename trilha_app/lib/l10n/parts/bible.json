@@ -476,6 +476,14 @@
       "count": "int"
     }
   },
+  "bibleBookCount": {
+    "pt": "{count, plural, =1{1 livro} other{{count} livros}}",
+    "en": "{count, plural, =1{1 book} other{{count} books}}",
+    "es": "{count, plural, =1{1 libro} other{{count} libros}}",
+    "placeholders": {
+      "count": "int"
+    }
+  },
   "bibleSearchButtonSemantics": {
     "pt": "Buscar livro ou versículo",
     "en": "Search book or verse",

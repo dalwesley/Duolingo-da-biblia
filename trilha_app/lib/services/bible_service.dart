@@ -4,6 +4,7 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 
 import '../l10n/l10n_global.dart';
+import '../utils/boot_clock.dart';
 
 /// Uma tradução bíblica conhecida pelo app.
 class BibleTranslation {
@@ -255,6 +256,10 @@ class BibleService {
   }
 
   /// Aplica a escolha salva (`settings.bibleTranslationId`, ver [effectiveId]).
+  /// Fixa a tradução sem carregar o texto. No boot: os ~4 MB vêm quando
+  /// alguém lê ([books]), não junto com a Home.
+  void selectTranslation(String stored) => _translationId = stored;
+
   Future<void> setTranslation(String stored) async {
     final next = effectiveId(stored);
     debugPrint(
@@ -336,6 +341,7 @@ class BibleService {
       '[STWAY:Bible] decode($id) parsed ${list.length} books '
       'in ${sw.elapsedMilliseconds}ms',
     );
+    BootClock.mark('bíblia $id decodificada');
     return list;
   }
 

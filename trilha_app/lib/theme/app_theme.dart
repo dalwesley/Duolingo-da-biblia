@@ -255,18 +255,33 @@ class AppTypography {
 }
 
 /// Raios padronizados — painéis de jogo (menos “blob”, mais HUD).
+///
+/// Curvatura única no app inteiro (decisão de 2026-12-09, vinda da cena):
+/// card, botão, chip, barra, palco, balão e selo usam o mesmo canto
+/// ([scene], 12). Nada de pílula nem círculo em card ou botão; círculo fica
+/// só para retrato, ponto e brilho. Os nomes antigos (md, lg, xl, pill)
+/// continuam como apelidos para não mexer em cada chamada.
 class AppRadii {
   /// Traços finos: alça de sheet, barras de 2–4px, divisórias.
   static const hair = 2.0;
-  static const xs = 8.0;
-  static const sm = 12.0;
-  static const md = 16.0;
-  static const lg = 20.0;
-  static const xl = 24.0;
-  static const pill = 999.0;
 
-  /// Painel de sheet e diálogo.
-  static const sheet = xl;
+  /// Peças pequenas dentro de um card (tecla, miniatura, selo de 24).
+  static const xs = 8.0;
+
+  /// A curvatura do app.
+  static const scene = 12.0;
+
+  static const sm = scene;
+  static const md = scene;
+  static const lg = scene;
+  static const xl = scene;
+
+  /// Antes pílula; agora o mesmo canto. Barra fina (altura até 24) continua
+  /// com ponta redonda, porque o canto não passa da metade da altura.
+  static const pill = scene;
+
+  /// Painel de sheet e diálogo (só os cantos de cima da folha).
+  static const sheet = 24.0;
 }
 
 /// Espaçamento padronizado.

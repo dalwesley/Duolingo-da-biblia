@@ -82,7 +82,7 @@ void main() {
     expect(tester.takeException(), isNull);
     expect(find.text('Compartilhar meu ano'), findsOneWidget);
     expect(find.text('O livro onde você mais esteve: Êxodo'), findsOneWidget);
-    expect(find.text('Fiel do grupo'), findsOneWidget);
+    expect(find.text('Constante no grupo'), findsOneWidget);
     expect(find.text('14 livros acesos de 66'), findsOneWidget);
   });
 
@@ -126,7 +126,7 @@ void main() {
       await tester.pump();
       expect(tester.takeException(), isNull, reason: 't=${t.value}');
     }
-    expect(find.text('Fiel do grupo'), findsOneWidget);
+    expect(find.text('Constante no grupo'), findsOneWidget);
   });
 
   group('cálculos do ano', () {

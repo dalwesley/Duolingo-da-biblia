@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import '../data/trail_repository.dart';
@@ -8,6 +10,8 @@ import '../models/user_intent.dart';
 import '../services/backend_service.dart';
 import '../services/league_service.dart';
 import '../services/progress_service.dart';
+import '../services/analytics_service.dart';
+import '../services/scene_checkpoint_service.dart';
 import '../theme/app_theme.dart';
 import '../utils/appearance.dart';
 import '../utils/layout_utils.dart';
@@ -76,6 +80,7 @@ class _TrilhasScreenState extends State<TrilhasScreen>
       duration: const Duration(milliseconds: 1000),
     )..forward();
     _load();
+    unawaited(SceneCheckpointService.instance.refreshLatest());
   }
 
   @override
@@ -529,6 +534,45 @@ class _TrilhasScreenState extends State<TrilhasScreen>
               ),
               const SizedBox(height: AppSpace.afterTopBar),
             ],
+            // Cena parada no meio: vem antes de tudo, com o Anan chamando.
+            ValueListenableBuilder<SceneCheckpoint?>(
+              valueListenable: SceneCheckpointService.instance.latest,
+              builder: (context, cp, _) {
+                final found = cp == null
+                    ? null
+                    : _pausedSceneIn(trails, cp.missionSlug);
+                if (cp == null || found == null) return const SizedBox.shrink();
+                final total = cp.exerciseIds.length.clamp(1, 999);
+                return _reveal(
+                  0,
+                  Padding(
+                    padding: EdgeInsets.fromLTRB(
+                      AppSpace.screen + gutter,
+                      0,
+                      AppSpace.screen + gutter,
+                      AppSpace.section,
+                    ),
+                    child: _PausedSceneCard(
+                      sceneTitle: found.mission.localizedTitle,
+                      trailTitle: found.trail.localizedTitle,
+                      act: (cp.index + 1).clamp(1, total),
+                      total: total,
+                      onTap: () {
+                        unawaited(
+                          AnalyticsService.instance.logEvent(
+                            'paused_scene_resume',
+                            {'mission': cp.missionSlug, 'source': 'explore'},
+                          ),
+                        );
+                        Navigator.of(
+                          context,
+                        ).pushNamed('/lesson', arguments: cp.missionSlug);
+                      },
+                    ),
+                  ),
+                );
+              },
+            ),
             if (active != null && current != null)
               _reveal(
                 0,
@@ -1348,6 +1392,121 @@ class _JourneyInfo {
 }
 
 /// Próxima cena da trilha ativa — faixa compacta; o palco grande fica na Home.
+/// Cena e trilha da cena parada, se ainda estão no catálogo.
+({Trail trail, Mission mission})? _pausedSceneIn(
+  List<Trail> trails,
+  String missionSlug,
+) {
+  for (final trail in trails) {
+    for (final mod in trail.modules) {
+      for (final mission in mod.missions) {
+        if (mission.slug == missionSlug) {
+          return (trail: trail, mission: mission);
+        }
+      }
+    }
+  }
+  return null;
+}
+
+/// Card do Explorar: a cena que ficou no meio, com o Anan chamando de
+/// volta para a mesma pergunta.
+class _PausedSceneCard extends StatelessWidget {
+  final String sceneTitle;
+  final String trailTitle;
+  final int act;
+  final int total;
+  final VoidCallback onTap;
+
+  const _PausedSceneCard({
+    required this.sceneTitle,
+    required this.trailTitle,
+    required this.act,
+    required this.total,
+    required this.onTap,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final a = Appearance.of(context);
+    final l10n = context.l10n;
+    return Semantics(
+      button: true,
+      label: l10n.pausedSceneCardSemantics(sceneTitle),
+      child: GlassCard(
+        radius: AppMetrics.heroRadius,
+        elevated: true,
+        tint: AppRoles.action,
+        padding: AppMetrics.cardPadding,
+        onTap: () {
+          ActHaptics.confirm();
+          onTap();
+        },
+        child: Row(
+          children: [
+            const CloudMascot(face: CloudFace.triste, size: 56, react: false),
+            const SizedBox(width: 12),
+            Expanded(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  SectionLabel(
+                    l10n.pausedSceneEyebrow,
+                    size: 10,
+                    color: AppRoles.action,
+                    maxLines: 1,
+                  ),
+                  const SizedBox(height: 4),
+                  Text(
+                    sceneTitle,
+                    maxLines: 2,
+                    overflow: TextOverflow.ellipsis,
+                    style: AppTypography.title(size: 16, color: a.text),
+                  ),
+                  const SizedBox(height: 2),
+                  Text(
+                    l10n.pausedSceneCardSubtitle(act, total, trailTitle),
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                    style: AppTypography.body(size: 12, color: a.textSecondary),
+                  ),
+                  const SizedBox(height: 10),
+                  AppProgressBar(
+                    value: (act - 1) / total,
+                    height: 6,
+                    color: AppRoles.action,
+                    trackColor: AppRoles.action.withValues(alpha: 0.18),
+                  ),
+                ],
+              ),
+            ),
+            const SizedBox(width: 12),
+            const DecoratedBox(
+              decoration: BoxDecoration(
+                shape: BoxShape.circle,
+                color: AppRoles.action,
+              ),
+              child: SizedBox(
+                width: 46,
+                height: 46,
+                child: Center(
+                  child: CinematicIcon(
+                    glyph: CinematicGlyph.forward,
+                    size: AppMetrics.iconMd,
+                    accent: AppRoles.onAction,
+                    framed: false,
+                  ),
+                ),
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
 class _NowPlayingStrip extends StatefulWidget {
   final Trail trail;
   final Mission mission;

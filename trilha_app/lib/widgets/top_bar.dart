@@ -90,6 +90,9 @@ class TopBar extends StatelessWidget implements PreferredSizeWidget {
   /// [bottom] em linha própria, de borda a borda da barra (a barra cresce).
   final bool bottomFull;
 
+  /// Cantos da barra e do voltar (padrão: curvatura do app).
+  final double? radius;
+
   const TopBar({
     super.key,
     required this.title,
@@ -115,6 +118,7 @@ class TopBar extends StatelessWidget implements PreferredSizeWidget {
     this.onTitleTap,
     this.bottom,
     this.bottomFull = false,
+    this.radius = AppRadii.scene,
   });
 
   @override
@@ -163,6 +167,7 @@ class TopBar extends StatelessWidget implements PreferredSizeWidget {
               onTitleTap: onTitleTap,
               bottom: bottom,
               bottomFull: bottomFull,
+              radius: radius,
             )
           : AppBar(
               primary: true,
@@ -190,7 +195,7 @@ class TopBar extends StatelessWidget implements PreferredSizeWidget {
                         height: 36,
                       ),
                       visualDensity: VisualDensity.compact,
-                      icon: _BackGlyph(accent: mark),
+                      icon: _BackGlyph(accent: mark, radius: radius),
                     )
                   : Padding(
                       padding: const EdgeInsets.only(left: 4),
@@ -285,6 +290,9 @@ class _InlineChrome extends StatelessWidget {
   /// [bottom] em linha própria, de borda a borda da barra (a barra cresce).
   final bool bottomFull;
 
+  /// Cantos da barra e do voltar; nulo = barra padrão e voltar redondo.
+  final double? radius;
+
   const _InlineChrome({
     required this.appearance,
     required this.onDark,
@@ -311,6 +319,7 @@ class _InlineChrome extends StatelessWidget {
     this.onTitleTap,
     this.bottom,
     this.bottomFull = false,
+    this.radius,
   });
 
   @override
@@ -320,7 +329,7 @@ class _InlineChrome extends StatelessWidget {
       color: Colors.transparent,
       elevation: 8,
       shadowColor: Colors.black.withValues(alpha: 0.35),
-      borderRadius: BorderRadius.circular(AppMetrics.cardRadius),
+      borderRadius: BorderRadius.circular(radius ?? AppMetrics.cardRadius),
       child: Container(
         constraints: const BoxConstraints(minHeight: kTopBarInlineHeight),
         // Com faixa: a linha sobe um pouco e a faixa encaixa na sobra de
@@ -330,7 +339,7 @@ class _InlineChrome extends StatelessWidget {
             : const EdgeInsets.fromLTRB(4, 2, 4, 6),
         decoration: BoxDecoration(
           color: surface?.fill ?? appearance.navBarFill.withValues(alpha: 1),
-          borderRadius: BorderRadius.circular(AppMetrics.cardRadius),
+          borderRadius: BorderRadius.circular(radius ?? AppMetrics.cardRadius),
           border: Border.all(color: surface?.border ?? appearance.navBarBorder),
         ),
         child: bottom == null
@@ -374,7 +383,7 @@ class _InlineChrome extends StatelessWidget {
           GestureDetector(
             onTap: onBack,
             behavior: HitTestBehavior.opaque,
-            child: _BackGlyph(accent: chromeAccent),
+            child: _BackGlyph(accent: chromeAccent, radius: radius),
           ),
           const SizedBox(width: 8),
         ] else if (showAvatar) ...[
@@ -440,17 +449,41 @@ class _InlineChrome extends StatelessWidget {
 
 class _BackGlyph extends StatelessWidget {
   final Color? accent;
+  final double? radius;
 
-  const _BackGlyph({this.accent});
+  const _BackGlyph({this.accent, this.radius});
 
   @override
   Widget build(BuildContext context) {
-    final accent = this.accent ?? Appearance.of(context).chrome;
+    final a = Appearance.of(context);
+    final accent = this.accent ?? a.chrome;
+    // Chrome neutro: o selo sólido passava o aço por IconWell.vivid e o
+    // voltar virava um botão azul. Neutro = véu leve + glifo na tinta.
+    if (accent == a.chrome) {
+      return Container(
+        width: 36,
+        height: 36,
+        alignment: Alignment.center,
+        decoration: BoxDecoration(
+          color: a.text.withValues(alpha: 0.06),
+          borderRadius: radius == null ? null : BorderRadius.circular(radius!),
+          shape: radius == null ? BoxShape.circle : BoxShape.rectangle,
+          border: Border.all(color: a.text.withValues(alpha: 0.2)),
+        ),
+        child: CinematicIcon(
+          glyph: CinematicGlyph.back,
+          size: 22,
+          accent: a.text,
+          framed: false,
+        ),
+      );
+    }
     return CinematicIcon(
       glyph: CinematicGlyph.back,
       size: 36,
       accent: accent,
       glowing: false,
+      radius: radius,
     );
   }
 }

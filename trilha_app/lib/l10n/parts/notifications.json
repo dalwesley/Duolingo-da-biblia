@@ -19,30 +19,10 @@
     "en": "Your scene is waiting",
     "es": "Tu escena te espera"
   },
-  "notifTomorrowTitle": {
-    "pt": "Amanhã",
-    "en": "Tomorrow",
-    "es": "Mañana"
-  },
-  "notifSceneWaitingBody": {
-    "pt": "Uma cena por dia. A sequência continua amanhã.",
-    "en": "One scene a day. The streak continues tomorrow.",
-    "es": "Una escena al día. La racha continúa mañana."
-  },
   "notifWeeklyStepsTitle": {
     "pt": "Passos da semana",
     "en": "Weekly steps",
     "es": "Pasos de la semana"
-  },
-  "notifWeeklyStepsBody": {
-    "pt": "Ainda dá tempo de fechar a semana.",
-    "en": "There's still time to finish the week.",
-    "es": "Aún da tiempo de cerrar la semana."
-  },
-  "notifResumeTitle": {
-    "pt": "Hora de continuar",
-    "en": "Time to continue",
-    "es": "Hora de continuar"
   },
   "notifContinueTitle": {
     "pt": "Continue de onde parou",
@@ -54,15 +34,6 @@
     "en": "Today's goal",
     "es": "Meta de hoy"
   },
-  "notifReturningBody": {
-    "pt": "{name}, faz {count, plural, =1{1 dia} other{{count} dias}} sem caminhar. Uma cena retoma a sequência.",
-    "en": "{name}, it's been {count, plural, =1{1 day} other{{count} days}} without walking. One scene restarts the streak.",
-    "es": "{name}, llevas {count, plural, =1{1 día} other{{count} días}} sin caminar. Una escena retoma la racha.",
-    "placeholders": {
-      "name": "String",
-      "count": "int"
-    }
-  },
   "notifSceneWaitsBody": {
     "pt": "{name}, {title} espera.",
     "en": "{name}, {title} is waiting.",
@@ -70,16 +41,6 @@
     "placeholders": {
       "name": "String",
       "title": "String"
-    }
-  },
-  "notifStreakLeftBody": {
-    "pt": "{name}, você já anda há {streak, plural, =1{1 dia} other{{streak} dias}}. {left, plural, =1{Falta 1 cena} other{Faltam {left} cenas}} para acompanhar.",
-    "en": "{name}, you've been walking for {streak, plural, =1{1 day} other{{streak} days}}. {left, plural, =1{1 scene left} other{{left} scenes left}} to keep up.",
-    "es": "{name}, ya llevas {streak, plural, =1{1 día} other{{streak} días}}. {left, plural, =1{Falta 1 escena} other{Faltan {left} escenas}} para seguir el ritmo.",
-    "placeholders": {
-      "name": "String",
-      "streak": "int",
-      "left": "int"
     }
   },
   "notifGoalLeftBody": {
@@ -145,15 +106,30 @@
       "count": "int"
     }
   },
-  "notifSeeYouTomorrowTitle": {
-    "pt": "Até amanhã",
-    "en": "See you tomorrow",
-    "es": "Hasta mañana"
+  "notifQuietBody": {
+    "pt": "Alguns minutos no texto de hoje.",
+    "en": "A few minutes in today's passage.",
+    "es": "Unos minutos en el texto de hoy."
   },
-  "notifGoalDoneBody": {
-    "pt": "Meta feita. A sequência continua amanhã.",
-    "en": "Goal done. The streak continues tomorrow.",
-    "es": "Meta hecha. La racha continúa mañana."
+  "notifFornalhaAlso": {
+    "pt": "A Fornalha de hoje também está acesa.",
+    "en": "Today's Furnace is lit too.",
+    "es": "El Horno de hoy también está encendido."
+  },
+  "notifFornalhaTomorrowAlso": {
+    "pt": "E tem Fornalha nova.",
+    "en": "And there's a new Furnace.",
+    "es": "Y hay Horno nuevo."
+  },
+  "notifLastCallTitle": {
+    "pt": "O caminho fica aqui",
+    "en": "The path stays here",
+    "es": "El camino sigue aquí"
+  },
+  "notifLastCallBody": {
+    "pt": "Paramos os lembretes de cena até você voltar. A próxima cena fica no mesmo lugar.",
+    "en": "We'll pause scene reminders until you're back. Your next scene stays right where it is.",
+    "es": "Pausamos los recordatorios de escena hasta que vuelvas. La próxima escena sigue en el mismo lugar."
   },
   "notifTrialEndingTitle": {
     "pt": "Seu teste grátis termina amanhã",

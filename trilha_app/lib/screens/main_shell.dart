@@ -7,6 +7,7 @@ import '../l10n/app_language.dart';
 import '../data/season_walk_catalog.dart';
 import '../models/advent_prize.dart';
 import '../models/corner_challenge.dart';
+import '../services/scene_checkpoint_service.dart';
 import '../services/advent_prize_service.dart';
 import '../widgets/journey.dart';
 import '../widgets/whats_new_sheet.dart';
@@ -229,6 +230,8 @@ class _MainShellState extends State<MainShell> with WidgetsBindingObserver {
     super.initState();
     MainShell._active = this;
     WidgetsBinding.instance.addObserver(this);
+    // Cena parada no meio: Hoje e Explorar leem daqui.
+    unawaited(SceneCheckpointService.instance.refreshLatest());
     AdventPrizeService.instance.addListener(_onAdventPrize);
     _lastClockPhase = DayPhaseHelper.current();
     _phaseTimer = Timer.periodic(const Duration(minutes: 1), (_) {
@@ -261,7 +264,21 @@ class _MainShellState extends State<MainShell> with WidgetsBindingObserver {
       _cornerRef!.addListener(_onCornerChanged);
       _flushCloudSave();
       _syncReminders();
-      _warmTimer = Timer(const Duration(milliseconds: 1200), _warmNextTab);
+      // As outras abas só depois que a Home pinta: montar Explorar (todas
+      // as trilhas) e Bíblia (~4 MB) junto com o catálogo segurava o
+      // esqueleto da Home em aparelho fraco. Sem Home (abriu noutra aba),
+      // o prazo libera.
+      unawaited(
+        HomeScreen.firstPaint.future
+            .timeout(const Duration(seconds: 8), onTimeout: () {})
+            .then((_) {
+              if (!mounted || _warmTimer != null) return;
+              _warmTimer = Timer(
+                const Duration(milliseconds: 800),
+                _warmNextTab,
+              );
+            }),
+      );
       NotificationService.instance.onAction = _handleReminderAction;
       NotificationService.instance.onRemoteToken = (token) {
         context.read<BackendService>().saveFcmToken(token);
@@ -609,6 +626,7 @@ class _MainShellState extends State<MainShell> with WidgetsBindingObserver {
         state == AppLifecycleState.inactive ||
         state == AppLifecycleState.detached) {
       unawaited(TtsService.instance.stop());
+      SceneCheckpointService.instance.noteAppPaused();
       _flushCloudSave();
       _syncReminders();
       final progress = _progressRef;
@@ -620,6 +638,7 @@ class _MainShellState extends State<MainShell> with WidgetsBindingObserver {
     if (state == AppLifecycleState.resumed) {
       // Volta ao app: a vez da Home (oferta, baú, medalha) reabre.
       _progressRef?.clearPostSceneQuiet();
+      SceneCheckpointService.instance.noteAppResumed();
       // App ficou aberto na virada do dia/semana: vira antes de mostrar.
       final progress = _progressRef;
       if (progress != null) unawaited(progress.rolloverIfNeeded());

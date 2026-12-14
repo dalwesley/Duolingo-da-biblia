@@ -112,12 +112,14 @@ class RecognizeHeartButton extends StatelessWidget {
         color: Colors.transparent,
         child: InkWell(
           onTap: () => _toggle(context),
-          customBorder: const CircleBorder(),
+          customBorder: RoundedRectangleBorder(
+            borderRadius: BorderRadius.circular(AppRadii.scene),
+          ),
           child: Ink(
             width: 44,
             height: 44,
             decoration: BoxDecoration(
-              shape: BoxShape.circle,
+              borderRadius: BorderRadius.circular(AppRadii.scene),
               color: given
                   ? AppRoles.heart.withValues(alpha: 0.18)
                   : AppRoles.chrome.withValues(alpha: 0.06),

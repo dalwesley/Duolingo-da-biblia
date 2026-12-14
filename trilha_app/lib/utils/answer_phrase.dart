@@ -16,16 +16,32 @@ final _quote = RegExp(r'[“"«]([^”"»]+)[”"»]');
 final _det = r'(?:o|os|a|as|um|uma|ao|à|às|aos|do|da|dos|das|de|no|na|nos|nas)';
 final _word = r'[\p{L}]+(?:-[\p{L}]+)?';
 
+final _foldA = RegExp(r'[áàâãä]');
+final _foldE = RegExp(r'[éèêë]');
+final _foldI = RegExp(r'[íìîï]');
+final _foldO = RegExp(r'[óòôõö]');
+final _foldU = RegExp(r'[úùûü]');
+final _foldSpace = RegExp(r'\s+');
+
+/// The Strong word links call this millions of times per chapter with the
+/// same few hundred words: memoized, or the Bible reader froze on open.
+final _foldCache = <String, String>{};
+
 String foldKey(String s) {
+  final hit = _foldCache[s];
+  if (hit != null) return hit;
   var t = s.toLowerCase().trim();
   t = t
-      .replaceAll(RegExp(r'[áàâãä]'), 'a')
-      .replaceAll(RegExp(r'[éèêë]'), 'e')
-      .replaceAll(RegExp(r'[íìîï]'), 'i')
-      .replaceAll(RegExp(r'[óòôõö]'), 'o')
-      .replaceAll(RegExp(r'[úùûü]'), 'u')
+      .replaceAll(_foldA, 'a')
+      .replaceAll(_foldE, 'e')
+      .replaceAll(_foldI, 'i')
+      .replaceAll(_foldO, 'o')
+      .replaceAll(_foldU, 'u')
       .replaceAll('ç', 'c');
-  return t.replaceAll(RegExp(r'\s+'), ' ');
+  final out = t.replaceAll(_foldSpace, ' ');
+  if (_foldCache.length >= 8192) _foldCache.clear();
+  _foldCache[s] = out;
+  return out;
 }
 
 String answerKey(String s) {

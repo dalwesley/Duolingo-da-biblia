@@ -451,7 +451,61 @@ class _SettingsScreenState extends State<SettingsScreen>
           child: _remindersCard(progress, a),
         ),
       ),
+      const SizedBox(height: AppSpace.md),
+      _reveal(6, _helpCard(a)),
     ];
+  }
+
+  /// Ajuda: rever a introdução, rever o guia da cena e relatar um problema.
+  Widget _helpCard(AppearanceStyle a) {
+    return _groupedCard(
+      a,
+      accent: AppRoles.observation,
+      glyph: CinematicGlyph.lamp,
+      title: context.l10n.settingsHelpTitle,
+      subtitle: context.l10n.settingsHelpSubtitle,
+      children: [
+        _navRow(
+          a,
+          context.l10n.settingsReplayIntro,
+          context.l10n.settingsReplayIntroSubtitle,
+          glyph: CinematicGlyph.scroll,
+          accent: AppRoles.observation,
+          onTap: () async {
+            if (!mounted) return;
+            await Navigator.of(context).pushAndRemoveUntil(
+              MaterialPageRoute<void>(builder: (_) => const OnboardingScreen()),
+              (_) => false,
+            );
+          },
+        ),
+        const AppNavDivider(),
+        _navRow(
+          a,
+          context.l10n.settingsReplaySceneGuide,
+          context.l10n.settingsReplaySceneGuideSubtitle,
+          glyph: CinematicGlyph.lamp,
+          accent: AppRoles.presence,
+          onTap: () {
+            context.read<ProgressService>().requestSceneGuideReplay();
+            showAppToastFor(
+              context,
+              message: context.l10n.settingsReplaySceneGuideToast,
+              glyph: CinematicGlyph.check,
+            );
+          },
+        ),
+        const AppNavDivider(),
+        _navRow(
+          a,
+          context.l10n.settingsReportProblem,
+          context.l10n.settingsReportProblemSubtitle,
+          glyph: CinematicGlyph.flag,
+          accent: AppColors.ember,
+          onTap: () => showAppReportSheet(context),
+        ),
+      ],
+    );
   }
 
   /// Modo ativo da trilha de referência (Gênesis 1–11).
@@ -1404,8 +1458,8 @@ class _SettingsScreenState extends State<SettingsScreen>
     );
   }
 
-  /// Sobre: conhecer o Stway e o manifesto, rever a introdução e créditos;
-  /// doação no fim.
+  /// Sobre: conhecer o Stway e o manifesto, novidades e créditos; doação
+  /// no fim.
   /// Versão e termos ficam no rodapé ([_footer]).
   Widget _aboutBlock(AppearanceStyle a) {
     final credits = [
@@ -1440,37 +1494,6 @@ class _SettingsScreenState extends State<SettingsScreen>
         const AppNavDivider(),
         _navRow(
           a,
-          context.l10n.settingsReplayIntro,
-          context.l10n.settingsReplayIntroSubtitle,
-          glyph: CinematicGlyph.scroll,
-          accent: AppRoles.observation,
-          onTap: () async {
-            if (!mounted) return;
-            await Navigator.of(context).pushAndRemoveUntil(
-              MaterialPageRoute<void>(builder: (_) => const OnboardingScreen()),
-              (_) => false,
-            );
-          },
-        ),
-        const AppNavDivider(),
-        _navRow(
-          a,
-          context.l10n.settingsReplaySceneGuide,
-          context.l10n.settingsReplaySceneGuideSubtitle,
-          glyph: CinematicGlyph.lamp,
-          accent: AppRoles.presence,
-          onTap: () {
-            context.read<ProgressService>().requestSceneGuideReplay();
-            showAppToastFor(
-              context,
-              message: context.l10n.settingsReplaySceneGuideToast,
-              glyph: CinematicGlyph.check,
-            );
-          },
-        ),
-        const AppNavDivider(),
-        _navRow(
-          a,
           context.l10n.settingsWhatsNew,
           context.l10n.settingsWhatsNewSubtitle,
           glyph: CinematicGlyph.spark,
@@ -1485,15 +1508,6 @@ class _SettingsScreenState extends State<SettingsScreen>
           glyph: CinematicGlyph.book,
           accent: AppColors.orchid,
           onTap: () => _openCreditsSheet(credits),
-        ),
-        const AppNavDivider(),
-        _navRow(
-          a,
-          context.l10n.settingsReportProblem,
-          context.l10n.settingsReportProblemSubtitle,
-          glyph: CinematicGlyph.flag,
-          accent: AppColors.ember,
-          onTap: () => showAppReportSheet(context),
         ),
         const AppNavDivider(),
         _navRow(

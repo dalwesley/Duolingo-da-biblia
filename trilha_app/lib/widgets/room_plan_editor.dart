@@ -19,6 +19,7 @@ import '../utils/plan_questions.dart';
 import 'act_feel.dart';
 import 'app_sheet.dart';
 import 'cinematic_icon.dart';
+import 'icon_well.dart';
 import 'room_panels.dart';
 import 'room_pilot_cards.dart';
 import 'room_plan_cards.dart';
@@ -1044,6 +1045,7 @@ class _PlanEditorState extends State<_PlanEditor> {
                   ],
                   _SourceRow(
                     glyph: CinematicGlyph.path,
+                    hue: AppRoles.navTrails,
                     title: l10n.planSourceScene,
                     body: scene == null
                         ? l10n.planSourceSceneEmpty
@@ -1086,6 +1088,7 @@ class _PlanEditorState extends State<_PlanEditor> {
                   ],
                   _SourceRow(
                     glyph: CinematicGlyph.book,
+                    hue: AppRoles.navBible,
                     title: l10n.planSourceReading,
                     body: followScenes
                         ? l10n.planSourceReadingScenes
@@ -1116,6 +1119,7 @@ class _PlanEditorState extends State<_PlanEditor> {
                     extra: reading == null
                         ? null
                         : _PerDay(
+                            hue: AppRoles.navBible,
                             value: _perDay,
                             onChanged: (v) => setState(() {
                               // Em andamento: o ritmo novo segue do próximo
@@ -1144,6 +1148,7 @@ class _PlanEditorState extends State<_PlanEditor> {
                   ),
                   _SourceRow(
                     glyph: CinematicGlyph.quote,
+                    hue: AppRoles.navTogether,
                     title: l10n.planEditorQuestion,
                     body: !_hasContent
                         ? l10n.planSourceQuestionNone
@@ -1419,8 +1424,12 @@ class _SourceRow extends StatelessWidget {
   /// Pintura da trilha/estação (só na cena escolhida).
   final String? art;
 
+  /// Cor da fonte quando preenchida (cena, leitura, pergunta).
+  final Color hue;
+
   const _SourceRow({
     required this.glyph,
+    required this.hue,
     required this.title,
     required this.body,
     required this.on,
@@ -1440,6 +1449,7 @@ class _SourceRow extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final a = Appearance.of(context);
+    final motion = AppMotion.of(context, AppMotion.standard);
     // O card inteiro responde; botões, interruptor e "por dia" lá dentro
     // ganham o toque deles por estarem mais fundo.
     return Padding(
@@ -1452,11 +1462,27 @@ class _SourceRow extends StatelessWidget {
                 ActHaptics.tap();
                 onAction!();
               },
-        child: InsetPanel(
+        // Preenchido = o card acende na cor da fonte: fundo tingido, borda
+        // viva, selo sólido com ✓. Vazio fica apagado, à espera.
+        child: AnimatedContainer(
+          duration: motion,
+          curve: AppMotion.settle,
           // As ações (Trocar · Tirar) já têm área de toque alta: menos
           // respiro embaixo para o card não ficar vazio no pé.
           padding: EdgeInsets.fromLTRB(14, 14, 14, hasActions ? 2 : 14),
-          borderColor: on ? a.place.withValues(alpha: 0.6) : null,
+          decoration: BoxDecoration(
+            color: on
+                ? Color.alphaBlend(
+                    hue.withValues(alpha: a.onDark ? 0.12 : 0.08),
+                    a.insetFill,
+                  )
+                : a.insetFill,
+            borderRadius: BorderRadius.circular(AppRadii.md),
+            border: Border.all(
+              color: on ? hue.withValues(alpha: 0.8) : a.insetBorder,
+              width: on ? 1.5 : 1,
+            ),
+          ),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
@@ -1477,15 +1503,7 @@ class _SourceRow extends StatelessWidget {
               Row(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Padding(
-                    padding: const EdgeInsets.only(top: 2),
-                    child: CinematicIcon(
-                      glyph: glyph,
-                      size: AppMetrics.iconMd,
-                      accent: on ? a.place : a.textFaint,
-                      framed: false,
-                    ),
-                  ),
+                  _SourceSeal(glyph: glyph, hue: hue, on: on),
                   const SizedBox(width: AppSpace.md),
                   Expanded(
                     child: Column(
@@ -1499,26 +1517,31 @@ class _SourceRow extends StatelessWidget {
                           ),
                         ),
                         const SizedBox(height: 2),
-                        Text(
-                          body,
+                        AnimatedDefaultTextStyle(
+                          duration: motion,
                           style: AppTypography.body(
                             size: 13,
-                            color: a.textSecondary,
+                            color: on ? a.text : a.textFaint,
                           ),
+                          child: Text(body),
                         ),
                         if (note != null)
                           Text(
                             note!,
                             style: AppTypography.body(
                               size: 12,
-                              color: a.textFaint,
+                              color: a.textSecondary,
                             ),
                           ),
                       ],
                     ),
                   ),
                   if (toggle != null)
-                    Switch.adaptive(value: on, onChanged: toggle),
+                    Switch.adaptive(
+                      value: on,
+                      onChanged: toggle,
+                      activeTrackColor: hue,
+                    ),
                 ],
               ),
               // Cada coisa na sua linha, na largura do card: ajuste (por dia)
@@ -1529,32 +1552,32 @@ class _SourceRow extends StatelessWidget {
               ],
               if (hasActions) ...[
                 SizedBox(height: extra != null ? AppSpace.sm : AppSpace.md),
-                Padding(
-                  padding: EdgeInsets.zero,
-                  child: Row(
-                    mainAxisAlignment: MainAxisAlignment.center,
-                    children: [
-                      if (action != null && onAction != null)
-                        TextCta(
-                          label: action!,
-                          leading: !actionIcon
-                              ? null
-                              : on
-                              ? CinematicGlyph.refresh
-                              : CinematicGlyph.forward,
-                          onTap: onAction,
-                        ),
-                      if (onRemove != null) ...[
-                        const SizedBox(width: AppSpace.sm),
-                        TextCta(
-                          label: context.l10n.planSourceRemove,
-                          leading: CinematicGlyph.close,
-                          color: a.textSecondary,
-                          onTap: onRemove,
-                        ),
-                      ],
+                Row(
+                  mainAxisAlignment: MainAxisAlignment.center,
+                  children: [
+                    if (action != null && onAction != null)
+                      TextCta(
+                        label: action!,
+                        leading: !actionIcon
+                            ? null
+                            : on
+                            ? CinematicGlyph.refresh
+                            : CinematicGlyph.forward,
+                        // Preenchido: trocar é secundário. Vazio: escolher
+                        // é a ação do card.
+                        color: on ? a.textSecondary : null,
+                        onTap: onAction,
+                      ),
+                    if (onRemove != null) ...[
+                      const SizedBox(width: AppSpace.sm),
+                      TextCta(
+                        label: context.l10n.planSourceRemove,
+                        leading: CinematicGlyph.close,
+                        color: a.textSecondary,
+                        onTap: onRemove,
+                      ),
                     ],
-                  ),
+                  ],
                 ),
               ],
             ],
@@ -1565,12 +1588,104 @@ class _SourceRow extends StatelessWidget {
   }
 }
 
+/// Selo da fonte: vazio é só o traço apagado; preenchido vira o selo
+/// sólido na cor da fonte, com um ✓ no canto que pousa ao escolher.
+class _SourceSeal extends StatelessWidget {
+  final CinematicGlyph glyph;
+  final Color hue;
+  final bool on;
+
+  const _SourceSeal({required this.glyph, required this.hue, required this.on});
+
+  static const double _size = 38;
+
+  @override
+  Widget build(BuildContext context) {
+    final a = Appearance.of(context);
+    final motion = AppMotion.of(context, AppMotion.standard);
+    return SizedBox(
+      width: _size + 4,
+      height: _size + 4,
+      child: Stack(
+        clipBehavior: Clip.none,
+        children: [
+          AnimatedSwitcher(
+            duration: motion,
+            switchInCurve: AppMotion.settle,
+            transitionBuilder: (child, anim) => FadeTransition(
+              opacity: anim,
+              child: ScaleTransition(
+                scale: Tween(begin: 0.85, end: 1.0).animate(anim),
+                child: child,
+              ),
+            ),
+            child: on
+                ? IconWell(
+                    key: const ValueKey(true),
+                    size: _size,
+                    accent: hue,
+                    child: CinematicIcon(
+                      glyph: glyph,
+                      size: AppMetrics.iconSm,
+                      accent: Colors.white,
+                      framed: false,
+                    ),
+                  )
+                : Container(
+                    key: const ValueKey(false),
+                    width: _size,
+                    height: _size,
+                    alignment: Alignment.center,
+                    decoration: BoxDecoration(
+                      borderRadius: BorderRadius.circular(AppRadii.scene),
+                      border: Border.all(color: a.insetBorder),
+                    ),
+                    child: CinematicIcon(
+                      glyph: glyph,
+                      size: AppMetrics.iconSm,
+                      accent: a.textFaint,
+                      framed: false,
+                    ),
+                  ),
+          ),
+          Positioned(
+            right: 0,
+            bottom: 0,
+            child: AnimatedScale(
+              scale: on ? 1 : 0,
+              duration: motion,
+              curve: AppMotion.settle,
+              child: Container(
+                width: 18,
+                height: 18,
+                alignment: Alignment.center,
+                decoration: BoxDecoration(
+                  color: a.insetFill,
+                  shape: BoxShape.circle,
+                  border: Border.all(color: hue, width: 1.5),
+                ),
+                child: CinematicIcon(
+                  glyph: CinematicGlyph.check,
+                  size: 11,
+                  accent: hue,
+                  framed: false,
+                ),
+              ),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
 /// 1, 2 ou 3 capítulos por dia: três botões iguais, lado a lado.
 class _PerDay extends StatelessWidget {
   final int value;
   final ValueChanged<int> onChanged;
+  final Color? hue;
 
-  const _PerDay({required this.value, required this.onChanged});
+  const _PerDay({required this.value, required this.onChanged, this.hue});
 
   @override
   Widget build(BuildContext context) {
@@ -1582,6 +1697,7 @@ class _PerDay extends StatelessWidget {
             child: _Pill(
               label: context.l10n.planPerDay(n),
               on: value == n,
+              hue: hue,
               dense: true,
               onTap: () => onChanged(n),
             ),
@@ -1598,11 +1714,15 @@ class _Pill extends StatelessWidget {
   final bool dense;
   final VoidCallback onTap;
 
+  /// Cor quando escolhido; nula = cor do lugar.
+  final Color? hue;
+
   const _Pill({
     required this.label,
     required this.on,
     required this.onTap,
     this.dense = false,
+    this.hue,
   });
 
   @override
@@ -1623,10 +1743,12 @@ class _Pill extends StatelessWidget {
           padding: const EdgeInsets.symmetric(horizontal: 4),
           alignment: Alignment.center,
           decoration: BoxDecoration(
-            color: on ? a.place.withValues(alpha: 0.25) : Colors.transparent,
+            color: on
+                ? (hue ?? a.place).withValues(alpha: 0.25)
+                : Colors.transparent,
             borderRadius: BorderRadius.circular(AppRadii.pill),
             border: Border.all(
-              color: on ? a.place : a.cardBorder,
+              color: on ? (hue ?? a.place) : a.cardBorder,
               width: on ? 1.5 : 1,
             ),
           ),

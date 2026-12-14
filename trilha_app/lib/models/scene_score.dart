@@ -5,19 +5,39 @@ import 'steps_rules.g.dart';
 /// - Acerto de primeira: +10 (e o multiplicador da bônus sobe 1).
 /// - Errou e acertou depois: +5 (a lâmpada daquela pergunta apagou).
 /// - Lâmpada ainda acesa no fim: +5 cada.
-/// - Pergunta bônus: 10 × acertos de primeira (mín. 10); errou, metade.
+/// - Pergunta bônus: 10 × acertos de primeira (mín. 10); um erro, metade;
+///   dois ou mais (ou a única lacuna errada), nada.
 /// - Tudo × o modo: Observação ×1, Compreensão ×1,5, Interpretação ×2.
 ///
 /// O servidor confere o teto com a mesma conta (functions/caravan.js
 /// `maxSceneStepsV2`). Os números vêm de functions/steps_rules.json
 /// ([StepsRules]); mude lá, não aqui.
+/// Como terminou a pergunta bônus (completar o versículo).
+enum BonusResult {
+  /// Todas as lacunas certas: paga tudo.
+  right,
+
+  /// Uma lacuna errada (de duas ou mais): paga metade.
+  almost,
+
+  /// Duas ou mais erradas, a única errada, ou pulou: não paga.
+  wrong;
+
+  /// [misses] lacunas erradas de [blanks].
+  static BonusResult of({required int misses, required int blanks}) =>
+      misses == 0
+      ? right
+      : misses == 1 && blanks >= 2
+      ? almost
+      : wrong;
+}
+
 class SceneScore {
   const SceneScore({
     required this.firstTry,
     required this.late,
     required this.lampsLit,
-    this.bonusAsked = false,
-    this.bonusRight = false,
+    this.bonus,
     this.mode,
     this.rate = 1,
   });
@@ -40,9 +60,8 @@ class SceneScore {
   /// Lâmpadas ainda acesas no fim da cena.
   final int lampsLit;
 
-  /// A pergunta bônus apareceu? Acertou?
-  final bool bonusAsked;
-  final bool bonusRight;
+  /// Como foi a pergunta bônus; null = não apareceu.
+  final BonusResult? bonus;
 
   /// Id do modo (`semente`, `caminhada`, `profundezas`) ou null (×1).
   final String? mode;
@@ -85,16 +104,18 @@ class SceneScore {
 
   int get lampSteps => (lampsLit * perLamp * _m).round();
 
-  /// Bônus errada (metade), já com o modo.
-  static int bonusMissValue(int firstTry, String? mode, {double rate = 1}) =>
+  /// Bônus com um erro (metade), já com o modo.
+  static int bonusHalfValue(int firstTry, String? mode, {double rate = 1}) =>
       (bonusFull(firstTry) ~/ 2 * _scale(mode, rate)).round();
 
-  int get bonusSteps {
-    if (!bonusAsked) return 0;
-    return bonusRight
-        ? bonusValue(firstTry, mode, rate: rate)
-        : bonusMissValue(firstTry, mode, rate: rate);
-  }
+  /// Passos da bônus antes do modo.
+  int get _bonusRaw => switch (bonus) {
+    BonusResult.right => bonusFull(firstTry),
+    BonusResult.almost => bonusFull(firstTry) ~/ 2,
+    _ => 0,
+  };
+
+  int get bonusSteps => (_bonusRaw * _m).round();
 
   /// Cena refeita num modo já pago: 35% (mín. 5) de [steps].
   static int replay(int steps) =>
@@ -106,13 +127,11 @@ class SceneScore {
   /// Arredonda uma vez só, no fim (como `maxSceneStepsV2` no servidor):
   /// somar as partes já arredondadas passava 1 passo do teto em ×1,5.
   int get total {
-    final b = !bonusAsked
-        ? 0
-        : bonusRight
-        ? bonusFull(firstTry)
-        : bonusFull(firstTry) ~/ 2;
     final raw =
-        firstTry * perFirstTry + late * perLate + lampsLit * perLamp + b;
+        firstTry * perFirstTry +
+        late * perLate +
+        lampsLit * perLamp +
+        _bonusRaw;
     return (raw * _m).round();
   }
 

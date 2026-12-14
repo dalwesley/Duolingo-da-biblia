@@ -22,25 +22,36 @@ import 'ui_primitives.dart';
 class WhatsNew {
   WhatsNew._();
 
-  static const _release = '1.0.50';
+  static const _release = '1.1.0';
   static const _key = 'whats_new_seen';
 
-  // 1.0.50 (build 51) é a primeira desde a 1.0.49 nas lojas: a tela leva tudo.
+  // 1.1.0: o que dá passos, nome do recurso no título.
   // Cada item: ícone, título curto e uma linha.
   static List<(CinematicGlyph, String, String)> _items(AppLocalizations l) => [
-    (CinematicGlyph.calendar, l.whatsNew150YearTitle, l.whatsNew150YearBody),
-    (CinematicGlyph.plus, l.whatsNew150FamilyTitle, l.whatsNew150FamilyBody),
-    (CinematicGlyph.seal, l.whatsNew150BookTitle, l.whatsNew150BookBody),
-    (CinematicGlyph.eye, l.whatsNew150ProfileTitle, l.whatsNew150ProfileBody),
-    (CinematicGlyph.book, l.whatsNew150BibleTitle, l.whatsNew150BibleBody),
-    (CinematicGlyph.tune, l.whatsNew150VoiceTitle, l.whatsNew150VoiceBody),
     (
-      CinematicGlyph.people,
-      l.whatsNew150CaravanTitle,
-      l.whatsNew150CaravanBody,
+      CinematicGlyph.flame,
+      l.whatsNew110FornalhaTitle,
+      l.whatsNew110FornalhaBody,
     ),
-    (CinematicGlyph.gift, l.whatsNew150GiftTitle, l.whatsNew150GiftBody),
-    (CinematicGlyph.star, l.whatsNew150AdventTitle, l.whatsNew150AdventBody),
+    (CinematicGlyph.target, l.whatsNew110DuelTitle, l.whatsNew110DuelBody),
+    (CinematicGlyph.gem, l.whatsNew110ScenesTitle, l.whatsNew110ScenesBody),
+    (
+      CinematicGlyph.heart,
+      l.whatsNew110CompanionTitle,
+      l.whatsNew110CompanionBody,
+    ),
+    (CinematicGlyph.share, l.whatsNew110InviteTitle, l.whatsNew110InviteBody),
+    (
+      CinematicGlyph.mountain,
+      l.whatsNew110JourneyTitle,
+      l.whatsNew110JourneyBody,
+    ),
+    (CinematicGlyph.bookmark, l.whatsNew110SavedTitle, l.whatsNew110SavedBody),
+    (
+      CinematicGlyph.scroll,
+      l.whatsNew110OriginalTitle,
+      l.whatsNew110OriginalBody,
+    ),
   ];
 
   /// Laboratório: abre a folha agora, sem mexer na marca.
@@ -101,15 +112,14 @@ class _WhatsNewScreen extends StatelessWidget {
 
   // Uma cor por novidade: o ícone e o cartão dele.
   static const _tones = [
-    AppRoles.comprehension, // retrospectiva
-    AppRoles.heart, // Peregrino+ família e Pioneiro
-    AppRoles.lamp, // selo do livro
-    AppRoles.interpretation, // perfil
-    AppRoles.navBible, // aba Bíblia
-    AppRoles.success, // voz da leitura
-    AppRoles.navTogether, // caravana
-    AppRoles.navTrails, // passe de trilha
-    AppRoles.lamp, // Advento
+    AppRoles.streak, // Fornalha
+    AppRoles.duel, // Desafio na Fornalha
+    AppRoles.comprehension, // cenas e modos
+    AppRoles.heart, // Companhia
+    AppRoles.reward, // Convite
+    AppRoles.navTrails, // Jornada
+    AppRoles.success, // cena guardada
+    AppRoles.navBible, // Original
   ];
 
   @override

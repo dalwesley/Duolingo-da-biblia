@@ -291,7 +291,17 @@ class StageSteps extends StatelessWidget {
   /// Marca própria no lugar do glifo (ex.: espadas cruzadas), por passo.
   final List<Widget?>? marks;
 
-  const StageSteps({super.key, required this.steps, this.details, this.marks});
+  /// Trecho do detalhe em destaque, por passo (ex.: o número que importa,
+  /// "7 a 365"): negrito e ouro, igual aos passos.
+  final List<String?>? emphasis;
+
+  const StageSteps({
+    super.key,
+    required this.steps,
+    this.details,
+    this.marks,
+    this.emphasis,
+  });
 
   @override
   Widget build(BuildContext context) {
@@ -306,6 +316,7 @@ class StageSteps extends StatelessWidget {
                 step: steps[i],
                 detail: details?[i],
                 mark: marks?[i],
+                emphasis: emphasis?[i],
               ),
             ),
           ],
@@ -322,7 +333,16 @@ class StageStepTile extends StatelessWidget {
   final String? detail;
   final Widget? mark;
 
-  const StageStepTile({super.key, required this.step, this.detail, this.mark});
+  /// Trecho do texto em destaque ([StageSteps.emphasis]).
+  final String? emphasis;
+
+  const StageStepTile({
+    super.key,
+    required this.step,
+    this.detail,
+    this.mark,
+    this.emphasis,
+  });
 
   /// "+ 60 passos" / "+ 100 steps" / "+ 10 pasos": a recompensa dentro do
   /// texto, que ganha negrito e o ouro de [AppRoles.reward]. Também o mês
@@ -342,10 +362,17 @@ class StageStepTile extends StatelessWidget {
     required TextStyle style,
     required Color highlight,
     required int maxLines,
+    String? emphasis,
   }) {
+    final extra = emphasis == null || emphasis.isEmpty
+        ? null
+        : RegExp.escape(emphasis);
+    final pattern = extra == null
+        ? _stepsPattern
+        : RegExp('$extra|${_stepsPattern.pattern}', unicode: true);
     final spans = <TextSpan>[];
     var last = 0;
-    for (final m in _stepsPattern.allMatches(text)) {
+    for (final m in pattern.allMatches(text)) {
       if (m.start > last) {
         spans.add(TextSpan(text: text.substring(last, m.start)));
       }
@@ -430,6 +457,7 @@ class StageStepTile extends StatelessWidget {
             _rich(
               detail,
               highlight: highlight,
+              emphasis: emphasis,
               maxLines: 5,
               style: AppTypography.body(
                 size: 12,

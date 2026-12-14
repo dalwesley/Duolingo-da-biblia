@@ -14,6 +14,7 @@ import 'crossing_burst.dart';
 import 'esh_mascot.dart';
 import 'fornalha_rule_tiles.dart';
 import 'intro_dismiss_check.dart';
+import 'intro_one_page.dart';
 import 'fire_takeover.dart';
 import 'furnace_painter.dart';
 import 'ui_primitives.dart';
@@ -230,168 +231,129 @@ class _FornalhaIntroScreenState extends State<FornalhaIntroScreen>
                       ),
                     ),
                     Expanded(
-                      child: LayoutBuilder(
-                        builder: (context, box) {
-                          // Telas baixas (iPhone SE e afins): Esh e título menores.
-                          final compact = box.maxHeight < 600;
-                          return SingleChildScrollView(
-                            padding: const EdgeInsets.fromLTRB(
-                              AppSpace.screen + 4,
-                              AppSpace.sm,
-                              AppSpace.screen + 4,
-                              AppSpace.md,
-                            ),
-                            child: ConstrainedBox(
-                              constraints: BoxConstraints(
-                                minHeight:
-                                    (box.maxHeight - AppSpace.sm - AppSpace.md)
-                                        .clamp(0.0, double.infinity),
+                      child: IntroOnePage(
+                        padding: const EdgeInsets.fromLTRB(
+                          AppSpace.screen + 4,
+                          AppSpace.sm,
+                          AppSpace.screen + 4,
+                          AppSpace.lg,
+                        ),
+                        // Tela baixa: Esh e título menores, sem o rótulo dos cards.
+                        children: (context, compact) => [
+                          _rise(
+                            0,
+                            Align(
+                              alignment: Alignment.centerLeft,
+                              child: _LitKicker(
+                                fire: _fire,
+                                badge: l10n.fornalhaNewBadge,
+                                text: l10n.fornalhaNewKicker,
+                                accent: accent,
                               ),
-                              child: IntrinsicHeight(
-                                child: Column(
-                                  crossAxisAlignment:
-                                      CrossAxisAlignment.stretch,
-                                  children: [
-                                    _rise(
-                                      0,
-                                      Align(
-                                        alignment: Alignment.centerLeft,
-                                        child: _LitKicker(
-                                          fire: _fire,
-                                          badge: l10n.fornalhaNewBadge,
-                                          text: l10n.fornalhaNewKicker,
-                                          accent: accent,
-                                        ),
-                                      ),
-                                    ),
-                                    const SizedBox(height: 10),
-                                    // Esh, a coluna de fogo, faz a pergunta.
-                                    _rise(
-                                      1,
-                                      Row(
-                                        crossAxisAlignment:
-                                            CrossAxisAlignment.center,
-                                        children: [
-                                          EshMascot(
-                                            face: EshFace.sorriso,
-                                            flame: hot
-                                                ? EshFlame.azul
-                                                : EshFlame.vermelho,
-                                            size: compact ? 64 : 80,
-                                            fire: _fire,
-                                            semanticLabel: 'Esh',
-                                          ),
-                                          const SizedBox(width: 12),
-                                          Expanded(
-                                            child: Text(
-                                              hot
-                                                  ? l10n.fornalhaIntroHeadlineHot
-                                                  : l10n.fornalhaIntroHeadline,
-                                              style: AppTypography.display(
-                                                size: compact ? 31 : 36,
-                                                color: ink.text,
-                                                height: 1.02,
-                                              ),
-                                            ),
-                                          ),
-                                        ],
-                                      ),
-                                    ),
-                                    const SizedBox(height: 6),
-                                    _rise(
-                                      2,
-                                      _EshSays(
-                                        text: l10n.fornalhaEshHello,
-                                        accent: accent,
-                                        ink: ink,
-                                      ),
-                                    ),
-                                    const SizedBox(height: 12),
-                                    _rise(
-                                      2,
-                                      Text(
-                                        hot
-                                            ? l10n.fornalhaIntroLeadHot
-                                            : l10n.fornalhaIntroLead,
-                                        style: AppTypography.body(
-                                          size: 15,
-                                          height: 1.35,
-                                          color: ink.textSecondary,
-                                        ),
-                                      ),
-                                    ),
-                                    SizedBox(height: compact ? 12 : 16),
-                                    // Sobra de altura dividida igual: acima dos cards e
-                                    // abaixo da semana.
-                                    const Spacer(),
-                                    // Tela baixa: os cards falam por si.
-                                    if (!compact) ...[
-                                      _rise(
-                                        3,
-                                        SectionLabel(
-                                          l10n.fornalhaStakesLabel,
-                                          size: 10,
-                                          color: ink.textSecondary,
-                                        ),
-                                      ),
-                                      const SizedBox(height: 10),
-                                    ],
-                                    _rise(
-                                      4,
-                                      FornalhaRuleTiles(
-                                        FornalhaRules.day(
-                                          l10n,
-                                          hot: hot,
-                                          count: hot
-                                              ? FornalhaWeek.sundayPlain
-                                              : (_today?.questions.length ?? 3),
-                                        ),
-                                      ),
-                                    ),
-                                    const SizedBox(height: 20),
-                                    _rise(
-                                      5,
-                                      _WeekDemo(
-                                        day: _day,
-                                        accent: accent,
-                                        ink: ink,
-                                        label: l10n.fornalhaWeekDemoLabel,
-                                      ),
-                                    ),
-                                    // Domingo: a ficha de fogo do dia já
-                                    // conta o que o multiplicador paga.
-                                    if (!hot) ...[
-                                      const SizedBox(height: 20),
-                                      _rise(
-                                        6,
-                                        FornalhaRuleTiles(
-                                          FornalhaRules.week(l10n, hot: hot),
-                                        ),
-                                      ),
-                                    ],
-                                    const SizedBox(height: 12),
-                                    const Spacer(),
-                                  ],
+                            ),
+                          ),
+                          const SizedBox(height: 10),
+                          // Esh, a coluna de fogo, faz a pergunta.
+                          _rise(
+                            1,
+                            Row(
+                              crossAxisAlignment: CrossAxisAlignment.center,
+                              children: [
+                                EshMascot(
+                                  face: EshFace.sorriso,
+                                  flame: hot
+                                      ? EshFlame.azul
+                                      : EshFlame.vermelho,
+                                  size: compact ? 64 : 80,
+                                  fire: _fire,
+                                  semanticLabel: 'Esh',
                                 ),
+                                const SizedBox(width: 12),
+                                Expanded(
+                                  child: Text(
+                                    hot
+                                        ? l10n.fornalhaIntroHeadlineHot
+                                        : l10n.fornalhaIntroHeadline,
+                                    style: AppTypography.display(
+                                      size: compact ? 31 : 36,
+                                      color: ink.text,
+                                      height: 1.02,
+                                    ),
+                                  ),
+                                ),
+                              ],
+                            ),
+                          ),
+                          const SizedBox(height: 6),
+                          _rise(
+                            2,
+                            _EshSays(
+                              text: l10n.fornalhaEshHello,
+                              accent: accent,
+                              ink: ink,
+                            ),
+                          ),
+                          const SizedBox(height: 12),
+                          _rise(
+                            2,
+                            Text(
+                              hot
+                                  ? l10n.fornalhaIntroLeadHot
+                                  : l10n.fornalhaIntroLead,
+                              style: AppTypography.body(
+                                size: 15,
+                                height: 1.35,
+                                color: ink.textSecondary,
                               ),
                             ),
-                          );
-                        },
-                      ),
-                    ),
-                    Padding(
-                      padding: const EdgeInsets.fromLTRB(
-                        AppSpace.screen,
-                        AppSpace.sm,
-                        AppSpace.screen,
-                        AppSpace.lg,
-                      ),
-                      child: _rise(
-                        8,
-                        Column(
-                          mainAxisSize: MainAxisSize.min,
-                          crossAxisAlignment: CrossAxisAlignment.stretch,
-                          children: [
+                          ),
+                          // Sobra de altura dividida igual nos três vãos:
+                          // texto → cards → semana → "Não mostrar de novo".
+                          const SizedBox(height: 16),
+                          const Spacer(),
+                          // Tela baixa: os cards falam por si.
+                          if (!compact) ...[
+                            _rise(
+                              3,
+                              SectionLabel(
+                                l10n.fornalhaStakesLabel,
+                                size: 10,
+                                color: ink.textSecondary,
+                              ),
+                            ),
+                            const SizedBox(height: 10),
+                          ],
+                          _rise(
+                            4,
+                            FornalhaIntroCards(
+                              fornalhaIntroCards(
+                                l10n,
+                                hot: hot,
+                                count: hot
+                                    ? FornalhaWeek.sundayPlain
+                                    : (_today?.questions.length ?? 3),
+                              ),
+                            ),
+                          ),
+                          const SizedBox(height: 16),
+                          const Spacer(),
+                          _rise(
+                            5,
+                            _WeekDemo(
+                              day: _day,
+                              accent: accent,
+                              ink: ink,
+                              label: l10n.fornalhaWeekDemoLabel,
+                              footer: l10n.fornalhaWeekDemoFull(
+                                FornalhaWeek.fireStepsPerX *
+                                    FornalhaWeek.maxHeat,
+                              ),
+                            ),
+                          ),
+                          const SizedBox(height: 16),
+                          const Spacer(),
+                          _rise(
+                            8,
                             Appearance(
                               style: ink,
                               mode: AppearanceMode.night,
@@ -400,15 +362,18 @@ class _FornalhaIntroScreenState extends State<FornalhaIntroScreen>
                                 accent: accent,
                               ),
                             ),
-                            const SizedBox(height: AppSpace.sm),
+                          ),
+                          const SizedBox(height: AppSpace.sm),
+                          _rise(
+                            8,
                             HoldToConfirmCta(
                               label: l10n.fornalhaHoldEnter,
                               leading: CinematicGlyph.flame,
                               onProgress: _onHold,
                               onConfirm: _entering ? null : _enter,
                             ),
-                          ],
-                        ),
+                          ),
+                        ],
                       ),
                     ),
                   ],
@@ -586,7 +551,7 @@ class _EshSays extends StatelessWidget {
             padding: const EdgeInsets.fromLTRB(13, 9, 13, 10),
             decoration: BoxDecoration(
               color: _fill,
-              borderRadius: BorderRadius.circular(14),
+              borderRadius: BorderRadius.circular(AppRadii.scene),
               border: Border.all(color: border),
               boxShadow: [
                 BoxShadow(
@@ -661,12 +626,16 @@ class _WeekDemo extends StatefulWidget {
     required this.accent,
     required this.ink,
     required this.label,
+    required this.footer,
   });
 
   final String day;
   final Color accent;
   final AppearanceStyle ink;
   final String label;
+
+  /// Embaixo dos dias, no mesmo tom do rótulo: o que a semana toda paga.
+  final String footer;
 
   @override
   State<_WeekDemo> createState() => _WeekDemoState();
@@ -773,6 +742,13 @@ class _WeekDemoState extends State<_WeekDemo>
                     ),
                   ],
                 ],
+              ),
+              const SizedBox(height: 8),
+              SectionLabel(
+                widget.footer,
+                size: 11,
+                color: widget.accent,
+                maxLines: 1,
               ),
             ],
           );

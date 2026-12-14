@@ -227,6 +227,17 @@ class AppLocalizationsPt extends AppLocalizations {
   String get avatarOpenProfile => 'Abrir perfil';
 
   @override
+  String bibleBookCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count livros',
+      one: '1 livro',
+    );
+    return '$_temp0';
+  }
+
+  @override
   String bibleBookFallback(int number) {
     return 'Livro $number';
   }
@@ -294,6 +305,9 @@ class AppLocalizationsPt extends AppLocalizations {
   String get bibleCompareHebrew => 'Hebraico';
 
   @override
+  String get bibleCompareLiteral => 'Literal';
+
+  @override
   String get bibleCompareLoading => 'Buscando este versículo em cada versão…';
 
   @override
@@ -313,6 +327,9 @@ class AppLocalizationsPt extends AppLocalizations {
   String get bibleCompareReading => 'em leitura';
 
   @override
+  String get bibleCompareRtlHint => 'lê-se da direita para a esquerda ←';
+
+  @override
   String get bibleCompareStudyCta => 'Palavra por palavra no original';
 
   @override
@@ -329,6 +346,22 @@ class AppLocalizationsPt extends AppLocalizations {
   @override
   String get bibleHeroFreshBlurb =>
       'Jesus, a Palavra que se fez carne — um bom começo.';
+
+  @override
+  String bibleHeroOrContinue(String reference) {
+    return 'ou continuar $reference';
+  }
+
+  @override
+  String get bibleHeroPlanDoneToday => 'Plano: leitura de hoje feita';
+
+  @override
+  String get bibleHeroPlanReading => 'Leitura do plano';
+
+  @override
+  String bibleHeroPlanTodayLine(String portion, int minutes) {
+    return 'Hoje: $portion · ~$minutes min';
+  }
 
   @override
   String get bibleHeroStartHere => 'Continuar leitura';
@@ -662,6 +695,11 @@ class AppLocalizationsPt extends AppLocalizations {
   String get bonusEarnedLabel => 'Bônus da cena';
 
   @override
+  String bonusIntroAlmost(int steps) {
+    return 'Errou 1 palavra: +$steps';
+  }
+
+  @override
   String bonusIntroFirstTry(int n) {
     String _temp0 = intl.Intl.pluralLogic(
       n,
@@ -682,11 +720,12 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String bonusIntroRight(int steps) {
-    return 'Acertou +$steps';
+    return 'Tudo certo: +$steps';
   }
 
   @override
-  String get bonusIntroRule => 'Acertou vale tudo. Errou, metade.';
+  String get bonusIntroRule =>
+      'Tudo certo vale tudo. Um erro, metade. Mais, nada.';
 
   @override
   String bonusIntroStake(int steps) {
@@ -700,12 +739,13 @@ class AppLocalizationsPt extends AppLocalizations {
   String get bonusIntroTitle => 'Pergunta bônus!';
 
   @override
-  String bonusIntroWrong(int steps) {
-    return 'Errou +$steps';
-  }
+  String get bonusIntroWrong => 'Errou 2 ou mais: 0 passos';
 
   @override
   String get bonusStepsUnit => 'passos';
+
+  @override
+  String get bonusWrongTitle => 'Errou';
 
   @override
   String get bookFinishedBody =>
@@ -2447,90 +2487,12 @@ class AppLocalizationsPt extends AppLocalizations {
       'Entre com a mesma conta que você quer excluir.';
 
   @override
-  String dustAwayManyFreeze(String name, int daysAway) {
-    String _temp0 = intl.Intl.pluralLogic(
-      daysAway,
-      locale: localeName,
-      other: '$daysAway dias sem caminhar',
-      one: '1 dia sem caminhar',
-    );
-    return '$name, $_temp0. O gelo ainda cobre 1 falta — continue a jornada.';
-  }
-
-  @override
-  String dustAwayManyNoFreeze(String name, int daysAway) {
-    String _temp0 = intl.Intl.pluralLogic(
-      daysAway,
-      locale: localeName,
-      other: '$daysAway dias sem caminhar',
-      one: '1 dia sem caminhar',
-    );
-    return '$name, $_temp0. Uma cena recomeça o caminho.';
-  }
-
-  @override
-  String dustAwayNoStreak(String name) {
-    return '$name, a trilha espera. Uma cena basta para continuar.';
-  }
-
-  @override
-  String dustAwayStreak(String name, int streak) {
-    String _temp0 = intl.Intl.pluralLogic(
-      streak,
-      locale: localeName,
-      other: '$streak dias de sequência esperam',
-      one: '1 dia de sequência espera',
-    );
-    return '$name, $_temp0. Uma cena e você retoma.';
-  }
-
-  @override
-  String dustAwayTwoFreeze(String name) {
-    return '$name, dois dias sem caminhar. O gelo ainda pode salvar 1 dia — volte hoje.';
-  }
-
-  @override
-  String dustAwayTwoNoFreeze(String name) {
-    return '$name, dois dias sem caminhar. Uma cena e você volta ao caminho.';
-  }
-
-  @override
-  String get dustCanReturn => 'Dá para voltar';
-
-  @override
-  String get dustComeBackToday => 'Volte hoje';
-
-  @override
-  String get dustContinueWhere => 'Continue de onde parou';
-
-  @override
-  String get dustDayEnding => 'O dia está acabando';
-
-  @override
-  String dustEveningFreeze1(String name, String countdown) {
-    return '$name, o dia fecha. Faltam $countdown — caminhe, ou o gelo cobre 1 dia.';
-  }
-
-  @override
-  String dustEveningFreeze2(String countdown) {
-    return 'Últimas $countdown. Continue a jornada — o gelo ainda cobre 1 dia.';
-  }
-
-  @override
-  String dustEveningNoFreeze2(String countdown) {
-    return 'Noite fechando. Faltam $countdown — continue a jornada agora.';
-  }
-
-  @override
-  String get dustFewHours => 'Poucas horas';
-
-  @override
   String get dustHeroGapFreeze =>
-      'Ontem ficou vazio. Faça a cena hoje — o gelo ainda salva 1 dia.';
+      'Que bom te ver de volta. Faça a cena hoje e o gelo cobre ontem.';
 
   @override
   String get dustHeroGapNoFreeze =>
-      'Ontem ficou vazio. Faça a cena hoje para não perder a sequência.';
+      'Que bom te ver de volta. A cena de hoje segue de onde você parou.';
 
   @override
   String dustHeroRiskFreeze(int streak, String countdown) {
@@ -2559,75 +2521,6 @@ class AppLocalizationsPt extends AppLocalizations {
     );
     return '$_temp0';
   }
-
-  @override
-  String get dustNextSceneWaits => 'A próxima cena espera';
-
-  @override
-  String get dustOneDay => 'Um dia';
-
-  @override
-  String dustRiskBodyFreeze1(String name, String countdown) {
-    return '$name · faltam $countdown. Uma cena protege a sequência — o gelo cobre 1 dia.';
-  }
-
-  @override
-  String dustRiskBodyFreeze3(String countdown) {
-    return 'Faltam $countdown. Continue a jornada — o gelo cobre 1 dia.';
-  }
-
-  @override
-  String dustRiskBodyNoFreeze1(String name, String countdown) {
-    return '$name · sem gelo. Faltam $countdown. Uma cena e você fica.';
-  }
-
-  @override
-  String dustRiskBodyNoFreeze2(int streak, String countdown) {
-    String _temp0 = intl.Intl.pluralLogic(
-      streak,
-      locale: localeName,
-      other: '$streak dias em risco. Faltam $countdown — caminhe agora.',
-      one: '1 dia em risco. Faltam $countdown — caminhe agora.',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String dustRiskBodyNoFreeze3(String countdown) {
-    return 'Sem gelo. Faltam $countdown — caminhe agora.';
-  }
-
-  @override
-  String dustRiskBodyStreak(int streak, String countdown) {
-    String _temp0 = intl.Intl.pluralLogic(
-      streak,
-      locale: localeName,
-      other: 'Sequência de $streak dias ainda em jogo. Faltam $countdown.',
-      one: 'Sequência de 1 dia ainda em jogo. Faltam $countdown.',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get dustSceneToday => 'Uma cena hoje';
-
-  @override
-  String get dustSceneTodayWaits => 'A cena de hoje espera';
-
-  @override
-  String get dustSceneWaits => 'A cena espera';
-
-  @override
-  String get dustStillTime => 'Ainda dá tempo';
-
-  @override
-  String get dustStreakWaits => 'A sequência espera';
-
-  @override
-  String get dustTrailWaits => 'A trilha espera';
-
-  @override
-  String get dustTwoDays => 'Dois dias';
 
   @override
   String get dustUiFreeze1 => 'Sequência em risco · gelo ainda cobre 1 dia';
@@ -3078,9 +2971,6 @@ class AppLocalizationsPt extends AppLocalizations {
   String get exerciseFalse => 'Falso';
 
   @override
-  String get exerciseFalseMark => 'F';
-
-  @override
   String get exerciseHint => 'Dica';
 
   @override
@@ -3136,9 +3026,6 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get exerciseTrue => 'Verdadeiro';
-
-  @override
-  String get exerciseTrueMark => 'V';
 
   @override
   String get exerciseTypeBestInterpretation => 'Interpretação';
@@ -3554,6 +3441,15 @@ class AppLocalizationsPt extends AppLocalizations {
   String get fornalhaCardFirst => 'Ninguém entrou ainda. Seja o primeiro.';
 
   @override
+  String fornalhaCardGoal(int goal) {
+    return 'Acerte $goal+';
+  }
+
+  @override
+  String get fornalhaCardGoalDetail =>
+      'Acende o dia e sobe seu multiplicador *(+1×)*.';
+
+  @override
   String get fornalhaCardKicker => 'Fornalha · uma chance por dia';
 
   @override
@@ -3564,6 +3460,28 @@ class AppLocalizationsPt extends AppLocalizations {
   @override
   String fornalhaCardPlayers(int count) {
     return '$count pessoas já entraram hoje';
+  }
+
+  @override
+  String fornalhaCardQuestions(int count) {
+    return '$count Perguntas';
+  }
+
+  @override
+  String get fornalhaCardQuestionsDetail =>
+      '*1 tentativa* em cada. Trecho diário igual para todos.';
+
+  @override
+  String get fornalhaCardRewards => 'Prêmios';
+
+  @override
+  String fornalhaCardRewardsDetail(int steps, int fire) {
+    return '*+$steps passos* por acerto. Domingo vale *$fire×*.';
+  }
+
+  @override
+  String fornalhaCardRewardsDetailHot(int steps, int fire) {
+    return '*+$steps passos* por acerto. Hoje a pergunta de fogo vale *$fire×*.';
   }
 
   @override
@@ -3610,7 +3528,7 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get fornalhaEshHello =>
-      'Sou o Esh, o fogo que caminhava com o povo no deserto. Aqui não tem lâmpada nem segunda chance.';
+      'Sou o Esh: em hebraico, fogo, como o fogo em que Deus iluminava o povo à noite. Aqui não tem lâmpada nem segunda chance.';
 
   @override
   String fornalhaFireAt(int next, int steps) {
@@ -3785,13 +3703,13 @@ class AppLocalizationsPt extends AppLocalizations {
   String get fornalhaShareCloses => '⏳ Fecha à meia-noite';
 
   @override
-  String get fornalhaShareDareGood => 'Duvido você passar de mim.';
+  String get fornalhaShareDareGood => 'Vem encarar a de hoje também.';
 
   @override
-  String get fornalhaShareDareLow => 'Quero ver você fazer melhor.';
+  String get fornalhaShareDareLow => 'Amanhã tem outra. Vamos juntos?';
 
   @override
-  String get fornalhaShareDarePerfect => 'Duvido você fazer igual.';
+  String get fornalhaShareDarePerfect => 'Entra comigo na de hoje.';
 
   @override
   String get fornalhaShareDays => '📅 7 dias de prova';
@@ -3930,6 +3848,11 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get fornalhaUnavailableTitle => 'A Fornalha ainda está acendendo';
+
+  @override
+  String fornalhaWeekDemoFull(int max) {
+    return 'Semana toda: +$max passos';
+  }
 
   @override
   String get fornalhaWeekDemoLabel => 'Sua semana na fornalha';
@@ -4327,7 +4250,10 @@ class AppLocalizationsPt extends AppLocalizations {
   String get guidedPlanActsTitle => 'Atos em 28 dias';
 
   @override
-  String get guidedPlanAllDays => 'Dia a dia';
+  String get guidedPlanComfortSubtitle => '7 capítulos para luto e perda';
+
+  @override
+  String get guidedPlanComfortTitle => 'Consolo na dor';
 
   @override
   String guidedPlanDayOf(int day, int total) {
@@ -4335,36 +4261,20 @@ class AppLocalizationsPt extends AppLocalizations {
   }
 
   @override
-  String guidedPlanDayShort(int day) {
-    return 'Dia $day';
-  }
-
-  @override
-  String guidedPlanDaysCount(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count dias',
-      one: '1 dia',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get guidedPlanDaysUnit => 'dias';
-
-  @override
   String guidedPlanFinished(String plan) {
     return 'Você concluiu «$plan».';
   }
 
   @override
-  String get guidedPlanFirstDays => 'Primeiros dias';
-
-  @override
   String guidedPlanFreeNote(int count) {
     return 'Os primeiros $count dias são grátis; depois, Peregrino+.';
   }
+
+  @override
+  String get guidedPlanFreshStartSubtitle => '7 capítulos sobre voltar';
+
+  @override
+  String get guidedPlanFreshStartTitle => 'Recomeço';
 
   @override
   String get guidedPlanGenesisSubtitle =>
@@ -4380,14 +4290,11 @@ class AppLocalizationsPt extends AppLocalizations {
   String get guidedPlanGospelsTitle => 'Evangelhos em 30 dias';
 
   @override
-  String guidedPlanMeta(String subtitle, int minutes) {
-    return '$subtitle · ~$minutes min/dia';
-  }
+  String get guidedPlanJohnSubtitle =>
+      'Um capítulo por dia, para conhecer Jesus';
 
   @override
-  String guidedPlanMinutesPerDay(int minutes) {
-    return '~$minutes min/dia';
-  }
+  String get guidedPlanJohnTitle => 'João em 21 dias';
 
   @override
   String get guidedPlanNewTestamentSubtitle =>
@@ -4397,6 +4304,23 @@ class AppLocalizationsPt extends AppLocalizations {
   String get guidedPlanNewTestamentTitle => 'Novo Testamento em 90 dias';
 
   @override
+  String get guidedPlanPeaceSubtitle => '7 capítulos para dias pesados';
+
+  @override
+  String get guidedPlanPeaceTitle => 'Paz na ansiedade';
+
+  @override
+  String guidedPlanPerDay(int minutes) {
+    return '~$minutes min/dia';
+  }
+
+  @override
+  String get guidedPlanProverbsSubtitle => 'Um capítulo por dia do mês';
+
+  @override
+  String get guidedPlanProverbsTitle => 'Provérbios em 31 dias';
+
+  @override
   String get guidedPlanPsalmsSubtitle =>
       'Um capítulo de Provérbios e alguns Salmos por dia';
 
@@ -4404,7 +4328,18 @@ class AppLocalizationsPt extends AppLocalizations {
   String get guidedPlanPsalmsTitle => 'Salmos e Provérbios em 31 dias';
 
   @override
-  String get guidedPlanStart => 'Começar plano';
+  String get guidedPlanRomansSubtitle =>
+      'O evangelho explicado, carta por carta';
+
+  @override
+  String get guidedPlanRomansTitle => 'Romanos em 16 dias';
+
+  @override
+  String get guidedPlanYearSubtitle =>
+      'Gênesis a Apocalipse, uns 3 capítulos por dia';
+
+  @override
+  String get guidedPlanYearTitle => 'Bíblia em 1 ano';
 
   @override
   String get heroEndAllBody =>
@@ -5525,7 +5460,7 @@ class AppLocalizationsPt extends AppLocalizations {
       'Um grupo fechado, com líder que marca a cena e a leitura da semana; cada um vai no seu ritmo e o grupo vê quem já chegou.';
 
   @override
-  String get juntosIntroGroupsTileSeal => 'Selo de fiel';
+  String get juntosIntroGroupsTileSeal => 'Selo de constância';
 
   @override
   String get juntosIntroGroupsTileSealDetail =>
@@ -6119,16 +6054,6 @@ class AppLocalizationsPt extends AppLocalizations {
   String get lessonBoss => 'Travessia';
 
   @override
-  String lessonComboLabel(int count) {
-    return '$count acertos seguidos';
-  }
-
-  @override
-  String lessonComboLine(int count) {
-    return '$count seguidos';
-  }
-
-  @override
   String get lessonDuration => '~3 min';
 
   @override
@@ -6286,23 +6211,18 @@ class AppLocalizationsPt extends AppLocalizations {
   }
 
   @override
-  String lessonRateExtra(int pct) {
-    return 'Cena extra · vale $pct% dos passos';
+  String lessonRateExtra(int steps, int pct) {
+    return 'Cena extra · até $steps passos ($pct%)';
   }
 
   @override
-  String lessonRateReplay(int pct) {
-    return 'Cena refeita · vale $pct% dos passos';
+  String lessonRateReplay(int steps, int pct) {
+    return 'Cena refeita · até $steps passos ($pct%)';
   }
 
   @override
   String lessonResumeToast(int act, int total) {
     return 'Continuando da pergunta $act de $total.';
-  }
-
-  @override
-  String lessonStepsSceneTotal(int steps) {
-    return '$steps passos na cena';
   }
 
   @override
@@ -8041,6 +7961,50 @@ class AppLocalizationsPt extends AppLocalizations {
   String get morphVoicePassiveDeponent => 'passiva deponente';
 
   @override
+  String get motiveComfortLabel => 'Consolo na dor';
+
+  @override
+  String get motiveComfortLine => 'Para dias de luto, perda ou cansaço.';
+
+  @override
+  String get motiveFaithLabel => 'Firmar a fé';
+
+  @override
+  String get motiveFaithLine => 'Entender o que você crê, e por quê.';
+
+  @override
+  String get motiveFreshStartLabel => 'Recomeçar';
+
+  @override
+  String get motiveFreshStartLine => 'Voltar para Deus, ou voltar a ler.';
+
+  @override
+  String get motiveJesusLabel => 'Conhecer Jesus';
+
+  @override
+  String get motiveJesusLine =>
+      'Ver quem ele é, contado por quem andou com ele.';
+
+  @override
+  String get motivePeaceLabel => 'Paz na ansiedade';
+
+  @override
+  String get motivePeaceLine =>
+      'Trocar o peso do dia por palavras que acalmam.';
+
+  @override
+  String get motiveWholeLabel => 'A história inteira';
+
+  @override
+  String get motiveWholeLine => 'Do começo ao fim, para ver o fio todo.';
+
+  @override
+  String get motiveWisdomLabel => 'Sabedoria';
+
+  @override
+  String get motiveWisdomLine => 'Conselho antigo para as escolhas de hoje.';
+
+  @override
   String get myTrailsGift => 'Presente';
 
   @override
@@ -8191,6 +8155,9 @@ class AppLocalizationsPt extends AppLocalizations {
   String get notifFavoritesTitle => 'Seus favoritos';
 
   @override
+  String get notifFornalhaAlso => 'A Fornalha de hoje também está acesa.';
+
+  @override
   String get notifFornalhaBody =>
       'As mesmas perguntas para todo mundo. Cada dia aceso sobe seu multiplicador.';
 
@@ -8198,7 +8165,7 @@ class AppLocalizationsPt extends AppLocalizations {
   String get notifFornalhaTitle => 'A Fornalha de hoje está acesa';
 
   @override
-  String get notifGoalDoneBody => 'Meta feita. A sequência continua amanhã.';
+  String get notifFornalhaTomorrowAlso => 'E tem Fornalha nova.';
 
   @override
   String notifGoalLeftBody(int left) {
@@ -8210,6 +8177,13 @@ class AppLocalizationsPt extends AppLocalizations {
     );
     return '$_temp0 para fechar a meta de hoje.';
   }
+
+  @override
+  String get notifLastCallBody =>
+      'Paramos os lembretes de cena até você voltar. A próxima cena fica no mesmo lugar.';
+
+  @override
+  String get notifLastCallTitle => 'O caminho fica aqui';
 
   @override
   String get notifMedalNearTitle => 'Uma medalha está perto';
@@ -8272,6 +8246,9 @@ class AppLocalizationsPt extends AppLocalizations {
   }
 
   @override
+  String get notifQuietBody => 'Alguns minutos no texto de hoje.';
+
+  @override
   String get notifReadingPlanBody =>
       'Sua porção da Bíblia de hoje está esperando.';
 
@@ -8284,24 +8261,6 @@ class AppLocalizationsPt extends AppLocalizations {
   String get notifReadingPlanTitle => 'Hora da leitura';
 
   @override
-  String get notifResumeTitle => 'Hora de continuar';
-
-  @override
-  String notifReturningBody(String name, int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count dias',
-      one: '1 dia',
-    );
-    return '$name, faz $_temp0 sem caminhar. Uma cena retoma a sequência.';
-  }
-
-  @override
-  String get notifSceneWaitingBody =>
-      'Uma cena por dia. A sequência continua amanhã.';
-
-  @override
   String get notifSceneWaitingTitle => 'Sua cena te espera';
 
   @override
@@ -8310,33 +8269,10 @@ class AppLocalizationsPt extends AppLocalizations {
   }
 
   @override
-  String get notifSeeYouTomorrowTitle => 'Até amanhã';
-
-  @override
   String get notifSignature => 'O Peregrino';
 
   @override
-  String notifStreakLeftBody(String name, int streak, int left) {
-    String _temp0 = intl.Intl.pluralLogic(
-      streak,
-      locale: localeName,
-      other: '$streak dias',
-      one: '1 dia',
-    );
-    String _temp1 = intl.Intl.pluralLogic(
-      left,
-      locale: localeName,
-      other: 'Faltam $left cenas',
-      one: 'Falta 1 cena',
-    );
-    return '$name, você já anda há $_temp0. $_temp1 para acompanhar.';
-  }
-
-  @override
   String get notifTodayGoalTitle => 'Meta de hoje';
-
-  @override
-  String get notifTomorrowTitle => 'Amanhã';
 
   @override
   String get notifTrialEndingBody =>
@@ -8372,9 +8308,6 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get notifWeeklyReviewTitle => 'Sua revisão da semana está pronta';
-
-  @override
-  String get notifWeeklyStepsBody => 'Ainda dá tempo de fechar a semana.';
 
   @override
   String get notifWeeklyStepsTitle => 'Passos da semana';
@@ -8569,9 +8502,6 @@ class AppLocalizationsPt extends AppLocalizations {
   String get onboardingFirstSceneTitle => 'Quem criou o mundo?';
 
   @override
-  String get onboardingFiveLamps => '5 lâmpadas';
-
-  @override
   String get onboardingHaveAccount => 'Já tenho conta';
 
   @override
@@ -8602,11 +8532,16 @@ class AppLocalizationsPt extends AppLocalizations {
   String get onboardingIntentUnderstandTitle => 'Entender a Bíblia';
 
   @override
+  String onboardingLamps(int count) {
+    return '$count lâmpadas';
+  }
+
+  @override
   String get onboardingLetThereBeLight => 'E disse Deus: Haja luz.';
 
   @override
   String get onboardingLightAnan =>
-      'Eu sou o Anan, a nuvem que guiou o povo no deserto. Vou te guiar nesse caminho.';
+      'Eu sou o Anan: em hebraico, nuvem, como a nuvem em que Deus guiava o povo no deserto. Vou caminhar com você.';
 
   @override
   String get onboardingLightLine => 'Todo caminho começa de onde você está.';
@@ -8636,7 +8571,7 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get onboardingPainFarDetail =>
-      'Quem Deus é, pelo que Ele mesmo revela. Depois, Jesus nos Evangelhos. O caminho de volta começa aqui.';
+      'Quem Deus é, pelo que Ele mesmo revela. Depois, Jesus nos Evangelhos. Um primeiro passo de volta para Ele.';
 
   @override
   String get onboardingPainHint =>
@@ -8783,6 +8718,32 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get panoramaMoveTitle => 'Sua leitura segue de graça';
+
+  @override
+  String pausedSceneBody(int act, int total) {
+    return 'Você parou na pergunta $act de $total. Continue de onde saiu: lâmpadas e acertos estão guardados.';
+  }
+
+  @override
+  String pausedSceneBodyTrail(int act, int total, String trail) {
+    return 'Em $trail, você parou na pergunta $act de $total. Continue de onde saiu: lâmpadas e acertos estão guardados.';
+  }
+
+  @override
+  String pausedSceneCardSemantics(String title) {
+    return 'Continuar a cena $title';
+  }
+
+  @override
+  String pausedSceneCardSubtitle(int act, int total, String trail) {
+    return 'Pergunta $act de $total · $trail';
+  }
+
+  @override
+  String get pausedSceneCta => 'Continuar a cena';
+
+  @override
+  String get pausedSceneEyebrow => 'Cena parada no meio';
 
   @override
   String get paywallAlreadyPlus => 'Você já é Peregrino+';
@@ -9442,6 +9403,9 @@ class AppLocalizationsPt extends AppLocalizations {
   String get planAlreadyRead => 'Já lidos';
 
   @override
+  String get planAlreadyReadMark => 'Já li, marcar o dia';
+
+  @override
   String get planAnswerCta => 'Responder';
 
   @override
@@ -9454,7 +9418,7 @@ class AppLocalizationsPt extends AppLocalizations {
   String get planAnswerDeleteTitle => 'Apagar esta resposta?';
 
   @override
-  String get planAnswerEmpty => 'Ninguém mais respondeu ainda.';
+  String get planAnswerEmpty => 'Você abriu a roda. Agora é a vez do grupo.';
 
   @override
   String get planAnswerError => 'Não foi possível enviar. Tente de novo.';
@@ -9593,6 +9557,18 @@ class AppLocalizationsPt extends AppLocalizations {
   String get planChainZero => 'Comece a corrente';
 
   @override
+  String planChaptersReadOnDay(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count capítulos lidos',
+      one: '1 capítulo lido',
+      zero: 'Sem leitura neste dia',
+    );
+    return '$_temp0';
+  }
+
+  @override
   String planChaptersSkipped(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
@@ -9663,6 +9639,9 @@ class AppLocalizationsPt extends AppLocalizations {
   }
 
   @override
+  String get planDayAhead => 'Ainda vem';
+
+  @override
   String planDayDate(int n, String date) {
     return 'Dia $n · $date';
   }
@@ -9708,6 +9687,9 @@ class AppLocalizationsPt extends AppLocalizations {
   }
 
   @override
+  String get planDaysRead => 'Dias lidos';
+
+  @override
   String get planDeadlineBody =>
       'Dividimos o que falta em porções iguais até o prazo — na ordem da Bíblia ou na ordem dos acontecimentos. Capítulos que você já leu são pulados.';
 
@@ -9740,6 +9722,9 @@ class AppLocalizationsPt extends AppLocalizations {
   String planDeadlineYearsMonths(String years, String months) {
     return '$years e $months';
   }
+
+  @override
+  String get planDecreaseTime => 'Menos tempo';
 
   @override
   String get planDone => 'Feito';
@@ -9957,6 +9942,9 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get planHearthStarts => 'Começa em';
+
+  @override
+  String get planIncreaseTime => 'Mais tempo';
 
   @override
   String get planInviteBody =>
@@ -10214,6 +10202,11 @@ class AppLocalizationsPt extends AppLocalizations {
   String get planQuestionTodayTitle => 'Pergunta de hoje';
 
   @override
+  String planReadChapter(String chapter) {
+    return 'Ler $chapter';
+  }
+
+  @override
   String planReadingDays(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
@@ -10276,7 +10269,7 @@ class AppLocalizationsPt extends AppLocalizations {
       'Desta vez ninguém cumpriu todos os dias. O próximo propósito é uma nova chance.';
 
   @override
-  String get planRevealFaithfulTitle => 'Fiéis no propósito';
+  String get planRevealFaithfulTitle => 'Constantes no propósito';
 
   @override
   String planRevealGroupLine(int pct) {
@@ -10289,7 +10282,7 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get planRevealYourSeal =>
-      'Você ganhou o selo Fiel. Ele fica ao lado do seu nome no grupo.';
+      'Você ganhou o selo Constante. Ele fica ao lado do seu nome no grupo.';
 
   @override
   String planSeatAnswerDay(int n) {
@@ -10443,6 +10436,18 @@ class AppLocalizationsPt extends AppLocalizations {
   String get planStepScene => 'Cena';
 
   @override
+  String planStreakDays(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count dias seguidos',
+      one: '1 dia seguido',
+      zero: 'Comece a sequência hoje',
+    );
+    return '$_temp0';
+  }
+
+  @override
   String get planSuggestGeneral => 'Geral';
 
   @override
@@ -10460,6 +10465,9 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get planSwitchTitle => 'Trocar de plano?';
+
+  @override
+  String get planThisWeek => 'Esta semana';
 
   @override
   String get planTimePerDay => 'Tempo por dia';
@@ -10483,18 +10491,289 @@ class AppLocalizationsPt extends AppLocalizations {
   }
 
   @override
-  String get plansCatalogBody =>
-      'Cada dia já vem pronto; perdeu um, continua de onde parou.';
+  String get planYourTurn => 'Sua vez';
 
   @override
-  String get plansCatalogHeader => 'Planos de leitura';
+  String get planYourTurnHint => 'Toque e escreva a sua.';
 
   @override
-  String get plansGuidedPlusNote =>
-      'A Bíblia inteira é grátis, sempre. Nos guiados, os primeiros 3 dias são grátis; depois, Peregrino+.';
+  String get plansChooseNext => 'Escolher o próximo plano';
+
+  @override
+  String get plansContinueWithPlus => 'Continuar com o Peregrino+';
+
+  @override
+  String plansDays(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count dias',
+      one: '1 dia',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String plansFinishDaily(String date) {
+    return 'Lendo todo dia, termina em $date';
+  }
+
+  @override
+  String plansFinishPace(String date, int days) {
+    return 'No seu ritmo (${days}x por semana), termina perto de $date';
+  }
+
+  @override
+  String plansFreeDaysShort(int days) {
+    return '$days dias grátis';
+  }
+
+  @override
+  String get plansGuidedFreeShort =>
+      'Guiados: 3 dias grátis, depois Peregrino+';
+
+  @override
+  String get plansIntroBody =>
+      'Escolha o motivo abaixo. O plano vem pronto: um pouco por dia, do começo ao fim.';
+
+  @override
+  String plansIntroDays(int min, int max) {
+    return 'De $min a $max dias';
+  }
+
+  @override
+  String get plansIntroTitle => 'Por que você quer ler?';
+
+  @override
+  String get plansInviteCta => 'Convidar para este plano';
+
+  @override
+  String get plansInviteSubject => 'Lê comigo?';
+
+  @override
+  String plansInviteText(String plan, String link) {
+    return 'Comecei «$plan» no Stway, um pouco por dia. Lê comigo? Cada um no seu celular, e a gente conversa sobre o que leu: $link';
+  }
+
+  @override
+  String get plansMapCaption => 'Cada capítulo lido no app, em plano ou não';
+
+  @override
+  String plansMapCount(int read, int total) {
+    return '$read de $total capítulos lidos';
+  }
+
+  @override
+  String get plansMapTitle => 'Sua Bíblia';
+
+  @override
+  String plansMotiveCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count planos',
+      one: '1 plano',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String plansMotivePlansLabel(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count planos para isso',
+      one: '1 plano para isso',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String plansNextMilestone(int left, String book) {
+    String _temp0 = intl.Intl.pluralLogic(
+      left,
+      locale: localeName,
+      other: 'Faltam $left capítulos para terminar $book',
+      one: 'Falta 1 capítulo para terminar $book',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get plansOpenPlan => 'Abrir o plano';
+
+  @override
+  String get plansOtherWhyTitle => 'Ler por outro porquê';
+
+  @override
+  String plansPercentDone(int percent) {
+    return '$percent% feito';
+  }
+
+  @override
+  String get plansPreviewFirstDays => 'Primeiros dias';
+
+  @override
+  String get plansPreviewLengthTitle => 'Duração';
+
+  @override
+  String plansPreviewReplaces(String plan) {
+    return 'Começar este plano encerra «$plan». O que você já leu continua contando.';
+  }
+
+  @override
+  String plansPreviewRhythm(int goal) {
+    return 'Ler $goal dias por semana já é um bom ritmo. Sem atraso: o dia só avança quando você lê.';
+  }
+
+  @override
+  String plansPreviewRhythmDetail(int goal) {
+    return '$goal dias por semana';
+  }
+
+  @override
+  String get plansPreviewRhythmTitle => 'Seu ritmo';
+
+  @override
+  String plansRangeShort(int min, int max) {
+    return '$min a $max';
+  }
+
+  @override
+  String get plansResumeCta => 'Retomar plano';
+
+  @override
+  String get plansShareAchievement => 'Compartilhar';
+
+  @override
+  String plansShareCardBibleTitle(int percent) {
+    return '$percent% da Bíblia lida';
+  }
+
+  @override
+  String get plansShareCardEyebrowBible => 'Minha Bíblia';
+
+  @override
+  String get plansShareCardEyebrowPlan => 'Meu plano de leitura';
+
+  @override
+  String plansShareCardMapLine(int read, int total) {
+    return '$read de $total capítulos';
+  }
+
+  @override
+  String plansShareCardWhy(String why) {
+    return 'Por quê: $why';
+  }
+
+  @override
+  String get plansShareCta => 'Compartilhar meu progresso';
+
+  @override
+  String plansShareTextBible(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Já li $count capítulos da Bíblia no Stway.',
+      one: 'Já li 1 capítulo da Bíblia no Stway.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String plansShareTextPlan(String plan) {
+    return 'Estou lendo «$plan» no Stway.';
+  }
+
+  @override
+  String get plansStartCta => 'Começar plano';
+
+  @override
+  String get plansStatusActive => 'Em andamento';
+
+  @override
+  String get plansStatusDone => 'Concluído';
+
+  @override
+  String plansStatusResume(int day) {
+    return 'Retomar no dia $day';
+  }
+
+  @override
+  String get plansTileEndTitle => 'Com fim';
+
+  @override
+  String get plansTileFreeBadge => 'Grátis';
+
+  @override
+  String plansTileFreeDetail(int days) {
+    return '$days dias grátis em cada plano guiado';
+  }
+
+  @override
+  String get plansTileFreeTitle => 'Para provar';
+
+  @override
+  String plansTileMinutesDetail(int min, int max) {
+    return '$min a $max min de leitura';
+  }
+
+  @override
+  String get plansTileMinutesTitle => 'Por dia';
+
+  @override
+  String get plansTilePlusBadge => 'Peregrino+';
+
+  @override
+  String get plansTileWhyDetail => 'No topo da leitura, todo dia';
+
+  @override
+  String get plansTileWhyTitle => 'Seu porquê';
+
+  @override
+  String get plansTogetherBody =>
+      'Quem lê com alguém volta mais. Chame uma pessoa para o mesmo plano: cada um no seu celular, e vocês conversam sobre o que leram.';
+
+  @override
+  String get plansTogetherBodyNoPlan =>
+      'Mostre quanto da Bíblia você já leu e chame alguém para ler também.';
+
+  @override
+  String get plansTogetherTitle => 'Ler junto';
+
+  @override
+  String get plansWholeBibleMeta => 'Você escolhe os minutos por dia';
+
+  @override
+  String get plansWholeBibleSubtitle =>
+      'Canônica ou cronológica, no tempo que você tem';
 
   @override
   String get plansWholeBibleTitle => 'Bíblia inteira';
+
+  @override
+  String get plansWhyAskBody => 'Um porquê ajuda a voltar nos dias difíceis.';
+
+  @override
+  String get plansWhyAskTitle => 'Por que você quer ler?';
+
+  @override
+  String get plansWhyEyebrow => 'Seu porquê';
+
+  @override
+  String get plansWhyOwnHint => 'Ex.: quero ler com minha filha';
+
+  @override
+  String get plansWhyOwnLabel => 'Com suas palavras (opcional)';
+
+  @override
+  String get plansWhySave => 'Guardar';
+
+  @override
+  String get plansWhySheetBody => 'Ele fica no topo do plano, todo dia.';
+
+  @override
+  String get plansWhySheetTitle => 'Seu porquê';
 
   @override
   String get plusBillingHomeAction => 'Ver meu plano';
@@ -11000,7 +11279,7 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get profileSectionGroupSealsHint =>
-      'Selos \"Fiel na semana\" dos grupos';
+      'Selos \"Constante na semana\" dos grupos';
 
   @override
   String get profileSectionLastScene => 'Última cena';
@@ -11890,7 +12169,7 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get roomCloseWeekHint =>
-      'Faça na reunião: o grupo vê junto quem foi fiel na semana.';
+      'Faça na reunião: o grupo vê junto quem caminhou a semana toda.';
 
   @override
   String roomClosedNotice(String room, String name, String date) {
@@ -12126,7 +12405,7 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get roomRevealAnanSeal =>
-      'O selo Fiel é seu! Ele já brilha ao lado do seu nome.';
+      'O selo Constante é seu! Ele já brilha ao lado do seu nome.';
 
   @override
   String get roomRevealConstantBody =>
@@ -12164,10 +12443,10 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get roomRevealFaithfulSeal =>
-      'Cada uma leva o selo Fiel para o perfil.';
+      'Cada uma leva o selo Constante para o perfil.';
 
   @override
-  String get roomRevealFaithfulTitle => 'Fiéis na semana';
+  String get roomRevealFaithfulTitle => 'Constantes na semana';
 
   @override
   String get roomRevealGiftCta => 'Dar um passe de trilha a alguém';
@@ -12218,15 +12497,15 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get roomRevealYourSeal =>
-      'Você ganhou o selo Fiel na semana. Ele fica ao lado do seu nome no grupo.';
+      'Você ganhou o selo Constante na semana. Ele fica ao lado do seu nome no grupo.';
 
   @override
   String roomSealCount(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count selos Fiel na semana',
-      one: '1 selo Fiel na semana',
+      other: '$count selos Constante na semana',
+      one: '1 selo Constante na semana',
     );
     return '$_temp0';
   }
@@ -12238,7 +12517,7 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String roomShareFaithful(String names) {
-    return 'Fiéis (ganharam o selo): $names';
+    return 'Constantes (ganharam o selo): $names';
   }
 
   @override
@@ -12804,6 +13083,13 @@ class AppLocalizationsPt extends AppLocalizations {
   String get settingsGuestSignIn => 'Entrar e salvar minha caminhada';
 
   @override
+  String get settingsHelpSubtitle =>
+      'Rever como tudo funciona ou contar o que deu errado.';
+
+  @override
+  String get settingsHelpTitle => 'Ajuda';
+
+  @override
   String get settingsInCloud => 'Na nuvem';
 
   @override
@@ -13125,6 +13411,9 @@ class AppLocalizationsPt extends AppLocalizations {
   String get splashPreparing => 'Preparando sua jornada…';
 
   @override
+  String get stageListenShort => 'Ouvir';
+
+  @override
   String get storeRatingBody =>
       'Sua avaliação na loja ajuda outras pessoas a acharem o caminho. Leva menos de um minuto.';
 
@@ -13168,9 +13457,9 @@ class AppLocalizationsPt extends AppLocalizations {
       broken,
       locale: localeName,
       other:
-          'Por isso sua sequência de $broken dias recomeçou. Se recuperar, ela volta para $restored dias. Dá para fazer isso 1× por mês.',
+          'Sua sequência de $broken dias recomeçou, e tudo bem. Se quiser, ela volta para $restored dias. Dá para fazer isso 1× por mês.',
       one:
-          'Por isso sua sequência de 1 dia recomeçou. Se recuperar, ela volta para $restored dias. Dá para fazer isso 1× por mês.',
+          'Sua sequência de 1 dia recomeçou, e tudo bem. Se quiser, ela volta para $restored dias. Dá para fazer isso 1× por mês.',
     );
     return '$_temp0';
   }
@@ -13214,12 +13503,7 @@ class AppLocalizationsPt extends AppLocalizations {
   }
 
   @override
-  String get streakRepairTitle => 'Ontem ficou em branco';
-
-  @override
-  String streakRepairTitleDay(String day) {
-    return '$day ficou em branco';
-  }
+  String get streakRepairTitle => 'Que bom te ver de volta';
 
   @override
   String streakShareDays(int count, int steps, String signature) {
@@ -14412,67 +14696,60 @@ class AppLocalizationsPt extends AppLocalizations {
   String get weeklyReviewTodayPrev => 'Cena anterior';
 
   @override
-  String get whatsNew150AdventBody =>
-      'Na véspera de Natal, a última cena é \"A pequena Belém\" (Mq 5:2).';
+  String get whatsNew110CompanionBody =>
+      'Cena feita pelos dois no dia: +5 passos pra cada. Marcos de 7 a 365 dias pagam até +1.000.';
 
   @override
-  String get whatsNew150AdventTitle => 'O Advento termina em Belém';
+  String get whatsNew110CompanionTitle => 'Companhia';
 
   @override
-  String get whatsNew150BibleBody =>
-      'Planos de leitura novos, busca no topo e o mesmo versículo em outras traduções, lado a lado. E agora também em inglês e espanhol.';
+  String get whatsNew110DuelBody =>
+      'Desafie alguém da Caravana. Ganhou, dobra os passos do dia. Perdeu, fica com a metade.';
 
   @override
-  String get whatsNew150BibleTitle => 'Bíblia de cara nova';
+  String get whatsNew110DuelTitle => 'Desafio na Fornalha';
 
   @override
-  String get whatsNew150BookBody =>
-      'Fechou um livro da Bíblia? Ganha selo, a data fica marcada na sua Bíblia e o livro ganha lugar de honra no seu Perfil.';
+  String get whatsNew110FornalhaBody =>
+      '3 perguntas, +10 passos cada. Domingo: 6 valendo +20 e a pergunta de fogo, até +140.';
 
   @override
-  String get whatsNew150BookTitle => 'Livro terminado vira festa';
+  String get whatsNew110FornalhaTitle => 'Fornalha todo dia';
 
   @override
-  String get whatsNew150CaravanBody =>
-      'Cada cena sua empurra o grupo todo. Chegou junto, ganha postal.';
+  String get whatsNew110InviteBody =>
+      'Alguém entrou pelo seu link e fez a primeira cena? +150 passos pra você.';
 
   @override
-  String get whatsNew150CaravanTitle => 'A Caravana inteira, uma meta só';
+  String get whatsNew110InviteTitle => 'Convite: +150 passos';
 
   @override
-  String get whatsNew150FamilyBody =>
-      'Planos Casal e Família, até 4 pessoas, cada uma com sua conta. E o Pioneiro agora é para sempre: paga uma vez, vale a vida toda. Só 200 vagas.';
+  String get whatsNew110JourneyBody =>
+      'Cada passo te leva do Éden à Nova Jerusalém. Veja onde está no Perfil.';
 
   @override
-  String get whatsNew150FamilyTitle => 'Peregrino+ pra casa toda';
+  String get whatsNew110JourneyTitle => 'Jornada: 26 paradas';
 
   @override
-  String get whatsNew150GiftBody =>
-      'Deu um passe de trilha? Agora você fica sabendo quando alguém resgata.';
+  String get whatsNew110OriginalBody =>
+      'Toque nas palavras sublinhadas pra ver o hebraico ou grego por trás.';
 
   @override
-  String get whatsNew150GiftTitle => 'Seu presente chegou lá';
+  String get whatsNew110OriginalTitle => 'Original';
 
   @override
-  String get whatsNew150ProfileBody =>
-      'Espie seu perfil pelos olhos dos outros e escolha, com um toque, o que aparece. Suas notas e favoritos continuam só seus.';
+  String get whatsNew110SavedBody =>
+      'Saiu no meio? A cena continua de onde você parou.';
 
   @override
-  String get whatsNew150ProfileTitle => 'Veja como a caravana te vê';
+  String get whatsNew110SavedTitle => 'Cena guardada';
 
   @override
-  String get whatsNew150VoiceBody =>
-      'Na leitura em voz alta, ajuste a voz e o ritmo do jeito que você gosta.';
+  String get whatsNew110ScenesBody =>
+      '+10 por acerto de primeira, +5 por lâmpada acesa. Compreensão paga 1,5× e Interpretação 2×.';
 
   @override
-  String get whatsNew150VoiceTitle => 'Escolha a voz que lê pra você';
-
-  @override
-  String get whatsNew150YearBody =>
-      'De 28/12 a 31/01, sua retrospectiva abre sozinha: cada livro, cada marco, cada passo dado junto. No Peregrino+, vira até vídeo.';
-
-  @override
-  String get whatsNew150YearTitle => 'Seu ano, contado em postais';
+  String get whatsNew110ScenesTitle => 'Cenas: 125 a 250 passos';
 
   @override
   String get whatsNewAnanLine => 'Preparei umas surpresas pra você. Vem ver:';
@@ -14686,7 +14963,7 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String yearReviewEndBody(String next) {
-    return 'Cada postal é um passo seu com Deus. Que venha $next!';
+    return 'Cada postal guarda um trecho que você leu. Que venha $next!';
   }
 
   @override
@@ -14787,7 +15064,7 @@ class AppLocalizationsPt extends AppLocalizations {
   }
 
   @override
-  String get yearReviewPersonaGroup => 'Fiel do grupo';
+  String get yearReviewPersonaGroup => 'Constante no grupo';
 
   @override
   String get yearReviewPersonaGroupLine =>
@@ -14855,8 +15132,8 @@ class AppLocalizationsPt extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'selos Fiel no grupo',
-      one: 'selo Fiel no grupo',
+      other: 'selos Constante no grupo',
+      one: 'selo Constante no grupo',
     );
     return '$_temp0';
   }

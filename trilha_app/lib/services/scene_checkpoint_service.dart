@@ -1,7 +1,9 @@
+import 'dart:async';
 import 'dart:convert';
 
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:firebase_auth/firebase_auth.dart';
+import 'package:flutter/foundation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 /// Ponto de parada dentro de uma cena: quem sai no meio volta na mesma
@@ -16,6 +18,9 @@ class SceneCheckpoint {
   final List<String> exerciseIds;
   final int index;
   final Map<int, bool> results;
+
+  /// Atos acertados depois de errar (a barra pinta de verde).
+  final Set<int> solved;
   final Set<int> requeued;
   final int lamps;
 
@@ -26,6 +31,13 @@ class SceneCheckpoint {
   final bool reviewInserted;
   final int savedAtMs;
 
+  /// Como a cena foi aberta: Caminhada, Desafio, grupo e "repetir" passam
+  /// por cima da trava da trilha. A volta pelo cartão "cena parada" abre
+  /// pela rota comum, então a parada lembra isso para não travar no meio.
+  final bool skipTrailLock;
+  final bool plusGateDone;
+  final bool fromSeasonWalk;
+
   const SceneCheckpoint({
     required this.missionSlug,
     required this.difficulty,
@@ -33,12 +45,16 @@ class SceneCheckpoint {
     required this.exerciseIds,
     required this.index,
     required this.results,
+    this.solved = const {},
     required this.requeued,
     required this.lamps,
     this.late = 0,
     required this.mistake,
     required this.reviewInserted,
     required this.savedAtMs,
+    this.skipTrailLock = false,
+    this.plusGateDone = false,
+    this.fromSeasonWalk = false,
   });
 
   Map<String, dynamic> toJson() => {
@@ -48,12 +64,16 @@ class SceneCheckpoint {
     'e': exerciseIds,
     'i': index,
     'r': {for (final e in results.entries) '${e.key}': e.value},
+    's': solved.toList(),
     'q': requeued.toList(),
     'l': lamps,
     'n': late,
     'x': mistake,
     'v': reviewInserted,
     't': savedAtMs,
+    if (skipTrailLock) 'o': true,
+    if (plusGateDone) 'g': true,
+    if (fromSeasonWalk) 'w': true,
   };
 
   static SceneCheckpoint? fromJson(Map<String, dynamic> j) {
@@ -68,12 +88,18 @@ class SceneCheckpoint {
           for (final e in (j['r'] as Map).entries)
             int.parse(e.key as String): e.value as bool,
         },
+        solved: {
+          for (final v in (j['s'] as List?) ?? const []) (v as num).toInt(),
+        },
         requeued: {for (final v in j['q'] as List) (v as num).toInt()},
         lamps: (j['l'] as num).toInt(),
         late: (j['n'] as num?)?.toInt() ?? 0,
         mistake: j['x'] == true,
         reviewInserted: j['v'] == true,
         savedAtMs: (j['t'] as num).toInt(),
+        skipTrailLock: j['o'] == true,
+        plusGateDone: j['g'] == true,
+        fromSeasonWalk: j['w'] == true,
       );
     } catch (_) {
       return null;
@@ -86,7 +112,50 @@ class SceneCheckpointService {
   static final instance = SceneCheckpointService._();
 
   static const ttl = Duration(days: 7);
-  static String _key(String slug) => 'scene_checkpoint_v1:$slug';
+  static const _prefix = 'scene_checkpoint_v1:';
+  static String _key(String slug) => '$_prefix$slug';
+
+  /// Fora do app por mais que isso: a folha da cena parada volta a valer.
+  static const nudgeAfterAway = Duration(minutes: 30);
+
+  /// Cena parada mais recente (ou null). Hoje e Explorar escutam.
+  final ValueNotifier<SceneCheckpoint?> latest = ValueNotifier(null);
+
+  /// A folha "cena parada" ainda pode aparecer nesta abertura do app.
+  bool _nudgeDue = true;
+  DateTime? _awaySince;
+
+  bool get nudgeDue => _nudgeDue;
+
+  /// A folha apareceu (ou a pessoa acabou de sair da cena por conta própria):
+  /// só volta na próxima abertura do app ou depois de [nudgeAfterAway] fora.
+  void markNudged() => _nudgeDue = false;
+
+  void noteAppPaused() => _awaySince ??= DateTime.now();
+
+  void noteAppResumed() {
+    final since = _awaySince;
+    _awaySince = null;
+    if (since != null && DateTime.now().difference(since) >= nudgeAfterAway) {
+      _nudgeDue = true;
+      unawaited(refreshLatest());
+    }
+  }
+
+  /// Relê todas as cenas paradas e publica a mais recente em [latest].
+  Future<SceneCheckpoint?> refreshLatest() async {
+    final prefs = await SharedPreferences.getInstance();
+    SceneCheckpoint? best;
+    for (final key in prefs.getKeys()) {
+      if (!key.startsWith(_prefix)) continue;
+      final cp = await load(key.substring(_prefix.length));
+      if (cp != null && (best == null || cp.savedAtMs > best.savedAtMs)) {
+        best = cp;
+      }
+    }
+    latest.value = best;
+    return best;
+  }
 
   Future<SceneCheckpoint?> load(String missionSlug) async {
     final prefs = await SharedPreferences.getInstance();
@@ -113,11 +182,13 @@ class SceneCheckpointService {
   Future<void> save(SceneCheckpoint cp) async {
     final prefs = await SharedPreferences.getInstance();
     await prefs.setString(_key(cp.missionSlug), jsonEncode(cp.toJson()));
+    latest.value = cp;
   }
 
   Future<void> clear(String missionSlug) async {
     final prefs = await SharedPreferences.getInstance();
     await prefs.remove(_key(missionSlug));
+    if (latest.value?.missionSlug == missionSlug) await refreshLatest();
   }
 
   /// Saída no meio da cena, para o painel (Aprendizado › Onde saem):

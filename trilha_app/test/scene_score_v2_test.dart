@@ -8,8 +8,7 @@ void main() {
       firstTry: 1,
       late: 3,
       lampsLit: 1,
-      bonusAsked: true,
-      bonusRight: true,
+      bonus: BonusResult.right,
       mode: 'caminhada',
     );
     expect(s.total, 60);
@@ -20,8 +19,7 @@ void main() {
             firstTry: c,
             late: t - c,
             lampsLit: c,
-            bonusAsked: true,
-            bonusRight: true,
+            bonus: BonusResult.right,
             mode: mode,
           );
           final cap =

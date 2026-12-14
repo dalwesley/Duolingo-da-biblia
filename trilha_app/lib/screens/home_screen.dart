@@ -10,6 +10,7 @@ import '../models/season_walk.dart';
 import '../models/trail.dart';
 import '../widgets/fornalha_sheet.dart';
 import '../services/fornalha_service.dart';
+import '../utils/boot_clock.dart';
 import '../utils/guest_gate.dart';
 import '../widgets/act_feel.dart';
 import '../services/analytics_service.dart';
@@ -41,6 +42,8 @@ import '../widgets/juntos_inbox.dart';
 import '../widgets/cinematic_icon.dart';
 import '../widgets/cloud_mascot.dart';
 import '../widgets/comeback_sheet.dart';
+import '../widgets/paused_scene_sheet.dart';
+import '../services/scene_checkpoint_service.dart';
 import '../widgets/daily_chest_sheet.dart';
 import '../widgets/daily_quests_card.dart';
 import '../widgets/hero_continue_card.dart';
@@ -67,6 +70,10 @@ import 'weekly_review_screen.dart';
 
 /// Home — um único trabalho: a próxima cena.
 class HomeScreen extends StatefulWidget {
+  /// Completa quando a Home pinta com o catálogo pela 1ª vez. O shell só
+  /// monta as outras abas depois disso.
+  static final Completer<void> firstPaint = Completer<void>();
+
   final TrailRepository repo;
   final void Function(String missionSlug) onOpenMission;
   final VoidCallback onOpenTrilhas;
@@ -97,6 +104,7 @@ class _HomeScreenState extends State<HomeScreen>
   List<Trail>? _trails;
   late final AnimationController _fadeIn;
   bool _comebackChecked = false;
+  bool _pausedSceneBusy = false;
   bool _reminderChecked = false;
   bool _plusOfferChecked = false;
   bool _firstSceneChecked = false;
@@ -121,6 +129,7 @@ class _HomeScreenState extends State<HomeScreen>
     super.initState();
     _fadeIn = AnimationController(vsync: this, duration: AppMotion.slow)
       ..forward();
+    BootClock.mark('home montada');
     _load();
   }
 
@@ -142,6 +151,12 @@ class _HomeScreenState extends State<HomeScreen>
       setState(() {
         _trails = trails;
         _retryingCatalog = false;
+      });
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        BootClock.mark('home pintada (${trails.length} trilhas)');
+        if (!HomeScreen.firstPaint.isCompleted) {
+          HomeScreen.firstPaint.complete();
+        }
       });
       AnalyticsService.instance.logHomeView();
       if (trails.isEmpty) {
@@ -218,6 +233,54 @@ class _HomeScreenState extends State<HomeScreen>
         _offlineDialogShown = false;
       }
     });
+  }
+
+  /// Voltou ao app com uma cena parada no meio: a folha do Anan lembra
+  /// onde parou e leva de volta. 1× por abertura do app (ou depois de
+  /// [SceneCheckpointService.nudgeAfterAway] fora); cede a vez à 1ª cena e
+  /// à folha de retorno, que já leva à cena parada.
+  void _maybeShowPausedScene(ProgressService progress) {
+    final svc = SceneCheckpointService.instance;
+    if (!svc.nudgeDue || _pausedSceneBusy) return;
+    if (progress.pendingOpenFirstScene || progress.postSceneQuiet) return;
+    if (progress.shouldShowComeback) {
+      svc.markNudged();
+      return;
+    }
+    _pausedSceneBusy = true;
+    unawaited(() async {
+      try {
+        final cp = await svc.refreshLatest();
+        if (cp == null) {
+          svc.markNudged();
+          return;
+        }
+        final mission = await widget.repo.getMissionBySlug(cp.missionSlug);
+        final trailSlug = await widget.repo.getTrailSlugForMission(
+          cp.missionSlug,
+        );
+        final trail = trailSlug == null
+            ? null
+            : await widget.repo.getTrailBySlug(trailSlug);
+        if (!mounted || mission == null || !svc.nudgeDue) return;
+        final route = ModalRoute.of(context);
+        if (route == null || !route.isCurrent) return;
+        svc.markNudged();
+        final total = cp.exerciseIds.length.clamp(1, 999);
+        await showPausedSceneSheet(
+          context,
+          missionSlug: cp.missionSlug,
+          trailSlug: trailSlug,
+          sceneTitle: mission.localizedTitle,
+          trailTitle: trail?.localizedTitle ?? '',
+          act: (cp.index + 1).clamp(1, total),
+          total: total,
+          onContinue: () => widget.onOpenMission(cp.missionSlug),
+        );
+      } finally {
+        _pausedSceneBusy = false;
+      }
+    }());
   }
 
   void _maybeShowComeback(ProgressService progress, {String? missionSlug}) {
@@ -1055,7 +1118,14 @@ class _HomeScreenState extends State<HomeScreen>
     if (listen) {
       _maybeSeedTrailChoices(progress, trails);
       _maybeOpenFirstScene(progress, current?.slug);
-      _maybeShowComeback(progress, missionSlug: current?.slug);
+      _maybeShowPausedScene(progress);
+      // Cena parada no meio: o "continuar" da volta leva direto a ela.
+      _maybeShowComeback(
+        progress,
+        missionSlug:
+            SceneCheckpointService.instance.latest.value?.missionSlug ??
+            current?.slug,
+      );
       _maybePromptReminders(progress);
       _maybeOfferPlus(progress);
       _maybeTeachGelo(progress);

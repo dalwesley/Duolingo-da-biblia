@@ -337,6 +337,9 @@ class CinematicIcon extends StatelessWidget {
   /// sobrepostos, onde duas camadas embaralham o desenho.
   final bool line;
 
+  /// Cantos do selo (padrão: curvatura do app); nulo = círculo.
+  final double? radius;
+
   const CinematicIcon({
     super.key,
     required this.glyph,
@@ -346,6 +349,7 @@ class CinematicIcon extends StatelessWidget {
     this.glowing = false,
     this.animate = false,
     this.line = false,
+    this.radius = AppRadii.scene,
   });
 
   factory CinematicIcon.mission(
@@ -392,6 +396,7 @@ class CinematicIcon extends StatelessWidget {
       accent: color,
       glowing: glowing,
       onDark: onDark,
+      radius: radius,
       child: child,
     );
   }

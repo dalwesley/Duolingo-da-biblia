@@ -155,3 +155,118 @@ class LampsBar extends StatelessWidget {
     );
   }
 }
+
+/// Lâmpadas no topo da cena: uma lamparina e o número das que restam,
+/// numa oval. Cada erro tira uma: o número desce (o antigo cai, o novo
+/// entra) e a oval pisca em vermelho. Na última, o número fica vermelho.
+class LampCounter extends StatelessWidget {
+  final int current;
+  final int max;
+
+  /// Nulo = `a.chrome` da aparência atual.
+  final Color? accent;
+
+  /// Cor da chama. Nula = a mesma de [accent].
+  final Color? flame;
+
+  /// Última lâmpada acesa.
+  final bool atRisk;
+
+  /// Uma lâmpada acabou de apagar (flash de erro).
+  final bool flashing;
+
+  const LampCounter({
+    super.key,
+    required this.current,
+    this.max = 5,
+    this.accent,
+    this.flame,
+    this.atRisk = false,
+    this.flashing = false,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final a = Appearance.of(context);
+    final accent = this.accent ?? a.chrome;
+    final lit = current > 0;
+    final hot = flashing || (atRisk && lit);
+    final ink = hot ? AppRoles.error : a.text;
+    final still = AppMotion.reduced(context);
+    return Semantics(
+      label: context.l10n.homeLampsSemantics(current, max),
+      excludeSemantics: true,
+      child: AnimatedScale(
+        scale: flashing ? 1.12 : 1,
+        duration: AppMotion.standard,
+        curve: AppMotion.settle,
+        child: AnimatedContainer(
+          duration: AppMotion.standard,
+          // Mesma caixa do voltar da TopBar (36, véu leve, borda fina na
+          // tinta): os dois cantos da barra casam. Só o flash pinta de erro.
+          height: 36,
+          padding: const EdgeInsets.fromLTRB(10, 0, 13, 0),
+          decoration: BoxDecoration(
+            borderRadius: BorderRadius.circular(AppRadii.scene),
+            color: flashing
+                ? Color.lerp(a.stageFill, AppRoles.error, 0.22)
+                : a.text.withValues(alpha: 0.06),
+            border: Border.all(
+              color: flashing
+                  ? AppRoles.error.withValues(alpha: 0.9)
+                  : a.text.withValues(alpha: 0.2),
+              width: flashing ? 1.4 : 1,
+            ),
+          ),
+          child: Row(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              AnimatedOpacity(
+                opacity: lit ? 1 : 0.35,
+                duration: AppMotion.standard,
+                child: CustomPaint(
+                  size: const Size(15, 20),
+                  painter: LanternPainter(
+                    lit: lit,
+                    color: flashing ? AppRoles.error : accent,
+                    unlitInk: a.text,
+                    flame: flashing ? null : flame,
+                  ),
+                ),
+              ),
+              const SizedBox(width: 7),
+              // O número troca rolando para baixo: a lâmpada "cai".
+              AnimatedSwitcher(
+                duration: still ? Duration.zero : AppMotion.standard,
+                switchInCurve: AppMotion.settle,
+                switchOutCurve: AppMotion.exit,
+                transitionBuilder: (child, anim) {
+                  final incoming = child.key == ValueKey(current);
+                  return ClipRect(
+                    child: SlideTransition(
+                      position: Tween<Offset>(
+                        begin: Offset(0, incoming ? -0.8 : 0.8),
+                        end: Offset.zero,
+                      ).animate(anim),
+                      child: FadeTransition(opacity: anim, child: child),
+                    ),
+                  );
+                },
+                child: Text(
+                  '$current',
+                  key: ValueKey(current),
+                  style: AppTypography.display(
+                    size: 17,
+                    height: 1,
+                    exact: true,
+                    color: ink,
+                  ),
+                ),
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}

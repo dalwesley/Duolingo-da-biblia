@@ -86,9 +86,9 @@
     "es": "Cerrando…"
   },
   "roomCloseWeekHint": {
-    "pt": "Faça na reunião: o grupo vê junto quem foi fiel na semana.",
-    "en": "Do it at the meeting: the group sees together who was faithful this week.",
-    "es": "Hazlo en la reunión: el grupo ve junto quién fue fiel esta semana."
+    "pt": "Faça na reunião: o grupo vê junto quem caminhou a semana toda.",
+    "en": "Do it at the meeting: the group sees together who walked the whole week.",
+    "es": "Hazlo en la reunión: el grupo ve junto quién caminó toda la semana."
   },
   "roomCloseWeekConfirmTitle": {
     "pt": "Fechar a semana agora?",
@@ -139,9 +139,9 @@
     "es": "de lo que marcó el líder, el grupo hizo junto"
   },
   "roomRevealFaithfulTitle": {
-    "pt": "Fiéis na semana",
-    "en": "Faithful this week",
-    "es": "Fieles en la semana"
+    "pt": "Constantes na semana",
+    "en": "Steady this week",
+    "es": "Constantes en la semana"
   },
   "roomRevealFaithfulBody": {
     "pt": "Fizeram tudo o que o líder marcou. Cada um ganha o selo.",
@@ -164,9 +164,9 @@
     "es": "Estuvo con la Palabra la mayor cantidad de días."
   },
   "roomRevealYourSeal": {
-    "pt": "Você ganhou o selo Fiel na semana. Ele fica ao lado do seu nome no grupo.",
-    "en": "You earned the Faithful this week seal. It shows next to your name in the group.",
-    "es": "Ganaste el sello Fiel en la semana. Aparece junto a tu nombre en el grupo."
+    "pt": "Você ganhou o selo Constante na semana. Ele fica ao lado do seu nome no grupo.",
+    "en": "You earned the Steady this week seal. It shows next to your name in the group.",
+    "es": "Ganaste el sello Constante en la semana. Aparece junto a tu nombre en el grupo."
   },
   "roomRevealGiftCta": {
     "pt": "Dar um passe de trilha a alguém",
@@ -194,9 +194,9 @@
     "es": "Amén"
   },
   "roomSealCount": {
-    "pt": "{count, plural, =1{1 selo Fiel na semana} other{{count} selos Fiel na semana}}",
-    "en": "{count, plural, =1{1 Faithful seal} other{{count} Faithful seals}}",
-    "es": "{count, plural, =1{1 sello Fiel} other{{count} sellos Fiel}}",
+    "pt": "{count, plural, =1{1 selo Constante na semana} other{{count} selos Constante na semana}}",
+    "en": "{count, plural, =1{1 Steady seal} other{{count} Steady seals}}",
+    "es": "{count, plural, =1{1 sello Constante} other{{count} sellos Constante}}",
     "placeholders": {
       "count": "int"
     }
@@ -259,14 +259,14 @@
     }
   },
   "roomRevealFaithfulSeal": {
-    "pt": "Cada uma leva o selo Fiel para o perfil.",
-    "en": "Each one takes the Faithful seal to their profile.",
-    "es": "Cada una lleva el sello Fiel a su perfil."
+    "pt": "Cada uma leva o selo Constante para o perfil.",
+    "en": "Each one takes the Steady seal to their profile.",
+    "es": "Cada una lleva el sello Constante a su perfil."
   },
   "roomRevealAnanSeal": {
-    "pt": "O selo Fiel é seu! Ele já brilha ao lado do seu nome.",
-    "en": "The Faithful seal is yours! It already shines next to your name.",
-    "es": "¡El sello Fiel es tuyo! Ya brilla junto a tu nombre."
+    "pt": "O selo Constante é seu! Ele já brilha ao lado do seu nome.",
+    "en": "The Steady seal is yours! It already shines next to your name.",
+    "es": "¡El sello Constante es tuyo! Ya brilla junto a tu nombre."
   },
   "roomRevealAnanHigh": {
     "pt": "Que caminhada! O grupo foi firme, junto, do começo ao fim.",
@@ -289,9 +289,9 @@
     "es": "Enviar el resumen al grupo"
   },
   "roomShareFaithful": {
-    "pt": "Fiéis (ganharam o selo): {names}",
-    "en": "Faithful (earned the seal): {names}",
-    "es": "Fieles (ganaron el sello): {names}",
+    "pt": "Constantes (ganharam o selo): {names}",
+    "en": "Steady (earned the seal): {names}",
+    "es": "Constantes (ganaron el sello): {names}",
     "placeholders": {
       "names": "String"
     }

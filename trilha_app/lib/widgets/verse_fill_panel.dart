@@ -2,6 +2,9 @@ import 'dart:math' as math;
 import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
 import '../l10n/app_language.dart';
+import '../models/exercise.dart';
+import '../models/scene_score.dart';
+import '../services/tts_service.dart';
 import '../theme/app_theme.dart';
 import '../utils/appearance.dart';
 import '../utils/difficulty_visuals.dart';
@@ -10,7 +13,9 @@ import 'anan_speech.dart';
 import 'brand_flip_card.dart';
 import 'cinematic_icon.dart';
 import 'cloud_mascot.dart';
+import 'exercise_panel.dart' show showStageReading;
 import 'stage_plate.dart';
+import 'stage_tag.dart';
 import 'ui_primitives.dart';
 
 /// Micro-modo (~20s): completar palavras do versículo — cena, alinhada ao estudo.
@@ -18,11 +23,12 @@ class VerseFillPanel extends StatefulWidget {
   final String reference;
   final String verseText;
   final Color accent;
-  final ValueChanged<bool> onDone; // true = acertou
+  final ValueChanged<BonusResult> onDone;
 
-  /// Passos que a bônus paga: [rightSteps] ao acertar, [missSteps] ao errar.
+  /// Passos que a bônus paga: [rightSteps] tudo certo, [halfSteps] com uma
+  /// lacuna errada; mais erros não pagam.
   final int rightSteps;
-  final int missSteps;
+  final int halfSteps;
 
   const VerseFillPanel({
     super.key,
@@ -31,7 +37,7 @@ class VerseFillPanel extends StatefulWidget {
     required this.accent,
     required this.onDone,
     this.rightSteps = 0,
-    this.missSteps = 0,
+    this.halfSteps = 0,
   });
 
   @override
@@ -50,6 +56,7 @@ class _VerseFillPanelState extends State<VerseFillPanel>
   final Map<int, int> _pickedOption = {};
   bool _revealed = false;
   bool _correct = false;
+  BonusResult _result = BonusResult.wrong;
 
   late final AnimationController _stagger;
   late final AnimationController _pulse;
@@ -111,6 +118,10 @@ class _VerseFillPanelState extends State<VerseFillPanel>
   void dispose() {
     for (final recognizer in _clearRecognizers.values) {
       recognizer.dispose();
+    }
+    // Ouvir do palco não segue para a próxima tela.
+    if (TtsService.instance.sequenceKey == ListenTag.ttsKey) {
+      TtsService.instance.stop();
     }
     _stagger.dispose();
     _pulse.dispose();
@@ -219,18 +230,17 @@ class _VerseFillPanelState extends State<VerseFillPanel>
   }
 
   void _submit() {
-    var ok = true;
+    var misses = 0;
     for (final i in _blankIndexes) {
       final expected = _cleanWord(_words[i]);
       final got = _picked[i] ?? '';
-      if (got.toLowerCase() != expected.toLowerCase()) {
-        ok = false;
-        break;
-      }
+      if (got.toLowerCase() != expected.toLowerCase()) misses++;
     }
+    final ok = misses == 0;
     setState(() {
       _revealed = true;
       _correct = ok;
+      _result = BonusResult.of(misses: misses, blanks: _blankIndexes.length);
     });
     _pulse.stop();
     _revealFlash.forward(from: 0);
@@ -396,7 +406,7 @@ class _VerseFillPanelState extends State<VerseFillPanel>
                           SizedBox(height: compact ? 4 : 8),
                           TextCta(
                             label: context.l10n.commonSkip,
-                            onTap: () => widget.onDone(false),
+                            onTap: () => widget.onDone(BonusResult.wrong),
                             color: Appearance.of(context).textFaint,
                           ),
                         ],
@@ -410,8 +420,8 @@ class _VerseFillPanelState extends State<VerseFillPanel>
                       ),
                       child: _RevealBanner(
                         rightSteps: widget.rightSteps,
-                        missSteps: widget.missSteps,
-                        correct: _correct,
+                        halfSteps: widget.halfSteps,
+                        result: _result,
                         accent: accent,
                         corrections: [
                           for (final i in _blankIndexes)
@@ -422,7 +432,7 @@ class _VerseFillPanelState extends State<VerseFillPanel>
                                 expected: _cleanWord(_words[i]),
                               ),
                         ],
-                        onContinue: () => widget.onDone(_correct),
+                        onContinue: () => widget.onDone(_result),
                       ),
                     ),
                 ],
@@ -551,22 +561,36 @@ class _VerseStage extends StatelessWidget {
     return WidgetSpan(
       alignment: PlaceholderAlignment.baseline,
       baseline: TextBaseline.alphabetic,
-      child: _BlankToken(
-        value: value,
-        token: token,
-        revealed: revealed,
-        correct: correct,
+      child: _KeepInView(
         active: activeBlank == i && !revealed,
-        accent: accent,
-        pulse: pulse,
-        verseStyle: verseStyle,
-        onTap: () => onClear(i),
-        cleanWord: cleanWord,
-        leadingPunct: _VerseFillPanelState._leadingPunct,
-        trailingPunct: _VerseFillPanelState._trailingPunct,
+        child: _BlankToken(
+          value: value,
+          token: token,
+          revealed: revealed,
+          correct: correct,
+          active: activeBlank == i && !revealed,
+          accent: accent,
+          pulse: pulse,
+          verseStyle: verseStyle,
+          onTap: () => onClear(i),
+          cleanWord: cleanWord,
+          leadingPunct: _VerseFillPanelState._leadingPunct,
+          trailingPunct: _VerseFillPanelState._trailingPunct,
+        ),
       ),
     );
   }
+
+  /// O verso com as lacunas em traço: o que a leitura grande mostra e o
+  /// Ouvir lê (a palavra que falta entregaria a resposta).
+  String _masked(String gap) => [
+    for (var i = 0; i < words.length; i++)
+      if (blankIndexes.contains(i))
+        '${_VerseFillPanelState._leadingPunct(words[i])}$gap'
+            '${_VerseFillPanelState._trailingPunct(words[i])}'
+      else
+        words[i],
+  ].join(' ');
 
   @override
   Widget build(BuildContext context) {
@@ -585,12 +609,31 @@ class _VerseStage extends StatelessWidget {
     return BrandFlipCard(
       accent: accent,
       answer: chosen.isEmpty ? null : chosen,
+      // Mesmo palco dos gestos: luz do modo e o cabeçalho fixo (versículo
+      // no canto esquerdo, Ouvir no direito).
       front: StagePlate(
         accent: accent,
+        tint: true,
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            Center(child: SectionLabel(reference, color: accent, size: 13)),
+            Row(
+              children: [
+                Expanded(
+                  child: Align(
+                    alignment: AlignmentDirectional.centerStart,
+                    child: VerseTag(
+                      reference: reference,
+                      onTap: () => showStageReading(context, [
+                        ExercisePassage(ref: reference, text: _masked('_____')),
+                      ], accent),
+                    ),
+                  ),
+                ),
+                const SizedBox(width: 8),
+                ListenTag(parts: [_masked('…')]),
+              ],
+            ),
             const SizedBox(height: 14),
             Expanded(
               child: Center(
@@ -845,21 +888,23 @@ class _WordChip extends StatelessWidget {
 }
 
 class _RevealBanner extends StatelessWidget {
-  final bool correct;
+  final BonusResult result;
   final Color accent;
   final VoidCallback onContinue;
   final List<({String got, String expected})> corrections;
   final int rightSteps;
-  final int missSteps;
+  final int halfSteps;
 
   const _RevealBanner({
     required this.rightSteps,
-    required this.missSteps,
-    required this.correct,
+    required this.halfSteps,
+    required this.result,
     required this.accent,
     required this.onContinue,
     required this.corrections,
   });
+
+  bool get correct => result == BonusResult.right;
 
   @override
   Widget build(BuildContext context) {
@@ -869,7 +914,11 @@ class _RevealBanner extends StatelessWidget {
           width: double.infinity,
           child: _BonusCard(
             correct: correct,
-            steps: correct ? rightSteps : missSteps,
+            steps: switch (result) {
+              BonusResult.right => rightSteps,
+              BonusResult.almost => halfSteps,
+              BonusResult.wrong => 0,
+            },
             note: correct
                 ? context.l10n.bonusEarnedLabel
                 : corrections.isEmpty
@@ -880,9 +929,11 @@ class _RevealBanner extends StatelessWidget {
                             context.l10n.feedbackCorrection(c.expected, c.got),
                       )
                       .join(' · '),
-            title: correct
-                ? context.l10n.feedbackCorrect
-                : context.l10n.feedbackAlmost,
+            title: switch (result) {
+              BonusResult.right => context.l10n.feedbackCorrect,
+              BonusResult.almost => context.l10n.feedbackAlmost,
+              BonusResult.wrong => context.l10n.bonusWrongTitle,
+            },
           ),
         ),
         const SizedBox(height: 12),
@@ -923,7 +974,7 @@ class _BonusCard extends StatelessWidget {
         AppSpace.md,
       ),
       decoration: BoxDecoration(
-        borderRadius: BorderRadius.circular(24),
+        borderRadius: BorderRadius.circular(AppRadii.scene),
         gradient: LinearGradient(
           begin: Alignment.centerLeft,
           end: Alignment.centerRight,
@@ -1019,4 +1070,47 @@ class _BonusCard extends StatelessWidget {
       ),
     );
   }
+}
+
+/// Lacuna da vez sempre à vista: verso longo rola até ela (o palco do
+/// bônus mostra o trecho inteiro e a lacuna podia ficar abaixo da borda).
+class _KeepInView extends StatefulWidget {
+  final bool active;
+  final Widget child;
+
+  const _KeepInView({required this.active, required this.child});
+
+  @override
+  State<_KeepInView> createState() => _KeepInViewState();
+}
+
+class _KeepInViewState extends State<_KeepInView> {
+  @override
+  void initState() {
+    super.initState();
+    if (widget.active) _reveal();
+  }
+
+  @override
+  void didUpdateWidget(_KeepInView old) {
+    super.didUpdateWidget(old);
+    if (widget.active && !old.active) _reveal();
+  }
+
+  void _reveal() {
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (!mounted) return;
+      Scrollable.ensureVisible(
+        context,
+        alignment: 0.5,
+        duration: MediaQuery.disableAnimationsOf(context)
+            ? Duration.zero
+            : AppMotion.standard,
+        curve: AppMotion.move,
+      );
+    });
+  }
+
+  @override
+  Widget build(BuildContext context) => widget.child;
 }

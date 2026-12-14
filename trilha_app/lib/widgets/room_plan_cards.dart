@@ -15,8 +15,10 @@ import '../theme/app_theme.dart';
 import '../utils/appearance.dart';
 import '../utils/content_filter.dart';
 import 'act_feel.dart';
+import 'anan_speech.dart';
 import 'app_sheet.dart';
 import 'cinematic_icon.dart';
+import 'cloud_mascot.dart';
 import 'ui_primitives.dart';
 import 'user_avatar.dart';
 import 'profile_section.dart';
@@ -1092,6 +1094,11 @@ class RoomPlanAnswersCard extends StatelessWidget {
   final bool private;
   final bool loading;
   final String? myUid;
+
+  /// Retrato de quem está vendo, no lugar vazio da própria resposta.
+  final String? myPhotoUrl;
+  final String myName;
+  final PortraitStyle myStyle;
   final VoidCallback onAnswer;
   final ValueChanged<PlanAnswer> onHold;
 
@@ -1105,6 +1112,9 @@ class RoomPlanAnswersCard extends StatelessWidget {
     this.private = false,
     required this.loading,
     required this.myUid,
+    this.myPhotoUrl,
+    this.myName = '',
+    this.myStyle = PortraitStyle.photo,
     required this.onAnswer,
     required this.onHold,
   });
@@ -1120,70 +1130,76 @@ class RoomPlanAnswersCard extends StatelessWidget {
     ];
     final mine = list.where((x) => x.uid == myUid).firstOrNull;
     final unlocked = answered || isLeader;
-    // Amarelo é do card do dia (um botão por tela): aqui, link.
-    final answerLink = Align(
-      alignment: Alignment.centerLeft,
-      child: TextCta(
-        label: l10n.planAnswerCta,
-        leading: CinematicGlyph.pencil,
-        onTap: onAnswer,
-      ),
+    // Respondeu e ninguém mais: o Anan espera junto. Antes, convida.
+    final face = answered && others.isEmpty
+        ? CloudFace.carregando
+        : CloudFace.feliz;
+    // Amarelo é do card do dia (um botão por tela): aqui, o lugar vazio da
+    // própria resposta, tracejado, no meio da conversa.
+    final yourTurn = _YourTurnSlot(
+      photoUrl: myPhotoUrl,
+      name: myName,
+      seed: myUid,
+      style: myStyle,
+      // Último do card quando ninguém respondeu: sem folga embaixo.
+      gap: !unlocked || others.isNotEmpty || (private && !isLeader),
+      onTap: onAnswer,
     );
     return ProfilePanel(
       accent: AppRoles.lamp,
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          // O card é sobre a pergunta (e o que o grupo respondeu): hoje
-          // na maioria das vezes; dia passado quando escolhido na faixa.
-          CardHeader(
-            label: day.date == planYmd(DateTime.now())
-                ? l10n.planQuestionTodayTitle
-                : l10n.planQuestionDayTitle(day.n),
-          ),
-          const SizedBox(height: AppSpace.sm),
-          // A pergunta já está no caminho do dia; aqui ela volta só junto
-          // das respostas, para dar contexto ao que o grupo escreveu.
-          if (unlocked) ...[
-            Text(
-              day.question ?? '',
-              style: AppTypography.display(
-                size: 18,
-                height: 1.2,
-                color: a.text,
-              ),
-            ),
-            const SizedBox(height: AppSpace.md),
-          ],
-          if (!unlocked) ...[
-            Row(
-              children: [
-                CinematicIcon(
-                  glyph: CinematicGlyph.lock,
-                  size: AppMetrics.chipIcon,
-                  accent: a.textSecondary,
-                  framed: false,
-                ),
-                const SizedBox(width: 6),
-                Expanded(
-                  child: Text(
-                    private && !isLeader
-                        ? l10n.planAnswersLockedPrivate
-                        : l10n.planAnswersLocked,
-                    style: AppTypography.body(size: 13, color: a.textSecondary),
+          // O Anan faz a pergunta, como na cena: o card é uma roda de
+          // conversa, não um formulário.
+          Row(
+            children: [
+              CloudMascot(face: face, size: 56),
+              const SizedBox(width: AppSpace.sm),
+              Expanded(
+                child: AnanSpeechBubble(
+                  tail: AnanTail.left,
+                  padding: const EdgeInsets.fromLTRB(16, 12, 16, 14),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(
+                        (day.date == planYmd(DateTime.now())
+                                ? l10n.planQuestionTodayTitle
+                                : l10n.planQuestionDayTitle(day.n))
+                            .toUpperCase(),
+                        style: AppTypography.label(
+                          size: 11,
+                          color: AnanSpeechBubble.mark,
+                        ),
+                      ),
+                      const SizedBox(height: 4),
+                      Text(
+                        day.question ?? '',
+                        style: AppTypography.display(
+                          size: 18,
+                          height: 1.2,
+                          color: AnanSpeechBubble.ink,
+                        ),
+                      ),
+                    ],
                   ),
                 ),
-              ],
-            ),
-            if (othersAnswered > 0) ...[
-              const SizedBox(height: AppSpace.xs),
-              Text(
-                l10n.planAnswersCount(othersAnswered),
-                style: AppTypography.body(size: 13, color: a.textFaint),
               ),
             ],
-            const SizedBox(height: AppSpace.sm),
-            answerLink,
+          ),
+          const SizedBox(height: AppSpace.lg),
+          if (!unlocked) ...[
+            yourTurn,
+            _Footnote(
+              glyph: CinematicGlyph.lock,
+              text: [
+                if (othersAnswered > 0) l10n.planAnswersCount(othersAnswered),
+                private && !isLeader
+                    ? l10n.planAnswersLockedPrivate
+                    : l10n.planAnswersLocked,
+              ].join(' '),
+            ),
           ] else if (loading && answers == null)
             const Padding(
               padding: EdgeInsets.symmetric(vertical: AppSpace.md),
@@ -1191,32 +1207,238 @@ class RoomPlanAnswersCard extends StatelessWidget {
             )
           else ...[
             if (mine != null)
-              _AnswerRow(answer: mine, mine: true, onHold: onHold),
+              _AnswerRow(answer: mine, mine: true, onHold: onHold)
+            else if (!answered)
+              yourTurn,
             for (final x in others)
               _AnswerRow(answer: x, mine: false, onHold: onHold),
             if (private && !isLeader)
-              Text(
-                l10n.planAnswersPrivateNote,
-                style: AppTypography.body(size: 13, color: a.textSecondary),
+              _Footnote(
+                glyph: CinematicGlyph.lock,
+                text: l10n.planAnswersPrivateNote,
               )
-            else if (others.isEmpty)
-              Text(
-                l10n.planAnswerEmpty,
-                style: AppTypography.body(size: 13, color: a.textSecondary),
-              )
-            else ...[
-              const SizedBox(height: AppSpace.xs),
+            else if (others.isEmpty) ...[
+              // Sem resposta nenhuma: o lugar tracejado já convida.
+              if (answered) _Footnote(text: l10n.planAnswerEmpty),
+            ] else
               Text(
                 l10n.planAnswerHint,
                 style: AppTypography.body(size: 12, color: a.textFaint),
               ),
-            ],
-            if (!answered) ...[const SizedBox(height: AppSpace.sm), answerLink],
           ],
         ],
       ),
     );
   }
+}
+
+/// Linha miúda no pé da conversa (quem falta, cadeado, dica).
+class _Footnote extends StatelessWidget {
+  final CinematicGlyph? glyph;
+  final String text;
+
+  const _Footnote({this.glyph, required this.text});
+
+  @override
+  Widget build(BuildContext context) {
+    final a = Appearance.of(context);
+    return Padding(
+      padding: const EdgeInsets.only(left: 2),
+      child: Row(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          if (glyph != null) ...[
+            Padding(
+              padding: const EdgeInsets.only(top: 1),
+              child: CinematicIcon(
+                glyph: glyph!,
+                size: AppMetrics.chipIcon,
+                accent: a.textSecondary,
+                framed: false,
+              ),
+            ),
+            const SizedBox(width: 6),
+          ],
+          Expanded(
+            child: Text(
+              text,
+              style: AppTypography.body(
+                size: 13,
+                height: 1.35,
+                color: a.textSecondary,
+              ),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+/// Balão de conversa: avatar à esquerda, nome e texto dentro.
+class _ChatBubble extends StatelessWidget {
+  final Widget avatar;
+  final Widget child;
+  final Color? border;
+  final Color fill;
+  final bool dashed;
+
+  /// Folga embaixo, até o próximo balão.
+  final bool gap;
+
+  const _ChatBubble({
+    required this.avatar,
+    required this.child,
+    required this.fill,
+    this.border,
+    this.dashed = false,
+    this.gap = true,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final body = Container(
+      padding: const EdgeInsets.fromLTRB(14, 10, 14, 12),
+      decoration: BoxDecoration(
+        color: fill,
+        borderRadius: BorderRadius.circular(AppRadii.scene),
+        border: dashed || border == null
+            ? null
+            : Border.all(color: border!, width: 1.2),
+      ),
+      child: child,
+    );
+    return Padding(
+      padding: EdgeInsets.only(bottom: gap ? AppSpace.md : 0),
+      child: Row(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          avatar,
+          const SizedBox(width: AppSpace.sm),
+          Expanded(
+            child: dashed && border != null
+                ? CustomPaint(
+                    foregroundPainter: _DashedBubblePainter(color: border!),
+                    child: body,
+                  )
+                : body,
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+/// O lugar da própria resposta, ainda vazio: tracejado, tocar escreve.
+class _YourTurnSlot extends StatelessWidget {
+  final String? photoUrl;
+  final String name;
+  final String? seed;
+  final PortraitStyle style;
+  final VoidCallback onTap;
+
+  const _YourTurnSlot({
+    required this.photoUrl,
+    required this.name,
+    required this.seed,
+    required this.style,
+    required this.onTap,
+    this.gap = true,
+  });
+
+  final bool gap;
+
+  @override
+  Widget build(BuildContext context) {
+    final a = Appearance.of(context);
+    final l10n = context.l10n;
+    const tone = AppRoles.presence;
+    return Semantics(
+      button: true,
+      label: l10n.planAnswerCta,
+      child: ActPress(
+        depth: 2,
+        onTap: () {
+          ActHaptics.tap();
+          onTap();
+        },
+        child: _ChatBubble(
+          avatar: UserAvatar(
+            photoUrl: photoUrl,
+            name: name,
+            seed: seed,
+            style: style,
+            radius: 16,
+            borderColor: tone,
+          ),
+          fill: tone.withValues(alpha: a.onDark ? 0.10 : 0.07),
+          border: tone.withValues(alpha: 0.75),
+          dashed: true,
+          gap: gap,
+          child: Row(
+            children: [
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      l10n.planYourTurn,
+                      style: AppTypography.title(size: 15, color: a.text),
+                    ),
+                    const SizedBox(height: 2),
+                    Text(
+                      l10n.planYourTurnHint,
+                      style: AppTypography.body(
+                        size: 13,
+                        color: a.textSecondary,
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+              const SizedBox(width: AppSpace.sm),
+              CinematicIcon(
+                glyph: CinematicGlyph.pencil,
+                size: AppMetrics.iconSm,
+                accent: tone,
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+class _DashedBubblePainter extends CustomPainter {
+  final Color color;
+
+  const _DashedBubblePainter({required this.color});
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final path = Path()
+      ..addRRect(
+        RRect.fromRectAndRadius(
+          (Offset.zero & size).deflate(0.6),
+          const Radius.circular(AppRadii.scene),
+        ),
+      );
+    final paint = Paint()
+      ..color = color
+      ..style = PaintingStyle.stroke
+      ..strokeWidth = 1.2;
+    for (final metric in path.computeMetrics()) {
+      var d = 0.0;
+      while (d < metric.length) {
+        canvas.drawPath(metric.extractPath(d, d + 6), paint);
+        d += 10;
+      }
+    }
+  }
+
+  @override
+  bool shouldRepaint(covariant _DashedBubblePainter old) => old.color != color;
 }
 
 class _AnswerRow extends StatelessWidget {
@@ -1239,40 +1461,31 @@ class _AnswerRow extends StatelessWidget {
         ActHaptics.light();
         onHold(answer);
       },
-      child: Padding(
-        padding: const EdgeInsets.only(bottom: AppSpace.md),
-        child: Row(
+      child: _ChatBubble(
+        avatar: UserAvatar(
+          photoUrl: answer.photoUrl,
+          name: answer.name,
+          seed: answer.uid,
+          radius: 16,
+        ),
+        fill: mine
+            ? AppRoles.presence.withValues(alpha: a.onDark ? 0.14 : 0.08)
+            : a.chrome.withValues(alpha: a.onDark ? 0.07 : 0.05),
+        border: mine ? AppRoles.presence.withValues(alpha: 0.45) : null,
+        child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            UserAvatar(
-              photoUrl: answer.photoUrl,
-              name: answer.name,
-              seed: answer.uid,
-              radius: 16,
-            ),
-            const SizedBox(width: AppSpace.md),
-            Expanded(
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Text(
-                    mine ? context.l10n.commonYou : answer.name,
-                    style: AppTypography.label(
-                      size: 12,
-                      color: mine ? AppRoles.presence : a.textSecondary,
-                    ),
-                  ),
-                  const SizedBox(height: 2),
-                  Text(
-                    answer.text,
-                    style: AppTypography.body(
-                      size: 14,
-                      height: 1.4,
-                      color: a.text,
-                    ),
-                  ),
-                ],
+            Text(
+              mine ? context.l10n.commonYou : answer.name,
+              style: AppTypography.label(
+                size: 12,
+                color: mine ? AppRoles.presence : a.textSecondary,
               ),
+            ),
+            const SizedBox(height: 4),
+            Text(
+              answer.text,
+              style: AppTypography.body(size: 14, height: 1.4, color: a.text),
             ),
           ],
         ),

@@ -143,6 +143,9 @@ class CopperCta extends StatefulWidget {
   /// 0–1: o fundo enche da esquerda para a direita (contagem até avançar).
   final double? progress;
 
+  /// Cantos do botão.
+  final double radius;
+
   static const height = 52.0;
   static const denseHeight = 44.0;
   static const largeHeight = 60.0;
@@ -164,6 +167,7 @@ class CopperCta extends StatefulWidget {
     this.showGlow = true,
     this.busy = false,
     this.progress,
+    this.radius = AppRadii.md,
   });
 
   /// Texto do botão: Nunito 700, espaçamento leve — como no site.
@@ -240,7 +244,7 @@ class _CopperCtaState extends State<CopperCta> {
                 ? null
                 : _fillGradient(w.progress!.clamp(0.0, 1.0)),
             border: off ? Border.all(color: a.insetBorder) : null,
-            borderRadius: BorderRadius.circular(AppRadii.md),
+            borderRadius: BorderRadius.circular(w.radius),
             boxShadow: _down ? null : glow,
           ),
           child: w.expanded && w.subtitle == null && w.leadingMark == null

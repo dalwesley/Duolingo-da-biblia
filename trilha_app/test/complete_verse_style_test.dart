@@ -25,7 +25,7 @@ void main() {
     ],
   );
 
-  testWidgets('filled cloze word stays in the verse run at the same size', (
+  testWidgets('filled cloze word is a chip in the verse at the same size', (
     tester,
   ) async {
     await tester.pumpWidget(
@@ -56,43 +56,40 @@ void main() {
       find.byWidgetPredicate((widget) {
         if (widget is! RichText) return false;
         final plain = widget.text.toPlainText();
-        return plain.contains('havia trevas sobre');
+        return plain.contains('havia') && plain.contains('sobre a face');
       }),
     );
+    // Text.rich embrulha o nosso span no estilo padrão: o do verso é o filho.
+    final root = rich.text as TextSpan;
+    final runStyle = (root.children!.first as TextSpan).style;
+    var sawWidgetSpan = false;
+    rich.text.visitChildren((span) {
+      if (span is WidgetSpan) sawWidgetSpan = true;
+      return true;
+    });
 
-    TextStyle? runStyle;
-    TextStyle? filledStyle;
-    var sawWidgetBlank = false;
+    // A mesma palavra também está no banco; aqui só a de dentro do verso.
+    final filled = tester.widget<Text>(
+      find.descendant(of: find.byWidget(rich), matching: find.text('trevas')),
+    );
+    final filledStyle = filled.style;
 
-    void walk(InlineSpan span) {
-      if (span is WidgetSpan) sawWidgetBlank = true;
-      if (span is! TextSpan) return;
-      final kids = span.children;
-      if (kids == null) return;
-      for (final child in kids) {
-        if (child is TextSpan && child.text == 'trevas') {
-          runStyle = span.style;
-          filledStyle = child.style;
-        }
-        walk(child);
-      }
-    }
-
-    walk(rich.text);
-
-    expect(filledStyle, isNotNull);
     expect(runStyle, isNotNull);
-    expect(sawWidgetBlank, isFalse);
+    expect(filledStyle, isNotNull);
+    // A palavra posta é uma pílula dentro do versículo (mesma peça da
+    // palavra tocada), no mesmo corpo e família do texto.
+    expect(sawWidgetSpan, isTrue);
     expect(filledStyle!.fontSize, 24);
-    expect(filledStyle!.fontSize, runStyle!.fontSize);
-    expect(filledStyle!.fontFamily, runStyle!.fontFamily);
-    expect(filledStyle!.fontWeight, runStyle!.fontWeight);
-    expect(filledStyle!.height, runStyle!.height);
-    // Lacuna preenchida em ouro — seleção clara some no texto do verso.
-    expect(filledStyle!.color, AppRoles.action);
-    // Sem sublinhado: o estilo do verso fixa TextDecoration.none.
+    expect(filledStyle.fontSize, runStyle!.fontSize);
+    // Mesma família (o nome leva o peso: a peça vem em negrito).
     expect(
-      filledStyle!.decoration ?? TextDecoration.none,
+      filledStyle.fontFamily!.split('_').first,
+      runStyle.fontFamily!.split('_').first,
+    );
+    // Escolhida em ouro.
+    expect(filledStyle.color, AppRoles.action);
+    expect(
+      filledStyle.decoration ?? TextDecoration.none,
       TextDecoration.none,
     );
   });

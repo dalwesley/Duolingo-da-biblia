@@ -452,22 +452,14 @@
     }
   },
   "streakRepairTitle": {
-    "pt": "Ontem ficou em branco",
-    "en": "You missed yesterday",
-    "es": "Ayer quedó en blanco"
-  },
-  "streakRepairTitleDay": {
-    "pt": "{day} ficou em branco",
-    "en": "You missed {day}",
-    "es": "El {day} quedó en blanco",
-    "placeholders": {
-      "day": "String"
-    }
+    "pt": "Que bom te ver de volta",
+    "en": "Good to see you back",
+    "es": "Qué bueno verte de vuelta"
   },
   "streakRepairBody": {
-    "pt": "{broken, plural, =1{Por isso sua sequência de 1 dia recomeçou. Se recuperar, ela volta para {restored} dias. Dá para fazer isso 1× por mês.} other{Por isso sua sequência de {broken} dias recomeçou. Se recuperar, ela volta para {restored} dias. Dá para fazer isso 1× por mês.}}",
-    "en": "{broken, plural, =1{So your 1-day streak restarted. If you bring it back, it goes to {restored} days. You can do this once a month.} other{So your {broken}-day streak restarted. If you bring it back, it goes to {restored} days. You can do this once a month.}}",
-    "es": "{broken, plural, =1{Por eso tu racha de 1 día empezó de nuevo. Si la recuperas, vuelve a {restored} días. Puedes hacerlo 1 vez al mes.} other{Por eso tu racha de {broken} días empezó de nuevo. Si la recuperas, vuelve a {restored} días. Puedes hacerlo 1 vez al mes.}}",
+    "pt": "{broken, plural, =1{Sua sequência de 1 dia recomeçou, e tudo bem. Se quiser, ela volta para {restored} dias. Dá para fazer isso 1× por mês.} other{Sua sequência de {broken} dias recomeçou, e tudo bem. Se quiser, ela volta para {restored} dias. Dá para fazer isso 1× por mês.}}",
+    "en": "{broken, plural, =1{Your 1-day streak restarted, and that's okay. If you want, it goes back to {restored} days. You can do this once a month.} other{Your {broken}-day streak restarted, and that's okay. If you want, it goes back to {restored} days. You can do this once a month.}}",
+    "es": "{broken, plural, =1{Tu racha de 1 día empezó de nuevo, y está bien. Si quieres, vuelve a {restored} días. Puedes hacerlo 1 vez al mes.} other{Tu racha de {broken} días empezó de nuevo, y está bien. Si quieres, vuelve a {restored} días. Puedes hacerlo 1 vez al mes.}}",
     "placeholders": {
       "broken": "int",
       "restored": "int"

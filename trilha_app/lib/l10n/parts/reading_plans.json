@@ -9,15 +9,6 @@
     "en": "The Gospels in 30 days, the New Testament in 90, and other paths.",
     "es": "Los Evangelios en 30 días, el Nuevo Testamento en 90 y otros caminos."
   },
-  "guidedPlanMeta": {
-    "pt": "{subtitle} · ~{minutes} min/dia",
-    "en": "{subtitle} · ~{minutes} min/day",
-    "es": "{subtitle} · ~{minutes} min/día",
-    "placeholders": {
-      "subtitle": "String",
-      "minutes": "int"
-    }
-  },
   "guidedPlanDayOf": {
     "pt": "Dia {day} de {total}",
     "en": "Day {day} of {total}",
@@ -127,15 +118,76 @@
       "plan": "String"
     }
   },
-  "plansCatalogHeader": {
-    "pt": "Planos de leitura",
-    "en": "Reading plans",
-    "es": "Planes de lectura"
+  "plansGuidedFreeShort": {
+    "pt": "Guiados: 3 dias grátis, depois Peregrino+",
+    "en": "Guided: 3 free days, then Pilgrim+",
+    "es": "Guiados: 3 días gratis, luego Peregrino+",
+    "description": "Uma linha sob o título do catálogo, para quem não tem Plus"
   },
-  "plansCatalogBody": {
-    "pt": "Cada dia já vem pronto; perdeu um, continua de onde parou.",
-    "en": "Each day comes ready; miss one and pick up where you left off.",
-    "es": "Cada día viene listo; si faltas uno, sigues donde quedaste."
+  "planReadChapter": {
+    "pt": "Ler {chapter}",
+    "en": "Read {chapter}",
+    "es": "Leer {chapter}",
+    "description": "Botão do card de hoje no plano: abre o próximo capítulo",
+    "placeholders": {
+      "chapter": "String"
+    }
+  },
+  "planAlreadyReadMark": {
+    "pt": "Já li, marcar o dia",
+    "en": "Already read, mark the day",
+    "es": "Ya lo leí, marcar el día",
+    "description": "Ação secundária sob o botão de ler"
+  },
+  "planDaysRead": {
+    "pt": "Dias lidos",
+    "en": "Days read",
+    "es": "Días leídos"
+  },
+  "planThisWeek": {
+    "pt": "Esta semana",
+    "en": "This week",
+    "es": "Esta semana"
+  },
+  "planStreakDays": {
+    "pt": "{count, plural, =0{Comece a sequência hoje} =1{1 dia seguido} other{{count} dias seguidos}}",
+    "en": "{count, plural, =0{Start your streak today} =1{1 day in a row} other{{count} days in a row}}",
+    "es": "{count, plural, =0{Empieza la racha hoy} =1{1 día seguido} other{{count} días seguidos}}",
+    "placeholders": {
+      "count": "int"
+    }
+  },
+  "planChaptersReadOnDay": {
+    "pt": "{count, plural, =0{Sem leitura neste dia} =1{1 capítulo lido} other{{count} capítulos lidos}}",
+    "en": "{count, plural, =0{No reading this day} =1{1 chapter read} other{{count} chapters read}}",
+    "es": "{count, plural, =0{Sin lectura este día} =1{1 capítulo leído} other{{count} capítulos leídos}}",
+    "placeholders": {
+      "count": "int"
+    }
+  },
+  "planDayAhead": {
+    "pt": "Ainda vem",
+    "en": "Coming up",
+    "es": "Por venir",
+    "description": "Dia futuro do plano guiado, na legenda da bolinha tocada"
+  },
+  "planDecreaseTime": {
+    "pt": "Menos tempo",
+    "en": "Less time",
+    "es": "Menos tiempo"
+  },
+  "planIncreaseTime": {
+    "pt": "Mais tempo",
+    "en": "More time",
+    "es": "Más tiempo"
+  },
+  "guidedPlanPerDay": {
+    "pt": "~{minutes} min/dia",
+    "en": "~{minutes} min/day",
+    "es": "~{minutes} min/día",
+    "placeholders": {
+      "minutes": "int"
+    }
   },
   "plansWholeBibleTitle": {
     "pt": "Bíblia inteira",
@@ -152,55 +204,10 @@
     "en": "Your current plan will end. Chapters you've read stay marked in the Bible.",
     "es": "El plan actual terminará. Los capítulos ya leídos siguen marcados en la Biblia."
   },
-  "plansGuidedPlusNote": {
-    "pt": "A Bíblia inteira é grátis, sempre. Nos guiados, os primeiros 3 dias são grátis; depois, Peregrino+.",
-    "en": "The whole Bible is always free. Guided plans start with 3 free days; then Pilgrim+.",
-    "es": "La Biblia entera es siempre gratis. Los guiados empiezan con 3 días gratis; después, Peregrino+."
-  },
   "planLockedGuidedBody": {
     "pt": "Seus 3 dias grátis deste plano acabaram. Ele continua no Peregrino+; a Bíblia inteira segue grátis.",
     "en": "Your 3 free days on this plan are over. It continues with Pilgrim+; the whole Bible stays free.",
     "es": "Tus 3 días gratis de este plan terminaron. Continúa con Peregrino+; la Biblia entera sigue gratis."
-  },
-  "guidedPlanDaysUnit": {
-    "pt": "dias",
-    "en": "days",
-    "es": "días",
-    "description": "Unidade embaixo do número no selo do plano"
-  },
-  "guidedPlanDaysCount": {
-    "pt": "{count, plural, =1{1 dia} other{{count} dias}}",
-    "en": "{count, plural, =1{1 day} other{{count} days}}",
-    "es": "{count, plural, =1{1 día} other{{count} días}}",
-    "placeholders": {
-      "count": "int"
-    }
-  },
-  "guidedPlanMinutesPerDay": {
-    "pt": "~{minutes} min/dia",
-    "en": "~{minutes} min/day",
-    "es": "~{minutes} min/día",
-    "placeholders": {
-      "minutes": "int"
-    }
-  },
-  "guidedPlanFirstDays": {
-    "pt": "Primeiros dias",
-    "en": "First days",
-    "es": "Primeros días"
-  },
-  "guidedPlanDayShort": {
-    "pt": "Dia {day}",
-    "en": "Day {day}",
-    "es": "Día {day}",
-    "placeholders": {
-      "day": "int"
-    }
-  },
-  "guidedPlanStart": {
-    "pt": "Começar plano",
-    "en": "Start plan",
-    "es": "Empezar plan"
   },
   "guidedPlanFreeNote": {
     "pt": "Os primeiros {count} dias são grátis; depois, Peregrino+.",
@@ -209,11 +216,5 @@
     "placeholders": {
       "count": "int"
     }
-  },
-  "guidedPlanAllDays": {
-    "pt": "Dia a dia",
-    "en": "Day by day",
-    "es": "Día a día",
-    "description": "Título da lista completa de dias na prévia do plano"
   }
 }

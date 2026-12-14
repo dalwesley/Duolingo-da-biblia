@@ -75,7 +75,9 @@ class _ChapterDot extends StatelessWidget {
         color: Colors.transparent,
         child: InkWell(
           onTap: onTap,
-          customBorder: const CircleBorder(),
+          customBorder: RoundedRectangleBorder(
+            borderRadius: BorderRadius.circular(AppRadii.scene),
+          ),
           splashColor: read
               ? AppColors.night.withValues(alpha: 0.12)
               : a.divider,
@@ -84,7 +86,7 @@ class _ChapterDot extends StatelessWidget {
             height: size,
             decoration: BoxDecoration(
               color: read ? AppRoles.success : a.cardFillSoft,
-              shape: BoxShape.circle,
+              borderRadius: BorderRadius.circular(AppRadii.scene),
               border: read
                   ? null
                   : Border.all(

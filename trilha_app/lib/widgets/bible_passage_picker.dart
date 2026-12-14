@@ -420,11 +420,6 @@ class BibleBookList extends StatelessWidget {
                       whisper: blurb,
                       accent: accent,
                       divided: false,
-                      trailing: CountBadge(
-                        '${indices.length}',
-                        color: accent,
-                        filled: false,
-                      ),
                       action: onToggle == null
                           ? null
                           : AnimatedRotation(

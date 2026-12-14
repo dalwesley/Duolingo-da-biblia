@@ -1,9 +1,12 @@
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
+import 'package:intl/intl.dart';
 import 'package:provider/provider.dart';
 
 import '../l10n/app_language.dart';
+import '../data/bible_book_intros.dart';
+import '../data/chapter_art.dart';
 import '../data/guided_reading_plans.dart';
 import '../models/bible_reading_plan.dart';
 import '../services/analytics_service.dart';
@@ -20,6 +23,7 @@ import '../widgets/app_sheet.dart';
 import '../widgets/cinematic_icon.dart';
 import '../widgets/cloud_mascot.dart';
 import '../widgets/immersive_background.dart';
+import '../widgets/postcard.dart';
 import '../widgets/app_segmented_tabs.dart';
 import '../widgets/profile_section.dart';
 import '../widgets/top_bar.dart';
@@ -227,11 +231,27 @@ class _BibleReadingPlanScreenState extends State<BibleReadingPlanScreen> {
   }
 
   Future<void> _openChapter(PlanChapterRef chapter) async {
+    final today = _portion;
     await BibleReaderScreen.open(
       context,
       '${chapter.bookName} ${chapter.chapter}',
     );
-    if (mounted) await _reload();
+    if (!mounted) return;
+    // Leu tudo o de hoje no leitor: o dia fica marcado sozinho. Sem isso o
+    // plano da Bíblia inteira pulava os lidos e trazia a porção seguinte.
+    final read = context.read<ProgressService>().readBibleChapters.toSet();
+    final plan = context.read<ProgressService>().bibleReadingPlan;
+    if (today != null &&
+        today.chapters.isNotEmpty &&
+        !plan.doneToday &&
+        today.chapters.every(
+          (c) => read.contains(
+            ProgressService.bibleChapterKey(c.abbrev, c.chapter),
+          ),
+        )) {
+      return _completeDay();
+    }
+    await _reload();
   }
 
   Future<void> _confirmClear() async {
@@ -244,6 +264,14 @@ class _BibleReadingPlanScreenState extends State<BibleReadingPlanScreen> {
     );
     if (!ok || !mounted) return;
     await context.read<ProgressService>().clearBibleReadingPlan();
+    if (!mounted) return;
+    // Encerrou: volta para a home dos planos (quem abriu esta tela), não
+    // para a escolha da Bíblia inteira.
+    final nav = Navigator.of(context);
+    if (nav.canPop()) {
+      nav.pop();
+      return;
+    }
     _draftOrder = BibleReadingOrder.canonical;
     _draftMinutes = 15;
     await _reload();
@@ -959,21 +987,96 @@ class _ActivePlanBody extends StatelessWidget {
 
   static const _reminderHours = [6, 7, 8, 12, 19, 21];
 
+  Future<void> _pickReminder(BuildContext context) async {
+    final l10n = context.l10n;
+    // -1 = desligado; null = fechou sem escolher.
+    final picked = await showAppSheet<int>(
+      context,
+      builder: (sheet) {
+        final a = Appearance.of(sheet);
+        Widget option(int value, String label) {
+          final on = (plan.reminderHour ?? -1) == value;
+          return InkWell(
+            onTap: () => Navigator.of(sheet).pop(value),
+            borderRadius: BorderRadius.circular(AppRadii.sm),
+            child: Padding(
+              padding: const EdgeInsets.symmetric(vertical: 14),
+              child: Row(
+                children: [
+                  Expanded(
+                    child: Text(
+                      label,
+                      style: AppTypography.title(
+                        size: 15,
+                        color: on ? a.text : a.textSecondary,
+                      ),
+                    ),
+                  ),
+                  if (on)
+                    CinematicIcon(
+                      glyph: CinematicGlyph.check,
+                      size: AppMetrics.iconMd,
+                      accent: a.selected,
+                      framed: false,
+                    ),
+                ],
+              ),
+            ),
+          );
+        }
+
+        return AppSheetPanel(
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              AppSheetHeader(
+                title: l10n.planReminderHeader,
+                subtitle: l10n.planReminderBody,
+                cloud: false,
+              ),
+              const SizedBox(height: AppSpace.sm),
+              option(-1, l10n.planReminderOff),
+              for (final h in _reminderHours) ...[
+                const ListDivider(),
+                option(h, l10n.planReminderHour(h.toString().padLeft(2, '0'))),
+              ],
+            ],
+          ),
+        );
+      },
+    );
+    if (picked == null) return;
+    onReminder(picked < 0 ? null : picked);
+  }
+
   @override
   Widget build(BuildContext context) {
     final a = Appearance.of(context);
     final l10n = context.l10n;
+    final readKeys = context.watch<ProgressService>().readBibleChapters.toSet();
     final p = portion;
     final doneToday = plan.doneToday;
     final finished = p?.finished == true;
     final guided = GuidedReadingPlan.byId(plan.guidedId);
     final planLabel = guided?.title(l10n) ?? plan.order.shortLabel;
+    final hue = planToneOf(guided?.id);
+    final tone = a.onDark ? hue : a.ink(hue);
     final chapters = p == null || finished
         ? const <PlanChapterRef>[]
         : p.chapters;
+    bool isRead(PlanChapterRef c) =>
+        readKeys.contains(ProgressService.bibleChapterKey(c.abbrev, c.chapter));
+    final next = chapters.where((c) => !isRead(c)).firstOrNull;
     final pr = progress;
     final ratio = pr == null || pr.total == 0 ? 0.0 : pr.done / pr.total;
     final percent = (ratio * 100).floor();
+
+    final eyebrow = finished || doneToday
+        ? l10n.planDone
+        : guided != null
+        ? '${l10n.commonToday} · ${l10n.guidedPlanDayOf((plan.cursor + 1).clamp(1, guided.days), guided.days)}'
+        : '${l10n.commonToday} · ${l10n.planDayNumber(plan.completedDays + 1)}';
 
     final String headline;
     if (finished) {
@@ -983,277 +1086,1256 @@ class _ActivePlanBody extends StatelessWidget {
     } else if (doneToday) {
       headline = l10n.planCardDoneToday;
     } else {
-      headline = p?.summary ?? '…';
+      headline = chapters.isEmpty ? '…' : _rangeLabel(chapters);
     }
+
+    // Progresso só aparece quando já tem algo: 0% não conta nada.
+    // No guiado as bolinhas já são o progresso.
+    final showProgress = guided == null && pr != null && ratio > 0;
 
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        // Hoje: o que ler, quanto falta e a ação — tudo no mesmo card.
+        // Hoje: o que ler e a ação certa para o momento.
         GlassCard(
-          padding: EdgeInsets.zero,
+          radius: AppMetrics.heroRadius,
+          tint: hue,
+          borderColor: hue.withValues(alpha: 0.55),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
-              Padding(
-                padding: const EdgeInsets.all(AppSpace.md),
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    CardHeader(
-                      label: l10n.commonToday,
-                      trailing: SoftBadge(
-                        text: doneToday || finished
-                            ? l10n.planDone
-                            : locked
-                            ? l10n.paywallTitle
-                            : guided != null
-                            ? l10n.guidedPlanDayOf(
-                                (plan.cursor + 1).clamp(1, guided.days),
-                                guided.days,
-                              )
-                            : l10n.planDayNumber(plan.completedDays + 1),
-                        glyph: doneToday || finished
-                            ? CinematicGlyph.check
-                            : locked
-                            ? CinematicGlyph.plus
-                            : null,
-                        accent: doneToday || finished
-                            ? AppRoles.success
-                            : locked
-                            ? AppRoles.reward
-                            : a.chrome,
-                      ),
+              // A pintura da leitura do dia (ou da próxima, se já leu).
+              if (!finished && chapters.isNotEmpty) ...[
+                _PortionArt(chapters: chapters, tone: hue),
+                const SizedBox(height: AppSpace.md),
+                // O livro do dia, como na Bíblia: o que é e o contexto.
+                if (_BookIntro.has(chapters.first)) ...[
+                  _BookIntro(chapter: chapters.first),
+                  const SizedBox(height: AppSpace.md),
+                  const ListDivider(),
+                  const SizedBox(height: AppSpace.md),
+                ],
+              ],
+              Row(
+                children: [
+                  CinematicIcon(
+                    glyph: planGlyphOf(guided?.id),
+                    size: AppMetrics.leadingIcon,
+                    accent: hue,
+                    glowing: false,
+                  ),
+                  const SizedBox(width: AppSpace.md),
+                  Expanded(
+                    child: SectionLabel(
+                      eyebrow,
+                      color: doneToday || finished
+                          ? (a.onDark
+                                ? AppRoles.success
+                                : a.ink(AppRoles.success))
+                          : tone,
+                      maxLines: 1,
                     ),
-                    const SizedBox(height: AppSpace.sm),
-                    Text(
-                      headline,
-                      style: AppTypography.title(size: 20, color: a.text),
+                  ),
+                  if (doneToday || finished)
+                    const CinematicIcon(
+                      glyph: CinematicGlyph.check,
+                      size: AppMetrics.iconMd,
+                      accent: AppRoles.success,
+                      framed: false,
                     ),
-                    const SizedBox(height: 4),
-                    if (doneToday && !finished)
-                      Text(
-                        l10n.planTodayDoneBody,
-                        style: AppTypography.body(
-                          size: 13,
-                          height: 1.4,
-                          color: a.textSecondary,
-                        ),
-                      )
-                    else if (p != null && !finished)
-                      Text(
-                        l10n.planPortionMeta(
-                          p.estimatedMinutes.round(),
-                          p.chapters.length,
-                        ),
-                        style: AppTypography.body(
-                          size: 13,
-                          color: a.textSecondary,
-                        ),
-                      ),
-                    if (pr != null) ...[
-                      const SizedBox(height: AppSpace.md),
-                      AppProgressBar(
-                        value: ratio,
-                        color: doneToday || finished ? AppRoles.success : null,
-                      ),
-                      const SizedBox(height: 6),
-                      Row(
-                        children: [
-                          Expanded(
-                            child: Text(
-                              guided != null
-                                  ? l10n.planProgressGuided(percent)
-                                  : l10n.planProgressBible(percent),
-                              style: AppTypography.body(
-                                size: 12,
-                                weight: FontWeight.w700,
-                                color: a.textSecondary,
-                              ),
-                            ),
-                          ),
-                          Text(
-                            l10n.planReadingDays(plan.completedDays),
-                            style: AppTypography.body(
-                              size: 12,
-                              color: a.textFaint,
-                            ),
-                          ),
-                        ],
-                      ),
-                    ],
-                  ],
+                ],
+              ),
+              const SizedBox(height: AppSpace.md),
+              Text(
+                headline,
+                style: AppTypography.display(
+                  size: doneToday || finished ? 22 : 30,
+                  color: a.text,
+                  height: 1.1,
                 ),
               ),
+              const SizedBox(height: 4),
+              if (doneToday && !finished)
+                Text(
+                  l10n.planTodayDoneBody,
+                  style: AppTypography.body(
+                    size: 13,
+                    height: 1.4,
+                    color: a.textSecondary,
+                  ),
+                )
+              else if (p != null && !finished && chapters.isNotEmpty)
+                Text(
+                  l10n.planPortionMeta(
+                    p.estimatedMinutes.round().clamp(1, 600),
+                    chapters.length,
+                  ),
+                  style: AppTypography.body(size: 13, color: a.textSecondary),
+                ),
+              // Vários capítulos: cada um abre o leitor e mostra se já foi.
+              if (!locked && !doneToday && chapters.length > 1) ...[
+                const SizedBox(height: AppSpace.md),
+                Wrap(
+                  spacing: 8,
+                  runSpacing: 8,
+                  children: [
+                    for (final c in chapters)
+                      _ChapterChip(
+                        chapter: c,
+                        read: isRead(c),
+                        tone: tone,
+                        onTap: () => onOpen(c),
+                      ),
+                  ],
+                ),
+              ],
+              const SizedBox(height: AppSpace.lg),
+              if (guided != null)
+                _GuidedDaysTracker(plan: plan, def: guided, tone: tone)
+              else
+                _WeekTracker(plan: plan, tone: tone),
+              if (showProgress) ...[
+                const SizedBox(height: AppSpace.md),
+                Row(
+                  children: [
+                    Expanded(
+                      child: AppProgressBar(
+                        value: ratio,
+                        color: doneToday || finished ? AppRoles.success : tone,
+                      ),
+                    ),
+                    const SizedBox(width: AppSpace.sm),
+                    Text(
+                      '$percent%',
+                      style: AppTypography.body(
+                        size: 12,
+                        weight: FontWeight.w800,
+                        color: a.textFaint,
+                      ),
+                    ),
+                  ],
+                ),
+              ],
               if (locked && chapters.isNotEmpty) ...[
+                const SizedBox(height: AppSpace.md),
+                Text(
+                  l10n.planLockedGuidedBody,
+                  style: AppTypography.body(
+                    size: 13,
+                    height: 1.4,
+                    color: a.textSecondary,
+                  ),
+                ),
+                const SizedBox(height: AppSpace.md),
+                CopperCta(
+                  label: l10n.plusNoticeContinue,
+                  leading: CinematicGlyph.plus,
+                  onTap: onUnlock,
+                  trailing: null,
+                ),
+              ] else if (!doneToday && chapters.isNotEmpty) ...[
+                const SizedBox(height: AppSpace.lg),
+                // Falta ler: o botão abre o próximo capítulo. Tudo lido:
+                // o botão marca o dia.
+                if (next != null) ...[
+                  CopperCta(
+                    label: l10n.planReadChapter(next.label),
+                    leading: CinematicGlyph.book,
+                    onTap: () => onOpen(next),
+                    trailing: null,
+                  ),
+                  const SizedBox(height: AppSpace.xs),
+                  Center(
+                    child: TextCta(
+                      label: l10n.planAlreadyReadMark,
+                      onTap: onComplete,
+                    ),
+                  ),
+                ] else
+                  CopperCta(
+                    label: l10n.planMarkDayRead,
+                    leading: CinematicGlyph.check,
+                    onTap: onComplete,
+                    trailing: null,
+                  ),
+              ] else if (doneToday && chapters.isNotEmpty) ...[
+                const SizedBox(height: AppSpace.md),
                 const ListDivider(),
-                Padding(
-                  padding: const EdgeInsets.all(AppSpace.md),
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.stretch,
-                    children: [
-                      Text(
-                        l10n.planLockedGuidedBody,
-                        style: AppTypography.body(
+                const SizedBox(height: AppSpace.sm),
+                Row(
+                  children: [
+                    SectionLabel(l10n.planNextReading),
+                    const SizedBox(width: AppSpace.sm),
+                    Expanded(
+                      child: Text(
+                        _rangeLabel(chapters),
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                        textAlign: TextAlign.end,
+                        style: AppTypography.title(
                           size: 14,
-                          height: 1.4,
                           color: a.textSecondary,
                         ),
                       ),
-                      const SizedBox(height: AppSpace.md),
-                      CopperCta(
-                        label: l10n.plusNoticeContinue,
-                        onTap: onUnlock,
-                        trailing: null,
-                      ),
-                    ],
-                  ),
+                    ),
+                  ],
                 ),
-              ] else if (chapters.isNotEmpty) ...[
-                const ListDivider(),
-                if (doneToday)
-                  Padding(
-                    padding: const EdgeInsets.fromLTRB(
-                      AppSpace.md,
-                      AppSpace.md,
-                      AppSpace.md,
-                      0,
-                    ),
-                    child: SectionLabel(l10n.planNextReading),
-                  ),
-                for (var i = 0; i < chapters.length; i++) ...[
-                  if (i > 0)
-                    const ListDivider(
-                      indent: AppSpace.md,
-                      endIndent: AppSpace.md,
-                    ),
-                  _ChapterRow(
-                    chapter: chapters[i],
-                    onTap: () => onOpen(chapters[i]),
-                  ),
-                ],
-                if (!doneToday)
-                  Padding(
-                    padding: const EdgeInsets.fromLTRB(
-                      AppSpace.md,
-                      AppSpace.sm,
-                      AppSpace.md,
-                      AppSpace.md,
-                    ),
-                    child: CopperCta(
-                      label: l10n.planMarkDayRead,
-                      onTap: onComplete,
-                      trailing: null,
-                    ),
-                  ),
               ],
             ],
           ),
         ),
-        const SizedBox(height: AppSpace.section),
-        // Ajustes do plano: escolhas sobre o card, nunca soltas no fundo.
+        const SizedBox(height: AppSpace.lg),
+        // Ajustes: duas linhas, como nos Ajustes do app.
         GlassCard(
-          padding: const EdgeInsets.all(AppSpace.md),
+          padding: const EdgeInsets.symmetric(
+            horizontal: AppSpace.md,
+            vertical: AppSpace.xs,
+          ),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
               // No guiado o dia já vem pronto: sem ajuste de tempo.
               if (guided == null) ...[
-                SectionLabel(l10n.planTimePerDay),
-                const SizedBox(height: AppSpace.sm),
-                Wrap(
-                  spacing: 8,
-                  runSpacing: 8,
-                  children: [
-                    for (final m in _minuteChoices(plan.minutesPerDay))
-                      AppSelectChip(
-                        label: _duration(l10n, m),
-                        selected: plan.minutesPerDay == m,
-                        onTap: () => onMinutesChanged(m),
-                      ),
-                  ],
+                _TimeStepperRow(
+                  minutes: plan.minutesPerDay,
+                  onChanged: onMinutesChanged,
                 ),
-                const SizedBox(height: AppSpace.md),
-                const ListDivider(),
-                const SizedBox(height: AppSpace.md),
+                const AppNavDivider(),
               ],
-              SectionLabel(l10n.planReminderHeader),
-              const SizedBox(height: AppSpace.xs),
-              Text(
-                l10n.planReminderBody,
-                style: AppTypography.body(
-                  size: 13,
-                  height: 1.4,
-                  color: a.textSecondary,
-                ),
-              ),
-              const SizedBox(height: AppSpace.sm),
-              Wrap(
-                spacing: 8,
-                runSpacing: 8,
-                children: [
-                  AppSelectChip(
-                    label: l10n.planReminderOff,
-                    selected: plan.reminderHour == null,
-                    onTap: () => onReminder(null),
-                  ),
-                  for (final h in _reminderHours)
-                    AppSelectChip(
-                      label: l10n.planReminderHour(
-                        h.toString().padLeft(2, '0'),
+              AppNavRow(
+                title: l10n.planReminderHeader,
+                subtitle: plan.reminderHour == null
+                    ? l10n.planReminderOff
+                    : l10n.planReminderHour(
+                        plan.reminderHour!.toString().padLeft(2, '0'),
                       ),
-                      selected: plan.reminderHour == h,
-                      onTap: () => onReminder(h),
-                    ),
-                ],
+                glyph: CinematicGlyph.bell,
+                accent: AppRoles.lamp,
+                onTap: () => _pickReminder(context),
               ),
             ],
           ),
         ),
         const SizedBox(height: AppSpace.md),
-        TextCta(label: l10n.planEndCta, onTap: onClear, danger: true),
+        // Botão de verdade, em vermelho: encerrar é uma escolha, não um link.
+        GhostCta(
+          label: l10n.planEndCta,
+          leading: CinematicGlyph.stop,
+          danger: true,
+          expanded: true,
+          onTap: onClear,
+        ),
       ],
     );
   }
 }
 
-class _ChapterRow extends StatelessWidget {
+/// "Gênesis 6–8" ou "Mateus 1–3 · Marcos 1": capítulos seguidos viram faixa.
+String _rangeLabel(List<PlanChapterRef> day) {
+  final parts = <String>[];
+  var i = 0;
+  while (i < day.length) {
+    var j = i;
+    while (j + 1 < day.length &&
+        day[j + 1].bookIndex == day[i].bookIndex &&
+        day[j + 1].chapter == day[j].chapter + 1) {
+      j++;
+    }
+    parts.add(
+      j == i
+          ? day[i].label
+          : '${day[i].bookName} ${day[i].chapter}–${day[j].chapter}',
+    );
+    i = j + 1;
+  }
+  return parts.join(' · ');
+}
+
+/// Capítulo da leitura de hoje: toque abre; lido leva o check.
+class _ChapterChip extends StatelessWidget {
   final PlanChapterRef chapter;
+  final bool read;
+  final Color tone;
   final VoidCallback onTap;
 
-  const _ChapterRow({required this.chapter, required this.onTap});
+  const _ChapterChip({
+    required this.chapter,
+    required this.read,
+    required this.tone,
+    required this.onTap,
+  });
 
   @override
   Widget build(BuildContext context) {
     final a = Appearance.of(context);
+    final ink = read ? AppRoles.success : tone;
     return Material(
       color: Colors.transparent,
       child: InkWell(
         onTap: onTap,
-        child: Padding(
-          padding: const EdgeInsets.symmetric(
-            horizontal: AppSpace.md,
-            vertical: 14,
+        borderRadius: BorderRadius.circular(AppRadii.sm),
+        child: Container(
+          padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
+          decoration: BoxDecoration(
+            color: ink.withValues(alpha: read ? 0.14 : 0.08),
+            borderRadius: BorderRadius.circular(AppRadii.sm),
+            border: Border.all(color: ink.withValues(alpha: 0.5)),
           ),
           child: Row(
+            mainAxisSize: MainAxisSize.min,
             children: [
-              Expanded(
-                child: Text(
-                  chapter.label,
-                  style: AppTypography.title(size: 15, color: a.text),
+              if (read) ...[
+                CinematicIcon(
+                  glyph: CinematicGlyph.check,
+                  size: AppMetrics.chipIcon,
+                  accent: AppRoles.success,
+                  framed: false,
                 ),
-              ),
+                const SizedBox(width: 4),
+              ],
               Text(
-                context.l10n.planApproxMinutes(
-                  chapter.estimatedMinutes.round().clamp(1, 99),
+                chapter.label,
+                style: AppTypography.body(
+                  size: 13,
+                  weight: FontWeight.w800,
+                  color: read ? a.textSecondary : a.text,
                 ),
-                style: AppTypography.body(size: 12, color: a.textFaint),
               ),
-              const SizedBox(width: 4),
-              ListChevron(color: a.textFaint),
             ],
           ),
         ),
+      ),
+    );
+  }
+}
+
+/// Folga da bolinha de hoje: respira enquanto a leitura não foi feita.
+class _Breathing extends StatefulWidget {
+  final bool on;
+  final Color tone;
+  final Widget child;
+
+  /// Brilho em quadrado arredondado (miniatura); null = círculo (bolinha).
+  final BorderRadius? radius;
+
+  const _Breathing({
+    required this.on,
+    required this.tone,
+    required this.child,
+    this.radius,
+  });
+
+  @override
+  State<_Breathing> createState() => _BreathingState();
+}
+
+class _BreathingState extends State<_Breathing>
+    with SingleTickerProviderStateMixin {
+  late final AnimationController _c = AnimationController(
+    vsync: this,
+    duration: const Duration(milliseconds: 1400),
+  );
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    _sync();
+  }
+
+  @override
+  void didUpdateWidget(covariant _Breathing old) {
+    super.didUpdateWidget(old);
+    _sync();
+  }
+
+  void _sync() {
+    final run = widget.on && !MediaQuery.disableAnimationsOf(context);
+    if (run && !_c.isAnimating) {
+      _c.repeat(reverse: true);
+    } else if (!run && _c.isAnimating) {
+      _c.stop();
+      _c.value = 0;
+    }
+  }
+
+  @override
+  void dispose() {
+    _c.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    if (!widget.on) return widget.child;
+    return AnimatedBuilder(
+      animation: _c,
+      builder: (context, child) {
+        final t = Curves.easeInOut.transform(_c.value);
+        return DecoratedBox(
+          decoration: BoxDecoration(
+            shape: widget.radius == null ? BoxShape.circle : BoxShape.rectangle,
+            borderRadius: widget.radius,
+            boxShadow: [
+              BoxShadow(
+                color: widget.tone.withValues(alpha: 0.15 + 0.35 * t),
+                blurRadius: 4 + 8 * t,
+              ),
+            ],
+          ),
+          child: child,
+        );
+      },
+      child: widget.child,
+    );
+  }
+}
+
+/// Uma bolinha de dia: cheia com check (lido), anel (hoje) ou apagada.
+/// Ao virar "lido", estoura do centro.
+class _DayDot extends StatelessWidget {
+  final double size;
+  final bool done;
+  final bool current;
+  final bool breathing;
+  final bool selected;
+  final Color tone;
+  final int order;
+  final String? label;
+  final VoidCallback onTap;
+
+  const _DayDot({
+    required this.size,
+    required this.done,
+    required this.current,
+    required this.breathing,
+    required this.selected,
+    required this.tone,
+    required this.order,
+    required this.onTap,
+    this.label,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final a = Appearance.of(context);
+    final still = MediaQuery.disableAnimationsOf(context);
+    final dot = Container(
+      width: size,
+      height: size,
+      alignment: Alignment.center,
+      decoration: BoxDecoration(
+        shape: BoxShape.circle,
+        color: done
+            ? tone
+            : current
+            ? tone.withValues(alpha: 0.16)
+            : a.progressTrack,
+        border: current && !done
+            ? Border.all(color: tone, width: 2)
+            : selected
+            ? Border.all(color: a.text, width: 2)
+            : null,
+      ),
+      child: done && size >= 20
+          ? const Icon(
+              Icons.check_rounded,
+              size: 14,
+              color: AppColors.inkOnAccent,
+            )
+          : label != null
+          ? Text(
+              label!,
+              style: AppTypography.body(
+                size: 11,
+                weight: FontWeight.w800,
+                color: current ? a.text : a.textFaint,
+              ),
+            )
+          : null,
+    );
+    // Lido: cresce do centro, em onda pela ordem dos dias.
+    final popped = done && !still
+        ? TweenAnimationBuilder<double>(
+            key: const ValueKey('done'),
+            tween: Tween(begin: 0, end: 1),
+            duration: Duration(milliseconds: 280 + math.min(order, 30) * 18),
+            curve: AppMotion.pop,
+            builder: (context, v, child) => Transform.scale(
+              scale: 0.4 + 0.6 * v.clamp(0.0, 1.2),
+              child: child,
+            ),
+            child: dot,
+          )
+        : dot;
+    return GestureDetector(
+      behavior: HitTestBehavior.opaque,
+      onTap: () {
+        ActHaptics.tap();
+        onTap();
+      },
+      child: AnimatedScale(
+        scale: selected ? 1.18 : 1,
+        duration: AppMotion.quick,
+        curve: AppMotion.settle,
+        child: _Breathing(on: breathing, tone: tone, child: popped),
+      ),
+    );
+  }
+}
+
+/// Faixa com a pintura do capítulo do dia. A pintura de cena só aparece
+/// depois que a pessoa faz a cena (é postal); antes, a faixa usa a pintura
+/// do livro: o véu é decodificado pequeno e, esticado aqui, vira borrão.
+/// Sem pintura nenhuma, nada.
+class _PortionArt extends StatelessWidget {
+  final List<PlanChapterRef> chapters;
+  final Color tone;
+
+  const _PortionArt({required this.chapters, required this.tone});
+
+  @override
+  Widget build(BuildContext context) {
+    return FutureBuilder<ChapterArt>(
+      future: ChapterArt.load(),
+      builder: (context, snap) {
+        final art = snap.data;
+        final hit = art?.ofDay([
+          for (final c in chapters) (book: c.bookIndex, chapter: c.chapter),
+        ]);
+        final scene = hit?.scene;
+        final revealed = context.select(
+          (ProgressService p) => scene == null || p.sceneRevealed(scene),
+        );
+        final shown = revealed ? hit : art?.bookOf(chapters.first.bookIndex);
+        if (shown == null) return const SizedBox.shrink();
+        return ClipRRect(
+          borderRadius: BorderRadius.circular(AppMetrics.cardRadius),
+          child: AspectRatio(
+            aspectRatio: 2.8,
+            child: Image.asset(
+              shown.path,
+              fit: BoxFit.cover,
+              gaplessPlayback: true,
+              filterQuality: FilterQuality.medium,
+              errorBuilder: (_, _, _) =>
+                  ColoredBox(color: tone.withValues(alpha: 0.2)),
+            ),
+          ),
+        );
+      },
+    );
+  }
+}
+
+/// Apresentação do livro sob a pintura: título, resumo e a ficha
+/// (quem, quando, para quem) — o mesmo texto do seletor da Bíblia.
+class _BookIntro extends StatelessWidget {
+  final PlanChapterRef chapter;
+
+  const _BookIntro({required this.chapter});
+
+  static bool has(PlanChapterRef c) =>
+      BibleBookIntros.of(c.abbrev, bookName: c.bookName) != null;
+
+  @override
+  Widget build(BuildContext context) {
+    final a = Appearance.of(context);
+    final l10n = context.l10n;
+    final intro = BibleBookIntros.of(
+      chapter.abbrev,
+      bookName: chapter.bookName,
+    );
+    if (intro == null) return const SizedBox.shrink();
+    final who = intro.byTradition
+        ? l10n.bibleIntroAuthorByTradition(intro.authorName)
+        : intro.authorName;
+    Widget meta(String label, String value) => Expanded(
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          SectionLabel(label, size: 10, color: a.sectionLabel, maxLines: 1),
+          const SizedBox(height: 2),
+          Text(
+            value,
+            maxLines: 3,
+            overflow: TextOverflow.ellipsis,
+            style: AppTypography.body(
+              size: 12,
+              height: 1.25,
+              weight: FontWeight.w800,
+              color: a.text,
+            ),
+          ),
+        ],
+      ),
+    );
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        SectionLabel(chapter.bookName, size: 10, maxLines: 1),
+        const SizedBox(height: 2),
+        Text(intro.title, style: AppTypography.title(size: 17, color: a.text)),
+        const SizedBox(height: AppSpace.xs),
+        Text(
+          intro.summary,
+          style: AppTypography.body(
+            size: 13,
+            height: 1.5,
+            color: a.textSecondary,
+          ),
+        ),
+        const SizedBox(height: AppSpace.md),
+        Row(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            meta(l10n.bibleIntroWho, who),
+            const SizedBox(width: AppSpace.md),
+            meta(l10n.bibleIntroWhen, intro.when),
+            const SizedBox(width: AppSpace.md),
+            meta(l10n.bibleIntroAudience, intro.audience),
+          ],
+        ),
+      ],
+    );
+  }
+}
+
+/// Um dia como miniatura da pintura do capítulo. Não lido: velada.
+/// Lido: revelada, com o check no canto. Pintura de cena é postal: só
+/// aparece depois da cena feita; até lá, o dia lido mostra a do livro.
+class _DayArtTile extends StatelessWidget {
+  final double size;
+  final ChapterArtHit? art;
+  final ChapterArtHit? bookArt;
+  final int day;
+  final bool done;
+  final bool current;
+  final bool breathing;
+  final bool selected;
+  final Color tone;
+  final int order;
+  final VoidCallback onTap;
+
+  const _DayArtTile({
+    required this.size,
+    required this.art,
+    required this.bookArt,
+    required this.day,
+    required this.done,
+    required this.current,
+    required this.breathing,
+    required this.selected,
+    required this.tone,
+    required this.order,
+    required this.onTap,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final a = Appearance.of(context);
+    final still = MediaQuery.disableAnimationsOf(context);
+    final dpr = MediaQuery.devicePixelRatioOf(context);
+    final scene = art?.scene;
+    final sceneOpen = context.select(
+      (ProgressService p) => scene == null || p.sceneRevealed(scene),
+    );
+    final ChapterArtHit? shown;
+    final bool veiled;
+    if (done) {
+      shown = sceneOpen ? art : (bookArt ?? art);
+      veiled = !sceneOpen && bookArt == null;
+    } else {
+      shown = art ?? bookArt;
+      veiled = true;
+    }
+    final radius = BorderRadius.circular(AppRadii.sm);
+
+    final Widget image = shown == null
+        ? Container(
+            alignment: Alignment.center,
+            color: done ? tone : tone.withValues(alpha: 0.14),
+            child: Text(
+              '$day',
+              style: AppTypography.body(
+                size: 12,
+                weight: FontWeight.w800,
+                color: done ? AppColors.inkOnAccent : a.textFaint,
+              ),
+            ),
+          )
+        : Opacity(
+            opacity: done || current ? 1 : 0.55,
+            child: SceneArtImage(
+              shown.path,
+              veiled: veiled,
+              cacheWidth: veiled ? null : (size * dpr).round(),
+              errorBuilder: (_, _, _) =>
+                  ColoredBox(color: tone.withValues(alpha: 0.2)),
+            ),
+          );
+
+    final tileBody = SizedBox(
+      width: size,
+      height: size,
+      child: ClipRRect(
+        borderRadius: radius,
+        child: Stack(
+          fit: StackFit.expand,
+          children: [
+            image,
+            DecoratedBox(
+              decoration: BoxDecoration(
+                borderRadius: radius,
+                border: Border.all(
+                  color: selected
+                      ? a.text
+                      : current
+                      ? tone
+                      : done
+                      ? tone.withValues(alpha: 0.7)
+                      : a.insetBorder,
+                  width: selected || current ? 2 : 1,
+                ),
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+
+    // O check fica fora do recorte: no canto arredondado ele seria cortado.
+    final tile = Stack(
+      clipBehavior: Clip.none,
+      children: [
+        tileBody,
+        if (done)
+          Positioned(
+            right: -4,
+            top: -4,
+            child: Container(
+              width: 18,
+              height: 18,
+              alignment: Alignment.center,
+              decoration: BoxDecoration(
+                shape: BoxShape.circle,
+                color: AppRoles.success,
+                border: Border.all(color: a.cardFill, width: 2),
+              ),
+              child: const Icon(
+                Icons.check_rounded,
+                size: 11,
+                color: AppColors.inkOnAccent,
+              ),
+            ),
+          ),
+      ],
+    );
+
+    // Lido: a pintura se abre do centro, em onda pela ordem dos dias.
+    final popped = done && !still
+        ? TweenAnimationBuilder<double>(
+            key: const ValueKey('done'),
+            tween: Tween(begin: 0, end: 1),
+            duration: Duration(milliseconds: 280 + math.min(order, 30) * 18),
+            curve: AppMotion.pop,
+            builder: (context, v, child) => Transform.scale(
+              scale: 0.6 + 0.4 * v.clamp(0.0, 1.2),
+              child: child,
+            ),
+            child: tile,
+          )
+        : tile;
+
+    return GestureDetector(
+      behavior: HitTestBehavior.opaque,
+      onTap: () {
+        ActHaptics.tap();
+        onTap();
+      },
+      child: AnimatedScale(
+        scale: selected ? 1.1 : 1,
+        duration: AppMotion.quick,
+        curve: AppMotion.settle,
+        child: _Breathing(
+          on: breathing,
+          tone: tone,
+          radius: radius,
+          child: popped,
+        ),
+      ),
+    );
+  }
+}
+
+/// Legenda da bolinha tocada: o dia, o que tem nele e o estado.
+class _DayCaption extends StatelessWidget {
+  final String title;
+  final String detail;
+  final bool done;
+
+  const _DayCaption({
+    required this.title,
+    required this.detail,
+    required this.done,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final a = Appearance.of(context);
+    return AnimatedSwitcher(
+      duration: AppMotion.quick,
+      child: Row(
+        key: ValueKey('$title|$detail|$done'),
+        children: [
+          if (done) ...[
+            const CinematicIcon(
+              glyph: CinematicGlyph.check,
+              size: AppMetrics.chipIcon,
+              accent: AppRoles.success,
+              framed: false,
+            ),
+            const SizedBox(width: 6),
+          ],
+          Text(title, style: AppTypography.title(size: 13, color: a.text)),
+          const SizedBox(width: 6),
+          Expanded(
+            child: Text(
+              detail,
+              maxLines: 1,
+              overflow: TextOverflow.ellipsis,
+              style: AppTypography.body(size: 13, color: a.textSecondary),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+/// Plano guiado: uma bolinha por dia, contador e, ao tocar, o que se lê
+/// naquele dia.
+class _GuidedDaysTracker extends StatefulWidget {
+  final BibleReadingPlan plan;
+  final GuidedReadingPlan def;
+  final Color tone;
+
+  const _GuidedDaysTracker({
+    required this.plan,
+    required this.def,
+    required this.tone,
+  });
+
+  @override
+  State<_GuidedDaysTracker> createState() => _GuidedDaysTrackerState();
+}
+
+class _GuidedDaysTrackerState extends State<_GuidedDaysTracker> {
+  late Future<List<List<PlanChapterRef>>> _days = BibleReadingPlanService
+      .instance
+      .guidedDays(widget.def);
+  final Future<ChapterArt> _art = ChapterArt.load();
+  int? _selected;
+
+  @override
+  void didUpdateWidget(covariant _GuidedDaysTracker old) {
+    super.didUpdateWidget(old);
+    if (old.def.id != widget.def.id) {
+      _days = BibleReadingPlanService.instance.guidedDays(widget.def);
+      _selected = null;
+    }
+    // O dia andou: a legenda volta para o dia corrente.
+    if (old.plan.cursor != widget.plan.cursor) _selected = null;
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final a = Appearance.of(context);
+    final l10n = context.l10n;
+    final plan = widget.plan;
+    final total = widget.def.days;
+    final done = plan.cursor.clamp(0, total);
+    final current = done < total ? done : null;
+    final focus = _selected ?? current ?? total - 1;
+    final big = total <= 31;
+    final dot = big ? 24.0 : 14.0;
+
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        Row(
+          children: [
+            Expanded(child: SectionLabel(l10n.planDaysRead)),
+            AnimatedSwitcher(
+              duration: AppMotion.standard,
+              transitionBuilder: (child, anim) => ScaleTransition(
+                scale: Tween(
+                  begin: 0.7,
+                  end: 1.0,
+                ).animate(CurvedAnimation(parent: anim, curve: AppMotion.pop)),
+                child: FadeTransition(opacity: anim, child: child),
+              ),
+              child: Text.rich(
+                key: ValueKey(done),
+                TextSpan(
+                  children: [
+                    TextSpan(
+                      text: '$done',
+                      style: AppTypography.display(
+                        size: 20,
+                        color: widget.tone,
+                      ),
+                    ),
+                    TextSpan(
+                      text: ' / $total',
+                      style: AppTypography.body(
+                        size: 13,
+                        weight: FontWeight.w800,
+                        color: a.textFaint,
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            ),
+          ],
+        ),
+        const SizedBox(height: AppSpace.sm),
+        // Até um mês: cada dia é a pintura do capítulo, velada até ser lida;
+        // lida, ela se revela e ganha o check. Plano longo: bolinhas.
+        if (big)
+          FutureBuilder<(List<List<PlanChapterRef>>, ChapterArt)>(
+            future: _days.then((d) async => (d, await _art)),
+            builder: (context, snap) {
+              final data = snap.data;
+              if (data == null) return SizedBox(height: 44.0 * 3);
+              final (days, art) = data;
+              return LayoutBuilder(
+                builder: (context, c) {
+                  const gap = 8.0;
+                  const minTile = 36.0;
+                  final fit = math.max(
+                    1,
+                    ((c.maxWidth + gap) / (minTile + gap)).floor(),
+                  );
+                  // Fileiras iguais: 21 dias viram 3 × 7.
+                  final rows = (total / fit).ceil();
+                  final perRow = (total / rows).ceil();
+                  final tile = math.min(
+                    56.0,
+                    ((c.maxWidth - (perRow - 1) * gap) / perRow)
+                        .floorToDouble(),
+                  );
+                  final spacing = perRow > 1
+                      ? ((c.maxWidth - perRow * tile) / (perRow - 1))
+                            .floorToDouble()
+                      : 0.0;
+                  return Wrap(
+                    spacing: spacing,
+                    runSpacing: gap,
+                    children: [
+                      for (var i = 0; i < total; i++)
+                        _DayArtTile(
+                          size: tile,
+                          art: i < days.length
+                              ? art.ofDay([
+                                  for (final ch in days[i])
+                                    (book: ch.bookIndex, chapter: ch.chapter),
+                                ])
+                              : null,
+                          bookArt: i < days.length && days[i].isNotEmpty
+                              ? art.bookOf(days[i].first.bookIndex)
+                              : null,
+                          day: i + 1,
+                          done: i < done,
+                          current: i == current,
+                          breathing: i == current && !plan.doneToday,
+                          selected: _selected == i,
+                          tone: widget.tone,
+                          order: i,
+                          onTap: () => setState(
+                            () => _selected = _selected == i ? null : i,
+                          ),
+                        ),
+                    ],
+                  );
+                },
+              );
+            },
+          )
+        else
+          LayoutBuilder(
+            builder: (context, c) {
+              const minGap = 6.0;
+              final fit = math.max(
+                1,
+                ((c.maxWidth + minGap) / (dot + minGap)).floor(),
+              );
+              // Fileiras iguais: 21 dias viram 3 × 7, sem bolinha sozinha
+              // na última linha.
+              final rows = (total / fit).ceil();
+              final perRow = (total / rows).ceil();
+              final gap = perRow > 1
+                  ? ((c.maxWidth - perRow * dot) / (perRow - 1)).floorToDouble()
+                  : 0.0;
+              return Wrap(
+                spacing: gap,
+                runSpacing: big ? 8 : 6,
+                children: [
+                  for (var i = 0; i < total; i++)
+                    _DayDot(
+                      size: dot,
+                      done: i < done,
+                      current: i == current,
+                      breathing: i == current && !plan.doneToday,
+                      selected: _selected == i,
+                      tone: widget.tone,
+                      order: i,
+                      onTap: () =>
+                          setState(() => _selected = _selected == i ? null : i),
+                    ),
+                ],
+              );
+            },
+          ),
+        if (_selected != null) ...[
+          const SizedBox(height: AppSpace.sm),
+          FutureBuilder<List<List<PlanChapterRef>>>(
+            future: _days,
+            builder: (context, snap) {
+              final days = snap.data;
+              final chapters = days == null || focus >= days.length
+                  ? const <PlanChapterRef>[]
+                  : days[focus];
+              return _DayCaption(
+                title: l10n.planDayNumber(focus + 1),
+                detail: chapters.isEmpty
+                    ? ' '
+                    : focus > done
+                    ? '${_rangeLabel(chapters)} · ${l10n.planDayAhead}'
+                    : _rangeLabel(chapters),
+                done: focus < done,
+              );
+            },
+          ),
+        ],
+      ],
+    );
+  }
+}
+
+/// Bíblia inteira (sem fim): a semana até hoje, a sequência de dias e,
+/// ao tocar, quanto se leu naquele dia.
+class _WeekTracker extends StatefulWidget {
+  final BibleReadingPlan plan;
+  final Color tone;
+
+  const _WeekTracker({required this.plan, required this.tone});
+
+  @override
+  State<_WeekTracker> createState() => _WeekTrackerState();
+}
+
+class _WeekTrackerState extends State<_WeekTracker> {
+  int? _selected;
+
+  static String _ymd(DateTime d) => d.toIso8601String().substring(0, 10);
+
+  @override
+  Widget build(BuildContext context) {
+    final a = Appearance.of(context);
+    final l10n = context.l10n;
+    final readOn = context.select((ProgressService p) => p.bibleChapterReadOn);
+    // Dias com leitura: capítulo com data ou dia do plano marcado.
+    final perDay = <String, int>{};
+    for (final d in readOn.values) {
+      perDay[d] = (perDay[d] ?? 0) + 1;
+    }
+    final marked = widget.plan.lastCompletedDay;
+    bool readOnDay(String ymd) => (perDay[ymd] ?? 0) > 0 || marked == ymd;
+
+    final now = DateTime.now();
+    final today = DateTime(now.year, now.month, now.day);
+    final week = [
+      for (var i = 6; i >= 0; i--) ProgressService.addCivilDays(today, -i),
+    ];
+
+    // Sequência: conta para trás a partir de hoje (ou de ontem, se hoje
+    // ainda não teve leitura).
+    var streak = 0;
+    var cursor = readOnDay(_ymd(today))
+        ? today
+        : ProgressService.addCivilDays(today, -1);
+    while (readOnDay(_ymd(cursor)) && streak < 3650) {
+      streak++;
+      cursor = ProgressService.addCivilDays(cursor, -1);
+    }
+
+    final locale = l10n.localeName;
+    final letter = DateFormat.EEEEE(locale);
+    final focus = _selected ?? 6;
+    final focusDay = week[focus];
+    final focusYmd = _ymd(focusDay);
+
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        Row(
+          children: [
+            Expanded(child: SectionLabel(l10n.planThisWeek)),
+            if (streak > 0) ...[
+              const CinematicIcon(
+                glyph: CinematicGlyph.flame,
+                size: AppMetrics.chipIcon,
+                accent: AppRoles.streak,
+                framed: false,
+              ),
+              const SizedBox(width: 4),
+            ],
+            AnimatedSwitcher(
+              duration: AppMotion.standard,
+              child: Text(
+                l10n.planStreakDays(streak),
+                key: ValueKey(streak),
+                style: AppTypography.body(
+                  size: 12,
+                  weight: FontWeight.w800,
+                  color: streak > 0 ? a.text : a.textFaint,
+                ),
+              ),
+            ),
+          ],
+        ),
+        const SizedBox(height: AppSpace.sm),
+        Row(
+          children: [
+            for (var i = 0; i < 7; i++)
+              Expanded(
+                child: Column(
+                  children: [
+                    Text(
+                      letter.format(week[i]).toUpperCase(),
+                      style: AppTypography.body(
+                        size: 11,
+                        weight: FontWeight.w800,
+                        color: i == 6 ? a.text : a.textFaint,
+                      ),
+                    ),
+                    const SizedBox(height: 6),
+                    _DayDot(
+                      size: 30,
+                      done: readOnDay(_ymd(week[i])),
+                      current: i == 6,
+                      breathing: i == 6 && !readOnDay(_ymd(week[i])),
+                      selected: _selected == i,
+                      tone: widget.tone,
+                      order: i,
+                      label: readOnDay(_ymd(week[i])) ? null : '${week[i].day}',
+                      onTap: () =>
+                          setState(() => _selected = _selected == i ? null : i),
+                    ),
+                  ],
+                ),
+              ),
+          ],
+        ),
+        const SizedBox(height: AppSpace.sm),
+        _DayCaption(
+          title: focus == 6
+              ? l10n.commonToday
+              : DateFormat.MMMEd(locale).format(focusDay),
+          // Marcado sem capítulo datado ("Já li"): conta como feito.
+          detail: (perDay[focusYmd] ?? 0) == 0 && marked == focusYmd
+              ? l10n.planDone
+              : l10n.planChaptersReadOnDay(perDay[focusYmd] ?? 0),
+          done: readOnDay(focusYmd),
+        ),
+      ],
+    );
+  }
+}
+
+/// Tempo por dia: valor no meio, − e + nas pontas. Anda pelas mesmas
+/// paradas da escolha do plano.
+class _TimeStepperRow extends StatelessWidget {
+  final int minutes;
+  final ValueChanged<int> onChanged;
+
+  const _TimeStepperRow({required this.minutes, required this.onChanged});
+
+  @override
+  Widget build(BuildContext context) {
+    final a = Appearance.of(context);
+    final l10n = context.l10n;
+    final choices = _minuteChoices(minutes);
+    final i = choices.indexOf(minutes);
+
+    Widget step(IconData icon, String label, int? to) {
+      final on = to != null;
+      return Semantics(
+        button: true,
+        label: label,
+        enabled: on,
+        excludeSemantics: true,
+        child: InkWell(
+          onTap: on
+              ? () {
+                  ActHaptics.tap();
+                  onChanged(to);
+                }
+              : null,
+          borderRadius: BorderRadius.circular(AppRadii.sm),
+          child: Container(
+            width: 36,
+            height: 36,
+            alignment: Alignment.center,
+            decoration: BoxDecoration(
+              borderRadius: BorderRadius.circular(AppRadii.sm),
+              border: Border.all(
+                color: a.cardBorder.withValues(alpha: on ? 1 : 0.4),
+              ),
+            ),
+            child: Icon(icon, size: 18, color: on ? a.text : a.textFaint),
+          ),
+        ),
+      );
+    }
+
+    return ConstrainedBox(
+      constraints: const BoxConstraints(minHeight: 52),
+      child: Row(
+        children: [
+          CinematicIcon(
+            glyph: CinematicGlyph.hourglass,
+            size: AppMetrics.leadingIcon,
+            accent: AppRoles.navBible,
+            glowing: false,
+          ),
+          const SizedBox(width: AppSpace.md),
+          Expanded(
+            child: Text(
+              l10n.planTimePerDay,
+              style: AppTypography.title(size: 14, color: a.text),
+            ),
+          ),
+          step(
+            Icons.remove_rounded,
+            l10n.planDecreaseTime,
+            i > 0 ? choices[i - 1] : null,
+          ),
+          SizedBox(
+            width: 64,
+            child: Text(
+              _duration(l10n, minutes),
+              textAlign: TextAlign.center,
+              style: AppTypography.title(size: 15, color: a.text),
+            ),
+          ),
+          step(
+            Icons.add_rounded,
+            l10n.planIncreaseTime,
+            i < choices.length - 1 ? choices[i + 1] : null,
+          ),
+        ],
       ),
     );
   }
